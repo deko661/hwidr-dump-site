@@ -6044,9 +6044,54 @@ inline std::uintptr_t get_object_by_index(std::uint32_t index, std::uint32_t ser
 
 GEngineFallback read(read(GEngine+0xB70)+0x78)</pre>
 </div>
+<div class="code-block" style="margin-bottom:12px">
+<div class="header">Decrypts/Gnames.hpp</div>
+<pre>#pragma once
+
+#include &lt;cstdint&gt;
+
+namespace SDK::Decrypts
+{
+    inline constexpr std::uint64_t GNamesRva = 0x1BFFC240ull;
+
+    inline std::uint32_t NameIndex(std::uint32_t encoded)
+    {
+        auto value = (encoded - 1u) ^ 0xB9C081u;
+        value = (value &lt;&lt; 2) | (value &gt;&gt; 30);
+        value ^= 0x6A8ABFC5u;
+        value -= 0xAB9B64u;
+        return value * 0x713AE193u;
+    }
+
+    inline std::uint32_t NameLength(std::uint16_t header)
+    {
+        return (header &gt;&gt; 6) ^ 0x246u;
+    }
+
+    inline void NameBytes(std::uint8_t* bytes, std::uint32_t byte_count, std::uint32_t length)
+    {
+        const auto factor = length * 0x2188u;
+        auto key = (0xFFB76A50u - factor) ^ ((factor + 0x4895A8u) &gt;&gt; 18);
+        for (unsigned parity = 0; parity &lt; 2; ++parity)
+        {
+            for (std::uint32_t index = parity; index &lt; byte_count; index += 2)
+            {
+                auto value = std::uint8_t(bytes[index] ^ 0xBBu);
+                value = std::uint8_t((value &lt;&lt; 6) | (value &gt;&gt; 2));
+                bytes[index] = std::uint8_t((value ^ std::uint8_t(key)) * 0x35u);
+                const auto step = key * 0x2188u + 0x4895AFu;
+                key = ~(step ^ (step &gt;&gt; 18));
+            }
+        }
+    }
+}
+</pre>
+</div>
                 <div style="margin-top:16px">
                     <div style="font-size:11px;color:var(--fg2);text-transform:uppercase;letter-spacing:.5px;margin-bottom:8px">Constants</div>
-                    
+                    <div class="offset-group">
+<div class="offset-ns">Gnames / SDK</div>
+</div>
                 </div>
             </div>
 
