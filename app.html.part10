@@ -172,7 +172,7 @@ function switchSDKCat(cat){
     filterSDK();
 }
 function initSDKTabs(){
-    var cats=['Structs','Classes','Enums','Functions'];
+    var cats=['Structs','Classes','Enums','Blueprints','Headers'];
     cats.forEach(function(c){
         var el=document.getElementById('sdk-tab-count-'+c);
         if(el)el.textContent=' ('+((sdkData[c]||[]).length)+')';
