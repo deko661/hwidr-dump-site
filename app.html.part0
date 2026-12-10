@@ -429,7 +429,7 @@ html,body{height:100%;background:var(--bg);color:var(--fg);font-family:Consolas,
                     <div style="flex-shrink:0"><img src="https://i.postimg.cc/D0dFvf0X/image-fond-noir.png" style="height:300px;border-radius:6px;border:1px solid var(--border)"></div>
                     </div>
                     <div class="build-bar" id="build-bar-robun">
-                        <div class="build-item"><span class="build-icon">&#9660;</span><span class="label">Version</span><span class="val" id="build-version-robun">27214746</span></div>
+                        <div class="build-item"><span class="build-icon">&#9660;</span><span class="label">Version</span><span class="val" id="build-version-robun">27263209</span></div>
                         <div class="build-item"><span class="build-icon">&#9733;</span><span class="label">Target</span><span class="val" id="build-target-robun">RobRun.exe</span></div>
                         <div class="build-item"><span class="build-icon">&#9776;</span><span class="label">Offsets</span><span class="val" id="build-offset-count-robun">16</span></div>
                         <div class="build-item"><span class="build-icon">&#9650;</span><span class="label">Released</span><span class="val" id="build-date-robun">-</span></div>
@@ -2935,76 +2935,109 @@ namespace fname
 <div class="code-block" style="margin-bottom:12px">
 <div class="header">Decrypts/GObjects.hpp</div>
 <pre>#pragma once
-// gobjects decode
-// vespra, build: ++Fortnite+Release-44.00-CL-61384392
+
 #include &lt;cstdint&gt;
-namespace gobjects
+
+namespace SDK::Decrypts
 {
-    inline constexpr bool resolved = true;
-    // globals
-    inline constexpr std::uint32_t table = 0x1bd5c098;
-    inline constexpr std::uint32_t count = 0x1bd5c0a4;
-    // chunking
-    inline constexpr std::uint32_t per_chunk = 0x10000;
-    inline constexpr std::uint32_t item_size = 0x18;
-    // uobject
-    inline constexpr std::uint32_t internal_index = 0xc;
-    // item object slot
-    inline constexpr std::uint32_t slot_off  = 0x8;
-    inline constexpr std::uint64_t slot_mask = 0x3fff00000000;
-    inline constexpr std::uint32_t slot_shl  = 3;
-    inline constexpr bool slot_verified = true;
-    inline constexpr std::uint64_t decode_table(std::uint64_t v)   // *(u64*)(image + table) -&gt; chunk table
+    inline constexpr std::uint64_t GObjectsChunksCipherRva = 0x1BD5C098ull;
+    inline constexpr std::uint64_t GObjectsCountCipherRva = 0x1BD5C0A4ull;
+
+    inline std::uint64_t GObjectsChunks(std::uint64_t cipher)
     {
-        v *= 0xa1ead673b74b067full;
-        v += 0x2f1dd090bc659965ull;
-        return v;
+        return cipher * 0xA1EAD673B74B067Full + 0x2F1DD090BC659965ull;
     }
-    inline constexpr std::uint32_t decode_count(std::uint32_t v)   // *(u32*)(image + count)
+
+    inline std::uint32_t GObjectsCount(std::uint32_t cipher)
     {
-        v *= 0x6caa3117u;
-        v += 0x6816b8b0u;
-        return v;
+        return cipher * 0x6CAA3117u + 0x6816B8B0u;
     }
-    inline constexpr std::uint32_t decode_index(std::uint32_t v)   // *(u32*)(obj + internal_index)
+
+    inline std::uint64_t UObjectItem(std::uint64_t flags, std::uint32_t encoded)
     {
-        v *= 0x6caa3117u;
-        v += 0xfc699f0fu;
-        return v;
+        auto value = encoded * 0x6CAA3117u + 0x3C26CC1Fu;
+        return ((flags &amp; 0x3FFF00000000ull) | value) &lt;&lt; 3;
     }
-    inline constexpr std::uint32_t decode_slot(std::uint32_t v)   // *(u32*)(item + slot_off)
+
+    inline std::uint32_t InternalIndex(std::uint32_t encoded)
     {
-        v *= 0x6caa3117u;
-        v += 0x3c26cc1fu;
-        return v;
+        return encoded * 0x6CAA3117u + 0xFC699F0Fu;
     }
-    inline constexpr std::uint64_t object(std::uint64_t item0, std::uint32_t slot)   // *(u64*)item, *(u32*)(item + slot_off)
-    {
-        return ((item0 &amp; slot_mask) | decode_slot(slot)) &lt;&lt; slot_shl;
-    }
-}</pre>
+}
+</pre>
 </div>
 <div class="code-block" style="margin-bottom:12px">
 <div class="header">Decrypts/GWorld.hpp</div>
 <pre>#pragma once
 
 #include &lt;cstdint&gt;
-namespace uworld
+
+namespace SDK::Decrypts
 {
-    inline constexpr bool resolved = true;
-    inline constexpr std::uint32_t global = 0x1bdd0240;   // rva of the encoded UWorld*
-    inline constexpr std::uint64_t decode(std::uint64_t stored)   // *(u64*)(image + global) -&gt; UWorld*
+    inline constexpr std::uint64_t GWorldCipherRva = 0x1BDD0240ull;
+
+    inline std::uint64_t UWorld(std::uint64_t cipher)
     {
-        std::uint64_t v = stored;
-        v *= 0xa1ead673b74b067full;
-        v += 0xa336886803746e49ull;
-        return v;
+        return cipher * 0xA1EAD673B74B067Full + 0xA336886803746E49ull;
     }
-}</pre>
+}
+</pre>
 </div>
 <div class="code-block" style="margin-bottom:12px">
 <div class="header">Decrypts/Gnames.hpp</div>
-<pre>//feur</pre>
+<pre>#pragma once
+
+#include &lt;cstdint&gt;
+
+namespace SDK::Decrypts
+{
+    inline constexpr std::uint64_t GNamesRva = 0x1BC7E5C0ull;
+    inline constexpr std::uint64_t GNamesAllocatorField = 0x58ull;
+
+    inline std::uint64_t NameAllocator(std::uint64_t stored)
+    {
+        return stored * 0xA1EAD673B74B067Full + 0x80CD1AB40FDE8936ull;
+    }
+
+    inline std::uint32_t NameKeyStep(std::uint32_t key)
+    {
+        const auto mixed = key * 0x1F6Du + 0x37C4A2u;
+        const auto spun = (key &lt;&lt; 26) | (key &gt;&gt; 6);
+        return (spun ^ key) + ((mixed &gt;&gt; 10) ^ mixed);
+    }
+
+    inline std::uint32_t NameIndex(std::uint32_t encoded)
+    {
+        return encoded * 0x6CAA3117u + 0x84F10BDBu;
+    }
+
+    inline std::uint32_t NameLength(std::uint16_t header)
+    {
+        return ((header &gt;&gt; 1) &amp; 0x3FFu) ^ 0x2ADu;
+    }
+
+    inline bool NameIsWide(std::uint16_t header)
+    {
+        return (header &amp; 1u) != 0;
+    }
+
+    inline void NameBytes(std::uint8_t* bytes, std::uint32_t byte_count, std::uint32_t length)
+    {
+        auto key = NameKeyStep(length);
+        for (std::uint32_t index = 0; index &lt; byte_count; ++index)
+        {
+            key = NameKeyStep(key);
+            bytes[index] = std::uint8_t(std::uint8_t(bytes[index] - std::uint8_t(key)) * 0x15u);
+        }
+        for (std::uint32_t index = 0; index * 2 + 1 &lt; byte_count; ++index)
+        {
+            const auto swap = bytes[index];
+            bytes[index] = bytes[byte_count - index - 1];
+            bytes[byte_count - index - 1] = swap;
+        }
+    }
+}
+</pre>
 </div>
                 <div style="margin-top:16px">
                     <div style="font-size:11px;color:var(--fg2);text-transform:uppercase;letter-spacing:.5px;margin-bottom:8px">Constants</div>
@@ -3033,22 +3066,18 @@ namespace uworld
 <div class="offset-entry"><span class="offset-name">mirror (bool)</span><span class="offset-val" data-val="true">true <button class="copy-btn" onclick="copyVal(this)">copy</button></span></div>
 </div>
 <div class="offset-group">
-<div class="offset-ns">GObjects / gobjects</div>
-<div class="offset-entry"><span class="offset-name">resolved (bool)</span><span class="offset-val" data-val="true">true <button class="copy-btn" onclick="copyVal(this)">copy</button></span></div>
-<div class="offset-entry"><span class="offset-name">table (std::uint32_t)</span><span class="offset-val" data-val="0x1bd5c098">0x1bd5c098 <button class="copy-btn" onclick="copyVal(this)">copy</button></span></div>
-<div class="offset-entry"><span class="offset-name">count (std::uint32_t)</span><span class="offset-val" data-val="0x1bd5c0a4">0x1bd5c0a4 <button class="copy-btn" onclick="copyVal(this)">copy</button></span></div>
-<div class="offset-entry"><span class="offset-name">per_chunk (std::uint32_t)</span><span class="offset-val" data-val="0x10000">0x10000 <button class="copy-btn" onclick="copyVal(this)">copy</button></span></div>
-<div class="offset-entry"><span class="offset-name">item_size (std::uint32_t)</span><span class="offset-val" data-val="0x18">0x18 <button class="copy-btn" onclick="copyVal(this)">copy</button></span></div>
-<div class="offset-entry"><span class="offset-name">internal_index (std::uint32_t)</span><span class="offset-val" data-val="0xc">0xc <button class="copy-btn" onclick="copyVal(this)">copy</button></span></div>
-<div class="offset-entry"><span class="offset-name">slot_off (std::uint32_t)</span><span class="offset-val" data-val="0x8">0x8 <button class="copy-btn" onclick="copyVal(this)">copy</button></span></div>
-<div class="offset-entry"><span class="offset-name">slot_mask (std::uint64_t)</span><span class="offset-val" data-val="0x3fff00000000">0x3fff00000000 <button class="copy-btn" onclick="copyVal(this)">copy</button></span></div>
-<div class="offset-entry"><span class="offset-name">slot_shl (std::uint32_t)</span><span class="offset-val" data-val="3">3 <button class="copy-btn" onclick="copyVal(this)">copy</button></span></div>
-<div class="offset-entry"><span class="offset-name">slot_verified (bool)</span><span class="offset-val" data-val="true">true <button class="copy-btn" onclick="copyVal(this)">copy</button></span></div>
+<div class="offset-ns">GObjects / SDK</div>
+<div class="offset-entry"><span class="offset-name">GObjectsChunksCipherRva (std::uint64_t)</span><span class="offset-val" data-val="0x1BD5C098ull">0x1BD5C098ull <button class="copy-btn" onclick="copyVal(this)">copy</button></span></div>
+<div class="offset-entry"><span class="offset-name">GObjectsCountCipherRva (std::uint64_t)</span><span class="offset-val" data-val="0x1BD5C0A4ull">0x1BD5C0A4ull <button class="copy-btn" onclick="copyVal(this)">copy</button></span></div>
 </div>
 <div class="offset-group">
-<div class="offset-ns">GWorld / uworld</div>
-<div class="offset-entry"><span class="offset-name">resolved (bool)</span><span class="offset-val" data-val="true">true <button class="copy-btn" onclick="copyVal(this)">copy</button></span></div>
-<div class="offset-entry"><span class="offset-name">global (std::uint32_t)</span><span class="offset-val" data-val="0x1bdd0240">0x1bdd0240 <button class="copy-btn" onclick="copyVal(this)">copy</button></span></div>
+<div class="offset-ns">GWorld / SDK</div>
+<div class="offset-entry"><span class="offset-name">GWorldCipherRva (std::uint64_t)</span><span class="offset-val" data-val="0x1BDD0240ull">0x1BDD0240ull <button class="copy-btn" onclick="copyVal(this)">copy</button></span></div>
+</div>
+<div class="offset-group">
+<div class="offset-ns">Gnames / SDK</div>
+<div class="offset-entry"><span class="offset-name">GNamesRva (std::uint64_t)</span><span class="offset-val" data-val="0x1BC7E5C0ull">0x1BC7E5C0ull <button class="copy-btn" onclick="copyVal(this)">copy</button></span></div>
+<div class="offset-entry"><span class="offset-name">GNamesAllocatorField (std::uint64_t)</span><span class="offset-val" data-val="0x58ull">0x58ull <button class="copy-btn" onclick="copyVal(this)">copy</button></span></div>
 </div>
                 </div>
             </div>
