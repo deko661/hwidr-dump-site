@@ -429,7 +429,7 @@ html,body{height:100%;background:var(--bg);color:var(--fg);font-family:Consolas,
                     <div style="flex-shrink:0"><img src="https://i.postimg.cc/D0dFvf0X/image-fond-noir.png" style="height:300px;border-radius:6px;border:1px solid var(--border)"></div>
                     </div>
                     <div class="build-bar" id="build-bar-robun">
-                        <div class="build-item"><span class="build-icon">&#9660;</span><span class="label">Version</span><span class="val" id="build-version-robun">27263209</span></div>
+                        <div class="build-item"><span class="build-icon">&#9660;</span><span class="label">Version</span><span class="val" id="build-version-robun">27283535</span></div>
                         <div class="build-item"><span class="build-icon">&#9733;</span><span class="label">Target</span><span class="val" id="build-target-robun">RobRun.exe</span></div>
                         <div class="build-item"><span class="build-icon">&#9776;</span><span class="label">Offsets</span><span class="val" id="build-offset-count-robun">16</span></div>
                         <div class="build-item"><span class="build-icon">&#9650;</span><span class="label">Released</span><span class="val" id="build-date-robun">-</span></div>
