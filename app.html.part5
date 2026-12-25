@@ -139,18 +139,23 @@ function flashResearchTarget(matchText){
         if(!panel)return;
         var want=String(matchText).toLowerCase();
         var candidates=panel.querySelectorAll('.offset-entry,.dump-table tbody tr,.research-result');
-        for(var i=0;i<candidates.length;i++){
-            var el=candidates[i];
-            var nameEl=el.querySelector('.offset-name');
-            var hay=(nameEl?nameEl.textContent:el.textContent).trim().toLowerCase();
-            if(hay===want||hay.indexOf(want)!==-1){
+        var findEl=function(exact){
+            for(var i=0;i<candidates.length;i++){
+                var el=candidates[i];
+                var nameEl=el.querySelector('.offset-name');
+                var hay=(nameEl?nameEl.textContent:el.textContent).trim().toLowerCase();
+                if(exact?hay===want:hay.indexOf(want)!==-1)return el;
+            }
+            return null;
+        };
+        var el=findEl(true)||findEl(false);
+        if(el){
                 el.classList.remove('research-flash');
                 void el.offsetWidth;
                 el.classList.add('research-flash');
                 el.scrollIntoView({block:'center',behavior:'smooth'});
                 setTimeout(function(c){c.classList.remove('research-flash')},3400,[el][0]);
                 return;
-            }
         }
     },80);
 }
