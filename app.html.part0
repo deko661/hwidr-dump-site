@@ -4477,19 +4477,13 @@ namespace SDK::Decrypts
             <!-- APEX MICS -->
             <div class="panel" id="panel-apex-mics">
                 <div style="color:var(--fg2);font-size:12px;margin-bottom:16px">Global pointer offsets for r5apex_dx12.exe</div>
-                <table class="dump-table">
-                    <thead><tr><th>Name</th><th>Offset</th><th></th></tr></thead>
-                    <tbody id="apex-mics-tbody"></tbody>
-                </table>
+                <div id="apex-mics-list"></div>
             </div>
 
             <!-- APEX BUTTONS -->
             <div class="panel" id="panel-apex-buttons">
                 <div style="color:var(--fg2);font-size:12px;margin-bottom:16px">Input button command buffer offsets</div>
-                <table class="dump-table">
-                    <thead><tr><th>Button</th><th>Offset</th><th></th></tr></thead>
-                    <tbody id="apex-buttons-tbody"></tbody>
-                </table>
+                <div id="apex-buttons-list"></div>
             </div>
 
             <!-- APEX RECVTABLES -->

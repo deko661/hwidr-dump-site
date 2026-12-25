@@ -863,21 +863,23 @@ function renderApexOverview(){
 // ===== APEX MICS =====
 function filterApexMics(){
     if(!apexData)return;
-    var rows='';
+    var html='<div class="offset-group"><div class="offset-ns">Global Pointers</div>';
     apexData.mics.forEach(function(e){
-        rows+='<tr><td class="name">'+esc(e[0])+'</td><td class="addr">'+e[1]+'</td><td><button class="copy-btn" onclick="copyVal(this,\''+e[1]+'\')">copy</button></td></tr>';
+        html+='<div class="offset-entry"><span class="offset-name">'+esc(e[0])+'</span><span class="offset-val" data-val="'+esc(e[1])+'">'+esc(e[1])+' <button class="copy-btn" onclick="copyVal(this)">copy</button></span></div>';
     });
-    document.getElementById('apex-mics-tbody').innerHTML=rows;
+    html+='</div>';
+    document.getElementById('apex-mics-list').innerHTML=html;
 }
 
 // ===== APEX BUTTONS =====
 function filterApexButtons(){
     if(!apexData)return;
-    var rows='';
+    var html='<div class="offset-group"><div class="offset-ns">Buttons</div>';
     apexData.buttons.forEach(function(e){
-        rows+='<tr><td class="name">'+esc(e[0])+'</td><td class="addr">'+e[1]+'</td><td><button class="copy-btn" onclick="copyVal(this,\''+e[1]+'\')">copy</button></td></tr>';
+        html+='<div class="offset-entry"><span class="offset-name">'+esc(e[0])+'</span><span class="offset-val" data-val="'+esc(e[1])+'">'+esc(e[1])+' <button class="copy-btn" onclick="copyVal(this)">copy</button></span></div>';
     });
-    document.getElementById('apex-buttons-tbody').innerHTML=rows;
+    html+='</div>';
+    document.getElementById('apex-buttons-list').innerHTML=html;
 }
 
 // ===== APEX RECVTABLES =====
