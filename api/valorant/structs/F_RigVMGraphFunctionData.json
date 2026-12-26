@@ -1,0 +1,1 @@
+{"name":"F_RigVMGraphFunctionData","parent":"","size":"0x360","members":{"Header":{"type":"std::uint8_t","offset":"0x0"},"CompilationData":{"type":"std::uint8_t","offset":"0x128"},"SerializedCollapsedNode":{"type":"FString","offset":"0x350"}},"functions":{}}

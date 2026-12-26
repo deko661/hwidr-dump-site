@@ -1,0 +1,1 @@
+{"name":"F_ReplayTimeJumpRequestDetails","parent":"","size":"0x10","members":{"GotoTimeDestSeconds":{"type":"float","offset":"0x0"},"TimeDilationCatchupDestSeconds":{"type":"float","offset":"0x4"},"TimeJumpDestSeconds":{"type":"float","offset":"0x8"},"bIsRoundJumping":{"type":"std::uint8_t","offset":"0xC"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

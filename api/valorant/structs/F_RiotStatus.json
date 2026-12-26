@@ -1,0 +1,1 @@
+{"name":"F_RiotStatus","parent":"","size":"0x50","members":{"ID":{"type":"FString","offset":"0x0"},"Name":{"type":"FString","offset":"0x10"},"Locales":{"type":"TArray<FString>","offset":"0x20"},"Maintenances":{"type":"TArray<void>","offset":"0x30"},"Incidents":{"type":"TArray<void>","offset":"0x40"}},"functions":{}}

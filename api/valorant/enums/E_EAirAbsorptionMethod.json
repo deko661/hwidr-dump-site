@@ -1,0 +1,1 @@
+{"name":"E_EAirAbsorptionMethod","values":{"Linear":"0","CustomCurve":"1","EAirAbsorptionMethod_MAX":"2"},"content":"// Object index 11147\n    enum class E_EAirAbsorptionMethod : std::uint8_t\n    {\n        Linear = 0,\n        CustomCurve = 1,\n        EAirAbsorptionMethod_MAX = 2,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"F_StageInfo","parent":"","size":"0x10","members":{"Stage":{"type":"std::int32_t","offset":"0x0"},"TotalTime":{"type":"float","offset":"0x4"},"ElapsedTime":{"type":"float","offset":"0x8"},"IsActive":{"type":"std::uint8_t","offset":"0xC"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EProximityMethod","values":{"Precise":"0","EProximityMethod_MAX":"1","None":"2"},"content":"// Enum /Script/Chaos.EProximityMethod\nenum class EProximityMethod : uint8_t\n{\n\tPrecise = 0,\n\tEProximityMethod_MAX = 1,\n\tNone = 2,\n};"}

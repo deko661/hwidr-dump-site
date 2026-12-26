@@ -1,0 +1,1 @@
+{"name":"F_DropNoteInfo","parent":"","size":"0x40","members":{"Location":{"type":"std::uint8_t","offset":"0x0"},"Rotation":{"type":"std::uint8_t","offset":"0x18"},"Comment":{"type":"FString","offset":"0x30"}},"functions":{}}

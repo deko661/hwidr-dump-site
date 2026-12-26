@@ -1,0 +1,1 @@
+{"name":"E_EVertexPaintAxis","values":{"X":"0","Y":"1","Z":"2","EVertexPaintAxis_MAX":"3"},"content":"// Object index 11326\n    enum class E_EVertexPaintAxis : std::uint8_t\n    {\n        X = 0,\n        Y = 1,\n        Z = 2,\n        EVertexPaintAxis_MAX = 3,\n    };"}

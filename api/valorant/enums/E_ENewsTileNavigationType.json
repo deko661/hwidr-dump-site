@@ -1,0 +1,1 @@
+{"name":"E_ENewsTileNavigationType","values":{"MenuNavigation":"0","WWWNavigation":"1","ENewsTileNavigationType_MAX":"2"},"content":"// Object index 15348\n    enum class E_ENewsTileNavigationType : std::uint8_t\n    {\n        MenuNavigation = 0,\n        WWWNavigation = 1,\n        ENewsTileNavigationType_MAX = 2,\n    };"}

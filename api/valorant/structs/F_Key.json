@@ -1,0 +1,1 @@
+{"name":"F_Key","parent":"","size":"0x20","members":{"KeyName":{"type":"FName","offset":"0x0"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

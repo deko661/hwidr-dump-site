@@ -1,0 +1,1 @@
+{"name":"ENodeEnabledState","values":{"Enabled":"0","DevelopmentOnly":"1","OmniDirectional":"2","Surround2D":"3"},"content":"// Enum /Script/Engine.ENodeEnabledState\nenum class ENodeEnabledState : uint8_t\n{\n\tEnabled = 0,\n\tDevelopmentOnly = 1,\n\tOmniDirectional = 2,\n\tSurround2D = 3,\n};"}

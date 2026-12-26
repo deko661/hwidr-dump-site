@@ -1,0 +1,1 @@
+{"name":"E_ELogTimes","values":{"None":"0","UTC":"1","SinceGStartTime":"2","Local":"3","ELogTimes_MAX":"4"},"content":"// Object index 9305\n    enum class E_ELogTimes : std::uint8_t\n    {\n        None = 0,\n        UTC = 1,\n        SinceGStartTime = 2,\n        Local = 3,\n        ELogTimes_MAX = 4,\n    };"}

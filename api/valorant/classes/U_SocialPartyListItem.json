@@ -1,0 +1,1 @@
+{"name":"U_SocialPartyListItem","parent":"","size":"0xA8","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetPartyID":{"offset":"","flags":""},"SetPartyID":{"offset":"","flags":""}}}

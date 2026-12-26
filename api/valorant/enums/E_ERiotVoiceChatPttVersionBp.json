@@ -1,0 +1,1 @@
+{"name":"E_ERiotVoiceChatPttVersionBp","values":{"BindUserInput":"0","SetTransmitOnly":"1","ERiotVoiceChatPttVersionBp_MAX":"2"},"content":"// Object index 13097\n    enum class E_ERiotVoiceChatPttVersionBp : std::uint8_t\n    {\n        BindUserInput = 0,\n        SetTransmitOnly = 1,\n        ERiotVoiceChatPttVersionBp_MAX = 2,\n    };"}

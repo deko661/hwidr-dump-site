@@ -1,0 +1,1 @@
+{"name":"E_EAudioDataSourceType","values":{"AudioEvent":"0","UserDefined":"1","EAudioDataSourceType_MAX":"2"},"content":"// Object index 18001\n    enum class E_EAudioDataSourceType : std::uint8_t\n    {\n        AudioEvent = 0,\n        UserDefined = 1,\n        EAudioDataSourceType_MAX = 2,\n    };"}

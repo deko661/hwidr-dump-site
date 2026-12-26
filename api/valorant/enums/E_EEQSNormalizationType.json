@@ -1,0 +1,1 @@
+{"name":"E_EEQSNormalizationType","values":{"Absolute":"0","RelativeToScores":"1","EEQSNormalizationType_MAX":"2"},"content":"// Object index 11744\n    enum class E_EEQSNormalizationType : std::uint8_t\n    {\n        Absolute = 0,\n        RelativeToScores = 1,\n        EEQSNormalizationType_MAX = 2,\n    };"}

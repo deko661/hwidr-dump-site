@@ -1,0 +1,1 @@
+{"name":"F_WwiseTriggerCookedData","parent":"","size":"0x10","members":{"TriggerId":{"type":"std::int32_t","offset":"0x0"},"DebugName":{"type":"FName","offset":"0x4"}},"functions":{}}

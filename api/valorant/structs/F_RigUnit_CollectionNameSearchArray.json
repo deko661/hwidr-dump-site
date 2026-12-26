@@ -1,0 +1,1 @@
+{"name":"F_RigUnit_CollectionNameSearchArray","parent":"","size":"0x28","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"PartialName":{"type":"FName","offset":"0x8"},"TypeToSearch":{"type":"std::uint8_t","offset":"0x14"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"Items":{"type":"TArray<void>","offset":"0x18"}},"functions":{}}

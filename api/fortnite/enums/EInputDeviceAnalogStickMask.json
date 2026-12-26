@@ -1,0 +1,1 @@
+{"name":"EInputDeviceAnalogStickMask","values":{"None":"0","Right":"1","Game":"2","Editor":"3"},"content":"// Enum /Script/CoreUObject.EInputDeviceAnalogStickMask\nenum class EInputDeviceAnalogStickMask : uint8_t\n{\n\tNone = 0,\n\tRight = 1,\n\tGame = 2,\n\tEditor = 3,\n};"}

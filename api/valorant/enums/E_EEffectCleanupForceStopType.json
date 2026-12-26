@@ -1,0 +1,1 @@
+{"name":"E_EEffectCleanupForceStopType","values":{"FadeOut":"0","StopImmediately":"1","EEffectCleanupForceStopType_MAX":"2"},"content":"// Object index 18005\n    enum class E_EEffectCleanupForceStopType : std::uint8_t\n    {\n        FadeOut = 0,\n        StopImmediately = 1,\n        EEffectCleanupForceStopType_MAX = 2,\n    };"}

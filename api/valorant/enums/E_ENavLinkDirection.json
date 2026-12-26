@@ -1,0 +1,1 @@
+{"name":"E_ENavLinkDirection","values":{"BothWays":"0","LeftToRight":"1","RightToLeft":"2","ENavLinkDirection_MAX":"3"},"content":"// Object index 11065\n    enum class E_ENavLinkDirection : std::uint8_t\n    {\n        BothWays = 0,\n        LeftToRight = 1,\n        RightToLeft = 2,\n        ENavLinkDirection_MAX = 3,\n    };"}

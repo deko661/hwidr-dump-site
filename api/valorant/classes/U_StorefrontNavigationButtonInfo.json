@@ -1,0 +1,1 @@
+{"name":"U_StorefrontNavigationButtonInfo","parent":"","size":"0x58","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"StorefrontType":{"type":"std::uint8_t","offset":"0x30"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"DesktopURL":{"type":"FString","offset":"0x38"},"ConsoleURL":{"type":"FString","offset":"0x48"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"F_SplineIKCachedBoneData","parent":"","size":"0x18","members":{"bone":{"type":"std::uint8_t","offset":"0x0"},"RefSkeletonIndex":{"type":"std::int32_t","offset":"0x14"}},"functions":{}}

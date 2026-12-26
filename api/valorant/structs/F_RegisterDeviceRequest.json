@@ -1,0 +1,1 @@
+{"name":"F_RegisterDeviceRequest","parent":"","size":"0x30","members":{"device_token":{"type":"FString","offset":"0x0"},"Platform":{"type":"FString","offset":"0x10"},"Locale":{"type":"FString","offset":"0x20"}},"functions":{}}

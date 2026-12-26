@@ -1,0 +1,1 @@
+{"name":"E_EAresHitSoundPlayType","values":{"AlwaysPlayHitSound":"0","NeverPlayHitSound":"1","Count":"2","EAresHitSoundPlayType_MAX":"3"},"content":"// Object index 18328\n    enum class E_EAresHitSoundPlayType : std::uint8_t\n    {\n        AlwaysPlayHitSound = 0,\n        NeverPlayHitSound = 1,\n        Count = 2,\n        EAresHitSoundPlayType_MAX = 3,\n    };"}

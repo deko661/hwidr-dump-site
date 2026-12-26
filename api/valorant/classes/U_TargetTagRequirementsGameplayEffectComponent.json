@@ -1,0 +1,1 @@
+{"name":"U_TargetTagRequirementsGameplayEffectComponent","parent":"","size":"0x1C8","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"ApplicationTagRequirements":{"type":"std::uint8_t","offset":"0x30"},"OngoingTagRequirements":{"type":"std::uint8_t","offset":"0xB8"},"RemovalTagRequirements":{"type":"std::uint8_t","offset":"0x140"}},"functions":{}}

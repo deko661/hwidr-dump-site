@@ -1,0 +1,1 @@
+{"name":"E_EWidgetInstanceResult","values":{"Valid":"0","NotValid":"1","EWidgetInstanceResult_MAX":"2"},"content":"// Object index 18446\n    enum class E_EWidgetInstanceResult : std::uint8_t\n    {\n        Valid = 0,\n        NotValid = 1,\n        EWidgetInstanceResult_MAX = 2,\n    };"}

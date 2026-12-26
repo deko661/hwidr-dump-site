@@ -1,0 +1,1 @@
+{"name":"EMobileLocalLightSetting","values":{"LOCAL_LIGHTS_DISABLED":"0","LOCAL_LIGHTS_BUFFER":"1","Forward":"2","EMobileShadingPath_MAX":"3"},"content":"// Enum /Script/Engine.EMobileLocalLightSetting\nenum class EMobileLocalLightSetting : uint8_t\n{\n\tLOCAL_LIGHTS_DISABLED = 0,\n\tLOCAL_LIGHTS_BUFFER = 1,\n\tForward = 2,\n\tEMobileShadingPath_MAX = 3,\n};"}

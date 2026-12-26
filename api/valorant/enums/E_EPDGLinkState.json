@@ -1,0 +1,1 @@
+{"name":"E_EPDGLinkState","values":{"Inactive":"0","Linking":"1","Linked":"2","Error_Not_Linked":"3","EPDGLinkState_MAX":"4"},"content":"// Object index 18560\n    enum class E_EPDGLinkState : std::uint8_t\n    {\n        Inactive = 0,\n        Linking = 1,\n        Linked = 2,\n        Error_Not_Linked = 3,\n        EPDGLinkState_MAX = 4,\n    };"}

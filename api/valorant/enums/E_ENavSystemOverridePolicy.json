@@ -1,0 +1,1 @@
+{"name":"E_ENavSystemOverridePolicy","values":{"Override":"0","Append":"1","Skip":"2","ENavSystemOverridePolicy_MAX":"3"},"content":"// Object index 11674\n    enum class E_ENavSystemOverridePolicy : std::uint8_t\n    {\n        Override = 0,\n        Append = 1,\n        Skip = 2,\n        ENavSystemOverridePolicy_MAX = 3,\n    };\n}\n\n#pragma pack(pop)"}

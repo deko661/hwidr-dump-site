@@ -1,0 +1,1 @@
+{"name":"F_AresAudioConditionSetStatus","parent":"","size":"0xD0","members":{"ConditionSet":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"ActiveConditionPlayerStates":{"type":"TArray<void*>","offset":"0xB0"},"WaitingOnResetPlayerStates":{"type":"TArray<void*>","offset":"0xC0"}},"functions":{}}

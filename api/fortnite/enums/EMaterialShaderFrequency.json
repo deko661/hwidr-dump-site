@@ -1,0 +1,1 @@
+{"name":"EMaterialShaderFrequency","values":{"None":"0","Pixel":"1","Any":"8","MSS_None":"41","MSS_TwoSidedWrap":"42"},"content":"// Enum /Script/Engine.EMaterialShaderFrequency\nenum class EMaterialShaderFrequency : uint8_t\n{\n\tNone = 0,\n\tPixel = 1,\n\tAny = 8,\n\tMSS_None = 41,\n\tMSS_TwoSidedWrap = 42,\n};"}

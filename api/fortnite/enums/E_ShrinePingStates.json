@@ -1,0 +1,1 @@
+{"name":"E_ShrinePingStates","values":{"NewEnumerator4":"0","NewEnumerator1":"1","NewEnumerator3":"2"},"content":"// Enum /SpriteExtractionGameplay/UI/E_ShrinePingStates.E_ShrinePingStates\nenum class E_ShrinePingStates : uint8_t\n{\n\tNewEnumerator4 = 0,\n\tNewEnumerator1 = 1,\n\tNewEnumerator3 = 2,\n};"}

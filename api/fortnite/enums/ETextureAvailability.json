@@ -1,0 +1,1 @@
+{"name":"ETextureAvailability","values":{"GPU":"0","ETextureAvailability_MAX":"1","TCAM_None":"2"},"content":"// Enum /Script/Engine.ETextureAvailability\nenum class ETextureAvailability : uint8_t\n{\n\tGPU = 0,\n\tETextureAvailability_MAX = 1,\n\tTCAM_None = 2,\n};"}

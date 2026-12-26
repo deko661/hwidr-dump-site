@@ -1,0 +1,1 @@
+{"name":"F_PaymentInfo","parent":"","size":"0x18","members":{"CurrencyID":{"type":"std::uint8_t","offset":"0x0"},"Delta":{"type":"std::int64_t","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"E_ENiagaraModuleDependencyType","values":{"PreDependency":"0","PostDependency":"1","ENiagaraModuleDependencyType_MAX":"2"},"content":"// Object index 14818\n    enum class E_ENiagaraModuleDependencyType : std::uint8_t\n    {\n        PreDependency = 0,\n        PostDependency = 1,\n        ENiagaraModuleDependencyType_MAX = 2,\n    };"}

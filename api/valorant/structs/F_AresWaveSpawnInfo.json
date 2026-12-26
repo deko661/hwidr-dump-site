@@ -1,0 +1,1 @@
+{"name":"F_AresWaveSpawnInfo","parent":"","size":"0x18","members":{"WaveMinionClasses":{"type":"TArray<void*>","offset":"0x0"},"SpawnFrequency":{"type":"float","offset":"0x10"},"SpawnTimeRemaining":{"type":"float","offset":"0x14"}},"functions":{}}

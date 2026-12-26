@@ -1,0 +1,1 @@
+{"name":"E_EGridAxis2D","values":{"Horizontal":"0","Vertical":"1","EGridAxis2D_MAX":"2"},"content":"// Object index 18099\n    enum class E_EGridAxis2D : std::uint8_t\n    {\n        Horizontal = 0,\n        Vertical = 1,\n        EGridAxis2D_MAX = 2,\n    };"}

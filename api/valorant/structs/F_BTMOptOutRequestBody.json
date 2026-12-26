@@ -1,0 +1,1 @@
+{"name":"F_BTMOptOutRequestBody","parent":"","size":"0x10","members":{"OptOutOrigin":{"type":"FString","offset":"0x0"}},"functions":{}}

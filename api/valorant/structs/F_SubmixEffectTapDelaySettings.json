@@ -1,0 +1,1 @@
+{"name":"F_SubmixEffectTapDelaySettings","parent":"","size":"0x18","members":{"MaximumDelayLength":{"type":"float","offset":"0x0"},"InterpolationTime":{"type":"float","offset":"0x4"},"Taps":{"type":"TArray<void>","offset":"0x8"}},"functions":{}}

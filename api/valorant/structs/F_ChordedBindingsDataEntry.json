@@ -1,0 +1,1 @@
+{"name":"F_ChordedBindingsDataEntry","parent":"","size":"0x28","members":{"AlternatePair":{"type":"TArray<void*>","offset":"0x0"},"ComboPair":{"type":"TArray<void*>","offset":"0x10"},"ChordedActionsContext":{"type":"std::uint8_t","offset":"0x20"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

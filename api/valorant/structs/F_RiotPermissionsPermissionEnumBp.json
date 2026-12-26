@@ -1,0 +1,1 @@
+{"name":"F_RiotPermissionsPermissionEnumBp","parent":"","size":"0x20","members":{"Type":{"type":"FString","offset":"0x0"},"Values":{"type":"TArray<FString>","offset":"0x10"}},"functions":{}}

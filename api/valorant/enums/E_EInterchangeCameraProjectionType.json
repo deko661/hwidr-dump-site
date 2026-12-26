@@ -1,0 +1,1 @@
+{"name":"E_EInterchangeCameraProjectionType","values":{"Perspective":"0","Orthographic":"1","EInterchangeCameraProjectionType_MAX":"2"},"content":"// Object index 18771\n    enum class E_EInterchangeCameraProjectionType : std::uint8_t\n    {\n        Perspective = 0,\n        Orthographic = 1,\n        EInterchangeCameraProjectionType_MAX = 2,\n    };"}

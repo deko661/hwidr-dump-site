@@ -1,0 +1,1 @@
+{"name":"F_RigPose","parent":"","size":"0x70","members":{"Elements":{"type":"TArray<void>","offset":"0x0"},"HierarchyTopologyVersion":{"type":"std::int32_t","offset":"0x10"},"PoseHash":{"type":"std::int32_t","offset":"0x14"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

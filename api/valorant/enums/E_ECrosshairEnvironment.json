@@ -1,0 +1,1 @@
+{"name":"E_ECrosshairEnvironment","values":{"Gameplay":"0","Preview":"1","ECrosshairEnvironment_MAX":"2"},"content":"// Object index 17925\n    enum class E_ECrosshairEnvironment : std::uint8_t\n    {\n        Gameplay = 0,\n        Preview = 1,\n        ECrosshairEnvironment_MAX = 2,\n    };"}

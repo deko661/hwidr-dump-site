@@ -1,0 +1,1 @@
+{"name":"E_ESelectionMode","values":{"None":"0","Single":"1","SingleToggle":"2","Multi":"3","ESelectionMode_MAX":"4"},"content":"// Object index 9370\n    enum class E_ESelectionMode : std::uint8_t\n    {\n        None = 0,\n        Single = 1,\n        SingleToggle = 2,\n        Multi = 3,\n        ESelectionMode_MAX = 4,\n    };"}

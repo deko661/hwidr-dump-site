@@ -1,0 +1,1 @@
+{"name":"F_MontageBlendSettings","parent":"","size":"0x20","members":{"BlendProfile":{"type":"void*","offset":"0x0"},"Blend":{"type":"std::uint8_t","offset":"0x8"},"BlendMode":{"type":"std::uint8_t","offset":"0x18"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

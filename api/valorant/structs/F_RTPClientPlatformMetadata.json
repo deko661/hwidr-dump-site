@@ -1,0 +1,1 @@
+{"name":"F_RTPClientPlatformMetadata","parent":"","size":"0x40","members":{"PlatformOS":{"type":"FString","offset":"0x0"},"PlatformOSVersion":{"type":"FString","offset":"0x10"},"PlatformChipset":{"type":"FString","offset":"0x20"},"PlatformType":{"type":"FString","offset":"0x30"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"F_MirrorTableRow","parent":"","size":"0x28","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Name":{"type":"FName","offset":"0x8"},"MirroredName":{"type":"FName","offset":"0x14"},"MirrorEntryType":{"type":"std::uint8_t","offset":"0x20"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

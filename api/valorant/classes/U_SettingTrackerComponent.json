@@ -1,0 +1,1 @@
+{"name":"U_SettingTrackerComponent","parent":"","size":"0x160","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"OnBoolSettingChanged":{"offset":"","flags":""},"OnFloatSettingChanged":{"offset":"","flags":""},"OnIntSettingChanged":{"offset":"","flags":""}}}

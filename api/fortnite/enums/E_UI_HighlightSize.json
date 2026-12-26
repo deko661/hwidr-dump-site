@@ -1,0 +1,1 @@
+{"name":"E_UI_HighlightSize","values":{"NewEnumerator0":"0","E_UI_MAX":"1"},"content":"// Enum /FortUILibrary/Systems/Highlight/Data/E_UI_HighlightSize.E_UI_HighlightSize\nenum class E_UI_HighlightSize : uint8_t\n{\n\tNewEnumerator0 = 0,\n\tE_UI_MAX = 1,\n};"}

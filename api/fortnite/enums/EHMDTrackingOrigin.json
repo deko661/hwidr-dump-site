@@ -1,0 +1,1 @@
+{"name":"EHMDTrackingOrigin","values":{"View":"0","Local":"1","CustomOpenXR":"2"},"content":"// Enum /Script/HeadMountedDisplay.EHMDTrackingOrigin\nenum class EHMDTrackingOrigin : uint8_t\n{\n\tView = 0,\n\tLocal = 1,\n\tCustomOpenXR = 2,\n};"}

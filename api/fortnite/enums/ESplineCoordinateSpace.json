@@ -1,0 +1,1 @@
+{"name":"ESplineCoordinateSpace","values":{"Local":"0","ESplineCoordinateSpace_MAX":"1","X":"2"},"content":"// Enum /Script/Engine.ESplineCoordinateSpace\nenum class ESplineCoordinateSpace : uint8_t\n{\n\tLocal = 0,\n\tESplineCoordinateSpace_MAX = 1,\n\tX = 2,\n};"}

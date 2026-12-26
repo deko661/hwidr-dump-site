@@ -1,0 +1,1 @@
+{"name":"F_CachedKeyToActionInfo","parent":"","size":"0xC0","members":{"PlayerInput":{"type":"std::uint8_t","offset":"0x0"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

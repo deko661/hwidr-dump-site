@@ -1,0 +1,1 @@
+{"name":"E_ESpawnEffectType","values":{"Spawned":"0","Pooled":"1","Pure":"2","ESpawnEffectType_MAX":"3"},"content":"// Object index 18011\n    enum class E_ESpawnEffectType : std::uint8_t\n    {\n        Spawned = 0,\n        Pooled = 1,\n        Pure = 2,\n        ESpawnEffectType_MAX = 3,\n    };"}

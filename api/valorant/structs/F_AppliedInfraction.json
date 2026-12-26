@@ -1,0 +1,1 @@
+{"name":"F_AppliedInfraction","parent":"","size":"0x48","members":{"InfractionName":{"type":"FString","offset":"0x0"},"Severity":{"type":"FString","offset":"0x10"},"AppliedInterventions":{"type":"TArray<void>","offset":"0x20"},"ActiveHoverMessage":{"type":"std::uint8_t","offset":"0x30"}},"functions":{}}

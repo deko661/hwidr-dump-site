@@ -1,0 +1,1 @@
+{"name":"EPositionIncludedOffsets","values":{"IncludeOffsets":"0","EPositionIncludedOffsets_MAX":"1","Absolute":"2"},"content":"// Enum /Script/Engine.EPositionIncludedOffsets\nenum class EPositionIncludedOffsets : uint8_t\n{\n\tIncludeOffsets = 0,\n\tEPositionIncludedOffsets_MAX = 1,\n\tAbsolute = 2,\n};"}

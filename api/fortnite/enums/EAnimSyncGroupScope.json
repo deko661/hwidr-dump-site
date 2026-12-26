@@ -1,0 +1,1 @@
+{"name":"EAnimSyncGroupScope","values":{"Local":"0","EAnimSyncGroupScope_MAX":"1","DoNotSync":"2"},"content":"// Enum /Script/Engine.EAnimSyncGroupScope\nenum class EAnimSyncGroupScope : uint8_t\n{\n\tLocal = 0,\n\tEAnimSyncGroupScope_MAX = 1,\n\tDoNotSync = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"E_EAutoEquipPriority","values":{"NeverAutoEquip":"0","Melee":"1","Secondary":"2","Primary":"3","EAutoEquipPriority_MAX":"4"},"content":"// Object index 17802\n    enum class E_EAutoEquipPriority : std::uint8_t\n    {\n        NeverAutoEquip = 0,\n        Melee = 1,\n        Secondary = 2,\n        Primary = 3,\n        EAutoEquipPriority_MAX = 4,\n    };"}

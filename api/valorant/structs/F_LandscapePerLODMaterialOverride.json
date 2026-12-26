@@ -1,0 +1,1 @@
+{"name":"F_LandscapePerLODMaterialOverride","parent":"","size":"0x10","members":{"LODIndex":{"type":"std::int32_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Material":{"type":"void*","offset":"0x8"}},"functions":{}}

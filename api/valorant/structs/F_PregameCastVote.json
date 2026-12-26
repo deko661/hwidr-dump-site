@@ -1,0 +1,1 @@
+{"name":"F_PregameCastVote","parent":"","size":"0x30","members":{"Subject":{"type":"FString","offset":"0x0"},"MapGuid":{"type":"std::uint8_t","offset":"0x10"},"Team":{"type":"FName","offset":"0x20"},"StepType":{"type":"std::uint8_t","offset":"0x2C"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

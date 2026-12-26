@@ -1,0 +1,1 @@
+{"name":"F_GameNameRedirect","parent":"","size":"0x18","members":{"OldGameName":{"type":"FName","offset":"0x0"},"NewGameName":{"type":"FName","offset":"0xC"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"U_RCActionContainer","parent":"","size":"0xF0","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"ActionContainers":{"type":"std::uint8_t","offset":"0x30"},"PresetWeakPtr":{"type":"std::uint8_t","offset":"0x80"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"Actions":{"type":"std::uint8_t","offset":"0xA0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"F_RiotScdCookiesBp","parent":"","size":"0x18","members":{"Cookies":{"type":"TArray<void>","offset":"0x0"},"ExpiresIn":{"type":"std::int32_t","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

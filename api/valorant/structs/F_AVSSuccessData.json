@@ -1,0 +1,1 @@
+{"name":"F_AVSSuccessData","parent":"","size":"0x20","members":{"ResponseType":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"PinExpiryDateTime":{"type":"std::uint8_t","offset":"0x8"},"PhoneNumberObfuscated":{"type":"FString","offset":"0x10"}},"functions":{}}

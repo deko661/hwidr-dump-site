@@ -1,0 +1,1 @@
+{"name":"F_BehaviorScoreTrackerMouseMovementTelemetry","parent":"","size":"0x10","members":{"PitchDeltaMean":{"type":"float","offset":"0x0"},"PitchDeltaStandardDeviation":{"type":"float","offset":"0x4"},"YawDeltaMean":{"type":"float","offset":"0x8"},"YawDeltaStandardDeviation":{"type":"float","offset":"0xC"}},"functions":{}}

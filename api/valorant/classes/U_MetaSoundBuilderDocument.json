@@ -1,0 +1,1 @@
+{"name":"U_MetaSoundBuilderDocument","parent":"","size":"0x220","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Document":{"type":"std::uint8_t","offset":"0x38"},"MetaSoundUClass":{"type":"std::uint8_t","offset":"0x218"}},"functions":{}}

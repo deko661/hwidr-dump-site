@@ -1,0 +1,1 @@
+{"name":"ETypeAdvanceAnim","values":{"ETAA_Default":"0","ETAA_Looped":"1","Game":"2","ETypedElementWorldType_MAX":"3"},"content":"// Enum /Script/Engine.ETypeAdvanceAnim\nenum class ETypeAdvanceAnim : uint8_t\n{\n\tETAA_Default = 0,\n\tETAA_Looped = 1,\n\tGame = 2,\n\tETypedElementWorldType_MAX = 3,\n};"}

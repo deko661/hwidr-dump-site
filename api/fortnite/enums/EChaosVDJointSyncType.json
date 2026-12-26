@@ -1,0 +1,1 @@
+{"name":"EChaosVDJointSyncType","values":{"InSync":"0","EChaosVDJointSyncType_MAX":"1","Invalid":"2"},"content":"// Enum /Script/ChaosVDRuntime.EChaosVDJointSyncType\nenum class EChaosVDJointSyncType : uint8_t\n{\n\tInSync = 0,\n\tEChaosVDJointSyncType_MAX = 1,\n\tInvalid = 2,\n};"}

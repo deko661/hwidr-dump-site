@@ -1,0 +1,1 @@
+{"name":"EChaosVDSleepType","values":{"MaterialSleep":"0","EChaosVDSleepType_MAX":"1","Invalid":"2"},"content":"// Enum /Script/ChaosVDRuntime.EChaosVDSleepType\nenum class EChaosVDSleepType : uint8_t\n{\n\tMaterialSleep = 0,\n\tEChaosVDSleepType_MAX = 1,\n\tInvalid = 2,\n};"}

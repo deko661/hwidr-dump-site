@@ -1,0 +1,1 @@
+{"name":"F_MediaCaptureDevice","parent":"","size":"0x28","members":{"DisplayName":{"type":"std::uint8_t","offset":"0x0"},"URL":{"type":"FString","offset":"0x18"}},"functions":{}}

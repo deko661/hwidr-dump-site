@@ -1,0 +1,1 @@
+{"name":"F_JoinMatchRequest","parent":"","size":"0x60","members":{"TeamID":{"type":"FString","offset":"0x0"},"subjectToCharacterID":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

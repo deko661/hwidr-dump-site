@@ -1,0 +1,1 @@
+{"name":"EAutoExposureMethodUI","values":{"AEM_Histogram":"0","AEM_Manual":"1","General":"2","Bottom":"3"},"content":"// Enum /Script/Engine.EAutoExposureMethodUI\nenum class EAutoExposureMethodUI : uint8_t\n{\n\tAEM_Histogram = 0,\n\tAEM_Manual = 1,\n\tGeneral = 2,\n\tBottom = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"E_EMapPingType","values":{"EMP_MegaMap":"0","EMP_FirstPerson":"1","EMP_Count":"2","EMP_MAX":"3"},"content":"// Object index 18131\n    enum class E_EMapPingType : std::uint8_t\n    {\n        EMP_MegaMap = 0,\n        EMP_FirstPerson = 1,\n        EMP_Count = 2,\n        EMP_MAX = 3,\n    };"}

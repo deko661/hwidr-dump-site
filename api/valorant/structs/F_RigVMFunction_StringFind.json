@@ -1,0 +1,1 @@
+{"name":"F_RigVMFunction_StringFind","parent":"","size":"0x30","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Value":{"type":"FString","offset":"0x8"},"Search":{"type":"FString","offset":"0x18"},"Found":{"type":"std::uint8_t","offset":"0x28"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"Index":{"type":"std::int32_t","offset":"0x2C"}},"functions":{}}

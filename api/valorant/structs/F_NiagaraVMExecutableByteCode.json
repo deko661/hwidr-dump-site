@@ -1,0 +1,1 @@
+{"name":"F_NiagaraVMExecutableByteCode","parent":"","size":"0x18","members":{"Data":{"type":"TArray<std::uint8_t>","offset":"0x0"},"UncompressedSize":{"type":"std::int32_t","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

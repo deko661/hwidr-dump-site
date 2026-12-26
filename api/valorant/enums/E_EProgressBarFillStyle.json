@@ -1,0 +1,1 @@
+{"name":"E_EProgressBarFillStyle","values":{"Mask":"0","Scale":"1","EProgressBarFillStyle_MAX":"2"},"content":"// Object index 9385\n    enum class E_EProgressBarFillStyle : std::uint8_t\n    {\n        Mask = 0,\n        Scale = 1,\n        EProgressBarFillStyle_MAX = 2,\n    };"}

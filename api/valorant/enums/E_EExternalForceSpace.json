@@ -1,0 +1,1 @@
+{"name":"E_EExternalForceSpace","values":{"ComponentSpace":"0","WorldSpace":"1","BoneSpace":"2","EExternalForceSpace_MAX":"3"},"content":"// Object index 18691\n    enum class E_EExternalForceSpace : std::uint8_t\n    {\n        ComponentSpace = 0,\n        WorldSpace = 1,\n        BoneSpace = 2,\n        EExternalForceSpace_MAX = 3,\n    };"}

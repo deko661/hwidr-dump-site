@@ -1,0 +1,1 @@
+{"name":"E_ETrailDrawRule","values":{"NeverDraw":"0","DrawForFriendlies":"1","DrawForEnemies":"2","AlwaysDraw":"3","ETrailDrawRule_MAX":"4"},"content":"// Object index 17903\n    enum class E_ETrailDrawRule : std::uint8_t\n    {\n        NeverDraw = 0,\n        DrawForFriendlies = 1,\n        DrawForEnemies = 2,\n        AlwaysDraw = 3,\n        ETrailDrawRule_MAX = 4,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"F_MatchHistoryModeOption","parent":"","size":"0x28","members":{"QueueID":{"type":"FString","offset":"0x0"},"ModeText":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"E_ETranslucentSortPolicy","values":{"SortByDistance":"0","SortByProjectedZ":"1","SortAlongAxis":"2","ETranslucentSortPolicy_MAX":"3"},"content":"// Object index 10973\n    enum class E_ETranslucentSortPolicy : std::uint8_t\n    {\n        SortByDistance = 0,\n        SortByProjectedZ = 1,\n        SortAlongAxis = 2,\n        ETranslucentSortPolicy_MAX = 3,\n    };"}

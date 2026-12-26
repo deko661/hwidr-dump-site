@@ -1,0 +1,1 @@
+{"name":"E_EConstraintType","values":{"Transform":"0","Aim":"1","MAX":"2"},"content":"// Object index 9319\n    enum class E_EConstraintType : std::uint8_t\n    {\n        Transform = 0,\n        Aim = 1,\n        MAX = 2,\n    };"}

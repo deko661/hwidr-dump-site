@@ -1,0 +1,1 @@
+{"name":"E_EVTSTInstructionType","values":{"Delivery":"0","Tick":"1","EVTSTInstructionType_MAX":"2"},"content":"// Object index 14526\n    enum class E_EVTSTInstructionType : std::uint8_t\n    {\n        Delivery = 0,\n        Tick = 1,\n        EVTSTInstructionType_MAX = 2,\n    };"}

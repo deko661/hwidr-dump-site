@@ -1,0 +1,1 @@
+{"name":"F_PlayerToIsEnabledPair","parent":"","size":"0x10","members":{"Player":{"type":"void*","offset":"0x0"},"bIsEnabled":{"type":"std::uint8_t","offset":"0x8"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

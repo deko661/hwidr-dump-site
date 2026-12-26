@@ -1,0 +1,1 @@
+{"name":"E_ERadialMenuContextIndicator","values":{"Default":"0","Contextual":"1","ERadialMenuContextIndicator_MAX":"2"},"content":"// Object index 17878\n    enum class E_ERadialMenuContextIndicator : std::uint8_t\n    {\n        Default = 0,\n        Contextual = 1,\n        ERadialMenuContextIndicator_MAX = 2,\n    };"}

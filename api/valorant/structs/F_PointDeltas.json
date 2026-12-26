@@ -1,0 +1,1 @@
+{"name":"F_PointDeltas","parent":"","size":"0x18","members":{"Before":{"type":"std::int64_t","offset":"0x0"},"After":{"type":"std::int64_t","offset":"0x8"},"Earned":{"type":"std::int64_t","offset":"0x10"}},"functions":{}}

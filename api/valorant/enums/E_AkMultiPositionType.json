@@ -1,0 +1,1 @@
+{"name":"E_AkMultiPositionType","values":{"SingleSource":"0","MultiSources":"1","MultiDirections":"2","AkMultiPositionType_MAX":"3"},"content":"// Object index 14416\n    enum class E_AkMultiPositionType : std::uint8_t\n    {\n        SingleSource = 0,\n        MultiSources = 1,\n        MultiDirections = 2,\n        AkMultiPositionType_MAX = 3,\n    };"}

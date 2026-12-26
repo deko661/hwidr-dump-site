@@ -1,0 +1,1 @@
+{"name":"F_MatchupTeamViewModelPair","parent":"","size":"0x20","members":{"TeamOne":{"type":"void*","offset":"0x0"},"TeamTwo":{"type":"void*","offset":"0x8"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

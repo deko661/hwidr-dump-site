@@ -1,0 +1,1 @@
+{"name":"F_AnimNode_Sync","parent":"","size":"0x30","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Source":{"type":"std::uint8_t","offset":"0x10"},"GroupName":{"type":"FName","offset":"0x20"},"GroupRole":{"type":"std::uint8_t","offset":"0x2C"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

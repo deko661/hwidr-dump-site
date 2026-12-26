@@ -1,0 +1,1 @@
+{"name":"E_EBoneModificationMode","values":{"BMM_Ignore":"0","BMM_Replace":"1","BMM_Additive":"2","BMM_MAX":"3"},"content":"// Object index 10442\n    enum class E_EBoneModificationMode : std::uint8_t\n    {\n        BMM_Ignore = 0,\n        BMM_Replace = 1,\n        BMM_Additive = 2,\n        BMM_MAX = 3,\n    };"}

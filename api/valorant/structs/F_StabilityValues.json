@@ -1,0 +1,1 @@
+{"name":"F_StabilityValues","parent":"","size":"0x18","members":{"StabilityIndex":{"type":"float","offset":"0x0"},"Error":{"type":"std::uint8_t","offset":"0x4"},"Recoil":{"type":"std::uint8_t","offset":"0xC"},"ErrorPower":{"type":"float","offset":"0x14"}},"functions":{}}

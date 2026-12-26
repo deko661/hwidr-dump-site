@@ -1,0 +1,1 @@
+{"name":"F_RiotRsoAuthenticatorV1HealupResponseDetailsBp","parent":"","size":"0x30","members":{"AuthMethod":{"type":"FString","offset":"0x0"},"RequiredFields":{"type":"TArray<FString>","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

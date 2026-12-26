@@ -1,0 +1,1 @@
+{"name":"F_EngineServiceAuthDeny","parent":"","size":"0x20","members":{"Username":{"type":"FString","offset":"0x0"},"UserToDeny":{"type":"FString","offset":"0x10"}},"functions":{}}

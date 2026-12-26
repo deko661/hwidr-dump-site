@@ -1,0 +1,1 @@
+{"name":"Enum_NPC_ModifyAlertLevelReason","values":{"NewEnumerator4":"0","NewEnumerator5":"1"},"content":"// Enum /Game/Athena/AI/Pawns/NPC/Parents/Enum_NPC_ModifyAlertLevelReason.Enum_NPC_ModifyAlertLevelReason\nenum class Enum_NPC_ModifyAlertLevelReason : uint8_t\n{\n\tNewEnumerator4 = 0,\n\tNewEnumerator5 = 1,\n};"}

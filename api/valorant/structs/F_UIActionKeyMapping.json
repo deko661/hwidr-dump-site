@@ -1,0 +1,1 @@
+{"name":"F_UIActionKeyMapping","parent":"","size":"0x28","members":{"Key":{"type":"std::uint8_t","offset":"0x0"},"HoldTime":{"type":"float","offset":"0x20"},"HoldRollbackTime":{"type":"float","offset":"0x24"}},"functions":{}}

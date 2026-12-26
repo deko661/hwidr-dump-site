@@ -1,0 +1,1 @@
+{"name":"F_MovieSceneMarkedFrame","parent":"","size":"0x20","members":{"FrameNumber":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Label":{"type":"FString","offset":"0x8"},"bIsDeterminismFence":{"type":"std::uint8_t","offset":"0x18"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

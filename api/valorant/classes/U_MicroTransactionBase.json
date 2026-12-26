@@ -1,0 +1,1 @@
+{"name":"U_MicroTransactionBase","parent":"","size":"0x70","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"AllDelegates":{"type":"TArray<void>","offset":"0x30"},"AvailableProducts":{"type":"TArray<void>","offset":"0x40"},"LastError":{"type":"FString","offset":"0x50"},"LastErrorSolution":{"type":"FString","offset":"0x60"}},"functions":{}}

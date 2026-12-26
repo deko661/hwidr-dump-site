@@ -1,0 +1,1 @@
+{"name":"F_ParticleRandomSeedInfo","parent":"","size":"0x20","members":{"ParameterName":{"type":"FName","offset":"0x0"},"bGetSeedFromInstance":{"type":"std::uint8_t","offset":"0xC"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"RandomSeeds":{"type":"TArray<std::int32_t>","offset":"0x10"}},"functions":{}}

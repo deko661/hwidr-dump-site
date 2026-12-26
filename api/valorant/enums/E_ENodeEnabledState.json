@@ -1,0 +1,1 @@
+{"name":"E_ENodeEnabledState","values":{"Enabled":"0","Disabled":"1","DevelopmentOnly":"2","AutomationOnly":"3","ENodeEnabledState_MAX":"4"},"content":"// Object index 10952\n    enum class E_ENodeEnabledState : std::uint8_t\n    {\n        Enabled = 0,\n        Disabled = 1,\n        DevelopmentOnly = 2,\n        AutomationOnly = 3,\n        ENodeEnabledState_MAX = 4,\n    };"}

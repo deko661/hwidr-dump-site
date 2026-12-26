@@ -1,0 +1,1 @@
+{"name":"U_NodePlacementStrategyNavMeshPolys","parent":"","size":"0xB0","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"CachedWaypoints":{"type":"std::uint8_t","offset":"0x30"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"UpwardNavLinkConnectionLimit":{"type":"float","offset":"0xA8"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"E_EDynamicConfigurationType","values":{"None":"0","CompetReward":"1","Count":"2","EDynamicConfigurationType_MAX":"3"},"content":"// Object index 17991\n    enum class E_EDynamicConfigurationType : std::uint8_t\n    {\n        None = 0,\n        CompetReward = 1,\n        Count = 2,\n        EDynamicConfigurationType_MAX = 3,\n    };"}

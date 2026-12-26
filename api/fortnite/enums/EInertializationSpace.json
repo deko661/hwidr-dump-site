@@ -1,0 +1,1 @@
+{"name":"EInertializationSpace","values":{"Default":"0","WorldRotation":"1","Inactive":"2","Active":"3"},"content":"// Enum /Script/Engine.EInertializationSpace\nenum class EInertializationSpace : uint8_t\n{\n\tDefault = 0,\n\tWorldRotation = 1,\n\tInactive = 2,\n\tActive = 3,\n};"}

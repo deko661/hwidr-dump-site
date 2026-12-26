@@ -1,0 +1,1 @@
+{"name":"F_RGIFriendsPresenceActivity","parent":"","size":"0x58","members":{"Actors":{"type":"TArray<FString>","offset":"0x0"},"Location":{"type":"FString","offset":"0x10"},"Mode":{"type":"FString","offset":"0x20"},"Progress":{"type":"std::uint8_t","offset":"0x30"},"Spectate":{"type":"FString","offset":"0x48"}},"functions":{}}

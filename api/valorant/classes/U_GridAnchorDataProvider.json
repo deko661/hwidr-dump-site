@@ -1,0 +1,1 @@
+{"name":"U_GridAnchorDataProvider","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetAnchorData":{"offset":"","flags":""},"SetAnchorData":{"offset":"","flags":""}}}

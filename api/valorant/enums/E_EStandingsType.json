@@ -1,0 +1,1 @@
+{"name":"E_EStandingsType","values":{"Group":"0","Alpha":"1","Omega":"2","EStandingsType_MAX":"3"},"content":"// Object index 18056\n    enum class E_EStandingsType : std::uint8_t\n    {\n        Group = 0,\n        Alpha = 1,\n        Omega = 2,\n        EStandingsType_MAX = 3,\n    };"}

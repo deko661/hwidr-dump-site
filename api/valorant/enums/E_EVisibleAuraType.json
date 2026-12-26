@@ -1,0 +1,1 @@
+{"name":"E_EVisibleAuraType","values":{"None":"0","Premier":"1","TempType1":"2","Soup":"3","EVisibleAuraType_MAX":"4"},"content":"// Object index 18180\n    enum class E_EVisibleAuraType : std::uint8_t\n    {\n        None = 0,\n        Premier = 1,\n        TempType1 = 2,\n        Soup = 3,\n        EVisibleAuraType_MAX = 4,\n    };"}

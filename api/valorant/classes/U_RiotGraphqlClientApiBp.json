@@ -1,0 +1,1 @@
+{"name":"U_RiotGraphqlClientApiBp","parent":"","size":"0x50","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"PostV1Fetch":{"offset":"","flags":""},"PostV1Query":{"offset":"","flags":""}}}

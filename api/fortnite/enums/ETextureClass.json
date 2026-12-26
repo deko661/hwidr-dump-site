@@ -1,0 +1,1 @@
+{"name":"ETextureClass","values":{"Invalid":"0","Cube":"1","CubeArray":"2","TwoDDynamic":"3","Other2DNoSource":"4","ETextureClass_MAX":"5"},"content":"// Enum /Script/Engine.ETextureClass\nenum class ETextureClass : uint8_t\n{\n\tInvalid = 0,\n\tCube = 1,\n\tCubeArray = 2,\n\tTwoDDynamic = 3,\n\tOther2DNoSource = 4,\n\tETextureClass_MAX = 5,\n};"}

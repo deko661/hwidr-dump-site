@@ -1,0 +1,1 @@
+{"name":"E_ENetworkSmoothingMode","values":{"Disabled":"0","Linear":"1","Exponential":"2","ENetworkSmoothingMode_MAX":"3"},"content":"// Object index 10995\n    enum class E_ENetworkSmoothingMode : std::uint8_t\n    {\n        Disabled = 0,\n        Linear = 1,\n        Exponential = 2,\n        ENetworkSmoothingMode_MAX = 3,\n    };"}

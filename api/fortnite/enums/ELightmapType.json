@@ -1,0 +1,1 @@
+{"name":"ELightmapType","values":{"Default":"0","ForceVolumetric":"1","Bilateral":"2","ELocalExposureMethod_MAX":"3"},"content":"// Enum /Script/Engine.ELightmapType\nenum class ELightmapType : uint8_t\n{\n\tDefault = 0,\n\tForceVolumetric = 1,\n\tBilateral = 2,\n\tELocalExposureMethod_MAX = 3,\n};"}

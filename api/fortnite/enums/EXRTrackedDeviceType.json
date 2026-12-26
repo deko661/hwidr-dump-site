@@ -1,0 +1,1 @@
+{"name":"EXRTrackedDeviceType","values":{"HeadMountedDisplay":"0","TrackingReference":"1","Other":"2","Any":"3"},"content":"// Enum /Script/HeadMountedDisplay.EXRTrackedDeviceType\nenum class EXRTrackedDeviceType : uint8_t\n{\n\tHeadMountedDisplay = 0,\n\tTrackingReference = 1,\n\tOther = 2,\n\tAny = 3,\n};"}

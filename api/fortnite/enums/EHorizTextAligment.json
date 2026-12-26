@@ -1,0 +1,1 @@
+{"name":"EHorizTextAligment","values":{"EHTA_Left":"0","EHTA_Right":"1","ILCQ_Off":"2","ILCQ_Volume":"3"},"content":"// Enum /Script/Engine.EHorizTextAligment\nenum class EHorizTextAligment : uint8_t\n{\n\tEHTA_Left = 0,\n\tEHTA_Right = 1,\n\tILCQ_Off = 2,\n\tILCQ_Volume = 3,\n};"}

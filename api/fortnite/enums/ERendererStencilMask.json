@@ -1,0 +1,1 @@
+{"name":"ERendererStencilMask","values":{"ERSM_Default":"0","ERSM_1":"1","ERSM_4":"2","ERSM_16":"3","ERSM_64":"4","ERSM_MAX":"5"},"content":"// Enum /Script/Engine.ERendererStencilMask\nenum class ERendererStencilMask : uint8_t\n{\n\tERSM_Default = 0,\n\tERSM_1 = 1,\n\tERSM_4 = 2,\n\tERSM_16 = 3,\n\tERSM_64 = 4,\n\tERSM_MAX = 5,\n};"}

@@ -1,0 +1,1 @@
+{"name":"F_MovieSceneEvaluationFieldTrackPtr","parent":"","size":"0x8","members":{"SequenceID":{"type":"std::uint8_t","offset":"0x0"},"TrackIdentifier":{"type":"std::uint8_t","offset":"0x4"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"U_InputTriggerDown","parent":"","size":"0x58","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"ActuationThreshold":{"type":"float","offset":"0x30"},"bShouldAlwaysTick":{"type":"std::uint8_t","offset":"0x34"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"LastValue":{"type":"std::uint8_t","offset":"0x38"}},"functions":{}}

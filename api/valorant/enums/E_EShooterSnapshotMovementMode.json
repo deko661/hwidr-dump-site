@@ -1,0 +1,1 @@
+{"name":"E_EShooterSnapshotMovementMode","values":{"Walk":"0","Run":"1","EShooterSnapshotMovementMode_MAX":"2"},"content":"// Object index 18485\n    enum class E_EShooterSnapshotMovementMode : std::uint8_t\n    {\n        Walk = 0,\n        Run = 1,\n        EShooterSnapshotMovementMode_MAX = 2,\n    };"}

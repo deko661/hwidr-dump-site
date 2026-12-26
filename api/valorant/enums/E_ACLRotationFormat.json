@@ -1,0 +1,1 @@
+{"name":"E_ACLRotationFormat","values":{"ACLRF_Quat":"0","ACLRF_QuatDropW":"1","ACLRF_QuatDropW_Variable":"2","ACLRF_MAX":"3"},"content":"// Object index 18705\n    enum class E_ACLRotationFormat : std::uint8_t\n    {\n        ACLRF_Quat = 0,\n        ACLRF_QuatDropW = 1,\n        ACLRF_QuatDropW_Variable = 2,\n        ACLRF_MAX = 3,\n    };"}

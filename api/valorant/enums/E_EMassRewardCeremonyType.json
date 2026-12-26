@@ -1,0 +1,1 @@
+{"name":"E_EMassRewardCeremonyType","values":{"None":"0","Ranked":"1","Titled":"2","EMassRewardCeremonyType_MAX":"3"},"content":"// Object index 18135\n    enum class E_EMassRewardCeremonyType : std::uint8_t\n    {\n        None = 0,\n        Ranked = 1,\n        Titled = 2,\n        EMassRewardCeremonyType_MAX = 3,\n    };"}

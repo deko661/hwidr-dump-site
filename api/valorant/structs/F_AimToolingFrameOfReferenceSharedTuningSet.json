@@ -1,0 +1,1 @@
+{"name":"F_AimToolingFrameOfReferenceSharedTuningSet","parent":"","size":"0xC","members":{"AimToolingFrameOfReferenceGlobalScale":{"type":"float","offset":"0x0"},"AimToolingFrameOfReferenceVisionBlockedScale":{"type":"float","offset":"0x4"},"AimToolingFrameOfReferenceInAirScale":{"type":"float","offset":"0x8"}},"functions":{}}

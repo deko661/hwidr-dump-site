@@ -1,0 +1,1 @@
+{"name":"F_Timecode","parent":"","size":"0x14","members":{"Hours":{"type":"std::int32_t","offset":"0x0"},"Minutes":{"type":"std::int32_t","offset":"0x4"},"Seconds":{"type":"std::int32_t","offset":"0x8"},"Frames":{"type":"std::int32_t","offset":"0xC"},"bDropFrameFormat":{"type":"std::uint8_t","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

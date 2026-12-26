@@ -1,0 +1,1 @@
+{"name":"E_EWidgetGeometryMode","values":{"Plane":"0","Cylinder":"1","EWidgetGeometryMode_MAX":"2"},"content":"// Object index 10843\n    enum class E_EWidgetGeometryMode : std::uint8_t\n    {\n        Plane = 0,\n        Cylinder = 1,\n        EWidgetGeometryMode_MAX = 2,\n    };"}

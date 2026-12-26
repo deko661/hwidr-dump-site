@@ -1,0 +1,1 @@
+{"name":"F_HoudiniExtents","parent":"","size":"0x10","members":{"Min":{"type":"std::uint8_t","offset":"0x0"},"Max":{"type":"std::uint8_t","offset":"0x8"}},"functions":{}}

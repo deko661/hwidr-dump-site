@@ -1,0 +1,1 @@
+{"name":"E_EInterchangeSkeletalMeshContentType","values":{"All":"0","Geometry":"1","SkinningWeights":"2","MAX":"3"},"content":"// Object index 18779\n    enum class E_EInterchangeSkeletalMeshContentType : std::uint8_t\n    {\n        All = 0,\n        Geometry = 1,\n        SkinningWeights = 2,\n        MAX = 3,\n    };\n}\n\n#pragma pack(pop)"}

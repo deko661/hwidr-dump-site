@@ -1,0 +1,1 @@
+{"name":"U_IKRig_PoleSolverEffector","parent":"","size":"0x50","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"GoalName":{"type":"FName","offset":"0x30"},"BoneName":{"type":"FName","offset":"0x3C"},"Alpha":{"type":"float","offset":"0x48"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

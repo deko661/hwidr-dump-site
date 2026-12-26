@@ -1,0 +1,1 @@
+{"name":"EMediaSoundChannels","values":{"Mono":"0","Surround":"1","None":"2","Sphere":"3"},"content":"// Enum /Script/MediaAssets.EMediaSoundChannels\nenum class EMediaSoundChannels : uint8_t\n{\n\tMono = 0,\n\tSurround = 1,\n\tNone = 2,\n\tSphere = 3,\n};"}

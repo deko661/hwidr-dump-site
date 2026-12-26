@@ -1,0 +1,1 @@
+{"name":"E_ELocationBoneSocketSelectionMethod","values":{"BONESOCKETSEL_Sequential":"0","BONESOCKETSEL_Random":"1","BONESOCKETSEL_MAX":"2"},"content":"// Object index 11085\n    enum class E_ELocationBoneSocketSelectionMethod : std::uint8_t\n    {\n        BONESOCKETSEL_Sequential = 0,\n        BONESOCKETSEL_Random = 1,\n        BONESOCKETSEL_MAX = 2,\n    };"}

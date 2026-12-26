@@ -1,0 +1,1 @@
+{"name":"F_EquippableCharmData","parent":"","size":"0x58","members":{"DataAsset":{"type":"void*","offset":"0x0"},"EquippableCharmLevels":{"type":"std::uint8_t","offset":"0x8"}},"functions":{}}

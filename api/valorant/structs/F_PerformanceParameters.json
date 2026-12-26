@@ -1,0 +1,1 @@
+{"name":"F_PerformanceParameters","parent":"","size":"0x2","members":{"bShouldOverrideMesh":{"type":"std::uint8_t","offset":"0x0"},"MaterialOverrideBehavior":{"type":"std::uint8_t","offset":"0x1"}},"functions":{}}

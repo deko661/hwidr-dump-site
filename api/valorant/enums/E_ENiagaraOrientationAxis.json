@@ -1,0 +1,1 @@
+{"name":"E_ENiagaraOrientationAxis","values":{"XAxis":"0","YAxis":"1","ZAxis":"2","ENiagaraOrientationAxis_MAX":"3"},"content":"// Object index 14834\n    enum class E_ENiagaraOrientationAxis : std::uint8_t\n    {\n        XAxis = 0,\n        YAxis = 1,\n        ZAxis = 2,\n        ENiagaraOrientationAxis_MAX = 3,\n    };"}

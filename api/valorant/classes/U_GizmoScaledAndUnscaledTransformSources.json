@@ -1,0 +1,1 @@
+{"name":"U_GizmoScaledAndUnscaledTransformSources","parent":"","size":"0x70","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"ScaledTransformSource":{"type":"std::uint8_t","offset":"0x50"},"UnscaledTransformSource":{"type":"std::uint8_t","offset":"0x60"}},"functions":{}}

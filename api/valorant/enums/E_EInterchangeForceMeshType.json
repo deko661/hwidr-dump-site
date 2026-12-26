@@ -1,0 +1,1 @@
+{"name":"E_EInterchangeForceMeshType","values":{"IFMT_None":"0","IFMT_StaticMesh":"1","IFMT_SkeletalMesh":"2","IFMT_MAX":"3"},"content":"// Object index 18786\n    enum class E_EInterchangeForceMeshType : std::uint8_t\n    {\n        IFMT_None = 0,\n        IFMT_StaticMesh = 1,\n        IFMT_SkeletalMesh = 2,\n        IFMT_MAX = 3,\n    };"}

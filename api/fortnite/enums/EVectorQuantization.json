@@ -1,0 +1,1 @@
+{"name":"EVectorQuantization","values":{"RoundWholeNumber":"0","RoundTwoDecimals":"1","DepthPass":"2","AfterBasePass":"3"},"content":"// Enum /Script/Engine.EVectorQuantization\nenum class EVectorQuantization : uint8_t\n{\n\tRoundWholeNumber = 0,\n\tRoundTwoDecimals = 1,\n\tDepthPass = 2,\n\tAfterBasePass = 3,\n};"}

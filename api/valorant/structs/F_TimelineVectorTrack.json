@@ -1,0 +1,1 @@
+{"name":"F_TimelineVectorTrack","parent":"","size":"0x50","members":{"VectorCurve":{"type":"void*","offset":"0x0"},"InterpFunc":{"type":"std::uint8_t","offset":"0x8"},"TrackName":{"type":"FName","offset":"0x1C"},"VectorPropertyName":{"type":"FName","offset":"0x28"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"E_UI_ThrobberType","values":{"NewEnumerator0":"0"},"content":"// Enum /FortUILibrary/Systems/Throbber/Data/E_UI_ThrobberType.E_UI_ThrobberType\nenum class E_UI_ThrobberType : uint8_t\n{\n\tNewEnumerator0 = 0,\n};"}

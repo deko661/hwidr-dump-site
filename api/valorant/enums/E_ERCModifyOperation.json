@@ -1,0 +1,1 @@
+{"name":"E_ERCModifyOperation","values":{"EQUAL":"0","ADD":"1","SUBTRACT":"2","MULTIPLY":"3","DIVIDE":"4","ERCModifyOperation_MAX":"5"},"content":"// Object index 18522\n    enum class E_ERCModifyOperation : std::uint8_t\n    {\n        EQUAL = 0,\n        ADD = 1,\n        SUBTRACT = 2,\n        MULTIPLY = 3,\n        DIVIDE = 4,\n        ERCModifyOperation_MAX = 5,\n    };"}

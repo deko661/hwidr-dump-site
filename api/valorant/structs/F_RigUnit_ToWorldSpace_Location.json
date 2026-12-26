@@ -1,0 +1,1 @@
+{"name":"F_RigUnit_ToWorldSpace_Location","parent":"","size":"0x38","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Value":{"type":"std::uint8_t","offset":"0x8"},"World":{"type":"std::uint8_t","offset":"0x20"}},"functions":{}}

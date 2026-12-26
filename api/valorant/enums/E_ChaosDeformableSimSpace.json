@@ -1,0 +1,1 @@
+{"name":"E_ChaosDeformableSimSpace","values":{"World":"0","ComponentXf":"1","bone":"2","ChaosDeformableSimSpace_MAX":"3"},"content":"// Object index 9391\n    enum class E_ChaosDeformableSimSpace : std::uint8_t\n    {\n        World = 0,\n        ComponentXf = 1,\n        bone = 2,\n        ChaosDeformableSimSpace_MAX = 3,\n    };"}

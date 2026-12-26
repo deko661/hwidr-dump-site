@@ -1,0 +1,1 @@
+{"name":"F_AresAnnouncerVOEvent","parent":"","size":"0xB0","members":{"ConditionSet":{"type":"std::uint8_t","offset":"0x0"},"VOLineRowName":{"type":"FName","offset":"0xA0"},"AnnouncerRoleFilter":{"type":"std::uint8_t","offset":"0xAC"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

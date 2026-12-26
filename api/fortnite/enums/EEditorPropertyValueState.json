@@ -1,0 +1,1 @@
+{"name":"EEditorPropertyValueState","values":{"Default":"0","NotFound":"1","EEditorPropertyValueState_MAX":"2","Destroyed":"4"},"content":"// Enum /Script/Engine.EEditorPropertyValueState\nenum class EEditorPropertyValueState : uint8_t\n{\n\tDefault = 0,\n\tNotFound = 1,\n\tEEditorPropertyValueState_MAX = 2,\n\tDestroyed = 4,\n};"}

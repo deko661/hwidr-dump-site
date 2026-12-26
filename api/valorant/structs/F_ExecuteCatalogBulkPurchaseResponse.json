@@ -1,0 +1,1 @@
+{"name":"F_ExecuteCatalogBulkPurchaseResponse","parent":"","size":"0x20","members":{"BulkPurchaseID":{"type":"std::uint8_t","offset":"0x0"},"Purchases":{"type":"TArray<void>","offset":"0x10"}},"functions":{}}

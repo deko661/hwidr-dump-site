@@ -1,0 +1,1 @@
+{"name":"E_EStringMeasurementUnits","values":{"CodeUnits_UTF16":"0","CodeUnits_UTF8":"1","CodePoints":"2","EStringMeasurementUnits_MAX":"3"},"content":"// Object index 9298\n    enum class E_EStringMeasurementUnits : std::uint8_t\n    {\n        CodeUnits_UTF16 = 0,\n        CodeUnits_UTF8 = 1,\n        CodePoints = 2,\n        EStringMeasurementUnits_MAX = 3,\n    };"}

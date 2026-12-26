@@ -1,0 +1,1 @@
+{"name":"ESubmixEffectDynamicsKeySource","values":{"Default":"0","Submix":"1","ESubmixEffectDynamicsKeySource_MAX":"2","MeanSquared":"4"},"content":"// Enum /Script/AudioMixer.ESubmixEffectDynamicsKeySource\nenum class ESubmixEffectDynamicsKeySource : uint8_t\n{\n\tDefault = 0,\n\tSubmix = 1,\n\tESubmixEffectDynamicsKeySource_MAX = 2,\n\tMeanSquared = 4,\n};"}

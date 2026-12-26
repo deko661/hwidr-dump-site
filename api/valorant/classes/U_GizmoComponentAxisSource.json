@@ -1,0 +1,1 @@
+{"name":"U_GizmoComponentAxisSource","parent":"","size":"0x48","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Component":{"type":"void*","offset":"0x38"},"AxisIndex":{"type":"std::int32_t","offset":"0x40"},"bLocalAxes":{"type":"std::uint8_t","offset":"0x44"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

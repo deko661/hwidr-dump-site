@@ -1,0 +1,1 @@
+{"name":"F_RCActorsChangedEvent","parent":"","size":"0x60","members":{"Type":{"type":"FString","offset":"0x0"},"Changes":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"E_ERiotRsoAuthLogoutReasonBp","values":{"Generic":"0","TokensExpired":"1","ERiotRsoAuthLogoutReasonBp_MAX":"2"},"content":"// Object index 11806\n    enum class E_ERiotRsoAuthLogoutReasonBp : std::uint8_t\n    {\n        Generic = 0,\n        TokensExpired = 1,\n        ERiotRsoAuthLogoutReasonBp_MAX = 2,\n    };"}

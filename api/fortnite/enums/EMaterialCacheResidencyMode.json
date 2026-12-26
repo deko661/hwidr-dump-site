@@ -1,0 +1,1 @@
+{"name":"EMaterialCacheResidencyMode","values":{"Query":"0","RequestAndPin":"1","None":"2","Position":"3"},"content":"// Enum /Script/Engine.EMaterialCacheResidencyMode\nenum class EMaterialCacheResidencyMode : uint8_t\n{\n\tQuery = 0,\n\tRequestAndPin = 1,\n\tNone = 2,\n\tPosition = 3,\n};"}

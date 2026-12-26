@@ -1,0 +1,1 @@
+{"name":"E_ERCTransactionMode","values":{"NONE":"0","AUTOMATIC":"1","MANUAL":"2","ERCTransactionMode_MAX":"3"},"content":"// Object index 18520\n    enum class E_ERCTransactionMode : std::uint8_t\n    {\n        NONE = 0,\n        AUTOMATIC = 1,\n        MANUAL = 2,\n        ERCTransactionMode_MAX = 3,\n    };"}

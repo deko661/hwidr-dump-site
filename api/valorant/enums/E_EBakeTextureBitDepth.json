@@ -1,0 +1,1 @@
+{"name":"E_EBakeTextureBitDepth","values":{"ChannelBits8":"0","ChannelBits16":"1","EBakeTextureBitDepth_MAX":"2"},"content":"// Object index 14615\n    enum class E_EBakeTextureBitDepth : std::uint8_t\n    {\n        ChannelBits8 = 0,\n        ChannelBits16 = 1,\n        EBakeTextureBitDepth_MAX = 2,\n    };"}

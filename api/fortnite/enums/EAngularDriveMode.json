@@ -1,0 +1,1 @@
+{"name":"EAngularDriveMode","values":{"SLERP":"0","EAngularDriveMode_MAX":"1","Float":"2"},"content":"// Enum /Script/Engine.EAngularDriveMode\nenum class EAngularDriveMode : uint8_t\n{\n\tSLERP = 0,\n\tEAngularDriveMode_MAX = 1,\n\tFloat = 2,\n};"}

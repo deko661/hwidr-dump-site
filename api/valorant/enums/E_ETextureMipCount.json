@@ -1,0 +1,1 @@
+{"name":"E_ETextureMipCount","values":{"TMC_ResidentMips":"0","TMC_AllMips":"1","TMC_AllMipsBiased":"2","TMC_MAX":"3"},"content":"// Object index 11185\n    enum class E_ETextureMipCount : std::uint8_t\n    {\n        TMC_ResidentMips = 0,\n        TMC_AllMips = 1,\n        TMC_AllMipsBiased = 2,\n        TMC_MAX = 3,\n    };"}

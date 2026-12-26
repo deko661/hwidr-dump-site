@@ -1,0 +1,1 @@
+{"name":"EReflectionSourceType","values":{"CapturedScene":"0","EReflectionSourceType_MAX":"1","ScreenSpace":"2"},"content":"// Enum /Script/Engine.EReflectionSourceType\nenum class EReflectionSourceType : uint8_t\n{\n\tCapturedScene = 0,\n\tEReflectionSourceType_MAX = 1,\n\tScreenSpace = 2,\n};"}

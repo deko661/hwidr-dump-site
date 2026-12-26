@@ -1,0 +1,1 @@
+{"name":"F_RiotRsoAuthenticatorV1AuthenticateXboxInputBp","parent":"","size":"0x68","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Language":{"type":"FString","offset":"0x30"},"bRemember":{"type":"std::uint8_t","offset":"0x40"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"Xbox":{"type":"std::uint8_t","offset":"0x48"}},"functions":{}}

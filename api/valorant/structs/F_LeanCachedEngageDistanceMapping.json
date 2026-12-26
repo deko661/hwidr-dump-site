@@ -1,0 +1,1 @@
+{"name":"F_LeanCachedEngageDistanceMapping","parent":"","size":"0x1C","members":{"QueryLocation":{"type":"std::uint8_t","offset":"0x0"},"TargetLocation":{"type":"std::uint8_t","offset":"0xC"},"EngageDistance":{"type":"float","offset":"0x18"}},"functions":{}}

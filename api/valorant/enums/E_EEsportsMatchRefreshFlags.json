@@ -1,0 +1,1 @@
+{"name":"E_EEsportsMatchRefreshFlags","values":{"NONE":"0","EEsportsMatchRefreshFlags_MAX":"1"},"content":"// Object index 18058\n    enum class E_EEsportsMatchRefreshFlags : std::uint8_t\n    {\n        NONE = 0,\n        EEsportsMatchRefreshFlags_MAX = 1,\n    };"}

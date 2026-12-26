@@ -1,0 +1,1 @@
+{"name":"E_ERiotCommerceV1PurchaseStatusBp","values":{"Undefined":"0","Cancelled":"1","Completed":"2","ERiotCommerceV1PurchaseStatusBp_MAX":"3"},"content":"// Object index 12048\n    enum class E_ERiotCommerceV1PurchaseStatusBp : std::uint8_t\n    {\n        Undefined = 0,\n        Cancelled = 1,\n        Completed = 2,\n        ERiotCommerceV1PurchaseStatusBp_MAX = 3,\n    };"}

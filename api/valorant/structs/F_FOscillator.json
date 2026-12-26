@@ -1,0 +1,1 @@
+{"name":"F_FOscillator","parent":"","size":"0xC","members":{"Amplitude":{"type":"float","offset":"0x0"},"Frequency":{"type":"float","offset":"0x4"},"InitialOffset":{"type":"std::uint8_t","offset":"0x8"},"Waveform":{"type":"std::uint8_t","offset":"0x9"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

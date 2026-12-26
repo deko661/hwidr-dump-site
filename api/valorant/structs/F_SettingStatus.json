@@ -1,0 +1,1 @@
+{"name":"F_SettingStatus","parent":"","size":"0x2","members":{"IsMouseSensitivityDefault":{"type":"std::uint8_t","offset":"0x0"},"IsCrosshairDefault":{"type":"std::uint8_t","offset":"0x1"}},"functions":{}}

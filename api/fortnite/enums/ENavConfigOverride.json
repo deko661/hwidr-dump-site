@@ -1,0 +1,1 @@
+{"name":"ENavConfigOverride","values":{"UseProjectSetting":"0","ForceDisabled":"1","Default":"2","Lazy":"3"},"content":"// Enum /Script/Engine.ENavConfigOverride\nenum class ENavConfigOverride : uint8_t\n{\n\tUseProjectSetting = 0,\n\tForceDisabled = 1,\n\tDefault = 2,\n\tLazy = 3,\n};"}

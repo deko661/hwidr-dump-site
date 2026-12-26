@@ -1,0 +1,1 @@
+{"name":"EMeshBufferAccess","values":{"Default":"0","EMeshBufferAccess_MAX":"1","Automatic":"2"},"content":"// Enum /Script/Engine.EMeshBufferAccess\nenum class EMeshBufferAccess : uint8_t\n{\n\tDefault = 0,\n\tEMeshBufferAccess_MAX = 1,\n\tAutomatic = 2,\n};"}

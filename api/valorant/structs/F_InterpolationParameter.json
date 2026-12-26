@@ -1,0 +1,1 @@
+{"name":"F_InterpolationParameter","parent":"","size":"0x10","members":{"InterpolationTime":{"type":"float","offset":"0x0"},"DampingRatio":{"type":"float","offset":"0x4"},"MaxSpeed":{"type":"float","offset":"0x8"},"InterpolationType":{"type":"std::uint8_t","offset":"0xC"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"F_RoundRestorePlayer","parent":"","size":"0x80","members":{"PlayerId":{"type":"FString","offset":"0x0"},"CharacterClass":{"type":"std::uint8_t","offset":"0x10"},"CharacterClassGUID":{"type":"FString","offset":"0x40"},"Inventory":{"type":"std::uint8_t","offset":"0x50"},"Stats":{"type":"std::uint8_t","offset":"0x70"}},"functions":{}}

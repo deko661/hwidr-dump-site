@@ -1,0 +1,1 @@
+{"name":"F_ISMClientHandle","parent":"","size":"0x14","members":{"Index":{"type":"std::int32_t","offset":"0x0"},"Guid":{"type":"std::uint8_t","offset":"0x4"}},"functions":{}}

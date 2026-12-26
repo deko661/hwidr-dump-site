@@ -1,0 +1,1 @@
+{"name":"EPersistenceExternalAccess","values":{"Internal":"0","Write":"1","EPersistenceExternalAccess_MAX":"2"},"content":"// Enum /Script/CoreUObject.EPersistenceExternalAccess\nenum class EPersistenceExternalAccess : uint8_t\n{\n\tInternal = 0,\n\tWrite = 1,\n\tEPersistenceExternalAccess_MAX = 2,\n};"}

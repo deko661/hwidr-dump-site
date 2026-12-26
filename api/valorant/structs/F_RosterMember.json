@@ -1,0 +1,1 @@
+{"name":"F_RosterMember","parent":"","size":"0x30","members":{"Puuid":{"type":"FString","offset":"0x0"},"Role":{"type":"FString","offset":"0x10"},"RoleEnum":{"type":"std::uint8_t","offset":"0x20"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"CreatedAt":{"type":"std::int64_t","offset":"0x28"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EnumEventWorldItemDrop","values":{"NewEnumerator0":"0","NewEnumerator2":"1","EnumEventWorldItemDrop_MAX":"2"},"content":"// Enum /Game/Missions/Secondary/Events/SatelliteSalvage/EnumEventWorldItemDrop.EnumEventWorldItemDrop\nenum class EnumEventWorldItemDrop : uint8_t\n{\n\tNewEnumerator0 = 0,\n\tNewEnumerator2 = 1,\n\tEnumEventWorldItemDrop_MAX = 2,\n};"}

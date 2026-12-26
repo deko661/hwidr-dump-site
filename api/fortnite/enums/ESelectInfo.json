@@ -1,0 +1,1 @@
+{"name":"ESelectInfo","values":{"OnKeyPress":"0","OnMouseClick":"1","ESelectInfo_MAX":"2","NoDrawType":"4"},"content":"// Enum /Script/SlateCore.ESelectInfo\nenum class ESelectInfo : uint8_t\n{\n\tOnKeyPress = 0,\n\tOnMouseClick = 1,\n\tESelectInfo_MAX = 2,\n\tNoDrawType = 4,\n};"}

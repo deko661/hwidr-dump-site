@@ -1,0 +1,1 @@
+{"name":"E_EEnemyVisibilityOption","values":{"Always":"0","Never":"1","LineOfSight":"2","Count":"3","EEnemyVisibilityOption_MAX":"4"},"content":"// Object index 18378\n    enum class E_EEnemyVisibilityOption : std::uint8_t\n    {\n        Always = 0,\n        Never = 1,\n        LineOfSight = 2,\n        Count = 3,\n        EEnemyVisibilityOption_MAX = 4,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"F_CompetitiveRewardUpdates","parent":"","size":"0x3","members":{"EraPlacementsCompleted":{"type":"std::uint8_t","offset":"0x0"},"NewPeakRankAchieved":{"type":"std::uint8_t","offset":"0x1"},"ActMilestoneAchieved":{"type":"std::uint8_t","offset":"0x2"}},"functions":{}}

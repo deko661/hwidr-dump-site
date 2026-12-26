@@ -1,0 +1,1 @@
+{"name":"F_RigVMFunction_StringReplace","parent":"","size":"0x48","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Name":{"type":"FString","offset":"0x8"},"Old":{"type":"FString","offset":"0x18"},"New":{"type":"FString","offset":"0x28"},"Result":{"type":"FString","offset":"0x38"}},"functions":{}}

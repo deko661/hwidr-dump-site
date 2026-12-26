@@ -1,0 +1,1 @@
+{"name":"E_ERootMotionRootLock","values":{"RefPose":"0","AnimFirstFrame":"1","Zero":"2","ERootMotionRootLock_MAX":"3"},"content":"// Object index 10905\n    enum class E_ERootMotionRootLock : std::uint8_t\n    {\n        RefPose = 0,\n        AnimFirstFrame = 1,\n        Zero = 2,\n        ERootMotionRootLock_MAX = 3,\n    };"}

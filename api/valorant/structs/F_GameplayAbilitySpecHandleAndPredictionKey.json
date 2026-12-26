@@ -1,0 +1,1 @@
+{"name":"F_GameplayAbilitySpecHandleAndPredictionKey","parent":"","size":"0x8","members":{"AbilityHandle":{"type":"std::uint8_t","offset":"0x0"},"PredictionKeyAtCreation":{"type":"std::int32_t","offset":"0x4"}},"functions":{}}

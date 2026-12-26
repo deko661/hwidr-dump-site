@@ -1,0 +1,1 @@
+{"name":"F_PortalInfo","parent":"","size":"0x30","members":{"PortalActor":{"type":"void*","offset":"0x0"},"PortalLocation":{"type":"std::uint8_t","offset":"0x8"},"FrontRoomIndex":{"type":"std::int32_t","offset":"0x20"},"BackRoomIndex":{"type":"std::int32_t","offset":"0x24"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

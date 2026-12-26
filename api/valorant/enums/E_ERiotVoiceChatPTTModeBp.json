@@ -1,0 +1,1 @@
+{"name":"E_ERiotVoiceChatPTTModeBp","values":{"Exclusive":"0","Inclusive":"1","ERiotVoiceChatPTTModeBp_MAX":"2"},"content":"// Object index 13098\n    enum class E_ERiotVoiceChatPTTModeBp : std::uint8_t\n    {\n        Exclusive = 0,\n        Inclusive = 1,\n        ERiotVoiceChatPTTModeBp_MAX = 2,\n    };"}

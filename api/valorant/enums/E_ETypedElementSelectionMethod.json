@@ -1,0 +1,1 @@
+{"name":"E_ETypedElementSelectionMethod","values":{"Primary":"0","Secondary":"1","ETypedElementSelectionMethod_MAX":"2"},"content":"// Object index 9462\n    enum class E_ETypedElementSelectionMethod : std::uint8_t\n    {\n        Primary = 0,\n        Secondary = 1,\n        ETypedElementSelectionMethod_MAX = 2,\n    };\n}\n\n#pragma pack(pop)"}

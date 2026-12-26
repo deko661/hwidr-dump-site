@@ -1,0 +1,1 @@
+{"name":"F_ReplicatedDebugHitRegSample","parent":"","size":"0x90","members":{"HitBoxSocketNames":{"type":"TArray<FName>","offset":"0x0"},"HitBoxSocketWorldTransforms":{"type":"TArray<void>","offset":"0x10"},"HitBoxSocketLocalTransforms":{"type":"TArray<void>","offset":"0x20"},"ActorTransform":{"type":"std::uint8_t","offset":"0x30"}},"functions":{}}

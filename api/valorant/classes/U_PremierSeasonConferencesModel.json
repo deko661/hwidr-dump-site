@@ -1,0 +1,1 @@
+{"name":"U_PremierSeasonConferencesModel","parent":"","size":"0xA0","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Conferences":{"type":"std::uint8_t","offset":"0x50"}},"functions":{"AddConference":{"offset":"","flags":""},"GetConferences":{"offset":"","flags":""},"RemoveConference":{"offset":"","flags":""}}}

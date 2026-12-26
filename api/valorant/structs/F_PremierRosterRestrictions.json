@@ -1,0 +1,1 @@
+{"name":"F_PremierRosterRestrictions","parent":"","size":"0x50","members":{"PlayerRestrictions":{"type":"std::uint8_t","offset":"0x0"}},"functions":{}}

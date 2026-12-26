@@ -1,0 +1,1 @@
+{"name":"U_EquippableEvent_AbilitySubobjectDestroyedEvent","parent":"","size":"0x40","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Equippable":{"type":"void*","offset":"0x30"},"AuthCastID":{"type":"std::int32_t","offset":"0x38"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

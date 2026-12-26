@@ -1,0 +1,1 @@
+{"name":"F_TransformFilter","parent":"","size":"0x9","members":{"TranslationFilter":{"type":"std::uint8_t","offset":"0x0"},"RotationFilter":{"type":"std::uint8_t","offset":"0x3"},"ScaleFilter":{"type":"std::uint8_t","offset":"0x6"}},"functions":{}}

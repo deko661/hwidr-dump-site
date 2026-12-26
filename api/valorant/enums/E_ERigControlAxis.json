@@ -1,0 +1,1 @@
+{"name":"E_ERigControlAxis","values":{"X":"0","Y":"1","Z":"2","ERigControlAxis_MAX":"3"},"content":"// Object index 18644\n    enum class E_ERigControlAxis : std::uint8_t\n    {\n        X = 0,\n        Y = 1,\n        Z = 2,\n        ERigControlAxis_MAX = 3,\n    };"}

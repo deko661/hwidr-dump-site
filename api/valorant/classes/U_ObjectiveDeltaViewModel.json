@@ -1,0 +1,1 @@
+{"name":"U_ObjectiveDeltaViewModel","parent":"","size":"0x40","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"DataAsset":{"type":"void*","offset":"0x30"},"ProgressBefore":{"type":"std::int32_t","offset":"0x38"},"ProgressAfter":{"type":"std::int32_t","offset":"0x3C"}},"functions":{"Make":{"offset":"","flags":""}}}

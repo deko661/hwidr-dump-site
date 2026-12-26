@@ -1,0 +1,1 @@
+{"name":"E_EBodyCollisionResponse","values":{"BodyCollision_Enabled":"0","BodyCollision_Disabled":"1","BodyCollision_MAX":"2"},"content":"// Object index 9427\n    enum class E_EBodyCollisionResponse : std::uint8_t\n    {\n        BodyCollision_Enabled = 0,\n        BodyCollision_Disabled = 1,\n        BodyCollision_MAX = 2,\n    };"}

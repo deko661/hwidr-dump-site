@@ -1,0 +1,1 @@
+{"name":"E_ERiotModeManagerDesiredModeBp","values":{"TransitionToBackground":"0","Resume":"1","ERiotModeManagerDesiredModeBp_MAX":"2"},"content":"// Object index 12197\n    enum class E_ERiotModeManagerDesiredModeBp : std::uint8_t\n    {\n        TransitionToBackground = 0,\n        Resume = 1,\n        ERiotModeManagerDesiredModeBp_MAX = 2,\n    };"}

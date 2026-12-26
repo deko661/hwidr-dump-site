@@ -1,0 +1,1 @@
+{"name":"F_PerlinNoiseParams","parent":"","size":"0x18","members":{"Frequency":{"type":"float","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Amplitude":{"type":"double","offset":"0x8"},"Offset":{"type":"float","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

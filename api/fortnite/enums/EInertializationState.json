@@ -1,0 +1,1 @@
+{"name":"EInertializationState","values":{"Inactive":"0","Active":"1","Valid":"2","EInterfaceValidResult_MAX":"3"},"content":"// Enum /Script/Engine.EInertializationState\nenum class EInertializationState : uint8_t\n{\n\tInactive = 0,\n\tActive = 1,\n\tValid = 2,\n\tEInterfaceValidResult_MAX = 3,\n};"}

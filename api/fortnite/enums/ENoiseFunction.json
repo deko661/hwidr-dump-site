@@ -1,0 +1,1 @@
+{"name":"ENoiseFunction","values":{"NOISEFUNCTION_SimplexTex":"0","NOISEFUNCTION_GradientTex3D":"1","NOISEFUNCTION_ValueALU":"2","NOISEFUNCTION_MAX":"3"},"content":"// Enum /Script/Engine.ENoiseFunction\nenum class ENoiseFunction : uint8_t\n{\n\tNOISEFUNCTION_SimplexTex = 0,\n\tNOISEFUNCTION_GradientTex3D = 1,\n\tNOISEFUNCTION_ValueALU = 2,\n\tNOISEFUNCTION_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"F_ImpactEffectAudioInfo","parent":"","size":"0x18","members":{"CreationState":{"type":"std::uint8_t","offset":"0x0"},"AudioSurfaceType":{"type":"std::uint8_t","offset":"0x1"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"ContextInstigator":{"type":"void*","offset":"0x8"},"AudioComponent":{"type":"void*","offset":"0x10"}},"functions":{}}

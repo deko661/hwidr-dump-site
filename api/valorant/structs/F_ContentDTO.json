@@ -1,0 +1,1 @@
+{"name":"F_ContentDTO","parent":"","size":"0x38","members":{"Name":{"type":"FString","offset":"0x0"},"AssetName":{"type":"FString","offset":"0x10"},"ID":{"type":"FString","offset":"0x20"},"IsEnabled":{"type":"std::uint8_t","offset":"0x30"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

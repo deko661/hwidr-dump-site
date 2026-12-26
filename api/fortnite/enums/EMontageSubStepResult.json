@@ -1,0 +1,1 @@
+{"name":"EMontageSubStepResult","values":{"Moved":"0","InvalidSection":"1","EMontageSubStepResult_MAX":"2","NoCapture":"4"},"content":"// Enum /Script/Engine.EMontageSubStepResult\nenum class EMontageSubStepResult : uint8_t\n{\n\tMoved = 0,\n\tInvalidSection = 1,\n\tEMontageSubStepResult_MAX = 2,\n\tNoCapture = 4,\n};"}

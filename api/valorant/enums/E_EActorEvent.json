@@ -1,0 +1,1 @@
+{"name":"E_EActorEvent","values":{"None":"0","Destroyed":"1","Killed":"2","Count":"3","EActorEvent_MAX":"4"},"content":"// Object index 18259\n    enum class E_EActorEvent : std::uint8_t\n    {\n        None = 0,\n        Destroyed = 1,\n        Killed = 2,\n        Count = 3,\n        EActorEvent_MAX = 4,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"E_EAnimNodeReferenceConversionResult","values":{"Succeeded":"1","Failed":"0","EAnimNodeReferenceConversionResult_MAX":"2"},"content":"// Object index 11224\n    enum class E_EAnimNodeReferenceConversionResult : std::uint8_t\n    {\n        Succeeded = 1,\n        Failed = 0,\n        EAnimNodeReferenceConversionResult_MAX = 2,\n    };"}

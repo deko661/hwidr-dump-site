@@ -1,0 +1,1 @@
+{"name":"U_OptionIndexViewModelInterface","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetIndex":{"offset":"","flags":""},"GetOptionArray":{"offset":"","flags":""},"SetIndex":{"offset":"","flags":""},"SetOptionArray":{"offset":"","flags":""}}}

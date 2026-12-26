@@ -1,0 +1,1 @@
+{"name":"EUIScalePolicy","values":{"Inherit":"0","PhysicalDensity":"1","EUIScalePolicy_MAX":"2"},"content":"// Enum /Script/Engine.EUIScalePolicy\nenum class EUIScalePolicy : uint8_t\n{\n\tInherit = 0,\n\tPhysicalDensity = 1,\n\tEUIScalePolicy_MAX = 2,\n};"}

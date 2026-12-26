@@ -1,0 +1,1 @@
+{"name":"E_EEnvTestWaypointVisibilityMode","values":{"Perception":"0","EEnvTestWaypointVisibilityMode_MAX":"1"},"content":"// Object index 14703\n    enum class E_EEnvTestWaypointVisibilityMode : std::uint8_t\n    {\n        Perception = 0,\n        EEnvTestWaypointVisibilityMode_MAX = 1,\n    };"}

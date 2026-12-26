@@ -1,0 +1,1 @@
+{"name":"EInterpCurveMode","values":{"CIM_Linear":"0","CIM_Constant":"1","CIM_CurveBreak":"2","CIM_MAX":"3"},"content":"// Enum /Script/CoreUObject.EInterpCurveMode\nenum class EInterpCurveMode : uint8_t\n{\n\tCIM_Linear = 0,\n\tCIM_Constant = 1,\n\tCIM_CurveBreak = 2,\n\tCIM_MAX = 3,\n};"}

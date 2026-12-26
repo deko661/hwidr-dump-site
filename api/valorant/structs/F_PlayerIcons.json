@@ -1,0 +1,1 @@
+{"name":"F_PlayerIcons","parent":"","size":"0x18","members":{"DisplayIcon":{"type":"void*","offset":"0x0"},"KillfeedIcon":{"type":"void*","offset":"0x8"},"MinimapIcon":{"type":"void*","offset":"0x10"}},"functions":{}}

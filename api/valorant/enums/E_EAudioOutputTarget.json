@@ -1,0 +1,1 @@
+{"name":"E_EAudioOutputTarget","values":{"Speaker":"0","Controller":"1","ControllerFallbackToSpeaker":"2","EAudioOutputTarget_MAX":"3"},"content":"// Object index 10922\n    enum class E_EAudioOutputTarget : std::uint8_t\n    {\n        Speaker = 0,\n        Controller = 1,\n        ControllerFallbackToSpeaker = 2,\n        EAudioOutputTarget_MAX = 3,\n    };"}

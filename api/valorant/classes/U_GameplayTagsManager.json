@@ -1,0 +1,1 @@
+{"name":"U_GameplayTagsManager","parent":"","size":"0x2A0","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"TagSources":{"type":"std::uint8_t","offset":"0x190"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"GameplayTagTables":{"type":"TArray<void*>","offset":"0x290"}},"functions":{}}

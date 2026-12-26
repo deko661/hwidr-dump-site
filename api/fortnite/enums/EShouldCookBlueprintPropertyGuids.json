@@ -1,0 +1,1 @@
+{"name":"EShouldCookBlueprintPropertyGuids","values":{"No":"0","Inherit":"1","None":"2","BasePass":"3"},"content":"// Enum /Script/Engine.EShouldCookBlueprintPropertyGuids\nenum class EShouldCookBlueprintPropertyGuids : uint8_t\n{\n\tNo = 0,\n\tInherit = 1,\n\tNone = 2,\n\tBasePass = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"F_AimToolingMoveErrorSharedTuningSet","parent":"","size":"0x8","members":{"MoveErrorMax":{"type":"float","offset":"0x0"},"MoveErrorExponent":{"type":"float","offset":"0x4"}},"functions":{}}

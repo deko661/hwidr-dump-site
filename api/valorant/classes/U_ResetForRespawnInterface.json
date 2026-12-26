@@ -1,0 +1,1 @@
+{"name":"U_ResetForRespawnInterface","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"CleanupForRespawn":{"offset":"","flags":""},"InitializeForRespawn":{"offset":"","flags":""},"OneTimeInitialization":{"offset":"","flags":""}}}

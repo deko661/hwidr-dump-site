@@ -1,0 +1,1 @@
+{"name":"E_EFFTWindowType","values":{"None":"0","Hamming":"1","Hann":"2","Blackman":"3","EFFTWindowType_MAX":"4"},"content":"// Object index 11371\n    enum class E_EFFTWindowType : std::uint8_t\n    {\n        None = 0,\n        Hamming = 1,\n        Hann = 2,\n        Blackman = 3,\n        EFFTWindowType_MAX = 4,\n    };"}

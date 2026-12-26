@@ -1,0 +1,1 @@
+{"name":"F_FrameTime","parent":"","size":"0x8","members":{"FrameNumber":{"type":"std::uint8_t","offset":"0x0"},"SubFrame":{"type":"float","offset":"0x4"}},"functions":{}}

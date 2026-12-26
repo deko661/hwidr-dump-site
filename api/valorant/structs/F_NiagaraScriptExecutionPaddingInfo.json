@@ -1,0 +1,1 @@
+{"name":"F_NiagaraScriptExecutionPaddingInfo","parent":"","size":"0x8","members":{"SrcOffset":{"type":"std::uint16_t","offset":"0x0"},"DestOffset":{"type":"std::uint16_t","offset":"0x2"},"SrcSize":{"type":"std::uint16_t","offset":"0x4"},"DestSize":{"type":"std::uint16_t","offset":"0x6"}},"functions":{}}

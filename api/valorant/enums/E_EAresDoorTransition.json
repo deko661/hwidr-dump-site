@@ -1,0 +1,1 @@
+{"name":"E_EAresDoorTransition","values":{"MoveTo":"0","PopTo":"1","EAresDoorTransition_MAX":"2"},"content":"// Object index 17800\n    enum class E_EAresDoorTransition : std::uint8_t\n    {\n        MoveTo = 0,\n        PopTo = 1,\n        EAresDoorTransition_MAX = 2,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"ENetMode","values":{"NM_Standalone":"0","NM_ListenServer":"1","NM_MAX":"2"},"content":"// Enum /Script/Engine.ENetMode\nenum class ENetMode : uint8_t\n{\n\tNM_Standalone = 0,\n\tNM_ListenServer = 1,\n\tNM_MAX = 2,\n};"}

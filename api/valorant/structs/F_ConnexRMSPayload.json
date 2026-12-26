@@ -1,0 +1,1 @@
+{"name":"F_ConnexRMSPayload","parent":"","size":"0x38","members":{"Puuid":{"type":"std::uint8_t","offset":"0x0"},"SubscriptionId":{"type":"std::uint8_t","offset":"0x10"},"Active":{"type":"std::uint8_t","offset":"0x20"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"identityProvider":{"type":"FString","offset":"0x28"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"F_SlateColor","parent":"","size":"0x14","members":{"SpecifiedColor":{"type":"std::uint8_t","offset":"0x0"},"ColorUseRule":{"type":"std::uint8_t","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

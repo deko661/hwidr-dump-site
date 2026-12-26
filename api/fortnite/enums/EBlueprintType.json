@@ -1,0 +1,1 @@
+{"name":"EBlueprintType","values":{"BPTYPE_Normal":"0","BPTYPE_MacroLibrary":"1","BPTYPE_LevelScript":"2","BPTYPE_MAX":"3"},"content":"// Enum /Script/Engine.EBlueprintType\nenum class EBlueprintType : uint8_t\n{\n\tBPTYPE_Normal = 0,\n\tBPTYPE_MacroLibrary = 1,\n\tBPTYPE_LevelScript = 2,\n\tBPTYPE_MAX = 3,\n};"}

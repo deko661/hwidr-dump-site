@@ -1,0 +1,1 @@
+{"name":"F_RegionQosInstance","parent":"","size":"0x50","members":{"Definition":{"type":"std::uint8_t","offset":"0x0"},"DatacenterOptions":{"type":"TArray<void>","offset":"0x40"}},"functions":{}}

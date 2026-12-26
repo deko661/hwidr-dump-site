@@ -1,0 +1,1 @@
+{"name":"UAmbientLightingVolumeComponentShape","values":{"Box":"0","UAmbientLightingVolumeComponentShape_MAX":"1","Inactive":"2"},"content":"// Enum /Script/Engine.UAmbientLightingVolumeComponentShape\nenum class UAmbientLightingVolumeComponentShape : uint8_t\n{\n\tBox = 0,\n\tUAmbientLightingVolumeComponentShape_MAX = 1,\n\tInactive = 2,\n};"}

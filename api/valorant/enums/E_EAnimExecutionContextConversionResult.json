@@ -1,0 +1,1 @@
+{"name":"E_EAnimExecutionContextConversionResult","values":{"Succeeded":"1","Failed":"0","EAnimExecutionContextConversionResult_MAX":"2"},"content":"// Object index 11215\n    enum class E_EAnimExecutionContextConversionResult : std::uint8_t\n    {\n        Succeeded = 1,\n        Failed = 0,\n        EAnimExecutionContextConversionResult_MAX = 2,\n    };"}

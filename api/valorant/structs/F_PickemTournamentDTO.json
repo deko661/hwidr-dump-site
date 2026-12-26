@@ -1,0 +1,1 @@
+{"name":"F_PickemTournamentDTO","parent":"","size":"0x50","members":{"ID":{"type":"FString","offset":"0x0"},"EldsTournamentID":{"type":"FString","offset":"0x10"},"LeagueID":{"type":"FString","offset":"0x20"},"PickBlocks":{"type":"TArray<void>","offset":"0x30"},"Participants":{"type":"TArray<void>","offset":"0x40"}},"functions":{}}

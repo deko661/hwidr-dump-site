@@ -1,0 +1,1 @@
+{"name":"F_RiotPlayerAccountV1RequestedPlayersLoginLocationHistoryBp","parent":"","size":"0x10","members":{"Puuids":{"type":"TArray<FString>","offset":"0x0"}},"functions":{}}

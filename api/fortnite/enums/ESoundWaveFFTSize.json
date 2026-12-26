@@ -1,0 +1,1 @@
+{"name":"ESoundWaveFFTSize","values":{"VerySmall_64":"0","Medium_512":"1","VeryLarge_2048":"2","Inherited":"4","PrimeOnLoad":"5"},"content":"// Enum /Script/Engine.ESoundWaveFFTSize\nenum class ESoundWaveFFTSize : uint8_t\n{\n\tVerySmall_64 = 0,\n\tMedium_512 = 1,\n\tVeryLarge_2048 = 2,\n\tInherited = 4,\n\tPrimeOnLoad = 5,\n};"}

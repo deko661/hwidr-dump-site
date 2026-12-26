@@ -1,0 +1,1 @@
+{"name":"E_ERuntimeVirtualTextureTextureAddressMode","values":{"RVTTA_Clamp":"0","RVTTA_Wrap":"1","RVTTA_MAX":"2"},"content":"// Object index 11040\n    enum class E_ERuntimeVirtualTextureTextureAddressMode : std::uint8_t\n    {\n        RVTTA_Clamp = 0,\n        RVTTA_Wrap = 1,\n        RVTTA_MAX = 2,\n    };"}

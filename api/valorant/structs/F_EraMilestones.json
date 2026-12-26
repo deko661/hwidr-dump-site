@@ -1,0 +1,1 @@
+{"name":"F_EraMilestones","parent":"","size":"0x70","members":{"EraID":{"type":"FString","offset":"0x0"},"ActMilestoneProgress":{"type":"std::uint8_t","offset":"0x10"},"PlacementGamesRemaining":{"type":"std::int64_t","offset":"0x60"},"PeakRank":{"type":"std::int64_t","offset":"0x68"}},"functions":{}}

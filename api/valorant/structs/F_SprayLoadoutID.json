@@ -1,0 +1,1 @@
+{"name":"F_SprayLoadoutID","parent":"","size":"0x28","members":{"SlotIndex":{"type":"std::int32_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"SprayData":{"type":"void*","offset":"0x8"},"SprayLevelAssetID":{"type":"std::uint8_t","offset":"0x10"},"Spray":{"type":"void*","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"F_RiotRsoAuthGrantedPermissionBp","parent":"","size":"0x38","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Metadata":{"type":"TArray<void>","offset":"0x18"},"Permission":{"type":"FString","offset":"0x28"}},"functions":{}}

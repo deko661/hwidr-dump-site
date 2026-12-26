@@ -1,0 +1,1 @@
+{"name":"F_EsportsLiveEventTimesDTOV2","parent":"","size":"0x30","members":{"Matches":{"type":"TArray<void>","offset":"0x0"},"PickBlocks":{"type":"TArray<void>","offset":"0x10"},"Tournaments":{"type":"TArray<void>","offset":"0x20"}},"functions":{}}

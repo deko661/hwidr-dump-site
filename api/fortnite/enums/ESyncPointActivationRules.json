@@ -1,0 +1,1 @@
+{"name":"ESyncPointActivationRules","values":{"Invalid":"4","WaitForTrigger":"1","ActivateForAnyWork":"2","GameThreadTask":"5"},"content":"// Enum /Script/Engine.ESyncPointActivationRules\nenum class ESyncPointActivationRules : uint8_t\n{\n\tInvalid = 0,\n\tWaitForTrigger = 1,\n\tActivateForAnyWork = 2,\n\tInvalid = 4,\n\tGameThreadTask = 5,\n};"}

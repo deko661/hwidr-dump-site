@@ -1,0 +1,1 @@
+{"name":"U_TypedElementHandleLibrary","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"Equal":{"offset":"","flags":""},"IsSet":{"offset":"","flags":""},"NotEqual":{"offset":"","flags":""},"Release":{"offset":"","flags":""}}}

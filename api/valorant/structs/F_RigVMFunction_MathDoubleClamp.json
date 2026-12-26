@@ -1,0 +1,1 @@
+{"name":"F_RigVMFunction_MathDoubleClamp","parent":"","size":"0x28","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Value":{"type":"double","offset":"0x8"},"Minimum":{"type":"double","offset":"0x10"},"Maximum":{"type":"double","offset":"0x18"},"Result":{"type":"double","offset":"0x20"}},"functions":{}}

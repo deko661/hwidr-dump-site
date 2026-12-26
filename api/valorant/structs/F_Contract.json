@@ -1,0 +1,1 @@
+{"name":"F_Contract","parent":"","size":"0x28","members":{"ContractDefinitionID":{"type":"std::uint8_t","offset":"0x0"},"ContractProgression":{"type":"std::uint8_t","offset":"0x10"},"ProgressionLevelReached":{"type":"std::uint32_t","offset":"0x20"},"ProgressionTowardsNextLevel":{"type":"std::uint32_t","offset":"0x24"}},"functions":{}}

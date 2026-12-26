@@ -1,0 +1,1 @@
+{"name":"E_EWaveTableBitDepth","values":{"PCM":"0","IEEE_Float":"1","COUNT":"2","EWaveTableBitDepth_MAX":"3"},"content":"// Object index 18809\n    enum class E_EWaveTableBitDepth : std::uint8_t\n    {\n        PCM = 0,\n        IEEE_Float = 1,\n        COUNT = 2,\n        EWaveTableBitDepth_MAX = 3,\n    };"}

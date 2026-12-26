@@ -1,0 +1,1 @@
+{"name":"F_BloomlineValidQueues","parent":"","size":"0x20","members":{"ProcessedQueues":{"type":"TArray<FString>","offset":"0x0"},"PerformanceScoreQueues":{"type":"TArray<FString>","offset":"0x10"}},"functions":{}}

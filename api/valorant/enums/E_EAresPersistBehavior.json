@@ -1,0 +1,1 @@
+{"name":"E_EAresPersistBehavior","values":{"Destroy":"0","Ignore":"1","EAresPersistBehavior_MAX":"2"},"content":"// Object index 17860\n    enum class E_EAresPersistBehavior : std::uint8_t\n    {\n        Destroy = 0,\n        Ignore = 1,\n        EAresPersistBehavior_MAX = 2,\n    };"}

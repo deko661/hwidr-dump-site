@@ -1,0 +1,1 @@
+{"name":"E_ChevronPosition","values":{"NewEnumerator0":"0","NewEnumerator2":"1","E_MAX":"2"},"content":"// Enum /SeasonPassHub/Widgets/Reboot/E_ChevronPosition.E_ChevronPosition\nenum class E_ChevronPosition : uint8_t\n{\n\tNewEnumerator0 = 0,\n\tNewEnumerator2 = 1,\n\tE_MAX = 2,\n};"}

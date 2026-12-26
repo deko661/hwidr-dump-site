@@ -1,0 +1,1 @@
+{"name":"E_ENiagaraDefaultGpuTranslucentLatency","values":{"Immediate":"0","Latent":"1","ENiagaraDefaultGpuTranslucentLatency_MAX":"2"},"content":"// Object index 14765\n    enum class E_ENiagaraDefaultGpuTranslucentLatency : std::uint8_t\n    {\n        Immediate = 0,\n        Latent = 1,\n        ENiagaraDefaultGpuTranslucentLatency_MAX = 2,\n    };"}

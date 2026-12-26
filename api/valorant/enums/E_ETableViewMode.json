@@ -1,0 +1,1 @@
+{"name":"E_ETableViewMode","values":{"List":"0","Tile":"1","Tree":"2","ETableViewMode_MAX":"3"},"content":"// Object index 9371\n    enum class E_ETableViewMode : std::uint8_t\n    {\n        List = 0,\n        Tile = 1,\n        Tree = 2,\n        ETableViewMode_MAX = 3,\n    };"}

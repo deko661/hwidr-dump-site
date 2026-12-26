@@ -1,0 +1,1 @@
+{"name":"E_ENiagaraRibbonDrawDirection","values":{"FrontToBack":"0","BackToFront":"1","ENiagaraRibbonDrawDirection_MAX":"2"},"content":"// Object index 14812\n    enum class E_ENiagaraRibbonDrawDirection : std::uint8_t\n    {\n        FrontToBack = 0,\n        BackToFront = 1,\n        ENiagaraRibbonDrawDirection_MAX = 2,\n    };"}

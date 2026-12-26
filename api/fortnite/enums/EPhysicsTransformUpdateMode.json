@@ -1,0 +1,1 @@
+{"name":"EPhysicsTransformUpdateMode","values":{"SimulationUpatesComponentTransform":"0","EPhysicsTransformUpdateMode_MAX":"1","None":"2"},"content":"// Enum /Script/Engine.EPhysicsTransformUpdateMode\nenum class EPhysicsTransformUpdateMode : uint8_t\n{\n\tSimulationUpatesComponentTransform = 0,\n\tEPhysicsTransformUpdateMode_MAX = 1,\n\tNone = 2,\n};"}

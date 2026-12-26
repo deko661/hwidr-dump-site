@@ -1,0 +1,1 @@
+{"name":"F_FrameMetrics","parent":"","size":"0x10","members":{"TotalElapsedTime":{"type":"float","offset":"0x0"},"FrameDelta":{"type":"float","offset":"0x4"},"FrameNumber":{"type":"std::int32_t","offset":"0x8"},"NumDroppedFrames":{"type":"std::int32_t","offset":"0xC"}},"functions":{}}

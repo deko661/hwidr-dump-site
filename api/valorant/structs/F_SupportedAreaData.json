@@ -1,0 +1,1 @@
+{"name":"F_SupportedAreaData","parent":"","size":"0x20","members":{"AreaClassName":{"type":"FString","offset":"0x0"},"AreaID":{"type":"std::int32_t","offset":"0x10"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"AreaClass":{"type":"std::uint8_t","offset":"0x18"}},"functions":{}}

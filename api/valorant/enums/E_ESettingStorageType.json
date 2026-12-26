@@ -1,0 +1,1 @@
+{"name":"E_ESettingStorageType","values":{"Local":"0","Roaming":"1","External":"2","ESettingStorageType_MAX":"3"},"content":"// Object index 17881\n    enum class E_ESettingStorageType : std::uint8_t\n    {\n        Local = 0,\n        Roaming = 1,\n        External = 2,\n        ESettingStorageType_MAX = 3,\n    };"}

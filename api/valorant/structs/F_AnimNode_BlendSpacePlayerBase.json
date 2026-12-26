@@ -1,0 +1,1 @@
+{"name":"F_AnimNode_BlendSpacePlayerBase","parent":"","size":"0x68","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"BlendWeight":{"type":"float","offset":"0x20"},"InternalTimeAccumulator":{"type":"float","offset":"0x24"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"PreviousBlendSpace":{"type":"void*","offset":"0x60"}},"functions":{}}

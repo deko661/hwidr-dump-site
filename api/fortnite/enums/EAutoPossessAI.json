@@ -1,0 +1,1 @@
+{"name":"EAutoPossessAI","values":{"Disabled":"0","Spawned":"1","EAutoPossessAI_MAX":"2","X":"4"},"content":"// Enum /Script/Engine.EAutoPossessAI\nenum class EAutoPossessAI : uint8_t\n{\n\tDisabled = 0,\n\tSpawned = 1,\n\tEAutoPossessAI_MAX = 2,\n\tX = 4,\n};"}

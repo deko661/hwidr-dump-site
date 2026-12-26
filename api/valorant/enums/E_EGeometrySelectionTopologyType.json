@@ -1,0 +1,1 @@
+{"name":"E_EGeometrySelectionTopologyType","values":{"Triangle":"1","Polygroup":"2","EGeometrySelectionTopologyType_MAX":"3"},"content":"// Object index 14618\n    enum class E_EGeometrySelectionTopologyType : std::uint8_t\n    {\n        Triangle = 1,\n        Polygroup = 2,\n        EGeometrySelectionTopologyType_MAX = 3,\n    };"}

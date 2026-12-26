@@ -1,0 +1,1 @@
+{"name":"F_AresVoidSetting","parent":"","size":"0x8","members":{"SettingEnum":{"type":"std::uint8_t","offset":"0x0"},"StorageType":{"type":"std::uint8_t","offset":"0x1"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"PlatformRequirements":{"type":"std::int32_t","offset":"0x4"}},"functions":{}}

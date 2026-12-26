@@ -1,0 +1,1 @@
+{"name":"E_ETriggerState","values":{"None":"0","Ongoing":"1","Triggered":"2","ETriggerState_MAX":"3"},"content":"// Object index 14144\n    enum class E_ETriggerState : std::uint8_t\n    {\n        None = 0,\n        Ongoing = 1,\n        Triggered = 2,\n        ETriggerState_MAX = 3,\n    };"}

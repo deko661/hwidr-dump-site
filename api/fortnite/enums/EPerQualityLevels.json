@@ -1,0 +1,1 @@
+{"name":"EPerQualityLevels","values":{"Low":"0","High":"1","Cinematic":"2","EPerQualityLevels_MAX":"3"},"content":"// Enum /Script/Engine.EPerQualityLevels\nenum class EPerQualityLevels : uint8_t\n{\n\tLow = 0,\n\tHigh = 1,\n\tCinematic = 2,\n\tEPerQualityLevels_MAX = 3,\n};"}

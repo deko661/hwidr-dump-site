@@ -1,0 +1,1 @@
+{"name":"E_ETextGender","values":{"Masculine":"0","Feminine":"1","Neuter":"2","ETextGender_MAX":"3"},"content":"// Object index 9560\n    enum class E_ETextGender : std::uint8_t\n    {\n        Masculine = 0,\n        Feminine = 1,\n        Neuter = 2,\n        ETextGender_MAX = 3,\n    };"}

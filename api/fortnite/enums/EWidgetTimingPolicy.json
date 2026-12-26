@@ -1,0 +1,1 @@
+{"name":"EWidgetTimingPolicy","values":{"RealTime":"0","EWidgetTimingPolicy_MAX":"1","Visible":"2"},"content":"// Enum /Script/UMG.EWidgetTimingPolicy\nenum class EWidgetTimingPolicy : uint8_t\n{\n\tRealTime = 0,\n\tEWidgetTimingPolicy_MAX = 1,\n\tVisible = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"E_EPremierDivisionIcon","values":{"INVALID":"0","SMALL":"1","LARGE":"2","Count":"3","EPremierDivisionIcon_MAX":"4"},"content":"// Object index 18212\n    enum class E_EPremierDivisionIcon : std::uint8_t\n    {\n        INVALID = 0,\n        SMALL = 1,\n        LARGE = 2,\n        Count = 3,\n        EPremierDivisionIcon_MAX = 4,\n    };"}

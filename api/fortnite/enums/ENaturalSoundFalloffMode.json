@@ -1,0 +1,1 @@
+{"name":"ENaturalSoundFalloffMode","values":{"Continues":"0","Hold":"1","UseProjectSetting":"2","ForceDisabled":"3"},"content":"// Enum /Script/Engine.ENaturalSoundFalloffMode\nenum class ENaturalSoundFalloffMode : uint8_t\n{\n\tContinues = 0,\n\tHold = 1,\n\tUseProjectSetting = 2,\n\tForceDisabled = 3,\n};"}

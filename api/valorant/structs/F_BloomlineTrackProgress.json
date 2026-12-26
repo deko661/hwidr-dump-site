@@ -1,0 +1,1 @@
+{"name":"F_BloomlineTrackProgress","parent":"","size":"0x24","members":{"BonsaiID":{"type":"std::uint8_t","offset":"0x0"},"TrackID":{"type":"std::uint8_t","offset":"0x10"},"TrackLevel":{"type":"std::int32_t","offset":"0x20"}},"functions":{}}

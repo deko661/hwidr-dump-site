@@ -1,0 +1,1 @@
+{"name":"U_AresGroundTruthSaveData","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"DeleteGroundTruthSaveData":{"offset":"","flags":""},"LoadGroundTruthSaveData":{"offset":"","flags":""},"SaveGroundTruthSaveData":{"offset":"","flags":""}}}

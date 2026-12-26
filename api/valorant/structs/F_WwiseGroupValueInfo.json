@@ -1,0 +1,1 @@
+{"name":"F_WwiseGroupValueInfo","parent":"","size":"0x28","members":{"WwiseGuid":{"type":"std::uint8_t","offset":"0x0"},"WwiseShortId":{"type":"std::uint32_t","offset":"0x10"},"WwiseName":{"type":"FName","offset":"0x14"},"HardCodedSoundBankShortId":{"type":"std::uint32_t","offset":"0x20"},"GroupShortId":{"type":"std::uint32_t","offset":"0x24"}},"functions":{}}

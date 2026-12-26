@@ -1,0 +1,1 @@
+{"name":"E_EPhysBodyOp","values":{"PBO_None":"0","PBO_Term":"1","PBO_MAX":"2"},"content":"// Object index 11140\n    enum class E_EPhysBodyOp : std::uint8_t\n    {\n        PBO_None = 0,\n        PBO_Term = 1,\n        PBO_MAX = 2,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"Player_ViewOffsetEntityData","fields":[{"name":"lerpInDuration","offset":"0xc"},{"name":"lerpOutDuration","offset":"0x10"},{"name":"stabilizePlayerEyeAngles","offset":"0x14"},{"name":"viewOffsetEntityHandle","offset":"0x8"}]}

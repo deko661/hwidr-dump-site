@@ -1,0 +1,1 @@
+{"name":"E_EMatchHistoryContext","values":{"Invalid":"0","List":"1","Details":"2","EndOfGame":"3","EMatchHistoryContext_MAX":"4"},"content":"// Object index 18252\n    enum class E_EMatchHistoryContext : std::uint8_t\n    {\n        Invalid = 0,\n        List = 1,\n        Details = 2,\n        EndOfGame = 3,\n        EMatchHistoryContext_MAX = 4,\n    };"}

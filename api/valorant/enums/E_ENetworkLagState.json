@@ -1,0 +1,1 @@
+{"name":"E_ENetworkLagState","values":{"NotLagging":"0","Lagging":"1","ENetworkLagState_MAX":"2"},"content":"// Object index 10960\n    enum class E_ENetworkLagState : std::uint8_t\n    {\n        NotLagging = 0,\n        Lagging = 1,\n        ENetworkLagState_MAX = 2,\n    };"}

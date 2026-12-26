@@ -1,0 +1,1 @@
+{"name":"E_EStretchDirection","values":{"Both":"0","DownOnly":"1","UpOnly":"2","EStretchDirection_MAX":"3"},"content":"// Object index 9382\n    enum class E_EStretchDirection : std::uint8_t\n    {\n        Both = 0,\n        DownOnly = 1,\n        UpOnly = 2,\n        EStretchDirection_MAX = 3,\n    };"}

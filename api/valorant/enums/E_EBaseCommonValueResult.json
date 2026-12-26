@@ -1,0 +1,1 @@
+{"name":"E_EBaseCommonValueResult","values":{"Success":"0","Failed":"1","EBaseCommonValueResult_MAX":"2"},"content":"// Object index 17922\n    enum class E_EBaseCommonValueResult : std::uint8_t\n    {\n        Success = 0,\n        Failed = 1,\n        EBaseCommonValueResult_MAX = 2,\n    };"}

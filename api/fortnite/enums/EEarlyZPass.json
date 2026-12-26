@@ -1,0 +1,1 @@
+{"name":"EEarlyZPass","values":{"None":"0","OpaqueAndMasked":"1","EEarlyZPass_MAX":"2","Default":"4"},"content":"// Enum /Script/Engine.EEarlyZPass\nenum class EEarlyZPass : uint8_t\n{\n\tNone = 0,\n\tOpaqueAndMasked = 1,\n\tEEarlyZPass_MAX = 2,\n\tDefault = 4,\n};"}

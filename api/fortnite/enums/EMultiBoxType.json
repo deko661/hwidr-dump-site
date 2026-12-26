@@ -1,0 +1,1 @@
+{"name":"EMultiBoxType","values":{"MenuBar":"0","VerticalToolBar":"1","UniformToolBar":"2","ButtonRow":"3","SlimWrappingToolBar":"4"},"content":"// Enum /Script/Slate.EMultiBoxType\nenum class EMultiBoxType : uint8_t\n{\n\tMenuBar = 0,\n\tVerticalToolBar = 1,\n\tUniformToolBar = 2,\n\tButtonRow = 3,\n\tSlimWrappingToolBar = 4,\n};"}

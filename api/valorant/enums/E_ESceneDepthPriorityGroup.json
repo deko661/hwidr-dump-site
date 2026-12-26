@@ -1,0 +1,1 @@
+{"name":"E_ESceneDepthPriorityGroup","values":{"SDPG_World":"0","SDPG_Foreground":"1","SDPG_MAX":"2"},"content":"// Object index 10373\n    enum class E_ESceneDepthPriorityGroup : std::uint8_t\n    {\n        SDPG_World = 0,\n        SDPG_Foreground = 1,\n        SDPG_MAX = 2,\n    };"}

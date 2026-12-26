@@ -1,0 +1,1 @@
+{"name":"E_EAresProgressionType","values":{"Money":"0","XP":"1","Energy":"2","Count":"3","EAresProgressionType_MAX":"4"},"content":"// Object index 18361\n    enum class E_EAresProgressionType : std::uint8_t\n    {\n        Money = 0,\n        XP = 1,\n        Energy = 2,\n        Count = 3,\n        EAresProgressionType_MAX = 4,\n    };"}

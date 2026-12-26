@@ -1,0 +1,1 @@
+{"name":"F_RiotPresencesActivityBp","parent":"","size":"0x60","members":{"Actors":{"type":"TArray<FString>","offset":"0x0"},"Location":{"type":"FString","offset":"0x10"},"Mode":{"type":"FString","offset":"0x20"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Spectate":{"type":"FString","offset":"0x50"}},"functions":{}}

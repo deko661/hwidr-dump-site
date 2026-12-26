@@ -1,0 +1,1 @@
+{"name":"F_TournamentStageV2","parent":"","size":"0x30","members":{"Name":{"type":"FString","offset":"0x0"},"Slug":{"type":"FString","offset":"0x10"},"Sections":{"type":"TArray<void>","offset":"0x20"}},"functions":{}}

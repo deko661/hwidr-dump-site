@@ -1,0 +1,1 @@
+{"name":"E_EGeometryScriptGridSizingMethod","values":{"GridCellSize":"0","GridResolution":"1","EGeometryScriptGridSizingMethod_MAX":"2"},"content":"// Object index 14685\n    enum class E_EGeometryScriptGridSizingMethod : std::uint8_t\n    {\n        GridCellSize = 0,\n        GridResolution = 1,\n        EGeometryScriptGridSizingMethod_MAX = 2,\n    };"}

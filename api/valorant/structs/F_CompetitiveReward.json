@@ -1,0 +1,1 @@
+{"name":"F_CompetitiveReward","parent":"","size":"0x180","members":{"PC":{"type":"std::uint8_t","offset":"0x0"},"Console":{"type":"std::uint8_t","offset":"0xC0"}},"functions":{}}

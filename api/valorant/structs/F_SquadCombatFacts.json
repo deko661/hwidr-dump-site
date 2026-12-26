@@ -1,0 +1,1 @@
+{"name":"F_SquadCombatFacts","parent":"","size":"0x28","members":{"SquadThreats":{"type":"TArray<void>","offset":"0x0"},"EnemySquads":{"type":"TArray<void>","offset":"0x10"},"PrimaryEnemySquadIndex":{"type":"std::int32_t","offset":"0x20"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

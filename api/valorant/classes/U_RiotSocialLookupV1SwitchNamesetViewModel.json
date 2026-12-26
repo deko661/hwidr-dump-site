@@ -1,0 +1,1 @@
+{"name":"U_RiotSocialLookupV1SwitchNamesetViewModel","parent":"","size":"0x80","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Name":{"type":"FString","offset":"0x70"}},"functions":{"GetName":{"offset":"","flags":""},"SetName":{"offset":"","flags":""},"UpdateViewModel":{"offset":"","flags":""}}}

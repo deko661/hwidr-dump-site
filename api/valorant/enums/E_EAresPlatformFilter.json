@@ -1,0 +1,1 @@
+{"name":"E_EAresPlatformFilter","values":{"Exact":"0","PreferExact":"1","Count":"2","EAresPlatformFilter_MAX":"3"},"content":"// Object index 17869\n    enum class E_EAresPlatformFilter : std::uint8_t\n    {\n        Exact = 0,\n        PreferExact = 1,\n        Count = 2,\n        EAresPlatformFilter_MAX = 3,\n    };"}

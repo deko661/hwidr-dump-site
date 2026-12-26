@@ -1,0 +1,1 @@
+{"name":"EUIScalingRule","values":{"ShortestSide":"0","Horizontal":"1","ScaleToFit":"2","EUIScalingRule_MAX":"3"},"content":"// Enum /Script/Engine.EUIScalingRule\nenum class EUIScalingRule : uint8_t\n{\n\tShortestSide = 0,\n\tHorizontal = 1,\n\tScaleToFit = 2,\n\tEUIScalingRule_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"E_EOverhealHealType","values":{"Heal":"0","Overheal":"1","EOverhealHealType_MAX":"2"},"content":"// Object index 16370\n    enum class E_EOverhealHealType : std::uint8_t\n    {\n        Heal = 0,\n        Overheal = 1,\n        EOverhealHealType_MAX = 2,\n    };"}

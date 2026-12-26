@@ -1,0 +1,1 @@
+{"name":"E_ERBFKernelType","values":{"Gaussian":"0","Exponential":"1","Linear":"2","Cubic":"3","Quintic":"4","ERBFKernelType_MAX":"5"},"content":"// Object index 18583\n    enum class E_ERBFKernelType : std::uint8_t\n    {\n        Gaussian = 0,\n        Exponential = 1,\n        Linear = 2,\n        Cubic = 3,\n        Quintic = 4,\n        ERBFKernelType_MAX = 5,\n    };"}

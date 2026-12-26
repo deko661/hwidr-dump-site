@@ -1,0 +1,1 @@
+{"name":"F_MovieSceneObjectPathChannelKeyValue","parent":"","size":"0x38","members":{"SoftPtr":{"type":"std::uint8_t","offset":"0x0"},"HardPtr":{"type":"void*","offset":"0x30"}},"functions":{}}

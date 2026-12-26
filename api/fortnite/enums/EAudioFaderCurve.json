@@ -1,0 +1,1 @@
+{"name":"EAudioFaderCurve","values":{"Linear":"0","SCurve":"1","Count":"2","KickDrum":"4","Voice":"5"},"content":"// Enum /Script/Engine.EAudioFaderCurve\nenum class EAudioFaderCurve : uint8_t\n{\n\tLinear = 0,\n\tSCurve = 1,\n\tCount = 2,\n\tKickDrum = 4,\n\tVoice = 5,\n};"}

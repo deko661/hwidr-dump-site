@@ -1,0 +1,1 @@
+{"name":"E_EWildcardBlueprintLibrary_CastResult","values":{"Then":"0","Failed":"1","EWildcardBlueprintLibrary_MAX":"2"},"content":"// Object index 18480\n    enum class E_EWildcardBlueprintLibrary_CastResult : std::uint8_t\n    {\n        Then = 0,\n        Failed = 1,\n        EWildcardBlueprintLibrary_MAX = 2,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"U_RiotActivityInviteRequestsV1ViewModel","parent":"","size":"0x80","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"InviteRequests":{"type":"TArray<void*>","offset":"0x70"}},"functions":{"GetInviteRequests":{"offset":"","flags":""},"SetInviteRequests":{"offset":"","flags":""},"UpdateViewModel":{"offset":"","flags":""}}}

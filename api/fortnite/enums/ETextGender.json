@@ -1,0 +1,1 @@
+{"name":"ETextGender","values":{"Masculine":"0","Neuter":"1","GPU":"2","ETextureAvailability_MAX":"3"},"content":"// Enum /Script/Engine.ETextGender\nenum class ETextGender : uint8_t\n{\n\tMasculine = 0,\n\tNeuter = 1,\n\tGPU = 2,\n\tETextureAvailability_MAX = 3,\n};"}

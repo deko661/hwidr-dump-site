@@ -1,0 +1,1 @@
+{"name":"E_EModulationRouting","values":{"Disable":"0","Inherit":"1","Override":"2","Union":"3","EModulationRouting_MAX":"4"},"content":"// Object index 11367\n    enum class E_EModulationRouting : std::uint8_t\n    {\n        Disable = 0,\n        Inherit = 1,\n        Override = 2,\n        Union = 3,\n        EModulationRouting_MAX = 4,\n    };"}

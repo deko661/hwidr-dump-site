@@ -1,0 +1,1 @@
+{"name":"F_HeldProgressMaterialPair","parent":"","size":"0x18","members":{"ProgressMaterial":{"type":"void*","offset":"0x0"},"ProgressParameter":{"type":"FName","offset":"0x8"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

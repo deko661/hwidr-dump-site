@@ -1,0 +1,1 @@
+{"name":"E_EWidgetInteractionSource","values":{"World":"0","Mouse":"1","CenterScreen":"2","Custom":"3","EWidgetInteractionSource_MAX":"4"},"content":"// Object index 10846\n    enum class E_EWidgetInteractionSource : std::uint8_t\n    {\n        World = 0,\n        Mouse = 1,\n        CenterScreen = 2,\n        Custom = 3,\n        EWidgetInteractionSource_MAX = 4,\n    };"}

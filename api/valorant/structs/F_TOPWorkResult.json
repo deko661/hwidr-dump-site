@@ -1,0 +1,1 @@
+{"name":"F_TOPWorkResult","parent":"","size":"0x18","members":{"WorkItemIndex":{"type":"std::int32_t","offset":"0x0"},"WorkItemID":{"type":"std::int32_t","offset":"0x4"},"ResultObjects":{"type":"TArray<void>","offset":"0x8"}},"functions":{}}

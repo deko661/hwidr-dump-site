@@ -1,0 +1,1 @@
+{"name":"F_ReplayCharacterUpdate","parent":"","size":"0x18","members":{"Stamp":{"type":"std::uint8_t","offset":"0x0"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

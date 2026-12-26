@@ -1,0 +1,1 @@
+{"name":"E_EChaosBufferMode","values":{"Double":"0","Triple":"1","Num":"2","Invalid":"3","EChaosBufferMode_MAX":"4"},"content":"// Object index 9422\n    enum class E_EChaosBufferMode : std::uint8_t\n    {\n        Double = 0,\n        Triple = 1,\n        Num = 2,\n        Invalid = 3,\n        EChaosBufferMode_MAX = 4,\n    };"}

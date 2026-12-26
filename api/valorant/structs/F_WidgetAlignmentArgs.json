@@ -1,0 +1,1 @@
+{"name":"F_WidgetAlignmentArgs","parent":"","size":"0x14","members":{"Padding":{"type":"std::uint8_t","offset":"0x0"},"HorizontalAlignment":{"type":"std::uint8_t","offset":"0x10"},"VerticalAlignment":{"type":"std::uint8_t","offset":"0x11"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

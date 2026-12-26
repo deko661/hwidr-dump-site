@@ -1,0 +1,1 @@
+{"name":"ESpawnActorScaleMethod","values":{"OverrideRootScale":"0","SelectDefaultAtRuntime":"1","ViewLightVector":"2","ESpecularProfileFormat_MAX":"3"},"content":"// Enum /Script/Engine.ESpawnActorScaleMethod\nenum class ESpawnActorScaleMethod : uint8_t\n{\n\tOverrideRootScale = 0,\n\tSelectDefaultAtRuntime = 1,\n\tViewLightVector = 2,\n\tESpecularProfileFormat_MAX = 3,\n};"}

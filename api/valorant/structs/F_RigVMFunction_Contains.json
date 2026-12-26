@@ -1,0 +1,1 @@
+{"name":"F_RigVMFunction_Contains","parent":"","size":"0x28","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Name":{"type":"FName","offset":"0x8"},"Search":{"type":"FName","offset":"0x14"},"Result":{"type":"std::uint8_t","offset":"0x20"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

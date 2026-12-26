@@ -1,0 +1,1 @@
+{"name":"F_LevelSequenceBindingReferences","parent":"","size":"0xF0","members":{"BindingIdToReferences":{"type":"std::uint8_t","offset":"0x0"},"AnimSequenceInstances":{"type":"std::uint8_t","offset":"0x50"},"PostProcessInstances":{"type":"std::uint8_t","offset":"0xA0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"F_AresCeremonyRespawnEvent","parent":"","size":"0x10","members":{"RespawnedPlayerInfo":{"type":"void*","offset":"0x0"},"TimeLeftInRound":{"type":"float","offset":"0x8"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"F_MilestoneCounter","parent":"","size":"0x14","members":{"Milestone":{"type":"std::int32_t","offset":"0x0"},"CounterUUID":{"type":"std::uint8_t","offset":"0x4"}},"functions":{}}

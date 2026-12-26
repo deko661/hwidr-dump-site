@@ -1,0 +1,1 @@
+{"name":"F_EsportsStageDTOV2","parent":"","size":"0x40","members":{"ID":{"type":"FString","offset":"0x0"},"Name":{"type":"FString","offset":"0x10"},"Slug":{"type":"FString","offset":"0x20"},"Sections":{"type":"TArray<void>","offset":"0x30"}},"functions":{}}

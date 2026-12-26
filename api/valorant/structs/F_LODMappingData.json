@@ -1,0 +1,1 @@
+{"name":"F_LODMappingData","parent":"","size":"0x20","members":{"Mapping":{"type":"TArray<std::int32_t>","offset":"0x0"},"InverseMapping":{"type":"TArray<std::int32_t>","offset":"0x10"}},"functions":{}}

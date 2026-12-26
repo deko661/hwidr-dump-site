@@ -1,0 +1,1 @@
+{"name":"F_RadialDamageParams","parent":"","size":"0x14","members":{"BaseDamage":{"type":"float","offset":"0x0"},"MinimumDamage":{"type":"float","offset":"0x4"},"InnerRadius":{"type":"float","offset":"0x8"},"OuterRadius":{"type":"float","offset":"0xC"},"DamageFalloff":{"type":"float","offset":"0x10"}},"functions":{}}

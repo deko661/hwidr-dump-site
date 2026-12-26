@@ -1,0 +1,1 @@
+{"name":"E_ENiagaraModuleDependencyScriptConstraint","values":{"SameScript":"0","AllScripts":"1","ENiagaraModuleDependencyScriptConstraint_MAX":"2"},"content":"// Object index 14819\n    enum class E_ENiagaraModuleDependencyScriptConstraint : std::uint8_t\n    {\n        SameScript = 0,\n        AllScripts = 1,\n        ENiagaraModuleDependencyScriptConstraint_MAX = 2,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"F_ClothCollisionPrim_Convex","parent":"","size":"0x28","members":{"Faces":{"type":"TArray<void>","offset":"0x0"},"SurfacePoints":{"type":"TArray<void>","offset":"0x10"},"BoneIndex":{"type":"std::int32_t","offset":"0x20"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

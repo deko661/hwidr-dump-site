@@ -1,0 +1,1 @@
+{"name":"F_RiotRsoAuthenticatorV1XboxInputBp","parent":"","size":"0x20","members":{"UserHash":{"type":"FString","offset":"0x0"},"XstsToken":{"type":"FString","offset":"0x10"}},"functions":{}}

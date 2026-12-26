@@ -1,0 +1,1 @@
+{"name":"F_GeometryScriptCopyMeshFromComponentOptions","parent":"","size":"0xC","members":{"bWantNormals":{"type":"std::uint8_t","offset":"0x0"},"bWantTangents":{"type":"std::uint8_t","offset":"0x1"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"RequestedLOD":{"type":"std::uint8_t","offset":"0x4"}},"functions":{}}

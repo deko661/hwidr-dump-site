@@ -1,0 +1,1 @@
+{"name":"U_RegionIndexMapListItem","parent":"","size":"0x48","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Uuid":{"type":"std::uint8_t","offset":"0x30"},"UIData":{"type":"void*","offset":"0x40"}},"functions":{}}

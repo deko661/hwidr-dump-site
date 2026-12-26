@@ -1,0 +1,1 @@
+{"name":"F_BotAimState","parent":"","size":"0x30","members":{"WorkingRotation":{"type":"std::uint8_t","offset":"0x0"},"Contributions":{"type":"TArray<void>","offset":"0x18"},"bIsFinalized":{"type":"std::uint8_t","offset":"0x28"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

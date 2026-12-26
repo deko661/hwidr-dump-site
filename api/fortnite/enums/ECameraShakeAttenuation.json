@@ -1,0 +1,1 @@
+{"name":"ECameraShakeAttenuation","values":{"Linear":"0","ECameraShakeAttenuation_MAX":"1","Fixed":"2"},"content":"// Enum /Script/Engine.ECameraShakeAttenuation\nenum class ECameraShakeAttenuation : uint8_t\n{\n\tLinear = 0,\n\tECameraShakeAttenuation_MAX = 1,\n\tFixed = 2,\n};"}

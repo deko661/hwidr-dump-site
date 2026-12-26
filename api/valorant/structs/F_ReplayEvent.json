@@ -1,0 +1,1 @@
+{"name":"F_ReplayEvent","parent":"","size":"0x38","members":{"ID":{"type":"FString","offset":"0x0"},"Group":{"type":"FString","offset":"0x10"},"meta":{"type":"FString","offset":"0x20"},"Time1":{"type":"std::uint32_t","offset":"0x30"},"Time2":{"type":"std::uint32_t","offset":"0x34"}},"functions":{}}

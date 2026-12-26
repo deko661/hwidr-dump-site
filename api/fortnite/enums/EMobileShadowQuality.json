@@ -1,0 +1,1 @@
+{"name":"EMobileShadowQuality","values":{"NoFiltering":"0","PCF_3x3":"1","EMobileShadowQuality_MAX":"2","CoM":"4"},"content":"// Enum /Script/MaterialShaderQualitySettings.EMobileShadowQuality\nenum class EMobileShadowQuality : uint8_t\n{\n\tNoFiltering = 0,\n\tPCF_3x3 = 1,\n\tEMobileShadowQuality_MAX = 2,\n\tCoM = 4,\n};"}

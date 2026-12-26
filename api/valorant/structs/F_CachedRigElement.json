@@ -1,0 +1,1 @@
+{"name":"F_CachedRigElement","parent":"","size":"0x20","members":{"Key":{"type":"std::uint8_t","offset":"0x0"},"Index":{"type":"std::uint16_t","offset":"0x10"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"ContainerVersion":{"type":"std::int32_t","offset":"0x14"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"F_BTDecoratorLogic","parent":"","size":"0x4","members":{"Operation":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Number":{"type":"std::uint16_t","offset":"0x2"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"E_ERemoteMovementScenario","values":{"Spectating":"0","Playing":"1","ERemoteMovementScenario_MAX":"2"},"content":"// Object index 18237\n    enum class E_ERemoteMovementScenario : std::uint8_t\n    {\n        Spectating = 0,\n        Playing = 1,\n        ERemoteMovementScenario_MAX = 2,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"F_CharacterClassDamageTypeModifer","parent":"","size":"0x38","members":{"DamageTypeClassAsset":{"type":"std::uint8_t","offset":"0x0"},"DamageModifier":{"type":"float","offset":"0x30"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

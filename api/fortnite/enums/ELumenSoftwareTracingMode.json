@@ -1,0 +1,1 @@
+{"name":"ELumenSoftwareTracingMode","values":{"DetailTracing":"1","ELumenSoftwareTracingMode_MAX":"0","None":"2"},"content":"// Enum /Script/Engine.ELumenSoftwareTracingMode\nenum class ELumenSoftwareTracingMode : uint8_t\n{\n\tDetailTracing = 1,\n\tELumenSoftwareTracingMode_MAX = 0,\n\tNone = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"E_EEndpointState","values":{"Measuring":"0","Complete":"1","Invalid":"2","Count":"2","EEndpointState_MAX":"255"},"content":"// Object index 18171\n    enum class E_EEndpointState : std::uint8_t\n    {\n        Measuring = 0,\n        Complete = 1,\n        Invalid = 2,\n        Count = 2,\n        EEndpointState_MAX = 255,\n    };"}

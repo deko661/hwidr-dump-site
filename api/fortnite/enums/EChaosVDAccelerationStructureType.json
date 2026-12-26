@@ -1,0 +1,1 @@
+{"name":"EChaosVDAccelerationStructureType","values":{"BoundingVolume":"0","AABBTreeBV":"1","Unknown":"2","None":"4","QueryCollision":"5"},"content":"// Enum /Script/ChaosVDRuntime.EChaosVDAccelerationStructureType\nenum class EChaosVDAccelerationStructureType : uint8_t\n{\n\tBoundingVolume = 0,\n\tAABBTreeBV = 1,\n\tUnknown = 2,\n\tNone = 4,\n\tQueryCollision = 5,\n};"}

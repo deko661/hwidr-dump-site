@@ -1,0 +1,1 @@
+{"name":"EEvaluatorDataSource","values":{"EDS_SourcePose":"0","EDS_MAX":"1","EM_Standard":"2"},"content":"// Enum /Script/Engine.EEvaluatorDataSource\nenum class EEvaluatorDataSource : uint8_t\n{\n\tEDS_SourcePose = 0,\n\tEDS_MAX = 1,\n\tEM_Standard = 2,\n};"}

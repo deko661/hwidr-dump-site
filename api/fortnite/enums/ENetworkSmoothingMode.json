@@ -1,0 +1,1 @@
+{"name":"ENetworkSmoothingMode","values":{"Disabled":"0","Exponential":"1","NIT_TextureIndex":"2","NIT_MAX":"3"},"content":"// Enum /Script/Engine.ENetworkSmoothingMode\nenum class ENetworkSmoothingMode : uint8_t\n{\n\tDisabled = 0,\n\tExponential = 1,\n\tNIT_TextureIndex = 2,\n\tNIT_MAX = 3,\n};"}

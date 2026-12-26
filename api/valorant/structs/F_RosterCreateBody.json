@@ -1,0 +1,1 @@
+{"name":"F_RosterCreateBody","parent":"","size":"0x90","members":{"Name":{"type":"FString","offset":"0x0"},"Tag":{"type":"FString","offset":"0x10"},"Metadata":{"type":"std::uint8_t","offset":"0x20"}},"functions":{}}

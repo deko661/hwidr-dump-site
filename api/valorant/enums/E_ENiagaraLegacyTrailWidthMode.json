@@ -1,0 +1,1 @@
+{"name":"E_ENiagaraLegacyTrailWidthMode","values":{"FromCentre":"0","FromFirst":"1","FromSecond":"2","ENiagaraLegacyTrailWidthMode_MAX":"3"},"content":"// Object index 14750\n    enum class E_ENiagaraLegacyTrailWidthMode : std::uint8_t\n    {\n        FromCentre = 0,\n        FromFirst = 1,\n        FromSecond = 2,\n        ENiagaraLegacyTrailWidthMode_MAX = 3,\n    };"}

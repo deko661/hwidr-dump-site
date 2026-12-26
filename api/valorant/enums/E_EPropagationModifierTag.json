@@ -1,0 +1,1 @@
+{"name":"E_EPropagationModifierTag","values":{"Count":"0","EPropagationModifierTag_MAX":"1"},"content":"// Object index 14699\n    enum class E_EPropagationModifierTag : std::uint8_t\n    {\n        Count = 0,\n        EPropagationModifierTag_MAX = 1,\n    };"}

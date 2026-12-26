@@ -1,0 +1,1 @@
+{"name":"F_PushToTalkSettingsV2","parent":"","size":"0x18","members":{"Enabled":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"KeyCombos":{"type":"TArray<void>","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"E_EPlayerFeedbackToolSurveyQuestionType","values":{"LIKERT":"0","FREE_RESPONSE":"1","EPlayerFeedbackToolSurveyQuestionType_MAX":"2"},"content":"// Object index 14557\n    enum class E_EPlayerFeedbackToolSurveyQuestionType : std::uint8_t\n    {\n        LIKERT = 0,\n        FREE_RESPONSE = 1,\n        EPlayerFeedbackToolSurveyQuestionType_MAX = 2,\n    };"}

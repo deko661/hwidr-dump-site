@@ -1,0 +1,1 @@
+{"name":"F_GraphReference","parent":"","size":"0x20","members":{"MacroGraph":{"type":"void*","offset":"0x0"},"GraphBlueprint":{"type":"void*","offset":"0x8"},"GraphGuid":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

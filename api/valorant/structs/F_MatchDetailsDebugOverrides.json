@@ -1,0 +1,1 @@
+{"name":"F_MatchDetailsDebugOverrides","parent":"","size":"0x20","members":{"SelfInitialRank":{"type":"std::int32_t","offset":"0x0"},"AgentAllyOverride":{"type":"FName","offset":"0x4"},"AgentOpponentOverride":{"type":"FName","offset":"0x10"},"IsRanked":{"type":"std::uint8_t","offset":"0x1C"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

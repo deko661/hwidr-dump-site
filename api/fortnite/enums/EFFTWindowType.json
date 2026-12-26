@@ -1,0 +1,1 @@
+{"name":"EFFTWindowType","values":{"None":"0","Hann":"1","EFFTWindowType_MAX":"2","BSIT_Average":"4"},"content":"// Enum /Script/Engine.EFFTWindowType\nenum class EFFTWindowType : uint8_t\n{\n\tNone = 0,\n\tHann = 1,\n\tEFFTWindowType_MAX = 2,\n\tBSIT_Average = 4,\n};"}

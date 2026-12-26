@@ -1,0 +1,1 @@
+{"name":"F_MultiChoiceAbilityChargesConfig","parent":"","size":"0x60","members":{"MinCharges":{"type":"std::int32_t","offset":"0x0"},"ChargePercentageGranted":{"type":"float","offset":"0x4"},"MaxChargeOffset":{"type":"std::int32_t","offset":"0x8"},"AdditionalCharges":{"type":"std::int32_t","offset":"0xC"},"AbilityWeights":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

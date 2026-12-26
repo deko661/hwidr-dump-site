@@ -1,0 +1,1 @@
+{"name":"F_LoadingScreenTeam","parent":"","size":"0x28","members":{"TeamID":{"type":"FName","offset":"0x0"},"TeamNumber":{"type":"std::int32_t","offset":"0xC"},"bIsAlly":{"type":"std::uint8_t","offset":"0x10"},"Team":{"type":"std::uint8_t","offset":"0x11"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Players":{"type":"TArray<void>","offset":"0x18"}},"functions":{}}

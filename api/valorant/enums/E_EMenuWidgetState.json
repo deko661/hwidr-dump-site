@@ -1,0 +1,1 @@
+{"name":"E_EMenuWidgetState","values":{"Closed":"0","Open":"1","Count":"2","Invalid":"254","EMenuWidgetState_MAX":"255"},"content":"// Object index 18142\n    enum class E_EMenuWidgetState : std::uint8_t\n    {\n        Closed = 0,\n        Open = 1,\n        Count = 2,\n        Invalid = 254,\n        EMenuWidgetState_MAX = 255,\n    };"}

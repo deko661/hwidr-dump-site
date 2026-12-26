@@ -1,0 +1,1 @@
+{"name":"E_ENDILandscape_SourceMode","values":{"Default":"0","Source":"1","AttachParent":"2","ENDILandscape_MAX":"3"},"content":"// Object index 14781\n    enum class E_ENDILandscape_SourceMode : std::uint8_t\n    {\n        Default = 0,\n        Source = 1,\n        AttachParent = 2,\n        ENDILandscape_MAX = 3,\n    };"}

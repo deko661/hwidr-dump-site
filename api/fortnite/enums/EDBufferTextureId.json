@@ -1,0 +1,1 @@
+{"name":"EDBufferTextureId","values":{"DBT_A":"0","DBT_C":"1","COND_True":"2","COND_MAX":"3"},"content":"// Enum /Script/Engine.EDBufferTextureId\nenum class EDBufferTextureId : uint8_t\n{\n\tDBT_A = 0,\n\tDBT_C = 1,\n\tCOND_True = 2,\n\tCOND_MAX = 3,\n};"}

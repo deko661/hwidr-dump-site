@@ -1,0 +1,1 @@
+{"name":"F_NiagaraScalabilityManager","parent":"","size":"0xE0","members":{"EffectType":{"type":"void*","offset":"0x0"},"ManagedComponents":{"type":"TArray<void*>","offset":"0x8"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

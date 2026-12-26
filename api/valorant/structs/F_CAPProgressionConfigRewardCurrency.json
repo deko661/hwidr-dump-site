@@ -1,0 +1,1 @@
+{"name":"F_CAPProgressionConfigRewardCurrency","parent":"","size":"0x78","members":{"Type":{"type":"FString","offset":"0x0"},"CurrencyID":{"type":"std::uint8_t","offset":"0x10"},"SubCurrencies":{"type":"std::uint8_t","offset":"0x20"},"Amount":{"type":"std::int64_t","offset":"0x70"}},"functions":{}}

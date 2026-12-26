@@ -1,0 +1,1 @@
+{"name":"F_GeometryScriptMeshPointSamplingOptions","parent":"","size":"0x18","members":{"SamplingRadius":{"type":"float","offset":"0x0"},"MaxNumSamples":{"type":"std::int32_t","offset":"0x4"},"RandomSeed":{"type":"std::int32_t","offset":"0x8"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"SubSampleDensity":{"type":"double","offset":"0x10"}},"functions":{}}

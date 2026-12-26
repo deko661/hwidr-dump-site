@@ -1,0 +1,1 @@
+{"name":"E_EAudioEmitterAttachType","values":{"AttachToFXC":"0","Unattached":"1","EAudioEmitterAttachType_MAX":"2"},"content":"// Object index 17995\n    enum class E_EAudioEmitterAttachType : std::uint8_t\n    {\n        AttachToFXC = 0,\n        Unattached = 1,\n        EAudioEmitterAttachType_MAX = 2,\n    };"}

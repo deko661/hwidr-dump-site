@@ -1,0 +1,1 @@
+{"name":"F_RiotRuntimeTargetRuntimeTargetBp","parent":"","size":"0x30","members":{"MinimumBundledCandidateVersion":{"type":"FString","offset":"0x0"},"ReleaseUrl":{"type":"FString","offset":"0x10"},"SdkVersion":{"type":"FString","offset":"0x20"}},"functions":{}}

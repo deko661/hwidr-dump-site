@@ -1,0 +1,1 @@
+{"name":"F_RigVMFunction_Sequence","parent":"","size":"0x310","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"ExecuteContext":{"type":"std::uint8_t","offset":"0x10"},"A":{"type":"std::uint8_t","offset":"0x110"},"B":{"type":"std::uint8_t","offset":"0x210"}},"functions":{}}

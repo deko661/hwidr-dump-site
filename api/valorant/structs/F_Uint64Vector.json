@@ -1,0 +1,1 @@
+{"name":"F_Uint64Vector","parent":"","size":"0x18","members":{"X":{"type":"std::uint64_t","offset":"0x0"},"Y":{"type":"std::uint64_t","offset":"0x8"},"Z":{"type":"std::uint64_t","offset":"0x10"}},"functions":{}}

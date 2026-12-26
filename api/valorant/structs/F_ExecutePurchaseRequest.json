@@ -1,0 +1,1 @@
+{"name":"F_ExecutePurchaseRequest","parent":"","size":"0x68","members":{"CatalogOfferAssociation":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"ExpectedCosts":{"type":"TArray<void>","offset":"0x38"},"ExpectedRewards":{"type":"TArray<void>","offset":"0x48"},"IdempotencyID":{"type":"std::uint8_t","offset":"0x58"}},"functions":{}}

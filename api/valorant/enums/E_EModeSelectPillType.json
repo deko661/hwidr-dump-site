@@ -1,0 +1,1 @@
+{"name":"E_EModeSelectPillType","values":{"TeamSize":"0","Duration":"1","EModeSelectPillType_MAX":"2"},"content":"// Object index 18149\n    enum class E_EModeSelectPillType : std::uint8_t\n    {\n        TeamSize = 0,\n        Duration = 1,\n        EModeSelectPillType_MAX = 2,\n    };"}

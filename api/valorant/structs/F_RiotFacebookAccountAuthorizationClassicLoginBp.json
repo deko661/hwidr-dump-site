@@ -1,0 +1,1 @@
+{"name":"F_RiotFacebookAccountAuthorizationClassicLoginBp","parent":"","size":"0x20","members":{"AccessToken":{"type":"FString","offset":"0x0"},"FacebookAppId":{"type":"FString","offset":"0x10"}},"functions":{}}

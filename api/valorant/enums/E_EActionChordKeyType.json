@@ -1,0 +1,1 @@
+{"name":"E_EActionChordKeyType","values":{"KeyboardMouse":"0","Gamepad":"1","Count":"2","EActionChordKeyType_MAX":"3"},"content":"// Object index 17768\n    enum class E_EActionChordKeyType : std::uint8_t\n    {\n        KeyboardMouse = 0,\n        Gamepad = 1,\n        Count = 2,\n        EActionChordKeyType_MAX = 3,\n    };"}

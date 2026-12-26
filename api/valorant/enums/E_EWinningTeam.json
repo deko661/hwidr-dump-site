@@ -1,0 +1,1 @@
+{"name":"E_EWinningTeam","values":{"None":"0","TeamOne":"1","TeamTwo":"2","EWinningTeam_MAX":"3"},"content":"// Object index 17216\n    enum class E_EWinningTeam : std::uint8_t\n    {\n        None = 0,\n        TeamOne = 1,\n        TeamTwo = 2,\n        EWinningTeam_MAX = 3,\n    };"}

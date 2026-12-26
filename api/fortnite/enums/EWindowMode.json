@@ -1,0 +1,1 @@
+{"name":"EWindowMode","values":{"Fullscreen":"0","Windowed":"1","Overlay":"2","EWindowTitleBarMode_MAX":"3"},"content":"// Enum /Script/Engine.EWindowMode\nenum class EWindowMode : uint8_t\n{\n\tFullscreen = 0,\n\tWindowed = 1,\n\tOverlay = 2,\n\tEWindowTitleBarMode_MAX = 3,\n};"}

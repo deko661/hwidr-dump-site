@@ -1,0 +1,1 @@
+{"name":"F_WwiseSwitchContainerLeafCookedData","parent":"","size":"0x80","members":{"GroupValueSet":{"type":"std::uint8_t","offset":"0x0"},"SoundBanks":{"type":"TArray<void>","offset":"0x50"},"Media":{"type":"TArray<void>","offset":"0x60"},"ExternalSources":{"type":"TArray<void>","offset":"0x70"}},"functions":{}}

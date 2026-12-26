@@ -1,0 +1,1 @@
+{"name":"ETouchIndex","values":{"Touch1":"0","Touch3":"1","Touch5":"2","Touch7":"3","Touch9":"4","CursorPointerIndex":"5","ETouchIndex_MAX":"6"},"content":"// Enum /Script/InputCore.ETouchIndex\nenum class ETouchIndex : uint8_t\n{\n\tTouch1 = 0,\n\tTouch3 = 1,\n\tTouch5 = 2,\n\tTouch7 = 3,\n\tTouch9 = 4,\n\tCursorPointerIndex = 5,\n\tETouchIndex_MAX = 6,\n};"}

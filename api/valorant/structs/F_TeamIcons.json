@@ -1,0 +1,1 @@
+{"name":"F_TeamIcons","parent":"","size":"0x70","members":{"IconOffsets":{"type":"std::uint8_t","offset":"0x0"},"IconTints":{"type":"std::uint8_t","offset":"0x20"},"BlueTeamIcon":{"type":"void*","offset":"0x40"},"RedTeamIcon":{"type":"void*","offset":"0x48"},"TeamIconImageParams":{"type":"std::uint8_t","offset":"0x50"}},"functions":{}}

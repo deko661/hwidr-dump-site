@@ -1,0 +1,1 @@
+{"name":"E_EDataLayerState","values":{"Unloaded":"0","Loaded":"1","Activated":"2","EDataLayerState_MAX":"3"},"content":"// Object index 11391\n    enum class E_EDataLayerState : std::uint8_t\n    {\n        Unloaded = 0,\n        Loaded = 1,\n        Activated = 2,\n        EDataLayerState_MAX = 3,\n    };"}

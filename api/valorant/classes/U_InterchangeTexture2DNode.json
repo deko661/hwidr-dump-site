@@ -1,0 +1,1 @@
+{"name":"U_InterchangeTexture2DNode","parent":"","size":"0x130","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetCustomWrapU":{"offset":"","flags":""},"GetCustomWrapV":{"offset":"","flags":""},"GetSourceBlocks":{"offset":"","flags":""},"SetCustomWrapU":{"offset":"","flags":""},"SetCustomWrapV":{"offset":"","flags":""}}}

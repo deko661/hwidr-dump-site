@@ -1,0 +1,1 @@
+{"name":"E_ENiagaraRibbonAgeOffsetMode","values":{"Scale":"0","Clip":"1","ENiagaraRibbonAgeOffsetMode_MAX":"2"},"content":"// Object index 14811\n    enum class E_ENiagaraRibbonAgeOffsetMode : std::uint8_t\n    {\n        Scale = 0,\n        Clip = 1,\n        ENiagaraRibbonAgeOffsetMode_MAX = 2,\n    };"}

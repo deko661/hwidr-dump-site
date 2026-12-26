@@ -1,0 +1,1 @@
+{"name":"E_ERigExecutionType","values":{"Runtime":"0","Editing":"1","Max":"2","ERigExecutionType_MAX":"3"},"content":"// Object index 18655\n    enum class E_ERigExecutionType : std::uint8_t\n    {\n        Runtime = 0,\n        Editing = 1,\n        Max = 2,\n        ERigExecutionType_MAX = 3,\n    };"}

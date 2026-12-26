@@ -1,0 +1,1 @@
+{"name":"F_CoreGamePlayerBonsaiBloomlineData","parent":"","size":"0x14","members":{"BloomlineFlourishID":{"type":"std::uint8_t","offset":"0x0"},"BloomlineShortLevel":{"type":"std::int32_t","offset":"0x10"}},"functions":{}}

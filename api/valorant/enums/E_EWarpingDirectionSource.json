@@ -1,0 +1,1 @@
+{"name":"E_EWarpingDirectionSource","values":{"Goals":"0","Chain":"1","EWarpingDirectionSource_MAX":"2"},"content":"// Object index 18717\n    enum class E_EWarpingDirectionSource : std::uint8_t\n    {\n        Goals = 0,\n        Chain = 1,\n        EWarpingDirectionSource_MAX = 2,\n    };"}

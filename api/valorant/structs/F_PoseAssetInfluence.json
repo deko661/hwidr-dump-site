@@ -1,0 +1,1 @@
+{"name":"F_PoseAssetInfluence","parent":"","size":"0x8","members":{"PoseIndex":{"type":"std::int32_t","offset":"0x0"},"BoneTransformIndex":{"type":"std::int32_t","offset":"0x4"}},"functions":{}}

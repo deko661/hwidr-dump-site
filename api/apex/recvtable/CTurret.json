@@ -1,0 +1,1 @@
+{"name":"CTurret","fields":[{"name":"m_aimAngle","offset":"0x1930"},{"name":"m_maxConeAngle","offset":"0x1948"},{"name":"m_minConeAngle","offset":"0x193c"}]}

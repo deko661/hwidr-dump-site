@@ -1,0 +1,1 @@
+{"name":"E_EBlueprintComponentReferenceMode","values":{"None":"0","Property":"1","Path":"2","EBlueprintComponentReferenceMode_MAX":"3"},"content":"// Object index 14547\n    enum class E_EBlueprintComponentReferenceMode : std::uint8_t\n    {\n        None = 0,\n        Property = 1,\n        Path = 2,\n        EBlueprintComponentReferenceMode_MAX = 3,\n    };"}

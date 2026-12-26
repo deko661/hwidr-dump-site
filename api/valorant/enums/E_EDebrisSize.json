@@ -1,0 +1,1 @@
+{"name":"E_EDebrisSize","values":{"Small":"0","Medium":"1","Large":"2","EDebrisSize_MAX":"3"},"content":"// Object index 18331\n    enum class E_EDebrisSize : std::uint8_t\n    {\n        Small = 0,\n        Medium = 1,\n        Large = 2,\n        EDebrisSize_MAX = 3,\n    };"}

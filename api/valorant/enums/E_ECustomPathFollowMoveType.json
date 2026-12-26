@@ -1,0 +1,1 @@
+{"name":"E_ECustomPathFollowMoveType","values":{"Full3D":"0","Count":"1","ECustomPathFollowMoveType_MAX":"2"},"content":"// Object index 17943\n    enum class E_ECustomPathFollowMoveType : std::uint8_t\n    {\n        Full3D = 0,\n        Count = 1,\n        ECustomPathFollowMoveType_MAX = 2,\n    };"}

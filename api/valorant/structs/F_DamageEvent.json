@@ -1,0 +1,1 @@
+{"name":"F_DamageEvent","parent":"","size":"0x10","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"DamageTypeClass":{"type":"void*","offset":"0x8"}},"functions":{}}

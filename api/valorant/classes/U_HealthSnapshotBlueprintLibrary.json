@@ -1,0 +1,1 @@
+{"name":"U_HealthSnapshotBlueprintLibrary","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"LogPerformanceSnapshot":{"offset":"","flags":""},"StartPerformanceSnapshots":{"offset":"","flags":""},"StopPerformanceSnapshots":{"offset":"","flags":""}}}

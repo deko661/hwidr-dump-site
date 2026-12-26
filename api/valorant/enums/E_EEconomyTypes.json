@@ -1,0 +1,1 @@
+{"name":"E_EEconomyTypes","values":{"Standard":"0","SwiftPips":"1","Other":"2","EEconomyTypes_MAX":"3"},"content":"// Object index 17819\n    enum class E_EEconomyTypes : std::uint8_t\n    {\n        Standard = 0,\n        SwiftPips = 1,\n        Other = 2,\n        EEconomyTypes_MAX = 3,\n    };"}

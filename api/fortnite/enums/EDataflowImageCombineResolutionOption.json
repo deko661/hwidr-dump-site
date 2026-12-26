@@ -1,0 +1,1 @@
+{"name":"EDataflowImageCombineResolutionOption","values":{"Lowest":"0","UserDefined":"1","Transform":"2","MAX":"3"},"content":"// Enum /Script/DataflowCore.EDataflowImageCombineResolutionOption\nenum class EDataflowImageCombineResolutionOption : uint8_t\n{\n\tLowest = 0,\n\tUserDefined = 1,\n\tTransform = 2,\n\tMAX = 3,\n};"}

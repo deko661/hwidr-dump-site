@@ -1,0 +1,1 @@
+{"name":"E_EClothingWindMethodNv","values":{"Legacy":"0","Accurate":"1","EClothingWindMethodNv_MAX":"2"},"content":"// Object index 11404\n    enum class E_EClothingWindMethodNv : std::uint8_t\n    {\n        Legacy = 0,\n        Accurate = 1,\n        EClothingWindMethodNv_MAX = 2,\n    };\n}\n\n#pragma pack(pop)"}

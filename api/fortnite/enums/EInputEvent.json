@@ -1,0 +1,1 @@
+{"name":"EInputEvent","values":{"IE_Pressed":"0","IE_Repeat":"1","IE_Axis":"2","OneShot":"4","Loop_Reset":"5"},"content":"// Enum /Script/Engine.EInputEvent\nenum class EInputEvent : uint8_t\n{\n\tIE_Pressed = 0,\n\tIE_Repeat = 1,\n\tIE_Axis = 2,\n\tOneShot = 4,\n\tLoop_Reset = 5,\n};"}

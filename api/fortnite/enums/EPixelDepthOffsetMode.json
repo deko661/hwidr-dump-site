@@ -1,0 +1,1 @@
+{"name":"EPixelDepthOffsetMode","values":{"PDOM_Legacy":"0","PDOM_MAX":"1","IncludeOffsets":"2"},"content":"// Enum /Script/Engine.EPixelDepthOffsetMode\nenum class EPixelDepthOffsetMode : uint8_t\n{\n\tPDOM_Legacy = 0,\n\tPDOM_MAX = 1,\n\tIncludeOffsets = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ESettingsDOF","values":{"Full3D":"0","XZPlane":"1","ESettingsDOF_MAX":"2","None":"4"},"content":"// Enum /Script/Engine.ESettingsDOF\nenum class ESettingsDOF : uint8_t\n{\n\tFull3D = 0,\n\tXZPlane = 1,\n\tESettingsDOF_MAX = 2,\n\tNone = 4,\n};"}

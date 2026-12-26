@@ -1,0 +1,1 @@
+{"name":"EColorVisionDeficiency","values":{"NormalVision":"0","Protanope":"1","EColorVisionDeficiency_MAX":"2","Inherit":"4"},"content":"// Enum /Script/SlateCore.EColorVisionDeficiency\nenum class EColorVisionDeficiency : uint8_t\n{\n\tNormalVision = 0,\n\tProtanope = 1,\n\tEColorVisionDeficiency_MAX = 2,\n\tInherit = 4,\n};"}

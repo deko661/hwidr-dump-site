@@ -1,0 +1,1 @@
+{"name":"E_Discover_Background_Color","values":{"NewEnumerator0":"0","NewEnumerator2":"1","NewEnumerator4":"2"},"content":"// Enum /DiscoveryBrowser/TabScreens/DiscoverHome/Data/E_Discover_Background_Color.E_Discover_Background_Color\nenum class E_Discover_Background_Color : uint8_t\n{\n\tNewEnumerator0 = 0,\n\tNewEnumerator2 = 1,\n\tNewEnumerator4 = 2,\n};"}

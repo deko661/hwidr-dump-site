@@ -1,0 +1,1 @@
+{"name":"F_FriendRequestFromPlatformTelemetryEvent","parent":"","size":"0x40","members":{"Subject":{"type":"FString","offset":"0x0"},"SocialPlatform":{"type":"FString","offset":"0x10"},"TargetSubject":{"type":"FString","offset":"0x20"},"EventType":{"type":"FString","offset":"0x30"}},"functions":{}}

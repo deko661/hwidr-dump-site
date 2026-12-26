@@ -1,0 +1,1 @@
+{"name":"F_BasedPosition","parent":"","size":"0x68","members":{"base":{"type":"void*","offset":"0x0"},"Position":{"type":"std::uint8_t","offset":"0x8"},"CachedBaseLocation":{"type":"std::uint8_t","offset":"0x20"},"CachedBaseRotation":{"type":"std::uint8_t","offset":"0x38"},"CachedTransPosition":{"type":"std::uint8_t","offset":"0x50"}},"functions":{}}

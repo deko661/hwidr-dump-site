@@ -1,0 +1,1 @@
+{"name":"EMaterialExpressionBlendMode","values":{"Blend":"0","UseB":"1","Default":"2","Priority":"3"},"content":"// Enum /Script/Engine.EMaterialExpressionBlendMode\nenum class EMaterialExpressionBlendMode : uint8_t\n{\n\tBlend = 0,\n\tUseB = 1,\n\tDefault = 2,\n\tPriority = 3,\n};"}

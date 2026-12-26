@@ -1,0 +1,1 @@
+{"name":"E_EUIBridgeType","values":{"Targeted":"0","Mini":"1","COUNT":"2","EUIBridgeType_MAX":"3"},"content":"// Object index 17908\n    enum class E_EUIBridgeType : std::uint8_t\n    {\n        Targeted = 0,\n        Mini = 1,\n        COUNT = 2,\n        EUIBridgeType_MAX = 3,\n    };"}

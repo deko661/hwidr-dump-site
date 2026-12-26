@@ -1,0 +1,1 @@
+{"name":"ERichCurveTangentMode","values":{"RCTM_Auto":"0","RCTM_Break":"1","RCTM_SmartAuto":"2","RCTWM_WeightedNone":"4","RCTWM_WeightedLeave":"5"},"content":"// Enum /Script/Engine.ERichCurveTangentMode\nenum class ERichCurveTangentMode : uint8_t\n{\n\tRCTM_Auto = 0,\n\tRCTM_Break = 1,\n\tRCTM_SmartAuto = 2,\n\tRCTWM_WeightedNone = 4,\n\tRCTWM_WeightedLeave = 5,\n};"}

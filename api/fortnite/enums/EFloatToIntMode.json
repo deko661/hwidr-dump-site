@@ -1,0 +1,1 @@
+{"name":"EFloatToIntMode","values":{"Truncate":"0","Round":"1","EFloatToIntMode_MAX":"2"},"content":"// Enum /Script/Engine.EFloatToIntMode\nenum class EFloatToIntMode : uint8_t\n{\n\tTruncate = 0,\n\tRound = 1,\n\tEFloatToIntMode_MAX = 2,\n};"}

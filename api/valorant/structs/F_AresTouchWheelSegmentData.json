@@ -1,0 +1,1 @@
+{"name":"F_AresTouchWheelSegmentData","parent":"","size":"0x28","members":{"SegmentBehaviorClass":{"type":"void*","offset":"0x0"},"OverrideSegmentText":{"type":"std::uint8_t","offset":"0x8"},"OverrideSegmentIconTexture":{"type":"void*","offset":"0x20"}},"functions":{}}

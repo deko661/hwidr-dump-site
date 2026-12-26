@@ -1,0 +1,1 @@
+{"name":"F_BaseUIData","parent":"","size":"0x38","members":{"DisplayName":{"type":"std::uint8_t","offset":"0x0"},"DisplayIcon":{"type":"void*","offset":"0x18"},"DisplayTooltipTextLocalized":{"type":"std::uint8_t","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EStructUtilsResult","values":{"Valid":"0","EStructUtilsResult_MAX":"1","BVC_FourVertices":"2"},"content":"// Enum /Script/Engine.EStructUtilsResult\nenum class EStructUtilsResult : uint8_t\n{\n\tValid = 0,\n\tEStructUtilsResult_MAX = 1,\n\tBVC_FourVertices = 2,\n};"}

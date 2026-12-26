@@ -1,0 +1,1 @@
+{"name":"E_EParticleCameraOffsetUpdateMethod","values":{"EPCOUM_DirectSet":"0","EPCOUM_Additive":"1","EPCOUM_Scalar":"2","EPCOUM_MAX":"3"},"content":"// Object index 11080\n    enum class E_EParticleCameraOffsetUpdateMethod : std::uint8_t\n    {\n        EPCOUM_DirectSet = 0,\n        EPCOUM_Additive = 1,\n        EPCOUM_Scalar = 2,\n        EPCOUM_MAX = 3,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"F_RiotPlayerAccountLookupV1PuuidAndProviderBp","parent":"","size":"0x50","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Provider":{"type":"FString","offset":"0x18"},"ProviderId":{"type":"FString","offset":"0x28"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

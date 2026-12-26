@@ -1,0 +1,1 @@
+{"name":"F_ClientLaunchTimes","parent":"","size":"0x70","members":{"InstanceId":{"type":"FString","offset":"0x0"},"InitialMainMenuLoadSecs":{"type":"double","offset":"0x10"},"ClientLaunchTimeStats":{"type":"std::uint8_t","offset":"0x18"},"InitSystemTimings":{"type":"std::uint8_t","offset":"0x50"},"InitSubsystemTimings":{"type":"TArray<void>","offset":"0x60"}},"functions":{}}

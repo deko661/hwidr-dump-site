@@ -1,0 +1,1 @@
+{"name":"E_ESpecialItemStatus","values":{"DEFAULT":"0","PROMO":"1","COUNT":"2","ESpecialItemStatus_MAX":"3"},"content":"// Object index 18444\n    enum class E_ESpecialItemStatus : std::uint8_t\n    {\n        DEFAULT = 0,\n        PROMO = 1,\n        COUNT = 2,\n        ESpecialItemStatus_MAX = 3,\n    };"}

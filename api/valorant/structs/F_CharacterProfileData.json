@@ -1,0 +1,1 @@
+{"name":"F_CharacterProfileData","parent":"","size":"0x10","members":{"ProfileName":{"type":"FName","offset":"0x0"},"PresetIndex":{"type":"std::int32_t","offset":"0xC"}},"functions":{}}

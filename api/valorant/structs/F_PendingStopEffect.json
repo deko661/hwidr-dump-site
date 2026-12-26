@@ -1,0 +1,1 @@
+{"name":"F_PendingStopEffect","parent":"","size":"0x20","members":{"EffectID":{"type":"std::uint8_t","offset":"0x0"},"MovementTime":{"type":"float","offset":"0x18"},"bHasStarted":{"type":"std::uint8_t","offset":"0x1C"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

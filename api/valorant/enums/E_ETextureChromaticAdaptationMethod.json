@@ -1,0 +1,1 @@
+{"name":"E_ETextureChromaticAdaptationMethod","values":{"TCAM_None":"0","TCAM_Bradford":"1","TCAM_CAT02":"2","TCAM_MAX":"3"},"content":"// Object index 11182\n    enum class E_ETextureChromaticAdaptationMethod : std::uint8_t\n    {\n        TCAM_None = 0,\n        TCAM_Bradford = 1,\n        TCAM_CAT02 = 2,\n        TCAM_MAX = 3,\n    };"}

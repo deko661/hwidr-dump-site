@@ -1,0 +1,1 @@
+{"name":"F_SpriteDrawCallRecord","parent":"","size":"0x140","members":{"Destination":{"type":"std::uint8_t","offset":"0x0"},"BaseTexture":{"type":"void*","offset":"0x18"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Color":{"type":"std::uint8_t","offset":"0x50"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

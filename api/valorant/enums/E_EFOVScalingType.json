@@ -1,0 +1,1 @@
+{"name":"E_EFOVScalingType","values":{"Standard":"0","UE4_BackCompat":"1","EFOVScalingType_MAX":"2"},"content":"// Object index 14142\n    enum class E_EFOVScalingType : std::uint8_t\n    {\n        Standard = 0,\n        UE4_BackCompat = 1,\n        EFOVScalingType_MAX = 2,\n    };"}

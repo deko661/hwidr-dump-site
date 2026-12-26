@@ -1,0 +1,1 @@
+{"name":"E_EControlConstraint","values":{"Orientation":"0","Translation":"1","MAX":"2"},"content":"// Object index 11242\n    enum class E_EControlConstraint : std::uint8_t\n    {\n        Orientation = 0,\n        Translation = 1,\n        MAX = 2,\n    };"}

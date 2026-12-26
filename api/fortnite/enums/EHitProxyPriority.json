@@ -1,0 +1,1 @@
+{"name":"EHitProxyPriority","values":{"HPP_World":"0","HPP_Foreground":"1","HPP_MAX":"2","IL_Off":"4"},"content":"// Enum /Script/Engine.EHitProxyPriority\nenum class EHitProxyPriority : uint8_t\n{\n\tHPP_World = 0,\n\tHPP_Foreground = 1,\n\tHPP_MAX = 2,\n\tIL_Off = 4,\n};"}

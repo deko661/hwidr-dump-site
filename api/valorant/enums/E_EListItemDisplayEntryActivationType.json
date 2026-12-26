@@ -1,0 +1,1 @@
+{"name":"E_EListItemDisplayEntryActivationType","values":{"Highlighted":"0","Committed":"1","EListItemDisplayEntryActivationType_MAX":"2"},"content":"// Object index 17711\n    enum class E_EListItemDisplayEntryActivationType : std::uint8_t\n    {\n        Highlighted = 0,\n        Committed = 1,\n        EListItemDisplayEntryActivationType_MAX = 2,\n    };"}

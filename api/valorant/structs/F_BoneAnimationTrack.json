@@ -1,0 +1,1 @@
+{"name":"F_BoneAnimationTrack","parent":"","size":"0x40","members":{"InternalTrackData":{"type":"std::uint8_t","offset":"0x0"},"BoneTreeIndex":{"type":"std::int32_t","offset":"0x30"},"Name":{"type":"FName","offset":"0x34"}},"functions":{}}

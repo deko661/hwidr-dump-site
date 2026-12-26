@@ -1,0 +1,1 @@
+{"name":"E_EBlockedSpawnPointBehavior","values":{"Discard":"0","Include":"1","AddToListEnd":"2","EBlockedSpawnPointBehavior_MAX":"3"},"content":"// Object index 18337\n    enum class E_EBlockedSpawnPointBehavior : std::uint8_t\n    {\n        Discard = 0,\n        Include = 1,\n        AddToListEnd = 2,\n        EBlockedSpawnPointBehavior_MAX = 3,\n    };"}

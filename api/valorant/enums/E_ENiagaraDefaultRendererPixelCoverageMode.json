@@ -1,0 +1,1 @@
+{"name":"E_ENiagaraDefaultRendererPixelCoverageMode","values":{"Enabled":"0","Disabled":"1","ENiagaraDefaultRendererPixelCoverageMode_MAX":"2"},"content":"// Object index 14763\n    enum class E_ENiagaraDefaultRendererPixelCoverageMode : std::uint8_t\n    {\n        Enabled = 0,\n        Disabled = 1,\n        ENiagaraDefaultRendererPixelCoverageMode_MAX = 2,\n    };"}

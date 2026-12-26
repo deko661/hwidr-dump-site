@@ -1,0 +1,1 @@
+{"name":"EPopupLayoutMode","values":{"Menu":"0","EPopupLayoutMode_MAX":"1","Mask":"2"},"content":"// Enum /Script/Slate.EPopupLayoutMode\nenum class EPopupLayoutMode : uint8_t\n{\n\tMenu = 0,\n\tEPopupLayoutMode_MAX = 1,\n\tMask = 2,\n};"}

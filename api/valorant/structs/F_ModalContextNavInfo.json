@@ -1,0 +1,1 @@
+{"name":"F_ModalContextNavInfo","parent":"","size":"0x60","members":{"ContainsContexts":{"type":"std::uint8_t","offset":"0x0"},"ExactContexts":{"type":"std::uint8_t","offset":"0x20"},"NonBlocking":{"type":"std::uint8_t","offset":"0x40"}},"functions":{}}

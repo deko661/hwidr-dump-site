@@ -1,0 +1,1 @@
+{"name":"F_RegionScaleFactors","parent":"","size":"0x10","members":{"PositiveWidth":{"type":"float","offset":"0x0"},"NegativeWidth":{"type":"float","offset":"0x4"},"PositiveHeight":{"type":"float","offset":"0x8"},"NegativeHeight":{"type":"float","offset":"0xC"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"F_NiagaraEventGeneratorProperties","parent":"","size":"0x58","members":{"MaxEventsPerFrame":{"type":"std::int32_t","offset":"0x0"},"ID":{"type":"FName","offset":"0x4"},"DataSetCompiledData":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"U_TextureEncodingUserSettings","parent":"","size":"0x50","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"ForceEncodeSpeed":{"type":"std::uint8_t","offset":"0x48"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

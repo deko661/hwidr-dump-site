@@ -1,0 +1,1 @@
+{"name":"E_EGeometryScriptBlurColorMode","values":{"Uniform":"0","EdgeLength":"1","CotanWeights":"2","EGeometryScriptBlurColorMode_MAX":"3"},"content":"// Object index 14684\n    enum class E_EGeometryScriptBlurColorMode : std::uint8_t\n    {\n        Uniform = 0,\n        EdgeLength = 1,\n        CotanWeights = 2,\n        EGeometryScriptBlurColorMode_MAX = 3,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"EMaterialMergeType","values":{"MaterialMergeType_Default":"0","MaterialMergeType_MAX":"1","LayerParameter":"2"},"content":"// Enum /Script/Engine.EMaterialMergeType\nenum class EMaterialMergeType : uint8_t\n{\n\tMaterialMergeType_Default = 0,\n\tMaterialMergeType_MAX = 1,\n\tLayerParameter = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"F_RigVMFunction_FramesToSeconds","parent":"","size":"0x10","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Frames":{"type":"float","offset":"0x8"},"Seconds":{"type":"float","offset":"0xC"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"E_EAresLocalNavigationGridGoalBehavior","values":{"BlockOnly":"0","StopBesideOwner":"1","EAresLocalNavigationGridGoalBehavior_MAX":"2"},"content":"// Object index 17851\n    enum class E_EAresLocalNavigationGridGoalBehavior : std::uint8_t\n    {\n        BlockOnly = 0,\n        StopBesideOwner = 1,\n        EAresLocalNavigationGridGoalBehavior_MAX = 2,\n    };"}

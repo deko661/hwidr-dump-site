@@ -1,0 +1,1 @@
+{"name":"E_EPremierPrestigePlating","values":{"NONE":"0","BASIC":"1","QUALIFIED":"2","Count":"3","EPremierPrestigePlating_MAX":"4"},"content":"// Object index 16469\n    enum class E_EPremierPrestigePlating : std::uint8_t\n    {\n        NONE = 0,\n        BASIC = 1,\n        QUALIFIED = 2,\n        Count = 3,\n        EPremierPrestigePlating_MAX = 4,\n    };"}

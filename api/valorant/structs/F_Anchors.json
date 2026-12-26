@@ -1,0 +1,1 @@
+{"name":"F_Anchors","parent":"","size":"0x20","members":{"Minimum":{"type":"std::uint8_t","offset":"0x0"},"Maximum":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

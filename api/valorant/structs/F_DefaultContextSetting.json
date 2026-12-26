@@ -1,0 +1,1 @@
+{"name":"F_DefaultContextSetting","parent":"","size":"0x38","members":{"InputMappingContext":{"type":"std::uint8_t","offset":"0x0"},"Priority":{"type":"std::int32_t","offset":"0x30"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"U_ChaosEventRelay","parent":"","size":"0x70","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"OnCollisionEvent":{"type":"std::uint8_t","offset":"0x30"},"OnBreakEvent":{"type":"std::uint8_t","offset":"0x40"},"OnRemovalEvent":{"type":"std::uint8_t","offset":"0x50"},"OnCrumblingEvent":{"type":"std::uint8_t","offset":"0x60"}},"functions":{}}

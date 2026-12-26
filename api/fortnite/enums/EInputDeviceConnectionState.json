@@ -1,0 +1,1 @@
+{"name":"EInputDeviceConnectionState","values":{"Invalid":"4","Disconnected":"1","EInputDeviceConnectionState_MAX":"2"},"content":"// Enum /Script/CoreUObject.EInputDeviceConnectionState\nenum class EInputDeviceConnectionState : uint8_t\n{\n\tInvalid = 0,\n\tDisconnected = 1,\n\tEInputDeviceConnectionState_MAX = 2,\n\tInvalid = 4,\n};"}

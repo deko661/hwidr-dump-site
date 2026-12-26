@@ -1,0 +1,1 @@
+{"name":"U_DistributionFloatUniform","parent":"","size":"0x48","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"bCanBeBaked":{"type":"std::uint8_t","offset":"0x38"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"Min":{"type":"float","offset":"0x40"},"Max":{"type":"float","offset":"0x44"}},"functions":{}}

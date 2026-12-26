@@ -1,0 +1,1 @@
+{"name":"F_TempHIDTO","parent":"","size":"0x8","members":{"TempSH":{"type":"std::int32_t","offset":"0x0"},"TempEH":{"type":"std::int32_t","offset":"0x4"}},"functions":{}}

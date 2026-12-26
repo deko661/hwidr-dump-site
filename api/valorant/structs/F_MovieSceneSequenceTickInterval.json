@@ -1,0 +1,1 @@
+{"name":"F_MovieSceneSequenceTickInterval","parent":"","size":"0xC","members":{"TickIntervalSeconds":{"type":"float","offset":"0x0"},"EvaluationBudgetMicroseconds":{"type":"float","offset":"0x4"},"bTickWhenPaused":{"type":"std::uint8_t","offset":"0x8"},"bAllowRounding":{"type":"std::uint8_t","offset":"0x9"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

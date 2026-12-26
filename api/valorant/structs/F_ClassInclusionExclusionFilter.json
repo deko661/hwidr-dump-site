@@ -1,0 +1,1 @@
+{"name":"F_ClassInclusionExclusionFilter","parent":"","size":"0x50","members":{"IncludedClasses":{"type":"TArray<void>","offset":"0x0"},"ExcludedClasses":{"type":"TArray<void>","offset":"0x10"},"MustHaveComponent":{"type":"std::uint8_t","offset":"0x20"}},"functions":{}}

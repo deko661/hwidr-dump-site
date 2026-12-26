@@ -1,0 +1,1 @@
+{"name":"F_RiotPlatformUiFREStatusBp","parent":"","size":"0x3","members":{"bEnabled":{"type":"std::uint8_t","offset":"0x0"},"bLoading":{"type":"std::uint8_t","offset":"0x1"},"bRequired":{"type":"std::uint8_t","offset":"0x2"}},"functions":{}}

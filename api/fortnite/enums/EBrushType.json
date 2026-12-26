@@ -1,0 +1,1 @@
+{"name":"EBrushType","values":{"Brush_Default":"0","Brush_Subtract":"1","CABM_Linear":"2","CABM_MAX":"3"},"content":"// Enum /Script/Engine.EBrushType\nenum class EBrushType : uint8_t\n{\n\tBrush_Default = 0,\n\tBrush_Subtract = 1,\n\tCABM_Linear = 2,\n\tCABM_MAX = 3,\n};"}

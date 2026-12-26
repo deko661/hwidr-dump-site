@@ -1,0 +1,1 @@
+{"name":"CCollisionProperty","fields":[{"name":"m_collisionDetailLevel","offset":"0x26"},{"name":"m_nSolidType","offset":"0x24"},{"name":"m_triggerBloat","offset":"0x25"},{"name":"m_usSolidFlags","offset":"0x20"},{"name":"m_vecMaxs","offset":"0x18"},{"name":"m_vecMins","offset":"0x10"}]}

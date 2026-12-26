@@ -1,0 +1,1 @@
+{"name":"U_SparseVolumeTexture","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetNumFrames":{"offset":"","flags":""},"GetNumMipLevels":{"offset":"","flags":""},"GetSizeX":{"offset":"","flags":""},"GetSizeY":{"offset":"","flags":""},"GetSizeZ":{"offset":"","flags":""}}}

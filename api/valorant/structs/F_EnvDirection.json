@@ -1,0 +1,1 @@
+{"name":"F_EnvDirection","parent":"","size":"0x20","members":{"LineFrom":{"type":"void*","offset":"0x0"},"LineTo":{"type":"void*","offset":"0x8"},"Rotation":{"type":"void*","offset":"0x10"},"DirMode":{"type":"std::uint8_t","offset":"0x18"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

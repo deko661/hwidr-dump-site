@@ -1,0 +1,1 @@
+{"name":"F_ServerGameplaySystemSummaryEvent","parent":"","size":"0xD8","members":{"MatchInfo":{"type":"std::uint8_t","offset":"0x0"},"Subject":{"type":"FString","offset":"0x68"},"CombatData":{"type":"std::uint8_t","offset":"0x78"},"NonCombatData":{"type":"std::uint8_t","offset":"0xA0"},"EngineVersion":{"type":"FString","offset":"0xC8"}},"functions":{}}

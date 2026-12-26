@@ -1,0 +1,1 @@
+{"name":"DT_VGuiScreen","fields":[{"name":"DT_VGuiScreen","offset":"0x0"},{"name":"m_fScreenFlags","offset":"0x974"},{"name":"m_flHeight","offset":"0x944"},{"name":"m_flWidth","offset":"0x940"},{"name":"m_hPlayerOwner","offset":"0x9d8"},{"name":"m_nAttachmentId","offset":"0x96c"},{"name":"m_nOverlayMaterial","offset":"0x970"},{"name":"m_nPanelName","offset":"0x950"}]}

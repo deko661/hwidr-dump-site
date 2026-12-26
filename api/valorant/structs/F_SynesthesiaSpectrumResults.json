@@ -1,0 +1,1 @@
+{"name":"F_SynesthesiaSpectrumResults","parent":"","size":"0x18","members":{"TimeSeconds":{"type":"float","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"SpectrumValues":{"type":"TArray<float>","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EVoiceSampleRate","values":{"Low16000Hz":"16000","EVoiceSampleRate_MAX":"24000","VLM_VolumetricLightmap":"24001"},"content":"// Enum /Script/Engine.EVoiceSampleRate\nenum class EVoiceSampleRate : uint16_t\n{\n\tLow16000Hz = 16000,\n\tEVoiceSampleRate_MAX = 24000,\n\tVLM_VolumetricLightmap = 24001,\n};"}

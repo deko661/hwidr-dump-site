@@ -1,0 +1,1 @@
+{"name":"E_LandscapeSplineMeshOrientation","values":{"LSMO_XUp":"0","LSMO_YUp":"1","LSMO_MAX":"2"},"content":"// Object index 9519\n    enum class E_LandscapeSplineMeshOrientation : std::uint8_t\n    {\n        LSMO_XUp = 0,\n        LSMO_YUp = 1,\n        LSMO_MAX = 2,\n    };"}

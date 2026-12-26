@@ -1,0 +1,1 @@
+{"name":"E_ETextureEncodeSpeed","values":{"Final":"0","FinalIfAvailable":"1","Fast":"2","ETextureEncodeSpeed_MAX":"3"},"content":"// Object index 11173\n    enum class E_ETextureEncodeSpeed : std::uint8_t\n    {\n        Final = 0,\n        FinalIfAvailable = 1,\n        Fast = 2,\n        ETextureEncodeSpeed_MAX = 3,\n    };"}

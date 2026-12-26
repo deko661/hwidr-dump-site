@@ -1,0 +1,1 @@
+{"name":"E_ECoreOnlineDummy","values":{"Dummy":"0","ECoreOnlineDummy_MAX":"1"},"content":"// Object index 9479\n    enum class E_ECoreOnlineDummy : std::uint8_t\n    {\n        Dummy = 0,\n        ECoreOnlineDummy_MAX = 1,\n    };\n}\n\n#pragma pack(pop)"}

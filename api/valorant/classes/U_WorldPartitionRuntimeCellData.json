@@ -1,0 +1,1 @@
+{"name":"U_WorldPartitionRuntimeCellData","parent":"","size":"0x90","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"ContentBounds":{"type":"std::uint8_t","offset":"0x50"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

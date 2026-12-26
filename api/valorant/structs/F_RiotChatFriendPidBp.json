@@ -1,0 +1,1 @@
+{"name":"F_RiotChatFriendPidBp","parent":"","size":"0x20","members":{"Pid":{"type":"FString","offset":"0x0"},"Puuid":{"type":"FString","offset":"0x10"}},"functions":{}}

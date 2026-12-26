@@ -1,0 +1,1 @@
+{"name":"F_RiotActivityInviteV1Bp","parent":"","size":"0x40","members":{"Alias":{"type":"std::uint8_t","offset":"0x0"},"Inviter":{"type":"FString","offset":"0x20"},"SentAt":{"type":"FString","offset":"0x30"}},"functions":{}}

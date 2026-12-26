@@ -1,0 +1,1 @@
+{"name":"F_RigVMFunction_MathDoubleArrayAverage","parent":"","size":"0x20","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Array":{"type":"TArray<double>","offset":"0x8"},"Average":{"type":"double","offset":"0x18"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"E_ECauserType","values":{"Projectile":"0","Equippable":"1","Pawn":"2","Count":"3","ECauserType_MAX":"4"},"content":"// Object index 17981\n    enum class E_ECauserType : std::uint8_t\n    {\n        Projectile = 0,\n        Equippable = 1,\n        Pawn = 2,\n        Count = 3,\n        ECauserType_MAX = 4,\n    };"}

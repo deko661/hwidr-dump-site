@@ -1,0 +1,1 @@
+{"name":"E_ESlackPriority","values":{"Low":"0","Normal":"1","High":"2","Critical":"3","Max":"4","ESlackPriority_MAX":"5"},"content":"// Object index 14561\n    enum class E_ESlackPriority : std::uint8_t\n    {\n        Low = 0,\n        Normal = 1,\n        High = 2,\n        Critical = 3,\n        Max = 4,\n        ESlackPriority_MAX = 5,\n    };\n}\n\n#pragma pack(pop)"}

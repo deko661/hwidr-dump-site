@@ -1,0 +1,1 @@
+{"name":"F_ClusteredComponentData","parent":"","size":"0x110","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"ReplicatedProxyComponent":{"type":"std::uint8_t","offset":"0x100"},"bWasReplicating":{"type":"std::uint8_t","offset":"0x108"},"bPendingDeletion":{"type":"std::uint8_t","offset":"0x109"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

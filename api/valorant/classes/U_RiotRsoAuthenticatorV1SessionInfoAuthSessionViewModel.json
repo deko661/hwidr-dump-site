@@ -1,0 +1,1 @@
+{"name":"U_RiotRsoAuthenticatorV1SessionInfoAuthSessionViewModel","parent":"","size":"0x78","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Geolocation":{"type":"void*","offset":"0x70"}},"functions":{"GetGeolocation":{"offset":"","flags":""},"SetGeolocation":{"offset":"","flags":""},"UpdateViewModel":{"offset":"","flags":""}}}

@@ -1,0 +1,1 @@
+{"name":"E_ECanFireCooldownCheckOption","values":{"CheckCooldown":"0","SkipCooldownCheck":"1","ECanFireCooldownCheckOption_MAX":"2"},"content":"// Object index 18071\n    enum class E_ECanFireCooldownCheckOption : std::uint8_t\n    {\n        CheckCooldown = 0,\n        SkipCooldownCheck = 1,\n        ECanFireCooldownCheckOption_MAX = 2,\n    };"}

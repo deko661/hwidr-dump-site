@@ -1,0 +1,1 @@
+{"name":"E_PanningRule","values":{"PanningRule_Speakers":"0","PanningRule_Headphones":"1","PanningRule_MAX":"2"},"content":"// Object index 14412\n    enum class E_PanningRule : std::uint8_t\n    {\n        PanningRule_Speakers = 0,\n        PanningRule_Headphones = 1,\n        PanningRule_MAX = 2,\n    };"}

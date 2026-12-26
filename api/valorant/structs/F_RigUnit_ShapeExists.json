@@ -1,0 +1,1 @@
+{"name":"F_RigUnit_ShapeExists","parent":"","size":"0x18","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"ShapeName":{"type":"FName","offset":"0x8"},"Result":{"type":"std::uint8_t","offset":"0x14"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

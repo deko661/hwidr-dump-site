@@ -1,0 +1,1 @@
+{"name":"F_MatchTimer","parent":"","size":"0xE0","members":{"MatchTimerDrawOffset":{"type":"std::uint8_t","offset":"0x0"},"MatchTimerFontParams":{"type":"std::uint8_t","offset":"0x10"},"NotInRoundText":{"type":"std::uint8_t","offset":"0x88"},"BackgroundImage":{"type":"std::uint8_t","offset":"0xA0"}},"functions":{}}

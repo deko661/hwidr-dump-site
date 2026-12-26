@@ -1,0 +1,1 @@
+{"name":"E_ESlateParentWindowSearchMethod","values":{"ActiveWindow":"0","MainWindow":"1","ESlateParentWindowSearchMethod_MAX":"2"},"content":"// Object index 9362\n    enum class E_ESlateParentWindowSearchMethod : std::uint8_t\n    {\n        ActiveWindow = 0,\n        MainWindow = 1,\n        ESlateParentWindowSearchMethod_MAX = 2,\n    };"}

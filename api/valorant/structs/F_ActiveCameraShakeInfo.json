@@ -1,0 +1,1 @@
+{"name":"F_ActiveCameraShakeInfo","parent":"","size":"0x18","members":{"ShakeInstance":{"type":"void*","offset":"0x0"},"ShakeSource":{"type":"std::uint8_t","offset":"0x8"},"bIsCustomInitialized":{"type":"std::uint8_t","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

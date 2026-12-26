@@ -1,0 +1,1 @@
+{"name":"U_AkItemBoolPropertiesConv","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"Conv_FAkBoolPropertyToControlToString":{"offset":"","flags":""},"Conv_FAkBoolPropertyToControlToText":{"offset":"","flags":""}}}

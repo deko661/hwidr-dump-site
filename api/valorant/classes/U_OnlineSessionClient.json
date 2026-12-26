@@ -1,0 +1,1 @@
+{"name":"U_OnlineSessionClient","parent":"","size":"0x1E8","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"bIsFromInvite":{"type":"std::uint8_t","offset":"0x1E0"},"bHandlingDisconnect":{"type":"std::uint8_t","offset":"0x1E1"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

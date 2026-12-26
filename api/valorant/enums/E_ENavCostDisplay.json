@@ -1,0 +1,1 @@
+{"name":"E_ENavCostDisplay","values":{"TotalCost":"0","HeuristicOnly":"1","RealCostOnly":"2","ENavCostDisplay_MAX":"3"},"content":"// Object index 11671\n    enum class E_ENavCostDisplay : std::uint8_t\n    {\n        TotalCost = 0,\n        HeuristicOnly = 1,\n        RealCostOnly = 2,\n        ENavCostDisplay_MAX = 3,\n    };"}

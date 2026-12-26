@@ -1,0 +1,1 @@
+{"name":"E_ERosterMemberRole","values":{"Owner":"0","Captain":"1","Member":"2","Count":"3","Invalid":"4","ERosterMemberRole_MAX":"5"},"content":"// Object index 16630\n    enum class E_ERosterMemberRole : std::uint8_t\n    {\n        Owner = 0,\n        Captain = 1,\n        Member = 2,\n        Count = 3,\n        Invalid = 4,\n        ERosterMemberRole_MAX = 5,\n    };"}

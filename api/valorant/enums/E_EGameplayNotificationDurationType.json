@@ -1,0 +1,1 @@
+{"name":"E_EGameplayNotificationDurationType","values":{"Timed":"0","EventBased":"1","EGameplayNotificationDurationType_MAX":"2"},"content":"// Object index 18088\n    enum class E_EGameplayNotificationDurationType : std::uint8_t\n    {\n        Timed = 0,\n        EventBased = 1,\n        EGameplayNotificationDurationType_MAX = 2,\n    };"}

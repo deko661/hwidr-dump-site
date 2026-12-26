@@ -1,0 +1,1 @@
+{"name":"E_ESquadCombatState","values":{"OutOfCombat":"0","InCombat":"1","ESquadCombatState_MAX":"2"},"content":"// Object index 17936\n    enum class E_ESquadCombatState : std::uint8_t\n    {\n        OutOfCombat = 0,\n        InCombat = 1,\n        ESquadCombatState_MAX = 2,\n    };"}

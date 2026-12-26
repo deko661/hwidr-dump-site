@@ -1,0 +1,1 @@
+{"name":"F_SourceEffectFoldbackDistortionSettings","parent":"","size":"0xC","members":{"InputGainDb":{"type":"float","offset":"0x0"},"ThresholdDb":{"type":"float","offset":"0x4"},"OutputGainDb":{"type":"float","offset":"0x8"}},"functions":{}}

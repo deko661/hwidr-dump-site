@@ -1,0 +1,1 @@
+{"name":"F_EsportsTeamMemberDTOV2","parent":"","size":"0x60","members":{"ID":{"type":"FString","offset":"0x0"},"Handle":{"type":"FString","offset":"0x10"},"FirstName":{"type":"FString","offset":"0x20"},"LastName":{"type":"FString","offset":"0x30"},"ImageURL":{"type":"FString","offset":"0x40"},"Positions":{"type":"TArray<void>","offset":"0x50"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"F_TournamentMatchupStatusUpdatedRMSNotification","parent":"","size":"0x40","members":{"TournamentID":{"type":"FString","offset":"0x0"},"MatchupID":{"type":"FString","offset":"0x10"},"NewStatus":{"type":"FString","offset":"0x20"},"OldStatus":{"type":"FString","offset":"0x30"}},"functions":{}}

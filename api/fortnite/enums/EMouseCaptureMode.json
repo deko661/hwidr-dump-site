@@ -1,0 +1,1 @@
+{"name":"EMouseCaptureMode","values":{"NoCapture":"0","CapturePermanently_IncludingInitialMouseDown":"1","CaptureDuringRightMouseDown":"2"},"content":"// Enum /Script/Engine.EMouseCaptureMode\nenum class EMouseCaptureMode : uint8_t\n{\n\tNoCapture = 0,\n\tCapturePermanently_IncludingInitialMouseDown = 1,\n\tCaptureDuringRightMouseDown = 2,\n};"}

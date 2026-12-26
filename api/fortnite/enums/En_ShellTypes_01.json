@@ -1,0 +1,1 @@
+{"name":"En_ShellTypes_01","values":{"NewEnumerator0":"0","NewEnumerator2":"1","NewEnumerator4":"2"},"content":"// Enum /Game/Weapons/Blueprints/En_ShellTypes_01.En_ShellTypes_01\nenum class En_ShellTypes_01 : uint8_t\n{\n\tNewEnumerator0 = 0,\n\tNewEnumerator2 = 1,\n\tNewEnumerator4 = 2,\n};"}

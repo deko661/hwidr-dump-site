@@ -1,0 +1,1 @@
+{"name":"F_MaterialOverrideNanite","parent":"","size":"0x40","members":{"bEnableOverride":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"OverrideMaterial":{"type":"void*","offset":"0x8"},"OverrideMaterialRef":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

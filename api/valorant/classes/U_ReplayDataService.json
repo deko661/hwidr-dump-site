@@ -1,0 +1,1 @@
+{"name":"U_ReplayDataService","parent":"","size":"0xE0","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"ConfigManager":{"type":"void*","offset":"0x30"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"CommandDebugBlockQueriesFunc":{"offset":"","flags":""}}}

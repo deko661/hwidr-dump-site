@@ -1,0 +1,1 @@
+{"name":"ELightMapPaddingType","values":{"LMPT_NormalPadding":"0","LMPT_NoPadding":"1","High":"2","Low":"3"},"content":"// Enum /Script/Engine.ELightMapPaddingType\nenum class ELightMapPaddingType : uint8_t\n{\n\tLMPT_NormalPadding = 0,\n\tLMPT_NoPadding = 1,\n\tHigh = 2,\n\tLow = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EAnimSyncMethod","values":{"DoNotSync":"0","Graph":"1","AnimationBlueprint":"2","AnimationCustomMode":"3"},"content":"// Enum /Script/Engine.EAnimSyncMethod\nenum class EAnimSyncMethod : uint8_t\n{\n\tDoNotSync = 0,\n\tGraph = 1,\n\tAnimationBlueprint = 2,\n\tAnimationCustomMode = 3,\n};"}

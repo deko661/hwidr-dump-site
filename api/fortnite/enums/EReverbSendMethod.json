@@ -1,0 +1,1 @@
+{"name":"EReverbSendMethod","values":{"Linear":"0","Manual":"1","RCKTCF_uint16":"2","RCKTCF_MAX":"3"},"content":"// Enum /Script/Engine.EReverbSendMethod\nenum class EReverbSendMethod : uint8_t\n{\n\tLinear = 0,\n\tManual = 1,\n\tRCKTCF_uint16 = 2,\n\tRCKTCF_MAX = 3,\n};"}

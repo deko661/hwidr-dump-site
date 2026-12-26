@@ -1,0 +1,1 @@
+{"name":"F_ROscillator","parent":"","size":"0x24","members":{"Pitch":{"type":"std::uint8_t","offset":"0x0"},"Yaw":{"type":"std::uint8_t","offset":"0xC"},"Roll":{"type":"std::uint8_t","offset":"0x18"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"F_RiotRsoAuthenticatorV1AuthenticateNintendoInputBp","parent":"","size":"0x78","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Language":{"type":"FString","offset":"0x30"},"Nintendo":{"type":"std::uint8_t","offset":"0x40"},"bRemember":{"type":"std::uint8_t","offset":"0x70"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

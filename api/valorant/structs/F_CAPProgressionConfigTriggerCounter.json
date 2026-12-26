@@ -1,0 +1,1 @@
+{"name":"F_CAPProgressionConfigTriggerCounter","parent":"","size":"0x28","members":{"Type":{"type":"FString","offset":"0x0"},"CounterID":{"type":"std::uint8_t","offset":"0x10"},"TriggerValue":{"type":"std::int64_t","offset":"0x20"}},"functions":{}}

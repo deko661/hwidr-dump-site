@@ -1,0 +1,1 @@
+{"name":"E_EUserDefinedStructureStatus","values":{"UDSS_UpToDate":"0","UDSS_Dirty":"1","UDSS_Error":"2","UDSS_Duplicate":"3","UDSS_MAX":"4"},"content":"// Object index 11191\n    enum class E_EUserDefinedStructureStatus : std::uint8_t\n    {\n        UDSS_UpToDate = 0,\n        UDSS_Dirty = 1,\n        UDSS_Error = 2,\n        UDSS_Duplicate = 3,\n        UDSS_MAX = 4,\n    };"}

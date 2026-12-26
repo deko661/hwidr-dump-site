@@ -1,0 +1,1 @@
+{"name":"EDesiredImageFormat","values":{"PNG":"0","BMP":"1","EDesiredImageFormat_MAX":"2","Invalid":"4"},"content":"// Enum /Script/ImageWriteQueue.EDesiredImageFormat\nenum class EDesiredImageFormat : uint8_t\n{\n\tPNG = 0,\n\tBMP = 1,\n\tEDesiredImageFormat_MAX = 2,\n\tInvalid = 4,\n};"}

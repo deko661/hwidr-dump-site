@@ -1,0 +1,1 @@
+{"name":"F_CandidateScoreResult","parent":"","size":"0x58","members":{"TotalScore":{"type":"float","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"FactorContributions":{"type":"std::uint8_t","offset":"0x8"}},"functions":{}}

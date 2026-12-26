@@ -1,0 +1,1 @@
+{"name":"F_KillingDamageInfo","parent":"","size":"0x10","members":{"DamageType":{"type":"void*","offset":"0x0"},"DamageTaken":{"type":"float","offset":"0x8"},"DamageRegion":{"type":"std::uint8_t","offset":"0xC"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

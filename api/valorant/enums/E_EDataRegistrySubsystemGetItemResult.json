@@ -1,0 +1,1 @@
+{"name":"E_EDataRegistrySubsystemGetItemResult","values":{"Found":"0","NotFound":"1","EDataRegistrySubsystemGetItemResult_MAX":"2"},"content":"// Object index 11422\n    enum class E_EDataRegistrySubsystemGetItemResult : std::uint8_t\n    {\n        Found = 0,\n        NotFound = 1,\n        EDataRegistrySubsystemGetItemResult_MAX = 2,\n    };"}

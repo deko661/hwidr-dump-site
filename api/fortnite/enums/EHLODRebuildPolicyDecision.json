@@ -1,0 +1,1 @@
+{"name":"EHLODRebuildPolicyDecision","values":{"None":"0","RejectRebuild":"1","EHTA_Left":"2","EHTA_Right":"3"},"content":"// Enum /Script/Engine.EHLODRebuildPolicyDecision\nenum class EHLODRebuildPolicyDecision : uint8_t\n{\n\tNone = 0,\n\tRejectRebuild = 1,\n\tEHTA_Left = 2,\n\tEHTA_Right = 3,\n};"}

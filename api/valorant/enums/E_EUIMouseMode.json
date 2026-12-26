@@ -1,0 +1,1 @@
+{"name":"E_EUIMouseMode","values":{"Game":"0","InWorldUI":"1","UI":"2","OverriddenMouseUI":"3","EUIMouseMode_MAX":"4"},"content":"// Object index 17904\n    enum class E_EUIMouseMode : std::uint8_t\n    {\n        Game = 0,\n        InWorldUI = 1,\n        UI = 2,\n        OverriddenMouseUI = 3,\n        EUIMouseMode_MAX = 4,\n    };"}

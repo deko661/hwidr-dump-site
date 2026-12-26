@@ -1,0 +1,1 @@
+{"name":"F_WwiseGameParameterCookedData","parent":"","size":"0x10","members":{"ShortId":{"type":"std::int32_t","offset":"0x0"},"DebugName":{"type":"FName","offset":"0x4"}},"functions":{}}

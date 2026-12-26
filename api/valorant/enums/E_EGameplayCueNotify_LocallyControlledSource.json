@@ -1,0 +1,1 @@
+{"name":"E_EGameplayCueNotify_LocallyControlledSource","values":{"InstigatorActor":"0","TargetActor":"1","EGameplayCueNotify_MAX":"2"},"content":"// Object index 11652\n    enum class E_EGameplayCueNotify_LocallyControlledSource : std::uint8_t\n    {\n        InstigatorActor = 0,\n        TargetActor = 1,\n        EGameplayCueNotify_MAX = 2,\n    };"}

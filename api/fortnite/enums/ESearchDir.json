@@ -1,0 +1,1 @@
+{"name":"ESearchDir","values":{"FromStart":"0","ESearchDir_MAX":"1","Disabled":"2"},"content":"// Enum /Script/CoreUObject.ESearchDir\nenum class ESearchDir : uint8_t\n{\n\tFromStart = 0,\n\tESearchDir_MAX = 1,\n\tDisabled = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ERuntimePartitionCellBoundsMethod","values":{"UseContent":"0","UseMinContentCellBounds":"1","Never":"2","Always":"3"},"content":"// Enum /Script/Engine.ERuntimePartitionCellBoundsMethod\nenum class ERuntimePartitionCellBoundsMethod : uint8_t\n{\n\tUseContent = 0,\n\tUseMinContentCellBounds = 1,\n\tNever = 2,\n\tAlways = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"E_EJamSlot","values":{"NONE":"0","Primary":"1","Secondary":"2","EJamSlot_MAX":"3"},"content":"// Object index 18115\n    enum class E_EJamSlot : std::uint8_t\n    {\n        NONE = 0,\n        Primary = 1,\n        Secondary = 2,\n        EJamSlot_MAX = 3,\n    };"}

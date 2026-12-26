@@ -1,0 +1,1 @@
+{"name":"F_MovieSceneVector2fKeyStruct","parent":"","size":"0x30","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Time":{"type":"std::uint8_t","offset":"0x8"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"Vector":{"type":"std::uint8_t","offset":"0x28"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"F_NiagaraRendererMaterialVectorParameter","parent":"","size":"0x1C","members":{"MaterialParameterName":{"type":"FName","offset":"0x0"},"Value":{"type":"std::uint8_t","offset":"0xC"}},"functions":{}}

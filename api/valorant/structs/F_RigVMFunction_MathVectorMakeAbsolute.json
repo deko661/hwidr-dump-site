@@ -1,0 +1,1 @@
+{"name":"F_RigVMFunction_MathVectorMakeAbsolute","parent":"","size":"0x50","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Local":{"type":"std::uint8_t","offset":"0x8"},"Parent":{"type":"std::uint8_t","offset":"0x20"},"Global":{"type":"std::uint8_t","offset":"0x38"}},"functions":{}}

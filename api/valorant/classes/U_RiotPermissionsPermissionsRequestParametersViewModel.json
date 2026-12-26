@@ -1,0 +1,1 @@
+{"name":"U_RiotPermissionsPermissionsRequestParametersViewModel","parent":"","size":"0x80","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"PermissionId":{"type":"FString","offset":"0x70"}},"functions":{"GetPermissionId":{"offset":"","flags":""},"SetPermissionId":{"offset":"","flags":""},"UpdateViewModel":{"offset":"","flags":""}}}

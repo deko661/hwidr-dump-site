@@ -1,0 +1,1 @@
+{"name":"EBoneAxis","values":{"BA_X":"0","BA_Z":"1","Remove":"2","Invalid":"3"},"content":"// Enum /Script/Engine.EBoneAxis\nenum class EBoneAxis : uint8_t\n{\n\tBA_X = 0,\n\tBA_Z = 1,\n\tRemove = 2,\n\tInvalid = 3,\n};"}

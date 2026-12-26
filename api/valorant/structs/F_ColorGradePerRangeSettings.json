@@ -1,0 +1,1 @@
+{"name":"F_ColorGradePerRangeSettings","parent":"","size":"0xA0","members":{"Saturation":{"type":"std::uint8_t","offset":"0x0"},"Contrast":{"type":"std::uint8_t","offset":"0x20"},"Gamma":{"type":"std::uint8_t","offset":"0x40"},"Gain":{"type":"std::uint8_t","offset":"0x60"},"Offset":{"type":"std::uint8_t","offset":"0x80"}},"functions":{}}

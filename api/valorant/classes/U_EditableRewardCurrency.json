@@ -1,0 +1,1 @@
+{"name":"U_EditableRewardCurrency","parent":"","size":"0x70","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"bHighlighted":{"type":"std::uint8_t","offset":"0x30"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"Currency":{"type":"std::uint8_t","offset":"0x38"},"Amount":{"type":"std::uint64_t","offset":"0x68"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"E_EAresImpactEffectAllies","values":{"AllyHit":"0","EnemyHit":"1","NUM_ALLIES":"2","EAresImpactEffectAllies_MAX":"3"},"content":"// Object index 17784\n    enum class E_EAresImpactEffectAllies : std::uint8_t\n    {\n        AllyHit = 0,\n        EnemyHit = 1,\n        NUM_ALLIES = 2,\n        EAresImpactEffectAllies_MAX = 3,\n    };"}

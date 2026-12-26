@@ -1,0 +1,1 @@
+{"name":"F_StandingDTO","parent":"","size":"0x40","members":{"Group":{"type":"std::uint8_t","offset":"0x0"},"Bracket":{"type":"std::uint8_t","offset":"0x30"}},"functions":{}}

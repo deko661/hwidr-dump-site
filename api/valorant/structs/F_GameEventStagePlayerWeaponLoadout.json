@@ -1,0 +1,1 @@
+{"name":"F_GameEventStagePlayerWeaponLoadout","parent":"","size":"0x20","members":{"PrimaryEquip":{"type":"FString","offset":"0x0"},"SecondaryEquip":{"type":"FString","offset":"0x10"}},"functions":{}}

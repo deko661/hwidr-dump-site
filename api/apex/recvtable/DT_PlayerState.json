@@ -1,0 +1,1 @@
+{"name":"DT_PlayerState","fields":[{"name":"currentClass","offset":"0x10"},{"name":"deadflag","offset":"0x6c"},{"name":"onDeathClass","offset":"0x20"},{"name":"requestedClass","offset":"0x18"}]}

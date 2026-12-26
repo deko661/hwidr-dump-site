@@ -1,0 +1,1 @@
+{"name":"E_EPlatformInitializerSystemImportance","values":{"Optional":"0","Required":"1","EPlatformInitializerSystemImportance_MAX":"2"},"content":"// Object index 18177\n    enum class E_EPlatformInitializerSystemImportance : std::uint8_t\n    {\n        Optional = 0,\n        Required = 1,\n        EPlatformInitializerSystemImportance_MAX = 2,\n    };"}

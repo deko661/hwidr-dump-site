@@ -1,0 +1,1 @@
+{"name":"F_BasicMetric","parent":"","size":"0x10","members":{"NumSamples":{"type":"std::uint32_t","offset":"0x0"},"Min":{"type":"float","offset":"0x4"},"Max":{"type":"float","offset":"0x8"},"Mean":{"type":"float","offset":"0xC"}},"functions":{}}

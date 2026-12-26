@@ -1,0 +1,1 @@
+{"name":"F_LocalSpacePose","parent":"","size":"0x20","members":{"Transforms":{"type":"TArray<void>","offset":"0x0"},"Names":{"type":"TArray<FName>","offset":"0x10"}},"functions":{}}

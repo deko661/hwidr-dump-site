@@ -1,0 +1,1 @@
+{"name":"F_GeometryScriptConvexHullOptions","parent":"","size":"0xC","members":{"bPrefilterVertices":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"PrefilterGridResolution":{"type":"std::int32_t","offset":"0x4"},"SimplifyToFaceCount":{"type":"std::int32_t","offset":"0x8"}},"functions":{}}

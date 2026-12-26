@@ -1,0 +1,1 @@
+{"name":"U_DailyRewardsMilestoneModel","parent":"","size":"0x38","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Progress":{"type":"std::int32_t","offset":"0x30"},"BonusApplied":{"type":"std::uint8_t","offset":"0x34"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetProgress":{"offset":"","flags":""},"IsBonusApplied":{"offset":"","flags":""}}}

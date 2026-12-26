@@ -1,0 +1,1 @@
+{"name":"DT_StatusEffectPlugin","fields":[{"name":"m_hOwnerEntity","offset":"0x3a4"},{"name":"m_statusEffectsEndlessPluginNV","offset":"0x958"},{"name":"m_statusEffectsTimedPluginNV","offset":"0x940"}]}

@@ -1,0 +1,1 @@
+{"name":"F_ContractsXpModifier","parent":"","size":"0x8","members":{"Value":{"type":"float","offset":"0x0"},"Name":{"type":"std::uint8_t","offset":"0x4"},"BaseOnly":{"type":"std::uint8_t","offset":"0x5"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"DT_DynamicLight","fields":[{"name":"DT_DynamicLight","offset":"0x0"},{"name":"m_Exponent","offset":"0x948"},{"name":"m_Flags","offset":"0x940"},{"name":"m_InnerAngle","offset":"0x94c"},{"name":"m_LightStyle","offset":"0x941"},{"name":"m_OuterAngle","offset":"0x950"},{"name":"m_Radius","offset":"0x944"},{"name":"m_SpotRadius","offset":"0x954"}]}

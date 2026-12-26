@@ -1,0 +1,1 @@
+{"name":"EConstraintFrame","values":{"Frame1":"0","EConstraintFrame_MAX":"1","CCPT_Free":"2"},"content":"// Enum /Script/PhysicsCore.EConstraintFrame\nenum class EConstraintFrame : uint8_t\n{\n\tFrame1 = 0,\n\tEConstraintFrame_MAX = 1,\n\tCCPT_Free = 2,\n};"}

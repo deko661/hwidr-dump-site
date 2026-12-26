@@ -1,0 +1,1 @@
+{"name":"F_AltFireStats_Shotgun","parent":"","size":"0x8","members":{"ShotgunPelletCount":{"type":"std::int32_t","offset":"0x0"},"BurstRate":{"type":"float","offset":"0x4"}},"functions":{}}

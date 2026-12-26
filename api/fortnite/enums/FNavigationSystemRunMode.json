@@ -1,0 +1,1 @@
+{"name":"FNavigationSystemRunMode","values":{"InvalidMode":"0","EditorMode":"1","PIEMode":"2","EditorWorldPartitionBuildMode":"3"},"content":"// Enum /Script/Engine.FNavigationSystemRunMode\nenum class FNavigationSystemRunMode : uint8_t\n{\n\tInvalidMode = 0,\n\tEditorMode = 1,\n\tPIEMode = 2,\n\tEditorWorldPartitionBuildMode = 3,\n};"}

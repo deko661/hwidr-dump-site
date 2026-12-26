@@ -1,0 +1,1 @@
+{"name":"E_EAresInputType","values":{"MouseAndKeyboard":"0","Gamepad":"1","Touch":"2","Count":"3","EAresInputType_MAX":"4"},"content":"// Object index 11011\n    enum class E_EAresInputType : std::uint8_t\n    {\n        MouseAndKeyboard = 0,\n        Gamepad = 1,\n        Touch = 2,\n        Count = 3,\n        EAresInputType_MAX = 4,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"E_ETextureUniversalTiling","values":{"Disabled":"0","Enabled_256KB":"1","Enabled_64KB":"2","ETextureUniversalTiling_MAX":"3"},"content":"// Object index 11383\n    enum class E_ETextureUniversalTiling : std::uint8_t\n    {\n        Disabled = 0,\n        Enabled_256KB = 1,\n        Enabled_64KB = 2,\n        ETextureUniversalTiling_MAX = 3,\n    };"}

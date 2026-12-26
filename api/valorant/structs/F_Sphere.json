@@ -1,0 +1,1 @@
+{"name":"F_Sphere","parent":"","size":"0x20","members":{"Center":{"type":"std::uint8_t","offset":"0x0"},"W":{"type":"double","offset":"0x18"}},"functions":{}}

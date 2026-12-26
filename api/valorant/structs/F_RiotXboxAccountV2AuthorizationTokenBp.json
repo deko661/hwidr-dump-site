@@ -1,0 +1,1 @@
+{"name":"F_RiotXboxAccountV2AuthorizationTokenBp","parent":"","size":"0x20","members":{"UserHash":{"type":"FString","offset":"0x0"},"XstsToken":{"type":"FString","offset":"0x10"}},"functions":{}}

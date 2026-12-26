@@ -1,0 +1,1 @@
+{"name":"F_ShooterSnapshotTimeSinceLastSeenEnemies","parent":"","size":"0x30","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"TimeStamp":{"type":"float","offset":"0x8"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"Minimap":{"type":"TArray<void>","offset":"0x10"},"Visible":{"type":"TArray<void>","offset":"0x20"}},"functions":{}}

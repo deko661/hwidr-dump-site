@@ -1,0 +1,1 @@
+{"name":"F_VoteQueue","parent":"","size":"0x10","members":{"Queue":{"type":"TArray<void*>","offset":"0x0"}},"functions":{}}

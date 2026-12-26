@@ -1,0 +1,1 @@
+{"name":"F_GizmoElementColorAttribute","parent":"","size":"0x14","members":{"Value":{"type":"std::uint8_t","offset":"0x0"},"bHasValue":{"type":"std::uint8_t","offset":"0x10"},"bOverridesChildState":{"type":"std::uint8_t","offset":"0x11"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

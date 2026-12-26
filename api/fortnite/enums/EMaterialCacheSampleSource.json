@@ -1,0 +1,1 @@
+{"name":"EMaterialCacheSampleSource","values":{"Field":"0","TagOffset":"1","TMTM_TextureSize":"2","TMTM_ResidentTextureSize":"3"},"content":"// Enum /Script/Engine.EMaterialCacheSampleSource\nenum class EMaterialCacheSampleSource : uint8_t\n{\n\tField = 0,\n\tTagOffset = 1,\n\tTMTM_TextureSize = 2,\n\tTMTM_ResidentTextureSize = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"U_BookMark2D","parent":"","size":"0x40","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Zoom2D":{"type":"float","offset":"0x30"},"Location":{"type":"std::uint8_t","offset":"0x34"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

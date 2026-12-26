@@ -1,0 +1,1 @@
+{"name":"E_EEsportsSeason","values":{"VCT":"0","GC":"1","Count":"2","Invalid":"3","EEsportsSeason_MAX":"4"},"content":"// Object index 18055\n    enum class E_EEsportsSeason : std::uint8_t\n    {\n        VCT = 0,\n        GC = 1,\n        Count = 2,\n        Invalid = 3,\n        EEsportsSeason_MAX = 4,\n    };"}

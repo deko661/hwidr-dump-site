@@ -1,0 +1,1 @@
+{"name":"F_RGIPermissionsCrossPlayPermissionsCheckResult","parent":"","size":"0x3","members":{"PlayerCompatibility":{"type":"std::uint8_t","offset":"0x0"},"InviteCompatibility":{"type":"std::uint8_t","offset":"0x1"},"JoinCompatibility":{"type":"std::uint8_t","offset":"0x2"}},"functions":{}}

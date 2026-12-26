@@ -1,0 +1,1 @@
+{"name":"ESlateSizeRule","values":{"Automatic":"0","ESlateSizeRule_MAX":"1","Disabled":"2"},"content":"// Enum /Script/UMG.ESlateSizeRule\nenum class ESlateSizeRule : uint8_t\n{\n\tAutomatic = 0,\n\tESlateSizeRule_MAX = 1,\n\tDisabled = 2,\n};"}

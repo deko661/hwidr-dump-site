@@ -1,0 +1,1 @@
+{"name":"ECustomBoneAttributeLookup","values":{"BoneOnly":"0","ParentHierarchy":"1","CMCI_Search":"2","CMCI_No":"3"},"content":"// Enum /Script/Engine.ECustomBoneAttributeLookup\nenum class ECustomBoneAttributeLookup : uint8_t\n{\n\tBoneOnly = 0,\n\tParentHierarchy = 1,\n\tCMCI_Search = 2,\n\tCMCI_No = 3,\n};"}

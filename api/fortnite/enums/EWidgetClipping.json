@@ -1,0 +1,1 @@
+{"name":"EWidgetClipping","values":{"Inherit":"0","ClipToBoundsWithoutIntersecting":"1","OnDemand":"2"},"content":"// Enum /Script/SlateCore.EWidgetClipping\nenum class EWidgetClipping : uint8_t\n{\n\tInherit = 0,\n\tClipToBoundsWithoutIntersecting = 1,\n\tOnDemand = 2,\n};"}

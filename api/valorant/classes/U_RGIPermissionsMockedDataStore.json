@@ -1,0 +1,1 @@
+{"name":"U_RGIPermissionsMockedDataStore","parent":"","size":"0x98","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"LoggedPlayerPermissions":{"type":"std::uint8_t","offset":"0x68"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EThreePlayerSplitScreenType","values":{"FavorTop":"0","Vertical":"1","EThreePlayerSplitScreenType_MAX":"2","Max":"4"},"content":"// Enum /Script/EngineSettings.EThreePlayerSplitScreenType\nenum class EThreePlayerSplitScreenType : uint8_t\n{\n\tFavorTop = 0,\n\tVertical = 1,\n\tEThreePlayerSplitScreenType_MAX = 2,\n\tMax = 4,\n};"}

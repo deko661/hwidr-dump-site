@@ -1,0 +1,1 @@
+{"name":"E_ERGIFriendsDiscordStatus","values":{"Online":"0","Offline":"1","ERGIFriendsDiscordStatus_MAX":"2"},"content":"// Object index 14513\n    enum class E_ERGIFriendsDiscordStatus : std::uint8_t\n    {\n        Online = 0,\n        Offline = 1,\n        ERGIFriendsDiscordStatus_MAX = 2,\n    };"}

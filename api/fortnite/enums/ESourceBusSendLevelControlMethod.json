@@ -1,0 +1,1 @@
+{"name":"ESourceBusSendLevelControlMethod","values":{"Linear":"0","Manual":"1","OverrideRootScale":"2","SelectDefaultAtRuntime":"3"},"content":"// Enum /Script/Engine.ESourceBusSendLevelControlMethod\nenum class ESourceBusSendLevelControlMethod : uint8_t\n{\n\tLinear = 0,\n\tManual = 1,\n\tOverrideRootScale = 2,\n\tSelectDefaultAtRuntime = 3,\n};"}

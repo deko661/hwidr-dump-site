@@ -1,0 +1,1 @@
+{"name":"DT_EntityDissolve","fields":[{"name":"DT_EntityDissolve","offset":"0x0"},{"name":"m_flFadeLength","offset":"0x950"},{"name":"m_flFadeStart","offset":"0x94c"},{"name":"m_flStartTime","offset":"0x948"},{"name":"m_isLethal","offset":"0x958"},{"name":"m_nDissolveType","offset":"0x954"}]}

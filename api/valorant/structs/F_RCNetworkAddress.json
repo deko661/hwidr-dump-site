@@ -1,0 +1,1 @@
+{"name":"F_RCNetworkAddress","parent":"","size":"0x4","members":{"ClassA":{"type":"std::uint8_t","offset":"0x0"},"ClassB":{"type":"std::uint8_t","offset":"0x1"},"ClassC":{"type":"std::uint8_t","offset":"0x2"},"ClassD":{"type":"std::uint8_t","offset":"0x3"}},"functions":{}}

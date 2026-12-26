@@ -1,0 +1,1 @@
+{"name":"F_MovieSceneDynamicBindingResolveParams","parent":"","size":"0x20","members":{"Sequence":{"type":"void*","offset":"0x0"},"ObjectBindingID":{"type":"std::uint8_t","offset":"0x8"},"RootSequence":{"type":"void*","offset":"0x18"}},"functions":{}}

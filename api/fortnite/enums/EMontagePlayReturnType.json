@@ -1,0 +1,1 @@
+{"name":"EMontagePlayReturnType","values":{"MontageLength":"0","EMontagePlayReturnType_MAX":"1","Move":"2"},"content":"// Enum /Script/Engine.EMontagePlayReturnType\nenum class EMontagePlayReturnType : uint8_t\n{\n\tMontageLength = 0,\n\tEMontagePlayReturnType_MAX = 1,\n\tMove = 2,\n};"}

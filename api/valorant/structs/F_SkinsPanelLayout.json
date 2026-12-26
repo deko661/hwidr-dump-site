@@ -1,0 +1,1 @@
+{"name":"F_SkinsPanelLayout","parent":"","size":"0x18","members":{"SingleItemStoreOffers":{"type":"TArray<void*>","offset":"0x0"},"SingleItemOffersRemainingDurationInSeconds":{"type":"std::int32_t","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

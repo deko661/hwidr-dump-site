@@ -1,0 +1,1 @@
+{"name":"F_NiagaraSystemSimCacheCaptureRequest","parent":"","size":"0x14","members":{"ComponentName":{"type":"FName","offset":"0x0"},"CaptureDelayFrames":{"type":"std::uint32_t","offset":"0xC"},"CaptureFrames":{"type":"std::uint32_t","offset":"0x10"}},"functions":{}}

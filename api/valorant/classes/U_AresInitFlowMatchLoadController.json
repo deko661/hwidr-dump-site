@@ -1,0 +1,1 @@
+{"name":"U_AresInitFlowMatchLoadController","parent":"","size":"0x2B0","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"QueueEnterTimerHandle":{"type":"std::uint8_t","offset":"0x128"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

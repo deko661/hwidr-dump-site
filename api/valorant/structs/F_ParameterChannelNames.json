@@ -1,0 +1,1 @@
+{"name":"F_ParameterChannelNames","parent":"","size":"0x60","members":{"R":{"type":"std::uint8_t","offset":"0x0"},"G":{"type":"std::uint8_t","offset":"0x18"},"B":{"type":"std::uint8_t","offset":"0x30"},"A":{"type":"std::uint8_t","offset":"0x48"}},"functions":{}}

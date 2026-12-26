@@ -1,0 +1,1 @@
+{"name":"EWorldPartitionRuntimeCellState","values":{"Unloaded":"0","Activated":"1","ProjectDefault":"2","Enabled":"3"},"content":"// Enum /Script/Engine.EWorldPartitionRuntimeCellState\nenum class EWorldPartitionRuntimeCellState : uint8_t\n{\n\tUnloaded = 0,\n\tActivated = 1,\n\tProjectDefault = 2,\n\tEnabled = 3,\n};"}

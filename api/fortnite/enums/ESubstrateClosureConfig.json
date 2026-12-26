@@ -1,0 +1,1 @@
+{"name":"ESubstrateClosureConfig","values":{"UseMinProjectAndPlatforClosuresPerPixel":"0","ESubstrateClosureConfig_MAX":"1","BlendableGBuffer":"2"},"content":"// Enum /Script/Engine.ESubstrateClosureConfig\nenum class ESubstrateClosureConfig : uint8_t\n{\n\tUseMinProjectAndPlatforClosuresPerPixel = 0,\n\tESubstrateClosureConfig_MAX = 1,\n\tBlendableGBuffer = 2,\n};"}

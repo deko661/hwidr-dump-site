@@ -1,0 +1,1 @@
+{"name":"E_EAresConeAngleCheckType","values":{"TwoDimensional":"0","ThreeDimensional":"1","EAresConeAngleCheckType_MAX":"2"},"content":"// Object index 18307\n    enum class E_EAresConeAngleCheckType : std::uint8_t\n    {\n        TwoDimensional = 0,\n        ThreeDimensional = 1,\n        EAresConeAngleCheckType_MAX = 2,\n    };"}

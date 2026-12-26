@@ -1,0 +1,1 @@
+{"name":"F_ClothVertBoneData","parent":"","size":"0x4C","members":{"NumInfluences":{"type":"std::int32_t","offset":"0x0"},"BoneIndices":{"type":"std::uint8_t","offset":"0x4"},"BoneWeights":{"type":"std::uint8_t","offset":"0x1C"}},"functions":{}}

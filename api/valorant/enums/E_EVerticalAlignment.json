@@ -1,0 +1,1 @@
+{"name":"E_EVerticalAlignment","values":{"VAlign_Fill":"0","VAlign_Top":"1","VAlign_Center":"2","VAlign_Bottom":"3","VAlign_MAX":"4"},"content":"// Object index 9337\n    enum class E_EVerticalAlignment : std::uint8_t\n    {\n        VAlign_Fill = 0,\n        VAlign_Top = 1,\n        VAlign_Center = 2,\n        VAlign_Bottom = 3,\n        VAlign_MAX = 4,\n    };"}

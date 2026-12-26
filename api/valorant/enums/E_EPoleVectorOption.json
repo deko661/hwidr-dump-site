@@ -1,0 +1,1 @@
+{"name":"E_EPoleVectorOption","values":{"Direction":"0","Location":"1","EPoleVectorOption_MAX":"2"},"content":"// Object index 18721\n    enum class E_EPoleVectorOption : std::uint8_t\n    {\n        Direction = 0,\n        Location = 1,\n        EPoleVectorOption_MAX = 2,\n    };\n}\n\n#pragma pack(pop)"}

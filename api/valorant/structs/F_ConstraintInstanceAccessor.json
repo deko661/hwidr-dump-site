@@ -1,0 +1,1 @@
+{"name":"F_ConstraintInstanceAccessor","parent":"","size":"0xC","members":{"Owner":{"type":"std::uint8_t","offset":"0x0"},"Index":{"type":"std::uint32_t","offset":"0x8"}},"functions":{}}

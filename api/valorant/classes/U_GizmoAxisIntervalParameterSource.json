@@ -1,0 +1,1 @@
+{"name":"U_GizmoAxisIntervalParameterSource","parent":"","size":"0x68","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"FloatParameterSource":{"type":"std::uint8_t","offset":"0x50"},"MinParameter":{"type":"float","offset":"0x60"},"MaxParameter":{"type":"float","offset":"0x64"}},"functions":{}}

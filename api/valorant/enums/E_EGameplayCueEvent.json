@@ -1,0 +1,1 @@
+{"name":"E_EGameplayCueEvent","values":{"OnActive":"0","WhileActive":"1","Executed":"2","Removed":"3","EGameplayCueEvent_MAX":"4"},"content":"// Object index 11475\n    enum class E_EGameplayCueEvent : std::uint8_t\n    {\n        OnActive = 0,\n        WhileActive = 1,\n        Executed = 2,\n        Removed = 3,\n        EGameplayCueEvent_MAX = 4,\n    };"}

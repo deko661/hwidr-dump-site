@@ -1,0 +1,1 @@
+{"name":"ESoundwaveSampleRateSettings","values":{"Max":"0","Medium":"1","Min":"2","None":"4","TeleportAndReset":"5"},"content":"// Enum /Script/AudioPlatformConfiguration.ESoundwaveSampleRateSettings\nenum class ESoundwaveSampleRateSettings : uint8_t\n{\n\tMax = 0,\n\tMedium = 1,\n\tMin = 2,\n\tNone = 4,\n\tTeleportAndReset = 5,\n};"}

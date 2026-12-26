@@ -1,0 +1,1 @@
+{"name":"F_InheritedTagContainer","parent":"","size":"0x60","members":{"CombinedTags":{"type":"std::uint8_t","offset":"0x0"},"Added":{"type":"std::uint8_t","offset":"0x20"},"Removed":{"type":"std::uint8_t","offset":"0x40"}},"functions":{}}

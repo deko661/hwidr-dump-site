@@ -1,0 +1,1 @@
+{"name":"DT_HighlightSettings","fields":[{"name":"m_highlightFadeDuration","offset":"0x2ac"},{"name":"m_highlightFadeParity","offset":"0x2b4"},{"name":"m_highlightFocused","offset":"0x2a8"},{"name":"m_highlightGenericContexts","offset":"0x2a0"},{"name":"m_highlightTeamBits","offset":"0x1e4"},{"name":"m_highlightTeamIndex","offset":"0x1d4"}]}

@@ -1,0 +1,1 @@
+{"name":"F_AkAcousticSurface","parent":"","size":"0x18","members":{"Texture":{"type":"std::uint32_t","offset":"0x0"},"Occlusion":{"type":"float","offset":"0x4"},"Name":{"type":"FString","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"F_ChatFriendMetadataUpdate","parent":"","size":"0x30","members":{"Puuid":{"type":"FString","offset":"0x0"},"Group":{"type":"FString","offset":"0x10"},"Note":{"type":"FString","offset":"0x20"}},"functions":{}}

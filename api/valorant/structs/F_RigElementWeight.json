@@ -1,0 +1,1 @@
+{"name":"F_RigElementWeight","parent":"","size":"0xC","members":{"Location":{"type":"float","offset":"0x0"},"Rotation":{"type":"float","offset":"0x4"},"Scale":{"type":"float","offset":"0x8"}},"functions":{}}

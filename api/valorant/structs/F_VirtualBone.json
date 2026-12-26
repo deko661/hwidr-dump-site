@@ -1,0 +1,1 @@
+{"name":"F_VirtualBone","parent":"","size":"0x24","members":{"SourceBoneName":{"type":"FName","offset":"0x0"},"TargetBoneName":{"type":"FName","offset":"0xC"},"VirtualBoneName":{"type":"FName","offset":"0x18"}},"functions":{}}

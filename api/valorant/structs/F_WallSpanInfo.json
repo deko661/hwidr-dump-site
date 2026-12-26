@@ -1,0 +1,1 @@
+{"name":"F_WallSpanInfo","parent":"","size":"0x1E0","members":{"Entrance":{"type":"std::uint8_t","offset":"0x0"},"Exit":{"type":"std::uint8_t","offset":"0xF0"}},"functions":{}}

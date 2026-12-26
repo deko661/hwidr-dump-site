@@ -1,0 +1,1 @@
+{"name":"E_EAresSprayCategory","values":{"Default":"0","Contextual":"1","EAresSprayCategory_MAX":"2"},"content":"// Object index 18417\n    enum class E_EAresSprayCategory : std::uint8_t\n    {\n        Default = 0,\n        Contextual = 1,\n        EAresSprayCategory_MAX = 2,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"ESpecularProfileFormat","values":{"ViewLightVector":"0","ESpecularProfileFormat_MAX":"1","STLOD_Pop":"2"},"content":"// Enum /Script/Engine.ESpecularProfileFormat\nenum class ESpecularProfileFormat : uint8_t\n{\n\tViewLightVector = 0,\n\tESpecularProfileFormat_MAX = 1,\n\tSTLOD_Pop = 2,\n};"}

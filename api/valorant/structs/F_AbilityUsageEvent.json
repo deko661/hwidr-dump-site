@@ -1,0 +1,1 @@
+{"name":"F_AbilityUsageEvent","parent":"","size":"0x328","members":{"MatchInfo":{"type":"std::uint8_t","offset":"0x0"},"RoundInfo":{"type":"std::uint8_t","offset":"0x68"},"PlayerInfo":{"type":"std::uint8_t","offset":"0x90"},"PlayerState":{"type":"std::uint8_t","offset":"0xF0"},"AbilityInfo":{"type":"std::uint8_t","offset":"0x2C0"}},"functions":{}}

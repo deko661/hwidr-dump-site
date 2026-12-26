@@ -1,0 +1,1 @@
+{"name":"E_EAnimLinkMethod","values":{"Absolute":"0","Relative":"1","Proportional":"2","EAnimLinkMethod_MAX":"3"},"content":"// Object index 11218\n    enum class E_EAnimLinkMethod : std::uint8_t\n    {\n        Absolute = 0,\n        Relative = 1,\n        Proportional = 2,\n        EAnimLinkMethod_MAX = 3,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"F_BloomlineModuleUpdate","parent":"","size":"0x30","members":{"ID":{"type":"std::uint8_t","offset":"0x0"},"Type":{"type":"std::uint8_t","offset":"0x10"},"Item":{"type":"std::uint8_t","offset":"0x20"}},"functions":{}}

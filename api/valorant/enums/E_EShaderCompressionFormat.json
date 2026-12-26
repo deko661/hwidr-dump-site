@@ -1,0 +1,1 @@
+{"name":"E_EShaderCompressionFormat","values":{"None":"0","LZ4":"1","Oodle":"2","Zlib":"3","EShaderCompressionFormat_MAX":"4"},"content":"// Object index 11354\n    enum class E_EShaderCompressionFormat : std::uint8_t\n    {\n        None = 0,\n        LZ4 = 1,\n        Oodle = 2,\n        Zlib = 3,\n        EShaderCompressionFormat_MAX = 4,\n    };"}

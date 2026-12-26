@@ -1,0 +1,1 @@
+{"name":"U_SquadGameModeFacts","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"UpdateFactsForEvaluation":{"offset":"","flags":""}}}

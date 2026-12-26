@@ -1,0 +1,1 @@
+{"name":"F_RosterInfo","parent":"","size":"0x20","members":{"Realm":{"type":"FString","offset":"0x0"},"RosterID":{"type":"FString","offset":"0x10"}},"functions":{}}

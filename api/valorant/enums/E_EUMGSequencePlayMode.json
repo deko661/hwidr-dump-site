@@ -1,0 +1,1 @@
+{"name":"E_EUMGSequencePlayMode","values":{"Forward":"0","Reverse":"1","PingPong":"2","EUMGSequencePlayMode_MAX":"3"},"content":"// Object index 10850\n    enum class E_EUMGSequencePlayMode : std::uint8_t\n    {\n        Forward = 0,\n        Reverse = 1,\n        PingPong = 2,\n        EUMGSequencePlayMode_MAX = 3,\n    };"}

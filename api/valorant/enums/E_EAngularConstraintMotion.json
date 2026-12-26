@@ -1,0 +1,1 @@
+{"name":"E_EAngularConstraintMotion","values":{"ACM_Free":"0","ACM_Limited":"1","ACM_Locked":"2","ACM_MAX":"3"},"content":"// Object index 9431\n    enum class E_EAngularConstraintMotion : std::uint8_t\n    {\n        ACM_Free = 0,\n        ACM_Limited = 1,\n        ACM_Locked = 2,\n        ACM_MAX = 3,\n    };"}

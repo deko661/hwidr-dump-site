@@ -1,0 +1,1 @@
+{"name":"E_ENewsItemSize","values":{"Large":"0","Medium":"1","Small":"2","ENewsItemSize_MAX":"3"},"content":"// Object index 15346\n    enum class E_ENewsItemSize : std::uint8_t\n    {\n        Large = 0,\n        Medium = 1,\n        Small = 2,\n        ENewsItemSize_MAX = 3,\n    };"}

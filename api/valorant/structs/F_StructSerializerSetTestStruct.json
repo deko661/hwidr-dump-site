@@ -1,0 +1,1 @@
+{"name":"F_StructSerializerSetTestStruct","parent":"","size":"0x140","members":{"StrSet":{"type":"std::uint8_t","offset":"0x0"},"IntSet":{"type":"std::uint8_t","offset":"0x50"},"NameSet":{"type":"std::uint8_t","offset":"0xA0"},"StructSet":{"type":"std::uint8_t","offset":"0xF0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"F_AkMidiGeneric","parent":"","size":"0x4","members":{"Type":{"type":"std::uint8_t","offset":"0x0"},"Chan":{"type":"std::uint8_t","offset":"0x1"},"Param1":{"type":"std::uint8_t","offset":"0x2"},"Param2":{"type":"std::uint8_t","offset":"0x3"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"E_EViewTargetBlendOrder","values":{"VTBlendOrder_Base":"0","VTBlendOrder_Override":"1","VTBlendOrder_MAX":"2"},"content":"// Object index 11111\n    enum class E_EViewTargetBlendOrder : std::uint8_t\n    {\n        VTBlendOrder_Base = 0,\n        VTBlendOrder_Override = 1,\n        VTBlendOrder_MAX = 2,\n    };"}

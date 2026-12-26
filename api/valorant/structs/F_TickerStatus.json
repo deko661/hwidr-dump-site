@@ -1,0 +1,1 @@
+{"name":"F_TickerStatus","parent":"","size":"0x30","members":{"Severity":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Title":{"type":"FString","offset":"0x8"},"Message":{"type":"FString","offset":"0x18"},"ID":{"type":"std::int32_t","offset":"0x28"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

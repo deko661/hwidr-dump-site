@@ -1,0 +1,1 @@
+{"name":"E_EAudioFaderCurve","values":{"Linear":"0","Logarithmic":"1","SCurve":"2","Sin":"3","Count":"4","EAudioFaderCurve_MAX":"5"},"content":"// Object index 11266\n    enum class E_EAudioFaderCurve : std::uint8_t\n    {\n        Linear = 0,\n        Logarithmic = 1,\n        SCurve = 2,\n        Sin = 3,\n        Count = 4,\n        EAudioFaderCurve_MAX = 5,\n    };"}

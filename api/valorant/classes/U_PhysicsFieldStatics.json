@@ -1,0 +1,1 @@
+{"name":"U_PhysicsFieldStatics","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"EvalPhysicsIntegerField":{"offset":"","flags":""},"EvalPhysicsScalarField":{"offset":"","flags":""},"EvalPhysicsVectorField":{"offset":"","flags":""}}}

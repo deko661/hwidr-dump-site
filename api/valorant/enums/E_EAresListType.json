@@ -1,0 +1,1 @@
+{"name":"E_EAresListType","values":{"None":"0","List":"1","Tile":"2","Tree":"3","COUNT":"4","EAresListType_MAX":"5"},"content":"// Object index 18101\n    enum class E_EAresListType : std::uint8_t\n    {\n        None = 0,\n        List = 1,\n        Tile = 2,\n        Tree = 3,\n        COUNT = 4,\n        EAresListType_MAX = 5,\n    };"}

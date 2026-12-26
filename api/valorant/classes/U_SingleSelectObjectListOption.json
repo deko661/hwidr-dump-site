@@ -1,0 +1,1 @@
+{"name":"U_SingleSelectObjectListOption","parent":"","size":"0x50","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"OptionName":{"type":"std::uint8_t","offset":"0x30"},"OptionObject":{"type":"void*","offset":"0x48"}},"functions":{"SetOptionObject":{"offset":"","flags":""}}}

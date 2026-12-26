@@ -1,0 +1,1 @@
+{"name":"F_CAPCampaignManagerConfigurationDTO","parent":"","size":"0x50","members":{"Discriminator":{"type":"FString","offset":"0x0"},"Name":{"type":"FString","offset":"0x10"},"ID":{"type":"std::uint8_t","offset":"0x20"},"ProductId":{"type":"std::uint8_t","offset":"0x30"},"Variants":{"type":"TArray<void>","offset":"0x40"}},"functions":{}}

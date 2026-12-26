@@ -1,0 +1,1 @@
+{"name":"F_AimToolingTargetPointDef","parent":"","size":"0x14","members":{"TargetPointName":{"type":"FName","offset":"0x0"},"Weight":{"type":"float","offset":"0xC"},"RadiusScale":{"type":"float","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"E_ESyncBoneDirection","values":{"Both":"0","Positive":"1","Negative":"2","None":"3","ESyncBoneDirection_MAX":"4"},"content":"// Object index 18694\n    enum class E_ESyncBoneDirection : std::uint8_t\n    {\n        Both = 0,\n        Positive = 1,\n        Negative = 2,\n        None = 3,\n        ESyncBoneDirection_MAX = 4,\n    };\n}\n\n#pragma pack(pop)"}

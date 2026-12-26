@@ -1,0 +1,1 @@
+{"name":"E_EOcclusionCombineMode","values":{"OCM_Minimum":"0","OCM_Multiply":"1","OCM_MAX":"2"},"content":"// Object index 10965\n    enum class E_EOcclusionCombineMode : std::uint8_t\n    {\n        OCM_Minimum = 0,\n        OCM_Multiply = 1,\n        OCM_MAX = 2,\n    };"}

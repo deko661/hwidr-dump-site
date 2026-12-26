@@ -1,0 +1,1 @@
+{"name":"U_RiotRnetSanitizerContainsSanitizedRequestViewModel","parent":"","size":"0x98","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Text":{"type":"FString","offset":"0x88"}},"functions":{"GetText":{"offset":"","flags":""},"SetText":{"offset":"","flags":""},"UpdateViewModel":{"offset":"","flags":""}}}

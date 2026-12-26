@@ -1,0 +1,1 @@
+{"name":"E_EHoudiniProxyRefineResult","values":{"Invalid":"0","Failed":"1","Success":"2","Skipped":"3","EHoudiniProxyRefineResult_MAX":"4"},"content":"// Object index 18544\n    enum class E_EHoudiniProxyRefineResult : std::uint8_t\n    {\n        Invalid = 0,\n        Failed = 1,\n        Success = 2,\n        Skipped = 3,\n        EHoudiniProxyRefineResult_MAX = 4,\n    };"}

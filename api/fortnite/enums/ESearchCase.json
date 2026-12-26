@@ -1,0 +1,1 @@
+{"name":"ESearchCase","values":{"CaseSensitive":"0","ESearchCase_MAX":"1","FromStart":"2"},"content":"// Enum /Script/CoreUObject.ESearchCase\nenum class ESearchCase : uint8_t\n{\n\tCaseSensitive = 0,\n\tESearchCase_MAX = 1,\n\tFromStart = 2,\n};"}

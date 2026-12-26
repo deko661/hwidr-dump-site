@@ -1,0 +1,1 @@
+{"name":"F_ObfuscatedPlayerInformation","parent":"","size":"0x38","members":{"SubjectUniqueId":{"type":"std::uint8_t","offset":"0x0"},"bIsAFK":{"type":"std::uint8_t","offset":"0x30"},"ConnectionStatus":{"type":"std::uint8_t","offset":"0x31"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

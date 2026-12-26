@@ -1,0 +1,1 @@
+{"name":"F_CAPProgressionConfigRewardPayload","parent":"","size":"0x20","members":{"Version":{"type":"FString","offset":"0x0"},"Data":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

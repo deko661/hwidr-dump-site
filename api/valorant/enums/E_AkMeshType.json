@@ -1,0 +1,1 @@
+{"name":"E_AkMeshType","values":{"StaticMesh":"0","CollisionMesh":"1","AkMeshType_MAX":"2"},"content":"// Object index 14423\n    enum class E_AkMeshType : std::uint8_t\n    {\n        StaticMesh = 0,\n        CollisionMesh = 1,\n        AkMeshType_MAX = 2,\n    };"}

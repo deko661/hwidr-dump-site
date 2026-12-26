@@ -1,0 +1,1 @@
+{"name":"EDOFMode","values":{"Default":"0","YZPlane":"1","XYPlane":"2","None":"3"},"content":"// Enum /Script/Engine.EDOFMode\nenum class EDOFMode : uint8_t\n{\n\tDefault = 0,\n\tYZPlane = 1,\n\tXYPlane = 2,\n\tNone = 3,\n};"}

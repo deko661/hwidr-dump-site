@@ -1,0 +1,1 @@
+{"name":"F_PatchNotes","parent":"","size":"0x40","members":{"ID":{"type":"FString","offset":"0x0"},"BuildVersion":{"type":"FString","offset":"0x10"},"Language":{"type":"FString","offset":"0x20"},"content":{"type":"TArray<void>","offset":"0x30"}},"functions":{}}

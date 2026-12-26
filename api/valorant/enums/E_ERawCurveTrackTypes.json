@@ -1,0 +1,1 @@
+{"name":"E_ERawCurveTrackTypes","values":{"RCT_Float":"0","RCT_Vector":"1","RCT_Transform":"2","RCT_MAX":"3"},"content":"// Object index 10904\n    enum class E_ERawCurveTrackTypes : std::uint8_t\n    {\n        RCT_Float = 0,\n        RCT_Vector = 1,\n        RCT_Transform = 2,\n        RCT_MAX = 3,\n    };"}

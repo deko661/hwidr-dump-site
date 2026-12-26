@@ -1,0 +1,1 @@
+{"name":"ETestMovieSceneEnum","values":{"One":"0","Three":"1","Play":"2","Scrub":"3"},"content":"// Enum /Script/MovieScene.ETestMovieSceneEnum\nenum class ETestMovieSceneEnum : uint8_t\n{\n\tOne = 0,\n\tThree = 1,\n\tPlay = 2,\n\tScrub = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"U_ActivatableStackWidget","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"IsWidgetActive":{"offset":"","flags":""},"OnStackActivation":{"offset":"","flags":""},"OnStackDeactivation":{"offset":"","flags":""}}}

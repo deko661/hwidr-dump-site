@@ -1,0 +1,1 @@
+{"name":"F_RawAnimSequenceTrack","parent":"","size":"0x30","members":{"PosKeys":{"type":"TArray<void>","offset":"0x0"},"RotKeys":{"type":"TArray<void>","offset":"0x10"},"ScaleKeys":{"type":"TArray<void>","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"E_EKinematicBonesUpdateToPhysics","values":{"SkipSimulatingBones":"0","SkipAllBones":"1","EKinematicBonesUpdateToPhysics_MAX":"2"},"content":"// Object index 11276\n    enum class E_EKinematicBonesUpdateToPhysics : std::uint8_t\n    {\n        SkipSimulatingBones = 0,\n        SkipAllBones = 1,\n        EKinematicBonesUpdateToPhysics_MAX = 2,\n    };"}

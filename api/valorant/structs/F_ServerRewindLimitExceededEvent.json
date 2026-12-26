@@ -1,0 +1,1 @@
+{"name":"F_ServerRewindLimitExceededEvent","parent":"","size":"0x38","members":{"Version":{"type":"FString","offset":"0x0"},"MatchId":{"type":"FString","offset":"0x10"},"Subject":{"type":"FString","offset":"0x20"},"RequestedRewindAmount":{"type":"float","offset":"0x30"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

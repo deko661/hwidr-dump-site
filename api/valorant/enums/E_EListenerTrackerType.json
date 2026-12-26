@@ -1,0 +1,1 @@
+{"name":"E_EListenerTrackerType","values":{"Spherical":"0","Spline":"1","MeshCollision":"2","EListenerTrackerType_MAX":"3"},"content":"// Object index 17844\n    enum class E_EListenerTrackerType : std::uint8_t\n    {\n        Spherical = 0,\n        Spline = 1,\n        MeshCollision = 2,\n        EListenerTrackerType_MAX = 3,\n    };"}

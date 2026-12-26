@@ -1,0 +1,1 @@
+{"name":"F_GetGiftPurchaserEligibilityResponse","parent":"","size":"0x18","members":{"FailureReasons":{"type":"TArray<FString>","offset":"0x0"},"GiftingEligibleStatus":{"type":"std::uint8_t","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

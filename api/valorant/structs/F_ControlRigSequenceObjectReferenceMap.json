@@ -1,0 +1,1 @@
+{"name":"F_ControlRigSequenceObjectReferenceMap","parent":"","size":"0x20","members":{"BindingIds":{"type":"TArray<void>","offset":"0x0"},"References":{"type":"TArray<void>","offset":"0x10"}},"functions":{}}

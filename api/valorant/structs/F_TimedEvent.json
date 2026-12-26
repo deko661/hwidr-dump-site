@@ -1,0 +1,1 @@
+{"name":"F_TimedEvent","parent":"","size":"0x1C","members":{"TimeSeconds":{"type":"float","offset":"0x0"},"EventToBroadcast":{"type":"std::uint8_t","offset":"0x4"},"TimeDirection":{"type":"std::uint8_t","offset":"0x18"},"bIsMarkedToRemove":{"type":"std::uint8_t","offset":"0x19"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

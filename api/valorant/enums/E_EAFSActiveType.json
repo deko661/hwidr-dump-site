@@ -1,0 +1,1 @@
+{"name":"E_EAFSActiveType","values":{"None":"0","USBOnly":"1","NetworkOnly":"2","Combined":"3","EAFSActiveType_MAX":"4"},"content":"// Object index 18794\n    enum class E_EAFSActiveType : std::uint8_t\n    {\n        None = 0,\n        USBOnly = 1,\n        NetworkOnly = 2,\n        Combined = 3,\n        EAFSActiveType_MAX = 4,\n    };\n}\n\n#pragma pack(pop)"}

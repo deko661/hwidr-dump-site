@@ -1,0 +1,1 @@
+{"name":"U_HapticFeedbackEffect_Buffer","parent":"","size":"0x48","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Amplitudes":{"type":"TArray<std::uint8_t>","offset":"0x30"},"SampleRate":{"type":"std::int32_t","offset":"0x40"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

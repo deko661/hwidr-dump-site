@@ -1,0 +1,1 @@
+{"name":"EDynamicForceFeedbackAction","values":{"Start":"0","Stop":"1","None":"2","Plugin":"3"},"content":"// Enum /Script/Engine.EDynamicForceFeedbackAction\nenum class EDynamicForceFeedbackAction : uint8_t\n{\n\tStart = 0,\n\tStop = 1,\n\tNone = 2,\n\tPlugin = 3,\n};"}

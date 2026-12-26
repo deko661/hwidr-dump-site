@@ -1,0 +1,1 @@
+{"name":"E_EAresIconButtonSize","values":{"Small":"0","Medium":"1","Large":"2","Custom":"3","EAresIconButtonSize_MAX":"4"},"content":"// Object index 17832\n    enum class E_EAresIconButtonSize : std::uint8_t\n    {\n        Small = 0,\n        Medium = 1,\n        Large = 2,\n        Custom = 3,\n        EAresIconButtonSize_MAX = 4,\n    };"}

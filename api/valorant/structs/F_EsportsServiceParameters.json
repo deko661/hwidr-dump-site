@@ -1,0 +1,1 @@
+{"name":"F_EsportsServiceParameters","parent":"","size":"0x60","members":{"EsportsService":{"type":"void*","offset":"0x0"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

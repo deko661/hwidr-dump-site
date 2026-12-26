@@ -1,0 +1,1 @@
+{"name":"ENetworkMetricEnableMode","values":{"EnableForAllReplication":"0","EnableForNonIrisOnly":"1","ClientOnly":"2","OneByOne":"4","FourByFour":"5"},"content":"// Enum /Script/Engine.ENetworkMetricEnableMode\nenum class ENetworkMetricEnableMode : uint8_t\n{\n\tEnableForAllReplication = 0,\n\tEnableForNonIrisOnly = 1,\n\tClientOnly = 2,\n\tOneByOne = 4,\n\tFourByFour = 5,\n};"}

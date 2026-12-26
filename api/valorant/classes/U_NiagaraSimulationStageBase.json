@@ -1,0 +1,1 @@
+{"name":"U_NiagaraSimulationStageBase","parent":"","size":"0x48","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Script":{"type":"void*","offset":"0x30"},"SimulationStageName":{"type":"FName","offset":"0x38"},"bEnabled":{"type":"std::uint8_t","offset":"0x44"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

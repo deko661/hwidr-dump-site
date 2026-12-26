@@ -1,0 +1,1 @@
+{"name":"F_BuilderPoly","parent":"","size":"0x28","members":{"VertexIndices":{"type":"TArray<std::int32_t>","offset":"0x0"},"Direction":{"type":"std::int32_t","offset":"0x10"},"ItemName":{"type":"FName","offset":"0x14"},"PolyFlags":{"type":"std::int32_t","offset":"0x20"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

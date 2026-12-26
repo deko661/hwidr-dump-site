@@ -1,0 +1,1 @@
+{"name":"F_InitializeAliasRequest","parent":"","size":"0x20","members":{"GameName":{"type":"FString","offset":"0x0"},"TagLine":{"type":"FString","offset":"0x10"}},"functions":{}}

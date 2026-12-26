@@ -1,0 +1,1 @@
+{"name":"EFallbackEnum","values":{"EFallbackEnum_MAX":"1"},"content":"// Enum /Script/CoreUObject.EFallbackEnum\nenum class EFallbackEnum : uint8_t\n{\n\tEFallbackEnum_MAX = 1,\n};"}

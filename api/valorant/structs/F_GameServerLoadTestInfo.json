@@ -1,0 +1,1 @@
+{"name":"F_GameServerLoadTestInfo","parent":"","size":"0x18","members":{"LoadTestID":{"type":"FString","offset":"0x0"},"ServerInstanceID":{"type":"std::int32_t","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

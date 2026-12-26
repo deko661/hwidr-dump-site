@@ -1,0 +1,1 @@
+{"name":"ETextFlowDirection","values":{"Auto":"0","RightToLeft":"1","ETextFlowDirection_MAX":"2","Left":"4"},"content":"// Enum /Script/Slate.ETextFlowDirection\nenum class ETextFlowDirection : uint8_t\n{\n\tAuto = 0,\n\tRightToLeft = 1,\n\tETextFlowDirection_MAX = 2,\n\tLeft = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"E_EComponentPhysicsStateChange","values":{"Created":"0","Destroyed":"1","EComponentPhysicsStateChange_MAX":"2"},"content":"// Object index 10106\n    enum class E_EComponentPhysicsStateChange : std::uint8_t\n    {\n        Created = 0,\n        Destroyed = 1,\n        EComponentPhysicsStateChange_MAX = 2,\n    };"}

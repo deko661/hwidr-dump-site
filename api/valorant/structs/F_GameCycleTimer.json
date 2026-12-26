@@ -1,0 +1,1 @@
+{"name":"F_GameCycleTimer","parent":"","size":"0x20","members":{"TimingsNum":{"type":"std::uint32_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Timings":{"type":"TArray<void>","offset":"0x8"},"NextWriteIndex":{"type":"std::int32_t","offset":"0x18"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

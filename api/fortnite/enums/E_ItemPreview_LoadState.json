@@ -1,0 +1,1 @@
+{"name":"E_ItemPreview_LoadState","values":{"NewEnumerator3":"0","NewEnumerator2":"1","E_ItemPreview_MAX":"2"},"content":"// Enum /FortniteCoreUI/Frontend/ItemPreview/E_ItemPreview_LoadState.E_ItemPreview_LoadState\nenum class E_ItemPreview_LoadState : uint8_t\n{\n\tNewEnumerator3 = 0,\n\tNewEnumerator2 = 1,\n\tE_ItemPreview_MAX = 2,\n};"}

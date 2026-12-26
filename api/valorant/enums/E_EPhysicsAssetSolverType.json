@@ -1,0 +1,1 @@
+{"name":"E_EPhysicsAssetSolverType","values":{"RBAN":"0","World":"1","EPhysicsAssetSolverType_MAX":"2"},"content":"// Object index 11332\n    enum class E_EPhysicsAssetSolverType : std::uint8_t\n    {\n        RBAN = 0,\n        World = 1,\n        EPhysicsAssetSolverType_MAX = 2,\n    };"}

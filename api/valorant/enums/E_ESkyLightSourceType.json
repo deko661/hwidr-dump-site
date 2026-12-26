@@ -1,0 +1,1 @@
+{"name":"E_ESkyLightSourceType","values":{"SLS_CapturedScene":"0","SLS_SpecifiedCubemap":"1","SLS_MAX":"2"},"content":"// Object index 11144\n    enum class E_ESkyLightSourceType : std::uint8_t\n    {\n        SLS_CapturedScene = 0,\n        SLS_SpecifiedCubemap = 1,\n        SLS_MAX = 2,\n    };"}

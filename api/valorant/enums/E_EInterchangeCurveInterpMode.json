@@ -1,0 +1,1 @@
+{"name":"E_EInterchangeCurveInterpMode","values":{"Linear":"0","Constant":"1","Cubic":"2","None":"3","EInterchangeCurveInterpMode_MAX":"4"},"content":"// Object index 18780\n    enum class E_EInterchangeCurveInterpMode : std::uint8_t\n    {\n        Linear = 0,\n        Constant = 1,\n        Cubic = 2,\n        None = 3,\n        EInterchangeCurveInterpMode_MAX = 4,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"F_GameplayNotificationSlot","parent":"","size":"0x28","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"WidgetSwitcher":{"type":"void*","offset":"0x8"},"ActiveWidget":{"type":"void*","offset":"0x10"},"PrioritizedWidgets":{"type":"TArray<void*>","offset":"0x18"}},"functions":{}}

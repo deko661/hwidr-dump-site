@@ -1,0 +1,1 @@
+{"name":"E_EAlphaChannelMode","values":{"Disabled":"0","LinearColorSpaceOnly":"1","AllowThroughTonemapper":"2","EAlphaChannelMode_MAX":"3"},"content":"// Object index 11347\n    enum class E_EAlphaChannelMode : std::uint8_t\n    {\n        Disabled = 0,\n        LinearColorSpaceOnly = 1,\n        AllowThroughTonemapper = 2,\n        EAlphaChannelMode_MAX = 3,\n    };"}

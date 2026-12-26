@@ -1,0 +1,1 @@
+{"name":"F_RiotFirstPartyFulfillmentFirstPartyFulfillmentFulfillmentResponseBp","parent":"","size":"0x28","members":{"FulfilledItems":{"type":"TArray<void>","offset":"0x0"},"bFulfillmentRequired":{"type":"std::uint8_t","offset":"0x10"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"UnfulfilledItems":{"type":"TArray<void>","offset":"0x18"}},"functions":{}}

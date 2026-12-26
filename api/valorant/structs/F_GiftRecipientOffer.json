@@ -1,0 +1,1 @@
+{"name":"F_GiftRecipientOffer","parent":"","size":"0x70","members":{"CatalogEntryID":{"type":"std::uint8_t","offset":"0x0"},"CurrencyIDToStoreOffer":{"type":"std::uint8_t","offset":"0x10"},"RecipientOwnership":{"type":"TArray<void>","offset":"0x60"}},"functions":{}}

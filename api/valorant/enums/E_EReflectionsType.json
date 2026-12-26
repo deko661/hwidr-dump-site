@@ -1,0 +1,1 @@
+{"name":"E_EReflectionsType","values":{"ScreenSpace":"0","RayTracing":"1","EReflectionsType_MAX":"2"},"content":"// Object index 11125\n    enum class E_EReflectionsType : std::uint8_t\n    {\n        ScreenSpace = 0,\n        RayTracing = 1,\n        EReflectionsType_MAX = 2,\n    };"}

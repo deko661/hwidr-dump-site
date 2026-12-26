@@ -1,0 +1,1 @@
+{"name":"F_AccountXPPlayerProgress","parent":"","size":"0x8","members":{"Level":{"type":"std::int32_t","offset":"0x0"},"XP":{"type":"std::int32_t","offset":"0x4"}},"functions":{}}

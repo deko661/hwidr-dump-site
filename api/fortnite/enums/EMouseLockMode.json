@@ -1,0 +1,1 @@
+{"name":"EMouseLockMode","values":{"DoNotLock":"0","LockAlways":"1","EMouseLockMode_MAX":"2"},"content":"// Enum /Script/Engine.EMouseLockMode\nenum class EMouseLockMode : uint8_t\n{\n\tDoNotLock = 0,\n\tLockAlways = 1,\n\tEMouseLockMode_MAX = 2,\n};"}

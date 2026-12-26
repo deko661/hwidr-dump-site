@@ -1,0 +1,1 @@
+{"name":"EBlueprintPinStyleType","values":{"BPST_Original":"0","BPST_MAX":"1","BA_X":"2"},"content":"// Enum /Script/Engine.EBlueprintPinStyleType\nenum class EBlueprintPinStyleType : uint8_t\n{\n\tBPST_Original = 0,\n\tBPST_MAX = 1,\n\tBA_X = 2,\n};"}

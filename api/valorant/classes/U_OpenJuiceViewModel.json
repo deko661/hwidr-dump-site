@@ -1,0 +1,1 @@
+{"name":"U_OpenJuiceViewModel","parent":"","size":"0x50","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"OpenJuiceBoxOrderID":{"type":"std::uint8_t","offset":"0x30"},"OpenJuiceBoxRewards":{"type":"TArray<void*>","offset":"0x40"}},"functions":{}}

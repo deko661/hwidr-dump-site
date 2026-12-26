@@ -1,0 +1,1 @@
+{"name":"C_NPC_SentryTurret","fields":[{"name":"m_killCount","offset":"0x1e84"},{"name":"m_titanKillCount","offset":"0x1e88"}]}

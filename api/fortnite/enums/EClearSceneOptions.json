@@ -1,0 +1,1 @@
+{"name":"EClearSceneOptions","values":{"NoClear":"0","QuadAtMaxZ":"1","MappingsToSameLOD":"2","MappingsToAnyLOD":"3"},"content":"// Enum /Script/Engine.EClearSceneOptions\nenum class EClearSceneOptions : uint8_t\n{\n\tNoClear = 0,\n\tQuadAtMaxZ = 1,\n\tMappingsToSameLOD = 2,\n\tMappingsToAnyLOD = 3,\n};"}

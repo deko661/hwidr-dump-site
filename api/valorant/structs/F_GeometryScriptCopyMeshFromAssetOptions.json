@@ -1,0 +1,1 @@
+{"name":"F_GeometryScriptCopyMeshFromAssetOptions","parent":"","size":"0x3","members":{"bApplyBuildSettings":{"type":"std::uint8_t","offset":"0x0"},"bRequestTangents":{"type":"std::uint8_t","offset":"0x1"},"bIgnoreRemoveDegenerates":{"type":"std::uint8_t","offset":"0x2"}},"functions":{}}

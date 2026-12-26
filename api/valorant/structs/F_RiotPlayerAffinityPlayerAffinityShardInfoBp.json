@@ -1,0 +1,1 @@
+{"name":"F_RiotPlayerAffinityPlayerAffinityShardInfoBp","parent":"","size":"0x30","members":{"Product":{"type":"FString","offset":"0x0"},"Shard":{"type":"FString","offset":"0x10"},"Zone":{"type":"FString","offset":"0x20"}},"functions":{}}

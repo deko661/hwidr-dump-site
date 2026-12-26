@@ -1,0 +1,1 @@
+{"name":"EChaosVDJointMotionType","values":{"Free":"0","Locked":"1","FullResim":"2","EChaosVDJointReSimType_MAX":"3"},"content":"// Enum /Script/ChaosVDRuntime.EChaosVDJointMotionType\nenum class EChaosVDJointMotionType : uint8_t\n{\n\tFree = 0,\n\tLocked = 1,\n\tFullResim = 2,\n\tEChaosVDJointReSimType_MAX = 3,\n};"}

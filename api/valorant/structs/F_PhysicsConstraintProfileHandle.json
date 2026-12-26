@@ -1,0 +1,1 @@
+{"name":"F_PhysicsConstraintProfileHandle","parent":"","size":"0x170","members":{"ProfileProperties":{"type":"std::uint8_t","offset":"0x0"},"ProfileName":{"type":"FName","offset":"0x160"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

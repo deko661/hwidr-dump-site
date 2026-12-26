@@ -1,0 +1,1 @@
+{"name":"F_BurstTuning","parent":"","size":"0x8","members":{"BurstShotsPerEntry":{"type":"std::int32_t","offset":"0x0"},"BurstRecoveryTime":{"type":"float","offset":"0x4"}},"functions":{}}

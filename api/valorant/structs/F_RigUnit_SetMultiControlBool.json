@@ -1,0 +1,1 @@
+{"name":"F_RigUnit_SetMultiControlBool","parent":"","size":"0x190","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"ExecuteContext":{"type":"std::uint8_t","offset":"0x10"},"Entries":{"type":"TArray<void>","offset":"0x170"},"CachedControlIndices":{"type":"TArray<void>","offset":"0x180"}},"functions":{}}

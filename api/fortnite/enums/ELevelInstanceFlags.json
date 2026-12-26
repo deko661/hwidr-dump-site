@@ -1,0 +1,1 @@
+{"name":"ELevelInstanceFlags","values":{"None":"0","HasPropertyOverrides":"1","ELevelInstanceFlags_MAX":"2","CenterMinZ":"5"},"content":"// Enum /Script/Engine.ELevelInstanceFlags\nenum class ELevelInstanceFlags : uint8_t\n{\n\tNone = 0,\n\tHasPropertyOverrides = 1,\n\tELevelInstanceFlags_MAX = 2,\n\tCenterMinZ = 5,\n};"}

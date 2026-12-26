@@ -1,0 +1,1 @@
+{"name":"E_EWidgetCallToActionState","values":{"Active":"0","Inactive":"1","Pulse":"2","EWidgetCallToActionState_MAX":"3"},"content":"// Object index 17902\n    enum class E_EWidgetCallToActionState : std::uint8_t\n    {\n        Active = 0,\n        Inactive = 1,\n        Pulse = 2,\n        EWidgetCallToActionState_MAX = 3,\n    };"}

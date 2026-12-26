@@ -1,0 +1,1 @@
+{"name":"F_BombPlant","parent":"","size":"0x10","members":{"IdleTimeMillis":{"type":"std::int32_t","offset":"0x0"},"ObjectiveCompleteTimeMillis":{"type":"std::int32_t","offset":"0x4"},"DidPlayerTriggerInstruction":{"type":"std::uint8_t","offset":"0x8"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"DamageTaken":{"type":"std::int32_t","offset":"0xC"}},"functions":{}}

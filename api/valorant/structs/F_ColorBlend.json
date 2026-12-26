@@ -1,0 +1,1 @@
+{"name":"F_ColorBlend","parent":"","size":"0x30","members":{"Color0":{"type":"std::uint8_t","offset":"0x0"},"Color1":{"type":"std::uint8_t","offset":"0x10"},"Color2":{"type":"std::uint8_t","offset":"0x20"}},"functions":{}}

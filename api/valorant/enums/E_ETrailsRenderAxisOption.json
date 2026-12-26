@@ -1,0 +1,1 @@
+{"name":"E_ETrailsRenderAxisOption","values":{"Trails_CameraUp":"0","Trails_SourceUp":"1","Trails_WorldUp":"2","Trails_MAX":"3"},"content":"// Object index 11101\n    enum class E_ETrailsRenderAxisOption : std::uint8_t\n    {\n        Trails_CameraUp = 0,\n        Trails_SourceUp = 1,\n        Trails_WorldUp = 2,\n        Trails_MAX = 3,\n    };"}

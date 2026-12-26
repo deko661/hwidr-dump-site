@@ -1,0 +1,1 @@
+{"name":"E_EMatchupTeamState","values":{"Unassigned":"0","Assigned":"1","Winner":"2","Loser":"3","EMatchupTeamState_MAX":"4"},"content":"// Object index 16189\n    enum class E_EMatchupTeamState : std::uint8_t\n    {\n        Unassigned = 0,\n        Assigned = 1,\n        Winner = 2,\n        Loser = 3,\n        EMatchupTeamState_MAX = 4,\n    };"}

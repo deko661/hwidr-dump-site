@@ -1,0 +1,1 @@
+{"name":"E_UI_TabsInputActionType","values":{"NewEnumerator2":"0","NewEnumerator1":"1","E_UI_MAX":"2"},"content":"// Enum /FortUILibrary/Systems/Tabs/Data/E_UI_TabsInputActionType.E_UI_TabsInputActionType\nenum class E_UI_TabsInputActionType : uint8_t\n{\n\tNewEnumerator2 = 0,\n\tNewEnumerator1 = 1,\n\tE_UI_MAX = 2,\n};"}

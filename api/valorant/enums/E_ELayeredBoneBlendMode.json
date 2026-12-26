@@ -1,0 +1,1 @@
+{"name":"E_ELayeredBoneBlendMode","values":{"BranchFilter":"0","BlendMask":"1","ELayeredBoneBlendMode_MAX":"2"},"content":"// Object index 10448\n    enum class E_ELayeredBoneBlendMode : std::uint8_t\n    {\n        BranchFilter = 0,\n        BlendMask = 1,\n        ELayeredBoneBlendMode_MAX = 2,\n    };"}

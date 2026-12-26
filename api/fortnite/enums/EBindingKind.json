@@ -1,0 +1,1 @@
+{"name":"EBindingKind","values":{"Function":"0","EBindingKind_MAX":"1","PhysicalPixels":"2"},"content":"// Enum /Script/UMG.EBindingKind\nenum class EBindingKind : uint8_t\n{\n\tFunction = 0,\n\tEBindingKind_MAX = 1,\n\tPhysicalPixels = 2,\n};"}

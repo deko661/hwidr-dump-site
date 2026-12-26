@@ -1,0 +1,1 @@
+{"name":"E_ENiagaraRibbonUVEdgeMode","values":{"SmoothTransition":"0","Locked":"1","ENiagaraRibbonUVEdgeMode_MAX":"2"},"content":"// Object index 14815\n    enum class E_ENiagaraRibbonUVEdgeMode : std::uint8_t\n    {\n        SmoothTransition = 0,\n        Locked = 1,\n        ENiagaraRibbonUVEdgeMode_MAX = 2,\n    };"}

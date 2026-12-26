@@ -1,0 +1,1 @@
+{"name":"E_EContractType","values":{"Special":"0","Story":"1","Event":"2","Invalid":"3","Count":"4","EContractType_MAX":"5"},"content":"// Object index 17972\n    enum class E_EContractType : std::uint8_t\n    {\n        Special = 0,\n        Story = 1,\n        Event = 2,\n        Invalid = 3,\n        Count = 4,\n        EContractType_MAX = 5,\n    };"}

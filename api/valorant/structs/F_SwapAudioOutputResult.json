@@ -1,0 +1,1 @@
+{"name":"F_SwapAudioOutputResult","parent":"","size":"0x28","members":{"CurrentDeviceId":{"type":"FString","offset":"0x0"},"RequestedDeviceId":{"type":"FString","offset":"0x10"},"Result":{"type":"std::uint8_t","offset":"0x20"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

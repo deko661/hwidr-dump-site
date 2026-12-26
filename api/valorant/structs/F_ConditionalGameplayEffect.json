@@ -1,0 +1,1 @@
+{"name":"F_ConditionalGameplayEffect","parent":"","size":"0x28","members":{"EffectClass":{"type":"void*","offset":"0x0"},"RequiredSourceTags":{"type":"std::uint8_t","offset":"0x8"}},"functions":{}}

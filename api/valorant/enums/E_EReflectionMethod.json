@@ -1,0 +1,1 @@
+{"name":"E_EReflectionMethod","values":{"None":"0","Lumen":"1","ScreenSpace":"2","RayTraced":"3","EReflectionMethod_MAX":"4"},"content":"// Object index 10975\n    enum class E_EReflectionMethod : std::uint8_t\n    {\n        None = 0,\n        Lumen = 1,\n        ScreenSpace = 2,\n        RayTraced = 3,\n        EReflectionMethod_MAX = 4,\n    };"}

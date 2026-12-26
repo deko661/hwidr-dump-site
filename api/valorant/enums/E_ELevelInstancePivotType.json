@@ -1,0 +1,1 @@
+{"name":"E_ELevelInstancePivotType","values":{"CenterMinZ":"0","Center":"1","Actor":"2","WorldOrigin":"3","ELevelInstancePivotType_MAX":"4"},"content":"// Object index 11023\n    enum class E_ELevelInstancePivotType : std::uint8_t\n    {\n        CenterMinZ = 0,\n        Center = 1,\n        Actor = 2,\n        WorldOrigin = 3,\n        ELevelInstancePivotType_MAX = 4,\n    };"}

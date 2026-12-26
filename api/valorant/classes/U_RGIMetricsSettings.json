@@ -1,0 +1,1 @@
+{"name":"U_RGIMetricsSettings","parent":"","size":"0x80","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"MetricNameStringTableAsset":{"type":"std::uint8_t","offset":"0x48"},"bUseReliableReplication":{"type":"std::uint8_t","offset":"0x78"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetMetricNames":{"offset":"","flags":""}}}

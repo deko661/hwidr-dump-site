@@ -1,0 +1,1 @@
+{"name":"ESwitchMaterialOutputType","values":{"TMMOT_Float1":"0","TMMOT_Float3":"1","TMMOT_MAX":"2"},"content":"// Enum /Script/Engine.ESwitchMaterialOutputType\nenum class ESwitchMaterialOutputType : uint8_t\n{\n\tTMMOT_Float1 = 0,\n\tTMMOT_Float3 = 1,\n\tTMMOT_MAX = 2,\n};"}

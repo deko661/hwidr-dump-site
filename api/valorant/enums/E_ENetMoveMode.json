@@ -1,0 +1,1 @@
+{"name":"E_ENetMoveMode","values":{"PlaybackClientMove":"0","ForwardPredict":"1","Count":"2","ENetMoveMode_MAX":"3"},"content":"// Object index 18321\n    enum class E_ENetMoveMode : std::uint8_t\n    {\n        PlaybackClientMove = 0,\n        ForwardPredict = 1,\n        Count = 2,\n        ENetMoveMode_MAX = 3,\n    };"}

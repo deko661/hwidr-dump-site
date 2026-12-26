@@ -1,0 +1,1 @@
+{"name":"F_PSOStats","parent":"","size":"0x8","members":{"RuntimePSOCreations":{"type":"std::int32_t","offset":"0x0"},"RuntimePSOHitches":{"type":"std::int32_t","offset":"0x4"}},"functions":{}}

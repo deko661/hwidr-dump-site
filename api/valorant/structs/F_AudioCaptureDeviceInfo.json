@@ -1,0 +1,1 @@
+{"name":"F_AudioCaptureDeviceInfo","parent":"","size":"0x14","members":{"DeviceName":{"type":"FName","offset":"0x0"},"NumInputChannels":{"type":"std::int32_t","offset":"0xC"},"SampleRate":{"type":"std::int32_t","offset":"0x10"}},"functions":{}}

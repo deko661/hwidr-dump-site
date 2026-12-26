@@ -1,0 +1,1 @@
+{"name":"EBoneRotationSource","values":{"BRS_KeepComponentSpaceRotation":"0","BRS_CopyFromTarget":"1","WorldSpace":"2","EBoneSpaces_MAX":"3"},"content":"// Enum /Script/Engine.EBoneRotationSource\nenum class EBoneRotationSource : uint8_t\n{\n\tBRS_KeepComponentSpaceRotation = 0,\n\tBRS_CopyFromTarget = 1,\n\tWorldSpace = 2,\n\tEBoneSpaces_MAX = 3,\n};"}

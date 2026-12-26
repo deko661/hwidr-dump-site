@@ -1,0 +1,1 @@
+{"name":"F_IgnoreActorDamageEntry","parent":"","size":"0xC","members":{"IgnoredActor":{"type":"std::uint8_t","offset":"0x0"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

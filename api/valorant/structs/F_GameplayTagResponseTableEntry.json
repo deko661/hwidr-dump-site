@@ -1,0 +1,1 @@
+{"name":"F_GameplayTagResponseTableEntry","parent":"","size":"0x60","members":{"Positive":{"type":"std::uint8_t","offset":"0x0"},"Negative":{"type":"std::uint8_t","offset":"0x30"}},"functions":{}}

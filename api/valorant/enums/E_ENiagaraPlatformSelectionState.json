@@ -1,0 +1,1 @@
+{"name":"E_ENiagaraPlatformSelectionState","values":{"Default":"0","Enabled":"1","Disabled":"2","ENiagaraPlatformSelectionState_MAX":"3"},"content":"// Object index 14803\n    enum class E_ENiagaraPlatformSelectionState : std::uint8_t\n    {\n        Default = 0,\n        Enabled = 1,\n        Disabled = 2,\n        ENiagaraPlatformSelectionState_MAX = 3,\n    };"}

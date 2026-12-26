@@ -1,0 +1,1 @@
+{"name":"E_ELumenRayLightingMode","values":{"SurfaceCache":"0","HitLighting":"2","ELumenRayLightingMode_MAX":"3"},"content":"// Object index 11356\n    enum class E_ELumenRayLightingMode : std::uint8_t\n    {\n        SurfaceCache = 0,\n        HitLighting = 2,\n        ELumenRayLightingMode_MAX = 3,\n    };"}

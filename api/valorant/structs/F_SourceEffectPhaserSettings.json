@@ -1,0 +1,1 @@
+{"name":"F_SourceEffectPhaserSettings","parent":"","size":"0x10","members":{"WetLevel":{"type":"float","offset":"0x0"},"Frequency":{"type":"float","offset":"0x4"},"Feedback":{"type":"float","offset":"0x8"},"LFOType":{"type":"std::uint8_t","offset":"0xC"},"UseQuadraturePhase":{"type":"std::uint8_t","offset":"0xD"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

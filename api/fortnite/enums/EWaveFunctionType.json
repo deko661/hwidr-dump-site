@@ -1,0 +1,1 @@
+{"name":"EWaveFunctionType","values":{"Field_Wave_Cosine":"0","Field_Wave_Falloff":"1","Field_Wave_Max":"2","BoundingVolume":"4","AABBTreeBV":"5"},"content":"// Enum /Script/Chaos.EWaveFunctionType\nenum class EWaveFunctionType : uint8_t\n{\n\tField_Wave_Cosine = 0,\n\tField_Wave_Falloff = 1,\n\tField_Wave_Max = 2,\n\tBoundingVolume = 4,\n\tAABBTreeBV = 5,\n};"}

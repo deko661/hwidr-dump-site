@@ -1,0 +1,1 @@
+{"name":"F_RiotPlayerAccountV1LoginLocationInfoBp","parent":"","size":"0x48","members":{"Country":{"type":"FString","offset":"0x0"},"Latitude":{"type":"double","offset":"0x10"},"Longitude":{"type":"double","offset":"0x18"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"TimeStamp":{"type":"FString","offset":"0x38"}},"functions":{}}

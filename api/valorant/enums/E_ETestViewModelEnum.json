@@ -1,0 +1,1 @@
+{"name":"E_ETestViewModelEnum","values":{"None":"0","Test":"1","COUNT":"2","ETestViewModelEnum_MAX":"3"},"content":"// Object index 18453\n    enum class E_ETestViewModelEnum : std::uint8_t\n    {\n        None = 0,\n        Test = 1,\n        COUNT = 2,\n        ETestViewModelEnum_MAX = 3,\n    };"}

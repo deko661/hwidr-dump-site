@@ -1,0 +1,1 @@
+{"name":"F_NameTransformLookupMap","parent":"","size":"0x68","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"MapName":{"type":"FName","offset":"0x8"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"Entries":{"type":"std::uint8_t","offset":"0x18"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"DT_MinimapBaseEntityData","fields":[{"name":"customState","offset":"0x48"},{"name":"flags","offset":"0x40"},{"name":"objectScale","offset":"0x4c"},{"name":"visibilityDefaultFlag","offset":"0x0"},{"name":"visibilityShowFlag","offset":"0x20"},{"name":"zOrder","offset":"0x44"}]}

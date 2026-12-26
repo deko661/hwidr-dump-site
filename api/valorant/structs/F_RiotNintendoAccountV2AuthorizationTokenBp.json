@@ -1,0 +1,1 @@
+{"name":"F_RiotNintendoAccountV2AuthorizationTokenBp","parent":"","size":"0x20","members":{"Code":{"type":"FString","offset":"0x0"},"IdToken":{"type":"FString","offset":"0x10"}},"functions":{}}

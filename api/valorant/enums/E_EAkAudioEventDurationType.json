@@ -1,0 +1,1 @@
+{"name":"E_EAkAudioEventDurationType","values":{"Unknown":"0","OneShot":"1","Infinite":"2","Mixed":"3","EAkAudioEventDurationType_MAX":"4"},"content":"// Object index 14406\n    enum class E_EAkAudioEventDurationType : std::uint8_t\n    {\n        Unknown = 0,\n        OneShot = 1,\n        Infinite = 2,\n        Mixed = 3,\n        EAkAudioEventDurationType_MAX = 4,\n    };"}

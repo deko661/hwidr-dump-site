@@ -1,0 +1,1 @@
+{"name":"F_RiotRsoAuthenticatorV1OpenIdConnectInputBp","parent":"","size":"0x28","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"IdToken":{"type":"FString","offset":"0x18"}},"functions":{}}

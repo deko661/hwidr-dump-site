@@ -1,0 +1,1 @@
+{"name":"E_ERiotRsoAuthenticatorV1CaptchaTypeBp","values":{"None":"0","Hcaptcha":"1","ERiotRsoAuthenticatorV1CaptchaTypeBp_MAX":"2"},"content":"// Object index 12819\n    enum class E_ERiotRsoAuthenticatorV1CaptchaTypeBp : std::uint8_t\n    {\n        None = 0,\n        Hcaptcha = 1,\n        ERiotRsoAuthenticatorV1CaptchaTypeBp_MAX = 2,\n    };"}

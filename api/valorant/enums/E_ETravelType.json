@@ -1,0 +1,1 @@
+{"name":"E_ETravelType","values":{"TRAVEL_Absolute":"0","TRAVEL_Partial":"1","TRAVEL_Relative":"2","TRAVEL_MAX":"3"},"content":"// Object index 10961\n    enum class E_ETravelType : std::uint8_t\n    {\n        TRAVEL_Absolute = 0,\n        TRAVEL_Partial = 1,\n        TRAVEL_Relative = 2,\n        TRAVEL_MAX = 3,\n    };"}

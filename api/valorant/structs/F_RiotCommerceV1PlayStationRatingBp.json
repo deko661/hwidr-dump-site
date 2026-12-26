@@ -1,0 +1,1 @@
+{"name":"F_RiotCommerceV1PlayStationRatingBp","parent":"","size":"0x20","members":{"Counts":{"type":"TArray<std::int64_t>","offset":"0x0"},"Score":{"type":"double","offset":"0x10"},"Total":{"type":"std::int64_t","offset":"0x18"}},"functions":{}}

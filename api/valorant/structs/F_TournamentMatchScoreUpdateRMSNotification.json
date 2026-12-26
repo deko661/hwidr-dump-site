@@ -1,0 +1,1 @@
+{"name":"F_TournamentMatchScoreUpdateRMSNotification","parent":"","size":"0x90","members":{"TournamentID":{"type":"FString","offset":"0x0"},"MatchupID":{"type":"FString","offset":"0x10"},"GamesScore":{"type":"std::uint8_t","offset":"0x20"}},"functions":{}}

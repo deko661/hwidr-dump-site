@@ -1,0 +1,1 @@
+{"name":"E_EHoudiniGeoType","values":{"Invalid":"0","Default":"1","Intermediate":"2","Input":"3","Curve":"4","EHoudiniGeoType_MAX":"5"},"content":"// Object index 18548\n    enum class E_EHoudiniGeoType : std::uint8_t\n    {\n        Invalid = 0,\n        Default = 1,\n        Intermediate = 2,\n        Input = 3,\n        Curve = 4,\n        EHoudiniGeoType_MAX = 5,\n    };"}

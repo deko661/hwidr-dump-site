@@ -1,0 +1,1 @@
+{"name":"E_EProjectileStopAction","values":{"Destroy":"0","Idle":"1","DelayedDestroy":"2","Count":"3","EProjectileStopAction_MAX":"4"},"content":"// Object index 18222\n    enum class E_EProjectileStopAction : std::uint8_t\n    {\n        Destroy = 0,\n        Idle = 1,\n        DelayedDestroy = 2,\n        Count = 3,\n        EProjectileStopAction_MAX = 4,\n    };"}

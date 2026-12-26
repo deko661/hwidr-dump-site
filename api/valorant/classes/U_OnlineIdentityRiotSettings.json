@@ -1,0 +1,1 @@
+{"name":"U_OnlineIdentityRiotSettings","parent":"","size":"0x58","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"ExtraRSOScopes":{"type":"TArray<FString>","offset":"0x48"}},"functions":{}}

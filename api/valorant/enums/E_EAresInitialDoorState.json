@@ -1,0 +1,1 @@
+{"name":"E_EAresInitialDoorState","values":{"Open":"0","Closed":"1","EAresInitialDoorState_MAX":"2"},"content":"// Object index 17799\n    enum class E_EAresInitialDoorState : std::uint8_t\n    {\n        Open = 0,\n        Closed = 1,\n        EAresInitialDoorState_MAX = 2,\n    };"}

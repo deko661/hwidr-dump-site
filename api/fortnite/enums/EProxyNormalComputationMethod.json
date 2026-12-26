@@ -1,0 +1,1 @@
+{"name":"EProxyNormalComputationMethod","values":{"AngleWeighted":"0","EqualWeighted":"1","MetronomeTick":"2","Count":"3"},"content":"// Enum /Script/Engine.EProxyNormalComputationMethod\nenum class EProxyNormalComputationMethod : uint8_t\n{\n\tAngleWeighted = 0,\n\tEqualWeighted = 1,\n\tMetronomeTick = 2,\n\tCount = 3,\n};"}

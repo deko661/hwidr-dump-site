@@ -1,0 +1,1 @@
+{"name":"F_StatColorMapping","parent":"","size":"0x28","members":{"StatName":{"type":"FString","offset":"0x0"},"ColorMap":{"type":"TArray<void>","offset":"0x10"},"DisableBlend":{"type":"std::uint8_t","offset":"0x20"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

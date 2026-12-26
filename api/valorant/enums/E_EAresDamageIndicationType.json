@@ -1,0 +1,1 @@
+{"name":"E_EAresDamageIndicationType","values":{"PrioritizeInstigator":"0","PrioritizeDamageCauser":"1","EAresDamageIndicationType_MAX":"2"},"content":"// Object index 18325\n    enum class E_EAresDamageIndicationType : std::uint8_t\n    {\n        PrioritizeInstigator = 0,\n        PrioritizeDamageCauser = 1,\n        EAresDamageIndicationType_MAX = 2,\n    };"}

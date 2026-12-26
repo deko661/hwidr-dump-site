@@ -1,0 +1,1 @@
+{"name":"F_StaticParameterSet","parent":"","size":"0x38","members":{"StaticSwitchParameters":{"type":"TArray<void>","offset":"0x0"},"MaterialLayers":{"type":"std::uint8_t","offset":"0x10"},"bHasMaterialLayers":{"type":"std::uint8_t","offset":"0x30"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

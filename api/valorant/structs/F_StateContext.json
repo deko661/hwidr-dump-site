@@ -1,0 +1,1 @@
+{"name":"F_StateContext","parent":"","size":"0x18","members":{"CurrentState":{"type":"void*","offset":"0x0"},"TransitionContext":{"type":"void*","offset":"0x8"},"AuthStartWorldTime":{"type":"float","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

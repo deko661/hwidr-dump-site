@@ -1,0 +1,1 @@
+{"name":"U_BlockedPlayerListItem","parent":"","size":"0x60","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetPlayerName":{"offset":"","flags":""},"GetPlayerSubject":{"offset":"","flags":""},"GetPlayerTag":{"offset":"","flags":""}}}

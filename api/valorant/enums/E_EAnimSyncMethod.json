@@ -1,0 +1,1 @@
+{"name":"E_EAnimSyncMethod","values":{"DoNotSync":"0","SyncGroup":"1","Graph":"2","EAnimSyncMethod_MAX":"3"},"content":"// Object index 11214\n    enum class E_EAnimSyncMethod : std::uint8_t\n    {\n        DoNotSync = 0,\n        SyncGroup = 1,\n        Graph = 2,\n        EAnimSyncMethod_MAX = 3,\n    };"}

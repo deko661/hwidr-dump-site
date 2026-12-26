@@ -1,0 +1,1 @@
+{"name":"ERuntimeVirtualTextureMainPassType","values":{"Never":"0","Always":"1","RVTTA_Clamp":"2","RVTTA_MAX":"3"},"content":"// Enum /Script/Engine.ERuntimeVirtualTextureMainPassType\nenum class ERuntimeVirtualTextureMainPassType : uint8_t\n{\n\tNever = 0,\n\tAlways = 1,\n\tRVTTA_Clamp = 2,\n\tRVTTA_MAX = 3,\n};"}

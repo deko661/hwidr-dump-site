@@ -1,0 +1,1 @@
+{"name":"E_ELobbyType","values":{"None":"0","Matchmade":"1","Custom":"2","Premier":"3","ELobbyType_MAX":"4"},"content":"// Object index 15292\n    enum class E_ELobbyType : std::uint8_t\n    {\n        None = 0,\n        Matchmade = 1,\n        Custom = 2,\n        Premier = 3,\n        ELobbyType_MAX = 4,\n    };"}

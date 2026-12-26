@@ -1,0 +1,1 @@
+{"name":"E_ERiotRsoAuthenticatorAuthenticationTypeEnumBp","values":{"SSOAuth":"0","ERiotRsoAuthenticatorAuthenticationTypeEnumBp_MAX":"1"},"content":"// Object index 14096\n    enum class E_ERiotRsoAuthenticatorAuthenticationTypeEnumBp : std::uint8_t\n    {\n        SSOAuth = 0,\n        ERiotRsoAuthenticatorAuthenticationTypeEnumBp_MAX = 1,\n    };"}

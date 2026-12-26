@@ -1,0 +1,1 @@
+{"name":"U_DebugNotificationEmitter","parent":"","size":"0x40","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"HandleActionA":{"offset":"","flags":""},"HandleActionB":{"offset":"","flags":""}}}

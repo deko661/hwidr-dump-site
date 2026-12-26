@@ -1,0 +1,1 @@
+{"name":"F_RotationLimit","parent":"","size":"0x30","members":{"LimitMin":{"type":"std::uint8_t","offset":"0x0"},"LimitMax":{"type":"std::uint8_t","offset":"0x18"}},"functions":{}}

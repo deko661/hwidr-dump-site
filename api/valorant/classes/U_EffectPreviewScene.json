@@ -1,0 +1,1 @@
+{"name":"U_EffectPreviewScene","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"Get1PCamera":{"offset":"","flags":""},"Get3PCamera":{"offset":"","flags":""},"GetSceneComponent":{"offset":"","flags":""},"SetupScene":{"offset":"","flags":""}}}

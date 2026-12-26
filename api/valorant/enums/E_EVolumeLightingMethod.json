@@ -1,0 +1,1 @@
+{"name":"E_EVolumeLightingMethod","values":{"VLM_VolumetricLightmap":"0","VLM_SparseVolumeLightingSamples":"1","VLM_MAX":"2"},"content":"// Object index 11196\n    enum class E_EVolumeLightingMethod : std::uint8_t\n    {\n        VLM_VolumetricLightmap = 0,\n        VLM_SparseVolumeLightingSamples = 1,\n        VLM_MAX = 2,\n    };"}

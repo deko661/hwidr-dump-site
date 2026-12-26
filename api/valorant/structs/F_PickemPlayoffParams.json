@@ -1,0 +1,1 @@
+{"name":"F_PickemPlayoffParams","parent":"","size":"0x20","members":{"sectionid":{"type":"FString","offset":"0x0"},"PickemBlockModel":{"type":"void*","offset":"0x10"},"Stage":{"type":"std::uint8_t","offset":"0x18"},"pickemevent":{"type":"std::uint8_t","offset":"0x19"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

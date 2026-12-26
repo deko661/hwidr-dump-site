@@ -1,0 +1,1 @@
+{"name":"U_TADVideoRecordingUserSettings","parent":"","size":"0x50","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"bAutoStartRecordings":{"type":"std::uint8_t","offset":"0x48"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

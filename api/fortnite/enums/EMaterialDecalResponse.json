@@ -1,0 +1,1 @@
+{"name":"EMaterialDecalResponse","values":{"MDR_None":"0","MDR_Color":"1","MDR_ColorRoughness":"2","MDR_NormalRoughness":"3","MDR_MAX":"4"},"content":"// Enum /Script/Engine.EMaterialDecalResponse\nenum class EMaterialDecalResponse : uint8_t\n{\n\tMDR_None = 0,\n\tMDR_Color = 1,\n\tMDR_ColorRoughness = 2,\n\tMDR_NormalRoughness = 3,\n\tMDR_MAX = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"F_GeomSelection","parent":"","size":"0xC","members":{"Type":{"type":"std::int32_t","offset":"0x0"},"Index":{"type":"std::int32_t","offset":"0x4"},"SelectionIndex":{"type":"std::int32_t","offset":"0x8"}},"functions":{}}

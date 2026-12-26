@@ -1,0 +1,1 @@
+{"name":"U_AnimNotifyState_IKEnabled","parent":"","size":"0x50","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"bone":{"type":"std::uint8_t","offset":"0x38"},"Enabled":{"type":"std::uint8_t","offset":"0x4C"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"F_PrimaryAssetRulesOverride","parent":"","size":"0x2C","members":{"PrimaryAssetId":{"type":"std::uint8_t","offset":"0x0"},"Rules":{"type":"std::uint8_t","offset":"0x18"}},"functions":{}}

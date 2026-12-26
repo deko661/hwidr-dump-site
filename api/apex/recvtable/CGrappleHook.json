@@ -1,0 +1,1 @@
+{"name":"CGrappleHook","fields":[{"name":"m_grappleZipline","offset":"0x15d0"},{"name":"m_localAngles","offset":"0x180"},{"name":"m_localOrigin","offset":"0x178"},{"name":"m_pMoveParent","offset":"0x138"},{"name":"m_parentAttachment","offset":"0x754"},{"name":"m_visibilityFlags","offset":"0x338"}]}

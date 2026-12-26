@@ -1,0 +1,1 @@
+{"name":"EVectorFieldConstructionOp","values":{"VFCO_Extrude":"0","VFCO_MAX":"1","RoundWholeNumber":"2"},"content":"// Enum /Script/Engine.EVectorFieldConstructionOp\nenum class EVectorFieldConstructionOp : uint8_t\n{\n\tVFCO_Extrude = 0,\n\tVFCO_MAX = 1,\n\tRoundWholeNumber = 2,\n};"}

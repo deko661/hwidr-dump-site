@@ -1,0 +1,1 @@
+{"name":"F_DamagePenetration","parent":"","size":"0x8","members":{"Target":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Amount":{"type":"float","offset":"0x4"}},"functions":{}}

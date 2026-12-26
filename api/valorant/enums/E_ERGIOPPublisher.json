@@ -1,0 +1,1 @@
+{"name":"E_ERGIOPPublisher","values":{"Riot":"0","Tencent":"1","ERGIOPPublisher_MAX":"2"},"content":"// Object index 14545\n    enum class E_ERGIOPPublisher : std::uint8_t\n    {\n        Riot = 0,\n        Tencent = 1,\n        ERGIOPPublisher_MAX = 2,\n    };"}

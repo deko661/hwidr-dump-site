@@ -1,0 +1,1 @@
+{"name":"F_InventoryServerCorrectRepVariables","parent":"","size":"0x10","members":{"CurrentEquippable":{"type":"void*","offset":"0x0"},"CorrectionIndex":{"type":"std::int32_t","offset":"0x8"},"LastSeenClientCorrectionIndex":{"type":"std::int32_t","offset":"0xC"}},"functions":{}}

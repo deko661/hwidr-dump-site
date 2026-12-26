@@ -1,0 +1,1 @@
+{"name":"EPanningMethod","values":{"Linear":"0","EPanningMethod_MAX":"1","SceneDepth":"2"},"content":"// Enum /Script/Engine.EPanningMethod\nenum class EPanningMethod : uint8_t\n{\n\tLinear = 0,\n\tEPanningMethod_MAX = 1,\n\tSceneDepth = 2,\n};"}

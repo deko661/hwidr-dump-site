@@ -1,0 +1,1 @@
+{"name":"F_MovieSceneAudioInputData","parent":"","size":"0x90","members":{"FloatInputs":{"type":"std::uint8_t","offset":"0x0"},"StringInput":{"type":"FName","offset":"0x6C"},"BoolInput":{"type":"FName","offset":"0x78"},"IntInput":{"type":"FName","offset":"0x84"}},"functions":{}}

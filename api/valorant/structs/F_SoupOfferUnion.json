@@ -1,0 +1,1 @@
+{"name":"F_SoupOfferUnion","parent":"","size":"0x108","members":{"itemOffer":{"type":"void*","offset":"0x0"},"Bundle":{"type":"std::uint8_t","offset":"0x8"}},"functions":{}}

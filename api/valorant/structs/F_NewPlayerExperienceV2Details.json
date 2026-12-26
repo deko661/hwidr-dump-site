@@ -1,0 +1,1 @@
+{"name":"F_NewPlayerExperienceV2Details","parent":"","size":"0x20","members":{"bIsValid":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Missions":{"type":"TArray<void>","offset":"0x8"},"SettingStatus":{"type":"std::uint8_t","offset":"0x18"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"F_WwiseExternalSourceCookedData","parent":"","size":"0x10","members":{"Cookie":{"type":"std::int32_t","offset":"0x0"},"DebugName":{"type":"FName","offset":"0x4"}},"functions":{}}

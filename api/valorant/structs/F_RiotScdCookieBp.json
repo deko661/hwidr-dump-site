@@ -1,0 +1,1 @@
+{"name":"F_RiotScdCookieBp","parent":"","size":"0x30","members":{"Cookie":{"type":"FString","offset":"0x0"},"Domain":{"type":"FString","offset":"0x10"},"Path":{"type":"FString","offset":"0x20"}},"functions":{}}

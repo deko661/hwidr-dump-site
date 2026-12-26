@@ -1,0 +1,1 @@
+{"name":"EShaderCompressionFormat","values":{"None":"0","Oodle":"1","EShaderCompressionFormat_MAX":"2","Auto":"4"},"content":"// Enum /Script/Engine.EShaderCompressionFormat\nenum class EShaderCompressionFormat : uint8_t\n{\n\tNone = 0,\n\tOodle = 1,\n\tEShaderCompressionFormat_MAX = 2,\n\tAuto = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"F_MVVMCompiledLoadedPropertyOrFunctionIndex","parent":"","size":"0x4","members":{"Index":{"type":"std::int16_t","offset":"0x0"},"bIsObjectProperty":{"type":"std::uint8_t","offset":"0x2"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

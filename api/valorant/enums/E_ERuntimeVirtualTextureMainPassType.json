@@ -1,0 +1,1 @@
+{"name":"E_ERuntimeVirtualTextureMainPassType","values":{"Never":"0","Exclusive":"1","Always":"2","ERuntimeVirtualTextureMainPassType_MAX":"3"},"content":"// Object index 10362\n    enum class E_ERuntimeVirtualTextureMainPassType : std::uint8_t\n    {\n        Never = 0,\n        Exclusive = 1,\n        Always = 2,\n        ERuntimeVirtualTextureMainPassType_MAX = 3,\n    };"}

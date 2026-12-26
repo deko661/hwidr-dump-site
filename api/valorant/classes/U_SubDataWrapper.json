@@ -1,0 +1,1 @@
+{"name":"U_SubDataWrapper","parent":"","size":"0x78","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Data":{"type":"std::uint8_t","offset":"0x38"}},"functions":{}}

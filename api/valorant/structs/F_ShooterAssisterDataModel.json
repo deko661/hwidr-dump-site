@@ -1,0 +1,1 @@
+{"name":"F_ShooterAssisterDataModel","parent":"","size":"0x10","members":{"AssistType":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Assister":{"type":"void*","offset":"0x8"}},"functions":{}}

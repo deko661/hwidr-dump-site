@@ -1,0 +1,1 @@
+{"name":"F_RigUnit_PositionFromControlRigSpline","parent":"","size":"0x40","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Spline":{"type":"std::uint8_t","offset":"0x8"},"U":{"type":"float","offset":"0x20"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"Position":{"type":"std::uint8_t","offset":"0x28"}},"functions":{}}

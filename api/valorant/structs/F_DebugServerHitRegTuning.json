@@ -1,0 +1,1 @@
+{"name":"F_DebugServerHitRegTuning","parent":"","size":"0x28","members":{"ImpactPointTuning":{"type":"std::uint8_t","offset":"0x0"},"RayTraceTuning":{"type":"std::uint8_t","offset":"0x18"},"RewindTimeTuning":{"type":"std::uint8_t","offset":"0x24"}},"functions":{}}

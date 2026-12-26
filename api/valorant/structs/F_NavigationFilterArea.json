@@ -1,0 +1,1 @@
+{"name":"F_NavigationFilterArea","parent":"","size":"0x18","members":{"AreaClass":{"type":"void*","offset":"0x0"},"TravelCostOverride":{"type":"float","offset":"0x8"},"EnteringCostOverride":{"type":"float","offset":"0xC"},"bIsExcluded":{"type":"std::uint8_t","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

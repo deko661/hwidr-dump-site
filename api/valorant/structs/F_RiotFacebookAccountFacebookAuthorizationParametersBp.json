@@ -1,0 +1,1 @@
+{"name":"F_RiotFacebookAccountFacebookAuthorizationParametersBp","parent":"","size":"0x18","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Scopes":{"type":"TArray<FString>","offset":"0x8"}},"functions":{}}

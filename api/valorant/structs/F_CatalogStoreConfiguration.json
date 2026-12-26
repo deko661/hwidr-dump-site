@@ -1,0 +1,1 @@
+{"name":"F_CatalogStoreConfiguration","parent":"","size":"0x20","members":{"Name":{"type":"FString","offset":"0x0"},"catalogEntryIds":{"type":"TArray<void>","offset":"0x10"}},"functions":{}}

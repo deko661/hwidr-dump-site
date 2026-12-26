@@ -1,0 +1,1 @@
+{"name":"E_EDownedTimerState","values":{"Started":"0","Paused":"1","Stopped":"2","EDownedTimerState_MAX":"3"},"content":"// Object index 17990\n    enum class E_EDownedTimerState : std::uint8_t\n    {\n        Started = 0,\n        Paused = 1,\n        Stopped = 2,\n        EDownedTimerState_MAX = 3,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"F_InstallStats","parent":"","size":"0x20","members":{"Version":{"type":"FString","offset":"0x0"},"NotInstalledProvisioners":{"type":"std::int64_t","offset":"0x10"},"InstalledProvisioners":{"type":"std::int64_t","offset":"0x18"}},"functions":{}}

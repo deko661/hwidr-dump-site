@@ -1,0 +1,1 @@
+{"name":"E_ETransformGetterType","values":{"Initial":"0","Current":"1","Max":"2","ETransformGetterType_MAX":"3"},"content":"// Object index 18663\n    enum class E_ETransformGetterType : std::uint8_t\n    {\n        Initial = 0,\n        Current = 1,\n        Max = 2,\n        ETransformGetterType_MAX = 3,\n    };"}

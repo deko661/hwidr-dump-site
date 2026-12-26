@@ -1,0 +1,1 @@
+{"name":"F_RuntimeVectorCurve","parent":"","size":"0x188","members":{"VectorCurves":{"type":"std::uint8_t","offset":"0x0"},"ExternalCurve":{"type":"void*","offset":"0x180"}},"functions":{}}

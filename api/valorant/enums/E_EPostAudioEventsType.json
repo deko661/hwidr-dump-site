@@ -1,0 +1,1 @@
+{"name":"E_EPostAudioEventsType","values":{"PostImmediately":"0","PostManually":"1","LifetimeThreshold":"2","EPostAudioEventsType_MAX":"3"},"content":"// Object index 17993\n    enum class E_EPostAudioEventsType : std::uint8_t\n    {\n        PostImmediately = 0,\n        PostManually = 1,\n        LifetimeThreshold = 2,\n        EPostAudioEventsType_MAX = 3,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"U_RiotJwtAuthenticatorApiBp","parent":"","size":"0x50","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"PostV1Issue":{"offset":"","flags":""},"PostV1Verify":{"offset":"","flags":""}}}

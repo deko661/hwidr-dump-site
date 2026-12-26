@@ -1,0 +1,1 @@
+{"name":"EUpdatePositionMethod","values":{"Play":"0","Scrub":"1","Function":"2","EBindingKind_MAX":"3"},"content":"// Enum /Script/MovieScene.EUpdatePositionMethod\nenum class EUpdatePositionMethod : uint8_t\n{\n\tPlay = 0,\n\tScrub = 1,\n\tFunction = 2,\n\tEBindingKind_MAX = 3,\n};"}

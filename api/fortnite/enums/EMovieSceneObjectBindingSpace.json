@@ -1,0 +1,1 @@
+{"name":"EMovieSceneObjectBindingSpace","values":{"Local":"0","Unused":"1","CollisionOverlap":"2","None":"3"},"content":"// Enum /Script/MovieScene.EMovieSceneObjectBindingSpace\nenum class EMovieSceneObjectBindingSpace : uint8_t\n{\n\tLocal = 0,\n\tUnused = 1,\n\tCollisionOverlap = 2,\n\tNone = 3,\n};"}

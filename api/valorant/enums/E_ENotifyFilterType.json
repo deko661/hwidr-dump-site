@@ -1,0 +1,1 @@
+{"name":"E_ENotifyFilterType","values":{"NoFiltering":"0","LOD":"1","ENotifyFilterType_MAX":"2"},"content":"// Object index 10916\n    enum class E_ENotifyFilterType : std::uint8_t\n    {\n        NoFiltering = 0,\n        LOD = 1,\n        ENotifyFilterType_MAX = 2,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"F_RigVMFunction_MathDoublePow","parent":"","size":"0x20","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"A":{"type":"double","offset":"0x8"},"B":{"type":"double","offset":"0x10"},"Result":{"type":"double","offset":"0x18"}},"functions":{}}

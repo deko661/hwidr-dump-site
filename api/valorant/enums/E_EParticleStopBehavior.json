@@ -1,0 +1,1 @@
+{"name":"E_EParticleStopBehavior","values":{"KeepPlaying":"0","Deactivate":"1","Destroy":"2","EParticleStopBehavior_MAX":"3"},"content":"// Object index 18018\n    enum class E_EParticleStopBehavior : std::uint8_t\n    {\n        KeepPlaying = 0,\n        Deactivate = 1,\n        Destroy = 2,\n        EParticleStopBehavior_MAX = 3,\n    };"}

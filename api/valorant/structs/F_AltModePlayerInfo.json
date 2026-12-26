@@ -1,0 +1,1 @@
+{"name":"F_AltModePlayerInfo","parent":"","size":"0x50","members":{"InventoryHash":{"type":"FString","offset":"0x0"},"AliveState":{"type":"FString","offset":"0x10"},"Health":{"type":"std::int32_t","offset":"0x20"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Location":{"type":"std::uint8_t","offset":"0x28"},"Subject":{"type":"FString","offset":"0x40"}},"functions":{}}

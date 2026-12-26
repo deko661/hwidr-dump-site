@@ -1,0 +1,1 @@
+{"name":"F_MVVMAvailableBinding","parent":"","size":"0x10","members":{"BindingName":{"type":"std::uint8_t","offset":"0x0"},"bIsReadable":{"type":"std::uint8_t","offset":"0xC"},"bIsWritable":{"type":"std::uint8_t","offset":"0xD"},"bHasNotify":{"type":"std::uint8_t","offset":"0xE"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

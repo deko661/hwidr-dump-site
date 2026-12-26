@@ -1,0 +1,1 @@
+{"name":"E_EAILockSource","values":{"Animation":"0","Logic":"1","Script":"2","Gameplay":"3","MAX":"4"},"content":"// Object index 11711\n    enum class E_EAILockSource : std::uint8_t\n    {\n        Animation = 0,\n        Logic = 1,\n        Script = 2,\n        Gameplay = 3,\n        MAX = 4,\n    };"}

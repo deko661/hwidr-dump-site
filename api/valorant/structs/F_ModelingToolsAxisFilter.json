@@ -1,0 +1,1 @@
+{"name":"F_ModelingToolsAxisFilter","parent":"","size":"0x3","members":{"bAxisX":{"type":"std::uint8_t","offset":"0x0"},"bAxisY":{"type":"std::uint8_t","offset":"0x1"},"bAxisZ":{"type":"std::uint8_t","offset":"0x2"}},"functions":{}}

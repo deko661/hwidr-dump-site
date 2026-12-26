@@ -1,0 +1,1 @@
+{"name":"E_EMovieScenePositionType","values":{"Frame":"0","Time":"1","MarkedFrame":"2","EMovieScenePositionType_MAX":"3"},"content":"// Object index 9546\n    enum class E_EMovieScenePositionType : std::uint8_t\n    {\n        Frame = 0,\n        Time = 1,\n        MarkedFrame = 2,\n        EMovieScenePositionType_MAX = 3,\n    };"}

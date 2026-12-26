@@ -1,0 +1,1 @@
+{"name":"F_PlayerRoundDamageDTOV2","parent":"","size":"0x20","members":{"Receiver":{"type":"FString","offset":"0x0"},"Damage":{"type":"std::int32_t","offset":"0x10"},"Headshots":{"type":"std::int32_t","offset":"0x14"},"Bodyshots":{"type":"std::int32_t","offset":"0x18"},"Legshots":{"type":"std::int32_t","offset":"0x1C"}},"functions":{}}

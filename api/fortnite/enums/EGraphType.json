@@ -1,0 +1,1 @@
+{"name":"EGraphType","values":{"GT_Function":"0","GT_Macro":"1","GT_StateMachine":"2"},"content":"// Enum /Script/Engine.EGraphType\nenum class EGraphType : uint8_t\n{\n\tGT_Function = 0,\n\tGT_Macro = 1,\n\tGT_StateMachine = 2,\n};"}

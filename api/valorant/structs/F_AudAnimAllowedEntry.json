@@ -1,0 +1,1 @@
+{"name":"F_AudAnimAllowedEntry","parent":"","size":"0x20","members":{"MatchString":{"type":"FString","offset":"0x0"},"Reason":{"type":"FString","offset":"0x10"}},"functions":{}}

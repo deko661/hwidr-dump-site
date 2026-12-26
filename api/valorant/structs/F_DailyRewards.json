@@ -1,0 +1,1 @@
+{"name":"F_DailyRewards","parent":"","size":"0x18","members":{"RemainingLifetimeSeconds":{"type":"std::int32_t","offset":"0x0"},"BonusMilestonesPending":{"type":"std::int32_t","offset":"0x4"},"Milestones":{"type":"TArray<void>","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"E_ENiagaraDebugHudVerbosity","values":{"None":"0","Basic":"1","Verbose":"2","ENiagaraDebugHudVerbosity_MAX":"3"},"content":"// Object index 14789\n    enum class E_ENiagaraDebugHudVerbosity : std::uint8_t\n    {\n        None = 0,\n        Basic = 1,\n        Verbose = 2,\n        ENiagaraDebugHudVerbosity_MAX = 3,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"U_AudioCapture","parent":"","size":"0xB8","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetAudioCaptureDeviceInfo":{"offset":"","flags":""},"IsCapturingAudio":{"offset":"","flags":""},"StartCapturingAudio":{"offset":"","flags":""},"StopCapturingAudio":{"offset":"","flags":""}}}

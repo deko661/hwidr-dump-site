@@ -1,0 +1,1 @@
+{"name":"U_NewsScheduleSlotEntry","parent":"","size":"0x70","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Story":{"type":"std::uint8_t","offset":"0x30"},"StartTimeUTC":{"type":"std::uint8_t","offset":"0x60"},"EndTimeUTC":{"type":"std::uint8_t","offset":"0x68"}},"functions":{}}

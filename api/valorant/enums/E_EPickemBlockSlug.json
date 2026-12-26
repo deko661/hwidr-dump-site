@@ -1,0 +1,1 @@
+{"name":"E_EPickemBlockSlug","values":{"Groups":"0","Playoffs":"1","Swiss":"2","Invalid":"3","EPickemBlockSlug_MAX":"4"},"content":"// Object index 16434\n    enum class E_EPickemBlockSlug : std::uint8_t\n    {\n        Groups = 0,\n        Playoffs = 1,\n        Swiss = 2,\n        Invalid = 3,\n        EPickemBlockSlug_MAX = 4,\n    };"}

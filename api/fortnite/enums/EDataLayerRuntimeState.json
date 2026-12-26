@@ -1,0 +1,1 @@
+{"name":"EDataLayerRuntimeState","values":{"Unloaded":"2","Activated":"3"},"content":"// Enum /Script/Engine.EDataLayerRuntimeState\nenum class EDataLayerRuntimeState : uint8_t\n{\n\tUnloaded = 0,\n\tActivated = 1,\n\tUnloaded = 2,\n\tActivated = 3,\n};"}

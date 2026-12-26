@@ -1,0 +1,1 @@
+{"name":"E_EGrammaticalGender","values":{"Neuter":"0","Masculine":"1","Feminine":"2","Mixed":"3","EGrammaticalGender_MAX":"4"},"content":"// Object index 11291\n    enum class E_EGrammaticalGender : std::uint8_t\n    {\n        Neuter = 0,\n        Masculine = 1,\n        Feminine = 2,\n        Mixed = 3,\n        EGrammaticalGender_MAX = 4,\n    };"}

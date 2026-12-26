@@ -1,0 +1,1 @@
+{"name":"E_EAkFitToGeometryMode","values":{"OrientedBox":"0","AlignedBox":"1","ConvexPolyhedron":"2","EAkFitToGeometryMode_MAX":"3"},"content":"// Object index 14430\n    enum class E_EAkFitToGeometryMode : std::uint8_t\n    {\n        OrientedBox = 0,\n        AlignedBox = 1,\n        ConvexPolyhedron = 2,\n        EAkFitToGeometryMode_MAX = 3,\n    };\n}\n\n#pragma pack(pop)"}

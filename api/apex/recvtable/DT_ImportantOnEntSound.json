@@ -1,0 +1,1 @@
+{"name":"DT_ImportantOnEntSound","fields":[{"name":"m_beginTime","offset":"0x948"},{"name":"m_hAttachedToEntity","offset":"0x944"},{"name":"m_hSuppressedClient","offset":"0x94c"},{"name":"m_milesSignal","offset":"0x950"},{"name":"m_networkTableSoundID","offset":"0x940"},{"name":"m_selector","offset":"0x958"}]}

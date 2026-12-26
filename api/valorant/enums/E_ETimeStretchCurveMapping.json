@@ -1,0 +1,1 @@
+{"name":"E_ETimeStretchCurveMapping","values":{"T_Original":"0","T_TargetMin":"1","T_TargetMax":"2","MAX":"3"},"content":"// Object index 11246\n    enum class E_ETimeStretchCurveMapping : std::uint8_t\n    {\n        T_Original = 0,\n        T_TargetMin = 1,\n        T_TargetMax = 2,\n        MAX = 3,\n    };"}

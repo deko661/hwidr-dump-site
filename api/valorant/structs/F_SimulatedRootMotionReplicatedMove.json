@@ -1,0 +1,1 @@
+{"name":"F_SimulatedRootMotionReplicatedMove","parent":"","size":"0xE0","members":{"Time":{"type":"float","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"RootMotion":{"type":"std::uint8_t","offset":"0x8"}},"functions":{}}

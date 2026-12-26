@@ -1,0 +1,1 @@
+{"name":"F_PreloadMetrics","parent":"","size":"0x28","members":{"UI":{"type":"std::uint8_t","offset":"0x0"},"BaseEquippables":{"type":"std::uint8_t","offset":"0x8"},"Personalization":{"type":"std::uint8_t","offset":"0x10"},"Characters":{"type":"std::uint8_t","offset":"0x18"},"Map":{"type":"std::uint8_t","offset":"0x20"}},"functions":{}}

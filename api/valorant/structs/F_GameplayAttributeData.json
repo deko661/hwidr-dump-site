@@ -1,0 +1,1 @@
+{"name":"F_GameplayAttributeData","parent":"","size":"0x10","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"BaseValue":{"type":"float","offset":"0x8"},"CurrentValue":{"type":"float","offset":"0xC"}},"functions":{}}

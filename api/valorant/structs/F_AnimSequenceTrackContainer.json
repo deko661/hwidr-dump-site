@@ -1,0 +1,1 @@
+{"name":"F_AnimSequenceTrackContainer","parent":"","size":"0x20","members":{"AnimationTracks":{"type":"TArray<void>","offset":"0x0"},"TrackNames":{"type":"TArray<FName>","offset":"0x10"}},"functions":{}}

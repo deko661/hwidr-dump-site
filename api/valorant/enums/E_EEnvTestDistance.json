@@ -1,0 +1,1 @@
+{"name":"E_EEnvTestDistance","values":{"Distance3D":"0","Distance2D":"1","DistanceZ":"2","DistanceAbsoluteZ":"3","EEnvTestDistance_MAX":"4"},"content":"// Object index 11747\n    enum class E_EEnvTestDistance : std::uint8_t\n    {\n        Distance3D = 0,\n        Distance2D = 1,\n        DistanceZ = 2,\n        DistanceAbsoluteZ = 3,\n        EEnvTestDistance_MAX = 4,\n    };"}

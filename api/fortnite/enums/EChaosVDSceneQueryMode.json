@@ -1,0 +1,1 @@
+{"name":"EChaosVDSceneQueryMode","values":{"Single":"0","Test":"1","EChaosVDSceneQueryMode_MAX":"2","Invalid":"4"},"content":"// Enum /Script/ChaosVDRuntime.EChaosVDSceneQueryMode\nenum class EChaosVDSceneQueryMode : uint8_t\n{\n\tSingle = 0,\n\tTest = 1,\n\tEChaosVDSceneQueryMode_MAX = 2,\n\tInvalid = 4,\n};"}

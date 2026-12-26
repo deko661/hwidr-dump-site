@@ -1,0 +1,1 @@
+{"name":"ERuntimeFontSource","values":{"Asset":"0","ERuntimeFontSource_MAX":"1","UseContent":"2"},"content":"// Enum /Script/Engine.ERuntimeFontSource\nenum class ERuntimeFontSource : uint8_t\n{\n\tAsset = 0,\n\tERuntimeFontSource_MAX = 1,\n\tUseContent = 2,\n};"}

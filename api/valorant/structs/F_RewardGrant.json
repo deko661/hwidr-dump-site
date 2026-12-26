@@ -1,0 +1,1 @@
+{"name":"F_RewardGrant","parent":"","size":"0x30","members":{"EntitlementRewards":{"type":"TArray<void>","offset":"0x0"},"WalletRewards":{"type":"TArray<void>","offset":"0x10"},"ItemRewards":{"type":"TArray<void>","offset":"0x20"}},"functions":{}}

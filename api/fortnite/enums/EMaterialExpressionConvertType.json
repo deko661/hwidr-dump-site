@@ -1,0 +1,1 @@
+{"name":"EMaterialExpressionConvertType","values":{"Scalar":"0","Vector3":"1","EMaterialExpressionConvertType_MAX":"2","ES2_REMOVED":"4"},"content":"// Enum /Script/Engine.EMaterialExpressionConvertType\nenum class EMaterialExpressionConvertType : uint8_t\n{\n\tScalar = 0,\n\tVector3 = 1,\n\tEMaterialExpressionConvertType_MAX = 2,\n\tES2_REMOVED = 4,\n};"}

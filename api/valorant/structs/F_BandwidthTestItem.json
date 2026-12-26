@@ -1,0 +1,1 @@
+{"name":"F_BandwidthTestItem","parent":"","size":"0x10","members":{"Kilobyte":{"type":"TArray<std::uint8_t>","offset":"0x0"}},"functions":{}}

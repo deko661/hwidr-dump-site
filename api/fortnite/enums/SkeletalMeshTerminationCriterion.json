@@ -1,0 +1,1 @@
+{"name":"SkeletalMeshTerminationCriterion","values":{"SMTC_NumOfTriangles":"0","SMTC_TriangleOrVert":"1","SMTC_AbsNumOfVerts":"2","SMTC_MAX":"3"},"content":"// Enum /Script/Engine.SkeletalMeshTerminationCriterion\nenum class SkeletalMeshTerminationCriterion : uint8_t\n{\n\tSMTC_NumOfTriangles = 0,\n\tSMTC_TriangleOrVert = 1,\n\tSMTC_AbsNumOfVerts = 2,\n\tSMTC_MAX = 3,\n};"}

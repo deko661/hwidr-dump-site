@@ -1,0 +1,1 @@
+{"name":"F_IntegralKey","parent":"","size":"0x8","members":{"Time":{"type":"float","offset":"0x0"},"Value":{"type":"std::int32_t","offset":"0x4"}},"functions":{}}

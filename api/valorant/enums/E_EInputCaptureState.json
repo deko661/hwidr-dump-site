@@ -1,0 +1,1 @@
+{"name":"E_EInputCaptureState","values":{"Begin":"1","Continue":"2","End":"3","Ignore":"4","EInputCaptureState_MAX":"5"},"content":"// Object index 14576\n    enum class E_EInputCaptureState : std::uint8_t\n    {\n        Begin = 1,\n        Continue = 2,\n        End = 3,\n        Ignore = 4,\n        EInputCaptureState_MAX = 5,\n    };"}

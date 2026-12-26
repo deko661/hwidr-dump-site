@@ -1,0 +1,1 @@
+{"name":"E_EBoneSpaces","values":{"WorldSpace":"0","ComponentSpace":"1","EBoneSpaces_MAX":"2"},"content":"// Object index 11142\n    enum class E_EBoneSpaces : std::uint8_t\n    {\n        WorldSpace = 0,\n        ComponentSpace = 1,\n        EBoneSpaces_MAX = 2,\n    };"}

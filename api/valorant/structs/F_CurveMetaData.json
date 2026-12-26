@@ -1,0 +1,1 @@
+{"name":"F_CurveMetaData","parent":"","size":"0x18","members":{"LinkedBones":{"type":"TArray<void>","offset":"0x0"},"MaxLOD":{"type":"std::uint8_t","offset":"0x10"},"Type":{"type":"std::uint8_t","offset":"0x11"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

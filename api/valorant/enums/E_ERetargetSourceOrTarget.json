@@ -1,0 +1,1 @@
+{"name":"E_ERetargetSourceOrTarget","values":{"Source":"0","Target":"1","ERetargetSourceOrTarget_MAX":"2"},"content":"// Object index 18713\n    enum class E_ERetargetSourceOrTarget : std::uint8_t\n    {\n        Source = 0,\n        Target = 1,\n        ERetargetSourceOrTarget_MAX = 2,\n    };"}

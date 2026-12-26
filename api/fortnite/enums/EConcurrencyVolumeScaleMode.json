@@ -1,0 +1,1 @@
+{"name":"EConcurrencyVolumeScaleMode","values":{"Default":"0","Priority":"1","CAS_LeftStick":"2","CAS_MAX":"3"},"content":"// Enum /Script/Engine.EConcurrencyVolumeScaleMode\nenum class EConcurrencyVolumeScaleMode : uint8_t\n{\n\tDefault = 0,\n\tPriority = 1,\n\tCAS_LeftStick = 2,\n\tCAS_MAX = 3,\n};"}

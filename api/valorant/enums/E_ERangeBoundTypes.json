@@ -1,0 +1,1 @@
+{"name":"E_ERangeBoundTypes","values":{"Exclusive":"0","Inclusive":"1","Open":"2","ERangeBoundTypes_MAX":"3"},"content":"// Object index 9203\n    enum class E_ERangeBoundTypes : std::uint8_t\n    {\n        Exclusive = 0,\n        Inclusive = 1,\n        Open = 2,\n        ERangeBoundTypes_MAX = 3,\n    };"}

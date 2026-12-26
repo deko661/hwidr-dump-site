@@ -1,0 +1,1 @@
+{"name":"F_HomeLeagueDTO","parent":"","size":"0x40","members":{"ID":{"type":"FString","offset":"0x0"},"Name":{"type":"FString","offset":"0x10"},"ImageURL":{"type":"FString","offset":"0x20"},"Region":{"type":"FString","offset":"0x30"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EChaosVDAABBTreeNodeFlags","values":{"None":"2","IsDirty":"1","Block":"3"},"content":"// Enum /Script/ChaosVDRuntime.EChaosVDAABBTreeNodeFlags\nenum class EChaosVDAABBTreeNodeFlags : uint8_t\n{\n\tNone = 0,\n\tIsDirty = 1,\n\tNone = 2,\n\tBlock = 3,\n};"}

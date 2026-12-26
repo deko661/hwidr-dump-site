@@ -1,0 +1,1 @@
+{"name":"E_EAttributeDrivenTimeDilationMode","values":{"AttributeValue":"0","InverseAttributeValue":"1","EAttributeDrivenTimeDilationMode_MAX":"2"},"content":"// Object index 17917\n    enum class E_EAttributeDrivenTimeDilationMode : std::uint8_t\n    {\n        AttributeValue = 0,\n        InverseAttributeValue = 1,\n        EAttributeDrivenTimeDilationMode_MAX = 2,\n    };"}

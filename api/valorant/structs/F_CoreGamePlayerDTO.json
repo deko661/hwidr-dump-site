@@ -1,0 +1,1 @@
+{"name":"F_CoreGamePlayerDTO","parent":"","size":"0x28","members":{"Subject":{"type":"FString","offset":"0x0"},"MatchId":{"type":"FString","offset":"0x10"},"Version":{"type":"std::int64_t","offset":"0x20"}},"functions":{}}

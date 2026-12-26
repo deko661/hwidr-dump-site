@@ -1,0 +1,1 @@
+{"name":"E_ECrosshairsGridMode","values":{"Create":"0","Modify":"1","None":"2","ECrosshairsGridMode_MAX":"3"},"content":"// Object index 15964\n    enum class E_ECrosshairsGridMode : std::uint8_t\n    {\n        Create = 0,\n        Modify = 1,\n        None = 2,\n        ECrosshairsGridMode_MAX = 3,\n    };"}

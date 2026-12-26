@@ -1,0 +1,1 @@
+{"name":"E_EOffsetOpenCurvesMethod","values":{"TreatAsClosed":"0","Offset":"1","EOffsetOpenCurvesMethod_MAX":"2"},"content":"// Object index 14593\n    enum class E_EOffsetOpenCurvesMethod : std::uint8_t\n    {\n        TreatAsClosed = 0,\n        Offset = 1,\n        EOffsetOpenCurvesMethod_MAX = 2,\n    };"}

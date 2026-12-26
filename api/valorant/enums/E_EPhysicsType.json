@@ -1,0 +1,1 @@
+{"name":"E_EPhysicsType","values":{"PhysType_Default":"0","PhysType_Kinematic":"1","PhysType_Simulated":"2","PhysType_MAX":"3"},"content":"// Object index 9426\n    enum class E_EPhysicsType : std::uint8_t\n    {\n        PhysType_Default = 0,\n        PhysType_Kinematic = 1,\n        PhysType_Simulated = 2,\n        PhysType_MAX = 3,\n    };"}

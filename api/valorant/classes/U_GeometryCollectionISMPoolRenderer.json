@@ -1,0 +1,1 @@
+{"name":"U_GeometryCollectionISMPoolRenderer","parent":"","size":"0xD0","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"ISMPoolActor":{"type":"void*","offset":"0x38"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

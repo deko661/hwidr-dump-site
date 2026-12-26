@@ -1,0 +1,1 @@
+{"name":"E_PriceSwitcherState","values":{"NewEnumerator0":"0","NewEnumerator2":"1"},"content":"// Enum /FortUILibrary/Systems/ItemShopTile/E_PriceSwitcherState.E_PriceSwitcherState\nenum class E_PriceSwitcherState : uint8_t\n{\n\tNewEnumerator0 = 0,\n\tNewEnumerator2 = 1,\n};"}

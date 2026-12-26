@@ -1,0 +1,1 @@
+{"name":"U_NiagaraDataInterfaceArray","parent":"","size":"0x50","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"GpuSyncMode":{"type":"std::uint8_t","offset":"0x48"},"MaxElements":{"type":"std::int32_t","offset":"0x4C"}},"functions":{}}

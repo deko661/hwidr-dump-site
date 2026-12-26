@@ -1,0 +1,1 @@
+{"name":"U_RiotEntitlementsApiBp","parent":"","size":"0x50","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetV1Token":{"offset":"","flags":""},"GetV2Token":{"offset":"","flags":""},"SubscribeToV1Token":{"offset":"","flags":""},"SubscribeToV2Token":{"offset":"","flags":""}}}

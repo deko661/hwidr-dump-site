@@ -1,0 +1,1 @@
+{"name":"E_EAudioVolumeLocationState","values":{"InsideTheVolume":"0","OutsideTheVolume":"1","EAudioVolumeLocationState_MAX":"2"},"content":"// Object index 11259\n    enum class E_EAudioVolumeLocationState : std::uint8_t\n    {\n        InsideTheVolume = 0,\n        OutsideTheVolume = 1,\n        EAudioVolumeLocationState_MAX = 2,\n    };"}

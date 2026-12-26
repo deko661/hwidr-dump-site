@@ -1,0 +1,1 @@
+{"name":"F_VirtualTextureBuildSettings","parent":"","size":"0x8","members":{"TileSize":{"type":"std::int32_t","offset":"0x0"},"TileBorderSize":{"type":"std::int32_t","offset":"0x4"}},"functions":{}}

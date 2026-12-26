@@ -1,0 +1,1 @@
+{"name":"E_EBotNoisePolicy","values":{"Unrestricted":"0","PreferSilent":"1","EnforceSilent":"2","EBotNoisePolicy_MAX":"3"},"content":"// Object index 15546\n    enum class E_EBotNoisePolicy : std::uint8_t\n    {\n        Unrestricted = 0,\n        PreferSilent = 1,\n        EnforceSilent = 2,\n        EBotNoisePolicy_MAX = 3,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"E_ELoudnessNRTCurveTypeEnum","values":{"A":"0","B":"1","C":"2","D":"3","None":"4","ELoudnessNRTCurveTypeEnum_MAX":"5"},"content":"// Object index 18840\n    enum class E_ELoudnessNRTCurveTypeEnum : std::uint8_t\n    {\n        A = 0,\n        B = 1,\n        C = 2,\n        D = 3,\n        None = 4,\n        ELoudnessNRTCurveTypeEnum_MAX = 5,\n    };"}

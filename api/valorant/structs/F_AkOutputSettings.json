@@ -1,0 +1,1 @@
+{"name":"F_AkOutputSettings","parent":"","size":"0x10","members":{"AudioDeviceShareSet":{"type":"void*","offset":"0x0"},"IdDevice":{"type":"std::int32_t","offset":"0x8"},"PanRule":{"type":"std::uint8_t","offset":"0xC"},"ChannelConfig":{"type":"std::uint8_t","offset":"0xD"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

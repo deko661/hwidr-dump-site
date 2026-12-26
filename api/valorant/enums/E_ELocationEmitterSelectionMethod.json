@@ -1,0 +1,1 @@
+{"name":"E_ELocationEmitterSelectionMethod","values":{"ELESM_Random":"0","ELESM_Sequential":"1","ELESM_MAX":"2"},"content":"// Object index 11086\n    enum class E_ELocationEmitterSelectionMethod : std::uint8_t\n    {\n        ELESM_Random = 0,\n        ELESM_Sequential = 1,\n        ELESM_MAX = 2,\n    };"}

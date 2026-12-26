@@ -1,0 +1,1 @@
+{"name":"F_NiagaraEmitterScriptProperties","parent":"","size":"0x28","members":{"Script":{"type":"void*","offset":"0x0"},"EventReceivers":{"type":"TArray<void>","offset":"0x8"},"EventGenerators":{"type":"TArray<void>","offset":"0x18"}},"functions":{}}

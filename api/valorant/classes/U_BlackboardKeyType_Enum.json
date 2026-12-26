@@ -1,0 +1,1 @@
+{"name":"U_BlackboardKeyType_Enum","parent":"","size":"0x58","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"EnumType":{"type":"void*","offset":"0x38"},"EnumName":{"type":"FString","offset":"0x40"},"bIsEnumNameValid":{"type":"std::uint8_t","offset":"0x50"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

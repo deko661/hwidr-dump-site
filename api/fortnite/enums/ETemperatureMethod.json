@@ -1,0 +1,1 @@
+{"name":"ETemperatureMethod","values":{"TEMP_WhiteBalance":"0","TEMP_MAX":"1","Masculine":"2"},"content":"// Enum /Script/Engine.ETemperatureMethod\nenum class ETemperatureMethod : uint8_t\n{\n\tTEMP_WhiteBalance = 0,\n\tTEMP_MAX = 1,\n\tMasculine = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EComponentCreationMethod","values":{"Native":"0","UserConstructionScript":"1","EComponentCreationMethod_MAX":"2","CTM_Disabled":"4"},"content":"// Enum /Script/Engine.EComponentCreationMethod\nenum class EComponentCreationMethod : uint8_t\n{\n\tNative = 0,\n\tUserConstructionScript = 1,\n\tEComponentCreationMethod_MAX = 2,\n\tCTM_Disabled = 4,\n};"}

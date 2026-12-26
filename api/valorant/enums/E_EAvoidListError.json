@@ -1,0 +1,1 @@
+{"name":"E_EAvoidListError","values":{"ErrAvoidListFull":"0","ErrOther":"1","EAvoidListError_MAX":"2"},"content":"// Object index 15467\n    enum class E_EAvoidListError : std::uint8_t\n    {\n        ErrAvoidListFull = 0,\n        ErrOther = 1,\n        EAvoidListError_MAX = 2,\n    };"}

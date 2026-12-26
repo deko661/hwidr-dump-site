@@ -1,0 +1,1 @@
+{"name":"E_EAresDeathCamFocusPoint","values":{"Body":"0","Killer":"1","EAresDeathCamFocusPoint_MAX":"2"},"content":"// Object index 18312\n    enum class E_EAresDeathCamFocusPoint : std::uint8_t\n    {\n        Body = 0,\n        Killer = 1,\n        EAresDeathCamFocusPoint_MAX = 2,\n    };"}

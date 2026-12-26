@@ -1,0 +1,1 @@
+{"name":"F_AltModeTeamSnapshotEvent","parent":"","size":"0x108","members":{"MatchInfo":{"type":"std::uint8_t","offset":"0x0"},"RoundInfo":{"type":"std::uint8_t","offset":"0x68"},"TeamState":{"type":"std::uint8_t","offset":"0x90"},"clientPlatformDetails":{"type":"std::uint8_t","offset":"0xD8"},"PlatformType":{"type":"FString","offset":"0xF8"}},"functions":{}}

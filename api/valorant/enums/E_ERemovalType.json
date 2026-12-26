@@ -1,0 +1,1 @@
+{"name":"E_ERemovalType","values":{"Destroy":"0","Detach":"1","ERemovalType_MAX":"2"},"content":"// Object index 17914\n    enum class E_ERemovalType : std::uint8_t\n    {\n        Destroy = 0,\n        Detach = 1,\n        ERemovalType_MAX = 2,\n    };"}

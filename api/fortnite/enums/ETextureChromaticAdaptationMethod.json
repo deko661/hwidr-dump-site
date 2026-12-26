@@ -1,0 +1,1 @@
+{"name":"ETextureChromaticAdaptationMethod","values":{"TCAM_None":"0","TCAM_CAT02":"1","Final":"2","Fast":"3"},"content":"// Enum /Script/Engine.ETextureChromaticAdaptationMethod\nenum class ETextureChromaticAdaptationMethod : uint8_t\n{\n\tTCAM_None = 0,\n\tTCAM_CAT02 = 1,\n\tFinal = 2,\n\tFast = 3,\n};"}

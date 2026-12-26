@@ -1,0 +1,1 @@
+{"name":"ENUM_WarningType","values":{"NewEnumerator3":"0","NewEnumerator1":"1","NewEnumerator4":"2","NewEnumerator6":"3","ENUM_MAX":"4"},"content":"// Enum /Game/Athena/HUD/Vehicles/Dashboard/ENUM_WarningType.ENUM_WarningType\nenum class ENUM_WarningType : uint8_t\n{\n\tNewEnumerator3 = 0,\n\tNewEnumerator1 = 1,\n\tNewEnumerator4 = 2,\n\tNewEnumerator6 = 3,\n\tENUM_MAX = 4,\n};"}

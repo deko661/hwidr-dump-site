@@ -1,0 +1,1 @@
+{"name":"E_ETransitionLogicType","values":{"TLT_StandardBlend":"0","TLT_Inertialization":"1","TLT_Custom":"2","TLT_MAX":"3"},"content":"// Object index 11233\n    enum class E_ETransitionLogicType : std::uint8_t\n    {\n        TLT_StandardBlend = 0,\n        TLT_Inertialization = 1,\n        TLT_Custom = 2,\n        TLT_MAX = 3,\n    };"}

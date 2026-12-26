@@ -1,0 +1,1 @@
+{"name":"U_VTSAuthorityGameTimelineManager","parent":"","size":"0x50","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"PlayerTimelineSynchronizers":{"type":"TArray<void*>","offset":"0x30"},"AuthorityFixedTimeStepTimeline":{"type":"void*","offset":"0x40"},"AuthorityFixedTimeStepTimelineAPI":{"type":"void*","offset":"0x48"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFontHinting","values":{"Default":"0","AutoLight":"1","None":"2","Bitmap":"4","Sdf":"5"},"content":"// Enum /Script/SlateCore.EFontHinting\nenum class EFontHinting : uint8_t\n{\n\tDefault = 0,\n\tAutoLight = 1,\n\tNone = 2,\n\tBitmap = 4,\n\tSdf = 5,\n};"}

@@ -1,0 +1,1 @@
+{"name":"E_EMeshMergeType","values":{"MeshMergeType_Default":"0","MeshMergeType_MergeActor":"1","MeshMergeType_MAX":"2"},"content":"// Object index 11318\n    enum class E_EMeshMergeType : std::uint8_t\n    {\n        MeshMergeType_Default = 0,\n        MeshMergeType_MergeActor = 1,\n        MeshMergeType_MAX = 2,\n    };"}

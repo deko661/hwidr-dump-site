@@ -1,0 +1,1 @@
+{"name":"EVersePackageType","values":{"VNI":"0","PublishedContent":"1","EVersePackageType_MAX":"2"},"content":"// Enum /Script/CoreUObject.EVersePackageType\nenum class EVersePackageType : uint8_t\n{\n\tVNI = 0,\n\tPublishedContent = 1,\n\tEVersePackageType_MAX = 2,\n};"}

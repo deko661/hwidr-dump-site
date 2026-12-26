@@ -1,0 +1,1 @@
+{"name":"ETimelineDirection","values":{"Forward":"0","ETimelineDirection_MAX":"1","TL_TimelineLength":"2"},"content":"// Enum /Script/Engine.ETimelineDirection\nenum class ETimelineDirection : uint8_t\n{\n\tForward = 0,\n\tETimelineDirection_MAX = 1,\n\tTL_TimelineLength = 2,\n};"}

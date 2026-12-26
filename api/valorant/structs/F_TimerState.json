@@ -1,0 +1,1 @@
+{"name":"F_TimerState","parent":"","size":"0x1","members":{"bPaused":{"type":"std::uint8_t","offset":"0x0"}},"functions":{}}

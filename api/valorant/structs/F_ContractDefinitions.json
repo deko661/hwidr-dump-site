@@ -1,0 +1,1 @@
+{"name":"F_ContractDefinitions","parent":"","size":"0x20","members":{"ContractDefinitions":{"type":"TArray<void>","offset":"0x0"},"NPEContractID":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"F_MetaSoundBuilderOptions","parent":"","size":"0x20","members":{"Name":{"type":"FName","offset":"0x0"},"bForceUniqueClassName":{"type":"std::uint8_t","offset":"0xC"},"bAddToRegistry":{"type":"std::uint8_t","offset":"0xD"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"ExistingMetaSound":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

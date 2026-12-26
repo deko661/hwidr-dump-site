@@ -1,0 +1,1 @@
+{"name":"F_TempDALD","parent":"","size":"0x20","members":{"Temp_DAUD":{"type":"void*","offset":"0x0"},"Temp_DABD":{"type":"FString","offset":"0x8"},"Temp_DALD":{"type":"std::int32_t","offset":"0x18"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

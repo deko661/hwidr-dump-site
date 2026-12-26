@@ -1,0 +1,1 @@
+{"name":"F_ObjectReplicationBridgeDeltaCompressionConfig","parent":"","size":"0x10","members":{"ClassName":{"type":"FName","offset":"0x0"},"bEnableDeltaCompression":{"type":"std::uint8_t","offset":"0xC"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

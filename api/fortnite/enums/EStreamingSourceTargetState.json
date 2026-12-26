@@ -1,0 +1,1 @@
+{"name":"EStreamingSourceTargetState","values":{"Loaded":"0","EStreamingSourceTargetState_MAX":"1","UseProjectSetting":"2"},"content":"// Enum /Script/Engine.EStreamingSourceTargetState\nenum class EStreamingSourceTargetState : uint8_t\n{\n\tLoaded = 0,\n\tEStreamingSourceTargetState_MAX = 1,\n\tUseProjectSetting = 2,\n};"}

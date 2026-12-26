@@ -1,0 +1,1 @@
+{"name":"ERuntimeVirtualTextureUseStreamingMipsInEditorMode","values":{"Never":"0","Always":"1","SCCM_Overwrite":"2","SCCM_Composite":"3"},"content":"// Enum /Script/Engine.ERuntimeVirtualTextureUseStreamingMipsInEditorMode\nenum class ERuntimeVirtualTextureUseStreamingMipsInEditorMode : uint8_t\n{\n\tNever = 0,\n\tAlways = 1,\n\tSCCM_Overwrite = 2,\n\tSCCM_Composite = 3,\n};"}

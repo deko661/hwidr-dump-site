@@ -1,0 +1,1 @@
+{"name":"EWidgetDesignFlags","values":{"None":"0","ShowOutline":"1","Previewing":"2","World":"8","CenterScreen":"9"},"content":"// Enum /Script/UMG.EWidgetDesignFlags\nenum class EWidgetDesignFlags : uint8_t\n{\n\tNone = 0,\n\tShowOutline = 1,\n\tPreviewing = 2,\n\tWorld = 8,\n\tCenterScreen = 9,\n};"}

@@ -1,0 +1,1 @@
+{"name":"U_PremierEventScheduleModel","parent":"","size":"0xE0","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"OnPremierEventScheduleModelChanged":{"type":"std::uint8_t","offset":"0x30"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"Update":{"offset":"","flags":""}}}

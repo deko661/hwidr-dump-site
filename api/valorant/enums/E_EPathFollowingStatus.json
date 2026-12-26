@@ -1,0 +1,1 @@
+{"name":"E_EPathFollowingStatus","values":{"Idle":"0","Waiting":"1","Paused":"2","Moving":"3","EPathFollowingStatus_MAX":"4"},"content":"// Object index 11750\n    enum class E_EPathFollowingStatus : std::uint8_t\n    {\n        Idle = 0,\n        Waiting = 1,\n        Paused = 2,\n        Moving = 3,\n        EPathFollowingStatus_MAX = 4,\n    };"}

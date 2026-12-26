@@ -1,0 +1,1 @@
+{"name":"E_ERGIFriendsDeclineRequestErrors","values":{"RequestNotFound":"0","InternalError":"1","ERGIFriendsDeclineRequestErrors_MAX":"2"},"content":"// Object index 14479\n    enum class E_ERGIFriendsDeclineRequestErrors : std::uint8_t\n    {\n        RequestNotFound = 0,\n        InternalError = 1,\n        ERGIFriendsDeclineRequestErrors_MAX = 2,\n    };"}

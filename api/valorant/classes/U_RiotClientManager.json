@@ -1,0 +1,1 @@
+{"name":"U_RiotClientManager","parent":"","size":"0x50","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"TestAccountsManager":{"type":"void*","offset":"0x30"},"ConnectedClients":{"type":"TArray<void*>","offset":"0x38"},"StartupMonitor":{"type":"void*","offset":"0x48"}},"functions":{}}

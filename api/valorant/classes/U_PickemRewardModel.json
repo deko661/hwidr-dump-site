@@ -1,0 +1,1 @@
+{"name":"U_PickemRewardModel","parent":"","size":"0x48","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"ItemId":{"type":"FString","offset":"0x30"},"DataAsset":{"type":"void*","offset":"0x40"}},"functions":{}}

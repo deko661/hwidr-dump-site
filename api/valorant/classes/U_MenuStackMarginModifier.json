@@ -1,0 +1,1 @@
+{"name":"U_MenuStackMarginModifier","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetMarginOverrides":{"offset":"","flags":""}}}

@@ -1,0 +1,1 @@
+{"name":"ECollisionTraceFlag","values":{"CTF_UseDefault":"0","CTF_UseSimpleAsComplex":"1","CTF_MAX":"2","Average":"4"},"content":"// Enum /Script/PhysicsCore.ECollisionTraceFlag\nenum class ECollisionTraceFlag : uint8_t\n{\n\tCTF_UseDefault = 0,\n\tCTF_UseSimpleAsComplex = 1,\n\tCTF_MAX = 2,\n\tAverage = 4,\n};"}

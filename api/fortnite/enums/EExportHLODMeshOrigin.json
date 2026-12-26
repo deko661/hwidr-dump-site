@@ -1,0 +1,1 @@
+{"name":"EExportHLODMeshOrigin","values":{"Actor":"0","EExportHLODMeshOrigin_MAX":"1","None":"2"},"content":"// Enum /Script/Engine.EExportHLODMeshOrigin\nenum class EExportHLODMeshOrigin : uint8_t\n{\n\tActor = 0,\n\tEExportHLODMeshOrigin_MAX = 1,\n\tNone = 2,\n};"}

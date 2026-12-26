@@ -1,0 +1,1 @@
+{"name":"E_EGroundSoundType","values":{"Step":"0","Land":"1","Jump":"2","EGroundSoundType_MAX":"3"},"content":"// Object index 18077\n    enum class E_EGroundSoundType : std::uint8_t\n    {\n        Step = 0,\n        Land = 1,\n        Jump = 2,\n        EGroundSoundType_MAX = 3,\n    };"}

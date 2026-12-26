@@ -1,0 +1,1 @@
+{"name":"F_BranchingPointMarker","parent":"","size":"0xC","members":{"NotifyIndex":{"type":"std::int32_t","offset":"0x0"},"TriggerTime":{"type":"float","offset":"0x4"},"NotifyEventType":{"type":"std::uint8_t","offset":"0x8"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

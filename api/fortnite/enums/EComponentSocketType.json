@@ -1,0 +1,1 @@
+{"name":"EComponentSocketType","values":{"Invalid":"0","Socket":"1","Controller":"2","EXRVisualType_MAX":"3"},"content":"// Enum /Script/Engine.EComponentSocketType\nenum class EComponentSocketType : uint8_t\n{\n\tInvalid = 0,\n\tSocket = 1,\n\tController = 2,\n\tEXRVisualType_MAX = 3,\n};"}

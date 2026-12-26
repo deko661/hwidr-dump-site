@@ -1,0 +1,1 @@
+{"name":"ERootMotionAccumulateMode","values":{"Override":"0","ERootMotionAccumulateMode_MAX":"1","MaintainLastRootMotionVelocity":"2"},"content":"// Enum /Script/Engine.ERootMotionAccumulateMode\nenum class ERootMotionAccumulateMode : uint8_t\n{\n\tOverride = 0,\n\tERootMotionAccumulateMode_MAX = 1,\n\tMaintainLastRootMotionVelocity = 2,\n};"}

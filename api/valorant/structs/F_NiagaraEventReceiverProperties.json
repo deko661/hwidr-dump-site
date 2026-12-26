@@ -1,0 +1,1 @@
+{"name":"F_NiagaraEventReceiverProperties","parent":"","size":"0x24","members":{"Name":{"type":"FName","offset":"0x0"},"SourceEventGenerator":{"type":"FName","offset":"0xC"},"SourceEmitter":{"type":"FName","offset":"0x18"}},"functions":{}}

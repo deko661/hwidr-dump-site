@@ -1,0 +1,1 @@
+{"name":"E_ERiotSocialPresenceDetailsTypeV1Bp","values":{"Minimal":"0","Brief":"1","Full":"2","ERiotSocialPresenceDetailsTypeV1Bp_MAX":"3"},"content":"// Object index 13016\n    enum class E_ERiotSocialPresenceDetailsTypeV1Bp : std::uint8_t\n    {\n        Minimal = 0,\n        Brief = 1,\n        Full = 2,\n        ERiotSocialPresenceDetailsTypeV1Bp_MAX = 3,\n    };"}

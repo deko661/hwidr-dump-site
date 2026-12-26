@@ -1,0 +1,1 @@
+{"name":"E_ESphericalTrackerRadiusSource","values":{"UserDefined":"0","EffectData":"1","ESphericalTrackerRadiusSource_MAX":"2"},"content":"// Object index 17848\n    enum class E_ESphericalTrackerRadiusSource : std::uint8_t\n    {\n        UserDefined = 0,\n        EffectData = 1,\n        ESphericalTrackerRadiusSource_MAX = 2,\n    };"}

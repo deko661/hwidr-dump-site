@@ -1,0 +1,1 @@
+{"name":"E_EGameplayEffectAttributeCaptureSource","values":{"Source":"0","Target":"1","EGameplayEffectAttributeCaptureSource_MAX":"2"},"content":"// Object index 11455\n    enum class E_EGameplayEffectAttributeCaptureSource : std::uint8_t\n    {\n        Source = 0,\n        Target = 1,\n        EGameplayEffectAttributeCaptureSource_MAX = 2,\n    };"}

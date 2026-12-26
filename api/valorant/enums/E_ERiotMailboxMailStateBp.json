@@ -1,0 +1,1 @@
+{"name":"E_ERiotMailboxMailStateBp","values":{"New":"0","Read":"1","Acknowledged":"2","ERiotMailboxMailStateBp_MAX":"3"},"content":"// Object index 12181\n    enum class E_ERiotMailboxMailStateBp : std::uint8_t\n    {\n        New = 0,\n        Read = 1,\n        Acknowledged = 2,\n        ERiotMailboxMailStateBp_MAX = 3,\n    };"}

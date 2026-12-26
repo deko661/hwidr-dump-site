@@ -1,0 +1,1 @@
+{"name":"F_ChordToActionBindSetEntry","parent":"","size":"0x50","members":{"ChordToActionsMap":{"type":"std::uint8_t","offset":"0x0"}},"functions":{}}

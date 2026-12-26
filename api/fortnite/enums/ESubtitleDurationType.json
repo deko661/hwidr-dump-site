@@ -1,0 +1,1 @@
+{"name":"ESubtitleDurationType","values":{"UseSoundDuration":"0","ESubtitleDurationType_MAX":"1","InternallyTimed":"2"},"content":"// Enum /Script/Engine.ESubtitleDurationType\nenum class ESubtitleDurationType : uint8_t\n{\n\tUseSoundDuration = 0,\n\tESubtitleDurationType_MAX = 1,\n\tInternallyTimed = 2,\n};"}

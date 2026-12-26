@@ -1,0 +1,1 @@
+{"name":"E_EPushModelGlobalBehavior","values":{"Disabled":"0","OptIn":"1","EnabledByDefault":"2","EPushModelGlobalBehavior_MAX":"3"},"content":"// Object index 9438\n    enum class E_EPushModelGlobalBehavior : std::uint8_t\n    {\n        Disabled = 0,\n        OptIn = 1,\n        EnabledByDefault = 2,\n        EPushModelGlobalBehavior_MAX = 3,\n    };"}

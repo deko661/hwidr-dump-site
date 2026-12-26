@@ -1,0 +1,1 @@
+{"name":"E_MediaTextureOrientation","values":{"MTORI_Original":"0","MTORI_CW90":"1","MTORI_CW180":"2","MTORI_CW270":"3","MTORI_MAX":"4"},"content":"// Object index 10885\n    enum class E_MediaTextureOrientation : std::uint8_t\n    {\n        MTORI_Original = 0,\n        MTORI_CW90 = 1,\n        MTORI_CW180 = 2,\n        MTORI_CW270 = 3,\n        MTORI_MAX = 4,\n    };"}

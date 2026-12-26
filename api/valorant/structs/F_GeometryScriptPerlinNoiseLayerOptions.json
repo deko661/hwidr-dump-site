@@ -1,0 +1,1 @@
+{"name":"F_GeometryScriptPerlinNoiseLayerOptions","parent":"","size":"0x28","members":{"Magnitude":{"type":"float","offset":"0x0"},"Frequency":{"type":"float","offset":"0x4"},"FrequencyShift":{"type":"std::uint8_t","offset":"0x8"},"RandomSeed":{"type":"std::int32_t","offset":"0x20"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

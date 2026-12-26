@@ -1,0 +1,1 @@
+{"name":"U_CompositeCurveTable","parent":"","size":"0xD0","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"ParentTables":{"type":"TArray<void*>","offset":"0xA8"},"OldParentTables":{"type":"TArray<void*>","offset":"0xB8"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

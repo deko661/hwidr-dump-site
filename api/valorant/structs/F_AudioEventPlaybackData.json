@@ -1,0 +1,1 @@
+{"name":"F_AudioEventPlaybackData","parent":"","size":"0x18","members":{"AudioEvent":{"type":"void*","offset":"0x0"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"U_NiagaraDataInterfaceSimpleCounter","parent":"","size":"0x48","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"GpuSyncMode":{"type":"std::uint8_t","offset":"0x40"},"InitialValue":{"type":"std::int32_t","offset":"0x44"}},"functions":{}}

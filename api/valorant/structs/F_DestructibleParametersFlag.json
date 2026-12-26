@@ -1,0 +1,1 @@
+{"name":"F_DestructibleParametersFlag","parent":"","size":"0x4","members":{"bAccumulateDamage":{"type":"std::uint8_t","offset":"0x0"},"bFormExtendedStructures":{"type":"std::uint8_t","offset":"0x1"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

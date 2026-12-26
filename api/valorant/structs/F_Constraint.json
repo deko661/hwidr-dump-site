@@ -1,0 +1,1 @@
+{"name":"F_Constraint","parent":"","size":"0x20","members":{"TargetBone":{"type":"std::uint8_t","offset":"0x0"},"OffsetOption":{"type":"std::uint8_t","offset":"0x14"},"TransformType":{"type":"std::uint8_t","offset":"0x15"},"PerAxis":{"type":"std::uint8_t","offset":"0x16"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

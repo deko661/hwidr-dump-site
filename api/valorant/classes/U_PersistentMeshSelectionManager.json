@@ -1,0 +1,1 @@
+{"name":"U_PersistentMeshSelectionManager","parent":"","size":"0x48","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"ParentContext":{"type":"void*","offset":"0x30"},"ActiveSelection":{"type":"void*","offset":"0x38"},"SelectionDisplay":{"type":"void*","offset":"0x40"}},"functions":{}}

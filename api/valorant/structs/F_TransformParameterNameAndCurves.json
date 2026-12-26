@@ -1,0 +1,1 @@
+{"name":"F_TransformParameterNameAndCurves","parent":"","size":"0x9A0","members":{"ParameterName":{"type":"FName","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Translation":{"type":"std::uint8_t","offset":"0x10"},"Rotation":{"type":"std::uint8_t","offset":"0x340"},"Scale":{"type":"std::uint8_t","offset":"0x670"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"E_ECSGOperation","values":{"DifferenceAB":"0","DifferenceBA":"1","Intersect":"2","Union":"3","ECSGOperation_MAX":"4"},"content":"// Object index 14602\n    enum class E_ECSGOperation : std::uint8_t\n    {\n        DifferenceAB = 0,\n        DifferenceBA = 1,\n        Intersect = 2,\n        Union = 3,\n        ECSGOperation_MAX = 4,\n    };"}

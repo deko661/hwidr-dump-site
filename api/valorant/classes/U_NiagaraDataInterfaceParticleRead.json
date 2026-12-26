@@ -1,0 +1,1 @@
+{"name":"U_NiagaraDataInterfaceParticleRead","parent":"","size":"0x50","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"EmitterName":{"type":"FString","offset":"0x40"}},"functions":{}}

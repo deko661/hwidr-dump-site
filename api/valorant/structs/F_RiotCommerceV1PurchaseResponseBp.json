@@ -1,0 +1,1 @@
+{"name":"F_RiotCommerceV1PurchaseResponseBp","parent":"","size":"0x1","members":{"Status":{"type":"std::uint8_t","offset":"0x0"}},"functions":{}}

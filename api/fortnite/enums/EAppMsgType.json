@@ -1,0 +1,1 @@
+{"name":"EAppMsgType","values":{"Ok":"0","OkCancel":"1","CancelRetryContinue":"2","YesNoYesAllNoAllCancel":"3","EAppMsgType_MAX":"4"},"content":"// Enum /Script/CoreUObject.EAppMsgType\nenum class EAppMsgType : uint8_t\n{\n\tOk = 0,\n\tOkCancel = 1,\n\tCancelRetryContinue = 2,\n\tYesNoYesAllNoAllCancel = 3,\n\tEAppMsgType_MAX = 4,\n};"}

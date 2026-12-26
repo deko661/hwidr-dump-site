@@ -1,0 +1,1 @@
+{"name":"E_EPartyMessageType","values":{"INVALID":"0","Invite":"1","Request":"2","PlatformRequest":"3","EPartyMessageType_MAX":"4"},"content":"// Object index 17236\n    enum class E_EPartyMessageType : std::uint8_t\n    {\n        INVALID = 0,\n        Invite = 1,\n        Request = 2,\n        PlatformRequest = 3,\n        EPartyMessageType_MAX = 4,\n    };"}

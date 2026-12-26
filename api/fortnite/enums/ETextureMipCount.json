@@ -1,0 +1,1 @@
+{"name":"ETextureMipCount","values":{"TMC_ResidentMips":"0","TMC_AllMipsBiased":"1","Default":"2","OnlyFirstMip":"3"},"content":"// Enum /Script/Engine.ETextureMipCount\nenum class ETextureMipCount : uint8_t\n{\n\tTMC_ResidentMips = 0,\n\tTMC_AllMipsBiased = 1,\n\tDefault = 2,\n\tOnlyFirstMip = 3,\n};"}

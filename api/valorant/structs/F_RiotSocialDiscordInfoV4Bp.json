@@ -1,0 +1,1 @@
+{"name":"F_RiotSocialDiscordInfoV4Bp","parent":"","size":"0x18","members":{"DisplayName":{"type":"FString","offset":"0x0"},"bIsPlayingSameTitle":{"type":"std::uint8_t","offset":"0x10"},"OnlineStatus":{"type":"std::uint8_t","offset":"0x11"},"Relationship":{"type":"std::uint8_t","offset":"0x12"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

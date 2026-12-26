@@ -1,0 +1,1 @@
+{"name":"F_AbilityTuningRuntimeEntry","parent":"","size":"0x28","members":{"AbilityTuningTag":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"AbilityTuningValue":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

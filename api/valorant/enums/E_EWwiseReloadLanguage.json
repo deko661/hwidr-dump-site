@@ -1,0 +1,1 @@
+{"name":"E_EWwiseReloadLanguage","values":{"Manual":"0","Immediate":"1","Safe":"2","EWwiseReloadLanguage_MAX":"3"},"content":"// Object index 14380\n    enum class E_EWwiseReloadLanguage : std::uint8_t\n    {\n        Manual = 0,\n        Immediate = 1,\n        Safe = 2,\n        EWwiseReloadLanguage_MAX = 3,\n    };\n}\n\n#pragma pack(pop)"}

@@ -1,0 +1,1 @@
+{"name":"F_LeaderboardEntryRankResponseDTO","parent":"","size":"0x18","members":{"EntityID":{"type":"FString","offset":"0x0"},"Ranking":{"type":"std::int64_t","offset":"0x10"}},"functions":{}}

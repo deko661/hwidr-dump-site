@@ -1,0 +1,1 @@
+{"name":"U_MatchViewDataContext","parent":"","size":"0x40","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Subject":{"type":"FString","offset":"0x30"}},"functions":{}}

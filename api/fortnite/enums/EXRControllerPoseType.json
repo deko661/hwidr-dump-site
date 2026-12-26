@@ -1,0 +1,1 @@
+{"name":"EXRControllerPoseType","values":{"Aim":"0","Palm":"1","UnrealWorldSpace":"2","EXRSpaceType_MAX":"3"},"content":"// Enum /Script/HeadMountedDisplay.EXRControllerPoseType\nenum class EXRControllerPoseType : uint8_t\n{\n\tAim = 0,\n\tPalm = 1,\n\tUnrealWorldSpace = 2,\n\tEXRSpaceType_MAX = 3,\n};"}

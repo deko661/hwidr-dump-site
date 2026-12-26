@@ -1,0 +1,1 @@
+{"name":"F_DynamicMeshChangeInfo","parent":"","size":"0x20","members":{"Type":{"type":"std::uint8_t","offset":"0x0"},"Flags":{"type":"std::uint8_t","offset":"0x1"},"bIsRevertChange":{"type":"std::uint8_t","offset":"0x2"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

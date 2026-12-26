@@ -1,0 +1,1 @@
+{"name":"ESlateMaterialShaderMode","values":{"Static":"0","Dynamic":"1","SPATIALIZATION_Default":"2","SPATIALIZATION_MAX":"3"},"content":"// Enum /Script/Engine.ESlateMaterialShaderMode\nenum class ESlateMaterialShaderMode : uint8_t\n{\n\tStatic = 0,\n\tDynamic = 1,\n\tSPATIALIZATION_Default = 2,\n\tSPATIALIZATION_MAX = 3,\n};"}

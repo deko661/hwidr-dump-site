@@ -1,0 +1,1 @@
+{"name":"U_RiotRsoAuthenticatorV1AuthenticateMultifactorInputViewModel","parent":"","size":"0x78","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Multifactor":{"type":"void*","offset":"0x70"}},"functions":{"GetMultifactor":{"offset":"","flags":""},"SetMultifactor":{"offset":"","flags":""},"UpdateViewModel":{"offset":"","flags":""}}}

@@ -1,0 +1,1 @@
+{"name":"F_PartyMemberData","parent":"","size":"0x48","members":{"ID":{"type":"FString","offset":"0x0"},"FullName":{"type":"FString","offset":"0x10"},"GameName":{"type":"FString","offset":"0x20"},"TagLine":{"type":"FString","offset":"0x30"},"PresenceState":{"type":"std::uint8_t","offset":"0x40"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

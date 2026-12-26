@@ -1,0 +1,1 @@
+{"name":"E_ETracerOption","values":{"EnableTracers":"0","DisableTracers":"1","ETracerOption_MAX":"2"},"content":"// Object index 18223\n    enum class E_ETracerOption : std::uint8_t\n    {\n        EnableTracers = 0,\n        DisableTracers = 1,\n        ETracerOption_MAX = 2,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"F_EsportsMediaLocaleDTOV2","parent":"","size":"0x30","members":{"Locale":{"type":"FString","offset":"0x0"},"EnglishName":{"type":"FString","offset":"0x10"},"TranslatedName":{"type":"FString","offset":"0x20"}},"functions":{}}

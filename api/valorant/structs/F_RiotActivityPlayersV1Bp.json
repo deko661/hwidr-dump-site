@@ -1,0 +1,1 @@
+{"name":"F_RiotActivityPlayersV1Bp","parent":"","size":"0x8","members":{"Current":{"type":"std::int32_t","offset":"0x0"},"Max":{"type":"std::int32_t","offset":"0x4"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EReplicationSystem","values":{"Default":"0","Iris":"1","Ascending":"2","EAssetRegistrySortOrder_MAX":"3"},"content":"// Enum /Script/NetCore.EReplicationSystem\nenum class EReplicationSystem : uint8_t\n{\n\tDefault = 0,\n\tIris = 1,\n\tAscending = 2,\n\tEAssetRegistrySortOrder_MAX = 3,\n};"}

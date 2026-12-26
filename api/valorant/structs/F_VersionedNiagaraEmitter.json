@@ -1,0 +1,1 @@
+{"name":"F_VersionedNiagaraEmitter","parent":"","size":"0x18","members":{"Emitter":{"type":"void*","offset":"0x0"},"Version":{"type":"std::uint8_t","offset":"0x8"}},"functions":{}}

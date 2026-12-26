@@ -1,0 +1,1 @@
+{"name":"EMultipleKeyBindingIndex","values":{"Primary":"0","NumChords":"1","Menu":"2","EPopupLayoutMode_MAX":"3"},"content":"// Enum /Script/Slate.EMultipleKeyBindingIndex\nenum class EMultipleKeyBindingIndex : uint8_t\n{\n\tPrimary = 0,\n\tNumChords = 1,\n\tMenu = 2,\n\tEPopupLayoutMode_MAX = 3,\n};"}

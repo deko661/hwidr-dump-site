@@ -1,0 +1,1 @@
+{"name":"F_BloomlineHypeHandleLoadOptions","parent":"","size":"0xA","members":{"bLoadInventoryModel":{"type":"std::uint8_t","offset":"0x0"},"bLoadBonsai":{"type":"std::uint8_t","offset":"0x1"},"bLoadHypeImage":{"type":"std::uint8_t","offset":"0x2"},"BonsaiLoadOptions":{"type":"std::uint8_t","offset":"0x3"}},"functions":{}}

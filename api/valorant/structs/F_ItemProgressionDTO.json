@@ -1,0 +1,1 @@
+{"name":"F_ItemProgressionDTO","parent":"","size":"0x18","members":{"ItemProgressionDefinitionID":{"type":"std::uint8_t","offset":"0x0"},"CurrentTier":{"type":"std::uint32_t","offset":"0x10"},"NewTier":{"type":"std::uint32_t","offset":"0x14"}},"functions":{}}

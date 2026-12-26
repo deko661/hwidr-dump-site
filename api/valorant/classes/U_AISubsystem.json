@@ -1,0 +1,1 @@
+{"name":"U_AISubsystem","parent":"","size":"0x50","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"AISystem":{"type":"void*","offset":"0x48"}},"functions":{}}

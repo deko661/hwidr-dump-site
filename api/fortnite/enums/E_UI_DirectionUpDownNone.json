@@ -1,0 +1,1 @@
+{"name":"E_UI_DirectionUpDownNone","values":{"NewEnumerator0":"0","NewEnumerator1":"1","E_UI_MAX":"2"},"content":"// Enum /DiscoveryBrowser/E_UI_DirectionUpDownNone.E_UI_DirectionUpDownNone\nenum class E_UI_DirectionUpDownNone : uint8_t\n{\n\tNewEnumerator0 = 0,\n\tNewEnumerator1 = 1,\n\tE_UI_MAX = 2,\n};"}

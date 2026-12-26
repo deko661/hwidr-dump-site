@@ -1,0 +1,1 @@
+{"name":"F_ProcMeshTangent","parent":"","size":"0x20","members":{"TangentX":{"type":"std::uint8_t","offset":"0x0"},"bFlipTangentY":{"type":"std::uint8_t","offset":"0x18"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

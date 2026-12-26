@@ -1,0 +1,1 @@
+{"name":"E_EMobilePlanarReflectionMode","values":{"Usual":"0","MobilePPRExclusive":"1","MobilePPR":"2","EMobilePlanarReflectionMode_MAX":"3"},"content":"// Object index 11131\n    enum class E_EMobilePlanarReflectionMode : std::uint8_t\n    {\n        Usual = 0,\n        MobilePPRExclusive = 1,\n        MobilePPR = 2,\n        EMobilePlanarReflectionMode_MAX = 3,\n    };"}

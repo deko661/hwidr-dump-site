@@ -1,0 +1,1 @@
+{"name":"E_ETypedElementChildInclusionMethod","values":{"None":"0","Immediate":"1","Recursive":"2","ETypedElementChildInclusionMethod_MAX":"3"},"content":"// Object index 9449\n    enum class E_ETypedElementChildInclusionMethod : std::uint8_t\n    {\n        None = 0,\n        Immediate = 1,\n        Recursive = 2,\n        ETypedElementChildInclusionMethod_MAX = 3,\n    };"}

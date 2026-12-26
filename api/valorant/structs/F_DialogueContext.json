@@ -1,0 +1,1 @@
+{"name":"F_DialogueContext","parent":"","size":"0x18","members":{"Speaker":{"type":"void*","offset":"0x0"},"Targets":{"type":"TArray<void*>","offset":"0x8"}},"functions":{}}

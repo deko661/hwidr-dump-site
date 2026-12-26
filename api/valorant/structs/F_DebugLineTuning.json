@@ -1,0 +1,1 @@
+{"name":"F_DebugLineTuning","parent":"","size":"0xC","members":{"LineStartRadius":{"type":"float","offset":"0x0"},"LineEndRadius":{"type":"float","offset":"0x4"},"LineThickness":{"type":"float","offset":"0x8"}},"functions":{}}

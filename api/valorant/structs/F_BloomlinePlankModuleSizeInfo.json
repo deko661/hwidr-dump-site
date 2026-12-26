@@ -1,0 +1,1 @@
+{"name":"F_BloomlinePlankModuleSizeInfo","parent":"","size":"0x10","members":{"AssetClass":{"type":"void*","offset":"0x0"},"Width":{"type":"float","offset":"0x8"},"Height":{"type":"float","offset":"0xC"}},"functions":{}}

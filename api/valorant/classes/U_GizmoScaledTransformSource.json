@@ -1,0 +1,1 @@
+{"name":"U_GizmoScaledTransformSource","parent":"","size":"0xE0","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"ChildTransformSource":{"type":"std::uint8_t","offset":"0x50"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

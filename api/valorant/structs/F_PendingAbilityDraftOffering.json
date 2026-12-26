@@ -1,0 +1,1 @@
+{"name":"F_PendingAbilityDraftOffering","parent":"","size":"0x138","members":{"OfferingEvent":{"type":"std::uint8_t","offset":"0x0"},"VariantType":{"type":"FString","offset":"0x128"}},"functions":{}}

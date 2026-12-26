@@ -1,0 +1,1 @@
+{"name":"EAudioRecordingExportType","values":{"SoundWave":"0","EAudioRecordingExportType_MAX":"1","SectionRelative":"2"},"content":"// Enum /Script/Engine.EAudioRecordingExportType\nenum class EAudioRecordingExportType : uint8_t\n{\n\tSoundWave = 0,\n\tEAudioRecordingExportType_MAX = 1,\n\tSectionRelative = 2,\n};"}

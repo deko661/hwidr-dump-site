@@ -1,0 +1,1 @@
+{"name":"E_ECheatEntryType","values":{"Simple":"0","Toggle":"1","Complex":"2","ECheatEntryType_MAX":"3"},"content":"// Object index 17968\n    enum class E_ECheatEntryType : std::uint8_t\n    {\n        Simple = 0,\n        Toggle = 1,\n        Complex = 2,\n        ECheatEntryType_MAX = 3,\n    };"}

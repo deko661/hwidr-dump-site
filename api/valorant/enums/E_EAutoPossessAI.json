@@ -1,0 +1,1 @@
+{"name":"E_EAutoPossessAI","values":{"Disabled":"0","PlacedInWorld":"1","Spawned":"2","PlacedInWorldOrSpawned":"3","EAutoPossessAI_MAX":"4"},"content":"// Object index 11006\n    enum class E_EAutoPossessAI : std::uint8_t\n    {\n        Disabled = 0,\n        PlacedInWorld = 1,\n        Spawned = 2,\n        PlacedInWorldOrSpawned = 3,\n        EAutoPossessAI_MAX = 4,\n    };"}

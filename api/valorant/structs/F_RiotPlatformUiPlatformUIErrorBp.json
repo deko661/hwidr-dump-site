@@ -1,0 +1,1 @@
+{"name":"F_RiotPlatformUiPlatformUIErrorBp","parent":"","size":"0x2","members":{"Code":{"type":"std::uint8_t","offset":"0x0"},"bRecoverable":{"type":"std::uint8_t","offset":"0x1"}},"functions":{}}

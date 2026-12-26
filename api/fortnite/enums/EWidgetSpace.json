@@ -1,0 +1,1 @@
+{"name":"EWidgetSpace","values":{"World":"0","EWidgetSpace_MAX":"1","Never":"2"},"content":"// Enum /Script/UMG.EWidgetSpace\nenum class EWidgetSpace : uint8_t\n{\n\tWorld = 0,\n\tEWidgetSpace_MAX = 1,\n\tNever = 2,\n};"}

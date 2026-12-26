@@ -1,0 +1,1 @@
+{"name":"ETimelineLengthMode","values":{"TL_TimelineLength":"0","TL_MAX":"1","Default":"2"},"content":"// Enum /Script/Engine.ETimelineLengthMode\nenum class ETimelineLengthMode : uint8_t\n{\n\tTL_TimelineLength = 0,\n\tTL_MAX = 1,\n\tDefault = 2,\n};"}

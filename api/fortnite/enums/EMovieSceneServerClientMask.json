@@ -1,0 +1,1 @@
+{"name":"EMovieSceneServerClientMask","values":{"None":"4","Client":"1","EMovieSceneServerClientMask_MAX":"2"},"content":"// Enum /Script/MovieScene.EMovieSceneServerClientMask\nenum class EMovieSceneServerClientMask : uint8_t\n{\n\tNone = 0,\n\tClient = 1,\n\tEMovieSceneServerClientMask_MAX = 2,\n\tNone = 4,\n};"}

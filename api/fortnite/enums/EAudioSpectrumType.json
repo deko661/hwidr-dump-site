@@ -1,0 +1,1 @@
+{"name":"EAudioSpectrumType","values":{"MagnitudeSpectrum":"0","Decibel":"1","InsideTheVolume":"2","EAudioVolumeLocationState_MAX":"3"},"content":"// Enum /Script/Engine.EAudioSpectrumType\nenum class EAudioSpectrumType : uint8_t\n{\n\tMagnitudeSpectrum = 0,\n\tDecibel = 1,\n\tInsideTheVolume = 2,\n\tEAudioVolumeLocationState_MAX = 3,\n};"}

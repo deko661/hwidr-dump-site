@@ -1,0 +1,1 @@
+{"name":"EMovieSceneConditionScope","values":{"Global":"0","OwnerObject":"1","FrameLocked":"2","EMovieSceneEvaluationType_MAX":"3"},"content":"// Enum /Script/MovieScene.EMovieSceneConditionScope\nenum class EMovieSceneConditionScope : uint8_t\n{\n\tGlobal = 0,\n\tOwnerObject = 1,\n\tFrameLocked = 2,\n\tEMovieSceneEvaluationType_MAX = 3,\n};"}

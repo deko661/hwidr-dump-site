@@ -1,0 +1,1 @@
+{"name":"ERenderFocusRule","values":{"Always":"0","NavigationOnly":"1","ERenderFocusRule_MAX":"2"},"content":"// Enum /Script/Engine.ERenderFocusRule\nenum class ERenderFocusRule : uint8_t\n{\n\tAlways = 0,\n\tNavigationOnly = 1,\n\tERenderFocusRule_MAX = 2,\n};"}

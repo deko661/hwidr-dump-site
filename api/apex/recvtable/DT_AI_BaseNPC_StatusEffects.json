@@ -1,0 +1,1 @@
+{"name":"DT_AI_BaseNPC_StatusEffects","fields":[{"name":"m_statusEffectsEndlessNPCNV","offset":"0x1d00"},{"name":"m_statusEffectsTimedNPCNV","offset":"0x1cb8"}]}

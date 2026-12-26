@@ -1,0 +1,1 @@
+{"name":"E_EReplayFileAvailability","values":{"Uninitialized":"0","NotAvailable":"1","Available":"2","EReplayFileAvailability_MAX":"3"},"content":"// Object index 18248\n    enum class E_EReplayFileAvailability : std::uint8_t\n    {\n        Uninitialized = 0,\n        NotAvailable = 1,\n        Available = 2,\n        EReplayFileAvailability_MAX = 3,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"F_RiotRsoAuthenticatorV1SignupLinkDetailsBp","parent":"","size":"0xB8","members":{"AuthMethod":{"type":"FString","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Options":{"type":"TArray<FString>","offset":"0x80"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"Suggested":{"type":"TArray<FString>","offset":"0xA8"}},"functions":{}}

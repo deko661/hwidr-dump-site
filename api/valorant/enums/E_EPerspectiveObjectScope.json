@@ -1,0 +1,1 @@
+{"name":"E_EPerspectiveObjectScope","values":{"Object":"0","Instigator":"1","ParentInstigator":"2","EPerspectiveObjectScope_MAX":"3"},"content":"// Object index 17999\n    enum class E_EPerspectiveObjectScope : std::uint8_t\n    {\n        Object = 0,\n        Instigator = 1,\n        ParentInstigator = 2,\n        EPerspectiveObjectScope_MAX = 3,\n    };"}

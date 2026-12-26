@@ -1,0 +1,1 @@
+{"name":"E_EEnvTestFilterType","values":{"Minimum":"0","Maximum":"1","Range":"2","Match":"3","EEnvTestFilterType_MAX":"4"},"content":"// Object index 11717\n    enum class E_EEnvTestFilterType : std::uint8_t\n    {\n        Minimum = 0,\n        Maximum = 1,\n        Range = 2,\n        Match = 3,\n        EEnvTestFilterType_MAX = 4,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"E_ERiotAntiAddictionDisplayTypeBp","values":{"ModalDialog":"0","PassiveDiplay":"1","ERiotAntiAddictionDisplayTypeBp_MAX":"2"},"content":"// Object index 11855\n    enum class E_ERiotAntiAddictionDisplayTypeBp : std::uint8_t\n    {\n        ModalDialog = 0,\n        PassiveDiplay = 1,\n        ERiotAntiAddictionDisplayTypeBp_MAX = 2,\n    };"}

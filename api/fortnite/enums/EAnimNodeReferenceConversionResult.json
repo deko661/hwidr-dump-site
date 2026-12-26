@@ -1,0 +1,1 @@
+{"name":"EAnimNodeReferenceConversionResult","values":{"Succeeded":"1","EAnimNodeReferenceConversionResult_MAX":"0","Begin":"2"},"content":"// Enum /Script/Engine.EAnimNodeReferenceConversionResult\nenum class EAnimNodeReferenceConversionResult : uint8_t\n{\n\tSucceeded = 1,\n\tEAnimNodeReferenceConversionResult_MAX = 0,\n\tBegin = 2,\n};"}

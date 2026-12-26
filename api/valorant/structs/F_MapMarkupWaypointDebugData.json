@@ -1,0 +1,1 @@
+{"name":"F_MapMarkupWaypointDebugData","parent":"","size":"0x30","members":{"FocusedWaypoints":{"type":"TArray<void*>","offset":"0x0"},"FocusedRooms":{"type":"TArray<void*>","offset":"0x10"},"WaypointsToDebugDraw":{"type":"TArray<void*>","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"F_ChaosRemovalEvent","parent":"","size":"0x28","members":{"Component":{"type":"void*","offset":"0x0"},"Location":{"type":"std::uint8_t","offset":"0x8"},"Mass":{"type":"float","offset":"0x20"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

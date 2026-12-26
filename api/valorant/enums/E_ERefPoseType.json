@@ -1,0 +1,1 @@
+{"name":"E_ERefPoseType","values":{"EIT_LocalSpace":"0","EIT_Additive":"1","EIT_MAX":"2"},"content":"// Object index 10443\n    enum class E_ERefPoseType : std::uint8_t\n    {\n        EIT_LocalSpace = 0,\n        EIT_Additive = 1,\n        EIT_MAX = 2,\n    };"}

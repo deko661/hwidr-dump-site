@@ -1,0 +1,1 @@
+{"name":"F_GameStatisticValueBucket","parent":"","size":"0xC","members":{"RoundNum":{"type":"std::int32_t","offset":"0x0"},"AlliedValue":{"type":"float","offset":"0x4"},"EnemyValue":{"type":"float","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"F_MissionMetadata","parent":"","size":"0x18","members":{"NPECompleted":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"WeeklyCheckpoint":{"type":"std::uint8_t","offset":"0x8"},"WeeklyRefillTime":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

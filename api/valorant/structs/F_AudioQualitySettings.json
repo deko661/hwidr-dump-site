@@ -1,0 +1,1 @@
+{"name":"F_AudioQualitySettings","parent":"","size":"0x20","members":{"DisplayName":{"type":"std::uint8_t","offset":"0x0"},"MaxChannels":{"type":"std::int32_t","offset":"0x18"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

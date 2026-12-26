@@ -1,0 +1,1 @@
+{"name":"E_EPerspectiveType","values":{"None":"0","FirstPerson":"1","ThirdPersonAlly":"2","ThirdPersonEnemy":"3","EPerspectiveType_MAX":"4"},"content":"// Object index 18000\n    enum class E_EPerspectiveType : std::uint8_t\n    {\n        None = 0,\n        FirstPerson = 1,\n        ThirdPersonAlly = 2,\n        ThirdPersonEnemy = 3,\n        EPerspectiveType_MAX = 4,\n    };"}

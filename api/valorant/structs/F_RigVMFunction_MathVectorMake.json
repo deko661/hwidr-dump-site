@@ -1,0 +1,1 @@
+{"name":"F_RigVMFunction_MathVectorMake","parent":"","size":"0x30","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"X":{"type":"float","offset":"0x8"},"Y":{"type":"float","offset":"0xC"},"Z":{"type":"float","offset":"0x10"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"Result":{"type":"std::uint8_t","offset":"0x18"}},"functions":{}}

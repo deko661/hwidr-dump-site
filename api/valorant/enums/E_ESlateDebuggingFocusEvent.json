@@ -1,0 +1,1 @@
+{"name":"E_ESlateDebuggingFocusEvent","values":{"FocusChanging":"0","FocusLost":"1","FocusReceived":"2","MAX":"3"},"content":"// Object index 9347\n    enum class E_ESlateDebuggingFocusEvent : std::uint8_t\n    {\n        FocusChanging = 0,\n        FocusLost = 1,\n        FocusReceived = 2,\n        MAX = 3,\n    };"}

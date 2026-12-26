@@ -1,0 +1,1 @@
+{"name":"E_ECastRayTracedShadow","values":{"Disabled":"0","UseProjectSetting":"1","Enabled":"2","ECastRayTracedShadow_MAX":"3"},"content":"// Object index 10977\n    enum class E_ECastRayTracedShadow : std::uint8_t\n    {\n        Disabled = 0,\n        UseProjectSetting = 1,\n        Enabled = 2,\n        ECastRayTracedShadow_MAX = 3,\n    };"}

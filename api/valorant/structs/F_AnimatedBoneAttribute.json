@@ -1,0 +1,1 @@
+{"name":"F_AnimatedBoneAttribute","parent":"","size":"0x108","members":{"Identifier":{"type":"std::uint8_t","offset":"0x0"},"Curve":{"type":"std::uint8_t","offset":"0x50"}},"functions":{}}

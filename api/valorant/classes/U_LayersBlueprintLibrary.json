@@ -1,0 +1,1 @@
+{"name":"U_LayersBlueprintLibrary","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"AddActorToLayer":{"offset":"","flags":""},"GetActors":{"offset":"","flags":""},"RemoveActorFromLayer":{"offset":"","flags":""}}}

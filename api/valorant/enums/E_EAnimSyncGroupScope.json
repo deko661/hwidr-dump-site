@@ -1,0 +1,1 @@
+{"name":"E_EAnimSyncGroupScope","values":{"Local":"0","Component":"1","EAnimSyncGroupScope_MAX":"2"},"content":"// Object index 11213\n    enum class E_EAnimSyncGroupScope : std::uint8_t\n    {\n        Local = 0,\n        Component = 1,\n        EAnimSyncGroupScope_MAX = 2,\n    };"}

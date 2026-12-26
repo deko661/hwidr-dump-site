@@ -1,0 +1,1 @@
+{"name":"E_ENiagaraScriptGroup","values":{"Particle":"0","Emitter":"1","System":"2","Max":"3","ENiagaraScriptGroup_MAX":"4"},"content":"// Object index 14747\n    enum class E_ENiagaraScriptGroup : std::uint8_t\n    {\n        Particle = 0,\n        Emitter = 1,\n        System = 2,\n        Max = 3,\n        ENiagaraScriptGroup_MAX = 4,\n    };"}

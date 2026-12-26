@@ -1,0 +1,1 @@
+{"name":"E_ELoudnessCurveTypeEnum","values":{"A":"0","B":"1","C":"2","D":"3","None":"4","ELoudnessCurveTypeEnum_MAX":"5"},"content":"// Object index 18839\n    enum class E_ELoudnessCurveTypeEnum : std::uint8_t\n    {\n        A = 0,\n        B = 1,\n        C = 2,\n        D = 3,\n        None = 4,\n        ELoudnessCurveTypeEnum_MAX = 5,\n    };"}

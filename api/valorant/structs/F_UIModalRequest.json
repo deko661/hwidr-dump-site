@@ -1,0 +1,1 @@
+{"name":"F_UIModalRequest","parent":"","size":"0x90","members":{"Parameters":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Contexts":{"type":"TArray<void>","offset":"0x80"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"U_InterchangeCommonPipelineDataFactoryNode","parent":"","size":"0x168","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetBakeMeshes":{"offset":"","flags":""},"GetCustomGlobalOffsetTransform":{"offset":"","flags":""},"SetBakeMeshes":{"offset":"","flags":""},"SetCustomGlobalOffsetTransform":{"offset":"","flags":""}}}

@@ -1,0 +1,1 @@
+{"name":"EVerseNativeCallResult","values":{"Valid":"0","EVerseNativeCallResult_MAX":"1","Private":"2"},"content":"// Enum /Script/CoreUObject.EVerseNativeCallResult\nenum class EVerseNativeCallResult : uint8_t\n{\n\tValid = 0,\n\tEVerseNativeCallResult_MAX = 1,\n\tPrivate = 2,\n};"}

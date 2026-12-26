@@ -1,0 +1,1 @@
+{"name":"E_ENavigationSource","values":{"FocusedWidget":"0","WidgetUnderCursor":"1","ENavigationSource_MAX":"2"},"content":"// Object index 9334\n    enum class E_ENavigationSource : std::uint8_t\n    {\n        FocusedWidget = 0,\n        WidgetUnderCursor = 1,\n        ENavigationSource_MAX = 2,\n    };"}

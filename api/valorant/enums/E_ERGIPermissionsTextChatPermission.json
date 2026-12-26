@@ -1,0 +1,1 @@
+{"name":"E_ERGIPermissionsTextChatPermission","values":{"Everyone":"0","FriendsOnly":"1","None":"2","ERGIPermissionsTextChatPermission_MAX":"3"},"content":"// Object index 14464\n    enum class E_ERGIPermissionsTextChatPermission : std::uint8_t\n    {\n        Everyone = 0,\n        FriendsOnly = 1,\n        None = 2,\n        ERGIPermissionsTextChatPermission_MAX = 3,\n    };"}

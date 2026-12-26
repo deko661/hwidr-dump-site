@@ -1,0 +1,1 @@
+{"name":"U_TireType","parent":"","size":"0x40","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"NativeClass":{"type":"void*","offset":"0x30"},"FrictionScale":{"type":"float","offset":"0x38"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

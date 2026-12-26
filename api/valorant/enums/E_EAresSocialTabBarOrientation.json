@@ -1,0 +1,1 @@
+{"name":"E_EAresSocialTabBarOrientation","values":{"Horizontal":"0","Vertical":"1","EAresSocialTabBarOrientation_MAX":"2"},"content":"// Object index 17890\n    enum class E_EAresSocialTabBarOrientation : std::uint8_t\n    {\n        Horizontal = 0,\n        Vertical = 1,\n        EAresSocialTabBarOrientation_MAX = 2,\n    };"}

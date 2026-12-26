@@ -1,0 +1,1 @@
+{"name":"ELinearConstraintMotion","values":{"LCM_Free":"0","LCM_Locked":"1","None":"2","AbsoluteThickess":"3"},"content":"// Enum /Script/PhysicsCore.ELinearConstraintMotion\nenum class ELinearConstraintMotion : uint8_t\n{\n\tLCM_Free = 0,\n\tLCM_Locked = 1,\n\tNone = 2,\n\tAbsoluteThickess = 3,\n};"}

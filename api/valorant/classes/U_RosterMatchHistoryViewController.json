@@ -1,0 +1,1 @@
+{"name":"U_RosterMatchHistoryViewController","parent":"","size":"0x48","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"MatchHistoryManager":{"type":"void*","offset":"0x30"},"PremierManager":{"type":"void*","offset":"0x38"},"ContentIndex":{"type":"void*","offset":"0x40"}},"functions":{"FetchMatchHistory":{"offset":"","flags":""}}}

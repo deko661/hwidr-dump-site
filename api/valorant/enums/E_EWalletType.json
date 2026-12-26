@@ -1,0 +1,1 @@
+{"name":"E_EWalletType","values":{"DEFAULT":"0","JUICE_CONTENT":"1","ALL_JUICE_CURRENCY":"2","COUNT":"3","EWalletType_MAX":"4"},"content":"// Object index 17202\n    enum class E_EWalletType : std::uint8_t\n    {\n        DEFAULT = 0,\n        JUICE_CONTENT = 1,\n        ALL_JUICE_CURRENCY = 2,\n        COUNT = 3,\n        EWalletType_MAX = 4,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"E_EEmitterInteriorFollowMode","values":{"MatchListener":"0","WeightedBlend":"1","EEmitterInteriorFollowMode_MAX":"2"},"content":"// Object index 17847\n    enum class E_EEmitterInteriorFollowMode : std::uint8_t\n    {\n        MatchListener = 0,\n        WeightedBlend = 1,\n        EEmitterInteriorFollowMode_MAX = 2,\n    };"}

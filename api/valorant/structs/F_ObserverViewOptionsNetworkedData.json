@@ -1,0 +1,1 @@
+{"name":"F_ObserverViewOptionsNetworkedData","parent":"","size":"0x4","members":{"bFriendlyOutlinesEnabled":{"type":"std::uint8_t","offset":"0x0"},"bEnemyOutlinesEnabled":{"type":"std::uint8_t","offset":"0x1"},"bSightLinesEnabled":{"type":"std::uint8_t","offset":"0x2"},"bMinimapEnabled":{"type":"std::uint8_t","offset":"0x3"}},"functions":{}}

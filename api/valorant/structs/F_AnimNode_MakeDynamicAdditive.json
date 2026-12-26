@@ -1,0 +1,1 @@
+{"name":"F_AnimNode_MakeDynamicAdditive","parent":"","size":"0x38","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"base":{"type":"std::uint8_t","offset":"0x10"},"Additive":{"type":"std::uint8_t","offset":"0x20"},"bMeshSpaceAdditive":{"type":"std::uint8_t","offset":"0x30"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

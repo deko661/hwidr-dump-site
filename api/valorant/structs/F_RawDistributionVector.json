@@ -1,0 +1,1 @@
+{"name":"F_RawDistributionVector","parent":"","size":"0x60","members":{"Table":{"type":"std::uint8_t","offset":"0x0"},"MinValue":{"type":"float","offset":"0x20"},"MaxValue":{"type":"float","offset":"0x24"},"MinValueVec":{"type":"std::uint8_t","offset":"0x28"},"MaxValueVec":{"type":"std::uint8_t","offset":"0x40"},"Distribution":{"type":"void*","offset":"0x58"}},"functions":{}}

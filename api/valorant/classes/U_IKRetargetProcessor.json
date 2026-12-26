@@ -1,0 +1,1 @@
+{"name":"U_IKRetargetProcessor","parent":"","size":"0x3A0","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"IKRigProcessor":{"type":"void*","offset":"0x190"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

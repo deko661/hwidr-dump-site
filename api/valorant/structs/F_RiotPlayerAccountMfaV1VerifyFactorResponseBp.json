@@ -1,0 +1,1 @@
+{"name":"F_RiotPlayerAccountMfaV1VerifyFactorResponseBp","parent":"","size":"0x18","members":{"Device":{"type":"FString","offset":"0x0"},"bVerified":{"type":"std::uint8_t","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

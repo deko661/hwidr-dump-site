@@ -1,0 +1,1 @@
+{"name":"F_OptionalMovieSceneBlendType","parent":"","size":"0x2","members":{"BlendType":{"type":"std::uint8_t","offset":"0x0"},"bIsValid":{"type":"std::uint8_t","offset":"0x1"}},"functions":{}}

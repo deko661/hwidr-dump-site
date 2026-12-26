@@ -1,0 +1,1 @@
+{"name":"F_SequenceLengthChangedPayload","parent":"","size":"0x18","members":{"PreviousLength":{"type":"float","offset":"0x0"},"T0":{"type":"float","offset":"0x4"},"T1":{"type":"float","offset":"0x8"},"PreviousNumberOfFrames":{"type":"std::uint8_t","offset":"0xC"},"Frame0":{"type":"std::uint8_t","offset":"0x10"},"Frame1":{"type":"std::uint8_t","offset":"0x14"}},"functions":{}}

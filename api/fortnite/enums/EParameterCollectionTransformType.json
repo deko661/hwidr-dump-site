@@ -1,0 +1,1 @@
+{"name":"EParameterCollectionTransformType","values":{"Position":"0","Projection":"1","WorldToLocal":"2","PTBT_Radiance":"4","PTBT_Albedo":"5"},"content":"// Enum /Script/Engine.EParameterCollectionTransformType\nenum class EParameterCollectionTransformType : uint8_t\n{\n\tPosition = 0,\n\tProjection = 1,\n\tWorldToLocal = 2,\n\tPTBT_Radiance = 4,\n\tPTBT_Albedo = 5,\n};"}

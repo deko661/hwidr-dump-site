@@ -1,0 +1,1 @@
+{"name":"F_DataTableRowHandle","parent":"","size":"0x18","members":{"DataTable":{"type":"void*","offset":"0x0"},"RowName":{"type":"FName","offset":"0x8"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

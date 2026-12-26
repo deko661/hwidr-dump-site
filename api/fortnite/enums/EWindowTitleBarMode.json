@@ -1,0 +1,1 @@
+{"name":"EWindowTitleBarMode","values":{"Overlay":"0","EWindowTitleBarMode_MAX":"1","NoContent":"2"},"content":"// Enum /Script/Engine.EWindowTitleBarMode\nenum class EWindowTitleBarMode : uint8_t\n{\n\tOverlay = 0,\n\tEWindowTitleBarMode_MAX = 1,\n\tNoContent = 2,\n};"}

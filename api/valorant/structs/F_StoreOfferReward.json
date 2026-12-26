@@ -1,0 +1,1 @@
+{"name":"F_StoreOfferReward","parent":"","size":"0x30","members":{"ItemTypeID":{"type":"std::uint8_t","offset":"0x0"},"ItemId":{"type":"std::uint8_t","offset":"0x10"},"Quantity":{"type":"std::int32_t","offset":"0x20"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"RewardModel":{"type":"void*","offset":"0x28"}},"functions":{}}

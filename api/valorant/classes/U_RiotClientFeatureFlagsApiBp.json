@@ -1,0 +1,1 @@
+{"name":"U_RiotClientFeatureFlagsApiBp","parent":"","size":"0x50","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetV1FlagsByNamespaceByFlag":{"offset":"","flags":""},"SubscribeToV1FlagsByNamespaceByFlag":{"offset":"","flags":""}}}

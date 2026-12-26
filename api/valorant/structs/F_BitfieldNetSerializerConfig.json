@@ -1,0 +1,1 @@
+{"name":"F_BitfieldNetSerializerConfig","parent":"","size":"0x18","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"BitMask":{"type":"std::uint8_t","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

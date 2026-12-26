@@ -1,0 +1,1 @@
+{"name":"E_ETrimSide","values":{"RemoveInside":"0","RemoveOutside":"1","ETrimSide_MAX":"2"},"content":"// Object index 14604\n    enum class E_ETrimSide : std::uint8_t\n    {\n        RemoveInside = 0,\n        RemoveOutside = 1,\n        ETrimSide_MAX = 2,\n    };"}

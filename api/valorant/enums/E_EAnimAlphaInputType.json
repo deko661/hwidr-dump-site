@@ -1,0 +1,1 @@
+{"name":"E_EAnimAlphaInputType","values":{"Float":"0","Bool":"1","Curve":"2","EAnimAlphaInputType_MAX":"3"},"content":"// Object index 11239\n    enum class E_EAnimAlphaInputType : std::uint8_t\n    {\n        Float = 0,\n        Bool = 1,\n        Curve = 2,\n        EAnimAlphaInputType_MAX = 3,\n    };"}

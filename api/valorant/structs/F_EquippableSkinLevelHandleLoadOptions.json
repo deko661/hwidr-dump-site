@@ -1,0 +1,1 @@
+{"name":"F_EquippableSkinLevelHandleLoadOptions","parent":"","size":"0x3","members":{"bLoadInventoryModel":{"type":"std::uint8_t","offset":"0x0"},"bLoadMenuFXC":{"type":"std::uint8_t","offset":"0x1"},"bLoadStreamedVideo":{"type":"std::uint8_t","offset":"0x2"}},"functions":{}}

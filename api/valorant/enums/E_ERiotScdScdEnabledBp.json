@@ -1,0 +1,1 @@
+{"name":"E_ERiotScdScdEnabledBp","values":{"Off":"0","On":"1","ERiotScdScdEnabledBp_MAX":"2"},"content":"// Object index 11808\n    enum class E_ERiotScdScdEnabledBp : std::uint8_t\n    {\n        Off = 0,\n        On = 1,\n        ERiotScdScdEnabledBp_MAX = 2,\n    };"}

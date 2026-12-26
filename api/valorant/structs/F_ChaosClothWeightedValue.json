@@ -1,0 +1,1 @@
+{"name":"F_ChaosClothWeightedValue","parent":"","size":"0x8","members":{"Low":{"type":"float","offset":"0x0"},"High":{"type":"float","offset":"0x4"}},"functions":{}}

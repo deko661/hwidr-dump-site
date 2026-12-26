@@ -1,0 +1,1 @@
+{"name":"F_RigUnit_AddParent","parent":"","size":"0x190","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"ExecuteContext":{"type":"std::uint8_t","offset":"0x10"},"Child":{"type":"std::uint8_t","offset":"0x170"},"Parent":{"type":"std::uint8_t","offset":"0x180"}},"functions":{}}

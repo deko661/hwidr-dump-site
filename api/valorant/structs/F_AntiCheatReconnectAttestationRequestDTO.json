@@ -1,0 +1,1 @@
+{"name":"F_AntiCheatReconnectAttestationRequestDTO","parent":"","size":"0x20","members":{"MatchId":{"type":"FString","offset":"0x0"},"KickChallenge":{"type":"FString","offset":"0x10"}},"functions":{}}

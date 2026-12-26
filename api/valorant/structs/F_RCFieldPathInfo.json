@@ -1,0 +1,1 @@
+{"name":"F_RCFieldPathInfo","parent":"","size":"0x18","members":{"Segments":{"type":"TArray<void>","offset":"0x0"},"PathHash":{"type":"std::uint32_t","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ETextureUniversalTiling","values":{"Disabled":"0","Enabled_64KB":"1","Ignore":"2","ETileOverlapResolveType_MAX":"3"},"content":"// Enum /Script/Engine.ETextureUniversalTiling\nenum class ETextureUniversalTiling : uint8_t\n{\n\tDisabled = 0,\n\tEnabled_64KB = 1,\n\tIgnore = 2,\n\tETileOverlapResolveType_MAX = 3,\n};"}

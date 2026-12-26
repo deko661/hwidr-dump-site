@@ -1,0 +1,1 @@
+{"name":"F_AresGameRewardReplicated","parent":"","size":"0x30","members":{"RewardName":{"type":"FName","offset":"0x0"},"Reward":{"type":"std::uint8_t","offset":"0xC"}},"functions":{}}

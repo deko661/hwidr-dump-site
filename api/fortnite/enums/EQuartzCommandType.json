@@ -1,0 +1,1 @@
+{"name":"EQuartzCommandType","values":{"PlaySound":"0","RetriggerSound":"1","TransportReset":"2","Notify":"3","EQuartzCommandType_MAX":"4"},"content":"// Enum /Script/Engine.EQuartzCommandType\nenum class EQuartzCommandType : uint8_t\n{\n\tPlaySound = 0,\n\tRetriggerSound = 1,\n\tTransportReset = 2,\n\tNotify = 3,\n\tEQuartzCommandType_MAX = 4,\n};"}

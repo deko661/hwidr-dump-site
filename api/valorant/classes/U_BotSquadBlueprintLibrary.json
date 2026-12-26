@@ -1,0 +1,1 @@
+{"name":"U_BotSquadBlueprintLibrary","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"FindClosestThreat":{"offset":"","flags":""},"FindClosestThreatBySource":{"offset":"","flags":""},"TryGetDirectionTowardEnemySquad2D":{"offset":"","flags":""}}}

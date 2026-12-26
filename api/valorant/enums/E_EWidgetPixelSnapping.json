@@ -1,0 +1,1 @@
+{"name":"E_EWidgetPixelSnapping","values":{"Inherit":"0","Disabled":"1","SnapToPixel":"2","EWidgetPixelSnapping_MAX":"3"},"content":"// Object index 9343\n    enum class E_EWidgetPixelSnapping : std::uint8_t\n    {\n        Inherit = 0,\n        Disabled = 1,\n        SnapToPixel = 2,\n        EWidgetPixelSnapping_MAX = 3,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"F_WalletReward","parent":"","size":"0x18","members":{"CurrencyID":{"type":"std::uint8_t","offset":"0x0"},"Amount":{"type":"std::int64_t","offset":"0x10"}},"functions":{}}

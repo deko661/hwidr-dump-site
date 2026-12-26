@@ -1,0 +1,1 @@
+{"name":"E_EMovementSyncType","values":{"Always":"0","Never":"1","SpectatorOnly":"2","Count":"3","EMovementSyncType_MAX":"4"},"content":"// Object index 18013\n    enum class E_EMovementSyncType : std::uint8_t\n    {\n        Always = 0,\n        Never = 1,\n        SpectatorOnly = 2,\n        Count = 3,\n        EMovementSyncType_MAX = 4,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"F_EffectDataToMaterialTextureBinding","parent":"","size":"0x24","members":{"Tag":{"type":"std::uint8_t","offset":"0x0"},"NamedMaterialSlot":{"type":"FName","offset":"0xC"},"ParameterName":{"type":"FName","offset":"0x18"}},"functions":{}}

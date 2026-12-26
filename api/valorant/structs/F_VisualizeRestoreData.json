@@ -1,0 +1,1 @@
+{"name":"F_VisualizeRestoreData","parent":"","size":"0xA0","members":{"RestoreMap":{"type":"std::uint8_t","offset":"0x0"},"DecalRestoreMap":{"type":"std::uint8_t","offset":"0x50"}},"functions":{}}

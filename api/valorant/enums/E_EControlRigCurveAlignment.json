@@ -1,0 +1,1 @@
+{"name":"E_EControlRigCurveAlignment","values":{"Front":"0","Stretched":"1","EControlRigCurveAlignment_MAX":"2"},"content":"// Object index 18680\n    enum class E_EControlRigCurveAlignment : std::uint8_t\n    {\n        Front = 0,\n        Stretched = 1,\n        EControlRigCurveAlignment_MAX = 2,\n    };"}

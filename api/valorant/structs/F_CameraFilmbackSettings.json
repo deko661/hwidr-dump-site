@@ -1,0 +1,1 @@
+{"name":"F_CameraFilmbackSettings","parent":"","size":"0xC","members":{"SensorWidth":{"type":"float","offset":"0x0"},"SensorHeight":{"type":"float","offset":"0x4"},"SensorAspectRatio":{"type":"float","offset":"0x8"}},"functions":{}}

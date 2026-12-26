@@ -1,0 +1,1 @@
+{"name":"E_EOrientPositionSelector","values":{"Orientation":"0","Position":"1","OrientationAndPosition":"2","EOrientPositionSelector_MAX":"3"},"content":"// Object index 9489\n    enum class E_EOrientPositionSelector : std::uint8_t\n    {\n        Orientation = 0,\n        Position = 1,\n        OrientationAndPosition = 2,\n        EOrientPositionSelector_MAX = 3,\n    };"}

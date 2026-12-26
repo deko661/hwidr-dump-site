@@ -1,0 +1,1 @@
+{"name":"U_ControlChannel","parent":"","size":"0x90","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Connection":{"type":"void*","offset":"0x30"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

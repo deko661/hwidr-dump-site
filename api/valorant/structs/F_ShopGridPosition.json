@@ -1,0 +1,1 @@
+{"name":"F_ShopGridPosition","parent":"","size":"0x8","members":{"Row":{"type":"std::int32_t","offset":"0x0"},"Column":{"type":"std::int32_t","offset":"0x4"}},"functions":{}}

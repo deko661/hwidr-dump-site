@@ -1,0 +1,1 @@
+{"name":"E_EAkCommSystem","values":{"Socket":"0","HTCS":"1","EAkCommSystem_MAX":"2"},"content":"// Object index 14427\n    enum class E_EAkCommSystem : std::uint8_t\n    {\n        Socket = 0,\n        HTCS = 1,\n        EAkCommSystem_MAX = 2,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"F_MovementStateMachineAnimationSlot","parent":"","size":"0x18","members":{"Asset":{"type":"void*","offset":"0x0"},"PlayRate":{"type":"float","offset":"0x8"},"StartTime":{"type":"float","offset":"0xC"},"bLoop":{"type":"std::uint8_t","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

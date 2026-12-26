@@ -1,0 +1,1 @@
+{"name":"F_EntitlementReward","parent":"","size":"0x28","members":{"ItemTypeID":{"type":"std::uint8_t","offset":"0x0"},"ItemId":{"type":"std::uint8_t","offset":"0x10"},"Amount":{"type":"std::int64_t","offset":"0x20"}},"functions":{}}

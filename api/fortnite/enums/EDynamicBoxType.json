@@ -1,0 +1,1 @@
+{"name":"EDynamicBoxType","values":{"Horizontal":"0","Wrap":"1","Radial":"2","EDynamicBoxType_MAX":"3","NotAccessible":"4","Summary":"5","ToolTip":"6"},"content":"// Enum /Script/UMG.EDynamicBoxType\nenum class EDynamicBoxType : uint8_t\n{\n\tHorizontal = 0,\n\tWrap = 1,\n\tRadial = 2,\n\tEDynamicBoxType_MAX = 3,\n\tNotAccessible = 4,\n\tSummary = 5,\n\tToolTip = 6,\n};"}

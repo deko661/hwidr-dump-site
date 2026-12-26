@@ -1,0 +1,1 @@
+{"name":"F_Guid","parent":"","size":"0x10","members":{"A":{"type":"std::int32_t","offset":"0x0"},"B":{"type":"std::int32_t","offset":"0x4"},"C":{"type":"std::int32_t","offset":"0x8"},"D":{"type":"std::int32_t","offset":"0xC"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"F_EdGraphPinReference","parent":"","size":"0x18","members":{"OwningNode":{"type":"std::uint8_t","offset":"0x0"},"PinId":{"type":"std::uint8_t","offset":"0x8"}},"functions":{}}

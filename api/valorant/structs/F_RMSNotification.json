@@ -1,0 +1,1 @@
+{"name":"F_RMSNotification","parent":"","size":"0x58","members":{"Resource":{"type":"FString","offset":"0x0"},"Service":{"type":"FString","offset":"0x10"},"Version":{"type":"FString","offset":"0x20"},"TimeStamp":{"type":"std::int64_t","offset":"0x30"},"Body":{"type":"FString","offset":"0x38"},"Payload":{"type":"FString","offset":"0x48"}},"functions":{}}

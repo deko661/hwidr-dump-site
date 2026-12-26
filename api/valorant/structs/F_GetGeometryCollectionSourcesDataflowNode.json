@@ -1,0 +1,1 @@
+{"name":"F_GetGeometryCollectionSourcesDataflowNode","parent":"","size":"0x108","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"bActive":{"type":"std::uint8_t","offset":"0xD0"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"Asset":{"type":"void*","offset":"0xF0"},"Sources":{"type":"TArray<void>","offset":"0xF8"}},"functions":{}}

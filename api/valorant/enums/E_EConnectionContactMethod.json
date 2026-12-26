@@ -1,0 +1,1 @@
+{"name":"E_EConnectionContactMethod","values":{"None":"0","ConvexHullContactArea":"1","EConnectionContactMethod_MAX":"2"},"content":"// Object index 9412\n    enum class E_EConnectionContactMethod : std::uint8_t\n    {\n        None = 0,\n        ConvexHullContactArea = 1,\n        EConnectionContactMethod_MAX = 2,\n    };"}

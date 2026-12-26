@@ -1,0 +1,1 @@
+{"name":"F_FieldObjectCommands","parent":"","size":"0x30","members":{"TargetNames":{"type":"TArray<FName>","offset":"0x0"},"RootNodes":{"type":"TArray<void*>","offset":"0x10"},"MetaDatas":{"type":"TArray<void*>","offset":"0x20"}},"functions":{}}

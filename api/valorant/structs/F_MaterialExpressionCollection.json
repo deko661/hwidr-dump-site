@@ -1,0 +1,1 @@
+{"name":"F_MaterialExpressionCollection","parent":"","size":"0x30","members":{"Expressions":{"type":"TArray<void*>","offset":"0x0"},"EditorComments":{"type":"TArray<void*>","offset":"0x10"},"ExpressionExecBegin":{"type":"void*","offset":"0x20"},"ExpressionExecEnd":{"type":"void*","offset":"0x28"}},"functions":{}}

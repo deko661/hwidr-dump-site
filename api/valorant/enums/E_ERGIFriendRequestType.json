@@ -1,0 +1,1 @@
+{"name":"E_ERGIFriendRequestType","values":{"Inbound":"0","Outbound":"1","ERGIFriendRequestType_MAX":"2"},"content":"// Object index 14488\n    enum class E_ERGIFriendRequestType : std::uint8_t\n    {\n        Inbound = 0,\n        Outbound = 1,\n        ERGIFriendRequestType_MAX = 2,\n    };"}

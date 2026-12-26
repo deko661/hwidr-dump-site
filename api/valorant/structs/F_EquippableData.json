@@ -1,0 +1,1 @@
+{"name":"F_EquippableData","parent":"","size":"0xA8","members":{"EquippableAttachments":{"type":"std::uint8_t","offset":"0x0"},"EquippableSkins":{"type":"std::uint8_t","offset":"0x50"},"DataAsset":{"type":"void*","offset":"0xA0"}},"functions":{}}

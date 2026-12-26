@@ -1,0 +1,1 @@
+{"name":"ETextureEncodeSpeedOverride","values":{"Disabled":"255","FinalIfAvailable":"0","ETextureEncodeSpeedOverride_MAX":"1","TGM_None":"256"},"content":"// Enum /Script/Engine.ETextureEncodeSpeedOverride\nenum class ETextureEncodeSpeedOverride : uint16_t\n{\n\tDisabled = 255,\n\tFinalIfAvailable = 0,\n\tETextureEncodeSpeedOverride_MAX = 1,\n\tTGM_None = 256,\n};"}

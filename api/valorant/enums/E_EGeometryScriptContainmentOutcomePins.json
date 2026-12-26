@@ -1,0 +1,1 @@
+{"name":"E_EGeometryScriptContainmentOutcomePins","values":{"Inside":"0","Outside":"1","EGeometryScriptContainmentOutcomePins_MAX":"2"},"content":"// Object index 14632\n    enum class E_EGeometryScriptContainmentOutcomePins : std::uint8_t\n    {\n        Inside = 0,\n        Outside = 1,\n        EGeometryScriptContainmentOutcomePins_MAX = 2,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"F_BlueprintAutomatedTest","parent":"","size":"0x28","members":{"ShortName":{"type":"FString","offset":"0x0"},"ServerTestLogic":{"type":"void*","offset":"0x10"},"ClientTestLogic":{"type":"TArray<void*>","offset":"0x18"}},"functions":{}}

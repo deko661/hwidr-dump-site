@@ -1,0 +1,1 @@
+{"name":"ELightUnits","values":{"Unitless":"0","Lumens":"1","Nits":"2","Quality_Preview":"4","Quality_High":"5"},"content":"// Enum /Script/Engine.ELightUnits\nenum class ELightUnits : uint8_t\n{\n\tUnitless = 0,\n\tLumens = 1,\n\tNits = 2,\n\tQuality_Preview = 4,\n\tQuality_High = 5,\n};"}

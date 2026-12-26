@@ -1,0 +1,1 @@
+{"name":"E_ELegendPosition","values":{"Outside":"0","Inside":"1","ELegendPosition_MAX":"2"},"content":"// Object index 11290\n    enum class E_ELegendPosition : std::uint8_t\n    {\n        Outside = 0,\n        Inside = 1,\n        ELegendPosition_MAX = 2,\n    };"}

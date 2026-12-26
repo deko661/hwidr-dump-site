@@ -1,0 +1,1 @@
+{"name":"E_CharacterRange","values":{"None":"0","Short":"1","Medium":"2","Long":"3","Count":"4","CharacterRange_MAX":"5"},"content":"// Object index 18365\n    enum class E_CharacterRange : std::uint8_t\n    {\n        None = 0,\n        Short = 1,\n        Medium = 2,\n        Long = 3,\n        Count = 4,\n        CharacterRange_MAX = 5,\n    };"}

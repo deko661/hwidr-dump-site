@@ -1,0 +1,1 @@
+{"name":"U_AresAgentSpecificSettingComponent","parent":"","size":"0x60","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Agent":{"type":"std::uint8_t","offset":"0x30"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"F_RiotRiotClientAuthApiUserInfoLolBp","parent":"","size":"0x20","members":{"Cpid":{"type":"FString","offset":"0x0"},"Ploc":{"type":"FString","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"F_LeaderboardStackingRockDetails","parent":"","size":"0x28","members":{"NumBands":{"type":"std::int32_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"BandStartingPositionFloors":{"type":"TArray<std::int32_t>","offset":"0x8"},"BandStartingIndices":{"type":"TArray<std::int32_t>","offset":"0x18"}},"functions":{}}

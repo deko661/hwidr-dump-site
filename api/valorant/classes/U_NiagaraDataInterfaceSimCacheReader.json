@@ -1,0 +1,1 @@
+{"name":"U_NiagaraDataInterfaceSimCacheReader","parent":"","size":"0x78","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"SimCacheBinding":{"type":"std::uint8_t","offset":"0x40"},"SimCache":{"type":"void*","offset":"0x60"},"EmitterBinding":{"type":"FName","offset":"0x68"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

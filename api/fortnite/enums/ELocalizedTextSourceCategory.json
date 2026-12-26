@@ -1,0 +1,1 @@
+{"name":"ELocalizedTextSourceCategory","values":{"Game":"0","Editor":"1","Default":"2","Always":"3"},"content":"// Enum /Script/CoreUObject.ELocalizedTextSourceCategory\nenum class ELocalizedTextSourceCategory : uint8_t\n{\n\tGame = 0,\n\tEditor = 1,\n\tDefault = 2,\n\tAlways = 3,\n};"}

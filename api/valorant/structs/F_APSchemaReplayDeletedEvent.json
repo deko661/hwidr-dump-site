@@ -1,0 +1,1 @@
+{"name":"F_APSchemaReplayDeletedEvent","parent":"","size":"0x28","members":{"MatchId":{"type":"FString","offset":"0x0"},"Subject":{"type":"FString","offset":"0x10"},"DidSucceed":{"type":"std::uint8_t","offset":"0x20"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

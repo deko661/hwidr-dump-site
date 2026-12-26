@@ -1,0 +1,1 @@
+{"name":"F_AresInputRecord","parent":"","size":"0xC","members":{"InputSnapshot":{"type":"std::uint8_t","offset":"0x0"},"InputIdentifier":{"type":"std::uint8_t","offset":"0x8"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

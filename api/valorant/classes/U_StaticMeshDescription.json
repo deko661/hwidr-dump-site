@@ -1,0 +1,1 @@
+{"name":"U_StaticMeshDescription","parent":"","size":"0x2F8","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"CreateCube":{"offset":"","flags":""},"GetVertexInstanceUV":{"offset":"","flags":""},"SetPolygonGroupMaterialSlotName":{"offset":"","flags":""},"SetVertexInstanceUV":{"offset":"","flags":""}}}

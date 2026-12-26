@@ -1,0 +1,1 @@
+{"name":"EHorizontalAlignment","values":{"HAlign_Fill":"0","HAlign_Center":"1","HAlign_MAX":"2"},"content":"// Enum /Script/SlateCore.EHorizontalAlignment\nenum class EHorizontalAlignment : uint8_t\n{\n\tHAlign_Fill = 0,\n\tHAlign_Center = 1,\n\tHAlign_MAX = 2,\n};"}

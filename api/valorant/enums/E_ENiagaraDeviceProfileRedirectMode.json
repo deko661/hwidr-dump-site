@@ -1,0 +1,1 @@
+{"name":"E_ENiagaraDeviceProfileRedirectMode","values":{"CVar":"0","DeviceProfile":"1","ENiagaraDeviceProfileRedirectMode_MAX":"2"},"content":"// Object index 14806\n    enum class E_ENiagaraDeviceProfileRedirectMode : std::uint8_t\n    {\n        CVar = 0,\n        DeviceProfile = 1,\n        ENiagaraDeviceProfileRedirectMode_MAX = 2,\n    };"}

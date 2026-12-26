@@ -1,0 +1,1 @@
+{"name":"C_KnockBack","fields":[{"name":"beginTime","offset":"0x14"},{"name":"endTime","offset":"0x18"},{"name":"velocity","offset":"0x8"}]}

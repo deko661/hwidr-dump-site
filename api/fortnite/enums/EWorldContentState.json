@@ -1,0 +1,1 @@
+{"name":"EWorldContentState","values":{"NoContent":"0","EWorldContentState_MAX":"1","ProjectDefault":"2"},"content":"// Enum /Script/Engine.EWorldContentState\nenum class EWorldContentState : uint8_t\n{\n\tNoContent = 0,\n\tEWorldContentState_MAX = 1,\n\tProjectDefault = 2,\n};"}

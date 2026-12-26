@@ -1,0 +1,1 @@
+{"name":"ENavigationAreaMode","values":{"Apply":"0","ApplyInLowPass":"1","ENavigationAreaMode_MAX":"2","Low":"4"},"content":"// Enum /Script/Engine.ENavigationAreaMode\nenum class ENavigationAreaMode : uint8_t\n{\n\tApply = 0,\n\tApplyInLowPass = 1,\n\tENavigationAreaMode_MAX = 2,\n\tLow = 4,\n};"}

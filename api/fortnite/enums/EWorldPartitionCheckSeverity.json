@@ -1,0 +1,1 @@
+{"name":"EWorldPartitionCheckSeverity","values":{"Error":"0","Info":"1","Or":"2","EWorldPartitionDataLayersLogicOperator_MAX":"3"},"content":"// Enum /Script/Engine.EWorldPartitionCheckSeverity\nenum class EWorldPartitionCheckSeverity : uint8_t\n{\n\tError = 0,\n\tInfo = 1,\n\tOr = 2,\n\tEWorldPartitionDataLayersLogicOperator_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"E_EAttachmentRule","values":{"KeepRelative":"0","KeepWorld":"1","SnapToTarget":"2","EAttachmentRule_MAX":"3"},"content":"// Object index 10164\n    enum class E_EAttachmentRule : std::uint8_t\n    {\n        KeepRelative = 0,\n        KeepWorld = 1,\n        SnapToTarget = 2,\n        EAttachmentRule_MAX = 3,\n    };"}

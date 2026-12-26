@@ -1,0 +1,1 @@
+{"name":"F_LeaderboardCacheValue","parent":"","size":"0x10","members":{"LeaderboardViewModel":{"type":"void*","offset":"0x0"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

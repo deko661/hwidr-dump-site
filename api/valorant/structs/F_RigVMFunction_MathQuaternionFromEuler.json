@@ -1,0 +1,1 @@
+{"name":"F_RigVMFunction_MathQuaternionFromEuler","parent":"","size":"0x50","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Euler":{"type":"std::uint8_t","offset":"0x8"},"RotationOrder":{"type":"std::uint8_t","offset":"0x20"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"Result":{"type":"std::uint8_t","offset":"0x30"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"F_WwiseLanguageCookedData","parent":"","size":"0x14","members":{"LanguageId":{"type":"std::int32_t","offset":"0x0"},"LanguageName":{"type":"FName","offset":"0x4"},"LanguageRequirement":{"type":"std::uint8_t","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

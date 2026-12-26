@@ -1,0 +1,1 @@
+{"name":"U_AITargetingFactorBase","parent":"","size":"0x40","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"DebugLabel":{"type":"FName","offset":"0x30"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"EvaluateCandidate":{"offset":"","flags":""},"GetContributionLabel":{"offset":"","flags":""}}}

@@ -1,0 +1,1 @@
+{"name":"F_RCMetadata_uint64","parent":"","size":"0x20","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Min":{"type":"std::uint64_t","offset":"0x8"},"Max":{"type":"std::uint64_t","offset":"0x10"},"DefaultValue":{"type":"std::uint64_t","offset":"0x18"}},"functions":{}}

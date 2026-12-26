@@ -1,0 +1,1 @@
+{"name":"ERayTracingGroupCullingPriority","values":{"CP_0_NEVER_CULL":"0","CP_2":"1","CP_4_DEFAULT":"2","CP_6":"3","CP_8_QUICKLY_CULL":"4"},"content":"// Enum /Script/Engine.ERayTracingGroupCullingPriority\nenum class ERayTracingGroupCullingPriority : uint8_t\n{\n\tCP_0_NEVER_CULL = 0,\n\tCP_2 = 1,\n\tCP_4_DEFAULT = 2,\n\tCP_6 = 3,\n\tCP_8_QUICKLY_CULL = 4,\n};"}

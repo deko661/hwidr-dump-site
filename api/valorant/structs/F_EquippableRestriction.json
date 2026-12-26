@@ -1,0 +1,1 @@
+{"name":"F_EquippableRestriction","parent":"","size":"0x2C","members":{"Source":{"type":"std::uint8_t","offset":"0x0"},"DisabledSlots":{"type":"std::int32_t","offset":"0x8"},"AddTime":{"type":"std::uint8_t","offset":"0xC"},"RemoveTime":{"type":"std::uint8_t","offset":"0x1C"}},"functions":{}}

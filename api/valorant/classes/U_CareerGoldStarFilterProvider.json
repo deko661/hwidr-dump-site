@@ -1,0 +1,1 @@
+{"name":"U_CareerGoldStarFilterProvider","parent":"","size":"0x40","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"bExcludeIfUnearnedInAct":{"type":"std::uint8_t","offset":"0x38"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"SetExcludeIfUnearnedInAct":{"offset":"","flags":""}}}

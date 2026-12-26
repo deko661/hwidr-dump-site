@@ -1,0 +1,1 @@
+{"name":"E_EAresSeasonType","values":{"Episode":"0","Act":"1","Era":"2","Invalid":"3","Count":"4","EAresSeasonType_MAX":"5"},"content":"// Object index 18289\n    enum class E_EAresSeasonType : std::uint8_t\n    {\n        Episode = 0,\n        Act = 1,\n        Era = 2,\n        Invalid = 3,\n        Count = 4,\n        EAresSeasonType_MAX = 5,\n    };"}

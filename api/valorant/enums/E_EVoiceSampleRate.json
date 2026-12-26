@@ -1,0 +1,1 @@
+{"name":"E_EVoiceSampleRate","values":{"Low16000Hz":"16000","Normal24000Hz":"24000","EVoiceSampleRate_MAX":"24001"},"content":"// Object index 11255\n    enum class E_EVoiceSampleRate : std::int64_t\n    {\n        Low16000Hz = 16000,\n        Normal24000Hz = 24000,\n        EVoiceSampleRate_MAX = 24001,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"F_RiotGraphqlClientGraphQLFetchRequestBp","parent":"","size":"0x80","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Body":{"type":"FString","offset":"0x58"},"Endpoint":{"type":"FString","offset":"0x68"},"bSkipAuth":{"type":"std::uint8_t","offset":"0x78"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ESlateBrushMirrorType","values":{"NoMirror":"0","Vertical":"1","ESlateBrushMirrorType_MAX":"2","NoTile":"4"},"content":"// Enum /Script/SlateCore.ESlateBrushMirrorType\nenum class ESlateBrushMirrorType : uint8_t\n{\n\tNoMirror = 0,\n\tVertical = 1,\n\tESlateBrushMirrorType_MAX = 2,\n\tNoTile = 4,\n};"}

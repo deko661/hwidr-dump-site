@@ -1,0 +1,1 @@
+{"name":"F_BoneSocketTarget","parent":"","size":"0xA0","members":{"bUseSocket":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"BoneReference":{"type":"std::uint8_t","offset":"0x4"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"SocketReference":{"type":"std::uint8_t","offset":"0x20"}},"functions":{}}

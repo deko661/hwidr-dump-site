@@ -1,0 +1,1 @@
+{"name":"F_BPInterfaceDescription","parent":"","size":"0x18","members":{"Interface":{"type":"void*","offset":"0x0"},"Graphs":{"type":"TArray<void*>","offset":"0x8"}},"functions":{}}

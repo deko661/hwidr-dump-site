@@ -1,0 +1,1 @@
+{"name":"E_ECollectionGroupEnum","values":{"Chaos_Traansform":"0","Chaos_Max":"1","Chaos_Max_2":"2"},"content":"// Object index 10435\n    enum class E_ECollectionGroupEnum : std::uint8_t\n    {\n        Chaos_Traansform = 0,\n        Chaos_Max = 1,\n        Chaos_Max_2 = 2,\n    };"}

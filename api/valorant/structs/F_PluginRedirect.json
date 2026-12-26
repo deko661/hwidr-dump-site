@@ -1,0 +1,1 @@
+{"name":"F_PluginRedirect","parent":"","size":"0x20","members":{"OldPluginName":{"type":"FString","offset":"0x0"},"NewPluginName":{"type":"FString","offset":"0x10"}},"functions":{}}

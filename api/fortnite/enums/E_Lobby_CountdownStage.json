@@ -1,0 +1,1 @@
+{"name":"E_Lobby_CountdownStage","values":{"NewEnumerator1":"0","NewEnumerator3":"1","NewEnumerator5":"2"},"content":"// Enum /Game/Athena/Events/Generic/CountdownTimer/E_Lobby_CountdownStage.E_Lobby_CountdownStage\nenum class E_Lobby_CountdownStage : uint8_t\n{\n\tNewEnumerator1 = 0,\n\tNewEnumerator3 = 1,\n\tNewEnumerator5 = 2,\n};"}

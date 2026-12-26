@@ -1,0 +1,1 @@
+{"name":"E_EQosDatacenterResult","values":{"Invalid":"0","Success":"1","Incomplete":"2","EQosDatacenterResult_MAX":"3"},"content":"// Object index 18503\n    enum class E_EQosDatacenterResult : std::uint8_t\n    {\n        Invalid = 0,\n        Success = 1,\n        Incomplete = 2,\n        EQosDatacenterResult_MAX = 3,\n    };"}

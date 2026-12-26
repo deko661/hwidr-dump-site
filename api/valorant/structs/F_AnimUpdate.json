@@ -1,0 +1,1 @@
+{"name":"F_AnimUpdate","parent":"","size":"0x28","members":{"AnimInstancesStateMachines":{"type":"TArray<void>","offset":"0x0"},"BlendSpacesUpdate":{"type":"TArray<void>","offset":"0x10"},"AnimStateReplicationData":{"type":"std::uint8_t","offset":"0x20"}},"functions":{}}

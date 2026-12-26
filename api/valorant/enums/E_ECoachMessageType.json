@@ -1,0 +1,1 @@
+{"name":"E_ECoachMessageType","values":{"Pregame":"0","InGame":"1","ECoachMessageType_MAX":"2"},"content":"// Object index 18301\n    enum class E_ECoachMessageType : std::uint8_t\n    {\n        Pregame = 0,\n        InGame = 1,\n        ECoachMessageType_MAX = 2,\n    };"}

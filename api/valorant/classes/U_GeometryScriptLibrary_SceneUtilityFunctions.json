@@ -1,0 +1,1 @@
+{"name":"U_GeometryScriptLibrary_SceneUtilityFunctions","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"CopyCollisionMeshesFromObject":{"offset":"","flags":""},"CopyMeshFromComponent":{"offset":"","flags":""},"CreateDynamicMeshPool":{"offset":"","flags":""},"SetComponentMaterialList":{"offset":"","flags":""}}}

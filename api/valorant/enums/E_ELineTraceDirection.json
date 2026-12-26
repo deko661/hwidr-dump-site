@@ -1,0 +1,1 @@
+{"name":"E_ELineTraceDirection","values":{"CrosshairDirection":"0","BodyDirection":"1","FixedWorldDirection":"2","ELineTraceDirection_MAX":"3"},"content":"// Object index 18490\n    enum class E_ELineTraceDirection : std::uint8_t\n    {\n        CrosshairDirection = 0,\n        BodyDirection = 1,\n        FixedWorldDirection = 2,\n        ELineTraceDirection_MAX = 3,\n    };"}

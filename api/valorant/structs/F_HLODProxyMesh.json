@@ -1,0 +1,1 @@
+{"name":"F_HLODProxyMesh","parent":"","size":"0x30","members":{"LODActor":{"type":"std::uint8_t","offset":"0x0"},"StaticMesh":{"type":"void*","offset":"0x18"},"Key":{"type":"FName","offset":"0x20"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

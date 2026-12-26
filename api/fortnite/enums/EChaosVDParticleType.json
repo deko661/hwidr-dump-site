@@ -1,0 +1,1 @@
+{"name":"EChaosVDParticleType","values":{"Static":"0","Rigid":"1","StaticMesh":"2","GeometryCollection":"3","EChaosVDParticleType_MAX":"4"},"content":"// Enum /Script/ChaosVDRuntime.EChaosVDParticleType\nenum class EChaosVDParticleType : uint8_t\n{\n\tStatic = 0,\n\tRigid = 1,\n\tStaticMesh = 2,\n\tGeometryCollection = 3,\n\tEChaosVDParticleType_MAX = 4,\n};"}

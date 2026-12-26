@@ -1,0 +1,1 @@
+{"name":"F_FastArraySerializerItem","parent":"","size":"0xC","members":{"ReplicationID":{"type":"std::int32_t","offset":"0x0"},"ReplicationKey":{"type":"std::int32_t","offset":"0x4"},"MostRecentArrayReplicationKey":{"type":"std::int32_t","offset":"0x8"}},"functions":{}}

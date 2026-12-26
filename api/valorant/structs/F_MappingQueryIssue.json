@@ -1,0 +1,1 @@
+{"name":"F_MappingQueryIssue","parent":"","size":"0x18","members":{"Issue":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"BlockingContext":{"type":"void*","offset":"0x8"},"BlockingAction":{"type":"void*","offset":"0x10"}},"functions":{}}

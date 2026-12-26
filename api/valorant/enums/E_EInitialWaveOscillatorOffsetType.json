@@ -1,0 +1,1 @@
+{"name":"E_EInitialWaveOscillatorOffsetType","values":{"Random":"0","Zero":"1","EInitialWaveOscillatorOffsetType_MAX":"2"},"content":"// Object index 14554\n    enum class E_EInitialWaveOscillatorOffsetType : std::uint8_t\n    {\n        Random = 0,\n        Zero = 1,\n        EInitialWaveOscillatorOffsetType_MAX = 2,\n    };\n}\n\n#pragma pack(pop)"}

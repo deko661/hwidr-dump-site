@@ -1,0 +1,1 @@
+{"name":"E_EInputCaptureSide","values":{"None":"0","Left":"1","Right":"2","Both":"3","Any":"99","EInputCaptureSide_MAX":"100"},"content":"// Object index 14574\n    enum class E_EInputCaptureSide : std::uint8_t\n    {\n        None = 0,\n        Left = 1,\n        Right = 2,\n        Both = 3,\n        Any = 99,\n        EInputCaptureSide_MAX = 100,\n    };"}

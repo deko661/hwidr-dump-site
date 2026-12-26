@@ -1,0 +1,1 @@
+{"name":"U_LoadoutsConsoleListItem","parent":"","size":"0x88","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"OptionName":{"type":"std::uint8_t","offset":"0x30"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"Delete":{"offset":"","flags":""},"HandleRenameAction":{"offset":"","flags":""}}}

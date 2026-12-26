@@ -1,0 +1,1 @@
+{"name":"F_RCFunctionDescription","parent":"","size":"0x30","members":{"Name":{"type":"FString","offset":"0x0"},"Description":{"type":"FString","offset":"0x10"},"Arguments":{"type":"TArray<void>","offset":"0x20"}},"functions":{}}

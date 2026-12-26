@@ -1,0 +1,1 @@
+{"name":"E_EAresClippingOverrideState","values":{"None":"0","Gun":"1","Ability":"2","Melee":"3","EAresClippingOverrideState_MAX":"4"},"content":"// Object index 18311\n    enum class E_EAresClippingOverrideState : std::uint8_t\n    {\n        None = 0,\n        Gun = 1,\n        Ability = 2,\n        Melee = 3,\n        EAresClippingOverrideState_MAX = 4,\n    };"}

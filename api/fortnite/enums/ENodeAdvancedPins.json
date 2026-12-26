@@ -1,0 +1,1 @@
+{"name":"ENodeAdvancedPins","values":{"NoPins":"0","Hidden":"1","Enabled":"2","DevelopmentOnly":"3"},"content":"// Enum /Script/Engine.ENodeAdvancedPins\nenum class ENodeAdvancedPins : uint8_t\n{\n\tNoPins = 0,\n\tHidden = 1,\n\tEnabled = 2,\n\tDevelopmentOnly = 3,\n};"}

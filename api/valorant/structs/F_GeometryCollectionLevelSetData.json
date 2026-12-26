@@ -1,0 +1,1 @@
+{"name":"F_GeometryCollectionLevelSetData","parent":"","size":"0x10","members":{"MinLevelSetResolution":{"type":"std::int32_t","offset":"0x0"},"MaxLevelSetResolution":{"type":"std::int32_t","offset":"0x4"},"MinClusterLevelSetResolution":{"type":"std::int32_t","offset":"0x8"},"MaxClusterLevelSetResolution":{"type":"std::int32_t","offset":"0xC"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"U_ActorContainer","parent":"","size":"0x80","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Actors":{"type":"std::uint8_t","offset":"0x30"}},"functions":{}}

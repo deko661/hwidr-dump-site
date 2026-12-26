@@ -1,0 +1,1 @@
+{"name":"F_AnimSubsystem_Tag","parent":"","size":"0x60","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"NodeIndices":{"type":"std::uint8_t","offset":"0x8"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

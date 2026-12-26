@@ -1,0 +1,1 @@
+{"name":"ENodeTitleType","values":{"FullTitle":"0","EditableTitle":"1","MAX_TitleTypes":"2"},"content":"// Enum /Script/Engine.ENodeTitleType\nenum class ENodeTitleType : uint8_t\n{\n\tFullTitle = 0,\n\tEditableTitle = 1,\n\tMAX_TitleTypes = 2,\n};"}

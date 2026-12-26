@@ -1,0 +1,1 @@
+{"name":"E_EAresHexagonalGridOrientation","values":{"Portrait":"0","Landscape":"1","EAresHexagonalGridOrientation_MAX":"2"},"content":"// Object index 18283\n    enum class E_EAresHexagonalGridOrientation : std::uint8_t\n    {\n        Portrait = 0,\n        Landscape = 1,\n        EAresHexagonalGridOrientation_MAX = 2,\n    };"}

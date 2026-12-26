@@ -1,0 +1,1 @@
+{"name":"E_ETransformCurveChannel","values":{"Position":"0","Rotation":"1","Scale":"2","Invalid":"3","ETransformCurveChannel_MAX":"4"},"content":"// Object index 11236\n    enum class E_ETransformCurveChannel : std::uint8_t\n    {\n        Position = 0,\n        Rotation = 1,\n        Scale = 2,\n        Invalid = 3,\n        ETransformCurveChannel_MAX = 4,\n    };"}

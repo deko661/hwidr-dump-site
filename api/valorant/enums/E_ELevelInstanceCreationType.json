@@ -1,0 +1,1 @@
+{"name":"E_ELevelInstanceCreationType","values":{"LevelInstance":"0","PackedLevelActor":"1","ELevelInstanceCreationType_MAX":"2"},"content":"// Object index 11022\n    enum class E_ELevelInstanceCreationType : std::uint8_t\n    {\n        LevelInstance = 0,\n        PackedLevelActor = 1,\n        ELevelInstanceCreationType_MAX = 2,\n    };"}

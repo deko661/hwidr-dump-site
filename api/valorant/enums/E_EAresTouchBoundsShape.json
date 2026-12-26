@@ -1,0 +1,1 @@
+{"name":"E_EAresTouchBoundsShape","values":{"Rectangle":"0","Circle":"1","Triangle":"2","EAresTouchBoundsShape_MAX":"3"},"content":"// Object index 17894\n    enum class E_EAresTouchBoundsShape : std::uint8_t\n    {\n        Rectangle = 0,\n        Circle = 1,\n        Triangle = 2,\n        EAresTouchBoundsShape_MAX = 3,\n    };"}

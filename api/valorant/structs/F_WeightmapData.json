@@ -1,0 +1,1 @@
+{"name":"F_WeightmapData","parent":"","size":"0x30","members":{"Textures":{"type":"TArray<void*>","offset":"0x0"},"LayerAllocations":{"type":"TArray<void>","offset":"0x10"},"TextureUsages":{"type":"TArray<void*>","offset":"0x20"}},"functions":{}}

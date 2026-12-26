@@ -1,0 +1,1 @@
+{"name":"U_AnimNotifyMirrorInspectionLibrary","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetMirrorDataTable":{"offset":"","flags":""},"IsTriggeredByMirroredAnimation":{"offset":"","flags":""}}}

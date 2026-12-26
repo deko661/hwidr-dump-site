@@ -1,0 +1,1 @@
+{"name":"E_EMorphologyOperation","values":{"Dilate":"0","Contract":"1","Close":"2","Open":"3","EMorphologyOperation_MAX":"4"},"content":"// Object index 14605\n    enum class E_EMorphologyOperation : std::uint8_t\n    {\n        Dilate = 0,\n        Contract = 1,\n        Close = 2,\n        Open = 3,\n        EMorphologyOperation_MAX = 4,\n    };"}

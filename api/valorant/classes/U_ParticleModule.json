@@ -1,0 +1,1 @@
+{"name":"U_ParticleModule","parent":"","size":"0x38","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"bSpawnModule":{"type":"std::uint8_t","offset":"0x30"},"bEditable":{"type":"std::uint8_t","offset":"0x31"},"LODValidity":{"type":"std::uint8_t","offset":"0x32"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

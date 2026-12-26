@@ -1,0 +1,1 @@
+{"name":"F_ConstraintDrive","parent":"","size":"0x10","members":{"Stiffness":{"type":"float","offset":"0x0"},"Damping":{"type":"float","offset":"0x4"},"MaxForce":{"type":"float","offset":"0x8"},"bEnablePositionDrive":{"type":"std::uint8_t","offset":"0xC"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

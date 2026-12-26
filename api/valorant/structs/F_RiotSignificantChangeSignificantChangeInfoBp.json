@@ -1,0 +1,1 @@
+{"name":"F_RiotSignificantChangeSignificantChangeInfoBp","parent":"","size":"0x30","members":{"Description":{"type":"FString","offset":"0x0"},"EffectiveDate":{"type":"FString","offset":"0x10"},"ID":{"type":"FString","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"U_AresMosaicEntry","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"OnMosaicEntryObjectSet":{"offset":"","flags":""}}}

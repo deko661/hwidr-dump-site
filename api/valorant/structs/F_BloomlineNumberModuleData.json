@@ -1,0 +1,1 @@
+{"name":"F_BloomlineNumberModuleData","parent":"","size":"0x28","members":{"ModuleID":{"type":"std::uint8_t","offset":"0x0"},"NumberID":{"type":"std::uint8_t","offset":"0x10"},"Value":{"type":"double","offset":"0x20"}},"functions":{}}
