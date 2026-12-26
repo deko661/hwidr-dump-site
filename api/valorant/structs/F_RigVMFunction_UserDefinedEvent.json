@@ -1,1 +1,0 @@
-{"name":"F_RigVMFunction_UserDefinedEvent","parent":"","size":"0x120","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"ExecuteContext":{"type":"std::uint8_t","offset":"0x10"},"EventName":{"type":"FName","offset":"0x110"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

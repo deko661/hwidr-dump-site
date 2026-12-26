@@ -1,1 +1,0 @@
-{"name":"E_EMonoChannelUpmixMethod","values":{"Linear":"0","EqualPower":"1","FullVolume":"2","EMonoChannelUpmixMethod_MAX":"3"},"content":"// Object index 11257\n    enum class E_EMonoChannelUpmixMethod : std::uint8_t\n    {\n        Linear = 0,\n        EqualPower = 1,\n        FullVolume = 2,\n        EMonoChannelUpmixMethod_MAX = 3,\n    };"}

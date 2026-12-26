@@ -1,1 +1,0 @@
-{"name":"F_SprayEquipSlotHandleLoadOptions","parent":"","size":"0x6","members":{"bLoadInventoryModel":{"type":"std::uint8_t","offset":"0x0"},"bLoadEquippedSpray":{"type":"std::uint8_t","offset":"0x1"},"SprayLoadOptions":{"type":"std::uint8_t","offset":"0x2"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"DT_ServerAnimationData","fields":[{"name":"m_animSequence","offset":"0x1c"},{"name":"m_animStartCycle","offset":"0xc"},{"name":"m_animStartTime","offset":"0x8"},{"name":"m_fireDeferredStopsStartTime","offset":"0xd70"},{"name":"m_nResetEventsStartTime","offset":"0xd68"}]}

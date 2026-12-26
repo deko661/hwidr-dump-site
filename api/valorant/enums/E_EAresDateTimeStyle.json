@@ -1,1 +1,0 @@
-{"name":"E_EAresDateTimeStyle","values":{"Default":"0","Short":"1","Medium":"2","Long":"3","Full":"4","EAresDateTimeStyle_MAX":"5"},"content":"// Object index 17849\n    enum class E_EAresDateTimeStyle : std::uint8_t\n    {\n        Default = 0,\n        Short = 1,\n        Medium = 2,\n        Long = 3,\n        Full = 4,\n        EAresDateTimeStyle_MAX = 5,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"F_FBIKBoneLimit","parent":"","size":"0x20","members":{"LimitType_X":{"type":"std::uint8_t","offset":"0x0"},"LimitType_Y":{"type":"std::uint8_t","offset":"0x1"},"LimitType_Z":{"type":"std::uint8_t","offset":"0x2"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Limit":{"type":"std::uint8_t","offset":"0x8"}},"functions":{}}

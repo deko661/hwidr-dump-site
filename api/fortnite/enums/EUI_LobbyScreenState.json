@@ -1,1 +1,0 @@
-{"name":"EUI_LobbyScreenState","values":{"NewEnumerator0":"0","NewEnumerator2":"1"},"content":"// Enum /Game/Athena/UI/Frontend/Lobby/EUI_LobbyScreenState.EUI_LobbyScreenState\nenum class EUI_LobbyScreenState : uint8_t\n{\n\tNewEnumerator0 = 0,\n\tNewEnumerator2 = 1,\n};"}

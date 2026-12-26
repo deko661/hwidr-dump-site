@@ -1,1 +1,0 @@
-{"name":"E_EDestructionEffectPlayType","values":{"PlayAtLocation":"0","PlayOnActor":"1","EDestructionEffectPlayType_MAX":"2"},"content":"// Object index 15741\n    enum class E_EDestructionEffectPlayType : std::uint8_t\n    {\n        PlayAtLocation = 0,\n        PlayOnActor = 1,\n        EDestructionEffectPlayType_MAX = 2,\n    };"}

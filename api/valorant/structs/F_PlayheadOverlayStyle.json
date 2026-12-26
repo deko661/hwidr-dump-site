@@ -1,1 +1,0 @@
-{"name":"F_PlayheadOverlayStyle","parent":"","size":"0x28","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"PlayheadColor":{"type":"std::uint8_t","offset":"0x8"},"PlayheadWidth":{"type":"float","offset":"0x1C"},"DesiredWidth":{"type":"float","offset":"0x20"},"DesiredHeight":{"type":"float","offset":"0x24"}},"functions":{}}

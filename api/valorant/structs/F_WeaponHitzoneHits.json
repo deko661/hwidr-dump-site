@@ -1,1 +1,0 @@
-{"name":"F_WeaponHitzoneHits","parent":"","size":"0xC","members":{"HeadshotsHit":{"type":"std::int32_t","offset":"0x0"},"UpperBodyShotsHit":{"type":"std::int32_t","offset":"0x4"},"LowerBodyShotsHit":{"type":"std::int32_t","offset":"0x8"}},"functions":{}}

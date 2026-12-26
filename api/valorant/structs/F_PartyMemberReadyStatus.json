@@ -1,1 +1,0 @@
-{"name":"F_PartyMemberReadyStatus","parent":"","size":"0x1","members":{"Ready":{"type":"std::uint8_t","offset":"0x0"}},"functions":{}}

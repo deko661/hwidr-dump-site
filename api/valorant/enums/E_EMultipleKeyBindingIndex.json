@@ -1,1 +1,0 @@
-{"name":"E_EMultipleKeyBindingIndex","values":{"Primary":"0","Secondary":"1","NumChords":"2","EMultipleKeyBindingIndex_MAX":"3"},"content":"// Object index 9378\n    enum class E_EMultipleKeyBindingIndex : std::uint8_t\n    {\n        Primary = 0,\n        Secondary = 1,\n        NumChords = 2,\n        EMultipleKeyBindingIndex_MAX = 3,\n    };"}

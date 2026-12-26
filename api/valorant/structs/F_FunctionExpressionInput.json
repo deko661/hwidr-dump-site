@@ -1,1 +1,0 @@
-{"name":"F_FunctionExpressionInput","parent":"","size":"0x48","members":{"ExpressionInput":{"type":"void*","offset":"0x0"},"ExpressionInputId":{"type":"std::uint8_t","offset":"0x8"},"Input":{"type":"std::uint8_t","offset":"0x18"}},"functions":{}}

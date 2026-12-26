@@ -1,1 +1,0 @@
-{"name":"U_GizmoAxisSource","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetDirection":{"offset":"","flags":""},"GetOrigin":{"offset":"","flags":""},"GetTangentVectors":{"offset":"","flags":""},"HasTangentVectors":{"offset":"","flags":""}}}

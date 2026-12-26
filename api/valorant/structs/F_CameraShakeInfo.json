@@ -1,1 +1,0 @@
-{"name":"F_CameraShakeInfo","parent":"","size":"0x10","members":{"Duration":{"type":"std::uint8_t","offset":"0x0"},"BlendIn":{"type":"float","offset":"0x8"},"BlendOut":{"type":"float","offset":"0xC"}},"functions":{}}

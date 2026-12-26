@@ -1,1 +1,0 @@
-{"name":"EStretch","values":{"None":"0","ScaleToFit":"1","ScaleToFitY":"2","ScaleBySafeZone":"3","UserSpecifiedWithClipping":"4"},"content":"// Enum /Script/Slate.EStretch\nenum class EStretch : uint8_t\n{\n\tNone = 0,\n\tScaleToFit = 1,\n\tScaleToFitY = 2,\n\tScaleBySafeZone = 3,\n\tUserSpecifiedWithClipping = 4,\n};"}

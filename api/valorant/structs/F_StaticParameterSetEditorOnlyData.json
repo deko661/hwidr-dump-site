@@ -1,1 +1,0 @@
-{"name":"F_StaticParameterSetEditorOnlyData","parent":"","size":"0xA0","members":{"StaticSwitchParameters":{"type":"TArray<void>","offset":"0x0"},"StaticComponentMaskParameters":{"type":"TArray<void>","offset":"0x10"},"TerrainLayerWeightParameters":{"type":"TArray<void>","offset":"0x20"},"MaterialLayers":{"type":"std::uint8_t","offset":"0x30"}},"functions":{}}

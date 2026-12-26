@@ -1,1 +1,0 @@
-{"name":"E_ERiotChatMessageTypeBp","values":{"Chat":"0","Groupchat":"1","Dm":"2","System":"3","ERiotChatMessageTypeBp_MAX":"4"},"content":"// Object index 11930\n    enum class E_ERiotChatMessageTypeBp : std::uint8_t\n    {\n        Chat = 0,\n        Groupchat = 1,\n        Dm = 2,\n        System = 3,\n        ERiotChatMessageTypeBp_MAX = 4,\n    };"}

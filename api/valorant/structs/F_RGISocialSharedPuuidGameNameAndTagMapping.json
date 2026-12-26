@@ -1,1 +1,0 @@
-{"name":"F_RGISocialSharedPuuidGameNameAndTagMapping","parent":"","size":"0x50","members":{"MapOfPuuidsToGameNameAndTag":{"type":"std::uint8_t","offset":"0x0"}},"functions":{}}

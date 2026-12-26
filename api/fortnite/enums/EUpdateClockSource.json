@@ -1,1 +1,0 @@
-{"name":"EUpdateClockSource","values":{"Tick":"0","Audio":"1","Timecode":"2","Custom":"3"},"content":"// Enum /Script/MovieScene.EUpdateClockSource\nenum class EUpdateClockSource : uint8_t\n{\n\tTick = 0,\n\tAudio = 1,\n\tTimecode = 2,\n\tCustom = 3,\n};"}

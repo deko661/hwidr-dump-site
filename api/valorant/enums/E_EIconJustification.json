@@ -1,1 +1,0 @@
-{"name":"E_EIconJustification","values":{"TopLeft":"0","Centered":"1","EIconJustification_MAX":"2"},"content":"// Object index 18343\n    enum class E_EIconJustification : std::uint8_t\n    {\n        TopLeft = 0,\n        Centered = 1,\n        EIconJustification_MAX = 2,\n    };"}

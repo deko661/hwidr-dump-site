@@ -1,1 +1,0 @@
-{"name":"F_RiotGoogleAccountGoogleAuthorizationParametersBp","parent":"","size":"0x38","members":{"GoogleClientId":{"type":"FString","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Scopes":{"type":"TArray<FString>","offset":"0x28"}},"functions":{}}

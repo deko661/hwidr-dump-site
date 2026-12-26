@@ -1,1 +1,0 @@
-{"name":"F_MinimalGameplayCueReplicationProxy","parent":"","size":"0x3D0","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Owner":{"type":"void*","offset":"0x3C0"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

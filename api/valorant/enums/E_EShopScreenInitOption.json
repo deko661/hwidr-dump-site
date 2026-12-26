@@ -1,1 +1,0 @@
-{"name":"E_EShopScreenInitOption","values":{"Menu":"0","Popup":"1","Count":"2","EShopScreenInitOption_MAX":"3"},"content":"// Object index 18390\n    enum class E_EShopScreenInitOption : std::uint8_t\n    {\n        Menu = 0,\n        Popup = 1,\n        Count = 2,\n        EShopScreenInitOption_MAX = 3,\n    };"}

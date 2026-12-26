@@ -1,1 +1,0 @@
-{"name":"F_GeometryScriptMeshMirrorOptions","parent":"","size":"0x3","members":{"bApplyPlaneCut":{"type":"std::uint8_t","offset":"0x0"},"bFlipCutSide":{"type":"std::uint8_t","offset":"0x1"},"bWeldAlongPlane":{"type":"std::uint8_t","offset":"0x2"}},"functions":{}}

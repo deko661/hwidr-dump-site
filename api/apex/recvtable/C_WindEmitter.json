@@ -1,1 +1,0 @@
-{"name":"C_WindEmitter","fields":[{"name":"m_params.enabled","offset":"0x960"},{"name":"m_params.shapeParams","offset":"0x940"},{"name":"m_params.shapeType","offset":"0x95c"},{"name":"m_params.windDir","offset":"0x94c"},{"name":"m_params.windSpeed","offset":"0x958"}]}

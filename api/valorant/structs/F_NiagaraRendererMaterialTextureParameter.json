@@ -1,1 +1,0 @@
-{"name":"F_NiagaraRendererMaterialTextureParameter","parent":"","size":"0x18","members":{"MaterialParameterName":{"type":"FName","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Texture":{"type":"void*","offset":"0x10"}},"functions":{}}

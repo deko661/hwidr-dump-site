@@ -1,1 +1,0 @@
-{"name":"F_QualifiedFrameTime","parent":"","size":"0x10","members":{"Time":{"type":"std::uint8_t","offset":"0x0"},"Rate":{"type":"std::uint8_t","offset":"0x8"}},"functions":{}}

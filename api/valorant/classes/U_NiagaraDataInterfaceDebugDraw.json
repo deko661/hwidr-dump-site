@@ -1,1 +1,0 @@
-{"name":"U_NiagaraDataInterfaceDebugDraw","parent":"","size":"0x48","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"OverrideMaxLineInstances":{"type":"std::uint32_t","offset":"0x40"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

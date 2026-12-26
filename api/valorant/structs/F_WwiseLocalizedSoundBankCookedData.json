@@ -1,1 +1,0 @@
-{"name":"F_WwiseLocalizedSoundBankCookedData","parent":"","size":"0x60","members":{"SoundBankLanguageMap":{"type":"std::uint8_t","offset":"0x0"},"DebugName":{"type":"FName","offset":"0x50"},"SoundBankId":{"type":"std::int32_t","offset":"0x5C"}},"functions":{}}

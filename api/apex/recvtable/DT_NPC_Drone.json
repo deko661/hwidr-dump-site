@@ -1,1 +1,0 @@
-{"name":"DT_NPC_Drone","fields":[{"name":"DT_NPC_Drone","offset":"0x0"},{"name":"m_bAttackTarget","offset":"0x1e80"},{"name":"m_beamSpread","offset":"0x1e88"},{"name":"m_scanTarget","offset":"0x1e84"}]}

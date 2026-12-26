@@ -1,1 +1,0 @@
-{"name":"E_ETimedDataInputEvaluationType","values":{"None":"0","Timecode":"1","PlatformTime":"2","ETimedDataInputEvaluationType_MAX":"3"},"content":"// Object index 9529\n    enum class E_ETimedDataInputEvaluationType : std::uint8_t\n    {\n        None = 0,\n        Timecode = 1,\n        PlatformTime = 2,\n        ETimedDataInputEvaluationType_MAX = 3,\n    };"}

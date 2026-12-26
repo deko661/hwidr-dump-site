@@ -1,1 +1,0 @@
-{"name":"F_AVSRMSResponse","parent":"","size":"0x70","members":{"Data":{"type":"std::uint8_t","offset":"0x0"},"Error":{"type":"std::uint8_t","offset":"0x40"},"ClientMessageId":{"type":"FString","offset":"0x60"}},"functions":{}}

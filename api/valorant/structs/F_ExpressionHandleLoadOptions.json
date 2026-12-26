@@ -1,1 +1,0 @@
-{"name":"F_ExpressionHandleLoadOptions","parent":"","size":"0x6","members":{"SprayLoadOptions":{"type":"std::uint8_t","offset":"0x0"},"TotemLoadOptions":{"type":"std::uint8_t","offset":"0x4"}},"functions":{}}

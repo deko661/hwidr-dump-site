@@ -1,1 +1,0 @@
-{"name":"F_MovieSceneChaosCacheSectionTemplateParameters","parent":"","size":"0x30","members":{"SectionStartTime":{"type":"std::uint8_t","offset":"0x0"},"SectionEndTime":{"type":"std::uint8_t","offset":"0x4"},"ChaosCacheParams":{"type":"std::uint8_t","offset":"0x8"}},"functions":{}}

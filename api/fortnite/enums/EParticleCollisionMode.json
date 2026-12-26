@@ -1,1 +1,0 @@
-{"name":"EParticleCollisionMode","values":{"SceneDepth":"0","EParticleCollisionMode_MAX":"1","PBO_None":"2"},"content":"// Enum /Script/Engine.EParticleCollisionMode\nenum class EParticleCollisionMode : uint8_t\n{\n\tSceneDepth = 0,\n\tEParticleCollisionMode_MAX = 1,\n\tPBO_None = 2,\n};"}

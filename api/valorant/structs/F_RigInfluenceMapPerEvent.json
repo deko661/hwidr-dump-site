@@ -1,1 +1,0 @@
-{"name":"F_RigInfluenceMapPerEvent","parent":"","size":"0x60","members":{"Maps":{"type":"TArray<void>","offset":"0x0"},"EventToIndex":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

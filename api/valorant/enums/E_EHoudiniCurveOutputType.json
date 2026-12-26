@@ -1,1 +1,0 @@
-{"name":"E_EHoudiniCurveOutputType","values":{"UnrealSpline":"0","HoudiniSpline":"1","EHoudiniCurveOutputType_MAX":"2"},"content":"// Object index 18555\n    enum class E_EHoudiniCurveOutputType : std::uint8_t\n    {\n        UnrealSpline = 0,\n        HoudiniSpline = 1,\n        EHoudiniCurveOutputType_MAX = 2,\n    };"}

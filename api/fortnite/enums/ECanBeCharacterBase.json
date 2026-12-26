@@ -1,1 +1,0 @@
-{"name":"ECanBeCharacterBase","values":{"ECB_No":"0","ECB_Owner":"1","Disabled":"2","Enabled":"3"},"content":"// Enum /Script/Engine.ECanBeCharacterBase\nenum class ECanBeCharacterBase : uint8_t\n{\n\tECB_No = 0,\n\tECB_Owner = 1,\n\tDisabled = 2,\n\tEnabled = 3,\n};"}

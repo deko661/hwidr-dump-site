@@ -1,1 +1,0 @@
-{"name":"U_AnimationConductorNode","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"ResetAnimation":{"offset":"","flags":""},"SetDebugLogging":{"offset":"","flags":""},"SkipAnimation":{"offset":"","flags":""},"StartAnimation":{"offset":"","flags":""}}}

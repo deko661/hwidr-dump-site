@@ -1,1 +1,0 @@
-{"name":"ERecordingMode","values":{"Invalid":"0","File":"1","Ready":"2","ERemoteSessionReadyState_MAX":"3"},"content":"// Enum /Script/TraceBasedDebuggers.ERecordingMode\nenum class ERecordingMode : uint8_t\n{\n\tInvalid = 0,\n\tFile = 1,\n\tReady = 2,\n\tERemoteSessionReadyState_MAX = 3,\n};"}

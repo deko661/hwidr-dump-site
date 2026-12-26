@@ -1,1 +1,0 @@
-{"name":"ESetMaskConditionType","values":{"Field_Set_Always":"0","Field_Set_IFF_NOT_Exterior":"1","Field_MAX":"2","Field_Wave_Cosine":"4"},"content":"// Enum /Script/Chaos.ESetMaskConditionType\nenum class ESetMaskConditionType : uint8_t\n{\n\tField_Set_Always = 0,\n\tField_Set_IFF_NOT_Exterior = 1,\n\tField_MAX = 2,\n\tField_Wave_Cosine = 4,\n};"}

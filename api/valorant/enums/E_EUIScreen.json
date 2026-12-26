@@ -1,1 +1,0 @@
-{"name":"E_EUIScreen","values":{"LoginUI":"0","Chat":"1","MapTargetting":"2","Count":"3","EUIScreen_MAX":"4"},"content":"// Object index 18383\n    enum class E_EUIScreen : std::uint8_t\n    {\n        LoginUI = 0,\n        Chat = 1,\n        MapTargetting = 2,\n        Count = 3,\n        EUIScreen_MAX = 4,\n    };"}

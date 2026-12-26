@@ -1,1 +1,0 @@
-{"name":"F_PlayerParticipationPeriod","parent":"","size":"0x20","members":{"SessionStartTime":{"type":"FString","offset":"0x0"},"SessionEndTime":{"type":"FString","offset":"0x10"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"F_CAPProgressionConfigTriggerEntitlement","parent":"","size":"0x20","members":{"Type":{"type":"FString","offset":"0x0"},"ItemId":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

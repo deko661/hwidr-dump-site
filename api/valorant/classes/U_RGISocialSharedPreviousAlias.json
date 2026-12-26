@@ -1,1 +1,0 @@
-{"name":"U_RGISocialSharedPreviousAlias","parent":"","size":"0x40","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"PreviousAlias":{"type":"FString","offset":"0x30"}},"functions":{}}

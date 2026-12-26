@@ -1,1 +1,0 @@
-{"name":"EComponentPhysicsStateChange","values":{"Created":"0","EComponentPhysicsStateChange_MAX":"1","Invalid":"2"},"content":"// Enum /Script/Engine.EComponentPhysicsStateChange\nenum class EComponentPhysicsStateChange : uint8_t\n{\n\tCreated = 0,\n\tEComponentPhysicsStateChange_MAX = 1,\n\tInvalid = 2,\n};"}

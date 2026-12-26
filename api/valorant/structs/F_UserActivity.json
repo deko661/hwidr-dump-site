@@ -1,1 +1,0 @@
-{"name":"F_UserActivity","parent":"","size":"0x18","members":{"ActionName":{"type":"FString","offset":"0x0"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

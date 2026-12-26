@@ -1,1 +1,0 @@
-{"name":"E_ECameraProjectionMode","values":{"Perspective":"0","Orthographic":"1","ECameraProjectionMode_MAX":"2"},"content":"// Object index 10935\n    enum class E_ECameraProjectionMode : std::uint8_t\n    {\n        Perspective = 0,\n        Orthographic = 1,\n        ECameraProjectionMode_MAX = 2,\n    };"}

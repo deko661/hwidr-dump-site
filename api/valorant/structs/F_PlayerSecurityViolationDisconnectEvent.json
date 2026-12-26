@@ -1,1 +1,0 @@
-{"name":"F_PlayerSecurityViolationDisconnectEvent","parent":"","size":"0xD8","members":{"MatchInfo":{"type":"std::uint8_t","offset":"0x0"},"PlayerInfo":{"type":"std::uint8_t","offset":"0x68"},"SecurityViolation":{"type":"FString","offset":"0xC8"}},"functions":{}}

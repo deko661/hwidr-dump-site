@@ -1,1 +1,0 @@
-{"name":"E_EInboxProviderErrorState","values":{"NoError":"0","ProviderError":"1","UnknownError":"2","EInboxProviderErrorState_MAX":"3"},"content":"// Object index 18106\n    enum class E_EInboxProviderErrorState : std::uint8_t\n    {\n        NoError = 0,\n        ProviderError = 1,\n        UnknownError = 2,\n        EInboxProviderErrorState_MAX = 3,\n    };"}

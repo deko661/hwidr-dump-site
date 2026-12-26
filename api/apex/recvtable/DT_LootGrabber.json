@@ -1,1 +1,0 @@
-{"name":"DT_LootGrabber","fields":[{"name":"DT_LootGrabber","offset":"0x0"},{"name":"m_impactEffectColorID","offset":"0x1660"},{"name":"m_lootBeingGrabbed","offset":"0x1668"},{"name":"m_lootGrabDist","offset":"0x166c"},{"name":"m_lootGrabberType","offset":"0x1662"},{"name":"m_minimapData","offset":"0x818"}]}

@@ -1,1 +1,0 @@
-{"name":"U_NiagaraDataInterfaceSparseVolumeTexture","parent":"","size":"0x68","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"SparseVolumeTexture":{"type":"void*","offset":"0x40"},"SparseVolumeTextureUserParameter":{"type":"std::uint8_t","offset":"0x48"}},"functions":{}}

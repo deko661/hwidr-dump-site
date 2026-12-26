@@ -1,1 +1,0 @@
-{"name":"E_ETriggerType","values":{"Explicit":"0","Implicit":"1","Blocker":"2","ETriggerType_MAX":"3"},"content":"// Object index 14146\n    enum class E_ETriggerType : std::uint8_t\n    {\n        Explicit = 0,\n        Implicit = 1,\n        Blocker = 2,\n        ETriggerType_MAX = 3,\n    };"}

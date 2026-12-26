@@ -1,1 +1,0 @@
-{"name":"EDataLayerState","values":{"Unloaded":"0","Activated":"1","DOFM_BokehDOF":"2","DOFM_CircleDOF":"3"},"content":"// Enum /Script/Engine.EDataLayerState\nenum class EDataLayerState : uint8_t\n{\n\tUnloaded = 0,\n\tActivated = 1,\n\tDOFM_BokehDOF = 2,\n\tDOFM_CircleDOF = 3,\n};"}

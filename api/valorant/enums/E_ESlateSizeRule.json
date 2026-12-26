@@ -1,1 +1,0 @@
-{"name":"E_ESlateSizeRule","values":{"Automatic":"0","Fill":"1","ESlateSizeRule_MAX":"2"},"content":"// Object index 10837\n    enum class E_ESlateSizeRule : std::uint8_t\n    {\n        Automatic = 0,\n        Fill = 1,\n        ESlateSizeRule_MAX = 2,\n    };"}

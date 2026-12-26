@@ -1,1 +1,0 @@
-{"name":"E_ESessionCXNState","values":{"CONNECTED":"0","EXPIRED":"1","CLOSED":"2","COUNT":"3","ESessionCXNState_MAX":"4"},"content":"// Object index 18183\n    enum class E_ESessionCXNState : std::uint8_t\n    {\n        CONNECTED = 0,\n        EXPIRED = 1,\n        CLOSED = 2,\n        COUNT = 3,\n        ESessionCXNState_MAX = 4,\n    };"}

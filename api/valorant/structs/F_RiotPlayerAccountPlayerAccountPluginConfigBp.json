@@ -1,1 +1,0 @@
-{"name":"F_RiotPlayerAccountPlayerAccountPluginConfigBp","parent":"","size":"0x28","members":{"AccessToken":{"type":"FString","offset":"0x0"},"PlayerAccountServiceUrl":{"type":"FString","offset":"0x10"},"PromotionBlockTimeDays":{"type":"std::int64_t","offset":"0x20"}},"functions":{}}

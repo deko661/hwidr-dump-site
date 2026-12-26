@@ -1,1 +1,0 @@
-{"name":"U_RiotRsoAuthenticatorV1LoginRequestViewModel","parent":"","size":"0x88","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"LoginToken":{"type":"FString","offset":"0x78"}},"functions":{"GetLoginToken":{"offset":"","flags":""},"SetLoginToken":{"offset":"","flags":""},"UpdateViewModel":{"offset":"","flags":""}}}

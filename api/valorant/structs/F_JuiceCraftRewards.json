@@ -1,1 +1,0 @@
-{"name":"F_JuiceCraftRewards","parent":"","size":"0x38","members":{"ExpectedProgression":{"type":"std::uint8_t","offset":"0x0"},"ExpectedEntitlementRewards":{"type":"TArray<void>","offset":"0x18"},"ExpectedWalletRewards":{"type":"TArray<void>","offset":"0x28"}},"functions":{}}

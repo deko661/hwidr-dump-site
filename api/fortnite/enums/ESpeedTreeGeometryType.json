@@ -1,1 +1,0 @@
-{"name":"ESpeedTreeGeometryType","values":{"STG_Branch":"0","STG_Leaf":"1","STG_Billboard":"2","STW_None":"4","STW_Fast":"5"},"content":"// Enum /Script/Engine.ESpeedTreeGeometryType\nenum class ESpeedTreeGeometryType : uint8_t\n{\n\tSTG_Branch = 0,\n\tSTG_Leaf = 1,\n\tSTG_Billboard = 2,\n\tSTW_None = 4,\n\tSTW_Fast = 5,\n};"}

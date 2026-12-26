@@ -1,1 +1,0 @@
-{"name":"E_EWeaponAltFireDisplayType","values":{"None":"0","ADS":"1","AirBurst":"2","Shotgun":"3","EWeaponAltFireDisplayType_MAX":"4"},"content":"// Object index 18027\n    enum class E_EWeaponAltFireDisplayType : std::uint8_t\n    {\n        None = 0,\n        ADS = 1,\n        AirBurst = 2,\n        Shotgun = 3,\n        EWeaponAltFireDisplayType_MAX = 4,\n    };"}

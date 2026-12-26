@@ -1,1 +1,0 @@
-{"name":"F_PartyPrivacySettings","parent":"","size":"0x3","members":{"PartyType":{"type":"std::uint8_t","offset":"0x0"},"PartyInviteRestriction":{"type":"std::uint8_t","offset":"0x1"},"bOnlyLeaderFriendsCanJoin":{"type":"std::uint8_t","offset":"0x2"}},"functions":{}}

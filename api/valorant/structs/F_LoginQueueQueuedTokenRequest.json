@@ -1,1 +1,0 @@
-{"name":"F_LoginQueueQueuedTokenRequest","parent":"","size":"0x40","members":{"UserInfo":{"type":"FString","offset":"0x0"},"Entitlements":{"type":"FString","offset":"0x10"},"ClientName":{"type":"FString","offset":"0x20"},"QueueToken":{"type":"FString","offset":"0x30"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"EVTInvalidatePriority","values":{"Normal":"0","Count":"1","MT_Normal":"2","MT_LoadingLoop":"3"},"content":"// Enum /Script/RenderCore.EVTInvalidatePriority\nenum class EVTInvalidatePriority : uint8_t\n{\n\tNormal = 0,\n\tCount = 1,\n\tMT_Normal = 2,\n\tMT_LoadingLoop = 3,\n};"}

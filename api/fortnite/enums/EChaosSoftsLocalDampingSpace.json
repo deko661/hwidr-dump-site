@@ -1,1 +1,0 @@
-{"name":"EChaosSoftsLocalDampingSpace","values":{"CenterOfMass":"0","EChaosSoftsLocalDampingSpace_MAX":"1","WorldSpace":"2"},"content":"// Enum /Script/Chaos.EChaosSoftsLocalDampingSpace\nenum class EChaosSoftsLocalDampingSpace : uint8_t\n{\n\tCenterOfMass = 0,\n\tEChaosSoftsLocalDampingSpace_MAX = 1,\n\tWorldSpace = 2,\n};"}

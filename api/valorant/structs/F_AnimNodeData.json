@@ -1,1 +1,0 @@
-{"name":"F_AnimNodeData","parent":"","size":"0x28","members":{"AnimClassInterface":{"type":"std::uint8_t","offset":"0x0"},"Entries":{"type":"TArray<std::uint32_t>","offset":"0x10"},"NodeIndex":{"type":"std::int32_t","offset":"0x20"},"Flags":{"type":"std::uint32_t","offset":"0x24"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"U_InterchangePointLightNode","parent":"","size":"0xF8","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetCustomLightFalloffExponent":{"offset":"","flags":""},"GetCustomUseInverseSquaredFalloff":{"offset":"","flags":""},"SetCustomLightFalloffExponent":{"offset":"","flags":""},"SetCustomUseInverseSquaredFalloff":{"offset":"","flags":""}}}

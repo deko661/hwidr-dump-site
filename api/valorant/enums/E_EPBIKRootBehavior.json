@@ -1,1 +1,0 @@
-{"name":"E_EPBIKRootBehavior","values":{"PrePull":"0","PinToInput":"1","Free":"2","EPBIKRootBehavior_MAX":"3"},"content":"// Object index 18712\n    enum class E_EPBIKRootBehavior : std::uint8_t\n    {\n        PrePull = 0,\n        PinToInput = 1,\n        Free = 2,\n        EPBIKRootBehavior_MAX = 3,\n    };\n}\n\n#pragma pack(pop)"}

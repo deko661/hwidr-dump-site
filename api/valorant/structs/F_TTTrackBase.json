@@ -1,1 +1,0 @@
-{"name":"F_TTTrackBase","parent":"","size":"0x18","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"TrackName":{"type":"FName","offset":"0x8"},"bIsExternalCurve":{"type":"std::uint8_t","offset":"0x14"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

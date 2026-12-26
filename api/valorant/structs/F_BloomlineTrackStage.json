@@ -1,1 +1,0 @@
-{"name":"F_BloomlineTrackStage","parent":"","size":"0x48","members":{"BloomlineTrackRequirement":{"type":"std::int32_t","offset":"0x0"},"DisplayWidth":{"type":"std::uint8_t","offset":"0x4"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"BloomlineTrackSigns":{"type":"TArray<void*>","offset":"0x8"},"MosaicLayout":{"type":"std::uint8_t","offset":"0x18"}},"functions":{}}

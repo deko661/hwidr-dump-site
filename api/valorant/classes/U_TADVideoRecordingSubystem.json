@@ -1,1 +1,0 @@
-{"name":"U_TADVideoRecordingSubystem","parent":"","size":"0x38","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"OnSettingsInitialized":{"offset":"","flags":""},"VideoRecordingBoolSettingChanged":{"offset":"","flags":""}}}

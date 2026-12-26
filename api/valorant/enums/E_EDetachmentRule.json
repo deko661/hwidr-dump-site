@@ -1,1 +1,0 @@
-{"name":"E_EDetachmentRule","values":{"KeepRelative":"0","KeepWorld":"1","EDetachmentRule_MAX":"2"},"content":"// Object index 10166\n    enum class E_EDetachmentRule : std::uint8_t\n    {\n        KeepRelative = 0,\n        KeepWorld = 1,\n        EDetachmentRule_MAX = 2,\n    };"}

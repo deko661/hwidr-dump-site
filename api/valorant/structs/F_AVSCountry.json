@@ -1,1 +1,0 @@
-{"name":"F_AVSCountry","parent":"","size":"0x38","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"CountryISO":{"type":"FString","offset":"0x8"},"CountryName":{"type":"std::uint8_t","offset":"0x18"},"CountryCode":{"type":"std::int32_t","offset":"0x30"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

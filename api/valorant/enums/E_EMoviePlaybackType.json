@@ -1,1 +1,0 @@
-{"name":"E_EMoviePlaybackType","values":{"MT_Normal":"0","MT_Looped":"1","MT_LoadingLoop":"2","MT_MAX":"3"},"content":"// Object index 10897\n    enum class E_EMoviePlaybackType : std::uint8_t\n    {\n        MT_Normal = 0,\n        MT_Looped = 1,\n        MT_LoadingLoop = 2,\n        MT_MAX = 3,\n    };\n}\n\n#pragma pack(pop)"}

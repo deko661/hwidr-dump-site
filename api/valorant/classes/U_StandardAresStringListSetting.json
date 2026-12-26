@@ -1,1 +1,0 @@
-{"name":"U_StandardAresStringListSetting","parent":"","size":"0x88","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"StringListModel":{"type":"void*","offset":"0x38"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"HandleStringSettingChanged":{"offset":"","flags":""}}}

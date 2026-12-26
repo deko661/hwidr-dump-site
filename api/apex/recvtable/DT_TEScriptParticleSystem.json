@@ -1,1 +1,0 @@
-{"name":"DT_TEScriptParticleSystem","fields":[{"name":"DT_TEScriptParticleSystem","offset":"0x0"},{"name":"m_angles","offset":"0x38"},{"name":"m_controlPoint1","offset":"0x44"},{"name":"m_effectIndex","offset":"0x28"},{"name":"m_origin","offset":"0x2c"}]}

@@ -1,1 +1,0 @@
-{"name":"F_SoupLadleRow","parent":"","size":"0xC","members":{"Tier":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"pipIndex":{"type":"std::int32_t","offset":"0x4"},"Percent":{"type":"float","offset":"0x8"}},"functions":{}}

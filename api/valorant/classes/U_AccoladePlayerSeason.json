@@ -1,1 +1,0 @@
-{"name":"U_AccoladePlayerSeason","parent":"","size":"0x90","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"SeasonID":{"type":"std::uint8_t","offset":"0x30"},"Accolades":{"type":"std::uint8_t","offset":"0x40"}},"functions":{"GetAccolades":{"offset":"","flags":""},"GetSeasonID":{"offset":"","flags":""}}}

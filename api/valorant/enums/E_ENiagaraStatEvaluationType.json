@@ -1,1 +1,0 @@
-{"name":"E_ENiagaraStatEvaluationType","values":{"Average":"0","Maximum":"1","ENiagaraStatEvaluationType_MAX":"2"},"content":"// Object index 14739\n    enum class E_ENiagaraStatEvaluationType : std::uint8_t\n    {\n        Average = 0,\n        Maximum = 1,\n        ENiagaraStatEvaluationType_MAX = 2,\n    };"}

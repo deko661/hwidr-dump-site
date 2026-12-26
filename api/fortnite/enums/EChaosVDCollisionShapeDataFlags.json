@@ -1,1 +1,0 @@
-{"name":"EChaosVDCollisionShapeDataFlags","values":{"None":"0","QueryCollision":"1","EChaosVDCollisionShapeDataFlags_MAX":"2","UseDefault":"5"},"content":"// Enum /Script/ChaosVDRuntime.EChaosVDCollisionShapeDataFlags\nenum class EChaosVDCollisionShapeDataFlags : uint8_t\n{\n\tNone = 0,\n\tQueryCollision = 1,\n\tEChaosVDCollisionShapeDataFlags_MAX = 2,\n\tUseDefault = 5,\n};"}

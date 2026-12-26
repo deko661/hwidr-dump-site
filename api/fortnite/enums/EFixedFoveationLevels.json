@@ -1,1 +1,0 @@
-{"name":"EFixedFoveationLevels","values":{"Disabled":"0","Medium":"1","HighTop":"2"},"content":"// Enum /Script/Engine.EFixedFoveationLevels\nenum class EFixedFoveationLevels : uint8_t\n{\n\tDisabled = 0,\n\tMedium = 1,\n\tHighTop = 2,\n};"}

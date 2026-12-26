@@ -1,1 +1,0 @@
-{"name":"E_ERiotGamesApiResourceEventType","values":{"Create":"0","Update":"1","Delete":"2","ERiotGamesApiResourceEventType_MAX":"3"},"content":"// Object index 13314\n    enum class E_ERiotGamesApiResourceEventType : std::uint8_t\n    {\n        Create = 0,\n        Update = 1,\n        Delete = 2,\n        ERiotGamesApiResourceEventType_MAX = 3,\n    };"}

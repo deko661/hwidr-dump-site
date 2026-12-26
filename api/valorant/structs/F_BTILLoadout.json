@@ -1,1 +1,0 @@
-{"name":"F_BTILLoadout","parent":"","size":"0x30","members":{"PrimaryWeapon":{"type":"FString","offset":"0x0"},"SecondaryWeapon":{"type":"FString","offset":"0x10"},"Armor":{"type":"FString","offset":"0x20"}},"functions":{}}

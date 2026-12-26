@@ -1,1 +1,0 @@
-{"name":"ETransitionRequestOverwriteMode","values":{"Append":"0","Overwrite":"1","Never":"2","Always":"3"},"content":"// Enum /Script/Engine.ETransitionRequestOverwriteMode\nenum class ETransitionRequestOverwriteMode : uint8_t\n{\n\tAppend = 0,\n\tOverwrite = 1,\n\tNever = 2,\n\tAlways = 3,\n};"}

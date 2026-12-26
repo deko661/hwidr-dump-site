@@ -1,1 +1,0 @@
-{"name":"F_NiagaraRibbonShapeCustomVertex","parent":"","size":"0x14","members":{"Position":{"type":"std::uint8_t","offset":"0x0"},"Normal":{"type":"std::uint8_t","offset":"0x8"},"TextureV":{"type":"float","offset":"0x10"}},"functions":{}}

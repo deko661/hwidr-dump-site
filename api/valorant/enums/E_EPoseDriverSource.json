@@ -1,1 +1,0 @@
-{"name":"E_EPoseDriverSource","values":{"Rotation":"0","Translation":"1","EPoseDriverSource_MAX":"2"},"content":"// Object index 10451\n    enum class E_EPoseDriverSource : std::uint8_t\n    {\n        Rotation = 0,\n        Translation = 1,\n        EPoseDriverSource_MAX = 2,\n    };"}

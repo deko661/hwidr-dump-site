@@ -1,1 +1,0 @@
-{"name":"E_ENaturalSoundFalloffMode","values":{"Continues":"0","Silent":"1","Hold":"2","ENaturalSoundFalloffMode_MAX":"3"},"content":"// Object index 11253\n    enum class E_ENaturalSoundFalloffMode : std::uint8_t\n    {\n        Continues = 0,\n        Silent = 1,\n        Hold = 2,\n        ENaturalSoundFalloffMode_MAX = 3,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"Enum_HeldObject_GenericWeights","values":{"NewEnumerator0":"0","NewEnumerator2":"1"},"content":"// Enum /Game/Athena/Items/HeldObjects/HeldObjectVersion2/Enum_HeldObject_GenericWeights.Enum_HeldObject_GenericWeights\nenum class Enum_HeldObject_GenericWeights : uint8_t\n{\n\tNewEnumerator0 = 0,\n\tNewEnumerator2 = 1,\n};"}

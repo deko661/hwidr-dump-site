@@ -1,1 +1,0 @@
-{"name":"U_RGIJiraSubmitterLibrary","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"SubmitJiraIssue":{"offset":"","flags":""},"SubmitJiraIssueLatent":{"offset":"","flags":""}}}

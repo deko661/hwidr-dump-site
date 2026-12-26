@@ -1,1 +1,0 @@
-{"name":"E_ERGISocialSharedPresencesPartyMemberRole","values":{"Member":"0","Leader":"1","ERGISocialSharedPresencesPartyMemberRole_MAX":"2"},"content":"// Object index 14445\n    enum class E_ERGISocialSharedPresencesPartyMemberRole : std::uint8_t\n    {\n        Member = 0,\n        Leader = 1,\n        ERGISocialSharedPresencesPartyMemberRole_MAX = 2,\n    };"}

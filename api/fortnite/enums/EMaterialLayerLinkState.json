@@ -1,1 +1,0 @@
-{"name":"EMaterialLayerLinkState","values":{"Uninitialized":"0","UnlinkedFromParent":"1","EMaterialLayerLinkState_MAX":"2","Closed":"4"},"content":"// Enum /Script/Engine.EMaterialLayerLinkState\nenum class EMaterialLayerLinkState : uint8_t\n{\n\tUninitialized = 0,\n\tUnlinkedFromParent = 1,\n\tEMaterialLayerLinkState_MAX = 2,\n\tClosed = 4,\n};"}

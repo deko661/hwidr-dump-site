@@ -1,1 +1,0 @@
-{"name":"U_ObservableMapWrapperModel","parent":"","size":"0x88","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"BackingMapOwner":{"type":"void*","offset":"0x48"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

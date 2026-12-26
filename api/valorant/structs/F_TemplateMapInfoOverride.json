@@ -1,1 +1,0 @@
-{"name":"F_TemplateMapInfoOverride","parent":"","size":"0x68","members":{"Thumbnail":{"type":"std::uint8_t","offset":"0x0"},"Map":{"type":"std::uint8_t","offset":"0x28"},"DisplayName":{"type":"std::uint8_t","offset":"0x50"}},"functions":{}}

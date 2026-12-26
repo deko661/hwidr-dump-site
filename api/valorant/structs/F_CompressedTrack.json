@@ -1,1 +1,0 @@
-{"name":"F_CompressedTrack","parent":"","size":"0x38","members":{"ByteStream":{"type":"TArray<std::uint8_t>","offset":"0x0"},"Times":{"type":"TArray<float>","offset":"0x10"},"Mins":{"type":"std::uint8_t","offset":"0x20"},"Ranges":{"type":"std::uint8_t","offset":"0x2C"}},"functions":{}}

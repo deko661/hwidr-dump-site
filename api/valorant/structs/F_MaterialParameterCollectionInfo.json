@@ -1,1 +1,0 @@
-{"name":"F_MaterialParameterCollectionInfo","parent":"","size":"0x18","members":{"StateId":{"type":"std::uint8_t","offset":"0x0"},"ParameterCollection":{"type":"void*","offset":"0x10"}},"functions":{}}

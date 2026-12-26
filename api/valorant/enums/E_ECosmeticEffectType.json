@@ -1,1 +1,0 @@
-{"name":"E_ECosmeticEffectType","values":{"Undefined":"0","Cosmetic":"1","Gameplay":"2","ECosmeticEffectType_MAX":"3"},"content":"// Object index 18012\n    enum class E_ECosmeticEffectType : std::uint8_t\n    {\n        Undefined = 0,\n        Cosmetic = 1,\n        Gameplay = 2,\n        ECosmeticEffectType_MAX = 3,\n    };"}

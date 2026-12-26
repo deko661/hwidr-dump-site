@@ -1,1 +1,0 @@
-{"name":"E_ETypeAdvanceAnim","values":{"ETAA_Default":"0","ETAA_Finished":"1","ETAA_Looped":"2","ETAA_MAX":"3"},"content":"// Object index 10911\n    enum class E_ETypeAdvanceAnim : std::uint8_t\n    {\n        ETAA_Default = 0,\n        ETAA_Finished = 1,\n        ETAA_Looped = 2,\n        ETAA_MAX = 3,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"EWorldPartitionHLODRelevancyOverride","values":{"None":"0","ForcedIrrelevant":"1","Unloaded":"2","Activated":"3"},"content":"// Enum /Script/Engine.EWorldPartitionHLODRelevancyOverride\nenum class EWorldPartitionHLODRelevancyOverride : uint8_t\n{\n\tNone = 0,\n\tForcedIrrelevant = 1,\n\tUnloaded = 2,\n\tActivated = 3,\n};"}

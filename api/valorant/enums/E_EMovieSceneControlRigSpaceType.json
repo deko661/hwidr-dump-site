@@ -1,1 +1,0 @@
-{"name":"E_EMovieSceneControlRigSpaceType","values":{"Parent":"0","World":"1","ControlRig":"2","EMovieSceneControlRigSpaceType_MAX":"3"},"content":"// Object index 18675\n    enum class E_EMovieSceneControlRigSpaceType : std::uint8_t\n    {\n        Parent = 0,\n        World = 1,\n        ControlRig = 2,\n        EMovieSceneControlRigSpaceType_MAX = 3,\n    };"}

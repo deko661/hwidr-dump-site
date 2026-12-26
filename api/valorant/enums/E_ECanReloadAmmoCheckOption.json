@@ -1,1 +1,0 @@
-{"name":"E_ECanReloadAmmoCheckOption","values":{"IncludeAmmoCheck":"0","ExcludeAmmoCheck":"1","Count":"2","ECanReloadAmmoCheckOption_MAX":"3"},"content":"// Object index 18235\n    enum class E_ECanReloadAmmoCheckOption : std::uint8_t\n    {\n        IncludeAmmoCheck = 0,\n        ExcludeAmmoCheck = 1,\n        Count = 2,\n        ECanReloadAmmoCheckOption_MAX = 3,\n    };"}

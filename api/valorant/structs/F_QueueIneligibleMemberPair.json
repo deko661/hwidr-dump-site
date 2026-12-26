@@ -1,1 +1,0 @@
-{"name":"F_QueueIneligibleMemberPair","parent":"","size":"0x20","members":{"SubjectOne":{"type":"FString","offset":"0x0"},"SubjectTwo":{"type":"FString","offset":"0x10"}},"functions":{}}

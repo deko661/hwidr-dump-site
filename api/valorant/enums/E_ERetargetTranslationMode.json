@@ -1,1 +1,0 @@
-{"name":"E_ERetargetTranslationMode","values":{"None":"0","GloballyScaled":"1","Absolute":"2","ERetargetTranslationMode_MAX":"3"},"content":"// Object index 18714\n    enum class E_ERetargetTranslationMode : std::uint8_t\n    {\n        None = 0,\n        GloballyScaled = 1,\n        Absolute = 2,\n        ERetargetTranslationMode_MAX = 3,\n    };"}

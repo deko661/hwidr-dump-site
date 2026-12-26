@@ -1,1 +1,0 @@
-{"name":"ESyncPointEventType","values":{"Invalid":"0","GameThreadTask":"1","WorkerThreadTask":"2","ESyncPointEventType_MAX":"3"},"content":"// Enum /Script/Engine.ESyncPointEventType\nenum class ESyncPointEventType : uint8_t\n{\n\tInvalid = 0,\n\tGameThreadTask = 1,\n\tWorkerThreadTask = 2,\n\tESyncPointEventType_MAX = 3,\n};"}

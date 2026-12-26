@@ -1,1 +1,0 @@
-{"name":"E_EGameplayCueNotify_AttachPolicy","values":{"DoNotAttach":"0","AttachToTarget":"1","EGameplayCueNotify_MAX":"2"},"content":"// Object index 11654\n    enum class E_EGameplayCueNotify_AttachPolicy : std::uint8_t\n    {\n        DoNotAttach = 0,\n        AttachToTarget = 1,\n        EGameplayCueNotify_MAX = 2,\n    };"}

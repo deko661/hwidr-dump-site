@@ -1,1 +1,0 @@
-{"name":"E_EPrepassCullMode","values":{"PCM_Auto":"0","PCM_Include":"1","PCM_Exclude":"2","PCM_MAX":"3"},"content":"// Object index 10374\n    enum class E_EPrepassCullMode : std::uint8_t\n    {\n        PCM_Auto = 0,\n        PCM_Include = 1,\n        PCM_Exclude = 2,\n        PCM_MAX = 3,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"U_PingRequest","parent":"","size":"0x148","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Dependencies":{"type":"std::uint8_t","offset":"0x30"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"PingManager":{"type":"void*","offset":"0x130"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

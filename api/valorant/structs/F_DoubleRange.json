@@ -1,1 +1,0 @@
-{"name":"F_DoubleRange","parent":"","size":"0x20","members":{"LowerBound":{"type":"std::uint8_t","offset":"0x0"},"UpperBound":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

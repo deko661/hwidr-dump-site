@@ -1,1 +1,0 @@
-{"name":"F_GeometryScriptIndexList","parent":"","size":"0x18","members":{"IndexType":{"type":"std::uint8_t","offset":"0x0"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

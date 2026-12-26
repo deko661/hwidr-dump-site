@@ -1,1 +1,0 @@
-{"name":"F_AnimNode_MirrorBase","parent":"","size":"0x48","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Source":{"type":"std::uint8_t","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

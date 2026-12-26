@@ -1,1 +1,0 @@
-{"name":"E_ELandscapeLODFalloff","values":{"Linear":"0","SquareRoot":"1","ELandscapeLODFalloff_MAX":"2"},"content":"// Object index 9527\n    enum class E_ELandscapeLODFalloff : std::uint8_t\n    {\n        Linear = 0,\n        SquareRoot = 1,\n        ELandscapeLODFalloff_MAX = 2,\n    };\n}\n\n#pragma pack(pop)"}

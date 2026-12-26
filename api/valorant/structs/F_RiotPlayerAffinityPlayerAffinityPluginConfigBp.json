@@ -1,1 +1,0 @@
-{"name":"F_RiotPlayerAffinityPlayerAffinityPluginConfigBp","parent":"","size":"0x20","members":{"AccessToken":{"type":"FString","offset":"0x0"},"PlayerAffinityServiceUrl":{"type":"FString","offset":"0x10"}},"functions":{}}

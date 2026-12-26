@@ -1,1 +1,0 @@
-{"name":"U_TypedElementAssetDataInterface","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetAllReferencedAssetDatas":{"offset":"","flags":""},"GetAssetData":{"offset":"","flags":""}}}

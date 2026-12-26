@@ -1,1 +1,0 @@
-{"name":"F_DelegateRuntimeBinding","parent":"","size":"0x68","members":{"ObjectName":{"type":"FString","offset":"0x0"},"PropertyName":{"type":"FName","offset":"0x10"},"FunctionName":{"type":"FName","offset":"0x1C"},"SourcePath":{"type":"std::uint8_t","offset":"0x28"},"Kind":{"type":"std::uint8_t","offset":"0x60"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

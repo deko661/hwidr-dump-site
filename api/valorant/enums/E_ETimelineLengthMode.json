@@ -1,1 +1,0 @@
-{"name":"E_ETimelineLengthMode","values":{"TL_TimelineLength":"0","TL_LastKeyFrame":"1","TL_MAX":"2"},"content":"// Object index 11187\n    enum class E_ETimelineLengthMode : std::uint8_t\n    {\n        TL_TimelineLength = 0,\n        TL_LastKeyFrame = 1,\n        TL_MAX = 2,\n    };"}

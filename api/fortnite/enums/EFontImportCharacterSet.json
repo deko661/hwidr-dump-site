@@ -1,1 +1,0 @@
-{"name":"EFontImportCharacterSet","values":{"FontICS_Default":"0","FontICS_Symbol":"1","Linear":"2","EGainParamMode_MAX":"3"},"content":"// Enum /Script/Engine.EFontImportCharacterSet\nenum class EFontImportCharacterSet : uint8_t\n{\n\tFontICS_Default = 0,\n\tFontICS_Symbol = 1,\n\tLinear = 2,\n\tEGainParamMode_MAX = 3,\n};"}

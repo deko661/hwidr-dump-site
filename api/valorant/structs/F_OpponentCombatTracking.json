@@ -1,1 +1,0 @@
-{"name":"F_OpponentCombatTracking","parent":"","size":"0x8","members":{"LastRespawnTime":{"type":"float","offset":"0x0"},"LastInteractionTime":{"type":"std::int32_t","offset":"0x4"}},"functions":{}}

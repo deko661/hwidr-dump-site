@@ -1,1 +1,0 @@
-{"name":"F_RiotSignificantChangeApproveSignificantChangeResponseBp","parent":"","size":"0x18","members":{"ChangeId":{"type":"FString","offset":"0x0"},"Decision":{"type":"std::uint8_t","offset":"0x10"},"bSuccess":{"type":"std::uint8_t","offset":"0x11"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

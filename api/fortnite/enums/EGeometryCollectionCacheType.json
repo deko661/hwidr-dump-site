@@ -1,1 +1,0 @@
-{"name":"EGeometryCollectionCacheType","values":{"None":"0","Play":"1","EGeometryCollectionCacheType_MAX":"2","Chaos_Implicit_Box":"4"},"content":"// Enum /Script/Chaos.EGeometryCollectionCacheType\nenum class EGeometryCollectionCacheType : uint8_t\n{\n\tNone = 0,\n\tPlay = 1,\n\tEGeometryCollectionCacheType_MAX = 2,\n\tChaos_Implicit_Box = 4,\n};"}

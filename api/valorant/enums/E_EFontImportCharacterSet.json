@@ -1,1 +1,0 @@
-{"name":"E_EFontImportCharacterSet","values":{"FontICS_Default":"0","FontICS_Ansi":"1","FontICS_Symbol":"2","FontICS_MAX":"3"},"content":"// Object index 11012\n    enum class E_EFontImportCharacterSet : std::uint8_t\n    {\n        FontICS_Default = 0,\n        FontICS_Ansi = 1,\n        FontICS_Symbol = 2,\n        FontICS_MAX = 3,\n    };"}

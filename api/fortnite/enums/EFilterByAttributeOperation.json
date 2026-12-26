@@ -1,1 +1,0 @@
-{"name":"EFilterByAttributeOperation","values":{"Equal":"0","Greater":"1","Smaller":"2","InRangeInclusive":"3","EFilterByAttributeOperation_MAX":"4"},"content":"// Enum /Script/Chaos.EFilterByAttributeOperation\nenum class EFilterByAttributeOperation : uint8_t\n{\n\tEqual = 0,\n\tGreater = 1,\n\tSmaller = 2,\n\tInRangeInclusive = 3,\n\tEFilterByAttributeOperation_MAX = 4,\n};"}

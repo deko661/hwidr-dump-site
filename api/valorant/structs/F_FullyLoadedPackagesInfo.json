@@ -1,1 +1,0 @@
-{"name":"F_FullyLoadedPackagesInfo","parent":"","size":"0x38","members":{"FullyLoadType":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Tag":{"type":"FString","offset":"0x8"},"PackagesToLoad":{"type":"TArray<FName>","offset":"0x18"},"LoadedObjects":{"type":"TArray<void*>","offset":"0x28"}},"functions":{}}

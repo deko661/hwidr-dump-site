@@ -1,1 +1,0 @@
-{"name":"F_ActRankBorderInstance","parent":"","size":"0x38","members":{"BorderAsset":{"type":"std::uint8_t","offset":"0x0"},"WinsRequired":{"type":"std::int32_t","offset":"0x30"},"Level":{"type":"std::int32_t","offset":"0x34"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"F_AscenderUseEvent","parent":"","size":"0xB8","members":{"MatchInfo":{"type":"std::uint8_t","offset":"0x0"},"RoundInfo":{"type":"std::uint8_t","offset":"0x68"},"Subject":{"type":"FString","offset":"0x90"},"AscenderName":{"type":"FString","offset":"0xA0"},"UseDuration":{"type":"float","offset":"0xB0"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

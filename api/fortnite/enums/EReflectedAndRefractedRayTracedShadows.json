@@ -1,1 +1,0 @@
-{"name":"EReflectedAndRefractedRayTracedShadows","values":{"Disabled":"0","Area_shadows":"1","None":"2","ScreenSpace":"3"},"content":"// Enum /Script/Engine.EReflectedAndRefractedRayTracedShadows\nenum class EReflectedAndRefractedRayTracedShadows : uint8_t\n{\n\tDisabled = 0,\n\tArea_shadows = 1,\n\tNone = 2,\n\tScreenSpace = 3,\n};"}

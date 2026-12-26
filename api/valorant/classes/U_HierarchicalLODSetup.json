@@ -1,1 +1,0 @@
-{"name":"U_HierarchicalLODSetup","parent":"","size":"0x70","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"HierarchicalLODSetup":{"type":"TArray<void>","offset":"0x30"},"OverrideBaseMaterial":{"type":"std::uint8_t","offset":"0x40"}},"functions":{}}

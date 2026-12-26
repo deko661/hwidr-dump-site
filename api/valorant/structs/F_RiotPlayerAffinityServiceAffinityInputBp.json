@@ -1,1 +1,0 @@
-{"name":"F_RiotPlayerAffinityServiceAffinityInputBp","parent":"","size":"0x20","members":{"Hint":{"type":"FString","offset":"0x0"},"Service":{"type":"FString","offset":"0x10"}},"functions":{}}

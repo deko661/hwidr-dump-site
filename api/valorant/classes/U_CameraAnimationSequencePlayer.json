@@ -1,1 +1,0 @@
-{"name":"U_CameraAnimationSequencePlayer","parent":"","size":"0x3A0","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"BoundObjectOverride":{"type":"void*","offset":"0x2A0"},"Sequence":{"type":"void*","offset":"0x2A8"},"RootTemplateInstance":{"type":"std::uint8_t","offset":"0x2B0"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

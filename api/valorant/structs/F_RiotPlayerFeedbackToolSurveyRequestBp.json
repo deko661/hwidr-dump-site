@@ -1,1 +1,0 @@
-{"name":"F_RiotPlayerFeedbackToolSurveyRequestBp","parent":"","size":"0x30","members":{"ClientType":{"type":"FString","offset":"0x0"},"EventType":{"type":"FString","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

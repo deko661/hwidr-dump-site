@@ -1,1 +1,0 @@
-{"name":"F_AresHudBackgroundImage","parent":"","size":"0x40","members":{"DrawOffset":{"type":"std::uint8_t","offset":"0x0"},"DrawOrigin":{"type":"std::uint8_t","offset":"0x10"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Image":{"type":"void*","offset":"0x18"},"ImageParams":{"type":"std::uint8_t","offset":"0x20"}},"functions":{}}

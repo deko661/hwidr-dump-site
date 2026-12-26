@@ -1,1 +1,0 @@
-{"name":"F_RigUnit_TwistBones_WorkData","parent":"","size":"0x30","members":{"CachedItems":{"type":"TArray<void>","offset":"0x0"},"ItemRatios":{"type":"TArray<float>","offset":"0x10"},"ItemTransforms":{"type":"TArray<void>","offset":"0x20"}},"functions":{}}

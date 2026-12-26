@@ -1,1 +1,0 @@
-{"name":"ETwoPlayerSplitScreenType","values":{"Horizontal":"0","ETwoPlayerSplitScreenType_MAX":"1","SelfSignedCertAndAuthToken":"2"},"content":"// Enum /Script/EngineSettings.ETwoPlayerSplitScreenType\nenum class ETwoPlayerSplitScreenType : uint8_t\n{\n\tHorizontal = 0,\n\tETwoPlayerSplitScreenType_MAX = 1,\n\tSelfSignedCertAndAuthToken = 2,\n};"}

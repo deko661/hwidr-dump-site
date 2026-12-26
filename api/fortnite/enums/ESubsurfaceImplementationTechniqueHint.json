@@ -1,1 +1,0 @@
-{"name":"ESubsurfaceImplementationTechniqueHint","values":{"SIH_AFIS":"0","SIH_MAX":"1","UseSoundDuration":"2"},"content":"// Enum /Script/Engine.ESubsurfaceImplementationTechniqueHint\nenum class ESubsurfaceImplementationTechniqueHint : uint8_t\n{\n\tSIH_AFIS = 0,\n\tSIH_MAX = 1,\n\tUseSoundDuration = 2,\n};"}

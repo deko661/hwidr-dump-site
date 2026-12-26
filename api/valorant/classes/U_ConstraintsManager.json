@@ -1,1 +1,0 @@
-{"name":"U_ConstraintsManager","parent":"","size":"0x50","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"OnConstraintAdded_BP":{"type":"std::uint8_t","offset":"0x30"},"OnConstraintRemoved_BP":{"type":"std::uint8_t","offset":"0x31"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"Constraints":{"type":"TArray<void*>","offset":"0x40"}},"functions":{}}

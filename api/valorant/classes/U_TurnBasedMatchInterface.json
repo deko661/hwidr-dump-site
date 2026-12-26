@@ -1,1 +1,0 @@
-{"name":"U_TurnBasedMatchInterface","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"OnMatchEnded":{"offset":"","flags":""},"OnMatchReceivedTurn":{"offset":"","flags":""}}}

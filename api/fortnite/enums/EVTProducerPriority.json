@@ -1,1 +1,0 @@
-{"name":"EVTProducerPriority","values":{"Lowest":"0","Low":"1","Normal":"2","High":"3","Count":"4"},"content":"// Enum /Script/RenderCore.EVTProducerPriority\nenum class EVTProducerPriority : uint8_t\n{\n\tLowest = 0,\n\tLow = 1,\n\tNormal = 2,\n\tHigh = 3,\n\tCount = 4,\n};"}

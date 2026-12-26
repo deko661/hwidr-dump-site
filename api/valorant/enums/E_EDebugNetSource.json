@@ -1,1 +1,0 @@
-{"name":"E_EDebugNetSource","values":{"LocalClient":"0","Server":"1","Count":"2","EDebugNetSource_MAX":"3"},"content":"// Object index 17985\n    enum class E_EDebugNetSource : std::uint8_t\n    {\n        LocalClient = 0,\n        Server = 1,\n        Count = 2,\n        EDebugNetSource_MAX = 3,\n    };"}

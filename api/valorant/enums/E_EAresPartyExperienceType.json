@@ -1,1 +1,0 @@
-{"name":"E_EAresPartyExperienceType","values":{"NONE":"0","PARTY_EXPERIENCE_A":"1","PARTY_EXPERIENCE_B":"2","EAresPartyExperienceType_MAX":"3"},"content":"// Object index 18166\n    enum class E_EAresPartyExperienceType : std::uint8_t\n    {\n        NONE = 0,\n        PARTY_EXPERIENCE_A = 1,\n        PARTY_EXPERIENCE_B = 2,\n        EAresPartyExperienceType_MAX = 3,\n    };"}

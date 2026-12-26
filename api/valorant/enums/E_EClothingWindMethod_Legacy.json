@@ -1,1 +1,0 @@
-{"name":"E_EClothingWindMethod_Legacy","values":{"Legacy":"0","Accurate":"1","EClothingWindMethod_MAX":"2"},"content":"// Object index 11401\n    enum class E_EClothingWindMethod_Legacy : std::uint8_t\n    {\n        Legacy = 0,\n        Accurate = 1,\n        EClothingWindMethod_MAX = 2,\n    };"}

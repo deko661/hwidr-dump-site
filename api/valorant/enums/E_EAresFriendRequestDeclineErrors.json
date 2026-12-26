@@ -1,1 +1,0 @@
-{"name":"E_EAresFriendRequestDeclineErrors","values":{"RequestNotFound":"0","InternalError":"1","EAresFriendRequestDeclineErrors_MAX":"2"},"content":"// Object index 14941\n    enum class E_EAresFriendRequestDeclineErrors : std::uint8_t\n    {\n        RequestNotFound = 0,\n        InternalError = 1,\n        EAresFriendRequestDeclineErrors_MAX = 2,\n    };"}

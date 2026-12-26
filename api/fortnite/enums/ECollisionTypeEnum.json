@@ -1,1 +1,0 @@
-{"name":"ECollisionTypeEnum","values":{"Chaos_Volumetric":"0","Chaos_Max":"1","None":"2","EConnectionContactMethod_MAX":"3"},"content":"// Enum /Script/Chaos.ECollisionTypeEnum\nenum class ECollisionTypeEnum : uint8_t\n{\n\tChaos_Volumetric = 0,\n\tChaos_Max = 1,\n\tNone = 2,\n\tEConnectionContactMethod_MAX = 3,\n};"}

@@ -1,1 +1,0 @@
-{"name":"EMeshMergePivotType","values":{"Automatic":"0","Custom":"1","MeshMergeType_Default":"2","MeshMergeType_MAX":"3"},"content":"// Enum /Script/Engine.EMeshMergePivotType\nenum class EMeshMergePivotType : uint8_t\n{\n\tAutomatic = 0,\n\tCustom = 1,\n\tMeshMergeType_Default = 2,\n\tMeshMergeType_MAX = 3,\n};"}

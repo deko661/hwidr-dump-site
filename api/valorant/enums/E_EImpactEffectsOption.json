@@ -1,1 +1,0 @@
-{"name":"E_EImpactEffectsOption","values":{"EnableImpactEffects":"0","DisableImpactEffects":"1","EImpactEffectsOption_MAX":"2"},"content":"// Object index 18224\n    enum class E_EImpactEffectsOption : std::uint8_t\n    {\n        EnableImpactEffects = 0,\n        DisableImpactEffects = 1,\n        EImpactEffectsOption_MAX = 2,\n    };"}

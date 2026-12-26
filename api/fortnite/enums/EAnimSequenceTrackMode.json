@@ -1,1 +1,0 @@
-{"name":"EAnimSequenceTrackMode","values":{"AutoPlay":"0","BlendSpace":"1","Override":"2","EAnimSequenceTransformProviderLayerBlendMode_MAX":"3"},"content":"// Enum /Script/Engine.EAnimSequenceTrackMode\nenum class EAnimSequenceTrackMode : uint8_t\n{\n\tAutoPlay = 0,\n\tBlendSpace = 1,\n\tOverride = 2,\n\tEAnimSequenceTransformProviderLayerBlendMode_MAX = 3,\n};"}

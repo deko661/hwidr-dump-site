@@ -1,1 +1,0 @@
-{"name":"ETextWrappingPolicy","values":{"DefaultWrapping":"0","ETextWrappingPolicy_MAX":"1","TextChangeOnDismiss":"2"},"content":"// Enum /Script/Slate.ETextWrappingPolicy\nenum class ETextWrappingPolicy : uint8_t\n{\n\tDefaultWrapping = 0,\n\tETextWrappingPolicy_MAX = 1,\n\tTextChangeOnDismiss = 2,\n};"}

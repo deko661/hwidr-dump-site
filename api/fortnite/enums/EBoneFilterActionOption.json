@@ -1,1 +1,0 @@
-{"name":"EBoneFilterActionOption","values":{"Remove":"0","Invalid":"1","BRS_KeepComponentSpaceRotation":"2","BRS_CopyFromTarget":"3"},"content":"// Enum /Script/Engine.EBoneFilterActionOption\nenum class EBoneFilterActionOption : uint8_t\n{\n\tRemove = 0,\n\tInvalid = 1,\n\tBRS_KeepComponentSpaceRotation = 2,\n\tBRS_CopyFromTarget = 3,\n};"}

@@ -1,1 +1,0 @@
-{"name":"F_PlayerAvoidList","parent":"","size":"0x20","members":{"Subject":{"type":"FString","offset":"0x0"},"AvoidList":{"type":"TArray<void>","offset":"0x10"}},"functions":{}}

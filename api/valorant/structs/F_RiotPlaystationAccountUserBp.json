@@ -1,1 +1,0 @@
-{"name":"F_RiotPlaystationAccountUserBp","parent":"","size":"0x18","members":{"AccountId":{"type":"FString","offset":"0x0"},"bConfirmed":{"type":"std::uint8_t","offset":"0x10"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"bRequireConfirmation":{"type":"std::uint8_t","offset":"0x13"},"UserId":{"type":"std::int32_t","offset":"0x14"}},"functions":{}}

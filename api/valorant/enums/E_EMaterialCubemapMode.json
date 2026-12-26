@@ -1,1 +1,0 @@
-{"name":"E_EMaterialCubemapMode","values":{"MCM_None":"0","MCM_Standard":"1","MCM_MAX":"2"},"content":"// Object index 10988\n    enum class E_EMaterialCubemapMode : std::uint8_t\n    {\n        MCM_None = 0,\n        MCM_Standard = 1,\n        MCM_MAX = 2,\n    };"}

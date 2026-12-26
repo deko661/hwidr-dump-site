@@ -1,1 +1,0 @@
-{"name":"E_EKawaiiPhysicsSetAlphaSource","values":{"Curve":"0","Constant":"1","EKawaiiPhysicsSetAlphaSource_MAX":"2"},"content":"// Object index 18690\n    enum class E_EKawaiiPhysicsSetAlphaSource : std::uint8_t\n    {\n        Curve = 0,\n        Constant = 1,\n        EKawaiiPhysicsSetAlphaSource_MAX = 2,\n    };"}

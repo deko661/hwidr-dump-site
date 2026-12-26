@@ -1,1 +1,0 @@
-{"name":"F_GameDTO","parent":"","size":"0x28","members":{"ID":{"type":"FString","offset":"0x0"},"Number":{"type":"std::int32_t","offset":"0x10"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"VODs":{"type":"TArray<void>","offset":"0x18"}},"functions":{}}

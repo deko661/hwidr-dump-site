@@ -1,1 +1,0 @@
-{"name":"EWidgetBlendMode","values":{"Opaque":"0","Transparent":"1","Plane":"2","EWidgetGeometryMode_MAX":"3"},"content":"// Enum /Script/UMG.EWidgetBlendMode\nenum class EWidgetBlendMode : uint8_t\n{\n\tOpaque = 0,\n\tTransparent = 1,\n\tPlane = 2,\n\tEWidgetGeometryMode_MAX = 3,\n};"}

@@ -1,1 +1,0 @@
-{"name":"F_MovieSceneSubSectionData","parent":"","size":"0x1C","members":{"Section":{"type":"std::uint8_t","offset":"0x0"},"ObjectBindingID":{"type":"std::uint8_t","offset":"0x8"},"Flags":{"type":"std::uint8_t","offset":"0x18"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

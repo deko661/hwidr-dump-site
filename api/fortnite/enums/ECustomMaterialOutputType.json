@@ -1,1 +1,0 @@
-{"name":"ECustomMaterialOutputType","values":{"CMOT_Float1":"0","CMOT_Float3":"1","CMOT_MaterialAttributes":"2","View":"4","Local":"5"},"content":"// Enum /Script/Engine.ECustomMaterialOutputType\nenum class ECustomMaterialOutputType : uint8_t\n{\n\tCMOT_Float1 = 0,\n\tCMOT_Float3 = 1,\n\tCMOT_MaterialAttributes = 2,\n\tView = 4,\n\tLocal = 5,\n};"}

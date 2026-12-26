@@ -1,1 +1,0 @@
-{"name":"F_StorefrontItemData","parent":"","size":"0x30","members":{"DataAsset":{"type":"void*","offset":"0x0"},"StorefrontItemId":{"type":"std::uint8_t","offset":"0x8"},"ServiceId":{"type":"std::uint8_t","offset":"0x20"}},"functions":{}}

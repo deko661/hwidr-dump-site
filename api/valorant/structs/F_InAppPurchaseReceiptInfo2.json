@@ -1,1 +1,0 @@
-{"name":"F_InAppPurchaseReceiptInfo2","parent":"","size":"0x40","members":{"ItemName":{"type":"FString","offset":"0x0"},"ItemId":{"type":"FString","offset":"0x10"},"ValidationInfo":{"type":"FString","offset":"0x20"},"TransactionIdentifier":{"type":"FString","offset":"0x30"}},"functions":{}}

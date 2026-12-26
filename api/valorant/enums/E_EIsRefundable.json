@@ -1,1 +1,0 @@
-{"name":"E_EIsRefundable","values":{"Yes":"0","No":"1","EIsRefundable_MAX":"2"},"content":"// Object index 18385\n    enum class E_EIsRefundable : std::uint8_t\n    {\n        Yes = 0,\n        No = 1,\n        EIsRefundable_MAX = 2,\n    };"}

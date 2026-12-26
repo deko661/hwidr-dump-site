@@ -1,1 +1,0 @@
-{"name":"U_RestrictionsService","parent":"","size":"0x40","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"ConfigManager":{"type":"void*","offset":"0x30"},"RSOManager":{"type":"void*","offset":"0x38"}},"functions":{}}

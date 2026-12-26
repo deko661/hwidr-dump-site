@@ -1,1 +1,0 @@
-{"name":"E_EEnvQueryTraceResult","values":{"Single":"0","Multiple":"1","EEnvQueryTraceResult_MAX":"2"},"content":"// Object index 11727\n    enum class E_EEnvQueryTraceResult : std::uint8_t\n    {\n        Single = 0,\n        Multiple = 1,\n        EEnvQueryTraceResult_MAX = 2,\n    };"}

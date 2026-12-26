@@ -1,1 +1,0 @@
-{"name":"E_ERGIFriendsActivityProgressType","values":{"StartTime":"0","EndTime":"1","Custom":"2","ERGIFriendsActivityProgressType_MAX":"3"},"content":"// Object index 14520\n    enum class E_ERGIFriendsActivityProgressType : std::uint8_t\n    {\n        StartTime = 0,\n        EndTime = 1,\n        Custom = 2,\n        ERGIFriendsActivityProgressType_MAX = 3,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"F_NavMeshResolutionParam","parent":"","size":"0xC","members":{"CellSize":{"type":"float","offset":"0x0"},"CellHeight":{"type":"float","offset":"0x4"},"AgentMaxStepHeight":{"type":"float","offset":"0x8"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"F_EsportsStreamDTOV2","parent":"","size":"0x50","members":{"ID":{"type":"FString","offset":"0x0"},"ProviderURL":{"type":"FString","offset":"0x10"},"MediaLocale":{"type":"std::uint8_t","offset":"0x20"}},"functions":{}}

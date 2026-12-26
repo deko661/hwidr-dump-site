@@ -1,1 +1,0 @@
-{"name":"E_EPingAverageType","values":{"None":"0","MovingAverage":"1","PlayerStateAvg":"2","EPingAverageType_MAX":"3"},"content":"// Object index 11067\n    enum class E_EPingAverageType : std::uint8_t\n    {\n        None = 0,\n        MovingAverage = 1,\n        PlayerStateAvg = 2,\n        EPingAverageType_MAX = 3,\n    };"}

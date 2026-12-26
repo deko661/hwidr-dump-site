@@ -1,1 +1,0 @@
-{"name":"E_ESubLevelStripMode","values":{"ExactClass":"0","IsChildOf":"1","ESubLevelStripMode_MAX":"2"},"content":"// Object index 9390\n    enum class E_ESubLevelStripMode : std::uint8_t\n    {\n        ExactClass = 0,\n        IsChildOf = 1,\n        ESubLevelStripMode_MAX = 2,\n    };\n}\n\n#pragma pack(pop)"}

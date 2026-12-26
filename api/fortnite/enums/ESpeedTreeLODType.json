@@ -1,1 +1,0 @@
-{"name":"ESpeedTreeLODType","values":{"STLOD_Pop":"0","STLOD_MAX":"1","Local":"2"},"content":"// Enum /Script/Engine.ESpeedTreeLODType\nenum class ESpeedTreeLODType : uint8_t\n{\n\tSTLOD_Pop = 0,\n\tSTLOD_MAX = 1,\n\tLocal = 2,\n};"}

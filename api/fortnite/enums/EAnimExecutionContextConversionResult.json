@@ -1,1 +1,0 @@
-{"name":"EAnimExecutionContextConversionResult","values":{"Succeeded":"1","EAnimExecutionContextConversionResult_MAX":"0","Full":"2"},"content":"// Enum /Script/Engine.EAnimExecutionContextConversionResult\nenum class EAnimExecutionContextConversionResult : uint8_t\n{\n\tSucceeded = 1,\n\tEAnimExecutionContextConversionResult_MAX = 0,\n\tFull = 2,\n};"}

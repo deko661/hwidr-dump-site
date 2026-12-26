@@ -1,1 +1,0 @@
-{"name":"E_EUINavigationTransitionType","values":{"Standard":"0","Instant":"1","EUINavigationTransitionType_MAX":"2"},"content":"// Object index 16314\n    enum class E_EUINavigationTransitionType : std::uint8_t\n    {\n        Standard = 0,\n        Instant = 1,\n        EUINavigationTransitionType_MAX = 2,\n    };"}

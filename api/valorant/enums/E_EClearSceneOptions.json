@@ -1,1 +1,0 @@
-{"name":"E_EClearSceneOptions","values":{"NoClear":"0","HardwareClear":"1","QuadAtMaxZ":"2","EClearSceneOptions_MAX":"3"},"content":"// Object index 11341\n    enum class E_EClearSceneOptions : std::uint8_t\n    {\n        NoClear = 0,\n        HardwareClear = 1,\n        QuadAtMaxZ = 2,\n        EClearSceneOptions_MAX = 3,\n    };"}

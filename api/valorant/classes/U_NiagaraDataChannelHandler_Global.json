@@ -1,1 +1,0 @@
-{"name":"U_NiagaraDataChannelHandler_Global","parent":"","size":"0x58","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"DataChannel":{"type":"std::uint8_t","offset":"0x30"},"Writer":{"type":"void*","offset":"0x38"},"Reader":{"type":"void*","offset":"0x40"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

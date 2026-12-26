@@ -1,1 +1,0 @@
-{"name":"F_RiotRsoAuthenticatorV1NintendoInputBp","parent":"","size":"0x30","members":{"AuthorizationCode":{"type":"FString","offset":"0x0"},"IdToken":{"type":"FString","offset":"0x10"},"NsaToken":{"type":"FString","offset":"0x20"}},"functions":{}}

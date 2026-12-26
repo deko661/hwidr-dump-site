@@ -1,1 +1,0 @@
-{"name":"F_BTILConfig","parent":"","size":"0xA8","members":{"MatchSettings":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Teams":{"type":"std::uint8_t","offset":"0x8"},"SetPlaysByRound":{"type":"std::uint8_t","offset":"0x58"}},"functions":{}}

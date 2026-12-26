@@ -1,1 +1,0 @@
-{"name":"E_EWorldContentState","values":{"NoContent":"0","ContentBundleInjected":"1","EWorldContentState_MAX":"2"},"content":"// Object index 10940\n    enum class E_EWorldContentState : std::uint8_t\n    {\n        NoContent = 0,\n        ContentBundleInjected = 1,\n        EWorldContentState_MAX = 2,\n    };"}

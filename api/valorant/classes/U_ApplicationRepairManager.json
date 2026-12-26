@@ -1,1 +1,0 @@
-{"name":"U_ApplicationRepairManager","parent":"","size":"0xA0","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Dependencies":{"type":"std::uint8_t","offset":"0x30"},"ApplicationRepairService":{"type":"void*","offset":"0x80"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

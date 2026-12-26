@@ -1,1 +1,0 @@
-{"name":"F_NodeInfo","parent":"","size":"0x30","members":{"Location":{"type":"std::uint8_t","offset":"0x0"},"Waypoint":{"type":"void*","offset":"0x18"},"NeighboringNodesInfo":{"type":"TArray<void>","offset":"0x20"}},"functions":{}}

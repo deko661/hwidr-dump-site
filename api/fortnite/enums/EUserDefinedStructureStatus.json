@@ -1,1 +1,0 @@
-{"name":"EUserDefinedStructureStatus","values":{"UDSS_UpToDate":"0","UDSS_Error":"1","UDSS_MAX":"2"},"content":"// Enum /Script/CoreUObject.EUserDefinedStructureStatus\nenum class EUserDefinedStructureStatus : uint8_t\n{\n\tUDSS_UpToDate = 0,\n\tUDSS_Error = 1,\n\tUDSS_MAX = 2,\n};"}

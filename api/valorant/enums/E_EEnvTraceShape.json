@@ -1,1 +1,0 @@
-{"name":"E_EEnvTraceShape","values":{"Line":"0","Box":"1","Sphere":"2","Capsule":"3","EEnvTraceShape_MAX":"4"},"content":"// Object index 11728\n    enum class E_EEnvTraceShape : std::uint8_t\n    {\n        Line = 0,\n        Box = 1,\n        Sphere = 2,\n        Capsule = 3,\n        EEnvTraceShape_MAX = 4,\n    };"}

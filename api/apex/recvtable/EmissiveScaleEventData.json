@@ -1,1 +1,0 @@
-{"name":"EmissiveScaleEventData","fields":[{"name":"durPlateau","offset":"0x10"},{"name":"durRampDown","offset":"0x14"},{"name":"durRampUp","offset":"0xc"},{"name":"startTime","offset":"0x8"}]}

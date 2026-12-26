@@ -1,1 +1,0 @@
-{"name":"U_RiotPlayerSessionLifecycleUpdateProductContextRequestViewModel","parent":"","size":"0x78","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"ProductContext":{"type":"void*","offset":"0x70"}},"functions":{"GetProductContext":{"offset":"","flags":""},"SetProductContext":{"offset":"","flags":""},"UpdateViewModel":{"offset":"","flags":""}}}

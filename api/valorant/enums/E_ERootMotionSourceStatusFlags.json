@@ -1,1 +1,0 @@
-{"name":"E_ERootMotionSourceStatusFlags","values":{"Prepared":"1","Finished":"2","MarkedForRemoval":"4","ERootMotionSourceStatusFlags_MAX":"5"},"content":"// Object index 11300\n    enum class E_ERootMotionSourceStatusFlags : std::uint8_t\n    {\n        Prepared = 1,\n        Finished = 2,\n        MarkedForRemoval = 4,\n        ERootMotionSourceStatusFlags_MAX = 5,\n    };"}

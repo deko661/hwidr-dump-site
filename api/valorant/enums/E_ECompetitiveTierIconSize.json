@@ -1,1 +1,0 @@
-{"name":"E_ECompetitiveTierIconSize","values":{"Small":"0","Large":"1","ECompetitiveTierIconSize_MAX":"2"},"content":"// Object index 17965\n    enum class E_ECompetitiveTierIconSize : std::uint8_t\n    {\n        Small = 0,\n        Large = 1,\n        ECompetitiveTierIconSize_MAX = 2,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"EChaosVDGTJointStateFlags","values":{"None":"8","IsBroken":"1","IsViolating":"2","Broken":"9"},"content":"// Enum /Script/ChaosVDRuntime.EChaosVDGTJointStateFlags\nenum class EChaosVDGTJointStateFlags : uint8_t\n{\n\tNone = 0,\n\tIsBroken = 1,\n\tIsViolating = 2,\n\tNone = 8,\n\tBroken = 9,\n};"}

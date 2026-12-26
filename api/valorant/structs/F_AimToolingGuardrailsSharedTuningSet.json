@@ -1,1 +1,0 @@
-{"name":"F_AimToolingGuardrailsSharedTuningSet","parent":"","size":"0x18","members":{"GuardrailsMaximumDeflectionAngleDegreesStickDeflectionCurve":{"type":"void*","offset":"0x0"},"GuardrailsMinimumLengthPercentStickDeflectionCurve":{"type":"void*","offset":"0x8"},"GuardrailsMaximumLengthPercentStickDeflectionCurve":{"type":"void*","offset":"0x10"}},"functions":{}}

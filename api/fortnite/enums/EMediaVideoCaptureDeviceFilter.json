@@ -1,1 +1,0 @@
-{"name":"EMediaVideoCaptureDeviceFilter","values":{"None":"8","Software":"1","Webcam":"2","Front":"9"},"content":"// Enum /Script/MediaAssets.EMediaVideoCaptureDeviceFilter\nenum class EMediaVideoCaptureDeviceFilter : uint8_t\n{\n\tNone = 0,\n\tSoftware = 1,\n\tWebcam = 2,\n\tNone = 8,\n\tFront = 9,\n};"}

@@ -1,1 +1,0 @@
-{"name":"F_MetasoundFrontendNode","parent":"","size":"0x70","members":{"ID":{"type":"std::uint8_t","offset":"0x0"},"ClassID":{"type":"std::uint8_t","offset":"0x10"},"Name":{"type":"FName","offset":"0x20"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Interface":{"type":"std::uint8_t","offset":"0x30"},"InputLiterals":{"type":"TArray<void>","offset":"0x60"}},"functions":{}}

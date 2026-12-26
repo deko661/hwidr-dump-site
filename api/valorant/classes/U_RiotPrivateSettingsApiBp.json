@@ -1,1 +1,0 @@
-{"name":"U_RiotPrivateSettingsApiBp","parent":"","size":"0x50","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"DeleteV1Settings":{"offset":"","flags":""},"GetV1TokenByUserid":{"offset":"","flags":""},"SubscribeToV1TokenByUserid":{"offset":"","flags":""}}}

@@ -1,1 +1,0 @@
-{"name":"ETrailWidthMode","values":{"ETrailWidthMode_FromCentre":"0","ETrailWidthMode_FromSecond":"1","TBM_Linear":"2","TBM_MAX":"3"},"content":"// Enum /Script/Engine.ETrailWidthMode\nenum class ETrailWidthMode : uint8_t\n{\n\tETrailWidthMode_FromCentre = 0,\n\tETrailWidthMode_FromSecond = 1,\n\tTBM_Linear = 2,\n\tTBM_MAX = 3,\n};"}

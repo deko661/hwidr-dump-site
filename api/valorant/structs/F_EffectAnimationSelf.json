@@ -1,1 +1,0 @@
-{"name":"F_EffectAnimationSelf","parent":"","size":"0x38","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Component":{"type":"std::uint8_t","offset":"0x8"},"Montage1P":{"type":"std::uint8_t","offset":"0x18"},"Montage3P":{"type":"std::uint8_t","offset":"0x28"}},"functions":{}}

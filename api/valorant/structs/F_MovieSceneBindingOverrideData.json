@@ -1,1 +1,0 @@
-{"name":"F_MovieSceneBindingOverrideData","parent":"","size":"0x50","members":{"ObjectBindingID":{"type":"std::uint8_t","offset":"0x0"},"Object":{"type":"std::uint8_t","offset":"0x18"},"bOverridesDefault":{"type":"std::uint8_t","offset":"0x48"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

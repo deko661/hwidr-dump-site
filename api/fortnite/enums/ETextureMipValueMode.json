@@ -1,1 +1,0 @@
-{"name":"ETextureMipValueMode","values":{"TMVM_None":"0","TMVM_MipBias":"1","TMVM_MAX":"2","None":"4"},"content":"// Enum /Script/Engine.ETextureMipValueMode\nenum class ETextureMipValueMode : uint8_t\n{\n\tTMVM_None = 0,\n\tTMVM_MipBias = 1,\n\tTMVM_MAX = 2,\n\tNone = 4,\n};"}

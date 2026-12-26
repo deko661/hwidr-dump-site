@@ -1,1 +1,0 @@
-{"name":"E_EInterchangeResultType","values":{"Success":"0","Warning":"1","Error":"2","EInterchangeResultType_MAX":"3"},"content":"// Object index 18764\n    enum class E_EInterchangeResultType : std::uint8_t\n    {\n        Success = 0,\n        Warning = 1,\n        Error = 2,\n        EInterchangeResultType_MAX = 3,\n    };"}

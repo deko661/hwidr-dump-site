@@ -1,1 +1,0 @@
-{"name":"E_EWindowVisibility","values":{"Visible":"0","SelfHitTestInvisible":"1","EWindowVisibility_MAX":"2"},"content":"// Object index 10844\n    enum class E_EWindowVisibility : std::uint8_t\n    {\n        Visible = 0,\n        SelfHitTestInvisible = 1,\n        EWindowVisibility_MAX = 2,\n    };"}

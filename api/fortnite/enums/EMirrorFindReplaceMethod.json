@@ -1,1 +1,0 @@
-{"name":"EMirrorFindReplaceMethod","values":{"Prefix":"0","RegularExpression":"1","Half":"2","Full":"3"},"content":"// Enum /Script/Engine.EMirrorFindReplaceMethod\nenum class EMirrorFindReplaceMethod : uint8_t\n{\n\tPrefix = 0,\n\tRegularExpression = 1,\n\tHalf = 2,\n\tFull = 3,\n};"}

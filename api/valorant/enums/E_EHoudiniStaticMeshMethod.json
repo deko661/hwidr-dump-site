@@ -1,1 +1,0 @@
-{"name":"E_EHoudiniStaticMeshMethod","values":{"RawMesh":"0","FMeshDescription":"1","UHoudiniStaticMesh":"2","EHoudiniStaticMeshMethod_MAX":"3"},"content":"// Object index 18533\n    enum class E_EHoudiniStaticMeshMethod : std::uint8_t\n    {\n        RawMesh = 0,\n        FMeshDescription = 1,\n        UHoudiniStaticMesh = 2,\n        EHoudiniStaticMeshMethod_MAX = 3,\n    };"}

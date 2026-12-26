@@ -1,1 +1,0 @@
-{"name":"EAppReturnType","values":{"No":"0","YesAll":"1","Cancel":"2","Retry":"3","EAppReturnType_MAX":"4"},"content":"// Enum /Script/CoreUObject.EAppReturnType\nenum class EAppReturnType : uint8_t\n{\n\tNo = 0,\n\tYesAll = 1,\n\tCancel = 2,\n\tRetry = 3,\n\tEAppReturnType_MAX = 4,\n};"}

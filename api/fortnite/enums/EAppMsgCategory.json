@@ -1,1 +1,0 @@
-{"name":"EAppMsgCategory","values":{"Warning":"0","Success":"1","EAppMsgCategory_MAX":"2"},"content":"// Enum /Script/CoreUObject.EAppMsgCategory\nenum class EAppMsgCategory : uint8_t\n{\n\tWarning = 0,\n\tSuccess = 1,\n\tEAppMsgCategory_MAX = 2,\n};"}

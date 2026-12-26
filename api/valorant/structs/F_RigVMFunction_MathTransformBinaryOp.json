@@ -1,1 +1,0 @@
-{"name":"F_RigVMFunction_MathTransformBinaryOp","parent":"","size":"0x130","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"A":{"type":"std::uint8_t","offset":"0x10"},"B":{"type":"std::uint8_t","offset":"0x70"},"Result":{"type":"std::uint8_t","offset":"0xD0"}},"functions":{}}

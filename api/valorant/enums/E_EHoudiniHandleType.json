@@ -1,1 +1,0 @@
-{"name":"E_EHoudiniHandleType","values":{"Xform":"0","Bounder":"1","Unsupported":"2","EHoudiniHandleType_MAX":"3"},"content":"// Object index 18552\n    enum class E_EHoudiniHandleType : std::uint8_t\n    {\n        Xform = 0,\n        Bounder = 1,\n        Unsupported = 2,\n        EHoudiniHandleType_MAX = 3,\n    };"}

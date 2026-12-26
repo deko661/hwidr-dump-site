@@ -1,1 +1,0 @@
-{"name":"ETransformCurveChannel","values":{"Position":"0","Scale":"1","ETransformCurveChannel_MAX":"2"},"content":"// Enum /Script/Engine.ETransformCurveChannel\nenum class ETransformCurveChannel : uint8_t\n{\n\tPosition = 0,\n\tScale = 1,\n\tETransformCurveChannel_MAX = 2,\n};"}

@@ -1,1 +1,0 @@
-{"name":"F_BaseBasicNewPlayerExperienceStruct","parent":"","size":"0x8","members":{"IdleTimeMillis":{"type":"std::int32_t","offset":"0x0"},"ObjectiveCompleteTimeMillis":{"type":"std::int32_t","offset":"0x4"}},"functions":{}}

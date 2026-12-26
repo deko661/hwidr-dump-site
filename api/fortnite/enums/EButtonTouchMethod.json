@@ -1,1 +1,0 @@
-{"name":"EButtonTouchMethod","values":{"DownAndUp":"0","PreciseTap":"1","Unchecked":"2","Undetermined":"3"},"content":"// Enum /Script/SlateCore.EButtonTouchMethod\nenum class EButtonTouchMethod : uint8_t\n{\n\tDownAndUp = 0,\n\tPreciseTap = 1,\n\tUnchecked = 2,\n\tUndetermined = 3,\n};"}

@@ -1,1 +1,0 @@
-{"name":"EShadowMapMethod","values":{"ShadowMaps":"0","EShadowMapMethod_MAX":"1","No":"2"},"content":"// Enum /Script/Engine.EShadowMapMethod\nenum class EShadowMapMethod : uint8_t\n{\n\tShadowMaps = 0,\n\tEShadowMapMethod_MAX = 1,\n\tNo = 2,\n};"}

@@ -1,1 +1,0 @@
-{"name":"ERotatorQuantization","values":{"ByteComponents":"0","ERotatorQuantization_MAX":"1","Asset":"2"},"content":"// Enum /Script/Engine.ERotatorQuantization\nenum class ERotatorQuantization : uint8_t\n{\n\tByteComponents = 0,\n\tERotatorQuantization_MAX = 1,\n\tAsset = 2,\n};"}

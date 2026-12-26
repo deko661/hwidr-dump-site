@@ -1,1 +1,0 @@
-{"name":"F_PlayerDiscrepancyDetectedDetails","parent":"","size":"0x8","members":{"ServerValue":{"type":"std::int32_t","offset":"0x0"},"ClientValue":{"type":"std::int32_t","offset":"0x4"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"EHLODLayerEditorLoadingBehavior","values":{"Default":"0","ForceNotLoaded":"1","MagnitudeSpectrum":"2","Decibel":"3"},"content":"// Enum /Script/Engine.EHLODLayerEditorLoadingBehavior\nenum class EHLODLayerEditorLoadingBehavior : uint8_t\n{\n\tDefault = 0,\n\tForceNotLoaded = 1,\n\tMagnitudeSpectrum = 2,\n\tDecibel = 3,\n};"}

@@ -1,1 +1,0 @@
-{"name":"U_VTSTClientManager","parent":"","size":"0x48","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"AppData":{"type":"void*","offset":"0x30"},"TransportData":{"type":"void*","offset":"0x38"},"AutonomousTimelineManager":{"type":"void*","offset":"0x40"}},"functions":{}}

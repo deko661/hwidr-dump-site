@@ -1,1 +1,0 @@
-{"name":"EDataflowConvertToResolutionMethod","values":{"UseClosest":"0","UseNext":"1","Lowest":"2","UserDefined":"3"},"content":"// Enum /Script/DataflowCore.EDataflowConvertToResolutionMethod\nenum class EDataflowConvertToResolutionMethod : uint8_t\n{\n\tUseClosest = 0,\n\tUseNext = 1,\n\tLowest = 2,\n\tUserDefined = 3,\n};"}

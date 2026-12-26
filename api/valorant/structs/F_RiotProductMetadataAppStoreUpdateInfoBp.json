@@ -1,1 +1,0 @@
-{"name":"F_RiotProductMetadataAppStoreUpdateInfoBp","parent":"","size":"0x20","members":{"AppId":{"type":"FString","offset":"0x0"},"AppUrl":{"type":"FString","offset":"0x10"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"E_ESlateCheckBoxType","values":{"CheckBox":"0","ToggleButton":"1","ESlateCheckBoxType_MAX":"2"},"content":"// Object index 9363\n    enum class E_ESlateCheckBoxType : std::uint8_t\n    {\n        CheckBox = 0,\n        ToggleButton = 1,\n        ESlateCheckBoxType_MAX = 2,\n    };"}

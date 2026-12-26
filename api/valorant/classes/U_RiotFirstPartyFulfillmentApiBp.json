@@ -1,1 +1,0 @@
-{"name":"U_RiotFirstPartyFulfillmentApiBp","parent":"","size":"0x50","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"PostV1Fulfill":{"offset":"","flags":""}}}

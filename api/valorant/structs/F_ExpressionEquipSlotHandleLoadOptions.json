@@ -1,1 +1,0 @@
-{"name":"F_ExpressionEquipSlotHandleLoadOptions","parent":"","size":"0x8","members":{"bLoadInventoryModel":{"type":"std::uint8_t","offset":"0x0"},"bLoadEquippedExpressionItem":{"type":"std::uint8_t","offset":"0x1"},"SprayLoadOptions":{"type":"std::uint8_t","offset":"0x2"},"TotemLoadOptions":{"type":"std::uint8_t","offset":"0x6"}},"functions":{}}

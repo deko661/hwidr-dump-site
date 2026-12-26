@@ -1,1 +1,0 @@
-{"name":"F_Uint32Point","parent":"","size":"0x8","members":{"X":{"type":"std::int32_t","offset":"0x0"},"Y":{"type":"std::int32_t","offset":"0x4"}},"functions":{}}

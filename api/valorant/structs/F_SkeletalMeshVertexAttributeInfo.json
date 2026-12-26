@@ -1,1 +1,0 @@
-{"name":"F_SkeletalMeshVertexAttributeInfo","parent":"","size":"0x14","members":{"EnabledForRender":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Name":{"type":"FName","offset":"0x4"},"DataType":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

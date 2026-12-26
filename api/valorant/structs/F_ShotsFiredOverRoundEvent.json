@@ -1,1 +1,0 @@
-{"name":"F_ShotsFiredOverRoundEvent","parent":"","size":"0x88","members":{"MatchInfo":{"type":"std::uint8_t","offset":"0x0"},"ShotsMissed":{"type":"TArray<void>","offset":"0x68"},"ShotsHit":{"type":"TArray<void>","offset":"0x78"}},"functions":{}}

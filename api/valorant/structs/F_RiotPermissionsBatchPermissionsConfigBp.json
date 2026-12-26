@@ -1,1 +1,0 @@
-{"name":"F_RiotPermissionsBatchPermissionsConfigBp","parent":"","size":"0x20","members":{"Permissions":{"type":"TArray<FString>","offset":"0x0"},"Products":{"type":"TArray<FString>","offset":"0x10"}},"functions":{}}

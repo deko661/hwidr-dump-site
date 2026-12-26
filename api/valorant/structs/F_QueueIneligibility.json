@@ -1,1 +1,0 @@
-{"name":"F_QueueIneligibility","parent":"","size":"0x38","members":{"Subject":{"type":"FString","offset":"0x0"},"QueueIDs":{"type":"TArray<FString>","offset":"0x10"},"Reason":{"type":"FString","offset":"0x20"},"Expiry":{"type":"std::uint8_t","offset":"0x30"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"E_EHoudiniLandscapeExportType","values":{"Heightfield":"0","Mesh":"1","Points":"2","EHoudiniLandscapeExportType_MAX":"3"},"content":"// Object index 18543\n    enum class E_EHoudiniLandscapeExportType : std::uint8_t\n    {\n        Heightfield = 0,\n        Mesh = 1,\n        Points = 2,\n        EHoudiniLandscapeExportType_MAX = 3,\n    };"}

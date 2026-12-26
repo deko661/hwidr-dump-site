@@ -1,1 +1,0 @@
-{"name":"E_EApplyBuffTarget","values":{"Self":"0","OtherActor":"1","EApplyBuffTarget_MAX":"2"},"content":"// Object index 17779\n    enum class E_EApplyBuffTarget : std::uint8_t\n    {\n        Self = 0,\n        OtherActor = 1,\n        EApplyBuffTarget_MAX = 2,\n    };"}

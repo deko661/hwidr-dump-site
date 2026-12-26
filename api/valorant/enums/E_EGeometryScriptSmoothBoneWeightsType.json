@@ -1,1 +1,0 @@
-{"name":"E_EGeometryScriptSmoothBoneWeightsType","values":{"DirectDistance":"0","GeodesicVoxel":"1","EGeometryScriptSmoothBoneWeightsType_MAX":"2"},"content":"// Object index 14655\n    enum class E_EGeometryScriptSmoothBoneWeightsType : std::uint8_t\n    {\n        DirectDistance = 0,\n        GeodesicVoxel = 1,\n        EGeometryScriptSmoothBoneWeightsType_MAX = 2,\n    };"}

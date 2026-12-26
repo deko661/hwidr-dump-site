@@ -1,1 +1,0 @@
-{"name":"E_ESocialSubsystem","values":{"Primary":"0","Platform":"1","MAX":"2"},"content":"// Object index 18512\n    enum class E_ESocialSubsystem : std::uint8_t\n    {\n        Primary = 0,\n        Platform = 1,\n        MAX = 2,\n    };"}

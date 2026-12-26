@@ -1,1 +1,0 @@
-{"name":"U_InterpCurveEdSetup","parent":"","size":"0x48","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Tabs":{"type":"TArray<void>","offset":"0x30"},"ActiveTab":{"type":"std::int32_t","offset":"0x40"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

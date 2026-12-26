@@ -1,1 +1,0 @@
-{"name":"F_AltFireStats_ADS","parent":"","size":"0x14","members":{"ZoomMultiplier":{"type":"float","offset":"0x0"},"FireRate":{"type":"float","offset":"0x4"},"RunSpeedMultiplier":{"type":"float","offset":"0x8"},"BurstCount":{"type":"std::int32_t","offset":"0xC"},"FirstBulletAccuracy":{"type":"float","offset":"0x10"}},"functions":{}}

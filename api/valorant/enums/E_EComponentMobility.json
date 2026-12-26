@@ -1,1 +1,0 @@
-{"name":"E_EComponentMobility","values":{"Static":"0","Stationary":"1","Movable":"2","EComponentMobility_MAX":"3"},"content":"// Object index 10188\n    enum class E_EComponentMobility : std::uint8_t\n    {\n        Static = 0,\n        Stationary = 1,\n        Movable = 2,\n        EComponentMobility_MAX = 3,\n    };"}

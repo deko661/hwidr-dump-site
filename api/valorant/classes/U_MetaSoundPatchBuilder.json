@@ -1,1 +1,0 @@
-{"name":"U_MetaSoundPatchBuilder","parent":"","size":"0x68","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Builder":{"type":"std::uint8_t","offset":"0x30"},"bIsAttached":{"type":"std::uint8_t","offset":"0x60"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"Build":{"offset":"","flags":""}}}

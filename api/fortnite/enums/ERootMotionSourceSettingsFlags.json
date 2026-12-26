@@ -1,1 +1,0 @@
-{"name":"ERootMotionSourceSettingsFlags","values":{"UseSensitiveLiftoffCheck":"1","IgnoreZAccumulate":"2","Prepared":"4","MarkedForRemoval":"5"},"content":"// Enum /Script/Engine.ERootMotionSourceSettingsFlags\nenum class ERootMotionSourceSettingsFlags : uint8_t\n{\n\tUseSensitiveLiftoffCheck = 1,\n\tIgnoreZAccumulate = 2,\n\tPrepared = 4,\n\tMarkedForRemoval = 5,\n};"}

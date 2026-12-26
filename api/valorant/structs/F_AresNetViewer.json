@@ -1,1 +1,0 @@
-{"name":"F_AresNetViewer","parent":"","size":"0x48","members":{"Connection":{"type":"void*","offset":"0x0"},"InViewer":{"type":"void*","offset":"0x8"},"ViewTarget":{"type":"void*","offset":"0x10"},"ViewLocation":{"type":"std::uint8_t","offset":"0x18"},"ViewDir":{"type":"std::uint8_t","offset":"0x30"}},"functions":{}}

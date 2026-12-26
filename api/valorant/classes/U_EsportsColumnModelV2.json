@@ -1,1 +1,0 @@
-{"name":"U_EsportsColumnModelV2","parent":"","size":"0x60","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Cells":{"type":"TArray<void*>","offset":"0x50"}},"functions":{"GetCells":{"offset":"","flags":""},"SetCells":{"offset":"","flags":""}}}

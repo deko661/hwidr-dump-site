@@ -1,1 +1,0 @@
-{"name":"E_EGainParamMode","values":{"Linear":"0","Decibels":"1","EGainParamMode_MAX":"2"},"content":"// Object index 11373\n    enum class E_EGainParamMode : std::uint8_t\n    {\n        Linear = 0,\n        Decibels = 1,\n        EGainParamMode_MAX = 2,\n    };"}

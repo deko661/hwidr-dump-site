@@ -1,1 +1,0 @@
-{"name":"ETrackingStatus","values":{"NotTracked":"0","Tracked":"1","Aim":"2","Palm":"3"},"content":"// Enum /Script/HeadMountedDisplay.ETrackingStatus\nenum class ETrackingStatus : uint8_t\n{\n\tNotTracked = 0,\n\tTracked = 1,\n\tAim = 2,\n\tPalm = 3,\n};"}

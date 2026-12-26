@@ -1,1 +1,0 @@
-{"name":"F_GameplayCueTranslationManager","parent":"","size":"0x80","members":{"TranslationLUT":{"type":"TArray<void>","offset":"0x0"},"TranslationNameToIndexMap":{"type":"std::uint8_t","offset":"0x10"},"TagManager":{"type":"void*","offset":"0x60"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

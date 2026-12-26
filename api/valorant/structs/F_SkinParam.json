@@ -1,1 +1,0 @@
-{"name":"F_SkinParam","parent":"","size":"0x20","members":{"ParamName":{"type":"FName","offset":"0x0"},"ParamType":{"type":"std::uint8_t","offset":"0xC"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"ParamValue":{"type":"FString","offset":"0x10"}},"functions":{}}

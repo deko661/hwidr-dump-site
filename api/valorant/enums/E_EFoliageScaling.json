@@ -1,1 +1,0 @@
-{"name":"E_EFoliageScaling","values":{"Uniform":"0","Free":"1","LockXY":"2","LockXZ":"3","LockYZ":"4","EFoliageScaling_MAX":"5"},"content":"// Object index 9504\n    enum class E_EFoliageScaling : std::uint8_t\n    {\n        Uniform = 0,\n        Free = 1,\n        LockXY = 2,\n        LockXZ = 3,\n        LockYZ = 4,\n        EFoliageScaling_MAX = 5,\n    };"}

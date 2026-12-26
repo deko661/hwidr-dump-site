@@ -1,1 +1,0 @@
-{"name":"F_LevelSequenceObject","parent":"","size":"0x30","members":{"ObjectOrOwner":{"type":"std::uint8_t","offset":"0x0"},"ComponentName":{"type":"FString","offset":"0x18"},"CachedComponent":{"type":"std::uint8_t","offset":"0x28"}},"functions":{}}

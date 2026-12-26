@@ -1,1 +1,0 @@
-{"name":"F_RigVMByteCodeStatistics","parent":"","size":"0x8","members":{"InstructionCount":{"type":"std::int32_t","offset":"0x0"},"DataBytes":{"type":"std::int32_t","offset":"0x4"}},"functions":{}}

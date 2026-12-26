@@ -1,1 +1,0 @@
-{"name":"F_BTILRoundSetPlay","parent":"","size":"0x60","members":{"Attack":{"type":"std::uint8_t","offset":"0x0"},"Defense":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

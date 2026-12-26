@@ -1,1 +1,0 @@
-{"name":"ESlateBrushImageType","values":{"NoImage":"0","Linear":"1","ESlateBrushImageType_MAX":"2","NoMirror":"4"},"content":"// Enum /Script/SlateCore.ESlateBrushImageType\nenum class ESlateBrushImageType : uint8_t\n{\n\tNoImage = 0,\n\tLinear = 1,\n\tESlateBrushImageType_MAX = 2,\n\tNoMirror = 4,\n};"}

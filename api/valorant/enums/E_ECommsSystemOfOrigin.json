@@ -1,1 +1,0 @@
-{"name":"E_ECommsSystemOfOrigin","values":{"Undefined":"0","ManualTacCallout":"1","AutomatedTacCallout":"2","ECommsSystemOfOrigin_MAX":"3"},"content":"// Object index 17871\n    enum class E_ECommsSystemOfOrigin : std::uint8_t\n    {\n        Undefined = 0,\n        ManualTacCallout = 1,\n        AutomatedTacCallout = 2,\n        ECommsSystemOfOrigin_MAX = 3,\n    };"}

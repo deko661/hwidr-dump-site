@@ -1,1 +1,0 @@
-{"name":"ECustomAttributeBlendType","values":{"Override":"0","ECustomAttributeBlendType_MAX":"1","BoneOnly":"2"},"content":"// Enum /Script/Engine.ECustomAttributeBlendType\nenum class ECustomAttributeBlendType : uint8_t\n{\n\tOverride = 0,\n\tECustomAttributeBlendType_MAX = 1,\n\tBoneOnly = 2,\n};"}

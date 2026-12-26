@@ -1,1 +1,0 @@
-{"name":"E_EToolChangeTrackingMode","values":{"NoChangeTracking":"1","UndoToExit":"2","FullUndoRedo":"3","EToolChangeTrackingMode_MAX":"4"},"content":"// Object index 14581\n    enum class E_EToolChangeTrackingMode : std::uint8_t\n    {\n        NoChangeTracking = 1,\n        UndoToExit = 2,\n        FullUndoRedo = 3,\n        EToolChangeTrackingMode_MAX = 4,\n    };"}

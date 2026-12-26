@@ -1,1 +1,0 @@
-{"name":"F_RigVMFunction_MathTransformLerp","parent":"","size":"0x140","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"A":{"type":"std::uint8_t","offset":"0x10"},"B":{"type":"std::uint8_t","offset":"0x70"},"T":{"type":"float","offset":"0xD0"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"Result":{"type":"std::uint8_t","offset":"0xE0"}},"functions":{}}

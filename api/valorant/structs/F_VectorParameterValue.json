@@ -1,1 +1,0 @@
-{"name":"F_VectorParameterValue","parent":"","size":"0x34","members":{"ParameterInfo":{"type":"std::uint8_t","offset":"0x0"},"ParameterValue":{"type":"std::uint8_t","offset":"0x14"},"ExpressionGUID":{"type":"std::uint8_t","offset":"0x24"}},"functions":{}}

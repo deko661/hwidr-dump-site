@@ -1,1 +1,0 @@
-{"name":"EMaterialExposedTextureProperty","values":{"TMTM_TextureSize":"0","TMTM_ResidentTextureSize":"1","Blend":"2","UseB":"3"},"content":"// Enum /Script/Engine.EMaterialExposedTextureProperty\nenum class EMaterialExposedTextureProperty : uint8_t\n{\n\tTMTM_TextureSize = 0,\n\tTMTM_ResidentTextureSize = 1,\n\tBlend = 2,\n\tUseB = 3,\n};"}

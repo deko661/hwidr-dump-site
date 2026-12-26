@@ -1,1 +1,0 @@
-{"name":"F_EnableStateEvent","parent":"","size":"0x10","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Index":{"type":"std::int32_t","offset":"0x8"},"bEnable":{"type":"std::uint8_t","offset":"0xC"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

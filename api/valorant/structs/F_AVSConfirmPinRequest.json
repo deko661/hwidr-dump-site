@@ -1,1 +1,0 @@
-{"name":"F_AVSConfirmPinRequest","parent":"","size":"0x10","members":{"OneTimePin":{"type":"FString","offset":"0x0"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"U_RemoteControlFunctionLibrary","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"ApplyColorGradingWheelDelta":{"offset":"","flags":""},"ApplyColorWheelDelta":{"offset":"","flags":""},"ExposeActor":{"offset":"","flags":""},"ExposeFunction":{"offset":"","flags":""},"ExposeProperty":{"offset":"","flags":""}}}

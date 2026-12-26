@@ -1,1 +1,0 @@
-{"name":"EMeshMergeType","values":{"MeshMergeType_Default":"0","MeshMergeType_MAX":"1","MTD_PurchaseQueryComplete":"2"},"content":"// Enum /Script/Engine.EMeshMergeType\nenum class EMeshMergeType : uint8_t\n{\n\tMeshMergeType_Default = 0,\n\tMeshMergeType_MAX = 1,\n\tMTD_PurchaseQueryComplete = 2,\n};"}

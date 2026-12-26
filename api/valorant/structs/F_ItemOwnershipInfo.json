@@ -1,1 +1,0 @@
-{"name":"F_ItemOwnershipInfo","parent":"","size":"0x28","members":{"ItemId":{"type":"std::uint8_t","offset":"0x0"},"ItemTypeID":{"type":"std::uint8_t","offset":"0x10"},"OwnedQuantity":{"type":"std::int32_t","offset":"0x20"},"MaxQuantity":{"type":"std::int32_t","offset":"0x24"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"ESelectionMode","values":{"None":"0","SingleToggle":"1","ESelectionMode_MAX":"2"},"content":"// Enum /Script/Slate.ESelectionMode\nenum class ESelectionMode : uint8_t\n{\n\tNone = 0,\n\tSingleToggle = 1,\n\tESelectionMode_MAX = 2,\n};"}

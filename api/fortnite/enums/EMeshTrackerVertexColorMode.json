@@ -1,1 +1,0 @@
-{"name":"EMeshTrackerVertexColorMode","values":{"None":"0","Block":"1","UseMediaPlayerSetting":"2","Disabled":"3"},"content":"// Enum /Script/MRMesh.EMeshTrackerVertexColorMode\nenum class EMeshTrackerVertexColorMode : uint8_t\n{\n\tNone = 0,\n\tBlock = 1,\n\tUseMediaPlayerSetting = 2,\n\tDisabled = 3,\n};"}

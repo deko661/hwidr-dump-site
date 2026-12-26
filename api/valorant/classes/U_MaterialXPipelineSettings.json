@@ -1,1 +1,0 @@
-{"name":"U_MaterialXPipelineSettings","parent":"","size":"0x98","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"PredefinedSurfaceShaders":{"type":"std::uint8_t","offset":"0x48"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"DT_Missile","fields":[{"name":"DT_Missile","offset":"0x0"},{"name":"m_hSpecificTarget","offset":"0x3064"},{"name":"m_targetPosition","offset":"0x3074"},{"name":"m_useTargetPosition","offset":"0x3080"}]}

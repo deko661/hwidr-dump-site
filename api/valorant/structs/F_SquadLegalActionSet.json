@@ -1,1 +1,0 @@
-{"name":"F_SquadLegalActionSet","parent":"","size":"0x20","members":{"OutOfCombatActionProviders":{"type":"TArray<void*>","offset":"0x0"},"InCombatActionProviders":{"type":"TArray<void*>","offset":"0x10"}},"functions":{}}

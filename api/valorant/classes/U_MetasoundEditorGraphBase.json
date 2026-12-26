@@ -1,1 +1,0 @@
-{"name":"U_MetasoundEditorGraphBase","parent":"","size":"0x68","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"schema":{"type":"void*","offset":"0x30"},"Nodes":{"type":"TArray<void*>","offset":"0x38"},"bEditable":{"type":"std::uint8_t","offset":"0x48"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

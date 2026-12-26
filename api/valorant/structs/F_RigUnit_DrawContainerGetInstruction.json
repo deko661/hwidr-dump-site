@@ -1,1 +1,0 @@
-{"name":"F_RigUnit_DrawContainerGetInstruction","parent":"","size":"0x90","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"InstructionName":{"type":"FName","offset":"0x8"},"Color":{"type":"std::uint8_t","offset":"0x14"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"Transform":{"type":"std::uint8_t","offset":"0x30"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"F_AISightEvent","parent":"","size":"0x18","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"SeenActor":{"type":"void*","offset":"0x8"},"Observer":{"type":"void*","offset":"0x10"}},"functions":{}}

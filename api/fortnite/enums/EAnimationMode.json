@@ -1,1 +1,0 @@
-{"name":"EAnimationMode","values":{"AnimationBlueprint":"0","AnimationCustomMode":"1","Ascending":"2","EArraySortOrder_MAX":"3"},"content":"// Enum /Script/Engine.EAnimationMode\nenum class EAnimationMode : uint8_t\n{\n\tAnimationBlueprint = 0,\n\tAnimationCustomMode = 1,\n\tAscending = 2,\n\tEArraySortOrder_MAX = 3,\n};"}

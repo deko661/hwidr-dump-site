@@ -1,1 +1,0 @@
-{"name":"E_ERigSpaceType","values":{"Global":"0","Bone":"1","Control":"2","Space":"3","ERigSpaceType_MAX":"4"},"content":"// Object index 18674\n    enum class E_ERigSpaceType : std::uint8_t\n    {\n        Global = 0,\n        Bone = 1,\n        Control = 2,\n        Space = 3,\n        ERigSpaceType_MAX = 4,\n    };"}

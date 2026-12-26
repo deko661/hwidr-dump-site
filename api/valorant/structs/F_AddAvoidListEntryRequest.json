@@ -1,1 +1,0 @@
-{"name":"F_AddAvoidListEntryRequest","parent":"","size":"0x38","members":{"OverrideEntries":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"MatchId":{"type":"FString","offset":"0x8"},"QueueID":{"type":"FString","offset":"0x18"},"Affinity":{"type":"FString","offset":"0x28"}},"functions":{}}

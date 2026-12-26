@@ -1,1 +1,0 @@
-{"name":"F_PartyMemberPlatformData","parent":"","size":"0xA0","members":{"Platform":{"type":"std::uint8_t","offset":"0x0"},"UniqueID":{"type":"std::uint8_t","offset":"0x60"},"SessionId":{"type":"FString","offset":"0x90"}},"functions":{}}

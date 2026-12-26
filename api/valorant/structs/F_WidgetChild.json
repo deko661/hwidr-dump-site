@@ -1,1 +1,0 @@
-{"name":"F_WidgetChild","parent":"","size":"0x14","members":{"WidgetName":{"type":"FName","offset":"0x0"},"WidgetPtr":{"type":"std::uint8_t","offset":"0xC"}},"functions":{}}

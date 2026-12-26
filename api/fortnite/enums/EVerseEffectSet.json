@@ -1,1 +1,0 @@
-{"name":"EVerseEffectSet","values":{"None":"0","Decides":"1","Reads":"2","Allocates":"4","EVerseEffectSet_MAX":"8"},"content":"// Enum /Script/CoreUObject.EVerseEffectSet\nenum class EVerseEffectSet : uint8_t\n{\n\tNone = 0,\n\tDecides = 1,\n\tReads = 2,\n\tAllocates = 4,\n\tEVerseEffectSet_MAX = 8,\n};"}

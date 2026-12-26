@@ -1,1 +1,0 @@
-{"name":"U_TurnBasedBlueprintLibrary","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetIsMyTurn":{"offset":"","flags":""},"GetMyPlayerIndex":{"offset":"","flags":""},"GetPlayerDisplayName":{"offset":"","flags":""},"RegisterTurnBasedMatchInterfaceObject":{"offset":"","flags":""}}}

@@ -1,1 +1,0 @@
-{"name":"EPhysicsType","values":{"PhysType_Default":"0","PhysType_Simulated":"1","RIF_Constant":"2","RIF_MAX":"3"},"content":"// Enum /Script/PhysicsCore.EPhysicsType\nenum class EPhysicsType : uint8_t\n{\n\tPhysType_Default = 0,\n\tPhysType_Simulated = 1,\n\tRIF_Constant = 2,\n\tRIF_MAX = 3,\n};"}

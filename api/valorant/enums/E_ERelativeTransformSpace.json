@@ -1,1 +1,0 @@
-{"name":"E_ERelativeTransformSpace","values":{"RTS_World":"0","RTS_Actor":"1","RTS_Component":"2","RTS_ParentBoneSpace":"3","RTS_MAX":"4"},"content":"// Object index 10147\n    enum class E_ERelativeTransformSpace : std::uint8_t\n    {\n        RTS_World = 0,\n        RTS_Actor = 1,\n        RTS_Component = 2,\n        RTS_ParentBoneSpace = 3,\n        RTS_MAX = 4,\n    };"}

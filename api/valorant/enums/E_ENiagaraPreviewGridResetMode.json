@@ -1,1 +1,0 @@
-{"name":"E_ENiagaraPreviewGridResetMode","values":{"Never":"0","Individual":"1","All":"2","ENiagaraPreviewGridResetMode_MAX":"3"},"content":"// Object index 14807\n    enum class E_ENiagaraPreviewGridResetMode : std::uint8_t\n    {\n        Never = 0,\n        Individual = 1,\n        All = 2,\n        ENiagaraPreviewGridResetMode_MAX = 3,\n    };"}

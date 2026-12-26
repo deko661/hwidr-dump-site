@@ -1,1 +1,0 @@
-{"name":"F_MovieSceneEvaluationGroup","parent":"","size":"0x30","members":{"LUTIndices":{"type":"TArray<void>","offset":"0x0"},"TrackLUT":{"type":"TArray<void>","offset":"0x10"},"SectionLUT":{"type":"TArray<void>","offset":"0x20"}},"functions":{}}

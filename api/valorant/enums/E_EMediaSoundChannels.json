@@ -1,1 +1,0 @@
-{"name":"E_EMediaSoundChannels","values":{"Mono":"0","Stereo":"1","Surround":"2","EMediaSoundChannels_MAX":"3"},"content":"// Object index 10887\n    enum class E_EMediaSoundChannels : std::uint8_t\n    {\n        Mono = 0,\n        Stereo = 1,\n        Surround = 2,\n        EMediaSoundChannels_MAX = 3,\n    };"}

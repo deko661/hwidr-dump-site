@@ -1,1 +1,0 @@
-{"name":"E_ELerpInterpolationMode","values":{"QuatInterp":"0","EulerInterp":"1","DualQuatInterp":"2","ELerpInterpolationMode_MAX":"3"},"content":"// Object index 11307\n    enum class E_ELerpInterpolationMode : std::uint8_t\n    {\n        QuatInterp = 0,\n        EulerInterp = 1,\n        DualQuatInterp = 2,\n        ELerpInterpolationMode_MAX = 3,\n    };"}

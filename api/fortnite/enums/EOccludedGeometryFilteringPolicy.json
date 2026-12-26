@@ -1,1 +1,0 @@
-{"name":"EOccludedGeometryFilteringPolicy","values":{"NoOcclusionFiltering":"0","EOccludedGeometryFilteringPolicy_MAX":"1","OCM_Minimum":"2"},"content":"// Enum /Script/Engine.EOccludedGeometryFilteringPolicy\nenum class EOccludedGeometryFilteringPolicy : uint8_t\n{\n\tNoOcclusionFiltering = 0,\n\tEOccludedGeometryFilteringPolicy_MAX = 1,\n\tOCM_Minimum = 2,\n};"}

@@ -1,1 +1,0 @@
-{"name":"U_RiotKrAccountApiBp","parent":"","size":"0x50","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetConfigV1Config":{"offset":"","flags":""},"GetPromotionV1Session":{"offset":"","flags":""}}}

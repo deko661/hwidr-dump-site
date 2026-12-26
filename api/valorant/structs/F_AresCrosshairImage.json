@@ -1,1 +1,0 @@
-{"name":"F_AresCrosshairImage","parent":"","size":"0x30","members":{"Image":{"type":"void*","offset":"0x0"},"ImageParams":{"type":"std::uint8_t","offset":"0x8"},"DrawOrigin":{"type":"std::uint8_t","offset":"0x28"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

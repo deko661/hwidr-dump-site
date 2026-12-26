@@ -1,1 +1,0 @@
-{"name":"F_TempEIDTO","parent":"","size":"0x14","members":{"TempERN":{"type":"std::int32_t","offset":"0x0"},"TempEBTI":{"type":"FName","offset":"0x4"},"TempEBTN":{"type":"std::int32_t","offset":"0x10"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"EMassCommandOperationType","values":{"None":"5","Add":"1","ChangeComposition":"2","Destroy":"3","All":"4","MAX":"6"},"content":"// Enum /Script/MassCore.EMassCommandOperationType\nenum class EMassCommandOperationType : uint8_t\n{\n\tNone = 0,\n\tAdd = 1,\n\tChangeComposition = 2,\n\tDestroy = 3,\n\tAll = 4,\n\tNone = 5,\n\tMAX = 6,\n};"}

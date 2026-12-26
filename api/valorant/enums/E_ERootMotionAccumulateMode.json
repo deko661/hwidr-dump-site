@@ -1,1 +1,0 @@
-{"name":"E_ERootMotionAccumulateMode","values":{"Override":"0","Additive":"1","ERootMotionAccumulateMode_MAX":"2"},"content":"// Object index 11299\n    enum class E_ERootMotionAccumulateMode : std::uint8_t\n    {\n        Override = 0,\n        Additive = 1,\n        ERootMotionAccumulateMode_MAX = 2,\n    };"}

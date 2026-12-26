@@ -1,1 +1,0 @@
-{"name":"EDistributionVectorMirrorFlags","values":{"EDVMF_Same":"0","EDVMF_Mirror":"1","World":"2","EDrawDebugSceneDepthPriorityGroup_MAX":"3"},"content":"// Enum /Script/Engine.EDistributionVectorMirrorFlags\nenum class EDistributionVectorMirrorFlags : uint8_t\n{\n\tEDVMF_Same = 0,\n\tEDVMF_Mirror = 1,\n\tWorld = 2,\n\tEDrawDebugSceneDepthPriorityGroup_MAX = 3,\n};"}

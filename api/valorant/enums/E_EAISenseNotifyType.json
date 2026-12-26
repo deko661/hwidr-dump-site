@@ -1,1 +1,0 @@
-{"name":"E_EAISenseNotifyType","values":{"OnEveryPerception":"0","OnPerceptionChange":"1","EAISenseNotifyType_MAX":"2"},"content":"// Object index 11753\n    enum class E_EAISenseNotifyType : std::uint8_t\n    {\n        OnEveryPerception = 0,\n        OnPerceptionChange = 1,\n        EAISenseNotifyType_MAX = 2,\n    };"}

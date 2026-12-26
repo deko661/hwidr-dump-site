@@ -1,1 +1,0 @@
-{"name":"F_EsportsMatchDestinationsDTOV2","parent":"","size":"0x50","members":{"Win":{"type":"std::uint8_t","offset":"0x0"},"Loss":{"type":"std::uint8_t","offset":"0x28"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"U_EnvQueryContext_BlueprintBase","parent":"","size":"0x38","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"ProvideActorsSet":{"offset":"","flags":""},"ProvideLocationsSet":{"offset":"","flags":""},"ProvideSingleActor":{"offset":"","flags":""},"ProvideSingleLocation":{"offset":"","flags":""}}}

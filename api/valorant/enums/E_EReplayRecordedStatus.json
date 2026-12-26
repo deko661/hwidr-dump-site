@@ -1,1 +1,0 @@
-{"name":"E_EReplayRecordedStatus","values":{"NotRecorded":"0","Recorded":"1","RecordedInternalOnly":"2","EReplayRecordedStatus_MAX":"3"},"content":"// Object index 18140\n    enum class E_EReplayRecordedStatus : std::uint8_t\n    {\n        NotRecorded = 0,\n        Recorded = 1,\n        RecordedInternalOnly = 2,\n        EReplayRecordedStatus_MAX = 3,\n    };"}

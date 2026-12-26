@@ -1,1 +1,0 @@
-{"name":"E_EPanningMethod","values":{"Linear":"0","EqualPower":"1","EPanningMethod_MAX":"2"},"content":"// Object index 11256\n    enum class E_EPanningMethod : std::uint8_t\n    {\n        Linear = 0,\n        EqualPower = 1,\n        EPanningMethod_MAX = 2,\n    };"}

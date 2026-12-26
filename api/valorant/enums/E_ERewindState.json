@@ -1,1 +1,0 @@
-{"name":"E_ERewindState","values":{"NotRewound":"0","Rewound":"1","ERewindState_MAX":"2"},"content":"// Object index 18270\n    enum class E_ERewindState : std::uint8_t\n    {\n        NotRewound = 0,\n        Rewound = 1,\n        ERewindState_MAX = 2,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"F_BlueprintComponentChangedPropertyInfo","parent":"","size":"0x18","members":{"PropertyName":{"type":"FName","offset":"0x0"},"ArrayIndex":{"type":"std::int32_t","offset":"0xC"},"PropertyScope":{"type":"void*","offset":"0x10"}},"functions":{}}

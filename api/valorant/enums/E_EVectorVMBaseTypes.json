@@ -1,1 +1,0 @@
-{"name":"E_EVectorVMBaseTypes","values":{"Float":"0","Int":"1","Bool":"2","Num":"3","EVectorVMBaseTypes_MAX":"4"},"content":"// Object index 14711\n    enum class E_EVectorVMBaseTypes : std::uint8_t\n    {\n        Float = 0,\n        Int = 1,\n        Bool = 2,\n        Num = 3,\n        EVectorVMBaseTypes_MAX = 4,\n    };"}

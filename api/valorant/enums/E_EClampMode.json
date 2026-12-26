@@ -1,1 +1,0 @@
-{"name":"E_EClampMode","values":{"CMODE_Clamp":"0","CMODE_ClampMin":"1","CMODE_ClampMax":"2","CMODE_MAX":"3"},"content":"// Object index 11031\n    enum class E_EClampMode : std::uint8_t\n    {\n        CMODE_Clamp = 0,\n        CMODE_ClampMin = 1,\n        CMODE_ClampMax = 2,\n        CMODE_MAX = 3,\n    };"}

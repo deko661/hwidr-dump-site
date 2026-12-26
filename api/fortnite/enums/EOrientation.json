@@ -1,1 +1,0 @@
-{"name":"EOrientation","values":{"Orient_Horizontal":"0","Orient_MAX":"1","ScrollBar_After":"2"},"content":"// Enum /Script/SlateCore.EOrientation\nenum class EOrientation : uint8_t\n{\n\tOrient_Horizontal = 0,\n\tOrient_MAX = 1,\n\tScrollBar_After = 2,\n};"}

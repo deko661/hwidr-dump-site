@@ -1,1 +1,0 @@
-{"name":"EPropertyPathTestEnum","values":{"One":"0","Three":"1","EPropertyPathTestEnum_MAX":"2","FavorTop":"4"},"content":"// Enum /Script/PropertyPath.EPropertyPathTestEnum\nenum class EPropertyPathTestEnum : uint8_t\n{\n\tOne = 0,\n\tThree = 1,\n\tEPropertyPathTestEnum_MAX = 2,\n\tFavorTop = 4,\n};"}

@@ -1,1 +1,0 @@
-{"name":"F_AVSResponseCallback","parent":"","size":"0x28","members":{"OnSuccess":{"type":"std::uint8_t","offset":"0x0"},"OnError":{"type":"std::uint8_t","offset":"0x14"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"ETravelType","values":{"TRAVEL_Absolute":"0","TRAVEL_Relative":"1","TID_AuthorizeComplete":"2","TID_RequestComplete":"3"},"content":"// Enum /Script/Engine.ETravelType\nenum class ETravelType : uint8_t\n{\n\tTRAVEL_Absolute = 0,\n\tTRAVEL_Relative = 1,\n\tTID_AuthorizeComplete = 2,\n\tTID_RequestComplete = 3,\n};"}

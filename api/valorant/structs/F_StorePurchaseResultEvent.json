@@ -1,1 +1,0 @@
-{"name":"F_StorePurchaseResultEvent","parent":"","size":"0x50","members":{"OfferType":{"type":"FString","offset":"0x0"},"OfferId":{"type":"FString","offset":"0x10"},"ItemId":{"type":"FString","offset":"0x20"},"Result":{"type":"FString","offset":"0x30"},"FailureReason":{"type":"FString","offset":"0x40"}},"functions":{}}

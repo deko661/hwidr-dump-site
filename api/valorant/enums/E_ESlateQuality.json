@@ -1,1 +1,0 @@
-{"name":"E_ESlateQuality","values":{"Low":"0","Medium":"1","High":"2","ESlateQuality_MAX":"3"},"content":"// Object index 10508\n    enum class E_ESlateQuality : std::uint8_t\n    {\n        Low = 0,\n        Medium = 1,\n        High = 2,\n        ESlateQuality_MAX = 3,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"E_EAimBodyPart","values":{"Head":"0","Chest":"1","Pelvis":"2","Feet":"3","EAimBodyPart_MAX":"4"},"content":"// Object index 17933\n    enum class E_EAimBodyPart : std::uint8_t\n    {\n        Head = 0,\n        Chest = 1,\n        Pelvis = 2,\n        Feet = 3,\n        EAimBodyPart_MAX = 4,\n    };"}

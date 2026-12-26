@@ -1,1 +1,0 @@
-{"name":"U_AutomationHelpers","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetTestLogic":{"offset":"","flags":""},"IsAutomationEnabled":{"offset":"","flags":""}}}

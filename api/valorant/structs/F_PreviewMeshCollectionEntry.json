@@ -1,1 +1,0 @@
-{"name":"F_PreviewMeshCollectionEntry","parent":"","size":"0x60","members":{"SkeletalMesh":{"type":"std::uint8_t","offset":"0x0"},"AnimBlueprint":{"type":"std::uint8_t","offset":"0x30"}},"functions":{}}

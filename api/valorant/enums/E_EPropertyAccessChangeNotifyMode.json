@@ -1,1 +1,0 @@
-{"name":"E_EPropertyAccessChangeNotifyMode","values":{"Default":"0","Never":"1","Always":"2","EPropertyAccessChangeNotifyMode_MAX":"3"},"content":"// Object index 9311\n    enum class E_EPropertyAccessChangeNotifyMode : std::uint8_t\n    {\n        Default = 0,\n        Never = 1,\n        Always = 2,\n        EPropertyAccessChangeNotifyMode_MAX = 3,\n    };"}

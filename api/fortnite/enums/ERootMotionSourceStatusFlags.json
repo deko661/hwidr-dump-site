@@ -1,1 +1,0 @@
-{"name":"ERootMotionSourceStatusFlags","values":{"Prepared":"1","MarkedForRemoval":"2","ByteComponents":"4","ERotatorQuantization_MAX":"5"},"content":"// Enum /Script/Engine.ERootMotionSourceStatusFlags\nenum class ERootMotionSourceStatusFlags : uint8_t\n{\n\tPrepared = 1,\n\tMarkedForRemoval = 2,\n\tByteComponents = 4,\n\tERotatorQuantization_MAX = 5,\n};"}

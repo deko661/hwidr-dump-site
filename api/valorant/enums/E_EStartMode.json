@@ -1,1 +1,0 @@
-{"name":"E_EStartMode","values":{"Timed":"0","Triggered":"1","EStartMode_MAX":"2"},"content":"// Object index 18729\n    enum class E_EStartMode : std::uint8_t\n    {\n        Timed = 0,\n        Triggered = 1,\n        EStartMode_MAX = 2,\n    };\n}\n\n#pragma pack(pop)"}

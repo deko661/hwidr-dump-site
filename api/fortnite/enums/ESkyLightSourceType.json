@@ -1,1 +1,0 @@
-{"name":"ESkyLightSourceType","values":{"SLS_CapturedScene":"0","SLS_MAX":"1","Static":"2"},"content":"// Enum /Script/Engine.ESkyLightSourceType\nenum class ESkyLightSourceType : uint8_t\n{\n\tSLS_CapturedScene = 0,\n\tSLS_MAX = 1,\n\tStatic = 2,\n};"}

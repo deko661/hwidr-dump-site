@@ -1,1 +1,0 @@
-{"name":"F_GeneratedAccount","parent":"","size":"0x80","members":{"AccountInfo":{"type":"std::uint8_t","offset":"0x0"},"GeneratedPassword":{"type":"FString","offset":"0x70"}},"functions":{}}

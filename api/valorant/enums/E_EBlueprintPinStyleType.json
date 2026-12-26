@@ -1,1 +1,0 @@
-{"name":"E_EBlueprintPinStyleType","values":{"BPST_Original":"0","BPST_VariantA":"1","BPST_MAX":"2"},"content":"// Object index 10953\n    enum class E_EBlueprintPinStyleType : std::uint8_t\n    {\n        BPST_Original = 0,\n        BPST_VariantA = 1,\n        BPST_MAX = 2,\n    };"}

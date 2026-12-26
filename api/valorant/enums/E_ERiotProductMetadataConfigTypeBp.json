@@ -1,1 +1,0 @@
-{"name":"E_ERiotProductMetadataConfigTypeBp","values":{"Public":"0","Player":"1","ERiotProductMetadataConfigTypeBp_MAX":"2"},"content":"// Object index 12652\n    enum class E_ERiotProductMetadataConfigTypeBp : std::uint8_t\n    {\n        Public = 0,\n        Player = 1,\n        ERiotProductMetadataConfigTypeBp_MAX = 2,\n    };"}

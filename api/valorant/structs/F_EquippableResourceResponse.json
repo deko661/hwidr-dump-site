@@ -1,1 +1,0 @@
-{"name":"F_EquippableResourceResponse","parent":"","size":"0x10","members":{"ResourceComponent":{"type":"void*","offset":"0x0"},"State":{"type":"void*","offset":"0x8"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"F_RiotMobileProductRegistryGameVersionBp","parent":"","size":"0x10","members":{"Build":{"type":"std::int64_t","offset":"0x0"},"bIsGameObsolete":{"type":"std::uint8_t","offset":"0x8"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

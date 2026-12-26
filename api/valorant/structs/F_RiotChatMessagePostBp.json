@@ -1,1 +1,0 @@
-{"name":"F_RiotChatMessagePostBp","parent":"","size":"0x28","members":{"Cid":{"type":"FString","offset":"0x0"},"Message":{"type":"FString","offset":"0x10"},"Type":{"type":"std::uint8_t","offset":"0x20"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

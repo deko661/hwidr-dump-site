@@ -1,1 +1,0 @@
-{"name":"E_EAttemptQueueVoteResult","values":{"Queued":"0","Active":"1","Invalid":"2","AlreadyQueued":"3","EAttemptQueueVoteResult_MAX":"4"},"content":"// Object index 18475\n    enum class E_EAttemptQueueVoteResult : std::uint8_t\n    {\n        Queued = 0,\n        Active = 1,\n        Invalid = 2,\n        AlreadyQueued = 3,\n        EAttemptQueueVoteResult_MAX = 4,\n    };"}

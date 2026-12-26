@@ -1,1 +1,0 @@
-{"name":"F_PlayerCardLoadout","parent":"","size":"0x50","members":{"CardID":{"type":"std::uint8_t","offset":"0x0"},"TitleId":{"type":"std::uint8_t","offset":"0x10"},"LevelBorderID":{"type":"std::uint8_t","offset":"0x20"},"PCPlayerCardAuraTypeID":{"type":"std::uint8_t","offset":"0x30"},"ConsolePlayerCardAuraTypeID":{"type":"std::uint8_t","offset":"0x40"}},"functions":{}}

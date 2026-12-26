@@ -1,1 +1,0 @@
-{"name":"EChaosVDMidPhaseType","values":{"Generic":"0","SphereApproximation":"1","EChaosVDMidPhaseType_MAX":"2","Uninitialized":"4"},"content":"// Enum /Script/ChaosVDRuntime.EChaosVDMidPhaseType\nenum class EChaosVDMidPhaseType : uint8_t\n{\n\tGeneric = 0,\n\tSphereApproximation = 1,\n\tEChaosVDMidPhaseType_MAX = 2,\n\tUninitialized = 4,\n};"}

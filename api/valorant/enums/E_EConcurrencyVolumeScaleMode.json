@@ -1,1 +1,0 @@
-{"name":"E_EConcurrencyVolumeScaleMode","values":{"Default":"0","Distance":"1","Priority":"2","EConcurrencyVolumeScaleMode_MAX":"3"},"content":"// Object index 11366\n    enum class E_EConcurrencyVolumeScaleMode : std::uint8_t\n    {\n        Default = 0,\n        Distance = 1,\n        Priority = 2,\n        EConcurrencyVolumeScaleMode_MAX = 3,\n    };"}

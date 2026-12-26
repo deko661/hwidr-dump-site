@@ -1,1 +1,0 @@
-{"name":"ELumenScreenTracingSource","values":{"SceneColor":"0","ELumenScreenTracingSource_MAX":"1","DetailTracing":"2"},"content":"// Enum /Script/Engine.ELumenScreenTracingSource\nenum class ELumenScreenTracingSource : uint8_t\n{\n\tSceneColor = 0,\n\tELumenScreenTracingSource_MAX = 1,\n\tDetailTracing = 2,\n};"}

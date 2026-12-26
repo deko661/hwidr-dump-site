@@ -1,1 +1,0 @@
-{"name":"E_ERCProtocolBinding","values":{"Added":"0","Removed":"1","ERCProtocolBinding_MAX":"2"},"content":"// Object index 18518\n    enum class E_ERCProtocolBinding : std::uint8_t\n    {\n        Added = 0,\n        Removed = 1,\n        ERCProtocolBinding_MAX = 2,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"E_EAresParamType","values":{"Scalar":"0","Vector":"1","Attachments":"2","Count":"3","Invalid":"254","EAresParamType_MAX":"255"},"content":"// Object index 18354\n    enum class E_EAresParamType : std::uint8_t\n    {\n        Scalar = 0,\n        Vector = 1,\n        Attachments = 2,\n        Count = 3,\n        Invalid = 254,\n        EAresParamType_MAX = 255,\n    };"}

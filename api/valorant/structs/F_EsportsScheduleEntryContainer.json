@@ -1,1 +1,0 @@
-{"name":"F_EsportsScheduleEntryContainer","parent":"","size":"0x68","members":{"Match":{"type":"void*","offset":"0x0"},"StartTime":{"type":"std::uint8_t","offset":"0x8"},"bIsDayContainer":{"type":"std::uint8_t","offset":"0x10"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"AssociatedLeagueIDs":{"type":"std::uint8_t","offset":"0x18"}},"functions":{}}

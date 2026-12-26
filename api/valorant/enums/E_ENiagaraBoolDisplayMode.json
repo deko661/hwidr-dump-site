@@ -1,1 +1,0 @@
-{"name":"E_ENiagaraBoolDisplayMode","values":{"DisplayAlways":"0","DisplayIfTrue":"1","DisplayIfFalse":"2","ENiagaraBoolDisplayMode_MAX":"3"},"content":"// Object index 14836\n    enum class E_ENiagaraBoolDisplayMode : std::uint8_t\n    {\n        DisplayAlways = 0,\n        DisplayIfTrue = 1,\n        DisplayIfFalse = 2,\n        ENiagaraBoolDisplayMode_MAX = 3,\n    };"}

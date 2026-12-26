@@ -1,1 +1,0 @@
-{"name":"E_EAresSocialPartyAccessibility","values":{"OpenParty":"0","ClosedParty":"1","Error":"2","EAresSocialPartyAccessibility_MAX":"3"},"content":"// Object index 17886\n    enum class E_EAresSocialPartyAccessibility : std::uint8_t\n    {\n        OpenParty = 0,\n        ClosedParty = 1,\n        Error = 2,\n        EAresSocialPartyAccessibility_MAX = 3,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"EChaosVDContactPointType","values":{"Unknown":"0","EdgeEdge":"1","VertexVertex":"2","None":"4","IsBroken":"5"},"content":"// Enum /Script/ChaosVDRuntime.EChaosVDContactPointType\nenum class EChaosVDContactPointType : uint8_t\n{\n\tUnknown = 0,\n\tEdgeEdge = 1,\n\tVertexVertex = 2,\n\tNone = 4,\n\tIsBroken = 5,\n};"}

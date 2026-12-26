@@ -1,1 +1,0 @@
-{"name":"EMovieSceneEvaluationType","values":{"FrameLocked":"0","EMovieSceneEvaluationType_MAX":"1","And":"2"},"content":"// Enum /Script/MovieScene.EMovieSceneEvaluationType\nenum class EMovieSceneEvaluationType : uint8_t\n{\n\tFrameLocked = 0,\n\tEMovieSceneEvaluationType_MAX = 1,\n\tAnd = 2,\n};"}

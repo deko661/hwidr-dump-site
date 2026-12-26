@@ -1,1 +1,0 @@
-{"name":"E_EReporterLineStyle","values":{"Line":"0","Dash":"1","EReporterLineStyle_MAX":"2"},"content":"// Object index 11287\n    enum class E_EReporterLineStyle : std::uint8_t\n    {\n        Line = 0,\n        Dash = 1,\n        EReporterLineStyle_MAX = 2,\n    };"}

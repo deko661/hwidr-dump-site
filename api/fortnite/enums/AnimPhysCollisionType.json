@@ -1,1 +1,0 @@
-{"name":"AnimPhysCollisionType","values":{"CoM":"0","InnerSphere":"1","AnimPhysCollisionType_MAX":"2","ACF_None":"4"},"content":"// Enum /Script/Engine.AnimPhysCollisionType\nenum class AnimPhysCollisionType : uint8_t\n{\n\tCoM = 0,\n\tInnerSphere = 1,\n\tAnimPhysCollisionType_MAX = 2,\n\tACF_None = 4,\n};"}

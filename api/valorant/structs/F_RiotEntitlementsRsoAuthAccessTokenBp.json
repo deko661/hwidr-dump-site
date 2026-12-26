@@ -1,1 +1,0 @@
-{"name":"F_RiotEntitlementsRsoAuthAccessTokenBp","parent":"","size":"0x40","members":{"ClientId":{"type":"FString","offset":"0x0"},"Expiry":{"type":"FString","offset":"0x10"},"Scopes":{"type":"TArray<FString>","offset":"0x20"},"Token":{"type":"FString","offset":"0x30"}},"functions":{}}

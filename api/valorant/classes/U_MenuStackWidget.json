@@ -1,1 +1,0 @@
-{"name":"U_MenuStackWidget","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"OnClose":{"offset":"","flags":""},"OnOpen":{"offset":"","flags":""},"OnRegister":{"offset":"","flags":""},"RequestCloseMenu":{"offset":"","flags":""}}}

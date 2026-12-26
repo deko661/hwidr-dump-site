@@ -1,1 +1,0 @@
-{"name":"EPositionOrigin","values":{"Absolute":"0","EPositionOrigin_MAX":"1","None":"2"},"content":"// Enum /Script/Engine.EPositionOrigin\nenum class EPositionOrigin : uint8_t\n{\n\tAbsolute = 0,\n\tEPositionOrigin_MAX = 1,\n\tNone = 2,\n};"}

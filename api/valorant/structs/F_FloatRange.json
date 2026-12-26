@@ -1,1 +1,0 @@
-{"name":"F_FloatRange","parent":"","size":"0x10","members":{"LowerBound":{"type":"std::uint8_t","offset":"0x0"},"UpperBound":{"type":"std::uint8_t","offset":"0x8"}},"functions":{}}

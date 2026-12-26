@@ -1,1 +1,0 @@
-{"name":"F_AnimInstanceBlendSpaces","parent":"","size":"0x58","members":{"AnimInstanceNameHash":{"type":"std::int32_t","offset":"0x0"},"LastUpdateFrame":{"type":"std::int32_t","offset":"0x4"},"BlendSpaces":{"type":"std::uint8_t","offset":"0x8"}},"functions":{}}

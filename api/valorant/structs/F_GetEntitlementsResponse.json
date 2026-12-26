@@ -1,1 +1,0 @@
-{"name":"F_GetEntitlementsResponse","parent":"","size":"0x20","members":{"ItemTypeID":{"type":"std::uint8_t","offset":"0x0"},"Entitlements":{"type":"TArray<void>","offset":"0x10"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"F_AgentStoreOffer","parent":"","size":"0x20","members":{"AgentID":{"type":"std::uint8_t","offset":"0x0"},"StoreOffers":{"type":"TArray<void*>","offset":"0x10"}},"functions":{}}

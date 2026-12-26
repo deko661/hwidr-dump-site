@@ -1,1 +1,0 @@
-{"name":"F_DebugCustomTeamColor","parent":"","size":"0x10","members":{"Team":{"type":"FName","offset":"0x0"},"TeamColor":{"type":"std::uint8_t","offset":"0xC"}},"functions":{}}

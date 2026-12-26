@@ -1,1 +1,0 @@
-{"name":"E_ERCBindingStatus","values":{"Unassigned":"0","Awaiting":"1","Bound":"2","ERCBindingStatus_MAX":"3"},"content":"// Object index 18526\n    enum class E_ERCBindingStatus : std::uint8_t\n    {\n        Unassigned = 0,\n        Awaiting = 1,\n        Bound = 2,\n        ERCBindingStatus_MAX = 3,\n    };\n}\n\n#pragma pack(pop)"}

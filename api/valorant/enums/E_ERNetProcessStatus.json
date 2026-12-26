@@ -1,1 +1,0 @@
-{"name":"E_ERNetProcessStatus","values":{"Uninitialized":"0","Alive":"1","Terminated":"2","ERNetProcessStatus_MAX":"3"},"content":"// Object index 18275\n    enum class E_ERNetProcessStatus : std::uint8_t\n    {\n        Uninitialized = 0,\n        Alive = 1,\n        Terminated = 2,\n        ERNetProcessStatus_MAX = 3,\n    };"}

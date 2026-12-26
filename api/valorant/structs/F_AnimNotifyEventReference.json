@@ -1,1 +1,0 @@
-{"name":"F_AnimNotifyEventReference","parent":"","size":"0x30","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"MirrorTable":{"type":"void*","offset":"0x18"},"NotifySource":{"type":"void*","offset":"0x20"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

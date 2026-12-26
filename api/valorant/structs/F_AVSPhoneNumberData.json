@@ -1,1 +1,0 @@
-{"name":"F_AVSPhoneNumberData","parent":"","size":"0x28","members":{"CountryCode":{"type":"FString","offset":"0x0"},"EndsWith":{"type":"FString","offset":"0x10"},"Length":{"type":"std::int64_t","offset":"0x20"}},"functions":{}}

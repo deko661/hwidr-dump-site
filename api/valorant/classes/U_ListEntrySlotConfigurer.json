@@ -1,1 +1,0 @@
-{"name":"U_ListEntrySlotConfigurer","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"BindOnSlotSettingsChanged":{"offset":"","flags":""},"ConfigureEntrySlot":{"offset":"","flags":""},"UnbindOnSlotSettingsChanged":{"offset":"","flags":""}}}

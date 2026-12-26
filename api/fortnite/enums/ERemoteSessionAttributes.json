@@ -1,1 +1,0 @@
-{"name":"ERemoteSessionAttributes","values":{"None":"0","CanExpire":"1","ERemoteSessionAttributes_MAX":"2","Invalid":"5"},"content":"// Enum /Script/TraceBasedDebuggers.ERemoteSessionAttributes\nenum class ERemoteSessionAttributes : uint8_t\n{\n\tNone = 0,\n\tCanExpire = 1,\n\tERemoteSessionAttributes_MAX = 2,\n\tInvalid = 5,\n};"}

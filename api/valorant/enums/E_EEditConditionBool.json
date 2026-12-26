@@ -1,1 +1,0 @@
-{"name":"E_EEditConditionBool","values":{"No":"0","Yes":"1","EEditConditionBool_MAX":"2"},"content":"// Object index 14431\n    enum class E_EEditConditionBool : std::uint8_t\n    {\n        No = 0,\n        Yes = 1,\n        EEditConditionBool_MAX = 2,\n    };\n}\n\n#pragma pack(pop)"}

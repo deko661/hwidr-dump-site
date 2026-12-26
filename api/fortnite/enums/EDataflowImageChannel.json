@@ -1,1 +1,0 @@
-{"name":"EDataflowImageChannel","values":{"Red":"0","Blue":"1","EDataflowImageChannel_MAX":"2","Transform":"4"},"content":"// Enum /Script/DataflowCore.EDataflowImageChannel\nenum class EDataflowImageChannel : uint8_t\n{\n\tRed = 0,\n\tBlue = 1,\n\tEDataflowImageChannel_MAX = 2,\n\tTransform = 4,\n};"}

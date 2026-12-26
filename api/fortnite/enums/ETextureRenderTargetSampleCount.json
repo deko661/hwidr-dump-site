@@ -1,1 +1,0 @@
-{"name":"ETextureRenderTargetSampleCount","values":{"RTSC_1":"0","RTSC_4":"1","RTSC_MAX":"2","Point":"4"},"content":"// Enum /Script/Engine.ETextureRenderTargetSampleCount\nenum class ETextureRenderTargetSampleCount : uint8_t\n{\n\tRTSC_1 = 0,\n\tRTSC_4 = 1,\n\tRTSC_MAX = 2,\n\tPoint = 4,\n};"}

@@ -1,1 +1,0 @@
-{"name":"F_RCPassphrase","parent":"","size":"0x20","members":{"Identifier":{"type":"FString","offset":"0x0"},"Passphrase":{"type":"FString","offset":"0x10"}},"functions":{}}

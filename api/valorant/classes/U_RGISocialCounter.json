@@ -1,1 +1,0 @@
-{"name":"U_RGISocialCounter","parent":"","size":"0x48","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Count":{"type":"std::int32_t","offset":"0x30"},"bIncludeInAll":{"type":"std::uint8_t","offset":"0x34"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"F_EsportsPickBlockTimesDTOV2","parent":"","size":"0x10","members":{"StartTimeUTC":{"type":"std::uint8_t","offset":"0x0"},"EndTimeUTC":{"type":"std::uint8_t","offset":"0x8"}},"functions":{}}

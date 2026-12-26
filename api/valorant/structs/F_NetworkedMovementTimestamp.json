@@ -1,1 +1,0 @@
-{"name":"F_NetworkedMovementTimestamp","parent":"","size":"0x10","members":{"Character":{"type":"std::uint8_t","offset":"0x0"},"NetTimestamp":{"type":"float","offset":"0x8"},"RespawnNumber":{"type":"std::int32_t","offset":"0xC"}},"functions":{}}

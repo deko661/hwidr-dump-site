@@ -1,1 +1,0 @@
-{"name":"ETypedElementChildInclusionMethod","values":{"None":"0","Recursive":"1","Primary":"2","FromSecondary":"3"},"content":"// Enum /Script/TypedElementRuntime.ETypedElementChildInclusionMethod\nenum class ETypedElementChildInclusionMethod : uint8_t\n{\n\tNone = 0,\n\tRecursive = 1,\n\tPrimary = 2,\n\tFromSecondary = 3,\n};"}

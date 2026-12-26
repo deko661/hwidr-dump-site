@@ -1,1 +1,0 @@
-{"name":"F_RigVMFunction_NameConcat","parent":"","size":"0x30","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"A":{"type":"FName","offset":"0x8"},"B":{"type":"FName","offset":"0x14"},"Result":{"type":"FName","offset":"0x20"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"F_RuntimeFloatCurve","parent":"","size":"0x88","members":{"EditorCurveData":{"type":"std::uint8_t","offset":"0x0"},"ExternalCurve":{"type":"void*","offset":"0x80"}},"functions":{}}

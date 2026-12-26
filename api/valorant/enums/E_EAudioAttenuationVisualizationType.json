@@ -1,1 +1,0 @@
-{"name":"E_EAudioAttenuationVisualizationType","values":{"OneShot":"0","Continuous":"1","EAudioAttenuationVisualizationType_MAX":"2"},"content":"// Object index 17782\n    enum class E_EAudioAttenuationVisualizationType : std::uint8_t\n    {\n        OneShot = 0,\n        Continuous = 1,\n        EAudioAttenuationVisualizationType_MAX = 2,\n    };"}

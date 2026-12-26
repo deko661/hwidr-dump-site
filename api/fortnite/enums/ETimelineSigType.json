@@ -1,1 +1,0 @@
-{"name":"ETimelineSigType","values":{"ETS_EventSignature":"0","ETS_VectorSignature":"1","ETS_InvalidSignature":"2"},"content":"// Enum /Script/Engine.ETimelineSigType\nenum class ETimelineSigType : uint8_t\n{\n\tETS_EventSignature = 0,\n\tETS_VectorSignature = 1,\n\tETS_InvalidSignature = 2,\n};"}

@@ -1,1 +1,0 @@
-{"name":"ESlateGesture","values":{"None":"0","Magnify":"1","Rotate":"2","Pan":"3","Flick":"4"},"content":"// Enum /Script/Engine.ESlateGesture\nenum class ESlateGesture : uint8_t\n{\n\tNone = 0,\n\tMagnify = 1,\n\tRotate = 2,\n\tPan = 3,\n\tFlick = 4,\n};"}

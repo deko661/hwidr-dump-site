@@ -1,1 +1,0 @@
-{"name":"E_EToolShutdownType","values":{"Completed":"0","Accept":"1","Cancel":"2","EToolShutdownType_MAX":"3"},"content":"// Object index 14579\n    enum class E_EToolShutdownType : std::uint8_t\n    {\n        Completed = 0,\n        Accept = 1,\n        Cancel = 2,\n        EToolShutdownType_MAX = 3,\n    };"}

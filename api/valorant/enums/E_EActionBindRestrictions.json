@@ -1,1 +1,0 @@
-{"name":"E_EActionBindRestrictions","values":{"Free":"0","Locked":"1","Restricted":"2","Count":"3","EActionBindRestrictions_MAX":"4"},"content":"// Object index 17770\n    enum class E_EActionBindRestrictions : std::uint8_t\n    {\n        Free = 0,\n        Locked = 1,\n        Restricted = 2,\n        Count = 3,\n        EActionBindRestrictions_MAX = 4,\n    };"}

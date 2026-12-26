@@ -1,1 +1,0 @@
-{"name":"F_PortalTestAccountMember","parent":"","size":"0x48","members":{"MemberIndex":{"type":"std::int32_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Puuid":{"type":"FString","offset":"0x8"},"Username":{"type":"FString","offset":"0x18"},"Password":{"type":"FString","offset":"0x28"},"Note":{"type":"FString","offset":"0x38"}},"functions":{}}

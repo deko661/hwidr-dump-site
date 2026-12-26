@@ -1,1 +1,0 @@
-{"name":"ERootMotionRootLock","values":{"RefPose":"0","Zero":"1","UseSensitiveLiftoffCheck":"2","IgnoreZAccumulate":"3"},"content":"// Enum /Script/Engine.ERootMotionRootLock\nenum class ERootMotionRootLock : uint8_t\n{\n\tRefPose = 0,\n\tZero = 1,\n\tUseSensitiveLiftoffCheck = 2,\n\tIgnoreZAccumulate = 3,\n};"}

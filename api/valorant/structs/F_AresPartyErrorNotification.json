@@ -1,1 +1,0 @@
-{"name":"F_AresPartyErrorNotification","parent":"","size":"0x20","members":{"ErrorType":{"type":"FString","offset":"0x0"},"ErroredPlayers":{"type":"TArray<FString>","offset":"0x10"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"F_ProgressBarAnimationStageCompleted","parent":"","size":"0x18","members":{"CompletedSegmentIndex":{"type":"std::int32_t","offset":"0x0"},"VisibleSegmentCount":{"type":"std::int32_t","offset":"0x4"},"CheckpointStates":{"type":"TArray<void>","offset":"0x8"}},"functions":{}}

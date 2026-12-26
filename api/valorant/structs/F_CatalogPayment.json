@@ -1,1 +1,0 @@
-{"name":"F_CatalogPayment","parent":"","size":"0x18","members":{"Delta":{"type":"std::int64_t","offset":"0x0"},"CurrencyID":{"type":"std::uint8_t","offset":"0x8"}},"functions":{}}

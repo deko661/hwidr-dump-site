@@ -1,1 +1,0 @@
-{"name":"F_ReplayMatchSummaryDTO","parent":"","size":"0x20","members":{"GameVersion":{"type":"FString","offset":"0x0"},"Checksum":{"type":"FString","offset":"0x10"}},"functions":{}}

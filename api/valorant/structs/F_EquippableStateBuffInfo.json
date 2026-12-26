@@ -1,1 +1,0 @@
-{"name":"F_EquippableStateBuffInfo","parent":"","size":"0x20","members":{"BuffClass":{"type":"void*","offset":"0x0"},"BuffLevel":{"type":"float","offset":"0x8"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"BuffTarget":{"type":"void*","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

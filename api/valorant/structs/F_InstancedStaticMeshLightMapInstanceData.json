@@ -1,1 +1,0 @@
-{"name":"F_InstancedStaticMeshLightMapInstanceData","parent":"","size":"0x70","members":{"Transform":{"type":"std::uint8_t","offset":"0x0"},"MapBuildDataIds":{"type":"TArray<void>","offset":"0x60"}},"functions":{}}

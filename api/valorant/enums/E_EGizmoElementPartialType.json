@@ -1,1 +1,0 @@
-{"name":"E_EGizmoElementPartialType","values":{"None":"0","Partial":"1","PartialViewDependent":"2","EGizmoElementPartialType_MAX":"3"},"content":"// Object index 14566\n    enum class E_EGizmoElementPartialType : std::uint8_t\n    {\n        None = 0,\n        Partial = 1,\n        PartialViewDependent = 2,\n        EGizmoElementPartialType_MAX = 3,\n    };"}

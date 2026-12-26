@@ -1,1 +1,0 @@
-{"name":"E_ENetFilterType","values":{"PrePoll_Raw":"0","PostPoll_FragmentBased":"1","ENetFilterType_MAX":"2"},"content":"// Object index 9483\n    enum class E_ENetFilterType : std::uint8_t\n    {\n        PrePoll_Raw = 0,\n        PostPoll_FragmentBased = 1,\n        ENetFilterType_MAX = 2,\n    };\n}\n\n#pragma pack(pop)"}

@@ -1,1 +1,0 @@
-{"name":"E_EScrollWhenFocusChanges","values":{"NoScroll":"0","InstantScroll":"1","AnimatedScroll":"2","EScrollWhenFocusChanges_MAX":"3"},"content":"// Object index 9375\n    enum class E_EScrollWhenFocusChanges : std::uint8_t\n    {\n        NoScroll = 0,\n        InstantScroll = 1,\n        AnimatedScroll = 2,\n        EScrollWhenFocusChanges_MAX = 3,\n    };"}

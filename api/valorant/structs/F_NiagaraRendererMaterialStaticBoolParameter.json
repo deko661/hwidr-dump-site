@@ -1,1 +1,0 @@
-{"name":"F_NiagaraRendererMaterialStaticBoolParameter","parent":"","size":"0x18","members":{"MaterialParameterName":{"type":"FName","offset":"0x0"},"StaticVariableName":{"type":"FName","offset":"0xC"}},"functions":{}}

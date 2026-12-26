@@ -1,1 +1,0 @@
-{"name":"E_EControlRigDrawHierarchyMode","values":{"Axes":"0","Max":"1","EControlRigDrawHierarchyMode_MAX":"2"},"content":"// Object index 18676\n    enum class E_EControlRigDrawHierarchyMode : std::uint8_t\n    {\n        Axes = 0,\n        Max = 1,\n        EControlRigDrawHierarchyMode_MAX = 2,\n    };"}

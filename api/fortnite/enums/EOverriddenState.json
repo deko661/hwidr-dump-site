@@ -1,1 +1,0 @@
-{"name":"EOverriddenState","values":{"NoOverrides":"0","AllOverridden":"1","Added":"2","Internal":"4","Write":"5"},"content":"// Enum /Script/CoreUObject.EOverriddenState\nenum class EOverriddenState : uint8_t\n{\n\tNoOverrides = 0,\n\tAllOverridden = 1,\n\tAdded = 2,\n\tInternal = 4,\n\tWrite = 5,\n};"}

@@ -1,1 +1,0 @@
-{"name":"ESubmixEffectDynamicsChannelLinkMode","values":{"Disabled":"0","Peak":"1","ESubmixEffectDynamicsChannelLinkMode_MAX":"2","Default":"4"},"content":"// Enum /Script/AudioMixer.ESubmixEffectDynamicsChannelLinkMode\nenum class ESubmixEffectDynamicsChannelLinkMode : uint8_t\n{\n\tDisabled = 0,\n\tPeak = 1,\n\tESubmixEffectDynamicsChannelLinkMode_MAX = 2,\n\tDefault = 4,\n};"}

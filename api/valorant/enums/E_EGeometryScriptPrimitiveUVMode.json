@@ -1,1 +1,0 @@
-{"name":"E_EGeometryScriptPrimitiveUVMode","values":{"Uniform":"0","ScaleToFill":"1","EGeometryScriptPrimitiveUVMode_MAX":"2"},"content":"// Object index 14669\n    enum class E_EGeometryScriptPrimitiveUVMode : std::uint8_t\n    {\n        Uniform = 0,\n        ScaleToFill = 1,\n        EGeometryScriptPrimitiveUVMode_MAX = 2,\n    };"}

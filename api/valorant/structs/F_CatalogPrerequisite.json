@@ -1,1 +1,0 @@
-{"name":"F_CatalogPrerequisite","parent":"","size":"0x14","members":{"CounterID":{"type":"std::uint8_t","offset":"0x0"},"requiredValue":{"type":"std::int32_t","offset":"0x10"}},"functions":{}}

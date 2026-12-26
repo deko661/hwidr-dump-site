@@ -1,1 +1,0 @@
-{"name":"EViewStatusForScreenPercentage","values":{"NonRealtime":"0","Mobile":"1","PathTracer":"2","VTBlend_Linear":"4","VTBlend_EaseIn":"5"},"content":"// Enum /Script/Engine.EViewStatusForScreenPercentage\nenum class EViewStatusForScreenPercentage : uint8_t\n{\n\tNonRealtime = 0,\n\tMobile = 1,\n\tPathTracer = 2,\n\tVTBlend_Linear = 4,\n\tVTBlend_EaseIn = 5,\n};"}

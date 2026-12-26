@@ -1,1 +1,0 @@
-{"name":"F_RemoteCharacterUpdate","parent":"","size":"0x20","members":{"ShooterCharacterNetGuidValue":{"type":"std::uint32_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"ComponentDataStream":{"type":"std::uint8_t","offset":"0x8"}},"functions":{}}

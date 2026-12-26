@@ -1,1 +1,0 @@
-{"name":"EPinHidingMode","values":{"NeverAsPin":"0","PinShownByDefault":"1","EPinHidingMode_MAX":"2"},"content":"// Enum /Script/Engine.EPinHidingMode\nenum class EPinHidingMode : uint8_t\n{\n\tNeverAsPin = 0,\n\tPinShownByDefault = 1,\n\tEPinHidingMode_MAX = 2,\n};"}

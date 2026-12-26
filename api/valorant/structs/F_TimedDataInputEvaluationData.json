@@ -1,1 +1,0 @@
-{"name":"F_TimedDataInputEvaluationData","parent":"","size":"0x8","members":{"DistanceToNewestSampleSeconds":{"type":"float","offset":"0x0"},"DistanceToOldestSampleSeconds":{"type":"float","offset":"0x4"}},"functions":{}}

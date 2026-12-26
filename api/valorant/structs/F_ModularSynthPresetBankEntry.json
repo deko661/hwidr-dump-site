@@ -1,1 +1,0 @@
-{"name":"F_ModularSynthPresetBankEntry","parent":"","size":"0xF0","members":{"PresetName":{"type":"FString","offset":"0x0"},"Preset":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

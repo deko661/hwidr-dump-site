@@ -1,1 +1,0 @@
-{"name":"F_BloomlinePointsVersion","parent":"","size":"0x50","members":{"VersionId":{"type":"FString","offset":"0x0"},"StartSeason":{"type":"std::uint8_t","offset":"0x10"},"Thresholds":{"type":"TArray<std::int32_t>","offset":"0x40"}},"functions":{}}

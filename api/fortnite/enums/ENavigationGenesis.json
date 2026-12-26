@@ -1,1 +1,0 @@
-{"name":"ENavigationGenesis","values":{"Keyboard":"0","User":"1","FocusedWidget":"2","ENavigationSource_MAX":"3"},"content":"// Enum /Script/SlateCore.ENavigationGenesis\nenum class ENavigationGenesis : uint8_t\n{\n\tKeyboard = 0,\n\tUser = 1,\n\tFocusedWidget = 2,\n\tENavigationSource_MAX = 3,\n};"}

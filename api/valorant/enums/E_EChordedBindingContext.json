@@ -1,1 +1,0 @@
-{"name":"E_EChordedBindingContext","values":{"NoContext":"0","UltInput":"1","Count":"2","EChordedBindingContext_MAX":"3"},"content":"// Object index 18125\n    enum class E_EChordedBindingContext : std::uint8_t\n    {\n        NoContext = 0,\n        UltInput = 1,\n        Count = 2,\n        EChordedBindingContext_MAX = 3,\n    };"}

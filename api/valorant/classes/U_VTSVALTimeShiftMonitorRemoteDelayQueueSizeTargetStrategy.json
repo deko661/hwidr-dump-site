@@ -1,1 +1,0 @@
-{"name":"U_VTSVALTimeShiftMonitorRemoteDelayQueueSizeTargetStrategy","parent":"","size":"0x40","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"TimeShiftMonitorQueueSizeTargetStrategyConfig":{"type":"void*","offset":"0x30"},"TimeShiftMonitorFixedQueueSizeTargetStrategyConfig":{"type":"void*","offset":"0x38"}},"functions":{}}

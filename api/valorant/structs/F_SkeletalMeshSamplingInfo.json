@@ -1,1 +1,0 @@
-{"name":"F_SkeletalMeshSamplingInfo","parent":"","size":"0x30","members":{"Regions":{"type":"TArray<void>","offset":"0x0"},"BuiltData":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

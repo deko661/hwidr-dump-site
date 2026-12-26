@@ -1,1 +1,0 @@
-{"name":"E_EApplicationState","values":{"Unknown":"0","Inactive":"1","Background":"2","Active":"3","EApplicationState_MAX":"4"},"content":"// Object index 10063\n    enum class E_EApplicationState : std::uint8_t\n    {\n        Unknown = 0,\n        Inactive = 1,\n        Background = 2,\n        Active = 3,\n        EApplicationState_MAX = 4,\n    };"}

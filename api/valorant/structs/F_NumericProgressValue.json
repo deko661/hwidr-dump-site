@@ -1,1 +1,0 @@
-{"name":"F_NumericProgressValue","parent":"","size":"0x10","members":{"Current":{"type":"std::int64_t","offset":"0x0"},"Maximum":{"type":"std::int64_t","offset":"0x8"}},"functions":{}}

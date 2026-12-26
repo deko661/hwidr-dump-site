@@ -1,1 +1,0 @@
-{"name":"F_MetasoundFrontendVersionNumber","parent":"","size":"0x8","members":{"Major":{"type":"std::int32_t","offset":"0x0"},"Minor":{"type":"std::int32_t","offset":"0x4"}},"functions":{}}

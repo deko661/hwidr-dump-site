@@ -1,1 +1,0 @@
-{"name":"F_AudioVolumeSubmixSendSettings","parent":"","size":"0x18","members":{"ListenerLocationState":{"type":"std::uint8_t","offset":"0x0"},"SourceLocationState":{"type":"std::uint8_t","offset":"0x1"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"SubmixSends":{"type":"TArray<void>","offset":"0x8"}},"functions":{}}

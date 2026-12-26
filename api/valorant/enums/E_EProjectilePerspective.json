@@ -1,1 +1,0 @@
-{"name":"E_EProjectilePerspective","values":{"FirstPerson":"0","ThirdPerson":"1","Count":"2","EProjectilePerspective_MAX":"3"},"content":"// Object index 18227\n    enum class E_EProjectilePerspective : std::uint8_t\n    {\n        FirstPerson = 0,\n        ThirdPerson = 1,\n        Count = 2,\n        EProjectilePerspective_MAX = 3,\n    };"}

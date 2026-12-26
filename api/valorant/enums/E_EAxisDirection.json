@@ -1,1 +1,0 @@
-{"name":"E_EAxisDirection","values":{"None":"0","ForwardBack":"1","RightLeft":"2","UpDown":"3","EAxisDirection_MAX":"4"},"content":"// Object index 18008\n    enum class E_EAxisDirection : std::uint8_t\n    {\n        None = 0,\n        ForwardBack = 1,\n        RightLeft = 2,\n        UpDown = 3,\n        EAxisDirection_MAX = 4,\n    };"}

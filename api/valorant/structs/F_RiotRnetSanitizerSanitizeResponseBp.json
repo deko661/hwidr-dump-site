@@ -1,1 +1,0 @@
-{"name":"F_RiotRnetSanitizerSanitizeResponseBp","parent":"","size":"0x38","members":{"bModified":{"type":"std::uint8_t","offset":"0x0"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

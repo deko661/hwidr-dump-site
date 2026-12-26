@@ -1,1 +1,0 @@
-{"name":"F_CullDistanceSizePair","parent":"","size":"0x8","members":{"Size":{"type":"float","offset":"0x0"},"CullDistance":{"type":"float","offset":"0x4"}},"functions":{}}

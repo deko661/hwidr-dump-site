@@ -1,1 +1,0 @@
-{"name":"EActivationState","values":{"Inactive":"0","OneShot":"1","None":"2","ReadWrite":"3"},"content":"// Enum /Script/MassCore.EActivationState\nenum class EActivationState : uint8_t\n{\n\tInactive = 0,\n\tOneShot = 1,\n\tNone = 2,\n\tReadWrite = 3,\n};"}

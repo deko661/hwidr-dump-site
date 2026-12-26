@@ -1,1 +1,0 @@
-{"name":"DT_TriggerCylinderNetworked","fields":[{"name":"DT_TriggerCylinderNetworked","offset":"0x0"},{"name":"m_aboveHeight","offset":"0x98c"},{"name":"m_belowHeight","offset":"0x990"},{"name":"m_radius","offset":"0x988"},{"name":"m_triggerFilterMask","offset":"0x980"}]}

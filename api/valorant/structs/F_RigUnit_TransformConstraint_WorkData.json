@@ -1,1 +1,0 @@
-{"name":"F_RigUnit_TransformConstraint_WorkData","parent":"","size":"0x60","members":{"ConstraintData":{"type":"TArray<void>","offset":"0x0"},"ConstraintDataToTargets":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

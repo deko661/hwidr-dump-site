@@ -1,1 +1,0 @@
-{"name":"U_EffectContainerPreStartListener","parent":"","size":"0x40","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Bridge":{"type":"void*","offset":"0x30"},"Container":{"type":"void*","offset":"0x38"}},"functions":{"HandlePreStartEffect":{"offset":"","flags":""}}}

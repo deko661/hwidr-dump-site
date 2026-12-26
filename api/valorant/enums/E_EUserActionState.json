@@ -1,1 +1,0 @@
-{"name":"E_EUserActionState","values":{"Hidden":"0","Disabled":"1","Enabled":"2","EUserActionState_MAX":"3"},"content":"// Object index 17664\n    enum class E_EUserActionState : std::uint8_t\n    {\n        Hidden = 0,\n        Disabled = 1,\n        Enabled = 2,\n        EUserActionState_MAX = 3,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"F_MemberDamageBucket","parent":"","size":"0x8","members":{"AgeSecs":{"type":"float","offset":"0x0"},"Amount":{"type":"float","offset":"0x4"}},"functions":{}}

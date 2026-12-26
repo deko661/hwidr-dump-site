@@ -1,1 +1,0 @@
-{"name":"E_ETipDebugState","values":{"Resolved":"0","Invalid":"1","Valid":"2","Shown":"3","ETipDebugState_MAX":"4"},"content":"// Object index 18461\n    enum class E_ETipDebugState : std::uint8_t\n    {\n        Resolved = 0,\n        Invalid = 1,\n        Valid = 2,\n        Shown = 3,\n        ETipDebugState_MAX = 4,\n    };"}

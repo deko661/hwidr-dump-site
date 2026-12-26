@@ -1,1 +1,0 @@
-{"name":"ESectionEvaluationFlags","values":{"None":"0","PostRoll":"1","ForceRestoreState":"2","ROLE_None":"8","ROLE_AutonomousProxy":"9"},"content":"// Enum /Script/MovieScene.ESectionEvaluationFlags\nenum class ESectionEvaluationFlags : uint8_t\n{\n\tNone = 0,\n\tPostRoll = 1,\n\tForceRestoreState = 2,\n\tROLE_None = 8,\n\tROLE_AutonomousProxy = 9,\n};"}

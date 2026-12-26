@@ -1,1 +1,0 @@
-{"name":"E_EAimToolingShotTrajectoryFlags","values":{"None":"0","IgnoreWeight":"1","EAimToolingShotTrajectoryFlags_MAX":"2"},"content":"// Object index 11414\n    enum class E_EAimToolingShotTrajectoryFlags : std::uint8_t\n    {\n        None = 0,\n        IgnoreWeight = 1,\n        EAimToolingShotTrajectoryFlags_MAX = 2,\n    };"}

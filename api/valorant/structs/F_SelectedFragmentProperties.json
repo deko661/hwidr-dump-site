@@ -1,1 +1,0 @@
-{"name":"F_SelectedFragmentProperties","parent":"","size":"0x28","members":{"Tag":{"type":"FName","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Fragment":{"type":"FString","offset":"0x10"},"bEnabled":{"type":"std::uint8_t","offset":"0x20"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

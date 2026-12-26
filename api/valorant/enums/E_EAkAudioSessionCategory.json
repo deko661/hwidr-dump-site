@@ -1,1 +1,0 @@
-{"name":"E_EAkAudioSessionCategory","values":{"Ambient":"0","SoloAmbient":"1","PlayAndRecord":"2","EAkAudioSessionCategory_MAX":"3"},"content":"// Object index 14407\n    enum class E_EAkAudioSessionCategory : std::uint8_t\n    {\n        Ambient = 0,\n        SoloAmbient = 1,\n        PlayAndRecord = 2,\n        EAkAudioSessionCategory_MAX = 3,\n    };"}

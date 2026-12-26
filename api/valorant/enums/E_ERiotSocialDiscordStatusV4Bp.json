@@ -1,1 +1,0 @@
-{"name":"E_ERiotSocialDiscordStatusV4Bp","values":{"Online":"0","Offline":"1","ERiotSocialDiscordStatusV4Bp_MAX":"2"},"content":"// Object index 12974\n    enum class E_ERiotSocialDiscordStatusV4Bp : std::uint8_t\n    {\n        Online = 0,\n        Offline = 1,\n        ERiotSocialDiscordStatusV4Bp_MAX = 2,\n    };"}

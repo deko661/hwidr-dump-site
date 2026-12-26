@@ -1,1 +1,0 @@
-{"name":"F_RiotRsoAuthAuthErrorBp","parent":"","size":"0x20","members":{"Error":{"type":"FString","offset":"0x0"},"ErrorDescription":{"type":"FString","offset":"0x10"}},"functions":{}}

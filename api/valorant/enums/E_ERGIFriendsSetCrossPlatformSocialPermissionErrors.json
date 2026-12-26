@@ -1,1 +1,0 @@
-{"name":"E_ERGIFriendsSetCrossPlatformSocialPermissionErrors","values":{"InternalError":"0","ERGIFriendsSetCrossPlatformSocialPermissionErrors_MAX":"1"},"content":"// Object index 14499\n    enum class E_ERGIFriendsSetCrossPlatformSocialPermissionErrors : std::uint8_t\n    {\n        InternalError = 0,\n        ERGIFriendsSetCrossPlatformSocialPermissionErrors_MAX = 1,\n    };"}

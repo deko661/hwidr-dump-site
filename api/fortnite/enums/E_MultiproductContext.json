@@ -1,1 +1,0 @@
-{"name":"E_MultiproductContext","values":{"NewEnumerator0":"0","NewEnumerator2":"1","E_MAX":"2"},"content":"// Enum /FortniteCoreUI/MultiProduct/Data/E_MultiproductContext.E_MultiproductContext\nenum class E_MultiproductContext : uint8_t\n{\n\tNewEnumerator0 = 0,\n\tNewEnumerator2 = 1,\n\tE_MAX = 2,\n};"}

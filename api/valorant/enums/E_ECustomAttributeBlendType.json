@@ -1,1 +1,0 @@
-{"name":"E_ECustomAttributeBlendType","values":{"Override":"0","Blend":"1","ECustomAttributeBlendType_MAX":"2"},"content":"// Object index 10942\n    enum class E_ECustomAttributeBlendType : std::uint8_t\n    {\n        Override = 0,\n        Blend = 1,\n        ECustomAttributeBlendType_MAX = 2,\n    };"}

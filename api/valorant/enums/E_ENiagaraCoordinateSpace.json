@@ -1,1 +1,0 @@
-{"name":"E_ENiagaraCoordinateSpace","values":{"Simulation":"0","World":"1","Local":"2","ENiagaraCoordinateSpace_MAX":"3"},"content":"// Object index 14832\n    enum class E_ENiagaraCoordinateSpace : std::uint8_t\n    {\n        Simulation = 0,\n        World = 1,\n        Local = 2,\n        ENiagaraCoordinateSpace_MAX = 3,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"F_QueueRestrictionEffect","parent":"","size":"0x10","members":{"QueueIDs":{"type":"TArray<FString>","offset":"0x0"}},"functions":{}}

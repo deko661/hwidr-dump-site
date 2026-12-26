@@ -1,1 +1,0 @@
-{"name":"E_EPartyMessageStatus","values":{"Unhandled":"0","Accepted":"1","Declined":"2","Count":"3","EPartyMessageStatus_MAX":"4"},"content":"// Object index 18160\n    enum class E_EPartyMessageStatus : std::uint8_t\n    {\n        Unhandled = 0,\n        Accepted = 1,\n        Declined = 2,\n        Count = 3,\n        EPartyMessageStatus_MAX = 4,\n    };"}

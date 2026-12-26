@@ -1,1 +1,0 @@
-{"name":"E_EWindowTitleBarMode","values":{"Overlay":"0","VerticalBox":"1","EWindowTitleBarMode_MAX":"2"},"content":"// Object index 10834\n    enum class E_EWindowTitleBarMode : std::uint8_t\n    {\n        Overlay = 0,\n        VerticalBox = 1,\n        EWindowTitleBarMode_MAX = 2,\n    };"}

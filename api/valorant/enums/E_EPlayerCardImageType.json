@@ -1,1 +1,0 @@
-{"name":"E_EPlayerCardImageType","values":{"Small":"0","Wide":"1","Large":"2","EPlayerCardImageType_MAX":"3"},"content":"// Object index 18185\n    enum class E_EPlayerCardImageType : std::uint8_t\n    {\n        Small = 0,\n        Wide = 1,\n        Large = 2,\n        EPlayerCardImageType_MAX = 3,\n    };"}

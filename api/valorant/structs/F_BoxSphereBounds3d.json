@@ -1,1 +1,0 @@
-{"name":"F_BoxSphereBounds3d","parent":"","size":"0x38","members":{"Origin":{"type":"std::uint8_t","offset":"0x0"},"BoxExtent":{"type":"std::uint8_t","offset":"0x18"},"SphereRadius":{"type":"double","offset":"0x30"}},"functions":{}}

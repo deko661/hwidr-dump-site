@@ -1,1 +1,0 @@
-{"name":"E_FNiagaraCompileEventSeverity","values":{"Log":"0","Display":"1","Warning":"2","Error":"3","FNiagaraCompileEventSeverity_MAX":"4"},"content":"// Object index 14719\n    enum class E_FNiagaraCompileEventSeverity : std::uint8_t\n    {\n        Log = 0,\n        Display = 1,\n        Warning = 2,\n        Error = 3,\n        FNiagaraCompileEventSeverity_MAX = 4,\n    };"}

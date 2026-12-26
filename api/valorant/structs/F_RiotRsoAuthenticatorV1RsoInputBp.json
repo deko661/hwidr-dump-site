@@ -1,1 +1,0 @@
-{"name":"F_RiotRsoAuthenticatorV1RsoInputBp","parent":"","size":"0x20","members":{"AccessToken":{"type":"FString","offset":"0x0"},"IdToken":{"type":"FString","offset":"0x10"}},"functions":{}}

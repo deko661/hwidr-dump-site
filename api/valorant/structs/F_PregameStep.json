@@ -1,1 +1,0 @@
-{"name":"F_PregameStep","parent":"","size":"0x8","members":{"Team":{"type":"std::int32_t","offset":"0x0"},"StepType":{"type":"std::uint8_t","offset":"0x4"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

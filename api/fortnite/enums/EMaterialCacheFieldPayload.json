@@ -1,1 +1,0 @@
-{"name":"EMaterialCacheFieldPayload","values":{"UV":"0","OpenVDB":"1"},"content":"// Enum /Script/Engine.EMaterialCacheFieldPayload\nenum class EMaterialCacheFieldPayload : uint8_t\n{\n\tUV = 0,\n\tOpenVDB = 1,\n};"}

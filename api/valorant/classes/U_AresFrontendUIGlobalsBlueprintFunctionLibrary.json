@@ -1,1 +1,0 @@
-{"name":"U_AresFrontendUIGlobalsBlueprintFunctionLibrary","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetFrontendUIGlobalsForWidget":{"offset":"","flags":""}}}

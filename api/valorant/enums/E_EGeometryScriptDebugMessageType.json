@@ -1,1 +1,0 @@
-{"name":"E_EGeometryScriptDebugMessageType","values":{"ErrorMessage":"0","WarningMessage":"1","EGeometryScriptDebugMessageType_MAX":"2"},"content":"// Object index 14636\n    enum class E_EGeometryScriptDebugMessageType : std::uint8_t\n    {\n        ErrorMessage = 0,\n        WarningMessage = 1,\n        EGeometryScriptDebugMessageType_MAX = 2,\n    };"}

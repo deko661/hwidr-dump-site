@@ -1,1 +1,0 @@
-{"name":"F_AimToolingTelemetryEvent","parent":"","size":"0xE0","members":{"MatchId":{"type":"FString","offset":"0x0"},"RoundNumber":{"type":"std::int32_t","offset":"0x10"},"RoundTime":{"type":"float","offset":"0x14"},"Subject":{"type":"FString","offset":"0x18"},"AimToolingData":{"type":"std::uint8_t","offset":"0x28"}},"functions":{}}

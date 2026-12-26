@@ -1,1 +1,0 @@
-{"name":"F_TimeSlicedAction","parent":"","size":"0x40","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"OwningObject":{"type":"void*","offset":"0x20"},"CompletionFunction":{"type":"void*","offset":"0x28"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

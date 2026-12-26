@@ -1,1 +1,0 @@
-{"name":"F_AresCeremonyKillEvent","parent":"","size":"0x20","members":{"VictimPlayerInfo":{"type":"void*","offset":"0x0"},"Response":{"type":"void*","offset":"0x8"},"KillerPlayerInfo":{"type":"void*","offset":"0x10"},"TimeLeftInRound":{"type":"float","offset":"0x18"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"F_CatalogEntryConfiguration","parent":"","size":"0x80","members":{"Name":{"type":"FString","offset":"0x0"},"purchaseUnits":{"type":"TArray<void>","offset":"0x10"},"Prerequisites":{"type":"TArray<void>","offset":"0x20"},"displayMetadata":{"type":"std::uint8_t","offset":"0x30"}},"functions":{}}

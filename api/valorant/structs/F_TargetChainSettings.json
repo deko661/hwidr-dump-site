@@ -1,1 +1,0 @@
-{"name":"F_TargetChainSettings","parent":"","size":"0xB0","members":{"FK":{"type":"std::uint8_t","offset":"0x0"},"IK":{"type":"std::uint8_t","offset":"0x18"},"SpeedPlanting":{"type":"std::uint8_t","offset":"0x90"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"E_EPickemRegistrationStatus","values":{"Unknown":"0","Unregistered":"1","Registered":"2","EPickemRegistrationStatus_MAX":"3"},"content":"// Object index 16746\n    enum class E_EPickemRegistrationStatus : std::uint8_t\n    {\n        Unknown = 0,\n        Unregistered = 1,\n        Registered = 2,\n        EPickemRegistrationStatus_MAX = 3,\n    };"}

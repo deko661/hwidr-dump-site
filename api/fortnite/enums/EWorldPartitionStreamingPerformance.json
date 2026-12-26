@@ -1,1 +1,0 @@
-{"name":"EWorldPartitionStreamingPerformance","values":{"Good":"0","Critical":"1","EWorldPartitionStreamingPerformance_MAX":"2","WPT_Default":"4"},"content":"// Enum /Script/Engine.EWorldPartitionStreamingPerformance\nenum class EWorldPartitionStreamingPerformance : uint8_t\n{\n\tGood = 0,\n\tCritical = 1,\n\tEWorldPartitionStreamingPerformance_MAX = 2,\n\tWPT_Default = 4,\n};"}

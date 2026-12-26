@@ -1,1 +1,0 @@
-{"name":"E_EGapDetectionBoundsConstraint","values":{"Disabled":"0","Lenient":"1","Strict":"2","EGapDetectionBoundsConstraint_MAX":"3"},"content":"// Object index 18092\n    enum class E_EGapDetectionBoundsConstraint : std::uint8_t\n    {\n        Disabled = 0,\n        Lenient = 1,\n        Strict = 2,\n        EGapDetectionBoundsConstraint_MAX = 3,\n    };"}

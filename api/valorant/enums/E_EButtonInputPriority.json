@@ -1,1 +1,0 @@
-{"name":"E_EButtonInputPriority","values":{"AfterChildren":"0","BeforeChildren":"1","Never":"2","EButtonInputPriority_MAX":"3"},"content":"// Object index 9331\n    enum class E_EButtonInputPriority : std::uint8_t\n    {\n        AfterChildren = 0,\n        BeforeChildren = 1,\n        Never = 2,\n        EButtonInputPriority_MAX = 3,\n    };"}

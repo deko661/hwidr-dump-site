@@ -1,1 +1,0 @@
-{"name":"U_ClothLODDataCommon_Legacy","parent":"","size":"0x170","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"PhysicalMeshData":{"type":"void*","offset":"0x30"},"ClothPhysicalMeshData":{"type":"std::uint8_t","offset":"0x38"},"CollisionData":{"type":"std::uint8_t","offset":"0x110"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

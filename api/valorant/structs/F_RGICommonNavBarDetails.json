@@ -1,1 +1,0 @@
-{"name":"F_RGICommonNavBarDetails","parent":"","size":"0x78","members":{"Text":{"type":"std::uint8_t","offset":"0x0"},"Icon":{"type":"void*","offset":"0x18"},"ButtonClass":{"type":"void*","offset":"0x20"},"NavUrl":{"type":"FString","offset":"0x28"},"Data":{"type":"std::uint8_t","offset":"0x38"}},"functions":{}}

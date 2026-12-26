@@ -1,1 +1,0 @@
-{"name":"F_AkXboxOneApuHeapInitializationSettings","parent":"","size":"0x8","members":{"CachedSize":{"type":"std::uint32_t","offset":"0x0"},"NonCachedSize":{"type":"std::uint32_t","offset":"0x4"}},"functions":{}}

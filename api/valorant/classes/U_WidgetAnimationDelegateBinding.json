@@ -1,1 +1,0 @@
-{"name":"U_WidgetAnimationDelegateBinding","parent":"","size":"0x40","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"WidgetAnimationDelegateBindings":{"type":"TArray<void>","offset":"0x30"}},"functions":{}}

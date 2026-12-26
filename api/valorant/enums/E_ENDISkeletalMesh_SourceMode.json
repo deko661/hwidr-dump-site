@@ -1,1 +1,0 @@
-{"name":"E_ENDISkeletalMesh_SourceMode","values":{"Default":"0","Source":"1","AttachParent":"2","ENDISkeletalMesh_MAX":"3"},"content":"// Object index 14783\n    enum class E_ENDISkeletalMesh_SourceMode : std::uint8_t\n    {\n        Default = 0,\n        Source = 1,\n        AttachParent = 2,\n        ENDISkeletalMesh_MAX = 3,\n    };"}

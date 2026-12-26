@@ -1,1 +1,0 @@
-{"name":"F_CharacterClassCostModifer","parent":"","size":"0x10","members":{"PurchasableClassAsset":{"type":"void*","offset":"0x0"},"CostModifier":{"type":"float","offset":"0x8"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"ETextShapingMethod","values":{"Auto":"0","FullShaping":"1","None":"2","ToUpper":"3"},"content":"// Enum /Script/SlateCore.ETextShapingMethod\nenum class ETextShapingMethod : uint8_t\n{\n\tAuto = 0,\n\tFullShaping = 1,\n\tNone = 2,\n\tToUpper = 3,\n};"}

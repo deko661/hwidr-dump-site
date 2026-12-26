@@ -1,1 +1,0 @@
-{"name":"F_CurrentTeamViewStateV2","parent":"","size":"0x18","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"TeamModel":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

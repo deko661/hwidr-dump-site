@@ -1,1 +1,0 @@
-{"name":"DT_CurrentData_Player","fields":[{"name":"m_ammoPoolCount","offset":"0x2c"},{"name":"m_angEyeAngles.x","offset":"0x14"},{"name":"m_angEyeAngles.y","offset":"0x18"},{"name":"m_flHullHeight","offset":"0x10"},{"name":"m_sprintTiltFrac","offset":"0x24"},{"name":"m_traversalAnimProgress","offset":"0x20"},{"name":"m_ziprailBankTiltFrac","offset":"0x28"}]}

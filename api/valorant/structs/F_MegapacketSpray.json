@@ -1,1 +1,0 @@
-{"name":"F_MegapacketSpray","parent":"","size":"0x30","members":{"SocketID":{"type":"std::uint8_t","offset":"0x0"},"SprayID":{"type":"std::uint8_t","offset":"0x10"},"LevelID":{"type":"std::uint8_t","offset":"0x20"}},"functions":{}}

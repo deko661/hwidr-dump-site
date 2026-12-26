@@ -1,1 +1,0 @@
-{"name":"F_RiotPrivacyPrivacySettingsBp","parent":"","size":"0x3","members":{"bCanRequestTrackingPermission":{"type":"std::uint8_t","offset":"0x0"},"bCanUseTracking":{"type":"std::uint8_t","offset":"0x1"},"State":{"type":"std::uint8_t","offset":"0x2"}},"functions":{}}

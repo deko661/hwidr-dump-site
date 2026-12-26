@@ -1,1 +1,0 @@
-{"name":"E_EBTChildIndex","values":{"FirstNode":"0","TaskNode":"1","EBTChildIndex_MAX":"2"},"content":"// Object index 11738\n    enum class E_EBTChildIndex : std::uint8_t\n    {\n        FirstNode = 0,\n        TaskNode = 1,\n        EBTChildIndex_MAX = 2,\n    };"}

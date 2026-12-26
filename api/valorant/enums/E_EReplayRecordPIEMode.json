@@ -1,1 +1,0 @@
-{"name":"E_EReplayRecordPIEMode","values":{"DoNotRecord":"0","RecordOnce":"1","AlwaysRecord":"2","Count":"3","EReplayRecordPIEMode_MAX":"4"},"content":"// Object index 18238\n    enum class E_EReplayRecordPIEMode : std::uint8_t\n    {\n        DoNotRecord = 0,\n        RecordOnce = 1,\n        AlwaysRecord = 2,\n        Count = 3,\n        EReplayRecordPIEMode_MAX = 4,\n    };"}

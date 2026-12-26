@@ -1,1 +1,0 @@
-{"name":"E_ERadialImpulseFalloff","values":{"RIF_Constant":"0","RIF_Linear":"1","RIF_MAX":"2"},"content":"// Object index 9429\n    enum class E_ERadialImpulseFalloff : std::uint8_t\n    {\n        RIF_Constant = 0,\n        RIF_Linear = 1,\n        RIF_MAX = 2,\n    };"}

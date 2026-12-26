@@ -1,1 +1,0 @@
-{"name":"F_ReplicatedComponentStruct","parent":"","size":"0x8","members":{"ReplicatedComponentStruct_ReplicatedInt32":{"type":"std::int32_t","offset":"0x0"},"ReplicatedComponentStruct_ReplicatedFloat":{"type":"float","offset":"0x4"}},"functions":{}}

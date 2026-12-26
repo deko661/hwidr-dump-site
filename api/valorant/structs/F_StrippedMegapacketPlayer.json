@@ -1,1 +1,0 @@
-{"name":"F_StrippedMegapacketPlayer","parent":"","size":"0xD0","members":{"CharacterID":{"type":"FString","offset":"0x0"},"Loadout":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

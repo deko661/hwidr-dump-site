@@ -1,1 +1,0 @@
-{"name":"E_EWwiseSoundBankType","values":{"User":"0","Event":"30","Bus":"31","EWwiseSoundBankType_MAX":"32"},"content":"// Object index 14376\n    enum class E_EWwiseSoundBankType : std::uint8_t\n    {\n        User = 0,\n        Event = 30,\n        Bus = 31,\n        EWwiseSoundBankType_MAX = 32,\n    };\n}\n\n#pragma pack(pop)"}

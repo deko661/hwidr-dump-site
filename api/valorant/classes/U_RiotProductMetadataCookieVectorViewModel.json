@@ -1,1 +1,0 @@
-{"name":"U_RiotProductMetadataCookieVectorViewModel","parent":"","size":"0x80","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Cookies":{"type":"TArray<void*>","offset":"0x70"}},"functions":{"GetCookies":{"offset":"","flags":""},"SetCookies":{"offset":"","flags":""},"UpdateViewModel":{"offset":"","flags":""}}}

@@ -1,1 +1,0 @@
-{"name":"EApplicationState","values":{"Unknown":"0","Background":"1","EApplicationState_MAX":"2"},"content":"// Enum /Script/Engine.EApplicationState\nenum class EApplicationState : uint8_t\n{\n\tUnknown = 0,\n\tBackground = 1,\n\tEApplicationState_MAX = 2,\n};"}

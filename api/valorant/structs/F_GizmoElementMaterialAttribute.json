@@ -1,1 +1,0 @@
-{"name":"F_GizmoElementMaterialAttribute","parent":"","size":"0xC","members":{"Value":{"type":"std::uint8_t","offset":"0x0"},"bOverridesChildState":{"type":"std::uint8_t","offset":"0x8"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

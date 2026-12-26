@@ -1,1 +1,0 @@
-{"name":"E_EAresHudElementBlendLogic","values":{"Automatic":"0","Opaque":"1","Count":"2","EAresHudElementBlendLogic_MAX":"3"},"content":"// Object index 17825\n    enum class E_EAresHudElementBlendLogic : std::uint8_t\n    {\n        Automatic = 0,\n        Opaque = 1,\n        Count = 2,\n        EAresHudElementBlendLogic_MAX = 3,\n    };"}

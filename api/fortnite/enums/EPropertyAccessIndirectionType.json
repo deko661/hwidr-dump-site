@@ -1,1 +1,0 @@
-{"name":"EPropertyAccessIndirectionType","values":{"Offset":"0","Array":"1","NativeFunction":"2","None":"4","WeakObject":"5"},"content":"// Enum /Script/Engine.EPropertyAccessIndirectionType\nenum class EPropertyAccessIndirectionType : uint8_t\n{\n\tOffset = 0,\n\tArray = 1,\n\tNativeFunction = 2,\n\tNone = 4,\n\tWeakObject = 5,\n};"}

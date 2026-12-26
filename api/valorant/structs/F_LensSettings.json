@@ -1,1 +1,0 @@
-{"name":"F_LensSettings","parent":"","size":"0xE8","members":{"Bloom":{"type":"std::uint8_t","offset":"0x0"},"Imperfections":{"type":"std::uint8_t","offset":"0xC0"},"ChromaticAberration":{"type":"float","offset":"0xE0"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

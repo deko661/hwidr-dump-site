@@ -1,1 +1,0 @@
-{"name":"F_MaterialEditorPromotionSettings","parent":"","size":"0x30","members":{"DefaultMaterialAsset":{"type":"std::uint8_t","offset":"0x0"},"DefaultDiffuseTexture":{"type":"std::uint8_t","offset":"0x10"},"DefaultNormalTexture":{"type":"std::uint8_t","offset":"0x20"}},"functions":{}}

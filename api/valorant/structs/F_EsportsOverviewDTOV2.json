@@ -1,1 +1,0 @@
-{"name":"F_EsportsOverviewDTOV2","parent":"","size":"0x50","members":{"Leagues":{"type":"TArray<void>","offset":"0x0"},"Tournaments":{"type":"TArray<void>","offset":"0x10"},"Teams":{"type":"TArray<void>","offset":"0x20"},"Seasons":{"type":"TArray<void>","offset":"0x30"},"Splits":{"type":"TArray<void>","offset":"0x40"}},"functions":{}}

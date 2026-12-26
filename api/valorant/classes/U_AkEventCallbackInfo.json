@@ -1,1 +1,0 @@
-{"name":"U_AkEventCallbackInfo","parent":"","size":"0x40","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"AkComponent":{"type":"void*","offset":"0x30"},"PlayingID":{"type":"std::int32_t","offset":"0x38"},"EventId":{"type":"std::int32_t","offset":"0x3C"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"ETargetSettingsRayTracingRuntimeMode","values":{"Disabled":"0","Full":"1","UseProjectSetting":"2","Forward":"3"},"content":"// Enum /Script/CoreUObject.ETargetSettingsRayTracingRuntimeMode\nenum class ETargetSettingsRayTracingRuntimeMode : uint8_t\n{\n\tDisabled = 0,\n\tFull = 1,\n\tUseProjectSetting = 2,\n\tForward = 3,\n};"}

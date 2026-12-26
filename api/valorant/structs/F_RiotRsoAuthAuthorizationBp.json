@@ -1,1 +1,0 @@
-{"name":"F_RiotRsoAuthAuthorizationBp","parent":"","size":"0x30","members":{"CurrentAccountId":{"type":"FString","offset":"0x0"},"CurrentPlatformId":{"type":"FString","offset":"0x10"},"Subject":{"type":"FString","offset":"0x20"}},"functions":{}}

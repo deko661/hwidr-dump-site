@@ -1,1 +1,0 @@
-{"name":"E_EControllerAnalogStick","values":{"CAS_LeftStick":"0","CAS_RightStick":"1","CAS_MAX":"2"},"content":"// Object index 11269\n    enum class E_EControllerAnalogStick : std::uint8_t\n    {\n        CAS_LeftStick = 0,\n        CAS_RightStick = 1,\n        CAS_MAX = 2,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"EModulationDestination","values":{"Volume":"0","Lowpass":"1","Count":"2","Disable":"4","Override":"5"},"content":"// Enum /Script/Engine.EModulationDestination\nenum class EModulationDestination : uint8_t\n{\n\tVolume = 0,\n\tLowpass = 1,\n\tCount = 2,\n\tDisable = 4,\n\tOverride = 5,\n};"}

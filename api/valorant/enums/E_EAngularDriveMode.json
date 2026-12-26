@@ -1,1 +1,0 @@
-{"name":"E_EAngularDriveMode","values":{"SLERP":"0","TwistAndSwing":"1","EAngularDriveMode_MAX":"2"},"content":"// Object index 11330\n    enum class E_EAngularDriveMode : std::uint8_t\n    {\n        SLERP = 0,\n        TwistAndSwing = 1,\n        EAngularDriveMode_MAX = 2,\n    };"}

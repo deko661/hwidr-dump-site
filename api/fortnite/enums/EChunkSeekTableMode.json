@@ -1,1 +1,0 @@
-{"name":"EChunkSeekTableMode","values":{"ConstantSamplesPerEntry":"0","EChunkSeekTableMode_MAX":"1","CMODE_Clamp":"2"},"content":"// Enum /Script/Engine.EChunkSeekTableMode\nenum class EChunkSeekTableMode : uint8_t\n{\n\tConstantSamplesPerEntry = 0,\n\tEChunkSeekTableMode_MAX = 1,\n\tCMODE_Clamp = 2,\n};"}

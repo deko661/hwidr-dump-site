@@ -1,1 +1,0 @@
-{"name":"F_GeometryScriptMeshBevelSelectionOptions","parent":"","size":"0xC","members":{"BevelDistance":{"type":"float","offset":"0x0"},"bInferMaterialID":{"type":"std::uint8_t","offset":"0x4"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"SetMaterialID":{"type":"std::int32_t","offset":"0x8"}},"functions":{}}

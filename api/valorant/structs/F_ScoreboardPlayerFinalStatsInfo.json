@@ -1,1 +1,0 @@
-{"name":"F_ScoreboardPlayerFinalStatsInfo","parent":"","size":"0x10","members":{"Kills":{"type":"std::int32_t","offset":"0x0"},"Deaths":{"type":"std::int32_t","offset":"0x4"},"Assists":{"type":"std::int32_t","offset":"0x8"},"Score":{"type":"std::int32_t","offset":"0xC"}},"functions":{}}

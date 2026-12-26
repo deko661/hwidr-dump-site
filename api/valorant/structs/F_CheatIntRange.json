@@ -1,1 +1,0 @@
-{"name":"F_CheatIntRange","parent":"","size":"0xC","members":{"bUseRange":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Min":{"type":"std::int32_t","offset":"0x4"},"Max":{"type":"std::int32_t","offset":"0x8"}},"functions":{}}

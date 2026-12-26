@@ -1,1 +1,0 @@
-{"name":"E_EBasicAxis","values":{"X":"0","Y":"1","Z":"2","NegX":"3","NegY":"4","NegZ":"5","EBasicAxis_MAX":"6"},"content":"// Object index 18716\n    enum class E_EBasicAxis : std::uint8_t\n    {\n        X = 0,\n        Y = 1,\n        Z = 2,\n        NegX = 3,\n        NegY = 4,\n        NegZ = 5,\n        EBasicAxis_MAX = 6,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"F_SoundWaveSpectralDataPerSound","parent":"","size":"0x20","members":{"SpectralData":{"type":"TArray<void>","offset":"0x0"},"PlaybackTime":{"type":"float","offset":"0x10"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"SoundWave":{"type":"void*","offset":"0x18"}},"functions":{}}

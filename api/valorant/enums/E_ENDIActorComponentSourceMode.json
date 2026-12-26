@@ -1,1 +1,0 @@
-{"name":"E_ENDIActorComponentSourceMode","values":{"Default":"0","AttachParent":"1","LocalPlayer":"2","ENDIActorComponentSourceMode_MAX":"3"},"content":"// Object index 14768\n    enum class E_ENDIActorComponentSourceMode : std::uint8_t\n    {\n        Default = 0,\n        AttachParent = 1,\n        LocalPlayer = 2,\n        ENDIActorComponentSourceMode_MAX = 3,\n    };"}

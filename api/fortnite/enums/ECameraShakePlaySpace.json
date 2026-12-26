@@ -1,1 +1,0 @@
-{"name":"ECameraShakePlaySpace","values":{"CameraLocal":"0","UserDefined":"1","ECB_No":"2","ECB_Owner":"3"},"content":"// Enum /Script/Engine.ECameraShakePlaySpace\nenum class ECameraShakePlaySpace : uint8_t\n{\n\tCameraLocal = 0,\n\tUserDefined = 1,\n\tECB_No = 2,\n\tECB_Owner = 3,\n};"}

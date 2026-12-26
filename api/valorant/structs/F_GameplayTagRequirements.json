@@ -1,1 +1,0 @@
-{"name":"F_GameplayTagRequirements","parent":"","size":"0x88","members":{"RequireTags":{"type":"std::uint8_t","offset":"0x0"},"IgnoreTags":{"type":"std::uint8_t","offset":"0x20"},"TagQuery":{"type":"std::uint8_t","offset":"0x40"}},"functions":{}}

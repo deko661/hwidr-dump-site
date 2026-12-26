@@ -1,1 +1,0 @@
-{"name":"EHLODLevelExclusion","values":{"HLOD0":"1","HLOD2":"2","HLOD4":"4","HLOD6":"8","EHLODLevelExclusion_MAX":"16"},"content":"// Enum /Script/Engine.EHLODLevelExclusion\nenum class EHLODLevelExclusion : uint8_t\n{\n\tHLOD0 = 1,\n\tHLOD2 = 2,\n\tHLOD4 = 4,\n\tHLOD6 = 8,\n\tEHLODLevelExclusion_MAX = 16,\n};"}

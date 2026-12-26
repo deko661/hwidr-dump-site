@@ -1,1 +1,0 @@
-{"name":"F_SmartName","parent":"","size":"0x10","members":{"DisplayName":{"type":"FName","offset":"0x0"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

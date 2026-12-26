@@ -1,1 +1,0 @@
-{"name":"U_RiotJwtAuthenticatorJWTIssueResourceViewModel","parent":"","size":"0x90","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Endpoint":{"type":"FString","offset":"0x70"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetEndpoint":{"offset":"","flags":""},"SetEndpoint":{"offset":"","flags":""},"UpdateViewModel":{"offset":"","flags":""}}}

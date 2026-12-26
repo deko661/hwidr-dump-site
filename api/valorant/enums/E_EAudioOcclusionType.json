@@ -1,1 +1,0 @@
-{"name":"E_EAudioOcclusionType","values":{"Fixed":"0","DistanceBased":"1","Count":"2","EAudioOcclusionType_MAX":"3"},"content":"// Object index 17919\n    enum class E_EAudioOcclusionType : std::uint8_t\n    {\n        Fixed = 0,\n        DistanceBased = 1,\n        Count = 2,\n        EAudioOcclusionType_MAX = 3,\n    };"}

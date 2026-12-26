@@ -1,1 +1,0 @@
-{"name":"ENeuralProfileRuntimeType","values":{"NNERuntimeORTDml":"0","MAX":"1","NoPins":"2"},"content":"// Enum /Script/Engine.ENeuralProfileRuntimeType\nenum class ENeuralProfileRuntimeType : uint8_t\n{\n\tNNERuntimeORTDml = 0,\n\tMAX = 1,\n\tNoPins = 2,\n};"}

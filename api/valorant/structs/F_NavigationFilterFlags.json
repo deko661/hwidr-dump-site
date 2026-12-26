@@ -1,1 +1,0 @@
-{"name":"F_NavigationFilterFlags","parent":"","size":"0x4","members":{"bNavFlag0":{"type":"std::uint8_t","offset":"0x0"},"bNavFlag8":{"type":"std::uint8_t","offset":"0x1"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

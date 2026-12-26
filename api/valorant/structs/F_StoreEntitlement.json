@@ -1,1 +1,0 @@
-{"name":"F_StoreEntitlement","parent":"","size":"0x40","members":{"TypeID":{"type":"std::uint8_t","offset":"0x0"},"ItemId":{"type":"std::uint8_t","offset":"0x10"},"InstanceId":{"type":"std::uint8_t","offset":"0x20"},"DynamicOptionAssetIDs":{"type":"TArray<void>","offset":"0x30"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"E_EAresSocialFolderExpansionState","values":{"Expanded":"0","Collapsed":"1","EAresSocialFolderExpansionState_MAX":"2"},"content":"// Object index 17451\n    enum class E_EAresSocialFolderExpansionState : std::uint8_t\n    {\n        Expanded = 0,\n        Collapsed = 1,\n        EAresSocialFolderExpansionState_MAX = 2,\n    };"}

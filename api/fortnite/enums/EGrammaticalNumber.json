@@ -1,1 +1,0 @@
-{"name":"EGrammaticalNumber","values":{"Singular":"0","EGrammaticalNumber_MAX":"1","Lines":"2"},"content":"// Enum /Script/Engine.EGrammaticalNumber\nenum class EGrammaticalNumber : uint8_t\n{\n\tSingular = 0,\n\tEGrammaticalNumber_MAX = 1,\n\tLines = 2,\n};"}

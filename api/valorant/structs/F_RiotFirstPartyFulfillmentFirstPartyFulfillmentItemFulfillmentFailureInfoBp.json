@@ -1,1 +1,0 @@
-{"name":"F_RiotFirstPartyFulfillmentFirstPartyFulfillmentItemFulfillmentFailureInfoBp","parent":"","size":"0x30","members":{"ItemId":{"type":"FString","offset":"0x0"},"Quantity":{"type":"FString","offset":"0x10"},"Reason":{"type":"FString","offset":"0x20"}},"functions":{}}

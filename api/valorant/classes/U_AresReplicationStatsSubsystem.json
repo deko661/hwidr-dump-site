@@ -1,1 +1,0 @@
-{"name":"U_AresReplicationStatsSubsystem","parent":"","size":"0x1D0","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"NetDriver":{"type":"void*","offset":"0x1C0"},"MetricsRegistrySubsystem":{"type":"void*","offset":"0x1C8"}},"functions":{}}

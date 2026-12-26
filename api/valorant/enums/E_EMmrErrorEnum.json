@@ -1,1 +1,0 @@
-{"name":"E_EMmrErrorEnum","values":{"ErrRateExceeded":"0","ErrInvalid":"1","EMmrErrorEnum_MAX":"2"},"content":"// Object index 16255\n    enum class E_EMmrErrorEnum : std::uint8_t\n    {\n        ErrRateExceeded = 0,\n        ErrInvalid = 1,\n        EMmrErrorEnum_MAX = 2,\n    };"}

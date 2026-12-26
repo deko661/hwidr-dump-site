@@ -1,1 +1,0 @@
-{"name":"F_RigVMFunction_MathTransformArrayToSRT","parent":"","size":"0x48","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Transforms":{"type":"TArray<void>","offset":"0x8"},"Translations":{"type":"TArray<void>","offset":"0x18"},"Rotations":{"type":"TArray<void>","offset":"0x28"},"Scales":{"type":"TArray<void>","offset":"0x38"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"E_EGeometryScriptUVIslandSource","values":{"PolyGroups":"0","UVIslands":"1","EGeometryScriptUVIslandSource_MAX":"2"},"content":"// Object index 14683\n    enum class E_EGeometryScriptUVIslandSource : std::uint8_t\n    {\n        PolyGroups = 0,\n        UVIslands = 1,\n        EGeometryScriptUVIslandSource_MAX = 2,\n    };"}

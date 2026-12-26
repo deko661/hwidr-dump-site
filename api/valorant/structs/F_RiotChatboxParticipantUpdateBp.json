@@ -1,1 +1,0 @@
-{"name":"F_RiotChatboxParticipantUpdateBp","parent":"","size":"0x1","members":{"bShouldMute":{"type":"std::uint8_t","offset":"0x0"}},"functions":{}}

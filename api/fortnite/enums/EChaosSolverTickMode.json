@@ -1,1 +1,0 @@
-{"name":"EChaosSolverTickMode","values":{"Fixed":"0","VariableCapped":"1","EChaosSolverTickMode_MAX":"2","DedicatedThread":"4"},"content":"// Enum /Script/Chaos.EChaosSolverTickMode\nenum class EChaosSolverTickMode : uint8_t\n{\n\tFixed = 0,\n\tVariableCapped = 1,\n\tEChaosSolverTickMode_MAX = 2,\n\tDedicatedThread = 4,\n};"}

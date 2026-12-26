@@ -1,1 +1,0 @@
-{"name":"E_ESubmixSendMethod","values":{"Linear":"0","CustomCurve":"1","Manual":"2","ESubmixSendMethod_MAX":"3"},"content":"// Object index 11149\n    enum class E_ESubmixSendMethod : std::uint8_t\n    {\n        Linear = 0,\n        CustomCurve = 1,\n        Manual = 2,\n        ESubmixSendMethod_MAX = 3,\n    };"}

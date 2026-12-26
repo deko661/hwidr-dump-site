@@ -1,1 +1,0 @@
-{"name":"U_RiotAesApiBp","parent":"","size":"0x50","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetV1ConfigByProvider":{"offset":"","flags":""},"GetV1StatusByProvider":{"offset":"","flags":""},"SubscribeToV1ConfigByProvider":{"offset":"","flags":""},"SubscribeToV1StatusByProvider":{"offset":"","flags":""}}}

@@ -1,1 +1,0 @@
-{"name":"U_SocialPanelPartyListItem","parent":"","size":"0xB0","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetPlayerAppearance":{"offset":"","flags":""},"GetShowLeavePartyButton":{"offset":"","flags":""},"SetPlayerAppearance":{"offset":"","flags":""},"SetShowLeavePartyButton":{"offset":"","flags":""}}}

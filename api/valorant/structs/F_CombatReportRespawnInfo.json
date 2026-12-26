@@ -1,1 +1,0 @@
-{"name":"F_CombatReportRespawnInfo","parent":"","size":"0x20","members":{"ResurrectorPlayerState":{"type":"void*","offset":"0x0"},"RespawnTime":{"type":"std::uint8_t","offset":"0x8"}},"functions":{}}

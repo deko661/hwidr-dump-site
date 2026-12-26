@@ -1,1 +1,0 @@
-{"name":"F_EsportsTeamRecordDTOV2","parent":"","size":"0x8","members":{"Wins":{"type":"std::int32_t","offset":"0x0"},"Losses":{"type":"std::int32_t","offset":"0x4"}},"functions":{}}

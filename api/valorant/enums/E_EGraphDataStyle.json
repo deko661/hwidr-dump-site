@@ -1,1 +1,0 @@
-{"name":"E_EGraphDataStyle","values":{"Lines":"0","Filled":"1","EGraphDataStyle_MAX":"2"},"content":"// Object index 11289\n    enum class E_EGraphDataStyle : std::uint8_t\n    {\n        Lines = 0,\n        Filled = 1,\n        EGraphDataStyle_MAX = 2,\n    };"}

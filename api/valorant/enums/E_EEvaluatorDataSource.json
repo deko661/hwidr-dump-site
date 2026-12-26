@@ -1,1 +1,0 @@
-{"name":"E_EEvaluatorDataSource","values":{"EDS_SourcePose":"0","EDS_DestinationPose":"1","EDS_MAX":"2"},"content":"// Object index 11228\n    enum class E_EEvaluatorDataSource : std::uint8_t\n    {\n        EDS_SourcePose = 0,\n        EDS_DestinationPose = 1,\n        EDS_MAX = 2,\n    };"}

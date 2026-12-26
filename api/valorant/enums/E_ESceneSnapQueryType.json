@@ -1,1 +1,0 @@
-{"name":"E_ESceneSnapQueryType","values":{"Position":"1","Rotation":"2","ESceneSnapQueryType_MAX":"3"},"content":"// Object index 14582\n    enum class E_ESceneSnapQueryType : std::uint8_t\n    {\n        Position = 1,\n        Rotation = 2,\n        ESceneSnapQueryType_MAX = 3,\n    };"}

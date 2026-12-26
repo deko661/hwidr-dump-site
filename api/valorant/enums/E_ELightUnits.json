@@ -1,1 +1,0 @@
-{"name":"E_ELightUnits","values":{"Unitless":"0","Candelas":"1","Lumens":"2","EV":"3","ELightUnits_MAX":"4"},"content":"// Object index 11124\n    enum class E_ELightUnits : std::uint8_t\n    {\n        Unitless = 0,\n        Candelas = 1,\n        Lumens = 2,\n        EV = 3,\n        ELightUnits_MAX = 4,\n    };"}

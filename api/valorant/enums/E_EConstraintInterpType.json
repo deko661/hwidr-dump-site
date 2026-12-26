@@ -1,1 +1,0 @@
-{"name":"E_EConstraintInterpType","values":{"Average":"0","Shortest":"1","Max":"2","EConstraintInterpType_MAX":"3"},"content":"// Object index 18682\n    enum class E_EConstraintInterpType : std::uint8_t\n    {\n        Average = 0,\n        Shortest = 1,\n        Max = 2,\n        EConstraintInterpType_MAX = 3,\n    };\n}\n\n#pragma pack(pop)"}

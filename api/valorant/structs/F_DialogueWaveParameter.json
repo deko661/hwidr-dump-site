@@ -1,1 +1,0 @@
-{"name":"F_DialogueWaveParameter","parent":"","size":"0x20","members":{"DialogueWave":{"type":"void*","offset":"0x0"},"Context":{"type":"std::uint8_t","offset":"0x8"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"E_EGameplayContainerMatchType","values":{"Any":"0","All":"1","EGameplayContainerMatchType_MAX":"2"},"content":"// Object index 10874\n    enum class E_EGameplayContainerMatchType : std::uint8_t\n    {\n        Any = 0,\n        All = 1,\n        EGameplayContainerMatchType_MAX = 2,\n    };"}

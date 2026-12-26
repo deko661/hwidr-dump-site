@@ -1,1 +1,0 @@
-{"name":"F_GameCycleTime","parent":"","size":"0x10","members":{"Elapsed":{"type":"std::uint64_t","offset":"0x0"},"TimeStamp":{"type":"std::uint64_t","offset":"0x8"}},"functions":{}}

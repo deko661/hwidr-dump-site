@@ -1,1 +1,0 @@
-{"name":"DistributionParamMode","values":{"DPM_Normal":"0","DPM_Direct":"1","AMD_ClickedBanner":"2","AMD_MAX":"3"},"content":"// Enum /Script/Engine.DistributionParamMode\nenum class DistributionParamMode : uint8_t\n{\n\tDPM_Normal = 0,\n\tDPM_Direct = 1,\n\tAMD_ClickedBanner = 2,\n\tAMD_MAX = 3,\n};"}

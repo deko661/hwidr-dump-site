@@ -1,1 +1,0 @@
-{"name":"U_SourceEffectEnvelopeFollowerPreset","parent":"","size":"0xB0","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Settings":{"type":"std::uint8_t","offset":"0xA4"}},"functions":{"RegisterEnvelopeFollowerListener":{"offset":"","flags":""},"SetSettings":{"offset":"","flags":""},"UnregisterEnvelopeFollowerListener":{"offset":"","flags":""}}}

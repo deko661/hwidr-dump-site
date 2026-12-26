@@ -1,1 +1,0 @@
-{"name":"F_NamedTransform","parent":"","size":"0x70","members":{"Value":{"type":"std::uint8_t","offset":"0x0"},"Name":{"type":"FName","offset":"0x60"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

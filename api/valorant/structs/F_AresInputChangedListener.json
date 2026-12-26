@@ -1,1 +1,0 @@
-{"name":"F_AresInputChangedListener","parent":"","size":"0x40","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"AresInputSubsystem":{"type":"void*","offset":"0x18"},"OptionalOwningWidget":{"type":"void*","offset":"0x20"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

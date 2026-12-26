@@ -1,1 +1,0 @@
-{"name":"EXRSystemFlags","values":{"NoFlags":"0","IsTablet":"1","SupportsHandTracking":"2","HeadMountedDisplay":"8","TrackingReference":"9"},"content":"// Enum /Script/HeadMountedDisplay.EXRSystemFlags\nenum class EXRSystemFlags : uint8_t\n{\n\tNoFlags = 0,\n\tIsTablet = 1,\n\tSupportsHandTracking = 2,\n\tHeadMountedDisplay = 8,\n\tTrackingReference = 9,\n};"}

@@ -1,1 +1,0 @@
-{"name":"E_ETranslucencyType","values":{"Raster":"0","RayTracing":"1","ETranslucencyType_MAX":"2"},"content":"// Object index 11127\n    enum class E_ETranslucencyType : std::uint8_t\n    {\n        Raster = 0,\n        RayTracing = 1,\n        ETranslucencyType_MAX = 2,\n    };"}

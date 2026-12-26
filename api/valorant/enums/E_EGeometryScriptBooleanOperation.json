@@ -1,1 +1,0 @@
-{"name":"E_EGeometryScriptBooleanOperation","values":{"Union":"0","Intersection":"1","Subtract":"2","EGeometryScriptBooleanOperation_MAX":"3"},"content":"// Object index 14658\n    enum class E_EGeometryScriptBooleanOperation : std::uint8_t\n    {\n        Union = 0,\n        Intersection = 1,\n        Subtract = 2,\n        EGeometryScriptBooleanOperation_MAX = 3,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"F_RNetProcessInfo","parent":"","size":"0x18","members":{"Pid":{"type":"std::int32_t","offset":"0x0"},"RestartCountdownSeconds":{"type":"std::int32_t","offset":"0x4"},"Status":{"type":"FString","offset":"0x8"}},"functions":{}}

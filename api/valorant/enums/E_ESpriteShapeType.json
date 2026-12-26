@@ -1,1 +1,0 @@
-{"name":"E_ESpriteShapeType","values":{"Box":"0","Circle":"1","Polygon":"2","ESpriteShapeType_MAX":"3"},"content":"// Object index 18699\n    enum class E_ESpriteShapeType : std::uint8_t\n    {\n        Box = 0,\n        Circle = 1,\n        Polygon = 2,\n        ESpriteShapeType_MAX = 3,\n    };"}

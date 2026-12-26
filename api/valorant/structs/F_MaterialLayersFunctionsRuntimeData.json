@@ -1,1 +1,0 @@
-{"name":"F_MaterialLayersFunctionsRuntimeData","parent":"","size":"0x20","members":{"Layers":{"type":"TArray<void*>","offset":"0x0"},"Blends":{"type":"TArray<void*>","offset":"0x10"}},"functions":{}}

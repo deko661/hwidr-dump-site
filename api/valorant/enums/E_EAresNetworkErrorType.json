@@ -1,1 +1,0 @@
-{"name":"E_EAresNetworkErrorType","values":{"MovementQueueOverflow":"0","InputQueueOverflow":"1","Count":"2","EAresNetworkErrorType_MAX":"3"},"content":"// Object index 17858\n    enum class E_EAresNetworkErrorType : std::uint8_t\n    {\n        MovementQueueOverflow = 0,\n        InputQueueOverflow = 1,\n        Count = 2,\n        EAresNetworkErrorType_MAX = 3,\n    };"}

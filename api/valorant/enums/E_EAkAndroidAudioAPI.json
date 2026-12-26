@@ -1,1 +1,0 @@
-{"name":"E_EAkAndroidAudioAPI","values":{"AAudio":"0","OpenSL_ES":"1","EAkAndroidAudioAPI_MAX":"2"},"content":"// Object index 14405\n    enum class E_EAkAndroidAudioAPI : std::uint8_t\n    {\n        AAudio = 0,\n        OpenSL_ES = 1,\n        EAkAndroidAudioAPI_MAX = 2,\n    };"}

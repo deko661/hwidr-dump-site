@@ -1,1 +1,0 @@
-{"name":"F_RiotJoinCodeV1Bp","parent":"","size":"0x38","members":{"ExpiresAt":{"type":"FString","offset":"0x0"},"bIsActive":{"type":"std::uint8_t","offset":"0x10"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"JoinCode":{"type":"FString","offset":"0x18"},"SmartUrl":{"type":"FString","offset":"0x28"}},"functions":{}}

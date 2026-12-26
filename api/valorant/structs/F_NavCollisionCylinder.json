@@ -1,1 +1,0 @@
-{"name":"F_NavCollisionCylinder","parent":"","size":"0x20","members":{"Offset":{"type":"std::uint8_t","offset":"0x0"},"Radius":{"type":"float","offset":"0x18"},"Height":{"type":"float","offset":"0x1C"}},"functions":{}}

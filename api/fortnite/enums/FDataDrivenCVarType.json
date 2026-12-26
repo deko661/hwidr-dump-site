@@ -1,1 +1,0 @@
-{"name":"FDataDrivenCVarType","values":{"CVarFloat":"0","CVarBool":"1","MPM_Normal":"2","MPM_Direct":"3"},"content":"// Enum /Script/Engine.FDataDrivenCVarType\nenum class FDataDrivenCVarType : uint8_t\n{\n\tCVarFloat = 0,\n\tCVarBool = 1,\n\tMPM_Normal = 2,\n\tMPM_Direct = 3,\n};"}

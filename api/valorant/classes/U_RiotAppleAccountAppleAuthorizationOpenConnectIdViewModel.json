@@ -1,1 +1,0 @@
-{"name":"U_RiotAppleAccountAppleAuthorizationOpenConnectIdViewModel","parent":"","size":"0x98","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"IdToken":{"type":"FString","offset":"0x88"}},"functions":{"GetIdToken":{"offset":"","flags":""},"SetIdToken":{"offset":"","flags":""},"UpdateViewModel":{"offset":"","flags":""}}}

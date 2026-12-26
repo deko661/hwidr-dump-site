@@ -1,1 +1,0 @@
-{"name":"E_ENiagaraDebugHudVAlign","values":{"Top":"0","Center":"1","Bottom":"2","ENiagaraDebugHudVAlign_MAX":"3"},"content":"// Object index 14787\n    enum class E_ENiagaraDebugHudVAlign : std::uint8_t\n    {\n        Top = 0,\n        Center = 1,\n        Bottom = 2,\n        ENiagaraDebugHudVAlign_MAX = 3,\n    };"}

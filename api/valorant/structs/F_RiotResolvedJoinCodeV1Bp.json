@@ -1,1 +1,0 @@
-{"name":"F_RiotResolvedJoinCodeV1Bp","parent":"","size":"0x40","members":{"ActivityId":{"type":"FString","offset":"0x0"},"JoinCode":{"type":"FString","offset":"0x10"},"Patchline":{"type":"FString","offset":"0x20"},"Product":{"type":"FString","offset":"0x30"}},"functions":{}}

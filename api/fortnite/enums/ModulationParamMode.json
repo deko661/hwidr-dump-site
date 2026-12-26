@@ -1,1 +1,0 @@
-{"name":"ModulationParamMode","values":{"MPM_Normal":"0","MPM_Direct":"1","SMOT_NumOfTriangles":"2","SMOT_TriangleOrDeviation":"3"},"content":"// Enum /Script/Engine.ModulationParamMode\nenum class ModulationParamMode : uint8_t\n{\n\tMPM_Normal = 0,\n\tMPM_Direct = 1,\n\tSMOT_NumOfTriangles = 2,\n\tSMOT_TriangleOrDeviation = 3,\n};"}

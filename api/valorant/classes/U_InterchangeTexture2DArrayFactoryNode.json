@@ -1,1 +1,0 @@
-{"name":"U_InterchangeTexture2DArrayFactoryNode","parent":"","size":"0x408","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetCustomAddressX":{"offset":"","flags":""},"GetCustomAddressY":{"offset":"","flags":""},"GetCustomAddressZ":{"offset":"","flags":""},"SetCustomAddressZ":{"offset":"","flags":""}}}

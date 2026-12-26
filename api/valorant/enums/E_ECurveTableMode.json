@@ -1,1 +1,0 @@
-{"name":"E_ECurveTableMode","values":{"Empty":"0","SimpleCurves":"1","RichCurves":"2","ECurveTableMode_MAX":"3"},"content":"// Object index 11284\n    enum class E_ECurveTableMode : std::uint8_t\n    {\n        Empty = 0,\n        SimpleCurves = 1,\n        RichCurves = 2,\n        ECurveTableMode_MAX = 3,\n    };"}

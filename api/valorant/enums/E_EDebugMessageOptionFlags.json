@@ -1,1 +1,0 @@
-{"name":"E_EDebugMessageOptionFlags","values":{"None":"0","ReliableSend":"1","WriteToLog":"2","EDebugMessageOptionFlags_MAX":"3"},"content":"// Object index 18342\n    enum class E_EDebugMessageOptionFlags : std::uint8_t\n    {\n        None = 0,\n        ReliableSend = 1,\n        WriteToLog = 2,\n        EDebugMessageOptionFlags_MAX = 3,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"U_InputModifierNegate","parent":"","size":"0x38","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"bX":{"type":"std::uint8_t","offset":"0x30"},"bY":{"type":"std::uint8_t","offset":"0x31"},"bZ":{"type":"std::uint8_t","offset":"0x32"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

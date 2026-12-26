@@ -1,1 +1,0 @@
-{"name":"E_EVoiceSessionType","values":{"Invalid":"0","Party":"1","Team":"2","Count":"3","EVoiceSessionType_MAX":"4"},"content":"// Object index 15584\n    enum class E_EVoiceSessionType : std::uint8_t\n    {\n        Invalid = 0,\n        Party = 1,\n        Team = 2,\n        Count = 3,\n        EVoiceSessionType_MAX = 4,\n    };"}

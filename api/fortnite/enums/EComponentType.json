@@ -1,1 +1,0 @@
-{"name":"EComponentType","values":{"None":"0","TranslationY":"1","RotationX":"2","RotationZ":"3","ScaleX":"4","ScaleZ":"5"},"content":"// Enum /Script/Engine.EComponentType\nenum class EComponentType : uint8_t\n{\n\tNone = 0,\n\tTranslationY = 1,\n\tRotationX = 2,\n\tRotationZ = 3,\n\tScaleX = 4,\n\tScaleZ = 5,\n};"}

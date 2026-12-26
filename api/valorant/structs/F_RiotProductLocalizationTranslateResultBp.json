@@ -1,1 +1,0 @@
-{"name":"F_RiotProductLocalizationTranslateResultBp","parent":"","size":"0x38","members":{"bFound":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Key":{"type":"FString","offset":"0x8"},"ProductId":{"type":"FString","offset":"0x18"},"Value":{"type":"FString","offset":"0x28"}},"functions":{}}

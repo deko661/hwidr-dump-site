@@ -1,1 +1,0 @@
-{"name":"E_ESlateBrushRoundingType","values":{"FixedRadius":"0","HalfHeightRadius":"1","ESlateBrushRoundingType_MAX":"2"},"content":"// Object index 9359\n    enum class E_ESlateBrushRoundingType : std::uint8_t\n    {\n        FixedRadius = 0,\n        HalfHeightRadius = 1,\n        ESlateBrushRoundingType_MAX = 2,\n    };"}

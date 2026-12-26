@@ -1,1 +1,0 @@
-{"name":"F_RiotPatchLockedFileInfoBp","parent":"","size":"0x20","members":{"ProcessId":{"type":"FString","offset":"0x0"},"ProcessName":{"type":"FString","offset":"0x10"}},"functions":{}}

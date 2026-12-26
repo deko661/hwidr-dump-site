@@ -1,1 +1,0 @@
-{"name":"E_EInventoryInputStreamResponse","values":{"Process":"0","Skip":"1","EInventoryInputStreamResponse_MAX":"2"},"content":"// Object index 17838\n    enum class E_EInventoryInputStreamResponse : std::uint8_t\n    {\n        Process = 0,\n        Skip = 1,\n        EInventoryInputStreamResponse_MAX = 2,\n    };"}

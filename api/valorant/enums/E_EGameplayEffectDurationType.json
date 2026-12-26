@@ -1,1 +1,0 @@
-{"name":"E_EGameplayEffectDurationType","values":{"Instant":"0","Infinite":"1","HasDuration":"2","EGameplayEffectDurationType_MAX":"3"},"content":"// Object index 11659\n    enum class E_EGameplayEffectDurationType : std::uint8_t\n    {\n        Instant = 0,\n        Infinite = 1,\n        HasDuration = 2,\n        EGameplayEffectDurationType_MAX = 3,\n    };"}

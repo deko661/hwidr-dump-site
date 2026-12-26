@@ -1,1 +1,0 @@
-{"name":"E_EFontLayoutMethod","values":{"Metrics":"0","BoundingBox":"1","EFontLayoutMethod_MAX":"2"},"content":"// Object index 9350\n    enum class E_EFontLayoutMethod : std::uint8_t\n    {\n        Metrics = 0,\n        BoundingBox = 1,\n        EFontLayoutMethod_MAX = 2,\n    };"}

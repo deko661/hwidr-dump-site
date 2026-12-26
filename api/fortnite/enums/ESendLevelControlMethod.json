@@ -1,1 +1,0 @@
-{"name":"ESendLevelControlMethod","values":{"Linear":"0","Manual":"1","SMF_None":"2","SMF_MAX":"3"},"content":"// Enum /Script/Engine.ESendLevelControlMethod\nenum class ESendLevelControlMethod : uint8_t\n{\n\tLinear = 0,\n\tManual = 1,\n\tSMF_None = 2,\n\tSMF_MAX = 3,\n};"}

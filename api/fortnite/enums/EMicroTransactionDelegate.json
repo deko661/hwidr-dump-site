@@ -1,1 +1,0 @@
-{"name":"EMicroTransactionDelegate","values":{"MTD_PurchaseQueryComplete":"0","MTD_MAX":"1","Prefix":"2"},"content":"// Enum /Script/Engine.EMicroTransactionDelegate\nenum class EMicroTransactionDelegate : uint8_t\n{\n\tMTD_PurchaseQueryComplete = 0,\n\tMTD_MAX = 1,\n\tPrefix = 2,\n};"}

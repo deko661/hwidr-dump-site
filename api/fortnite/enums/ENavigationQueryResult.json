@@ -1,1 +1,0 @@
-{"name":"ENavigationQueryResult","values":{"Invalid":"0","Fail":"1","ENavigationQueryResult_MAX":"2","Unknown":"4"},"content":"// Enum /Script/Engine.ENavigationQueryResult\nenum class ENavigationQueryResult : uint8_t\n{\n\tInvalid = 0,\n\tFail = 1,\n\tENavigationQueryResult_MAX = 2,\n\tUnknown = 4,\n};"}

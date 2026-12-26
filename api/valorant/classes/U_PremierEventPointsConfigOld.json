@@ -1,1 +1,0 @@
-{"name":"U_PremierEventPointsConfigOld","parent":"","size":"0x40","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"PointsForWin":{"type":"std::int64_t","offset":"0x30"},"PointsForLoss":{"type":"std::int64_t","offset":"0x38"}},"functions":{}}

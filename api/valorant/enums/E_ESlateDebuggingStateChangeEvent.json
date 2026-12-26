@@ -1,1 +1,0 @@
-{"name":"E_ESlateDebuggingStateChangeEvent","values":{"MouseCaptureGained":"0","MouseCaptureLost":"1","ESlateDebuggingStateChangeEvent_MAX":"2"},"content":"// Object index 9345\n    enum class E_ESlateDebuggingStateChangeEvent : std::uint8_t\n    {\n        MouseCaptureGained = 0,\n        MouseCaptureLost = 1,\n        ESlateDebuggingStateChangeEvent_MAX = 2,\n    };"}

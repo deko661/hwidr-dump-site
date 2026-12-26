@@ -1,1 +1,0 @@
-{"name":"F_AnimCompressedCurveIndexedName","parent":"","size":"0x10","members":{"CurveName":{"type":"FName","offset":"0x0"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

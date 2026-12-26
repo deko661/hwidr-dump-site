@@ -1,1 +1,0 @@
-{"name":"E_EBoneFilterActionOption","values":{"Remove":"0","Keep":"1","Invalid":"2","EBoneFilterActionOption_MAX":"3"},"content":"// Object index 11361\n    enum class E_EBoneFilterActionOption : std::uint8_t\n    {\n        Remove = 0,\n        Keep = 1,\n        Invalid = 2,\n        EBoneFilterActionOption_MAX = 3,\n    };"}

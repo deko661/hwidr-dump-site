@@ -1,1 +1,0 @@
-{"name":"E_EApplyTransformMode","values":{"Override":"0","Additive":"1","Max":"2","EApplyTransformMode_MAX":"3"},"content":"// Object index 18678\n    enum class E_EApplyTransformMode : std::uint8_t\n    {\n        Override = 0,\n        Additive = 1,\n        Max = 2,\n        EApplyTransformMode_MAX = 3,\n    };"}

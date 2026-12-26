@@ -1,1 +1,0 @@
-{"name":"U_PaperTerrainMaterial","parent":"","size":"0x50","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"NativeClass":{"type":"void*","offset":"0x30"},"Rules":{"type":"TArray<void>","offset":"0x38"},"InteriorFill":{"type":"void*","offset":"0x48"}},"functions":{}}

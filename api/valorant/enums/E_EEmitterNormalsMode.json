@@ -1,1 +1,0 @@
-{"name":"E_EEmitterNormalsMode","values":{"ENM_CameraFacing":"0","ENM_Spherical":"1","ENM_Cylindrical":"2","ENM_MAX":"3"},"content":"// Object index 11094\n    enum class E_EEmitterNormalsMode : std::uint8_t\n    {\n        ENM_CameraFacing = 0,\n        ENM_Spherical = 1,\n        ENM_Cylindrical = 2,\n        ENM_MAX = 3,\n    };"}

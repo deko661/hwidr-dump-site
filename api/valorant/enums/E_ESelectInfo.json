@@ -1,1 +1,0 @@
-{"name":"E_ESelectInfo","values":{"OnKeyPress":"0","OnNavigation":"1","OnMouseClick":"2","Direct":"3","ESelectInfo_MAX":"4"},"content":"// Object index 9342\n    enum class E_ESelectInfo : std::uint8_t\n    {\n        OnKeyPress = 0,\n        OnNavigation = 1,\n        OnMouseClick = 2,\n        Direct = 3,\n        ESelectInfo_MAX = 4,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"ENavigationToolItemFlags","values":{"None":"5","PendingRemoval":"1","ENavigationToolItemFlags_MAX":"2"},"content":"// Enum /Script/MovieScene.ENavigationToolItemFlags\nenum class ENavigationToolItemFlags : uint8_t\n{\n\tNone = 0,\n\tPendingRemoval = 1,\n\tENavigationToolItemFlags_MAX = 2,\n\tNone = 5,\n};"}

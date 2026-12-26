@@ -1,1 +1,0 @@
-{"name":"EKinematicBonesUpdateToPhysics","values":{"SkipSimulatingBones":"0","EKinematicBonesUpdateToPhysics_MAX":"1","High":"2"},"content":"// Enum /Script/Engine.EKinematicBonesUpdateToPhysics\nenum class EKinematicBonesUpdateToPhysics : uint8_t\n{\n\tSkipSimulatingBones = 0,\n\tEKinematicBonesUpdateToPhysics_MAX = 1,\n\tHigh = 2,\n};"}

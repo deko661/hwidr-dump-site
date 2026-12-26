@@ -1,1 +1,0 @@
-{"name":"U_AkWaapiUriConv","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"Conv_FAkWaapiUriToString":{"offset":"","flags":""},"Conv_FAkWaapiUriToText":{"offset":"","flags":""}}}

@@ -1,1 +1,0 @@
-{"name":"F_RiotPlayerAccountLookupV1PuuidsForConsoleIdsRequestBp","parent":"","size":"0x30","members":{"ConsoleIds":{"type":"TArray<FString>","offset":"0x0"},"Environment":{"type":"FString","offset":"0x10"},"Platform":{"type":"FString","offset":"0x20"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"F_ScaleTrack","parent":"","size":"0x20","members":{"ScaleKeys":{"type":"TArray<void>","offset":"0x0"},"Times":{"type":"TArray<float>","offset":"0x10"}},"functions":{}}

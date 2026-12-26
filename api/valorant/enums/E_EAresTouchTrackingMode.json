@@ -1,1 +1,0 @@
-{"name":"E_EAresTouchTrackingMode","values":{"Local":"0","Global":"1","LocalExclusive":"2","EAresTouchTrackingMode_MAX":"3"},"content":"// Object index 17900\n    enum class E_EAresTouchTrackingMode : std::uint8_t\n    {\n        Local = 0,\n        Global = 1,\n        LocalExclusive = 2,\n        EAresTouchTrackingMode_MAX = 3,\n    };"}

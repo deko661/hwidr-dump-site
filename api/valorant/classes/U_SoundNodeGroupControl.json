@@ -1,1 +1,0 @@
-{"name":"U_SoundNodeGroupControl","parent":"","size":"0x70","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"ChildNodes":{"type":"TArray<void*>","offset":"0x30"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"GroupSizes":{"type":"TArray<std::int32_t>","offset":"0x60"}},"functions":{}}

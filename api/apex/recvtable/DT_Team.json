@@ -1,1 +1,0 @@
-{"name":"DT_Team","fields":[{"name":"m_iTeamTeamNum","offset":"0x94c"},{"name":"m_score","offset":"0x940"},{"name":"m_score2","offset":"0x944"},{"name":"m_scriptCustomValue","offset":"0x948"},{"name":"m_szTeamname","offset":"0x970"},{"name":"player_array_element","offset":"0x0"}]}

@@ -1,1 +1,0 @@
-{"name":"E_ELocalPlayerAffinity","values":{"Self":"0","Ally":"1","Enemy":"2","Neutral":"3","Count":"4","ELocalPlayerAffinity_MAX":"5"},"content":"// Object index 17827\n    enum class E_ELocalPlayerAffinity : std::uint8_t\n    {\n        Self = 0,\n        Ally = 1,\n        Enemy = 2,\n        Neutral = 3,\n        Count = 4,\n        ELocalPlayerAffinity_MAX = 5,\n    };"}

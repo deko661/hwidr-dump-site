@@ -1,1 +1,0 @@
-{"name":"U_AresPlatformDataAsset","parent":"","size":"0x40","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"NativeClass":{"type":"void*","offset":"0x30"},"Priority":{"type":"std::int32_t","offset":"0x38"},"Platforms":{"type":"std::uint32_t","offset":"0x3C"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"F_WidgetLayoutSettingOverrides","parent":"","size":"0xA0","members":{"FloatSettings":{"type":"std::uint8_t","offset":"0x0"},"BoolSettings":{"type":"std::uint8_t","offset":"0x50"}},"functions":{}}

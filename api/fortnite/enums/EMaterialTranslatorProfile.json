@@ -1,1 +1,0 @@
-{"name":"EMaterialTranslatorProfile","values":{"Compatibility":"0","EMaterialTranslatorProfile_MAX":"1","MTP_BeforeDOF":"2"},"content":"// Enum /Script/Engine.EMaterialTranslatorProfile\nenum class EMaterialTranslatorProfile : uint8_t\n{\n\tCompatibility = 0,\n\tEMaterialTranslatorProfile_MAX = 1,\n\tMTP_BeforeDOF = 2,\n};"}

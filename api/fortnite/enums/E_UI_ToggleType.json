@@ -1,1 +1,0 @@
-{"name":"E_UI_ToggleType","values":{"NewEnumerator0":"0","NewEnumerator2":"1"},"content":"// Enum /FortUILibrary/Systems/ModularButton/Data/E_UI_ToggleType.E_UI_ToggleType\nenum class E_UI_ToggleType : uint8_t\n{\n\tNewEnumerator0 = 0,\n\tNewEnumerator2 = 1,\n};"}

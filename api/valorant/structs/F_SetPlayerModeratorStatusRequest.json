@@ -1,1 +1,0 @@
-{"name":"F_SetPlayerModeratorStatusRequest","parent":"","size":"0x18","members":{"PlayerToSetModeratorStatus":{"type":"FString","offset":"0x0"},"ModeratorStatus":{"type":"std::uint8_t","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

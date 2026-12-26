@@ -1,1 +1,0 @@
-{"name":"U_ContextAwareModuleDeveloperSettings","parent":"","size":"0x50","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"bEnableContextAwareModuleComponentLoadInPIE":{"type":"std::uint8_t","offset":"0x48"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

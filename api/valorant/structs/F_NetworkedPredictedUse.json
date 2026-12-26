@@ -1,1 +1,0 @@
-{"name":"F_NetworkedPredictedUse","parent":"","size":"0x20","members":{"UsableComponent":{"type":"void*","offset":"0x0"},"TimeStamp":{"type":"std::uint8_t","offset":"0x8"},"UseType":{"type":"std::uint8_t","offset":"0x18"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

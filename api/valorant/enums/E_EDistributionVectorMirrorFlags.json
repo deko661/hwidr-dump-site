@@ -1,1 +1,0 @@
-{"name":"E_EDistributionVectorMirrorFlags","values":{"EDVMF_Same":"0","EDVMF_Different":"1","EDVMF_Mirror":"2","EDVMF_MAX":"3"},"content":"// Object index 10947\n    enum class E_EDistributionVectorMirrorFlags : std::uint8_t\n    {\n        EDVMF_Same = 0,\n        EDVMF_Different = 1,\n        EDVMF_Mirror = 2,\n        EDVMF_MAX = 3,\n    };"}

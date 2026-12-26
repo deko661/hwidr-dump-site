@@ -1,1 +1,0 @@
-{"name":"E_ERiotRsoAuthenticatorV1DisplayModeBp","values":{"Page":"0","Touch":"1","ERiotRsoAuthenticatorV1DisplayModeBp_MAX":"2"},"content":"// Object index 12893\n    enum class E_ERiotRsoAuthenticatorV1DisplayModeBp : std::uint8_t\n    {\n        Page = 0,\n        Touch = 1,\n        ERiotRsoAuthenticatorV1DisplayModeBp_MAX = 2,\n    };"}

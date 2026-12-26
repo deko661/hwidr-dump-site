@@ -1,1 +1,0 @@
-{"name":"F_AmmoStoreHudInfo","parent":"","size":"0x8","members":{"Ammo":{"type":"std::int32_t","offset":"0x0"},"MaxAmmo":{"type":"std::int32_t","offset":"0x4"}},"functions":{}}

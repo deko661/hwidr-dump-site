@@ -1,1 +1,0 @@
-{"name":"E_TextureAddress","values":{"TA_Wrap":"0","TA_Clamp":"1","TA_Mirror":"2","TA_MAX":"3"},"content":"// Object index 11184\n    enum class E_TextureAddress : std::uint8_t\n    {\n        TA_Wrap = 0,\n        TA_Clamp = 1,\n        TA_Mirror = 2,\n        TA_MAX = 3,\n    };"}

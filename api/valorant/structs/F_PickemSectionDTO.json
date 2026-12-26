@@ -1,1 +1,0 @@
-{"name":"F_PickemSectionDTO","parent":"","size":"0x30","members":{"ID":{"type":"FString","offset":"0x0"},"EldsSectionID":{"type":"FString","offset":"0x10"},"CorrectPick":{"type":"std::uint8_t","offset":"0x20"}},"functions":{}}

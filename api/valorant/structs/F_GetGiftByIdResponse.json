@@ -1,1 +1,0 @@
-{"name":"F_GetGiftByIdResponse","parent":"","size":"0x218","members":{"StoreGift":{"type":"std::uint8_t","offset":"0x0"},"StoreOffer":{"type":"std::uint8_t","offset":"0xF0"}},"functions":{}}

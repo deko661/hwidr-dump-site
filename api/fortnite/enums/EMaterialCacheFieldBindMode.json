@@ -1,1 +1,0 @@
-{"name":"EMaterialCacheFieldBindMode","values":{"Parameter":"0","Global":"1","Dense":"2","EMaterialCacheFieldStorage_MAX":"3"},"content":"// Enum /Script/Engine.EMaterialCacheFieldBindMode\nenum class EMaterialCacheFieldBindMode : uint8_t\n{\n\tParameter = 0,\n\tGlobal = 1,\n\tDense = 2,\n\tEMaterialCacheFieldStorage_MAX = 3,\n};"}

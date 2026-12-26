@@ -1,1 +1,0 @@
-{"name":"E_EConstraintOffsetOption","values":{"None":"0","Offset_RefPose":"1","EConstraintOffsetOption_MAX":"2"},"content":"// Object index 10462\n    enum class E_EConstraintOffsetOption : std::uint8_t\n    {\n        None = 0,\n        Offset_RefPose = 1,\n        EConstraintOffsetOption_MAX = 2,\n    };"}

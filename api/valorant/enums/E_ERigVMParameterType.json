@@ -1,1 +1,0 @@
-{"name":"E_ERigVMParameterType","values":{"Input":"0","Output":"1","Invalid":"2","ERigVMParameterType_MAX":"3"},"content":"// Object index 18572\n    enum class E_ERigVMParameterType : std::uint8_t\n    {\n        Input = 0,\n        Output = 1,\n        Invalid = 2,\n        ERigVMParameterType_MAX = 3,\n    };"}

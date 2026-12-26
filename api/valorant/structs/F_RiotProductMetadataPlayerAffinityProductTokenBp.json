@@ -1,1 +1,0 @@
-{"name":"F_RiotProductMetadataPlayerAffinityProductTokenBp","parent":"","size":"0x68","members":{"Affinities":{"type":"std::uint8_t","offset":"0x0"},"Product":{"type":"FString","offset":"0x50"},"Source":{"type":"std::uint8_t","offset":"0x60"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"U_NiagaraPrecompileContainer","parent":"","size":"0x48","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Scripts":{"type":"TArray<void*>","offset":"0x30"},"System":{"type":"void*","offset":"0x40"}},"functions":{}}

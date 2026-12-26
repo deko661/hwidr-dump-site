@@ -1,1 +1,0 @@
-{"name":"U_RiotPlaystationAccountV2AuthorizationParametersViewModel","parent":"","size":"0xB0","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Scopes":{"type":"TArray<FString>","offset":"0xA0"}},"functions":{"GetScopes":{"offset":"","flags":""},"SetScopes":{"offset":"","flags":""},"UpdateViewModel":{"offset":"","flags":""}}}

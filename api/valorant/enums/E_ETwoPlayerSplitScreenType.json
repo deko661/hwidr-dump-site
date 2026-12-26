@@ -1,1 +1,0 @@
-{"name":"E_ETwoPlayerSplitScreenType","values":{"Horizontal":"0","Vertical":"1","ETwoPlayerSplitScreenType_MAX":"2"},"content":"// Object index 9387\n    enum class E_ETwoPlayerSplitScreenType : std::uint8_t\n    {\n        Horizontal = 0,\n        Vertical = 1,\n        ETwoPlayerSplitScreenType_MAX = 2,\n    };"}

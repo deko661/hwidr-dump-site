@@ -1,1 +1,0 @@
-{"name":"U_RCAction","parent":"","size":"0x58","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"ExposedFieldId":{"type":"std::uint8_t","offset":"0x30"},"ID":{"type":"std::uint8_t","offset":"0x40"},"PresetWeakPtr":{"type":"std::uint8_t","offset":"0x50"}},"functions":{}}

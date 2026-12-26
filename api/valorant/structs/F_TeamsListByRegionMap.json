@@ -1,1 +1,0 @@
-{"name":"F_TeamsListByRegionMap","parent":"","size":"0x50","members":{"RegionToTeamsListMap":{"type":"std::uint8_t","offset":"0x0"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"E_ENiagaraDebugPlaybackMode","values":{"Play":"0","Loop":"1","Paused":"2","Step":"3","ENiagaraDebugPlaybackMode_MAX":"4"},"content":"// Object index 14785\n    enum class E_ENiagaraDebugPlaybackMode : std::uint8_t\n    {\n        Play = 0,\n        Loop = 1,\n        Paused = 2,\n        Step = 3,\n        ENiagaraDebugPlaybackMode_MAX = 4,\n    };"}

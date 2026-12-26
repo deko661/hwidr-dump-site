@@ -1,1 +1,0 @@
-{"name":"F_OrderMetadata","parent":"","size":"0x80","members":{"ClientVersion":{"type":"FString","offset":"0x0"},"ClientSessionID":{"type":"FString","offset":"0x10"},"Balances":{"type":"std::uint8_t","offset":"0x20"},"PurchaseSource":{"type":"FString","offset":"0x70"}},"functions":{}}

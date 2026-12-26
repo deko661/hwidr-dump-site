@@ -1,1 +1,0 @@
-{"name":"F_A2CSPose","parent":"","size":"0x28","members":{"Bones":{"type":"TArray<void>","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"ComponentSpaceFlags":{"type":"TArray<std::uint8_t>","offset":"0x18"}},"functions":{}}

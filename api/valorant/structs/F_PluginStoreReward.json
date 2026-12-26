@@ -1,1 +1,0 @@
-{"name":"F_PluginStoreReward","parent":"","size":"0x24","members":{"ItemTypeID":{"type":"std::uint8_t","offset":"0x0"},"ItemId":{"type":"std::uint8_t","offset":"0x10"},"Quantity":{"type":"std::int32_t","offset":"0x20"}},"functions":{}}

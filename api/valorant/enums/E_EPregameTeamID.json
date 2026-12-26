@@ -1,1 +1,0 @@
-{"name":"E_EPregameTeamID","values":{"Blue":"0","Red":"1","Neutral":"2","Invalid":"3","EPregameTeamID_MAX":"4"},"content":"// Object index 18200\n    enum class E_EPregameTeamID : std::uint8_t\n    {\n        Blue = 0,\n        Red = 1,\n        Neutral = 2,\n        Invalid = 3,\n        EPregameTeamID_MAX = 4,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"EAnimSequenceTrackLoopMode","values":{"Loop":"0","EAnimSequenceTrackLoopMode_MAX":"1","AutoPlay":"2"},"content":"// Enum /Script/Engine.EAnimSequenceTrackLoopMode\nenum class EAnimSequenceTrackLoopMode : uint8_t\n{\n\tLoop = 0,\n\tEAnimSequenceTrackLoopMode_MAX = 1,\n\tAutoPlay = 2,\n};"}

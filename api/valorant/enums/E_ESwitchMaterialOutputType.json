@@ -1,1 +1,0 @@
-{"name":"E_ESwitchMaterialOutputType","values":{"TMMOT_Float1":"0","TMMOT_Float2":"1","TMMOT_Float3":"2","TMMOT_Float4":"3","TMMOT_MAX":"4"},"content":"// Object index 11045\n    enum class E_ESwitchMaterialOutputType : std::uint8_t\n    {\n        TMMOT_Float1 = 0,\n        TMMOT_Float2 = 1,\n        TMMOT_Float3 = 2,\n        TMMOT_Float4 = 3,\n        TMMOT_MAX = 4,\n    };"}

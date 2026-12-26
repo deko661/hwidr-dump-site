@@ -1,1 +1,0 @@
-{"name":"U_PlayerFeedbackToolNotificationSurfacer","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"BindNotifications":{"offset":"","flags":""},"OnPlayerFeedbackSurveyReceived":{"offset":"","flags":""},"UnbindNotifications":{"offset":"","flags":""}}}

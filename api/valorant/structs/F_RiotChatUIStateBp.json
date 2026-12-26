@@ -1,1 +1,0 @@
-{"name":"F_RiotChatUIStateBp","parent":"","size":"0x2","members":{"bChangedSinceHidden":{"type":"std::uint8_t","offset":"0x0"},"bHidden":{"type":"std::uint8_t","offset":"0x1"}},"functions":{}}

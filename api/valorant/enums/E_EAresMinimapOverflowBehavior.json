@@ -1,1 +1,0 @@
-{"name":"E_EAresMinimapOverflowBehavior","values":{"Hide":"0","Show":"1","EAresMinimapOverflowBehavior_MAX":"2"},"content":"// Object index 17815\n    enum class E_EAresMinimapOverflowBehavior : std::uint8_t\n    {\n        Hide = 0,\n        Show = 1,\n        EAresMinimapOverflowBehavior_MAX = 2,\n    };"}

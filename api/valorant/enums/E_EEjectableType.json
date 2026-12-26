@@ -1,1 +1,0 @@
-{"name":"E_EEjectableType","values":{"Unknown":"0","ShellCasing":"1","Magazine":"2","EEjectableType_MAX":"3"},"content":"// Object index 17801\n    enum class E_EEjectableType : std::uint8_t\n    {\n        Unknown = 0,\n        ShellCasing = 1,\n        Magazine = 2,\n        EEjectableType_MAX = 3,\n    };"}

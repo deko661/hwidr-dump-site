@@ -1,1 +1,0 @@
-{"name":"F_SquadCandidateSourceRequestCache","parent":"","size":"0x28","members":{"Source":{"type":"void*","offset":"0x0"},"JobRequests":{"type":"TArray<void>","offset":"0x8"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"E_ERichCurveInterpMode","values":{"RCIM_Linear":"0","RCIM_Constant":"1","RCIM_Cubic":"2","RCIM_None":"3","RCIM_MAX":"4"},"content":"// Object index 11112\n    enum class E_ERichCurveInterpMode : std::uint8_t\n    {\n        RCIM_Linear = 0,\n        RCIM_Constant = 1,\n        RCIM_Cubic = 2,\n        RCIM_None = 3,\n        RCIM_MAX = 4,\n    };"}

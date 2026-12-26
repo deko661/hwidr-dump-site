@@ -1,1 +1,0 @@
-{"name":"E_EWorldPartitionStreamingPerformance","values":{"Good":"0","Slow":"1","Critical":"2","EWorldPartitionStreamingPerformance_MAX":"3"},"content":"// Object index 11396\n    enum class E_EWorldPartitionStreamingPerformance : std::uint8_t\n    {\n        Good = 0,\n        Slow = 1,\n        Critical = 2,\n        EWorldPartitionStreamingPerformance_MAX = 3,\n    };"}

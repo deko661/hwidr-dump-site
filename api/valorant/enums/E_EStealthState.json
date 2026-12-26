@@ -1,1 +1,0 @@
-{"name":"E_EStealthState","values":{"Inactive":"0","Concealed":"1","Revealed":"2","Count":"3","EStealthState_MAX":"4"},"content":"// Object index 16375\n    enum class E_EStealthState : std::uint8_t\n    {\n        Inactive = 0,\n        Concealed = 1,\n        Revealed = 2,\n        Count = 3,\n        EStealthState_MAX = 4,\n    };"}

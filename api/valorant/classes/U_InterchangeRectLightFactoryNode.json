@@ -1,1 +1,0 @@
-{"name":"U_InterchangeRectLightFactoryNode","parent":"","size":"0x208","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetCustomSourceHeight":{"offset":"","flags":""},"GetCustomSourceWidth":{"offset":"","flags":""},"SetCustomSourceHeight":{"offset":"","flags":""},"SetCustomSourceWidth":{"offset":"","flags":""}}}

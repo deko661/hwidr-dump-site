@@ -1,1 +1,0 @@
-{"name":"E_EWarpingEvaluationMode","values":{"Manual":"0","Graph":"1","EWarpingEvaluationMode_MAX":"2"},"content":"// Object index 10469\n    enum class E_EWarpingEvaluationMode : std::uint8_t\n    {\n        Manual = 0,\n        Graph = 1,\n        EWarpingEvaluationMode_MAX = 2,\n    };"}

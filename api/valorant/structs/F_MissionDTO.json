@@ -1,1 +1,0 @@
-{"name":"F_MissionDTO","parent":"","size":"0x70","members":{"ExpirationTime":{"type":"std::uint8_t","offset":"0x0"},"ID":{"type":"std::uint8_t","offset":"0x8"},"Objectives":{"type":"std::uint8_t","offset":"0x18"},"Complete":{"type":"std::uint8_t","offset":"0x68"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

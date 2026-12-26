@@ -1,1 +1,0 @@
-{"name":"EAnimLinkMethod","values":{"Absolute":"0","Proportional":"1","Succeeded":"2","EAnimNodeReferenceConversionResult_MAX":"3"},"content":"// Enum /Script/Engine.EAnimLinkMethod\nenum class EAnimLinkMethod : uint8_t\n{\n\tAbsolute = 0,\n\tProportional = 1,\n\tSucceeded = 2,\n\tEAnimNodeReferenceConversionResult_MAX = 3,\n};"}

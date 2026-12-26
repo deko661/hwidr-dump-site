@@ -1,1 +1,0 @@
-{"name":"F_GroupExperimentDetails","parent":"","size":"0x20","members":{"ExperimentName":{"type":"FString","offset":"0x0"},"GroupNames":{"type":"TArray<FString>","offset":"0x10"}},"functions":{}}

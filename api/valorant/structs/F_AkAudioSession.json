@@ -1,1 +1,0 @@
-{"name":"F_AkAudioSession","parent":"","size":"0xC","members":{"AudioSessionCategory":{"type":"std::uint8_t","offset":"0x0"},"AudioSessionCategoryOptions":{"type":"std::uint32_t","offset":"0x4"},"AudioSessionMode":{"type":"std::uint8_t","offset":"0x8"}},"functions":{}}

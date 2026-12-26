@@ -1,1 +1,0 @@
-{"name":"U_RiotAppleAccountAppleAuthorizationParametersViewModel","parent":"","size":"0x98","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Scopes":{"type":"TArray<FString>","offset":"0x88"}},"functions":{"GetScopes":{"offset":"","flags":""},"SetScopes":{"offset":"","flags":""},"UpdateViewModel":{"offset":"","flags":""}}}

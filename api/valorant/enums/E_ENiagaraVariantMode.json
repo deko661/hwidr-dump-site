@@ -1,1 +1,0 @@
-{"name":"E_ENiagaraVariantMode","values":{"None":"0","Object":"1","DataInterface":"2","Bytes":"3","ENiagaraVariantMode_MAX":"4"},"content":"// Object index 14838\n    enum class E_ENiagaraVariantMode : std::uint8_t\n    {\n        None = 0,\n        Object = 1,\n        DataInterface = 2,\n        Bytes = 3,\n        ENiagaraVariantMode_MAX = 4,\n    };"}

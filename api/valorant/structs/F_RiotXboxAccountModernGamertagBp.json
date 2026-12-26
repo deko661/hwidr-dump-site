@@ -1,1 +1,0 @@
-{"name":"F_RiotXboxAccountModernGamertagBp","parent":"","size":"0x30","members":{"Modern":{"type":"FString","offset":"0x0"},"ModernSuffix":{"type":"FString","offset":"0x10"},"UniqueModern":{"type":"FString","offset":"0x20"}},"functions":{}}

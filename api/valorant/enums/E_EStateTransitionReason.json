@@ -1,1 +1,0 @@
-{"name":"E_EStateTransitionReason","values":{"NONE":"0","GAME_STARTING":"1","INVALID":"2","EStateTransitionReason_MAX":"3"},"content":"// Object index 18164\n    enum class E_EStateTransitionReason : std::uint8_t\n    {\n        NONE = 0,\n        GAME_STARTING = 1,\n        INVALID = 2,\n        EStateTransitionReason_MAX = 3,\n    };"}

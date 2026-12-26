@@ -1,1 +1,0 @@
-{"name":"E_EUVLayoutPreviewSide","values":{"Left":"0","Right":"1","EUVLayoutPreviewSide_MAX":"2"},"content":"// Object index 14620\n    enum class E_EUVLayoutPreviewSide : std::uint8_t\n    {\n        Left = 0,\n        Right = 1,\n        EUVLayoutPreviewSide_MAX = 2,\n    };"}

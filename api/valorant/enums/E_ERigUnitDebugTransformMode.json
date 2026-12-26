@@ -1,1 +1,0 @@
-{"name":"E_ERigUnitDebugTransformMode","values":{"Point":"0","Axes":"1","Box":"2","Max":"3","ERigUnitDebugTransformMode_MAX":"4"},"content":"// Object index 18581\n    enum class E_ERigUnitDebugTransformMode : std::uint8_t\n    {\n        Point = 0,\n        Axes = 1,\n        Box = 2,\n        Max = 3,\n        ERigUnitDebugTransformMode_MAX = 4,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"F_RiotPayMobileProductListResultBp","parent":"","size":"0x58","members":{"Products":{"type":"std::uint8_t","offset":"0x0"},"Status":{"type":"std::uint8_t","offset":"0x50"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

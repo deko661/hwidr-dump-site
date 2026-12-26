@@ -1,1 +1,0 @@
-{"name":"F_RiotRiotClientAuthApiIdClaimsBp","parent":"","size":"0x60","members":{"Acct":{"type":"std::uint8_t","offset":"0x0"},"Acr":{"type":"FString","offset":"0x30"},"Country":{"type":"FString","offset":"0x40"},"LoginCountry":{"type":"FString","offset":"0x50"}},"functions":{}}

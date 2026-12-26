@@ -1,1 +1,0 @@
-{"name":"ESlateBrushDrawType","values":{"NoDrawType":"0","Border":"1","RoundedBox":"2","NoImage":"4","Linear":"5"},"content":"// Enum /Script/SlateCore.ESlateBrushDrawType\nenum class ESlateBrushDrawType : uint8_t\n{\n\tNoDrawType = 0,\n\tBorder = 1,\n\tRoundedBox = 2,\n\tNoImage = 4,\n\tLinear = 5,\n};"}

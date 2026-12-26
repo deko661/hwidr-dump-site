@@ -1,1 +1,0 @@
-{"name":"EIrisAsyncLoadingPriority","values":{"Default":"0","VeryHigh":"1","Invalid":"2","None":"3","HasDeltaBeenRequested":"4"},"content":"// Enum /Script/IrisCore.EIrisAsyncLoadingPriority\nenum class EIrisAsyncLoadingPriority : uint8_t\n{\n\tDefault = 0,\n\tVeryHigh = 1,\n\tInvalid = 2,\n\tNone = 3,\n\tHasDeltaBeenRequested = 4,\n};"}

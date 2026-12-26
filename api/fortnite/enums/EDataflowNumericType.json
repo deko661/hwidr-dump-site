@@ -1,1 +1,0 @@
-{"name":"EDataflowNumericType","values":{"Double":"0","Int64":"1","Int32":"2","Int16":"3","Int8":"4","EDataflowNumericType_MAX":"5"},"content":"// Enum /Script/DataflowCore.EDataflowNumericType\nenum class EDataflowNumericType : uint8_t\n{\n\tDouble = 0,\n\tInt64 = 1,\n\tInt32 = 2,\n\tInt16 = 3,\n\tInt8 = 4,\n\tEDataflowNumericType_MAX = 5,\n};"}

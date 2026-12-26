@@ -1,1 +1,0 @@
-{"name":"EntryBoxWrapModeOverride","values":{"NewEnumerator2":"0","NewEnumerator1":"1"},"content":"// Enum /Game/UI/Frontend/ItemShop/MultiProduct/EntryBoxWrapModeOverride.EntryBoxWrapModeOverride\nenum class EntryBoxWrapModeOverride : uint8_t\n{\n\tNewEnumerator2 = 0,\n\tNewEnumerator1 = 1,\n};"}

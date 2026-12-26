@@ -1,1 +1,0 @@
-{"name":"E_ETextureMipValueMode","values":{"TMVM_None":"0","TMVM_MipLevel":"1","TMVM_MipBias":"2","TMVM_Derivative":"3","TMVM_MAX":"4"},"content":"// Object index 10969\n    enum class E_ETextureMipValueMode : std::uint8_t\n    {\n        TMVM_None = 0,\n        TMVM_MipLevel = 1,\n        TMVM_MipBias = 2,\n        TMVM_Derivative = 3,\n        TMVM_MAX = 4,\n    };"}

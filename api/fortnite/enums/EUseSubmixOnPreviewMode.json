@@ -1,1 +1,0 @@
-{"name":"EUseSubmixOnPreviewMode","values":{"UseEditorPreference":"0","PlayPreviewsWithoutSubmixes":"1","VFCO_Extrude":"2","VFCO_MAX":"3"},"content":"// Enum /Script/Engine.EUseSubmixOnPreviewMode\nenum class EUseSubmixOnPreviewMode : uint8_t\n{\n\tUseEditorPreference = 0,\n\tPlayPreviewsWithoutSubmixes = 1,\n\tVFCO_Extrude = 2,\n\tVFCO_MAX = 3,\n};"}

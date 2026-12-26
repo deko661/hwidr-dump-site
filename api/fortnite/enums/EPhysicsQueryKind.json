@@ -1,1 +1,0 @@
-{"name":"EPhysicsQueryKind","values":{"Test":"0","Multi":"1","SimulationUpatesComponentTransform":"2","EPhysicsTransformUpdateMode_MAX":"3"},"content":"// Enum /Script/Engine.EPhysicsQueryKind\nenum class EPhysicsQueryKind : uint8_t\n{\n\tTest = 0,\n\tMulti = 1,\n\tSimulationUpatesComponentTransform = 2,\n\tEPhysicsTransformUpdateMode_MAX = 3,\n};"}

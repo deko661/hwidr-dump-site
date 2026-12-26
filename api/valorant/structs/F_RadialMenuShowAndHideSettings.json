@@ -1,1 +1,0 @@
-{"name":"F_RadialMenuShowAndHideSettings","parent":"","size":"0x14","members":{"SummonWheelActionName":{"type":"FName","offset":"0x0"},"WheelShowupDelay":{"type":"float","offset":"0xC"},"bEnableRightKeyCancellation":{"type":"std::uint8_t","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

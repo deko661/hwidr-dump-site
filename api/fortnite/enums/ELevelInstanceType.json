@@ -1,1 +1,0 @@
-{"name":"ELevelInstanceType","values":{"None":"0","LevelInstanceEdit":"1","ELevelInstanceType_MAX":"2"},"content":"// Enum /Script/Engine.ELevelInstanceType\nenum class ELevelInstanceType : uint8_t\n{\n\tNone = 0,\n\tLevelInstanceEdit = 1,\n\tELevelInstanceType_MAX = 2,\n};"}

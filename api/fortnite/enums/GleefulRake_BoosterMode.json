@@ -1,1 +1,0 @@
-{"name":"GleefulRake_BoosterMode","values":{"NewEnumerator0":"0","NewEnumerator4":"1"},"content":"// Enum /GrindRail/Blueprints/GleefulRake_BoosterMode.GleefulRake_BoosterMode\nenum class GleefulRake_BoosterMode : uint8_t\n{\n\tNewEnumerator0 = 0,\n\tNewEnumerator4 = 1,\n};"}

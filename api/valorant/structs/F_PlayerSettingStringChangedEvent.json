@@ -1,1 +1,0 @@
-{"name":"F_PlayerSettingStringChangedEvent","parent":"","size":"0x50","members":{"Subject":{"type":"FString","offset":"0x0"},"SettingName":{"type":"FString","offset":"0x10"},"Version":{"type":"FString","offset":"0x20"},"OldValue":{"type":"FString","offset":"0x30"},"Value":{"type":"FString","offset":"0x40"}},"functions":{}}

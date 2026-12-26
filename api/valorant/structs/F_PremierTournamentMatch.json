@@ -1,1 +1,0 @@
-{"name":"F_PremierTournamentMatch","parent":"","size":"0x28","members":{"MatchId":{"type":"FString","offset":"0x0"},"BracketType":{"type":"FString","offset":"0x10"},"TotalRounds":{"type":"std::int32_t","offset":"0x20"},"RoundNumber":{"type":"std::int32_t","offset":"0x24"}},"functions":{}}

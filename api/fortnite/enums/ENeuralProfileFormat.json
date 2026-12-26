@@ -1,1 +1,0 @@
-{"name":"ENeuralProfileFormat","values":{"Type32":"0","ENeuralProfileFormat_MAX":"1","NNERuntimeORTDml":"2"},"content":"// Enum /Script/Engine.ENeuralProfileFormat\nenum class ENeuralProfileFormat : uint8_t\n{\n\tType32 = 0,\n\tENeuralProfileFormat_MAX = 1,\n\tNNERuntimeORTDml = 2,\n};"}

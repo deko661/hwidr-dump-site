@@ -1,1 +1,0 @@
-{"name":"E_ERiotProductMetadataPublishStateBp","values":{"NotPublished":"0","Published":"1","ERiotProductMetadataPublishStateBp_MAX":"2"},"content":"// Object index 11802\n    enum class E_ERiotProductMetadataPublishStateBp : std::uint8_t\n    {\n        NotPublished = 0,\n        Published = 1,\n        ERiotProductMetadataPublishStateBp_MAX = 2,\n    };"}

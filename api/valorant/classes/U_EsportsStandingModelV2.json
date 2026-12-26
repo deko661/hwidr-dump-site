@@ -1,1 +1,0 @@
-{"name":"U_EsportsStandingModelV2","parent":"","size":"0x58","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Team":{"type":"void*","offset":"0x50"}},"functions":{"GetTeam":{"offset":"","flags":""},"SetTeam":{"offset":"","flags":""}}}

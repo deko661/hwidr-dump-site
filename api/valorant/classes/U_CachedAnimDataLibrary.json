@@ -1,1 +1,0 @@
-{"name":"U_CachedAnimDataLibrary","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"StateMachine_GetGlobalWeight":{"offset":"","flags":""},"StateMachine_GetLocalWeight":{"offset":"","flags":""},"StateMachine_IsStateRelevant":{"offset":"","flags":""}}}

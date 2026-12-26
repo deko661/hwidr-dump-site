@@ -1,1 +1,0 @@
-{"name":"E_EFourPlayerSplitScreenType","values":{"Grid":"0","Vertical":"1","Horizontal":"2","EFourPlayerSplitScreenType_MAX":"3"},"content":"// Object index 9389\n    enum class E_EFourPlayerSplitScreenType : std::uint8_t\n    {\n        Grid = 0,\n        Vertical = 1,\n        Horizontal = 2,\n        EFourPlayerSplitScreenType_MAX = 3,\n    };"}

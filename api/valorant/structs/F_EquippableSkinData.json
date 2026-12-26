@@ -1,1 +1,0 @@
-{"name":"F_EquippableSkinData","parent":"","size":"0xD0","members":{"EquippableSkinId":{"type":"std::uint8_t","offset":"0x0"},"EquippableSkinChromas":{"type":"std::uint8_t","offset":"0x18"},"EquippableSkinLevels":{"type":"std::uint8_t","offset":"0x68"},"EquippableServiceId":{"type":"std::uint8_t","offset":"0xB8"},"DataAsset":{"type":"void*","offset":"0xC8"}},"functions":{}}

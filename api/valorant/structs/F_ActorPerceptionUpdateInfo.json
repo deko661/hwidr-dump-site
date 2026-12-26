@@ -1,1 +1,0 @@
-{"name":"F_ActorPerceptionUpdateInfo","parent":"","size":"0x78","members":{"TargetId":{"type":"std::int32_t","offset":"0x0"},"Target":{"type":"std::uint8_t","offset":"0x4"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Stimulus":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

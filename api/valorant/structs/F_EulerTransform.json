@@ -1,1 +1,0 @@
-{"name":"F_EulerTransform","parent":"","size":"0x48","members":{"Location":{"type":"std::uint8_t","offset":"0x0"},"Rotation":{"type":"std::uint8_t","offset":"0x18"},"Scale":{"type":"std::uint8_t","offset":"0x30"}},"functions":{}}

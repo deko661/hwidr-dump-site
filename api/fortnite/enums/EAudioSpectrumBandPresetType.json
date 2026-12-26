@@ -1,1 +1,0 @@
-{"name":"EAudioSpectrumBandPresetType","values":{"KickDrum":"0","Voice":"1","EAudioSpectrumBandPresetType_MAX":"2"},"content":"// Enum /Script/Engine.EAudioSpectrumBandPresetType\nenum class EAudioSpectrumBandPresetType : uint8_t\n{\n\tKickDrum = 0,\n\tVoice = 1,\n\tEAudioSpectrumBandPresetType_MAX = 2,\n};"}

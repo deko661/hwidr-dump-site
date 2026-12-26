@@ -1,1 +1,0 @@
-{"name":"ESlateParentWindowSearchMethod","values":{"ActiveWindow":"0","ESlateParentWindowSearchMethod_MAX":"1","Auto":"2"},"content":"// Enum /Script/SlateCore.ESlateParentWindowSearchMethod\nenum class ESlateParentWindowSearchMethod : uint8_t\n{\n\tActiveWindow = 0,\n\tESlateParentWindowSearchMethod_MAX = 1,\n\tAuto = 2,\n};"}

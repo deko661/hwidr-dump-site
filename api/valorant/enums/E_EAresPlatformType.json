@@ -1,1 +1,0 @@
-{"name":"E_EAresPlatformType","values":{"None":"0","Desktop":"1","Mobile":"2","Console":"4","All":"7","EAresPlatformType_MAX":"8"},"content":"// Object index 17862\n    enum class E_EAresPlatformType : std::uint8_t\n    {\n        None = 0,\n        Desktop = 1,\n        Mobile = 2,\n        Console = 4,\n        All = 7,\n        EAresPlatformType_MAX = 8,\n    };"}

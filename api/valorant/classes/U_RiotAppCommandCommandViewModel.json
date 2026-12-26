@@ -1,1 +1,0 @@
-{"name":"U_RiotAppCommandCommandViewModel","parent":"","size":"0x88","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Kind":{"type":"std::uint8_t","offset":"0x70"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetKind":{"offset":"","flags":""},"SetKind":{"offset":"","flags":""},"UpdateViewModel":{"offset":"","flags":""}}}

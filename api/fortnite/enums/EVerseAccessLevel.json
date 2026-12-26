@@ -1,1 +1,0 @@
-{"name":"EVerseAccessLevel","values":{"Public":"0","Protected":"1","Scoped":"2","EVerseAccessLevel_MAX":"3"},"content":"// Enum /Script/CoreUObject.EVerseAccessLevel\nenum class EVerseAccessLevel : uint8_t\n{\n\tPublic = 0,\n\tProtected = 1,\n\tScoped = 2,\n\tEVerseAccessLevel_MAX = 3,\n};"}

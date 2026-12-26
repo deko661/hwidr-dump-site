@@ -1,1 +1,0 @@
-{"name":"F_PointsConfig","parent":"","size":"0x10","members":{"PointsForWin":{"type":"std::int64_t","offset":"0x0"},"PointsForLoss":{"type":"std::int64_t","offset":"0x8"}},"functions":{}}

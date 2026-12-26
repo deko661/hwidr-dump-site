@@ -1,1 +1,0 @@
-{"name":"F_RigVMFunction_MathFloatArrayAverage","parent":"","size":"0x20","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Array":{"type":"TArray<float>","offset":"0x8"},"Average":{"type":"float","offset":"0x18"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

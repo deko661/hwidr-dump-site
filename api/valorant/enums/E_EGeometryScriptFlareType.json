@@ -1,1 +1,0 @@
-{"name":"E_EGeometryScriptFlareType","values":{"SinMode":"0","SinSquaredMode":"1","TriangleMode":"2","EGeometryScriptFlareType_MAX":"3"},"content":"// Object index 14659\n    enum class E_EGeometryScriptFlareType : std::uint8_t\n    {\n        SinMode = 0,\n        SinSquaredMode = 1,\n        TriangleMode = 2,\n        EGeometryScriptFlareType_MAX = 3,\n    };"}

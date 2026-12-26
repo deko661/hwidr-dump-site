@@ -1,1 +1,0 @@
-{"name":"E_EAttachmentPerspective","values":{"First":"0","Third":"1","Count":"2","EAttachmentPerspective_MAX":"3"},"content":"// Object index 17915\n    enum class E_EAttachmentPerspective : std::uint8_t\n    {\n        First = 0,\n        Third = 1,\n        Count = 2,\n        EAttachmentPerspective_MAX = 3,\n    };"}

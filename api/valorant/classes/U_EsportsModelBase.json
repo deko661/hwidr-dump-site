@@ -1,1 +1,0 @@
-{"name":"U_EsportsModelBase","parent":"","size":"0x38","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"HasExpired":{"offset":"","flags":""},"RefreshBroadcast":{"offset":"","flags":""}}}

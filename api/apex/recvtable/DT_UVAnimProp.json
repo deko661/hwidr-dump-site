@@ -1,1 +1,0 @@
-{"name":"DT_UVAnimProp","fields":[{"name":"DT_UVAnimProp","offset":"0x0"},{"name":"m_bUVAnimPlaying","offset":"0x1660"},{"name":"m_flLastKeyTime","offset":"0x1668"},{"name":"m_flUVAnimStartTime","offset":"0x1664"}]}

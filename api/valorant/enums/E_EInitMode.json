@@ -1,1 +1,0 @@
-{"name":"E_EInitMode","values":{"Invalid":"0","CreateTeam":"1","SetConference":"2","SelectConference":"3","EInitMode_MAX":"4"},"content":"// Object index 18201\n    enum class E_EInitMode : std::uint8_t\n    {\n        Invalid = 0,\n        CreateTeam = 1,\n        SetConference = 2,\n        SelectConference = 3,\n        EInitMode_MAX = 4,\n    };"}

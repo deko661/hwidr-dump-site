@@ -1,1 +1,0 @@
-{"name":"U_FilteredJuiceContentsViewModel","parent":"","size":"0x58","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"ContentsName":{"type":"FString","offset":"0x30"},"JuiceContents":{"type":"TArray<void*>","offset":"0x40"},"FilterType":{"type":"std::uint8_t","offset":"0x50"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

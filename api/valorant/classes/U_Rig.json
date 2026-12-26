@@ -1,1 +1,0 @@
-{"name":"U_Rig","parent":"","size":"0x58","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"TransformBases":{"type":"TArray<void>","offset":"0x38"},"Nodes":{"type":"TArray<void>","offset":"0x48"}},"functions":{}}

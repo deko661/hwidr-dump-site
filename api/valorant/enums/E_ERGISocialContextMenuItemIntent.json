@@ -1,1 +1,0 @@
-{"name":"E_ERGISocialContextMenuItemIntent","values":{"Positive":"0","Neutral":"1","Negative":"2","ERGISocialContextMenuItemIntent_MAX":"3"},"content":"// Object index 14442\n    enum class E_ERGISocialContextMenuItemIntent : std::uint8_t\n    {\n        Positive = 0,\n        Neutral = 1,\n        Negative = 2,\n        ERGISocialContextMenuItemIntent_MAX = 3,\n    };"}

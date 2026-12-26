@@ -1,1 +1,0 @@
-{"name":"U_SortedListModel","parent":"","size":"0x88","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"WrappedListModel":{"type":"std::uint8_t","offset":"0x58"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"Create":{"offset":"","flags":""},"Resort":{"offset":"","flags":""},"SetComparisonDelegate":{"offset":"","flags":""}}}

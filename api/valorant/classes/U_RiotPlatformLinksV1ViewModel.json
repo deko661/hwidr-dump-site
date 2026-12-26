@@ -1,1 +1,0 @@
-{"name":"U_RiotPlatformLinksV1ViewModel","parent":"","size":"0xD0","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"PlatformIds":{"type":"std::uint8_t","offset":"0x70"},"Puuid":{"type":"FString","offset":"0xC0"}},"functions":{"GetPuuid":{"offset":"","flags":""},"SetPuuid":{"offset":"","flags":""},"UpdateViewModel":{"offset":"","flags":""}}}

@@ -1,1 +1,0 @@
-{"name":"EMovieSceneTimeWarpType","values":{"FixedPlayRate":"0","FixedTime":"1","Loop":"2","LoopFloat":"3","EMovieSceneTimeWarpType_MAX":"4"},"content":"// Enum /Script/MovieScene.EMovieSceneTimeWarpType\nenum class EMovieSceneTimeWarpType : uint8_t\n{\n\tFixedPlayRate = 0,\n\tFixedTime = 1,\n\tLoop = 2,\n\tLoopFloat = 3,\n\tEMovieSceneTimeWarpType_MAX = 4,\n};"}

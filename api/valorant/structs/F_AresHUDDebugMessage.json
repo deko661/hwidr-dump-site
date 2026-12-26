@@ -1,1 +1,0 @@
-{"name":"F_AresHUDDebugMessage","parent":"","size":"0x18","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"ExpireTime":{"type":"float","offset":"0x10"},"Position":{"type":"std::uint8_t","offset":"0x14"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"EVersePackageAssetAccessSpecifier","values":{"Private":"0","EVersePackageAssetAccessSpecifier_MAX":"1"},"content":"// Enum /Script/CoreUObject.EVersePackageAssetAccessSpecifier\nenum class EVersePackageAssetAccessSpecifier : uint8_t\n{\n\tPrivate = 0,\n\tEVersePackageAssetAccessSpecifier_MAX = 1,\n};"}

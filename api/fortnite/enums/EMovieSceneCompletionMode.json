@@ -1,1 +1,0 @@
-{"name":"EMovieSceneCompletionMode","values":{"KeepState":"0","ProjectDefault":"1","None":"2","ForceRestoreState":"3"},"content":"// Enum /Script/MovieScene.EMovieSceneCompletionMode\nenum class EMovieSceneCompletionMode : uint8_t\n{\n\tKeepState = 0,\n\tProjectDefault = 1,\n\tNone = 2,\n\tForceRestoreState = 3,\n};"}

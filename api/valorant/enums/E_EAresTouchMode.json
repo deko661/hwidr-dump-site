@@ -1,1 +1,0 @@
-{"name":"E_EAresTouchMode","values":{"Interaction":"0","Edit":"1","EAresTouchMode_MAX":"2"},"content":"// Object index 17084\n    enum class E_EAresTouchMode : std::uint8_t\n    {\n        Interaction = 0,\n        Edit = 1,\n        EAresTouchMode_MAX = 2,\n    };"}

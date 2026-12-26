@@ -1,1 +1,0 @@
-{"name":"EChaosVDParticleContext","values":{"Invalid":"0","PhysicsThread":"1","Free":"2","Grow":"3"},"content":"// Enum /Script/ChaosVDRuntime.EChaosVDParticleContext\nenum class EChaosVDParticleContext : uint8_t\n{\n\tInvalid = 0,\n\tPhysicsThread = 1,\n\tFree = 2,\n\tGrow = 3,\n};"}

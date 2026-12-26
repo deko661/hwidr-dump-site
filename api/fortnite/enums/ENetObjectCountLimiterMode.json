@@ -1,1 +1,0 @@
-{"name":"ENetObjectCountLimiterMode","values":{"RoundRobin":"0","ENetObjectCountLimiterMode_MAX":"1","Default":"2"},"content":"// Enum /Script/IrisCore.ENetObjectCountLimiterMode\nenum class ENetObjectCountLimiterMode : uint8_t\n{\n\tRoundRobin = 0,\n\tENetObjectCountLimiterMode_MAX = 1,\n\tDefault = 2,\n};"}

@@ -1,1 +1,0 @@
-{"name":"F_BoolPlatformSettingOverride","parent":"","size":"0x3C","members":{"HasPlatformOverrideValue":{"type":"std::uint8_t","offset":"0x0"},"GetPlatformOverrideValue":{"type":"std::uint8_t","offset":"0x14"},"SetPlatformOverrideValue":{"type":"std::uint8_t","offset":"0x28"}},"functions":{}}

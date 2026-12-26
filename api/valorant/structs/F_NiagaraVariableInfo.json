@@ -1,1 +1,0 @@
-{"name":"F_NiagaraVariableInfo","parent":"","size":"0x40","members":{"Variable":{"type":"std::uint8_t","offset":"0x0"},"Definition":{"type":"std::uint8_t","offset":"0x20"},"DataInterface":{"type":"void*","offset":"0x38"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"E_ENiagaraSystemSpawnSectionStartBehavior","values":{"Activate":"0","ENiagaraSystemSpawnSectionStartBehavior_MAX":"1"},"content":"// Object index 14773\n    enum class E_ENiagaraSystemSpawnSectionStartBehavior : std::uint8_t\n    {\n        Activate = 0,\n        ENiagaraSystemSpawnSectionStartBehavior_MAX = 1,\n    };"}

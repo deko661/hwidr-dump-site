@@ -1,1 +1,0 @@
-{"name":"ESoundWaveCuePointOrigin","values":{"WaveFile":"0","ESoundWaveCuePointOrigin_MAX":"1","Mono":"2"},"content":"// Enum /Script/Engine.ESoundWaveCuePointOrigin\nenum class ESoundWaveCuePointOrigin : uint8_t\n{\n\tWaveFile = 0,\n\tESoundWaveCuePointOrigin_MAX = 1,\n\tMono = 2,\n};"}

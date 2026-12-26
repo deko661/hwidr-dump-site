@@ -1,1 +1,0 @@
-{"name":"E_ERGIFriendsPresencesPartyMemberRole","values":{"Unknown":"0","Member":"1","Leader":"2","ERGIFriendsPresencesPartyMemberRole_MAX":"3"},"content":"// Object index 14515\n    enum class E_ERGIFriendsPresencesPartyMemberRole : std::uint8_t\n    {\n        Unknown = 0,\n        Member = 1,\n        Leader = 2,\n        ERGIFriendsPresencesPartyMemberRole_MAX = 3,\n    };"}

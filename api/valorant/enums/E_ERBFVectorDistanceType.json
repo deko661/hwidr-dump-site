@@ -1,1 +1,0 @@
-{"name":"E_ERBFVectorDistanceType","values":{"Euclidean":"0","Manhattan":"1","ArcLength":"2","ERBFVectorDistanceType_MAX":"3"},"content":"// Object index 18585\n    enum class E_ERBFVectorDistanceType : std::uint8_t\n    {\n        Euclidean = 0,\n        Manhattan = 1,\n        ArcLength = 2,\n        ERBFVectorDistanceType_MAX = 3,\n    };"}

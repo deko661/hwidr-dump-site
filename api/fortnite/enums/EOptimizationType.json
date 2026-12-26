@@ -1,1 +1,0 @@
-{"name":"EOptimizationType","values":{"OT_NumOfTriangles":"0","OT_MAX":"1","OverlapFilter_All":"2"},"content":"// Enum /Script/Engine.EOptimizationType\nenum class EOptimizationType : uint8_t\n{\n\tOT_NumOfTriangles = 0,\n\tOT_MAX = 1,\n\tOverlapFilter_All = 2,\n};"}

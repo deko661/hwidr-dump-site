@@ -1,1 +1,0 @@
-{"name":"E_ETickerSeverity","values":{"Ok":"0","Warning":"1","Error":"2","ETickerSeverity_count":"3","ETickerSeverity_MAX":"4"},"content":"// Object index 17530\n    enum class E_ETickerSeverity : std::uint8_t\n    {\n        Ok = 0,\n        Warning = 1,\n        Error = 2,\n        ETickerSeverity_count = 3,\n        ETickerSeverity_MAX = 4,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"E_Orientation","values":{"NewEnumerator0":"0","E_MAX":"1"},"content":"// Enum /ItemShop/MultiProduct/Billboard/E_Orientation.E_Orientation\nenum class E_Orientation : uint8_t\n{\n\tNewEnumerator0 = 0,\n\tE_MAX = 1,\n};"}

@@ -1,1 +1,0 @@
-{"name":"E_EVoteReplicationState","values":{"Waiting":"0","Complete":"1","EVoteReplicationState_MAX":"2"},"content":"// Object index 18090\n    enum class E_EVoteReplicationState : std::uint8_t\n    {\n        Waiting = 0,\n        Complete = 1,\n        EVoteReplicationState_MAX = 2,\n    };"}

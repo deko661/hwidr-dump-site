@@ -1,1 +1,0 @@
-{"name":"F_MovementStateMachineAnimations","parent":"","size":"0x18","members":{"IsValid":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"CurrentSlot":{"type":"std::int32_t","offset":"0x4"},"Slots":{"type":"TArray<void>","offset":"0x8"}},"functions":{}}

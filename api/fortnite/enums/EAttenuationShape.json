@@ -1,1 +1,0 @@
-{"name":"EAttenuationShape","values":{"Sphere":"0","Box":"1","Count":"2","Mono":"4","Quad":"5"},"content":"// Enum /Script/Engine.EAttenuationShape\nenum class EAttenuationShape : uint8_t\n{\n\tSphere = 0,\n\tBox = 1,\n\tCount = 2,\n\tMono = 4,\n\tQuad = 5,\n};"}

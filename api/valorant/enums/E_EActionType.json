@@ -1,1 +1,0 @@
-{"name":"E_EActionType","values":{"OpenModal":"0","CloseModal":"1","ApplyFilters":"2","Count":"3","EActionType_MAX":"4"},"content":"// Object index 17969\n    enum class E_EActionType : std::uint8_t\n    {\n        OpenModal = 0,\n        CloseModal = 1,\n        ApplyFilters = 2,\n        Count = 3,\n        EActionType_MAX = 4,\n    };"}

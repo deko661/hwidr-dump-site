@@ -1,1 +1,0 @@
-{"name":"E_ESpecularProfileFormat","values":{"ViewLightVector":"0","HalfVector":"1","ESpecularProfileFormat_MAX":"2"},"content":"// Object index 11358\n    enum class E_ESpecularProfileFormat : std::uint8_t\n    {\n        ViewLightVector = 0,\n        HalfVector = 1,\n        ESpecularProfileFormat_MAX = 2,\n    };"}

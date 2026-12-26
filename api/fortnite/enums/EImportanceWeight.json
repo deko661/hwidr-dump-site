@@ -1,1 +1,0 @@
-{"name":"EImportanceWeight","values":{"Luminance":"0","Green":"1","Alpha":"2"},"content":"// Enum /Script/Engine.EImportanceWeight\nenum class EImportanceWeight : uint8_t\n{\n\tLuminance = 0,\n\tGreen = 1,\n\tAlpha = 2,\n};"}

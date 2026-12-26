@@ -1,1 +1,0 @@
-{"name":"U_RiotPresencesFriendsPresencesViewModel","parent":"","size":"0x80","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Friends":{"type":"TArray<void*>","offset":"0x70"}},"functions":{"GetFriends":{"offset":"","flags":""},"SetFriends":{"offset":"","flags":""},"UpdateViewModel":{"offset":"","flags":""}}}

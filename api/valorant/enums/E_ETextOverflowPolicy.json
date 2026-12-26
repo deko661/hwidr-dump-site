@@ -1,1 +1,0 @@
-{"name":"E_ETextOverflowPolicy","values":{"Clip":"0","Ellipsis":"1","ETextOverflowPolicy_MAX":"2"},"content":"// Object index 9365\n    enum class E_ETextOverflowPolicy : std::uint8_t\n    {\n        Clip = 0,\n        Ellipsis = 1,\n        ETextOverflowPolicy_MAX = 2,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"EReflectionMethod","values":{"None":"0","ScreenSpace":"1","CapturedScene":"2","EReflectionSourceType_MAX":"3"},"content":"// Enum /Script/Engine.EReflectionMethod\nenum class EReflectionMethod : uint8_t\n{\n\tNone = 0,\n\tScreenSpace = 1,\n\tCapturedScene = 2,\n\tEReflectionSourceType_MAX = 3,\n};"}

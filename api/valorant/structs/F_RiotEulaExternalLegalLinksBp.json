@@ -1,1 +1,0 @@
-{"name":"F_RiotEulaExternalLegalLinksBp","parent":"","size":"0x20","members":{"PrivacyNoticeUrl":{"type":"FString","offset":"0x0"},"TermsOfServiceUrl":{"type":"FString","offset":"0x10"}},"functions":{}}

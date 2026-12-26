@@ -1,1 +1,0 @@
-{"name":"E_EConsumeMouseWheel","values":{"WhenScrollingPossible":"0","Always":"1","Never":"2","EConsumeMouseWheel_MAX":"3"},"content":"// Object index 9361\n    enum class E_EConsumeMouseWheel : std::uint8_t\n    {\n        WhenScrollingPossible = 0,\n        Always = 1,\n        Never = 2,\n        EConsumeMouseWheel_MAX = 3,\n    };"}

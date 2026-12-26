@@ -1,1 +1,0 @@
-{"name":"F_PendingAnimUpdate","parent":"","size":"0x40","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"AnimUpdate":{"type":"std::uint8_t","offset":"0x8"},"AnimInstanceReplicationComponent":{"type":"void*","offset":"0x30"},"AnimationStateComponent":{"type":"void*","offset":"0x38"}},"functions":{}}

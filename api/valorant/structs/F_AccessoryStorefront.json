@@ -1,1 +1,0 @@
-{"name":"F_AccessoryStorefront","parent":"","size":"0x28","members":{"AccessoryStoreOffers":{"type":"TArray<void>","offset":"0x0"},"AccessoryStoreRemainingDurationInSeconds":{"type":"std::int32_t","offset":"0x10"},"StorefrontID":{"type":"std::uint8_t","offset":"0x14"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"F_RiotProductMetadataProductAliasBp","parent":"","size":"0x30","members":{"PatchlineId":{"type":"FString","offset":"0x0"},"Platforms":{"type":"TArray<FString>","offset":"0x10"},"ProductId":{"type":"FString","offset":"0x20"}},"functions":{}}

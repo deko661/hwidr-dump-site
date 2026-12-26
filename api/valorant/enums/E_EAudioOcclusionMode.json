@@ -1,1 +1,0 @@
-{"name":"E_EAudioOcclusionMode","values":{"Disabled":"0","OnceOnInit":"1","Continuous":"2","EAudioOcclusionMode_MAX":"3"},"content":"// Object index 18009\n    enum class E_EAudioOcclusionMode : std::uint8_t\n    {\n        Disabled = 0,\n        OnceOnInit = 1,\n        Continuous = 2,\n        EAudioOcclusionMode_MAX = 3,\n    };"}

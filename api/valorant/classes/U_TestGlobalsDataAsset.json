@@ -1,1 +1,0 @@
-{"name":"U_TestGlobalsDataAsset","parent":"","size":"0x78","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"NativeClass":{"type":"void*","offset":"0x30"},"AresTestGlobals":{"type":"std::uint8_t","offset":"0x38"},"BlueprintsToIncludeInRemoting":{"type":"TArray<void>","offset":"0x68"}},"functions":{}}

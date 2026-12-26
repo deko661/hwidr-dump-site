@@ -1,1 +1,0 @@
-{"name":"F_LoudnessResults","parent":"","size":"0x10","members":{"Loudness":{"type":"float","offset":"0x0"},"NormalizedLoudness":{"type":"float","offset":"0x4"},"PerceptualEnergy":{"type":"float","offset":"0x8"},"TimeSeconds":{"type":"float","offset":"0xC"}},"functions":{}}

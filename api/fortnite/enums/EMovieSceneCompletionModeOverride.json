@@ -1,1 +1,0 @@
-{"name":"EMovieSceneCompletionModeOverride","values":{"None":"0","ForceRestoreState":"1","Once":"2","EMovieSceneConditionCheckFrequency_MAX":"3"},"content":"// Enum /Script/MovieScene.EMovieSceneCompletionModeOverride\nenum class EMovieSceneCompletionModeOverride : uint8_t\n{\n\tNone = 0,\n\tForceRestoreState = 1,\n\tOnce = 2,\n\tEMovieSceneConditionCheckFrequency_MAX = 3,\n};"}

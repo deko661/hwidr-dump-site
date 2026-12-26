@@ -1,1 +1,0 @@
-{"name":"U_RiotChatErrorIdViewModel","parent":"","size":"0x80","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"ID":{"type":"FString","offset":"0x70"}},"functions":{"GetId":{"offset":"","flags":""},"SetId":{"offset":"","flags":""},"UpdateViewModel":{"offset":"","flags":""}}}

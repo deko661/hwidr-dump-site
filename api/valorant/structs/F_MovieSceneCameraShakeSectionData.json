@@ -1,1 +1,0 @@
-{"name":"F_MovieSceneCameraShakeSectionData","parent":"","size":"0x28","members":{"ShakeClass":{"type":"void*","offset":"0x0"},"PlayScale":{"type":"float","offset":"0x8"},"Playspace":{"type":"std::uint8_t","offset":"0xC"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"UserDefinedPlaySpace":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

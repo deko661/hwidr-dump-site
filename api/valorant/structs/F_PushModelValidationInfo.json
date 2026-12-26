@@ -1,1 +1,0 @@
-{"name":"F_PushModelValidationInfo","parent":"","size":"0x18","members":{"PropertyName":{"type":"FString","offset":"0x0"},"NumberOfFailedValidations":{"type":"std::int32_t","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

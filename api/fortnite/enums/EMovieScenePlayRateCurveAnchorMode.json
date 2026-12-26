@@ -1,1 +1,0 @@
-{"name":"EMovieScenePlayRateCurveAnchorMode","values":{"SectionRelative":"0","Manual":"1","DisplayRate":"2","EMovieSceneTimeUnit_MAX":"3"},"content":"// Enum /Script/MovieScene.EMovieScenePlayRateCurveAnchorMode\nenum class EMovieScenePlayRateCurveAnchorMode : uint8_t\n{\n\tSectionRelative = 0,\n\tManual = 1,\n\tDisplayRate = 2,\n\tEMovieSceneTimeUnit_MAX = 3,\n};"}

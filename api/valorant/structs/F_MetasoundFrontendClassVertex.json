@@ -1,1 +1,0 @@
-{"name":"F_MetasoundFrontendClassVertex","parent":"","size":"0x3C","members":{"Name":{"type":"FName","offset":"0x0"},"TypeName":{"type":"FName","offset":"0xC"},"VertexID":{"type":"std::uint8_t","offset":"0x18"},"NodeId":{"type":"std::uint8_t","offset":"0x28"},"AccessType":{"type":"std::uint8_t","offset":"0x38"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"ETextCommit","values":{"Default":"0","OnUserMovedFocus":"1","ETextCommit_MAX":"2","Clip":"4"},"content":"// Enum /Script/SlateCore.ETextCommit\nenum class ETextCommit : uint8_t\n{\n\tDefault = 0,\n\tOnUserMovedFocus = 1,\n\tETextCommit_MAX = 2,\n\tClip = 4,\n};"}

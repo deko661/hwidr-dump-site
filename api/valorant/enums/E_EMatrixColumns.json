@@ -1,1 +1,0 @@
-{"name":"E_EMatrixColumns","values":{"First":"0","Second":"1","Third":"2","Fourth":"3","EMatrixColumns_MAX":"4"},"content":"// Object index 11308\n    enum class E_EMatrixColumns : std::uint8_t\n    {\n        First = 0,\n        Second = 1,\n        Third = 2,\n        Fourth = 3,\n        EMatrixColumns_MAX = 4,\n    };"}

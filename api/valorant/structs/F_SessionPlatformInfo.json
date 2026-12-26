@@ -1,1 +1,0 @@
-{"name":"F_SessionPlatformInfo","parent":"","size":"0x20","members":{"PlatformType":{"type":"FString","offset":"0x0"},"PlatformOS":{"type":"FString","offset":"0x10"}},"functions":{}}

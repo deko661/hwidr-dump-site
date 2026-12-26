@@ -1,1 +1,0 @@
-{"name":"E_ELoginQueueTokenType","values":{"Login":"0","Queue":"1","Invalid":"2","ELoginQueueTokenType_MAX":"3"},"content":"// Object index 18128\n    enum class E_ELoginQueueTokenType : std::uint8_t\n    {\n        Login = 0,\n        Queue = 1,\n        Invalid = 2,\n        ELoginQueueTokenType_MAX = 3,\n    };"}

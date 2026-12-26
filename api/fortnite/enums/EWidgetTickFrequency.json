@@ -1,1 +1,0 @@
-{"name":"EWidgetTickFrequency","values":{"Never":"0","EWidgetTickFrequency_MAX":"1","RealTime":"2"},"content":"// Enum /Script/UMG.EWidgetTickFrequency\nenum class EWidgetTickFrequency : uint8_t\n{\n\tNever = 0,\n\tEWidgetTickFrequency_MAX = 1,\n\tRealTime = 2,\n};"}

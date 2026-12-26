@@ -1,1 +1,0 @@
-{"name":"E_ESocialPanelPartyListCategory","values":{"LocalPlayerParty":"0","InValSamePlatform":"1","ESocialPanelPartyListCategory_MAX":"2"},"content":"// Object index 18406\n    enum class E_ESocialPanelPartyListCategory : std::uint8_t\n    {\n        LocalPlayerParty = 0,\n        InValSamePlatform = 1,\n        ESocialPanelPartyListCategory_MAX = 2,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"E_PriceDisplayMode","values":{"NewEnumerator2":"0","NewEnumerator1":"1"},"content":"// Enum /FortUILibrary/Systems/ItemShopTile/E_PriceDisplayMode.E_PriceDisplayMode\nenum class E_PriceDisplayMode : uint8_t\n{\n\tNewEnumerator2 = 0,\n\tNewEnumerator1 = 1,\n};"}

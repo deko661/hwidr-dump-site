@@ -1,1 +1,0 @@
-{"name":"E_EBeaconConnectionState","values":{"Invalid":"0","Closed":"1","Pending":"2","Open":"3","EBeaconConnectionState_MAX":"4"},"content":"// Object index 11777\n    enum class E_EBeaconConnectionState : std::uint8_t\n    {\n        Invalid = 0,\n        Closed = 1,\n        Pending = 2,\n        Open = 3,\n        EBeaconConnectionState_MAX = 4,\n    };"}

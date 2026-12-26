@@ -1,1 +1,0 @@
-{"name":"E_EImportanceWeight","values":{"Luminance":"0","Red":"1","Green":"2","Blue":"3","Alpha":"4","EImportanceWeight_MAX":"5"},"content":"// Object index 11309\n    enum class E_EImportanceWeight : std::uint8_t\n    {\n        Luminance = 0,\n        Red = 1,\n        Green = 2,\n        Blue = 3,\n        Alpha = 4,\n        EImportanceWeight_MAX = 5,\n    };"}

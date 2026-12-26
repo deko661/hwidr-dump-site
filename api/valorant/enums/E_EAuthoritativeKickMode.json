@@ -1,1 +1,0 @@
-{"name":"E_EAuthoritativeKickMode","values":{"Default":"0","Instant":"1","EndOfRound":"2","EAuthoritativeKickMode_MAX":"3"},"content":"// Object index 18291\n    enum class E_EAuthoritativeKickMode : std::uint8_t\n    {\n        Default = 0,\n        Instant = 1,\n        EndOfRound = 2,\n        EAuthoritativeKickMode_MAX = 3,\n    };"}

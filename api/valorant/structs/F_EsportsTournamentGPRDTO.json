@@ -1,1 +1,0 @@
-{"name":"F_EsportsTournamentGPRDTO","parent":"","size":"0x68","members":{"ID":{"type":"FString","offset":"0x0"},"TournamentType":{"type":"FString","offset":"0x10"},"TournamentRecord":{"type":"std::uint8_t","offset":"0x20"},"TournamentDetails":{"type":"std::uint8_t","offset":"0x28"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"E_RadialMenuSlotDisplayType","values":{"None":"0","Icon":"1","Text":"2","RadialMenuSlotDisplayType_MAX":"3"},"content":"// Object index 17877\n    enum class E_RadialMenuSlotDisplayType : std::uint8_t\n    {\n        None = 0,\n        Icon = 1,\n        Text = 2,\n        RadialMenuSlotDisplayType_MAX = 3,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"E_ERiotXboxAccountAgeGroupBp","values":{"Child":"0","Teen":"1","Adult":"2","ERiotXboxAccountAgeGroupBp_MAX":"3"},"content":"// Object index 13145\n    enum class E_ERiotXboxAccountAgeGroupBp : std::uint8_t\n    {\n        Child = 0,\n        Teen = 1,\n        Adult = 2,\n        ERiotXboxAccountAgeGroupBp_MAX = 3,\n    };"}

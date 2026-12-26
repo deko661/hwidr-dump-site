@@ -1,1 +1,0 @@
-{"name":"EFirstPersonPrimitiveType","values":{"None":"0","WorldSpaceRepresentation":"1","Offline":"2","EFontCacheType_MAX":"3"},"content":"// Enum /Script/Engine.EFirstPersonPrimitiveType\nenum class EFirstPersonPrimitiveType : uint8_t\n{\n\tNone = 0,\n\tWorldSpaceRepresentation = 1,\n\tOffline = 2,\n\tEFontCacheType_MAX = 3,\n};"}

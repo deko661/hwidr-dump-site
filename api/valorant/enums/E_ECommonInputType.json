@@ -1,1 +1,0 @@
-{"name":"E_ECommonInputType","values":{"MouseAndKeyboard":"0","Gamepad":"1","Touch":"2","Count":"3","ECommonInputType_MAX":"4"},"content":"// Object index 14149\n    enum class E_ECommonInputType : std::uint8_t\n    {\n        MouseAndKeyboard = 0,\n        Gamepad = 1,\n        Touch = 2,\n        Count = 3,\n        ECommonInputType_MAX = 4,\n    };"}

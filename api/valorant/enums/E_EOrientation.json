@@ -1,1 +1,0 @@
-{"name":"E_EOrientation","values":{"Orient_Horizontal":"0","Orient_Vertical":"1","Orient_MAX":"2"},"content":"// Object index 9339\n    enum class E_EOrientation : std::uint8_t\n    {\n        Orient_Horizontal = 0,\n        Orient_Vertical = 1,\n        Orient_MAX = 2,\n    };"}

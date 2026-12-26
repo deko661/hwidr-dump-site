@@ -1,1 +1,0 @@
-{"name":"U_GeometryScriptLibrary_MeshSamplingFunctions","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"ComputeNonUniformPointSampling":{"offset":"","flags":""},"ComputePointSampling":{"offset":"","flags":""},"ComputeVertexWeightedPointSampling":{"offset":"","flags":""}}}

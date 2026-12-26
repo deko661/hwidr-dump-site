@@ -1,1 +1,0 @@
-{"name":"EPropertyAccessObjectType","values":{"None":"0","WeakObject":"1","EPropertyAccessObjectType_MAX":"2","CommandOnFailedToQueue":"4"},"content":"// Enum /Script/Engine.EPropertyAccessObjectType\nenum class EPropertyAccessObjectType : uint8_t\n{\n\tNone = 0,\n\tWeakObject = 1,\n\tEPropertyAccessObjectType_MAX = 2,\n\tCommandOnFailedToQueue = 4,\n};"}

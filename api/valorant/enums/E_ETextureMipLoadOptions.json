@@ -1,1 +1,0 @@
-{"name":"E_ETextureMipLoadOptions","values":{"Default":"0","AllMips":"1","OnlyFirstMip":"2","ETextureMipLoadOptions_MAX":"3"},"content":"// Object index 11170\n    enum class E_ETextureMipLoadOptions : std::uint8_t\n    {\n        Default = 0,\n        AllMips = 1,\n        OnlyFirstMip = 2,\n        ETextureMipLoadOptions_MAX = 3,\n    };"}

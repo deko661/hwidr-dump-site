@@ -1,1 +1,0 @@
-{"name":"U_NiagaraDataChannelLibrary","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetNiagaraDataChannel":{"offset":"","flags":""},"ReadFromNiagaraDataChannel":{"offset":"","flags":""},"WriteToNiagaraDataChannel":{"offset":"","flags":""}}}

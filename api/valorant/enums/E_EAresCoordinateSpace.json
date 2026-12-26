@@ -1,1 +1,0 @@
-{"name":"E_EAresCoordinateSpace","values":{"WorldSpace":"0","PlayerSpace":"1","EAresCoordinateSpace_MAX":"2"},"content":"// Object index 18367\n    enum class E_EAresCoordinateSpace : std::uint8_t\n    {\n        WorldSpace = 0,\n        PlayerSpace = 1,\n        EAresCoordinateSpace_MAX = 2,\n    };"}

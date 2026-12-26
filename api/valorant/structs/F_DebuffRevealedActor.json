@@ -1,1 +1,0 @@
-{"name":"F_DebuffRevealedActor","parent":"","size":"0x18","members":{"Actor":{"type":"void*","offset":"0x0"},"ExpectedEndTime":{"type":"float","offset":"0x8"},"bIsInfiniteDuration":{"type":"std::uint8_t","offset":"0xC"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"RevealInstigatorTeam":{"type":"void*","offset":"0x10"}},"functions":{}}

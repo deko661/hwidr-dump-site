@@ -1,1 +1,0 @@
-{"name":"F_GetAllEntitlementsResponse","parent":"","size":"0x10","members":{"EntitlementsByTypes":{"type":"TArray<void>","offset":"0x0"}},"functions":{}}

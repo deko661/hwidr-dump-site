@@ -1,1 +1,0 @@
-{"name":"F_ConstraintAndActiveChannel","parent":"","size":"0x138","members":{"Constraint":{"type":"std::uint8_t","offset":"0x0"},"ActiveChannel":{"type":"std::uint8_t","offset":"0x30"},"ConstraintCopyToSpawn":{"type":"void*","offset":"0x130"}},"functions":{}}

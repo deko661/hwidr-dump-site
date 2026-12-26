@@ -1,1 +1,0 @@
-{"name":"U_AbilityAsync_WaitGameplayEffectApplied","parent":"","size":"0x190","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"OnApplied":{"type":"std::uint8_t","offset":"0x40"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"WaitGameplayEffectAppliedToActor":{"offset":"","flags":""}}}

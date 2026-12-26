@@ -1,1 +1,0 @@
-{"name":"U_BlackboardData","parent":"","size":"0x58","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"NativeClass":{"type":"void*","offset":"0x30"},"Parent":{"type":"void*","offset":"0x38"},"Keys":{"type":"TArray<void>","offset":"0x40"},"bHasSynchronizedKeys":{"type":"std::uint8_t","offset":"0x50"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"F_EmbeddedEffectInfo","parent":"","size":"0x48","members":{"EffectType":{"type":"void*","offset":"0x0"},"AttachOffset":{"type":"std::uint8_t","offset":"0x8"},"AttachRotation":{"type":"std::uint8_t","offset":"0x20"},"AttachSocket":{"type":"FName","offset":"0x38"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

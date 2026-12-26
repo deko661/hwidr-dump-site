@@ -1,1 +1,0 @@
-{"name":"F_EsportsLiveTournamentTimesDTOV2","parent":"","size":"0x20","members":{"ID":{"type":"FString","offset":"0x0"},"StartTimeUTC":{"type":"std::uint8_t","offset":"0x10"},"EndTimeUTC":{"type":"std::uint8_t","offset":"0x18"}},"functions":{}}

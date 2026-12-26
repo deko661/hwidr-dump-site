@@ -1,1 +1,0 @@
-{"name":"U_WidgetAnimationPlayCallbackProxy","parent":"","size":"0x48","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Finished":{"type":"std::uint8_t","offset":"0x30"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"CreatePlayAnimationProxyObject":{"offset":"","flags":""},"CreatePlayAnimationTimeRangeProxyObject":{"offset":"","flags":""}}}

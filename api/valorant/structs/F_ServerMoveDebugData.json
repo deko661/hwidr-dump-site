@@ -1,1 +1,0 @@
-{"name":"F_ServerMoveDebugData","parent":"","size":"0x50","members":{"ServerPosition":{"type":"std::uint8_t","offset":"0x0"},"ServerVelocity":{"type":"std::uint8_t","offset":"0x18"},"ServerAcceleration":{"type":"std::uint8_t","offset":"0x30"},"TimeStampIndex":{"type":"std::uint8_t","offset":"0x48"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

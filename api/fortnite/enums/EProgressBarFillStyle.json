@@ -1,1 +1,0 @@
-{"name":"EProgressBarFillStyle","values":{"Mask":"0","EProgressBarFillStyle_MAX":"1","NoScroll":"2"},"content":"// Enum /Script/Slate.EProgressBarFillStyle\nenum class EProgressBarFillStyle : uint8_t\n{\n\tMask = 0,\n\tEProgressBarFillStyle_MAX = 1,\n\tNoScroll = 2,\n};"}

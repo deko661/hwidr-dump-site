@@ -1,1 +1,0 @@
-{"name":"E_EGunAttachmentType","values":{"Reflex":"0","Silencer":"1","Magazine":"2","EGunAttachmentType_MAX":"3"},"content":"// Object index 18017\n    enum class E_EGunAttachmentType : std::uint8_t\n    {\n        Reflex = 0,\n        Silencer = 1,\n        Magazine = 2,\n        EGunAttachmentType_MAX = 3,\n    };"}

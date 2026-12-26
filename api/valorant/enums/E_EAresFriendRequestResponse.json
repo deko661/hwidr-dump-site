@@ -1,1 +1,0 @@
-{"name":"E_EAresFriendRequestResponse","values":{"None":"0","Accept":"1","Decline":"2","EAresFriendRequestResponse_MAX":"3"},"content":"// Object index 14952\n    enum class E_EAresFriendRequestResponse : std::uint8_t\n    {\n        None = 0,\n        Accept = 1,\n        Decline = 2,\n        EAresFriendRequestResponse_MAX = 3,\n    };"}

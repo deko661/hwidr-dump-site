@@ -1,1 +1,0 @@
-{"name":"E_EStateMachineTransitionReason","values":{"NormalTransition":"0","ServerCorrect":"1","EStateMachineTransitionReason_MAX":"2"},"content":"// Object index 18426\n    enum class E_EStateMachineTransitionReason : std::uint8_t\n    {\n        NormalTransition = 0,\n        ServerCorrect = 1,\n        EStateMachineTransitionReason_MAX = 2,\n    };"}

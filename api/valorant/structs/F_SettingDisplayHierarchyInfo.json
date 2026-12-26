@@ -1,1 +1,0 @@
-{"name":"F_SettingDisplayHierarchyInfo","parent":"","size":"0x14","members":{"DisplayHierarchyTag":{"type":"std::uint8_t","offset":"0x0"},"Priority":{"type":"std::uint8_t","offset":"0xC"},"SupportedPlatforms":{"type":"std::int32_t","offset":"0x10"}},"functions":{}}

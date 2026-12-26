@@ -1,1 +1,0 @@
-{"name":"F_MatchupGameMetadata","parent":"","size":"0x60","members":{"RosterScores":{"type":"std::uint8_t","offset":"0x0"},"MapID":{"type":"FString","offset":"0x50"}},"functions":{}}

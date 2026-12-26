@@ -1,1 +1,0 @@
-{"name":"ELumenRayLightingModeOverride","values":{"Default":"0","HitLightingForReflections":"1","ELumenRayLightingModeOverride_MAX":"2","None":"4"},"content":"// Enum /Script/Engine.ELumenRayLightingModeOverride\nenum class ELumenRayLightingModeOverride : uint8_t\n{\n\tDefault = 0,\n\tHitLightingForReflections = 1,\n\tELumenRayLightingModeOverride_MAX = 2,\n\tNone = 4,\n};"}

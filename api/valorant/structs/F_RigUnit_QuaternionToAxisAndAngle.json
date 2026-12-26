@@ -1,1 +1,0 @@
-{"name":"F_RigUnit_QuaternionToAxisAndAngle","parent":"","size":"0x50","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Argument":{"type":"std::uint8_t","offset":"0x10"},"Axis":{"type":"std::uint8_t","offset":"0x30"},"Angle":{"type":"float","offset":"0x48"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

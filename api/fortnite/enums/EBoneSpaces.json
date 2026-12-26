@@ -1,1 +1,0 @@
-{"name":"EBoneSpaces","values":{"WorldSpace":"0","EBoneSpaces_MAX":"1","BVS_HiddenByParent":"2"},"content":"// Enum /Script/Engine.EBoneSpaces\nenum class EBoneSpaces : uint8_t\n{\n\tWorldSpace = 0,\n\tEBoneSpaces_MAX = 1,\n\tBVS_HiddenByParent = 2,\n};"}

@@ -1,1 +1,0 @@
-{"name":"F_RigUnit_FABRIK_WorkData","parent":"","size":"0x40","members":{"Chain":{"type":"TArray<void>","offset":"0x0"},"CachedItems":{"type":"TArray<void>","offset":"0x10"},"CachedEffector":{"type":"std::uint8_t","offset":"0x20"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"F_RigUnit_AimBone_DebugSettings","parent":"","size":"0x70","members":{"bEnabled":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Scale":{"type":"float","offset":"0x4"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"WorldOffset":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

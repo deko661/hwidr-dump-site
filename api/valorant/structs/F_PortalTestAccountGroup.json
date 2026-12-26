@@ -1,1 +1,0 @@
-{"name":"F_PortalTestAccountGroup","parent":"","size":"0x20","members":{"Component":{"type":"FString","offset":"0x0"},"Members":{"type":"TArray<void>","offset":"0x10"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"EAnimNotifyEventType","values":{"Begin":"0","EAnimNotifyEventType_MAX":"1","None":"2"},"content":"// Enum /Script/Engine.EAnimNotifyEventType\nenum class EAnimNotifyEventType : uint8_t\n{\n\tBegin = 0,\n\tEAnimNotifyEventType_MAX = 1,\n\tNone = 2,\n};"}

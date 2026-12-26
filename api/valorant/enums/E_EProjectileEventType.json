@@ -1,1 +1,0 @@
-{"name":"E_EProjectileEventType","values":{"Stop":"0","Destroy":"1","Hit":"2","Manual":"3","Count":"4","EProjectileEventType_MAX":"5"},"content":"// Object index 17927\n    enum class E_EProjectileEventType : std::uint8_t\n    {\n        Stop = 0,\n        Destroy = 1,\n        Hit = 2,\n        Manual = 3,\n        Count = 4,\n        EProjectileEventType_MAX = 5,\n    };"}

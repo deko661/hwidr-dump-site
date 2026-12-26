@@ -1,1 +1,0 @@
-{"name":"F_MeterResults","parent":"","size":"0x14","members":{"TimeSeconds":{"type":"float","offset":"0x0"},"MeterValue":{"type":"float","offset":"0x4"},"PeakValue":{"type":"float","offset":"0x8"},"NumSamplesClipping":{"type":"std::int32_t","offset":"0xC"},"ClippingValue":{"type":"float","offset":"0x10"}},"functions":{}}

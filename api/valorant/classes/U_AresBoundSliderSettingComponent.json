@@ -1,1 +1,0 @@
-{"name":"U_AresBoundSliderSettingComponent","parent":"","size":"0x90","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"BoundSetting":{"type":"void*","offset":"0x30"},"DependentSetting":{"type":"void*","offset":"0x38"},"DependentSettingValueToIsLinkedMap":{"type":"std::uint8_t","offset":"0x40"}},"functions":{}}

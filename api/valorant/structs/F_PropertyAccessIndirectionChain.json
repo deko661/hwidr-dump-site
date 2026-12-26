@@ -1,1 +1,0 @@
-{"name":"F_PropertyAccessIndirectionChain","parent":"","size":"0x28","members":{"Property":{"type":"std::uint8_t","offset":"0x0"},"IndirectionStartIndex":{"type":"std::int32_t","offset":"0x20"},"IndirectionEndIndex":{"type":"std::int32_t","offset":"0x24"}},"functions":{}}

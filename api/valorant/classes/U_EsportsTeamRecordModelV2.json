@@ -1,1 +1,0 @@
-{"name":"U_EsportsTeamRecordModelV2","parent":"","size":"0x70","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Wins":{"type":"std::int32_t","offset":"0x68"},"Losses":{"type":"std::int32_t","offset":"0x6C"}},"functions":{"GetLosses":{"offset":"","flags":""},"GetWins":{"offset":"","flags":""},"SetLosses":{"offset":"","flags":""},"SetWins":{"offset":"","flags":""}}}

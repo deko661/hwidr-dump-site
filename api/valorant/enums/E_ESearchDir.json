@@ -1,1 +1,0 @@
-{"name":"E_ESearchDir","values":{"FromStart":"0","FromEnd":"1","ESearchDir_MAX":"2"},"content":"// Object index 9304\n    enum class E_ESearchDir : std::uint8_t\n    {\n        FromStart = 0,\n        FromEnd = 1,\n        ESearchDir_MAX = 2,\n    };"}

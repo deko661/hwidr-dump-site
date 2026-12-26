@@ -1,1 +1,0 @@
-{"name":"E_EFlushSeverity","values":{"None":"0","EnsureWithReporting":"1","Check":"2","Invalid":"3","EFlushSeverity_MAX":"4"},"content":"// Object index 17816\n    enum class E_EFlushSeverity : std::uint8_t\n    {\n        None = 0,\n        EnsureWithReporting = 1,\n        Check = 2,\n        Invalid = 3,\n        EFlushSeverity_MAX = 4,\n    };"}

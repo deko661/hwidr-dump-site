@@ -1,1 +1,0 @@
-{"name":"F_NiagaraMeshMaterialOverride","parent":"","size":"0x28","members":{"ExplicitMat":{"type":"void*","offset":"0x0"},"UserParamBinding":{"type":"std::uint8_t","offset":"0x8"}},"functions":{}}

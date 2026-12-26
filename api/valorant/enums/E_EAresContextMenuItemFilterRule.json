@@ -1,1 +1,0 @@
-{"name":"E_EAresContextMenuItemFilterRule","values":{"Inclusive":"0","Exclusive":"1","EAresContextMenuItemFilterRule_MAX":"2"},"content":"// Object index 17796\n    enum class E_EAresContextMenuItemFilterRule : std::uint8_t\n    {\n        Inclusive = 0,\n        Exclusive = 1,\n        EAresContextMenuItemFilterRule_MAX = 2,\n    };"}

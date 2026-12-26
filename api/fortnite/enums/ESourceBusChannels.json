@@ -1,1 +1,0 @@
-{"name":"ESourceBusChannels","values":{"Mono":"0","ESourceBusChannels_MAX":"1","Linear":"2"},"content":"// Enum /Script/Engine.ESourceBusChannels\nenum class ESourceBusChannels : uint8_t\n{\n\tMono = 0,\n\tESourceBusChannels_MAX = 1,\n\tLinear = 2,\n};"}

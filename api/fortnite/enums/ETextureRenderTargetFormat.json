@@ -1,1 +1,0 @@
-{"name":"ETextureRenderTargetFormat","values":{"RTF_R8":"0","RTF_RGBA8":"1","RTF_R16f":"2","RTF_RGBA16f":"3","RTF_RG32f":"4","RTF_RGB10A2":"5"},"content":"// Enum /Script/Engine.ETextureRenderTargetFormat\nenum class ETextureRenderTargetFormat : uint8_t\n{\n\tRTF_R8 = 0,\n\tRTF_RGBA8 = 1,\n\tRTF_R16f = 2,\n\tRTF_RGBA16f = 3,\n\tRTF_RG32f = 4,\n\tRTF_RGB10A2 = 5,\n};"}

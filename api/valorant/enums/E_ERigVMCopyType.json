@@ -1,1 +1,0 @@
-{"name":"E_ERigVMCopyType","values":{"Default":"0","FloatToDouble":"1","DoubleToFloat":"2","ERigVMCopyType_MAX":"3"},"content":"// Object index 18574\n    enum class E_ERigVMCopyType : std::uint8_t\n    {\n        Default = 0,\n        FloatToDouble = 1,\n        DoubleToFloat = 2,\n        ERigVMCopyType_MAX = 3,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"U_WorldPartitionLevelStreamingPolicy","parent":"","size":"0x308","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"SourceWorldAssetPath":{"type":"std::uint8_t","offset":"0x290"},"SubObjectsToCellRemapping":{"type":"std::uint8_t","offset":"0x2A8"},"ExternalStreamingObjects":{"type":"TArray<void>","offset":"0x2F8"}},"functions":{}}

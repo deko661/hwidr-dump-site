@@ -1,1 +1,0 @@
-{"name":"E_EAresMapIdentifier","values":{"Minimap":"0","Megamap":"1","AbilityMapTargeting":"2","Count":"3","EAresMapIdentifier_MAX":"4"},"content":"// Object index 17854\n    enum class E_EAresMapIdentifier : std::uint8_t\n    {\n        Minimap = 0,\n        Megamap = 1,\n        AbilityMapTargeting = 2,\n        Count = 3,\n        EAresMapIdentifier_MAX = 4,\n    };"}

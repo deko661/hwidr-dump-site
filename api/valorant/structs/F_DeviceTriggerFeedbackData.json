@@ -1,1 +1,0 @@
-{"name":"F_DeviceTriggerFeedbackData","parent":"","size":"0x10","members":{"FeedbackPositionCurve":{"type":"void*","offset":"0x0"},"FeedbackStrenghCurve":{"type":"void*","offset":"0x8"}},"functions":{}}

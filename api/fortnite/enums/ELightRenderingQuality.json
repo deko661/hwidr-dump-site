@@ -1,1 +1,0 @@
-{"name":"ELightRenderingQuality","values":{"High":"0","Low":"1","Default":"2","ForceVolumetric":"3"},"content":"// Enum /Script/Engine.ELightRenderingQuality\nenum class ELightRenderingQuality : uint8_t\n{\n\tHigh = 0,\n\tLow = 1,\n\tDefault = 2,\n\tForceVolumetric = 3,\n};"}

@@ -1,1 +1,0 @@
-{"name":"E_EAbilityTaskWaitState","values":{"WaitingOnGame":"1","WaitingOnUser":"2","WaitingOnAvatar":"4","EAbilityTaskWaitState_MAX":"5"},"content":"// Object index 11637\n    enum class E_EAbilityTaskWaitState : std::uint8_t\n    {\n        WaitingOnGame = 1,\n        WaitingOnUser = 2,\n        WaitingOnAvatar = 4,\n        EAbilityTaskWaitState_MAX = 5,\n    };"}

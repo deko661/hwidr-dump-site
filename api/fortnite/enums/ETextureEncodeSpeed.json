@@ -1,1 +1,0 @@
-{"name":"ETextureEncodeSpeed","values":{"Final":"0","Fast":"1","TMC_ResidentMips":"2","TMC_AllMipsBiased":"3"},"content":"// Enum /Script/Engine.ETextureEncodeSpeed\nenum class ETextureEncodeSpeed : uint8_t\n{\n\tFinal = 0,\n\tFast = 1,\n\tTMC_ResidentMips = 2,\n\tTMC_AllMipsBiased = 3,\n};"}

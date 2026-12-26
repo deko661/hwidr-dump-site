@@ -1,1 +1,0 @@
-{"name":"F_ContractDataAssetV2EventChapter","parent":"","size":"0x18","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Levels":{"type":"TArray<void>","offset":"0x8"}},"functions":{}}

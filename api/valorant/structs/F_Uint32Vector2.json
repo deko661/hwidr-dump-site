@@ -1,1 +1,0 @@
-{"name":"F_Uint32Vector2","parent":"","size":"0x8","members":{"X":{"type":"std::uint32_t","offset":"0x0"},"Y":{"type":"std::uint32_t","offset":"0x4"}},"functions":{}}

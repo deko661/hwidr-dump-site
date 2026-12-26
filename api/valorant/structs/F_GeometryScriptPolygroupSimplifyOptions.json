@@ -1,1 +1,0 @@
-{"name":"F_GeometryScriptPolygroupSimplifyOptions","parent":"","size":"0x8","members":{"AngleThreshold":{"type":"float","offset":"0x0"},"bAutoCompact":{"type":"std::uint8_t","offset":"0x4"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

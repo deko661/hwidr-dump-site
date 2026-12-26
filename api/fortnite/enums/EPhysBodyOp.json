@@ -1,1 +1,0 @@
-{"name":"EPhysBodyOp","values":{"PBO_None":"0","PBO_MAX":"1"},"content":"// Enum /Script/Engine.EPhysBodyOp\nenum class EPhysBodyOp : uint8_t\n{\n\tPBO_None = 0,\n\tPBO_MAX = 1,\n};"}

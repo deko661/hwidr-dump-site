@@ -1,1 +1,0 @@
-{"name":"E_EDeadZoneType","values":{"Axial":"0","Radial":"1","EDeadZoneType_MAX":"2"},"content":"// Object index 14141\n    enum class E_EDeadZoneType : std::uint8_t\n    {\n        Axial = 0,\n        Radial = 1,\n        EDeadZoneType_MAX = 2,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"E_ERemoteControlEnum","values":{"E_One":"0","E_Two":"1","E_Three":"2","E_MAX":"3"},"content":"// Object index 18525\n    enum class E_ERemoteControlEnum : std::uint8_t\n    {\n        E_One = 0,\n        E_Two = 1,\n        E_Three = 2,\n        E_MAX = 3,\n    };"}

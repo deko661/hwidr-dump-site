@@ -1,1 +1,0 @@
-{"name":"EMovieSceneConditionCheckFrequency","values":{"Once":"0","EMovieSceneConditionCheckFrequency_MAX":"1","Global":"2"},"content":"// Enum /Script/MovieScene.EMovieSceneConditionCheckFrequency\nenum class EMovieSceneConditionCheckFrequency : uint8_t\n{\n\tOnce = 0,\n\tEMovieSceneConditionCheckFrequency_MAX = 1,\n\tGlobal = 2,\n};"}

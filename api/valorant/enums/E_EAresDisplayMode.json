@@ -1,1 +1,0 @@
-{"name":"E_EAresDisplayMode","values":{"Fullscreen":"0","WindowedFullscreen":"1","Windowed":"2","Count":"3","EAresDisplayMode_MAX":"4"},"content":"// Object index 18386\n    enum class E_EAresDisplayMode : std::uint8_t\n    {\n        Fullscreen = 0,\n        WindowedFullscreen = 1,\n        Windowed = 2,\n        Count = 3,\n        EAresDisplayMode_MAX = 4,\n    };"}

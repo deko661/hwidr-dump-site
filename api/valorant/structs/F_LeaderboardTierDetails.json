@@ -1,1 +1,0 @@
-{"name":"F_LeaderboardTierDetails","parent":"","size":"0xC","members":{"RankedRatingThreshold":{"type":"std::int32_t","offset":"0x0"},"StartingPage":{"type":"std::int32_t","offset":"0x4"},"StartingIndex":{"type":"std::int32_t","offset":"0x8"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"F_NiagaraDataInterfaceGeneratedFunction","parent":"","size":"0x58","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"VariadicInputs":{"type":"TArray<void>","offset":"0x38"},"VariadicOutputs":{"type":"TArray<void>","offset":"0x48"}},"functions":{}}

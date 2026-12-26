@@ -1,1 +1,0 @@
-{"name":"E_EInertializationSpace","values":{"Default":"0","WorldSpace":"1","WorldRotation":"2","EInertializationSpace_MAX":"3"},"content":"// Object index 11227\n    enum class E_EInertializationSpace : std::uint8_t\n    {\n        Default = 0,\n        WorldSpace = 1,\n        WorldRotation = 2,\n        EInertializationSpace_MAX = 3,\n    };"}

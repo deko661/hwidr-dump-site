@@ -1,1 +1,0 @@
-{"name":"E_EInterchangeCurveTangentMode","values":{"Auto":"0","User":"1","Break":"2","None":"3","EInterchangeCurveTangentMode_MAX":"4"},"content":"// Object index 18781\n    enum class E_EInterchangeCurveTangentMode : std::uint8_t\n    {\n        Auto = 0,\n        User = 1,\n        Break = 2,\n        None = 3,\n        EInterchangeCurveTangentMode_MAX = 4,\n    };"}

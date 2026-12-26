@@ -1,1 +1,0 @@
-{"name":"E_ECameraShakeAttenuation","values":{"Linear":"0","Quadratic":"1","ECameraShakeAttenuation_MAX":"2"},"content":"// Object index 11263\n    enum class E_ECameraShakeAttenuation : std::uint8_t\n    {\n        Linear = 0,\n        Quadratic = 1,\n        ECameraShakeAttenuation_MAX = 2,\n    };"}

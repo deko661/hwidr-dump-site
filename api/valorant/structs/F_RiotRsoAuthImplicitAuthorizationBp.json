@@ -1,1 +1,0 @@
-{"name":"F_RiotRsoAuthImplicitAuthorizationBp","parent":"","size":"0x88","members":{"AccessToken":{"type":"std::uint8_t","offset":"0x0"},"IdToken":{"type":"std::uint8_t","offset":"0x40"},"bIsDPoPBound":{"type":"std::uint8_t","offset":"0x80"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

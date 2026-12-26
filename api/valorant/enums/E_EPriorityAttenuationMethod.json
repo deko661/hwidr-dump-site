@@ -1,1 +1,0 @@
-{"name":"E_EPriorityAttenuationMethod","values":{"Linear":"0","CustomCurve":"1","Manual":"2","EPriorityAttenuationMethod_MAX":"3"},"content":"// Object index 11150\n    enum class E_EPriorityAttenuationMethod : std::uint8_t\n    {\n        Linear = 0,\n        CustomCurve = 1,\n        Manual = 2,\n        EPriorityAttenuationMethod_MAX = 3,\n    };"}

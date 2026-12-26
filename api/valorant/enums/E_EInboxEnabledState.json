@@ -1,1 +1,0 @@
-{"name":"E_EInboxEnabledState","values":{"Disabled":"0","PendingSubscribe":"1","Enabled":"2","EInboxEnabledState_MAX":"3"},"content":"// Object index 18105\n    enum class E_EInboxEnabledState : std::uint8_t\n    {\n        Disabled = 0,\n        PendingSubscribe = 1,\n        Enabled = 2,\n        EInboxEnabledState_MAX = 3,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"E_EAnimArrayDirtyFlags","values":{"None":"0","FirstPerson":"1","ThirdPerson":"2","HitReaction":"4","EAnimArrayDirtyFlags_MAX":"5"},"content":"// Object index 17775\n    enum class E_EAnimArrayDirtyFlags : std::uint8_t\n    {\n        None = 0,\n        FirstPerson = 1,\n        ThirdPerson = 2,\n        HitReaction = 4,\n        EAnimArrayDirtyFlags_MAX = 5,\n    };"}

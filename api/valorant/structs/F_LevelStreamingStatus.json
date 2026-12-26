@@ -1,1 +1,0 @@
-{"name":"F_LevelStreamingStatus","parent":"","size":"0x14","members":{"PackageName":{"type":"FName","offset":"0x0"},"bShouldBeLoaded":{"type":"std::uint8_t","offset":"0xC"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"LODIndex":{"type":"std::uint32_t","offset":"0x10"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"U_RiotGaWarningApiBp","parent":"","size":"0x50","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"DeleteV1WarningsAck":{"offset":"","flags":""},"DeleteV1WarningsAckById":{"offset":"","flags":""},"GetV1Warnings":{"offset":"","flags":""},"SubscribeToV1Warnings":{"offset":"","flags":""}}}

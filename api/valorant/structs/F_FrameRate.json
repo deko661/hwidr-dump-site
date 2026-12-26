@@ -1,1 +1,0 @@
-{"name":"F_FrameRate","parent":"","size":"0x8","members":{"Numerator":{"type":"std::int32_t","offset":"0x0"},"Denominator":{"type":"std::int32_t","offset":"0x4"}},"functions":{}}

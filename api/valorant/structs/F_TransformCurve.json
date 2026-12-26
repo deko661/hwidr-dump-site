@@ -1,1 +1,0 @@
-{"name":"F_TransformCurve","parent":"","size":"0x4C0","members":{"CurveName":{"type":"FName","offset":"0x0"},"CurveTypeFlags":{"type":"std::int32_t","offset":"0xC"},"TranslationCurve":{"type":"std::uint8_t","offset":"0x10"},"RotationCurve":{"type":"std::uint8_t","offset":"0x1A0"},"ScaleCurve":{"type":"std::uint8_t","offset":"0x330"}},"functions":{}}

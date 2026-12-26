@@ -1,1 +1,0 @@
-{"name":"F_MatchOutcomeDTO","parent":"","size":"0x38","members":{"MatchId":{"type":"FString","offset":"0x0"},"TeamID":{"type":"FString","offset":"0x10"},"Outcome":{"type":"FString","offset":"0x20"},"GameWins":{"type":"std::int32_t","offset":"0x30"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

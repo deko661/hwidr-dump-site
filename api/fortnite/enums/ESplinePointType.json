@@ -1,1 +1,0 @@
-{"name":"ESplinePointType","values":{"Linear":"0","Constant":"1","CurveCustomTangent":"2"},"content":"// Enum /Script/Engine.ESplinePointType\nenum class ESplinePointType : uint8_t\n{\n\tLinear = 0,\n\tConstant = 1,\n\tCurveCustomTangent = 2,\n};"}

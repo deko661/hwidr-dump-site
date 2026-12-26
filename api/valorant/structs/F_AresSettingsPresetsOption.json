@@ -1,1 +1,0 @@
-{"name":"F_AresSettingsPresetsOption","parent":"","size":"0x158","members":{"PresetName":{"type":"std::uint8_t","offset":"0x0"},"FloatSettings":{"type":"std::uint8_t","offset":"0x18"},"IntSettings":{"type":"std::uint8_t","offset":"0x68"},"BoolSettings":{"type":"std::uint8_t","offset":"0xB8"},"StringSettings":{"type":"std::uint8_t","offset":"0x108"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"F_EquippableCharmInstanceHandleLoadOptions","parent":"","size":"0x5","members":{"bLoadCurrentLevel":{"type":"std::uint8_t","offset":"0x0"},"CharmLoadOptions":{"type":"std::uint8_t","offset":"0x1"},"LevelLoadOptions":{"type":"std::uint8_t","offset":"0x4"}},"functions":{}}

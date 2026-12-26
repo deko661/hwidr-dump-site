@@ -1,1 +1,0 @@
-{"name":"EClampMode","values":{"CMODE_Clamp":"0","CMODE_ClampMax":"1","NoClear":"2","QuadAtMaxZ":"3"},"content":"// Enum /Script/Engine.EClampMode\nenum class EClampMode : uint8_t\n{\n\tCMODE_Clamp = 0,\n\tCMODE_ClampMax = 1,\n\tNoClear = 2,\n\tQuadAtMaxZ = 3,\n};"}

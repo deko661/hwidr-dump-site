@@ -1,1 +1,0 @@
-{"name":"E_EObjectiveType","values":{"Required":"0","Optional":"1","Count":"2","Invalid":"254","EObjectiveType_MAX":"255"},"content":"// Object index 16341\n    enum class E_EObjectiveType : std::uint8_t\n    {\n        Required = 0,\n        Optional = 1,\n        Count = 2,\n        Invalid = 254,\n        EObjectiveType_MAX = 255,\n    };"}

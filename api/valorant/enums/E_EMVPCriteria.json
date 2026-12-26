@@ -1,1 +1,0 @@
-{"name":"E_EMVPCriteria","values":{"Score":"0","Kills":"1","EMVPCriteria_MAX":"2"},"content":"// Object index 17820\n    enum class E_EMVPCriteria : std::uint8_t\n    {\n        Score = 0,\n        Kills = 1,\n        EMVPCriteria_MAX = 2,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"F_BloomlineShortTrackStageCatalogData","parent":"","size":"0x14","members":{"BloomlineShortTrackLevelRequirement":{"type":"std::int32_t","offset":"0x0"},"FlourishItemId":{"type":"std::uint8_t","offset":"0x4"}},"functions":{}}

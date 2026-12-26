@@ -1,1 +1,0 @@
-{"name":"F_RiotVoiceChatVoiceFontParameterResourceBp","parent":"","size":"0x50","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"ID":{"type":"FString","offset":"0x20"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"Value":{"type":"float","offset":"0x48"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"EMeshApproximationBaseCappingType","values":{"NoBaseCapping":"0","ConvexSolid":"1","FixedTriangleCount":"2","GeometricTolerance":"3"},"content":"// Enum /Script/Engine.EMeshApproximationBaseCappingType\nenum class EMeshApproximationBaseCappingType : uint8_t\n{\n\tNoBaseCapping = 0,\n\tConvexSolid = 1,\n\tFixedTriangleCount = 2,\n\tGeometricTolerance = 3,\n};"}

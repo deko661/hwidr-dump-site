@@ -1,1 +1,0 @@
-{"name":"F_KawaiiPhysicsRootBoneSetting","parent":"","size":"0x30","members":{"RootBone":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"OverrideExcludeBones":{"type":"TArray<void>","offset":"0x18"},"bUseOverrideExcludeBones":{"type":"std::uint8_t","offset":"0x28"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

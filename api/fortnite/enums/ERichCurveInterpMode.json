@@ -1,1 +1,0 @@
-{"name":"ERichCurveInterpMode","values":{"RCIM_Linear":"0","RCIM_Cubic":"1","RCIM_MAX":"2","RCTM_Auto":"4"},"content":"// Enum /Script/Engine.ERichCurveInterpMode\nenum class ERichCurveInterpMode : uint8_t\n{\n\tRCIM_Linear = 0,\n\tRCIM_Cubic = 1,\n\tRCIM_MAX = 2,\n\tRCTM_Auto = 4,\n};"}

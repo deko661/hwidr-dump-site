@@ -1,1 +1,0 @@
-{"name":"E_ESleepFamily","values":{"Normal":"0","Sensitive":"1","Custom":"2","ESleepFamily_MAX":"3"},"content":"// Object index 9430\n    enum class E_ESleepFamily : std::uint8_t\n    {\n        Normal = 0,\n        Sensitive = 1,\n        Custom = 2,\n        ESleepFamily_MAX = 3,\n    };"}

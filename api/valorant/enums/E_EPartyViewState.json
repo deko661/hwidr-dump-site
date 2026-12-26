@@ -1,1 +1,0 @@
-{"name":"E_EPartyViewState","values":{"Default":"0","CustomGame":"1","Tournament":"2","Invalid":"3","EPartyViewState_MAX":"4"},"content":"// Object index 15113\n    enum class E_EPartyViewState : std::uint8_t\n    {\n        Default = 0,\n        CustomGame = 1,\n        Tournament = 2,\n        Invalid = 3,\n        EPartyViewState_MAX = 4,\n    };"}

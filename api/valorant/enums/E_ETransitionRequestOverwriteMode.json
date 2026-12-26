@@ -1,1 +1,0 @@
-{"name":"E_ETransitionRequestOverwriteMode","values":{"Append":"0","Ignore":"1","Overwrite":"2","ETransitionRequestOverwriteMode_MAX":"3"},"content":"// Object index 11231\n    enum class E_ETransitionRequestOverwriteMode : std::uint8_t\n    {\n        Append = 0,\n        Ignore = 1,\n        Overwrite = 2,\n        ETransitionRequestOverwriteMode_MAX = 3,\n    };"}

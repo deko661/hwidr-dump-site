@@ -1,1 +1,0 @@
-{"name":"F_TextureSourceBlock","parent":"","size":"0x18","members":{"BlockX":{"type":"std::int32_t","offset":"0x0"},"BlockY":{"type":"std::int32_t","offset":"0x4"},"SizeX":{"type":"std::int32_t","offset":"0x8"},"SizeY":{"type":"std::int32_t","offset":"0xC"},"NumSlices":{"type":"std::int32_t","offset":"0x10"},"NumMips":{"type":"std::int32_t","offset":"0x14"}},"functions":{}}

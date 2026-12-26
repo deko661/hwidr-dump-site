@@ -1,1 +1,0 @@
-{"name":"E_ESlateBrushImageType","values":{"NoImage":"0","FullColor":"1","Linear":"2","Vector":"3","ESlateBrushImageType_MAX":"4"},"content":"// Object index 9358\n    enum class E_ESlateBrushImageType : std::uint8_t\n    {\n        NoImage = 0,\n        FullColor = 1,\n        Linear = 2,\n        Vector = 3,\n        ESlateBrushImageType_MAX = 4,\n    };"}

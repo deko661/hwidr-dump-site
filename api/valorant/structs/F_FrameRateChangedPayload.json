@@ -1,1 +1,0 @@
-{"name":"F_FrameRateChangedPayload","parent":"","size":"0x8","members":{"PreviousFrameRate":{"type":"std::uint8_t","offset":"0x0"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"F_NiagaraGraphViewSettings","parent":"","size":"0x18","members":{"Location":{"type":"std::uint8_t","offset":"0x0"},"Zoom":{"type":"float","offset":"0x10"},"bIsValid":{"type":"std::uint8_t","offset":"0x14"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

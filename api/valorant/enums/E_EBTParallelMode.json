@@ -1,1 +1,0 @@
-{"name":"E_EBTParallelMode","values":{"AbortBackground":"0","WaitForBackground":"1","EBTParallelMode_MAX":"2"},"content":"// Object index 11740\n    enum class E_EBTParallelMode : std::uint8_t\n    {\n        AbortBackground = 0,\n        WaitForBackground = 1,\n        EBTParallelMode_MAX = 2,\n    };"}

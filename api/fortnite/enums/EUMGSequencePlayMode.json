@@ -1,1 +1,0 @@
-{"name":"EUMGSequencePlayMode","values":{"Forward":"0","PingPong":"1","Started":"2","EWidgetAnimationEvent_MAX":"3"},"content":"// Enum /Script/UMG.EUMGSequencePlayMode\nenum class EUMGSequencePlayMode : uint8_t\n{\n\tForward = 0,\n\tPingPong = 1,\n\tStarted = 2,\n\tEWidgetAnimationEvent_MAX = 3,\n};"}

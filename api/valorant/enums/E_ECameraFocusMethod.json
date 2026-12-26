@@ -1,1 +1,0 @@
-{"name":"E_ECameraFocusMethod","values":{"DoNotOverride":"0","Manual":"1","Tracking":"2","Disable":"3","MAX":"4"},"content":"// Object index 10852\n    enum class E_ECameraFocusMethod : std::uint8_t\n    {\n        DoNotOverride = 0,\n        Manual = 1,\n        Tracking = 2,\n        Disable = 3,\n        MAX = 4,\n    };\n}\n\n#pragma pack(pop)"}

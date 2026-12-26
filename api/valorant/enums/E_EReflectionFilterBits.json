@@ -1,1 +1,0 @@
-{"name":"E_EReflectionFilterBits","values":{"Wall":"0","Ceiling":"1","Floor":"2","EReflectionFilterBits_MAX":"3"},"content":"// Object index 14410\n    enum class E_EReflectionFilterBits : std::uint8_t\n    {\n        Wall = 0,\n        Ceiling = 1,\n        Floor = 2,\n        EReflectionFilterBits_MAX = 3,\n    };"}

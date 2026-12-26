@@ -1,1 +1,0 @@
-{"name":"F_RigVMGraphFunctionStore","parent":"","size":"0x20","members":{"PublicFunctions":{"type":"TArray<void>","offset":"0x0"},"PrivateFunctions":{"type":"TArray<void>","offset":"0x10"}},"functions":{}}

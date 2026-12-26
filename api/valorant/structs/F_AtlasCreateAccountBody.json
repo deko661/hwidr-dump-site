@@ -1,1 +1,0 @@
-{"name":"F_AtlasCreateAccountBody","parent":"","size":"0x40","members":{"Username":{"type":"FString","offset":"0x0"},"Password":{"type":"FString","offset":"0x10"},"EmailAddress":{"type":"FString","offset":"0x20"},"BirthDate":{"type":"FString","offset":"0x30"}},"functions":{}}

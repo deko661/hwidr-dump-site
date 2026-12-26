@@ -1,1 +1,0 @@
-{"name":"F_RigCurrentAndInitialTransform","parent":"","size":"0x1A0","members":{"Current":{"type":"std::uint8_t","offset":"0x0"},"Initial":{"type":"std::uint8_t","offset":"0xD0"}},"functions":{}}

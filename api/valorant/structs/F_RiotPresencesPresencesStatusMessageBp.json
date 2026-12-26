@@ -1,1 +1,0 @@
-{"name":"F_RiotPresencesPresencesStatusMessageBp","parent":"","size":"0x20","members":{"StatusMessage":{"type":"FString","offset":"0x0"},"UpdatedAt":{"type":"FString","offset":"0x10"}},"functions":{}}

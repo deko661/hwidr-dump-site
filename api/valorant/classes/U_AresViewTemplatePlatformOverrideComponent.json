@@ -1,1 +1,0 @@
-{"name":"U_AresViewTemplatePlatformOverrideComponent","parent":"","size":"0x80","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"ViewTemplateOverrides":{"type":"std::uint8_t","offset":"0x30"}},"functions":{}}

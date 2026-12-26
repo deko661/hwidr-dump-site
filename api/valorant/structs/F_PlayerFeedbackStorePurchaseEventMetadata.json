@@ -1,1 +1,0 @@
-{"name":"F_PlayerFeedbackStorePurchaseEventMetadata","parent":"","size":"0x20","members":{"PurchaseSource":{"type":"FString","offset":"0x0"},"PurchasedItems":{"type":"TArray<FString>","offset":"0x10"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"EConstraintType","values":{"Transform":"0","MAX":"1","Pause":"2"},"content":"// Enum /Script/AnimationCore.EConstraintType\nenum class EConstraintType : uint8_t\n{\n\tTransform = 0,\n\tMAX = 1,\n\tPause = 2,\n};"}

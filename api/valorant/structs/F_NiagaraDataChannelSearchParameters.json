@@ -1,1 +1,0 @@
-{"name":"F_NiagaraDataChannelSearchParameters","parent":"","size":"0x20","members":{"OwningComponent":{"type":"void*","offset":"0x0"},"Location":{"type":"std::uint8_t","offset":"0x8"}},"functions":{}}

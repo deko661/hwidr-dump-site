@@ -1,1 +1,0 @@
-{"name":"F_TagContainerAggregator","parent":"","size":"0x88","members":{"CapturedActorTags":{"type":"std::uint8_t","offset":"0x0"},"CapturedSpecTags":{"type":"std::uint8_t","offset":"0x20"},"ScopedTags":{"type":"std::uint8_t","offset":"0x40"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

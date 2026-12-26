@@ -1,1 +1,0 @@
-{"name":"U_PartyNotificationNameRequest","parent":"","size":"0x68","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Player":{"type":"void*","offset":"0x30"},"ThreadedChatManager":{"type":"void*","offset":"0x38"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"OnPlayerPresenceUpdated":{"offset":"","flags":""}}}

@@ -1,1 +1,0 @@
-{"name":"F_SetCrossPlaySettingRequest","parent":"","size":"0x1","members":{"IsCrossPlayEnabled":{"type":"std::uint8_t","offset":"0x0"}},"functions":{}}

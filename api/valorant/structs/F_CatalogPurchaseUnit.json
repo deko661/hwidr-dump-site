@@ -1,1 +1,0 @@
-{"name":"F_CatalogPurchaseUnit","parent":"","size":"0x58","members":{"fulfillment":{"type":"std::uint8_t","offset":"0x0"},"paymentOptions":{"type":"TArray<void>","offset":"0x48"}},"functions":{}}

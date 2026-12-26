@@ -1,1 +1,0 @@
-{"name":"E_ERemeshType","values":{"Standard":"0","FullPass":"1","NormalFlow":"2","ERemeshType_MAX":"3"},"content":"// Object index 14600\n    enum class E_ERemeshType : std::uint8_t\n    {\n        Standard = 0,\n        FullPass = 1,\n        NormalFlow = 2,\n        ERemeshType_MAX = 3,\n    };"}

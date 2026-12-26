@@ -1,1 +1,0 @@
-{"name":"F_EsportsLeagueDTOV2","parent":"","size":"0x50","members":{"ID":{"type":"FString","offset":"0x0"},"Name":{"type":"FString","offset":"0x10"},"ImageURL":{"type":"FString","offset":"0x20"},"TournamentIDs":{"type":"TArray<FString>","offset":"0x30"},"TeamIDs":{"type":"TArray<FString>","offset":"0x40"}},"functions":{}}

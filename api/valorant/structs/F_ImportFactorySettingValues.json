@@ -1,1 +1,0 @@
-{"name":"F_ImportFactorySettingValues","parent":"","size":"0x20","members":{"SettingName":{"type":"FString","offset":"0x0"},"Value":{"type":"FString","offset":"0x10"}},"functions":{}}

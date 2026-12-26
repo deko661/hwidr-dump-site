@@ -1,1 +1,0 @@
-{"name":"E_EUseCompleteMethod","values":{"Press":"0","Hold":"1","EUseCompleteMethod_MAX":"2"},"content":"// Object index 18471\n    enum class E_EUseCompleteMethod : std::uint8_t\n    {\n        Press = 0,\n        Hold = 1,\n        EUseCompleteMethod_MAX = 2,\n    };"}

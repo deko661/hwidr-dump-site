@@ -1,1 +1,0 @@
-{"name":"U_PlayerWorldStateCollector","parent":"","size":"0x38","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"ExecutionSide":{"type":"std::uint8_t","offset":"0x30"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

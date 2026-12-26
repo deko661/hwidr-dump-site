@@ -1,1 +1,0 @@
-{"name":"E_EExplosionExplodeCompleteAction","values":{"Destroy":"0","Idle":"1","Count":"2","EExplosionExplodeCompleteAction_MAX":"3"},"content":"// Object index 18068\n    enum class E_EExplosionExplodeCompleteAction : std::uint8_t\n    {\n        Destroy = 0,\n        Idle = 1,\n        Count = 2,\n        EExplosionExplodeCompleteAction_MAX = 3,\n    };"}

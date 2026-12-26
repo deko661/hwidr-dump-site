@@ -1,1 +1,0 @@
-{"name":"F_PreallocationInfo","parent":"","size":"0x68","members":{"PreallocatedInstances":{"type":"std::uint8_t","offset":"0x0"},"ClassesNeedingPreallocation":{"type":"TArray<void*>","offset":"0x50"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

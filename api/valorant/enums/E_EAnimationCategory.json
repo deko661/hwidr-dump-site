@@ -1,1 +1,0 @@
-{"name":"E_EAnimationCategory","values":{"None":"0","Gun":"1","LightHand":"2","HeavyHand":"3","Count":"4","EAnimationCategory_MAX":"5"},"content":"// Object index 18034\n    enum class E_EAnimationCategory : std::uint8_t\n    {\n        None = 0,\n        Gun = 1,\n        LightHand = 2,\n        HeavyHand = 3,\n        Count = 4,\n        EAnimationCategory_MAX = 5,\n    };"}

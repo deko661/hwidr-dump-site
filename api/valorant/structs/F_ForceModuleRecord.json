@@ -1,1 +1,0 @@
-{"name":"F_ForceModuleRecord","parent":"","size":"0x30","members":{"Source":{"type":"void*","offset":"0x0"},"ModuleType":{"type":"void*","offset":"0x8"},"ModuleDuration":{"type":"float","offset":"0x10"},"TimeStamp":{"type":"std::uint8_t","offset":"0x14"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"ContextActor":{"type":"void*","offset":"0x28"}},"functions":{}}

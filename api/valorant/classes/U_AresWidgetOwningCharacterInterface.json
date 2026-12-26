@@ -1,1 +1,0 @@
-{"name":"U_AresWidgetOwningCharacterInterface","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"BindEventToOwningCharacterChanged":{"offset":"","flags":""},"FetchOwningCharacter":{"offset":"","flags":""},"UnbindEventFromOwningCharacterChanged":{"offset":"","flags":""}}}

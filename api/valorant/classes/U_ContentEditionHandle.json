@@ -1,1 +1,0 @@
-{"name":"U_ContentEditionHandle","parent":"","size":"0x58","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"BaseDataAsset":{"type":"void*","offset":"0x30"},"BaseUIData":{"type":"void*","offset":"0x38"},"BaseInventoryModel":{"type":"void*","offset":"0x40"},"DataAsset":{"type":"void*","offset":"0x48"},"UIData":{"type":"void*","offset":"0x50"}},"functions":{}}

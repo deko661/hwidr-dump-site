@@ -1,1 +1,0 @@
-{"name":"E_EDisplayType","values":{"None":"0","PassiveDisplay":"1","ModalDialog":"2","Invalid":"3","EDisplayType_MAX":"4"},"content":"// Object index 17777\n    enum class E_EDisplayType : std::uint8_t\n    {\n        None = 0,\n        PassiveDisplay = 1,\n        ModalDialog = 2,\n        Invalid = 3,\n        EDisplayType_MAX = 4,\n    };"}

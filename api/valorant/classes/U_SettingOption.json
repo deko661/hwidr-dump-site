@@ -1,1 +1,0 @@
-{"name":"U_SettingOption","parent":"","size":"0x48","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetOptionText":{"offset":"","flags":""},"SetOptionText":{"offset":"","flags":""}}}

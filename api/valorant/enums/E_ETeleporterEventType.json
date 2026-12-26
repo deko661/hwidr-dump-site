@@ -1,1 +1,0 @@
-{"name":"E_ETeleporterEventType","values":{"Player":"0","Item":"1","Count":"2","ETeleporterEventType_MAX":"3"},"content":"// Object index 17817\n    enum class E_ETeleporterEventType : std::uint8_t\n    {\n        Player = 0,\n        Item = 1,\n        Count = 2,\n        ETeleporterEventType_MAX = 3,\n    };"}

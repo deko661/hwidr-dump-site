@@ -1,1 +1,0 @@
-{"name":"E_EInterchangeVertexColorImportOption","values":{"IVCIO_Replace":"0","IVCIO_Ignore":"1","IVCIO_Override":"2","IVCIO_MAX":"3"},"content":"// Object index 18787\n    enum class E_EInterchangeVertexColorImportOption : std::uint8_t\n    {\n        IVCIO_Replace = 0,\n        IVCIO_Ignore = 1,\n        IVCIO_Override = 2,\n        IVCIO_MAX = 3,\n    };"}

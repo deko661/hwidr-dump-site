@@ -1,1 +1,0 @@
-{"name":"E_EDecalFadeType","values":{"FadeOutAfterDisplayDuration":"0","FadeOutAtEndOfRound":"1","Count":"2","EDecalFadeType_MAX":"3"},"content":"// Object index 18373\n    enum class E_EDecalFadeType : std::uint8_t\n    {\n        FadeOutAfterDisplayDuration = 0,\n        FadeOutAtEndOfRound = 1,\n        Count = 2,\n        EDecalFadeType_MAX = 3,\n    };"}

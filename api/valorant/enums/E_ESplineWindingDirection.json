@@ -1,1 +1,0 @@
-{"name":"E_ESplineWindingDirection","values":{"Clockwise":"0","CounterClockwise":"1","ESplineWindingDirection_MAX":"2"},"content":"// Object index 17846\n    enum class E_ESplineWindingDirection : std::uint8_t\n    {\n        Clockwise = 0,\n        CounterClockwise = 1,\n        ESplineWindingDirection_MAX = 2,\n    };"}

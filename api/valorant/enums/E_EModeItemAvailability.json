@@ -1,1 +1,0 @@
-{"name":"E_EModeItemAvailability","values":{"Available":"0","Unavailable":"1","ViewOnly":"2","EModeItemAvailability_MAX":"3"},"content":"// Object index 16283\n    enum class E_EModeItemAvailability : std::uint8_t\n    {\n        Available = 0,\n        Unavailable = 1,\n        ViewOnly = 2,\n        EModeItemAvailability_MAX = 3,\n    };"}

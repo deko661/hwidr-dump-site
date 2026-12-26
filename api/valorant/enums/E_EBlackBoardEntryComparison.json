@@ -1,1 +1,0 @@
-{"name":"E_EBlackBoardEntryComparison","values":{"Equal":"0","NotEqual":"1","EBlackBoardEntryComparison_MAX":"2"},"content":"// Object index 11742\n    enum class E_EBlackBoardEntryComparison : std::uint8_t\n    {\n        Equal = 0,\n        NotEqual = 1,\n        EBlackBoardEntryComparison_MAX = 2,\n    };"}

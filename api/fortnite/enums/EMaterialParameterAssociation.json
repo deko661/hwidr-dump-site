@@ -1,1 +1,0 @@
-{"name":"EMaterialParameterAssociation","values":{"LayerParameter":"0","GlobalParameter":"1","Numeric":"2","EnumerationIndex":"3"},"content":"// Enum /Script/Engine.EMaterialParameterAssociation\nenum class EMaterialParameterAssociation : uint8_t\n{\n\tLayerParameter = 0,\n\tGlobalParameter = 1,\n\tNumeric = 2,\n\tEnumerationIndex = 3,\n};"}

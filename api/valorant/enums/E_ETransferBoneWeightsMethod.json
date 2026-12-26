@@ -1,1 +1,0 @@
-{"name":"E_ETransferBoneWeightsMethod","values":{"ClosestPointOnSurface":"0","InpaintWeights":"1","ETransferBoneWeightsMethod_MAX":"2"},"content":"// Object index 14656\n    enum class E_ETransferBoneWeightsMethod : std::uint8_t\n    {\n        ClosestPointOnSurface = 0,\n        InpaintWeights = 1,\n        ETransferBoneWeightsMethod_MAX = 2,\n    };"}

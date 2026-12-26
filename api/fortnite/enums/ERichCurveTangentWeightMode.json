@@ -1,1 +1,0 @@
-{"name":"ERichCurveTangentWeightMode","values":{"RCTWM_WeightedNone":"0","RCTWM_WeightedLeave":"1","RCTWM_MAX":"2","NoRootMotionExtraction":"4"},"content":"// Enum /Script/Engine.ERichCurveTangentWeightMode\nenum class ERichCurveTangentWeightMode : uint8_t\n{\n\tRCTWM_WeightedNone = 0,\n\tRCTWM_WeightedLeave = 1,\n\tRCTWM_MAX = 2,\n\tNoRootMotionExtraction = 4,\n};"}

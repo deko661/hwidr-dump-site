@@ -1,1 +1,0 @@
-{"name":"EIntTypes","values":{"NewEnumerator4":"0","NewEnumerator6":"1","EIntTypes_MAX":"2"},"content":"// Enum /Engine/ArtTools/RenderToTexture/Enums/EIntTypes.EIntTypes\nenum class EIntTypes : uint8_t\n{\n\tNewEnumerator4 = 0,\n\tNewEnumerator6 = 1,\n\tEIntTypes_MAX = 2,\n};"}

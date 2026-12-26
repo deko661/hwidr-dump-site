@@ -1,1 +1,0 @@
-{"name":"E_EParticleSystemUpdateMode","values":{"EPSUM_RealTime":"0","EPSUM_FixedTime":"1","EPSUM_MAX":"2"},"content":"// Object index 11104\n    enum class E_EParticleSystemUpdateMode : std::uint8_t\n    {\n        EPSUM_RealTime = 0,\n        EPSUM_FixedTime = 1,\n        EPSUM_MAX = 2,\n    };"}

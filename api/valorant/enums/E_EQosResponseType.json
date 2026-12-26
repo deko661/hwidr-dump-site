@@ -1,1 +1,0 @@
-{"name":"E_EQosResponseType","values":{"NoResponse":"0","Success":"1","Failure":"2","EQosResponseType_MAX":"3"},"content":"// Object index 18502\n    enum class E_EQosResponseType : std::uint8_t\n    {\n        NoResponse = 0,\n        Success = 1,\n        Failure = 2,\n        EQosResponseType_MAX = 3,\n    };"}

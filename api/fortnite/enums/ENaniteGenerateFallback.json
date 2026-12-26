@@ -1,1 +1,0 @@
-{"name":"ENaniteGenerateFallback","values":{"PlatformDefault":"0","ENaniteGenerateFallback_MAX":"1","None":"2"},"content":"// Enum /Script/Engine.ENaniteGenerateFallback\nenum class ENaniteGenerateFallback : uint8_t\n{\n\tPlatformDefault = 0,\n\tENaniteGenerateFallback_MAX = 1,\n\tNone = 2,\n};"}

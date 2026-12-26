@@ -1,1 +1,0 @@
-{"name":"EVerticalTextAligment","values":{"EVRTA_TextTop":"0","EVRTA_TextBottom":"1","EVRTA_MAX":"2"},"content":"// Enum /Script/Engine.EVerticalTextAligment\nenum class EVerticalTextAligment : uint8_t\n{\n\tEVRTA_TextTop = 0,\n\tEVRTA_TextBottom = 1,\n\tEVRTA_MAX = 2,\n};"}

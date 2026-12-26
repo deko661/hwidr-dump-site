@@ -1,1 +1,0 @@
-{"name":"U_ListItemDisplayEntry","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"SetListIndex":{"offset":"","flags":""},"SetListItemData":{"offset":"","flags":""},"SetListItemOwner":{"offset":"","flags":""},"SetSelected":{"offset":"","flags":""},"SetSharedListItemData":{"offset":"","flags":""}}}

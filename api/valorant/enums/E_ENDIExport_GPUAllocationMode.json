@@ -1,1 +1,0 @@
-{"name":"E_ENDIExport_GPUAllocationMode","values":{"FixedSize":"0","PerParticle":"1","ENDIExport_MAX":"2"},"content":"// Object index 14780\n    enum class E_ENDIExport_GPUAllocationMode : std::uint8_t\n    {\n        FixedSize = 0,\n        PerParticle = 1,\n        ENDIExport_MAX = 2,\n    };"}

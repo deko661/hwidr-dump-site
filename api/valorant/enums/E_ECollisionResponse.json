@@ -1,1 +1,0 @@
-{"name":"E_ECollisionResponse","values":{"ECR_Ignore":"0","ECR_Overlap":"1","ECR_Block":"2","ECR_MAX":"3"},"content":"// Object index 10229\n    enum class E_ECollisionResponse : std::uint8_t\n    {\n        ECR_Ignore = 0,\n        ECR_Overlap = 1,\n        ECR_Block = 2,\n        ECR_MAX = 3,\n    };"}

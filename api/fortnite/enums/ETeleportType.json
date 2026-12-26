@@ -1,1 +1,0 @@
-{"name":"ETeleportType","values":{"None":"0","ResetPhysics":"1","TEMP_WhiteBalance":"2","TEMP_MAX":"3"},"content":"// Enum /Script/Engine.ETeleportType\nenum class ETeleportType : uint8_t\n{\n\tNone = 0,\n\tResetPhysics = 1,\n\tTEMP_WhiteBalance = 2,\n\tTEMP_MAX = 3,\n};"}

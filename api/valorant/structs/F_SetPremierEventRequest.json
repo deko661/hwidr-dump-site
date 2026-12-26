@@ -1,1 +1,0 @@
-{"name":"F_SetPremierEventRequest","parent":"","size":"0x10","members":{"PremierEventID":{"type":"FString","offset":"0x0"}},"functions":{}}

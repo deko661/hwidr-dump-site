@@ -1,1 +1,0 @@
-{"name":"U_FontStyleDataAsset","parent":"","size":"0xB0","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"NativeClass":{"type":"void*","offset":"0x30"},"AresFontStyle":{"type":"std::uint8_t","offset":"0x38"},"ParentFontStyles":{"type":"TArray<void*>","offset":"0xA0"}},"functions":{}}

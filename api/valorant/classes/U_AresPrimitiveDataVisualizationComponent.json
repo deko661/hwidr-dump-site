@@ -1,1 +1,0 @@
-{"name":"U_AresPrimitiveDataVisualizationComponent","parent":"","size":"0x50","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"PresetAllowList":{"type":"TArray<void*>","offset":"0x30"},"PresetDisallowList":{"type":"TArray<void*>","offset":"0x40"}},"functions":{}}

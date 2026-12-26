@@ -1,1 +1,0 @@
-{"name":"ESkinCacheDefaultBehavior","values":{"Exclusive":"0","ESkinCacheDefaultBehavior_MAX":"1","Auto":"2"},"content":"// Enum /Script/Engine.ESkinCacheDefaultBehavior\nenum class ESkinCacheDefaultBehavior : uint8_t\n{\n\tExclusive = 0,\n\tESkinCacheDefaultBehavior_MAX = 1,\n\tAuto = 2,\n};"}

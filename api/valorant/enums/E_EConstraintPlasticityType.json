@@ -1,1 +1,0 @@
-{"name":"E_EConstraintPlasticityType","values":{"CCPT_Free":"0","CCPT_Shrink":"1","CCPT_Grow":"2","CCPT_MAX":"3"},"content":"// Object index 9433\n    enum class E_EConstraintPlasticityType : std::uint8_t\n    {\n        CCPT_Free = 0,\n        CCPT_Shrink = 1,\n        CCPT_Grow = 2,\n        CCPT_MAX = 3,\n    };"}

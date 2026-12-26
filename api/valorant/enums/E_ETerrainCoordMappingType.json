@@ -1,1 +1,0 @@
-{"name":"E_ETerrainCoordMappingType","values":{"TCMT_Auto":"0","TCMT_XY":"1","TCMT_XZ":"2","TCMT_YZ":"3","TCMT_MAX":"4"},"content":"// Object index 9521\n    enum class E_ETerrainCoordMappingType : std::uint8_t\n    {\n        TCMT_Auto = 0,\n        TCMT_XY = 1,\n        TCMT_XZ = 2,\n        TCMT_YZ = 3,\n        TCMT_MAX = 4,\n    };"}

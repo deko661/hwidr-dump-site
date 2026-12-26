@@ -1,1 +1,0 @@
-{"name":"F_ZoomStateHistoryEntry","parent":"","size":"0x20","members":{"StateContext":{"type":"std::uint8_t","offset":"0x0"},"TransitionReason":{"type":"std::uint8_t","offset":"0x18"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

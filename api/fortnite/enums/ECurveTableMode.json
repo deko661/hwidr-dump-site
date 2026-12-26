@@ -1,1 +1,0 @@
-{"name":"ECurveTableMode","values":{"Empty":"0","RichCurves":"1","Override":"2","ECustomAttributeBlendType_MAX":"3"},"content":"// Enum /Script/Engine.ECurveTableMode\nenum class ECurveTableMode : uint8_t\n{\n\tEmpty = 0,\n\tRichCurves = 1,\n\tOverride = 2,\n\tECustomAttributeBlendType_MAX = 3,\n};"}

@@ -1,1 +1,0 @@
-{"name":"F_LinearColor","parent":"","size":"0x10","members":{"R":{"type":"float","offset":"0x0"},"G":{"type":"float","offset":"0x4"},"B":{"type":"float","offset":"0x8"},"A":{"type":"float","offset":"0xC"}},"functions":{}}

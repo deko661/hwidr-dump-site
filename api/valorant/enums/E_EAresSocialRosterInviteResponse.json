@@ -1,1 +1,0 @@
-{"name":"E_EAresSocialRosterInviteResponse","values":{"None":"0","Accept":"1","Decline":"2","EAresSocialRosterInviteResponse_MAX":"3"},"content":"// Object index 18402\n    enum class E_EAresSocialRosterInviteResponse : std::uint8_t\n    {\n        None = 0,\n        Accept = 1,\n        Decline = 2,\n        EAresSocialRosterInviteResponse_MAX = 3,\n    };"}

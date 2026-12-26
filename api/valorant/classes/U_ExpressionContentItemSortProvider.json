@@ -1,1 +1,0 @@
-{"name":"U_ExpressionContentItemSortProvider","parent":"","size":"0x48","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"EquippedExpressions":{"type":"TArray<void>","offset":"0x38"}},"functions":{}}

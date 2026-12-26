@@ -1,1 +1,0 @@
-{"name":"F_AresBoundActionBarWrapConfig","parent":"","size":"0xC","members":{"MaxItemsPerRow":{"type":"std::int32_t","offset":"0x0"},"bWrapAtWidth":{"type":"std::uint8_t","offset":"0x4"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"WrapWidthOverride":{"type":"float","offset":"0x8"}},"functions":{}}

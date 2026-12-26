@@ -1,1 +1,0 @@
-{"name":"E_EGeometryScriptMathWarpType","values":{"SinWave1D":"0","SinWave2D":"1","SinWave3D":"2","EGeometryScriptMathWarpType_MAX":"3"},"content":"// Object index 14660\n    enum class E_EGeometryScriptMathWarpType : std::uint8_t\n    {\n        SinWave1D = 0,\n        SinWave2D = 1,\n        SinWave3D = 2,\n        EGeometryScriptMathWarpType_MAX = 3,\n    };"}

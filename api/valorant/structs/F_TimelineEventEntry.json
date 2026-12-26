@@ -1,1 +1,0 @@
-{"name":"F_TimelineEventEntry","parent":"","size":"0x18","members":{"Time":{"type":"float","offset":"0x0"},"EventFunc":{"type":"std::uint8_t","offset":"0x4"}},"functions":{}}

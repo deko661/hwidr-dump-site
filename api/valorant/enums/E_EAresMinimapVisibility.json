@@ -1,1 +1,0 @@
-{"name":"E_EAresMinimapVisibility","values":{"All":"0","Allies":"1","Enemies":"2","Instigator":"3","EAresMinimapVisibility_MAX":"4"},"content":"// Object index 17814\n    enum class E_EAresMinimapVisibility : std::uint8_t\n    {\n        All = 0,\n        Allies = 1,\n        Enemies = 2,\n        Instigator = 3,\n        EAresMinimapVisibility_MAX = 4,\n    };"}

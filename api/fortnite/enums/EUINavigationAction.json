@@ -1,1 +1,0 @@
-{"name":"EUINavigationAction","values":{"Accept":"0","Num":"1","EUINavigationAction_MAX":"2","Escape":"4"},"content":"// Enum /Script/SlateCore.EUINavigationAction\nenum class EUINavigationAction : uint8_t\n{\n\tAccept = 0,\n\tNum = 1,\n\tEUINavigationAction_MAX = 2,\n\tEscape = 4,\n};"}

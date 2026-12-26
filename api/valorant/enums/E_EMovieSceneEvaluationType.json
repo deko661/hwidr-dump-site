@@ -1,1 +1,0 @@
-{"name":"E_EMovieSceneEvaluationType","values":{"FrameLocked":"0","WithSubFrames":"1","EMovieSceneEvaluationType_MAX":"2"},"content":"// Object index 9535\n    enum class E_EMovieSceneEvaluationType : std::uint8_t\n    {\n        FrameLocked = 0,\n        WithSubFrames = 1,\n        EMovieSceneEvaluationType_MAX = 2,\n    };"}

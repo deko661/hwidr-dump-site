@@ -1,1 +1,0 @@
-{"name":"EPropertyBagResult","values":{"Success":"0","OutOfBounds":"1","DuplicatedValue":"2"},"content":"// Enum /Script/CoreUObject.EPropertyBagResult\nenum class EPropertyBagResult : uint8_t\n{\n\tSuccess = 0,\n\tOutOfBounds = 1,\n\tDuplicatedValue = 2,\n};"}

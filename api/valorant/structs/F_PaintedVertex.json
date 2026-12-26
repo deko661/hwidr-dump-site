@@ -1,1 +1,0 @@
-{"name":"F_PaintedVertex","parent":"","size":"0x40","members":{"Position":{"type":"std::uint8_t","offset":"0x0"},"Color":{"type":"std::uint8_t","offset":"0x18"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Normal":{"type":"std::uint8_t","offset":"0x20"}},"functions":{}}

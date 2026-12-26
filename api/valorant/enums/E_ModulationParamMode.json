@@ -1,1 +1,0 @@
-{"name":"E_ModulationParamMode","values":{"MPM_Normal":"0","MPM_Abs":"1","MPM_Direct":"2","MPM_MAX":"3"},"content":"// Object index 11153\n    enum class E_ModulationParamMode : std::uint8_t\n    {\n        MPM_Normal = 0,\n        MPM_Abs = 1,\n        MPM_Direct = 2,\n        MPM_MAX = 3,\n    };"}

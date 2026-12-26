@@ -1,1 +1,0 @@
-{"name":"F_PartyMemberJoinInProgressData","parent":"","size":"0x48","members":{"Request":{"type":"std::uint8_t","offset":"0x0"},"Responses":{"type":"TArray<void>","offset":"0x38"}},"functions":{}}

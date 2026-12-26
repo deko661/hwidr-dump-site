@@ -1,1 +1,0 @@
-{"name":"F_NiagaraRendererMaterialScalarParameter","parent":"","size":"0x10","members":{"MaterialParameterName":{"type":"FName","offset":"0x0"},"Value":{"type":"float","offset":"0xC"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"U_LinkedAnimGraphLibrary","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"ConvertToLinkedAnimGraph":{"offset":"","flags":""},"ConvertToLinkedAnimGraphPure":{"offset":"","flags":""},"GetLinkedAnimInstance":{"offset":"","flags":""},"HasLinkedAnimInstance":{"offset":"","flags":""}}}

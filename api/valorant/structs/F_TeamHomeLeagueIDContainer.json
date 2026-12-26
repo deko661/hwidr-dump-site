@@ -1,1 +1,0 @@
-{"name":"F_TeamHomeLeagueIDContainer","parent":"","size":"0x60","members":{"MatchId":{"type":"FString","offset":"0x0"},"LeagueIDs":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

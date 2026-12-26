@@ -1,1 +1,0 @@
-{"name":"F_WeaponStatPair","parent":"","size":"0x40","members":{"Weapon":{"type":"void*","offset":"0x0"},"WeaponStats":{"type":"std::uint8_t","offset":"0x8"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

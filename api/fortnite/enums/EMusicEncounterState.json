@@ -1,1 +1,0 @@
-{"name":"EMusicEncounterState","values":{"NewEnumerator8":"0","NewEnumerator2":"1","EMusicEncounterState_MAX":"2"},"content":"// Enum /MusicEncounter/DataTypes/EMusicEncounterState.EMusicEncounterState\nenum class EMusicEncounterState : uint8_t\n{\n\tNewEnumerator8 = 0,\n\tNewEnumerator2 = 1,\n\tEMusicEncounterState_MAX = 2,\n};"}

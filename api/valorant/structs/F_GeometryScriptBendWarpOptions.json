@@ -1,1 +1,0 @@
-{"name":"F_GeometryScriptBendWarpOptions","parent":"","size":"0xC","members":{"bSymmetricExtents":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"LowerExtent":{"type":"float","offset":"0x4"},"bBidirectional":{"type":"std::uint8_t","offset":"0x8"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

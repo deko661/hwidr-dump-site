@@ -1,1 +1,0 @@
-{"name":"EPropertyBagMissingEnum","values":{"Missing":"0","EFallbackEnum_MAX":"1"},"content":"// Enum /Script/CoreUObject.EPropertyBagMissingEnum\nenum class EPropertyBagMissingEnum : uint8_t\n{\n\tMissing = 0,\n\tEFallbackEnum_MAX = 1,\n};"}

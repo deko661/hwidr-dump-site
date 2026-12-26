@@ -1,1 +1,0 @@
-{"name":"EComputeNTBsOptions","values":{"None":"0","Tangents":"1","EComputeNTBsOptions_MAX":"2","IntoView":"5"},"content":"// Enum /Script/MeshDescription.EComputeNTBsOptions\nenum class EComputeNTBsOptions : uint8_t\n{\n\tNone = 0,\n\tTangents = 1,\n\tEComputeNTBsOptions_MAX = 2,\n\tIntoView = 5,\n};"}

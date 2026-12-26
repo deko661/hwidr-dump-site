@@ -1,1 +1,0 @@
-{"name":"E_ESettingsDOF","values":{"Full3D":"0","YZPlane":"1","XZPlane":"2","XYPlane":"3","ESettingsDOF_MAX":"4"},"content":"// Object index 11333\n    enum class E_ESettingsDOF : std::uint8_t\n    {\n        Full3D = 0,\n        YZPlane = 1,\n        XZPlane = 2,\n        XYPlane = 3,\n        ESettingsDOF_MAX = 4,\n    };"}

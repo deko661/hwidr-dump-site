@@ -1,1 +1,0 @@
-{"name":"E_EMaterialExposedTextureProperty","values":{"TMTM_TextureSize":"0","TMTM_TexelSize":"1","TMTM_MAX":"2"},"content":"// Object index 11046\n    enum class E_EMaterialExposedTextureProperty : std::uint8_t\n    {\n        TMTM_TextureSize = 0,\n        TMTM_TexelSize = 1,\n        TMTM_MAX = 2,\n    };"}

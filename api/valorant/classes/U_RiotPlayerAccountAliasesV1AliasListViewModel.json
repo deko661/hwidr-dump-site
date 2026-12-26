@@ -1,1 +1,0 @@
-{"name":"U_RiotPlayerAccountAliasesV1AliasListViewModel","parent":"","size":"0x80","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Aliases":{"type":"TArray<void*>","offset":"0x70"}},"functions":{"GetAliases":{"offset":"","flags":""},"SetAliases":{"offset":"","flags":""},"UpdateViewModel":{"offset":"","flags":""}}}

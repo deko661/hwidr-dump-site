@@ -1,1 +1,0 @@
-{"name":"E_EInterfaceValidResult","values":{"Valid":"0","Invalid":"1","EInterfaceValidResult_MAX":"2"},"content":"// Object index 11260\n    enum class E_EInterfaceValidResult : std::uint8_t\n    {\n        Valid = 0,\n        Invalid = 1,\n        EInterfaceValidResult_MAX = 2,\n    };"}

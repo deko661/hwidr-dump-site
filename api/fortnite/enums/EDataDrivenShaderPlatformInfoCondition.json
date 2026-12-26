@@ -1,1 +1,0 @@
-{"name":"EDataDrivenShaderPlatformInfoCondition","values":{"COND_True":"0","COND_MAX":"1","None":"2"},"content":"// Enum /Script/Engine.EDataDrivenShaderPlatformInfoCondition\nenum class EDataDrivenShaderPlatformInfoCondition : uint8_t\n{\n\tCOND_True = 0,\n\tCOND_MAX = 1,\n\tNone = 2,\n};"}

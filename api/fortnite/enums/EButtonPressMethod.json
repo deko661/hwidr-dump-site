@@ -1,1 +1,0 @@
-{"name":"EButtonPressMethod","values":{"DownAndUp":"2","ButtonRelease":"1","PreciseTap":"3"},"content":"// Enum /Script/SlateCore.EButtonPressMethod\nenum class EButtonPressMethod : uint8_t\n{\n\tDownAndUp = 0,\n\tButtonRelease = 1,\n\tDownAndUp = 2,\n\tPreciseTap = 3,\n};"}

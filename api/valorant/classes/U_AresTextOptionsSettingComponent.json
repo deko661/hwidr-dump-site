@@ -1,1 +1,0 @@
-{"name":"U_AresTextOptionsSettingComponent","parent":"","size":"0x50","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"TextOptions":{"type":"TArray<void>","offset":"0x30"},"TextOptionDescriptions":{"type":"TArray<void>","offset":"0x40"}},"functions":{}}

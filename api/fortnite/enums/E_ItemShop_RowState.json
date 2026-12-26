@@ -1,1 +1,0 @@
-{"name":"E_ItemShop_RowState","values":{"NewEnumerator4":"0","NewEnumerator0":"1","NewEnumerator3":"2"},"content":"// Enum /ItemShop/MultiProduct/E_ItemShop_RowState.E_ItemShop_RowState\nenum class E_ItemShop_RowState : uint8_t\n{\n\tNewEnumerator4 = 0,\n\tNewEnumerator0 = 1,\n\tNewEnumerator3 = 2,\n};"}

@@ -1,1 +1,0 @@
-{"name":"F_EnumInt8NetSerializerConfig","parent":"","size":"0x20","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"LowerBound":{"type":"std::int8_t","offset":"0x10"},"UpperBound":{"type":"std::int8_t","offset":"0x11"},"BitCount":{"type":"std::uint8_t","offset":"0x12"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

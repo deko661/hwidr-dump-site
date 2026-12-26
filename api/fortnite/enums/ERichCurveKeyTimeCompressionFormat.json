@@ -1,1 +1,0 @@
-{"name":"ERichCurveKeyTimeCompressionFormat","values":{"RCKTCF_uint16":"0","RCKTCF_MAX":"1","Override":"2"},"content":"// Enum /Script/Engine.ERichCurveKeyTimeCompressionFormat\nenum class ERichCurveKeyTimeCompressionFormat : uint8_t\n{\n\tRCKTCF_uint16 = 0,\n\tRCKTCF_MAX = 1,\n\tOverride = 2,\n};"}

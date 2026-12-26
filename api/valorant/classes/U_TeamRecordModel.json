@@ -1,1 +1,0 @@
-{"name":"U_TeamRecordModel","parent":"","size":"0x40","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Wins":{"type":"std::int32_t","offset":"0x30"},"Losses":{"type":"std::int32_t","offset":"0x34"},"Ties":{"type":"std::int32_t","offset":"0x38"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

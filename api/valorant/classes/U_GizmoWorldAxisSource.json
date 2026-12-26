@@ -1,1 +1,0 @@
-{"name":"U_GizmoWorldAxisSource","parent":"","size":"0x58","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Origin":{"type":"std::uint8_t","offset":"0x38"},"AxisIndex":{"type":"std::int32_t","offset":"0x50"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

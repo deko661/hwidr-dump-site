@@ -1,1 +1,0 @@
-{"name":"F_ProcessedPlayerRoundEconomyInfo","parent":"","size":"0x50","members":{"Data":{"type":"std::uint8_t","offset":"0x0"},"WeaponUIData":{"type":"void*","offset":"0x40"},"ArmorUIData":{"type":"void*","offset":"0x48"}},"functions":{}}

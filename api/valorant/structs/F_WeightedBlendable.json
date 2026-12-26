@@ -1,1 +1,0 @@
-{"name":"F_WeightedBlendable","parent":"","size":"0x10","members":{"Weight":{"type":"float","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Object":{"type":"void*","offset":"0x8"}},"functions":{}}

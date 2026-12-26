@@ -1,1 +1,0 @@
-{"name":"U_ProceduralFoliageTile","parent":"","size":"0x188","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"FoliageSpawner":{"type":"void*","offset":"0x30"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"InstancesArray":{"type":"TArray<void>","offset":"0xD8"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"F_FootstepOverrideType","parent":"","size":"0x10","members":{"OverrideMaterial":{"type":"void*","offset":"0x0"},"EndTimeStamp":{"type":"float","offset":"0x8"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

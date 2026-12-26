@@ -1,1 +1,0 @@
-{"name":"E_EEvaluateCurveTableResult","values":{"RowFound":"0","RowNotFound":"1","EEvaluateCurveTableResult_MAX":"2"},"content":"// Object index 11286\n    enum class E_EEvaluateCurveTableResult : std::uint8_t\n    {\n        RowFound = 0,\n        RowNotFound = 1,\n        EEvaluateCurveTableResult_MAX = 2,\n    };"}

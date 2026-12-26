@@ -1,1 +1,0 @@
-{"name":"F_NodeColors","parent":"","size":"0x20","members":{"NodeTitleColor":{"type":"std::uint8_t","offset":"0x0"},"NodeBodyTintColor":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

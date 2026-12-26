@@ -1,1 +1,0 @@
-{"name":"U_IKRig_SetTransformEffector","parent":"","size":"0x38","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"bEnablePosition":{"type":"std::uint8_t","offset":"0x30"},"bEnableRotation":{"type":"std::uint8_t","offset":"0x31"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"Alpha":{"type":"float","offset":"0x34"}},"functions":{}}

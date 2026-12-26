@@ -1,1 +1,0 @@
-{"name":"F_NameCurve","parent":"","size":"0x78","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"KeyHandlesToIndices":{"type":"std::uint8_t","offset":"0x8"},"Keys":{"type":"TArray<void>","offset":"0x68"}},"functions":{}}

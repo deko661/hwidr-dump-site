@@ -1,1 +1,0 @@
-{"name":"E_ELumenSoftwareTracingMode","values":{"DetailTracing":"1","GlobalTracing":"0","ELumenSoftwareTracingMode_MAX":"2"},"content":"// Object index 11355\n    enum class E_ELumenSoftwareTracingMode : std::uint8_t\n    {\n        DetailTracing = 1,\n        GlobalTracing = 0,\n        ELumenSoftwareTracingMode_MAX = 2,\n    };"}

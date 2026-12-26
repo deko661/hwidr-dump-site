@@ -1,1 +1,0 @@
-{"name":"F_SocialPanelPlayerAppearance","parent":"","size":"0x3","members":{"SecondaryDetail":{"type":"std::uint8_t","offset":"0x0"},"bShowPartyIndicator":{"type":"std::uint8_t","offset":"0x1"},"bShowVoiceIndicator":{"type":"std::uint8_t","offset":"0x2"}},"functions":{}}

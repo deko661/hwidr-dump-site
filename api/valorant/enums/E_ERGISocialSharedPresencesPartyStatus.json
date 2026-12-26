@@ -1,1 +1,0 @@
-{"name":"E_ERGISocialSharedPresencesPartyStatus","values":{"Open":"0","Closed":"1","ERGISocialSharedPresencesPartyStatus_MAX":"2"},"content":"// Object index 14444\n    enum class E_ERGISocialSharedPresencesPartyStatus : std::uint8_t\n    {\n        Open = 0,\n        Closed = 1,\n        ERGISocialSharedPresencesPartyStatus_MAX = 2,\n    };"}

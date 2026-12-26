@@ -1,1 +1,0 @@
-{"name":"F_RiotSocialLookupV2XboxNamesetBp","parent":"","size":"0x30","members":{"ClassicGamertag":{"type":"FString","offset":"0x0"},"ModernGamertag":{"type":"FString","offset":"0x10"},"ModernSuffix":{"type":"FString","offset":"0x20"}},"functions":{}}

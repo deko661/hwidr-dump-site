@@ -1,1 +1,0 @@
-{"name":"F_GameEventItem","parent":"","size":"0x38","members":{"Name":{"type":"FString","offset":"0x0"},"ID":{"type":"FString","offset":"0x10"},"Type":{"type":"FString","offset":"0x20"},"AvailableAmount":{"type":"std::int32_t","offset":"0x30"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

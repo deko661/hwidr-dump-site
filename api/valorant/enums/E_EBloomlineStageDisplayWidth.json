@@ -1,1 +1,0 @@
-{"name":"E_EBloomlineStageDisplayWidth","values":{"SMALL":"0","MEDIUM":"1","LARGE":"2","EBloomlineStageDisplayWidth_MAX":"3"},"content":"// Object index 17931\n    enum class E_EBloomlineStageDisplayWidth : std::uint8_t\n    {\n        SMALL = 0,\n        MEDIUM = 1,\n        LARGE = 2,\n        EBloomlineStageDisplayWidth_MAX = 3,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"U_ProgressModel","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"BindProgressCompleted":{"offset":"","flags":""},"BindProgressStateChanged":{"offset":"","flags":""},"GetProgressState":{"offset":"","flags":""},"UnbindProgressCompleted":{"offset":"","flags":""},"UnbindProgressStateChanged":{"offset":"","flags":""}}}

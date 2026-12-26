@@ -1,1 +1,0 @@
-{"name":"E_EGeometryScriptBakeFilteringType","values":{"BSpline":"0","Box":"1","EGeometryScriptBakeFilteringType_MAX":"2"},"content":"// Object index 14647\n    enum class E_EGeometryScriptBakeFilteringType : std::uint8_t\n    {\n        BSpline = 0,\n        Box = 1,\n        EGeometryScriptBakeFilteringType_MAX = 2,\n    };"}

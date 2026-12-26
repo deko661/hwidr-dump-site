@@ -1,1 +1,0 @@
-{"name":"F_AresPerPlatformFloat","parent":"","size":"0x10","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Default":{"type":"float","offset":"0x8"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

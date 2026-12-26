@@ -1,1 +1,0 @@
-{"name":"E_ERiotPatchPhaseBp","values":{"None":"0","Manifest":"1","Update":"2","Repair":"3","ERiotPatchPhaseBp_MAX":"4"},"content":"// Object index 12241\n    enum class E_ERiotPatchPhaseBp : std::uint8_t\n    {\n        None = 0,\n        Manifest = 1,\n        Update = 2,\n        Repair = 3,\n        ERiotPatchPhaseBp_MAX = 4,\n    };"}

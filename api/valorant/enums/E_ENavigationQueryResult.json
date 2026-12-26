@@ -1,1 +1,0 @@
-{"name":"E_ENavigationQueryResult","values":{"Invalid":"0","Error":"1","Fail":"2","Success":"3","ENavigationQueryResult_MAX":"4"},"content":"// Object index 11210\n    enum class E_ENavigationQueryResult : std::uint8_t\n    {\n        Invalid = 0,\n        Error = 1,\n        Fail = 2,\n        Success = 3,\n        ENavigationQueryResult_MAX = 4,\n    };"}

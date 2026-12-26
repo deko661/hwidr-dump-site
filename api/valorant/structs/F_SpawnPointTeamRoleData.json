@@ -1,1 +1,0 @@
-{"name":"F_SpawnPointTeamRoleData","parent":"","size":"0x10","members":{"Score":{"type":"float","offset":"0x0"},"NumVisibleEnemyCharacters":{"type":"std::int32_t","offset":"0x4"},"EngageDistanceScore":{"type":"float","offset":"0x8"},"bSpawnPointDataStale":{"type":"std::uint8_t","offset":"0xC"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

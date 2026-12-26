@@ -1,1 +1,0 @@
-{"name":"F_AresRespawnGlobals","parent":"","size":"0xC","members":{"RespawnPointSearchRadius":{"type":"float","offset":"0x0"},"RespawnPointSearchUpwardsDistance":{"type":"float","offset":"0x4"},"RespawnPointSearchDownwardsDistance":{"type":"float","offset":"0x8"}},"functions":{}}

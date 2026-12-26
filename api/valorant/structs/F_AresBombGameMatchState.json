@@ -1,1 +1,0 @@
-{"name":"F_AresBombGameMatchState","parent":"","size":"0x8","members":{"bHasMatchStarted":{"type":"std::uint8_t","offset":"0x0"},"bIsStoreAvaliable":{"type":"std::uint8_t","offset":"0x1"},"bShouldDisplayTimer":{"type":"std::uint8_t","offset":"0x2"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"TimeToDisplay":{"type":"float","offset":"0x4"}},"functions":{}}

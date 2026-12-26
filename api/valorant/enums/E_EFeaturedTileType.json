@@ -1,1 +1,0 @@
-{"name":"E_EFeaturedTileType","values":{"BUNDLE":"0","CTA":"1","EFeaturedTileType_MAX":"2"},"content":"// Object index 18437\n    enum class E_EFeaturedTileType : std::uint8_t\n    {\n        BUNDLE = 0,\n        CTA = 1,\n        EFeaturedTileType_MAX = 2,\n    };"}

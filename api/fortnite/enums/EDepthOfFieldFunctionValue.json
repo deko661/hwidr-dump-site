@@ -1,1 +1,0 @@
-{"name":"EDepthOfFieldFunctionValue","values":{"TDOF_NearAndFarMask":"0","TDOF_FarMask":"1","TDOF_MAX":"2","NotAware":"4"},"content":"// Enum /Script/Engine.EDepthOfFieldFunctionValue\nenum class EDepthOfFieldFunctionValue : uint8_t\n{\n\tTDOF_NearAndFarMask = 0,\n\tTDOF_FarMask = 1,\n\tTDOF_MAX = 2,\n\tNotAware = 4,\n};"}

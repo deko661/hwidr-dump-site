@@ -1,1 +1,0 @@
-{"name":"EFastArraySerializerDeltaFlags","values":{"None":"0","HasDeltaBeenRequested":"1","EFastArraySerializerDeltaFlags_MAX":"2"},"content":"// Enum /Script/NetCore.EFastArraySerializerDeltaFlags\nenum class EFastArraySerializerDeltaFlags : uint8_t\n{\n\tNone = 0,\n\tHasDeltaBeenRequested = 1,\n\tEFastArraySerializerDeltaFlags_MAX = 2,\n};"}

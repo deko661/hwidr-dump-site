@@ -1,1 +1,0 @@
-{"name":"E_EModificationType","values":{"None":"0","Permanent":"1","Temporary":"2","EModificationType_MAX":"3"},"content":"// Object index 18030\n    enum class E_EModificationType : std::uint8_t\n    {\n        None = 0,\n        Permanent = 1,\n        Temporary = 2,\n        EModificationType_MAX = 3,\n    };"}

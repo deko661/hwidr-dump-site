@@ -1,1 +1,0 @@
-{"name":"E_EGameplayCueNotify_LocallyControlledPolicy","values":{"Always":"0","LocalOnly":"1","NotLocal":"2","EGameplayCueNotify_MAX":"3"},"content":"// Object index 11653\n    enum class E_EGameplayCueNotify_LocallyControlledPolicy : std::uint8_t\n    {\n        Always = 0,\n        LocalOnly = 1,\n        NotLocal = 2,\n        EGameplayCueNotify_MAX = 3,\n    };"}

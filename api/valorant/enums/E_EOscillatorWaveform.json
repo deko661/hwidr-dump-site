@@ -1,1 +1,0 @@
-{"name":"E_EOscillatorWaveform","values":{"SineWave":"0","PerlinNoise":"1","EOscillatorWaveform_MAX":"2"},"content":"// Object index 14550\n    enum class E_EOscillatorWaveform : std::uint8_t\n    {\n        SineWave = 0,\n        PerlinNoise = 1,\n        EOscillatorWaveform_MAX = 2,\n    };"}

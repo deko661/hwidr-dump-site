@@ -1,1 +1,0 @@
-{"name":"U_PremierRosterMatchHistoryTournamentMatchModel","parent":"","size":"0x50","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"PremierPoints":{"type":"std::int64_t","offset":"0x30"},"RoundNumber":{"type":"std::int32_t","offset":"0x38"},"TotalRounds":{"type":"std::int32_t","offset":"0x3C"},"BracketType":{"type":"FString","offset":"0x40"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"E_EAudioForceStopType","values":{"None":"0","FadeOut":"1","StopImmediately":"2","EAudioForceStopType_MAX":"3"},"content":"// Object index 18004\n    enum class E_EAudioForceStopType : std::uint8_t\n    {\n        None = 0,\n        FadeOut = 1,\n        StopImmediately = 2,\n        EAudioForceStopType_MAX = 3,\n    };"}

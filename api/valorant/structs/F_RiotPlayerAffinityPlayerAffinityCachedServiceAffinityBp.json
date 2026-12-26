@@ -1,1 +1,0 @@
-{"name":"F_RiotPlayerAffinityPlayerAffinityCachedServiceAffinityBp","parent":"","size":"0x20","members":{"Affinity":{"type":"FString","offset":"0x0"},"Service":{"type":"FString","offset":"0x10"}},"functions":{}}

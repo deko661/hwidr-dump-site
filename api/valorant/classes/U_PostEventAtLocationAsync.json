@@ -1,1 +1,0 @@
-{"name":"U_PostEventAtLocationAsync","parent":"","size":"0xA0","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Completed":{"type":"std::uint8_t","offset":"0x38"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"PollPostEventFuture":{"offset":"","flags":""},"PostEventAtLocationAsync":{"offset":"","flags":""}}}

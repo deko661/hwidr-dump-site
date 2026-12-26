@@ -1,1 +1,0 @@
-{"name":"F_ChunkPartData","parent":"","size":"0x18","members":{"Guid":{"type":"std::uint8_t","offset":"0x0"},"Offset":{"type":"std::uint32_t","offset":"0x10"},"Size":{"type":"std::uint32_t","offset":"0x14"}},"functions":{}}

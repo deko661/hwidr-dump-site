@@ -1,1 +1,0 @@
-{"name":"F_ListPresetsResponse","parent":"","size":"0x10","members":{"Presets":{"type":"TArray<void>","offset":"0x0"}},"functions":{}}

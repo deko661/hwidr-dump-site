@@ -1,1 +1,0 @@
-{"name":"ENavigationSource","values":{"FocusedWidget":"0","ENavigationSource_MAX":"1","Orient_Horizontal":"2"},"content":"// Enum /Script/SlateCore.ENavigationSource\nenum class ENavigationSource : uint8_t\n{\n\tFocusedWidget = 0,\n\tENavigationSource_MAX = 1,\n\tOrient_Horizontal = 2,\n};"}

@@ -1,1 +1,0 @@
-{"name":"F_RigUnit_SetSplineTransforms","parent":"","size":"0x1A0","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"ExecuteContext":{"type":"std::uint8_t","offset":"0x10"},"Transforms":{"type":"TArray<void>","offset":"0x170"},"Spline":{"type":"std::uint8_t","offset":"0x180"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

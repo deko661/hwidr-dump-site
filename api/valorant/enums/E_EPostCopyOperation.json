@@ -1,1 +1,0 @@
-{"name":"E_EPostCopyOperation","values":{"None":"0","LogicalNegateBool":"1","EPostCopyOperation_MAX":"2"},"content":"// Object index 11238\n    enum class E_EPostCopyOperation : std::uint8_t\n    {\n        None = 0,\n        LogicalNegateBool = 1,\n        EPostCopyOperation_MAX = 2,\n    };"}

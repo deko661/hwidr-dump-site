@@ -1,1 +1,0 @@
-{"name":"F_EnvNamedValue","parent":"","size":"0x14","members":{"ParamName":{"type":"FName","offset":"0x0"},"ParamType":{"type":"std::uint8_t","offset":"0xC"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Value":{"type":"float","offset":"0x10"}},"functions":{}}

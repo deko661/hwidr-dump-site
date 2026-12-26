@@ -1,1 +1,0 @@
-{"name":"E_EGameScoreType","values":{"Points":"0","Rounds":"1","TeamLife":"2","Count":"3","EGameScoreType_MAX":"4"},"content":"// Object index 18339\n    enum class E_EGameScoreType : std::uint8_t\n    {\n        Points = 0,\n        Rounds = 1,\n        TeamLife = 2,\n        Count = 3,\n        EGameScoreType_MAX = 4,\n    };"}

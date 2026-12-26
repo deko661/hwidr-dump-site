@@ -1,1 +1,0 @@
-{"name":"F_RiotPlayerAccountRegionsV1RegionAssignmentResponseBp","parent":"","size":"0x2","members":{"Message":{"type":"std::uint8_t","offset":"0x0"},"bSuccess":{"type":"std::uint8_t","offset":"0x1"}},"functions":{}}

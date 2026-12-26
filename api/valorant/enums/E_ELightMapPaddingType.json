@@ -1,1 +1,0 @@
-{"name":"E_ELightMapPaddingType","values":{"LMPT_NormalPadding":"0","LMPT_PrePadding":"1","LMPT_NoPadding":"2","LMPT_MAX":"3"},"content":"// Object index 10999\n    enum class E_ELightMapPaddingType : std::uint8_t\n    {\n        LMPT_NormalPadding = 0,\n        LMPT_PrePadding = 1,\n        LMPT_NoPadding = 2,\n        LMPT_MAX = 3,\n    };"}

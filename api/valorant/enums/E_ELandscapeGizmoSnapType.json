@@ -1,1 +1,0 @@
-{"name":"E_ELandscapeGizmoSnapType","values":{"None":"0","Component":"1","Texel":"2","ELandscapeGizmoSnapType_MAX":"3"},"content":"// Object index 9515\n    enum class E_ELandscapeGizmoSnapType : std::uint8_t\n    {\n        None = 0,\n        Component = 1,\n        Texel = 2,\n        ELandscapeGizmoSnapType_MAX = 3,\n    };"}

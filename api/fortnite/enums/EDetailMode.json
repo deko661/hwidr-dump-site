@@ -1,1 +1,0 @@
-{"name":"EDetailMode","values":{"DM_Low":"0","DM_High":"1","DM_MAX":"2","EDVLF_None":"4"},"content":"// Enum /Script/Engine.EDetailMode\nenum class EDetailMode : uint8_t\n{\n\tDM_Low = 0,\n\tDM_High = 1,\n\tDM_MAX = 2,\n\tEDVLF_None = 4,\n};"}

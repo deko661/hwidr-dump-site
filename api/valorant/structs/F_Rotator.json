@@ -1,1 +1,0 @@
-{"name":"F_Rotator","parent":"","size":"0x18","members":{"Pitch":{"type":"double","offset":"0x0"},"Yaw":{"type":"double","offset":"0x8"},"Roll":{"type":"double","offset":"0x10"}},"functions":{}}

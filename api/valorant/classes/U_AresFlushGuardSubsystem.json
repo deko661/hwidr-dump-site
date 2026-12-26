@@ -1,1 +1,0 @@
-{"name":"U_AresFlushGuardSubsystem","parent":"","size":"0x50","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"ActiveTimerHandle":{"type":"std::uint8_t","offset":"0x40"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"Disable":{"offset":"","flags":""},"HandleConsoleCommand":{"offset":"","flags":""}}}

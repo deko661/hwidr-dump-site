@@ -1,1 +1,0 @@
-{"name":"E_EAresSocialFolderVisibilityState","values":{"Visible":"0","Hidden":"1","EAresSocialFolderVisibilityState_MAX":"2"},"content":"// Object index 17453\n    enum class E_EAresSocialFolderVisibilityState : std::uint8_t\n    {\n        Visible = 0,\n        Hidden = 1,\n        EAresSocialFolderVisibilityState_MAX = 2,\n    };"}

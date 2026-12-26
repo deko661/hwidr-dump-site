@@ -1,1 +1,0 @@
-{"name":"E_ESequenceEvalReinit","values":{"NoReset":"0","StartPosition":"1","ExplicitTime":"2","ESequenceEvalReinit_MAX":"3"},"content":"// Object index 10454\n    enum class E_ESequenceEvalReinit : std::uint8_t\n    {\n        NoReset = 0,\n        StartPosition = 1,\n        ExplicitTime = 2,\n        ESequenceEvalReinit_MAX = 3,\n    };"}

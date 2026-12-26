@@ -1,1 +1,0 @@
-{"name":"EMaterialCacheSampleMode","values":{"None":"0","Position":"1","Field":"2","TagOffset":"3"},"content":"// Enum /Script/Engine.EMaterialCacheSampleMode\nenum class EMaterialCacheSampleMode : uint8_t\n{\n\tNone = 0,\n\tPosition = 1,\n\tField = 2,\n\tTagOffset = 3,\n};"}

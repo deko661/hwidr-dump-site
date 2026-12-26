@@ -1,1 +1,0 @@
-{"name":"F_PlayerBlindApplicationDiscrepancyDetails","parent":"","size":"0x8","members":{"ServerDuration":{"type":"float","offset":"0x0"},"ClientDuration":{"type":"float","offset":"0x4"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"E_EControlRigComponentMapDirection","values":{"Input":"0","Output":"1","EControlRigComponentMapDirection_MAX":"2"},"content":"// Object index 18661\n    enum class E_EControlRigComponentMapDirection : std::uint8_t\n    {\n        Input = 0,\n        Output = 1,\n        EControlRigComponentMapDirection_MAX = 2,\n    };"}

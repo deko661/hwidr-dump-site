@@ -1,1 +1,0 @@
-{"name":"F_GameplayAttribute","parent":"","size":"0x38","members":{"AttributeName":{"type":"FString","offset":"0x0"},"Attribute":{"type":"std::uint8_t","offset":"0x10"},"AttributeOwner":{"type":"void*","offset":"0x30"}},"functions":{}}

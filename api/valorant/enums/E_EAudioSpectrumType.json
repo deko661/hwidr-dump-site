@@ -1,1 +1,0 @@
-{"name":"E_EAudioSpectrumType","values":{"MagnitudeSpectrum":"0","PowerSpectrum":"1","Decibel":"2","EAudioSpectrumType_MAX":"3"},"content":"// Object index 11372\n    enum class E_EAudioSpectrumType : std::uint8_t\n    {\n        MagnitudeSpectrum = 0,\n        PowerSpectrum = 1,\n        Decibel = 2,\n        EAudioSpectrumType_MAX = 3,\n    };"}

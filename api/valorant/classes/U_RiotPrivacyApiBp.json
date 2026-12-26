@@ -1,1 +1,0 @@
-{"name":"U_RiotPrivacyApiBp","parent":"","size":"0x50","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetV1Tracking":{"offset":"","flags":""},"PostV1TrackingRequestPermission":{"offset":"","flags":""}}}

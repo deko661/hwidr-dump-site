@@ -1,1 +1,0 @@
-{"name":"E_ESnapshotTeamRole","values":{"NoRole":"0","Attacker":"1","Defender":"2","ESnapshotTeamRole_MAX":"3"},"content":"// Object index 18482\n    enum class E_ESnapshotTeamRole : std::uint8_t\n    {\n        NoRole = 0,\n        Attacker = 1,\n        Defender = 2,\n        ESnapshotTeamRole_MAX = 3,\n    };"}

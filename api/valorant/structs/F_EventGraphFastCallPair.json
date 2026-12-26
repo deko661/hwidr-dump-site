@@ -1,1 +1,0 @@
-{"name":"F_EventGraphFastCallPair","parent":"","size":"0x10","members":{"FunctionToPatch":{"type":"void*","offset":"0x0"},"EventGraphCallOffset":{"type":"std::int32_t","offset":"0x8"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

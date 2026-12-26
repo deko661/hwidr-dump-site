@@ -1,1 +1,0 @@
-{"name":"U_WorldPartitionDestructibleInHLODSupportLibrary","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"DamageInHLOD":{"offset":"","flags":""},"DestroyInHLOD":{"offset":"","flags":""}}}

@@ -1,1 +1,0 @@
-{"name":"F_CommonInputKeyBrushConfiguration","parent":"","size":"0xF0","members":{"Key":{"type":"std::uint8_t","offset":"0x0"},"KeyBrush":{"type":"std::uint8_t","offset":"0x20"}},"functions":{}}

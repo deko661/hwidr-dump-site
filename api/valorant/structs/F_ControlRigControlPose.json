@@ -1,1 +1,0 @@
-{"name":"F_ControlRigControlPose","parent":"","size":"0x60","members":{"CopyOfControls":{"type":"TArray<void>","offset":"0x0"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

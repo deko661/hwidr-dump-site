@@ -1,1 +1,0 @@
-{"name":"F_PlatformInfoDTO","parent":"","size":"0x50","members":{"PlatformType":{"type":"FString","offset":"0x0"},"PlatformOS":{"type":"FString","offset":"0x10"},"PlatformOSVersion":{"type":"FString","offset":"0x20"},"PlatformChipset":{"type":"FString","offset":"0x30"},"PlatformDevice":{"type":"FString","offset":"0x40"}},"functions":{}}

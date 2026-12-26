@@ -1,1 +1,0 @@
-{"name":"ESoundSpatializationAlgorithm","values":{"SPATIALIZATION_Default":"0","SPATIALIZATION_MAX":"1","WaveFile":"2"},"content":"// Enum /Script/Engine.ESoundSpatializationAlgorithm\nenum class ESoundSpatializationAlgorithm : uint8_t\n{\n\tSPATIALIZATION_Default = 0,\n\tSPATIALIZATION_MAX = 1,\n\tWaveFile = 2,\n};"}

@@ -1,1 +1,0 @@
-{"name":"ECollectionScriptingShareType","values":{"Local":"0","Shared":"1","ECR_Ignore":"2","ECR_Block":"3"},"content":"// Enum /Script/Engine.ECollectionScriptingShareType\nenum class ECollectionScriptingShareType : uint8_t\n{\n\tLocal = 0,\n\tShared = 1,\n\tECR_Ignore = 2,\n\tECR_Block = 3,\n};"}

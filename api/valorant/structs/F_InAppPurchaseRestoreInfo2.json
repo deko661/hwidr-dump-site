@@ -1,1 +1,0 @@
-{"name":"F_InAppPurchaseRestoreInfo2","parent":"","size":"0x30","members":{"ItemName":{"type":"FString","offset":"0x0"},"ItemId":{"type":"FString","offset":"0x10"},"ValidationInfo":{"type":"FString","offset":"0x20"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"ETableViewMode","values":{"List":"0","Tree":"1","TA_Wrap":"2","TA_Mirror":"3"},"content":"// Enum /Script/Slate.ETableViewMode\nenum class ETableViewMode : uint8_t\n{\n\tList = 0,\n\tTree = 1,\n\tTA_Wrap = 2,\n\tTA_Mirror = 3,\n};"}

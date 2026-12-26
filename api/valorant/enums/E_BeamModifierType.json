@@ -1,1 +1,0 @@
-{"name":"E_BeamModifierType","values":{"PEB2MT_Source":"0","PEB2MT_Target":"1","PEB2MT_MAX":"2"},"content":"// Object index 11079\n    enum class E_BeamModifierType : std::uint8_t\n    {\n        PEB2MT_Source = 0,\n        PEB2MT_Target = 1,\n        PEB2MT_MAX = 2,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"F_RoundReportEventDeferral","parent":"","size":"0x10","members":{"DeferralFlag":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"TargetPlayerState":{"type":"void*","offset":"0x8"}},"functions":{}}

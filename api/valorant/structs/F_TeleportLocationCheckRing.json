@@ -1,1 +1,0 @@
-{"name":"F_TeleportLocationCheckRing","parent":"","size":"0x8","members":{"RingRadius":{"type":"float","offset":"0x0"},"NumPoints":{"type":"std::int32_t","offset":"0x4"}},"functions":{}}

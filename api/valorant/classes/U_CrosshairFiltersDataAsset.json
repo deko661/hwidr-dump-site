@@ -1,1 +1,0 @@
-{"name":"U_CrosshairFiltersDataAsset","parent":"","size":"0x88","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"NativeClass":{"type":"void*","offset":"0x30"},"CrosshairFilters":{"type":"std::uint8_t","offset":"0x38"}},"functions":{}}

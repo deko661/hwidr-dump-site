@@ -1,1 +1,0 @@
-{"name":"E_EPositionOrigin","values":{"Absolute":"0","CameraRelative":"1","EPositionOrigin_MAX":"2"},"content":"// Object index 11026\n    enum class E_EPositionOrigin : std::uint8_t\n    {\n        Absolute = 0,\n        CameraRelative = 1,\n        EPositionOrigin_MAX = 2,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"U_RiotVoiceChatKeyComboViewModel","parent":"","size":"0x98","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"KeyBindings":{"type":"TArray<void*>","offset":"0x70"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetKeyBindings":{"offset":"","flags":""},"SetKeyBindings":{"offset":"","flags":""},"UpdateViewModel":{"offset":"","flags":""}}}

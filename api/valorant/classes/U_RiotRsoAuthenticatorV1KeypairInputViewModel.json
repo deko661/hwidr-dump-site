@@ -1,1 +1,0 @@
-{"name":"U_RiotRsoAuthenticatorV1KeypairInputViewModel","parent":"","size":"0x80","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Assertion":{"type":"FString","offset":"0x70"}},"functions":{"GetAssertion":{"offset":"","flags":""},"SetAssertion":{"offset":"","flags":""},"UpdateViewModel":{"offset":"","flags":""}}}

@@ -1,1 +1,0 @@
-{"name":"E_EPinContainerType","values":{"None":"0","Array":"1","Set":"2","Map":"3","EPinContainerType_MAX":"4"},"content":"// Object index 10949\n    enum class E_EPinContainerType : std::uint8_t\n    {\n        None = 0,\n        Array = 1,\n        Set = 2,\n        Map = 3,\n        EPinContainerType_MAX = 4,\n    };"}

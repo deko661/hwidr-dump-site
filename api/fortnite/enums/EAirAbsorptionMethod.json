@@ -1,1 +1,0 @@
-{"name":"EAirAbsorptionMethod","values":{"Linear":"0","EAirAbsorptionMethod_MAX":"1","None":"2"},"content":"// Enum /Script/Engine.EAirAbsorptionMethod\nenum class EAirAbsorptionMethod : uint8_t\n{\n\tLinear = 0,\n\tEAirAbsorptionMethod_MAX = 1,\n\tNone = 2,\n};"}

@@ -1,1 +1,0 @@
-{"name":"EContentBundleStatus","values":{"Registered":"0","FailedToInject":"1","Unknown":"2"},"content":"// Enum /Script/Engine.EContentBundleStatus\nenum class EContentBundleStatus : uint8_t\n{\n\tRegistered = 0,\n\tFailedToInject = 1,\n\tUnknown = 2,\n};"}

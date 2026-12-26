@@ -1,1 +1,0 @@
-{"name":"F_MinimapVisionConesMesh","parent":"","size":"0x28","members":{"Location":{"type":"std::uint8_t","offset":"0x0"},"Vertices":{"type":"TArray<void>","offset":"0x18"}},"functions":{}}

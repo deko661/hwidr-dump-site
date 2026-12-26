@@ -1,1 +1,0 @@
-{"name":"F_GetWalletResponse","parent":"","size":"0xA0","members":{"Balances":{"type":"std::uint8_t","offset":"0x0"},"CurrencyLimits":{"type":"std::uint8_t","offset":"0x50"}},"functions":{}}

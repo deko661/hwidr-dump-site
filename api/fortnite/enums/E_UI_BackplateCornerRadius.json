@@ -1,1 +1,0 @@
-{"name":"E_UI_BackplateCornerRadius","values":{"NewEnumerator0":"0","NewEnumerator3":"1","NewEnumerator4":"2","E_UI_MAX":"3"},"content":"// Enum /FortUILibrary/Systems/Backplate/Data/E_UI_BackplateCornerRadius.E_UI_BackplateCornerRadius\nenum class E_UI_BackplateCornerRadius : uint8_t\n{\n\tNewEnumerator0 = 0,\n\tNewEnumerator3 = 1,\n\tNewEnumerator4 = 2,\n\tE_UI_MAX = 3,\n};"}

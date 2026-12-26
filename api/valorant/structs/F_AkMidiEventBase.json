@@ -1,1 +1,0 @@
-{"name":"F_AkMidiEventBase","parent":"","size":"0x2","members":{"Type":{"type":"std::uint8_t","offset":"0x0"},"Chan":{"type":"std::uint8_t","offset":"0x1"}},"functions":{}}

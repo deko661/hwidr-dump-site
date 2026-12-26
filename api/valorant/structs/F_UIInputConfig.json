@@ -1,1 +1,0 @@
-{"name":"F_UIInputConfig","parent":"","size":"0x5","members":{"bIgnoreMoveInput":{"type":"std::uint8_t","offset":"0x0"},"bIgnoreLookInput":{"type":"std::uint8_t","offset":"0x1"},"InputMode":{"type":"std::uint8_t","offset":"0x2"},"MouseCaptureMode":{"type":"std::uint8_t","offset":"0x3"},"bHideCursorDuringViewportCapture":{"type":"std::uint8_t","offset":"0x4"}},"functions":{}}

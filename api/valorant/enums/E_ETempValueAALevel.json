@@ -1,1 +1,0 @@
-{"name":"E_ETempValueAALevel","values":{"None":"0","Tier1":"1","Tier2":"2","Tier3":"3","Tier4":"4","ETempValueAALevel_MAX":"5"},"content":"// Object index 18145\n    enum class E_ETempValueAALevel : std::uint8_t\n    {\n        None = 0,\n        Tier1 = 1,\n        Tier2 = 2,\n        Tier3 = 3,\n        Tier4 = 4,\n        ETempValueAALevel_MAX = 5,\n    };"}

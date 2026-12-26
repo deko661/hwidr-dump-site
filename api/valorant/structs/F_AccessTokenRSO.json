@@ -1,1 +1,0 @@
-{"name":"F_AccessTokenRSO","parent":"","size":"0x20","members":{"Sub":{"type":"FString","offset":"0x0"},"Fi":{"type":"TArray<void>","offset":"0x10"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"E_EAresListScrollMode","values":{"Default":"0","Restricted":"1","Infinite":"2","COUNT":"3","EAresListScrollMode_MAX":"4"},"content":"// Object index 18103\n    enum class E_EAresListScrollMode : std::uint8_t\n    {\n        Default = 0,\n        Restricted = 1,\n        Infinite = 2,\n        COUNT = 3,\n        EAresListScrollMode_MAX = 4,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"U_RiotPlayerAccountLookupV1NamesetsForPuuidsResponseViewModel","parent":"","size":"0x80","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Namesets":{"type":"TArray<void*>","offset":"0x70"}},"functions":{"GetNamesets":{"offset":"","flags":""},"SetNamesets":{"offset":"","flags":""},"UpdateViewModel":{"offset":"","flags":""}}}

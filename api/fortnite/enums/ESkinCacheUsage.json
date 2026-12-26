@@ -1,1 +1,0 @@
-{"name":"ESkinCacheUsage","values":{"Auto":"0","Enabled":"255","Primary":"1","ESkinWeightProfileLayer_MAX":"256"},"content":"// Enum /Script/Engine.ESkinCacheUsage\nenum class ESkinCacheUsage : uint16_t\n{\n\tAuto = 0,\n\tEnabled = 255,\n\tPrimary = 1,\n\tESkinWeightProfileLayer_MAX = 256,\n};"}

@@ -1,1 +1,0 @@
-{"name":"F_UpdatedStatGroup","parent":"","size":"0x20","members":{"statGroupId":{"type":"std::uint8_t","offset":"0x0"},"Segments":{"type":"TArray<void>","offset":"0x10"}},"functions":{}}

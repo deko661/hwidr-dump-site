@@ -1,1 +1,0 @@
-{"name":"F_ActiveScriptStateEffect","parent":"","size":"0x28","members":{"EffectID":{"type":"std::uint8_t","offset":"0x0"},"MovementSync":{"type":"std::uint8_t","offset":"0x18"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"TargetEffectManager":{"type":"void*","offset":"0x20"}},"functions":{}}

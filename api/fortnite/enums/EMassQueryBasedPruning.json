@@ -1,1 +1,0 @@
-{"name":"EMassQueryBasedPruning","values":{"Prune":"0","Default":"1","None":"0","Recursive":"2"},"content":"// Enum /Script/MassCore.EMassQueryBasedPruning\nenum class EMassQueryBasedPruning : uint8_t\n{\n\tPrune = 0,\n\tDefault = 1,\n\tNone = 0,\n\tRecursive = 2,\n};"}

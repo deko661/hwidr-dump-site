@@ -1,1 +1,0 @@
-{"name":"ENaniteShapePreservation","values":{"None":"0","Voxelize":"1","Continues":"2","Hold":"3"},"content":"// Enum /Script/Engine.ENaniteShapePreservation\nenum class ENaniteShapePreservation : uint8_t\n{\n\tNone = 0,\n\tVoxelize = 1,\n\tContinues = 2,\n\tHold = 3,\n};"}

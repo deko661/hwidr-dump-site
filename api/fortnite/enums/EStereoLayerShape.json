@@ -1,1 +1,0 @@
-{"name":"EStereoLayerShape","values":{"SLSH_QuadLayer":"0","SLSH_CubemapLayer":"1","SLSH_MAX":"2","Highest":"4"},"content":"// Enum /Script/Engine.EStereoLayerShape\nenum class EStereoLayerShape : uint8_t\n{\n\tSLSH_QuadLayer = 0,\n\tSLSH_CubemapLayer = 1,\n\tSLSH_MAX = 2,\n\tHighest = 4,\n};"}

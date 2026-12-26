@@ -1,1 +1,0 @@
-{"name":"F_WorldPartitionHLODDestructionTag","parent":"","size":"0x10","members":{"HLODDestructionComponent":{"type":"void*","offset":"0x0"},"ActorIndex":{"type":"std::int32_t","offset":"0x8"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

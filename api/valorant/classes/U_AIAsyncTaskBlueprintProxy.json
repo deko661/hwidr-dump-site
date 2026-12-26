@@ -1,1 +1,0 @@
-{"name":"U_AIAsyncTaskBlueprintProxy","parent":"","size":"0x70","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"OnSuccess":{"type":"std::uint8_t","offset":"0x30"},"OnFail":{"type":"std::uint8_t","offset":"0x40"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"OnMoveCompleted":{"offset":"","flags":""}}}

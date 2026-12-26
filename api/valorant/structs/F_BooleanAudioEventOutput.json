@@ -1,1 +1,0 @@
-{"name":"F_BooleanAudioEventOutput","parent":"","size":"0x30","members":{"Component":{"type":"std::uint8_t","offset":"0x0"},"RTPC":{"type":"void*","offset":"0x10"},"Default":{"type":"void*","offset":"0x18"},"FalseVariant":{"type":"void*","offset":"0x20"},"TrueVariant":{"type":"void*","offset":"0x28"}},"functions":{}}

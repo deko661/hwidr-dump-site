@@ -1,1 +1,0 @@
-{"name":"F_ProgressBarAnimationConfig","parent":"","size":"0x20","members":{"StartingValue":{"type":"std::int32_t","offset":"0x0"},"EndingValue":{"type":"std::int32_t","offset":"0x4"},"Deltas":{"type":"TArray<std::int32_t>","offset":"0x8"},"UniformDeltaPerLevel":{"type":"std::int32_t","offset":"0x18"},"SegmentsPerPage":{"type":"std::int32_t","offset":"0x1C"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"EAudioBusChannels","values":{"Mono":"0","Quad":"1","SevenPointOne":"3","EAudioBusChannels_MAX":"5","Playing":"7","Paused":"8","FadingOut":"9"},"content":"// Enum /Script/Engine.EAudioBusChannels\nenum class EAudioBusChannels : uint8_t\n{\n\tMono = 0,\n\tQuad = 1,\n\tSevenPointOne = 3,\n\tEAudioBusChannels_MAX = 5,\n\tPlaying = 7,\n\tPaused = 8,\n\tFadingOut = 9,\n};"}

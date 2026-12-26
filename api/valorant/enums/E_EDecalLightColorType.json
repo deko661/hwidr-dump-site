@@ -1,1 +1,0 @@
-{"name":"E_EDecalLightColorType","values":{"FullIntegral":"0","Average":"1","EDecalLightColorType_MAX":"2"},"content":"// Object index 11268\n    enum class E_EDecalLightColorType : std::uint8_t\n    {\n        FullIntegral = 0,\n        Average = 1,\n        EDecalLightColorType_MAX = 2,\n    };"}

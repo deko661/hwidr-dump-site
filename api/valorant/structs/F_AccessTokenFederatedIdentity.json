@@ -1,1 +1,0 @@
-{"name":"F_AccessTokenFederatedIdentity","parent":"","size":"0x30","members":{"P":{"type":"FString","offset":"0x0"},"Pe":{"type":"FString","offset":"0x10"},"Pi":{"type":"FString","offset":"0x20"}},"functions":{}}

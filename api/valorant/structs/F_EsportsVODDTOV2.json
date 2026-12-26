@@ -1,1 +1,0 @@
-{"name":"F_EsportsVODDTOV2","parent":"","size":"0x30","members":{"ID":{"type":"FString","offset":"0x0"},"Locale":{"type":"FString","offset":"0x10"},"ProviderURL":{"type":"FString","offset":"0x20"}},"functions":{}}

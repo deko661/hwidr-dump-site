@@ -1,1 +1,0 @@
-{"name":"F_MeshUVChannelInfo","parent":"","size":"0x14","members":{"bInitialized":{"type":"std::uint8_t","offset":"0x0"},"bOverrideDensities":{"type":"std::uint8_t","offset":"0x1"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"LocalUVDensities":{"type":"std::uint8_t","offset":"0x4"}},"functions":{}}

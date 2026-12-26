@@ -1,1 +1,0 @@
-{"name":"F_CreateActorParams","parent":"","size":"0x90","members":{"TargetWorld":{"type":"void*","offset":"0x0"},"BaseName":{"type":"FString","offset":"0x8"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Transform":{"type":"std::uint8_t","offset":"0x20"},"TemplateActor":{"type":"void*","offset":"0x80"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

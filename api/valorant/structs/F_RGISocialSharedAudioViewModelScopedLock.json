@@ -1,1 +1,0 @@
-{"name":"F_RGISocialSharedAudioViewModelScopedLock","parent":"","size":"0x10","members":{"AudioViewModel":{"type":"void*","offset":"0x0"},"LockId":{"type":"std::uint8_t","offset":"0x8"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

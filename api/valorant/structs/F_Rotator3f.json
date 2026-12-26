@@ -1,1 +1,0 @@
-{"name":"F_Rotator3f","parent":"","size":"0xC","members":{"Pitch":{"type":"float","offset":"0x0"},"Yaw":{"type":"float","offset":"0x4"},"Roll":{"type":"float","offset":"0x8"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"E_EZoomCooldownOption","values":{"ApplyCooldownAfterZoom":"0","NoCooldown":"1","Count":"2","EZoomCooldownOption_MAX":"3"},"content":"// Object index 18493\n    enum class E_EZoomCooldownOption : std::uint8_t\n    {\n        ApplyCooldownAfterZoom = 0,\n        NoCooldown = 1,\n        Count = 2,\n        EZoomCooldownOption_MAX = 3,\n    };"}

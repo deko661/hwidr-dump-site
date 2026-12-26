@@ -1,1 +1,0 @@
-{"name":"E_EDrivenDestinationMode","values":{"Bone":"0","MorphTarget":"1","MaterialParameter":"2","EDrivenDestinationMode_MAX":"3"},"content":"// Object index 10461\n    enum class E_EDrivenDestinationMode : std::uint8_t\n    {\n        Bone = 0,\n        MorphTarget = 1,\n        MaterialParameter = 2,\n        EDrivenDestinationMode_MAX = 3,\n    };"}

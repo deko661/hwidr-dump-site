@@ -1,1 +1,0 @@
-{"name":"F_RemoteControlPresetGroup","parent":"","size":"0x40","members":{"Name":{"type":"FName","offset":"0x0"},"ID":{"type":"std::uint8_t","offset":"0xC"},"TagColor":{"type":"std::uint8_t","offset":"0x1C"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Fields":{"type":"TArray<void>","offset":"0x30"}},"functions":{}}

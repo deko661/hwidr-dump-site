@@ -1,1 +1,0 @@
-{"name":"F_ParticleAttachLocation","parent":"","size":"0x70","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"RelativeTransform":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

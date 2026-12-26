@@ -1,1 +1,0 @@
-{"name":"E_ENotifyTriggerMode","values":{"AllAnimations":"0","HighestWeightedAnimation":"1","None":"2","ENotifyTriggerMode_MAX":"3"},"content":"// Object index 10927\n    enum class E_ENotifyTriggerMode : std::uint8_t\n    {\n        AllAnimations = 0,\n        HighestWeightedAnimation = 1,\n        None = 2,\n        ENotifyTriggerMode_MAX = 3,\n    };"}

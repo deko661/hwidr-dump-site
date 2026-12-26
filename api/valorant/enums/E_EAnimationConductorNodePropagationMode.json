@@ -1,1 +1,0 @@
-{"name":"E_EAnimationConductorNodePropagationMode","values":{"SingleNode":"0","Recursive":"1","EAnimationConductorNodePropagationMode_MAX":"2"},"content":"// Object index 17772\n    enum class E_EAnimationConductorNodePropagationMode : std::uint8_t\n    {\n        SingleNode = 0,\n        Recursive = 1,\n        EAnimationConductorNodePropagationMode_MAX = 2,\n    };"}

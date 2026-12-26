@@ -1,1 +1,0 @@
-{"name":"E_EMobileFloatPrecisionMode","values":{"Half":"0","Full_MaterialExpressionOnly":"1","Full":"2","EMobileFloatPrecisionMode_MAX":"3"},"content":"// Object index 11352\n    enum class E_EMobileFloatPrecisionMode : std::uint8_t\n    {\n        Half = 0,\n        Full_MaterialExpressionOnly = 1,\n        Full = 2,\n        EMobileFloatPrecisionMode_MAX = 3,\n    };"}

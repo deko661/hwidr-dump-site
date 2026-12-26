@@ -1,1 +1,0 @@
-{"name":"F_LinkedAnimLayerInstanceData","parent":"","size":"0x60","members":{"Instance":{"type":"void*","offset":"0x0"},"LinkedFunctions":{"type":"std::uint8_t","offset":"0x8"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

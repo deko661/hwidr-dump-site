@@ -1,1 +1,0 @@
-{"name":"F_NDIDataChannelFunctionInfo","parent":"","size":"0x30","members":{"FunctionName":{"type":"FName","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Inputs":{"type":"TArray<void>","offset":"0x10"},"Outputs":{"type":"TArray<void>","offset":"0x20"}},"functions":{}}

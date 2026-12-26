@@ -1,1 +1,0 @@
-{"name":"ETwitterIntegrationDelegate","values":{"TID_AuthorizeComplete":"0","TID_RequestComplete":"1","TRM_Get":"2","TRM_Delete":"3"},"content":"// Enum /Script/Engine.ETwitterIntegrationDelegate\nenum class ETwitterIntegrationDelegate : uint8_t\n{\n\tTID_AuthorizeComplete = 0,\n\tTID_RequestComplete = 1,\n\tTRM_Get = 2,\n\tTRM_Delete = 3,\n};"}

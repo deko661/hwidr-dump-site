@@ -1,1 +1,0 @@
-{"name":"E_ESyncOption","values":{"Drive":"0","Passive":"1","Disabled":"2","ESyncOption_MAX":"3"},"content":"// Object index 11271\n    enum class E_ESyncOption : std::uint8_t\n    {\n        Drive = 0,\n        Passive = 1,\n        Disabled = 2,\n        ESyncOption_MAX = 3,\n    };"}

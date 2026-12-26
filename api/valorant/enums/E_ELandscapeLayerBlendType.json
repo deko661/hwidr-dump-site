@@ -1,1 +1,0 @@
-{"name":"E_ELandscapeLayerBlendType","values":{"LB_WeightBlend":"0","LB_AlphaBlend":"1","LB_HeightBlend":"2","LB_MAX":"3"},"content":"// Object index 9520\n    enum class E_ELandscapeLayerBlendType : std::uint8_t\n    {\n        LB_WeightBlend = 0,\n        LB_AlphaBlend = 1,\n        LB_HeightBlend = 2,\n        LB_MAX = 3,\n    };"}

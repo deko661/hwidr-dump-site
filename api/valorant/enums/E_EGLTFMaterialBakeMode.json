@@ -1,1 +1,0 @@
-{"name":"E_EGLTFMaterialBakeMode","values":{"Disabled":"0","Simple":"1","UseMeshData":"2","EGLTFMaterialBakeMode_MAX":"3"},"content":"// Object index 18725\n    enum class E_EGLTFMaterialBakeMode : std::uint8_t\n    {\n        Disabled = 0,\n        Simple = 1,\n        UseMeshData = 2,\n        EGLTFMaterialBakeMode_MAX = 3,\n    };"}

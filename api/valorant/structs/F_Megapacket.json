@@ -1,1 +1,0 @@
-{"name":"F_Megapacket","parent":"","size":"0x398","members":{"Players":{"type":"TArray<void>","offset":"0x0"},"MatchInfo":{"type":"std::uint8_t","offset":"0x10"},"Metadata":{"type":"std::uint8_t","offset":"0x90"}},"functions":{}}

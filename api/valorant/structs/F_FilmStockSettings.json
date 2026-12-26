@@ -1,1 +1,0 @@
-{"name":"F_FilmStockSettings","parent":"","size":"0x14","members":{"Slope":{"type":"float","offset":"0x0"},"Toe":{"type":"float","offset":"0x4"},"Shoulder":{"type":"float","offset":"0x8"},"BlackClip":{"type":"float","offset":"0xC"},"WhiteClip":{"type":"float","offset":"0x10"}},"functions":{}}

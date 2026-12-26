@@ -1,1 +1,0 @@
-{"name":"F_ActorPerceptionBlueprintInfo","parent":"","size":"0x20","members":{"Target":{"type":"void*","offset":"0x0"},"LastSensedStimuli":{"type":"TArray<void>","offset":"0x8"},"Attitude":{"type":"std::uint8_t","offset":"0x18"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

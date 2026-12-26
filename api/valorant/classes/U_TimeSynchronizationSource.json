@@ -1,1 +1,0 @@
-{"name":"U_TimeSynchronizationSource","parent":"","size":"0x38","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"bUseForSynchronization":{"type":"std::uint8_t","offset":"0x30"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"FrameOffset":{"type":"std::int32_t","offset":"0x34"}},"functions":{}}

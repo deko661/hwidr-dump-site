@@ -1,1 +1,0 @@
-{"name":"F_TriggerInput","parent":"","size":"0x2","members":{"TriggerInput":{"type":"std::uint8_t","offset":"0x0"},"TriggerAction":{"type":"std::uint8_t","offset":"0x1"}},"functions":{}}

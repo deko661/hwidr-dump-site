@@ -1,1 +1,0 @@
-{"name":"ESCCModification","values":{"None":"4","Modified":"1","Removed":"2","ESCCModification_MAX":"3","Unload":"5","WillWait":"6"},"content":"// Enum /Script/TypedElementFramework.ESCCModification\nenum class ESCCModification : uint8_t\n{\n\tNone = 0,\n\tModified = 1,\n\tRemoved = 2,\n\tESCCModification_MAX = 3,\n\tNone = 4,\n\tUnload = 5,\n\tWillWait = 6,\n};"}

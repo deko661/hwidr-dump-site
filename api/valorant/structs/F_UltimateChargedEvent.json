@@ -1,1 +1,0 @@
-{"name":"F_UltimateChargedEvent","parent":"","size":"0x110","members":{"MatchInfo":{"type":"std::uint8_t","offset":"0x0"},"RoundInfo":{"type":"std::uint8_t","offset":"0x68"},"PlayerInfo":{"type":"std::uint8_t","offset":"0x90"},"ChargeInfo":{"type":"std::uint8_t","offset":"0xF0"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

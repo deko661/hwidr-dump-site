@@ -1,1 +1,0 @@
-{"name":"E_ESplineBoneAxis","values":{"None":"0","X":"1","Y":"2","Z":"3","ESplineBoneAxis_MAX":"4"},"content":"// Object index 10468\n    enum class E_ESplineBoneAxis : std::uint8_t\n    {\n        None = 0,\n        X = 1,\n        Y = 2,\n        Z = 3,\n        ESplineBoneAxis_MAX = 4,\n    };"}

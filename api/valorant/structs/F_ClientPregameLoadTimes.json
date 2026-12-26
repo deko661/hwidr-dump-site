@@ -1,1 +1,0 @@
-{"name":"F_ClientPregameLoadTimes","parent":"","size":"0x40","members":{"InstanceId":{"type":"FString","offset":"0x0"},"MatchId":{"type":"FString","offset":"0x10"},"ClientTransitionLoadTimeStats":{"type":"std::uint8_t","offset":"0x20"}},"functions":{}}

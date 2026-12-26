@@ -1,1 +1,0 @@
-{"name":"E_EVirtualKeyboardTrigger","values":{"OnFocusByPointer":"0","OnAllFocusEvents":"1","EVirtualKeyboardTrigger_MAX":"2"},"content":"// Object index 9368\n    enum class E_EVirtualKeyboardTrigger : std::uint8_t\n    {\n        OnFocusByPointer = 0,\n        OnAllFocusEvents = 1,\n        EVirtualKeyboardTrigger_MAX = 2,\n    };"}

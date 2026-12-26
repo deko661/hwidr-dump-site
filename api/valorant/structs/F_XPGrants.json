@@ -1,1 +1,0 @@
-{"name":"F_XPGrants","parent":"","size":"0x78","members":{"GamePlayed":{"type":"std::int32_t","offset":"0x0"},"GameWon":{"type":"std::int32_t","offset":"0x4"},"RoundPlayed":{"type":"std::int32_t","offset":"0x8"},"RoundWon":{"type":"std::int32_t","offset":"0xC"},"Missions":{"type":"std::uint8_t","offset":"0x10"},"Modifier":{"type":"std::uint8_t","offset":"0x60"}},"functions":{}}

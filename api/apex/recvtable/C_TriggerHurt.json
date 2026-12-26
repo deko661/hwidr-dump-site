@@ -1,1 +1,0 @@
-{"name":"C_TriggerHurt","fields":[{"name":"m_bitsDamageInflict","offset":"0x994"},{"name":"m_damageModel","offset":"0x998"},{"name":"m_flDamage","offset":"0x984"},{"name":"m_flDamageCap","offset":"0x988"},{"name":"m_flDmgResetTime","offset":"0x990"},{"name":"m_flLastDmgTime","offset":"0x98c"},{"name":"m_flOriginalDamage","offset":"0x980"}]}

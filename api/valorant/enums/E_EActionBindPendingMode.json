@@ -1,1 +1,0 @@
-{"name":"E_EActionBindPendingMode","values":{"Applied":"0","Pending":"1","EActionBindPendingMode_MAX":"2"},"content":"// Object index 17765\n    enum class E_EActionBindPendingMode : std::uint8_t\n    {\n        Applied = 0,\n        Pending = 1,\n        EActionBindPendingMode_MAX = 2,\n    };"}

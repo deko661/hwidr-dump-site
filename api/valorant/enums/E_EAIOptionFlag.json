@@ -1,1 +1,0 @@
-{"name":"E_EAIOptionFlag","values":{"Default":"0","Enable":"1","Disable":"2","MAX":"3"},"content":"// Object index 11704\n    enum class E_EAIOptionFlag : std::uint8_t\n    {\n        Default = 0,\n        Enable = 1,\n        Disable = 2,\n        MAX = 3,\n    };"}

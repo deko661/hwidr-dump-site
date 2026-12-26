@@ -1,1 +1,0 @@
-{"name":"F_Uint32RangeNetSerializerConfig","parent":"","size":"0x20","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"LowerBound":{"type":"std::uint32_t","offset":"0x10"},"UpperBound":{"type":"std::uint32_t","offset":"0x14"},"BitCount":{"type":"std::uint8_t","offset":"0x18"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

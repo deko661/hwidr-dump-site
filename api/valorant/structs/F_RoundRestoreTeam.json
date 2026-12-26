@@ -1,1 +1,0 @@
-{"name":"F_RoundRestoreTeam","parent":"","size":"0x10","members":{"TeamName":{"type":"FName","offset":"0x0"},"TeamRole":{"type":"std::uint8_t","offset":"0xC"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

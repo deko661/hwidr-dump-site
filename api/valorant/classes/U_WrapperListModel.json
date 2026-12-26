@@ -1,1 +1,0 @@
-{"name":"U_WrapperListModel","parent":"","size":"0x68","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"WrappedListModel":{"type":"std::uint8_t","offset":"0x58"}},"functions":{"GetListModel":{"offset":"","flags":""},"HandleWrappedListModelChange":{"offset":"","flags":""},"SetListModel":{"offset":"","flags":""}}}

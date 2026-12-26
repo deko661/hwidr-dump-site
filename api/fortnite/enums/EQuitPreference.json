@@ -1,1 +1,0 @@
-{"name":"EQuitPreference","values":{"Quit":"0","EQuitPreference_MAX":"1","RCT_Float":"2"},"content":"// Enum /Script/Engine.EQuitPreference\nenum class EQuitPreference : uint8_t\n{\n\tQuit = 0,\n\tEQuitPreference_MAX = 1,\n\tRCT_Float = 2,\n};"}

@@ -1,1 +1,0 @@
-{"name":"E_EButtonTouchMethod","values":{"DownAndUp":"0","Down":"1","PreciseTap":"2","EButtonTouchMethod_MAX":"3"},"content":"// Object index 9329\n    enum class E_EButtonTouchMethod : std::uint8_t\n    {\n        DownAndUp = 0,\n        Down = 1,\n        PreciseTap = 2,\n        EButtonTouchMethod_MAX = 3,\n    };"}

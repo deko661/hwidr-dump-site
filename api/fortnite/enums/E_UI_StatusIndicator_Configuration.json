@@ -1,1 +1,0 @@
-{"name":"E_UI_StatusIndicator_Configuration","values":{"NewEnumerator0":"0","NewEnumerator3":"1"},"content":"// Enum /FortUILibrary/Systems/StatusIndicator/Data/E_UI_StatusIndicator_Configuration.E_UI_StatusIndicator_Configuration\nenum class E_UI_StatusIndicator_Configuration : uint8_t\n{\n\tNewEnumerator0 = 0,\n\tNewEnumerator3 = 1,\n};"}

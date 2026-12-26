@@ -1,1 +1,0 @@
-{"name":"E_ECRSimPointForceType","values":{"Direction":"0","ECRSimPointForceType_MAX":"1"},"content":"// Object index 18666\n    enum class E_ECRSimPointForceType : std::uint8_t\n    {\n        Direction = 0,\n        ECRSimPointForceType_MAX = 1,\n    };"}

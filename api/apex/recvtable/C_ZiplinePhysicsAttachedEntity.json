@@ -1,1 +1,0 @@
-{"name":"C_ZiplinePhysicsAttachedEntity","fields":[{"name":"attachAcceleration","offset":"0xc"},{"name":"attachTime","offset":"0x18"},{"name":"entity","offset":"0x8"}]}

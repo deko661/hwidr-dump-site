@@ -1,1 +1,0 @@
-{"name":"EVersePackageRole","values":{"Source":"0","GeneralCompatConstraint":"1","PersistenceSoftCompatConstraint":"2","PublicAPI":"4","PublicUser":"5"},"content":"// Enum /Script/CoreUObject.EVersePackageRole\nenum class EVersePackageRole : uint8_t\n{\n\tSource = 0,\n\tGeneralCompatConstraint = 1,\n\tPersistenceSoftCompatConstraint = 2,\n\tPublicAPI = 4,\n\tPublicUser = 5,\n};"}

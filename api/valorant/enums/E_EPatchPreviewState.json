@@ -1,1 +1,0 @@
-{"name":"E_EPatchPreviewState","values":{"Pending":"0","Done":"1","Unknown":"2","EPatchPreviewState_MAX":"3"},"content":"// Object index 18167\n    enum class E_EPatchPreviewState : std::uint8_t\n    {\n        Pending = 0,\n        Done = 1,\n        Unknown = 2,\n        EPatchPreviewState_MAX = 3,\n    };"}

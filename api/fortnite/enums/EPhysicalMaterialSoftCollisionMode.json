@@ -1,1 +1,0 @@
-{"name":"EPhysicalMaterialSoftCollisionMode","values":{"None":"0","AbsoluteThickess":"1","PhysType_Default":"2","PhysType_Simulated":"3"},"content":"// Enum /Script/PhysicsCore.EPhysicalMaterialSoftCollisionMode\nenum class EPhysicalMaterialSoftCollisionMode : uint8_t\n{\n\tNone = 0,\n\tAbsoluteThickess = 1,\n\tPhysType_Default = 2,\n\tPhysType_Simulated = 3,\n};"}

@@ -1,1 +1,0 @@
-{"name":"E_EMeshApproximationType","values":{"MeshAndMaterials":"0","MeshShapeOnly":"1","EMeshApproximationType_MAX":"2"},"content":"// Object index 11320\n    enum class E_EMeshApproximationType : std::uint8_t\n    {\n        MeshAndMaterials = 0,\n        MeshShapeOnly = 1,\n        EMeshApproximationType_MAX = 2,\n    };"}

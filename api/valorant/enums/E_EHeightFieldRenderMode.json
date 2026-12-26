@@ -1,1 +1,0 @@
-{"name":"E_EHeightFieldRenderMode","values":{"Solid":"0","Walkable":"1","EHeightFieldRenderMode_MAX":"2"},"content":"// Object index 11673\n    enum class E_EHeightFieldRenderMode : std::uint8_t\n    {\n        Solid = 0,\n        Walkable = 1,\n        EHeightFieldRenderMode_MAX = 2,\n    };"}

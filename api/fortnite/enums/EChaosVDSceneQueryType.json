@@ -1,1 +1,0 @@
-{"name":"EChaosVDSceneQueryType","values":{"Invalid":"0","Overlap":"1","EChaosVDSceneQueryType_MAX":"2","OnParentActorDeath":"4"},"content":"// Enum /Script/ChaosVDRuntime.EChaosVDSceneQueryType\nenum class EChaosVDSceneQueryType : uint8_t\n{\n\tInvalid = 0,\n\tOverlap = 1,\n\tEChaosVDSceneQueryType_MAX = 2,\n\tOnParentActorDeath = 4,\n};"}

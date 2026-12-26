@@ -1,1 +1,0 @@
-{"name":"E_EGizmoElementInteractionState","values":{"None":"0","Hovering":"1","Interacting":"2","EGizmoElementInteractionState_MAX":"3"},"content":"// Object index 14563\n    enum class E_EGizmoElementInteractionState : std::uint8_t\n    {\n        None = 0,\n        Hovering = 1,\n        Interacting = 2,\n        EGizmoElementInteractionState_MAX = 3,\n    };"}

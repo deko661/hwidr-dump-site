@@ -1,1 +1,0 @@
-{"name":"EMemoryUnit","values":{"Unit_Bytes":"0","Unit_KiB":"1","Unit_GiB":"2","Unit_PiB":"3","Auto_SI":"4","Unit_MB":"5","Unit_TB":"6","Unit_EB":"7"},"content":"// Enum /Script/Engine.EMemoryUnit\nenum class EMemoryUnit : uint8_t\n{\n\tUnit_Bytes = 0,\n\tUnit_KiB = 1,\n\tUnit_GiB = 2,\n\tUnit_PiB = 3,\n\tAuto_SI = 4,\n\tUnit_MB = 5,\n\tUnit_TB = 6,\n\tUnit_EB = 7,\n};"}

@@ -1,1 +1,0 @@
-{"name":"F_FiltersActionEvent","parent":"","size":"0x60","members":{"Subject":{"type":"FString","offset":"0x0"},"Screen":{"type":"FString","offset":"0x10"},"ActionType":{"type":"FString","offset":"0x20"},"ActiveCriteria":{"type":"TArray<void>","offset":"0x30"},"PlatformInfo":{"type":"std::uint8_t","offset":"0x40"}},"functions":{}}

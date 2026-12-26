@@ -1,1 +1,0 @@
-{"name":"U_PlayerFeedbackToolSurveyQuestionResponse","parent":"","size":"0x50","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"ResponseKey":{"type":"FString","offset":"0x30"},"ResponseValue":{"type":"FString","offset":"0x40"}},"functions":{}}

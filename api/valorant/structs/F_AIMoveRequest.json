@@ -1,1 +1,0 @@
-{"name":"F_AIMoveRequest","parent":"","size":"0x50","members":{"GoalActor":{"type":"std::uint8_t","offset":"0x0"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

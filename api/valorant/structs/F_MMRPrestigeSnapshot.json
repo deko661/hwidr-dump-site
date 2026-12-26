@@ -1,1 +1,0 @@
-{"name":"F_MMRPrestigeSnapshot","parent":"","size":"0x8","members":{"Total":{"type":"std::int32_t","offset":"0x0"},"Delta":{"type":"std::int32_t","offset":"0x4"}},"functions":{}}

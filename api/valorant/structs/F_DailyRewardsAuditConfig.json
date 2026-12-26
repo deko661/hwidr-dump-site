@@ -1,1 +1,0 @@
-{"name":"F_DailyRewardsAuditConfig","parent":"","size":"0x38","members":{"ProgressBefore":{"type":"std::uint8_t","offset":"0x0"},"ProgressDelta":{"type":"std::uint8_t","offset":"0xC"},"XP":{"type":"std::uint8_t","offset":"0x18"},"SoftCurrency":{"type":"std::uint8_t","offset":"0x24"},"BonusChance":{"type":"std::uint8_t","offset":"0x30"}},"functions":{}}

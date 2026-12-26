@@ -1,1 +1,0 @@
-{"name":"F_PerformanceContent","parent":"","size":"0x20","members":{"Mesh":{"type":"void*","offset":"0x0"},"AnimClass":{"type":"void*","offset":"0x8"},"Materials":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

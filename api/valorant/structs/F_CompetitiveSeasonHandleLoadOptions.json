@@ -1,1 +1,0 @@
-{"name":"F_CompetitiveSeasonHandleLoadOptions","parent":"","size":"0x2","members":{"bLoadBorders":{"type":"std::uint8_t","offset":"0x0"},"ActRankBorderHandleLoadOptions":{"type":"std::uint8_t","offset":"0x1"}},"functions":{}}

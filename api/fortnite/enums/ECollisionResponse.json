@@ -1,1 +1,0 @@
-{"name":"ECollisionResponse","values":{"ECR_Ignore":"0","ECR_Block":"1","Static":"2","Movable":"3"},"content":"// Enum /Script/Engine.ECollisionResponse\nenum class ECollisionResponse : uint8_t\n{\n\tECR_Ignore = 0,\n\tECR_Block = 1,\n\tStatic = 2,\n\tMovable = 3,\n};"}

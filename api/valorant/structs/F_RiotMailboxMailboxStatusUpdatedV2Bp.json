@@ -1,1 +1,0 @@
-{"name":"F_RiotMailboxMailboxStatusUpdatedV2Bp","parent":"","size":"0x20","members":{"LastUpdateReceived":{"type":"FString","offset":"0x0"},"MailId":{"type":"FString","offset":"0x10"}},"functions":{}}

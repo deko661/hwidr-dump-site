@@ -1,1 +1,0 @@
-{"name":"F_InputCancelAction","parent":"","size":"0x10","members":{"CancelAction":{"type":"void*","offset":"0x0"},"CancellationStates":{"type":"std::uint8_t","offset":"0x8"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

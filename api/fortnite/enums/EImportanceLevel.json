@@ -1,1 +1,0 @@
-{"name":"EImportanceLevel","values":{"IL_Off":"0","IL_Low":"1","IL_High":"2","TEMP_BROKEN2":"3","Luminance":"4","Green":"5","Alpha":"6"},"content":"// Enum /Script/Engine.EImportanceLevel\nenum class EImportanceLevel : uint8_t\n{\n\tIL_Off = 0,\n\tIL_Low = 1,\n\tIL_High = 2,\n\tTEMP_BROKEN2 = 3,\n\tLuminance = 4,\n\tGreen = 5,\n\tAlpha = 6,\n};"}

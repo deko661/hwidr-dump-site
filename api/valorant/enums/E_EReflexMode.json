@@ -1,1 +1,0 @@
-{"name":"E_EReflexMode","values":{"Disabled":"0","Enabled":"1","EnabledPlusBoost":"3","EReflexMode_MAX":"4"},"content":"// Object index 18566\n    enum class E_EReflexMode : std::uint8_t\n    {\n        Disabled = 0,\n        Enabled = 1,\n        EnabledPlusBoost = 3,\n        EReflexMode_MAX = 4,\n    };\n}\n\n#pragma pack(pop)"}

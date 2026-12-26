@@ -1,1 +1,0 @@
-{"name":"E_EUVLayoutType","values":{"Transform":"0","Stack":"1","Repack":"2","Normalize":"3","EUVLayoutType_MAX":"4"},"content":"// Object index 14596\n    enum class E_EUVLayoutType : std::uint8_t\n    {\n        Transform = 0,\n        Stack = 1,\n        Repack = 2,\n        Normalize = 3,\n        EUVLayoutType_MAX = 4,\n    };"}

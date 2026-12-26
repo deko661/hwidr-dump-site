@@ -1,1 +1,0 @@
-{"name":"E_EGraphAxisStyle","values":{"Lines":"0","Notches":"1","Grid":"2","EGraphAxisStyle_MAX":"3"},"content":"// Object index 11288\n    enum class E_EGraphAxisStyle : std::uint8_t\n    {\n        Lines = 0,\n        Notches = 1,\n        Grid = 2,\n        EGraphAxisStyle_MAX = 3,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"U_TextPropertyTestObject","parent":"","size":"0x78","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"DefaultedText":{"type":"std::uint8_t","offset":"0x30"},"UndefaultedText":{"type":"std::uint8_t","offset":"0x48"},"TransientText":{"type":"std::uint8_t","offset":"0x60"}},"functions":{}}

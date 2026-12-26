@@ -1,1 +1,0 @@
-{"name":"F_BloomlinePlayer","parent":"","size":"0x28","members":{"Subject":{"type":"std::uint8_t","offset":"0x0"},"Bonsais":{"type":"TArray<void>","offset":"0x10"},"LongGroupVersion":{"type":"std::int64_t","offset":"0x20"}},"functions":{}}

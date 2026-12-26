@@ -1,1 +1,0 @@
-{"name":"F_NiagaraResolvedUObjectInfo","parent":"","size":"0x28","members":{"ReadVariableName":{"type":"FName","offset":"0x0"},"ResolvedVariable":{"type":"std::uint8_t","offset":"0xC"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Object":{"type":"void*","offset":"0x20"}},"functions":{}}

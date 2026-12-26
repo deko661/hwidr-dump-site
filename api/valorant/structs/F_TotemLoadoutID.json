@@ -1,1 +1,0 @@
-{"name":"F_TotemLoadoutID","parent":"","size":"0x20","members":{"SlotIndex":{"type":"std::int32_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"TotemData":{"type":"void*","offset":"0x8"},"TotemItem":{"type":"void*","offset":"0x10"},"TotemClass":{"type":"void*","offset":"0x18"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"F_PackedRGBA16N","parent":"","size":"0x8","members":{"XY":{"type":"std::int32_t","offset":"0x0"},"ZW":{"type":"std::int32_t","offset":"0x4"}},"functions":{}}

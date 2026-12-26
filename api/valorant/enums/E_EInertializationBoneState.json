@@ -1,1 +1,0 @@
-{"name":"E_EInertializationBoneState","values":{"Invalid":"0","Valid":"1","Excluded":"2","EInertializationBoneState_MAX":"3"},"content":"// Object index 11226\n    enum class E_EInertializationBoneState : std::uint8_t\n    {\n        Invalid = 0,\n        Valid = 1,\n        Excluded = 2,\n        EInertializationBoneState_MAX = 3,\n    };"}

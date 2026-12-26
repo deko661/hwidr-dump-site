@@ -1,1 +1,0 @@
-{"name":"F_VOManagerLine","parent":"","size":"0x90","members":{"Handle":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Request":{"type":"std::uint8_t","offset":"0x8"},"SourcePlayerState":{"type":"void*","offset":"0x78"},"SourceActor":{"type":"void*","offset":"0x80"},"WaitOnSpeaker":{"type":"void*","offset":"0x88"}},"functions":{}}

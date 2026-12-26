@@ -1,1 +1,0 @@
-{"name":"E_EEsportsGameOutcome","values":{"Win":"0","Loss":"1","Undetermined":"2","Invalid":"3","EEsportsGameOutcome_MAX":"4"},"content":"// Object index 15822\n    enum class E_EEsportsGameOutcome : std::uint8_t\n    {\n        Win = 0,\n        Loss = 1,\n        Undetermined = 2,\n        Invalid = 3,\n        EEsportsGameOutcome_MAX = 4,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"E_EFormatStringPosition","values":{"None":"0","FirstPosition":"1","SecondPosition":"2","EFormatStringPosition_MAX":"3"},"content":"// Object index 17879\n    enum class E_EFormatStringPosition : std::uint8_t\n    {\n        None = 0,\n        FirstPosition = 1,\n        SecondPosition = 2,\n        EFormatStringPosition_MAX = 3,\n    };"}

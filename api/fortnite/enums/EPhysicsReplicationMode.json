@@ -1,1 +1,0 @@
-{"name":"EPhysicsReplicationMode","values":{"Default":"0","Resimulation":"1","EPhysicsReplicationMode_MAX":"2","None":"256"},"content":"// Enum /Script/Engine.EPhysicsReplicationMode\nenum class EPhysicsReplicationMode : uint16_t\n{\n\tDefault = 0,\n\tResimulation = 1,\n\tEPhysicsReplicationMode_MAX = 2,\n\tNone = 256,\n};"}

@@ -1,1 +1,0 @@
-{"name":"F_OfferCostCatalogData","parent":"","size":"0x1C","members":{"CurrencyID":{"type":"std::uint8_t","offset":"0x0"},"BaseCost":{"type":"std::int32_t","offset":"0x10"},"DiscountedCost":{"type":"std::int32_t","offset":"0x14"},"DiscountPercent":{"type":"std::int32_t","offset":"0x18"}},"functions":{}}

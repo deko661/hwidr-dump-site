@@ -1,1 +1,0 @@
-{"name":"F_ProgressModelSet_ChildData","parent":"","size":"0x30","members":{"ProgressModel":{"type":"std::uint8_t","offset":"0x0"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

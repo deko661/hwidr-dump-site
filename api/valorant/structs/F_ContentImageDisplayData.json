@@ -1,1 +1,0 @@
-{"name":"F_ContentImageDisplayData","parent":"","size":"0x128","members":{"BaseTransform":{"type":"std::uint8_t","offset":"0x0"},"ContentTypeToTransforms":{"type":"std::uint8_t","offset":"0x38"},"TransformMap":{"type":"std::uint8_t","offset":"0x88"},"IndividualItemTransformMap":{"type":"std::uint8_t","offset":"0xD8"}},"functions":{}}

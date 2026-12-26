@@ -1,1 +1,0 @@
-{"name":"F_RigUnit_SetCurveValue","parent":"","size":"0x1A0","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"ExecuteContext":{"type":"std::uint8_t","offset":"0x10"},"Curve":{"type":"FName","offset":"0x170"},"Value":{"type":"float","offset":"0x17C"},"CachedCurveIndex":{"type":"std::uint8_t","offset":"0x180"}},"functions":{}}

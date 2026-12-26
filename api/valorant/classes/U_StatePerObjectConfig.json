@@ -1,1 +1,0 @@
-{"name":"U_StatePerObjectConfig","parent":"","size":"0x70","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"PerObjectConfigSection":{"type":"FString","offset":"0x58"},"bEnabled":{"type":"std::uint8_t","offset":"0x68"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

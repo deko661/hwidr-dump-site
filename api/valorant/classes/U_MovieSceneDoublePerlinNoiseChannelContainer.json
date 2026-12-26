@@ -1,1 +1,0 @@
-{"name":"U_MovieSceneDoublePerlinNoiseChannelContainer","parent":"","size":"0xC8","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Signature":{"type":"std::uint8_t","offset":"0x34"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"PerlinNoiseChannel":{"type":"std::uint8_t","offset":"0x60"}},"functions":{}}

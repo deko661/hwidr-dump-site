@@ -1,1 +1,0 @@
-{"name":"F_RigUnit_SequenceExecution","parent":"","size":"0x6F0","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"ExecuteContext":{"type":"std::uint8_t","offset":"0x10"},"A":{"type":"std::uint8_t","offset":"0x170"},"B":{"type":"std::uint8_t","offset":"0x2D0"},"C":{"type":"std::uint8_t","offset":"0x430"},"D":{"type":"std::uint8_t","offset":"0x590"}},"functions":{}}

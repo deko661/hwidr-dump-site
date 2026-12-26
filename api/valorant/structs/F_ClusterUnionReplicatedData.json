@@ -1,1 +1,0 @@
-{"name":"F_ClusterUnionReplicatedData","parent":"","size":"0x2","members":{"ObjectState":{"type":"std::uint8_t","offset":"0x0"},"bIsAnchored":{"type":"std::uint8_t","offset":"0x1"}},"functions":{}}

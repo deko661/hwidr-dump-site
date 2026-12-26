@@ -1,1 +1,0 @@
-{"name":"F_StreamedVideoFileCatalogData","parent":"","size":"0x20","members":{"SourcePath":{"type":"FString","offset":"0x0"},"TargetFileName":{"type":"FString","offset":"0x10"}},"functions":{}}

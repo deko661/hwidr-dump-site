@@ -1,1 +1,0 @@
-{"name":"F_RiotRsoAuthenticatorV1GameCenterInputBp","parent":"","size":"0x60","members":{"BundleId":{"type":"FString","offset":"0x0"},"PlayerId":{"type":"FString","offset":"0x10"},"PublicKeyUrl":{"type":"FString","offset":"0x20"},"Salt":{"type":"FString","offset":"0x30"},"Signature":{"type":"FString","offset":"0x40"},"TimeStamp":{"type":"FString","offset":"0x50"}},"functions":{}}

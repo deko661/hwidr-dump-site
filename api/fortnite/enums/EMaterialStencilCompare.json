@@ -1,1 +1,0 @@
-{"name":"EMaterialStencilCompare","values":{"MSC_Less":"0","MSC_Greater":"1","MSC_Equal":"2","MSC_Never":"3","MSC_Count":"4"},"content":"// Enum /Script/Engine.EMaterialStencilCompare\nenum class EMaterialStencilCompare : uint8_t\n{\n\tMSC_Less = 0,\n\tMSC_Greater = 1,\n\tMSC_Equal = 2,\n\tMSC_Never = 3,\n\tMSC_Count = 4,\n};"}

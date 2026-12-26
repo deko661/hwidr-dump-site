@@ -1,1 +1,0 @@
-{"name":"F_IndexRange","parent":"","size":"0x8","members":{"FirstIndex":{"type":"std::int32_t","offset":"0x0"},"LastIndex":{"type":"std::int32_t","offset":"0x4"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"EComponentMobility","values":{"Static":"0","Movable":"1","Created":"2","EComponentPhysicsStateChange_MAX":"3"},"content":"// Enum /Script/Engine.EComponentMobility\nenum class EComponentMobility : uint8_t\n{\n\tStatic = 0,\n\tMovable = 1,\n\tCreated = 2,\n\tEComponentPhysicsStateChange_MAX = 3,\n};"}

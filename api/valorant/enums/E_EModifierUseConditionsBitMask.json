@@ -1,1 +1,0 @@
-{"name":"E_EModifierUseConditionsBitMask","values":{"Always":"0","Cheats":"1","Tournament":"2","EModifierUseConditionsBitMask_MAX":"3"},"content":"// Object index 18081\n    enum class E_EModifierUseConditionsBitMask : std::uint8_t\n    {\n        Always = 0,\n        Cheats = 1,\n        Tournament = 2,\n        EModifierUseConditionsBitMask_MAX = 3,\n    };"}

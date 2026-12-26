@@ -1,1 +1,0 @@
-{"name":"F_RGISocialSharedPresenceLocalizedContent","parent":"","size":"0x40","members":{"State":{"type":"FString","offset":"0x0"},"Location":{"type":"FString","offset":"0x10"},"Mode":{"type":"FString","offset":"0x20"},"Actors":{"type":"TArray<FString>","offset":"0x30"}},"functions":{}}

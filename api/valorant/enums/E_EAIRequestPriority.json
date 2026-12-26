@@ -1,1 +1,0 @@
-{"name":"E_EAIRequestPriority","values":{"SoftScript":"0","Logic":"1","HardScript":"2","Reaction":"3","Ultimate":"4","MAX":"5"},"content":"// Object index 11710\n    enum class E_EAIRequestPriority : std::uint8_t\n    {\n        SoftScript = 0,\n        Logic = 1,\n        HardScript = 2,\n        Reaction = 3,\n        Ultimate = 4,\n        MAX = 5,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"E_ELandscapeLayerDisplayMode","values":{"Default":"0","Alphabetical":"1","UserSpecific":"2","ELandscapeLayerDisplayMode_MAX":"3"},"content":"// Object index 9526\n    enum class E_ELandscapeLayerDisplayMode : std::uint8_t\n    {\n        Default = 0,\n        Alphabetical = 1,\n        UserSpecific = 2,\n        ELandscapeLayerDisplayMode_MAX = 3,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"E_LoadingIndicatorType","values":{"INDETERMINATE_LOADER":"0","PROGRESS_BAR":"1","LoadingIndicatorType_MAX":"2"},"content":"// Object index 18531\n    enum class E_LoadingIndicatorType : std::uint8_t\n    {\n        INDETERMINATE_LOADER = 0,\n        PROGRESS_BAR = 1,\n        LoadingIndicatorType_MAX = 2,\n    };"}

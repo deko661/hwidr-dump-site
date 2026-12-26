@@ -1,1 +1,0 @@
-{"name":"U_GizmoElementHitMultiTarget","parent":"","size":"0x90","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"GizmoElement":{"type":"void*","offset":"0x38"},"GizmoViewContext":{"type":"void*","offset":"0x40"},"GizmoTransformProxy":{"type":"void*","offset":"0x48"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

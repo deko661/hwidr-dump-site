@@ -1,1 +1,0 @@
-{"name":"F_NetworkPhysicsDatas","parent":"","size":"0x18","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"ServerFrame":{"type":"std::int32_t","offset":"0x8"},"LocalFrame":{"type":"std::int32_t","offset":"0xC"},"InputFrame":{"type":"std::int32_t","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

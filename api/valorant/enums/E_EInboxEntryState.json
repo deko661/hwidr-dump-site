@@ -1,1 +1,0 @@
-{"name":"E_EInboxEntryState","values":{"Unread":"0","Read":"1","Deleted":"2","EInboxEntryState_MAX":"3"},"content":"// Object index 15245\n    enum class E_EInboxEntryState : std::uint8_t\n    {\n        Unread = 0,\n        Read = 1,\n        Deleted = 2,\n        EInboxEntryState_MAX = 3,\n    };"}

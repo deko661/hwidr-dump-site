@@ -1,1 +1,0 @@
-{"name":"F_AISenseAffiliationFilter","parent":"","size":"0x4","members":{"bDetectEnemies":{"type":"std::uint8_t","offset":"0x0"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

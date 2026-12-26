@@ -1,1 +1,0 @@
-{"name":"F_GeometryScriptPrimitiveOptions","parent":"","size":"0x3","members":{"PolygroupMode":{"type":"std::uint8_t","offset":"0x0"},"bFlipOrientation":{"type":"std::uint8_t","offset":"0x1"},"UVMode":{"type":"std::uint8_t","offset":"0x2"}},"functions":{}}

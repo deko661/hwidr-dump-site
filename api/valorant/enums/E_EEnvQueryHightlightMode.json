@@ -1,1 +1,0 @@
-{"name":"E_EEnvQueryHightlightMode","values":{"All":"0","Best5Pct":"1","Best25Pct":"2","EEnvQueryHightlightMode_MAX":"3"},"content":"// Object index 11745\n    enum class E_EEnvQueryHightlightMode : std::uint8_t\n    {\n        All = 0,\n        Best5Pct = 1,\n        Best25Pct = 2,\n        EEnvQueryHightlightMode_MAX = 3,\n    };"}

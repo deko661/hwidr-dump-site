@@ -1,1 +1,0 @@
-{"name":"F_RiotJwtAuthenticatorJWTVerifyResourceBp","parent":"","size":"0x60","members":{"Key":{"type":"std::uint8_t","offset":"0x0"},"Token":{"type":"FString","offset":"0x50"}},"functions":{}}

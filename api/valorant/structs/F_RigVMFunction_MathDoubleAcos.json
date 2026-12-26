@@ -1,1 +1,0 @@
-{"name":"F_RigVMFunction_MathDoubleAcos","parent":"","size":"0x18","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Value":{"type":"double","offset":"0x8"},"Result":{"type":"double","offset":"0x10"}},"functions":{}}

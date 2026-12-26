@@ -1,1 +1,0 @@
-{"name":"ERefractionMode","values":{"RM_IndexOfRefraction":"0","RM_2DOffset":"1","RM_IndexOfRefractionFromF0":"2","RTS_World":"4","RTS_Component":"5"},"content":"// Enum /Script/Engine.ERefractionMode\nenum class ERefractionMode : uint8_t\n{\n\tRM_IndexOfRefraction = 0,\n\tRM_2DOffset = 1,\n\tRM_IndexOfRefractionFromF0 = 2,\n\tRTS_World = 4,\n\tRTS_Component = 5,\n};"}

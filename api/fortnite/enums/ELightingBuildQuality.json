@@ -1,1 +1,0 @@
-{"name":"ELightingBuildQuality","values":{"Quality_Preview":"0","Quality_High":"1","Quality_MAX":"2"},"content":"// Enum /Script/Engine.ELightingBuildQuality\nenum class ELightingBuildQuality : uint8_t\n{\n\tQuality_Preview = 0,\n\tQuality_High = 1,\n\tQuality_MAX = 2,\n};"}

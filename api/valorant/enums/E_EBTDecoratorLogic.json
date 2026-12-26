@@ -1,1 +1,0 @@
-{"name":"E_EBTDecoratorLogic","values":{"Invalid":"0","Test":"1","And":"2","Or":"3","Not":"4","EBTDecoratorLogic_MAX":"5"},"content":"// Object index 11739\n    enum class E_EBTDecoratorLogic : std::uint8_t\n    {\n        Invalid = 0,\n        Test = 1,\n        And = 2,\n        Or = 3,\n        Not = 4,\n        EBTDecoratorLogic_MAX = 5,\n    };"}

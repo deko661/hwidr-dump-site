@@ -1,1 +1,0 @@
-{"name":"ELandscapeCullingPrecision","values":{"High":"0","Low":"1","Unset":"2","SplineCurves":"3"},"content":"// Enum /Script/Engine.ELandscapeCullingPrecision\nenum class ELandscapeCullingPrecision : uint8_t\n{\n\tHigh = 0,\n\tLow = 1,\n\tUnset = 2,\n\tSplineCurves = 3,\n};"}

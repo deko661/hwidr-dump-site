@@ -1,1 +1,0 @@
-{"name":"U_Layer","parent":"","size":"0x50","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"LayerName":{"type":"FName","offset":"0x30"},"bIsVisible":{"type":"std::uint8_t","offset":"0x3C"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"ActorStats":{"type":"TArray<void>","offset":"0x40"}},"functions":{}}

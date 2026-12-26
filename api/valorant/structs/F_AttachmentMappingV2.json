@@ -1,1 +1,0 @@
-{"name":"F_AttachmentMappingV2","parent":"","size":"0x10","members":{"SocketAsset":{"type":"void*","offset":"0x0"},"AttachmentAsset":{"type":"void*","offset":"0x8"}},"functions":{}}

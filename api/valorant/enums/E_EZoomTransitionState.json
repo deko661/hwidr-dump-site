@@ -1,1 +1,0 @@
-{"name":"E_EZoomTransitionState","values":{"Transitioning":"0","OnCooldown":"1","Completed":"2","EZoomTransitionState_MAX":"3"},"content":"// Object index 18494\n    enum class E_EZoomTransitionState : std::uint8_t\n    {\n        Transitioning = 0,\n        OnCooldown = 1,\n        Completed = 2,\n        EZoomTransitionState_MAX = 3,\n    };"}

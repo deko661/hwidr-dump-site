@@ -1,1 +1,0 @@
-{"name":"F_GameEventPlayerInfo","parent":"","size":"0x60","members":{"Name":{"type":"FString","offset":"0x0"},"Subject":{"type":"FString","offset":"0x10"},"Side":{"type":"FString","offset":"0x20"},"TeamRole":{"type":"FString","offset":"0x30"},"TeamID":{"type":"FString","offset":"0x40"},"Character":{"type":"FString","offset":"0x50"}},"functions":{}}

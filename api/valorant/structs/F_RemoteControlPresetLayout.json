@@ -1,1 +1,0 @@
-{"name":"F_RemoteControlPresetLayout","parent":"","size":"0xC0","members":{"Groups":{"type":"TArray<void>","offset":"0x0"},"Owner":{"type":"std::uint8_t","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"F_RGIOPConsoleEnvironmentOverrides","parent":"","size":"0xB0","members":{"PS5DefaultEnvironment":{"type":"FString","offset":"0x0"},"PS5EnvironmentOverrides":{"type":"std::uint8_t","offset":"0x10"},"XSXEnvironmentOverrides":{"type":"std::uint8_t","offset":"0x60"}},"functions":{}}

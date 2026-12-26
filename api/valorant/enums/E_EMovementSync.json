@@ -1,1 +1,0 @@
-{"name":"E_EMovementSync","values":{"None":"0","Start":"1","Stop":"2","StartAndStop":"3","Count":"4","EMovementSync_MAX":"5"},"content":"// Object index 18425\n    enum class E_EMovementSync : std::uint8_t\n    {\n        None = 0,\n        Start = 1,\n        Stop = 2,\n        StartAndStop = 3,\n        Count = 4,\n        EMovementSync_MAX = 5,\n    };"}

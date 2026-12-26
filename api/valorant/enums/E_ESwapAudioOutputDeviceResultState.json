@@ -1,1 +1,0 @@
-{"name":"E_ESwapAudioOutputDeviceResultState","values":{"Failure":"0","Success":"1","None":"2","ESwapAudioOutputDeviceResultState_MAX":"3"},"content":"// Object index 10864\n    enum class E_ESwapAudioOutputDeviceResultState : std::uint8_t\n    {\n        Failure = 0,\n        Success = 1,\n        None = 2,\n        ESwapAudioOutputDeviceResultState_MAX = 3,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"E_EMontagePlayReturnType","values":{"MontageLength":"0","Duration":"1","EMontagePlayReturnType_MAX":"2"},"content":"// Object index 11216\n    enum class E_EMontagePlayReturnType : std::uint8_t\n    {\n        MontageLength = 0,\n        Duration = 1,\n        EMontagePlayReturnType_MAX = 2,\n    };"}

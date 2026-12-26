@@ -1,1 +1,0 @@
-{"name":"F_EjectableVelocitySample","parent":"","size":"0x40","members":{"Time":{"type":"float","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Position":{"type":"std::uint8_t","offset":"0x8"},"Rotation":{"type":"std::uint8_t","offset":"0x20"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"EMaterialExpressionMakeAggregateKind","values":{"MaterialAttributes":"0","EMaterialExpressionMakeAggregateKind_MAX":"1","Default":"2"},"content":"// Enum /Script/Engine.EMaterialExpressionMakeAggregateKind\nenum class EMaterialExpressionMakeAggregateKind : uint8_t\n{\n\tMaterialAttributes = 0,\n\tEMaterialExpressionMakeAggregateKind_MAX = 1,\n\tDefault = 2,\n};"}

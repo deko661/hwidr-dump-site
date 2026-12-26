@@ -1,1 +1,0 @@
-{"name":"E_EReflectionSourceType","values":{"CapturedScene":"0","SpecifiedCubemap":"1","EReflectionSourceType_MAX":"2"},"content":"// Object index 11273\n    enum class E_EReflectionSourceType : std::uint8_t\n    {\n        CapturedScene = 0,\n        SpecifiedCubemap = 1,\n        EReflectionSourceType_MAX = 2,\n    };"}

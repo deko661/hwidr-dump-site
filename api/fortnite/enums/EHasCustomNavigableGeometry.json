@@ -1,1 +1,0 @@
-{"name":"EHasCustomNavigableGeometry","values":{"No":"0","EvenIfNotCollidable":"1","EHasCustomNavigableGeometry_MAX":"2","None":"4"},"content":"// Enum /Script/Engine.EHasCustomNavigableGeometry\nenum class EHasCustomNavigableGeometry : uint8_t\n{\n\tNo = 0,\n\tEvenIfNotCollidable = 1,\n\tEHasCustomNavigableGeometry_MAX = 2,\n\tNone = 4,\n};"}

@@ -1,1 +1,0 @@
-{"name":"F_RiotRsoAuthenticatorV1SessionInfoResponseBp","parent":"","size":"0x50","members":{"AuthSession":{"type":"std::uint8_t","offset":"0x0"},"Request":{"type":"std::uint8_t","offset":"0x20"}},"functions":{}}

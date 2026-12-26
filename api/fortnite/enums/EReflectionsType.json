@@ -1,1 +1,0 @@
-{"name":"EReflectionsType","values":{"ScreenSpace":"0","EReflectionsType_MAX":"1","RCM_CoverageIgnored":"2"},"content":"// Enum /Script/Engine.EReflectionsType\nenum class EReflectionsType : uint8_t\n{\n\tScreenSpace = 0,\n\tEReflectionsType_MAX = 1,\n\tRCM_CoverageIgnored = 2,\n};"}

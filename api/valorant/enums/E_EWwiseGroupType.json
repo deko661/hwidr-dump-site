@@ -1,1 +1,0 @@
-{"name":"E_EWwiseGroupType","values":{"Switch":"0","State":"1","Unknown":"255","EWwiseGroupType_MAX":"256"},"content":"// Object index 14379\n    enum class E_EWwiseGroupType : std::int64_t\n    {\n        Switch = 0,\n        State = 1,\n        Unknown = 255,\n        EWwiseGroupType_MAX = 256,\n    };"}

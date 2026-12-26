@@ -1,1 +1,0 @@
-{"name":"F_RiotRsoAuthSessionLoginTokenBp","parent":"","size":"0x30","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"CodeVerifier":{"type":"FString","offset":"0x8"},"LoginToken":{"type":"FString","offset":"0x18"},"bPersistLogin":{"type":"std::uint8_t","offset":"0x28"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

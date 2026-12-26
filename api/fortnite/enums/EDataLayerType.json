@@ -1,1 +1,0 @@
-{"name":"EDataLayerType","values":{"Runtime":"0","Unknown":"1","EDataLayerType_MAX":"2","Default":"4"},"content":"// Enum /Script/Engine.EDataLayerType\nenum class EDataLayerType : uint8_t\n{\n\tRuntime = 0,\n\tUnknown = 1,\n\tEDataLayerType_MAX = 2,\n\tDefault = 4,\n};"}

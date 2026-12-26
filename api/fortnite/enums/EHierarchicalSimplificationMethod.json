@@ -1,1 +1,0 @@
-{"name":"EHierarchicalSimplificationMethod","values":{"None":"0","Simplify":"1","EHierarchicalSimplificationMethod_MAX":"2","HPP_World":"4"},"content":"// Enum /Script/Engine.EHierarchicalSimplificationMethod\nenum class EHierarchicalSimplificationMethod : uint8_t\n{\n\tNone = 0,\n\tSimplify = 1,\n\tEHierarchicalSimplificationMethod_MAX = 2,\n\tHPP_World = 4,\n};"}

@@ -1,1 +1,0 @@
-{"name":"E_EPlayspaceInheritance","values":{"Self":"0","InheritFromOwnerOnce":"1","EPlayspaceInheritance_MAX":"2"},"content":"// Object index 18197\n    enum class E_EPlayspaceInheritance : std::uint8_t\n    {\n        Self = 0,\n        InheritFromOwnerOnce = 1,\n        EPlayspaceInheritance_MAX = 2,\n    };"}

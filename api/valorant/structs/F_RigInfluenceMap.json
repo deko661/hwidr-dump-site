@@ -1,1 +1,0 @@
-{"name":"F_RigInfluenceMap","parent":"","size":"0x70","members":{"EventName":{"type":"FName","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Entries":{"type":"TArray<void>","offset":"0x10"},"KeyToIndex":{"type":"std::uint8_t","offset":"0x20"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"F_PremierRosterMatchHistory","parent":"","size":"0x30","members":{"LeagueMatchHistory":{"type":"TArray<void>","offset":"0x0"},"TournamentMatchHistory":{"type":"TArray<void>","offset":"0x10"},"ScrimMatchHistory":{"type":"TArray<void>","offset":"0x20"}},"functions":{}}

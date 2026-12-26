@@ -1,1 +1,0 @@
-{"name":"E_EVTSTSerializationChannel","values":{"Reliable":"0","Unreliable":"1","EVTSTSerializationChannel_MAX":"2"},"content":"// Object index 14527\n    enum class E_EVTSTSerializationChannel : std::uint8_t\n    {\n        Reliable = 0,\n        Unreliable = 1,\n        EVTSTSerializationChannel_MAX = 2,\n    };"}

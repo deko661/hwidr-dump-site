@@ -1,1 +1,0 @@
-{"name":"F_IdlePoseTuning","parent":"","size":"0x30","members":{"FirstPersonMeshOffset":{"type":"std::uint8_t","offset":"0x0"},"FirstPersonMeshRotation":{"type":"std::uint8_t","offset":"0x18"}},"functions":{}}

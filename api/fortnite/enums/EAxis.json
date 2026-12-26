@@ -1,1 +1,0 @@
-{"name":"EAxis","values":{"None":"0","Y":"1","EAxis_MAX":"2"},"content":"// Enum /Script/CoreUObject.EAxis\nenum class EAxis : uint8_t\n{\n\tNone = 0,\n\tY = 1,\n\tEAxis_MAX = 2,\n};"}

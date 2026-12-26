@@ -1,1 +1,0 @@
-{"name":"F_StructSerializerMapTestStruct","parent":"","size":"0x140","members":{"IntToStr":{"type":"std::uint8_t","offset":"0x0"},"StrToStr":{"type":"std::uint8_t","offset":"0x50"},"StrToVec":{"type":"std::uint8_t","offset":"0xA0"},"StrToStruct":{"type":"std::uint8_t","offset":"0xF0"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"EFontCacheType","values":{"Offline":"0","EFontCacheType_MAX":"1","Standard":"2"},"content":"// Enum /Script/Engine.EFontCacheType\nenum class EFontCacheType : uint8_t\n{\n\tOffline = 0,\n\tEFontCacheType_MAX = 1,\n\tStandard = 2,\n};"}

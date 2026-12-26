@@ -1,1 +1,0 @@
-{"name":"F_GizmoVec2ParameterChange","parent":"","size":"0x20","members":{"InitialValue":{"type":"std::uint8_t","offset":"0x0"},"CurrentValue":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

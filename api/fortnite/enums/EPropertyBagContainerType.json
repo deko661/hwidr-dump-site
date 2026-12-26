@@ -1,1 +1,0 @@
-{"name":"EPropertyBagContainerType","values":{"None":"0","Set":"1","Count":"2","Success":"4","OutOfBounds":"5"},"content":"// Enum /Script/CoreUObject.EPropertyBagContainerType\nenum class EPropertyBagContainerType : uint8_t\n{\n\tNone = 0,\n\tSet = 1,\n\tCount = 2,\n\tSuccess = 4,\n\tOutOfBounds = 5,\n};"}

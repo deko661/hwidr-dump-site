@@ -1,1 +1,0 @@
-{"name":"U_GenlockedTimecodeProvider","parent":"","size":"0x60","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"FrameDelay":{"type":"float","offset":"0x30"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"bUseGenlockToCount":{"type":"std::uint8_t","offset":"0x38"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

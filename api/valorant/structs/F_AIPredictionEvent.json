@@ -1,1 +1,0 @@
-{"name":"F_AIPredictionEvent","parent":"","size":"0x18","members":{"Requestor":{"type":"void*","offset":"0x0"},"PredictedActor":{"type":"void*","offset":"0x8"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

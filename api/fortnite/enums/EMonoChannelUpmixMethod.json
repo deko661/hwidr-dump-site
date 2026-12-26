@@ -1,1 +1,0 @@
-{"name":"EMonoChannelUpmixMethod","values":{"Linear":"0","FullVolume":"1","None":"2","RejectRebuild":"3"},"content":"// Enum /Script/Engine.EMonoChannelUpmixMethod\nenum class EMonoChannelUpmixMethod : uint8_t\n{\n\tLinear = 0,\n\tFullVolume = 1,\n\tNone = 2,\n\tRejectRebuild = 3,\n};"}

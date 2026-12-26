@@ -1,1 +1,0 @@
-{"name":"U_ToggleInputManager","parent":"","size":"0x90","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"CancelInputComponent":{"type":"void*","offset":"0x78"},"SettingsManager":{"type":"void*","offset":"0x80"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

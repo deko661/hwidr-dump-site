@@ -1,1 +1,0 @@
-{"name":"E_EClientPerformanceContext","values":{"LiveGameplay":"0","ReplayPlayback":"1","EClientPerformanceContext_MAX":"2"},"content":"// Object index 17955\n    enum class E_EClientPerformanceContext : std::uint8_t\n    {\n        LiveGameplay = 0,\n        ReplayPlayback = 1,\n        EClientPerformanceContext_MAX = 2,\n    };"}

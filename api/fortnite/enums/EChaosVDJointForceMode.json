@@ -1,1 +1,0 @@
-{"name":"EChaosVDJointForceMode","values":{"Acceleration":"0","EChaosVDJointForceMode_MAX":"1","Free":"2"},"content":"// Enum /Script/ChaosVDRuntime.EChaosVDJointForceMode\nenum class EChaosVDJointForceMode : uint8_t\n{\n\tAcceleration = 0,\n\tEChaosVDJointForceMode_MAX = 1,\n\tFree = 2,\n};"}

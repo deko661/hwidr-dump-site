@@ -1,1 +1,0 @@
-{"name":"E_EFavoritesActionType","values":{"AddFavorite":"0","RemoveFavorite":"1","EFavoritesActionType_MAX":"2"},"content":"// Object index 18070\n    enum class E_EFavoritesActionType : std::uint8_t\n    {\n        AddFavorite = 0,\n        RemoveFavorite = 1,\n        EFavoritesActionType_MAX = 2,\n    };"}

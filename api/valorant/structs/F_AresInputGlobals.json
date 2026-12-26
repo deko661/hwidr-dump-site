@@ -1,1 +1,0 @@
-{"name":"F_AresInputGlobals","parent":"","size":"0x10","members":{"MouseScalePitch":{"type":"float","offset":"0x0"},"MouseScaleYaw":{"type":"float","offset":"0x4"},"NormalFoV":{"type":"float","offset":"0x8"},"NormalFoV1P":{"type":"float","offset":"0xC"}},"functions":{}}

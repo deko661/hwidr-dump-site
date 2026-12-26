@@ -1,1 +1,0 @@
-{"name":"E_EModifierRoleConditionsBitMask","values":{"Observer":"0","Moderator":"1","Player":"2","EModifierRoleConditionsBitMask_MAX":"3"},"content":"// Object index 18082\n    enum class E_EModifierRoleConditionsBitMask : std::uint8_t\n    {\n        Observer = 0,\n        Moderator = 1,\n        Player = 2,\n        EModifierRoleConditionsBitMask_MAX = 3,\n    };"}

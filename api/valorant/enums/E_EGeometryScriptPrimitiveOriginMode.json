@@ -1,1 +1,0 @@
-{"name":"E_EGeometryScriptPrimitiveOriginMode","values":{"Center":"0","Base":"1","EGeometryScriptPrimitiveOriginMode_MAX":"2"},"content":"// Object index 14668\n    enum class E_EGeometryScriptPrimitiveOriginMode : std::uint8_t\n    {\n        Center = 0,\n        Base = 1,\n        EGeometryScriptPrimitiveOriginMode_MAX = 2,\n    };"}

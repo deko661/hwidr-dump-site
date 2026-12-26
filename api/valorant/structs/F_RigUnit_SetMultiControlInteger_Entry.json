@@ -1,1 +1,0 @@
-{"name":"F_RigUnit_SetMultiControlInteger_Entry","parent":"","size":"0x10","members":{"Control":{"type":"FName","offset":"0x0"},"IntegerValue":{"type":"std::int32_t","offset":"0xC"}},"functions":{}}

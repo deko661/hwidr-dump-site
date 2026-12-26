@@ -1,1 +1,0 @@
-{"name":"EFlowDirectionPreference","values":{"Inherit":"0","LeftToRight":"1","EFlowDirectionPreference_MAX":"2"},"content":"// Enum /Script/SlateCore.EFlowDirectionPreference\nenum class EFlowDirectionPreference : uint8_t\n{\n\tInherit = 0,\n\tLeftToRight = 1,\n\tEFlowDirectionPreference_MAX = 2,\n};"}

@@ -1,1 +1,0 @@
-{"name":"E_EControlRigSetKey","values":{"DoNotCare":"0","Always":"1","Never":"2","EControlRigSetKey_MAX":"3"},"content":"// Object index 18672\n    enum class E_EControlRigSetKey : std::uint8_t\n    {\n        DoNotCare = 0,\n        Always = 1,\n        Never = 2,\n        EControlRigSetKey_MAX = 3,\n    };"}

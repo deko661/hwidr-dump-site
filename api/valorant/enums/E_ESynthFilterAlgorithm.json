@@ -1,1 +1,0 @@
-{"name":"E_ESynthFilterAlgorithm","values":{"OnePole":"0","StateVariable":"1","Ladder":"2","Count":"3","ESynthFilterAlgorithm_MAX":"4"},"content":"// Object index 18873\n    enum class E_ESynthFilterAlgorithm : std::uint8_t\n    {\n        OnePole = 0,\n        StateVariable = 1,\n        Ladder = 2,\n        Count = 3,\n        ESynthFilterAlgorithm_MAX = 4,\n    };"}

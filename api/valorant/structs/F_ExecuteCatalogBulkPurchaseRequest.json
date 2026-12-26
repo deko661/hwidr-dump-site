@@ -1,1 +1,0 @@
-{"name":"F_ExecuteCatalogBulkPurchaseRequest","parent":"","size":"0x20","members":{"IdempotencyID":{"type":"std::uint8_t","offset":"0x0"},"SubPurchaseRequests":{"type":"TArray<void>","offset":"0x10"}},"functions":{}}

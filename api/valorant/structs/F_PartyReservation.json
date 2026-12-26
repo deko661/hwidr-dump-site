@@ -1,1 +1,0 @@
-{"name":"F_PartyReservation","parent":"","size":"0x58","members":{"TeamNum":{"type":"std::int32_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"PartyLeader":{"type":"std::uint8_t","offset":"0x8"},"PartyMembers":{"type":"TArray<void>","offset":"0x38"},"RemovedPartyMembers":{"type":"TArray<void>","offset":"0x48"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"F_DroppingPlayerProgressMonitor","parent":"","size":"0x18","members":{"ProgressCheckHandle":{"type":"std::uint8_t","offset":"0x0"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

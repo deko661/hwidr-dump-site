@@ -1,1 +1,0 @@
-{"name":"E_ERigVMClampSpatialMode","values":{"Plane":"0","Cylinder":"1","Sphere":"2","ERigVMClampSpatialMode_MAX":"3"},"content":"// Object index 18571\n    enum class E_ERigVMClampSpatialMode : std::uint8_t\n    {\n        Plane = 0,\n        Cylinder = 1,\n        Sphere = 2,\n        ERigVMClampSpatialMode_MAX = 3,\n    };"}

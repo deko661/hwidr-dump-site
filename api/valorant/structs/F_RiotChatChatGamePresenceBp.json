@@ -1,1 +1,0 @@
-{"name":"F_RiotChatChatGamePresenceBp","parent":"","size":"0x140","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Parties":{"type":"TArray<void>","offset":"0x30"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"State":{"type":"std::uint8_t","offset":"0x138"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

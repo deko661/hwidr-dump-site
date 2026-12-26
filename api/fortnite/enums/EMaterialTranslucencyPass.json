@@ -1,1 +1,0 @@
-{"name":"EMaterialTranslucencyPass","values":{"MTP_BeforeDOF":"0","MTP_AfterMotionBlur":"1","Default":"2","VirtualShadowMap":"3"},"content":"// Enum /Script/Engine.EMaterialTranslucencyPass\nenum class EMaterialTranslucencyPass : uint8_t\n{\n\tMTP_BeforeDOF = 0,\n\tMTP_AfterMotionBlur = 1,\n\tDefault = 2,\n\tVirtualShadowMap = 3,\n};"}

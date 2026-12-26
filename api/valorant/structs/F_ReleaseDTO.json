@@ -1,1 +1,0 @@
-{"name":"F_ReleaseDTO","parent":"","size":"0x28","members":{"Release":{"type":"std::uint8_t","offset":"0x0"},"Download":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

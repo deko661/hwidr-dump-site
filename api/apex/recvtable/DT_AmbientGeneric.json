@@ -1,1 +1,0 @@
-{"name":"DT_AmbientGeneric","fields":[{"name":"DT_AmbientGeneric","offset":"0x0"},{"name":"m_hasPolylineSegments","offset":"0x961"},{"name":"m_isEnabled","offset":"0x960"},{"name":"m_networkTableSoundID","offset":"0x964"},{"name":"m_networkedSegmentEndpointWorldSpace","offset":"0x96c"},{"name":"m_radius","offset":"0x948"}]}

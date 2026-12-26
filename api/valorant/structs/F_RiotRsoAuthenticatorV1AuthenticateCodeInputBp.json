@@ -1,1 +1,0 @@
-{"name":"F_RiotRsoAuthenticatorV1AuthenticateCodeInputBp","parent":"","size":"0x40","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Code":{"type":"FString","offset":"0x18"},"Language":{"type":"FString","offset":"0x28"},"bRemember":{"type":"std::uint8_t","offset":"0x38"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

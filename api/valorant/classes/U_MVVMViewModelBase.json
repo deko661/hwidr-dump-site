@@ -1,1 +1,0 @@
-{"name":"U_MVVMViewModelBase","parent":"","size":"0x70","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"K2_AddFieldValueChangedDelegate":{"offset":"","flags":""},"K2_BroadcastFieldValueChanged":{"offset":"","flags":""},"K2_RemoveFieldValueChangedDelegate":{"offset":"","flags":""},"K2_SetPropertyValue":{"offset":"","flags":""}}}

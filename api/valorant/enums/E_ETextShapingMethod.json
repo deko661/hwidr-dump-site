@@ -1,1 +1,0 @@
-{"name":"E_ETextShapingMethod","values":{"Auto":"0","KerningOnly":"1","FullShaping":"2","ETextShapingMethod_MAX":"3"},"content":"// Object index 9351\n    enum class E_ETextShapingMethod : std::uint8_t\n    {\n        Auto = 0,\n        KerningOnly = 1,\n        FullShaping = 2,\n        ETextShapingMethod_MAX = 3,\n    };"}

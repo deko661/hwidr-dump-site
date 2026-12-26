@@ -1,1 +1,0 @@
-{"name":"F_ReplayLocalFileMatchEntryUpdateInfo","parent":"","size":"0x50","members":{"UpdateCode":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"OptionalAmbassadorError":{"type":"std::uint8_t","offset":"0x8"}},"functions":{}}

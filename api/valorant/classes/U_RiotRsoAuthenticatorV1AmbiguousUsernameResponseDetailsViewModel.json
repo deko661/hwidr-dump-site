@@ -1,1 +1,0 @@
-{"name":"U_RiotRsoAuthenticatorV1AmbiguousUsernameResponseDetailsViewModel","parent":"","size":"0x80","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"CurrentUsername":{"type":"FString","offset":"0x70"}},"functions":{"GetCurrentUsername":{"offset":"","flags":""},"SetCurrentUsername":{"offset":"","flags":""},"UpdateViewModel":{"offset":"","flags":""}}}

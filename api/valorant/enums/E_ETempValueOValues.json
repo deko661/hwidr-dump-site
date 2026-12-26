@@ -1,1 +1,0 @@
-{"name":"E_ETempValueOValues","values":{"ValueUnknown":"0","Value1":"1","Value2":"2","Value3":"3","ETempValueOValues_MAX":"4"},"content":"// Object index 16138\n    enum class E_ETempValueOValues : std::uint8_t\n    {\n        ValueUnknown = 0,\n        Value1 = 1,\n        Value2 = 2,\n        Value3 = 3,\n        ETempValueOValues_MAX = 4,\n    };"}

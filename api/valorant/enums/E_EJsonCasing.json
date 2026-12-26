@@ -1,1 +1,0 @@
-{"name":"E_EJsonCasing","values":{"MatchSource":"0","Camel":"1","Snake":"2","EJsonCasing_MAX":"3"},"content":"// Object index 9480\n    enum class E_EJsonCasing : std::uint8_t\n    {\n        MatchSource = 0,\n        Camel = 1,\n        Snake = 2,\n        EJsonCasing_MAX = 3,\n    };\n}\n\n#pragma pack(pop)"}

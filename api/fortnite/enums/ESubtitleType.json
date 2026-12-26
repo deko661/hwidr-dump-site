@@ -1,1 +1,0 @@
-{"name":"ESubtitleType","values":{"Subtitle":"0","AudioDescription":"1","DoNotTrace":"2","OnlyTraceWhileAscending":"3"},"content":"// Enum /Script/Engine.ESubtitleType\nenum class ESubtitleType : uint8_t\n{\n\tSubtitle = 0,\n\tAudioDescription = 1,\n\tDoNotTrace = 2,\n\tOnlyTraceWhileAscending = 3,\n};"}

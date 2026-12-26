@@ -1,1 +1,0 @@
-{"name":"F_Sphere3f","parent":"","size":"0x10","members":{"Center":{"type":"std::uint8_t","offset":"0x0"},"W":{"type":"float","offset":"0xC"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"U_AutocompleteProvider","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetAllSuggestions":{"offset":"","flags":""},"GetSuggestionWidgetClass":{"offset":"","flags":""},"IsRelevant":{"offset":"","flags":""},"PerformsAutoFill":{"offset":"","flags":""}}}

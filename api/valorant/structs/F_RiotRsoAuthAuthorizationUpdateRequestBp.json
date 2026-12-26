@@ -1,1 +1,0 @@
-{"name":"F_RiotRsoAuthAuthorizationUpdateRequestBp","parent":"","size":"0x50","members":{"Claims":{"type":"TArray<FString>","offset":"0x0"},"Permissions":{"type":"TArray<FString>","offset":"0x10"},"Prompt":{"type":"FString","offset":"0x20"},"Scope":{"type":"TArray<FString>","offset":"0x30"},"TrustLevels":{"type":"TArray<void>","offset":"0x40"}},"functions":{}}

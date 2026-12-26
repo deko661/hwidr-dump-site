@@ -1,1 +1,0 @@
-{"name":"E_EInputActionState","values":{"Enabled":"0","Disabled":"1","Hidden":"2","HiddenAndDisabled":"3","EInputActionState_MAX":"4"},"content":"// Object index 14371\n    enum class E_EInputActionState : std::uint8_t\n    {\n        Enabled = 0,\n        Disabled = 1,\n        Hidden = 2,\n        HiddenAndDisabled = 3,\n        EInputActionState_MAX = 4,\n    };"}

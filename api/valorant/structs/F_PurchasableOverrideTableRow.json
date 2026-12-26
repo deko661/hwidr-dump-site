@@ -1,1 +1,0 @@
-{"name":"F_PurchasableOverrideTableRow","parent":"","size":"0x40","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"OriginalPurchasable":{"type":"void*","offset":"0x8"},"OverridePurchasable":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

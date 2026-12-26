@@ -1,1 +1,0 @@
-{"name":"EPingType","values":{"None":"0","RoundTripExclFrame":"1","UDPQoS":"2","Max":"4","EPingType_MAX":"8"},"content":"// Enum /Script/Engine.EPingType\nenum class EPingType : uint8_t\n{\n\tNone = 0,\n\tRoundTripExclFrame = 1,\n\tUDPQoS = 2,\n\tMax = 4,\n\tEPingType_MAX = 8,\n};"}

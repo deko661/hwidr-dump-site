@@ -1,1 +1,0 @@
-{"name":"ETraceSecureMode","values":{"SelfSignedCertAndAuthToken":"0","AuthToken":"1","Inherited":"2","SWC_MultipleValues":"3"},"content":"// Enum /Script/EngineMessages.ETraceSecureMode\nenum class ETraceSecureMode : uint8_t\n{\n\tSelfSignedCertAndAuthToken = 0,\n\tAuthToken = 1,\n\tInherited = 2,\n\tSWC_MultipleValues = 3,\n};"}

@@ -1,1 +1,0 @@
-{"name":"E_ESceneCaptureCompositeMode","values":{"SCCM_Overwrite":"0","SCCM_Additive":"1","SCCM_Composite":"2","SCCM_MAX":"3"},"content":"// Object index 10979\n    enum class E_ESceneCaptureCompositeMode : std::uint8_t\n    {\n        SCCM_Overwrite = 0,\n        SCCM_Additive = 1,\n        SCCM_Composite = 2,\n        SCCM_MAX = 3,\n    };"}

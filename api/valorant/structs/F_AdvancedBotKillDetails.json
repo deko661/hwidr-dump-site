@@ -1,1 +1,0 @@
-{"name":"F_AdvancedBotKillDetails","parent":"","size":"0xC","members":{"BotSurvivedDurationMillis":{"type":"std::int32_t","offset":"0x0"},"BotLevelDurationMillis":{"type":"std::int32_t","offset":"0x4"},"IsKill":{"type":"std::uint8_t","offset":"0x8"},"IsHeadshot":{"type":"std::uint8_t","offset":"0x9"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

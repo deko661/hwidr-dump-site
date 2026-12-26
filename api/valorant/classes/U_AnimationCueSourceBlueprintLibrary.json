@@ -1,1 +1,0 @@
-{"name":"U_AnimationCueSourceBlueprintLibrary","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"MakeNewCueEventData":{"offset":"","flags":""},"MakeNewScopedCueEventData":{"offset":"","flags":""}}}

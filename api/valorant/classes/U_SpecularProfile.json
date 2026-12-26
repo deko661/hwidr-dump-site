@@ -1,1 +1,0 @@
-{"name":"U_SpecularProfile","parent":"","size":"0x470","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Settings":{"type":"std::uint8_t","offset":"0x30"},"Guid":{"type":"std::uint8_t","offset":"0x460"}},"functions":{}}

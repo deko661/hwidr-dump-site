@@ -1,1 +1,0 @@
-{"name":"E_EEquippableEventEmitMode","values":{"ServerAndClient":"0","ServerOnly":"1","ClientOnly":"2","EEquippableEventEmitMode_MAX":"3"},"content":"// Object index 18029\n    enum class E_EEquippableEventEmitMode : std::uint8_t\n    {\n        ServerAndClient = 0,\n        ServerOnly = 1,\n        ClientOnly = 2,\n        EEquippableEventEmitMode_MAX = 3,\n    };"}

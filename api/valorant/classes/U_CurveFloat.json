@@ -1,1 +1,0 @@
-{"name":"U_CurveFloat","parent":"","size":"0xC0","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"FloatCurve":{"type":"std::uint8_t","offset":"0x38"},"bIsEventCurve":{"type":"std::uint8_t","offset":"0xB8"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetFloatValue":{"offset":"","flags":""}}}

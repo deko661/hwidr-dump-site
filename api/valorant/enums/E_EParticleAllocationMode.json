@@ -1,1 +1,0 @@
-{"name":"E_EParticleAllocationMode","values":{"AutomaticEstimate":"0","ManualEstimate":"1","FixedCount":"2","EParticleAllocationMode_MAX":"3"},"content":"// Object index 14798\n    enum class E_EParticleAllocationMode : std::uint8_t\n    {\n        AutomaticEstimate = 0,\n        ManualEstimate = 1,\n        FixedCount = 2,\n        EParticleAllocationMode_MAX = 3,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"U_AITargetingFactor_Visibility","parent":"","size":"0x48","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"DebugLabel":{"type":"FName","offset":"0x30"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"VisibleBonus":{"type":"float","offset":"0x40"},"HiddenPenalty":{"type":"float","offset":"0x44"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"EGBufferFormat","values":{"Force8BitsPerChannel":"0","HighPrecisionNormals":"1","EGBufferFormat_MAX":"3"},"content":"// Enum /Script/Engine.EGBufferFormat\nenum class EGBufferFormat : uint8_t\n{\n\tForce8BitsPerChannel = 0,\n\tHighPrecisionNormals = 1,\n\tEGBufferFormat_MAX = 3,\n};"}

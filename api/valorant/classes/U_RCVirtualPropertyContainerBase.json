@@ -1,1 +1,0 @@
-{"name":"U_RCVirtualPropertyContainerBase","parent":"","size":"0xB0","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Bag":{"type":"std::uint8_t","offset":"0x30"},"VirtualProperties":{"type":"std::uint8_t","offset":"0x40"},"PresetWeakPtr":{"type":"std::uint8_t","offset":"0x90"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

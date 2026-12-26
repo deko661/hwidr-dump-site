@@ -1,1 +1,0 @@
-{"name":"F_InterventionFeedback","parent":"","size":"0x38","members":{"MatchId":{"type":"FString","offset":"0x0"},"Version":{"type":"std::int64_t","offset":"0x10"},"Participants":{"type":"TArray<FString>","offset":"0x18"},"FlaggedSubjects":{"type":"TArray<void>","offset":"0x28"}},"functions":{}}

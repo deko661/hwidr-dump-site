@@ -1,1 +1,0 @@
-{"name":"F_RiotRsoAuthenticatorV1GeolocationBp","parent":"","size":"0x20","members":{"Lat":{"type":"FString","offset":"0x0"},"Lon":{"type":"FString","offset":"0x10"}},"functions":{}}

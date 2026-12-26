@@ -1,1 +1,0 @@
-{"name":"F_RiotChatSocialDataBp","parent":"","size":"0x40","members":{"HovercardBackgroundUrl":{"type":"FString","offset":"0x0"},"IconUrl":{"type":"FString","offset":"0x10"},"ProductFolderName":{"type":"FString","offset":"0x20"},"ProductPresenceName":{"type":"FString","offset":"0x30"}},"functions":{}}

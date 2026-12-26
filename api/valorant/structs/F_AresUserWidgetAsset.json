@@ -1,1 +1,0 @@
-{"name":"F_AresUserWidgetAsset","parent":"","size":"0x40","members":{"UserWidgetClass":{"type":"std::uint8_t","offset":"0x0"},"MetaTags":{"type":"TArray<FString>","offset":"0x30"}},"functions":{}}

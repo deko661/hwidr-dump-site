@@ -1,1 +1,0 @@
-{"name":"EOrientPositionSelector","values":{"Orientation":"0","OrientationAndPosition":"1","NotTracked":"2","Tracked":"3"},"content":"// Enum /Script/HeadMountedDisplay.EOrientPositionSelector\nenum class EOrientPositionSelector : uint8_t\n{\n\tOrientation = 0,\n\tOrientationAndPosition = 1,\n\tNotTracked = 2,\n\tTracked = 3,\n};"}

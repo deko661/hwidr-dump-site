@@ -1,1 +1,0 @@
-{"name":"F_MovieSceneSequenceTransform","parent":"","size":"0x20","members":{"LinearTransform":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"NestedTransforms":{"type":"TArray<void>","offset":"0x10"}},"functions":{}}

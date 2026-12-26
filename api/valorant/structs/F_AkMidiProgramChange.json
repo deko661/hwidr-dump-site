@@ -1,1 +1,0 @@
-{"name":"F_AkMidiProgramChange","parent":"","size":"0x3","members":{"Type":{"type":"std::uint8_t","offset":"0x0"},"Chan":{"type":"std::uint8_t","offset":"0x1"},"ProgramNum":{"type":"std::uint8_t","offset":"0x2"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"E_ERMSNotifyEffectBehavior","values":{"CommsAbuse":"0","Count":"1","ERMSNotifyEffectBehavior_MAX":"2"},"content":"// Object index 18267\n    enum class E_ERMSNotifyEffectBehavior : std::uint8_t\n    {\n        CommsAbuse = 0,\n        Count = 1,\n        ERMSNotifyEffectBehavior_MAX = 2,\n    };"}

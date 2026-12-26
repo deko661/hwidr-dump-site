@@ -1,1 +1,0 @@
-{"name":"F_RGIPendingAuthIntent","parent":"","size":"0x40","members":{"AvailableIntents":{"type":"TArray<FString>","offset":"0x0"},"PlayerId":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

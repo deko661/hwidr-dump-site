@@ -1,1 +1,0 @@
-{"name":"E_EWorldPartitionRuntimeCellState","values":{"Unloaded":"0","Loaded":"1","Activated":"2","EWorldPartitionRuntimeCellState_MAX":"3"},"content":"// Object index 11395\n    enum class E_EWorldPartitionRuntimeCellState : std::uint8_t\n    {\n        Unloaded = 0,\n        Loaded = 1,\n        Activated = 2,\n        EWorldPartitionRuntimeCellState_MAX = 3,\n    };"}

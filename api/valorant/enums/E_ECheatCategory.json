@@ -1,1 +1,0 @@
-{"name":"E_ECheatCategory","values":{"GeneralCommands":"0","GameplayTech":"1","PremiumContent":"2","ECheatCategory_MAX":"3"},"content":"// Object index 17966\n    enum class E_ECheatCategory : std::uint8_t\n    {\n        GeneralCommands = 0,\n        GameplayTech = 1,\n        PremiumContent = 2,\n        ECheatCategory_MAX = 3,\n    };"}

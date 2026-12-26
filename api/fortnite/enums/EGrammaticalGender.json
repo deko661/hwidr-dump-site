@@ -1,1 +1,0 @@
-{"name":"EGrammaticalGender","values":{"Neuter":"0","Feminine":"1","EGrammaticalGender_MAX":"2"},"content":"// Enum /Script/Engine.EGrammaticalGender\nenum class EGrammaticalGender : uint8_t\n{\n\tNeuter = 0,\n\tFeminine = 1,\n\tEGrammaticalGender_MAX = 2,\n};"}

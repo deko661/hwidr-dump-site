@@ -1,1 +1,0 @@
-{"name":"ETraceTransportMode","values":{"Invalid":"0","TraceServer":"1","Relay":"2","None":"4","Tangents":"5"},"content":"// Enum /Script/TraceBasedDebuggers.ETraceTransportMode\nenum class ETraceTransportMode : uint8_t\n{\n\tInvalid = 0,\n\tTraceServer = 1,\n\tRelay = 2,\n\tNone = 4,\n\tTangents = 5,\n};"}

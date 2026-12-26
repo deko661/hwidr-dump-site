@@ -1,1 +1,0 @@
-{"name":"ESubstrateStorageFormat","values":{"BlendableGBuffer":"0","ESubstrateStorageFormat_MAX":"1","SIH_AFIS":"2"},"content":"// Enum /Script/Engine.ESubstrateStorageFormat\nenum class ESubstrateStorageFormat : uint8_t\n{\n\tBlendableGBuffer = 0,\n\tESubstrateStorageFormat_MAX = 1,\n\tSIH_AFIS = 2,\n};"}

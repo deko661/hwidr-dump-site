@@ -1,1 +1,0 @@
-{"name":"U_AsyncActionChangePrimaryAssetBundles","parent":"","size":"0x90","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Completed":{"type":"std::uint8_t","offset":"0x80"}},"functions":{"AsyncChangeBundleStateForMatchingPrimaryAssets":{"offset":"","flags":""},"AsyncChangeBundleStateForPrimaryAssetList":{"offset":"","flags":""}}}

@@ -1,1 +1,0 @@
-{"name":"EMaterialFunctionUsage","values":{"Default":"0","MaterialLayerBlend":"1","MaterialMergeType_Default":"2","MaterialMergeType_MAX":"3"},"content":"// Enum /Script/Engine.EMaterialFunctionUsage\nenum class EMaterialFunctionUsage : uint8_t\n{\n\tDefault = 0,\n\tMaterialLayerBlend = 1,\n\tMaterialMergeType_Default = 2,\n\tMaterialMergeType_MAX = 3,\n};"}

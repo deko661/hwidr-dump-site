@@ -1,1 +1,0 @@
-{"name":"E_EOptimizationType","values":{"OT_NumOfTriangles":"0","OT_MaxDeviation":"1","OT_MAX":"2"},"content":"// Object index 11380\n    enum class E_EOptimizationType : std::uint8_t\n    {\n        OT_NumOfTriangles = 0,\n        OT_MaxDeviation = 1,\n        OT_MAX = 2,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"E_EAresMissionTag","values":{"Combat":"0","Econ":"1","Invalid":"2","Count":"3","EAresMissionTag_MAX":"4"},"content":"// Object index 17855\n    enum class E_EAresMissionTag : std::uint8_t\n    {\n        Combat = 0,\n        Econ = 1,\n        Invalid = 2,\n        Count = 3,\n        EAresMissionTag_MAX = 4,\n    };"}

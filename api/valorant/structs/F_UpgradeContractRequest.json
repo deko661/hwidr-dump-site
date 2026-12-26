@@ -1,1 +1,0 @@
-{"name":"F_UpgradeContractRequest","parent":"","size":"0xA8","members":{"XID":{"type":"std::uint8_t","offset":"0x0"},"CurrencyID":{"type":"std::uint8_t","offset":"0x10"},"ExpectedCost":{"type":"std::int32_t","offset":"0x20"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Metadata":{"type":"std::uint8_t","offset":"0x28"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"U_CurveSourceInterface","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetBindingName":{"offset":"","flags":""},"GetCurves":{"offset":"","flags":""},"GetCurveValue":{"offset":"","flags":""}}}

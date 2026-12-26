@@ -1,1 +1,0 @@
-{"name":"E_ETimedDataInputState","values":{"Connected":"0","Unresponsive":"1","Disconnected":"2","ETimedDataInputState_MAX":"3"},"content":"// Object index 9530\n    enum class E_ETimedDataInputState : std::uint8_t\n    {\n        Connected = 0,\n        Unresponsive = 1,\n        Disconnected = 2,\n        ETimedDataInputState_MAX = 3,\n    };\n}\n\n#pragma pack(pop)"}

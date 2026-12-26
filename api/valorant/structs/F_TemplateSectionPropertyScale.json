@@ -1,1 +1,0 @@
-{"name":"F_TemplateSectionPropertyScale","parent":"","size":"0x140","members":{"ObjectBinding":{"type":"std::uint8_t","offset":"0x0"},"PropertyBinding":{"type":"std::uint8_t","offset":"0x10"},"PropertyScaleType":{"type":"std::uint8_t","offset":"0x2C"},"FloatChannel":{"type":"std::uint8_t","offset":"0x30"}},"functions":{}}

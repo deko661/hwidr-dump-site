@@ -1,1 +1,0 @@
-{"name":"EBloomMethod","values":{"BM_SOG":"0","BM_MAX":"1","Default":"2"},"content":"// Enum /Script/Engine.EBloomMethod\nenum class EBloomMethod : uint8_t\n{\n\tBM_SOG = 0,\n\tBM_MAX = 1,\n\tDefault = 2,\n};"}

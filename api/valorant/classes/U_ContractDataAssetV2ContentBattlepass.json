@@ -1,1 +1,0 @@
-{"name":"U_ContractDataAssetV2ContentBattlepass","parent":"","size":"0x88","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Season":{"type":"std::uint8_t","offset":"0x30"},"PremiumRewardScheduleID":{"type":"std::uint8_t","offset":"0x60"},"PremiumVPCost":{"type":"std::uint64_t","offset":"0x70"},"Chapters":{"type":"TArray<void>","offset":"0x78"}},"functions":{}}

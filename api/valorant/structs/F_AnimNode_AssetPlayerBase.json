@@ -1,1 +1,0 @@
-{"name":"F_AnimNode_AssetPlayerBase","parent":"","size":"0x38","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"BlendWeight":{"type":"float","offset":"0x20"},"InternalTimeAccumulator":{"type":"float","offset":"0x24"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"F_Transform","parent":"","size":"0x60","members":{"Rotation":{"type":"std::uint8_t","offset":"0x0"},"Translation":{"type":"std::uint8_t","offset":"0x20"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Scale3D":{"type":"std::uint8_t","offset":"0x40"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

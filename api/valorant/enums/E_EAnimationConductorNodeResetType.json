@@ -1,1 +1,0 @@
-{"name":"E_EAnimationConductorNodeResetType","values":{"Normal":"0","ForceReset":"1","EAnimationConductorNodeResetType_MAX":"2"},"content":"// Object index 17656\n    enum class E_EAnimationConductorNodeResetType : std::uint8_t\n    {\n        Normal = 0,\n        ForceReset = 1,\n        EAnimationConductorNodeResetType_MAX = 2,\n    };"}

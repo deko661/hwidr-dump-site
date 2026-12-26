@@ -1,1 +1,0 @@
-{"name":"F_StatColorMapEntry","parent":"","size":"0x8","members":{"In":{"type":"float","offset":"0x0"},"Out":{"type":"std::uint8_t","offset":"0x4"}},"functions":{}}

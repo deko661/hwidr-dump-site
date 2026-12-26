@@ -1,1 +1,0 @@
-{"name":"F_SpecularProfileStruct","parent":"","size":"0x430","members":{"Format":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"ViewColor":{"type":"std::uint8_t","offset":"0x8"},"LightColor":{"type":"std::uint8_t","offset":"0x218"},"Texture":{"type":"void*","offset":"0x428"}},"functions":{}}

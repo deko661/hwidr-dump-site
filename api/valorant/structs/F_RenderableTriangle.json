@@ -1,1 +1,0 @@
-{"name":"F_RenderableTriangle","parent":"","size":"0xE0","members":{"Material":{"type":"void*","offset":"0x0"},"Vertex0":{"type":"std::uint8_t","offset":"0x8"},"Vertex1":{"type":"std::uint8_t","offset":"0x50"},"Vertex2":{"type":"std::uint8_t","offset":"0x98"}},"functions":{}}

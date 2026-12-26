@@ -1,1 +1,0 @@
-{"name":"F_CAPCounter","parent":"","size":"0x10","members":{"Amount":{"type":"std::int64_t","offset":"0x0"},"Version":{"type":"std::int64_t","offset":"0x8"}},"functions":{}}

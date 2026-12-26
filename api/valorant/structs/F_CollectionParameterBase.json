@@ -1,1 +1,0 @@
-{"name":"F_CollectionParameterBase","parent":"","size":"0x1C","members":{"ParameterName":{"type":"FName","offset":"0x0"},"ID":{"type":"std::uint8_t","offset":"0xC"}},"functions":{}}

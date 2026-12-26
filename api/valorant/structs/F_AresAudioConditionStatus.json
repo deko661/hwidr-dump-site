@@ -1,1 +1,0 @@
-{"name":"F_AresAudioConditionStatus","parent":"","size":"0x40","members":{"AresAudioCondition":{"type":"void*","offset":"0x0"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

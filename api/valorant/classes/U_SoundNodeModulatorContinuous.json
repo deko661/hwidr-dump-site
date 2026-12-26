@@ -1,1 +1,0 @@
-{"name":"U_SoundNodeModulatorContinuous","parent":"","size":"0xA8","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"ChildNodes":{"type":"TArray<void*>","offset":"0x30"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"PitchModulationParams":{"type":"std::uint8_t","offset":"0x60"},"VolumeModulationParams":{"type":"std::uint8_t","offset":"0x84"}},"functions":{}}

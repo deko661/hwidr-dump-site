@@ -1,1 +1,0 @@
-{"name":"U_InAppPurchaseRestoreCallbackProxy2","parent":"","size":"0xB8","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"OnSuccess":{"type":"std::uint8_t","offset":"0x30"},"OnFailure":{"type":"std::uint8_t","offset":"0x40"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"CreateProxyObjectForInAppPurchaseRestore":{"offset":"","flags":""}}}

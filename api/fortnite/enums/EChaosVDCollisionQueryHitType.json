@@ -1,1 +1,0 @@
-{"name":"EChaosVDCollisionQueryHitType","values":{"None":"0","Block":"1","Acceleration":"2","EChaosVDJointForceMode_MAX":"3"},"content":"// Enum /Script/ChaosVDRuntime.EChaosVDCollisionQueryHitType\nenum class EChaosVDCollisionQueryHitType : uint8_t\n{\n\tNone = 0,\n\tBlock = 1,\n\tAcceleration = 2,\n\tEChaosVDJointForceMode_MAX = 3,\n};"}

@@ -1,1 +1,0 @@
-{"name":"U_AnimationSharingStateProcessor","parent":"","size":"0x60","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"AnimationStateEnum":{"type":"std::uint8_t","offset":"0x30"}},"functions":{"GetAnimationStateEnum":{"offset":"","flags":""},"ProcessActorState":{"offset":"","flags":""}}}

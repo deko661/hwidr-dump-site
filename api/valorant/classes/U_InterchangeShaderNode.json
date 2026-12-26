@@ -1,1 +1,0 @@
-{"name":"U_InterchangeShaderNode","parent":"","size":"0x78","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetCustomShaderType":{"offset":"","flags":""},"SetCustomShaderType":{"offset":"","flags":""}}}

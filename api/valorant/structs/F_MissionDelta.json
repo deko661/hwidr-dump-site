@@ -1,1 +1,0 @@
-{"name":"F_MissionDelta","parent":"","size":"0xB0","members":{"ID":{"type":"std::uint8_t","offset":"0x0"},"Objectives":{"type":"std::uint8_t","offset":"0x10"},"ObjectiveDeltas":{"type":"std::uint8_t","offset":"0x60"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"ENavigationInvokerPriority","values":{"VeryLow":"1","Default":"2","VeryHigh":"3","Invalid":"5","Fail":"6"},"content":"// Enum /Script/Engine.ENavigationInvokerPriority\nenum class ENavigationInvokerPriority : uint8_t\n{\n\tVeryLow = 1,\n\tDefault = 2,\n\tVeryHigh = 3,\n\tInvalid = 5,\n\tFail = 6,\n};"}

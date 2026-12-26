@@ -1,1 +1,0 @@
-{"name":"F_MetaSoundFrontendDocumentBuilder","parent":"","size":"0x30","members":{"DocumentInterface":{"type":"std::uint8_t","offset":"0x0"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

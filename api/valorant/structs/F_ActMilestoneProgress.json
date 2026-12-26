@@ -1,1 +1,0 @@
-{"name":"F_ActMilestoneProgress","parent":"","size":"0x18","members":{"ActID":{"type":"FString","offset":"0x0"},"Value":{"type":"std::int64_t","offset":"0x10"}},"functions":{}}

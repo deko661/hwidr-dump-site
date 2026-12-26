@@ -1,1 +1,0 @@
-{"name":"F_AnimSlotDesc","parent":"","size":"0x10","members":{"SlotName":{"type":"FName","offset":"0x0"},"NumChannels":{"type":"std::int32_t","offset":"0xC"}},"functions":{}}

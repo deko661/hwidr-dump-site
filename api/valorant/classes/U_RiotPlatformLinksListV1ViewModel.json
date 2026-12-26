@@ -1,1 +1,0 @@
-{"name":"U_RiotPlatformLinksListV1ViewModel","parent":"","size":"0x80","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Links":{"type":"TArray<void*>","offset":"0x70"}},"functions":{"GetLinks":{"offset":"","flags":""},"SetLinks":{"offset":"","flags":""},"UpdateViewModel":{"offset":"","flags":""}}}

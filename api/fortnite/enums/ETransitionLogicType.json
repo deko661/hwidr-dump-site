@@ -1,1 +1,0 @@
-{"name":"ETransitionLogicType","values":{"TLT_StandardBlend":"0","TLT_Custom":"1","Append":"2","Overwrite":"3"},"content":"// Enum /Script/Engine.ETransitionLogicType\nenum class ETransitionLogicType : uint8_t\n{\n\tTLT_StandardBlend = 0,\n\tTLT_Custom = 1,\n\tAppend = 2,\n\tOverwrite = 3,\n};"}

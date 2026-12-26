@@ -1,1 +1,0 @@
-{"name":"E_ELifetimeRtpcDirection","values":{"DecreaseOverTime":"0","IncreaseOverTime":"1","ELifetimeRtpcDirection_MAX":"2"},"content":"// Object index 18007\n    enum class E_ELifetimeRtpcDirection : std::uint8_t\n    {\n        DecreaseOverTime = 0,\n        IncreaseOverTime = 1,\n        ELifetimeRtpcDirection_MAX = 2,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"F_AresFlexibleMosaicElement","parent":"","size":"0x8","members":{"Fill":{"type":"float","offset":"0x0"},"Type":{"type":"std::uint8_t","offset":"0x4"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

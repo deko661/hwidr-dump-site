@@ -1,1 +1,0 @@
-{"name":"F_FiringTimeDebugTuning","parent":"","size":"0x58","members":{"FiringLine":{"type":"std::uint8_t","offset":"0x0"},"InputQueueLine":{"type":"std::uint8_t","offset":"0xC"},"EntryTypeColor":{"type":"std::uint8_t","offset":"0x18"}},"functions":{}}

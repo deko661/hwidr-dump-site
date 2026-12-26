@@ -1,1 +1,0 @@
-{"name":"E_EPaperSpriteAtlasPadding","values":{"DilateBorder":"0","PadWithZero":"1","EPaperSpriteAtlasPadding_MAX":"2"},"content":"// Object index 18703\n    enum class E_EPaperSpriteAtlasPadding : std::uint8_t\n    {\n        DilateBorder = 0,\n        PadWithZero = 1,\n        EPaperSpriteAtlasPadding_MAX = 2,\n    };"}

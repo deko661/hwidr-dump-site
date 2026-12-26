@@ -1,1 +1,0 @@
-{"name":"F_EsportsCurrentTeamGPRDTO","parent":"","size":"0x20","members":{"DateCalculated":{"type":"FString","offset":"0x0"},"Elo":{"type":"std::int32_t","offset":"0x10"},"GPRScore":{"type":"std::int32_t","offset":"0x14"},"Rank":{"type":"std::int32_t","offset":"0x18"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

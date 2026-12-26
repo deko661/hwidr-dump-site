@@ -1,1 +1,0 @@
-{"name":"F_UVMapSettings","parent":"","size":"0x70","members":{"Size":{"type":"std::uint8_t","offset":"0x0"},"UVTile":{"type":"std::uint8_t","offset":"0x18"},"Position":{"type":"std::uint8_t","offset":"0x28"},"Rotation":{"type":"std::uint8_t","offset":"0x40"},"Scale":{"type":"std::uint8_t","offset":"0x58"}},"functions":{}}

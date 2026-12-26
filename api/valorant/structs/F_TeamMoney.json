@@ -1,1 +1,0 @@
-{"name":"F_TeamMoney","parent":"","size":"0x180","members":{"MoneyText":{"type":"std::uint8_t","offset":"0x0"},"MoneyTextLabel":{"type":"std::uint8_t","offset":"0x98"},"BackgroundImage":{"type":"std::uint8_t","offset":"0x140"}},"functions":{}}

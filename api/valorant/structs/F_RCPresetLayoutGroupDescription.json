@@ -1,1 +1,0 @@
-{"name":"F_RCPresetLayoutGroupDescription","parent":"","size":"0x40","members":{"Name":{"type":"FName","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"ExposedProperties":{"type":"TArray<void>","offset":"0x10"},"ExposedFunctions":{"type":"TArray<void>","offset":"0x20"},"ExposedActors":{"type":"TArray<void>","offset":"0x30"}},"functions":{}}

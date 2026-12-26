@@ -1,1 +1,0 @@
-{"name":"F_RoundStateLogRoundResult","parent":"","size":"0x28","members":{"RoundNumber":{"type":"std::int32_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"WinningTeam":{"type":"FString","offset":"0x8"},"Outcome":{"type":"FString","offset":"0x18"}},"functions":{}}

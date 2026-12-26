@@ -1,1 +1,0 @@
-{"name":"E_ECrosshairLocation","values":{"Inner":"0","Outer":"1","Count":"2","ECrosshairLocation_MAX":"3"},"content":"// Object index 17977\n    enum class E_ECrosshairLocation : std::uint8_t\n    {\n        Inner = 0,\n        Outer = 1,\n        Count = 2,\n        ECrosshairLocation_MAX = 3,\n    };"}

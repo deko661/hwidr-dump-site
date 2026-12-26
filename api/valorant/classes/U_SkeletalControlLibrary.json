@@ -1,1 +1,0 @@
-{"name":"U_SkeletalControlLibrary","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"ConvertToSkeletalControl":{"offset":"","flags":""},"ConvertToSkeletalControlPure":{"offset":"","flags":""},"GetAlpha":{"offset":"","flags":""},"SetAlpha":{"offset":"","flags":""}}}

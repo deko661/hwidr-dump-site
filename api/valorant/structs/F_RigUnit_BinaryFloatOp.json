@@ -1,1 +1,0 @@
-{"name":"F_RigUnit_BinaryFloatOp","parent":"","size":"0x18","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Argument0":{"type":"float","offset":"0x8"},"Argument1":{"type":"float","offset":"0xC"},"Result":{"type":"float","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

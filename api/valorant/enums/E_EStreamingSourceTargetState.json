@@ -1,1 +1,0 @@
-{"name":"E_EStreamingSourceTargetState","values":{"Loaded":"0","Activated":"1","EStreamingSourceTargetState_MAX":"2"},"content":"// Object index 11399\n    enum class E_EStreamingSourceTargetState : std::uint8_t\n    {\n        Loaded = 0,\n        Activated = 1,\n        EStreamingSourceTargetState_MAX = 2,\n    };"}

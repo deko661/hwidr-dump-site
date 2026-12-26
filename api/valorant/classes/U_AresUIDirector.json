@@ -1,1 +1,0 @@
-{"name":"U_AresUIDirector","parent":"","size":"0x58","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"bUIStarted":{"type":"std::uint8_t","offset":"0x48"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"UIManager":{"type":"void*","offset":"0x50"}},"functions":{}}

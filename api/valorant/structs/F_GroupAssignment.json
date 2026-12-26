@@ -1,1 +1,0 @@
-{"name":"F_GroupAssignment","parent":"","size":"0x70","members":{"ExperimentName":{"type":"FString","offset":"0x0"},"GroupName":{"type":"FString","offset":"0x10"},"Parameters":{"type":"std::uint8_t","offset":"0x20"}},"functions":{}}

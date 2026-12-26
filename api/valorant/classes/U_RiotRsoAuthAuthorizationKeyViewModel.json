@@ -1,1 +1,0 @@
-{"name":"U_RiotRsoAuthAuthorizationKeyViewModel","parent":"","size":"0x80","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Key":{"type":"FString","offset":"0x70"}},"functions":{"GetKey":{"offset":"","flags":""},"SetKey":{"offset":"","flags":""},"UpdateViewModel":{"offset":"","flags":""}}}

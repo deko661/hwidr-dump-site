@@ -1,1 +1,0 @@
-{"name":"F_RiotRsoAuthenticatorV1RiotIdentitySignupCompleteInputBp","parent":"","size":"0x80","members":{"BirthDate":{"type":"FString","offset":"0x0"},"Captcha":{"type":"FString","offset":"0x10"},"EmailAddress":{"type":"FString","offset":"0x20"},"Locale":{"type":"FString","offset":"0x30"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

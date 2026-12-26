@@ -1,1 +1,0 @@
-{"name":"E_ERiotSocialUserRelationshipBp","values":{"None":"0","Friend":"1","Blocked":"2","ERiotSocialUserRelationshipBp_MAX":"3"},"content":"// Object index 12966\n    enum class E_ERiotSocialUserRelationshipBp : std::uint8_t\n    {\n        None = 0,\n        Friend = 1,\n        Blocked = 2,\n        ERiotSocialUserRelationshipBp_MAX = 3,\n    };"}

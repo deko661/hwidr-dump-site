@@ -1,1 +1,0 @@
-{"name":"E_EAresTouchSwipeType","values":{"None":"0","Up":"1","Down":"2","Left":"3","Right":"4","EAresTouchSwipeType_MAX":"5"},"content":"// Object index 17895\n    enum class E_EAresTouchSwipeType : std::uint8_t\n    {\n        None = 0,\n        Up = 1,\n        Down = 2,\n        Left = 3,\n        Right = 4,\n        EAresTouchSwipeType_MAX = 5,\n    };"}

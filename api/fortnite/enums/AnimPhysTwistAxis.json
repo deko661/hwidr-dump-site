@@ -1,1 +1,0 @@
-{"name":"AnimPhysTwistAxis","values":{"AxisX":"0","AxisZ":"1","AKF_ConstantKeyLerp":"2","AKF_PerTrackCompression":"3"},"content":"// Enum /Script/Engine.AnimPhysTwistAxis\nenum class AnimPhysTwistAxis : uint8_t\n{\n\tAxisX = 0,\n\tAxisZ = 1,\n\tAKF_ConstantKeyLerp = 2,\n\tAKF_PerTrackCompression = 3,\n};"}

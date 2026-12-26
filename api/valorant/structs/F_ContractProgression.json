@@ -1,1 +1,0 @@
-{"name":"F_ContractProgression","parent":"","size":"0x10","members":{"Version":{"type":"std::int64_t","offset":"0x0"},"TotalProgressionEarned":{"type":"std::uint32_t","offset":"0x8"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

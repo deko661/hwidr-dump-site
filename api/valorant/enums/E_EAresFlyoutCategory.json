@@ -1,1 +1,0 @@
-{"name":"E_EAresFlyoutCategory","values":{"SocialWindow":"0","SocialHovercard":"1","ScoreboardHovercard":"2","EAresFlyoutCategory_MAX":"3"},"content":"// Object index 18074\n    enum class E_EAresFlyoutCategory : std::uint8_t\n    {\n        SocialWindow = 0,\n        SocialHovercard = 1,\n        ScoreboardHovercard = 2,\n        EAresFlyoutCategory_MAX = 3,\n    };"}

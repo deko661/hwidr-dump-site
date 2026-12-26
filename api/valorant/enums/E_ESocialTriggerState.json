@@ -1,1 +1,0 @@
-{"name":"E_ESocialTriggerState","values":{"Default":"0","FriendRequests":"1","PartyMessages":"2","ESocialTriggerState_MAX":"3"},"content":"// Object index 16891\n    enum class E_ESocialTriggerState : std::uint8_t\n    {\n        Default = 0,\n        FriendRequests = 1,\n        PartyMessages = 2,\n        ESocialTriggerState_MAX = 3,\n    };"}

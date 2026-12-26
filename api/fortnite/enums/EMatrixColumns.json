@@ -1,1 +1,0 @@
-{"name":"EMatrixColumns","values":{"First":"0","Third":"1","EMatrixColumns_MAX":"2"},"content":"// Enum /Script/Engine.EMatrixColumns\nenum class EMatrixColumns : uint8_t\n{\n\tFirst = 0,\n\tThird = 1,\n\tEMatrixColumns_MAX = 2,\n};"}

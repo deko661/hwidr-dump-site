@@ -1,1 +1,0 @@
-{"name":"EConsoleForGamepadLabels","values":{"None":"0","PS4":"1","Info":"2","Error":"3"},"content":"// Enum /Script/InputCore.EConsoleForGamepadLabels\nenum class EConsoleForGamepadLabels : uint8_t\n{\n\tNone = 0,\n\tPS4 = 1,\n\tInfo = 2,\n\tError = 3,\n};"}

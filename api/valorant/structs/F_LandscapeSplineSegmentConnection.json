@@ -1,1 +1,0 @@
-{"name":"F_LandscapeSplineSegmentConnection","parent":"","size":"0x18","members":{"ControlPoint":{"type":"void*","offset":"0x0"},"TangentLen":{"type":"float","offset":"0x8"},"SocketName":{"type":"FName","offset":"0xC"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"F_TeamMoneyText","parent":"","size":"0x98","members":{"DrawOffset":{"type":"std::uint8_t","offset":"0x0"},"FontParams":{"type":"std::uint8_t","offset":"0x10"},"TextTint":{"type":"std::uint8_t","offset":"0x88"}},"functions":{}}

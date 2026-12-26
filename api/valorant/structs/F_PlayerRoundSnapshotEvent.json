@@ -1,1 +1,0 @@
-{"name":"F_PlayerRoundSnapshotEvent","parent":"","size":"0x2C0","members":{"MatchInfo":{"type":"std::uint8_t","offset":"0x0"},"RoundInfo":{"type":"std::uint8_t","offset":"0x68"},"PlayerInfo":{"type":"std::uint8_t","offset":"0x90"},"PlayerState":{"type":"std::uint8_t","offset":"0xF0"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"EAnimInstanceLocatorFragmentType","values":{"AnimInstance":"0","EAnimInstanceLocatorFragmentType_MAX":"1","Linear":"2"},"content":"// Enum /Script/Engine.EAnimInstanceLocatorFragmentType\nenum class EAnimInstanceLocatorFragmentType : uint8_t\n{\n\tAnimInstance = 0,\n\tEAnimInstanceLocatorFragmentType_MAX = 1,\n\tLinear = 2,\n};"}

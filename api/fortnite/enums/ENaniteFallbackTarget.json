@@ -1,1 +1,0 @@
-{"name":"ENaniteFallbackTarget","values":{"Auto":"0","RelativeError":"1","PlatformDefault":"2","ENaniteGenerateFallback_MAX":"3"},"content":"// Enum /Script/Engine.ENaniteFallbackTarget\nenum class ENaniteFallbackTarget : uint8_t\n{\n\tAuto = 0,\n\tRelativeError = 1,\n\tPlatformDefault = 2,\n\tENaniteGenerateFallback_MAX = 3,\n};"}

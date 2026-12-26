@@ -1,1 +1,0 @@
-{"name":"EAdManagerDelegate","values":{"AMD_ClickedBanner":"0","AMD_MAX":"1","AAT_None":"2"},"content":"// Enum /Script/Engine.EAdManagerDelegate\nenum class EAdManagerDelegate : uint8_t\n{\n\tAMD_ClickedBanner = 0,\n\tAMD_MAX = 1,\n\tAAT_None = 2,\n};"}

@@ -1,1 +1,0 @@
-{"name":"E_EPatchSpreadStyle","values":{"Air":"0","Ground":"1","Count":"2","EPatchSpreadStyle_MAX":"3"},"content":"// Object index 17946\n    enum class E_EPatchSpreadStyle : std::uint8_t\n    {\n        Air = 0,\n        Ground = 1,\n        Count = 2,\n        EPatchSpreadStyle_MAX = 3,\n    };"}

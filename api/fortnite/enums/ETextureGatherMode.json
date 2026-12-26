@@ -1,1 +1,0 @@
-{"name":"ETextureGatherMode","values":{"TGM_None":"0","TGM_Green":"1","TGM_Alpha":"2","TLCA_Default":"4","TLCA_Lowest":"5"},"content":"// Enum /Script/Engine.ETextureGatherMode\nenum class ETextureGatherMode : uint8_t\n{\n\tTGM_None = 0,\n\tTGM_Green = 1,\n\tTGM_Alpha = 2,\n\tTLCA_Default = 4,\n\tTLCA_Lowest = 5,\n};"}

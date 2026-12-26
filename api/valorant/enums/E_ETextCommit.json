@@ -1,1 +1,0 @@
-{"name":"E_ETextCommit","values":{"Default":"0","OnEnter":"1","OnUserMovedFocus":"2","OnCleared":"3","ETextCommit_MAX":"4"},"content":"// Object index 9341\n    enum class E_ETextCommit : std::uint8_t\n    {\n        Default = 0,\n        OnEnter = 1,\n        OnUserMovedFocus = 2,\n        OnCleared = 3,\n        ETextCommit_MAX = 4,\n    };"}

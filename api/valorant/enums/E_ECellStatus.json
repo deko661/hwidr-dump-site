@@ -1,1 +1,0 @@
-{"name":"E_ECellStatus","values":{"AllInside":"0","PartiallyOutside":"1","PartiallyBlocked":"2","Count":"3","ECellStatus_MAX":"4"},"content":"// Object index 17949\n    enum class E_ECellStatus : std::uint8_t\n    {\n        AllInside = 0,\n        PartiallyOutside = 1,\n        PartiallyBlocked = 2,\n        Count = 3,\n        ECellStatus_MAX = 4,\n    };"}

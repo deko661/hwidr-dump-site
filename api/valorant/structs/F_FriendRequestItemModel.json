@@ -1,1 +1,0 @@
-{"name":"F_FriendRequestItemModel","parent":"","size":"0x30","members":{"PlayerName":{"type":"FString","offset":"0x0"},"PlayerTag":{"type":"FString","offset":"0x10"},"Subject":{"type":"FString","offset":"0x20"}},"functions":{}}

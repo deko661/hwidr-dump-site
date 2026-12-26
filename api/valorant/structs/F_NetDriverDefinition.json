@@ -1,1 +1,0 @@
-{"name":"F_NetDriverDefinition","parent":"","size":"0x28","members":{"DefName":{"type":"FName","offset":"0x0"},"DriverClassName":{"type":"FName","offset":"0xC"},"DriverClassNameFallback":{"type":"FName","offset":"0x18"},"MaxChannelsOverride":{"type":"std::int32_t","offset":"0x24"}},"functions":{}}

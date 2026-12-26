@@ -1,1 +1,0 @@
-{"name":"ChaosDeformableSimSpace","values":{"World":"0","bone":"1","ByProximity":"2","EAllowConvexMergeMethod_MAX":"3"},"content":"// Enum /Script/Chaos.ChaosDeformableSimSpace\nenum class ChaosDeformableSimSpace : uint8_t\n{\n\tWorld = 0,\n\tbone = 1,\n\tByProximity = 2,\n\tEAllowConvexMergeMethod_MAX = 3,\n};"}

@@ -1,1 +1,0 @@
-{"name":"E_EInputCaptureRequestType","values":{"Begin":"1","Ignore":"2","EInputCaptureRequestType_MAX":"3"},"content":"// Object index 14575\n    enum class E_EInputCaptureRequestType : std::uint8_t\n    {\n        Begin = 1,\n        Ignore = 2,\n        EInputCaptureRequestType_MAX = 3,\n    };"}

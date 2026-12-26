@@ -1,1 +1,0 @@
-{"name":"U_VTSTBasicTestTest","parent":"","size":"0x50","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Participant":{"type":"void*","offset":"0x30"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

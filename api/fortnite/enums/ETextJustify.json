@@ -1,1 +1,0 @@
-{"name":"ETextJustify","values":{"Left":"0","Right":"1","InvariantRight":"2","None":"4","ToggleButton":"5"},"content":"// Enum /Script/Slate.ETextJustify\nenum class ETextJustify : uint8_t\n{\n\tLeft = 0,\n\tRight = 1,\n\tInvariantRight = 2,\n\tNone = 4,\n\tToggleButton = 5,\n};"}

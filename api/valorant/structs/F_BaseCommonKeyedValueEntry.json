@@ -1,1 +1,0 @@
-{"name":"F_BaseCommonKeyedValueEntry","parent":"","size":"0x38","members":{"ReplicationID":{"type":"std::int32_t","offset":"0x0"},"ReplicationKey":{"type":"std::int32_t","offset":"0x4"},"MostRecentArrayReplicationKey":{"type":"std::int32_t","offset":"0x8"},"Key":{"type":"std::uint8_t","offset":"0xC"},"Value":{"type":"std::uint8_t","offset":"0x18"}},"functions":{}}

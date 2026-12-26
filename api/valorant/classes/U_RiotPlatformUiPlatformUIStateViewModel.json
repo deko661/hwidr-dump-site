@@ -1,1 +1,0 @@
-{"name":"U_RiotPlatformUiPlatformUIStateViewModel","parent":"","size":"0xA0","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Status":{"type":"std::uint8_t","offset":"0x80"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetStatus":{"offset":"","flags":""},"SetStatus":{"offset":"","flags":""},"UpdateViewModel":{"offset":"","flags":""}}}

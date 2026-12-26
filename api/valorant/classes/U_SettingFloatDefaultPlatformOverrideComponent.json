@@ -1,1 +1,0 @@
-{"name":"U_SettingFloatDefaultPlatformOverrideComponent","parent":"","size":"0x40","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Platform":{"type":"std::uint8_t","offset":"0x30"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"DefaultValue":{"type":"float","offset":"0x38"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

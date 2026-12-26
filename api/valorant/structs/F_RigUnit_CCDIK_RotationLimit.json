@@ -1,1 +1,0 @@
-{"name":"F_RigUnit_CCDIK_RotationLimit","parent":"","size":"0x10","members":{"bone":{"type":"FName","offset":"0x0"},"Limit":{"type":"float","offset":"0xC"}},"functions":{}}

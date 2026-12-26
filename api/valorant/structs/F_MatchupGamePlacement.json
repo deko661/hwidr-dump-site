@@ -1,1 +1,0 @@
-{"name":"F_MatchupGamePlacement","parent":"","size":"0x18","members":{"ParticipantID":{"type":"FString","offset":"0x0"},"Placement":{"type":"std::int32_t","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

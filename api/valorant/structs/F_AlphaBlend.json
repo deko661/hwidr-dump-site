@@ -1,1 +1,0 @@
-{"name":"F_AlphaBlend","parent":"","size":"0x30","members":{"CustomCurve":{"type":"void*","offset":"0x0"},"BlendTime":{"type":"float","offset":"0x8"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"BlendOption":{"type":"std::uint8_t","offset":"0x24"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

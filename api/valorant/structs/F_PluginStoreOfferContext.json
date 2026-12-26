@@ -1,1 +1,0 @@
-{"name":"F_PluginStoreOfferContext","parent":"","size":"0x20","members":{"ContextKeyName":{"type":"FString","offset":"0x0"},"ContextValue":{"type":"FString","offset":"0x10"}},"functions":{}}

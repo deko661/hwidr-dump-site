@@ -1,1 +1,0 @@
-{"name":"U_MRMeshBodyHolder","parent":"","size":"0x238","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"BodySetup":{"type":"void*","offset":"0x38"},"BodyInstance":{"type":"std::uint8_t","offset":"0x40"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

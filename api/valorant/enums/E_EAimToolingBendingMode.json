@@ -1,1 +1,0 @@
-{"name":"E_EAimToolingBendingMode","values":{"SpatialBending":"0","TemporalBending":"1","EAimToolingBendingMode_MAX":"2"},"content":"// Object index 11410\n    enum class E_EAimToolingBendingMode : std::uint8_t\n    {\n        SpatialBending = 0,\n        TemporalBending = 1,\n        EAimToolingBendingMode_MAX = 2,\n    };"}

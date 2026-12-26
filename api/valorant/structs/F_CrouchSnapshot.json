@@ -1,1 +1,0 @@
-{"name":"F_CrouchSnapshot","parent":"","size":"0x8","members":{"TimeStamp":{"type":"float","offset":"0x0"},"CapsuleHalfHeight":{"type":"float","offset":"0x4"}},"functions":{}}

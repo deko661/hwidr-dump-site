@@ -1,1 +1,0 @@
-{"name":"U_VisibleInterventionListItem","parent":"","size":"0x90","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetBehaviorIconName":{"offset":"","flags":""},"GetBehaviorTitle":{"offset":"","flags":""},"GetExpiry":{"offset":"","flags":""},"GetHoverMessage":{"offset":"","flags":""},"GetInterventionName":{"offset":"","flags":""}}}

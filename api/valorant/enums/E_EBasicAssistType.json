@@ -1,1 +1,0 @@
-{"name":"E_EBasicAssistType","values":{"Buff":"0","Debuff":"1","EBasicAssistType_MAX":"2"},"content":"// Object index 17913\n    enum class E_EBasicAssistType : std::uint8_t\n    {\n        Buff = 0,\n        Debuff = 1,\n        EBasicAssistType_MAX = 2,\n    };"}

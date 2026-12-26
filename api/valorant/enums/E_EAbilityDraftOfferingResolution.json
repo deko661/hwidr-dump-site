@@ -1,1 +1,0 @@
-{"name":"E_EAbilityDraftOfferingResolution","values":{"Selected":"0","Rerolled":"1","EAbilityDraftOfferingResolution_MAX":"2"},"content":"// Object index 18297\n    enum class E_EAbilityDraftOfferingResolution : std::uint8_t\n    {\n        Selected = 0,\n        Rerolled = 1,\n        EAbilityDraftOfferingResolution_MAX = 2,\n    };"}

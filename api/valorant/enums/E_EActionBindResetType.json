@@ -1,1 +1,0 @@
-{"name":"E_EActionBindResetType","values":{"All":"0","PendingOnly":"1","Count":"2","EActionBindResetType_MAX":"3"},"content":"// Object index 17766\n    enum class E_EActionBindResetType : std::uint8_t\n    {\n        All = 0,\n        PendingOnly = 1,\n        Count = 2,\n        EActionBindResetType_MAX = 3,\n    };"}

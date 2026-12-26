@@ -1,1 +1,0 @@
-{"name":"E_EAudioOcclusionOperation","values":{"SetMinimum":"0","Additive":"1","Count":"2","EAudioOcclusionOperation_MAX":"3"},"content":"// Object index 17918\n    enum class E_EAudioOcclusionOperation : std::uint8_t\n    {\n        SetMinimum = 0,\n        Additive = 1,\n        Count = 2,\n        EAudioOcclusionOperation_MAX = 3,\n    };"}

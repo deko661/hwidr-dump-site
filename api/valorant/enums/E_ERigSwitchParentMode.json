@@ -1,1 +1,0 @@
-{"name":"E_ERigSwitchParentMode","values":{"World":"0","DefaultParent":"1","ParentItem":"2","ERigSwitchParentMode_MAX":"3"},"content":"// Object index 18679\n    enum class E_ERigSwitchParentMode : std::uint8_t\n    {\n        World = 0,\n        DefaultParent = 1,\n        ParentItem = 2,\n        ERigSwitchParentMode_MAX = 3,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"E_EMatchResult","values":{"Win":"0","Loss":"1","Draw":"2","EMatchResult_MAX":"3"},"content":"// Object index 15302\n    enum class E_EMatchResult : std::uint8_t\n    {\n        Win = 0,\n        Loss = 1,\n        Draw = 2,\n        EMatchResult_MAX = 3,\n    };"}

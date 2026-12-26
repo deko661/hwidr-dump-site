@@ -1,1 +1,0 @@
-{"name":"F_HoudiniLandscapeSplineControlPointData","parent":"","size":"0x38","members":{"Location":{"type":"std::uint8_t","offset":"0x0"},"Rotation":{"type":"std::uint8_t","offset":"0x18"},"Width":{"type":"float","offset":"0x30"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

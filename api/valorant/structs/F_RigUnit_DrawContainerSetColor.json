@@ -1,1 +1,0 @@
-{"name":"F_RigUnit_DrawContainerSetColor","parent":"","size":"0x190","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"ExecuteContext":{"type":"std::uint8_t","offset":"0x10"},"InstructionName":{"type":"FName","offset":"0x170"},"Color":{"type":"std::uint8_t","offset":"0x17C"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

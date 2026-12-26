@@ -1,1 +1,0 @@
-{"name":"E_ERenderFocusRule","values":{"Always":"0","NonPointer":"1","NavigationOnly":"2","Never":"3","ERenderFocusRule_MAX":"4"},"content":"// Object index 11386\n    enum class E_ERenderFocusRule : std::uint8_t\n    {\n        Always = 0,\n        NonPointer = 1,\n        NavigationOnly = 2,\n        Never = 3,\n        ERenderFocusRule_MAX = 4,\n    };"}

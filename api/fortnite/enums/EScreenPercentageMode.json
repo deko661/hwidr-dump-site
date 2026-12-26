@@ -1,1 +1,0 @@
-{"name":"EScreenPercentageMode","values":{"Manual":"3","BasedOnDPIScale":"1","Linear":"2"},"content":"// Enum /Script/Engine.EScreenPercentageMode\nenum class EScreenPercentageMode : uint8_t\n{\n\tManual = 0,\n\tBasedOnDPIScale = 1,\n\tLinear = 2,\n\tManual = 3,\n};"}

@@ -1,1 +1,0 @@
-{"name":"E_EBloomMethod","values":{"BM_SOG":"0","BM_FFT":"1","BM_MAX":"2"},"content":"// Object index 11122\n    enum class E_EBloomMethod : std::uint8_t\n    {\n        BM_SOG = 0,\n        BM_FFT = 1,\n        BM_MAX = 2,\n    };"}

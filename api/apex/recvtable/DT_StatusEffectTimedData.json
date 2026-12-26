@@ -1,1 +1,0 @@
-{"name":"DT_StatusEffectTimedData","fields":[{"name":"seComboVars","offset":"0x8"},{"name":"seEaseOut","offset":"0x10"},{"name":"sePausedTimeRemaining","offset":"0x14"},{"name":"seTimeEnd","offset":"0xc"}]}

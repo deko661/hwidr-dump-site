@@ -1,1 +1,0 @@
-{"name":"E_EShellCasingEjectableBehavior","values":{"None":"0","EjectOnShoot":"1","EShellCasingEjectableBehavior_MAX":"2"},"content":"// Object index 18072\n    enum class E_EShellCasingEjectableBehavior : std::uint8_t\n    {\n        None = 0,\n        EjectOnShoot = 1,\n        EShellCasingEjectableBehavior_MAX = 2,\n    };"}

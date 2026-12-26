@@ -1,1 +1,0 @@
-{"name":"E_EHoudiniXformType","values":{"None":"0","IntoThisObject":"1","Auto":"2","EHoudiniXformType_MAX":"3"},"content":"// Object index 18554\n    enum class E_EHoudiniXformType : std::uint8_t\n    {\n        None = 0,\n        IntoThisObject = 1,\n        Auto = 2,\n        EHoudiniXformType_MAX = 3,\n    };"}

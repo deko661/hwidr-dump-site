@@ -1,1 +1,0 @@
-{"name":"U_TypedElementRegistry","parent":"","size":"0x980","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetElementInterface":{"offset":"","flags":""},"GetInstance":{"offset":"","flags":""}}}

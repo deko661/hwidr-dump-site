@@ -1,1 +1,0 @@
-{"name":"E_EPoseDriverType","values":{"SwingAndTwist":"0","SwingOnly":"1","Translation":"2","EPoseDriverType_MAX":"3"},"content":"// Object index 10450\n    enum class E_EPoseDriverType : std::uint8_t\n    {\n        SwingAndTwist = 0,\n        SwingOnly = 1,\n        Translation = 2,\n        EPoseDriverType_MAX = 3,\n    };"}

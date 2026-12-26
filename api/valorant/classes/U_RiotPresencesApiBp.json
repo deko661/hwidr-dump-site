@@ -1,1 +1,0 @@
-{"name":"U_RiotPresencesApiBp","parent":"","size":"0x50","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"DeleteV1Session":{"offset":"","flags":""},"GetV1Friends":{"offset":"","flags":""},"GetV1StatusMessage":{"offset":"","flags":""},"PutV1Session":{"offset":"","flags":""},"PutV1StatusMessage":{"offset":"","flags":""}}}

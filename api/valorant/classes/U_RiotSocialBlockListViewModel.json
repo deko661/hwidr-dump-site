@@ -1,1 +1,0 @@
-{"name":"U_RiotSocialBlockListViewModel","parent":"","size":"0x80","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"BlockedUsers":{"type":"TArray<void*>","offset":"0x70"}},"functions":{"GetBlockedUsers":{"offset":"","flags":""},"SetBlockedUsers":{"offset":"","flags":""},"UpdateViewModel":{"offset":"","flags":""}}}

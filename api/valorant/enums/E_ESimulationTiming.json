@@ -1,1 +1,0 @@
-{"name":"E_ESimulationTiming","values":{"Default":"0","Synchronous":"1","Deferred":"2","ESimulationTiming_MAX":"3"},"content":"// Object index 10466\n    enum class E_ESimulationTiming : std::uint8_t\n    {\n        Default = 0,\n        Synchronous = 1,\n        Deferred = 2,\n        ESimulationTiming_MAX = 3,\n    };"}

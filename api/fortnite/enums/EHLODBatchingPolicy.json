@@ -1,1 +1,0 @@
-{"name":"EHLODBatchingPolicy","values":{"None":"0","Instancing":"1","Default":"2","ForceNotLoaded":"3"},"content":"// Enum /Script/Engine.EHLODBatchingPolicy\nenum class EHLODBatchingPolicy : uint8_t\n{\n\tNone = 0,\n\tInstancing = 1,\n\tDefault = 2,\n\tForceNotLoaded = 3,\n};"}

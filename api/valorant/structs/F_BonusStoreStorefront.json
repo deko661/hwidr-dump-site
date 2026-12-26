@@ -1,1 +1,0 @@
-{"name":"F_BonusStoreStorefront","parent":"","size":"0x18","members":{"BonusStoreOffers":{"type":"TArray<void>","offset":"0x0"},"BonusStoreRemainingDurationInSeconds":{"type":"std::int32_t","offset":"0x10"},"BonusStoreSecondsSinceItStarted":{"type":"std::int32_t","offset":"0x14"}},"functions":{}}

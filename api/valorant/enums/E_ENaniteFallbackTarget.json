@@ -1,1 +1,0 @@
-{"name":"E_ENaniteFallbackTarget","values":{"Auto":"0","PercentTriangles":"1","RelativeError":"2","ENaniteFallbackTarget_MAX":"3"},"content":"// Object index 11002\n    enum class E_ENaniteFallbackTarget : std::uint8_t\n    {\n        Auto = 0,\n        PercentTriangles = 1,\n        RelativeError = 2,\n        ENaniteFallbackTarget_MAX = 3,\n    };"}

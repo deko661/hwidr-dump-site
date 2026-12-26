@@ -1,1 +1,0 @@
-{"name":"E_EEarnedStatus","values":{"PremiumRequiredToEarn":"0","Unearned":"1","Earned":"2","EEarnedStatus_MAX":"3"},"content":"// Object index 15766\n    enum class E_EEarnedStatus : std::uint8_t\n    {\n        PremiumRequiredToEarn = 0,\n        Unearned = 1,\n        Earned = 2,\n        EEarnedStatus_MAX = 3,\n    };"}

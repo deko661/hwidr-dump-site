@@ -1,1 +1,0 @@
-{"name":"E_EEnvQueryTestClamping","values":{"None":"0","SpecifiedValue":"1","FilterThreshold":"2","EEnvQueryTestClamping_MAX":"3"},"content":"// Object index 11731\n    enum class E_EEnvQueryTestClamping : std::uint8_t\n    {\n        None = 0,\n        SpecifiedValue = 1,\n        FilterThreshold = 2,\n        EEnvQueryTestClamping_MAX = 3,\n    };"}

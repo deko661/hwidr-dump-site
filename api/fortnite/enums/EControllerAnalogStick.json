@@ -1,1 +1,0 @@
-{"name":"EControllerAnalogStick","values":{"CAS_LeftStick":"0","CAS_MAX":"1","Empty":"2"},"content":"// Enum /Script/Engine.EControllerAnalogStick\nenum class EControllerAnalogStick : uint8_t\n{\n\tCAS_LeftStick = 0,\n\tCAS_MAX = 1,\n\tEmpty = 2,\n};"}

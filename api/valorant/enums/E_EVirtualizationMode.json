@@ -1,1 +1,0 @@
-{"name":"E_EVirtualizationMode","values":{"Disabled":"0","PlayWhenSilent":"1","Restart":"2","EVirtualizationMode_MAX":"3"},"content":"// Object index 11364\n    enum class E_EVirtualizationMode : std::uint8_t\n    {\n        Disabled = 0,\n        PlayWhenSilent = 1,\n        Restart = 2,\n        EVirtualizationMode_MAX = 3,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"F_AresDeathCameraTimings","parent":"","size":"0xC","members":{"DeathCameraSwitchDelay":{"type":"float","offset":"0x0"},"FadeToBlackStartTime":{"type":"float","offset":"0x4"},"FadeToBlackDuration":{"type":"float","offset":"0x8"}},"functions":{}}

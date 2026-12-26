@@ -1,1 +1,0 @@
-{"name":"E_EPropertyPathTestEnum","values":{"One":"0","Two":"1","Three":"2","Four":"3","EPropertyPathTestEnum_MAX":"4"},"content":"// Object index 9441\n    enum class E_EPropertyPathTestEnum : std::uint8_t\n    {\n        One = 0,\n        Two = 1,\n        Three = 2,\n        Four = 3,\n        EPropertyPathTestEnum_MAX = 4,\n    };\n}\n\n#pragma pack(pop)"}

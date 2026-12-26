@@ -1,1 +1,0 @@
-{"name":"E_EFontCacheType","values":{"Offline":"0","Runtime":"1","EFontCacheType_MAX":"2"},"content":"// Object index 11298\n    enum class E_EFontCacheType : std::uint8_t\n    {\n        Offline = 0,\n        Runtime = 1,\n        EFontCacheType_MAX = 2,\n    };"}

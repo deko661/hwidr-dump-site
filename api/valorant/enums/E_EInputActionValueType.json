@@ -1,1 +1,0 @@
-{"name":"E_EInputActionValueType","values":{"Boolean":"0","Axis1D":"1","Axis2D":"2","Axis3D":"3","EInputActionValueType_MAX":"4"},"content":"// Object index 14135\n    enum class E_EInputActionValueType : std::uint8_t\n    {\n        Boolean = 0,\n        Axis1D = 1,\n        Axis2D = 2,\n        Axis3D = 3,\n        EInputActionValueType_MAX = 4,\n    };"}

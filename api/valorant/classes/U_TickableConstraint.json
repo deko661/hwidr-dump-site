@@ -1,1 +1,0 @@
-{"name":"U_TickableConstraint","parent":"","size":"0x78","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"ConstraintTick":{"type":"std::uint8_t","offset":"0x30"},"Active":{"type":"std::uint8_t","offset":"0x70"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

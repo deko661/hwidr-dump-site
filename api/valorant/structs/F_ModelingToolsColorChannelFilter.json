@@ -1,1 +1,0 @@
-{"name":"F_ModelingToolsColorChannelFilter","parent":"","size":"0x4","members":{"bRed":{"type":"std::uint8_t","offset":"0x0"},"bGreen":{"type":"std::uint8_t","offset":"0x1"},"bBlue":{"type":"std::uint8_t","offset":"0x2"},"bAlpha":{"type":"std::uint8_t","offset":"0x3"}},"functions":{}}

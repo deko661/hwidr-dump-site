@@ -1,1 +1,0 @@
-{"name":"E_EParticlesBehavior","values":{"Active":"0","Inactive":"1","Hidden":"2","Destroy":"3","EParticlesBehavior_MAX":"4"},"content":"// Object index 18019\n    enum class E_EParticlesBehavior : std::uint8_t\n    {\n        Active = 0,\n        Inactive = 1,\n        Hidden = 2,\n        Destroy = 3,\n        EParticlesBehavior_MAX = 4,\n    };"}

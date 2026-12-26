@@ -1,1 +1,0 @@
-{"name":"E_EAnimationMode","values":{"AnimationBlueprint":"0","AnimationSingleNode":"1","AnimationCustomMode":"2","EAnimationMode_MAX":"3"},"content":"// Object index 11277\n    enum class E_EAnimationMode : std::uint8_t\n    {\n        AnimationBlueprint = 0,\n        AnimationSingleNode = 1,\n        AnimationCustomMode = 2,\n        EAnimationMode_MAX = 3,\n    };"}

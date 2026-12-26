@@ -1,1 +1,0 @@
-{"name":"F_BloomlineShortTrackVersionCatalogData","parent":"","size":"0x40","members":{"StartSeasonId":{"type":"std::uint8_t","offset":"0x0"},"VersionId":{"type":"FString","offset":"0x10"},"Thresholds":{"type":"TArray<std::int32_t>","offset":"0x20"},"BloomlineShortTrackStages":{"type":"TArray<void>","offset":"0x30"}},"functions":{}}

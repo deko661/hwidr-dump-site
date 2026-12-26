@@ -1,1 +1,0 @@
-{"name":"F_InterchangeTranslatorPipelines","parent":"","size":"0x40","members":{"Translator":{"type":"std::uint8_t","offset":"0x0"},"Pipelines":{"type":"TArray<void>","offset":"0x30"}},"functions":{}}

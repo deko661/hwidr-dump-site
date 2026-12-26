@@ -1,1 +1,0 @@
-{"name":"EBodyCollisionResponse","values":{"BodyCollision_Enabled":"0","BodyCollision_MAX":"1","Frame1":"2"},"content":"// Enum /Script/PhysicsCore.EBodyCollisionResponse\nenum class EBodyCollisionResponse : uint8_t\n{\n\tBodyCollision_Enabled = 0,\n\tBodyCollision_MAX = 1,\n\tFrame1 = 2,\n};"}

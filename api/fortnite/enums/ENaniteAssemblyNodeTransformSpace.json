@@ -1,1 +1,0 @@
-{"name":"ENaniteAssemblyNodeTransformSpace","values":{"Local":"0","ENaniteAssemblyNodeTransformSpace_MAX":"1","Auto":"2"},"content":"// Enum /Script/Engine.ENaniteAssemblyNodeTransformSpace\nenum class ENaniteAssemblyNodeTransformSpace : uint8_t\n{\n\tLocal = 0,\n\tENaniteAssemblyNodeTransformSpace_MAX = 1,\n\tAuto = 2,\n};"}

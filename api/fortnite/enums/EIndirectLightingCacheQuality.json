@@ -1,1 +1,0 @@
-{"name":"EIndirectLightingCacheQuality","values":{"ILCQ_Off":"0","ILCQ_Volume":"1","Invalid":"2","Excluded":"3"},"content":"// Enum /Script/Engine.EIndirectLightingCacheQuality\nenum class EIndirectLightingCacheQuality : uint8_t\n{\n\tILCQ_Off = 0,\n\tILCQ_Volume = 1,\n\tInvalid = 2,\n\tExcluded = 3,\n};"}

@@ -1,1 +1,0 @@
-{"name":"EVerseTrue","values":{"Value":"1"},"content":"// Enum /Script/CoreUObject.EVerseTrue\nenum class EVerseTrue : uint8_t\n{\n\tValue = 0,\n\tValue = 1,\n};"}

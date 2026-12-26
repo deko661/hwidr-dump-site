@@ -1,1 +1,0 @@
-{"name":"F_RoomPathfinderData","parent":"","size":"0x28","members":{"DestinationRoom":{"type":"void*","offset":"0x0"},"PreferredPathRooms":{"type":"TArray<void*>","offset":"0x8"},"AvoidPathRooms":{"type":"TArray<void*>","offset":"0x18"}},"functions":{}}

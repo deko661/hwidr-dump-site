@@ -1,1 +1,0 @@
-{"name":"F_CharRange","parent":"","size":"0x4","members":{"First":{"type":"std::uint16_t","offset":"0x0"},"Last":{"type":"std::uint16_t","offset":"0x2"}},"functions":{}}

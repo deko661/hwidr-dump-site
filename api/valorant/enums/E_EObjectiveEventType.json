@@ -1,1 +1,0 @@
-{"name":"E_EObjectiveEventType","values":{"Objective":"0","Mission":"1","Module":"2","EObjectiveEventType_MAX":"3"},"content":"// Object index 16334\n    enum class E_EObjectiveEventType : std::uint8_t\n    {\n        Objective = 0,\n        Mission = 1,\n        Module = 2,\n        EObjectiveEventType_MAX = 3,\n    };"}

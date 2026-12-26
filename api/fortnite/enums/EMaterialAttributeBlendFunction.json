@@ -1,1 +1,0 @@
-{"name":"EMaterialAttributeBlendFunction","values":{"Horizontal":"0","EMaterialAttributeBlendFunction_MAX":"1","Default":"2"},"content":"// Enum /Script/Engine.EMaterialAttributeBlendFunction\nenum class EMaterialAttributeBlendFunction : uint8_t\n{\n\tHorizontal = 0,\n\tEMaterialAttributeBlendFunction_MAX = 1,\n\tDefault = 2,\n};"}

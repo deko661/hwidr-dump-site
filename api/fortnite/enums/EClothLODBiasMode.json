@@ -1,1 +1,0 @@
-{"name":"EClothLODBiasMode","values":{"MappingsToSameLOD":"0","MappingsToAnyLOD":"1","Local":"2","Shared":"3"},"content":"// Enum /Script/Engine.EClothLODBiasMode\nenum class EClothLODBiasMode : uint8_t\n{\n\tMappingsToSameLOD = 0,\n\tMappingsToAnyLOD = 1,\n\tLocal = 2,\n\tShared = 3,\n};"}

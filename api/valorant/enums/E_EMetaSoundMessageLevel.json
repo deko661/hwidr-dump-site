@@ -1,1 +1,0 @@
-{"name":"E_EMetaSoundMessageLevel","values":{"Error":"0","Warning":"1","Info":"2","EMetaSoundMessageLevel_MAX":"3"},"content":"// Object index 18821\n    enum class E_EMetaSoundMessageLevel : std::uint8_t\n    {\n        Error = 0,\n        Warning = 1,\n        Info = 2,\n        EMetaSoundMessageLevel_MAX = 3,\n    };"}

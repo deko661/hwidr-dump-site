@@ -1,1 +1,0 @@
-{"name":"E_ESwapRootBone","values":{"SwapRootBone_Component":"0","SwapRootBone_Actor":"1","SwapRootBone_None":"2","SwapRootBone_MAX":"3"},"content":"// Object index 10455\n    enum class E_ESwapRootBone : std::uint8_t\n    {\n        SwapRootBone_Component = 0,\n        SwapRootBone_Actor = 1,\n        SwapRootBone_None = 2,\n        SwapRootBone_MAX = 3,\n    };"}

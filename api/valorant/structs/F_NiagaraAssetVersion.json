@@ -1,1 +1,0 @@
-{"name":"F_NiagaraAssetVersion","parent":"","size":"0x1C","members":{"MajorVersion":{"type":"std::int32_t","offset":"0x0"},"MinorVersion":{"type":"std::int32_t","offset":"0x4"},"VersionGuid":{"type":"std::uint8_t","offset":"0x8"},"bIsVisibleInVersionSelector":{"type":"std::uint8_t","offset":"0x18"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

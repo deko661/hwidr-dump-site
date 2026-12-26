@@ -1,1 +1,0 @@
-{"name":"E_EPreferredTriangulationDirection","values":{"None":"0","Tangential":"1","Radial":"2","EPreferredTriangulationDirection_MAX":"3"},"content":"// Object index 10925\n    enum class E_EPreferredTriangulationDirection : std::uint8_t\n    {\n        None = 0,\n        Tangential = 1,\n        Radial = 2,\n        EPreferredTriangulationDirection_MAX = 3,\n    };"}

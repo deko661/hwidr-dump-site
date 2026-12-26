@@ -1,1 +1,0 @@
-{"name":"E_FDataDrivenCVarType","values":{"CVarFloat":"0","CVarInt":"1","CVarBool":"2","FDataDrivenCVarType_MAX":"3"},"content":"// Object index 11285\n    enum class E_FDataDrivenCVarType : std::uint8_t\n    {\n        CVarFloat = 0,\n        CVarInt = 1,\n        CVarBool = 2,\n        FDataDrivenCVarType_MAX = 3,\n    };"}

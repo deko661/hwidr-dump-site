@@ -1,1 +1,0 @@
-{"name":"E_ELocationBoneSocketSource","values":{"BONESOCKETSOURCE_Bones":"0","BONESOCKETSOURCE_Sockets":"1","BONESOCKETSOURCE_MAX":"2"},"content":"// Object index 11084\n    enum class E_ELocationBoneSocketSource : std::uint8_t\n    {\n        BONESOCKETSOURCE_Bones = 0,\n        BONESOCKETSOURCE_Sockets = 1,\n        BONESOCKETSOURCE_MAX = 2,\n    };"}

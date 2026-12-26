@@ -1,1 +1,0 @@
-{"name":"E_EHoudiniRuntimeSettingsRecomputeFlag","values":{"HRSRF_Always":"0","HRSRF_OnlyIfMissing":"1","HRSRF_Never":"2","HRSRF_MAX":"3"},"content":"// Object index 18564\n    enum class E_EHoudiniRuntimeSettingsRecomputeFlag : std::uint8_t\n    {\n        HRSRF_Always = 0,\n        HRSRF_OnlyIfMissing = 1,\n        HRSRF_Never = 2,\n        HRSRF_MAX = 3,\n    };"}

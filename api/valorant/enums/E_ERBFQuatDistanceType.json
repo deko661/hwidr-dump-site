@@ -1,1 +1,0 @@
-{"name":"E_ERBFQuatDistanceType","values":{"Euclidean":"0","ArcLength":"1","SwingAngle":"2","TwistAngle":"3","ERBFQuatDistanceType_MAX":"4"},"content":"// Object index 18584\n    enum class E_ERBFQuatDistanceType : std::uint8_t\n    {\n        Euclidean = 0,\n        ArcLength = 1,\n        SwingAngle = 2,\n        TwistAngle = 3,\n        ERBFQuatDistanceType_MAX = 4,\n    };"}

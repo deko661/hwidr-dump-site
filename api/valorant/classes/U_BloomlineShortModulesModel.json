@@ -1,1 +1,0 @@
-{"name":"U_BloomlineShortModulesModel","parent":"","size":"0x58","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"NumberModules":{"type":"TArray<void*>","offset":"0x48"}},"functions":{"GetNumberModule":{"offset":"","flags":""},"GetNumberModules":{"offset":"","flags":""}}}

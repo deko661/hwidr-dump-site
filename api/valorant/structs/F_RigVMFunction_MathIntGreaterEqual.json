@@ -1,1 +1,0 @@
-{"name":"F_RigVMFunction_MathIntGreaterEqual","parent":"","size":"0x18","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"A":{"type":"std::int32_t","offset":"0x8"},"B":{"type":"std::int32_t","offset":"0xC"},"Result":{"type":"std::uint8_t","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

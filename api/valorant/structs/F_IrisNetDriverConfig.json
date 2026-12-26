@@ -1,1 +1,0 @@
-{"name":"F_IrisNetDriverConfig","parent":"","size":"0x30","members":{"NetDriverDefinition":{"type":"FName","offset":"0x0"},"NetDriverName":{"type":"FName","offset":"0xC"},"NetDriverWildcardName":{"type":"FString","offset":"0x18"},"bCanUseIris":{"type":"std::uint8_t","offset":"0x28"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

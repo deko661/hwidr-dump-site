@@ -1,1 +1,0 @@
-{"name":"E_EEndpointType","values":{"GamePod":"0","NetworkEdge":"1","Invalid":"2","Count":"2","EEndpointType_MAX":"255"},"content":"// Object index 18170\n    enum class E_EEndpointType : std::uint8_t\n    {\n        GamePod = 0,\n        NetworkEdge = 1,\n        Invalid = 2,\n        Count = 2,\n        EEndpointType_MAX = 255,\n    };"}

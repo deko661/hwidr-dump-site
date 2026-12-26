@@ -1,1 +1,0 @@
-{"name":"U_VoicePreferencesModel","parent":"","size":"0xA0","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"PartyMemberPreferences":{"type":"std::uint8_t","offset":"0x50"}},"functions":{}}

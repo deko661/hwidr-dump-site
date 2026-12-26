@@ -1,1 +1,0 @@
-{"name":"F_MVVMVCompiledFields","parent":"","size":"0x10","members":{"ClassOrScriptStruct":{"type":"void*","offset":"0x0"},"LibraryStartIndex":{"type":"std::int16_t","offset":"0x8"},"NumberOfProperties":{"type":"std::int16_t","offset":"0xA"},"NumberOfFunctions":{"type":"std::int16_t","offset":"0xC"},"NumberOfFieldIds":{"type":"std::int16_t","offset":"0xE"}},"functions":{}}

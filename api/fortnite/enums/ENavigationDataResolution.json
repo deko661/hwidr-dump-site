@@ -1,1 +1,0 @@
-{"name":"ENavigationDataResolution","values":{"Low":"0","High":"1","MAX":"2","VeryLow":"3"},"content":"// Enum /Script/Engine.ENavigationDataResolution\nenum class ENavigationDataResolution : uint8_t\n{\n\tLow = 0,\n\tHigh = 1,\n\tMAX = 2,\n\tVeryLow = 3,\n};"}

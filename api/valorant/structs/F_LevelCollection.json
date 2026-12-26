@@ -1,1 +1,0 @@
-{"name":"F_LevelCollection","parent":"","size":"0x78","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"GameState":{"type":"void*","offset":"0x8"},"NetDriver":{"type":"void*","offset":"0x10"},"DemoNetDriver":{"type":"void*","offset":"0x18"},"PersistentLevel":{"type":"void*","offset":"0x20"},"Levels":{"type":"std::uint8_t","offset":"0x28"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"F_RadialMenuRateLimitSettings","parent":"","size":"0xC","members":{"RateLimitCycleTime":{"type":"float","offset":"0x0"},"RateLimitTokensPerCycle":{"type":"std::int32_t","offset":"0x4"},"RateLimitMinInterval":{"type":"float","offset":"0x8"}},"functions":{}}

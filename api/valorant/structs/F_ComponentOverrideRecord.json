@@ -1,1 +1,0 @@
-{"name":"F_ComponentOverrideRecord","parent":"","size":"0x88","members":{"ComponentClass":{"type":"std::uint8_t","offset":"0x0"},"ComponentTemplate":{"type":"void*","offset":"0x8"},"ComponentKey":{"type":"std::uint8_t","offset":"0x10"},"CookedComponentInstancingData":{"type":"std::uint8_t","offset":"0x38"}},"functions":{}}

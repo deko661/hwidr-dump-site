@@ -1,1 +1,0 @@
-{"name":"F_SubsystemTimings","parent":"","size":"0x18","members":{"SubsystemName":{"type":"FString","offset":"0x0"},"TotalInitializationTime":{"type":"std::int32_t","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

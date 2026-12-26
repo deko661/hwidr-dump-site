@@ -1,1 +1,0 @@
-{"name":"E_ERiotProductIntegrationRepairCodeBp","values":{"Default":"0","IntegrityCheckFailed":"1","ERiotProductIntegrationRepairCodeBp_MAX":"2"},"content":"// Object index 12614\n    enum class E_ERiotProductIntegrationRepairCodeBp : std::uint8_t\n    {\n        Default = 0,\n        IntegrityCheckFailed = 1,\n        ERiotProductIntegrationRepairCodeBp_MAX = 2,\n    };"}

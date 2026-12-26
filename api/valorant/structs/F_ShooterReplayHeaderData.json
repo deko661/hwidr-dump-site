@@ -1,1 +1,0 @@
-{"name":"F_ShooterReplayHeaderData","parent":"","size":"0x48","members":{"GameVersion":{"type":"std::uint8_t","offset":"0x0"},"GameSpecificHeaderVersion":{"type":"std::uint8_t","offset":"0x30"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"ReplayMegapacket":{"type":"std::uint8_t","offset":"0x38"}},"functions":{}}

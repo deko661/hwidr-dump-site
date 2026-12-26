@@ -1,1 +1,0 @@
-{"name":"E_EGiftingType","values":{"GIFTABLE":"0","NOT_GIFTABLE":"1","GIFTABLE_ONLY":"2","COUNT":"3","EGiftingType_MAX":"4"},"content":"// Object index 16988\n    enum class E_EGiftingType : std::uint8_t\n    {\n        GIFTABLE = 0,\n        NOT_GIFTABLE = 1,\n        GIFTABLE_ONLY = 2,\n        COUNT = 3,\n        EGiftingType_MAX = 4,\n    };"}

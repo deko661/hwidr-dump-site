@@ -1,1 +1,0 @@
-{"name":"F_CachedAnimTransitionData","parent":"","size":"0x30","members":{"StateMachineName":{"type":"FName","offset":"0x0"},"FromStateName":{"type":"FName","offset":"0xC"},"ToStateName":{"type":"FName","offset":"0x18"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

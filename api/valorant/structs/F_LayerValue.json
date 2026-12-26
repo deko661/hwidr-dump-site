@@ -1,1 +1,0 @@
-{"name":"F_LayerValue","parent":"","size":"0x18","members":{"SeedNumber":{"type":"std::int32_t","offset":"0x0"},"Value":{"type":"float","offset":"0x4"},"ModulationStartTimestamp":{"type":"float","offset":"0x8"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"ModulationCurve":{"type":"void*","offset":"0x10"}},"functions":{}}

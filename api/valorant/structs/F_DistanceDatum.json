@@ -1,1 +1,0 @@
-{"name":"F_DistanceDatum","parent":"","size":"0x14","members":{"FadeInDistanceStart":{"type":"float","offset":"0x0"},"FadeInDistanceEnd":{"type":"float","offset":"0x4"},"FadeOutDistanceStart":{"type":"float","offset":"0x8"},"FadeOutDistanceEnd":{"type":"float","offset":"0xC"},"Volume":{"type":"float","offset":"0x10"}},"functions":{}}

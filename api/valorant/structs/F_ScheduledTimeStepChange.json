@@ -1,1 +1,0 @@
-{"name":"F_ScheduledTimeStepChange","parent":"","size":"0x8","members":{"TimeStampIndex":{"type":"std::uint8_t","offset":"0x0"},"MoveStepsPerSecond":{"type":"std::uint8_t","offset":"0x4"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

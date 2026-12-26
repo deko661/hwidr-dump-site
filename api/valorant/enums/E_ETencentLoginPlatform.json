@@ -1,1 +1,0 @@
-{"name":"E_ETencentLoginPlatform","values":{"Invalid":"0","WeChat":"1","QQ":"2","ETencentLoginPlatform_MAX":"3"},"content":"// Object index 17040\n    enum class E_ETencentLoginPlatform : std::uint8_t\n    {\n        Invalid = 0,\n        WeChat = 1,\n        QQ = 2,\n        ETencentLoginPlatform_MAX = 3,\n    };"}

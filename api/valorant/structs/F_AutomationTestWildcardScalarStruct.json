@@ -1,1 +1,0 @@
-{"name":"F_AutomationTestWildcardScalarStruct","parent":"","size":"0x28","members":{"Number":{"type":"std::int32_t","offset":"0x0"},"Scalar":{"type":"float","offset":"0x4"},"Text":{"type":"FString","offset":"0x8"},"Name":{"type":"FName","offset":"0x18"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

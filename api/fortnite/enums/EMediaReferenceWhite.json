@@ -1,1 +1,0 @@
-{"name":"EMediaReferenceWhite","values":{"MRW_None":"0","MRW_BT2408":"1","MRW_MAX":"2","Min_64":"4"},"content":"// Enum /Script/MediaAssets.EMediaReferenceWhite\nenum class EMediaReferenceWhite : uint8_t\n{\n\tMRW_None = 0,\n\tMRW_BT2408 = 1,\n\tMRW_MAX = 2,\n\tMin_64 = 4,\n};"}

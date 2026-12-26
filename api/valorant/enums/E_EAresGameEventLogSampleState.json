@@ -1,1 +1,0 @@
-{"name":"E_EAresGameEventLogSampleState","values":{"SamplingDisabled":"0","SamplingEnabled":"1","EAresGameEventLogSampleState_MAX":"2"},"content":"// Object index 17818\n    enum class E_EAresGameEventLogSampleState : std::uint8_t\n    {\n        SamplingDisabled = 0,\n        SamplingEnabled = 1,\n        EAresGameEventLogSampleState_MAX = 2,\n    };"}

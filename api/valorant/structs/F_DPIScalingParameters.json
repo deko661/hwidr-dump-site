@@ -1,1 +1,0 @@
-{"name":"F_DPIScalingParameters","parent":"","size":"0xC","members":{"ScreenResolution":{"type":"std::uint8_t","offset":"0x0"},"ScreenDensity":{"type":"std::int32_t","offset":"0x8"}},"functions":{}}

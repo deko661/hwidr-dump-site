@@ -1,1 +1,0 @@
-{"name":"E_ESocialIntegrationPlatform","values":{"Invalid":"0","QQ":"1","Discord":"2","Count":"3","ESocialIntegrationPlatform_MAX":"4"},"content":"// Object index 18404\n    enum class E_ESocialIntegrationPlatform : std::uint8_t\n    {\n        Invalid = 0,\n        QQ = 1,\n        Discord = 2,\n        Count = 3,\n        ESocialIntegrationPlatform_MAX = 4,\n    };"}

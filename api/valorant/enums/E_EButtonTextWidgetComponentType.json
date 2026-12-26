@@ -1,1 +1,0 @@
-{"name":"E_EButtonTextWidgetComponentType","values":{"Standard":"0","Primary":"1","Secondary":"2","EButtonTextWidgetComponentType_MAX":"3"},"content":"// Object index 18104\n    enum class E_EButtonTextWidgetComponentType : std::uint8_t\n    {\n        Standard = 0,\n        Primary = 1,\n        Secondary = 2,\n        EButtonTextWidgetComponentType_MAX = 3,\n    };"}

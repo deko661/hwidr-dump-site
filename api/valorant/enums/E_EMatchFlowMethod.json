@@ -1,1 +1,0 @@
-{"name":"E_EMatchFlowMethod","values":{"None":"0","Queue":"1","CustomGame":"2","EMatchFlowMethod_MAX":"3"},"content":"// Object index 17843\n    enum class E_EMatchFlowMethod : std::uint8_t\n    {\n        None = 0,\n        Queue = 1,\n        CustomGame = 2,\n        EMatchFlowMethod_MAX = 3,\n    };"}

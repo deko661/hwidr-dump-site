@@ -1,1 +1,0 @@
-{"name":"E_EInterventionType","values":{"None":"0","AtRisk":"1","Active":"2","Count":"3","EInterventionType_MAX":"4"},"content":"// Object index 18263\n    enum class E_EInterventionType : std::uint8_t\n    {\n        None = 0,\n        AtRisk = 1,\n        Active = 2,\n        Count = 3,\n        EInterventionType_MAX = 4,\n    };"}

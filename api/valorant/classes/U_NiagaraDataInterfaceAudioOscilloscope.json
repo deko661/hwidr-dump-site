@@ -1,1 +1,0 @@
-{"name":"U_NiagaraDataInterfaceAudioOscilloscope","parent":"","size":"0x50","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Submix":{"type":"void*","offset":"0x40"},"Resolution":{"type":"std::int32_t","offset":"0x48"},"ScopeInMilliseconds":{"type":"float","offset":"0x4C"}},"functions":{}}

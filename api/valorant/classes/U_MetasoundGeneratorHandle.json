@@ -1,1 +1,0 @@
-{"name":"U_MetasoundGeneratorHandle","parent":"","size":"0xE8","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"ApplyParameterPack":{"offset":"","flags":""},"CreateMetaSoundGeneratorHandle":{"offset":"","flags":""},"WatchOutput":{"offset":"","flags":""}}}

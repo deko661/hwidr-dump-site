@@ -1,1 +1,0 @@
-{"name":"E_ETextureColorChannel","values":{"TCC_Red":"0","TCC_Green":"1","TCC_Blue":"2","TCC_Alpha":"3","TCC_MAX":"4"},"content":"// Object index 11027\n    enum class E_ETextureColorChannel : std::uint8_t\n    {\n        TCC_Red = 0,\n        TCC_Green = 1,\n        TCC_Blue = 2,\n        TCC_Alpha = 3,\n        TCC_MAX = 4,\n    };"}

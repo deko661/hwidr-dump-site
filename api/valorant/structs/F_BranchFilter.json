@@ -1,1 +1,0 @@
-{"name":"F_BranchFilter","parent":"","size":"0x10","members":{"BoneName":{"type":"FName","offset":"0x0"},"BlendDepth":{"type":"std::int32_t","offset":"0xC"}},"functions":{}}

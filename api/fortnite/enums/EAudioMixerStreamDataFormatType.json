@@ -1,1 +1,0 @@
-{"name":"EAudioMixerStreamDataFormatType","values":{"Unknown":"0","Int16":"1","EAudioMixerStreamDataFormatType_MAX":"2","Main":"4"},"content":"// Enum /Script/AudioMixer.EAudioMixerStreamDataFormatType\nenum class EAudioMixerStreamDataFormatType : uint8_t\n{\n\tUnknown = 0,\n\tInt16 = 1,\n\tEAudioMixerStreamDataFormatType_MAX = 2,\n\tMain = 4,\n};"}

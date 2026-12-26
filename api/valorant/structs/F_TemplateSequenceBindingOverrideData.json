@@ -1,1 +1,0 @@
-{"name":"F_TemplateSequenceBindingOverrideData","parent":"","size":"0xC","members":{"Object":{"type":"std::uint8_t","offset":"0x0"},"bOverridesDefault":{"type":"std::uint8_t","offset":"0x8"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

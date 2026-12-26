@@ -1,1 +1,0 @@
-{"name":"F_InGameMatchFoundEvent","parent":"","size":"0x50","members":{"Subject":{"type":"FString","offset":"0x0"},"PartyID":{"type":"FString","offset":"0x10"},"CurrentMatchId":{"type":"FString","offset":"0x20"},"UpcomingMatchId":{"type":"FString","offset":"0x30"},"QueueID":{"type":"FString","offset":"0x40"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"E_EAresCharacterPosture","values":{"Standing":"0","Crouching":"1","UnCrouching":"2","Crouched":"3","EAresCharacterPosture_MAX":"4"},"content":"// Object index 15603\n    enum class E_EAresCharacterPosture : std::uint8_t\n    {\n        Standing = 0,\n        Crouching = 1,\n        UnCrouching = 2,\n        Crouched = 3,\n        EAresCharacterPosture_MAX = 4,\n    };"}

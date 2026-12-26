@@ -1,1 +1,0 @@
-{"name":"F_RigPreferredEulerAngles","parent":"","size":"0x38","members":{"RotationOrder":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Current":{"type":"std::uint8_t","offset":"0x8"},"Initial":{"type":"std::uint8_t","offset":"0x20"}},"functions":{}}

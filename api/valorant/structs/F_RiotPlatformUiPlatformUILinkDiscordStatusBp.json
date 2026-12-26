@@ -1,1 +1,0 @@
-{"name":"F_RiotPlatformUiPlatformUILinkDiscordStatusBp","parent":"","size":"0x6","members":{"bAvailable":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"bVisible":{"type":"std::uint8_t","offset":"0x5"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"U_VTSVALMoniteeTimeShiftCore","parent":"","size":"0x48","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"MoniteeTimeShiftCoreConfig":{"type":"void*","offset":"0x38"},"MaxTimeShiftMagnitudeStrategy":{"type":"void*","offset":"0x40"}},"functions":{}}

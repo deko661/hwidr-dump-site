@@ -1,1 +1,0 @@
-{"name":"ESubmixSendStage","values":{"PostDistanceAttenuation":"0","ESubmixSendStage_MAX":"1","UseMinProjectAndPlatforClosuresPerPixel":"2"},"content":"// Enum /Script/Engine.ESubmixSendStage\nenum class ESubmixSendStage : uint8_t\n{\n\tPostDistanceAttenuation = 0,\n\tESubmixSendStage_MAX = 1,\n\tUseMinProjectAndPlatforClosuresPerPixel = 2,\n};"}

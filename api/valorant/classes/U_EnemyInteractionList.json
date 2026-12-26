@@ -1,1 +1,0 @@
-{"name":"U_EnemyInteractionList","parent":"","size":"0x78","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"EnemyInteractions":{"type":"std::uint8_t","offset":"0x30"},"EnemyInteractionArray":{"type":"TArray<void*>","offset":"0x68"}},"functions":{}}

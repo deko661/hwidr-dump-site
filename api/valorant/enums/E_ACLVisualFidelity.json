@@ -1,1 +1,0 @@
-{"name":"E_ACLVisualFidelity","values":{"Highest":"0","Medium":"1","Lowest":"2","ACLVisualFidelity_MAX":"3"},"content":"// Object index 18708\n    enum class E_ACLVisualFidelity : std::uint8_t\n    {\n        Highest = 0,\n        Medium = 1,\n        Lowest = 2,\n        ACLVisualFidelity_MAX = 3,\n    };"}

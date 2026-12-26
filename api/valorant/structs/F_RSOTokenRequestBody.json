@@ -1,1 +1,0 @@
-{"name":"F_RSOTokenRequestBody","parent":"","size":"0x20","members":{"GrantType":{"type":"FString","offset":"0x0"},"Scopes":{"type":"TArray<FString>","offset":"0x10"}},"functions":{}}

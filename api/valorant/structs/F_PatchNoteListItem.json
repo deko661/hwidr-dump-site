@@ -1,1 +1,0 @@
-{"name":"F_PatchNoteListItem","parent":"","size":"0x20","members":{"Type":{"type":"FString","offset":"0x0"},"content":{"type":"FString","offset":"0x10"}},"functions":{}}

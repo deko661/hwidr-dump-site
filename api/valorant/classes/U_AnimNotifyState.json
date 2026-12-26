@@ -1,1 +1,0 @@
-{"name":"U_AnimNotifyState","parent":"","size":"0x38","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetDefaultTriggerWeightThreshold":{"offset":"","flags":""},"GetNotifyName":{"offset":"","flags":""},"Received_NotifyBegin":{"offset":"","flags":""},"Received_NotifyEnd":{"offset":"","flags":""},"Received_NotifyTick":{"offset":"","flags":""}}}

@@ -1,1 +1,0 @@
-{"name":"U_MovieSceneCustomClockSource","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"OnRequestCurrentTime":{"offset":"","flags":""},"OnStartPlaying":{"offset":"","flags":""},"OnStopPlaying":{"offset":"","flags":""},"OnTick":{"offset":"","flags":""}}}

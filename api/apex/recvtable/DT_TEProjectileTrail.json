@@ -1,1 +1,0 @@
-{"name":"DT_TEProjectileTrail","fields":[{"name":"DT_TEProjectileTrail","offset":"0x0"},{"name":"m_endPos","offset":"0x38"},{"name":"m_impactEffectTable","offset":"0x58"},{"name":"m_modBitfield","offset":"0x48"},{"name":"m_owner","offset":"0x28"},{"name":"m_projectileTrailIndex","offset":"0x54"},{"name":"m_startPos","offset":"0x2c"},{"name":"m_weaponClassIndex","offset":"0x44"}]}

@@ -1,1 +1,0 @@
-{"name":"EDemoPlayFailure","values":{"Generic":"0","Corrupt":"1","InitBase":"2","ReplayStreamerInternal":"3","Serialization":"4"},"content":"// Enum /Script/Engine.EDemoPlayFailure\nenum class EDemoPlayFailure : uint8_t\n{\n\tGeneric = 0,\n\tCorrupt = 1,\n\tInitBase = 2,\n\tReplayStreamerInternal = 3,\n\tSerialization = 4,\n};"}

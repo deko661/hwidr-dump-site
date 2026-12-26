@@ -1,1 +1,0 @@
-{"name":"EMovieScenePositionType","values":{"Frame":"0","MarkedFrame":"1","EMovieScenePositionType_MAX":"2","Hierarchy":"4"},"content":"// Enum /Script/MovieScene.EMovieScenePositionType\nenum class EMovieScenePositionType : uint8_t\n{\n\tFrame = 0,\n\tMarkedFrame = 1,\n\tEMovieScenePositionType_MAX = 2,\n\tHierarchy = 4,\n};"}

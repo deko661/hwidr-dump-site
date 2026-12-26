@@ -1,1 +1,0 @@
-{"name":"U_LayeredBoneBlendLibrary","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"ConvertToLayeredBlendPerBonePure":{"offset":"","flags":""},"ConvertToLayeredBoneBlend":{"offset":"","flags":""},"GetNumPoses":{"offset":"","flags":""},"SetBlendMask":{"offset":"","flags":""}}}

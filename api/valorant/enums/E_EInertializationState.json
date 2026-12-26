@@ -1,1 +1,0 @@
-{"name":"E_EInertializationState","values":{"Inactive":"0","Pending":"1","Active":"2","EInertializationState_MAX":"3"},"content":"// Object index 11225\n    enum class E_EInertializationState : std::uint8_t\n    {\n        Inactive = 0,\n        Pending = 1,\n        Active = 2,\n        EInertializationState_MAX = 3,\n    };"}

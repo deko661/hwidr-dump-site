@@ -1,1 +1,0 @@
-{"name":"F_KawaiiPhysicsSettings","parent":"","size":"0x18","members":{"Damping":{"type":"float","offset":"0x0"},"Stiffness":{"type":"float","offset":"0x4"},"WorldDampingLocation":{"type":"float","offset":"0x8"},"WorldDampingRotation":{"type":"float","offset":"0xC"},"Radius":{"type":"float","offset":"0x10"},"LimitAngle":{"type":"float","offset":"0x14"}},"functions":{}}

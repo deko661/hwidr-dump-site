@@ -1,1 +1,0 @@
-{"name":"TextureFilter","values":{"TF_Nearest":"0","TF_Trilinear":"1","TF_MAX":"2"},"content":"// Enum /Script/Engine.TextureFilter\nenum class TextureFilter : uint8_t\n{\n\tTF_Nearest = 0,\n\tTF_Trilinear = 1,\n\tTF_MAX = 2,\n};"}

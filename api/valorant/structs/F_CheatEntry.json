@@ -1,1 +1,0 @@
-{"name":"F_CheatEntry","parent":"","size":"0x18","members":{"CheatCommand":{"type":"FString","offset":"0x0"},"CheatEntryType":{"type":"std::uint8_t","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

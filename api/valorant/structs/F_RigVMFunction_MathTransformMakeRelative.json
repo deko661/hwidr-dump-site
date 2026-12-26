@@ -1,1 +1,0 @@
-{"name":"F_RigVMFunction_MathTransformMakeRelative","parent":"","size":"0x130","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Global":{"type":"std::uint8_t","offset":"0x10"},"Parent":{"type":"std::uint8_t","offset":"0x70"},"Local":{"type":"std::uint8_t","offset":"0xD0"}},"functions":{}}

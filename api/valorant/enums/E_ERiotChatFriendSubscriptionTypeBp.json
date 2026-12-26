@@ -1,1 +1,0 @@
-{"name":"E_ERiotChatFriendSubscriptionTypeBp","values":{"PendingOut":"0","PendingIn":"1","ERiotChatFriendSubscriptionTypeBp_MAX":"2"},"content":"// Object index 11975\n    enum class E_ERiotChatFriendSubscriptionTypeBp : std::uint8_t\n    {\n        PendingOut = 0,\n        PendingIn = 1,\n        ERiotChatFriendSubscriptionTypeBp_MAX = 2,\n    };"}

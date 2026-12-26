@@ -1,1 +1,0 @@
-{"name":"F_EffectDataFloat","parent":"","size":"0x10","members":{"Name":{"type":"std::uint8_t","offset":"0x0"},"float_":{"type":"float","offset":"0xC"}},"functions":{}}

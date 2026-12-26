@@ -1,1 +1,0 @@
-{"name":"E_ETextureSourceCompressionFormat","values":{"TSCF_None":"0","TSCF_PNG":"1","TSCF_JPEG":"2","TSCF_MAX":"3"},"content":"// Object index 11176\n    enum class E_ETextureSourceCompressionFormat : std::uint8_t\n    {\n        TSCF_None = 0,\n        TSCF_PNG = 1,\n        TSCF_JPEG = 2,\n        TSCF_MAX = 3,\n    };"}

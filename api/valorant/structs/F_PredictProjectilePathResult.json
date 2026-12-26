@@ -1,1 +1,0 @@
-{"name":"F_PredictProjectilePathResult","parent":"","size":"0x138","members":{"PathData":{"type":"TArray<void>","offset":"0x0"},"LastTraceDestination":{"type":"std::uint8_t","offset":"0x10"},"HitResult":{"type":"std::uint8_t","offset":"0x48"}},"functions":{}}

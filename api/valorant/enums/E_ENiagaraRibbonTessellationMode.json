@@ -1,1 +1,0 @@
-{"name":"E_ENiagaraRibbonTessellationMode","values":{"Automatic":"0","Custom":"1","Disabled":"2","ENiagaraRibbonTessellationMode_MAX":"3"},"content":"// Object index 14814\n    enum class E_ENiagaraRibbonTessellationMode : std::uint8_t\n    {\n        Automatic = 0,\n        Custom = 1,\n        Disabled = 2,\n        ENiagaraRibbonTessellationMode_MAX = 3,\n    };"}

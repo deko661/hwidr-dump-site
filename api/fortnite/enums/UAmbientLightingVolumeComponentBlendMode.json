@@ -1,1 +1,0 @@
-{"name":"UAmbientLightingVolumeComponentBlendMode","values":{"Multiply":"0","UAmbientLightingVolumeComponentBlendMode_MAX":"1","Box":"2"},"content":"// Enum /Script/Engine.UAmbientLightingVolumeComponentBlendMode\nenum class UAmbientLightingVolumeComponentBlendMode : uint8_t\n{\n\tMultiply = 0,\n\tUAmbientLightingVolumeComponentBlendMode_MAX = 1,\n\tBox = 2,\n};"}

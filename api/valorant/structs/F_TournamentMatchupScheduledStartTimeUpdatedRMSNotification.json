@@ -1,1 +1,0 @@
-{"name":"F_TournamentMatchupScheduledStartTimeUpdatedRMSNotification","parent":"","size":"0x28","members":{"TournamentID":{"type":"FString","offset":"0x0"},"MatchupID":{"type":"FString","offset":"0x10"},"ScheduledStartTime":{"type":"std::int64_t","offset":"0x20"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"F_CAPStatsDeltaRmsPayload","parent":"","size":"0x30","members":{"EventId":{"type":"std::uint8_t","offset":"0x0"},"ownerId":{"type":"std::uint8_t","offset":"0x10"},"updatedStatGroups":{"type":"TArray<void>","offset":"0x20"}},"functions":{}}

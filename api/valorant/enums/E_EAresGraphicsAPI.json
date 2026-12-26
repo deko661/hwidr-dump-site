@@ -1,1 +1,0 @@
-{"name":"E_EAresGraphicsAPI","values":{"DX11":"0","DX12":"1","Count":"2","EAresGraphicsAPI_MAX":"3"},"content":"// Object index 18351\n    enum class E_EAresGraphicsAPI : std::uint8_t\n    {\n        DX11 = 0,\n        DX12 = 1,\n        Count = 2,\n        EAresGraphicsAPI_MAX = 3,\n    };"}

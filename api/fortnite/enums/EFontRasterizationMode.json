@@ -1,1 +1,0 @@
-{"name":"EFontRasterizationMode","values":{"Bitmap":"0","Sdf":"1","EFontRasterizationMode_MAX":"2","HAlign_Fill":"4"},"content":"// Enum /Script/SlateCore.EFontRasterizationMode\nenum class EFontRasterizationMode : uint8_t\n{\n\tBitmap = 0,\n\tSdf = 1,\n\tEFontRasterizationMode_MAX = 2,\n\tHAlign_Fill = 4,\n};"}

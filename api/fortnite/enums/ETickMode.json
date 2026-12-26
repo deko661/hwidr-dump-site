@@ -1,1 +1,0 @@
-{"name":"ETickMode","values":{"Disabled":"0","Automatic":"1","Forward":"2","PingPong":"3"},"content":"// Enum /Script/UMG.ETickMode\nenum class ETickMode : uint8_t\n{\n\tDisabled = 0,\n\tAutomatic = 1,\n\tForward = 2,\n\tPingPong = 3,\n};"}

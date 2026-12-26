@@ -1,1 +1,0 @@
-{"name":"F_PremierMatchInfoDTO","parent":"","size":"0x40","members":{"TournamentID":{"type":"FString","offset":"0x0"},"MatchupID":{"type":"FString","offset":"0x10"},"PremierSeasonID":{"type":"std::uint8_t","offset":"0x20"},"PremierEventID":{"type":"std::uint8_t","offset":"0x30"}},"functions":{}}

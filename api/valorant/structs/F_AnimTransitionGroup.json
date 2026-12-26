@@ -1,1 +1,0 @@
-{"name":"F_AnimTransitionGroup","parent":"","size":"0x10","members":{"GroupName":{"type":"FName","offset":"0x0"},"bEnabled":{"type":"std::uint8_t","offset":"0xC"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"F_MaterialParameterInfo","parent":"","size":"0x14","members":{"Name":{"type":"FName","offset":"0x0"},"Association":{"type":"std::uint8_t","offset":"0xC"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Index":{"type":"std::int32_t","offset":"0x10"}},"functions":{}}

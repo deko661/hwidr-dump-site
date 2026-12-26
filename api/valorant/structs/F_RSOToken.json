@@ -1,1 +1,0 @@
-{"name":"F_RSOToken","parent":"","size":"0x18","members":{"AccessToken":{"type":"FString","offset":"0x0"},"Expiration":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"E_ERiotChatPresencesPartyMemberRoleBp","values":{"Mem":"0","Ldr":"1","ERiotChatPresencesPartyMemberRoleBp_MAX":"2"},"content":"// Object index 11921\n    enum class E_ERiotChatPresencesPartyMemberRoleBp : std::uint8_t\n    {\n        Mem = 0,\n        Ldr = 1,\n        ERiotChatPresencesPartyMemberRoleBp_MAX = 2,\n    };"}

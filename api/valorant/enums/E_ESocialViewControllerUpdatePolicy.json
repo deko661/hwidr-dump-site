@@ -1,1 +1,0 @@
-{"name":"E_ESocialViewControllerUpdatePolicy","values":{"Unlimited":"0","Scheduled":"1","Never":"2","ESocialViewControllerUpdatePolicy_MAX":"3"},"content":"// Object index 18411\n    enum class E_ESocialViewControllerUpdatePolicy : std::uint8_t\n    {\n        Unlimited = 0,\n        Scheduled = 1,\n        Never = 2,\n        ESocialViewControllerUpdatePolicy_MAX = 3,\n    };"}

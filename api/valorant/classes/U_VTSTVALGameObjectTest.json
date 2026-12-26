@@ -1,1 +1,0 @@
-{"name":"U_VTSTVALGameObjectTest","parent":"","size":"0x50","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"LogPrefix":{"type":"FString","offset":"0x38"},"MostRecentTimeStampIndex":{"type":"std::uint8_t","offset":"0x48"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

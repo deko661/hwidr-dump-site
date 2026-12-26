@@ -1,1 +1,0 @@
-{"name":"F_RigUnit_HierarchyGetParent","parent":"","size":"0x68","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Child":{"type":"std::uint8_t","offset":"0x8"},"Parent":{"type":"std::uint8_t","offset":"0x18"},"CachedChild":{"type":"std::uint8_t","offset":"0x28"},"CachedParent":{"type":"std::uint8_t","offset":"0x48"}},"functions":{}}

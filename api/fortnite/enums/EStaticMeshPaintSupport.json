@@ -1,1 +1,0 @@
-{"name":"EStaticMeshPaintSupport","values":{"Default":"0","Disabled":"1","Triangles":"2","Any":"3"},"content":"// Enum /Script/Engine.EStaticMeshPaintSupport\nenum class EStaticMeshPaintSupport : uint8_t\n{\n\tDefault = 0,\n\tDisabled = 1,\n\tTriangles = 2,\n\tAny = 3,\n};"}

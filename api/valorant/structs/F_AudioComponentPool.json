@@ -1,1 +1,0 @@
-{"name":"F_AudioComponentPool","parent":"","size":"0x18","members":{"MaxSize":{"type":"std::int32_t","offset":"0x0"},"CurrentStart":{"type":"std::int32_t","offset":"0x4"},"AudioComponents":{"type":"TArray<void*>","offset":"0x8"}},"functions":{}}

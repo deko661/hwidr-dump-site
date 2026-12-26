@@ -1,1 +1,0 @@
-{"name":"U_StorefrontNavigationButtonCTAInfo","parent":"","size":"0x38","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"StorefrontType":{"type":"std::uint8_t","offset":"0x30"},"StorefrontCTALastSeenGenerationTimeSettingName":{"type":"std::uint8_t","offset":"0x31"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"EDepthOfFieldMethod","values":{"DOFM_BokehDOF":"0","DOFM_CircleDOF":"1","KeepRelative":"2","EDetachmentRule_MAX":"3"},"content":"// Enum /Script/Engine.EDepthOfFieldMethod\nenum class EDepthOfFieldMethod : uint8_t\n{\n\tDOFM_BokehDOF = 0,\n\tDOFM_CircleDOF = 1,\n\tKeepRelative = 2,\n\tEDetachmentRule_MAX = 3,\n};"}

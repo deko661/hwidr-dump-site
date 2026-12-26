@@ -1,1 +1,0 @@
-{"name":"E_EModifierCategory","values":{"None":"0","Player":"1","Game":"2","MatchFlow":"3","EModifierCategory_MAX":"4"},"content":"// Object index 18083\n    enum class E_EModifierCategory : std::uint8_t\n    {\n        None = 0,\n        Player = 1,\n        Game = 2,\n        MatchFlow = 3,\n        EModifierCategory_MAX = 4,\n    };"}

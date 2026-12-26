@@ -1,1 +1,0 @@
-{"name":"EFormatArgumentType","values":{"Int":"0","Float":"1","Text":"2","EFormatArgumentType_MAX":"3","SMOI_Off":"4","SMOI_Low":"5","SMOI_High":"6"},"content":"// Enum /Script/Engine.EFormatArgumentType\nenum class EFormatArgumentType : uint8_t\n{\n\tInt = 0,\n\tFloat = 1,\n\tText = 2,\n\tEFormatArgumentType_MAX = 3,\n\tSMOI_Off = 4,\n\tSMOI_Low = 5,\n\tSMOI_High = 6,\n};"}

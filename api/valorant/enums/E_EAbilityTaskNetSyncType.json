@@ -1,1 +1,0 @@
-{"name":"E_EAbilityTaskNetSyncType","values":{"BothWait":"0","OnlyServerWait":"1","OnlyClientWait":"2","EAbilityTaskNetSyncType_MAX":"3"},"content":"// Object index 11639\n    enum class E_EAbilityTaskNetSyncType : std::uint8_t\n    {\n        BothWait = 0,\n        OnlyServerWait = 1,\n        OnlyClientWait = 2,\n        EAbilityTaskNetSyncType_MAX = 3,\n    };"}

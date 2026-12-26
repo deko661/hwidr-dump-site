@@ -1,1 +1,0 @@
-{"name":"E_ERigVMRegisterType","values":{"Plain":"0","String":"1","Name":"2","Struct":"3","Invalid":"4","ERigVMRegisterType_MAX":"5"},"content":"// Object index 18578\n    enum class E_ERigVMRegisterType : std::uint8_t\n    {\n        Plain = 0,\n        String = 1,\n        Name = 2,\n        Struct = 3,\n        Invalid = 4,\n        ERigVMRegisterType_MAX = 5,\n    };"}

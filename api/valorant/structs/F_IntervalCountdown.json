@@ -1,1 +1,0 @@
-{"name":"F_IntervalCountdown","parent":"","size":"0x8","members":{"Interval":{"type":"float","offset":"0x0"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

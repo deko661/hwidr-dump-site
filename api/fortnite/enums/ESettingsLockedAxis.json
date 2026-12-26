@@ -1,1 +1,0 @@
-{"name":"ESettingsLockedAxis","values":{"None":"4","Y":"1","Invalid":"2","Oodle":"5"},"content":"// Enum /Script/Engine.ESettingsLockedAxis\nenum class ESettingsLockedAxis : uint8_t\n{\n\tNone = 0,\n\tY = 1,\n\tInvalid = 2,\n\tNone = 4,\n\tOodle = 5,\n};"}

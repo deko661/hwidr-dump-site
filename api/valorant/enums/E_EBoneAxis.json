@@ -1,1 +1,0 @@
-{"name":"E_EBoneAxis","values":{"BA_X":"0","BA_Y":"1","BA_Z":"2","BA_MAX":"3"},"content":"// Object index 10912\n    enum class E_EBoneAxis : std::uint8_t\n    {\n        BA_X = 0,\n        BA_Y = 1,\n        BA_Z = 2,\n        BA_MAX = 3,\n    };"}

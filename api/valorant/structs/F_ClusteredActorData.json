@@ -1,1 +1,0 @@
-{"name":"F_ClusteredActorData","parent":"","size":"0x58","members":{"Components":{"type":"std::uint8_t","offset":"0x0"},"bWasReplicatingMovement":{"type":"std::uint8_t","offset":"0x50"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

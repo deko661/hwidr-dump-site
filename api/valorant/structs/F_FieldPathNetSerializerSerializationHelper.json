@@ -1,1 +1,0 @@
-{"name":"F_FieldPathNetSerializerSerializationHelper","parent":"","size":"0x18","members":{"Owner":{"type":"std::uint8_t","offset":"0x0"},"PropertyPath":{"type":"TArray<FName>","offset":"0x8"}},"functions":{}}

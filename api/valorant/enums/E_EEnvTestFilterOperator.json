@@ -1,1 +1,0 @@
-{"name":"E_EEnvTestFilterOperator","values":{"AllPass":"0","AnyPass":"1","EEnvTestFilterOperator_MAX":"2"},"content":"// Object index 11721\n    enum class E_EEnvTestFilterOperator : std::uint8_t\n    {\n        AllPass = 0,\n        AnyPass = 1,\n        EEnvTestFilterOperator_MAX = 2,\n    };"}

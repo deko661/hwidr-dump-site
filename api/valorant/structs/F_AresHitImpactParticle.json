@@ -1,1 +1,0 @@
-{"name":"F_AresHitImpactParticle","parent":"","size":"0x18","members":{"ParticleSystem":{"type":"void*","offset":"0x0"},"ScaleDistance":{"type":"void*","offset":"0x8"},"Orientation":{"type":"std::uint8_t","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

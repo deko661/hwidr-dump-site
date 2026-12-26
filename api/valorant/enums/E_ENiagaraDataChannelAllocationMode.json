@@ -1,1 +1,0 @@
-{"name":"E_ENiagaraDataChannelAllocationMode","values":{"Static":"0","ENiagaraDataChannelAllocationMode_MAX":"1"},"content":"// Object index 14757\n    enum class E_ENiagaraDataChannelAllocationMode : std::uint8_t\n    {\n        Static = 0,\n        ENiagaraDataChannelAllocationMode_MAX = 1,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"F_AkCommunicationSettings","parent":"","size":"0x18","members":{"PoolSize":{"type":"std::uint32_t","offset":"0x0"},"DiscoveryBroadcastPort":{"type":"std::uint16_t","offset":"0x4"},"CommandPort":{"type":"std::uint16_t","offset":"0x6"},"NetworkName":{"type":"FString","offset":"0x8"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"E_EWindSourceType","values":{"Directional":"0","Point":"1","EWindSourceType_MAX":"2"},"content":"// Object index 11194\n    enum class E_EWindSourceType : std::uint8_t\n    {\n        Directional = 0,\n        Point = 1,\n        EWindSourceType_MAX = 2,\n    };"}

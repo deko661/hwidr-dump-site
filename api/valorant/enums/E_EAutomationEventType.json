@@ -1,1 +1,0 @@
-{"name":"E_EAutomationEventType","values":{"Info":"0","Warning":"1","Error":"2","EAutomationEventType_MAX":"3"},"content":"// Object index 9182\n    enum class E_EAutomationEventType : std::uint8_t\n    {\n        Info = 0,\n        Warning = 1,\n        Error = 2,\n        EAutomationEventType_MAX = 3,\n    };"}

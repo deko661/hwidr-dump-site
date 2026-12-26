@@ -1,1 +1,0 @@
-{"name":"E_FSoupOfferType","values":{"SOUP":"0","SOUPMEDLEY":"1","SPICE":"2","STOCKPOT":"3","FSoupOfferType_MAX":"4"},"content":"// Object index 18438\n    enum class E_FSoupOfferType : std::uint8_t\n    {\n        SOUP = 0,\n        SOUPMEDLEY = 1,\n        SPICE = 2,\n        STOCKPOT = 3,\n        FSoupOfferType_MAX = 4,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"F_ColorWheelColor","parent":"","size":"0x20","members":{"Position":{"type":"std::uint8_t","offset":"0x0"},"Value":{"type":"double","offset":"0x10"},"Alpha":{"type":"double","offset":"0x18"}},"functions":{}}

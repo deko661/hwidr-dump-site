@@ -1,1 +1,0 @@
-{"name":"E_EBlendListTransitionType","values":{"StandardBlend":"0","Inertialization":"1","EBlendListTransitionType_MAX":"2"},"content":"// Object index 10446\n    enum class E_EBlendListTransitionType : std::uint8_t\n    {\n        StandardBlend = 0,\n        Inertialization = 1,\n        EBlendListTransitionType_MAX = 2,\n    };"}

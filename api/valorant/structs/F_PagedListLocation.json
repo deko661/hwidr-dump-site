@@ -1,1 +1,0 @@
-{"name":"F_PagedListLocation","parent":"","size":"0x8","members":{"PageNumber":{"type":"std::int32_t","offset":"0x0"},"IndexOnPage":{"type":"std::int32_t","offset":"0x4"}},"functions":{}}

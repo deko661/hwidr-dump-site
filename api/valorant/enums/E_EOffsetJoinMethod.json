@@ -1,1 +1,0 @@
-{"name":"E_EOffsetJoinMethod","values":{"Square":"0","Miter":"1","Round":"2","EOffsetJoinMethod_MAX":"3"},"content":"// Object index 14594\n    enum class E_EOffsetJoinMethod : std::uint8_t\n    {\n        Square = 0,\n        Miter = 1,\n        Round = 2,\n        EOffsetJoinMethod_MAX = 3,\n    };"}

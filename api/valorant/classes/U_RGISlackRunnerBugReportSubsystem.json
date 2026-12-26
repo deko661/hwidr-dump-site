@@ -1,1 +1,0 @@
-{"name":"U_RGISlackRunnerBugReportSubsystem","parent":"","size":"0x58","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"BugReportAboutToSubmit":{"type":"std::uint8_t","offset":"0x38"},"BugReportSubmitted":{"type":"std::uint8_t","offset":"0x48"}},"functions":{}}

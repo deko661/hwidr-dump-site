@@ -1,1 +1,0 @@
-{"name":"E_ECollisionSourceType","values":{"AnimNode":"0","DataAsset":"1","PhysicsAsset":"2","ECollisionSourceType_MAX":"3"},"content":"// Object index 18685\n    enum class E_ECollisionSourceType : std::uint8_t\n    {\n        AnimNode = 0,\n        DataAsset = 1,\n        PhysicsAsset = 2,\n        ECollisionSourceType_MAX = 3,\n    };"}

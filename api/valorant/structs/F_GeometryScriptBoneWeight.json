@@ -1,1 +1,0 @@
-{"name":"F_GeometryScriptBoneWeight","parent":"","size":"0x8","members":{"BoneIndex":{"type":"std::int32_t","offset":"0x0"},"Weight":{"type":"float","offset":"0x4"}},"functions":{}}

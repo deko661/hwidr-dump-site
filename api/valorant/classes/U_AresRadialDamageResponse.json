@@ -1,1 +1,0 @@
-{"name":"U_AresRadialDamageResponse","parent":"","size":"0x228","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"DamagedActor":{"type":"void*","offset":"0x38"},"DamageResponseData":{"type":"std::uint8_t","offset":"0x40"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"RadialDamageResponseData":{"type":"std::uint8_t","offset":"0xE0"}},"functions":{}}

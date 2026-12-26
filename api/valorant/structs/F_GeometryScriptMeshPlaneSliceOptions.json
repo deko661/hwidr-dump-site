@@ -1,1 +1,0 @@
-{"name":"F_GeometryScriptMeshPlaneSliceOptions","parent":"","size":"0xC","members":{"bFillHoles":{"type":"std::uint8_t","offset":"0x0"},"bFillSpans":{"type":"std::uint8_t","offset":"0x1"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"GapWidth":{"type":"float","offset":"0x4"},"UVWorldDimension":{"type":"float","offset":"0x8"}},"functions":{}}

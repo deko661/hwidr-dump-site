@@ -1,1 +1,0 @@
-{"name":"F_AuraLevelHandleLoadOptions","parent":"","size":"0x5","members":{"bLoadInventoryModel":{"type":"std::uint8_t","offset":"0x0"},"bLoadAuraType":{"type":"std::uint8_t","offset":"0x1"},"AuraTypeLoadOptions":{"type":"std::uint8_t","offset":"0x2"}},"functions":{}}

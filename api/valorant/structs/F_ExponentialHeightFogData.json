@@ -1,1 +1,0 @@
-{"name":"F_ExponentialHeightFogData","parent":"","size":"0xC","members":{"FogDensity":{"type":"float","offset":"0x0"},"FogHeightFalloff":{"type":"float","offset":"0x4"},"FogHeightOffset":{"type":"float","offset":"0x8"}},"functions":{}}

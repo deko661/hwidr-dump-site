@@ -1,1 +1,0 @@
-{"name":"F_CameraTrackingFocusSettings","parent":"","size":"0x50","members":{"ActorToTrack":{"type":"std::uint8_t","offset":"0x0"},"RelativeOffset":{"type":"std::uint8_t","offset":"0x30"},"bDrawDebugTrackingFocusPoint":{"type":"std::uint8_t","offset":"0x48"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

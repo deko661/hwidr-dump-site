@@ -1,1 +1,0 @@
-{"name":"E_ENiagaraIterationSource","values":{"Particles":"0","DataInterface":"1","DirectSet":"2","ENiagaraIterationSource_MAX":"3"},"content":"// Object index 14713\n    enum class E_ENiagaraIterationSource : std::uint8_t\n    {\n        Particles = 0,\n        DataInterface = 1,\n        DirectSet = 2,\n        ENiagaraIterationSource_MAX = 3,\n    };\n}\n\n#pragma pack(pop)"}

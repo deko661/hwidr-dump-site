@@ -1,1 +1,0 @@
-{"name":"U_RecastFilter_UseDefaultArea","parent":"","size":"0x50","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Areas":{"type":"TArray<void>","offset":"0x30"},"IncludeFlags":{"type":"std::uint8_t","offset":"0x40"},"ExcludeFlags":{"type":"std::uint8_t","offset":"0x44"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

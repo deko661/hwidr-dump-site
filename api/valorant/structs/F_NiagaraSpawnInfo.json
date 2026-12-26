@@ -1,1 +1,0 @@
-{"name":"F_NiagaraSpawnInfo","parent":"","size":"0x10","members":{"Count":{"type":"std::int32_t","offset":"0x0"},"InterpStartDt":{"type":"float","offset":"0x4"},"IntervalDt":{"type":"float","offset":"0x8"},"SpawnGroup":{"type":"std::int32_t","offset":"0xC"}},"functions":{}}

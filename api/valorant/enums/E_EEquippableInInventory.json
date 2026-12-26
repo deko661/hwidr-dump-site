@@ -1,1 +1,0 @@
-{"name":"E_EEquippableInInventory","values":{"No":"0","Yes":"1","EEquippableInInventory_MAX":"2"},"content":"// Object index 17842\n    enum class E_EEquippableInInventory : std::uint8_t\n    {\n        No = 0,\n        Yes = 1,\n        EEquippableInInventory_MAX = 2,\n    };"}

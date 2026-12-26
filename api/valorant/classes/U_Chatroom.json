@@ -1,1 +1,0 @@
-{"name":"U_Chatroom","parent":"","size":"0x60","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"CurrentChatRoomId":{"type":"FString","offset":"0x30"},"MaxChatRoomRetries":{"type":"std::int32_t","offset":"0x40"},"NumChatRoomRetries":{"type":"std::int32_t","offset":"0x44"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

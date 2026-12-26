@@ -1,1 +1,0 @@
-{"name":"E_EEnvTestPathfinding","values":{"PathExist":"0","PathCost":"1","PathLength":"2","EEnvTestPathfinding_MAX":"3"},"content":"// Object index 11749\n    enum class E_EEnvTestPathfinding : std::uint8_t\n    {\n        PathExist = 0,\n        PathCost = 1,\n        PathLength = 2,\n        EEnvTestPathfinding_MAX = 3,\n    };"}

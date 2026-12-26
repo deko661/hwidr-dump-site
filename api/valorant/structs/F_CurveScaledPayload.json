@@ -1,1 +1,0 @@
-{"name":"F_CurveScaledPayload","parent":"","size":"0x18","members":{"Identifier":{"type":"std::uint8_t","offset":"0x0"},"Factor":{"type":"float","offset":"0x10"},"Origin":{"type":"float","offset":"0x14"}},"functions":{}}

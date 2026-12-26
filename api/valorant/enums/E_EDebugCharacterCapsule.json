@@ -1,1 +1,0 @@
-{"name":"E_EDebugCharacterCapsule","values":{"None":"0","TP_Only":"1","TP_And_1P":"2","Count":"3","EDebugCharacterCapsule_MAX":"4"},"content":"// Object index 18316\n    enum class E_EDebugCharacterCapsule : std::uint8_t\n    {\n        None = 0,\n        TP_Only = 1,\n        TP_And_1P = 2,\n        Count = 3,\n        EDebugCharacterCapsule_MAX = 4,\n    };"}

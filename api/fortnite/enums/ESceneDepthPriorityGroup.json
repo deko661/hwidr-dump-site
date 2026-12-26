@@ -1,1 +1,0 @@
-{"name":"ESceneDepthPriorityGroup","values":{"SDPG_World":"0","SDPG_MAX":"1","Manual":"2"},"content":"// Enum /Script/Engine.ESceneDepthPriorityGroup\nenum class ESceneDepthPriorityGroup : uint8_t\n{\n\tSDPG_World = 0,\n\tSDPG_MAX = 1,\n\tManual = 2,\n};"}

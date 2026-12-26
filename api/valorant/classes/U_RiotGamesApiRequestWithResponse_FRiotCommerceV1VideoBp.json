@@ -1,1 +1,0 @@
-{"name":"U_RiotGamesApiRequestWithResponse_FRiotCommerceV1VideoBp","parent":"","size":"0x68","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"OnRequestError":{"type":"std::uint8_t","offset":"0x30"},"OnRequestResponse":{"type":"std::uint8_t","offset":"0x40"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

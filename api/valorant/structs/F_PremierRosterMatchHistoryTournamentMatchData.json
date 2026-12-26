@@ -1,1 +1,0 @@
-{"name":"F_PremierRosterMatchHistoryTournamentMatchData","parent":"","size":"0x20","members":{"Points":{"type":"std::int64_t","offset":"0x0"},"RoundNumber":{"type":"std::int32_t","offset":"0x8"},"TotalRounds":{"type":"std::int32_t","offset":"0xC"},"BracketType":{"type":"FString","offset":"0x10"}},"functions":{}}

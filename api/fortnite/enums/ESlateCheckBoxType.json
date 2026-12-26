@@ -1,1 +1,0 @@
-{"name":"ESlateCheckBoxType","values":{"CheckBox":"0","ESlateCheckBoxType_MAX":"1","FocusChanging":"2"},"content":"// Enum /Script/SlateCore.ESlateCheckBoxType\nenum class ESlateCheckBoxType : uint8_t\n{\n\tCheckBox = 0,\n\tESlateCheckBoxType_MAX = 1,\n\tFocusChanging = 2,\n};"}

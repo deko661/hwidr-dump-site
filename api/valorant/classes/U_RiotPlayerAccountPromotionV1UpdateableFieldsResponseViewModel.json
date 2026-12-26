@@ -1,1 +1,0 @@
-{"name":"U_RiotPlayerAccountPromotionV1UpdateableFieldsResponseViewModel","parent":"","size":"0x80","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Fields":{"type":"TArray<FString>","offset":"0x70"}},"functions":{"GetFields":{"offset":"","flags":""},"SetFields":{"offset":"","flags":""},"UpdateViewModel":{"offset":"","flags":""}}}

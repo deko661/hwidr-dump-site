@@ -1,1 +1,0 @@
-{"name":"E_EDirectionFilter","values":{"FrontBack":"0","FourWay":"1","EDirectionFilter_MAX":"255"},"content":"// Object index 17824\n    enum class E_EDirectionFilter : std::uint8_t\n    {\n        FrontBack = 0,\n        FourWay = 1,\n        EDirectionFilter_MAX = 255,\n    };"}

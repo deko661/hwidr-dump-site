@@ -1,1 +1,0 @@
-{"name":"F_SoftClassPath","parent":"","size":"0x28","members":{"AssetPath":{"type":"std::uint8_t","offset":"0x0"},"SubPathString":{"type":"FString","offset":"0x18"}},"functions":{}}

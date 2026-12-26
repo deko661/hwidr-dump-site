@@ -1,1 +1,0 @@
-{"name":"E_EGameplayTagEventType","values":{"NewOrRemoved":"0","AnyCountChange":"1","EGameplayTagEventType_MAX":"2"},"content":"// Object index 11667\n    enum class E_EGameplayTagEventType : std::uint8_t\n    {\n        NewOrRemoved = 0,\n        AnyCountChange = 1,\n        EGameplayTagEventType_MAX = 2,\n    };\n}\n\n#pragma pack(pop)"}

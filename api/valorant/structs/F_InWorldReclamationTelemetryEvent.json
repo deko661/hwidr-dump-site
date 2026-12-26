@@ -1,1 +1,0 @@
-{"name":"F_InWorldReclamationTelemetryEvent","parent":"","size":"0x138","members":{"MatchInfo":{"type":"std::uint8_t","offset":"0x0"},"RoundInfo":{"type":"std::uint8_t","offset":"0x68"},"PlayerInfo":{"type":"std::uint8_t","offset":"0x90"},"OrbInfo":{"type":"std::uint8_t","offset":"0xF0"}},"functions":{}}

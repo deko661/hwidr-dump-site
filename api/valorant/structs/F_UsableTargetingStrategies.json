@@ -1,1 +1,0 @@
-{"name":"F_UsableTargetingStrategies","parent":"","size":"0xC8","members":{"LookBased":{"type":"std::uint8_t","offset":"0x0"},"RangeBased":{"type":"std::uint8_t","offset":"0x60"},"ScoringBonus":{"type":"float","offset":"0xC0"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

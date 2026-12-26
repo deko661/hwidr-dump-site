@@ -1,1 +1,0 @@
-{"name":"E_ESpeedTreeLODType","values":{"STLOD_Pop":"0","STLOD_Smooth":"1","STLOD_MAX":"2"},"content":"// Object index 11044\n    enum class E_ESpeedTreeLODType : std::uint8_t\n    {\n        STLOD_Pop = 0,\n        STLOD_Smooth = 1,\n        STLOD_MAX = 2,\n    };"}

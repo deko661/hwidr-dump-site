@@ -1,1 +1,0 @@
-{"name":"ESkeletalMeshBuildVersion","values":{"Invalid":"-1","PolygonWireframe":"0","Latest":"1"},"content":"// Enum /Script/Engine.ESkeletalMeshBuildVersion\nenum class ESkeletalMeshBuildVersion : int8_t\n{\n\tInvalid = -1,\n\tPolygonWireframe = 0,\n\tLatest = 1,\n};"}

@@ -1,1 +1,0 @@
-{"name":"U_SocialPanelPartyFilterProvider","parent":"","size":"0x70","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"OnFilterInvalidated":{"type":"std::uint8_t","offset":"0x38"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"SocialExperienceModel":{"type":"void*","offset":"0x60"},"PlatformPlayerManager":{"type":"void*","offset":"0x68"}},"functions":{}}

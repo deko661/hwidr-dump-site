@@ -1,1 +1,0 @@
-{"name":"DT_SoundData","fields":[{"name":"m_networkTableID","offset":"0x10"},{"name":"m_seek","offset":"0x18"},{"name":"m_selector","offset":"0x1c"},{"name":"m_soundID","offset":"0x8"},{"name":"m_soundIsStart","offset":"0x14"},{"name":"m_targetEnt","offset":"0x0"}]}

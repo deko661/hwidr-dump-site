@@ -1,1 +1,0 @@
-{"name":"F_CollectionFaceSelectionInvertDataflowNode","parent":"","size":"0x110","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"bActive":{"type":"std::uint8_t","offset":"0xD0"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"FaceSelection":{"type":"std::uint8_t","offset":"0xF0"}},"functions":{}}

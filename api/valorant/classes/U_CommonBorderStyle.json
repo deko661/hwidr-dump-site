@@ -1,1 +1,0 @@
-{"name":"U_CommonBorderStyle","parent":"","size":"0x100","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Background":{"type":"std::uint8_t","offset":"0x30"}},"functions":{"GetBackgroundBrush":{"offset":"","flags":""}}}

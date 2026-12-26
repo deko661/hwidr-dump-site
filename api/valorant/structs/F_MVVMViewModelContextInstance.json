@@ -1,1 +1,0 @@
-{"name":"F_MVVMViewModelContextInstance","parent":"","size":"0x20","members":{"Context":{"type":"std::uint8_t","offset":"0x0"},"Instance":{"type":"void*","offset":"0x18"}},"functions":{}}

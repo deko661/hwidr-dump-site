@@ -1,1 +1,0 @@
-{"name":"F_MatchDetailsAgentSnapshotDTO","parent":"","size":"0x34","members":{"BloomlineLongLevel":{"type":"std::int32_t","offset":"0x0"},"BloomlinePlankBackgroundID":{"type":"std::uint8_t","offset":"0x4"},"BloomlineHypeID":{"type":"std::uint8_t","offset":"0x14"},"BloomlineClipID":{"type":"std::uint8_t","offset":"0x24"}},"functions":{}}

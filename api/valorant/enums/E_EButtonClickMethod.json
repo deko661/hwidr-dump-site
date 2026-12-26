@@ -1,1 +1,0 @@
-{"name":"E_EButtonClickMethod","values":{"DownAndUp":"0","MouseDown":"1","MouseUp":"2","PreciseClick":"3","EButtonClickMethod_MAX":"4"},"content":"// Object index 9328\n    enum class E_EButtonClickMethod : std::uint8_t\n    {\n        DownAndUp = 0,\n        MouseDown = 1,\n        MouseUp = 2,\n        PreciseClick = 3,\n        EButtonClickMethod_MAX = 4,\n    };"}

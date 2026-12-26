@@ -1,1 +1,0 @@
-{"name":"E_EEsportsLiveTickerState","values":{"PickBlockOpen":"0","LiveMatch":"1","None":"2","EEsportsLiveTickerState_MAX":"3"},"content":"// Object index 15145\n    enum class E_EEsportsLiveTickerState : std::uint8_t\n    {\n        PickBlockOpen = 0,\n        LiveMatch = 1,\n        None = 2,\n        EEsportsLiveTickerState_MAX = 3,\n    };"}

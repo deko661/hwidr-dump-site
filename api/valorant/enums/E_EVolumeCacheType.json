@@ -1,1 +1,0 @@
-{"name":"E_EVolumeCacheType","values":{"OpenVDB":"0","EVolumeCacheType_MAX":"1"},"content":"// Object index 14839\n    enum class E_EVolumeCacheType : std::uint8_t\n    {\n        OpenVDB = 0,\n        EVolumeCacheType_MAX = 1,\n    };\n}\n\n#pragma pack(pop)"}

@@ -1,1 +1,0 @@
-{"name":"EMovieSceneTimeUnit","values":{"DisplayRate":"0","EMovieSceneTimeUnit_MAX":"1","InnerSequence":"2"},"content":"// Enum /Script/MovieScene.EMovieSceneTimeUnit\nenum class EMovieSceneTimeUnit : uint8_t\n{\n\tDisplayRate = 0,\n\tEMovieSceneTimeUnit_MAX = 1,\n\tInnerSequence = 2,\n};"}

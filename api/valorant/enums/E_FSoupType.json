@@ -1,1 +1,0 @@
-{"name":"E_FSoupType","values":{"GUMBO":"0","BEEF_STEW":"1","CHICKEN_NOODLE":"2","CHILI":"3","NONE":"4","FSoupType_MAX":"5"},"content":"// Object index 17467\n    enum class E_FSoupType : std::uint8_t\n    {\n        GUMBO = 0,\n        BEEF_STEW = 1,\n        CHICKEN_NOODLE = 2,\n        CHILI = 3,\n        NONE = 4,\n        FSoupType_MAX = 5,\n    };"}

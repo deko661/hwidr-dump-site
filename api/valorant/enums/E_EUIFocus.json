@@ -1,1 +1,0 @@
-{"name":"E_EUIFocus","values":{"GiveToGame":"0","AllowUI":"1","EUIFocus_MAX":"2"},"content":"// Object index 17905\n    enum class E_EUIFocus : std::uint8_t\n    {\n        GiveToGame = 0,\n        AllowUI = 1,\n        EUIFocus_MAX = 2,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"E_EStateBehaviorOnUnpossess","values":{"DoNothing":"0","GoToState":"1","Count":"2","EStateBehaviorOnUnpossess_MAX":"3"},"content":"// Object index 18044\n    enum class E_EStateBehaviorOnUnpossess : std::uint8_t\n    {\n        DoNothing = 0,\n        GoToState = 1,\n        Count = 2,\n        EStateBehaviorOnUnpossess_MAX = 3,\n    };"}

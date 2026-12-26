@@ -1,1 +1,0 @@
-{"name":"F_RankChargeInfo","parent":"","size":"0x8","members":{"CostToBuyRank":{"type":"float","offset":"0x0"},"NumCharges":{"type":"std::int32_t","offset":"0x4"}},"functions":{}}

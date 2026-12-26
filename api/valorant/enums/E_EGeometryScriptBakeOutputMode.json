@@ -1,1 +1,0 @@
-{"name":"E_EGeometryScriptBakeOutputMode","values":{"RGBA":"0","PerChannel":"1","EGeometryScriptBakeOutputMode_MAX":"2"},"content":"// Object index 14649\n    enum class E_EGeometryScriptBakeOutputMode : std::uint8_t\n    {\n        RGBA = 0,\n        PerChannel = 1,\n        EGeometryScriptBakeOutputMode_MAX = 2,\n    };"}

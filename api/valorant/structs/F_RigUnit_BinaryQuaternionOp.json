@@ -1,1 +1,0 @@
-{"name":"F_RigUnit_BinaryQuaternionOp","parent":"","size":"0x70","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Argument0":{"type":"std::uint8_t","offset":"0x10"},"Argument1":{"type":"std::uint8_t","offset":"0x30"},"Result":{"type":"std::uint8_t","offset":"0x50"}},"functions":{}}

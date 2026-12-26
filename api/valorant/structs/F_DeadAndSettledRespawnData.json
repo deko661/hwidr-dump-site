@@ -1,1 +1,0 @@
-{"name":"F_DeadAndSettledRespawnData","parent":"","size":"0x4","members":{"bReachedDeadAndSettledState":{"type":"std::uint8_t","offset":"0x0"},"bWasCoreMeshTickEnabled":{"type":"std::uint8_t","offset":"0x1"},"bWasCosmeticMeshTickEnabled":{"type":"std::uint8_t","offset":"0x2"},"bWasCosmeticMeshSimulatingPhysics":{"type":"std::uint8_t","offset":"0x3"}},"functions":{}}

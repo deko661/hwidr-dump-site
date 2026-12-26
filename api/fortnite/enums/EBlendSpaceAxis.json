@@ -1,1 +1,0 @@
-{"name":"EBlendSpaceAxis","values":{"BSA_None":"0","BSA_Y":"1","ManualPerBoneOverride":"2","EBlendSpacePerBoneBlendMode_MAX":"3"},"content":"// Enum /Script/Engine.EBlendSpaceAxis\nenum class EBlendSpaceAxis : uint8_t\n{\n\tBSA_None = 0,\n\tBSA_Y = 1,\n\tManualPerBoneOverride = 2,\n\tEBlendSpacePerBoneBlendMode_MAX = 3,\n};"}

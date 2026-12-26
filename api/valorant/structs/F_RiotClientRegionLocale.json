@@ -1,1 +1,0 @@
-{"name":"F_RiotClientRegionLocale","parent":"","size":"0x40","members":{"Locale":{"type":"FString","offset":"0x0"},"Region":{"type":"FString","offset":"0x10"},"WebLanguage":{"type":"FString","offset":"0x20"},"WebRegion":{"type":"FString","offset":"0x30"}},"functions":{}}

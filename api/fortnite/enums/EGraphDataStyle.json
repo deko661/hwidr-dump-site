@@ -1,1 +1,0 @@
-{"name":"EGraphDataStyle","values":{"Lines":"0","EGraphDataStyle_MAX":"1","Grass":"2"},"content":"// Enum /Script/Engine.EGraphDataStyle\nenum class EGraphDataStyle : uint8_t\n{\n\tLines = 0,\n\tEGraphDataStyle_MAX = 1,\n\tGrass = 2,\n};"}

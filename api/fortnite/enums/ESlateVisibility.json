@@ -1,1 +1,0 @@
-{"name":"ESlateVisibility","values":{"Visible":"0","Hidden":"1","SelfHitTestInvisible":"2"},"content":"// Enum /Script/UMG.ESlateVisibility\nenum class ESlateVisibility : uint8_t\n{\n\tVisible = 0,\n\tHidden = 1,\n\tSelfHitTestInvisible = 2,\n};"}

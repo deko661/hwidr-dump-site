@@ -1,1 +1,0 @@
-{"name":"E_EStabilityType","values":{"Error":"0","PitchRecoil":"1","YawRecoil":"2","Count":"3","EStabilityType_MAX":"4"},"content":"// Object index 18423\n    enum class E_EStabilityType : std::uint8_t\n    {\n        Error = 0,\n        PitchRecoil = 1,\n        YawRecoil = 2,\n        Count = 3,\n        EStabilityType_MAX = 4,\n    };"}

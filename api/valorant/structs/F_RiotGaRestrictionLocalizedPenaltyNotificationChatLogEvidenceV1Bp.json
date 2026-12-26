@@ -1,1 +1,0 @@
-{"name":"F_RiotGaRestrictionLocalizedPenaltyNotificationChatLogEvidenceV1Bp","parent":"","size":"0x20","members":{"ChatLogLines":{"type":"TArray<FString>","offset":"0x0"},"Header":{"type":"FString","offset":"0x10"}},"functions":{}}

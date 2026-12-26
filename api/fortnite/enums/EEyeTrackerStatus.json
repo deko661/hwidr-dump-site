@@ -1,1 +1,0 @@
-{"name":"EEyeTrackerStatus","values":{"NotConnected":"0","Tracking":"1","Realtime":"2","Deterministic":"3"},"content":"// Enum /Script/EyeTracker.EEyeTrackerStatus\nenum class EEyeTrackerStatus : uint8_t\n{\n\tNotConnected = 0,\n\tTracking = 1,\n\tRealtime = 2,\n\tDeterministic = 3,\n};"}

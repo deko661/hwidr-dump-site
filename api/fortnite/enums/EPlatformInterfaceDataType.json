@@ -1,1 +1,0 @@
-{"name":"EPlatformInterfaceDataType","values":{"PIDT_None":"0","PIDT_Float":"1","PIDT_Object":"2","PIDT_MAX":"3"},"content":"// Enum /Script/Engine.EPlatformInterfaceDataType\nenum class EPlatformInterfaceDataType : uint8_t\n{\n\tPIDT_None = 0,\n\tPIDT_Float = 1,\n\tPIDT_Object = 2,\n\tPIDT_MAX = 3,\n};"}

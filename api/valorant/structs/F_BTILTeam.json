@@ -1,1 +1,0 @@
-{"name":"F_BTILTeam","parent":"","size":"0x60","members":{"Bots":{"type":"TArray<void>","offset":"0x0"},"StartingPositionsByRound":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

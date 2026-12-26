@@ -1,1 +1,0 @@
-{"name":"U_GameplayCueInterface","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"BlueprintCustomHandler":{"offset":"","flags":""},"ForwardGameplayCueToParent":{"offset":"","flags":""}}}

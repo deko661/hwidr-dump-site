@@ -1,1 +1,0 @@
-{"name":"F_NiagaraDataSetID","parent":"","size":"0x10","members":{"Name":{"type":"FName","offset":"0x0"},"Type":{"type":"std::uint8_t","offset":"0xC"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

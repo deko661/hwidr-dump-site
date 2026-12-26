@@ -1,1 +1,0 @@
-{"name":"F_RiotRsoAuthenticatorV1GamepassResponseDetailsBp","parent":"","size":"0x18","members":{"Delay":{"type":"std::int64_t","offset":"0x0"},"Remaining":{"type":"std::int64_t","offset":"0x8"},"Status":{"type":"std::uint8_t","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

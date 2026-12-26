@@ -1,1 +1,0 @@
-{"name":"EMegaLightsShadowMethod","values":{"Default":"0","VirtualShadowMap":"1","IEC":"2","EMemoryUnitStandard_MAX":"3"},"content":"// Enum /Script/Engine.EMegaLightsShadowMethod\nenum class EMegaLightsShadowMethod : uint8_t\n{\n\tDefault = 0,\n\tVirtualShadowMap = 1,\n\tIEC = 2,\n\tEMemoryUnitStandard_MAX = 3,\n};"}

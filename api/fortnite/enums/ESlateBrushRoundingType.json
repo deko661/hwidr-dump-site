@@ -1,1 +1,0 @@
-{"name":"ESlateBrushRoundingType","values":{"FixedRadius":"0","ESlateBrushRoundingType_MAX":"1","CheckBox":"2"},"content":"// Enum /Script/SlateCore.ESlateBrushRoundingType\nenum class ESlateBrushRoundingType : uint8_t\n{\n\tFixedRadius = 0,\n\tESlateBrushRoundingType_MAX = 1,\n\tCheckBox = 2,\n};"}

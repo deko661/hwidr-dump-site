@@ -1,1 +1,0 @@
-{"name":"E_EGameplayCueNotify_EffectPlaySpace","values":{"WorldSpace":"0","CameraSpace":"1","EGameplayCueNotify_MAX":"2"},"content":"// Object index 11651\n    enum class E_EGameplayCueNotify_EffectPlaySpace : std::uint8_t\n    {\n        WorldSpace = 0,\n        CameraSpace = 1,\n        EGameplayCueNotify_MAX = 2,\n    };"}

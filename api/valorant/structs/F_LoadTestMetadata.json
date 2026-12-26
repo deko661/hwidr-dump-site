@@ -1,1 +1,0 @@
-{"name":"F_LoadTestMetadata","parent":"","size":"0x20","members":{"LoadTestID":{"type":"FString","offset":"0x0"},"InstanceId":{"type":"std::int32_t","offset":"0x10"},"NumPointsToWinGame":{"type":"std::int32_t","offset":"0x14"},"BotsToAdd":{"type":"std::int32_t","offset":"0x18"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

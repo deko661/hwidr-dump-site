@@ -1,1 +1,0 @@
-{"name":"F_BTEProgressUpdate","parent":"","size":"0x8","members":{"ActiveMilestoneBefore":{"type":"std::int32_t","offset":"0x0"},"ActiveMilestoneAfter":{"type":"std::int32_t","offset":"0x4"}},"functions":{}}

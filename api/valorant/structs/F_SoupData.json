@@ -1,1 +1,0 @@
-{"name":"F_SoupData","parent":"","size":"0x40","members":{"ExpirationTime":{"type":"std::uint8_t","offset":"0x0"},"StartTime":{"type":"std::uint8_t","offset":"0x8"},"Ingredients":{"type":"TArray<void*>","offset":"0x10"},"CaloriesId":{"type":"std::uint8_t","offset":"0x20"},"LadleTable":{"type":"TArray<void>","offset":"0x30"}},"functions":{}}

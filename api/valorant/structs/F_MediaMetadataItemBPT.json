@@ -1,1 +1,0 @@
-{"name":"F_MediaMetadataItemBPT","parent":"","size":"0x40","members":{"LanguageCode":{"type":"FString","offset":"0x0"},"MimeType":{"type":"FString","offset":"0x10"},"StringData":{"type":"FString","offset":"0x20"},"BinaryData":{"type":"TArray<std::uint8_t>","offset":"0x30"}},"functions":{}}

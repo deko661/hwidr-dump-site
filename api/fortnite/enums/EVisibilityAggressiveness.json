@@ -1,1 +1,0 @@
-{"name":"EVisibilityAggressiveness","values":{"VIS_LeastAggressive":"0","VIS_MostAggressive":"1","VIS_Max":"2","AlwaysTickPoseAndRefreshBones":"4"},"content":"// Enum /Script/Engine.EVisibilityAggressiveness\nenum class EVisibilityAggressiveness : uint8_t\n{\n\tVIS_LeastAggressive = 0,\n\tVIS_MostAggressive = 1,\n\tVIS_Max = 2,\n\tAlwaysTickPoseAndRefreshBones = 4,\n};"}

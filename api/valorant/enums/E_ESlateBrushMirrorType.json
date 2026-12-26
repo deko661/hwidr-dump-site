@@ -1,1 +1,0 @@
-{"name":"E_ESlateBrushMirrorType","values":{"NoMirror":"0","Horizontal":"1","Vertical":"2","Both":"3","ESlateBrushMirrorType_MAX":"4"},"content":"// Object index 9357\n    enum class E_ESlateBrushMirrorType : std::uint8_t\n    {\n        NoMirror = 0,\n        Horizontal = 1,\n        Vertical = 2,\n        Both = 3,\n        ESlateBrushMirrorType_MAX = 4,\n    };"}

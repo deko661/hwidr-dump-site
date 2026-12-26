@@ -1,1 +1,0 @@
-{"name":"F_UserActionDisplayInfo","parent":"","size":"0x48","members":{"Text":{"type":"std::uint8_t","offset":"0x0"},"Description":{"type":"std::uint8_t","offset":"0x18"},"IconTexture":{"type":"void*","offset":"0x30"},"Styles":{"type":"TArray<FName>","offset":"0x38"}},"functions":{}}

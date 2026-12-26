@@ -1,1 +1,0 @@
-{"name":"E_EGeometryScriptTangentTypes","values":{"FastMikkT":"0","PerTriangle":"1","EGeometryScriptTangentTypes_MAX":"2"},"content":"// Object index 14666\n    enum class E_EGeometryScriptTangentTypes : std::uint8_t\n    {\n        FastMikkT = 0,\n        PerTriangle = 1,\n        EGeometryScriptTangentTypes_MAX = 2,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"F_EntitlementsRMSPayload","parent":"","size":"0x50","members":{"ItemId":{"type":"FString","offset":"0x0"},"entitlementId":{"type":"FString","offset":"0x10"},"resourceOperation":{"type":"FString","offset":"0x20"},"EntitlementTypeID":{"type":"FString","offset":"0x30"},"ItemTypeID":{"type":"FString","offset":"0x40"}},"functions":{}}

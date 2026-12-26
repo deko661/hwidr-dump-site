@@ -1,1 +1,0 @@
-{"name":"EAutoReceiveInput","values":{"Disabled":"0","Player1":"1","Player3":"2","Player5":"3","Player7":"4"},"content":"// Enum /Script/Engine.EAutoReceiveInput\nenum class EAutoReceiveInput : uint8_t\n{\n\tDisabled = 0,\n\tPlayer1 = 1,\n\tPlayer3 = 2,\n\tPlayer5 = 3,\n\tPlayer7 = 4,\n};"}

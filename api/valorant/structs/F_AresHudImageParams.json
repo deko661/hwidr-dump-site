@@ -1,1 +1,0 @@
-{"name":"F_AresHudImageParams","parent":"","size":"0x20","members":{"bUseTextureExtents":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Extents":{"type":"std::uint8_t","offset":"0x8"},"Alpha":{"type":"float","offset":"0x18"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

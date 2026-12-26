@@ -1,1 +1,0 @@
-{"name":"F_AnimationSetup","parent":"","size":"0x18","members":{"AnimSequence":{"type":"void*","offset":"0x0"},"AnimBlueprint":{"type":"void*","offset":"0x8"},"NumRandomizedInstances":{"type":"std::uint8_t","offset":"0x10"},"Enabled":{"type":"std::uint8_t","offset":"0x14"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"F_RigVMFunction_MathQuaternionSlerp","parent":"","size":"0x80","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"A":{"type":"std::uint8_t","offset":"0x10"},"B":{"type":"std::uint8_t","offset":"0x30"},"T":{"type":"float","offset":"0x50"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"Result":{"type":"std::uint8_t","offset":"0x60"}},"functions":{}}

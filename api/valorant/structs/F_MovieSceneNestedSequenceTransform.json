@@ -1,1 +1,0 @@
-{"name":"F_MovieSceneNestedSequenceTransform","parent":"","size":"0x14","members":{"LinearTransform":{"type":"std::uint8_t","offset":"0x0"},"Warping":{"type":"std::uint8_t","offset":"0xC"}},"functions":{}}

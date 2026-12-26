@@ -1,1 +1,0 @@
-{"name":"F_BloomlineBonsaiDisplayData","parent":"","size":"0x14","members":{"BonsaiID":{"type":"std::uint8_t","offset":"0x0"},"LongLevel":{"type":"std::int32_t","offset":"0x10"}},"functions":{}}

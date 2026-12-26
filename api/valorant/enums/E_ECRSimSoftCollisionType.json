@@ -1,1 +1,0 @@
-{"name":"E_ECRSimSoftCollisionType","values":{"Plane":"0","Sphere":"1","Cone":"2","ECRSimSoftCollisionType_MAX":"3"},"content":"// Object index 18667\n    enum class E_ECRSimSoftCollisionType : std::uint8_t\n    {\n        Plane = 0,\n        Sphere = 1,\n        Cone = 2,\n        ECRSimSoftCollisionType_MAX = 3,\n    };"}

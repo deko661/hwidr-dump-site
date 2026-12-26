@@ -1,1 +1,0 @@
-{"name":"F_RigUnit_PoseIsEmpty","parent":"","size":"0x80","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Pose":{"type":"std::uint8_t","offset":"0x8"},"IsEmpty":{"type":"std::uint8_t","offset":"0x78"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

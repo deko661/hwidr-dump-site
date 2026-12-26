@@ -1,1 +1,0 @@
-{"name":"F_ViewTargetInfo","parent":"","size":"0x10","members":{"TargetActor":{"type":"void*","offset":"0x0"},"Mode":{"type":"std::uint8_t","offset":"0x8"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

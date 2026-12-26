@@ -1,1 +1,0 @@
-{"name":"F_ActiveHapticFeedbackEffect","parent":"","size":"0x48","members":{"HapticEffect":{"type":"void*","offset":"0x0"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

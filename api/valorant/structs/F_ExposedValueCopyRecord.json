@@ -1,1 +1,0 @@
-{"name":"F_ExposedValueCopyRecord","parent":"","size":"0x8","members":{"CopyIndex":{"type":"std::int32_t","offset":"0x0"},"PostCopyOperation":{"type":"std::uint8_t","offset":"0x4"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

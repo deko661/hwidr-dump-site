@@ -1,1 +1,0 @@
-{"name":"ELevelInstanceRuntimeBehavior","values":{"None":"4","Partitioned":"1","ELevelInstanceRuntimeBehavior_MAX":"2"},"content":"// Enum /Script/Engine.ELevelInstanceRuntimeBehavior\nenum class ELevelInstanceRuntimeBehavior : uint8_t\n{\n\tNone = 0,\n\tPartitioned = 1,\n\tELevelInstanceRuntimeBehavior_MAX = 2,\n\tNone = 4,\n};"}

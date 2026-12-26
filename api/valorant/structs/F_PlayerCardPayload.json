@@ -1,1 +1,0 @@
-{"name":"F_PlayerCardPayload","parent":"","size":"0x10","members":{"MaterialInstance":{"type":"void*","offset":"0x0"},"PlayerCardWidget":{"type":"void*","offset":"0x8"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"F_FloatRK4SpringInterpolator","parent":"","size":"0x8","members":{"StiffnessConstant":{"type":"float","offset":"0x0"},"DampeningRatio":{"type":"float","offset":"0x4"}},"functions":{}}

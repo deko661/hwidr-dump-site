@@ -1,1 +1,0 @@
-{"name":"EPropertyAccessCopyBatch","values":{"InternalUnbatched":"0","InternalBatched":"1","Count":"2","Offset":"4","Array":"5"},"content":"// Enum /Script/Engine.EPropertyAccessCopyBatch\nenum class EPropertyAccessCopyBatch : uint8_t\n{\n\tInternalUnbatched = 0,\n\tInternalBatched = 1,\n\tCount = 2,\n\tOffset = 4,\n\tArray = 5,\n};"}

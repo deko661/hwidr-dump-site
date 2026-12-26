@@ -1,1 +1,0 @@
-{"name":"F_CacheSpawnableTemplate","parent":"","size":"0xD0","members":{"DuplicatedTemplate":{"type":"void*","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"InitialTransform":{"type":"std::uint8_t","offset":"0x10"},"ComponentTransform":{"type":"std::uint8_t","offset":"0x70"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"F_MetasoundFrontendNodeInterface","parent":"","size":"0x30","members":{"Inputs":{"type":"TArray<void>","offset":"0x0"},"Outputs":{"type":"TArray<void>","offset":"0x10"},"Environment":{"type":"TArray<void>","offset":"0x20"}},"functions":{}}

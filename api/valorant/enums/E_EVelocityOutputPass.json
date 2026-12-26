@@ -1,1 +1,0 @@
-{"name":"E_EVelocityOutputPass","values":{"DepthPass":"0","BasePass":"1","AfterBasePass":"2","EVelocityOutputPass_MAX":"3"},"content":"// Object index 11345\n    enum class E_EVelocityOutputPass : std::uint8_t\n    {\n        DepthPass = 0,\n        BasePass = 1,\n        AfterBasePass = 2,\n        EVelocityOutputPass_MAX = 3,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"EActorUpdateOverlapsMethod","values":{"UseConfigDefault":"0","OnlyUpdateMovable":"1","EActorUpdateOverlapsMethod_MAX":"2","ABPT_None":"4"},"content":"// Enum /Script/Engine.EActorUpdateOverlapsMethod\nenum class EActorUpdateOverlapsMethod : uint8_t\n{\n\tUseConfigDefault = 0,\n\tOnlyUpdateMovable = 1,\n\tEActorUpdateOverlapsMethod_MAX = 2,\n\tABPT_None = 4,\n};"}

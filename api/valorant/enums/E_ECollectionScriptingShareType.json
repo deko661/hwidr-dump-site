@@ -1,1 +1,0 @@
-{"name":"E_ECollectionScriptingShareType","values":{"Local":"0","Private":"1","Shared":"2","ECollectionScriptingShareType_MAX":"3"},"content":"// Object index 18799\n    enum class E_ECollectionScriptingShareType : std::uint8_t\n    {\n        Local = 0,\n        Private = 1,\n        Shared = 2,\n        ECollectionScriptingShareType_MAX = 3,\n    };\n}\n\n#pragma pack(pop)"}

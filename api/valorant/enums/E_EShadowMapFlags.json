@@ -1,1 +1,0 @@
-{"name":"E_EShadowMapFlags","values":{"SMF_None":"0","SMF_Streamed":"1","SMF_MAX":"2"},"content":"// Object index 11000\n    enum class E_EShadowMapFlags : std::uint8_t\n    {\n        SMF_None = 0,\n        SMF_Streamed = 1,\n        SMF_MAX = 2,\n    };"}

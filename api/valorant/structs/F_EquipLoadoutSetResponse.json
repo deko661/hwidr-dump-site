@@ -1,1 +1,0 @@
-{"name":"F_EquipLoadoutSetResponse","parent":"","size":"0x10","members":{"EquippedLoadoutSetID":{"type":"std::uint8_t","offset":"0x0"}},"functions":{}}

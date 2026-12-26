@@ -1,1 +1,0 @@
-{"name":"F_RigVMFunction_StringRight","parent":"","size":"0x30","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Value":{"type":"FString","offset":"0x8"},"Count":{"type":"std::int32_t","offset":"0x18"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"Result":{"type":"FString","offset":"0x20"}},"functions":{}}

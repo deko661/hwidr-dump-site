@@ -1,1 +1,0 @@
-{"name":"EAnimNotifyStateBehaviorFlags","values":{"None":"0","EAnimNotifyStateBehaviorFlags_MAX":"1","Conservative":"2"},"content":"// Enum /Script/Engine.EAnimNotifyStateBehaviorFlags\nenum class EAnimNotifyStateBehaviorFlags : uint8_t\n{\n\tNone = 0,\n\tEAnimNotifyStateBehaviorFlags_MAX = 1,\n\tConservative = 2,\n};"}

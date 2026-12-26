@@ -1,1 +1,0 @@
-{"name":"EDateTimeStyle","values":{"Default":"0","Medium":"1","Full":"2","EDateTimeStyle_MAX":"3"},"content":"// Enum /Script/Engine.EDateTimeStyle\nenum class EDateTimeStyle : uint8_t\n{\n\tDefault = 0,\n\tMedium = 1,\n\tFull = 2,\n\tEDateTimeStyle_MAX = 3,\n};"}

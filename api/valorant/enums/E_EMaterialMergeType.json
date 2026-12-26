@@ -1,1 +1,0 @@
-{"name":"E_EMaterialMergeType","values":{"MaterialMergeType_Default":"0","MaterialMergeType_Simplygon":"1","MaterialMergeType_MAX":"2"},"content":"// Object index 11057\n    enum class E_EMaterialMergeType : std::uint8_t\n    {\n        MaterialMergeType_Default = 0,\n        MaterialMergeType_Simplygon = 1,\n        MaterialMergeType_MAX = 2,\n    };"}

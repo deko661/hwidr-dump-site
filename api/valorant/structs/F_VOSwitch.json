@@ -1,1 +1,0 @@
-{"name":"F_VOSwitch","parent":"","size":"0x28","members":{"SWITCH":{"type":"void*","offset":"0x0"},"SwitchGroup":{"type":"FString","offset":"0x8"},"SwitchValue":{"type":"FString","offset":"0x18"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"E_EMessageContentType","values":{"Text":"0","MatchDetails":"1","EMessageContentType_MAX":"2"},"content":"// Object index 16222\n    enum class E_EMessageContentType : std::uint8_t\n    {\n        Text = 0,\n        MatchDetails = 1,\n        EMessageContentType_MAX = 2,\n    };"}

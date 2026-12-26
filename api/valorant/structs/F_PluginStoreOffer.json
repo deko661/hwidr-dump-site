@@ -1,1 +1,0 @@
-{"name":"F_PluginStoreOffer","parent":"","size":"0x128","members":{"PurchaseInformation":{"type":"std::uint8_t","offset":"0x0"},"SubOffers":{"type":"TArray<void>","offset":"0x118"}},"functions":{}}

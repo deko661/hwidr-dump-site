@@ -1,1 +1,0 @@
-{"name":"U_VariableFrameStrippingSettings","parent":"","size":"0x38","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"UseVariableFrameStripping":{"type":"std::uint8_t","offset":"0x30"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"FrameStrippingRate":{"type":"std::uint8_t","offset":"0x34"}},"functions":{}}

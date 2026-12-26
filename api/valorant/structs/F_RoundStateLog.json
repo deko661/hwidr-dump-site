@@ -1,1 +1,0 @@
-{"name":"F_RoundStateLog","parent":"","size":"0x38","members":{"RoundHeader":{"type":"FString","offset":"0x0"},"Players":{"type":"TArray<void>","offset":"0x10"},"MatchState":{"type":"std::uint8_t","offset":"0x20"}},"functions":{}}

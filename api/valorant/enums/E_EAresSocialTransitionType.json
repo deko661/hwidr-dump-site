@@ -1,1 +1,0 @@
-{"name":"E_EAresSocialTransitionType","values":{"Animate":"0","Instant":"1","EAresSocialTransitionType_MAX":"2"},"content":"// Object index 17446\n    enum class E_EAresSocialTransitionType : std::uint8_t\n    {\n        Animate = 0,\n        Instant = 1,\n        EAresSocialTransitionType_MAX = 2,\n    };"}

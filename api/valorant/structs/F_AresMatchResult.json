@@ -1,1 +1,0 @@
-{"name":"F_AresMatchResult","parent":"","size":"0x10","members":{"WinningTeam":{"type":"void*","offset":"0x0"},"WinningTeamPoints":{"type":"std::int32_t","offset":"0x8"},"CompletionState":{"type":"std::uint8_t","offset":"0xC"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

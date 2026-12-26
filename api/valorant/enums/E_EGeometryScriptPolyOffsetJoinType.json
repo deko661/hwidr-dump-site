@@ -1,1 +1,0 @@
-{"name":"E_EGeometryScriptPolyOffsetJoinType","values":{"Square":"0","Round":"1","Miter":"2","EGeometryScriptPolyOffsetJoinType_MAX":"3"},"content":"// Object index 14687\n    enum class E_EGeometryScriptPolyOffsetJoinType : std::uint8_t\n    {\n        Square = 0,\n        Round = 1,\n        Miter = 2,\n        EGeometryScriptPolyOffsetJoinType_MAX = 3,\n    };"}

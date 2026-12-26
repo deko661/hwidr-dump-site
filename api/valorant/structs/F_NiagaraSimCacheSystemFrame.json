@@ -1,1 +1,0 @@
-{"name":"F_NiagaraSimCacheSystemFrame","parent":"","size":"0x98","members":{"LocalBounds":{"type":"std::uint8_t","offset":"0x0"},"SystemDataBuffers":{"type":"std::uint8_t","offset":"0x38"}},"functions":{}}

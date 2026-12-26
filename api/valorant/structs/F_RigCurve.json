@@ -1,1 +1,0 @@
-{"name":"F_RigCurve","parent":"","size":"0x20","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Name":{"type":"FName","offset":"0x8"},"Index":{"type":"std::int32_t","offset":"0x14"},"Value":{"type":"float","offset":"0x18"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

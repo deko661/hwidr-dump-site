@@ -1,1 +1,0 @@
-{"name":"F_BloomlineFetchOptions","parent":"","size":"0x2","members":{"bIncludeModules":{"type":"std::uint8_t","offset":"0x0"},"bLifetimeOnly":{"type":"std::uint8_t","offset":"0x1"}},"functions":{}}

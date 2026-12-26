@@ -1,1 +1,0 @@
-{"name":"F_RoundRestoreInventory","parent":"","size":"0x20","members":{"ItemSlots":{"type":"TArray<void>","offset":"0x0"},"ShieldAmount":{"type":"float","offset":"0x10"},"UltimatePoints":{"type":"std::int32_t","offset":"0x14"},"Money":{"type":"std::int32_t","offset":"0x18"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

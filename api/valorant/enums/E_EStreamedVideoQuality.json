@@ -1,1 +1,0 @@
-{"name":"E_EStreamedVideoQuality","values":{"Default":"0","High":"1","Invalid":"2","Count":"3","EStreamedVideoQuality_MAX":"4"},"content":"// Object index 15074\n    enum class E_EStreamedVideoQuality : std::uint8_t\n    {\n        Default = 0,\n        High = 1,\n        Invalid = 2,\n        Count = 3,\n        EStreamedVideoQuality_MAX = 4,\n    };"}

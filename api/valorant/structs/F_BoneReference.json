@@ -1,1 +1,0 @@
-{"name":"F_BoneReference","parent":"","size":"0x14","members":{"BoneName":{"type":"FName","offset":"0x0"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

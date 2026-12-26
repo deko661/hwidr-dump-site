@@ -1,1 +1,0 @@
-{"name":"E_EConsoleForGamepadLabels","values":{"None":"0","XBoxOne":"1","PS4":"2","EConsoleForGamepadLabels_MAX":"3"},"content":"// Object index 9324\n    enum class E_EConsoleForGamepadLabels : std::uint8_t\n    {\n        None = 0,\n        XBoxOne = 1,\n        PS4 = 2,\n        EConsoleForGamepadLabels_MAX = 3,\n    };"}

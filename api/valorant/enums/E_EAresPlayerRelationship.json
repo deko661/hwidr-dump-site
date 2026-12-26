@@ -1,1 +1,0 @@
-{"name":"E_EAresPlayerRelationship","values":{"Invalid":"0","Self":"1","Ally":"2","Enemy":"3","EAresPlayerRelationship_MAX":"4"},"content":"// Object index 18138\n    enum class E_EAresPlayerRelationship : std::uint8_t\n    {\n        Invalid = 0,\n        Self = 1,\n        Ally = 2,\n        Enemy = 3,\n        EAresPlayerRelationship_MAX = 4,\n    };"}

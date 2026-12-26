@@ -1,1 +1,0 @@
-{"name":"E_EMediaSoundComponentFFTSize","values":{"Min":"0","Small":"1","Medium":"2","Large":"3","EMediaSoundComponentFFTSize_MAX":"4"},"content":"// Object index 10888\n    enum class E_EMediaSoundComponentFFTSize : std::uint8_t\n    {\n        Min = 0,\n        Small = 1,\n        Medium = 2,\n        Large = 3,\n        EMediaSoundComponentFFTSize_MAX = 4,\n    };"}

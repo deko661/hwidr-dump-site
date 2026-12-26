@@ -1,1 +1,0 @@
-{"name":"E_EDepthOfFieldMethod","values":{"DOFM_BokehDOF":"0","DOFM_Gaussian":"1","DOFM_CircleDOF":"2","DOFM_MAX":"3"},"content":"// Object index 11120\n    enum class E_EDepthOfFieldMethod : std::uint8_t\n    {\n        DOFM_BokehDOF = 0,\n        DOFM_Gaussian = 1,\n        DOFM_CircleDOF = 2,\n        DOFM_MAX = 3,\n    };"}

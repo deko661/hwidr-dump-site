@@ -1,1 +1,0 @@
-{"name":"E_EStereoLayerType","values":{"SLT_WorldLocked":"0","SLT_TrackerLocked":"1","SLT_FaceLocked":"2","SLT_MAX":"3"},"content":"// Object index 11159\n    enum class E_EStereoLayerType : std::uint8_t\n    {\n        SLT_WorldLocked = 0,\n        SLT_TrackerLocked = 1,\n        SLT_FaceLocked = 2,\n        SLT_MAX = 3,\n    };"}

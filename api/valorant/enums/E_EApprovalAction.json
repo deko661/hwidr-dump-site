@@ -1,1 +1,0 @@
-{"name":"E_EApprovalAction","values":{"Approve":"0","Enqueue":"1","EnqueueAndStartBeacon":"2","Deny":"3","EApprovalAction_MAX":"4"},"content":"// Object index 18509\n    enum class E_EApprovalAction : std::uint8_t\n    {\n        Approve = 0,\n        Enqueue = 1,\n        EnqueueAndStartBeacon = 2,\n        Deny = 3,\n        EApprovalAction_MAX = 4,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"F_RosterAffinity","parent":"","size":"0x20","members":{"GameShardZone":{"type":"FString","offset":"0x0"},"Affinity":{"type":"FString","offset":"0x10"}},"functions":{}}

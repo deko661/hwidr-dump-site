@@ -1,1 +1,0 @@
-{"name":"ERefractionCoverageMode","values":{"RCM_CoverageIgnored":"0","RCM_MAX":"1","Line":"2"},"content":"// Enum /Script/Engine.ERefractionCoverageMode\nenum class ERefractionCoverageMode : uint8_t\n{\n\tRCM_CoverageIgnored = 0,\n\tRCM_MAX = 1,\n\tLine = 2,\n};"}

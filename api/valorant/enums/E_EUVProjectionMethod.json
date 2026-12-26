@@ -1,1 +1,0 @@
-{"name":"E_EUVProjectionMethod","values":{"Box":"0","Cylinder":"1","Plane":"2","ExpMap":"3","EUVProjectionMethod_MAX":"4"},"content":"// Object index 14606\n    enum class E_EUVProjectionMethod : std::uint8_t\n    {\n        Box = 0,\n        Cylinder = 1,\n        Plane = 2,\n        ExpMap = 3,\n        EUVProjectionMethod_MAX = 4,\n    };\n}\n\n#pragma pack(pop)"}

@@ -1,1 +1,0 @@
-{"name":"F_DamagingAssistThreshold","parent":"","size":"0x8","members":{"DamageThreshold":{"type":"float","offset":"0x0"},"AssistDuration":{"type":"float","offset":"0x4"}},"functions":{}}

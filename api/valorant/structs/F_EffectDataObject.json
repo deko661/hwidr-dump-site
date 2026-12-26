@@ -1,1 +1,0 @@
-{"name":"F_EffectDataObject","parent":"","size":"0x14","members":{"Name":{"type":"std::uint8_t","offset":"0x0"},"Object":{"type":"std::uint8_t","offset":"0xC"}},"functions":{}}

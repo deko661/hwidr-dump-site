@@ -1,1 +1,0 @@
-{"name":"F_APSchemaPlayReplayFailedEvent","parent":"","size":"0x30","members":{"MatchId":{"type":"FString","offset":"0x0"},"Subject":{"type":"FString","offset":"0x10"},"FailureType":{"type":"FString","offset":"0x20"}},"functions":{}}

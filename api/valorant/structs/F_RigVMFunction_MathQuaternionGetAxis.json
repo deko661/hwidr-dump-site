@@ -1,1 +1,0 @@
-{"name":"F_RigVMFunction_MathQuaternionGetAxis","parent":"","size":"0x50","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Quaternion":{"type":"std::uint8_t","offset":"0x10"},"Axis":{"type":"std::uint8_t","offset":"0x30"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"Result":{"type":"std::uint8_t","offset":"0x38"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"E_EPointOnCircleSpacingMethod","values":{"BySpaceBetween":"0","ByNumberOfPoints":"1","EPointOnCircleSpacingMethod_MAX":"2"},"content":"// Object index 11746\n    enum class E_EPointOnCircleSpacingMethod : std::uint8_t\n    {\n        BySpaceBetween = 0,\n        ByNumberOfPoints = 1,\n        EPointOnCircleSpacingMethod_MAX = 2,\n    };"}

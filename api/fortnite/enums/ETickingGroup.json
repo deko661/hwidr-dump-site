@@ -1,1 +1,0 @@
-{"name":"ETickingGroup","values":{"TG_PrePhysics":"0","TG_DuringPhysics":"1","TG_PostPhysics":"2","TG_LastDemotable":"3","TG_MAX":"4"},"content":"// Enum /Script/Engine.ETickingGroup\nenum class ETickingGroup : uint8_t\n{\n\tTG_PrePhysics = 0,\n\tTG_DuringPhysics = 1,\n\tTG_PostPhysics = 2,\n\tTG_LastDemotable = 3,\n\tTG_MAX = 4,\n};"}

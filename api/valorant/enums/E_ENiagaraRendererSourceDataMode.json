@@ -1,1 +1,0 @@
-{"name":"E_ENiagaraRendererSourceDataMode","values":{"Particles":"0","Emitter":"1","ENiagaraRendererSourceDataMode_MAX":"2"},"content":"// Object index 14749\n    enum class E_ENiagaraRendererSourceDataMode : std::uint8_t\n    {\n        Particles = 0,\n        Emitter = 1,\n        ENiagaraRendererSourceDataMode_MAX = 2,\n    };"}

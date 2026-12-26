@@ -1,1 +1,0 @@
-{"name":"E_EAresMosaicType","values":{"None":"0","Flexible":"1","COUNT":"2","EAresMosaicType_MAX":"3"},"content":"// Object index 17856\n    enum class E_EAresMosaicType : std::uint8_t\n    {\n        None = 0,\n        Flexible = 1,\n        COUNT = 2,\n        EAresMosaicType_MAX = 3,\n    };"}

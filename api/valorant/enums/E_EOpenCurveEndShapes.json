@@ -1,1 +1,0 @@
-{"name":"E_EOpenCurveEndShapes","values":{"Square":"0","Round":"1","Butt":"2","EOpenCurveEndShapes_MAX":"3"},"content":"// Object index 14595\n    enum class E_EOpenCurveEndShapes : std::uint8_t\n    {\n        Square = 0,\n        Round = 1,\n        Butt = 2,\n        EOpenCurveEndShapes_MAX = 3,\n    };"}

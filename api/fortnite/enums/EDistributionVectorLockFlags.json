@@ -1,1 +1,0 @@
-{"name":"EDistributionVectorLockFlags","values":{"EDVLF_None":"0","EDVLF_XZ":"1","EDVLF_XYZ":"2","None":"4","ForDuration":"5"},"content":"// Enum /Script/Engine.EDistributionVectorLockFlags\nenum class EDistributionVectorLockFlags : uint8_t\n{\n\tEDVLF_None = 0,\n\tEDVLF_XZ = 1,\n\tEDVLF_XYZ = 2,\n\tNone = 4,\n\tForDuration = 5,\n};"}

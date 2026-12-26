@@ -1,1 +1,0 @@
-{"name":"F_AresCeremonyTriggerEvent","parent":"","size":"0x38","members":{"TriggerType":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"KillEvent":{"type":"std::uint8_t","offset":"0x8"},"RespawnEvent":{"type":"std::uint8_t","offset":"0x28"}},"functions":{}}

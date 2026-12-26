@@ -1,1 +1,0 @@
-{"name":"E_EFXCategory","values":{"Base":"0","Light":"1","Medium":"2","Heavy":"3","Count":"4","EFXCategory_MAX":"5"},"content":"// Object index 18033\n    enum class E_EFXCategory : std::uint8_t\n    {\n        Base = 0,\n        Light = 1,\n        Medium = 2,\n        Heavy = 3,\n        Count = 4,\n        EFXCategory_MAX = 5,\n    };"}

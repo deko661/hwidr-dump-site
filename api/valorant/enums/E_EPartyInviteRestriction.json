@@ -1,1 +1,0 @@
-{"name":"E_EPartyInviteRestriction","values":{"AnyMember":"0","LeaderOnly":"1","NoInvites":"2","EPartyInviteRestriction_MAX":"3"},"content":"// Object index 18507\n    enum class E_EPartyInviteRestriction : std::uint8_t\n    {\n        AnyMember = 0,\n        LeaderOnly = 1,\n        NoInvites = 2,\n        EPartyInviteRestriction_MAX = 3,\n    };"}

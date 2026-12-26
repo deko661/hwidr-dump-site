@@ -1,1 +1,0 @@
-{"name":"F_RiotSocialLookupV1GamerNameAndTaglineBp","parent":"","size":"0x28","members":{"GameName":{"type":"FString","offset":"0x0"},"bShadowGnt":{"type":"std::uint8_t","offset":"0x10"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"TagLine":{"type":"FString","offset":"0x18"}},"functions":{}}

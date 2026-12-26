@@ -1,1 +1,0 @@
-{"name":"E_EBound","values":{"UpperBound":"0","LowerBound":"1","ThesholdType_Count":"2","EBound_MAX":"3"},"content":"// Object index 18108\n    enum class E_EBound : std::uint8_t\n    {\n        UpperBound = 0,\n        LowerBound = 1,\n        ThesholdType_Count = 2,\n        EBound_MAX = 3,\n    };"}

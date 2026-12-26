@@ -1,1 +1,0 @@
-{"name":"F_InputActionKeyMapping","parent":"","size":"0x30","members":{"ActionName":{"type":"FName","offset":"0x0"},"bShift":{"type":"std::uint8_t","offset":"0xC"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Key":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"F_CharacterMeterDynamicMaterials","parent":"","size":"0x10","members":{"FullMaterialInstanceDynamic":{"type":"void*","offset":"0x0"},"EmptyMaterialInstanceDynamic":{"type":"void*","offset":"0x8"}},"functions":{}}

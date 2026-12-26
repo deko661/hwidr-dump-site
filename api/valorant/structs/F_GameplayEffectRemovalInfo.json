@@ -1,1 +1,0 @@
-{"name":"F_GameplayEffectRemovalInfo","parent":"","size":"0x28","members":{"bPrematureRemoval":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"StackCount":{"type":"std::int32_t","offset":"0x4"},"EffectContext":{"type":"std::uint8_t","offset":"0x8"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

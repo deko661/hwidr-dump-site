@@ -1,1 +1,0 @@
-{"name":"EEndPlayReason","values":{"Destroyed":"0","EndPlayInEditor":"1","Quit":"2","NearestNeighbor":"4","Quadratic":"5"},"content":"// Enum /Script/Engine.EEndPlayReason\nenum class EEndPlayReason : uint8_t\n{\n\tDestroyed = 0,\n\tEndPlayInEditor = 1,\n\tQuit = 2,\n\tNearestNeighbor = 4,\n\tQuadratic = 5,\n};"}

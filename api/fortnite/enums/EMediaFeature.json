@@ -1,1 +1,0 @@
-{"name":"EMediaFeature","values":{"AudioSamples":"0","CaptionTracks":"1","OverlaySamples":"2","TextTracks":"3","VideoSamples":"4","VideoTracks":"5"},"content":"// Enum /Script/Media.EMediaFeature\nenum class EMediaFeature : uint8_t\n{\n\tAudioSamples = 0,\n\tCaptionTracks = 1,\n\tOverlaySamples = 2,\n\tTextTracks = 3,\n\tVideoSamples = 4,\n\tVideoTracks = 5,\n};"}

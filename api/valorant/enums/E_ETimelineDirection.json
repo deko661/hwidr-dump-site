@@ -1,1 +1,0 @@
-{"name":"E_ETimelineDirection","values":{"Forward":"0","Backward":"1","ETimelineDirection_MAX":"2"},"content":"// Object index 11188\n    enum class E_ETimelineDirection : std::uint8_t\n    {\n        Forward = 0,\n        Backward = 1,\n        ETimelineDirection_MAX = 2,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"E_ESpriteCollisionMode","values":{"None":"0","Use2DPhysics":"1","Use3DPhysics":"2","ESpriteCollisionMode_MAX":"3"},"content":"// Object index 18698\n    enum class E_ESpriteCollisionMode : std::uint8_t\n    {\n        None = 0,\n        Use2DPhysics = 1,\n        Use3DPhysics = 2,\n        ESpriteCollisionMode_MAX = 3,\n    };"}

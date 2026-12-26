@@ -1,1 +1,0 @@
-{"name":"E_EAresCeremonyTriggerType","values":{"Kill":"0","Respawn":"1","Invalid":"2","EAresCeremonyTriggerType_MAX":"3"},"content":"// Object index 17790\n    enum class E_EAresCeremonyTriggerType : std::uint8_t\n    {\n        Kill = 0,\n        Respawn = 1,\n        Invalid = 2,\n        EAresCeremonyTriggerType_MAX = 3,\n    };"}

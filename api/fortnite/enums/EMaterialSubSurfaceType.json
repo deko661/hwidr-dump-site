@@ -1,1 +1,0 @@
-{"name":"EMaterialSubSurfaceType","values":{"MSS_None":"0","MSS_TwoSidedWrap":"1","MSS_DiffusionProfile":"2","MSS_TransmittanceShadow":"3"},"content":"// Enum /Script/Engine.EMaterialSubSurfaceType\nenum class EMaterialSubSurfaceType : uint8_t\n{\n\tMSS_None = 0,\n\tMSS_TwoSidedWrap = 1,\n\tMSS_DiffusionProfile = 2,\n\tMSS_TransmittanceShadow = 3,\n};"}

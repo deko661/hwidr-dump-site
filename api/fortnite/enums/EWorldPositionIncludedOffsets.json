@@ -1,1 +1,0 @@
-{"name":"EWorldPositionIncludedOffsets","values":{"WPT_Default":"0","WPT_CameraRelative":"1","WPT_MAX":"2","InvalidMode":"4"},"content":"// Enum /Script/Engine.EWorldPositionIncludedOffsets\nenum class EWorldPositionIncludedOffsets : uint8_t\n{\n\tWPT_Default = 0,\n\tWPT_CameraRelative = 1,\n\tWPT_MAX = 2,\n\tInvalidMode = 4,\n};"}

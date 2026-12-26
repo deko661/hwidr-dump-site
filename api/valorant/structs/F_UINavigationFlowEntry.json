@@ -1,1 +1,0 @@
-{"name":"F_UINavigationFlowEntry","parent":"","size":"0x20","members":{"URL":{"type":"FString","offset":"0x0"},"NavigationIntent":{"type":"std::uint8_t","offset":"0x10"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"TimeSpentOnPreviousScreenSeconds":{"type":"std::int64_t","offset":"0x18"}},"functions":{}}

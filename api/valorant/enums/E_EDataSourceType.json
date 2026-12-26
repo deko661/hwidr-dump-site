@@ -1,1 +1,0 @@
-{"name":"E_EDataSourceType","values":{"EffectData":"0","UserDefined":"1","EDataSourceType_MAX":"2"},"content":"// Object index 18002\n    enum class E_EDataSourceType : std::uint8_t\n    {\n        EffectData = 0,\n        UserDefined = 1,\n        EDataSourceType_MAX = 2,\n    };"}

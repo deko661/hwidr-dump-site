@@ -1,1 +1,0 @@
-{"name":"ENavDataGatheringModeConfig","values":{"Invalid":"0","Lazy":"1","BothWays":"2","RightToLeft":"3"},"content":"// Enum /Script/Engine.ENavDataGatheringModeConfig\nenum class ENavDataGatheringModeConfig : uint8_t\n{\n\tInvalid = 0,\n\tLazy = 1,\n\tBothWays = 2,\n\tRightToLeft = 3,\n};"}

@@ -1,1 +1,0 @@
-{"name":"F_GeometryScriptRemoveSmallComponentOptions","parent":"","size":"0xC","members":{"MinVolume":{"type":"float","offset":"0x0"},"MinArea":{"type":"float","offset":"0x4"},"MinTriangleCount":{"type":"std::int32_t","offset":"0x8"}},"functions":{}}

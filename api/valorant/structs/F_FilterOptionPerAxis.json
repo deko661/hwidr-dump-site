@@ -1,1 +1,0 @@
-{"name":"F_FilterOptionPerAxis","parent":"","size":"0x3","members":{"bX":{"type":"std::uint8_t","offset":"0x0"},"bY":{"type":"std::uint8_t","offset":"0x1"},"bZ":{"type":"std::uint8_t","offset":"0x2"}},"functions":{}}

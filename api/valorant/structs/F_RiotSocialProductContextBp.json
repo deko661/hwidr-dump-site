@@ -1,1 +1,0 @@
-{"name":"F_RiotSocialProductContextBp","parent":"","size":"0x20","members":{"Patchline":{"type":"FString","offset":"0x0"},"Product":{"type":"FString","offset":"0x10"}},"functions":{}}

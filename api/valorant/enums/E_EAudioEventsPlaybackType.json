@@ -1,1 +1,0 @@
-{"name":"E_EAudioEventsPlaybackType","values":{"OneShot":"0","Looping":"1","EAudioEventsPlaybackType_MAX":"2"},"content":"// Object index 17994\n    enum class E_EAudioEventsPlaybackType : std::uint8_t\n    {\n        OneShot = 0,\n        Looping = 1,\n        EAudioEventsPlaybackType_MAX = 2,\n    };"}

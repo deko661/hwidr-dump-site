@@ -1,1 +1,0 @@
-{"name":"E_EVectorFieldConstructionOp","values":{"VFCO_Extrude":"0","VFCO_Revolve":"1","VFCO_MAX":"2"},"content":"// Object index 11192\n    enum class E_EVectorFieldConstructionOp : std::uint8_t\n    {\n        VFCO_Extrude = 0,\n        VFCO_Revolve = 1,\n        VFCO_MAX = 2,\n    };"}

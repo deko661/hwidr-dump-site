@@ -1,1 +1,0 @@
-{"name":"E_ENavmeshProjection","values":{"None":"0","IfPossible":"1","Required":"2","ENavmeshProjection_MAX":"3"},"content":"// Object index 18172\n    enum class E_ENavmeshProjection : std::uint8_t\n    {\n        None = 0,\n        IfPossible = 1,\n        Required = 2,\n        ENavmeshProjection_MAX = 3,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"F_ScalarParameterAtlasInstanceData","parent":"","size":"0x68","members":{"bIsUsedAsAtlasPosition":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Curve":{"type":"std::uint8_t","offset":"0x8"},"Atlas":{"type":"std::uint8_t","offset":"0x38"}},"functions":{}}

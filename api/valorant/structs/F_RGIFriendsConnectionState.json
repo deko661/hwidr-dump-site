@@ -1,1 +1,0 @@
-{"name":"F_RGIFriendsConnectionState","parent":"","size":"0x2","members":{"bIsInternetConnected":{"type":"std::uint8_t","offset":"0x0"},"bIsChatConnected":{"type":"std::uint8_t","offset":"0x1"}},"functions":{}}

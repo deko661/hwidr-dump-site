@@ -1,1 +1,0 @@
-{"name":"E_EInitialOscillatorOffset","values":{"EOO_OffsetRandom":"0","EOO_OffsetZero":"1","EOO_OffsetMax":"2","EOO_MAX":"3"},"content":"// Object index 14551\n    enum class E_EInitialOscillatorOffset : std::uint8_t\n    {\n        EOO_OffsetRandom = 0,\n        EOO_OffsetZero = 1,\n        EOO_OffsetMax = 2,\n        EOO_MAX = 3,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"E_EEffectAlliance","values":{"Ally":"0","Enemy":"1","EEffectAlliance_MAX":"2"},"content":"// Object index 18015\n    enum class E_EEffectAlliance : std::uint8_t\n    {\n        Ally = 0,\n        Enemy = 1,\n        EEffectAlliance_MAX = 2,\n    };"}

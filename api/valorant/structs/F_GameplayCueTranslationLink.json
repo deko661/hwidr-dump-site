@@ -1,1 +1,0 @@
-{"name":"F_GameplayCueTranslationLink","parent":"","size":"0x18","members":{"RulesCDO":{"type":"void*","offset":"0x0"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"E_ELandscapeCullingPrecision","values":{"High":"0","Medium":"1","Low":"2","ELandscapeCullingPrecision_MAX":"3"},"content":"// Object index 11315\n    enum class E_ELandscapeCullingPrecision : std::uint8_t\n    {\n        High = 0,\n        Medium = 1,\n        Low = 2,\n        ELandscapeCullingPrecision_MAX = 3,\n    };"}

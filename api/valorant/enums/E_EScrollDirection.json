@@ -1,1 +1,0 @@
-{"name":"E_EScrollDirection","values":{"Scroll_Down":"0","Scroll_Up":"1","Scroll_MAX":"2"},"content":"// Object index 9340\n    enum class E_EScrollDirection : std::uint8_t\n    {\n        Scroll_Down = 0,\n        Scroll_Up = 1,\n        Scroll_MAX = 2,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"U_PremierTournamentParticipantModel","parent":"","size":"0x60","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"ParticipantID":{"type":"FString","offset":"0x40"},"CurrentMatchupID":{"type":"FString","offset":"0x50"}},"functions":{"GetCurrentMatchupID":{"offset":"","flags":""},"GetParticipantID":{"offset":"","flags":""}}}

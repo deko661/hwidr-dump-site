@@ -1,1 +1,0 @@
-{"name":"EWallStickState","values":{"NewEnumerator2":"0","NewEnumerator1":"1","EWallStickState_MAX":"2","DefaultSlot":"4"},"content":"// Enum /WallStick/Proto/EWallStickState.EWallStickState\nenum class EWallStickState : uint8_t\n{\n\tNewEnumerator2 = 0,\n\tNewEnumerator1 = 1,\n\tEWallStickState_MAX = 2,\n\tDefaultSlot = 4,\n};"}

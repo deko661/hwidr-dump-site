@@ -1,1 +1,0 @@
-{"name":"E_EHitProxyPriority","values":{"HPP_World":"0","HPP_Wireframe":"1","HPP_Foreground":"2","HPP_UI":"3","HPP_MAX":"4"},"content":"// Object index 11016\n    enum class E_EHitProxyPriority : std::uint8_t\n    {\n        HPP_World = 0,\n        HPP_Wireframe = 1,\n        HPP_Foreground = 2,\n        HPP_UI = 3,\n        HPP_MAX = 4,\n    };"}

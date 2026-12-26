@@ -1,1 +1,0 @@
-{"name":"F_LatentActionInfo","parent":"","size":"0x20","members":{"Linkage":{"type":"std::int32_t","offset":"0x0"},"Uuid":{"type":"std::int32_t","offset":"0x4"},"ExecutionFunction":{"type":"FName","offset":"0x8"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"CallbackTarget":{"type":"void*","offset":"0x18"}},"functions":{}}

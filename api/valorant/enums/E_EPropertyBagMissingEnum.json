@@ -1,1 +1,0 @@
-{"name":"E_EPropertyBagMissingEnum","values":{"Missing":"0","EPropertyBagMissingEnum_MAX":"1"},"content":"// Object index 11788\n    enum class E_EPropertyBagMissingEnum : std::uint8_t\n    {\n        Missing = 0,\n        EPropertyBagMissingEnum_MAX = 1,\n    };\n}\n\n#pragma pack(pop)"}

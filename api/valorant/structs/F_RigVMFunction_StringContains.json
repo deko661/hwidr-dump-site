@@ -1,1 +1,0 @@
-{"name":"F_RigVMFunction_StringContains","parent":"","size":"0x30","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Name":{"type":"FString","offset":"0x8"},"Search":{"type":"FString","offset":"0x18"},"Result":{"type":"std::uint8_t","offset":"0x28"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

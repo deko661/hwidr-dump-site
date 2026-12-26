@@ -1,1 +1,0 @@
-{"name":"F_RigUnit_Harmonics_TargetItem","parent":"","size":"0x14","members":{"Item":{"type":"std::uint8_t","offset":"0x0"},"Ratio":{"type":"float","offset":"0x10"}},"functions":{}}

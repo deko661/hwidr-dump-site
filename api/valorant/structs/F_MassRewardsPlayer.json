@@ -1,1 +1,0 @@
-{"name":"F_MassRewardsPlayer","parent":"","size":"0x28","members":{"Version":{"type":"std::int64_t","offset":"0x0"},"Subject":{"type":"std::uint8_t","offset":"0x8"},"Ceremonies":{"type":"TArray<void>","offset":"0x18"}},"functions":{}}

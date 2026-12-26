@@ -1,1 +1,0 @@
-{"name":"U_EquippableAddComponentPatcher","parent":"","size":"0x48","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"ComponentClass":{"type":"void*","offset":"0x38"},"bSkipIfComponentClassAlreadyExists":{"type":"std::uint8_t","offset":"0x40"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

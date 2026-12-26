@@ -1,1 +1,0 @@
-{"name":"ELevelInstanceCreationType","values":{"LevelInstance":"0","ELevelInstanceCreationType_MAX":"1","LFAPF_R8":"2"},"content":"// Enum /Script/Engine.ELevelInstanceCreationType\nenum class ELevelInstanceCreationType : uint8_t\n{\n\tLevelInstance = 0,\n\tELevelInstanceCreationType_MAX = 1,\n\tLFAPF_R8 = 2,\n};"}

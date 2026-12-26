@@ -1,1 +1,0 @@
-{"name":"E_EAresTeam","values":{"AresTeam_Red":"0","AresTeam_Blue":"1","AresTeam_Invalid":"254","EAresTeam_MAX":"255"},"content":"// Object index 17932\n    enum class E_EAresTeam : std::uint8_t\n    {\n        AresTeam_Red = 0,\n        AresTeam_Blue = 1,\n        AresTeam_Invalid = 254,\n        EAresTeam_MAX = 255,\n    };"}

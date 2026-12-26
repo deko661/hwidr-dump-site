@@ -1,1 +1,0 @@
-{"name":"F_RigUnit_SetMultiControlRotator_Entry","parent":"","size":"0x30","members":{"Control":{"type":"FName","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Rotator":{"type":"std::uint8_t","offset":"0x10"},"Space":{"type":"std::uint8_t","offset":"0x28"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

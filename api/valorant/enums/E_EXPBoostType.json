@@ -1,1 +1,0 @@
-{"name":"E_EXPBoostType","values":{"Invalid":"0","BaseOnly":"1","BaseAndMission":"2","Count":"3","EXPBoostType_MAX":"4"},"content":"// Object index 18448\n    enum class E_EXPBoostType : std::uint8_t\n    {\n        Invalid = 0,\n        BaseOnly = 1,\n        BaseAndMission = 2,\n        Count = 3,\n        EXPBoostType_MAX = 4,\n    };"}

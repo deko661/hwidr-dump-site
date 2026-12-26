@@ -1,1 +1,0 @@
-{"name":"EConsumeMouseWheel","values":{"WhenScrollingPossible":"0","Never":"1","Metrics":"2","EFontLayoutMethod_MAX":"3"},"content":"// Enum /Script/SlateCore.EConsumeMouseWheel\nenum class EConsumeMouseWheel : uint8_t\n{\n\tWhenScrollingPossible = 0,\n\tNever = 1,\n\tMetrics = 2,\n\tEFontLayoutMethod_MAX = 3,\n};"}

@@ -1,1 +1,0 @@
-{"name":"F_FootstepABTestEvent","parent":"","size":"0xA8","members":{"MatchInfo":{"type":"std::uint8_t","offset":"0x0"},"TestName":{"type":"FString","offset":"0x68"},"CohortName":{"type":"FString","offset":"0x78"},"PlatformInfo":{"type":"std::uint8_t","offset":"0x88"}},"functions":{}}

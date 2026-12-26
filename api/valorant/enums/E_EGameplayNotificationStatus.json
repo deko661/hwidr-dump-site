@@ -1,1 +1,0 @@
-{"name":"E_EGameplayNotificationStatus","values":{"Inactive":"0","Queued":"1","Active":"2","EGameplayNotificationStatus_MAX":"3"},"content":"// Object index 18089\n    enum class E_EGameplayNotificationStatus : std::uint8_t\n    {\n        Inactive = 0,\n        Queued = 1,\n        Active = 2,\n        EGameplayNotificationStatus_MAX = 3,\n    };"}

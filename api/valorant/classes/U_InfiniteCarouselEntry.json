@@ -1,1 +1,0 @@
-{"name":"U_InfiniteCarouselEntry","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetEntryObject":{"offset":"","flags":""},"OnCarouselSet":{"offset":"","flags":""},"OnEntryObjectSet":{"offset":"","flags":""},"SetDimensions":{"offset":"","flags":""},"SetSelected":{"offset":"","flags":""}}}

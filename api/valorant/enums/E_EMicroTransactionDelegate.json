@@ -1,1 +1,0 @@
-{"name":"E_EMicroTransactionDelegate","values":{"MTD_PurchaseQueryComplete":"0","MTD_PurchaseComplete":"1","MTD_MAX":"2"},"content":"// Object index 11061\n    enum class E_EMicroTransactionDelegate : std::uint8_t\n    {\n        MTD_PurchaseQueryComplete = 0,\n        MTD_PurchaseComplete = 1,\n        MTD_MAX = 2,\n    };"}

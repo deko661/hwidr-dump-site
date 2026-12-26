@@ -1,1 +1,0 @@
-{"name":"F_ClothCollisionPrim_ConvexFace","parent":"","size":"0x30","members":{"Plane":{"type":"std::uint8_t","offset":"0x0"},"Indices":{"type":"TArray<std::int32_t>","offset":"0x20"}},"functions":{}}

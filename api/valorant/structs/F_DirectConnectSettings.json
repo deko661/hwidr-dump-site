@@ -1,1 +1,0 @@
-{"name":"F_DirectConnectSettings","parent":"","size":"0x50","members":{"PlayerName":{"type":"FString","offset":"0x0"},"Team":{"type":"FString","offset":"0x10"},"Player":{"type":"FString","offset":"0x20"},"ServerIP":{"type":"FString","offset":"0x30"},"Port":{"type":"FString","offset":"0x40"}},"functions":{}}

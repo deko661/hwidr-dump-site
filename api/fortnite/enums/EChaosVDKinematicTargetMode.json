@@ -1,1 +1,0 @@
-{"name":"EChaosVDKinematicTargetMode","values":{"None":"4","Position":"1","EChaosVDKinematicTargetMode_MAX":"2"},"content":"// Enum /Script/ChaosVDRuntime.EChaosVDKinematicTargetMode\nenum class EChaosVDKinematicTargetMode : uint8_t\n{\n\tNone = 0,\n\tPosition = 1,\n\tEChaosVDKinematicTargetMode_MAX = 2,\n\tNone = 4,\n};"}

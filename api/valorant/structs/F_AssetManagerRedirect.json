@@ -1,1 +1,0 @@
-{"name":"F_AssetManagerRedirect","parent":"","size":"0x20","members":{"Old":{"type":"FString","offset":"0x0"},"New":{"type":"FString","offset":"0x10"}},"functions":{}}

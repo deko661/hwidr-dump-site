@@ -1,1 +1,0 @@
-{"name":"E_EUseFinishType","values":{"InUse":"0","Complete":"1","Cancel":"2","EUseFinishType_MAX":"3"},"content":"// Object index 18109\n    enum class E_EUseFinishType : std::uint8_t\n    {\n        InUse = 0,\n        Complete = 1,\n        Cancel = 2,\n        EUseFinishType_MAX = 3,\n    };"}

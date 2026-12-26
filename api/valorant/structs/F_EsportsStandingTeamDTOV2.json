@@ -1,1 +1,0 @@
-{"name":"F_EsportsStandingTeamDTOV2","parent":"","size":"0x18","members":{"TeamID":{"type":"FString","offset":"0x0"},"TeamRecord":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

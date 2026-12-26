@@ -1,1 +1,0 @@
-{"name":"F_NiagaraSimpleClientInfo","parent":"","size":"0x40","members":{"Systems":{"type":"TArray<FString>","offset":"0x0"},"Actors":{"type":"TArray<FString>","offset":"0x10"},"Components":{"type":"TArray<FString>","offset":"0x20"},"Emitters":{"type":"TArray<FString>","offset":"0x30"}},"functions":{}}

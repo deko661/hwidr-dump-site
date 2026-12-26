@@ -1,1 +1,0 @@
-{"name":"F_RigVMFunction_NameReplace","parent":"","size":"0x38","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Name":{"type":"FName","offset":"0x8"},"Old":{"type":"FName","offset":"0x14"},"New":{"type":"FName","offset":"0x20"},"Result":{"type":"FName","offset":"0x2C"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"E_ECompactEventType","values":{"None":"0","BTE":"1","EventPass":"2","RecruitmentEvent":"3","ECompactEventType_MAX":"4"},"content":"// Object index 18067\n    enum class E_ECompactEventType : std::uint8_t\n    {\n        None = 0,\n        BTE = 1,\n        EventPass = 2,\n        RecruitmentEvent = 3,\n        ECompactEventType_MAX = 4,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"F_NavQuerierClassOverride","parent":"","size":"0x20","members":{"QuerierClassName":{"type":"FString","offset":"0x0"},"Overrides":{"type":"TArray<void>","offset":"0x10"}},"functions":{}}

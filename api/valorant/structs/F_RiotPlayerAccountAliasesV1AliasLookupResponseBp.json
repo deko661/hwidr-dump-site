@@ -1,1 +1,0 @@
-{"name":"F_RiotPlayerAccountAliasesV1AliasLookupResponseBp","parent":"","size":"0x30","members":{"Alias":{"type":"std::uint8_t","offset":"0x0"},"Puuid":{"type":"FString","offset":"0x20"}},"functions":{}}

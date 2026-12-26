@@ -1,1 +1,0 @@
-{"name":"E_EHorizTextAligment","values":{"EHTA_Left":"0","EHTA_Center":"1","EHTA_Right":"2","EHTA_MAX":"3"},"content":"// Object index 11164\n    enum class E_EHorizTextAligment : std::uint8_t\n    {\n        EHTA_Left = 0,\n        EHTA_Center = 1,\n        EHTA_Right = 2,\n        EHTA_MAX = 3,\n    };"}

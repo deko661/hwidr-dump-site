@@ -1,1 +1,0 @@
-{"name":"EQuartzDelegateType","values":{"MetronomeTick":"0","Count":"1","Quit":"2","EQuitPreference_MAX":"3"},"content":"// Enum /Script/Engine.EQuartzDelegateType\nenum class EQuartzDelegateType : uint8_t\n{\n\tMetronomeTick = 0,\n\tCount = 1,\n\tQuit = 2,\n\tEQuitPreference_MAX = 3,\n};"}

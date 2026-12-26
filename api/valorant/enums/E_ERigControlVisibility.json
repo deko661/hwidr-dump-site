@@ -1,1 +1,0 @@
-{"name":"E_ERigControlVisibility","values":{"UserDefined":"0","BasedOnSelection":"1","ERigControlVisibility_MAX":"2"},"content":"// Object index 18640\n    enum class E_ERigControlVisibility : std::uint8_t\n    {\n        UserDefined = 0,\n        BasedOnSelection = 1,\n        ERigControlVisibility_MAX = 2,\n    };"}

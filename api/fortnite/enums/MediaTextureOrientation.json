@@ -1,1 +1,0 @@
-{"name":"MediaTextureOrientation","values":{"MTORI_Original":"0","MTORI_CW180":"1","MTORI_MAX":"2"},"content":"// Enum /Script/MediaAssets.MediaTextureOrientation\nenum class MediaTextureOrientation : uint8_t\n{\n\tMTORI_Original = 0,\n\tMTORI_CW180 = 1,\n\tMTORI_MAX = 2,\n};"}

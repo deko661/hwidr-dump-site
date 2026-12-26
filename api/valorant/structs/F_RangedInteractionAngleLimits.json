@@ -1,1 +1,0 @@
-{"name":"F_RangedInteractionAngleLimits","parent":"","size":"0x10","members":{"MaxAllowedAngleFromViewDirectionAtMinRange":{"type":"float","offset":"0x0"},"MinRange":{"type":"float","offset":"0x4"},"MaxAllowedAngleFromViewDirectionAtMaxRange":{"type":"float","offset":"0x8"},"MaxRange":{"type":"float","offset":"0xC"}},"functions":{}}

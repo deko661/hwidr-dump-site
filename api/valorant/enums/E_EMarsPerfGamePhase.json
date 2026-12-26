@@ -1,1 +1,0 @@
-{"name":"E_EMarsPerfGamePhase","values":{"Pregame":"0","Game":"1","EMarsPerfGamePhase_MAX":"2"},"content":"// Object index 18133\n    enum class E_EMarsPerfGamePhase : std::uint8_t\n    {\n        Pregame = 0,\n        Game = 1,\n        EMarsPerfGamePhase_MAX = 2,\n    };"}

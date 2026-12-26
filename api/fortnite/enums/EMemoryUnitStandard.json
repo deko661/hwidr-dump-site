@@ -1,1 +1,0 @@
-{"name":"EMemoryUnitStandard","values":{"IEC":"0","EMemoryUnitStandard_MAX":"1","NoBaseCapping":"2"},"content":"// Enum /Script/Engine.EMemoryUnitStandard\nenum class EMemoryUnitStandard : uint8_t\n{\n\tIEC = 0,\n\tEMemoryUnitStandard_MAX = 1,\n\tNoBaseCapping = 2,\n};"}

@@ -1,1 +1,0 @@
-{"name":"F_PlayerMappableKeyOptions","parent":"","size":"0x48","members":{"Metadata":{"type":"void*","offset":"0x0"},"Name":{"type":"FName","offset":"0x8"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"DisplayName":{"type":"std::uint8_t","offset":"0x18"},"DisplayCategory":{"type":"std::uint8_t","offset":"0x30"}},"functions":{}}

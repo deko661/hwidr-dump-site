@@ -1,1 +1,0 @@
-{"name":"EMediaTimeRangeBPType","values":{"Absolute":"0","EMediaTimeRangeBPType_MAX":"1","Full":"2"},"content":"// Enum /Script/MediaAssets.EMediaTimeRangeBPType\nenum class EMediaTimeRangeBPType : uint8_t\n{\n\tAbsolute = 0,\n\tEMediaTimeRangeBPType_MAX = 1,\n\tFull = 2,\n};"}

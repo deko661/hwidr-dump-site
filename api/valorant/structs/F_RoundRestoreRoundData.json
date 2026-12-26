@@ -1,1 +1,0 @@
-{"name":"F_RoundRestoreRoundData","parent":"","size":"0x48","members":{"RoundNumber":{"type":"std::int32_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"GameModeInfo":{"type":"std::uint8_t","offset":"0x8"},"Players":{"type":"TArray<void>","offset":"0x38"}},"functions":{}}

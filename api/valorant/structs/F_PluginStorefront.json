@@ -1,1 +1,0 @@
-{"name":"F_PluginStorefront","parent":"","size":"0x28","members":{"PluginID":{"type":"std::uint8_t","offset":"0x0"},"PluginOffers":{"type":"std::uint8_t","offset":"0x10"},"StartDate":{"type":"std::uint8_t","offset":"0x20"}},"functions":{}}

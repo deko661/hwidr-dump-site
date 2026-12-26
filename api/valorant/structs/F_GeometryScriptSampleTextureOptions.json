@@ -1,1 +1,0 @@
-{"name":"F_GeometryScriptSampleTextureOptions","parent":"","size":"0x28","members":{"SamplingMethod":{"type":"std::uint8_t","offset":"0x0"},"bWrap":{"type":"std::uint8_t","offset":"0x1"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"UVScale":{"type":"std::uint8_t","offset":"0x8"},"UVOffset":{"type":"std::uint8_t","offset":"0x18"}},"functions":{}}

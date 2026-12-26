@@ -1,1 +1,0 @@
-{"name":"E_ETemperatureMethod","values":{"TEMP_WhiteBalance":"0","TEMP_ColorTemperature":"1","TEMP_MAX":"2"},"content":"// Object index 11123\n    enum class E_ETemperatureMethod : std::uint8_t\n    {\n        TEMP_WhiteBalance = 0,\n        TEMP_ColorTemperature = 1,\n        TEMP_MAX = 2,\n    };"}

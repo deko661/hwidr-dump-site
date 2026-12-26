@@ -1,1 +1,0 @@
-{"name":"E_ERiotPatchPreviewStatusStateBp","values":{"Pending":"0","Done":"1","Inconsistent":"2","ERiotPatchPreviewStatusStateBp_MAX":"3"},"content":"// Object index 12248\n    enum class E_ERiotPatchPreviewStatusStateBp : std::uint8_t\n    {\n        Pending = 0,\n        Done = 1,\n        Inconsistent = 2,\n        ERiotPatchPreviewStatusStateBp_MAX = 3,\n    };"}

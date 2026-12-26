@@ -1,1 +1,0 @@
-{"name":"F_GeometryScriptNaniteOptions","parent":"","size":"0xC","members":{"bEnabled":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"FallbackPercentTriangles":{"type":"float","offset":"0x4"},"FallbackRelativeError":{"type":"float","offset":"0x8"}},"functions":{}}

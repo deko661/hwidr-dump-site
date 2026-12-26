@@ -1,1 +1,0 @@
-{"name":"F_APIInfoResponse","parent":"","size":"0x48","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"HttpRoutes":{"type":"TArray<void>","offset":"0x8"},"ActivePreset":{"type":"std::uint8_t","offset":"0x18"}},"functions":{}}

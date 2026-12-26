@@ -1,1 +1,0 @@
-{"name":"F_GeometryScriptMeshPlaneCutOptions","parent":"","size":"0x8","members":{"bFillHoles":{"type":"std::uint8_t","offset":"0x0"},"bFillSpans":{"type":"std::uint8_t","offset":"0x1"},"bFlipCutSide":{"type":"std::uint8_t","offset":"0x2"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"UVWorldDimension":{"type":"float","offset":"0x4"}},"functions":{}}

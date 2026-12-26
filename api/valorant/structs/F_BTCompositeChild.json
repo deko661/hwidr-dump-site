@@ -1,1 +1,0 @@
-{"name":"F_BTCompositeChild","parent":"","size":"0x30","members":{"ChildComposite":{"type":"void*","offset":"0x0"},"ChildTask":{"type":"void*","offset":"0x8"},"Decorators":{"type":"TArray<void*>","offset":"0x10"},"DecoratorOps":{"type":"TArray<void>","offset":"0x20"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"EViewTargetBlendFunction","values":{"VTBlend_Linear":"0","VTBlend_EaseIn":"1","VTBlend_EaseInOut":"2","VTBlend_MAX":"3"},"content":"// Enum /Script/Engine.EViewTargetBlendFunction\nenum class EViewTargetBlendFunction : uint8_t\n{\n\tVTBlend_Linear = 0,\n\tVTBlend_EaseIn = 1,\n\tVTBlend_EaseInOut = 2,\n\tVTBlend_MAX = 3,\n};"}

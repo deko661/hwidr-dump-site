@@ -1,1 +1,0 @@
-{"name":"F_RiotPresencesPresenceBp","parent":"","size":"0x30","members":{"Puuid":{"type":"FString","offset":"0x0"},"Sessions":{"type":"TArray<void>","offset":"0x10"},"StatusMessage":{"type":"FString","offset":"0x20"}},"functions":{}}

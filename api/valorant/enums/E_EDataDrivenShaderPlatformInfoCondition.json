@@ -1,1 +1,0 @@
-{"name":"E_EDataDrivenShaderPlatformInfoCondition","values":{"COND_True":"0","COND_False":"1","COND_Max":"2"},"content":"// Object index 11033\n    enum class E_EDataDrivenShaderPlatformInfoCondition : std::uint8_t\n    {\n        COND_True = 0,\n        COND_False = 1,\n        COND_Max = 2,\n    };"}

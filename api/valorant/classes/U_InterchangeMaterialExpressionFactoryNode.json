@@ -1,1 +1,0 @@
-{"name":"U_InterchangeMaterialExpressionFactoryNode","parent":"","size":"0x158","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetCustomExpressionClassName":{"offset":"","flags":""},"SetCustomExpressionClassName":{"offset":"","flags":""}}}

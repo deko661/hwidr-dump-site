@@ -1,1 +1,0 @@
-{"name":"F_HardwareDeviceIdentifier","parent":"","size":"0x20","members":{"InputClassName":{"type":"FName","offset":"0x0"},"HardwareDeviceIdentifier":{"type":"FName","offset":"0xC"},"PrimaryDeviceType":{"type":"std::uint8_t","offset":"0x18"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"SupportedFeaturesMask":{"type":"std::int32_t","offset":"0x1C"}},"functions":{}}

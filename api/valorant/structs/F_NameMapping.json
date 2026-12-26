@@ -1,1 +1,0 @@
-{"name":"F_NameMapping","parent":"","size":"0x18","members":{"NodeName":{"type":"FName","offset":"0x0"},"BoneName":{"type":"FName","offset":"0xC"}},"functions":{}}

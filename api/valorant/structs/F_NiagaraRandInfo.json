@@ -1,1 +1,0 @@
-{"name":"F_NiagaraRandInfo","parent":"","size":"0xC","members":{"Seed1":{"type":"std::int32_t","offset":"0x0"},"Seed2":{"type":"std::int32_t","offset":"0x4"},"Seed3":{"type":"std::int32_t","offset":"0x8"}},"functions":{}}

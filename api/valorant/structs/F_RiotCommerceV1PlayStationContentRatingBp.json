@@ -1,1 +1,0 @@
-{"name":"F_RiotCommerceV1PlayStationContentRatingBp","parent":"","size":"0x30","members":{"Name":{"type":"FString","offset":"0x0"},"System":{"type":"FString","offset":"0x10"},"URL":{"type":"FString","offset":"0x20"}},"functions":{}}

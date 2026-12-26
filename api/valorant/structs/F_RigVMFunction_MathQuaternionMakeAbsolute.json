@@ -1,1 +1,0 @@
-{"name":"F_RigVMFunction_MathQuaternionMakeAbsolute","parent":"","size":"0x70","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Local":{"type":"std::uint8_t","offset":"0x10"},"Parent":{"type":"std::uint8_t","offset":"0x30"},"Global":{"type":"std::uint8_t","offset":"0x50"}},"functions":{}}

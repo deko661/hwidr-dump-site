@@ -1,1 +1,0 @@
-{"name":"E_EUINavigationIntent","values":{"Automatic":"0","UserInitiated":"1","Invalid":"2","EUINavigationIntent_MAX":"3"},"content":"// Object index 18466\n    enum class E_EUINavigationIntent : std::uint8_t\n    {\n        Automatic = 0,\n        UserInitiated = 1,\n        Invalid = 2,\n        EUINavigationIntent_MAX = 3,\n    };"}

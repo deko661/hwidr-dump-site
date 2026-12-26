@@ -1,1 +1,0 @@
-{"name":"F_MovieSceneTrackEvalOptions","parent":"","size":"0x4","members":{"bCanEvaluateNearestSection":{"type":"std::uint8_t","offset":"0x0"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

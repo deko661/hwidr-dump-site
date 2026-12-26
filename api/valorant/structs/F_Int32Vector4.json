@@ -1,1 +1,0 @@
-{"name":"F_Int32Vector4","parent":"","size":"0x10","members":{"X":{"type":"std::int32_t","offset":"0x0"},"Y":{"type":"std::int32_t","offset":"0x4"},"Z":{"type":"std::int32_t","offset":"0x8"},"W":{"type":"std::int32_t","offset":"0xC"}},"functions":{}}

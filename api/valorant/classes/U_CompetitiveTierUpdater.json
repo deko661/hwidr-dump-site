@@ -1,1 +1,0 @@
-{"name":"U_CompetitiveTierUpdater","parent":"","size":"0x40","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"PartyManager":{"type":"void*","offset":"0x30"},"MMRManager":{"type":"void*","offset":"0x38"}},"functions":{"HandleMMRUpdated":{"offset":"","flags":""}}}

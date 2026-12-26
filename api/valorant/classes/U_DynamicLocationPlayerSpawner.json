@@ -1,1 +1,0 @@
-{"name":"U_DynamicLocationPlayerSpawner","parent":"","size":"0x60","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Location":{"type":"std::uint8_t","offset":"0x30"},"Rotation":{"type":"std::uint8_t","offset":"0x48"}},"functions":{"CreateDynamicLocationSpawner":{"offset":"","flags":""},"SetDesiredLocationAndRotation":{"offset":"","flags":""}}}

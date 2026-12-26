@@ -1,1 +1,0 @@
-{"name":"E_EGameplayMessageMatch","values":{"ExactMatch":"0","PartialMatch":"1","EGameplayMessageMatch_MAX":"2"},"content":"// Object index 14543\n    enum class E_EGameplayMessageMatch : std::uint8_t\n    {\n        ExactMatch = 0,\n        PartialMatch = 1,\n        EGameplayMessageMatch_MAX = 2,\n    };\n}\n\n#pragma pack(pop)"}

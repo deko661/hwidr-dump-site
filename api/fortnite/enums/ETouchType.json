@@ -1,1 +1,0 @@
-{"name":"ETouchType","values":{"Began":"0","Stationary":"1","FirstMove":"2","NumTypes":"3"},"content":"// Enum /Script/InputCore.ETouchType\nenum class ETouchType : uint8_t\n{\n\tBegan = 0,\n\tStationary = 1,\n\tFirstMove = 2,\n\tNumTypes = 3,\n};"}

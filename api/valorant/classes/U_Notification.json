@@ -1,1 +1,0 @@
-{"name":"U_Notification","parent":"","size":"0x58","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetCreatedAt":{"offset":"","flags":""},"GetId":{"offset":"","flags":""},"GetRelatedSubject":{"offset":"","flags":""}}}

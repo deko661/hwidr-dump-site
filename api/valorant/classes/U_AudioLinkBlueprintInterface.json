@@ -1,1 +1,0 @@
-{"name":"U_AudioLinkBlueprintInterface","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"IsLinkPlaying":{"offset":"","flags":""},"PlayLink":{"offset":"","flags":""},"SetLinkSound":{"offset":"","flags":""},"StopLink":{"offset":"","flags":""}}}

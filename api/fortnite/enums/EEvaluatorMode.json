@@ -1,1 +1,0 @@
-{"name":"EEvaluatorMode","values":{"EM_Standard":"0","EM_DelayedFreeze":"1","Actor":"2","EExportHLODMeshOrigin_MAX":"3"},"content":"// Enum /Script/Engine.EEvaluatorMode\nenum class EEvaluatorMode : uint8_t\n{\n\tEM_Standard = 0,\n\tEM_DelayedFreeze = 1,\n\tActor = 2,\n\tEExportHLODMeshOrigin_MAX = 3,\n};"}

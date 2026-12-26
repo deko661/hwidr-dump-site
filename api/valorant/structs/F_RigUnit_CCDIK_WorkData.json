@@ -1,1 +1,0 @@
-{"name":"F_RigUnit_CCDIK_WorkData","parent":"","size":"0x60","members":{"Chain":{"type":"TArray<void>","offset":"0x0"},"CachedItems":{"type":"TArray<void>","offset":"0x10"},"RotationLimitIndex":{"type":"TArray<std::int32_t>","offset":"0x20"},"RotationLimitsPerItem":{"type":"TArray<float>","offset":"0x30"},"CachedEffector":{"type":"std::uint8_t","offset":"0x40"}},"functions":{}}

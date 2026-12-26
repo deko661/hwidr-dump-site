@@ -1,1 +1,0 @@
-{"name":"F_SwapPlayersRequestBody","parent":"","size":"0x20","members":{"PlayerA":{"type":"FString","offset":"0x0"},"PlayerB":{"type":"FString","offset":"0x10"}},"functions":{}}

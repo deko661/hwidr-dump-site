@@ -1,1 +1,0 @@
-{"name":"E_EPlatformInitializerTimeoutOptions","values":{"Ignore":"0","Enforced":"1","EPlatformInitializerTimeoutOptions_MAX":"2"},"content":"// Object index 18178\n    enum class E_EPlatformInitializerTimeoutOptions : std::uint8_t\n    {\n        Ignore = 0,\n        Enforced = 1,\n        EPlatformInitializerTimeoutOptions_MAX = 2,\n    };"}

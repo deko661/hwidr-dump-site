@@ -1,1 +1,0 @@
-{"name":"F_RigUnit_GetControlColor","parent":"","size":"0x48","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Control":{"type":"FName","offset":"0x8"},"Color":{"type":"std::uint8_t","offset":"0x14"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"CachedControlIndex":{"type":"std::uint8_t","offset":"0x28"}},"functions":{}}

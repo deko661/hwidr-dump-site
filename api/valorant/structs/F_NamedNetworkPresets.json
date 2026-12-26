@@ -1,1 +1,0 @@
-{"name":"F_NamedNetworkPresets","parent":"","size":"0x80","members":{"Name":{"type":"FString","offset":"0x0"},"Mean":{"type":"std::uint8_t","offset":"0x10"},"StdDev":{"type":"std::uint8_t","offset":"0x48"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"E_EGrammaticalNumber","values":{"Singular":"0","Plural":"1","EGrammaticalNumber_MAX":"2"},"content":"// Object index 11292\n    enum class E_EGrammaticalNumber : std::uint8_t\n    {\n        Singular = 0,\n        Plural = 1,\n        EGrammaticalNumber_MAX = 2,\n    };"}

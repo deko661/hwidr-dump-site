@@ -1,1 +1,0 @@
-{"name":"E_ERatioOrValue","values":{"Ratio":"0","Value":"1","ERatioOrValue_MAX":"2"},"content":"// Object index 18003\n    enum class E_ERatioOrValue : std::uint8_t\n    {\n        Ratio = 0,\n        Value = 1,\n        ERatioOrValue_MAX = 2,\n    };"}

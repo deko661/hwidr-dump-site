@@ -1,1 +1,0 @@
-{"name":"F_MovieSceneActorReferenceData","parent":"","size":"0x128","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"KeyTimes":{"type":"TArray<void>","offset":"0x50"},"DefaultValue":{"type":"std::uint8_t","offset":"0x60"},"KeyValues":{"type":"TArray<void>","offset":"0x90"},"KeyHandles":{"type":"std::uint8_t","offset":"0xA0"}},"functions":{}}

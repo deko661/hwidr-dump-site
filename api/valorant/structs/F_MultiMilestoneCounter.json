@@ -1,1 +1,0 @@
-{"name":"F_MultiMilestoneCounter","parent":"","size":"0x20","members":{"Milestones":{"type":"TArray<std::int32_t>","offset":"0x0"},"CounterUUID":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"EEvaluateCurveTableResult","values":{"RowFound":"0","EEvaluateCurveTableResult_MAX":"1","EDS_SourcePose":"2"},"content":"// Enum /Script/Engine.EEvaluateCurveTableResult\nenum class EEvaluateCurveTableResult : uint8_t\n{\n\tRowFound = 0,\n\tEEvaluateCurveTableResult_MAX = 1,\n\tEDS_SourcePose = 2,\n};"}

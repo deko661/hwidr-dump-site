@@ -1,1 +1,0 @@
-{"name":"F_NiagaraVariable","parent":"","size":"0x20","members":{"Name":{"type":"FName","offset":"0x0"},"TypeDefHandle":{"type":"std::uint8_t","offset":"0xC"},"VarData":{"type":"TArray<std::uint8_t>","offset":"0x10"}},"functions":{}}

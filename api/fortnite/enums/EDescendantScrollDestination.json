@@ -1,1 +1,0 @@
-{"name":"EDescendantScrollDestination","values":{"IntoView":"0","Center":"1","EDescendantScrollDestination_MAX":"2","EvenlyDistributed":"4"},"content":"// Enum /Script/Slate.EDescendantScrollDestination\nenum class EDescendantScrollDestination : uint8_t\n{\n\tIntoView = 0,\n\tCenter = 1,\n\tEDescendantScrollDestination_MAX = 2,\n\tEvenlyDistributed = 4,\n};"}

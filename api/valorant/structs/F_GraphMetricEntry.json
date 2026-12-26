@@ -1,1 +1,0 @@
-{"name":"F_GraphMetricEntry","parent":"","size":"0x18","members":{"MetricStat":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"MetricColor":{"type":"std::uint8_t","offset":"0x4"},"MetricTextPlacement":{"type":"std::uint8_t","offset":"0x14"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

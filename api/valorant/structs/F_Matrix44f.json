@@ -1,1 +1,0 @@
-{"name":"F_Matrix44f","parent":"","size":"0x40","members":{"XPlane":{"type":"std::uint8_t","offset":"0x0"},"YPlane":{"type":"std::uint8_t","offset":"0x10"},"ZPlane":{"type":"std::uint8_t","offset":"0x20"},"WPlane":{"type":"std::uint8_t","offset":"0x30"}},"functions":{}}

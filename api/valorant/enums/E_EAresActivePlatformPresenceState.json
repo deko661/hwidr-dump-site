@@ -1,1 +1,0 @@
-{"name":"E_EAresActivePlatformPresenceState","values":{"Online":"0","Offline":"1","EAresActivePlatformPresenceState_MAX":"2"},"content":"// Object index 18399\n    enum class E_EAresActivePlatformPresenceState : std::uint8_t\n    {\n        Online = 0,\n        Offline = 1,\n        EAresActivePlatformPresenceState_MAX = 2,\n    };"}

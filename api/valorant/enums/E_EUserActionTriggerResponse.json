@@ -1,1 +1,0 @@
-{"name":"E_EUserActionTriggerResponse","values":{"Handled":"0","Rejected":"1","Ignored":"2","EUserActionTriggerResponse_MAX":"3"},"content":"// Object index 17668\n    enum class E_EUserActionTriggerResponse : std::uint8_t\n    {\n        Handled = 0,\n        Rejected = 1,\n        Ignored = 2,\n        EUserActionTriggerResponse_MAX = 3,\n    };"}

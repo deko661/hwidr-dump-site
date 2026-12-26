@@ -1,1 +1,0 @@
-{"name":"F_MeterChannelInfo","parent":"","size":"0xC","members":{"MeterValue":{"type":"float","offset":"0x0"},"PeakValue":{"type":"float","offset":"0x4"},"ClippingValue":{"type":"float","offset":"0x8"}},"functions":{}}

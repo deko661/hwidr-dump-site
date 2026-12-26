@@ -1,1 +1,0 @@
-{"name":"ENetDormancy","values":{"DORM_Never":"0","DORM_DormantAll":"1","DORM_Initial":"2"},"content":"// Enum /Script/Engine.ENetDormancy\nenum class ENetDormancy : uint8_t\n{\n\tDORM_Never = 0,\n\tDORM_DormantAll = 1,\n\tDORM_Initial = 2,\n};"}

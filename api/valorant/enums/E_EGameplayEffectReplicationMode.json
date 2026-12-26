@@ -1,1 +1,0 @@
-{"name":"E_EGameplayEffectReplicationMode","values":{"Minimal":"0","Mixed":"1","Full":"2","EGameplayEffectReplicationMode_MAX":"3"},"content":"// Object index 11642\n    enum class E_EGameplayEffectReplicationMode : std::uint8_t\n    {\n        Minimal = 0,\n        Mixed = 1,\n        Full = 2,\n        EGameplayEffectReplicationMode_MAX = 3,\n    };"}

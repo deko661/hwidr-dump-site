@@ -1,1 +1,0 @@
-{"name":"E_ERBFSolverType","values":{"Additive":"0","Interpolative":"1","ERBFSolverType_MAX":"2"},"content":"// Object index 10471\n    enum class E_ERBFSolverType : std::uint8_t\n    {\n        Additive = 0,\n        Interpolative = 1,\n        ERBFSolverType_MAX = 2,\n    };"}

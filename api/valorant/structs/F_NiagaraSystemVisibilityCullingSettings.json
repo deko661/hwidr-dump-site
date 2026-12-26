@@ -1,1 +1,0 @@
-{"name":"F_NiagaraSystemVisibilityCullingSettings","parent":"","size":"0xC","members":{"bCullWhenNotRendered":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"MaxTimeOutsideViewFrustum":{"type":"float","offset":"0x4"},"MaxTimeWithoutRender":{"type":"float","offset":"0x8"}},"functions":{}}

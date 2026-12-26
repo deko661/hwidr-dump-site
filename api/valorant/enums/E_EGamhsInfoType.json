@@ -1,1 +1,0 @@
-{"name":"E_EGamhsInfoType","values":{"NONE":"0","SUMMARY":"1","REPLAY":"2","EGamhsInfoType_MAX":"3"},"content":"// Object index 18247\n    enum class E_EGamhsInfoType : std::uint8_t\n    {\n        NONE = 0,\n        SUMMARY = 1,\n        REPLAY = 2,\n        EGamhsInfoType_MAX = 3,\n    };"}

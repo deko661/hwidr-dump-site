@@ -1,1 +1,0 @@
-{"name":"E_ESkinCacheDefaultBehavior","values":{"Exclusive":"0","Inclusive":"1","ESkinCacheDefaultBehavior_MAX":"2"},"content":"// Object index 11363\n    enum class E_ESkinCacheDefaultBehavior : std::uint8_t\n    {\n        Exclusive = 0,\n        Inclusive = 1,\n        ESkinCacheDefaultBehavior_MAX = 2,\n    };"}

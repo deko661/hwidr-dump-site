@@ -1,1 +1,0 @@
-{"name":"F_KillDetails","parent":"","size":"0x28","members":{"PlayerMovementType":{"type":"FName","offset":"0x0"},"Headshots":{"type":"std::int32_t","offset":"0xC"},"TotalShots":{"type":"std::int32_t","offset":"0x10"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"WeaponName":{"type":"FString","offset":"0x18"}},"functions":{}}

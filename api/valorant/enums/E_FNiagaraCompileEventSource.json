@@ -1,1 +1,0 @@
-{"name":"E_FNiagaraCompileEventSource","values":{"Unset":"0","ScriptDependency":"1","FNiagaraCompileEventSource_MAX":"2"},"content":"// Object index 14720\n    enum class E_FNiagaraCompileEventSource : std::uint8_t\n    {\n        Unset = 0,\n        ScriptDependency = 1,\n        FNiagaraCompileEventSource_MAX = 2,\n    };\n}\n\n#pragma pack(pop)"}

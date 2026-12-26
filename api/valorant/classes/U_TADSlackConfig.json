@@ -1,1 +1,0 @@
-{"name":"U_TADSlackConfig","parent":"","size":"0xA8","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"BugReportReceiverClass":{"type":"std::uint8_t","offset":"0x48"},"BugReportComponentClass":{"type":"std::uint8_t","offset":"0x78"}},"functions":{}}

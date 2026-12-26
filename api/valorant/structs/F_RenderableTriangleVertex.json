@@ -1,1 +1,0 @@
-{"name":"F_RenderableTriangleVertex","parent":"","size":"0x48","members":{"Position":{"type":"std::uint8_t","offset":"0x0"},"UV":{"type":"std::uint8_t","offset":"0x18"},"Normal":{"type":"std::uint8_t","offset":"0x28"},"Color":{"type":"std::uint8_t","offset":"0x40"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"E_EWwiseEventDestroyOptions","values":{"StopEventOnDestroy":"0","WaitForEventEnd":"1","EWwiseEventDestroyOptions_MAX":"2"},"content":"// Object index 14377\n    enum class E_EWwiseEventDestroyOptions : std::uint8_t\n    {\n        StopEventOnDestroy = 0,\n        WaitForEventEnd = 1,\n        EWwiseEventDestroyOptions_MAX = 2,\n    };"}

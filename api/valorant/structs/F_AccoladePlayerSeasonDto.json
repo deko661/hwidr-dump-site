@@ -1,1 +1,0 @@
-{"name":"F_AccoladePlayerSeasonDto","parent":"","size":"0x60","members":{"TempS":{"type":"FString","offset":"0x0"},"TempA":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"F_RiotCommerceV1XboxAvailabilityBp","parent":"","size":"0x48","members":{"AvailabilityId":{"type":"FString","offset":"0x0"},"EndDate":{"type":"std::int64_t","offset":"0x10"},"Price":{"type":"std::uint8_t","offset":"0x18"}},"functions":{}}

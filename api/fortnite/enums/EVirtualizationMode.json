@@ -1,1 +1,0 @@
-{"name":"EVirtualizationMode","values":{"Disabled":"0","Restart":"1","EVirtualizationMode_MAX":"2","VIS_LeastAggressive":"4"},"content":"// Enum /Script/Engine.EVirtualizationMode\nenum class EVirtualizationMode : uint8_t\n{\n\tDisabled = 0,\n\tRestart = 1,\n\tEVirtualizationMode_MAX = 2,\n\tVIS_LeastAggressive = 4,\n};"}

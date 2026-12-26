@@ -1,1 +1,0 @@
-{"name":"F_IntMargin","parent":"","size":"0x10","members":{"Left":{"type":"std::int32_t","offset":"0x0"},"Top":{"type":"std::int32_t","offset":"0x4"},"Right":{"type":"std::int32_t","offset":"0x8"},"Bottom":{"type":"std::int32_t","offset":"0xC"}},"functions":{}}

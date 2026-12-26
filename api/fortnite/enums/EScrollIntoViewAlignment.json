@@ -1,1 +1,0 @@
-{"name":"EScrollIntoViewAlignment","values":{"IntoView":"0","CenterAligned":"1","EScrollIntoViewAlignment_MAX":"2","None":"4"},"content":"// Enum /Script/Slate.EScrollIntoViewAlignment\nenum class EScrollIntoViewAlignment : uint8_t\n{\n\tIntoView = 0,\n\tCenterAligned = 1,\n\tEScrollIntoViewAlignment_MAX = 2,\n\tNone = 4,\n};"}

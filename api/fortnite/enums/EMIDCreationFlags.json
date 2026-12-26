@@ -1,1 +1,0 @@
-{"name":"EMIDCreationFlags","values":{"None":"0","EMIDCreationFlags_MAX":"1","Blend":"2"},"content":"// Enum /Script/Engine.EMIDCreationFlags\nenum class EMIDCreationFlags : uint8_t\n{\n\tNone = 0,\n\tEMIDCreationFlags_MAX = 1,\n\tBlend = 2,\n};"}

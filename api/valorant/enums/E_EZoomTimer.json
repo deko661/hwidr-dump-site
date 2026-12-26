@@ -1,1 +1,0 @@
-{"name":"E_EZoomTimer","values":{"Transition":"0","Cooldown":"1","CosmeticZoomInPercentTrigger":"2","Count":"3","EZoomTimer_MAX":"4"},"content":"// Object index 18495\n    enum class E_EZoomTimer : std::uint8_t\n    {\n        Transition = 0,\n        Cooldown = 1,\n        CosmeticZoomInPercentTrigger = 2,\n        Count = 3,\n        EZoomTimer_MAX = 4,\n    };"}

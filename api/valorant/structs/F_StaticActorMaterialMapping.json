@@ -1,1 +1,0 @@
-{"name":"F_StaticActorMaterialMapping","parent":"","size":"0x18","members":{"StaticActor":{"type":"void*","offset":"0x0"},"SavedMaterials":{"type":"TArray<void*>","offset":"0x8"}},"functions":{}}

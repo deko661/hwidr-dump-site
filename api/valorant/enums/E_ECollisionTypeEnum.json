@@ -1,1 +1,0 @@
-{"name":"E_ECollisionTypeEnum","values":{"Chaos_Volumetric":"0","Chaos_Surface_Volumetric":"1","Chaos_Max":"2","Chaos_Max_3":"3"},"content":"// Object index 9413\n    enum class E_ECollisionTypeEnum : std::uint8_t\n    {\n        Chaos_Volumetric = 0,\n        Chaos_Surface_Volumetric = 1,\n        Chaos_Max = 2,\n        Chaos_Max_3 = 3,\n    };"}

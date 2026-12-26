@@ -1,1 +1,0 @@
-{"name":"F_RiotPlaystationAccountV2AuthorizationNativeCodeBp","parent":"","size":"0x20","members":{"AuthorizationCode":{"type":"FString","offset":"0x0"},"Environment":{"type":"FString","offset":"0x10"}},"functions":{}}

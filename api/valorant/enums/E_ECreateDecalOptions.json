@@ -1,1 +1,0 @@
-{"name":"E_ECreateDecalOptions","values":{"DecalOrProxy":"0","NeverProxy":"1","AlwaysDecal":"2","ECreateDecalOptions_MAX":"3"},"content":"// Object index 17988\n    enum class E_ECreateDecalOptions : std::uint8_t\n    {\n        DecalOrProxy = 0,\n        NeverProxy = 1,\n        AlwaysDecal = 2,\n        ECreateDecalOptions_MAX = 3,\n    };"}

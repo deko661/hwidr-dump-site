@@ -1,1 +1,0 @@
-{"name":"F_AimToolingTargetManagementWeaponTuningSet","parent":"","size":"0x8","members":{"TargetManagementMaxQueryDist":{"type":"float","offset":"0x0"},"TargetManagementMinQueryDist":{"type":"float","offset":"0x4"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"F_ChatFilteringMessage","parent":"","size":"0x50","members":{"Subject":{"type":"FString","offset":"0x0"},"EffectState":{"type":"FString","offset":"0x10"},"Behavior":{"type":"FString","offset":"0x20"},"Intervention":{"type":"FString","offset":"0x30"},"Recipient":{"type":"FString","offset":"0x40"}},"functions":{}}

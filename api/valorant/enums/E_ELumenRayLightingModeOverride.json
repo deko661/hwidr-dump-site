@@ -1,1 +1,0 @@
-{"name":"E_ELumenRayLightingModeOverride","values":{"Default":"0","SurfaceCache":"1","HitLighting":"2","ELumenRayLightingModeOverride_MAX":"3"},"content":"// Object index 11126\n    enum class E_ELumenRayLightingModeOverride : std::uint8_t\n    {\n        Default = 0,\n        SurfaceCache = 1,\n        HitLighting = 2,\n        ELumenRayLightingModeOverride_MAX = 3,\n    };"}

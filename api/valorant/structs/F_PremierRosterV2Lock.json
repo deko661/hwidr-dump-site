@@ -1,1 +1,0 @@
-{"name":"F_PremierRosterV2Lock","parent":"","size":"0x30","members":{"Name":{"type":"FString","offset":"0x0"},"ClientName":{"type":"FString","offset":"0x10"},"CreatedAt":{"type":"std::int64_t","offset":"0x20"},"ExpiresAt":{"type":"std::int64_t","offset":"0x28"}},"functions":{}}

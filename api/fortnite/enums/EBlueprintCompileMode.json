@@ -1,1 +1,0 @@
-{"name":"EBlueprintCompileMode","values":{"Default":"0","FinalRelease":"1","BPST_Original":"2","BPST_MAX":"3"},"content":"// Enum /Script/Engine.EBlueprintCompileMode\nenum class EBlueprintCompileMode : uint8_t\n{\n\tDefault = 0,\n\tFinalRelease = 1,\n\tBPST_Original = 2,\n\tBPST_MAX = 3,\n};"}

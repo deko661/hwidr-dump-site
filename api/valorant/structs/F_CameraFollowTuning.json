@@ -1,1 +1,0 @@
-{"name":"F_CameraFollowTuning","parent":"","size":"0x118","members":{"PitchRecoilFollowPercent":{"type":"float","offset":"0x0"},"YawRecoilFollowPercent":{"type":"float","offset":"0x4"},"PitchFollowPercentCurve":{"type":"std::uint8_t","offset":"0x8"},"YawFollowPercentCurve":{"type":"std::uint8_t","offset":"0x90"}},"functions":{}}

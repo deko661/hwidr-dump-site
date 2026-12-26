@@ -1,1 +1,0 @@
-{"name":"U_ExplosionApplicationRule","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"IsActorAffected":{"offset":"","flags":""}}}

@@ -1,1 +1,0 @@
-{"name":"E_ESourceBusSendLevelControlMethod","values":{"Linear":"0","CustomCurve":"1","Manual":"2","ESourceBusSendLevelControlMethod_MAX":"3"},"content":"// Object index 11154\n    enum class E_ESourceBusSendLevelControlMethod : std::uint8_t\n    {\n        Linear = 0,\n        CustomCurve = 1,\n        Manual = 2,\n        ESourceBusSendLevelControlMethod_MAX = 3,\n    };"}

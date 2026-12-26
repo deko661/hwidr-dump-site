@@ -1,1 +1,0 @@
-{"name":"E_EAresFlyoutOpenState","values":{"Closed":"0","Opening":"1","Opened":"2","Closing":"3","EAresFlyoutOpenState_MAX":"4"},"content":"// Object index 15197\n    enum class E_EAresFlyoutOpenState : std::uint8_t\n    {\n        Closed = 0,\n        Opening = 1,\n        Opened = 2,\n        Closing = 3,\n        EAresFlyoutOpenState_MAX = 4,\n    };"}

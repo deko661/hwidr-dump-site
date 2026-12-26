@@ -1,1 +1,0 @@
-{"name":"U_RiotPlayerBehaviorTokenApiBp","parent":"","size":"0x50","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetV1Jwt":{"offset":"","flags":""},"GetV1Ready":{"offset":"","flags":""},"SubscribeToV1Jwt":{"offset":"","flags":""},"SubscribeToV1Ready":{"offset":"","flags":""}}}

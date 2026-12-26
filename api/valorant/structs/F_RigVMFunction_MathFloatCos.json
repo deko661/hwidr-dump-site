@@ -1,1 +1,0 @@
-{"name":"F_RigVMFunction_MathFloatCos","parent":"","size":"0x10","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Value":{"type":"float","offset":"0x8"},"Result":{"type":"float","offset":"0xC"}},"functions":{}}

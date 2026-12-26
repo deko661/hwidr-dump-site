@@ -1,1 +1,0 @@
-{"name":"E_EAresNetworkConnectionType","values":{"Unknown":"0","WiFi":"1","Cell":"2","None":"3","EAresNetworkConnectionType_MAX":"4"},"content":"// Object index 17867\n    enum class E_EAresNetworkConnectionType : std::uint8_t\n    {\n        Unknown = 0,\n        WiFi = 1,\n        Cell = 2,\n        None = 3,\n        EAresNetworkConnectionType_MAX = 4,\n    };"}

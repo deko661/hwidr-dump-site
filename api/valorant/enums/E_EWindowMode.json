@@ -1,1 +1,0 @@
-{"name":"E_EWindowMode","values":{"Fullscreen":"0","WindowedFullscreen":"1","Windowed":"2","EWindowMode_MAX":"3"},"content":"// Object index 11303\n    enum class E_EWindowMode : std::uint8_t\n    {\n        Fullscreen = 0,\n        WindowedFullscreen = 1,\n        Windowed = 2,\n        EWindowMode_MAX = 3,\n    };"}

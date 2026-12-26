@@ -1,1 +1,0 @@
-{"name":"F_SourceEffectEnvelopeFollowerSettings","parent":"","size":"0xC","members":{"AttackTime":{"type":"float","offset":"0x0"},"ReleaseTime":{"type":"float","offset":"0x4"},"PeakMode":{"type":"std::uint8_t","offset":"0x8"},"bIsAnalogMode":{"type":"std::uint8_t","offset":"0x9"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

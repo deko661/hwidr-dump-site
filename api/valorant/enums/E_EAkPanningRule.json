@@ -1,1 +1,0 @@
-{"name":"E_EAkPanningRule","values":{"Speakers":"0","Headphones":"1","EAkPanningRule_MAX":"2"},"content":"// Object index 14424\n    enum class E_EAkPanningRule : std::uint8_t\n    {\n        Speakers = 0,\n        Headphones = 1,\n        EAkPanningRule_MAX = 2,\n    };"}

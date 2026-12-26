@@ -1,1 +1,0 @@
-{"name":"E_EUpgradeCostType","values":{"Money":"0","Energy":"1","UltimateHighWater":"2","Count":"3","EUpgradeCostType_MAX":"4"},"content":"// Object index 17761\n    enum class E_EUpgradeCostType : std::uint8_t\n    {\n        Money = 0,\n        Energy = 1,\n        UltimateHighWater = 2,\n        Count = 3,\n        EUpgradeCostType_MAX = 4,\n    };"}

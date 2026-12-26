@@ -1,1 +1,0 @@
-{"name":"ENavigationShapeType","values":{"Unknown":"0","Box":"1","InstancedConvex":"2","SortWithSeedLocations":"4","SortByTilePriority":"5"},"content":"// Enum /Script/Engine.ENavigationShapeType\nenum class ENavigationShapeType : uint8_t\n{\n\tUnknown = 0,\n\tBox = 1,\n\tInstancedConvex = 2,\n\tSortWithSeedLocations = 4,\n\tSortByTilePriority = 5,\n};"}

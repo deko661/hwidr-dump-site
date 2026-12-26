@@ -1,1 +1,0 @@
-{"name":"U_RiotActivitiesMapV1ViewModel","parent":"","size":"0xC0","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Activities":{"type":"std::uint8_t","offset":"0x70"}},"functions":{"UpdateViewModel":{"offset":"","flags":""}}}

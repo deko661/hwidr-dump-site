@@ -1,1 +1,0 @@
-{"name":"E_EComponentSocketType","values":{"Invalid":"0","Bone":"1","Socket":"2","EComponentSocketType_MAX":"3"},"content":"// Object index 11008\n    enum class E_EComponentSocketType : std::uint8_t\n    {\n        Invalid = 0,\n        Bone = 1,\n        Socket = 2,\n        EComponentSocketType_MAX = 3,\n    };"}

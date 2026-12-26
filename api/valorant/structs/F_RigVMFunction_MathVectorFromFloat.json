@@ -1,1 +1,0 @@
-{"name":"F_RigVMFunction_MathVectorFromFloat","parent":"","size":"0x28","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Value":{"type":"float","offset":"0x8"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"Result":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

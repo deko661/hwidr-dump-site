@@ -1,1 +1,0 @@
-{"name":"F_RiotMobilePushMobilePushCreateFilterBp","parent":"","size":"0x60","members":{"AppId":{"type":"FString","offset":"0x0"},"Terms":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

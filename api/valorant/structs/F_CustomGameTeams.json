@@ -1,1 +1,0 @@
-{"name":"F_CustomGameTeams","parent":"","size":"0x50","members":{"TeamOne":{"type":"TArray<void>","offset":"0x0"},"TeamTwo":{"type":"TArray<void>","offset":"0x10"},"TeamSpectate":{"type":"TArray<void>","offset":"0x20"},"TeamOneCoaches":{"type":"TArray<void>","offset":"0x30"},"TeamTwoCoaches":{"type":"TArray<void>","offset":"0x40"}},"functions":{}}

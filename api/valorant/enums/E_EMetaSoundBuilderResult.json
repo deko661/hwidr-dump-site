@@ -1,1 +1,0 @@
-{"name":"E_EMetaSoundBuilderResult","values":{"Succeeded":"0","Failed":"1","EMetaSoundBuilderResult_MAX":"2"},"content":"// Object index 18823\n    enum class E_EMetaSoundBuilderResult : std::uint8_t\n    {\n        Succeeded = 0,\n        Failed = 1,\n        EMetaSoundBuilderResult_MAX = 2,\n    };\n}\n\n#pragma pack(pop)"}

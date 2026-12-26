@@ -1,1 +1,0 @@
-{"name":"E_EBeam2Method","values":{"PEB2M_Distance":"0","PEB2M_Target":"1","PEB2M_Branch":"2","PEB2M_MAX":"3"},"content":"// Object index 11096\n    enum class E_EBeam2Method : std::uint8_t\n    {\n        PEB2M_Distance = 0,\n        PEB2M_Target = 1,\n        PEB2M_Branch = 2,\n        PEB2M_MAX = 3,\n    };"}

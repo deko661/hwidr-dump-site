@@ -1,1 +1,0 @@
-{"name":"F_PreviewAttachedObjectPair","parent":"","size":"0x40","members":{"AttachedObject":{"type":"std::uint8_t","offset":"0x0"},"AttachedTo":{"type":"FName","offset":"0x30"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

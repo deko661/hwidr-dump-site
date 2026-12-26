@@ -1,1 +1,0 @@
-{"name":"E_EDataLayerType","values":{"Runtime":"0","Editor":"1","Unknown":"2","Size":"3","EDataLayerType_MAX":"4"},"content":"// Object index 10943\n    enum class E_EDataLayerType : std::uint8_t\n    {\n        Runtime = 0,\n        Editor = 1,\n        Unknown = 2,\n        Size = 3,\n        EDataLayerType_MAX = 4,\n    };"}

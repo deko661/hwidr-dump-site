@@ -1,1 +1,0 @@
-{"name":"E_EOrbitChainMode","values":{"EOChainMode_Add":"0","EOChainMode_Scale":"1","EOChainMode_Link":"2","EOChainMode_MAX":"3"},"content":"// Object index 11089\n    enum class E_EOrbitChainMode : std::uint8_t\n    {\n        EOChainMode_Add = 0,\n        EOChainMode_Scale = 1,\n        EOChainMode_Link = 2,\n        EOChainMode_MAX = 3,\n    };"}

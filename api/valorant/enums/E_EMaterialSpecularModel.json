@@ -1,1 +1,0 @@
-{"name":"E_EMaterialSpecularModel","values":{"MSPC_None":"0","MSPC_Phong":"1","MSPC_GGX":"2","MSPC_MAX":"3"},"content":"// Object index 10987\n    enum class E_EMaterialSpecularModel : std::uint8_t\n    {\n        MSPC_None = 0,\n        MSPC_Phong = 1,\n        MSPC_GGX = 2,\n        MSPC_MAX = 3,\n    };"}

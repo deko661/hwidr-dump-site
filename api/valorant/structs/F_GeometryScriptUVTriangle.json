@@ -1,1 +1,0 @@
-{"name":"F_GeometryScriptUVTriangle","parent":"","size":"0x30","members":{"UV0":{"type":"std::uint8_t","offset":"0x0"},"UV1":{"type":"std::uint8_t","offset":"0x10"},"UV2":{"type":"std::uint8_t","offset":"0x20"}},"functions":{}}

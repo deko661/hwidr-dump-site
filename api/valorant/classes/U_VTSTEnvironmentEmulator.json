@@ -1,1 +1,0 @@
-{"name":"U_VTSTEnvironmentEmulator","parent":"","size":"0x58","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"SimulationInstructions":{"type":"TArray<void*>","offset":"0x48"}},"functions":{}}

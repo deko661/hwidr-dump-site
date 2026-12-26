@@ -1,1 +1,0 @@
-{"name":"F_PBIKDebug","parent":"","size":"0x8","members":{"DrawScale":{"type":"float","offset":"0x0"},"bDrawDebug":{"type":"std::uint8_t","offset":"0x4"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

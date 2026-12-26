@@ -1,1 +1,0 @@
-{"name":"F_BloomlinePlankDefaultModuleInfo","parent":"","size":"0x50","members":{"DefaultBackground":{"type":"std::uint8_t","offset":"0x0"},"DefaultBorder":{"type":"std::uint8_t","offset":"0x10"},"DefaultHype":{"type":"std::uint8_t","offset":"0x20"},"DefaultClip":{"type":"std::uint8_t","offset":"0x30"},"DefaultStat":{"type":"std::uint8_t","offset":"0x40"}},"functions":{}}

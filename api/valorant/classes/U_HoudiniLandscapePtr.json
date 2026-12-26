@@ -1,1 +1,0 @@
-{"name":"U_HoudiniLandscapePtr","parent":"","size":"0x70","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"LandscapeSoftPtr":{"type":"std::uint8_t","offset":"0x30"},"BakeType":{"type":"std::uint8_t","offset":"0x60"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"EditLayerName":{"type":"FName","offset":"0x64"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"F_InAppPurchaseProductRequest2","parent":"","size":"0x18","members":{"ProductIdentifier":{"type":"FString","offset":"0x0"},"bIsConsumable":{"type":"std::uint8_t","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

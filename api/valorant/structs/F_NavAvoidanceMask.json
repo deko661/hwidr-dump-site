@@ -1,1 +1,0 @@
-{"name":"F_NavAvoidanceMask","parent":"","size":"0x4","members":{"bGroup0":{"type":"std::uint8_t","offset":"0x0"},"bGroup8":{"type":"std::uint8_t","offset":"0x1"},"bGroup16":{"type":"std::uint8_t","offset":"0x2"},"bGroup24":{"type":"std::uint8_t","offset":"0x3"}},"functions":{}}

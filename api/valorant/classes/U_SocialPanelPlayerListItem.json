@@ -1,1 +1,0 @@
-{"name":"U_SocialPanelPlayerListItem","parent":"","size":"0x50","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"PlatformPlayer":{"type":"void*","offset":"0x40"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetPlayerAppearance":{"offset":"","flags":""},"SetPlayerAppearance":{"offset":"","flags":""}}}

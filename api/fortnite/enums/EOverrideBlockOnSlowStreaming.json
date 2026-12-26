@@ -1,1 +1,0 @@
-{"name":"EOverrideBlockOnSlowStreaming","values":{"NoOverride":"0","NotBlocking":"1","AlwaysCreate":"2","UseFallbackMaterialUntilPSOPrecached":"3"},"content":"// Enum /Script/Engine.EOverrideBlockOnSlowStreaming\nenum class EOverrideBlockOnSlowStreaming : uint8_t\n{\n\tNoOverride = 0,\n\tNotBlocking = 1,\n\tAlwaysCreate = 2,\n\tUseFallbackMaterialUntilPSOPrecached = 3,\n};"}

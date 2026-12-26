@@ -1,1 +1,0 @@
-{"name":"E_EAttenuationShape","values":{"Sphere":"0","Capsule":"1","Box":"2","Cone":"3","EAttenuationShape_MAX":"4"},"content":"// Object index 11252\n    enum class E_EAttenuationShape : std::uint8_t\n    {\n        Sphere = 0,\n        Capsule = 1,\n        Box = 2,\n        Cone = 3,\n        EAttenuationShape_MAX = 4,\n    };"}

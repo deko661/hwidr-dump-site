@@ -1,1 +1,0 @@
-{"name":"F_ListItemDisplayEntryActivatedData","parent":"","size":"0x48","members":{"ListIndex":{"type":"std::int32_t","offset":"0x0"},"ActivationType":{"type":"std::uint8_t","offset":"0x4"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Context":{"type":"std::uint8_t","offset":"0x8"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"U_InterchangePythonPipelineBase","parent":"","size":"0xF0","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Results":{"type":"void*","offset":"0x38"},"PropertiesStates":{"type":"std::uint8_t","offset":"0x40"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"EQuarztQuantizationReference","values":{"BarRelative":"0","CurrentTimeRelative":"1","EQuarztQuantizationReference_MAX":"2","None":"4"},"content":"// Enum /Script/Engine.EQuarztQuantizationReference\nenum class EQuarztQuantizationReference : uint8_t\n{\n\tBarRelative = 0,\n\tCurrentTimeRelative = 1,\n\tEQuarztQuantizationReference_MAX = 2,\n\tNone = 4,\n};"}

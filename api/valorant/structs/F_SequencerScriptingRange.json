@@ -1,1 +1,0 @@
-{"name":"F_SequencerScriptingRange","parent":"","size":"0x14","members":{"bHasStart":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"InclusiveStart":{"type":"std::int32_t","offset":"0x4"},"ExclusiveEnd":{"type":"std::int32_t","offset":"0x8"},"InternalRate":{"type":"std::uint8_t","offset":"0xC"}},"functions":{}}

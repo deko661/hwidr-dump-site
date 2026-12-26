@@ -1,1 +1,0 @@
-{"name":"F_BaseBoolSetting","parent":"","size":"0x4","members":{"SettingEnum":{"type":"std::uint8_t","offset":"0x0"},"DefaultValue":{"type":"std::uint8_t","offset":"0x1"},"PlatformAgnosticDefault":{"type":"std::uint8_t","offset":"0x2"},"Value":{"type":"std::uint8_t","offset":"0x3"}},"functions":{}}

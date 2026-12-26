@@ -1,1 +1,0 @@
-{"name":"F_MathRBFInterpolateQuatXform_Target","parent":"","size":"0x80","members":{"Target":{"type":"std::uint8_t","offset":"0x0"},"Value":{"type":"std::uint8_t","offset":"0x20"}},"functions":{}}

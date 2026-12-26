@@ -1,1 +1,0 @@
-{"name":"EFontLayoutMethod","values":{"Metrics":"0","EFontLayoutMethod_MAX":"1","LazyLoad":"2"},"content":"// Enum /Script/SlateCore.EFontLayoutMethod\nenum class EFontLayoutMethod : uint8_t\n{\n\tMetrics = 0,\n\tEFontLayoutMethod_MAX = 1,\n\tLazyLoad = 2,\n};"}

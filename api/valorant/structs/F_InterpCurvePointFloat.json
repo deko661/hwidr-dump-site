@@ -1,1 +1,0 @@
-{"name":"F_InterpCurvePointFloat","parent":"","size":"0x14","members":{"InVal":{"type":"float","offset":"0x0"},"OutVal":{"type":"float","offset":"0x4"},"ArriveTangent":{"type":"float","offset":"0x8"},"LeaveTangent":{"type":"float","offset":"0xC"},"InterpMode":{"type":"std::uint8_t","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

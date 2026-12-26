@@ -1,1 +1,0 @@
-{"name":"EDynamicGlobalIlluminationMethod","values":{"None":"0","Plugin":"1","EGPD_Input":"2","EGPD_MAX":"3"},"content":"// Enum /Script/Engine.EDynamicGlobalIlluminationMethod\nenum class EDynamicGlobalIlluminationMethod : uint8_t\n{\n\tNone = 0,\n\tPlugin = 1,\n\tEGPD_Input = 2,\n\tEGPD_MAX = 3,\n};"}

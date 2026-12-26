@@ -1,1 +1,0 @@
-{"name":"EFFTPeakInterpolationMethod","values":{"NearestNeighbor":"0","Quadratic":"1","EFFTPeakInterpolationMethod_MAX":"2"},"content":"// Enum /Script/Engine.EFFTPeakInterpolationMethod\nenum class EFFTPeakInterpolationMethod : uint8_t\n{\n\tNearestNeighbor = 0,\n\tQuadratic = 1,\n\tEFFTPeakInterpolationMethod_MAX = 2,\n};"}

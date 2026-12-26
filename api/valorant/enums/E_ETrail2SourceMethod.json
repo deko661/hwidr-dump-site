@@ -1,1 +1,0 @@
-{"name":"E_ETrail2SourceMethod","values":{"PET2SRCM_Default":"0","PET2SRCM_Particle":"1","PET2SRCM_Actor":"2","PET2SRCM_MAX":"3"},"content":"// Object index 11095\n    enum class E_ETrail2SourceMethod : std::uint8_t\n    {\n        PET2SRCM_Default = 0,\n        PET2SRCM_Particle = 1,\n        PET2SRCM_Actor = 2,\n        PET2SRCM_MAX = 3,\n    };"}

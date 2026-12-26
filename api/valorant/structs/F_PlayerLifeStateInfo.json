@@ -1,1 +1,0 @@
-{"name":"F_PlayerLifeStateInfo","parent":"","size":"0x10","members":{"PlayerState":{"type":"void*","offset":"0x0"},"LifeState":{"type":"std::uint8_t","offset":"0x8"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

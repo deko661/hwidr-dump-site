@@ -1,1 +1,0 @@
-{"name":"F_ObjectReplicationBridgePollConfig","parent":"","size":"0x14","members":{"ClassName":{"type":"FName","offset":"0x0"},"PollFrequency":{"type":"float","offset":"0xC"},"bIncludeSubclasses":{"type":"std::uint8_t","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"F_AnimCurveBase","parent":"","size":"0x10","members":{"CurveName":{"type":"FName","offset":"0x0"},"CurveTypeFlags":{"type":"std::int32_t","offset":"0xC"}},"functions":{}}

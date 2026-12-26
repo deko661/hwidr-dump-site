@@ -1,1 +1,0 @@
-{"name":"U_TextChatService","parent":"","size":"0x230","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"RiotGamesApiClient":{"type":"void*","offset":"0x210"},"StartupTime":{"type":"std::int64_t","offset":"0x218"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

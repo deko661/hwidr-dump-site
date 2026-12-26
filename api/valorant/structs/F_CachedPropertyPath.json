@@ -1,1 +1,0 @@
-{"name":"F_CachedPropertyPath","parent":"","size":"0x38","members":{"Segments":{"type":"TArray<void>","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"CachedFunction":{"type":"void*","offset":"0x18"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

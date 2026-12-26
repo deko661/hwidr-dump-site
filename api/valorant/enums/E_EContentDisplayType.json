@@ -1,1 +1,0 @@
-{"name":"E_EContentDisplayType","values":{"NONE":"0","HORIZONTAL":"1","VERTICAL":"2","EContentDisplayType_MAX":"3"},"content":"// Object index 18445\n    enum class E_EContentDisplayType : std::uint8_t\n    {\n        NONE = 0,\n        HORIZONTAL = 1,\n        VERTICAL = 2,\n        EContentDisplayType_MAX = 3,\n    };"}

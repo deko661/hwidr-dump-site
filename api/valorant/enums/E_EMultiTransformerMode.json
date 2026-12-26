@@ -1,1 +1,0 @@
-{"name":"E_EMultiTransformerMode","values":{"DefaultGizmo":"1","QuickAxisTranslation":"2","EMultiTransformerMode_MAX":"3"},"content":"// Object index 14629\n    enum class E_EMultiTransformerMode : std::uint8_t\n    {\n        DefaultGizmo = 1,\n        QuickAxisTranslation = 2,\n        EMultiTransformerMode_MAX = 3,\n    };\n}\n\n#pragma pack(pop)"}

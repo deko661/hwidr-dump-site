@@ -1,1 +1,0 @@
-{"name":"EBoneTranslationRetargetingMode","values":{"Animation":"0","AnimationScaled":"1","OrientAndScale":"2"},"content":"// Enum /Script/Engine.EBoneTranslationRetargetingMode\nenum class EBoneTranslationRetargetingMode : uint8_t\n{\n\tAnimation = 0,\n\tAnimationScaled = 1,\n\tOrientAndScale = 2,\n};"}

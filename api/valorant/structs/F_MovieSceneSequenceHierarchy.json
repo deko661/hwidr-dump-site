@@ -1,1 +1,0 @@
-{"name":"F_MovieSceneSequenceHierarchy","parent":"","size":"0x118","members":{"RootNode":{"type":"std::uint8_t","offset":"0x0"},"Tree":{"type":"std::uint8_t","offset":"0x18"},"SubSequences":{"type":"std::uint8_t","offset":"0x78"},"Hierarchy":{"type":"std::uint8_t","offset":"0xC8"}},"functions":{}}

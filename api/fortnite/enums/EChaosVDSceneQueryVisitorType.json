@@ -1,1 +1,0 @@
-{"name":"EChaosVDSceneQueryVisitorType","values":{"Invalid":"0","NarrowPhase":"1","MaterialSleep":"2","EChaosVDSleepType_MAX":"3"},"content":"// Enum /Script/ChaosVDRuntime.EChaosVDSceneQueryVisitorType\nenum class EChaosVDSceneQueryVisitorType : uint8_t\n{\n\tInvalid = 0,\n\tNarrowPhase = 1,\n\tMaterialSleep = 2,\n\tEChaosVDSleepType_MAX = 3,\n};"}

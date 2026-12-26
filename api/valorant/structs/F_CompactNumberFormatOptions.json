@@ -1,1 +1,0 @@
-{"name":"F_CompactNumberFormatOptions","parent":"","size":"0x18","members":{"MaxFractionalDigits":{"type":"std::int32_t","offset":"0x0"},"MaxDigits":{"type":"std::int32_t","offset":"0x4"},"MinValueToCompact":{"type":"double","offset":"0x8"},"bTruncate":{"type":"std::uint8_t","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

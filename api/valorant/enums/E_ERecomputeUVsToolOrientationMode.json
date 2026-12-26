@@ -1,1 +1,0 @@
-{"name":"E_ERecomputeUVsToolOrientationMode","values":{"None":"0","MinBounds":"1","ERecomputeUVsToolOrientationMode_MAX":"2"},"content":"// Object index 14588\n    enum class E_ERecomputeUVsToolOrientationMode : std::uint8_t\n    {\n        None = 0,\n        MinBounds = 1,\n        ERecomputeUVsToolOrientationMode_MAX = 2,\n    };"}

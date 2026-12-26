@@ -1,1 +1,0 @@
-{"name":"F_AllDownedEventsDelegateList","parent":"","size":"0x20","members":{"DownedDelegates":{"type":"std::uint8_t","offset":"0x0"},"RecoveredDelegates":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

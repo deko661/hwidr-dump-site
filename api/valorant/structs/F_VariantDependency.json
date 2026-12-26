@@ -1,1 +1,0 @@
-{"name":"F_VariantDependency","parent":"","size":"0x68","members":{"VariantSet":{"type":"std::uint8_t","offset":"0x0"},"Variant":{"type":"std::uint8_t","offset":"0x30"},"bEnabled":{"type":"std::uint8_t","offset":"0x60"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

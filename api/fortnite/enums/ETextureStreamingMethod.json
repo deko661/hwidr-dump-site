@@ -1,1 +1,0 @@
-{"name":"ETextureStreamingMethod","values":{"TSM_Invalid":"0","TSM_Streamed":"1","TSM_MAX":"2"},"content":"// Enum /Script/Engine.ETextureStreamingMethod\nenum class ETextureStreamingMethod : uint8_t\n{\n\tTSM_Invalid = 0,\n\tTSM_Streamed = 1,\n\tTSM_MAX = 2,\n};"}

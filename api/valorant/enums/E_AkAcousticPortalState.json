@@ -1,1 +1,0 @@
-{"name":"E_AkAcousticPortalState","values":{"Closed":"0","Open":"1","AkAcousticPortalState_MAX":"2"},"content":"// Object index 14413\n    enum class E_AkAcousticPortalState : std::uint8_t\n    {\n        Closed = 0,\n        Open = 1,\n        AkAcousticPortalState_MAX = 2,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"F_NetDriverReplicationSystemConfig","parent":"","size":"0xC","members":{"MaxReplicatedObjectCount":{"type":"std::uint32_t","offset":"0x0"},"MaxDeltaCompressedObjectCount":{"type":"std::uint32_t","offset":"0x4"},"MaxNetObjectGroupCount":{"type":"std::uint32_t","offset":"0x8"}},"functions":{}}

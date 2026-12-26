@@ -1,1 +1,0 @@
-{"name":"U_AresAudioAttenuationVisualizerInterface","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"AddAudioAttenuationVisualization":{"offset":"","flags":""},"RemoveAudioAttenuationVisualization":{"offset":"","flags":""}}}

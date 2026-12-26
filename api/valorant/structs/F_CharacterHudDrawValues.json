@@ -1,1 +1,0 @@
-{"name":"F_CharacterHudDrawValues","parent":"","size":"0x30","members":{"Icon":{"type":"void*","offset":"0x0"},"IconTint":{"type":"std::uint8_t","offset":"0x8"},"Value":{"type":"std::int32_t","offset":"0x18"},"ValueTint":{"type":"std::uint8_t","offset":"0x1C"},"MaxValue":{"type":"std::int32_t","offset":"0x2C"}},"functions":{}}

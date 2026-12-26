@@ -1,1 +1,0 @@
-{"name":"F_BindingsCategoryDataEntry","parent":"","size":"0x28","members":{"LocalizedCategoryName":{"type":"std::uint8_t","offset":"0x0"},"ActionTraits":{"type":"TArray<void*>","offset":"0x18"}},"functions":{}}

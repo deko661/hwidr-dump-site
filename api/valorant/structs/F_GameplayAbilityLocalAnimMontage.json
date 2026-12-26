@@ -1,1 +1,0 @@
-{"name":"F_GameplayAbilityLocalAnimMontage","parent":"","size":"0x30","members":{"AnimMontage":{"type":"void*","offset":"0x0"},"PlayInstanceId":{"type":"std::uint8_t","offset":"0x8"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"PredictionKey":{"type":"std::uint8_t","offset":"0x10"},"AnimatingAbility":{"type":"std::uint8_t","offset":"0x28"}},"functions":{}}

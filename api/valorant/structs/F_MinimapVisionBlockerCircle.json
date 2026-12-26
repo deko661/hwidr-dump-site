@@ -1,1 +1,0 @@
-{"name":"F_MinimapVisionBlockerCircle","parent":"","size":"0x18","members":{"Center":{"type":"std::uint8_t","offset":"0x0"},"Radius":{"type":"float","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

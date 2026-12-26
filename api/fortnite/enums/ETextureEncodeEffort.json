@@ -1,1 +1,0 @@
-{"name":"ETextureEncodeEffort","values":{"Default":"0","Normal":"10","ETextureEncodeEffort_MAX":"20","Disabled":"31"},"content":"// Enum /Script/Engine.ETextureEncodeEffort\nenum class ETextureEncodeEffort : uint8_t\n{\n\tDefault = 0,\n\tNormal = 10,\n\tETextureEncodeEffort_MAX = 20,\n\tDisabled = 31,\n};"}

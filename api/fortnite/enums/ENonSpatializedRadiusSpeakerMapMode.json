@@ -1,1 +1,0 @@
-{"name":"ENonSpatializedRadiusSpeakerMapMode","values":{"OmniDirectional":"0","Surround2D":"1","NoFiltering":"2","ENotifyFilterType_MAX":"3"},"content":"// Enum /Script/Engine.ENonSpatializedRadiusSpeakerMapMode\nenum class ENonSpatializedRadiusSpeakerMapMode : uint8_t\n{\n\tOmniDirectional = 0,\n\tSurround2D = 1,\n\tNoFiltering = 2,\n\tENotifyFilterType_MAX = 3,\n};"}

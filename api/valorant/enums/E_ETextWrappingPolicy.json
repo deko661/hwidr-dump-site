@@ -1,1 +1,0 @@
-{"name":"E_ETextWrappingPolicy","values":{"DefaultWrapping":"0","AllowPerCharacterWrapping":"1","ETextWrappingPolicy_MAX":"2"},"content":"// Object index 9380\n    enum class E_ETextWrappingPolicy : std::uint8_t\n    {\n        DefaultWrapping = 0,\n        AllowPerCharacterWrapping = 1,\n        ETextWrappingPolicy_MAX = 2,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"F_CompositeFont","parent":"","size":"0x38","members":{"DefaultTypeface":{"type":"std::uint8_t","offset":"0x0"},"FallbackTypeface":{"type":"std::uint8_t","offset":"0x10"},"SubTypefaces":{"type":"TArray<void>","offset":"0x28"}},"functions":{}}

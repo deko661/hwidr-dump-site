@@ -1,1 +1,0 @@
-{"name":"E_ELandscapeGizmoType","values":{"LGT_None":"0","LGT_Height":"1","LGT_Weight":"2","LGT_MAX":"3"},"content":"// Object index 9514\n    enum class E_ELandscapeGizmoType : std::uint8_t\n    {\n        LGT_None = 0,\n        LGT_Height = 1,\n        LGT_Weight = 2,\n        LGT_MAX = 3,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"F_ClientProvisioningFailureEvent","parent":"","size":"0x20","members":{"Subject":{"type":"FString","offset":"0x0"},"FailureType":{"type":"FString","offset":"0x10"}},"functions":{}}

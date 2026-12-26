@@ -1,1 +1,0 @@
-{"name":"F_ReplayLocalFileDownloadResult","parent":"","size":"0x18","members":{"MatchId":{"type":"FString","offset":"0x0"},"Status":{"type":"std::uint8_t","offset":"0x10"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"DownloadDuration":{"type":"float","offset":"0x14"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"DT_TEScriptParticleSystemOnEntity","fields":[{"name":"DT_TEScriptParticleSystemOnEntity","offset":"0x0"},{"name":"m_attachType","offset":"0x30"},{"name":"m_attachType2","offset":"0x34"},{"name":"m_attachmentId","offset":"0x38"},{"name":"m_attachmentId2","offset":"0x39"},{"name":"m_effectIndex","offset":"0x28"},{"name":"m_ent","offset":"0x2c"}]}

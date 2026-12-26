@@ -1,1 +1,0 @@
-{"name":"EMirrorRowType","values":{"Bone":"0","Curve":"1","Custom":"2","None":"4","TemporalAA":"5"},"content":"// Enum /Script/Engine.EMirrorRowType\nenum class EMirrorRowType : uint8_t\n{\n\tBone = 0,\n\tCurve = 1,\n\tCustom = 2,\n\tNone = 4,\n\tTemporalAA = 5,\n};"}

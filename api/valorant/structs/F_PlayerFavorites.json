@@ -1,1 +1,0 @@
-{"name":"F_PlayerFavorites","parent":"","size":"0x60","members":{"Subject":{"type":"std::uint8_t","offset":"0x0"},"FavoritedContent":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

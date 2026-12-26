@@ -1,1 +1,0 @@
-{"name":"U_BodegaModel","parent":"","size":"0x60","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"FeaturedCharacterID":{"type":"std::uint8_t","offset":"0x30"},"NextFeaturedCharacterID":{"type":"std::uint8_t","offset":"0x40"},"BodegaOffers":{"type":"TArray<void*>","offset":"0x50"}},"functions":{}}

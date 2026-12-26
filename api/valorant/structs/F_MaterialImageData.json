@@ -1,1 +1,0 @@
-{"name":"F_MaterialImageData","parent":"","size":"0x68","members":{"ImageTexture":{"type":"std::uint8_t","offset":"0x0"},"ImageMaterial":{"type":"std::uint8_t","offset":"0x30"},"bShouldMatchSize":{"type":"std::uint8_t","offset":"0x60"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

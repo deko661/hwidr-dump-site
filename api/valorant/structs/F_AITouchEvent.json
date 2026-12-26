@@ -1,1 +1,0 @@
-{"name":"F_AITouchEvent","parent":"","size":"0x28","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"TouchReceiver":{"type":"void*","offset":"0x18"},"OtherActor":{"type":"void*","offset":"0x20"}},"functions":{}}

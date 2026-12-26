@@ -1,1 +1,0 @@
-{"name":"E_EXRVisualType","values":{"Controller":"0","Hand":"1","EXRVisualType_MAX":"2"},"content":"// Object index 9497\n    enum class E_EXRVisualType : std::uint8_t\n    {\n        Controller = 0,\n        Hand = 1,\n        EXRVisualType_MAX = 2,\n    };"}

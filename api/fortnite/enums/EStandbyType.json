@@ -1,1 +1,0 @@
-{"name":"EStandbyType","values":{"STDBY_Rx":"0","STDBY_BadPing":"1","Default":"2","Disabled":"3"},"content":"// Enum /Script/Engine.EStandbyType\nenum class EStandbyType : uint8_t\n{\n\tSTDBY_Rx = 0,\n\tSTDBY_BadPing = 1,\n\tDefault = 2,\n\tDisabled = 3,\n};"}

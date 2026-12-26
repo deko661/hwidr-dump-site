@@ -1,1 +1,0 @@
-{"name":"F_GroupStandingDTO","parent":"","size":"0x30","members":{"ID":{"type":"FString","offset":"0x0"},"Name":{"type":"FString","offset":"0x10"},"Rankings":{"type":"TArray<void>","offset":"0x20"}},"functions":{}}

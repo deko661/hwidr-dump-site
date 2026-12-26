@@ -1,1 +1,0 @@
-{"name":"E_EEquipSpeed","values":{"Normal":"0","Fast":"1","Instant":"2","Count":"3","EEquipSpeed_MAX":"4"},"content":"// Object index 18048\n    enum class E_EEquipSpeed : std::uint8_t\n    {\n        Normal = 0,\n        Fast = 1,\n        Instant = 2,\n        Count = 3,\n        EEquipSpeed_MAX = 4,\n    };"}

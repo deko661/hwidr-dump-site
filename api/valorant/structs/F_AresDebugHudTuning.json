@@ -1,1 +1,0 @@
-{"name":"F_AresDebugHudTuning","parent":"","size":"0x88","members":{"RectangleDrawThickness":{"type":"float","offset":"0x0"},"RectangleDrawColor":{"type":"std::uint8_t","offset":"0x4"},"NameTextFontParams":{"type":"std::uint8_t","offset":"0x8"},"HudAlpha":{"type":"float","offset":"0x80"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

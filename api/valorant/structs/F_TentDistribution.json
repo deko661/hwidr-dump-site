@@ -1,1 +1,0 @@
-{"name":"F_TentDistribution","parent":"","size":"0xC","members":{"TipAltitude":{"type":"float","offset":"0x0"},"TipValue":{"type":"float","offset":"0x4"},"Width":{"type":"float","offset":"0x8"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"U_VTSVALMaxTimeShiftMagnitudeStrategy","parent":"","size":"0x38","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"MaxTimeShiftMagnitudeStrategyConfig":{"type":"void*","offset":"0x30"}},"functions":{}}

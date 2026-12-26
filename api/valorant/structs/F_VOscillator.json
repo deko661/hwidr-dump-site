@@ -1,1 +1,0 @@
-{"name":"F_VOscillator","parent":"","size":"0x24","members":{"X":{"type":"std::uint8_t","offset":"0x0"},"Y":{"type":"std::uint8_t","offset":"0xC"},"Z":{"type":"std::uint8_t","offset":"0x18"}},"functions":{}}

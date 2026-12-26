@@ -1,1 +1,0 @@
-{"name":"EOverlapFilterOption","values":{"OverlapFilter_All":"0","OverlapFilter_StaticOnly":"1","NoOverride":"2","NotBlocking":"3"},"content":"// Enum /Script/Engine.EOverlapFilterOption\nenum class EOverlapFilterOption : uint8_t\n{\n\tOverlapFilter_All = 0,\n\tOverlapFilter_StaticOnly = 1,\n\tNoOverride = 2,\n\tNotBlocking = 3,\n};"}

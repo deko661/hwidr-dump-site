@@ -1,1 +1,0 @@
-{"name":"F_AresFlexibleMosaicElement_Widget","parent":"","size":"0xC","members":{"Fill":{"type":"float","offset":"0x0"},"Type":{"type":"std::uint8_t","offset":"0x4"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"DataIndex":{"type":"std::int32_t","offset":"0x8"}},"functions":{}}

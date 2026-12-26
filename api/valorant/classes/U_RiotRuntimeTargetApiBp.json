@@ -1,1 +1,0 @@
-{"name":"U_RiotRuntimeTargetApiBp","parent":"","size":"0x50","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetV1Status":{"offset":"","flags":""},"SubscribeToV1Status":{"offset":"","flags":""}}}

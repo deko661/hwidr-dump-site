@@ -1,1 +1,0 @@
-{"name":"F_RiotProductMetadataDynamicTagsBp","parent":"","size":"0x20","members":{"Heuristics":{"type":"std::uint8_t","offset":"0x0"},"Tags":{"type":"TArray<FString>","offset":"0x10"}},"functions":{}}

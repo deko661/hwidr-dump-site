@@ -1,1 +1,0 @@
-{"name":"E_EBasicKeyOperation","values":{"Set":"0","NotSet":"1","EBasicKeyOperation_MAX":"2"},"content":"// Object index 11713\n    enum class E_EBasicKeyOperation : std::uint8_t\n    {\n        Set = 0,\n        NotSet = 1,\n        EBasicKeyOperation_MAX = 2,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"EAnimInterpolationType","values":{"Linear":"0","EAnimInterpolationType_MAX":"1","Absolute":"2"},"content":"// Enum /Script/Engine.EAnimInterpolationType\nenum class EAnimInterpolationType : uint8_t\n{\n\tLinear = 0,\n\tEAnimInterpolationType_MAX = 1,\n\tAbsolute = 2,\n};"}

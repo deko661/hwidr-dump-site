@@ -1,1 +1,0 @@
-{"name":"E_ERGIFriendsListInviteState","values":{"Valid":"0","Cancelled":"1","Expired":"2","ERGIFriendsListInviteState_MAX":"3"},"content":"// Object index 14517\n    enum class E_ERGIFriendsListInviteState : std::uint8_t\n    {\n        Valid = 0,\n        Cancelled = 1,\n        Expired = 2,\n        ERGIFriendsListInviteState_MAX = 3,\n    };"}

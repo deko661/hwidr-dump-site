@@ -1,1 +1,0 @@
-{"name":"F_RiotEntitlementsTokenBp","parent":"","size":"0x50","members":{"AccessToken":{"type":"FString","offset":"0x0"},"Entitlements":{"type":"TArray<FString>","offset":"0x10"},"Issuer":{"type":"FString","offset":"0x20"},"Subject":{"type":"FString","offset":"0x30"},"Token":{"type":"FString","offset":"0x40"}},"functions":{}}

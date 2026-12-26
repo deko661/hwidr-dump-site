@@ -1,1 +1,0 @@
-{"name":"F_CueHandlerAnimationConductorNode_CueSettings","parent":"","size":"0x2","members":{"bCueMustTrigger":{"type":"std::uint8_t","offset":"0x0"},"bConsumeCue":{"type":"std::uint8_t","offset":"0x1"}},"functions":{}}

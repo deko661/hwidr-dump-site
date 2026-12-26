@@ -1,1 +1,0 @@
-{"name":"EBoneControlSpace","values":{"BCS_WorldSpace":"0","BCS_ParentBoneSpace":"1","BCS_MAX":"2","Animation":"4"},"content":"// Enum /Script/Engine.EBoneControlSpace\nenum class EBoneControlSpace : uint8_t\n{\n\tBCS_WorldSpace = 0,\n\tBCS_ParentBoneSpace = 1,\n\tBCS_MAX = 2,\n\tAnimation = 4,\n};"}

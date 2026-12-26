@@ -1,1 +1,0 @@
-{"name":"E_EUpdatePositionMethod","values":{"Play":"0","Jump":"1","Scrub":"2","EUpdatePositionMethod_MAX":"3"},"content":"// Object index 9545\n    enum class E_EUpdatePositionMethod : std::uint8_t\n    {\n        Play = 0,\n        Jump = 1,\n        Scrub = 2,\n        EUpdatePositionMethod_MAX = 3,\n    };"}

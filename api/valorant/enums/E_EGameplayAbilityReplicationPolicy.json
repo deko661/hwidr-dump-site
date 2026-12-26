@@ -1,1 +1,0 @@
-{"name":"E_EGameplayAbilityReplicationPolicy","values":{"ReplicateNo":"0","ReplicateYes":"1","EGameplayAbilityReplicationPolicy_MAX":"2"},"content":"// Object index 11649\n    enum class E_EGameplayAbilityReplicationPolicy : std::uint8_t\n    {\n        ReplicateNo = 0,\n        ReplicateYes = 1,\n        EGameplayAbilityReplicationPolicy_MAX = 2,\n    };"}

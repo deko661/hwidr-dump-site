@@ -1,1 +1,0 @@
-{"name":"ENotifyFilterType","values":{"NoFiltering":"0","ENotifyFilterType_MAX":"1","AllAnimations":"2"},"content":"// Enum /Script/Engine.ENotifyFilterType\nenum class ENotifyFilterType : uint8_t\n{\n\tNoFiltering = 0,\n\tENotifyFilterType_MAX = 1,\n\tAllAnimations = 2,\n};"}

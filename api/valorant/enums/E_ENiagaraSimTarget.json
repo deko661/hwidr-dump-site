@@ -1,1 +1,0 @@
-{"name":"E_ENiagaraSimTarget","values":{"CPUSim":"0","GPUComputeSim":"1","ENiagaraSimTarget_MAX":"2"},"content":"// Object index 14737\n    enum class E_ENiagaraSimTarget : std::uint8_t\n    {\n        CPUSim = 0,\n        GPUComputeSim = 1,\n        ENiagaraSimTarget_MAX = 2,\n    };"}

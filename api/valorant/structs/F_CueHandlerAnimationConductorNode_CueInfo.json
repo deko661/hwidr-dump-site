@@ -1,1 +1,0 @@
-{"name":"F_CueHandlerAnimationConductorNode_CueInfo","parent":"","size":"0x18","members":{"Node":{"type":"std::uint8_t","offset":"0x0"},"Settings":{"type":"std::uint8_t","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

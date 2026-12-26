@@ -1,1 +1,0 @@
-{"name":"E_EAccountXPXPSourceID","values":{"MatchWin":"0","TimePlayed":"1","FirstWinOfTheDay":"2","EAccountXPXPSourceID_MAX":"3"},"content":"// Object index 17763\n    enum class E_EAccountXPXPSourceID : std::uint8_t\n    {\n        MatchWin = 0,\n        TimePlayed = 1,\n        FirstWinOfTheDay = 2,\n        EAccountXPXPSourceID_MAX = 3,\n    };"}

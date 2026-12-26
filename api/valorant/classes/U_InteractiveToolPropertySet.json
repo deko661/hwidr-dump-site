@@ -1,1 +1,0 @@
-{"name":"U_InteractiveToolPropertySet","parent":"","size":"0xB0","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"CachedPropertiesMap":{"type":"std::uint8_t","offset":"0x40"},"bIsPropertySetEnabled":{"type":"std::uint8_t","offset":"0x90"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"E_EGeometryScriptAxis","values":{"X":"0","Y":"1","Z":"2","EGeometryScriptAxis_MAX":"3"},"content":"// Object index 14634\n    enum class E_EGeometryScriptAxis : std::uint8_t\n    {\n        X = 0,\n        Y = 1,\n        Z = 2,\n        EGeometryScriptAxis_MAX = 3,\n    };"}

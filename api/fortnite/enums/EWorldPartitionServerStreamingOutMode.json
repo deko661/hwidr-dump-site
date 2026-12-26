@@ -1,1 +1,0 @@
-{"name":"EWorldPartitionServerStreamingOutMode","values":{"ProjectDefault":"0","Enabled":"1","CVarFloat":"2","CVarBool":"3"},"content":"// Enum /Script/Engine.EWorldPartitionServerStreamingOutMode\nenum class EWorldPartitionServerStreamingOutMode : uint8_t\n{\n\tProjectDefault = 0,\n\tEnabled = 1,\n\tCVarFloat = 2,\n\tCVarBool = 3,\n};"}

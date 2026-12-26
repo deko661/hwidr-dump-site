@@ -1,1 +1,0 @@
-{"name":"F_TypedElementDeletionOptions","parent":"","size":"0x3","members":{"bVerifyDeletionCanHappen":{"type":"std::uint8_t","offset":"0x0"},"bWarnAboutReferences":{"type":"std::uint8_t","offset":"0x1"},"bWarnAboutSoftReferences":{"type":"std::uint8_t","offset":"0x2"}},"functions":{}}

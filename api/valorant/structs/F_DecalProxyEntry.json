@@ -1,1 +1,0 @@
-{"name":"F_DecalProxyEntry","parent":"","size":"0x70","members":{"DecalData":{"type":"std::uint8_t","offset":"0x0"},"DecalComponent":{"type":"void*","offset":"0x50"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

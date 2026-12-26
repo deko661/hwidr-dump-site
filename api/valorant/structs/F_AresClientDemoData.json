@@ -1,1 +1,0 @@
-{"name":"F_AresClientDemoData","parent":"","size":"0x40","members":{"Name":{"type":"FString","offset":"0x0"},"Age":{"type":"float","offset":"0x10"},"AbsoluteOrigin":{"type":"std::uint8_t","offset":"0x14"},"AbsoluteAim":{"type":"std::uint8_t","offset":"0x20"},"FPS":{"type":"std::int32_t","offset":"0x2C"},"Frames":{"type":"TArray<void>","offset":"0x30"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"F_RiotChatFriendUpdateBp","parent":"","size":"0x40","members":{"Group":{"type":"FString","offset":"0x0"},"Note":{"type":"FString","offset":"0x10"},"Pid":{"type":"FString","offset":"0x20"},"Puuid":{"type":"FString","offset":"0x30"}},"functions":{}}

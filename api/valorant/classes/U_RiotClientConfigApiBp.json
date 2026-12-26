@@ -1,1 +1,0 @@
-{"name":"U_RiotClientConfigApiBp","parent":"","size":"0x50","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetV1StatusByType":{"offset":"","flags":""},"GetV1Url":{"offset":"","flags":""},"SubscribeToV1StatusByType":{"offset":"","flags":""}}}

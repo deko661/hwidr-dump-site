@@ -1,1 +1,0 @@
-{"name":"EInertializationBoneState","values":{"Invalid":"0","Excluded":"1","Default":"2","WorldRotation":"3"},"content":"// Enum /Script/Engine.EInertializationBoneState\nenum class EInertializationBoneState : uint8_t\n{\n\tInvalid = 0,\n\tExcluded = 1,\n\tDefault = 2,\n\tWorldRotation = 3,\n};"}

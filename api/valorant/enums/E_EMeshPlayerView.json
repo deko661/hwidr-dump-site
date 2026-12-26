@@ -1,1 +1,0 @@
-{"name":"E_EMeshPlayerView","values":{"FirstPerson":"0","ThirdPerson":"1","EMeshPlayerView_MAX":"2"},"content":"// Object index 15318\n    enum class E_EMeshPlayerView : std::uint8_t\n    {\n        FirstPerson = 0,\n        ThirdPerson = 1,\n        EMeshPlayerView_MAX = 2,\n    };"}

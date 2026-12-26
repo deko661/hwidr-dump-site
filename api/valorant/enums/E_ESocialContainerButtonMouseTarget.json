@@ -1,1 +1,0 @@
-{"name":"E_ESocialContainerButtonMouseTarget","values":{"ContainerButton":"0","ChildContent":"1","ESocialContainerButtonMouseTarget_MAX":"2"},"content":"// Object index 18395\n    enum class E_ESocialContainerButtonMouseTarget : std::uint8_t\n    {\n        ContainerButton = 0,\n        ChildContent = 1,\n        ESocialContainerButtonMouseTarget_MAX = 2,\n    };"}

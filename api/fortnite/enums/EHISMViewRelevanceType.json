@@ -1,1 +1,0 @@
-{"name":"EHISMViewRelevanceType","values":{"Grass":"0","HISM":"1","None":"2","Instancing":"3"},"content":"// Enum /Script/Engine.EHISMViewRelevanceType\nenum class EHISMViewRelevanceType : uint8_t\n{\n\tGrass = 0,\n\tHISM = 1,\n\tNone = 2,\n\tInstancing = 3,\n};"}

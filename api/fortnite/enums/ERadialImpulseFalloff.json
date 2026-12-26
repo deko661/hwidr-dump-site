@@ -1,1 +1,0 @@
-{"name":"ERadialImpulseFalloff","values":{"RIF_Constant":"0","RIF_MAX":"1","Normal":"2"},"content":"// Enum /Script/PhysicsCore.ERadialImpulseFalloff\nenum class ERadialImpulseFalloff : uint8_t\n{\n\tRIF_Constant = 0,\n\tRIF_MAX = 1,\n\tNormal = 2,\n};"}

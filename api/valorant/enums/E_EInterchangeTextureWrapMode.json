@@ -1,1 +1,0 @@
-{"name":"E_EInterchangeTextureWrapMode","values":{"Wrap":"0","Clamp":"1","Mirror":"2","EInterchangeTextureWrapMode_MAX":"3"},"content":"// Object index 18773\n    enum class E_EInterchangeTextureWrapMode : std::uint8_t\n    {\n        Wrap = 0,\n        Clamp = 1,\n        Mirror = 2,\n        EInterchangeTextureWrapMode_MAX = 3,\n    };"}

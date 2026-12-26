@@ -1,1 +1,0 @@
-{"name":"EPriorityAttenuationMethod","values":{"Linear":"0","Manual":"1","AngleWeighted":"2","EqualWeighted":"3"},"content":"// Enum /Script/Engine.EPriorityAttenuationMethod\nenum class EPriorityAttenuationMethod : uint8_t\n{\n\tLinear = 0,\n\tManual = 1,\n\tAngleWeighted = 2,\n\tEqualWeighted = 3,\n};"}

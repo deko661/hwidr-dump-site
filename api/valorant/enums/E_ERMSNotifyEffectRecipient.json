@@ -1,1 +1,0 @@
-{"name":"E_ERMSNotifyEffectRecipient","values":{"Self":"0","Teammates":"1","Opponents":"2","Count":"3","ERMSNotifyEffectRecipient_MAX":"4"},"content":"// Object index 18265\n    enum class E_ERMSNotifyEffectRecipient : std::uint8_t\n    {\n        Self = 0,\n        Teammates = 1,\n        Opponents = 2,\n        Count = 3,\n        ERMSNotifyEffectRecipient_MAX = 4,\n    };"}

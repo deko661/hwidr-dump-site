@@ -1,1 +1,0 @@
-{"name":"F_BeamTargetData","parent":"","size":"0x10","members":{"TargetName":{"type":"FName","offset":"0x0"},"TargetPercentage":{"type":"float","offset":"0xC"}},"functions":{}}

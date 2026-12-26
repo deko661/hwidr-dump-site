@@ -1,1 +1,0 @@
-{"name":"F_AnimationTransitionRule","parent":"","size":"0x14","members":{"RuleToExecute":{"type":"FName","offset":"0x0"},"TransitionReturnVal":{"type":"std::uint8_t","offset":"0xC"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"TransitionIndex":{"type":"std::int32_t","offset":"0x10"}},"functions":{}}

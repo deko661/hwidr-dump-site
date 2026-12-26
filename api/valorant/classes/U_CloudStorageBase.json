@@ -1,1 +1,0 @@
-{"name":"U_CloudStorageBase","parent":"","size":"0x58","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"AllDelegates":{"type":"TArray<void>","offset":"0x30"},"LocalCloudFiles":{"type":"TArray<FString>","offset":"0x40"},"bSuppressDelegateCalls":{"type":"std::uint8_t","offset":"0x50"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

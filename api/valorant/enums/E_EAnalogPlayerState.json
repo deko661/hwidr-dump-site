@@ -1,1 +1,0 @@
-{"name":"E_EAnalogPlayerState","values":{"Default":"0","FocusMode":"1","ADS":"2","Scoped":"3","Count":"4","EAnalogPlayerState_MAX":"5"},"content":"// Object index 18084\n    enum class E_EAnalogPlayerState : std::uint8_t\n    {\n        Default = 0,\n        FocusMode = 1,\n        ADS = 2,\n        Scoped = 3,\n        Count = 4,\n        EAnalogPlayerState_MAX = 5,\n    };"}

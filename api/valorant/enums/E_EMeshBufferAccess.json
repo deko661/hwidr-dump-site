@@ -1,1 +1,0 @@
-{"name":"E_EMeshBufferAccess","values":{"Default":"0","ForceCPUAndGPU":"1","EMeshBufferAccess_MAX":"2"},"content":"// Object index 11010\n    enum class E_EMeshBufferAccess : std::uint8_t\n    {\n        Default = 0,\n        ForceCPUAndGPU = 1,\n        EMeshBufferAccess_MAX = 2,\n    };"}

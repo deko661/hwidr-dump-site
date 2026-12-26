@@ -1,1 +1,0 @@
-{"name":"F_RiotProductIntegrationDetachedSessionBp","parent":"","size":"0x38","members":{"PatchlineId":{"type":"FString","offset":"0x0"},"Pid":{"type":"std::int32_t","offset":"0x10"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"ProductId":{"type":"FString","offset":"0x18"},"SessionId":{"type":"FString","offset":"0x28"}},"functions":{}}

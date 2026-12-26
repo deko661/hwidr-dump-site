@@ -1,1 +1,0 @@
-{"name":"F_PremierEventDivisionSchedule","parent":"","size":"0x2C","members":{"Division":{"type":"std::int32_t","offset":"0x0"},"StartTime":{"type":"std::uint8_t","offset":"0x4"},"Duration":{"type":"std::uint8_t","offset":"0x18"}},"functions":{}}

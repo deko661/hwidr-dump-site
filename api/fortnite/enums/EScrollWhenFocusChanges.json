@@ -1,1 +1,0 @@
-{"name":"EScrollWhenFocusChanges","values":{"NoScroll":"0","AnimatedScroll":"1","Both":"2","UpOnly":"3"},"content":"// Enum /Script/Slate.EScrollWhenFocusChanges\nenum class EScrollWhenFocusChanges : uint8_t\n{\n\tNoScroll = 0,\n\tAnimatedScroll = 1,\n\tBoth = 2,\n\tUpOnly = 3,\n};"}

@@ -1,1 +1,0 @@
-{"name":"E_ESynthStereoDelayMode","values":{"Normal":"0","Cross":"1","PingPong":"2","Count":"3","ESynthStereoDelayMode_MAX":"4"},"content":"// Object index 18874\n    enum class E_ESynthStereoDelayMode : std::uint8_t\n    {\n        Normal = 0,\n        Cross = 1,\n        PingPong = 2,\n        Count = 3,\n        ESynthStereoDelayMode_MAX = 4,\n    };"}

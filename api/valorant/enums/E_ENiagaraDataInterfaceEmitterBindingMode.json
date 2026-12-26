@@ -1,1 +1,0 @@
-{"name":"E_ENiagaraDataInterfaceEmitterBindingMode","values":{"Self":"0","Other":"1","ENiagaraDataInterfaceEmitterBindingMode_MAX":"2"},"content":"// Object index 14779\n    enum class E_ENiagaraDataInterfaceEmitterBindingMode : std::uint8_t\n    {\n        Self = 0,\n        Other = 1,\n        ENiagaraDataInterfaceEmitterBindingMode_MAX = 2,\n    };"}

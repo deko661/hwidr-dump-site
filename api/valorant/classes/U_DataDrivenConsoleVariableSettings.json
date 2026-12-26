@@ -1,1 +1,0 @@
-{"name":"U_DataDrivenConsoleVariableSettings","parent":"","size":"0x80","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"CVarsArray":{"type":"TArray<void>","offset":"0x60"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

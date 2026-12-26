@@ -1,1 +1,0 @@
-{"name":"F_GeometryScriptWeldEdgesOptions","parent":"","size":"0x8","members":{"Tolerance":{"type":"float","offset":"0x0"},"bOnlyUniquePairs":{"type":"std::uint8_t","offset":"0x4"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

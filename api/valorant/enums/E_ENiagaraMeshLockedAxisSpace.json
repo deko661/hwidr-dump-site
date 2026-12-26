@@ -1,1 +1,0 @@
-{"name":"E_ENiagaraMeshLockedAxisSpace","values":{"Simulation":"0","World":"1","Local":"2","ENiagaraMeshLockedAxisSpace_MAX":"3"},"content":"// Object index 14802\n    enum class E_ENiagaraMeshLockedAxisSpace : std::uint8_t\n    {\n        Simulation = 0,\n        World = 1,\n        Local = 2,\n        ENiagaraMeshLockedAxisSpace_MAX = 3,\n    };"}

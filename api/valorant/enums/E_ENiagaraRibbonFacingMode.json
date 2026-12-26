@@ -1,1 +1,0 @@
-{"name":"E_ENiagaraRibbonFacingMode","values":{"Screen":"0","Custom":"1","CustomSideVector":"2","ENiagaraRibbonFacingMode_MAX":"3"},"content":"// Object index 14810\n    enum class E_ENiagaraRibbonFacingMode : std::uint8_t\n    {\n        Screen = 0,\n        Custom = 1,\n        CustomSideVector = 2,\n        ENiagaraRibbonFacingMode_MAX = 3,\n    };"}

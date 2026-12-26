@@ -1,1 +1,0 @@
-{"name":"ESyncOption","values":{"Drive":"0","Disabled":"1","None":"2","ResetPhysics":"3"},"content":"// Enum /Script/Engine.ESyncOption\nenum class ESyncOption : uint8_t\n{\n\tDrive = 0,\n\tDisabled = 1,\n\tNone = 2,\n\tResetPhysics = 3,\n};"}

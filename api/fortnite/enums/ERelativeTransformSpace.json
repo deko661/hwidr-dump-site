@@ -1,1 +1,0 @@
-{"name":"ERelativeTransformSpace","values":{"RTS_World":"0","RTS_Component":"1","RTS_MAX":"2","Always":"4"},"content":"// Enum /Script/Engine.ERelativeTransformSpace\nenum class ERelativeTransformSpace : uint8_t\n{\n\tRTS_World = 0,\n\tRTS_Component = 1,\n\tRTS_MAX = 2,\n\tAlways = 4,\n};"}

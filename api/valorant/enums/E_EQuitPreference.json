@@ -1,1 +1,0 @@
-{"name":"E_EQuitPreference","values":{"Quit":"0","Background":"1","EQuitPreference_MAX":"2"},"content":"// Object index 9996\n    enum class E_EQuitPreference : std::uint8_t\n    {\n        Quit = 0,\n        Background = 1,\n        EQuitPreference_MAX = 2,\n    };"}

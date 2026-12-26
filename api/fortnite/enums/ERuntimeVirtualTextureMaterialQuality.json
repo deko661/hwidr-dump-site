@@ -1,1 +1,0 @@
-{"name":"ERuntimeVirtualTextureMaterialQuality","values":{"Low":"0","High":"1","ERuntimeVirtualTextureMaterialQuality_MAX":"2","RVTMVM_None":"4"},"content":"// Enum /Script/Engine.ERuntimeVirtualTextureMaterialQuality\nenum class ERuntimeVirtualTextureMaterialQuality : uint8_t\n{\n\tLow = 0,\n\tHigh = 1,\n\tERuntimeVirtualTextureMaterialQuality_MAX = 2,\n\tRVTMVM_None = 4,\n};"}

@@ -1,1 +1,0 @@
-{"name":"EInterfaceValidResult","values":{"Valid":"0","EInterfaceValidResult_MAX":"1","SkipSimulatingBones":"2"},"content":"// Enum /Script/Engine.EInterfaceValidResult\nenum class EInterfaceValidResult : uint8_t\n{\n\tValid = 0,\n\tEInterfaceValidResult_MAX = 1,\n\tSkipSimulatingBones = 2,\n};"}

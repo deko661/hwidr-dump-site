@@ -1,1 +1,0 @@
-{"name":"F_NiagaraVariant","parent":"","size":"0x28","members":{"Object":{"type":"void*","offset":"0x0"},"DataInterface":{"type":"void*","offset":"0x8"},"Bytes":{"type":"TArray<std::uint8_t>","offset":"0x10"},"CurrentMode":{"type":"std::uint8_t","offset":"0x20"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

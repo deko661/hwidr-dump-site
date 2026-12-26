@@ -1,1 +1,0 @@
-{"name":"F_RigUnit_PoseGetItemsItemArray","parent":"","size":"0x90","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Pose":{"type":"std::uint8_t","offset":"0x8"},"ElementType":{"type":"std::uint8_t","offset":"0x78"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"Items":{"type":"TArray<void>","offset":"0x80"}},"functions":{}}

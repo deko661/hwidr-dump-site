@@ -1,1 +1,0 @@
-{"name":"U_SequenceCameraShakeTestUtil","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetCameraCachePOV":{"offset":"","flags":""},"GetLastFrameCameraCachePOV":{"offset":"","flags":""},"GetPostProcessBlendCache":{"offset":"","flags":""}}}

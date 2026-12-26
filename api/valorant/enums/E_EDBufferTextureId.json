@@ -1,1 +1,0 @@
-{"name":"E_EDBufferTextureId","values":{"DBT_A":"0","DBT_B":"1","DBT_C":"2","DBT_MAX":"3"},"content":"// Object index 11034\n    enum class E_EDBufferTextureId : std::uint8_t\n    {\n        DBT_A = 0,\n        DBT_B = 1,\n        DBT_C = 2,\n        DBT_MAX = 3,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"F_AltModeUtilityEntry","parent":"","size":"0x20","members":{"UtilityType":{"type":"FString","offset":"0x0"},"UtilityName":{"type":"FString","offset":"0x10"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"E_ENiagaraEmitterDefaultSummaryState","values":{"Default":"0","Summary":"1","ENiagaraEmitterDefaultSummaryState_MAX":"2"},"content":"// Object index 14822\n    enum class E_ENiagaraEmitterDefaultSummaryState : std::uint8_t\n    {\n        Default = 0,\n        Summary = 1,\n        ENiagaraEmitterDefaultSummaryState_MAX = 2,\n    };"}

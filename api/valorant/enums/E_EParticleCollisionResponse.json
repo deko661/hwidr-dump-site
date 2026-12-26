@@ -1,1 +1,0 @@
-{"name":"E_EParticleCollisionResponse","values":{"Bounce":"0","Stop":"1","Kill":"2","EParticleCollisionResponse_MAX":"3"},"content":"// Object index 11082\n    enum class E_EParticleCollisionResponse : std::uint8_t\n    {\n        Bounce = 0,\n        Stop = 1,\n        Kill = 2,\n        EParticleCollisionResponse_MAX = 3,\n    };"}

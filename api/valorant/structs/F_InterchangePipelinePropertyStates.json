@@ -1,1 +1,0 @@
-{"name":"F_InterchangePipelinePropertyStates","parent":"","size":"0x3","members":{"Blocked":{"type":"std::uint8_t","offset":"0x0"},"ImportStates":{"type":"std::uint8_t","offset":"0x1"},"ReimportStates":{"type":"std::uint8_t","offset":"0x2"}},"functions":{}}

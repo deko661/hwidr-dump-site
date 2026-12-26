@@ -1,1 +1,0 @@
-{"name":"E_ESubDataBlueprintLibrary_CastResult","values":{"Then":"0","Failed":"1","ESubDataBlueprintLibrary_MAX":"2"},"content":"// Object index 18447\n    enum class E_ESubDataBlueprintLibrary_CastResult : std::uint8_t\n    {\n        Then = 0,\n        Failed = 1,\n        ESubDataBlueprintLibrary_MAX = 2,\n    };"}

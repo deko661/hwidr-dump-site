@@ -1,1 +1,0 @@
-{"name":"E_EBindingKind","values":{"Function":"0","Property":"1","EBindingKind_MAX":"2"},"content":"// Object index 10851\n    enum class E_EBindingKind : std::uint8_t\n    {\n        Function = 0,\n        Property = 1,\n        EBindingKind_MAX = 2,\n    };\n}\n\n#pragma pack(pop)"}

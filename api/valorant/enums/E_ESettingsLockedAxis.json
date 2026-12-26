@@ -1,1 +1,0 @@
-{"name":"E_ESettingsLockedAxis","values":{"None":"0","X":"1","Y":"2","Z":"3","Invalid":"4","ESettingsLockedAxis_MAX":"5"},"content":"// Object index 11334\n    enum class E_ESettingsLockedAxis : std::uint8_t\n    {\n        None = 0,\n        X = 1,\n        Y = 2,\n        Z = 3,\n        Invalid = 4,\n        ESettingsLockedAxis_MAX = 5,\n    };"}

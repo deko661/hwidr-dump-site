@@ -1,1 +1,0 @@
-{"name":"E_ESourceBusChannels","values":{"Mono":"0","Stereo":"1","ESourceBusChannels_MAX":"2"},"content":"// Object index 11368\n    enum class E_ESourceBusChannels : std::uint8_t\n    {\n        Mono = 0,\n        Stereo = 1,\n        ESourceBusChannels_MAX = 2,\n    };"}

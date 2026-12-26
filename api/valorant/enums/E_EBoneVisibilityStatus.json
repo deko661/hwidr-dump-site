@@ -1,1 +1,0 @@
-{"name":"E_EBoneVisibilityStatus","values":{"BVS_HiddenByParent":"0","BVS_Visible":"1","BVS_ExplicitlyHidden":"2","BVS_MAX":"3"},"content":"// Object index 11139\n    enum class E_EBoneVisibilityStatus : std::uint8_t\n    {\n        BVS_HiddenByParent = 0,\n        BVS_Visible = 1,\n        BVS_ExplicitlyHidden = 2,\n        BVS_MAX = 3,\n    };"}

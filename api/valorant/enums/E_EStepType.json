@@ -1,1 +1,0 @@
-{"name":"E_EStepType","values":{"MapBan":"0","MapPick":"1","SidePick":"2","EStepType_MAX":"3"},"content":"// Object index 15579\n    enum class E_EStepType : std::uint8_t\n    {\n        MapBan = 0,\n        MapPick = 1,\n        SidePick = 2,\n        EStepType_MAX = 3,\n    };"}

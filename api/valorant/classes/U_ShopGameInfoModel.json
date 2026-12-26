@@ -1,1 +1,0 @@
-{"name":"U_ShopGameInfoModel","parent":"","size":"0x50","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"CurrentRound":{"type":"std::int32_t","offset":"0x30"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"OnModelUpdated":{"type":"std::uint8_t","offset":"0x38"},"GameState":{"type":"void*","offset":"0x48"}},"functions":{}}

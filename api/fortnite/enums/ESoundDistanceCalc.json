@@ -1,1 +1,0 @@
-{"name":"ESoundDistanceCalc","values":{"SOUNDDISTANCE_Normal":"0","SOUNDDISTANCE_InfiniteXZPlane":"1","SOUNDDISTANCE_MAX":"2"},"content":"// Enum /Script/Engine.ESoundDistanceCalc\nenum class ESoundDistanceCalc : uint8_t\n{\n\tSOUNDDISTANCE_Normal = 0,\n\tSOUNDDISTANCE_InfiniteXZPlane = 1,\n\tSOUNDDISTANCE_MAX = 2,\n};"}

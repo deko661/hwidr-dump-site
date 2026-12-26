@@ -1,1 +1,0 @@
-{"name":"F_RiotMobilePushMobilePushRegisterPushBp","parent":"","size":"0x40","members":{"AppId":{"type":"FString","offset":"0x0"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

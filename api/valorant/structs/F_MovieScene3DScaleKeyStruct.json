@@ -1,1 +1,0 @@
-{"name":"F_MovieScene3DScaleKeyStruct","parent":"","size":"0x30","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Scale":{"type":"std::uint8_t","offset":"0x8"},"Time":{"type":"std::uint8_t","offset":"0x14"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

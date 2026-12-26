@@ -1,1 +1,0 @@
-{"name":"E_EAresHudTextExtentsMode","values":{"UseMaxHeight":"0","UseBaseline":"1","Count":"2","EAresHudTextExtentsMode_MAX":"3"},"content":"// Object index 17829\n    enum class E_EAresHudTextExtentsMode : std::uint8_t\n    {\n        UseMaxHeight = 0,\n        UseBaseline = 1,\n        Count = 2,\n        EAresHudTextExtentsMode_MAX = 3,\n    };"}

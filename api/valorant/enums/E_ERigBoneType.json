@@ -1,1 +1,0 @@
-{"name":"E_ERigBoneType","values":{"Imported":"0","User":"1","ERigBoneType_MAX":"2"},"content":"// Object index 18669\n    enum class E_ERigBoneType : std::uint8_t\n    {\n        Imported = 0,\n        User = 1,\n        ERigBoneType_MAX = 2,\n    };"}

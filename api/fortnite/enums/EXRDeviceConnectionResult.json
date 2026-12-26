@@ -1,1 +1,0 @@
-{"name":"EXRDeviceConnectionResult","values":{"NoTrackingSystem":"0","NoValidViewport":"1","Success":"2"},"content":"// Enum /Script/HeadMountedDisplay.EXRDeviceConnectionResult\nenum class EXRDeviceConnectionResult : uint8_t\n{\n\tNoTrackingSystem = 0,\n\tNoValidViewport = 1,\n\tSuccess = 2,\n};"}

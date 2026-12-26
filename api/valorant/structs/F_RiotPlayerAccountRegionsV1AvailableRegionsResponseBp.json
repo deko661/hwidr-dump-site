@@ -1,1 +1,0 @@
-{"name":"F_RiotPlayerAccountRegionsV1AvailableRegionsResponseBp","parent":"","size":"0x18","members":{"AvailableRegions":{"type":"TArray<FString>","offset":"0x0"},"bIsReady":{"type":"std::uint8_t","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

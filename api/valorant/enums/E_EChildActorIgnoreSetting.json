@@ -1,1 +1,0 @@
-{"name":"E_EChildActorIgnoreSetting","values":{"AutoAddIgnoredActorsChildren":"0","DoNothingAutomatically":"1","EChildActorIgnoreSetting_MAX":"2"},"content":"// Object index 18225\n    enum class E_EChildActorIgnoreSetting : std::uint8_t\n    {\n        AutoAddIgnoredActorsChildren = 0,\n        DoNothingAutomatically = 1,\n        EChildActorIgnoreSetting_MAX = 2,\n    };"}

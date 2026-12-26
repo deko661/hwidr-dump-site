@@ -1,1 +1,0 @@
-{"name":"F_BodyInstanceCore","parent":"","size":"0x18","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"bSimulatePhysics":{"type":"std::uint8_t","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

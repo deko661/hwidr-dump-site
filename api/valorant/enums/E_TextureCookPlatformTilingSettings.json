@@ -1,1 +1,0 @@
-{"name":"E_TextureCookPlatformTilingSettings","values":{"TCPTS_FromTextureGroup":"0","TCPTS_Tile":"1","TCPTS_DoNotTile":"2","TCPTS_MAX":"3"},"content":"// Object index 11181\n    enum class E_TextureCookPlatformTilingSettings : std::uint8_t\n    {\n        TCPTS_FromTextureGroup = 0,\n        TCPTS_Tile = 1,\n        TCPTS_DoNotTile = 2,\n        TCPTS_MAX = 3,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"EMeshLODSelectionType","values":{"AllLODs":"0","CalculateLOD":"1","EMeshLODSelectionType_MAX":"2"},"content":"// Enum /Script/Engine.EMeshLODSelectionType\nenum class EMeshLODSelectionType : uint8_t\n{\n\tAllLODs = 0,\n\tCalculateLOD = 1,\n\tEMeshLODSelectionType_MAX = 2,\n};"}

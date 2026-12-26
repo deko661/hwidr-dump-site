@@ -1,1 +1,0 @@
-{"name":"E_EHMDTrackingOrigin","values":{"Floor":"0","Eye":"1","Stage":"2","EHMDTrackingOrigin_MAX":"3"},"content":"// Object index 9490\n    enum class E_EHMDTrackingOrigin : std::uint8_t\n    {\n        Floor = 0,\n        Eye = 1,\n        Stage = 2,\n        EHMDTrackingOrigin_MAX = 3,\n    };"}

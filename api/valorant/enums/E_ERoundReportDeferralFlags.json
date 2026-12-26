@@ -1,1 +1,0 @@
-{"name":"E_ERoundReportDeferralFlags","values":{"None":"0","RoundEnd":"1","TargetDead":"2","Count":"3","ERoundReportDeferralFlags_MAX":"4"},"content":"// Object index 17960\n    enum class E_ERoundReportDeferralFlags : std::uint8_t\n    {\n        None = 0,\n        RoundEnd = 1,\n        TargetDead = 2,\n        Count = 3,\n        ERoundReportDeferralFlags_MAX = 4,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"EDataflowSelectionType","values":{"Transform":"0","Faces":"1","Curves":"2","Material":"3"},"content":"// Enum /Script/DataflowCore.EDataflowSelectionType\nenum class EDataflowSelectionType : uint8_t\n{\n\tTransform = 0,\n\tFaces = 1,\n\tCurves = 2,\n\tMaterial = 3,\n};"}

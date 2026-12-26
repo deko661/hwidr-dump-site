@@ -1,1 +1,0 @@
-{"name":"E_EAresCostType","values":{"Cost_Money":"0","Cost_Count":"1","Cost_MAX":"2"},"content":"// Object index 17874\n    enum class E_EAresCostType : std::uint8_t\n    {\n        Cost_Money = 0,\n        Cost_Count = 1,\n        Cost_MAX = 2,\n    };"}

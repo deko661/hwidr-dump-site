@@ -1,1 +1,0 @@
-{"name":"E_EBracketType","values":{"SingleElimination":"0","DoubleElimination":"1","Swiss":"2","EBracketType_MAX":"3"},"content":"// Object index 15549\n    enum class E_EBracketType : std::uint8_t\n    {\n        SingleElimination = 0,\n        DoubleElimination = 1,\n        Swiss = 2,\n        EBracketType_MAX = 3,\n    };"}

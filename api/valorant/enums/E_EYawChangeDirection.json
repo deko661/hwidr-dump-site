@@ -1,1 +1,0 @@
-{"name":"E_EYawChangeDirection","values":{"Left":"0","Right":"1","Neutral":"2","Count":"3","EYawChangeDirection_MAX":"4"},"content":"// Object index 18422\n    enum class E_EYawChangeDirection : std::uint8_t\n    {\n        Left = 0,\n        Right = 1,\n        Neutral = 2,\n        Count = 3,\n        EYawChangeDirection_MAX = 4,\n    };"}

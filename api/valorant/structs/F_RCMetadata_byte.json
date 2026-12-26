@@ -1,1 +1,0 @@
-{"name":"F_RCMetadata_byte","parent":"","size":"0x10","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Min":{"type":"std::uint8_t","offset":"0x8"},"Max":{"type":"std::uint8_t","offset":"0x9"},"DefaultValue":{"type":"std::uint8_t","offset":"0xA"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

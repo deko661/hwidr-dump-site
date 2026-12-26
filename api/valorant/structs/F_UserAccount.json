@@ -1,1 +1,0 @@
-{"name":"F_UserAccount","parent":"","size":"0x20","members":{"game_name":{"type":"FString","offset":"0x0"},"Tag_Line":{"type":"FString","offset":"0x10"}},"functions":{}}

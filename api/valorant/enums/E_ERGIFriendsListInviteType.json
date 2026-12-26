@@ -1,1 +1,0 @@
-{"name":"E_ERGIFriendsListInviteType","values":{"Incoming":"0","Outgoing":"1","ERGIFriendsListInviteType_MAX":"2"},"content":"// Object index 14516\n    enum class E_ERGIFriendsListInviteType : std::uint8_t\n    {\n        Incoming = 0,\n        Outgoing = 1,\n        ERGIFriendsListInviteType_MAX = 2,\n    };"}

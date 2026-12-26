@@ -1,1 +1,0 @@
-{"name":"F_AttributeValueChangeDelegateList","parent":"","size":"0x18","members":{"Delegates":{"type":"TArray<void>","offset":"0x0"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

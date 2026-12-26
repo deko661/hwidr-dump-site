@@ -1,1 +1,0 @@
-{"name":"EHMDWornState","values":{"Unknown":"0","NotWorn":"1","Orientation":"2","OrientationAndPosition":"3"},"content":"// Enum /Script/HeadMountedDisplay.EHMDWornState\nenum class EHMDWornState : uint8_t\n{\n\tUnknown = 0,\n\tNotWorn = 1,\n\tOrientation = 2,\n\tOrientationAndPosition = 3,\n};"}

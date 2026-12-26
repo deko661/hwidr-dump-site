@@ -1,1 +1,0 @@
-{"name":"E_EEffectAnimationStopTrigger","values":{"StopEffect":"0","AfterTailTime":"1","EEffectAnimationStopTrigger_MAX":"2"},"content":"// Object index 17992\n    enum class E_EEffectAnimationStopTrigger : std::uint8_t\n    {\n        StopEffect = 0,\n        AfterTailTime = 1,\n        EEffectAnimationStopTrigger_MAX = 2,\n    };"}

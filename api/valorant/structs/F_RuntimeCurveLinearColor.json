@@ -1,1 +1,0 @@
-{"name":"F_RuntimeCurveLinearColor","parent":"","size":"0x210","members":{"ColorCurves":{"type":"std::uint8_t","offset":"0x0"},"ExternalCurve":{"type":"void*","offset":"0x200"},"bDisplayAsLinear":{"type":"std::uint8_t","offset":"0x208"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

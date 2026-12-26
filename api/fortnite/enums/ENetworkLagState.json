@@ -1,1 +1,0 @@
-{"name":"ENetworkLagState","values":{"NotLagging":"0","ENetworkLagState_MAX":"1","Disabled":"2"},"content":"// Enum /Script/Engine.ENetworkLagState\nenum class ENetworkLagState : uint8_t\n{\n\tNotLagging = 0,\n\tENetworkLagState_MAX = 1,\n\tDisabled = 2,\n};"}

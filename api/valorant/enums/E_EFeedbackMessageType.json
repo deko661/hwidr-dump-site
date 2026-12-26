@@ -1,1 +1,0 @@
-{"name":"E_EFeedbackMessageType","values":{"Invalid":"0","System":"1","Model":"2","EFeedbackMessageType_MAX":"3"},"content":"// Object index 18194\n    enum class E_EFeedbackMessageType : std::uint8_t\n    {\n        Invalid = 0,\n        System = 1,\n        Model = 2,\n        EFeedbackMessageType_MAX = 3,\n    };"}

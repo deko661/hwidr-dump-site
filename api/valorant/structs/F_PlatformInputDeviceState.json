@@ -1,1 +1,0 @@
-{"name":"F_PlatformInputDeviceState","parent":"","size":"0x8","members":{"OwningPlatformUser":{"type":"std::uint8_t","offset":"0x0"},"ConnectionState":{"type":"std::uint8_t","offset":"0x4"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

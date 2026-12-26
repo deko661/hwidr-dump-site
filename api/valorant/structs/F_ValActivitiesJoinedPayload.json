@@ -1,1 +1,0 @@
-{"name":"F_ValActivitiesJoinedPayload","parent":"","size":"0x50","members":{"Type":{"type":"FString","offset":"0x0"},"ActivityId":{"type":"FString","offset":"0x10"},"Product":{"type":"FString","offset":"0x20"},"ID":{"type":"FString","offset":"0x30"},"Version":{"type":"FString","offset":"0x40"}},"functions":{}}

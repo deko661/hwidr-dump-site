@@ -1,1 +1,0 @@
-{"name":"ETimeStretchCurveMapping","values":{"T_Original":"0","T_TargetMax":"1","Forward":"2","ETimelineDirection_MAX":"3"},"content":"// Enum /Script/Engine.ETimeStretchCurveMapping\nenum class ETimeStretchCurveMapping : uint8_t\n{\n\tT_Original = 0,\n\tT_TargetMax = 1,\n\tForward = 2,\n\tETimelineDirection_MAX = 3,\n};"}

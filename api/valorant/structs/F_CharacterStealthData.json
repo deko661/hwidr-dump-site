@@ -1,1 +1,0 @@
-{"name":"F_CharacterStealthData","parent":"","size":"0x68","members":{"OverlappedRangeColliders":{"type":"std::uint8_t","offset":"0x0"},"StealthStateTimeLine":{"type":"TArray<void>","offset":"0x50"},"DelayHandle":{"type":"std::uint8_t","offset":"0x60"}},"functions":{}}

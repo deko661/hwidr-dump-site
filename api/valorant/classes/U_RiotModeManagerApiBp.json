@@ -1,1 +1,0 @@
-{"name":"U_RiotModeManagerApiBp","parent":"","size":"0x50","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetV1Mode":{"offset":"","flags":""},"PutV1Mode":{"offset":"","flags":""},"SubscribeToV1Mode":{"offset":"","flags":""}}}

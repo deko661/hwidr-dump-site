@@ -1,1 +1,0 @@
-{"name":"E_EStandardToolContextMaterials","values":{"VertexColorMaterial":"1","EStandardToolContextMaterials_MAX":"2"},"content":"// Object index 14567\n    enum class E_EStandardToolContextMaterials : std::uint8_t\n    {\n        VertexColorMaterial = 1,\n        EStandardToolContextMaterials_MAX = 2,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"E_EInterchangeAnimationRange","values":{"Timeline":"0","Animated":"1","SetRange":"2","MAX":"3"},"content":"// Object index 18789\n    enum class E_EInterchangeAnimationRange : std::uint8_t\n    {\n        Timeline = 0,\n        Animated = 1,\n        SetRange = 2,\n        MAX = 3,\n    };"}

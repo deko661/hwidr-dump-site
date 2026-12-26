@@ -1,1 +1,0 @@
-{"name":"F_RiotChatChatBlockedPlayerBp","parent":"","size":"0x60","members":{"GameName":{"type":"FString","offset":"0x0"},"GameTag":{"type":"FString","offset":"0x10"},"Name":{"type":"FString","offset":"0x20"},"Pid":{"type":"FString","offset":"0x30"},"Puuid":{"type":"FString","offset":"0x40"},"Region":{"type":"FString","offset":"0x50"}},"functions":{}}

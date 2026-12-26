@@ -1,1 +1,0 @@
-{"name":"E_EShadowMapMethod","values":{"ShadowMaps":"0","VirtualShadowMaps":"1","EShadowMapMethod_MAX":"2"},"content":"// Object index 10976\n    enum class E_EShadowMapMethod : std::uint8_t\n    {\n        ShadowMaps = 0,\n        VirtualShadowMaps = 1,\n        EShadowMapMethod_MAX = 2,\n    };"}

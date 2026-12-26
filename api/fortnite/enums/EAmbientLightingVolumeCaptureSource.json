@@ -1,1 +1,0 @@
-{"name":"EAmbientLightingVolumeCaptureSource","values":{"None":"0","SpecifiedCubemap":"1","SLERP":"2","EAngularDriveMode_MAX":"3"},"content":"// Enum /Script/Engine.EAmbientLightingVolumeCaptureSource\nenum class EAmbientLightingVolumeCaptureSource : uint8_t\n{\n\tNone = 0,\n\tSpecifiedCubemap = 1,\n\tSLERP = 2,\n\tEAngularDriveMode_MAX = 3,\n};"}

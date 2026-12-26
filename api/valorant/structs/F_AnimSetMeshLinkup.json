@@ -1,1 +1,0 @@
-{"name":"F_AnimSetMeshLinkup","parent":"","size":"0x10","members":{"BoneToTrackTable":{"type":"TArray<std::int32_t>","offset":"0x0"}},"functions":{}}

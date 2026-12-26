@@ -1,1 +1,0 @@
-{"name":"E_EAILogicResuming","values":{"Continue":"0","RestartedInstead":"1","EAILogicResuming_MAX":"2"},"content":"// Object index 11706\n    enum class E_EAILogicResuming : std::uint8_t\n    {\n        Continue = 0,\n        RestartedInstead = 1,\n        EAILogicResuming_MAX = 2,\n    };"}

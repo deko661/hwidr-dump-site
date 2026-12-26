@@ -1,1 +1,0 @@
-{"name":"F_RTPScopeMetadata","parent":"","size":"0x50","members":{"Environment":{"type":"FString","offset":"0x0"},"datacenter":{"type":"FString","offset":"0x10"},"deployment":{"type":"FString","offset":"0x20"},"Product":{"type":"FString","offset":"0x30"},"Component":{"type":"FString","offset":"0x40"}},"functions":{}}

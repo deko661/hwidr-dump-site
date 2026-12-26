@@ -1,1 +1,0 @@
-{"name":"E_AnimationKeyFormat","values":{"AKF_ConstantKeyLerp":"0","AKF_VariableKeyLerp":"1","AKF_PerTrackCompression":"2","AKF_MAX":"3"},"content":"// Object index 10901\n    enum class E_AnimationKeyFormat : std::uint8_t\n    {\n        AKF_ConstantKeyLerp = 0,\n        AKF_VariableKeyLerp = 1,\n        AKF_PerTrackCompression = 2,\n        AKF_MAX = 3,\n    };"}

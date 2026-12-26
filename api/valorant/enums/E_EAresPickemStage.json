@@ -1,1 +1,0 @@
-{"name":"E_EAresPickemStage","values":{"Upcoming":"0","Open":"1","Closed":"2","EAresPickemStage_MAX":"3"},"content":"// Object index 16439\n    enum class E_EAresPickemStage : std::uint8_t\n    {\n        Upcoming = 0,\n        Open = 1,\n        Closed = 2,\n        EAresPickemStage_MAX = 3,\n    };"}

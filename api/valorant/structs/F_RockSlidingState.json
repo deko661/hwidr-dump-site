@@ -1,1 +1,0 @@
-{"name":"F_RockSlidingState","parent":"","size":"0x8","members":{"SlidingShift":{"type":"std::int32_t","offset":"0x0"},"RockSlidingStatus":{"type":"std::uint8_t","offset":"0x4"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

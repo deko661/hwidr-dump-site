@@ -1,1 +1,0 @@
-{"name":"E_EAresEquippableSlotViewType","values":{"Show":"0","HideIfEmpty":"1","Hide":"2","EAresEquippableSlotViewType_MAX":"3"},"content":"// Object index 17813\n    enum class E_EAresEquippableSlotViewType : std::uint8_t\n    {\n        Show = 0,\n        HideIfEmpty = 1,\n        Hide = 2,\n        EAresEquippableSlotViewType_MAX = 3,\n    };"}

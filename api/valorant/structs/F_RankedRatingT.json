@@ -1,1 +1,0 @@
-{"name":"F_RankedRatingT","parent":"","size":"0x4","members":{"Bucket_A":{"type":"std::uint8_t","offset":"0x0"},"Bucket_B":{"type":"std::uint8_t","offset":"0x1"},"Bucket_C":{"type":"std::uint8_t","offset":"0x2"},"Bucket_D":{"type":"std::uint8_t","offset":"0x3"}},"functions":{}}

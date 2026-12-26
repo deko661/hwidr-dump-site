@@ -1,1 +1,0 @@
-{"name":"F_FiringStateVariables","parent":"","size":"0x10","members":{"ShotsFiredThisEntry":{"type":"std::int32_t","offset":"0x0"},"RoundsUntilNextTracer":{"type":"std::int32_t","offset":"0x4"},"ScriptNextState":{"type":"void*","offset":"0x8"}},"functions":{}}

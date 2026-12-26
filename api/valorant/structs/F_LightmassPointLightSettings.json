@@ -1,1 +1,0 @@
-{"name":"F_LightmassPointLightSettings","parent":"","size":"0xC","members":{"IndirectLightingSaturation":{"type":"float","offset":"0x0"},"ShadowExponent":{"type":"float","offset":"0x4"},"bUseAreaShadowsForStationaryLight":{"type":"std::uint8_t","offset":"0x8"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"F_TranslationTrack","parent":"","size":"0x20","members":{"PosKeys":{"type":"TArray<void>","offset":"0x0"},"Times":{"type":"TArray<float>","offset":"0x10"}},"functions":{}}

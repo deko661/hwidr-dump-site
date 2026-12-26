@@ -1,1 +1,0 @@
-{"name":"E_EStructUtilsResult","values":{"Valid":"0","NotValid":"1","EStructUtilsResult_MAX":"2"},"content":"// Object index 18530\n    enum class E_EStructUtilsResult : std::uint8_t\n    {\n        Valid = 0,\n        NotValid = 1,\n        EStructUtilsResult_MAX = 2,\n    };\n}\n\n#pragma pack(pop)"}

@@ -1,1 +1,0 @@
-{"name":"F_AresUMGElementAsset","parent":"","size":"0xB0","members":{"Asset":{"type":"std::uint8_t","offset":"0x0"},"AssetLookupOverride":{"type":"std::uint8_t","offset":"0x30"},"GameModeOverrides":{"type":"std::uint8_t","offset":"0x60"}},"functions":{}}

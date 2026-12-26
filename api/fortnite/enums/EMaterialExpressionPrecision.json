@@ -1,1 +1,0 @@
-{"name":"EMaterialExpressionPrecision","values":{"Default":"2","Half":"1","MaterialLayerBlend":"3"},"content":"// Enum /Script/Engine.EMaterialExpressionPrecision\nenum class EMaterialExpressionPrecision : uint8_t\n{\n\tDefault = 0,\n\tHalf = 1,\n\tDefault = 2,\n\tMaterialLayerBlend = 3,\n};"}

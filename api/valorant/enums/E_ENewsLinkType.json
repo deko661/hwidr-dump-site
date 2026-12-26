@@ -1,1 +1,0 @@
-{"name":"E_ENewsLinkType","values":{"Internal":"0","External":"1","ENewsLinkType_MAX":"2"},"content":"// Object index 18151\n    enum class E_ENewsLinkType : std::uint8_t\n    {\n        Internal = 0,\n        External = 1,\n        ENewsLinkType_MAX = 2,\n    };"}

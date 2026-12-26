@@ -1,1 +1,0 @@
-{"name":"F_AresTransformLookupSnapshot","parent":"","size":"0x190","members":{"AssetPathLookups":{"type":"std::uint8_t","offset":"0x0"},"GuidLookups":{"type":"std::uint8_t","offset":"0x50"},"NameLookups":{"type":"std::uint8_t","offset":"0xA0"},"PrimaryAssetIdLookups":{"type":"std::uint8_t","offset":"0xF0"},"StringLookups":{"type":"std::uint8_t","offset":"0x140"}},"functions":{}}

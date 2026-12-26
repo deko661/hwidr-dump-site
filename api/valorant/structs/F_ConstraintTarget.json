@@ -1,1 +1,0 @@
-{"name":"F_ConstraintTarget","parent":"","size":"0x70","members":{"Transform":{"type":"std::uint8_t","offset":"0x0"},"Weight":{"type":"float","offset":"0x60"},"bMaintainOffset":{"type":"std::uint8_t","offset":"0x64"},"Filter":{"type":"std::uint8_t","offset":"0x65"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

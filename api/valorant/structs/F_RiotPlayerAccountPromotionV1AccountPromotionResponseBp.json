@@ -1,1 +1,0 @@
-{"name":"F_RiotPlayerAccountPromotionV1AccountPromotionResponseBp","parent":"","size":"0x88","members":{"Fields":{"type":"std::uint8_t","offset":"0x0"},"Message":{"type":"FString","offset":"0x70"},"bSuccess":{"type":"std::uint8_t","offset":"0x80"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

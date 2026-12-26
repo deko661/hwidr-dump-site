@@ -1,1 +1,0 @@
-{"name":"E_EToastType","values":{"FriendRequestInbound":"0","PartyInviteInbound":"1","Generic":"2","EToastType_MAX":"3"},"content":"// Object index 14451\n    enum class E_EToastType : std::uint8_t\n    {\n        FriendRequestInbound = 0,\n        PartyInviteInbound = 1,\n        Generic = 2,\n        EToastType_MAX = 3,\n    };\n}\n\n#pragma pack(pop)"}

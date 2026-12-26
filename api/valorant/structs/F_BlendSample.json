@@ -1,1 +1,0 @@
-{"name":"F_BlendSample","parent":"","size":"0x28","members":{"Animation":{"type":"void*","offset":"0x0"},"SampleValue":{"type":"std::uint8_t","offset":"0x8"},"RateScale":{"type":"float","offset":"0x20"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

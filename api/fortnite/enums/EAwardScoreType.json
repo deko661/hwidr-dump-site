@@ -1,1 +1,0 @@
-{"name":"EAwardScoreType","values":{"NewEnumerator0":"0","NewEnumerator2":"1","EAwardScoreType_MAX":"2"},"content":"// Enum /Game/Creative/Devices/Common/Enums/EAwardScoreType.EAwardScoreType\nenum class EAwardScoreType : uint8_t\n{\n\tNewEnumerator0 = 0,\n\tNewEnumerator2 = 1,\n\tEAwardScoreType_MAX = 2,\n};"}

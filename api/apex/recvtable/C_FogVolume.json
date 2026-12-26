@@ -1,1 +1,0 @@
-{"name":"C_FogVolume","fields":[{"name":"m_fogPriority","offset":"0x958"},{"name":"m_fogTarget","offset":"0x948"},{"name":"m_fogTargetName","offset":"0x950"},{"name":"m_volumeTester","offset":"0x940"}]}

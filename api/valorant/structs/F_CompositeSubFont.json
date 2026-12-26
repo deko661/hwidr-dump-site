@@ -1,1 +1,0 @@
-{"name":"F_CompositeSubFont","parent":"","size":"0x38","members":{"Typeface":{"type":"std::uint8_t","offset":"0x0"},"ScalingFactor":{"type":"float","offset":"0x10"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"CharacterRanges":{"type":"TArray<void>","offset":"0x18"},"Cultures":{"type":"FString","offset":"0x28"}},"functions":{}}

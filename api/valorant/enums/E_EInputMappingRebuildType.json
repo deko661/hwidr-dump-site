@@ -1,1 +1,0 @@
-{"name":"E_EInputMappingRebuildType","values":{"None":"0","Rebuild":"1","RebuildWithFlush":"2","EInputMappingRebuildType_MAX":"3"},"content":"// Object index 14139\n    enum class E_EInputMappingRebuildType : std::uint8_t\n    {\n        None = 0,\n        Rebuild = 1,\n        RebuildWithFlush = 2,\n        EInputMappingRebuildType_MAX = 3,\n    };"}

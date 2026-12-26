@@ -1,1 +1,0 @@
-{"name":"F_MovieScenePreAnimatedMaterialParameters","parent":"","size":"0x38","members":{"PreviousMaterial":{"type":"void*","offset":"0x0"},"SoftPreviousMaterial":{"type":"std::uint8_t","offset":"0x8"}},"functions":{}}

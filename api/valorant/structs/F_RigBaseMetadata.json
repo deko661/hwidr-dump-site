@@ -1,1 +1,0 @@
-{"name":"F_RigBaseMetadata","parent":"","size":"0x28","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Name":{"type":"FName","offset":"0x10"},"Type":{"type":"std::uint8_t","offset":"0x1C"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

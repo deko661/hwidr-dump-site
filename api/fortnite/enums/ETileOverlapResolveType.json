@@ -1,1 +1,0 @@
-{"name":"ETileOverlapResolveType","values":{"Ignore":"0","ETileOverlapResolveType_MAX":"1","T_Original":"2"},"content":"// Enum /Script/Engine.ETileOverlapResolveType\nenum class ETileOverlapResolveType : uint8_t\n{\n\tIgnore = 0,\n\tETileOverlapResolveType_MAX = 1,\n\tT_Original = 2,\n};"}

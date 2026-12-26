@@ -1,1 +1,0 @@
-{"name":"F_RiotPlatformUiPlatformUIAccountDeletionStatusBp","parent":"","size":"0x2","members":{"bAvailable":{"type":"std::uint8_t","offset":"0x0"},"bVisible":{"type":"std::uint8_t","offset":"0x1"}},"functions":{}}

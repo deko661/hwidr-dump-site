@@ -1,1 +1,0 @@
-{"name":"F_RigVMFourPointBezier","parent":"","size":"0x60","members":{"A":{"type":"std::uint8_t","offset":"0x0"},"B":{"type":"std::uint8_t","offset":"0x18"},"C":{"type":"std::uint8_t","offset":"0x30"},"D":{"type":"std::uint8_t","offset":"0x48"}},"functions":{}}

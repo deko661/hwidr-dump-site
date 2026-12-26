@@ -1,1 +1,0 @@
-{"name":"F_WidgetNavigationData","parent":"","size":"0x2C","members":{"Rule":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"WidgetToFocus":{"type":"FName","offset":"0x4"},"Widget":{"type":"std::uint8_t","offset":"0x10"},"CustomDelegate":{"type":"std::uint8_t","offset":"0x18"}},"functions":{}}

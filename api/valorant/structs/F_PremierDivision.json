@@ -1,1 +1,0 @@
-{"name":"F_PremierDivision","parent":"","size":"0x38","members":{"Division":{"type":"std::int32_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"DivisionName":{"type":"FString","offset":"0x8"},"DivisionGroup":{"type":"FString","offset":"0x18"},"EventPresetName":{"type":"FString","offset":"0x28"}},"functions":{}}

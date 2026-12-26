@@ -1,1 +1,0 @@
-{"name":"F_AkTriangle","parent":"","size":"0x8","members":{"Point0":{"type":"std::uint16_t","offset":"0x0"},"Point1":{"type":"std::uint16_t","offset":"0x2"},"Point2":{"type":"std::uint16_t","offset":"0x4"},"Surface":{"type":"std::uint16_t","offset":"0x6"}},"functions":{}}

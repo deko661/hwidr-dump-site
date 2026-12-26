@@ -1,1 +1,0 @@
-{"name":"EMusicalNoteName","values":{"C":"0","D":"1","E":"2","Gb":"3","Ab":"4","Bb":"5","EMusicalNoteName_MAX":"6"},"content":"// Enum /Script/AudioMixer.EMusicalNoteName\nenum class EMusicalNoteName : uint8_t\n{\n\tC = 0,\n\tD = 1,\n\tE = 2,\n\tGb = 3,\n\tAb = 4,\n\tBb = 5,\n\tEMusicalNoteName_MAX = 6,\n};"}

@@ -1,1 +1,0 @@
-{"name":"F_CommonRegisteredTabInfo","parent":"","size":"0x18","members":{"TabIndex":{"type":"std::int32_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"TabButton":{"type":"void*","offset":"0x8"},"ContentInstance":{"type":"void*","offset":"0x10"}},"functions":{}}

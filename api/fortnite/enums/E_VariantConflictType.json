@@ -1,1 +1,0 @@
-{"name":"E_VariantConflictType","values":{"NewEnumerator6":"0","NewEnumerator3":"1","NewEnumerator1":"2","NewEnumerator0":"3"},"content":"// Enum /FortUILibrary/UIKit/VariantSelector/E_VariantConflictType.E_VariantConflictType\nenum class E_VariantConflictType : uint8_t\n{\n\tNewEnumerator6 = 0,\n\tNewEnumerator3 = 1,\n\tNewEnumerator1 = 2,\n\tNewEnumerator0 = 3,\n};"}

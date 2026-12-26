@@ -1,1 +1,0 @@
-{"name":"F_RiotLoginStatus","parent":"","size":"0x18","members":{"IsReady":{"type":"std::uint8_t","offset":"0x0"},"State":{"type":"std::uint8_t","offset":"0x1"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"ErrorDescription":{"type":"FString","offset":"0x8"}},"functions":{}}

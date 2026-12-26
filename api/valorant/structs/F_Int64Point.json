@@ -1,1 +1,0 @@
-{"name":"F_Int64Point","parent":"","size":"0x10","members":{"X":{"type":"std::int64_t","offset":"0x0"},"Y":{"type":"std::int64_t","offset":"0x8"}},"functions":{}}

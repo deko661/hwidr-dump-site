@@ -1,1 +1,0 @@
-{"name":"F_Ray3f","parent":"","size":"0x18","members":{"Origin":{"type":"std::uint8_t","offset":"0x0"},"Direction":{"type":"std::uint8_t","offset":"0xC"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"F_PremierRosterCustomization","parent":"","size":"0x40","members":{"Icon":{"type":"FString","offset":"0x0"},"PrimaryColor":{"type":"FString","offset":"0x10"},"SecondaryColor":{"type":"FString","offset":"0x20"},"TertiaryColor":{"type":"FString","offset":"0x30"}},"functions":{}}

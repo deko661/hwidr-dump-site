@@ -1,1 +1,0 @@
-{"name":"F_WeaponModifiersTableRow","parent":"","size":"0x20","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"WeaponClass":{"type":"void*","offset":"0x8"},"Modifiers":{"type":"std::uint8_t","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

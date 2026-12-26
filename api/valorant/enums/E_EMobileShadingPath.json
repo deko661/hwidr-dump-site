@@ -1,1 +1,0 @@
-{"name":"E_EMobileShadingPath","values":{"Forward":"0","Deferred":"1","EMobileShadingPath_MAX":"2"},"content":"// Object index 11353\n    enum class E_EMobileShadingPath : std::uint8_t\n    {\n        Forward = 0,\n        Deferred = 1,\n        EMobileShadingPath_MAX = 2,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"E_ELandscapeResizeMode","values":{"Resample":"0","Clip":"1","Expand":"2","ELandscapeResizeMode_MAX":"3"},"content":"// Object index 9523\n    enum class E_ELandscapeResizeMode : std::uint8_t\n    {\n        Resample = 0,\n        Clip = 1,\n        Expand = 2,\n        ELandscapeResizeMode_MAX = 3,\n    };"}

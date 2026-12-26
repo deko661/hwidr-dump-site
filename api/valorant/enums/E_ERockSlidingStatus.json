@@ -1,1 +1,0 @@
-{"name":"E_ERockSlidingStatus","values":{"A":"0","B":"1","C":"2","D":"3","Invalid":"4","ERockSlidingStatus_MAX":"5"},"content":"// Object index 18122\n    enum class E_ERockSlidingStatus : std::uint8_t\n    {\n        A = 0,\n        B = 1,\n        C = 2,\n        D = 3,\n        Invalid = 4,\n        ERockSlidingStatus_MAX = 5,\n    };"}

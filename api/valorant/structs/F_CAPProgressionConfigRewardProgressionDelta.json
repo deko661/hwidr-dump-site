@@ -1,1 +1,0 @@
-{"name":"F_CAPProgressionConfigRewardProgressionDelta","parent":"","size":"0x20","members":{"Type":{"type":"FString","offset":"0x0"},"Deltas":{"type":"TArray<void>","offset":"0x10"}},"functions":{}}

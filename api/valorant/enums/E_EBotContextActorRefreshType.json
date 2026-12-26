@@ -1,1 +1,0 @@
-{"name":"E_EBotContextActorRefreshType","values":{"RoundStart":"0","PhaseChange":"1","Timer":"2","EBotContextActorRefreshType_MAX":"3"},"content":"// Object index 17935\n    enum class E_EBotContextActorRefreshType : std::uint8_t\n    {\n        RoundStart = 0,\n        PhaseChange = 1,\n        Timer = 2,\n        EBotContextActorRefreshType_MAX = 3,\n    };"}

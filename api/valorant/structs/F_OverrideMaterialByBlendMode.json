@@ -1,1 +1,0 @@
-{"name":"F_OverrideMaterialByBlendMode","parent":"","size":"0x10","members":{"DefaultOverride":{"type":"void*","offset":"0x0"},"TranslucentOverride":{"type":"void*","offset":"0x8"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"F_RiotRsoAuthenticatorV1ConfirmAgeHandoffBp","parent":"","size":"0x50","members":{"DirectUrl":{"type":"FString","offset":"0x0"},"ManualUrl":{"type":"FString","offset":"0x10"},"ShortCode":{"type":"FString","offset":"0x20"},"StatusUrl":{"type":"FString","offset":"0x30"},"Uuid":{"type":"FString","offset":"0x40"}},"functions":{}}

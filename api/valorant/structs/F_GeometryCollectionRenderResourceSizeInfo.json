@@ -1,1 +1,0 @@
-{"name":"F_GeometryCollectionRenderResourceSizeInfo","parent":"","size":"0x10","members":{"MeshResourcesSize":{"type":"std::uint64_t","offset":"0x0"},"NaniteResourcesSize":{"type":"std::uint64_t","offset":"0x8"}},"functions":{}}

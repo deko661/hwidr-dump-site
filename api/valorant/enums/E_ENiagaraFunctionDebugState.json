@@ -1,1 +1,0 @@
-{"name":"E_ENiagaraFunctionDebugState","values":{"NoDebug":"0","Basic":"1","ENiagaraFunctionDebugState_MAX":"2"},"content":"// Object index 14752\n    enum class E_ENiagaraFunctionDebugState : std::uint8_t\n    {\n        NoDebug = 0,\n        Basic = 1,\n        ENiagaraFunctionDebugState_MAX = 2,\n    };"}

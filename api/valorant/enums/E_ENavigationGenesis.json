@@ -1,1 +1,0 @@
-{"name":"E_ENavigationGenesis","values":{"Keyboard":"0","Controller":"1","User":"2","ENavigationGenesis_MAX":"3"},"content":"// Object index 9335\n    enum class E_ENavigationGenesis : std::uint8_t\n    {\n        Keyboard = 0,\n        Controller = 1,\n        User = 2,\n        ENavigationGenesis_MAX = 3,\n    };"}

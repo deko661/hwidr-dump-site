@@ -1,1 +1,0 @@
-{"name":"ESleepFamily","values":{"Normal":"0","Custom":"1","World":"2","bone":"3"},"content":"// Enum /Script/PhysicsCore.ESleepFamily\nenum class ESleepFamily : uint8_t\n{\n\tNormal = 0,\n\tCustom = 1,\n\tWorld = 2,\n\tbone = 3,\n};"}

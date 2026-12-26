@@ -1,1 +1,0 @@
-{"name":"F_RiotAesAESStatusResponseBp","parent":"","size":"0x20","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"bInFlight":{"type":"std::uint8_t","offset":"0x18"},"Type":{"type":"std::uint8_t","offset":"0x19"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

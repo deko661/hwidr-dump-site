@@ -1,1 +1,0 @@
-{"name":"F_CRSimLinearSpring","parent":"","size":"0x10","members":{"SubjectA":{"type":"std::int32_t","offset":"0x0"},"SubjectB":{"type":"std::int32_t","offset":"0x4"},"Coefficient":{"type":"float","offset":"0x8"},"Equilibrium":{"type":"float","offset":"0xC"}},"functions":{}}

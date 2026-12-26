@@ -1,1 +1,0 @@
-{"name":"F_RiotRsoAuthenticatorV1UsernameValidationRequestBp","parent":"","size":"0x20","members":{"Captcha":{"type":"FString","offset":"0x0"},"Username":{"type":"FString","offset":"0x10"}},"functions":{}}

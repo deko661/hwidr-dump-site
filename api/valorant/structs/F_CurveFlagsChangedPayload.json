@@ -1,1 +1,0 @@
-{"name":"F_CurveFlagsChangedPayload","parent":"","size":"0x14","members":{"Identifier":{"type":"std::uint8_t","offset":"0x0"},"OldFlags":{"type":"std::int32_t","offset":"0x10"}},"functions":{}}

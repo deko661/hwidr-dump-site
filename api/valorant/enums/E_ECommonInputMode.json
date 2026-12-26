@@ -1,1 +1,0 @@
-{"name":"E_ECommonInputMode","values":{"Menu":"0","Game":"1","All":"2","MAX":"3"},"content":"// Object index 14150\n    enum class E_ECommonInputMode : std::uint8_t\n    {\n        Menu = 0,\n        Game = 1,\n        All = 2,\n        MAX = 3,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"E_EFontHinting","values":{"Default":"0","Auto":"1","AutoLight":"2","Monochrome":"3","None":"4","EFontHinting_MAX":"5"},"content":"// Object index 9348\n    enum class E_EFontHinting : std::uint8_t\n    {\n        Default = 0,\n        Auto = 1,\n        AutoLight = 2,\n        Monochrome = 3,\n        None = 4,\n        EFontHinting_MAX = 5,\n    };"}

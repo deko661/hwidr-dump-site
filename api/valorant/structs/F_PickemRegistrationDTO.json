@@ -1,1 +1,0 @@
-{"name":"F_PickemRegistrationDTO","parent":"","size":"0x20","members":{"PlayerId":{"type":"FString","offset":"0x0"},"Leagues":{"type":"TArray<void>","offset":"0x10"}},"functions":{}}

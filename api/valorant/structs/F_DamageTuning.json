@@ -1,1 +1,0 @@
-{"name":"F_DamageTuning","parent":"","size":"0x228","members":{"DistanceToDamageCurve":{"type":"std::uint8_t","offset":"0x0"},"DistanceToRegionalDamageMultiplierCurve":{"type":"std::uint8_t","offset":"0x88"},"DamageType":{"type":"void*","offset":"0x220"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"EConnectionContactMethod","values":{"None":"2","EConnectionContactMethod_MAX":"1"},"content":"// Enum /Script/Chaos.EConnectionContactMethod\nenum class EConnectionContactMethod : uint8_t\n{\n\tNone = 0,\n\tEConnectionContactMethod_MAX = 1,\n\tNone = 2,\n};"}

@@ -1,1 +1,0 @@
-{"name":"F_RCControllerDescription","parent":"","size":"0x90","members":{"DisplayName":{"type":"FName","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"ID":{"type":"FString","offset":"0x10"},"Type":{"type":"FString","offset":"0x20"},"Path":{"type":"FString","offset":"0x30"},"Metadata":{"type":"std::uint8_t","offset":"0x40"}},"functions":{}}

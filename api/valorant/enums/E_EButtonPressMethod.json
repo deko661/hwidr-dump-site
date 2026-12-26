@@ -1,1 +1,0 @@
-{"name":"E_EButtonPressMethod","values":{"DownAndUp":"0","ButtonPress":"1","ButtonRelease":"2","EButtonPressMethod_MAX":"3"},"content":"// Object index 9330\n    enum class E_EButtonPressMethod : std::uint8_t\n    {\n        DownAndUp = 0,\n        ButtonPress = 1,\n        ButtonRelease = 2,\n        EButtonPressMethod_MAX = 3,\n    };"}

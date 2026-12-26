@@ -1,1 +1,0 @@
-{"name":"F_RigUnit_DistributeRotation_Rotation","parent":"","size":"0x30","members":{"Rotation":{"type":"std::uint8_t","offset":"0x0"},"Ratio":{"type":"float","offset":"0x20"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

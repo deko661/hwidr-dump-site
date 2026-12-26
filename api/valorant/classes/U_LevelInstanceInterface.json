@@ -1,1 +1,0 @@
-{"name":"U_LevelInstanceInterface","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetWorldAsset":{"offset":"","flags":""},"IsLoaded":{"offset":"","flags":""},"LoadLevelInstance":{"offset":"","flags":""},"UnloadLevelInstance":{"offset":"","flags":""}}}

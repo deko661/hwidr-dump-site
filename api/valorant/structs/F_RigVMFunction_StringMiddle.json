@@ -1,1 +1,0 @@
-{"name":"F_RigVMFunction_StringMiddle","parent":"","size":"0x30","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Value":{"type":"FString","offset":"0x8"},"Start":{"type":"std::int32_t","offset":"0x18"},"Count":{"type":"std::int32_t","offset":"0x1C"},"Result":{"type":"FString","offset":"0x20"}},"functions":{}}

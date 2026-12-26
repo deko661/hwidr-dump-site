@@ -1,1 +1,0 @@
-{"name":"EVirtualKeyboardTrigger","values":{"OnFocusByPointer":"0","EVirtualKeyboardTrigger_MAX":"1","DownAndUp":"2"},"content":"// Enum /Script/Slate.EVirtualKeyboardTrigger\nenum class EVirtualKeyboardTrigger : uint8_t\n{\n\tOnFocusByPointer = 0,\n\tEVirtualKeyboardTrigger_MAX = 1,\n\tDownAndUp = 2,\n};"}

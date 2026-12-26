@@ -1,1 +1,0 @@
-{"name":"E_AnimPhysTwistAxis","values":{"AxisX":"0","AxisY":"1","AxisZ":"2","AnimPhysTwistAxis_MAX":"3"},"content":"// Object index 10909\n    enum class E_AnimPhysTwistAxis : std::uint8_t\n    {\n        AxisX = 0,\n        AxisY = 1,\n        AxisZ = 2,\n        AnimPhysTwistAxis_MAX = 3,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"F_StackingRocksDataAsset","parent":"","size":"0x48","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"BandID":{"type":"std::int32_t","offset":"0x8"},"Tier":{"type":"std::int32_t","offset":"0xC"},"Name":{"type":"std::uint8_t","offset":"0x10"},"TierName":{"type":"std::uint8_t","offset":"0x28"},"Icon":{"type":"void*","offset":"0x40"}},"functions":{}}

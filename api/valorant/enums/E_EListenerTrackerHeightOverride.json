@@ -1,1 +1,0 @@
-{"name":"E_EListenerTrackerHeightOverride","values":{"None":"0","Listener":"1","TrackerObject":"2","EListenerTrackerHeightOverride_MAX":"3"},"content":"// Object index 17845\n    enum class E_EListenerTrackerHeightOverride : std::uint8_t\n    {\n        None = 0,\n        Listener = 1,\n        TrackerObject = 2,\n        EListenerTrackerHeightOverride_MAX = 3,\n    };"}

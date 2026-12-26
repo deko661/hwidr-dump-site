@@ -1,1 +1,0 @@
-{"name":"E_EPostAssociatedAudioEventsType","values":{"AudioEvents":"0","StopAudioEvents":"1","EPostAssociatedAudioEventsType_MAX":"2"},"content":"// Object index 17996\n    enum class E_EPostAssociatedAudioEventsType : std::uint8_t\n    {\n        AudioEvents = 0,\n        StopAudioEvents = 1,\n        EPostAssociatedAudioEventsType_MAX = 2,\n    };"}

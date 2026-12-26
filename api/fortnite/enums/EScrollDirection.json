@@ -1,1 +1,0 @@
-{"name":"EScrollDirection","values":{"Scroll_Down":"0","Scroll_MAX":"1","FixedRadius":"2"},"content":"// Enum /Script/SlateCore.EScrollDirection\nenum class EScrollDirection : uint8_t\n{\n\tScroll_Down = 0,\n\tScroll_MAX = 1,\n\tFixedRadius = 2,\n};"}

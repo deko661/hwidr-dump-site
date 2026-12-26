@@ -1,1 +1,0 @@
-{"name":"F_GameplayAbilityTargetData_LocationInfo","parent":"","size":"0x170","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"SourceLocation":{"type":"std::uint8_t","offset":"0x10"},"TargetLocation":{"type":"std::uint8_t","offset":"0xC0"}},"functions":{}}

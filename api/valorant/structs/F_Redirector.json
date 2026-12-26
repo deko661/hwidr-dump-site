@@ -1,1 +1,0 @@
-{"name":"F_Redirector","parent":"","size":"0x18","members":{"OldName":{"type":"FName","offset":"0x0"},"NewName":{"type":"FName","offset":"0xC"}},"functions":{}}

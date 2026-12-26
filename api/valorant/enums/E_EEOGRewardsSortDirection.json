@@ -1,1 +1,0 @@
-{"name":"E_EEOGRewardsSortDirection","values":{"Ascending":"0","Descending":"1","EEOGRewardsSortDirection_MAX":"2"},"content":"// Object index 18022\n    enum class E_EEOGRewardsSortDirection : std::uint8_t\n    {\n        Ascending = 0,\n        Descending = 1,\n        EEOGRewardsSortDirection_MAX = 2,\n    };"}

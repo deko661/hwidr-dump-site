@@ -1,1 +1,0 @@
-{"name":"U_AnimationConductorNodeBase","parent":"","size":"0xA8","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"BP_BroadcastCueEvent":{"offset":"","flags":""},"BP_BroadcastNewCueEvent":{"offset":"","flags":""}}}

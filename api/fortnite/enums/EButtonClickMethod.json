@@ -1,1 +1,0 @@
-{"name":"EButtonClickMethod","values":{"DownAndUp":"0","MouseUp":"1","EButtonClickMethod_MAX":"2"},"content":"// Enum /Script/SlateCore.EButtonClickMethod\nenum class EButtonClickMethod : uint8_t\n{\n\tDownAndUp = 0,\n\tMouseUp = 1,\n\tEButtonClickMethod_MAX = 2,\n};"}

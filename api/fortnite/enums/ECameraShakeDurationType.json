@@ -1,1 +1,0 @@
-{"name":"ECameraShakeDurationType","values":{"Fixed":"0","Custom":"1","CameraLocal":"2","UserDefined":"3"},"content":"// Enum /Script/Engine.ECameraShakeDurationType\nenum class ECameraShakeDurationType : uint8_t\n{\n\tFixed = 0,\n\tCustom = 1,\n\tCameraLocal = 2,\n\tUserDefined = 3,\n};"}

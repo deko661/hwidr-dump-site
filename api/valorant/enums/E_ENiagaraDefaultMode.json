@@ -1,1 +1,0 @@
-{"name":"E_ENiagaraDefaultMode","values":{"Value":"0","Binding":"1","Custom":"2","FailIfPreviouslyNotSet":"3","ENiagaraDefaultMode_MAX":"4"},"content":"// Object index 14734\n    enum class E_ENiagaraDefaultMode : std::uint8_t\n    {\n        Value = 0,\n        Binding = 1,\n        Custom = 2,\n        FailIfPreviouslyNotSet = 3,\n        ENiagaraDefaultMode_MAX = 4,\n    };"}

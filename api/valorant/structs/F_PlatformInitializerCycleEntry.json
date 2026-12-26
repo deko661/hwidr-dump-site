@@ -1,1 +1,0 @@
-{"name":"F_PlatformInitializerCycleEntry","parent":"","size":"0x10","members":{"System":{"type":"void*","offset":"0x0"},"RequiredBy":{"type":"void*","offset":"0x8"}},"functions":{}}

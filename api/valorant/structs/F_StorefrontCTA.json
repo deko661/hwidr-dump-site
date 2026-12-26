@@ -1,1 +1,0 @@
-{"name":"F_StorefrontCTA","parent":"","size":"0x28","members":{"ID":{"type":"std::uint8_t","offset":"0x0"},"DataAssetID":{"type":"std::uint8_t","offset":"0x10"},"CTAType":{"type":"std::uint8_t","offset":"0x20"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"DurationRemainingInSeconds":{"type":"std::int32_t","offset":"0x24"}},"functions":{}}

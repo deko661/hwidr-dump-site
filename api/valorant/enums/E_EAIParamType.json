@@ -1,1 +1,0 @@
-{"name":"E_EAIParamType","values":{"Float":"0","Int":"1","Bool":"2","MAX":"3"},"content":"// Object index 11725\n    enum class E_EAIParamType : std::uint8_t\n    {\n        Float = 0,\n        Int = 1,\n        Bool = 2,\n        MAX = 3,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"E_EPremierEventType","values":{"INVALID":"0","LEAGUE":"1","TOURNAMENT":"2","SCRIM":"3","Count":"4","EPremierEventType_MAX":"5"},"content":"// Object index 16601\n    enum class E_EPremierEventType : std::uint8_t\n    {\n        INVALID = 0,\n        LEAGUE = 1,\n        TOURNAMENT = 2,\n        SCRIM = 3,\n        Count = 4,\n        EPremierEventType_MAX = 5,\n    };"}

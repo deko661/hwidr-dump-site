@@ -1,1 +1,0 @@
-{"name":"E_EViewTargetSearchDirection","values":{"Next":"0","Previous":"1","Count":"2","EViewTargetSearchDirection_MAX":"3"},"content":"// Object index 18473\n    enum class E_EViewTargetSearchDirection : std::uint8_t\n    {\n        Next = 0,\n        Previous = 1,\n        Count = 2,\n        EViewTargetSearchDirection_MAX = 3,\n    };"}

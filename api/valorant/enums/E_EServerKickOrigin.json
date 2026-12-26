@@ -1,1 +1,0 @@
-{"name":"E_EServerKickOrigin","values":{"Unknown":"0","Vanguard":"1","Count":"2","EServerKickOrigin_MAX":"3"},"content":"// Object index 18292\n    enum class E_EServerKickOrigin : std::uint8_t\n    {\n        Unknown = 0,\n        Vanguard = 1,\n        Count = 2,\n        EServerKickOrigin_MAX = 3,\n    };"}

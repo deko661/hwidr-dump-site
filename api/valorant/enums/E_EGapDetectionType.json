@@ -1,1 +1,0 @@
-{"name":"E_EGapDetectionType","values":{"CheckPlanesOnly":"0","CheckLinesOnly":"1","CheckPlanesAndLines":"2","EGapDetectionType_MAX":"3"},"content":"// Object index 18093\n    enum class E_EGapDetectionType : std::uint8_t\n    {\n        CheckPlanesOnly = 0,\n        CheckLinesOnly = 1,\n        CheckPlanesAndLines = 2,\n        EGapDetectionType_MAX = 3,\n    };"}

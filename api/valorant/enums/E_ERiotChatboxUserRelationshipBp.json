@@ -1,1 +1,0 @@
-{"name":"E_ERiotChatboxUserRelationshipBp","values":{"None":"0","Friend":"1","Blocked":"2","ERiotChatboxUserRelationshipBp_MAX":"3"},"content":"// Object index 11888\n    enum class E_ERiotChatboxUserRelationshipBp : std::uint8_t\n    {\n        None = 0,\n        Friend = 1,\n        Blocked = 2,\n        ERiotChatboxUserRelationshipBp_MAX = 3,\n    };"}

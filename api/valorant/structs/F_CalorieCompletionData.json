@@ -1,1 +1,0 @@
-{"name":"F_CalorieCompletionData","parent":"","size":"0x2","members":{"SoupType":{"type":"std::uint8_t","offset":"0x0"},"IsLadle":{"type":"std::uint8_t","offset":"0x1"}},"functions":{}}

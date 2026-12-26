@@ -1,1 +1,0 @@
-{"name":"F_MaterialTextureInfo","parent":"","size":"0x14","members":{"SamplingScale":{"type":"float","offset":"0x0"},"UVChannelIndex":{"type":"std::int32_t","offset":"0x4"},"TextureName":{"type":"FName","offset":"0x8"}},"functions":{}}

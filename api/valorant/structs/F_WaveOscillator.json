@@ -1,1 +1,0 @@
-{"name":"F_WaveOscillator","parent":"","size":"0xC","members":{"Amplitude":{"type":"float","offset":"0x0"},"Frequency":{"type":"float","offset":"0x4"},"InitialOffsetType":{"type":"std::uint8_t","offset":"0x8"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"F_SignDataflowNode","parent":"","size":"0xF8","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"bActive":{"type":"std::uint8_t","offset":"0xD0"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"float_":{"type":"float","offset":"0xF0"},"ReturnValue":{"type":"float","offset":"0xF4"}},"functions":{}}

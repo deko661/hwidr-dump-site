@@ -1,1 +1,0 @@
-{"name":"E_EFontDPI","values":{"Standard":"0","Unreal":"1","Custom":"2","EFontDPI_MAX":"3"},"content":"// Object index 11388\n    enum class E_EFontDPI : std::uint8_t\n    {\n        Standard = 0,\n        Unreal = 1,\n        Custom = 2,\n        EFontDPI_MAX = 3,\n    };"}

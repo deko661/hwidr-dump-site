@@ -1,1 +1,0 @@
-{"name":"ETextureColorChannel","values":{"TCC_Red":"0","TCC_Blue":"1","TCC_MAX":"2","TCQ_Default":"4"},"content":"// Enum /Script/Engine.ETextureColorChannel\nenum class ETextureColorChannel : uint8_t\n{\n\tTCC_Red = 0,\n\tTCC_Blue = 1,\n\tTCC_MAX = 2,\n\tTCQ_Default = 4,\n};"}

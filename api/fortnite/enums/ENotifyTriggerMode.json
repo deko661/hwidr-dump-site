@@ -1,1 +1,0 @@
-{"name":"ENotifyTriggerMode","values":{"AllAnimations":"0","None":"1","NoOcclusionFiltering":"2","EOccludedGeometryFilteringPolicy_MAX":"3"},"content":"// Enum /Script/Engine.ENotifyTriggerMode\nenum class ENotifyTriggerMode : uint8_t\n{\n\tAllAnimations = 0,\n\tNone = 1,\n\tNoOcclusionFiltering = 2,\n\tEOccludedGeometryFilteringPolicy_MAX = 3,\n};"}

@@ -1,1 +1,0 @@
-{"name":"F_ZoomTransition","parent":"","size":"0x24","members":{"TransitionDescription":{"type":"std::uint8_t","offset":"0x0"},"TransitionState":{"type":"std::uint8_t","offset":"0x20"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

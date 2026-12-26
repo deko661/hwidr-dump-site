@@ -1,1 +1,0 @@
-{"name":"F_ZoomCorrectionHistoryEntry","parent":"","size":"0x18","members":{"PreviousState":{"type":"void*","offset":"0x0"},"CorrectedState":{"type":"void*","offset":"0x8"},"CorrectionTime":{"type":"float","offset":"0x10"},"StartTimeOffset":{"type":"float","offset":"0x14"}},"functions":{}}

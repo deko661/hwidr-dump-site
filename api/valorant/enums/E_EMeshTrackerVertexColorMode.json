@@ -1,1 +1,0 @@
-{"name":"E_EMeshTrackerVertexColorMode","values":{"None":"0","Confidence":"1","Block":"2","EMeshTrackerVertexColorMode_MAX":"3"},"content":"// Object index 10896\n    enum class E_EMeshTrackerVertexColorMode : std::uint8_t\n    {\n        None = 0,\n        Confidence = 1,\n        Block = 2,\n        EMeshTrackerVertexColorMode_MAX = 3,\n    };\n}\n\n#pragma pack(pop)"}

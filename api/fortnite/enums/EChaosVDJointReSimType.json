@@ -1,1 +1,0 @@
-{"name":"EChaosVDJointReSimType","values":{"FullResim":"0","EChaosVDJointReSimType_MAX":"1","InSync":"2"},"content":"// Enum /Script/ChaosVDRuntime.EChaosVDJointReSimType\nenum class EChaosVDJointReSimType : uint8_t\n{\n\tFullResim = 0,\n\tEChaosVDJointReSimType_MAX = 1,\n\tInSync = 2,\n};"}

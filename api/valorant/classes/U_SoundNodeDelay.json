@@ -1,1 +1,0 @@
-{"name":"U_SoundNodeDelay","parent":"","size":"0x68","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"ChildNodes":{"type":"TArray<void*>","offset":"0x30"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"DelayMin":{"type":"float","offset":"0x60"},"DelayMax":{"type":"float","offset":"0x64"}},"functions":{}}

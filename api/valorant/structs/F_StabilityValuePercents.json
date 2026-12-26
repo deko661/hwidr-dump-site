@@ -1,1 +1,0 @@
-{"name":"F_StabilityValuePercents","parent":"","size":"0x14","members":{"Error":{"type":"std::uint8_t","offset":"0x0"},"Recoil":{"type":"std::uint8_t","offset":"0xC"}},"functions":{}}

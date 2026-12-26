@@ -1,1 +1,0 @@
-{"name":"E_EQueuedMessageType","values":{"Event":"0","Metric":"1","EQueuedMessageType_MAX":"2"},"content":"// Object index 18450\n    enum class E_EQueuedMessageType : std::uint8_t\n    {\n        Event = 0,\n        Metric = 1,\n        EQueuedMessageType_MAX = 2,\n    };"}

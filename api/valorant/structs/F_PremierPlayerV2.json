@@ -1,1 +1,0 @@
-{"name":"F_PremierPlayerV2","parent":"","size":"0x48","members":{"Puuid":{"type":"FString","offset":"0x0"},"RosterID":{"type":"FString","offset":"0x10"},"Invites":{"type":"TArray<void>","offset":"0x20"},"Version":{"type":"std::int64_t","offset":"0x30"},"CreatedAt":{"type":"std::int64_t","offset":"0x38"},"UpdatedAt":{"type":"std::int64_t","offset":"0x40"}},"functions":{}}

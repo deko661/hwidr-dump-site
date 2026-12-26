@@ -1,1 +1,0 @@
-{"name":"E_ENiagaraMipMapGeneration","values":{"Disabled":"0","PostStage":"1","PostSimulate":"2","ENiagaraMipMapGeneration_MAX":"3"},"content":"// Object index 14733\n    enum class E_ENiagaraMipMapGeneration : std::uint8_t\n    {\n        Disabled = 0,\n        PostStage = 1,\n        PostSimulate = 2,\n        ENiagaraMipMapGeneration_MAX = 3,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"F_RCPresetFieldRenamed","parent":"","size":"0x18","members":{"OldFieldLabel":{"type":"FName","offset":"0x0"},"NewFieldLabel":{"type":"FName","offset":"0xC"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"E_EFilterInclude","values":{"Exclude":"0","Include":"1","AlwaysInclude":"2","EFilterInclude_MAX":"3"},"content":"// Object index 18127\n    enum class E_EFilterInclude : std::uint8_t\n    {\n        Exclude = 0,\n        Include = 1,\n        AlwaysInclude = 2,\n        EFilterInclude_MAX = 3,\n    };"}

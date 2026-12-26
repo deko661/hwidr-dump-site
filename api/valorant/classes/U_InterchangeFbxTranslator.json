@@ -1,1 +1,0 @@
-{"name":"U_InterchangeFbxTranslator","parent":"","size":"0x60","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Results":{"type":"void*","offset":"0x30"},"SourceData":{"type":"void*","offset":"0x38"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

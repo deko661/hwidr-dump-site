@@ -1,1 +1,0 @@
-{"name":"F_GeometryScriptIterativeMeshSmoothingOptions","parent":"","size":"0xC","members":{"NumIterations":{"type":"std::int32_t","offset":"0x0"},"Alpha":{"type":"float","offset":"0x4"},"EmptyBehavior":{"type":"std::uint8_t","offset":"0x8"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

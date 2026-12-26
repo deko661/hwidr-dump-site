@@ -1,1 +1,0 @@
-{"name":"ESafeZonePaddingUnits","values":{"PhysicalPixels":"0","ESafeZonePaddingUnits_MAX":"1","Automatic":"2"},"content":"// Enum /Script/UMG.ESafeZonePaddingUnits\nenum class ESafeZonePaddingUnits : uint8_t\n{\n\tPhysicalPixels = 0,\n\tESafeZonePaddingUnits_MAX = 1,\n\tAutomatic = 2,\n};"}

@@ -1,1 +1,0 @@
-{"name":"EStretchDirection","values":{"Both":"0","UpOnly":"1","List":"2","Tree":"3"},"content":"// Enum /Script/Slate.EStretchDirection\nenum class EStretchDirection : uint8_t\n{\n\tBoth = 0,\n\tUpOnly = 1,\n\tList = 2,\n\tTree = 3,\n};"}

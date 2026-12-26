@@ -1,1 +1,0 @@
-{"name":"E_EEnvTestScoreOperator","values":{"AverageScore":"0","MinScore":"1","MaxScore":"2","Multiply":"3","EEnvTestScoreOperator_MAX":"4"},"content":"// Object index 11722\n    enum class E_EEnvTestScoreOperator : std::uint8_t\n    {\n        AverageScore = 0,\n        MinScore = 1,\n        MaxScore = 2,\n        Multiply = 3,\n        EEnvTestScoreOperator_MAX = 4,\n    };"}

@@ -1,1 +1,0 @@
-{"name":"F_StaticMaterial","parent":"","size":"0x38","members":{"MaterialInterface":{"type":"void*","offset":"0x0"},"MaterialSlotName":{"type":"FName","offset":"0x8"},"ImportedMaterialSlotName":{"type":"FName","offset":"0x14"},"UVChannelData":{"type":"std::uint8_t","offset":"0x20"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"F_EquippableAttachmentData","parent":"","size":"0x30","members":{"AttachmentID":{"type":"std::uint8_t","offset":"0x0"},"SocketUuid":{"type":"std::uint8_t","offset":"0x18"},"DataAsset":{"type":"void*","offset":"0x28"}},"functions":{}}

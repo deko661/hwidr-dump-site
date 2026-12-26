@@ -1,1 +1,0 @@
-{"name":"F_MovieSceneFloatValueSerializationHelper","parent":"","size":"0x1C","members":{"Value":{"type":"float","offset":"0x0"},"InterpMode":{"type":"std::uint8_t","offset":"0x4"},"TangentMode":{"type":"std::uint8_t","offset":"0x5"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Tangent":{"type":"std::uint8_t","offset":"0x8"}},"functions":{}}

@@ -1,1 +1,0 @@
-{"name":"E_EAresInputState","values":{"Released":"0","Pressed":"1","Count":"2","Invalid":"254","EAresInputState_MAX":"255"},"content":"// Object index 15251\n    enum class E_EAresInputState : std::uint8_t\n    {\n        Released = 0,\n        Pressed = 1,\n        Count = 2,\n        Invalid = 254,\n        EAresInputState_MAX = 255,\n    };"}

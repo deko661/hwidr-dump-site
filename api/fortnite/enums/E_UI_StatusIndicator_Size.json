@@ -1,1 +1,0 @@
-{"name":"E_UI_StatusIndicator_Size","values":{"NewEnumerator2":"0","E_UI_StatusIndicator_MAX":"1"},"content":"// Enum /FortUILibrary/Systems/StatusIndicator/Data/E_UI_StatusIndicator_Size.E_UI_StatusIndicator_Size\nenum class E_UI_StatusIndicator_Size : uint8_t\n{\n\tNewEnumerator2 = 0,\n\tE_UI_StatusIndicator_MAX = 1,\n};"}

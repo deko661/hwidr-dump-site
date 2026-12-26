@@ -1,1 +1,0 @@
-{"name":"E_ENotificationType","values":{"Unknown":"0","FriendRequest":"1","PartyInvite":"2","ENotificationType_MAX":"3"},"content":"// Object index 14454\n    enum class E_ENotificationType : std::uint8_t\n    {\n        Unknown = 0,\n        FriendRequest = 1,\n        PartyInvite = 2,\n        ENotificationType_MAX = 3,\n    };"}

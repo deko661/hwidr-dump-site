@@ -1,1 +1,0 @@
-{"name":"E_ESplineModulationColorMask","values":{"Red":"0","Green":"1","Blue":"2","Alpha":"3","ESplineModulationColorMask_MAX":"4"},"content":"// Object index 9517\n    enum class E_ESplineModulationColorMask : std::uint8_t\n    {\n        Red = 0,\n        Green = 1,\n        Blue = 2,\n        Alpha = 3,\n        ESplineModulationColorMask_MAX = 4,\n    };"}

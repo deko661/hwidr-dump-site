@@ -1,1 +1,0 @@
-{"name":"F_RoundRestoreInventorySlot","parent":"","size":"0x18","members":{"Slot":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Items":{"type":"TArray<void>","offset":"0x8"}},"functions":{}}

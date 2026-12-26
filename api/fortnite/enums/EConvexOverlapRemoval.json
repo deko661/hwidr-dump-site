@@ -1,1 +1,0 @@
-{"name":"EConvexOverlapRemoval","values":{"None":"0","OnlyClusters":"1","EConvexOverlapRemoval_MAX":"2","Field_FallOff_None":"4"},"content":"// Enum /Script/Chaos.EConvexOverlapRemoval\nenum class EConvexOverlapRemoval : uint8_t\n{\n\tNone = 0,\n\tOnlyClusters = 1,\n\tEConvexOverlapRemoval_MAX = 2,\n\tField_FallOff_None = 4,\n};"}

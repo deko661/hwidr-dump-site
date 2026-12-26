@@ -1,1 +1,0 @@
-{"name":"F_HealthValue","parent":"","size":"0x8","members":{"Life":{"type":"float","offset":"0x0"},"MaximumLife":{"type":"float","offset":"0x4"}},"functions":{}}

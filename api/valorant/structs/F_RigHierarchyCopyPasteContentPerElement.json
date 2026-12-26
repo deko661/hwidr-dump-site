@@ -1,1 +1,0 @@
-{"name":"F_RigHierarchyCopyPasteContentPerElement","parent":"","size":"0x1E0","members":{"Key":{"type":"std::uint8_t","offset":"0x0"},"content":{"type":"FString","offset":"0x10"},"Parents":{"type":"TArray<void>","offset":"0x20"},"ParentWeights":{"type":"TArray<void>","offset":"0x30"},"Pose":{"type":"std::uint8_t","offset":"0x40"}},"functions":{}}
