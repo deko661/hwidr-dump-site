@@ -1,0 +1,1 @@
+{"name":"ENiagaraCVarConditionResponse","values":{"None":"0","Disable":"1","Simulation":"2","Local":"3"},"content":"// Enum /Script/Niagara.ENiagaraCVarConditionResponse\nenum class ENiagaraCVarConditionResponse : uint8_t\n{\n\tNone = 0,\n\tDisable = 1,\n\tSimulation = 2,\n\tLocal = 3,\n};"}

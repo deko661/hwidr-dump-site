@@ -1,0 +1,1 @@
+{"name":"JunoConnectivityGraphPFW_PersistentInfo","parent":"","size":"0x48","members":{"SavedConnectivityData":{"type":"struct FSerializableConnectivityGraph_v2","offset":"0x0"}},"functions":{}}

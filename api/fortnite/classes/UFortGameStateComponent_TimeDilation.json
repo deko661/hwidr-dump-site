@@ -1,0 +1,1 @@
+{"name":"UFortGameStateComponent_TimeDilation","parent":"UFortGameStateComponent","size":"0xf0","members":{"EndGameTimeDilationCurve":{"type":"class UCurveFloat*","offset":"0xb8"},"EndGameTimeDilationDuration":{"type":"struct FScalableFloat","offset":"0xc0"},"TimeDilationManager":{"type":"class UFortAthenaCustomTimeDilationManager*","offset":"0xe8"}},"functions":{}}

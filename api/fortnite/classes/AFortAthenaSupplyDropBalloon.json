@@ -1,0 +1,1 @@
+{"name":"AFortAthenaSupplyDropBalloon","parent":"ABuildingSMActor","size":"0xb20","members":{"pad_b0b":{"type":"uint8_t","offset":"0xb0b"},"pad_b19":{"type":"uint8_t","offset":"0xb19"},"bMarkAttachedActor":{"type":"bool","offset":"0xb18"}},"functions":{}}

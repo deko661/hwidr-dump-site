@@ -1,0 +1,1 @@
+{"name":"EARPlaneDetectionMode","values":{"None":"0","VerticalPlaneDetection":"1","Horizontal":"2","Diagonal":"3"},"content":"// Enum /Script/AugmentedReality.EARPlaneDetectionMode\nenum class EARPlaneDetectionMode : uint8_t\n{\n\tNone = 0,\n\tVerticalPlaneDetection = 1,\n\tHorizontal = 2,\n\tDiagonal = 3,\n};"}

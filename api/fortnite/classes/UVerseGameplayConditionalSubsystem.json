@@ -1,0 +1,1 @@
+{"name":"UVerseGameplayConditionalSubsystem","parent":"UWorldSubsystem","size":"0x68","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"GameplayConditionalCache":{"type":"struct FGameplayConditionalCacheContainer","offset":"0x38"},"pad_58":{"type":"uint8_t","offset":"0x58"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ShellMeshVariant","parent":"","size":"0x40","members":{"ShellMeshAssetToSwap":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"OverrideShellMeshAsset":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x20"}},"functions":{}}

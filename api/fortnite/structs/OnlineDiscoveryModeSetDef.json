@@ -1,0 +1,1 @@
+{"name":"OnlineDiscoveryModeSetDef","parent":"","size":"0x38","members":{"ModeSetId":{"type":"struct FOnlineLinkId","offset":"0x0"},"SubModeLinkType":{"type":"class FString","offset":"0x18"},"SubModeLinkIds":{"type":"struct TArray<struct FOnlineLinkId>","offset":"0x28"}},"functions":{}}

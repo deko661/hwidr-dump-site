@@ -1,0 +1,1 @@
+{"name":"EVkConversationRequirement_TargetEnum","values":{"Instigator":"0","EVkConversationRequirement_MAX":"1","All":"2"},"content":"// Enum /Script/FortniteGame.EVkConversationRequirement_TargetEnum\nenum class EVkConversationRequirement_TargetEnum : uint8_t\n{\n\tInstigator = 0,\n\tEVkConversationRequirement_MAX = 1,\n\tAll = 2,\n};"}

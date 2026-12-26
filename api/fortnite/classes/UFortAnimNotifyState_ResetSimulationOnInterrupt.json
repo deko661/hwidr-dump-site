@@ -1,0 +1,1 @@
+{"name":"UFortAnimNotifyState_ResetSimulationOnInterrupt","parent":"UAnimNotifyState","size":"0x58","members":{"pad_2a":{"type":"uint8_t","offset":"0x2a"},"ResetTiming":{"type":"enum class EFortSimulationResetTiming","offset":"0x30"},"pad_31":{"type":"uint8_t","offset":"0x31"},"PartTags":{"type":"struct FGameplayTagContainer","offset":"0x38"}},"functions":{}}

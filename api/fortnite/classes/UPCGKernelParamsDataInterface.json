@@ -1,0 +1,1 @@
+{"name":"UPCGKernelParamsDataInterface","parent":"UPCGComputeDataInterface","size":"0x98","members":{"pad_78":{"type":"uint8_t","offset":"0x78"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UHUDLayoutToolV2_KeyButtonProxy","parent":"UFortMobileHUDElementProxy","size":"0x468","members":{"KeyBindWidget":{"type":"class UFortKeyBindWidget*","offset":"0x460"}},"functions":{}}

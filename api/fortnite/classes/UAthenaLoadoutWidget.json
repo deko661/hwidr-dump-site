@@ -1,0 +1,1 @@
+{"name":"UAthenaLoadoutWidget","parent":"UFortActivatablePanel","size":"0x5a0","members":{"pad_571":{"type":"uint8_t","offset":"0x571"},"EntryWidgets":{"type":"struct TArray<class UAthenaLoadoutEntryWidget*>","offset":"0x580"},"EntryWidgetClass":{"type":"class UAthenaLoadoutEntryWidget*","offset":"0x590"},"pad_598":{"type":"uint8_t","offset":"0x598"}},"functions":{}}

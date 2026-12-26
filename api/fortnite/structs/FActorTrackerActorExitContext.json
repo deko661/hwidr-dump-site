@@ -1,0 +1,1 @@
+{"name":"FActorTrackerActorExitContext","parent":"FActorTrackerBaseContext","size":"0x10","members":{"ExitingActor":{"type":"class AActor*","offset":"0x8"}},"functions":{}}

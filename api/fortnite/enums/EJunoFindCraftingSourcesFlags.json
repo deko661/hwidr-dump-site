@@ -1,0 +1,1 @@
+{"name":"EJunoFindCraftingSourcesFlags","values":{"None":"0","IncludeSelf":"1","EJunoFindCraftingSourcesFlags_MAX":"2","Invalid":"5"},"content":"// Enum /Script/JunoGameNative.EJunoFindCraftingSourcesFlags\nenum class EJunoFindCraftingSourcesFlags : uint8_t\n{\n\tNone = 0,\n\tIncludeSelf = 1,\n\tEJunoFindCraftingSourcesFlags_MAX = 2,\n\tInvalid = 5,\n};"}

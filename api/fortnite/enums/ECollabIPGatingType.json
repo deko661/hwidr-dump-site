@@ -1,0 +1,1 @@
+{"name":"ECollabIPGatingType","values":{"None":"0","Lime":"1","HSV":"2","Max_NONE":"3"},"content":"// Enum /Script/FortniteUI.ECollabIPGatingType\nenum class ECollabIPGatingType : uint8_t\n{\n\tNone = 0,\n\tLime = 1,\n\tHSV = 2,\n\tMax_NONE = 3,\n};"}

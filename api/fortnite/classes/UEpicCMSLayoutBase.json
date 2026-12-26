@@ -1,0 +1,1 @@
+{"name":"UEpicCMSLayoutBase","parent":"UUserWidget","size":"0x330","members":{"pad_2f0":{"type":"uint8_t","offset":"0x2f0"},"CarouselSlotDescriptions":{"type":"struct TArray<struct FSlotDescription>","offset":"0x308"},"CarouselClass":{"type":"class UEpicCMSTileCarousel*","offset":"0x318"},"pad_320":{"type":"uint8_t","offset":"0x320"}},"functions":{}}

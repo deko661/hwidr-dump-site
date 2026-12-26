@@ -1,0 +1,1 @@
+{"name":"ReplicatedJobVolumeData","parent":"","size":"0x78","members":{"JobBounds":{"type":"struct FBox","offset":"0x0"},"JobTags":{"type":"struct FGameplayTagContainer","offset":"0x38"},"LocationTags":{"type":"struct FGameplayTagContainer","offset":"0x58"}},"functions":{}}

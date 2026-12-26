@@ -1,0 +1,1 @@
+{"name":"EAthenaRewardItemType","values":{"Normal":"0","GiftboxHiddenReward":"1","EAthenaRewardItemType_MAX":"2","Invalid":"4"},"content":"// Enum /Script/FortniteGame.EAthenaRewardItemType\nenum class EAthenaRewardItemType : uint8_t\n{\n\tNormal = 0,\n\tGiftboxHiddenReward = 1,\n\tEAthenaRewardItemType_MAX = 2,\n\tInvalid = 4,\n};"}

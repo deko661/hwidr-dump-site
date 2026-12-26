@@ -1,0 +1,1 @@
+{"name":"FRigUnit_UAFGetNotifyValueBundle","parent":"FRigUnit_AnimNextBase","size":"0x130","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Value":{"type":"struct FUAFValueBundle","offset":"0x8"},"pad_18":{"type":"uint8_t","offset":"0x18"},"ExecuteContext":{"type":"struct FAnimNextExecuteContext","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ESocialLinkType","values":{"X":"0","Instagram":"1","YouTube":"2","Fortnite":"3","ESocialLinkType_MAX":"4"},"content":"// Enum /Script/FortniteUI.ESocialLinkType\nenum class ESocialLinkType : uint8_t\n{\n\tX = 0,\n\tInstagram = 1,\n\tYouTube = 2,\n\tFortnite = 3,\n\tESocialLinkType_MAX = 4,\n};"}

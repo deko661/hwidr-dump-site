@@ -1,0 +1,1 @@
+{"name":"ACameraEntityProxyActor","parent":"AActor","size":"0x290","members":{"pad_278":{"type":"uint8_t","offset":"0x278"},"ProxyMeshComponent":{"type":"class UStaticMeshComponent*","offset":"0x280"},"DrawFrustum":{"type":"class UDrawFrustumComponent*","offset":"0x288"}},"functions":{}}

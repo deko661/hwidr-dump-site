@@ -1,0 +1,1 @@
+{"name":"EEvasiveManeuverType","values":{"Crouch":"0","Jump":"1","None":"2","HoldFire":"4","FireSingleAndSucceed":"5"},"content":"// Enum /Script/FortniteAIServer.EEvasiveManeuverType\nenum class EEvasiveManeuverType : uint8_t\n{\n\tCrouch = 0,\n\tJump = 1,\n\tNone = 2,\n\tHoldFire = 4,\n\tFireSingleAndSucceed = 5,\n};"}

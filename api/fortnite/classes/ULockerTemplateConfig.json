@@ -1,0 +1,1 @@
+{"name":"ULockerTemplateConfig","parent":"UPrimaryDataAsset","size":"0x58","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TemplateId":{"type":"class FString","offset":"0x28"},"LinkIds":{"type":"struct TArray<class FString>","offset":"0x38"},"LoadoutArchetypes":{"type":"struct TArray<class UCosmeticLoadoutArchetype*>","offset":"0x48"}},"functions":{}}

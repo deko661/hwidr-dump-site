@@ -1,0 +1,1 @@
+{"name":"EJunoPOISize","values":{"None":"0","JPOI_2x2":"1","JPOI_4x4":"2","JPOI_8x8":"3","JPOI_11x11":"4","EJunoPOISize_MAX":"5"},"content":"// Enum /Script/JunoProceduralWorld.EJunoPOISize\nenum class EJunoPOISize : uint8_t\n{\n\tNone = 0,\n\tJPOI_2x2 = 1,\n\tJPOI_4x4 = 2,\n\tJPOI_8x8 = 3,\n\tJPOI_11x11 = 4,\n\tEJunoPOISize_MAX = 5,\n};"}

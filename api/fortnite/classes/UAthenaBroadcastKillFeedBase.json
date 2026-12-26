@@ -1,0 +1,1 @@
+{"name":"UAthenaBroadcastKillFeedBase","parent":"UFortHUDElementWidget","size":"0x390","members":{"KillFeedEntryBox":{"type":"class UFortDynamicEntryBox*","offset":"0x370"},"TimeToShowEntry":{"type":"float","offset":"0x378"},"pad_37c":{"type":"uint8_t","offset":"0x37c"}},"functions":{}}

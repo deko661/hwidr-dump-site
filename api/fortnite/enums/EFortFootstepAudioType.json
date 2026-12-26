@@ -1,0 +1,1 @@
+{"name":"EFortFootstepAudioType","values":{"Crouch":"0","Walk":"1","Jump":"2","LandHard":"3","EFortFootstepAudioType_MAX":"4"},"content":"// Enum /Script/FortniteGame.EFortFootstepAudioType\nenum class EFortFootstepAudioType : uint8_t\n{\n\tCrouch = 0,\n\tWalk = 1,\n\tJump = 2,\n\tLandHard = 3,\n\tEFortFootstepAudioType_MAX = 4,\n};"}

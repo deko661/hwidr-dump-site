@@ -1,0 +1,1 @@
+{"name":"FItemComponentData_Traits","parent":"FItemComponentData","size":"0x20","members":{"Traits":{"type":"struct FGameplayTagContainer","offset":"0x0"}},"functions":{}}

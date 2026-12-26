@@ -1,0 +1,1 @@
+{"name":"UBuildingEditModeMetadata_Roof","parent":"UBuildingEditModeMetadata_BinaryToggle","size":"0x128","members":{"AuxEditTileMeshData":{"type":"struct TArray<struct FAuxiliaryEditTileMeshData>","offset":"0x118"}},"functions":{}}

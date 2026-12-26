@@ -1,0 +1,1 @@
+{"name":"U_PremierEventPresetModel","parent":"","size":"0x80","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"OnPremierEventPresetChanged":{"type":"std::uint8_t","offset":"0x30"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"PointsConfig":{"type":"void*","offset":"0x78"}},"functions":{"Make":{"offset":"","flags":""},"Update":{"offset":"","flags":""}}}

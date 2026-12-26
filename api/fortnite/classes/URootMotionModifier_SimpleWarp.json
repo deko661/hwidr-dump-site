@@ -1,0 +1,1 @@
+{"name":"URootMotionModifier_SimpleWarp","parent":"URootMotionModifier_Warp","size":"0x3e0","members":{"pad_340":{"type":"uint8_t","offset":"0x340"}},"functions":{}}

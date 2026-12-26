@@ -1,0 +1,1 @@
+{"name":"EUAFAdditiveSpace","values":{"Local":"0","Root":"1","OnCreate":"2","PostUpdate":"3"},"content":"// Enum /Script/UAFAnimNode.EUAFAdditiveSpace\nenum class EUAFAdditiveSpace : uint8_t\n{\n\tLocal = 0,\n\tRoot = 1,\n\tOnCreate = 2,\n\tPostUpdate = 3,\n};"}

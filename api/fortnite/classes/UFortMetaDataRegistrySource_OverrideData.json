@@ -1,0 +1,1 @@
+{"name":"UFortMetaDataRegistrySource_OverrideData","parent":"UMetaDataRegistrySource","size":"0xd0","members":{"pad_a0":{"type":"uint8_t","offset":"0xa0"},"TableRules":{"type":"struct FDataRegistrySource_DataTableRules","offset":"0xc8"}},"functions":{}}

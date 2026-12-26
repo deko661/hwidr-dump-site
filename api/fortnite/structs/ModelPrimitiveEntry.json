@@ -1,0 +1,1 @@
+{"name":"ModelPrimitiveEntry","parent":"","size":"0x38","members":{"Component":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"PartReference":{"type":"struct FAtomModelPartReference","offset":"0x20"},"pad_34":{"type":"uint8_t","offset":"0x34"}},"functions":{}}

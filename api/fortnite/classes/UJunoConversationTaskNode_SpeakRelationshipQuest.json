@@ -1,0 +1,1 @@
+{"name":"UJunoConversationTaskNode_SpeakRelationshipQuest","parent":"UFortConversationTaskNode","size":"0x188","members":{"FormatText":{"type":"class FText","offset":"0x170"},"SpeakerTag":{"type":"struct FGameplayTag","offset":"0x180"},"ListenerTag":{"type":"struct FGameplayTag","offset":"0x184"}},"functions":{}}

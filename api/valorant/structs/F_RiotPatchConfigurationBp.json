@@ -1,0 +1,1 @@
+{"name":"F_RiotPatchConfigurationBp","parent":"","size":"0x20","members":{"CachePath":{"type":"FString","offset":"0x0"},"CacheSize":{"type":"FString","offset":"0x10"}},"functions":{}}

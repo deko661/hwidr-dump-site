@@ -1,0 +1,1 @@
+{"name":"JunoTestPOISlotWithData","parent":"","size":"0x98","members":{"Slot":{"type":"struct FJunoPOIManagerSlot","offset":"0x0"},"SlotGuid":{"type":"struct FGuid","offset":"0x70"},"Location":{"type":"struct FVector","offset":"0x80"}},"functions":{}}

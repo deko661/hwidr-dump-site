@@ -1,0 +1,1 @@
+{"name":"UFortTeamPerkComponent","parent":"UActorComponent","size":"0xd8","members":{"OnTeamPerkChanged":{"type":"struct FMulticastScriptDelegate","offset":"0xb8"},"LocalPlayerController":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0xc8"},"TeamPerk":{"type":"class UFortTeamPerkItem*","offset":"0xd0"}},"functions":{}}

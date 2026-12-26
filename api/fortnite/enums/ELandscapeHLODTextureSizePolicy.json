@@ -1,0 +1,1 @@
+{"name":"ELandscapeHLODTextureSizePolicy","values":{"AutomaticSize":"0","ELandscapeHLODTextureSizePolicy_MAX":"1","Additive":"2"},"content":"// Enum /Script/Landscape.ELandscapeHLODTextureSizePolicy\nenum class ELandscapeHLODTextureSizePolicy : uint8_t\n{\n\tAutomaticSize = 0,\n\tELandscapeHLODTextureSizePolicy_MAX = 1,\n\tAdditive = 2,\n};"}

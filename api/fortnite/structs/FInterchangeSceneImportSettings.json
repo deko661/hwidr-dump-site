@@ -1,0 +1,1 @@
+{"name":"FInterchangeSceneImportSettings","parent":"FInterchangeImportSettings","size":"0x50","members":{"pad_3a":{"type":"uint8_t","offset":"0x3a"},"PerTranslatorDialogOverride":{"type":"struct TArray<struct FInterchangePerTranslatorDialogOverride>","offset":"0x40"}},"functions":{}}

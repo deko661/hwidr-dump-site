@@ -1,0 +1,1 @@
+{"name":"FortGameFeatureActionParameters_AddVehicleModData","parent":"","size":"0x40","members":{"VehicleMod":{"type":"uint8_t","offset":"0x0"},"TargetVehicleTags":{"type":"struct FGameplayTagContainer","offset":"0x20"}},"functions":{}}

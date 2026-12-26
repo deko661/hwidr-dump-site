@@ -1,0 +1,1 @@
+{"name":"InterchangeStackInfo","parent":"","size":"0x18","members":{"StackName":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Pipelines":{"type":"struct TArray<class UInterchangePipelineBase*>","offset":"0x8"}},"functions":{}}

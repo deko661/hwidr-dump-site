@@ -1,0 +1,1 @@
+{"name":"UMintPuntTargetingTask_InjectReportedHit","parent":"UTargetingTask","size":"0xe8","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"MaxInjectDistance":{"type":"struct FScalableFloat","offset":"0x28"},"RequiredAffiliations":{"type":"struct TArray<uint8_t>","offset":"0x50"},"GameplayTagReqs":{"type":"struct FGameplayTagRequirements","offset":"0x60"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"AFortWeaponRangedProxy","parent":"AFortWeaponRanged","size":"0x2d90","members":{"HostPawn":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x2d80"},"bIsHostWeaponDisabled":{"type":"bool","offset":"0x2d88"},"bDisablePreviousWeaponStowOnEquip":{"type":"bool","offset":"0x2d89"},"pad_2d8a":{"type":"uint8_t","offset":"0x2d8a"}},"functions":{}}

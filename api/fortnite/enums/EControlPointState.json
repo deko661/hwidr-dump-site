@@ -1,0 +1,1 @@
+{"name":"EControlPointState","values":{"None":"0","Enabled":"1","Single":"2","AllOf":"3"},"content":"// Enum /Script/FortniteGame.EControlPointState\nenum class EControlPointState : uint8_t\n{\n\tNone = 0,\n\tEnabled = 1,\n\tSingle = 2,\n\tAllOf = 3,\n};"}

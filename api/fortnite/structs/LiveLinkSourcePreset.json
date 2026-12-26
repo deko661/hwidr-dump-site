@@ -1,0 +1,1 @@
+{"name":"LiveLinkSourcePreset","parent":"","size":"0x28","members":{"Guid":{"type":"struct FGuid","offset":"0x0"},"Settings":{"type":"class ULiveLinkSourceSettings*","offset":"0x10"},"SourceType":{"type":"class FText","offset":"0x18"}},"functions":{}}

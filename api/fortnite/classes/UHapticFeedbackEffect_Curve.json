@@ -1,0 +1,1 @@
+{"name":"UHapticFeedbackEffect_Curve","parent":"UHapticFeedbackEffect_Base","size":"0xb8","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"HapticDetails":{"type":"struct FHapticFeedbackDetails_Curve","offset":"0x28"}},"functions":{}}

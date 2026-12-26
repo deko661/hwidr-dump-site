@@ -1,0 +1,1 @@
+{"name":"F_TimedPoint","parent":"","size":"0x20","members":{"TargetPoint":{"type":"std::uint8_t","offset":"0x0"},"CreationTime":{"type":"double","offset":"0x18"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EPersistenceFrameworkState","values":{"NotReady":"0","Deinitializing":"1","EPersistenceFrameworkState_MAX":"2","MostRecent":"4"},"content":"// Enum /Script/FortniteGame.EPersistenceFrameworkState\nenum class EPersistenceFrameworkState : uint8_t\n{\n\tNotReady = 0,\n\tDeinitializing = 1,\n\tEPersistenceFrameworkState_MAX = 2,\n\tMostRecent = 4,\n};"}

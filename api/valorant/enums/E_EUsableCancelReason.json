@@ -1,0 +1,1 @@
+{"name":"E_EUsableCancelReason","values":{"CharacterDead":"0","Unusable":"1","Cancelled":"2","EUsableCancelReason_MAX":"3"},"content":"// Object index 17552\n    enum class E_EUsableCancelReason : std::uint8_t\n    {\n        CharacterDead = 0,\n        Unusable = 1,\n        Cancelled = 2,\n        EUsableCancelReason_MAX = 3,\n    };"}

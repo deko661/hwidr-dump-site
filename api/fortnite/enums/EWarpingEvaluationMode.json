@@ -1,0 +1,1 @@
+{"name":"EWarpingEvaluationMode","values":{"Manual":"0","EWarpingEvaluationMode_MAX":"1","None":"2"},"content":"// Enum /Script/AnimGraphRuntime.EWarpingEvaluationMode\nenum class EWarpingEvaluationMode : uint8_t\n{\n\tManual = 0,\n\tEWarpingEvaluationMode_MAX = 1,\n\tNone = 2,\n};"}

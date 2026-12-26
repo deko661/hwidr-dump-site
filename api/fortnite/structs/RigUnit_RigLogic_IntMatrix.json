@@ -1,0 +1,1 @@
+{"name":"RigUnit_RigLogic_IntMatrix","parent":"","size":"0x10","members":{"Values":{"type":"struct TArray<struct FRigUnit_RigLogic_IntArray>","offset":"0x0"}},"functions":{}}

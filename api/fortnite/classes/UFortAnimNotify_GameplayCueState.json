@@ -1,0 +1,1 @@
+{"name":"UFortAnimNotify_GameplayCueState","parent":"UAnimNotifyState","size":"0x38","members":{"pad_2a":{"type":"uint8_t","offset":"0x2a"},"Cue":{"type":"struct FGameplayCueTag","offset":"0x30"},"bTargetOwningPawn":{"type":"bool","offset":"0x34"},"pad_35":{"type":"uint8_t","offset":"0x35"}},"functions":{}}

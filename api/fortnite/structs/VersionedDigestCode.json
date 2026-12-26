@@ -1,0 +1,1 @@
+{"name":"VersionedDigestCode","parent":"","size":"0x38","members":{"ProjectName":{"type":"class FString","offset":"0x0"},"Code":{"type":"struct TArray<uint8_t>","offset":"0x10"},"EffectiveVerseVersion":{"type":"uint32_t","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"},"DependencyPackageNames":{"type":"struct TArray<struct FName>","offset":"0x28"}},"functions":{}}

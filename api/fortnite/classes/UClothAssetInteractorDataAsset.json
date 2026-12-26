@@ -1,0 +1,1 @@
+{"name":"UClothAssetInteractorDataAsset","parent":"UDataAsset","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"DefaultProperties":{"type":"struct FClothAssetInteractorPropertyBag","offset":"0x28"},"PropertySets":{"type":"uint8_t>","offset":"0x38"}},"functions":{}}

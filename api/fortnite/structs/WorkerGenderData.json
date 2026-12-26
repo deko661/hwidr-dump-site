@@ -1,0 +1,1 @@
+{"name":"WorkerGenderData","parent":"","size":"0x18","members":{"Gender":{"type":"uint8_t","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"PotraitData":{"type":"struct TArray<struct FWorkerPortraitData>","offset":"0x8"}},"functions":{}}

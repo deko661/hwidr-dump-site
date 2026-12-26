@@ -1,0 +1,1 @@
+{"name":"AFortGameStateEndless","parent":"AFortGameStatePvE","size":"0x1180","members":{"pad_1158":{"type":"uint8_t","offset":"0x1158"},"WaveNumber":{"type":"int32_t","offset":"0x1178"},"pad_117c":{"type":"uint8_t","offset":"0x117c"}},"functions":{}}

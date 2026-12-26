@@ -1,0 +1,1 @@
+{"name":"UFortHBMenuWarmUp","parent":"UObject","size":"0xf0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"RetainedObjects":{"type":"struct TArray<class UObject*>","offset":"0x90"},"pad_a0":{"type":"uint8_t","offset":"0xa0"}},"functions":{}}

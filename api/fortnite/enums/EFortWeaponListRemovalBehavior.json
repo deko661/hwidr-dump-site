@@ -1,0 +1,1 @@
+{"name":"EFortWeaponListRemovalBehavior","values":{"DestroyImmediately":"0","DoNotDestroy":"1","DisableTick":"2","HandledInAnimInstance":"3"},"content":"// Enum /Script/FortniteGame.EFortWeaponListRemovalBehavior\nenum class EFortWeaponListRemovalBehavior : uint8_t\n{\n\tDestroyImmediately = 0,\n\tDoNotDestroy = 1,\n\tDisableTick = 2,\n\tHandledInAnimInstance = 3,\n};"}

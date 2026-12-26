@@ -1,0 +1,1 @@
+{"name":"UGizmoScaledTransformSource","parent":"UGizmoBaseTransformSource","size":"0xc0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ChildTransformSource":{"type":"struct TScriptInterface<class UObject>","offset":"0x48"},"pad_58":{"type":"uint8_t","offset":"0x58"}},"functions":{}}

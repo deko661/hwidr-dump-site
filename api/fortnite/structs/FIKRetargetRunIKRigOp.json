@@ -1,0 +1,1 @@
+{"name":"FIKRetargetRunIKRigOp","parent":"FIKRetargetOpBase","size":"0x1a8","members":{"pad_11":{"type":"uint8_t","offset":"0x11"},"Settings":{"type":"struct FIKRetargetRunIKRigOpSettings","offset":"0x18"},"ChainMapping":{"type":"struct FRetargetChainMapping","offset":"0x70"},"pad_90":{"type":"uint8_t","offset":"0x90"}},"functions":{}}

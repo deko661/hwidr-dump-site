@@ -1,0 +1,1 @@
+{"name":"UFortConversationTaskNode_ApplyDataDrivenEffect","parent":"UFortConversationTaskNode","size":"0x188","members":{"ParticipantID":{"type":"struct FGameplayTag","offset":"0x170"},"pad_174":{"type":"uint8_t","offset":"0x174"},"EffectsToApply":{"type":"struct TArray<class UFortControllerEffect*>","offset":"0x178"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EMusicalSyncPointCaptureMode","values":{"DirectMapped":"0","NearestQuantizedPosition":"1","PreviousQuantizedPosition":"2"},"content":"// Enum /Script/MusicEnvironment.EMusicalSyncPointCaptureMode\nenum class EMusicalSyncPointCaptureMode : uint8_t\n{\n\tDirectMapped = 0,\n\tNearestQuantizedPosition = 1,\n\tPreviousQuantizedPosition = 2,\n};"}

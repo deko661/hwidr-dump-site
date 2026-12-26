@@ -1,0 +1,1 @@
+{"name":"UStemmedMediaStreamAsset","parent":"UStemmedMusicAsset","size":"0x68","members":{"MediaPlayer":{"type":"class UMediaPlayer*","offset":"0x40"},"StreamStems":{"type":"struct TArray<struct FMediaStreamAssetStem>","offset":"0x48"},"pad_58":{"type":"uint8_t","offset":"0x58"}},"functions":{}}

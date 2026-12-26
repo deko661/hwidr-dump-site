@@ -1,0 +1,1 @@
+{"name":"PartyMemberJoinInProgressData","parent":"","size":"0x48","members":{"Request":{"type":"struct FPartyMemberJoinInProgressRequest","offset":"0x0"},"Responses":{"type":"struct TArray<struct FPartyMemberJoinInProgressResponse>","offset":"0x38"}},"functions":{}}

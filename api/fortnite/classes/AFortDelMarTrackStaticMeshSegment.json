@@ -1,0 +1,1 @@
+{"name":"AFortDelMarTrackStaticMeshSegment","parent":"AFortDelMarTrackSegmentBase","size":"0x368","members":{"pad_358":{"type":"uint8_t","offset":"0x358"},"StaticMeshComponent":{"type":"class UStaticMeshComponent*","offset":"0x360"}},"functions":{}}

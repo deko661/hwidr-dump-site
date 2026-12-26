@@ -1,0 +1,1 @@
+{"name":"FRigVMFunction_StringFind","parent":"FRigVMFunction_StringBase","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Value":{"type":"class FString","offset":"0x8"},"Search":{"type":"class FString","offset":"0x18"},"Found":{"type":"bool","offset":"0x28"},"pad_29":{"type":"uint8_t","offset":"0x29"},"Index":{"type":"int32_t","offset":"0x2c"}},"functions":{}}

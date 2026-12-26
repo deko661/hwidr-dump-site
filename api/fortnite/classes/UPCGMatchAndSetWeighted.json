@@ -1,0 +1,1 @@
+{"name":"UPCGMatchAndSetWeighted","parent":"UPCGMatchAndSetBase","size":"0x48","members":{"Entries":{"type":"struct TArray<struct FPCGMatchAndSetWeightedEntry>","offset":"0x30"},"bShouldMutateSeed":{"type":"bool","offset":"0x40"},"pad_41":{"type":"uint8_t","offset":"0x41"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortItemRankingPolicy_GroupScopedPriorityOrder","parent":"UFortItemRankingPolicy","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"GroupingPolicyClass":{"type":"class UFortItemGroupingPolicy*","offset":"0x28"},"Rules":{"type":"struct TArray<class UFortItemRankingRule*>","offset":"0x30"}},"functions":{}}

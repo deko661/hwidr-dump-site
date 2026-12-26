@@ -1,0 +1,1 @@
+{"name":"EMeshSculptFalloffType","values":{"Smooth":"0","Inverse":"1","BoxSmooth":"2","BoxInverse":"3","LastValue":"4"},"content":"// Enum /Script/MeshModelingTools.EMeshSculptFalloffType\nenum class EMeshSculptFalloffType : uint8_t\n{\n\tSmooth = 0,\n\tInverse = 1,\n\tBoxSmooth = 2,\n\tBoxInverse = 3,\n\tLastValue = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ETokenState","values":{"Owned":"0","Invalid":"1","Default":"2","TargetLowHealth":"3"},"content":"// Enum /Script/FortniteAI.ETokenState\nenum class ETokenState : uint8_t\n{\n\tOwned = 0,\n\tInvalid = 1,\n\tDefault = 2,\n\tTargetLowHealth = 3,\n};"}

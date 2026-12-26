@@ -1,0 +1,1 @@
+{"name":"UFortCampaignTeamMemberDailyBonusXpBoost","parent":"UFortCampaignTeamMemberItemTracker","size":"0x1690","members":{"pad_1670":{"type":"uint8_t","offset":"0x1670"},"Text_Boost":{"type":"class UCommonTextBlock*","offset":"0x1678"},"Image_BoostIcon":{"type":"class UImage*","offset":"0x1680"},"pad_1688":{"type":"uint8_t","offset":"0x1688"}},"functions":{}}

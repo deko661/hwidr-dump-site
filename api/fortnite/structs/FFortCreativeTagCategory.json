@@ -1,0 +1,1 @@
+{"name":"FFortCreativeTagCategory","parent":"FTableRowBase","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Name":{"type":"class FText","offset":"0x8"},"Icon":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x18"},"SortPriority":{"type":"float","offset":"0x38"},"pad_3c":{"type":"uint8_t","offset":"0x3c"}},"functions":{}}

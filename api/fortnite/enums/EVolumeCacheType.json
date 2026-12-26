@@ -1,0 +1,1 @@
+{"name":"EVolumeCacheType","values":{"OpenVDB":"0"},"content":"// Enum /Script/Niagara.EVolumeCacheType\nenum class EVolumeCacheType : uint8_t\n{\n\tOpenVDB = 0,\n};"}

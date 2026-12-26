@@ -1,0 +1,1 @@
+{"name":"F_AresJumpLandSlowTuningV2","parent":"","size":"0x10","members":{"JumpFallDistanceForSlowV2":{"type":"float","offset":"0x0"},"MaxJumpsPerSecondThrottle":{"type":"std::int32_t","offset":"0x4"},"JumpLandSlowForceModule":{"type":"void*","offset":"0x8"}},"functions":{}}

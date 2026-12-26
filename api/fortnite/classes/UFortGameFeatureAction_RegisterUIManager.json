@@ -1,0 +1,1 @@
+{"name":"UFortGameFeatureAction_RegisterUIManager","parent":"UGameFeatureAction","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"UIManager":{"type":"uint8_t","offset":"0x28"},"SubGame":{"type":"enum class ESubGame","offset":"0x48"},"pad_49":{"type":"uint8_t","offset":"0x49"}},"functions":{}}

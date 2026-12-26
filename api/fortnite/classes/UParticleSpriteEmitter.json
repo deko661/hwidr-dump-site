@@ -1,0 +1,1 @@
+{"name":"UParticleSpriteEmitter","parent":"UParticleEmitter","size":"0xf8","members":{"pad_58":{"type":"uint8_t","offset":"0x58"}},"functions":{}}

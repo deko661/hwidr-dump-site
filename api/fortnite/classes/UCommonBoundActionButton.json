@@ -1,0 +1,1 @@
+{"name":"UCommonBoundActionButton","parent":"UCommonButtonBase","size":"0x15f0","members":{"pad_15d0":{"type":"uint8_t","offset":"0x15d0"},"Text_ActionName":{"type":"class UCommonTextBlock*","offset":"0x15d8"},"bLinkRequiresHoldToBindingHold":{"type":"bool","offset":"0x15e0"},"pad_15e1":{"type":"uint8_t","offset":"0x15e1"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ENDIExport_GPUAllocationMode","values":{"FixedSize":"0","ENDIExport_MAX":"1","Default":"2"},"content":"// Enum /Script/Niagara.ENDIExport_GPUAllocationMode\nenum class ENDIExport_GPUAllocationMode : uint8_t\n{\n\tFixedSize = 0,\n\tENDIExport_MAX = 1,\n\tDefault = 2,\n};"}

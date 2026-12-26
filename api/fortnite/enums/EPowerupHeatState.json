@@ -1,0 +1,1 @@
+{"name":"EPowerupHeatState","values":{"Normal":"0","Overheated":"1","Final":"2","Choice":"3"},"content":"// Enum /Script/CorruptionGameplayCodeUI.EPowerupHeatState\nenum class EPowerupHeatState : uint8_t\n{\n\tNormal = 0,\n\tOverheated = 1,\n\tFinal = 2,\n\tChoice = 3,\n};"}

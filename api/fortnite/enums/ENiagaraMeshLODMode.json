@@ -1,0 +1,1 @@
+{"name":"ENiagaraMeshLODMode","values":{"LODLevel":"0","ByComponentBounds":"1","PerParticle":"2","Mesh":"4","World":"5"},"content":"// Enum /Script/Niagara.ENiagaraMeshLODMode\nenum class ENiagaraMeshLODMode : uint8_t\n{\n\tLODLevel = 0,\n\tByComponentBounds = 1,\n\tPerParticle = 2,\n\tMesh = 4,\n\tWorld = 5,\n};"}

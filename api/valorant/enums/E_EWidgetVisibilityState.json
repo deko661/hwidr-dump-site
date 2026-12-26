@@ -1,0 +1,1 @@
+{"name":"E_EWidgetVisibilityState","values":{"Visible":"0","Hidden":"1","Collapsed":"2","EWidgetVisibilityState_MAX":"3"},"content":"// Object index 18479\n    enum class E_EWidgetVisibilityState : std::uint8_t\n    {\n        Visible = 0,\n        Hidden = 1,\n        Collapsed = 2,\n        EWidgetVisibilityState_MAX = 3,\n    };"}

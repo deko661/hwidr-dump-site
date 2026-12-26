@@ -1,0 +1,1 @@
+{"name":"UFortSettingDynamicValueModel","parent":"UFortSettingValueModel","size":"0x98","members":{"GetterDataSourceModel":{"type":"class UFortSettingDataSourceModel*","offset":"0x88"},"SetterDataSourceModel":{"type":"class UFortSettingDataSourceModel*","offset":"0x90"}},"functions":{}}

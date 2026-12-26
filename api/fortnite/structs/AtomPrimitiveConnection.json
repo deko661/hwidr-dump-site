@@ -1,0 +1,1 @@
+{"name":"AtomPrimitiveConnection","parent":"","size":"0x18","members":{"From":{"type":"struct FAtomBoneReference","offset":"0x0"},"To":{"type":"struct FAtomBoneReference","offset":"0xc"}},"functions":{}}

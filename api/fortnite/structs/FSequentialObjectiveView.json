@@ -1,0 +1,1 @@
+{"name":"FSequentialObjectiveView","parent":"FObjectiveView","size":"0x98","members":{"CurrentStageIndex":{"type":"int32_t","offset":"0x80"},"TotalStages":{"type":"int32_t","offset":"0x84"},"SubObjectiveViews":{"type":"struct TArray<struct FInstancedStruct>","offset":"0x88"}},"functions":{}}

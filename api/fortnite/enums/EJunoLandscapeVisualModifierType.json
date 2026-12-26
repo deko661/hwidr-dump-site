@@ -1,0 +1,1 @@
+{"name":"EJunoLandscapeVisualModifierType","values":{"None":"0","EJunoLandscapeVisualModifierType_MAX":"1","ManualPlayerUnassignment":"2"},"content":"// Enum /Script/JunoGameNative.EJunoLandscapeVisualModifierType\nenum class EJunoLandscapeVisualModifierType : uint8_t\n{\n\tNone = 0,\n\tEJunoLandscapeVisualModifierType_MAX = 1,\n\tManualPlayerUnassignment = 2,\n};"}

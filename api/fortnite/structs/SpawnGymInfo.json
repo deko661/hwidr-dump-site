@@ -1,0 +1,1 @@
+{"name":"SpawnGymInfo","parent":"","size":"0x10","members":{"GymClass":{"type":"class ALearningAgentsGymBase*","offset":"0x0"},"SpawnCount":{"type":"int32_t","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"}},"functions":{}}

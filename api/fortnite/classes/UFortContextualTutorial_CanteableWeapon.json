@@ -1,0 +1,1 @@
+{"name":"UFortContextualTutorial_CanteableWeapon","parent":"UFortContextualTutorial","size":"0x128","members":{"pad_110":{"type":"uint8_t","offset":"0x110"},"LastWeaponEquipped":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x120"}},"functions":{}}

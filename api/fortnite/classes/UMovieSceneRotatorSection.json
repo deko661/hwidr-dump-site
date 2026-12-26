@@ -1,0 +1,1 @@
+{"name":"UMovieSceneRotatorSection","parent":"UMovieSceneSection","size":"0x3d0","members":{"pad_123":{"type":"uint8_t","offset":"0x123"},"Rotation":{"type":"struct FMovieSceneDoubleChannel","offset":"0x148"},"pad_220":{"type":"uint8_t","offset":"0x220"}},"functions":{}}

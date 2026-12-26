@@ -1,0 +1,1 @@
+{"name":"UFortTrapDefenderItemPicker","parent":"UFortItemPickerBase","size":"0x4d0","members":{"pad_438":{"type":"uint8_t","offset":"0x438"},"DetailsPanel":{"type":"class UFortItemDetailsHostPanel*","offset":"0x468"},"DefenderTrap":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x470"},"pad_478":{"type":"uint8_t","offset":"0x478"}},"functions":{}}

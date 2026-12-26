@@ -1,0 +1,1 @@
+{"name":"CadenceInputEventRecord","parent":"","size":"0x88","members":{"ActionInstance":{"type":"struct FCadenceInputActionInstance","offset":"0x0"},"Action":{"type":"class UInputAction*","offset":"0x60"},"pad_68":{"type":"uint8_t","offset":"0x68"}},"functions":{}}

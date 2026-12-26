@@ -1,0 +1,1 @@
+{"name":"ESGSRSUTarget","values":{"Mobile":"0","VR":"1","None":"2","CanBeTriggered":"3"},"content":"// Enum /Script/SGSRTUModule.ESGSRSUTarget\nenum class ESGSRSUTarget : uint8_t\n{\n\tMobile = 0,\n\tVR = 1,\n\tNone = 2,\n\tCanBeTriggered = 3,\n};"}

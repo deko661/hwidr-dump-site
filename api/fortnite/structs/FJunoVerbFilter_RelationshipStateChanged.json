@@ -1,0 +1,1 @@
+{"name":"FJunoVerbFilter_RelationshipStateChanged","parent":"FObjectiveFilter","size":"0x180","members":{"player":{"type":"struct FObjectiveSubjectTags_Progressible","offset":"0xa0"},"OldLevelQuery":{"type":"struct FGameplayTagQuery","offset":"0xf0"},"NewLevelQuery":{"type":"struct FGameplayTagQuery","offset":"0x138"}},"functions":{}}

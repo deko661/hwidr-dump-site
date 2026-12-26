@@ -1,0 +1,1 @@
+{"name":"UAthenaAerialVOMute","parent":"UFortHUDElementWidget","size":"0x380","members":{"Keybind":{"type":"class UFortKeyBindWidget*","offset":"0x370"},"Text_Feedback":{"type":"class UCommonTextBlock*","offset":"0x378"}},"functions":{}}

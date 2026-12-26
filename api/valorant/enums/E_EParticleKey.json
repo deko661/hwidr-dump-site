@@ -1,0 +1,1 @@
+{"name":"E_EParticleKey","values":{"Activate":"0","Deactivate":"1","Trigger":"2","EParticleKey_MAX":"3"},"content":"// Object index 10482\n    enum class E_EParticleKey : std::uint8_t\n    {\n        Activate = 0,\n        Deactivate = 1,\n        Trigger = 2,\n        EParticleKey_MAX = 3,\n    };"}

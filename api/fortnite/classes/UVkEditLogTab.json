@@ -1,0 +1,1 @@
+{"name":"UVkEditLogTab","parent":"UCommonActivatableWidget","size":"0x600","members":{"pad_49c":{"type":"uint8_t","offset":"0x49c"},"TabButtonLabelInfo":{"type":"struct FFortTabButtonLabelInfo","offset":"0x4d0"},"MapTabInfo":{"type":"struct FAthenaMapScreenContainerTabInfo","offset":"0x5c0"}},"functions":{}}

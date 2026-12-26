@@ -1,0 +1,1 @@
+{"name":"EMassFragmentAccess","values":{"None":"0","ReadWrite":"1","Prune":"2","Default":"3"},"content":"// Enum /Script/MassCore.EMassFragmentAccess\nenum class EMassFragmentAccess : uint8_t\n{\n\tNone = 0,\n\tReadWrite = 1,\n\tPrune = 2,\n\tDefault = 3,\n};"}

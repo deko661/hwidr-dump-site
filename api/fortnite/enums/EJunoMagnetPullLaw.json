@@ -1,0 +1,1 @@
+{"name":"EJunoMagnetPullLaw","values":{"Spring":"0","EJunoMagnetPullLaw_MAX":"1","Fixed":"2"},"content":"// Enum /Script/JunoMagnet.EJunoMagnetPullLaw\nenum class EJunoMagnetPullLaw : uint8_t\n{\n\tSpring = 0,\n\tEJunoMagnetPullLaw_MAX = 1,\n\tFixed = 2,\n};"}

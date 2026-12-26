@@ -1,0 +1,1 @@
+{"name":"FFortItemComponentData_CompanionEffect","parent":"FFortItemComponentData","size":"0x10","members":{"CompanionEffects":{"type":"struct TArray<struct FFortCompanionEffect>","offset":"0x0"}},"functions":{}}

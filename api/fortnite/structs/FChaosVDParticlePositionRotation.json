@@ -1,0 +1,1 @@
+{"name":"FChaosVDParticlePositionRotation","parent":"FChaosVDWrapperDataBase","size":"0x50","members":{"pad_9":{"type":"uint8_t","offset":"0x9"},"MX":{"type":"struct FVector","offset":"0x10"},"pad_28":{"type":"uint8_t","offset":"0x28"},"MR":{"type":"struct FQuat","offset":"0x30"}},"functions":{}}

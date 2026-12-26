@@ -1,0 +1,1 @@
+{"name":"UFortJumpMechanicConfig","parent":"UFortPawnMechanicConfig","size":"0xe0","members":{"JumpVelocity":{"type":"float","offset":"0x98"},"JumpChainInterval":{"type":"float","offset":"0x9c"},"JumpChainVelocityScalars":{"type":"struct TArray<double>","offset":"0xa0"},"pad_b0":{"type":"uint8_t","offset":"0xb0"}},"functions":{}}

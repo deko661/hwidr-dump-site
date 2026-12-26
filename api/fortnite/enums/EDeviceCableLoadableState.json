@@ -1,0 +1,1 @@
+{"name":"EDeviceCableLoadableState","values":{"Loadable":"0","EDeviceCableLoadableState_MAX":"1","Follower":"2"},"content":"// Enum /Script/FMDeviceCablesRuntime.EDeviceCableLoadableState\nenum class EDeviceCableLoadableState : uint8_t\n{\n\tLoadable = 0,\n\tEDeviceCableLoadableState_MAX = 1,\n\tFollower = 2,\n};"}

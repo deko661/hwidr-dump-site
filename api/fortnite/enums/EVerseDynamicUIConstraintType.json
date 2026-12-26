@@ -1,0 +1,1 @@
+{"name":"EVerseDynamicUIConstraintType","values":{"Alignment":"0","Replace":"1","EVerseDynamicUIConstraintType_MAX":"2"},"content":"// Enum /Script/VerseUIManagerInternal.EVerseDynamicUIConstraintType\nenum class EVerseDynamicUIConstraintType : uint8_t\n{\n\tAlignment = 0,\n\tReplace = 1,\n\tEVerseDynamicUIConstraintType_MAX = 2,\n};"}

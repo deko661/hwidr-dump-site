@@ -1,0 +1,1 @@
+{"name":"UPostMatchExtractionItemViewModel","parent":"UMVVMViewModelBase","size":"0x88","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"DefinitionViewModel":{"type":"class UExtractableItemViewModel*","offset":"0x68"},"Data":{"type":"struct FPostMatchExtractionItemData","offset":"0x70"}},"functions":{}}

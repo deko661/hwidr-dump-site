@@ -1,0 +1,1 @@
+{"name":"UFortCorrectiveActionScreen","parent":"UCommonActivatableWidget","size":"0x4d8","members":{"pad_49c":{"type":"uint8_t","offset":"0x49c"},"Button_Continue":{"type":"class UCommonButtonBase*","offset":"0x4c0"},"Button_PrivacyPolicy":{"type":"class UCommonButtonBase*","offset":"0x4c8"},"pad_4d0":{"type":"uint8_t","offset":"0x4d0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"URecastNavMeshDataChunk","parent":"UNavigationDataChunk","size":"0x40","members":{"pad_2c":{"type":"uint8_t","offset":"0x2c"}},"functions":{}}

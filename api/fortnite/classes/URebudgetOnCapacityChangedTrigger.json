@@ -1,0 +1,1 @@
+{"name":"URebudgetOnCapacityChangedTrigger","parent":"URebudgetTrigger","size":"0x50","members":{"pad_2c":{"type":"uint8_t","offset":"0x2c"},"Policy":{"type":"enum class ECapacityChangedTriggerPolicy","offset":"0x38"},"pad_39":{"type":"uint8_t","offset":"0x39"}},"functions":{}}

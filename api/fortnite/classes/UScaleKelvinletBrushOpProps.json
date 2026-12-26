@@ -1,0 +1,1 @@
+{"name":"UScaleKelvinletBrushOpProps","parent":"UBaseKelvinletBrushOpProps","size":"0x88","members":{"pad_7c":{"type":"uint8_t","offset":"0x7c"},"Strength":{"type":"float","offset":"0x80"},"Falloff":{"type":"float","offset":"0x84"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"JunoWorldMutationsPersistenceFeatureData_InGameClass_PersistentInfo","parent":"","size":"0x20","members":{"SaveData":{"type":"struct FJunoWorldMutationsSaveData","offset":"0x0"}},"functions":{}}

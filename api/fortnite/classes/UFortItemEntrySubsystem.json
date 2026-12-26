@@ -1,0 +1,1 @@
+{"name":"UFortItemEntrySubsystem","parent":"UGameInstanceSubsystem","size":"0x60","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ItemAbilityCooldownMap":{"type":"uint8_t>","offset":"0x30"},"ItemTaggedIntegerMap":{"type":"uint8_t>","offset":"0x40"},"ItemTaggedFloatMap":{"type":"uint8_t>","offset":"0x50"}},"functions":{}}

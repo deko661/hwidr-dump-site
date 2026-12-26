@@ -1,0 +1,1 @@
+{"name":"UAthenaItemVM","parent":"UFortItemVM","size":"0xf0","members":{"pad_d7":{"type":"uint8_t","offset":"0xd7"},"VariantItemDefinition":{"type":"class UFortItemDefinition*","offset":"0xe0"},"pad_e8":{"type":"uint8_t","offset":"0xe8"}},"functions":{}}

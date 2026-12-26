@@ -1,0 +1,1 @@
+{"name":"UCustomCharacterPartAnimInstance_Rhino","parent":"UCustomCharacterPartAnimInstance","size":"0x670","members":{"pad_658":{"type":"uint8_t","offset":"0x658"},"ThighPadAlpha":{"type":"float","offset":"0x660"},"CrouchSpeedAlpha":{"type":"float","offset":"0x664"},"bIsCrouchMoving":{"type":"bool","offset":"0x668"},"pad_669":{"type":"uint8_t","offset":"0x669"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FortScriptedObjectMovementPhaseData","parent":"","size":"0x10","members":{"Structures":{"type":"struct TArray<class AFortScriptedObjectMovement_Structure*>","offset":"0x0"}},"functions":{}}

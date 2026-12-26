@@ -1,0 +1,1 @@
+{"name":"LibraryItemData","parent":"","size":"0x50","members":{"ItemID":{"type":"struct FGuid","offset":"0x0"},"DisplayName":{"type":"class FText","offset":"0x10"},"SpawnAsset":{"type":"struct FSoftObjectPath","offset":"0x20"},"Thumbnail":{"type":"struct FSoftObjectPath","offset":"0x38"}},"functions":{}}

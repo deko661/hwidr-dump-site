@@ -1,0 +1,1 @@
+{"name":"UFortAnimNotifyState_PlaySyncedMontage","parent":"UAnimNotifyState","size":"0x50","members":{"pad_2a":{"type":"uint8_t","offset":"0x2a"},"MontageParamsList":{"type":"struct TArray<struct FSyncedMontageParams>","offset":"0x30"},"SyncedMontageMap":{"type":"uint8_t>","offset":"0x40"}},"functions":{}}

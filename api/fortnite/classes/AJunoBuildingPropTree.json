@@ -1,0 +1,1 @@
+{"name":"AJunoBuildingPropTree","parent":"AJunoBuildingProp","size":"0xc28","members":{"LifecycleComponent":{"type":"class UActorComponent*","offset":"0xc10"},"pad_c18":{"type":"uint8_t","offset":"0xc18"}},"functions":{}}

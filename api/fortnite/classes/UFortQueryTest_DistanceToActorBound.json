@@ -1,0 +1,1 @@
+{"name":"UFortQueryTest_DistanceToActorBound","parent":"UEnvQueryTest","size":"0x208","members":{"pad_1f1":{"type":"uint8_t","offset":"0x1f1"},"DistanceTo":{"type":"class UEnvQueryContext*","offset":"0x1f8"},"bUse2DDistance":{"type":"bool","offset":"0x200"},"pad_201":{"type":"uint8_t","offset":"0x201"}},"functions":{}}

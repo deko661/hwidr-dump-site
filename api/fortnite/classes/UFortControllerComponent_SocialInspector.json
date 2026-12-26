@@ -1,0 +1,1 @@
+{"name":"UFortControllerComponent_SocialInspector","parent":"UFortControllerComponent","size":"0xf0","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"CurrentSocialInspectTarget":{"type":"class AFortPlayerState*","offset":"0xd8"},"pad_e0":{"type":"uint8_t","offset":"0xe0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"PartyFailureLogSubmitReason","parent":"","size":"0x28","members":{"Reason":{"type":"class FString","offset":"0x0"},"SubReason":{"type":"class FString","offset":"0x10"},"LogSubmitChance":{"type":"float","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"}},"functions":{}}

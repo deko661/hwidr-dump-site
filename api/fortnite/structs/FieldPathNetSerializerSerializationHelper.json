@@ -1,0 +1,1 @@
+{"name":"FieldPathNetSerializerSerializationHelper","parent":"","size":"0x18","members":{"Owner":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x0"},"PropertyPath":{"type":"struct TArray<struct FName>","offset":"0x8"}},"functions":{}}

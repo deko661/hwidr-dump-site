@@ -1,0 +1,1 @@
+{"name":"EQuestTrackState","values":{"AvailableToTrack":"0","NotTrackable":"1","EQuestTrackState_MAX":"2","None":"4"},"content":"// Enum /Script/QuestUI.EQuestTrackState\nenum class EQuestTrackState : uint8_t\n{\n\tAvailableToTrack = 0,\n\tNotTrackable = 1,\n\tEQuestTrackState_MAX = 2,\n\tNone = 4,\n};"}

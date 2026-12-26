@@ -1,0 +1,1 @@
+{"name":"USparksClientSettingRecordPartition","parent":"UFortClientSettingRecordPartition","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"bSynchronizeMyDanceEmotesToJamTracks":{"type":"bool","offset":"0x40"},"pad_41":{"type":"uint8_t","offset":"0x41"},"GameplayMusicVolume":{"type":"float","offset":"0x44"}},"functions":{}}

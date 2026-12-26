@@ -1,0 +1,1 @@
+{"name":"F_RoundRestoreInventoryItem","parent":"","size":"0x38","members":{"Class":{"type":"std::uint8_t","offset":"0x0"},"ResourceUnits":{"type":"std::int32_t","offset":"0x30"},"bUsesAbilityResources":{"type":"std::uint8_t","offset":"0x34"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

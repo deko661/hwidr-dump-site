@@ -1,0 +1,1 @@
+{"name":"UAthenaMinimalSquadMemberEntry","parent":"UFortTeamMemberEntryBase","size":"0x1660","members":{"pad_1620":{"type":"uint8_t","offset":"0x1620"},"Image_ReadyIcon":{"type":"class UImage*","offset":"0x1650"},"pad_1658":{"type":"uint8_t","offset":"0x1658"}},"functions":{}}

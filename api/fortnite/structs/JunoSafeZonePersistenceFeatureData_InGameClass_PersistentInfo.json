@@ -1,0 +1,1 @@
+{"name":"JunoSafeZonePersistenceFeatureData_InGameClass_PersistentInfo","parent":"","size":"0x10","members":{"SavedZones":{"type":"struct TArray<struct FJunoSavedSafeZoneEntry>","offset":"0x0"}},"functions":{}}

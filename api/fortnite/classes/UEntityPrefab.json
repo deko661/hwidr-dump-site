@@ -1,0 +1,1 @@
+{"name":"UEntityPrefab","parent":"UBlueprint","size":"0xe0","members":{"ReadAccess":{"type":"struct FVerseAccessSpecifier","offset":"0xa8"},"ConstructAccess":{"type":"struct FVerseAccessSpecifier","offset":"0xc0"},"bIsConcreteAtLastSave":{"type":"uint8_t","offset":"0xd8"},"pad_da":{"type":"uint8_t","offset":"0xda"}},"functions":{}}

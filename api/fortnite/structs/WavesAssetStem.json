@@ -1,0 +1,1 @@
+{"name":"WavesAssetStem","parent":"","size":"0x20","members":{"StemName":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"SoundWave":{"type":"class USoundWave*","offset":"0x8"},"ChannelLevelsInDecibels":{"type":"struct TArray<float>","offset":"0x10"}},"functions":{}}

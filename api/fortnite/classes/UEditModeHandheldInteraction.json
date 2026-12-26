@@ -1,0 +1,1 @@
+{"name":"UEditModeHandheldInteraction","parent":"UObject","size":"0x300","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CarryProxy":{"type":"class UEditModeTransformProxy*","offset":"0x130"},"pad_138":{"type":"uint8_t","offset":"0x138"}},"functions":{}}

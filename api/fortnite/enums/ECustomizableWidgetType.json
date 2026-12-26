@@ -1,0 +1,1 @@
+{"name":"ECustomizableWidgetType","values":{"AddedByDefault":"0","Required":"1","ExpressionList":"2","ExpressionMap":"3"},"content":"// Enum /Script/CustomizableUIRuntime.ECustomizableWidgetType\nenum class ECustomizableWidgetType : uint8_t\n{\n\tAddedByDefault = 0,\n\tRequired = 1,\n\tExpressionList = 2,\n\tExpressionMap = 3,\n};"}

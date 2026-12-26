@@ -1,0 +1,1 @@
+{"name":"F_AnimationCueSource_CueEventData","parent":"","size":"0x10","members":{"SequenceNumber":{"type":"std::int32_t","offset":"0x0"},"CueName":{"type":"FName","offset":"0x4"}},"functions":{}}

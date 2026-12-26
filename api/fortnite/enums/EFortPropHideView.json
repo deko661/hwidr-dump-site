@@ -1,0 +1,1 @@
+{"name":"EFortPropHideView","values":{"Never":"0","OnlyInThirdPerson":"1","Unknown":"2","Enabled":"3"},"content":"// Enum /Script/FortniteGame.EFortPropHideView\nenum class EFortPropHideView : uint8_t\n{\n\tNever = 0,\n\tOnlyInThirdPerson = 1,\n\tUnknown = 2,\n\tEnabled = 3,\n};"}

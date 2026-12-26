@@ -1,0 +1,1 @@
+{"name":"EMessageBusTesterState","values":{"Active":"0","EMessageBusTesterState_MAX":"1","WrapDeform":"2"},"content":"// Enum /Script/MessageBusTester.EMessageBusTesterState\nenum class EMessageBusTesterState : uint8_t\n{\n\tActive = 0,\n\tEMessageBusTesterState_MAX = 1,\n\tWrapDeform = 2,\n};"}

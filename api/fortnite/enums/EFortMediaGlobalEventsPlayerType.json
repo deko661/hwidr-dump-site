@@ -1,0 +1,1 @@
+{"name":"EFortMediaGlobalEventsPlayerType","values":{"Primary":"0","BackgroundAudio":"1","Idle":"2","AnimTrail":"3"},"content":"// Enum /Script/FortniteGame.EFortMediaGlobalEventsPlayerType\nenum class EFortMediaGlobalEventsPlayerType : uint8_t\n{\n\tPrimary = 0,\n\tBackgroundAudio = 1,\n\tIdle = 2,\n\tAnimTrail = 3,\n};"}

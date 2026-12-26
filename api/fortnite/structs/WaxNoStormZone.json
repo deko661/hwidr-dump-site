@@ -1,0 +1,1 @@
+{"name":"WaxNoStormZone","parent":"","size":"0x40","members":{"Location":{"type":"struct FVector","offset":"0x0"},"Radius":{"type":"struct FScalableFloat","offset":"0x18"}},"functions":{}}

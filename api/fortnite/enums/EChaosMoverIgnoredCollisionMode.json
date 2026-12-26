@@ -1,0 +1,1 @@
+{"name":"EChaosMoverIgnoredCollisionMode","values":{"EnableCollisionsWithIgnored":"0","EChaosMoverIgnoredCollisionMode_MAX":"1","Impulse":"2"},"content":"// Enum /Script/ChaosMover.EChaosMoverIgnoredCollisionMode\nenum class EChaosMoverIgnoredCollisionMode : uint8_t\n{\n\tEnableCollisionsWithIgnored = 0,\n\tEChaosMoverIgnoredCollisionMode_MAX = 1,\n\tImpulse = 2,\n};"}

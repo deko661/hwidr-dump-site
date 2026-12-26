@@ -1,0 +1,1 @@
+{"name":"UFortBuildingContainerOpenedParams","parent":"UFortMissionEventParams","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PlayerPawn":{"type":"class AFortPlayerPawn*","offset":"0x28"},"BuildingContainer":{"type":"class ABuildingContainer*","offset":"0x30"}},"functions":{}}

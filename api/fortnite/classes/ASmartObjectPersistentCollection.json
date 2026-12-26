@@ -1,0 +1,1 @@
+{"name":"ASmartObjectPersistentCollection","parent":"AActor","size":"0x2f0","members":{"SmartObjectContainer":{"type":"struct FSmartObjectContainer","offset":"0x278"},"pad_2e8":{"type":"uint8_t","offset":"0x2e8"}},"functions":{}}

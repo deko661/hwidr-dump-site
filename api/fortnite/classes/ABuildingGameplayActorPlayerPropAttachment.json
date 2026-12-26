@@ -1,0 +1,1 @@
+{"name":"ABuildingGameplayActorPlayerPropAttachment","parent":"ABuildingGameplayActor","size":"0x948","members":{"bClientAttachmentErrorCorrectionEnabled":{"type":"bool","offset":"0x940"},"bUseTransformedCalcBounds":{"type":"bool","offset":"0x941"},"pad_942":{"type":"uint8_t","offset":"0x942"}},"functions":{}}

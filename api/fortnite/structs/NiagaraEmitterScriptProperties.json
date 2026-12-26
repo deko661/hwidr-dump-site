@@ -1,0 +1,1 @@
+{"name":"NiagaraEmitterScriptProperties","parent":"","size":"0x28","members":{"Script":{"type":"class UNiagaraScript*","offset":"0x0"},"EventReceivers":{"type":"struct TArray<struct FNiagaraEventReceiverProperties>","offset":"0x8"},"EventGenerators":{"type":"struct TArray<struct FNiagaraEventGeneratorProperties>","offset":"0x18"}},"functions":{}}

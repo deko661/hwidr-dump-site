@@ -1,0 +1,1 @@
+{"name":"EHealthBarType","values":{"Health":"0","Overshield":"1","Stamina":"2","SignalInStorm":"3","None":"4","PickupItem":"5","CarriedAlly":"6"},"content":"// Enum /Script/FortniteUI.EHealthBarType\nenum class EHealthBarType : uint8_t\n{\n\tHealth = 0,\n\tOvershield = 1,\n\tStamina = 2,\n\tSignalInStorm = 3,\n\tNone = 4,\n\tPickupItem = 5,\n\tCarriedAlly = 6,\n};"}

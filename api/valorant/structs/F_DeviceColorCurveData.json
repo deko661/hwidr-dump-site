@@ -1,0 +1,1 @@
+{"name":"F_DeviceColorCurveData","parent":"","size":"0x10","members":{"bEnable":{"type":"std::uint8_t","offset":"0x0"},"bResetAfterCompletion":{"type":"std::uint8_t","offset":"0x1"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"DeviceColorCurve":{"type":"void*","offset":"0x8"}},"functions":{}}

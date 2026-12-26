@@ -1,0 +1,1 @@
+{"name":"UAthenaHUDFeedbackLineContainer","parent":"UAthenaHUDSituationalFeedback","size":"0x388","members":{"pad_379":{"type":"uint8_t","offset":"0x379"},"DimmedOpacity":{"type":"float","offset":"0x380"},"pad_384":{"type":"uint8_t","offset":"0x384"}},"functions":{}}

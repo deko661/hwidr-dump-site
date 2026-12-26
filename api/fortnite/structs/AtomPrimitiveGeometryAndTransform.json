@@ -1,0 +1,1 @@
+{"name":"AtomPrimitiveGeometryAndTransform","parent":"","size":"0x40","members":{"AtomPrimitiveGeometry":{"type":"class UAtomPrimitiveGeometry*","offset":"0x0"},"pad_8":{"type":"uint8_t","offset":"0x8"},"Transform":{"type":"struct FTransform3f","offset":"0x10"}},"functions":{}}

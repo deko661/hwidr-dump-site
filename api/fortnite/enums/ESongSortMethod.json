@@ -1,0 +1,1 @@
+{"name":"ESongSortMethod","values":{"Title":"0","Album":"1","ReleaseYear":"2","ESongSortMethod_MAX":"3"},"content":"// Enum /Script/SparksCMS.ESongSortMethod\nenum class ESongSortMethod : uint8_t\n{\n\tTitle = 0,\n\tAlbum = 1,\n\tReleaseYear = 2,\n\tESongSortMethod_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ENetworkPredictionStateRead","values":{"Simulation":"0","ENetworkPredictionStateRead_MAX":"1","UnifiedWorldPreActorTick":"2"},"content":"// Enum /Script/NetworkPrediction.ENetworkPredictionStateRead\nenum class ENetworkPredictionStateRead : uint8_t\n{\n\tSimulation = 0,\n\tENetworkPredictionStateRead_MAX = 1,\n\tUnifiedWorldPreActorTick = 2,\n};"}

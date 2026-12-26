@@ -1,0 +1,1 @@
+{"name":"MovieSceneTrackInstanceComponent","parent":"","size":"0x10","members":{"Owner":{"type":"class UMovieSceneSection*","offset":"0x0"},"TrackInstanceClass":{"type":"class UMovieSceneTrackInstance*","offset":"0x8"}},"functions":{}}

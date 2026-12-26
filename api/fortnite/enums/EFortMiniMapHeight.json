@@ -1,0 +1,1 @@
+{"name":"EFortMiniMapHeight","values":{"EFMH_Equal":"0","EFMH_Above":"1","EFMMIR_None":"2","EFMMIR_Relative":"3"},"content":"// Enum /Script/FortniteGame.EFortMiniMapHeight\nenum class EFortMiniMapHeight : uint8_t\n{\n\tEFMH_Equal = 0,\n\tEFMH_Above = 1,\n\tEFMMIR_None = 2,\n\tEFMMIR_Relative = 3,\n};"}

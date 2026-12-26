@@ -1,0 +1,1 @@
+{"name":"FortRigidBodyWithControlStateTransitionParameters","parent":"","size":"0x38","members":{"ControlAndModifierParameters":{"type":"struct FPhysicsControlControlAndModifierParameters","offset":"0x0"},"TransitionTimeSeconds":{"type":"float","offset":"0x30"},"pad_34":{"type":"uint8_t","offset":"0x34"}},"functions":{}}

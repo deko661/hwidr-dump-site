@@ -1,0 +1,1 @@
+{"name":"ECellOriginPoint","values":{"Center":"0","ECellOriginPoint_MAX":"1","LowerBetter":"2"},"content":"// Enum /Script/SpatialMetricsCore.ECellOriginPoint\nenum class ECellOriginPoint : uint8_t\n{\n\tCenter = 0,\n\tECellOriginPoint_MAX = 1,\n\tLowerBetter = 2,\n};"}

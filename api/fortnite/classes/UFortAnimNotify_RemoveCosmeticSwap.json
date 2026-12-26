@@ -1,0 +1,1 @@
+{"name":"UFortAnimNotify_RemoveCosmeticSwap","parent":"UAnimNotify","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SwapIds":{"type":"struct TArray<struct FGuid>","offset":"0x38"}},"functions":{}}

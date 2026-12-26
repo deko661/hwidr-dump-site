@@ -1,0 +1,1 @@
+{"name":"UAthenaAIPerceptionStimuliSourceComponent","parent":"AIPerceptionStimuliSourceComponent","size":"0xd8","members":{"bIsConsideredAsThreateningObjectForBots":{"type":"bool","offset":"0xd0"},"pad_d1":{"type":"uint8_t","offset":"0xd1"}},"functions":{}}

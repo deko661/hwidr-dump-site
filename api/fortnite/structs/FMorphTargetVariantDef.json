@@ -1,0 +1,1 @@
+{"name":"FMorphTargetVariantDef","parent":"FBaseVariantDef","size":"0xb0","members":{"MorphTargets":{"type":"struct TArray<struct FMorphTargetVariantDefEntry>","offset":"0xa0"}},"functions":{}}

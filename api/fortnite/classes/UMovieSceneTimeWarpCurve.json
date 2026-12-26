@@ -1,0 +1,1 @@
+{"name":"UMovieSceneTimeWarpCurve","parent":"UMovieSceneTimeWarpGetter","size":"0x150","members":{"pad_69":{"type":"uint8_t","offset":"0x69"},"Channel":{"type":"struct FMovieSceneTimeWarpChannel","offset":"0x70"}},"functions":{}}

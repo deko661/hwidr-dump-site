@@ -1,0 +1,1 @@
+{"name":"EPCGDifferenceDensityFunction","values":{"Minimum":"0","Binary":"1","Inferred":"2","Discrete":"3"},"content":"// Enum /Script/PCG.EPCGDifferenceDensityFunction\nenum class EPCGDifferenceDensityFunction : uint8_t\n{\n\tMinimum = 0,\n\tBinary = 1,\n\tInferred = 2,\n\tDiscrete = 3,\n};"}

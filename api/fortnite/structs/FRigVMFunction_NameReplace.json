@@ -1,0 +1,1 @@
+{"name":"FRigVMFunction_NameReplace","parent":"FRigVMFunction_NameBase","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Name":{"type":"struct FName","offset":"0x8"},"Old":{"type":"struct FName","offset":"0xc"},"New":{"type":"struct FName","offset":"0x10"},"Result":{"type":"struct FName","offset":"0x14"}},"functions":{}}

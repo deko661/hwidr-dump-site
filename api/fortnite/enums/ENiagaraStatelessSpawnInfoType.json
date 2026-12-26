@@ -1,0 +1,1 @@
+{"name":"ENiagaraStatelessSpawnInfoType","values":{"Burst":"0","ENiagaraStatelessSpawnInfoType_MAX":"1","Default":"2"},"content":"// Enum /Script/Niagara.ENiagaraStatelessSpawnInfoType\nenum class ENiagaraStatelessSpawnInfoType : uint8_t\n{\n\tBurst = 0,\n\tENiagaraStatelessSpawnInfoType_MAX = 1,\n\tDefault = 2,\n};"}

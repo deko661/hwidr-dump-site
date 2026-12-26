@@ -1,0 +1,1 @@
+{"name":"FCenterOnTaggedPOI","parent":"FCenterSafeZoneOnPOIInfo","size":"0x80","members":{"TagForPOI":{"type":"struct FGameplayTag","offset":"0x78"},"pad_7c":{"type":"uint8_t","offset":"0x7c"}},"functions":{}}

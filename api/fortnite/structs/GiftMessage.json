@@ -1,0 +1,1 @@
+{"name":"GiftMessage","parent":"","size":"0x30","members":{"GiftCode":{"type":"class FString","offset":"0x0"},"SenderName":{"type":"class FString","offset":"0x10"},"pad_20":{"type":"uint8_t","offset":"0x20"}},"functions":{}}

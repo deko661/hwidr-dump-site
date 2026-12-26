@@ -1,0 +1,1 @@
+{"name":"EDragSnapMode","values":{"DragDrop":"0","Paint":"1","Valid":"2","EGetCommonPartDescriptionResult_MAX":"3"},"content":"// Enum /Script/AtomRuntime.EDragSnapMode\nenum class EDragSnapMode : uint8_t\n{\n\tDragDrop = 0,\n\tPaint = 1,\n\tValid = 2,\n\tEGetCommonPartDescriptionResult_MAX = 3,\n};"}

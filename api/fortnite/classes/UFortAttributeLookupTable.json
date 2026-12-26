@@ -1,0 +1,1 @@
+{"name":"UFortAttributeLookupTable","parent":"UDataAsset","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"AttributeInfoList":{"type":"struct TArray<struct FFortAttributeInfo>","offset":"0x28"},"pad_38":{"type":"uint8_t","offset":"0x38"}},"functions":{}}

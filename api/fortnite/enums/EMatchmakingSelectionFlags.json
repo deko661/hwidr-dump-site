@@ -1,0 +1,1 @@
+{"name":"EMatchmakingSelectionFlags","values":{"None":"0","EMatchmakingSelectionFlags_MAX":"1","Disabled":"2"},"content":"// Enum /Script/FortniteGame.EMatchmakingSelectionFlags\nenum class EMatchmakingSelectionFlags : uint8_t\n{\n\tNone = 0,\n\tEMatchmakingSelectionFlags_MAX = 1,\n\tDisabled = 2,\n};"}

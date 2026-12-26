@@ -1,0 +1,1 @@
+{"name":"FUAFWritePoseToCacheNodeDesc","parent":"FUAFModifierAnimNodeDesc","size":"0x38","members":{"CachedPoseName":{"type":"struct FBindableName","offset":"0x18"},"bAutoPushCachedPoseReference":{"type":"bool","offset":"0x30"},"pad_31":{"type":"uint8_t","offset":"0x31"}},"functions":{}}

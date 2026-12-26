@@ -1,0 +1,1 @@
+{"name":"EQuestObjectiveUpdateType","values":{"Progressed":"0","ResetQuest":"1","Decremented":"2","None":"4","PartyUp":"5"},"content":"// Enum /Script/FortniteGame.EQuestObjectiveUpdateType\nenum class EQuestObjectiveUpdateType : uint8_t\n{\n\tProgressed = 0,\n\tResetQuest = 1,\n\tDecremented = 2,\n\tNone = 4,\n\tPartyUp = 5,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EMediaIOReferenceType","values":{"FreeRun":"0","Input":"1","Latest":"2","Timecode":"3"},"content":"// Enum /Script/MediaIOCore.EMediaIOReferenceType\nenum class EMediaIOReferenceType : uint8_t\n{\n\tFreeRun = 0,\n\tInput = 1,\n\tLatest = 2,\n\tTimecode = 3,\n};"}

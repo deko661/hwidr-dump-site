@@ -1,0 +1,1 @@
+{"name":"UJunoPartDataComponent","parent":"UActorComponent","size":"0xc8","members":{"PartData":{"type":"struct TArray<struct FJunoItemPartData>","offset":"0xb8"}},"functions":{}}

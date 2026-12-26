@@ -1,0 +1,1 @@
+{"name":"ESpaceCurveControlPointOriginMode","values":{"Shared":"2","Last":"1","ESpaceCurveControlPointTransformMode_MAX":"3"},"content":"// Enum /Script/ModelingComponents.ESpaceCurveControlPointOriginMode\nenum class ESpaceCurveControlPointOriginMode : uint8_t\n{\n\tShared = 0,\n\tLast = 1,\n\tShared = 2,\n\tESpaceCurveControlPointTransformMode_MAX = 3,\n};"}

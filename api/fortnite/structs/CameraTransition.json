@@ -1,0 +1,1 @@
+{"name":"CameraTransition","parent":"","size":"0x1b0","members":{"Curves":{"type":"struct FItemPreviewTransitionCurves","offset":"0x0"},"pad_18":{"type":"uint8_t","offset":"0x18"}},"functions":{}}

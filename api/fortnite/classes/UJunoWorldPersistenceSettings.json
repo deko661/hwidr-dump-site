@@ -1,0 +1,1 @@
+{"name":"UJunoWorldPersistenceSettings","parent":"UDataAsset","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ConfiguredPersistenceModel":{"type":"class UJunoWorldPersistenceModel*","offset":"0x28"}},"functions":{}}

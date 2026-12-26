@@ -1,0 +1,1 @@
+{"name":"E_ELastAliveOutcome","values":{"None":"0","Death":"1","Revive":"2","RoundWin":"3","ELastAliveOutcome_MAX":"4"},"content":"// Object index 18452\n    enum class E_ELastAliveOutcome : std::uint8_t\n    {\n        None = 0,\n        Death = 1,\n        Revive = 2,\n        RoundWin = 3,\n        ELastAliveOutcome_MAX = 4,\n    };"}

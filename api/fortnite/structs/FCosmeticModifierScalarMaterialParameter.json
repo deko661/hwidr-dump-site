@@ -1,0 +1,1 @@
+{"name":"FCosmeticModifierScalarMaterialParameter","parent":"FCosmeticModifierBaseMaterialParameter","size":"0x20","members":{"pad_c":{"type":"uint8_t","offset":"0xc"},"ValueProvider":{"type":"struct FInstancedStruct","offset":"0x10"}},"functions":{}}

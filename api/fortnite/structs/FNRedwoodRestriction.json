@@ -1,0 +1,1 @@
+{"name":"FNRedwoodRestriction","parent":"FTableRowBase","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Index":{"type":"int32_t","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"},"Restriction":{"type":"class FText","offset":"0x10"},"CannedResponsesToViolation":{"type":"struct TArray<class FText>","offset":"0x20"}},"functions":{}}

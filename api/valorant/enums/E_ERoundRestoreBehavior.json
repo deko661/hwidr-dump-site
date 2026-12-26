@@ -1,0 +1,1 @@
+{"name":"E_ERoundRestoreBehavior","values":{"Snapshot":"0","Skip":"1","ERoundRestoreBehavior_MAX":"2"},"content":"// Object index 18282\n    enum class E_ERoundRestoreBehavior : std::uint8_t\n    {\n        Snapshot = 0,\n        Skip = 1,\n        ERoundRestoreBehavior_MAX = 2,\n    };"}

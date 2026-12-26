@@ -1,0 +1,1 @@
+{"name":"RenderableTriangle","parent":"","size":"0xe0","members":{"Material":{"type":"class UMaterialInterface*","offset":"0x0"},"Vertex0":{"type":"struct FRenderableTriangleVertex","offset":"0x8"},"Vertex1":{"type":"struct FRenderableTriangleVertex","offset":"0x50"},"Vertex2":{"type":"struct FRenderableTriangleVertex","offset":"0x98"}},"functions":{}}

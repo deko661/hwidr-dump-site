@@ -1,0 +1,1 @@
+{"name":"TaskCompletionDispatcher","parent":"","size":"0x14","members":{"Dispatcher":{"type":"struct FStateTreeDelegateDispatcher","offset":"0x0"},"TaskNodeIndex":{"type":"struct FStateTreeIndex16","offset":"0x10"},"Condition":{"type":"enum class ETaskCompletionCondition","offset":"0x12"},"pad_13":{"type":"uint8_t","offset":"0x13"}},"functions":{}}

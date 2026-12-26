@@ -1,0 +1,1 @@
+{"name":"UFortBTDecorator_GameplayAbility_CanHitTarget","parent":"UFortBTDecorator_QueryGameplayAbility","size":"0x1a0","members":{"UseIdealYawRotationToTargetValue":{"type":"struct FValueOrBBKey_Bool","offset":"0x180"},"pad_199":{"type":"uint8_t","offset":"0x199"},"UseIdealYawRotationToTarget":{"type":"bool","offset":"0x198"}},"functions":{}}

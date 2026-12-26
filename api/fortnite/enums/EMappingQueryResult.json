@@ -1,0 +1,1 @@
+{"name":"EMappingQueryResult","values":{"Error_EnhancedInputNotEnabled":"0","Error_InvalidAction":"1","MappingAvailable":"2"},"content":"// Enum /Script/EnhancedInput.EMappingQueryResult\nenum class EMappingQueryResult : uint8_t\n{\n\tError_EnhancedInputNotEnabled = 0,\n\tError_InvalidAction = 1,\n\tMappingAvailable = 2,\n};"}

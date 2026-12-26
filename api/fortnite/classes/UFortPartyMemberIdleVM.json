@@ -1,0 +1,1 @@
+{"name":"UFortPartyMemberIdleVM","parent":"UFortPerUserViewModel","size":"0xa0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"OnReadyStatusChanged":{"type":"struct FMulticastScriptDelegate","offset":"0x78"},"TimeRemainingBeforeSittingOut":{"type":"float","offset":"0x88"},"pad_8c":{"type":"uint8_t","offset":"0x8c"}},"functions":{}}

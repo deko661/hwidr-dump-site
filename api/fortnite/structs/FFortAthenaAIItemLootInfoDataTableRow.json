@@ -1,0 +1,1 @@
+{"name":"FFortAthenaAIItemLootInfoDataTableRow","parent":"FFortAthenaAILootInfoDataTableRow","size":"0x38","members":{"ReferenceItem":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x18"}},"functions":{}}

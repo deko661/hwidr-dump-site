@@ -1,0 +1,1 @@
+{"name":"SoundDebugEntry","parent":"","size":"0x20","members":{"DebugName":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Sound":{"type":"struct FSoftObjectPath","offset":"0x8"}},"functions":{}}

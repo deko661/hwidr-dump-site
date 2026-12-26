@@ -1,0 +1,1 @@
+{"name":"AEquippedSpriteLobbyActor","parent":"AActor","size":"0x290","members":{"SpriteRoot":{"type":"class USceneComponent*","offset":"0x278"},"SpriteMesh":{"type":"class USkeletalMeshComponent*","offset":"0x280"},"ExtractableDefinition":{"type":"class UExtractableItemDefinition*","offset":"0x288"}},"functions":{}}

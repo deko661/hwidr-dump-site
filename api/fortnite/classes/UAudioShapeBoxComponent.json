@@ -1,0 +1,1 @@
+{"name":"UAudioShapeBoxComponent","parent":"UAudioShapePrimitiveComponent","size":"0x240","members":{"pad_158":{"type":"uint8_t","offset":"0x158"},"BoxTransform":{"type":"struct FTransform","offset":"0x1e0"}},"functions":{}}

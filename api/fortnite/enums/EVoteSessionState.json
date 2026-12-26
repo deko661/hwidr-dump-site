@@ -1,0 +1,1 @@
+{"name":"EVoteSessionState","values":{"None":"0","Voting":"1","Shutdown":"2"},"content":"// Enum /Script/VotingFramework.EVoteSessionState\nenum class EVoteSessionState : uint8_t\n{\n\tNone = 0,\n\tVoting = 1,\n\tShutdown = 2,\n};"}

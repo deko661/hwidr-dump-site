@@ -1,0 +1,1 @@
+{"name":"EOnlineLinkModerationStatus","values":{"Unmoderated":"0","Denied":"1","BMASM_Bink_Stream":"2","BMASM_Bink_StreamUntilResident":"3"},"content":"// Enum /Script/LinkEntry.EOnlineLinkModerationStatus\nenum class EOnlineLinkModerationStatus : uint8_t\n{\n\tUnmoderated = 0,\n\tDenied = 1,\n\tBMASM_Bink_Stream = 2,\n\tBMASM_Bink_StreamUntilResident = 3,\n};"}

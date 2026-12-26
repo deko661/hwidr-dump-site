@@ -1,0 +1,1 @@
+{"name":"UIFrameworkLocalSettings","parent":"UDeveloperSettings","size":"0x88","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ErrorResource":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x30"},"LoadingResource":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x50"},"pad_70":{"type":"uint8_t","offset":"0x70"}},"functions":{}}

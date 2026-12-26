@@ -1,0 +1,1 @@
+{"name":"JunoMapMarkerEntryInitData","parent":"","size":"0x38","members":{"WidgetEntryType":{"type":"enum class EJunoMapMarkerCustomizationEntryType","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"EntryIcon":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x8"},"EntryColor":{"type":"struct FLinearColor","offset":"0x28"}},"functions":{}}

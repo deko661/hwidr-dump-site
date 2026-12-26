@@ -1,0 +1,1 @@
+{"name":"FortStartingMissionInfo","parent":"","size":"0x18","members":{"StartingMissions":{"type":"struct TArray<class UFortMissionInfo*>","offset":"0x0"},"bDisableSharedMissionLoading":{"type":"bool","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"}},"functions":{}}

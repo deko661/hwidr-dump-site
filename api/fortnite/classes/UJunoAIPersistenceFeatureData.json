@@ -1,0 +1,1 @@
+{"name":"UJunoAIPersistenceFeatureData","parent":"UJunoBasePFWPersistenceFeatureData","size":"0x140","members":{"pad_52":{"type":"uint8_t","offset":"0x52"},"SavedAIData":{"type":"struct FSavedAIDataManager","offset":"0x58"}},"functions":{}}

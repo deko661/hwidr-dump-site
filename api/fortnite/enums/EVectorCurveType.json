@@ -1,0 +1,1 @@
+{"name":"EVectorCurveType","values":{"Original":"0","EVectorCurveType_MAX":"1","None":"2"},"content":"// Enum /Script/FortniteGame.EVectorCurveType\nenum class EVectorCurveType : uint8_t\n{\n\tOriginal = 0,\n\tEVectorCurveType_MAX = 1,\n\tNone = 2,\n};"}

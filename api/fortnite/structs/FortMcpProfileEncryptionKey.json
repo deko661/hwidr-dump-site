@@ -1,0 +1,1 @@
+{"name":"FortMcpProfileEncryptionKey","parent":"","size":"0x30","members":{"KeyGuid":{"type":"class FString","offset":"0x0"},"KeyDescription":{"type":"class FString","offset":"0x10"},"KeyData":{"type":"class FString","offset":"0x20"}},"functions":{}}

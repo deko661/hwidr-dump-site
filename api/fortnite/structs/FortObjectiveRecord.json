@@ -1,0 +1,1 @@
+{"name":"FortObjectiveRecord","parent":"","size":"0x18","members":{"ObjectiveClass":{"type":"class AFortObjectiveBase*","offset":"0x0"},"ObjectiveData":{"type":"struct TArray<uint8_t>","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"IKArm","parent":"","size":"0x180","members":{"IKBone":{"type":"struct FBoneConfig","offset":"0x0"},"FKHandBone":{"type":"struct FBoneReference","offset":"0x34"},"ElbowBone":{"type":"struct FBoneReference","offset":"0x40"},"pad_4c":{"type":"uint8_t","offset":"0x4c"}},"functions":{}}

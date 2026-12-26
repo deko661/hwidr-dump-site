@@ -1,0 +1,1 @@
+{"name":"ASunMoonDaySequenceActor","parent":"ABaseDaySequenceActor","size":"0x410","members":{"MoonComponent":{"type":"class UDirectionalLightComponent*","offset":"0x408"}},"functions":{}}

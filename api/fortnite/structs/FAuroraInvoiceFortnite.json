@@ -1,0 +1,1 @@
+{"name":"FAuroraInvoiceFortnite","parent":"FAuroraInvoice","size":"0x30","members":{"InvoiceId":{"type":"class FString","offset":"0x0"},"UxTraceId":{"type":"class FString","offset":"0x10"},"OfferId":{"type":"class FString","offset":"0x20"}},"functions":{}}

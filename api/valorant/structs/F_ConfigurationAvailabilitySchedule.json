@@ -1,0 +1,1 @@
+{"name":"F_ConfigurationAvailabilitySchedule","parent":"","size":"0x10","members":{"StartUtc":{"type":"std::uint8_t","offset":"0x0"},"EndUtc":{"type":"std::uint8_t","offset":"0x8"}},"functions":{}}

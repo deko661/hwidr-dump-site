@@ -1,0 +1,1 @@
+{"name":"EVariableListProcessingResult","values":{"ContinueProcessing":"0","EVariableListProcessingResult_MAX":"1","UnlockAll":"2"},"content":"// Enum /Script/FortniteGame.EVariableListProcessingResult\nenum class EVariableListProcessingResult : uint8_t\n{\n\tContinueProcessing = 0,\n\tEVariableListProcessingResult_MAX = 1,\n\tUnlockAll = 2,\n};"}

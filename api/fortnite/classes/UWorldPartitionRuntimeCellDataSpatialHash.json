@@ -1,0 +1,1 @@
+{"name":"UWorldPartitionRuntimeCellDataSpatialHash","parent":"UWorldPartitionRuntimeCellData","size":"0x160","members":{"pad_e4":{"type":"uint8_t","offset":"0xe4"},"Position":{"type":"struct FVector","offset":"0xe8"},"Extent":{"type":"float","offset":"0x100"},"pad_104":{"type":"uint8_t","offset":"0x104"}},"functions":{}}

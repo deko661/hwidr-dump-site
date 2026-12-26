@@ -1,0 +1,1 @@
+{"name":"UFortPoiCollisionComponent","parent":"UPrimitiveComponent","size":"0x720","members":{"pad_560":{"type":"uint8_t","offset":"0x560"},"PoiBodyInstance":{"type":"struct FBodyInstance","offset":"0x570"},"pad_718":{"type":"uint8_t","offset":"0x718"}},"functions":{}}

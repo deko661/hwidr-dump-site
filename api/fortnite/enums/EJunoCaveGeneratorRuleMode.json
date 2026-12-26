@@ -1,0 +1,1 @@
+{"name":"EJunoCaveGeneratorRuleMode","values":{"Basic":"0","EJunoCaveGeneratorRuleMode_MAX":"1","Single":"2"},"content":"// Enum /Script/JunoProceduralWorld.EJunoCaveGeneratorRuleMode\nenum class EJunoCaveGeneratorRuleMode : uint8_t\n{\n\tBasic = 0,\n\tEJunoCaveGeneratorRuleMode_MAX = 1,\n\tSingle = 2,\n};"}

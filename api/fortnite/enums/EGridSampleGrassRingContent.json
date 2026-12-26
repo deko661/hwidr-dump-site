@@ -1,0 +1,1 @@
+{"name":"EGridSampleGrassRingContent","values":{"Clump":"0","ImpostorCards":"1","Off":"2","Starter":"3"},"content":"// Enum /Script/GridSampleGrass.EGridSampleGrassRingContent\nenum class EGridSampleGrassRingContent : uint8_t\n{\n\tClump = 0,\n\tImpostorCards = 1,\n\tOff = 2,\n\tStarter = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UFortGameStateComponent_BoneRattler","parent":"UFortGameStateComponent","size":"0xf8","members":{"WallRevealInstigatorTargetsMap":{"type":"uint8_t>","offset":"0xb8"},"pad_c8":{"type":"uint8_t","offset":"0xc8"},"TrackedPawns":{"type":"struct TSet<uint8_t>","offset":"0xe8"}},"functions":{}}

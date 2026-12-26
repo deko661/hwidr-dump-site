@@ -1,0 +1,1 @@
+{"name":"UVLACaptureSubsystem","parent":"UGameInstanceSubsystem","size":"0x178","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"OnCaptureStateChanged":{"type":"struct FMulticastScriptDelegate","offset":"0x38"},"OnFrameCaptured":{"type":"struct FMulticastScriptDelegate","offset":"0x48"},"pad_58":{"type":"uint8_t","offset":"0x58"}},"functions":{}}

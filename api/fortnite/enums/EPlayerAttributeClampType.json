@@ -1,0 +1,1 @@
+{"name":"EPlayerAttributeClampType","values":{"Minimum":"0","EPlayerAttributeClampType_MAX":"1","Low":"2"},"content":"// Enum /Script/FortniteGame.EPlayerAttributeClampType\nenum class EPlayerAttributeClampType : uint8_t\n{\n\tMinimum = 0,\n\tEPlayerAttributeClampType_MAX = 1,\n\tLow = 2,\n};"}

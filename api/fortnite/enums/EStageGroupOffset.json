@@ -1,0 +1,1 @@
+{"name":"EStageGroupOffset","values":{"AllAtOnce":"0","InsideOut":"1","PingPong":"2","EStageShowRotationMode_MAX":"3"},"content":"// Enum /Script/SparksStageShowRuntime.EStageGroupOffset\nenum class EStageGroupOffset : uint8_t\n{\n\tAllAtOnce = 0,\n\tInsideOut = 1,\n\tPingPong = 2,\n\tEStageShowRotationMode_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FFortWorldConditionWorldState","parent":"FWorldConditionCommonBase","size":"0x58","members":{"pad_e":{"type":"uint8_t","offset":"0xe"},"WorldStateQuery":{"type":"struct FGameplayTagQuery","offset":"0x10"}},"functions":{}}

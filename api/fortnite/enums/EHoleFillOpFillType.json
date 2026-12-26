@@ -1,0 +1,1 @@
+{"name":"EHoleFillOpFillType","values":{"TriangleFan":"0","Planar":"1","Smooth":"2","Dilate":"4","Close":"5"},"content":"// Enum /Script/ModelingOperators.EHoleFillOpFillType\nenum class EHoleFillOpFillType : uint8_t\n{\n\tTriangleFan = 0,\n\tPlanar = 1,\n\tSmooth = 2,\n\tDilate = 4,\n\tClose = 5,\n};"}

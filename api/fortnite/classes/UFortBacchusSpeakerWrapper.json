@@ -1,0 +1,1 @@
+{"name":"UFortBacchusSpeakerWrapper","parent":"UBacchusHUDElement","size":"0x410","members":{"pad_403":{"type":"uint8_t","offset":"0x403"},"WrappedSpeakers":{"type":"class UFortVoiceSpeakerContainerWidget*","offset":"0x408"}},"functions":{}}

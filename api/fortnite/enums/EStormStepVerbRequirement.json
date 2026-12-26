@@ -1,0 +1,1 @@
+{"name":"EStormStepVerbRequirement","values":{"Any":"0","OnlyStormShrinking":"1","Top":"2","EStructuralFloorPosition_MAX":"3"},"content":"// Enum /Script/FortniteGame.EStormStepVerbRequirement\nenum class EStormStepVerbRequirement : uint8_t\n{\n\tAny = 0,\n\tOnlyStormShrinking = 1,\n\tTop = 2,\n\tEStructuralFloorPosition_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EInventoryLifetime","values":{"Round":"0","EInventoryLifetime_MAX":"1","Found":"2"},"content":"// Enum /Script/ItemizationCoreRuntime.EInventoryLifetime\nenum class EInventoryLifetime : uint8_t\n{\n\tRound = 0,\n\tEInventoryLifetime_MAX = 1,\n\tFound = 2,\n};"}

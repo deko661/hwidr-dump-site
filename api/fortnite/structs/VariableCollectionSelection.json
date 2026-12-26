@@ -1,0 +1,1 @@
+{"name":"VariableCollectionSelection","parent":"","size":"0x80","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ValueChoiceTable":{"type":"struct FSoftDataRegistryOrTable","offset":"0x8"},"SelectionQuery":{"type":"struct FGameplayTagQuery","offset":"0x38"}},"functions":{}}

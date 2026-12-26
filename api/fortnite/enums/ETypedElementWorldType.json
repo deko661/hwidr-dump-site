@@ -1,0 +1,1 @@
+{"name":"ETypedElementWorldType","values":{"Game":"0","ETypedElementWorldType_MAX":"1","DoNotOutputChannel":"2"},"content":"// Enum /Script/Engine.ETypedElementWorldType\nenum class ETypedElementWorldType : uint8_t\n{\n\tGame = 0,\n\tETypedElementWorldType_MAX = 1,\n\tDoNotOutputChannel = 2,\n};"}

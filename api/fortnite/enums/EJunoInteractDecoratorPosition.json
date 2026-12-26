@@ -1,0 +1,1 @@
+{"name":"EJunoInteractDecoratorPosition","values":{"BasicInteraction":"0","EJunoInteractDecoratorPosition_MAX":"1","LocalPlayer":"2"},"content":"// Enum /Script/JunoGameUI.EJunoInteractDecoratorPosition\nenum class EJunoInteractDecoratorPosition : uint8_t\n{\n\tBasicInteraction = 0,\n\tEJunoInteractDecoratorPosition_MAX = 1,\n\tLocalPlayer = 2,\n};"}

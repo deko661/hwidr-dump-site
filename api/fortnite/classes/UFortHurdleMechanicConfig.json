@@ -1,0 +1,1 @@
+{"name":"UFortHurdleMechanicConfig","parent":"UFortPawnMechanicConfig","size":"0xa0","members":{"bAutoHurdle":{"type":"bool","offset":"0x98"},"bHurdleOverJumpableObjects":{"type":"bool","offset":"0x99"},"pad_9a":{"type":"uint8_t","offset":"0x9a"}},"functions":{}}

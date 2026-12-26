@@ -1,0 +1,1 @@
+{"name":"EAudioPanelLayoutType","values":{"Basic":"0","EAudioPanelLayoutType_MAX":"1","Layout_LabelTop":"2"},"content":"// Enum /Script/AudioWidgets.EAudioPanelLayoutType\nenum class EAudioPanelLayoutType : uint8_t\n{\n\tBasic = 0,\n\tEAudioPanelLayoutType_MAX = 1,\n\tLayout_LabelTop = 2,\n};"}

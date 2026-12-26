@@ -1,0 +1,1 @@
+{"name":"JunoEvent_CaptureInvalid","parent":"","size":"0x18","members":{"InvalidReason":{"type":"class FText","offset":"0x0"},"RejectedCount":{"type":"int32_t","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

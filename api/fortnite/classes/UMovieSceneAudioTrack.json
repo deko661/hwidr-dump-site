@@ -1,0 +1,1 @@
+{"name":"UMovieSceneAudioTrack","parent":"UMovieSceneNameableTrack","size":"0x108","members":{"AudioSections":{"type":"struct TArray<class UMovieSceneSection*>","offset":"0xf8"}},"functions":{}}

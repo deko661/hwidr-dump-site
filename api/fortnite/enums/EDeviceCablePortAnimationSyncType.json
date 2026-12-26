@@ -1,0 +1,1 @@
+{"name":"EDeviceCablePortAnimationSyncType","values":{"Follower":"0","Independent":"1","Input":"2","Any":"3"},"content":"// Enum /Script/FMDeviceCablesRuntime.EDeviceCablePortAnimationSyncType\nenum class EDeviceCablePortAnimationSyncType : uint8_t\n{\n\tFollower = 0,\n\tIndependent = 1,\n\tInput = 2,\n\tAny = 3,\n};"}

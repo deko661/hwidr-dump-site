@@ -1,0 +1,1 @@
+{"name":"UIActionKeyMapping","parent":"","size":"0x20","members":{"Key":{"type":"struct FKey","offset":"0x0"},"HoldTime":{"type":"float","offset":"0x18"},"HoldRollbackTime":{"type":"float","offset":"0x1c"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"AFortTimeOfDayManagerAtmosphere","parent":"AFortTimeOfDayManager","size":"0xfb0","members":{"SkyAtmosphereComponent":{"type":"class USkyAtmosphereComponent*","offset":"0xfa0"},"pad_fa8":{"type":"uint8_t","offset":"0xfa8"}},"functions":{}}

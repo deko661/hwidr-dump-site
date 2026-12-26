@@ -1,0 +1,1 @@
+{"name":"F_ParticleAttachToSelf","parent":"","size":"0x90","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"RelativeTransform":{"type":"std::uint8_t","offset":"0x10"},"Component":{"type":"std::uint8_t","offset":"0x70"},"bone":{"type":"FName","offset":"0x80"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

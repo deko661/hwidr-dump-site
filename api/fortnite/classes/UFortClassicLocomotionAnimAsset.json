@@ -1,0 +1,1 @@
+{"name":"UFortClassicLocomotionAnimAsset","parent":"UDataAsset","size":"0xf0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"DefaultWeaponAnimSet":{"type":"struct FFortLegacyWeaponAnimSet","offset":"0x28"},"DefaultLocomotionAnimAsset":{"type":"class UFortLocomotionAnimAsset*","offset":"0xe8"}},"functions":{}}

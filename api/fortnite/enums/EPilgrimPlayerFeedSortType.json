@@ -1,0 +1,1 @@
+{"name":"EPilgrimPlayerFeedSortType","values":{"NewestScore":"0","HighestScore":"1","EPilgrimPlayerFeedSortType_MAX":"2","None":"4"},"content":"// Enum /Script/PilgrimCoreRuntime.EPilgrimPlayerFeedSortType\nenum class EPilgrimPlayerFeedSortType : uint8_t\n{\n\tNewestScore = 0,\n\tHighestScore = 1,\n\tEPilgrimPlayerFeedSortType_MAX = 2,\n\tNone = 4,\n};"}

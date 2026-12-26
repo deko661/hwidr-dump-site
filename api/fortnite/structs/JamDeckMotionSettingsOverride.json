@@ -1,0 +1,1 @@
+{"name":"JamDeckMotionSettingsOverride","parent":"","size":"0x58","members":{"Settings":{"type":"struct FJamDeckMotionSettings","offset":"0x0"},"bIsSet":{"type":"bool","offset":"0x54"},"pad_55":{"type":"uint8_t","offset":"0x55"}},"functions":{}}

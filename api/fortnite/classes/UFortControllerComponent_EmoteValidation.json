@@ -1,0 +1,1 @@
+{"name":"UFortControllerComponent_EmoteValidation","parent":"UFortControllerComponent","size":"0x190","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"InFlight":{"type":"uint8_t","offset":"0xc0"},"pad_150":{"type":"uint8_t","offset":"0x150"}},"functions":{}}

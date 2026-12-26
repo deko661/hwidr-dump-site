@@ -1,0 +1,1 @@
+{"name":"EJunoPlayspaceMigrationFlags","values":{"None":"0","NoTimeLimiter":"1","Next":"2","EJunoQuickbarSelectionDirection_MAX":"3"},"content":"// Enum /Script/JunoGameNative.EJunoPlayspaceMigrationFlags\nenum class EJunoPlayspaceMigrationFlags : uint8_t\n{\n\tNone = 0,\n\tNoTimeLimiter = 1,\n\tNext = 2,\n\tEJunoQuickbarSelectionDirection_MAX = 3,\n};"}

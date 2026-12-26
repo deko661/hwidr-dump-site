@@ -1,0 +1,1 @@
+{"name":"EClassEffectSpecifier","values":{"Computes":"0"},"content":"// Enum /Script/VerseTypeEditorRuntime.EClassEffectSpecifier\nenum class EClassEffectSpecifier : uint8_t\n{\n\tComputes = 0,\n};"}

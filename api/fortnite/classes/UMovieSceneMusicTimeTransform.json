@@ -1,0 +1,1 @@
+{"name":"UMovieSceneMusicTimeTransform","parent":"UMovieSceneTimeWarpGetter","size":"0x90","members":{"pad_69":{"type":"uint8_t","offset":"0x69"},"OuterClock":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x70"},"InnerClock":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x78"},"pad_80":{"type":"uint8_t","offset":"0x80"}},"functions":{}}

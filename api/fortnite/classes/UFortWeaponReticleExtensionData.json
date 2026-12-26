@@ -1,0 +1,1 @@
+{"name":"UFortWeaponReticleExtensionData","parent":"UDataAsset","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"WeaponToReticleExtensionMap":{"type":"uint8_t>","offset":"0x28"},"TagToReticleExtensionMap":{"type":"uint8_t>","offset":"0x38"},"bStartHidden":{"type":"bool","offset":"0x48"},"pad_49":{"type":"uint8_t","offset":"0x49"}},"functions":{}}

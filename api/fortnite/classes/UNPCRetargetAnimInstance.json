@@ -1,0 +1,1 @@
+{"name":"UNPCRetargetAnimInstance","parent":"UAnimInstance","size":"0x6a0","members":{"pad_178":{"type":"uint8_t","offset":"0x178"},"RetargetNode":{"type":"struct FAnimNode_RetargetPoseFromMesh","offset":"0x270"},"CurveSourceComponent":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x660"},"pad_668":{"type":"uint8_t","offset":"0x668"}},"functions":{}}

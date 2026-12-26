@@ -1,0 +1,1 @@
+{"name":"UAthenaHUDSituationalFeedback","parent":"UFortHUDElementWidget","size":"0x380","members":{"EntryBox_Feedback":{"type":"class UFortDynamicEntryBox*","offset":"0x370"},"bPrecreateFeedbackEntries":{"type":"bool","offset":"0x378"},"pad_379":{"type":"uint8_t","offset":"0x379"}},"functions":{}}

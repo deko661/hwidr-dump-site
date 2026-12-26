@@ -1,0 +1,1 @@
+{"name":"GoopControlParams","parent":"","size":"0xa0","members":{"DragHorizontalPercent":{"type":"struct FScalableFloat","offset":"0x0"},"DragVerticalPercent":{"type":"struct FScalableFloat","offset":"0x28"},"DragHorizontalFlat":{"type":"struct FScalableFloat","offset":"0x50"},"DragVerticalFlat":{"type":"struct FScalableFloat","offset":"0x78"}},"functions":{}}

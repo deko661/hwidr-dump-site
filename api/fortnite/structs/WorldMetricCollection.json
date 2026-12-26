@@ -1,0 +1,1 @@
+{"name":"WorldMetricCollection","parent":"","size":"0x20","members":{"Metrics":{"type":"struct TArray<class UWorldMetricInterface*>","offset":"0x0"},"Subsystem":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x10"},"bIsEnabled":{"type":"bool","offset":"0x18"},"pad_19":{"type":"uint8_t","offset":"0x19"}},"functions":{}}

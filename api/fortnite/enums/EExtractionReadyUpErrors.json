@@ -1,0 +1,1 @@
+{"name":"EExtractionReadyUpErrors","values":{"Loading":"0","Num":"1","Left":"2","EExtractableActorNavDirection_MAX":"3"},"content":"// Enum /Script/SpriteExtractionReadyUpErrors.EExtractionReadyUpErrors\nenum class EExtractionReadyUpErrors : uint8_t\n{\n\tLoading = 0,\n\tNum = 1,\n\tLeft = 2,\n\tEExtractableActorNavDirection_MAX = 3,\n};"}

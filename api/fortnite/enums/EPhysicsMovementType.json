@@ -1,0 +1,1 @@
+{"name":"EPhysicsMovementType","values":{"Static":"0","Simulated":"1","EPhysicsMovementType_MAX":"2","None":"4"},"content":"// Enum /Script/PhysicsControl.EPhysicsMovementType\nenum class EPhysicsMovementType : uint8_t\n{\n\tStatic = 0,\n\tSimulated = 1,\n\tEPhysicsMovementType_MAX = 2,\n\tNone = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FortProjectileContextSettings","parent":"","size":"0x10","members":{"ProjectileOwner":{"type":"class AActor*","offset":"0x0"},"WeaponInstigator":{"type":"class AFortWeapon*","offset":"0x8"}},"functions":{}}

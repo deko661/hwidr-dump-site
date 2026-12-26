@@ -1,0 +1,1 @@
+{"name":"FortTextReferenceTable","parent":"","size":"0x10","members":{"NamedTexts":{"type":"struct TArray<struct FFortNamedTextReference>","offset":"0x0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ATestBeaconClient","parent":"AOnlineBeaconClient","size":"0x328","members":{"pad_2d1":{"type":"uint8_t","offset":"0x2d1"}},"functions":{}}

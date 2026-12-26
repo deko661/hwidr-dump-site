@@ -1,0 +1,1 @@
+{"name":"AFortPOICameraActor","parent":"ACameraActor","size":"0xa60","members":{"POITag":{"type":"struct FGameplayTag","offset":"0xa50"},"pad_a54":{"type":"uint8_t","offset":"0xa54"}},"functions":{}}

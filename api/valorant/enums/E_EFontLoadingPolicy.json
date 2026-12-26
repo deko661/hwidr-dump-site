@@ -1,0 +1,1 @@
+{"name":"E_EFontLoadingPolicy","values":{"LazyLoad":"0","Stream":"1","Inline":"2","EFontLoadingPolicy_MAX":"3"},"content":"// Object index 9349\n    enum class E_EFontLoadingPolicy : std::uint8_t\n    {\n        LazyLoad = 0,\n        Stream = 1,\n        Inline = 2,\n        EFontLoadingPolicy_MAX = 3,\n    };"}

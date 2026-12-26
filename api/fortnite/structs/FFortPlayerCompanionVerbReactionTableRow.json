@@ -1,0 +1,1 @@
+{"name":"FFortPlayerCompanionVerbReactionTableRow","parent":"FFortPlayerCompanionGenericReactionTableRow","size":"0x30","members":{"pad_1d":{"type":"uint8_t","offset":"0x1d"},"VerbFilters":{"type":"struct TArray<struct FInstancedStruct>","offset":"0x20"}},"functions":{}}

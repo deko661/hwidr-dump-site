@@ -1,0 +1,1 @@
+{"name":"UAthenaLockerSeriesFilterItemVM","parent":"UFortLockerFilterItemVM","size":"0x90","members":{"Series":{"type":"class UFortItemSeriesDefinition*","offset":"0x88"}},"functions":{}}

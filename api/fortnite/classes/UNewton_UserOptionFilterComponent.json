@@ -1,0 +1,1 @@
+{"name":"UNewton_UserOptionFilterComponent","parent":"UFortUserOptionFilterComponent","size":"0x108","members":{"CategoriesToHide":{"type":"struct TArray<struct FGameplayTag>","offset":"0xf8"}},"functions":{}}

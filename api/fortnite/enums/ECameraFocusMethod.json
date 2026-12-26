@@ -1,0 +1,1 @@
+{"name":"ECameraFocusMethod","values":{"DoNotOverride":"0","Tracking":"1","MAX":"2"},"content":"// Enum /Script/CinematicCamera.ECameraFocusMethod\nenum class ECameraFocusMethod : uint8_t\n{\n\tDoNotOverride = 0,\n\tTracking = 1,\n\tMAX = 2,\n};"}

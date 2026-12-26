@@ -1,0 +1,1 @@
+{"name":"DialogueWaveParameter","parent":"","size":"0x20","members":{"DialogueWave":{"type":"class UDialogueWave*","offset":"0x0"},"Context":{"type":"struct FDialogueContext","offset":"0x8"}},"functions":{}}

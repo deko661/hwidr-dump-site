@@ -1,0 +1,1 @@
+{"name":"EDateType","values":{"None":"0","Ending":"1","Invalid":"2","Incomplete":"3"},"content":"// Enum /Script/EpicCMSUIFramework.EDateType\nenum class EDateType : uint8_t\n{\n\tNone = 0,\n\tEnding = 1,\n\tInvalid = 2,\n\tIncomplete = 3,\n};"}

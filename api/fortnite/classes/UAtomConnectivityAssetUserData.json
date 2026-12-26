@@ -1,0 +1,1 @@
+{"name":"UAtomConnectivityAssetUserData","parent":"UAssetUserData","size":"0x78","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"AtomModelConnections":{"type":"struct FSerializedConnectivityObjects","offset":"0x28"},"Tags":{"type":"struct TArray<struct FName>","offset":"0x68"}},"functions":{}}

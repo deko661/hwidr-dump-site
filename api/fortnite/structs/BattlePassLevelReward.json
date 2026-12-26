@@ -1,0 +1,1 @@
+{"name":"BattlePassLevelReward","parent":"","size":"0x70","members":{"OfferId":{"type":"class FString","offset":"0x0"},"bHideFromGiftBox":{"type":"bool","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"},"GrantedOnLevel":{"type":"int32_t","offset":"0x14"},"Reward":{"type":"struct FAthenaRewardItemReference","offset":"0x18"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortMusicPlayerDetailsVM","parent":"UMVVMViewModelBase","size":"0xb0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ArtCoverImageReference":{"type":"struct FFortImageReference","offset":"0x68"},"CurrentMusicItem":{"type":"struct TScriptInterface<class UObject>","offset":"0xa0"}},"functions":{}}

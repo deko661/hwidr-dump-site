@@ -1,0 +1,1 @@
+{"name":"EFortSidebarAnalyticsEvent","values":{"None":"0","ViewedSearchResults":"1","Outside":"2","EFortSidebarCoachMarkPlacement_MAX":"3"},"content":"// Enum /Script/FortniteUI.EFortSidebarAnalyticsEvent\nenum class EFortSidebarAnalyticsEvent : uint8_t\n{\n\tNone = 0,\n\tViewedSearchResults = 1,\n\tOutside = 2,\n\tEFortSidebarCoachMarkPlacement_MAX = 3,\n};"}

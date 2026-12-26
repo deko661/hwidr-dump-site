@@ -1,0 +1,1 @@
+{"name":"AExponentialHeightFog","parent":"AInfo","size":"0x288","members":{"Component":{"type":"class UExponentialHeightFogComponent*","offset":"0x278"},"pad_281":{"type":"uint8_t","offset":"0x281"},"bEnabled":{"type":"bool","offset":"0x280"}},"functions":{}}

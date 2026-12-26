@@ -1,0 +1,1 @@
+{"name":"EJunoGuidedBuildingState","values":{"Default":"0","Unfilled":"1","EJunoGuidedBuildingState_MAX":"2","Failure":"4"},"content":"// Enum /Script/JunoGameNative.EJunoGuidedBuildingState\nenum class EJunoGuidedBuildingState : uint8_t\n{\n\tDefault = 0,\n\tUnfilled = 1,\n\tEJunoGuidedBuildingState_MAX = 2,\n\tFailure = 4,\n};"}

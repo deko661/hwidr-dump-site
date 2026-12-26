@@ -1,0 +1,1 @@
+{"name":"UFortControllerComponent_QuestGameplayEventListener","parent":"UControllerComponent","size":"0xd8","members":{"ObjectiveHoldersByTag":{"type":"uint8_t>","offset":"0xb8"},"CachedFortPlayerState":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0xc8"},"GameplayEventObjectiveProcessor":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0xd0"}},"functions":{}}

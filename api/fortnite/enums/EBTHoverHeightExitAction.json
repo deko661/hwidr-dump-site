@@ -1,0 +1,1 @@
+{"name":"EBTHoverHeightExitAction","values":{"Revert":"0","EBTHoverHeightExitAction_MAX":"1","Default":"2"},"content":"// Enum /Script/FortniteAIServer.EBTHoverHeightExitAction\nenum class EBTHoverHeightExitAction : uint8_t\n{\n\tRevert = 0,\n\tEBTHoverHeightExitAction_MAX = 1,\n\tDefault = 2,\n};"}

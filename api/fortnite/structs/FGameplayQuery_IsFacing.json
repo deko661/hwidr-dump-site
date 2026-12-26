@@ -1,0 +1,1 @@
+{"name":"FGameplayQuery_IsFacing","parent":"FGameplayQuery","size":"0x18","members":{"pad_9":{"type":"uint8_t","offset":"0x9"},"AngleTolerance":{"type":"float","offset":"0x10"},"bUse2DAngle":{"type":"bool","offset":"0x14"},"pad_15":{"type":"uint8_t","offset":"0x15"}},"functions":{}}

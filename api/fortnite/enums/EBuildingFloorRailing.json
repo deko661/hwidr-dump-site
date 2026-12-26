@@ -1,0 +1,1 @@
+{"name":"EBuildingFloorRailing","values":{"None":"2","EBuildingFloorRailing_MAX":"1"},"content":"// Enum /Script/FortniteAI.EBuildingFloorRailing\nenum class EBuildingFloorRailing : uint8_t\n{\n\tNone = 0,\n\tEBuildingFloorRailing_MAX = 1,\n\tNone = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UDisplaceMeshSineWaveProperties","parent":"UInteractiveToolPropertySet","size":"0x88","members":{"pad_49":{"type":"uint8_t","offset":"0x49"},"SineWaveFrequency":{"type":"float","offset":"0x68"},"SineWavePhaseShift":{"type":"float","offset":"0x6c"},"SineWaveDirection":{"type":"struct FVector","offset":"0x70"}},"functions":{}}

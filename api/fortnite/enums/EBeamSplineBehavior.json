@@ -1,0 +1,1 @@
+{"name":"EBeamSplineBehavior","values":{"NoSpline":"0","EBeamSplineBehavior_MAX":"1","Add":"2"},"content":"// Enum /Script/TargetedBeamRuntime.EBeamSplineBehavior\nenum class EBeamSplineBehavior : uint8_t\n{\n\tNoSpline = 0,\n\tEBeamSplineBehavior_MAX = 1,\n\tAdd = 2,\n};"}

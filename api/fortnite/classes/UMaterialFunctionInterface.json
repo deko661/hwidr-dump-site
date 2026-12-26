@@ -1,0 +1,1 @@
+{"name":"UMaterialFunctionInterface","parent":"UObject","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"StateId":{"type":"struct FGuid","offset":"0x28"},"MaterialFunctionUsage":{"type":"enum class EMaterialFunctionUsage","offset":"0x38"},"pad_39":{"type":"uint8_t","offset":"0x39"}},"functions":{}}

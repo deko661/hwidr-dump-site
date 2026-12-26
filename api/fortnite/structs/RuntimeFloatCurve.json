@@ -1,0 +1,1 @@
+{"name":"RuntimeFloatCurve","parent":"","size":"0x48","members":{"EditorCurveData":{"type":"struct FRichCurve","offset":"0x0"},"ExternalCurve":{"type":"class UCurveFloat*","offset":"0x40"}},"functions":{}}

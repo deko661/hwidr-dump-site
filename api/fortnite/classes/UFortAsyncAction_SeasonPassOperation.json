@@ -1,0 +1,1 @@
+{"name":"UFortAsyncAction_SeasonPassOperation","parent":"UFortAsyncAction_FromFunctionBase","size":"0x90","members":{"pad_40":{"type":"uint8_t","offset":"0x40"},"GiftBoxToDisplay":{"type":"class UFortGiftBoxItem*","offset":"0x78"},"pad_80":{"type":"uint8_t","offset":"0x80"}},"functions":{}}

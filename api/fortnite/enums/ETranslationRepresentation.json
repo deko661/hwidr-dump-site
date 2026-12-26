@@ -1,0 +1,1 @@
+{"name":"ETranslationRepresentation","values":{"Vector":"1"},"content":"// Enum /Script/RigLogicModule.ETranslationRepresentation\nenum class ETranslationRepresentation : uint8_t\n{\n\tVector = 0,\n\tVector = 1,\n};"}

@@ -1,0 +1,1 @@
+{"name":"TakeRecorderSequenceParameters","parent":"","size":"0x20","members":{"BasePreset":{"type":"class UTakePreset*","offset":"0x0"},"BaseSequence":{"type":"class ULevelSequence*","offset":"0x8"},"RecordIntoSequence":{"type":"class ULevelSequence*","offset":"0x10"},"SequenceToView":{"type":"class ULevelSequence*","offset":"0x18"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EDelMarPositionChangeInfo","values":{"None":"0","PassedByPlayer":"1","Unset":"2","NextMap":"3"},"content":"// Enum /Script/DelMarCore.EDelMarPositionChangeInfo\nenum class EDelMarPositionChangeInfo : uint8_t\n{\n\tNone = 0,\n\tPassedByPlayer = 1,\n\tUnset = 2,\n\tNextMap = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"LimeEvent_PawnEmotion","parent":"","size":"0x10","members":{"Pawn":{"type":"class AFortPlayerPawnAthena*","offset":"0x0"},"CurrentEmotionalState":{"type":"enum class ELimePawnEmotionalState","offset":"0x8"},"pad_9":{"type":"uint8_t","offset":"0x9"},"EmotionPercent":{"type":"float","offset":"0xc"}},"functions":{}}

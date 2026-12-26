@@ -1,0 +1,1 @@
+{"name":"EQuickBuildableState","values":{"InvalidToBuild":"0","Built":"1","Once":"2","Always":"3"},"content":"// Enum /Script/JunoGameNative.EQuickBuildableState\nenum class EQuickBuildableState : uint8_t\n{\n\tInvalidToBuild = 0,\n\tBuilt = 1,\n\tOnce = 2,\n\tAlways = 3,\n};"}

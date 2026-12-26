@@ -1,0 +1,1 @@
+{"name":"UCrewStandaloneSubscriptionContentContainer","parent":"UFortStandaloneFrontend","size":"0x5a0","members":{"pad_575":{"type":"uint8_t","offset":"0x575"},"Widget_CrewContentContainer":{"type":"class UCrewSubscriptionContentContainer*","offset":"0x598"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"E_ESelectiveTessellatePatternType","values":{"ConcentricRings":"0","ESelectiveTessellatePatternType_MAX":"1"},"content":"// Object index 14681\n    enum class E_ESelectiveTessellatePatternType : std::uint8_t\n    {\n        ConcentricRings = 0,\n        ESelectiveTessellatePatternType_MAX = 1,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"FChaosMoverLayeredMoveInstanceAction","parent":"FNetworkPhysicsActionPayload","size":"0x38","members":{"pad_12":{"type":"uint8_t","offset":"0x12"},"MoveLogicClass":{"type":"class ULayeredMoveLogic*","offset":"0x20"},"InstancedData":{"type":"struct FInstancedStruct","offset":"0x28"}},"functions":{}}

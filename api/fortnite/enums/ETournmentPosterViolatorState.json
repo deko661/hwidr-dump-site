@@ -1,0 +1,1 @@
+{"name":"ETournmentPosterViolatorState","values":{"Hidden":"0","Countdown":"1","ETournmentPosterViolatorState_MAX":"2","Unknown":"4"},"content":"// Enum /Script/FortniteUI.ETournmentPosterViolatorState\nenum class ETournmentPosterViolatorState : uint8_t\n{\n\tHidden = 0,\n\tCountdown = 1,\n\tETournmentPosterViolatorState_MAX = 2,\n\tUnknown = 4,\n};"}

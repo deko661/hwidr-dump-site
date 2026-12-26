@@ -1,0 +1,1 @@
+{"name":"UAthenaSpectatorPlayerListEntryWidget","parent":"UCommonButtonLegacy","size":"0x1630","members":{"pad_1620":{"type":"uint8_t","offset":"0x1620"},"PlayerListRowData":{"type":"class UAthenaSpectatorPlayerListRowData*","offset":"0x1628"}},"functions":{}}

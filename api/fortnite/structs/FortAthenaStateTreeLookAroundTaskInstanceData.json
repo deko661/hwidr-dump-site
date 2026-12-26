@@ -1,0 +1,1 @@
+{"name":"FortAthenaStateTreeLookAroundTaskInstanceData","parent":"","size":"0x18","members":{"Actor":{"type":"class AActor*","offset":"0x0"},"LookAtDurationMin":{"type":"float","offset":"0x8"},"LookAtDurationMax":{"type":"float","offset":"0xc"},"LookAtDuration":{"type":"float","offset":"0x10"},"Timer":{"type":"float","offset":"0x14"}},"functions":{}}

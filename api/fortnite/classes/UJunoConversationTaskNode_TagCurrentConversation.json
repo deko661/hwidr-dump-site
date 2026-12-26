@@ -1,0 +1,1 @@
+{"name":"UJunoConversationTaskNode_TagCurrentConversation","parent":"UFortConversationTaskNode","size":"0x190","members":{"TagsToApply":{"type":"struct FGameplayTagContainer","offset":"0x170"}},"functions":{}}

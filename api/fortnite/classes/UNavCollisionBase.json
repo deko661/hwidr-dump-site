@@ -1,0 +1,1 @@
+{"name":"UNavCollisionBase","parent":"UObject","size":"0x70","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"pad_29":{"type":"uint8_t","offset":"0x29"},"bIsDynamicObstacle":{"type":"bool","offset":"0x28"},"bUseSurfaceArea":{"type":"bool","offset":"0x28"}},"functions":{}}

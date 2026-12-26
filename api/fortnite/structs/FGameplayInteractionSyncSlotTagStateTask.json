@@ -1,0 +1,1 @@
+{"name":"FGameplayInteractionSyncSlotTagStateTask","parent":"FGameplayInteractionStateTreeTask","size":"0x38","members":{"pad_23":{"type":"uint8_t","offset":"0x23"},"TagToMonitor":{"type":"struct FGameplayTag","offset":"0x28"},"BreakEventTag":{"type":"struct FGameplayTag","offset":"0x2c"},"pad_30":{"type":"uint8_t","offset":"0x30"}},"functions":{}}

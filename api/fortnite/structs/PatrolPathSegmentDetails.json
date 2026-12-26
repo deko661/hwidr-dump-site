@@ -1,0 +1,1 @@
+{"name":"PatrolPathSegmentDetails","parent":"","size":"0x108","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Start":{"type":"class AIPatrolPathComponent*","offset":"0xb8"},"pad_c0":{"type":"uint8_t","offset":"0xc0"}},"functions":{}}

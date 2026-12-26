@@ -1,0 +1,1 @@
+{"name":"EOstrichDetonationState","values":{"None":"0","SelfDestruct":"1","EOstrichDetonationState_MAX":"2","StormShield":"4"},"content":"// Enum /Script/FortniteGame.EOstrichDetonationState\nenum class EOstrichDetonationState : uint8_t\n{\n\tNone = 0,\n\tSelfDestruct = 1,\n\tEOstrichDetonationState_MAX = 2,\n\tStormShield = 4,\n};"}

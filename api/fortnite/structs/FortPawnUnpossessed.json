@@ -1,0 +1,1 @@
+{"name":"FortPawnUnpossessed","parent":"","size":"0x10","members":{"Controller":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x0"},"Pawn":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x8"}},"functions":{}}

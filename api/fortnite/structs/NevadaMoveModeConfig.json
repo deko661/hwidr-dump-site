@@ -1,0 +1,1 @@
+{"name":"NevadaMoveModeConfig","parent":"","size":"0x14","members":{"ThrustForce":{"type":"float","offset":"0x0"},"LiftForce":{"type":"float","offset":"0x4"},"MaxHorizontalSpeed":{"type":"float","offset":"0x8"},"MaxVerticalSpeed":{"type":"float","offset":"0xc"},"DragForceMultiplier":{"type":"float","offset":"0x10"}},"functions":{}}

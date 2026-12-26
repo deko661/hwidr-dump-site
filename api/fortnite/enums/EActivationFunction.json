@@ -1,0 +1,1 @@
+{"name":"EActivationFunction","values":{"Linear":"0","LeakyReLU":"1","Sigmoid":"2"},"content":"// Enum /Script/RigLogicModule.EActivationFunction\nenum class EActivationFunction : uint8_t\n{\n\tLinear = 0,\n\tLeakyReLU = 1,\n\tSigmoid = 2,\n};"}

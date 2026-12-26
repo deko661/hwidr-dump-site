@@ -1,0 +1,1 @@
+{"name":"UFortVehicleAnimInstance_AntiVehMountedTurret","parent":"UFortMountedTurretAnimInstance","size":"0x560","members":{"pad_54c":{"type":"uint8_t","offset":"0x54c"},"YawDeltaSmoothed":{"type":"float","offset":"0x550"},"pad_554":{"type":"uint8_t","offset":"0x554"}},"functions":{}}

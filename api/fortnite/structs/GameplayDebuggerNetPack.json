@@ -1,0 +1,1 @@
+{"name":"GameplayDebuggerNetPack","parent":"","size":"0x18","members":{"Owner":{"type":"class AGameplayDebuggerCategoryReplicator*","offset":"0x0"},"SavedData":{"type":"struct TArray<struct FGameplayDebuggerCategoryData>","offset":"0x8"}},"functions":{}}

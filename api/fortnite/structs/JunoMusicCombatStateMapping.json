@@ -1,0 +1,1 @@
+{"name":"JunoMusicCombatStateMapping","parent":"","size":"0x40","members":{"DataTrackerEventNames":{"type":"struct FGameplayTagContainer","offset":"0x0"},"MusicStates":{"type":"struct FGameplayTagContainer","offset":"0x20"}},"functions":{}}

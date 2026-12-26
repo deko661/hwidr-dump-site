@@ -1,0 +1,1 @@
+{"name":"USimulatedAttributeComponent","parent":"UActorComponent","size":"0x150","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"SimulatedAttributes":{"type":"struct FSimulatedAttributeArray","offset":"0xc0"},"pad_128":{"type":"uint8_t","offset":"0x128"}},"functions":{}}

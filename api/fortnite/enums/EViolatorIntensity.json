@@ -1,0 +1,1 @@
+{"name":"EViolatorIntensity","values":{"Low":"0","High":"1","EViolatorIntensity_MAX":"2"},"content":"// Enum /Script/FortniteUI.EViolatorIntensity\nenum class EViolatorIntensity : uint8_t\n{\n\tLow = 0,\n\tHigh = 1,\n\tEViolatorIntensity_MAX = 2,\n};"}

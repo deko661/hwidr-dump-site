@@ -1,0 +1,1 @@
+{"name":"GraphUniqueIndex","parent":"","size":"0x14","members":{"UniqueIndex":{"type":"struct FGuid","offset":"0x0"},"bIsTemporary":{"type":"bool","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"}},"functions":{}}

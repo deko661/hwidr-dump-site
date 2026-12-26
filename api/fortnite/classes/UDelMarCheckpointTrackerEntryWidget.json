@@ -1,0 +1,1 @@
+{"name":"UDelMarCheckpointTrackerEntryWidget","parent":"UDelMarUserWidget","size":"0x3c8","members":{"AnimTransitionIn":{"type":"class UWidgetAnimation*","offset":"0x3a8"},"pad_3b0":{"type":"uint8_t","offset":"0x3b0"}},"functions":{}}

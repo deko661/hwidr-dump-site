@@ -1,0 +1,1 @@
+{"name":"LoginStepHangLimitDefinition","parent":"","size":"0x28","members":{"LoginStepId":{"type":"struct FLoginStepId","offset":"0x0"},"HangLimitSec":{"type":"double","offset":"0x20"}},"functions":{}}

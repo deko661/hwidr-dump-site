@@ -1,0 +1,1 @@
+{"name":"UNetConnectionEOS","parent":"UIpConnection","size":"0x1a80","members":{"pad_1a50":{"type":"uint8_t","offset":"0x1a50"}},"functions":{}}

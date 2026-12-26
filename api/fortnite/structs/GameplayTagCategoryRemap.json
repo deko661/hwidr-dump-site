@@ -1,0 +1,1 @@
+{"name":"GameplayTagCategoryRemap","parent":"","size":"0x20","members":{"BaseCategory":{"type":"class FString","offset":"0x0"},"RemapCategories":{"type":"struct TArray<class FString>","offset":"0x10"}},"functions":{}}

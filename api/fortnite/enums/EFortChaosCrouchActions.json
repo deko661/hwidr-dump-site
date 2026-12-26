@@ -1,0 +1,1 @@
+{"name":"EFortChaosCrouchActions","values":{"None":"0","Uncrouch":"1","NewGeneration":"2","Max_None":"3"},"content":"// Enum /Script/FortniteGame.EFortChaosCrouchActions\nenum class EFortChaosCrouchActions : uint8_t\n{\n\tNone = 0,\n\tUncrouch = 1,\n\tNewGeneration = 2,\n\tMax_None = 3,\n};"}

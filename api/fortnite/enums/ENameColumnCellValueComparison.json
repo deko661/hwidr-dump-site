@@ -1,0 +1,1 @@
+{"name":"ENameColumnCellValueComparison","values":{"MatchEqual":"0","MatchAny":"1","ENameColumnCellValueComparison_MAX":"2","Equal":"4"},"content":"// Enum /Script/Chooser.ENameColumnCellValueComparison\nenum class ENameColumnCellValueComparison : uint8_t\n{\n\tMatchEqual = 0,\n\tMatchAny = 1,\n\tENameColumnCellValueComparison_MAX = 2,\n\tEqual = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ELandscapeResizeMode","values":{"Resample":"0","Expand":"1","HeightsWithEdgeNormals":"2","ELandscapeTextureStorageFormat_MAX":"3"},"content":"// Enum /Script/Landscape.ELandscapeResizeMode\nenum class ELandscapeResizeMode : uint8_t\n{\n\tResample = 0,\n\tExpand = 1,\n\tHeightsWithEdgeNormals = 2,\n\tELandscapeTextureStorageFormat_MAX = 3,\n};"}

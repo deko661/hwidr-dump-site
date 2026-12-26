@@ -1,0 +1,1 @@
+{"name":"FMDeviceCableMeshConnection","parent":"FMDeviceCableConnectionBase","size":"0x60","members":{"PreviousMeshInstanceHash":{"type":"uint32_t","offset":"0x58"},"pad_5c":{"type":"uint8_t","offset":"0x5c"}},"functions":{}}

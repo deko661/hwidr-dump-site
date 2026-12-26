@@ -1,0 +1,1 @@
+{"name":"SpeechAnimationStreamingPipelineSettings","parent":"","size":"0xf0","members":{"SolverSettings":{"type":"struct FSpeechAnimationSolverSettings","offset":"0x0"},"AudioSettings":{"type":"struct FSpeechAnimationAudioStreamerSettings","offset":"0x30"},"RecorderSettings":{"type":"struct FSpeechAnimationSequencerRecorderSettings","offset":"0x88"}},"functions":{}}

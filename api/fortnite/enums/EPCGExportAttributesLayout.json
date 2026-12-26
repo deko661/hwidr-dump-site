@@ -1,0 +1,1 @@
+{"name":"EPCGExportAttributesLayout","values":{"ByElement":"0","EPCGExportAttributesLayout_MAX":"1","Index":"2"},"content":"// Enum /Script/PCG.EPCGExportAttributesLayout\nenum class EPCGExportAttributesLayout : uint8_t\n{\n\tByElement = 0,\n\tEPCGExportAttributesLayout_MAX = 1,\n\tIndex = 2,\n};"}

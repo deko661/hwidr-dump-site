@@ -1,0 +1,1 @@
+{"name":"EInventoryPersistenceMode","values":{"Normal":"0","Disabled":"1","EInventoryPersistenceMode_MAX":"2"},"content":"// Enum /Script/InventoryRequestInterface.EInventoryPersistenceMode\nenum class EInventoryPersistenceMode : uint8_t\n{\n\tNormal = 0,\n\tDisabled = 1,\n\tEInventoryPersistenceMode_MAX = 2,\n};"}

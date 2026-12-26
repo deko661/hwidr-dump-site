@@ -1,0 +1,1 @@
+{"name":"EInterstitialInteractionType","values":{"SeenInterstitial":"0","Event":"1","EInterstitialInteractionType_MAX":"2","None":"4"},"content":"// Enum /Script/FortniteUI.EInterstitialInteractionType\nenum class EInterstitialInteractionType : uint8_t\n{\n\tSeenInterstitial = 0,\n\tEvent = 1,\n\tEInterstitialInteractionType_MAX = 2,\n\tNone = 4,\n};"}

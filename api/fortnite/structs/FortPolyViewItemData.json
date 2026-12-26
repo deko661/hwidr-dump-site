@@ -1,0 +1,1 @@
+{"name":"FortPolyViewItemData","parent":"","size":"0x10","members":{"DesiredEntryClass":{"type":"class UUserWidget*","offset":"0x0"},"bIsEntrySelectable":{"type":"bool","offset":"0x8"},"pad_9":{"type":"uint8_t","offset":"0x9"}},"functions":{}}

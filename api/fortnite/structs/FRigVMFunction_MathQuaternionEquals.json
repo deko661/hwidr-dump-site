@@ -1,0 +1,1 @@
+{"name":"FRigVMFunction_MathQuaternionEquals","parent":"FRigVMFunction_MathQuaternionBase","size":"0x60","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"A":{"type":"struct FQuat","offset":"0x10"},"B":{"type":"struct FQuat","offset":"0x30"},"Result":{"type":"bool","offset":"0x50"},"pad_51":{"type":"uint8_t","offset":"0x51"}},"functions":{}}

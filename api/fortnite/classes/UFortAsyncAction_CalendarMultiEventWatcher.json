@@ -1,0 +1,1 @@
+{"name":"UFortAsyncAction_CalendarMultiEventWatcher","parent":"UFortAsyncAction_CalendarEventWatcherBase","size":"0x88","members":{"pad_68":{"type":"uint8_t","offset":"0x68"}},"functions":{}}

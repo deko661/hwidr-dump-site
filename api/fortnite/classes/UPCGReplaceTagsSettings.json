@@ -1,0 +1,1 @@
+{"name":"UPCGReplaceTagsSettings","parent":"UPCGSettings","size":"0xd0","members":{"pad_a4":{"type":"uint8_t","offset":"0xa4"},"SelectedTags":{"type":"class FString","offset":"0xa8"},"ReplacedTags":{"type":"class FString","offset":"0xb8"},"bTokenizeOnWhiteSpace":{"type":"bool","offset":"0xc8"},"pad_c9":{"type":"uint8_t","offset":"0xc9"}},"functions":{}}

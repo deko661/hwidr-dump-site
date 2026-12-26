@@ -1,0 +1,1 @@
+{"name":"ECabinEmailViewState","values":{"Initial":"0","Sent":"1","ECabinEmailViewState_MAX":"2","PendingServerConfirmation":"4"},"content":"// Enum /Script/FortniteUI.ECabinEmailViewState\nenum class ECabinEmailViewState : uint8_t\n{\n\tInitial = 0,\n\tSent = 1,\n\tECabinEmailViewState_MAX = 2,\n\tPendingServerConfirmation = 4,\n};"}

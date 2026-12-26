@@ -1,0 +1,1 @@
+{"name":"EOptimusDiagnosticLevel","values":{"None":"0","Warning":"1","EOptimusDiagnosticLevel_MAX":"2","Setup":"4"},"content":"// Enum /Script/OptimusCore.EOptimusDiagnosticLevel\nenum class EOptimusDiagnosticLevel : uint8_t\n{\n\tNone = 0,\n\tWarning = 1,\n\tEOptimusDiagnosticLevel_MAX = 2,\n\tSetup = 4,\n};"}

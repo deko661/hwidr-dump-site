@@ -1,0 +1,1 @@
+{"name":"PilgrimTeamTeleportInfo","parent":"","size":"0x10","members":{"AvailablePlayerStarts":{"type":"struct TArray<class AFortPlayerStart*>","offset":"0x0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EOratorModerationStatus","values":{"Unmoderated":"0","Failed":"1","None":"2","ForceRelevant":"3"},"content":"// Enum /Script/OratorRuntime.EOratorModerationStatus\nenum class EOratorModerationStatus : uint8_t\n{\n\tUnmoderated = 0,\n\tFailed = 1,\n\tNone = 2,\n\tForceRelevant = 3,\n};"}

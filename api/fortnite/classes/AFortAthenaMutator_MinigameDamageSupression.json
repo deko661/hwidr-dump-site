@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_MinigameDamageSupression","parent":"AFortAthenaMutator","size":"0x2f8","members":{"pad_2e6":{"type":"uint8_t","offset":"0x2e6"},"pad_2f1":{"type":"uint8_t","offset":"0x2f1"},"bPreventPreGameDamage":{"type":"bool","offset":"0x2f0"},"bPreventPostGameDamage":{"type":"bool","offset":"0x2f0"}},"functions":{}}

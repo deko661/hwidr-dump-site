@@ -1,0 +1,1 @@
+{"name":"ELegoReadyUpErrors","values":{"YouMustSelectWorldFirst":"0","WorldUnavailable":"1","ELegoReadyUpErrors_MAX":"2","Off":"4"},"content":"// Enum /Script/LegoReadyUpErrors.ELegoReadyUpErrors\nenum class ELegoReadyUpErrors : uint8_t\n{\n\tYouMustSelectWorldFirst = 0,\n\tWorldUnavailable = 1,\n\tELegoReadyUpErrors_MAX = 2,\n\tOff = 4,\n};"}

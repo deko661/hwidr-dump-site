@@ -1,0 +1,1 @@
+{"name":"ENaturalSlideState","values":{"None":"0","InProgress":"1","ENaturalSlideState_MAX":"2","Left":"4"},"content":"// Enum /Script/FortniteGame.ENaturalSlideState\nenum class ENaturalSlideState : uint8_t\n{\n\tNone = 0,\n\tInProgress = 1,\n\tENaturalSlideState_MAX = 2,\n\tLeft = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UJunoEquipmentWidget","parent":"UFortHUDElementWidget","size":"0x3d8","members":{"InventorySlot_Item":{"type":"class UJunoInventorySlot*","offset":"0x370"},"ItemSlotData":{"type":"struct FJunoItemSlot","offset":"0x378"},"pad_3d0":{"type":"uint8_t","offset":"0x3d0"}},"functions":{}}

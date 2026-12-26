@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_JoinInProgressSpawnLocation","parent":"AFortAthenaMutator_GameModeBase","size":"0x558","members":{"pad_3d0":{"type":"uint8_t","offset":"0x3d0"},"SpawnLogicData":{"type":"struct FFortRespawnLogicData","offset":"0x418"}},"functions":{}}

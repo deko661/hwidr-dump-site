@@ -1,0 +1,1 @@
+{"name":"FSpatialMetricsConnectorResponse","parent":"FSpatialMetricsConnectorMessage","size":"0x38","members":{"RequestMessageId":{"type":"struct FGuid","offset":"0x10"},"ResponseCode":{"type":"enum class ESpatialMetricsConnectorResponseCode","offset":"0x20"},"pad_21":{"type":"uint8_t","offset":"0x21"},"Reason":{"type":"class FText","offset":"0x28"}},"functions":{}}

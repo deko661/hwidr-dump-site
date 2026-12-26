@@ -1,0 +1,1 @@
+{"name":"EGraphElementType","values":{"Node":"0","Island":"1","EGraphElementType_MAX":"2","VertexAdd":"4"},"content":"// Enum /Script/GameplayGraph.EGraphElementType\nenum class EGraphElementType : uint8_t\n{\n\tNode = 0,\n\tIsland = 1,\n\tEGraphElementType_MAX = 2,\n\tVertexAdd = 4,\n};"}

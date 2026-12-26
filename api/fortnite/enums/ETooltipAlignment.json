@@ -1,0 +1,1 @@
+{"name":"ETooltipAlignment","values":{"Up":"0","Left":"1","ETooltipAlignment_MAX":"2","Released":"4"},"content":"// Enum /Script/FortniteUI.ETooltipAlignment\nenum class ETooltipAlignment : uint8_t\n{\n\tUp = 0,\n\tLeft = 1,\n\tETooltipAlignment_MAX = 2,\n\tReleased = 4,\n};"}

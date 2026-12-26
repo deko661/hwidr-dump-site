@@ -1,0 +1,1 @@
+{"name":"UDelMarBTTask_RaceCountdown","parent":"UDelMarBTTask_VehicleBase","size":"0xc0","members":{"MaxReactionTime":{"type":"float","offset":"0xa0"},"MinReactionTime":{"type":"float","offset":"0xa4"},"pad_a8":{"type":"uint8_t","offset":"0xa8"}},"functions":{}}

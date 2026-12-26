@@ -1,0 +1,1 @@
+{"name":"UFortPlayerStateComponent_QuestsSpectator","parent":"UPlayerStateComponent","size":"0x188","members":{"UrgentQuestRecords":{"type":"struct FFortUrgentQuestRecordStore","offset":"0xb8"},"pad_e0":{"type":"uint8_t","offset":"0xe0"}},"functions":{}}

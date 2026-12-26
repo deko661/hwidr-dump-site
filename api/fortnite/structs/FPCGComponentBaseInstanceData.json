@@ -1,0 +1,1 @@
+{"name":"FPCGComponentBaseInstanceData","parent":"FActorComponentInstanceData","size":"0x70","members":{"SourceComponent":{"type":"class UPCGComponentBase*","offset":"0x68"}},"functions":{}}

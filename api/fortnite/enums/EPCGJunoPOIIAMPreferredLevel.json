@@ -1,0 +1,1 @@
+{"name":"EPCGJunoPOIIAMPreferredLevel","values":{"None":"0","NonHLOD":"1","EPCGJunoPOIIAMPreferredLevel_MAX":"2","Normal":"4"},"content":"// Enum /Script/JunoProceduralWorld.EPCGJunoPOIIAMPreferredLevel\nenum class EPCGJunoPOIIAMPreferredLevel : uint8_t\n{\n\tNone = 0,\n\tNonHLOD = 1,\n\tEPCGJunoPOIIAMPreferredLevel_MAX = 2,\n\tNormal = 4,\n};"}

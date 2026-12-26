@@ -1,0 +1,1 @@
+{"name":"C_FogController","fields":[{"name":"m_fogAngles","offset":"0x9ac"},{"name":"m_fogParams","offset":"0x940"},{"name":"m_useAbsAngles","offset":"0x9b8"}]}

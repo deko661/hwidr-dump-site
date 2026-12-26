@@ -1,0 +1,1 @@
+{"name":"UCreativePropertyEditWidgetDeviceButtonComponentBase","parent":"UCreativePropertyEditWidgetBase","size":"0x650","members":{"pad_620":{"type":"uint8_t","offset":"0x620"},"DeviceButtonComponent":{"type":"class UFortCreativeDeviceButtonComponent*","offset":"0x648"}},"functions":{}}

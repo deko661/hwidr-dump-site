@@ -1,0 +1,1 @@
+{"name":"EFortObjectiveRequirement","values":{"Optional":"0","RequiredButCanFail":"1","Stand":"2","DBNO":"3"},"content":"// Enum /Script/FortniteGame.EFortObjectiveRequirement\nenum class EFortObjectiveRequirement : uint8_t\n{\n\tOptional = 0,\n\tRequiredButCanFail = 1,\n\tStand = 2,\n\tDBNO = 3,\n};"}

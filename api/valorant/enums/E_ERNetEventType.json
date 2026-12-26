@@ -1,0 +1,1 @@
+{"name":"E_ERNetEventType","values":{"Create":"0","Update":"1","Delete":"2","Invalid":"3","ERNetEventType_MAX":"4"},"content":"// Object index 18276\n    enum class E_ERNetEventType : std::uint8_t\n    {\n        Create = 0,\n        Update = 1,\n        Delete = 2,\n        Invalid = 3,\n        ERNetEventType_MAX = 4,\n    };"}

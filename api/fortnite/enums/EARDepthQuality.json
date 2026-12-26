@@ -1,0 +1,1 @@
+{"name":"EARDepthQuality","values":{"Unkown":"0","High":"1","None":"2","Automatic":"3"},"content":"// Enum /Script/AugmentedReality.EARDepthQuality\nenum class EARDepthQuality : uint8_t\n{\n\tUnkown = 0,\n\tHigh = 1,\n\tNone = 2,\n\tAutomatic = 3,\n};"}

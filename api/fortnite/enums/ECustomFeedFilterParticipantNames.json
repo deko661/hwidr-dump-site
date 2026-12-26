@@ -1,0 +1,1 @@
+{"name":"ECustomFeedFilterParticipantNames","values":{"NoFiltering":"0","ECustomFeedFilterParticipantNames_MAX":"1","Squad":"2"},"content":"// Enum /Script/FortniteGame.ECustomFeedFilterParticipantNames\nenum class ECustomFeedFilterParticipantNames : uint8_t\n{\n\tNoFiltering = 0,\n\tECustomFeedFilterParticipantNames_MAX = 1,\n\tSquad = 2,\n};"}

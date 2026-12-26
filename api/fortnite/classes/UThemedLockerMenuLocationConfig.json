@@ -1,0 +1,1 @@
+{"name":"UThemedLockerMenuLocationConfig","parent":"UFortMenuLocationConfig","size":"0xa0","members":{"pad_7a":{"type":"uint8_t","offset":"0x7a"},"ThemedConfiguration":{"type":"struct FConfigurablePtr","offset":"0x80"},"WidgetVariants":{"type":"struct TArray<struct FConfigurablePtr>","offset":"0x90"}},"functions":{}}

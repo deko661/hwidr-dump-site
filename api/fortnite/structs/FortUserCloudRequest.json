@@ -1,0 +1,1 @@
+{"name":"FortUserCloudRequest","parent":"","size":"0x78","members":{"RequestPayload":{"type":"struct FFortUserCloudRequestPayload","offset":"0x0"},"pad_61":{"type":"uint8_t","offset":"0x61"},"bNeedsFileEnumeration":{"type":"bool","offset":"0x60"},"bStartedProcessing":{"type":"bool","offset":"0x60"}},"functions":{}}

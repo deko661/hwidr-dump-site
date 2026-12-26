@@ -1,0 +1,1 @@
+{"name":"DeviceColorCurveData","parent":"","size":"0x10","members":{"bEnable":{"type":"bool","offset":"0x0"},"bResetAfterCompletion":{"type":"bool","offset":"0x1"},"pad_2":{"type":"uint8_t","offset":"0x2"},"DeviceColorCurve":{"type":"class UCurveLinearColor*","offset":"0x8"}},"functions":{}}

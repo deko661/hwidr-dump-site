@@ -1,0 +1,1 @@
+{"name":"EFortGameActivityType","values":{"Undefined":"0","BR":"1","Valkyrie":"2","Reference":"3","EFortGameActivityType_MAX":"4"},"content":"// Enum /Script/FortniteGame.EFortGameActivityType\nenum class EFortGameActivityType : uint8_t\n{\n\tUndefined = 0,\n\tBR = 1,\n\tValkyrie = 2,\n\tReference = 3,\n\tEFortGameActivityType_MAX = 4,\n};"}

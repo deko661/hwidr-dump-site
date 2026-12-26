@@ -1,0 +1,1 @@
+{"name":"EDynamicScalabiltyAction","values":{"Apply":"0","ManualCVARUpdate":"1","Party":"2","EExtractableWishlistSocialHeaderType_MAX":"3"},"content":"// Enum /Script/FNDynamicScalability.EDynamicScalabiltyAction\nenum class EDynamicScalabiltyAction : uint8_t\n{\n\tApply = 0,\n\tManualCVARUpdate = 1,\n\tParty = 2,\n\tEExtractableWishlistSocialHeaderType_MAX = 3,\n};"}

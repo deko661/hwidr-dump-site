@@ -1,0 +1,1 @@
+{"name":"GunGamePlayerData","parent":"","size":"0x10","members":{"CurrentlyAssignedWeapons":{"type":"struct TArray<class UFortWeaponItemDefinition*>","offset":"0x0"}},"functions":{}}

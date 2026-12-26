@@ -1,0 +1,1 @@
+{"name":"EFortEventModeEmoteToPlay","values":{"Emote1":"0","Emote3":"1","QuickEmotes":"2"},"content":"// Enum /Script/EventModeRuntime.EFortEventModeEmoteToPlay\nenum class EFortEventModeEmoteToPlay : uint8_t\n{\n\tEmote1 = 0,\n\tEmote3 = 1,\n\tQuickEmotes = 2,\n};"}

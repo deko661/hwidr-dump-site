@@ -1,0 +1,1 @@
+{"name":"FortCollectionBookResearchItemNotification","parent":"","size":"0x20","members":{"ResearchedItemId":{"type":"class FString","offset":"0x0"},"ResearchedTemplateId":{"type":"class FString","offset":"0x10"}},"functions":{}}

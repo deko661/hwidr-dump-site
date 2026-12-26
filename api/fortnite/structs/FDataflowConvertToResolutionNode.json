@@ -1,0 +1,1 @@
+{"name":"FDataflowConvertToResolutionNode","parent":"FDataflowNode","size":"0xf8","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"Value":{"type":"struct FDataflowNumericTypes","offset":"0xe8"},"Method":{"type":"enum class EDataflowConvertToResolutionMethod","offset":"0xf0"},"Resolution":{"type":"enum class EDataflowImageResolution","offset":"0xf4"}},"functions":{}}

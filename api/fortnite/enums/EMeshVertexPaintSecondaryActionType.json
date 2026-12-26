@@ -1,0 +1,1 @@
+{"name":"EMeshVertexPaintSecondaryActionType","values":{"Erase":"0","Smooth":"1","None":"2","Unoccluded":"3"},"content":"// Enum /Script/MeshModelingTools.EMeshVertexPaintSecondaryActionType\nenum class EMeshVertexPaintSecondaryActionType : uint8_t\n{\n\tErase = 0,\n\tSmooth = 1,\n\tNone = 2,\n\tUnoccluded = 3,\n};"}

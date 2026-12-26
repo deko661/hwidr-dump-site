@@ -1,0 +1,1 @@
+{"name":"EVkAutoLocalizationJobStatus","values":{"Pending":"0","Error":"1","Global":"2","Time":"3"},"content":"// Enum /Script/VkEngineTypes.EVkAutoLocalizationJobStatus\nenum class EVkAutoLocalizationJobStatus : uint8_t\n{\n\tPending = 0,\n\tError = 1,\n\tGlobal = 2,\n\tTime = 3,\n};"}

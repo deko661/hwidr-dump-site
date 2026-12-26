@@ -1,0 +1,1 @@
+{"name":"AuroraPurchaseInvoicePayload","parent":"","size":"0x40","members":{"WorkspaceId":{"type":"class FString","offset":"0x0"},"LinkMode":{"type":"class FString","offset":"0x10"},"InvoiceId":{"type":"class FString","offset":"0x20"},"UxTraceId":{"type":"class FString","offset":"0x30"}},"functions":{}}

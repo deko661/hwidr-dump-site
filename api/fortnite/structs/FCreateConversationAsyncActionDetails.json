@@ -1,0 +1,1 @@
+{"name":"FCreateConversationAsyncActionDetails","parent":"FAsyncActionDetails","size":"0x28","members":{"ResultConversationId":{"type":"class FString","offset":"0x18"}},"functions":{}}

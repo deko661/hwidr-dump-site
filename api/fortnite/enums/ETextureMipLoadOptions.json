@@ -1,0 +1,1 @@
+{"name":"ETextureMipLoadOptions","values":{"Default":"0","OnlyFirstMip":"1","Disabled":"2","Enabled_64KB":"3"},"content":"// Enum /Script/Engine.ETextureMipLoadOptions\nenum class ETextureMipLoadOptions : uint8_t\n{\n\tDefault = 0,\n\tOnlyFirstMip = 1,\n\tDisabled = 2,\n\tEnabled_64KB = 3,\n};"}

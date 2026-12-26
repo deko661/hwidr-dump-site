@@ -1,0 +1,1 @@
+{"name":"EDelMarWheelMirrorType","values":{"Scale":"0","None":"1","Default":"2","FinishLine":"3"},"content":"// Enum /Script/DelMarCosmetics.EDelMarWheelMirrorType\nenum class EDelMarWheelMirrorType : uint8_t\n{\n\tScale = 0,\n\tNone = 1,\n\tDefault = 2,\n\tFinishLine = 3,\n};"}

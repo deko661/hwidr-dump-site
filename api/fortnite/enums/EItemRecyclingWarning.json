@@ -1,0 +1,1 @@
+{"name":"EItemRecyclingWarning","values":{"HighLevel":"0","CanSlotInCollectionBook":"1","None":"2","NavigateToOffer":"3"},"content":"// Enum /Script/FortniteUI.EItemRecyclingWarning\nenum class EItemRecyclingWarning : uint8_t\n{\n\tHighLevel = 0,\n\tCanSlotInCollectionBook = 1,\n\tNone = 2,\n\tNavigateToOffer = 3,\n};"}

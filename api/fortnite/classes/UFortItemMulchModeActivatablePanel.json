@@ -1,0 +1,1 @@
+{"name":"UFortItemMulchModeActivatablePanel","parent":"UFortItemDetailsActivatablePanel","size":"0x5b8","members":{"MulchModeItemDetailsPanel":{"type":"class UFortItemManagementItemDetailsPanel*","offset":"0x5a8"},"MulchDetailsPanel":{"type":"class UFortItemManagementMulchDetailsPanel*","offset":"0x5b0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"PotentialSpectatorTarget","parent":"","size":"0x10","members":{"Rank":{"type":"int32_t","offset":"0x0"},"PlayerState":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x4"},"bCurrentViewTarget":{"type":"bool","offset":"0xc"},"pad_d":{"type":"uint8_t","offset":"0xd"}},"functions":{}}

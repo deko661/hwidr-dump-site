@@ -1,0 +1,1 @@
+{"name":"EMAterialXTextureSampleBlurKernel","values":{"Kernel1":"0","Kernel5":"1","EMAterialXTextureSampleBlurKernel_MAX":"2","ACEScg":"4"},"content":"// Enum /Script/InterchangeImport.EMAterialXTextureSampleBlurKernel\nenum class EMAterialXTextureSampleBlurKernel : uint8_t\n{\n\tKernel1 = 0,\n\tKernel5 = 1,\n\tEMAterialXTextureSampleBlurKernel_MAX = 2,\n\tACEScg = 4,\n};"}

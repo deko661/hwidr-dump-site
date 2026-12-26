@@ -1,0 +1,1 @@
+{"name":"FFortItemToQuestData","parent":"FTableRowBase","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ItemTemplateId":{"type":"class FString","offset":"0x8"},"QuestTemplateId":{"type":"class FString","offset":"0x18"},"QuestGrantState":{"type":"enum class EFortQuestState","offset":"0x28"},"pad_29":{"type":"uint8_t","offset":"0x29"}},"functions":{}}

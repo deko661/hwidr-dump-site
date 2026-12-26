@@ -1,0 +1,1 @@
+{"name":"RatingBoardDisplayData","parent":"","size":"0x40","members":{"RatingBoardId":{"type":"class FString","offset":"0x0"},"RatingBoardDisplayName":{"type":"class FText","offset":"0x10"},"AgeRatings":{"type":"struct TArray<struct FAgeRatingDisplayData>","offset":"0x20"},"Descriptors":{"type":"struct TArray<struct FRatingDescriptorDisplayData>","offset":"0x30"}},"functions":{}}

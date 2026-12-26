@@ -1,0 +1,1 @@
+{"name":"JunoSortInventoryRequest","parent":"","size":"0x20","members":{"TargetInventoryActor":{"type":"class AActor*","offset":"0x0"},"GroupTag":{"type":"struct FGameplayTag","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"},"ItemTypeSortOrder":{"type":"struct TArray<struct FGameplayTagContainer>","offset":"0x10"}},"functions":{}}

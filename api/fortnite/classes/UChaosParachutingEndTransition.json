@@ -1,0 +1,1 @@
+{"name":"UChaosParachutingEndTransition","parent":"UChaosMovementModeTransition","size":"0x50","members":{"pad_39":{"type":"uint8_t","offset":"0x39"},"ExitMode":{"type":"struct FName","offset":"0x48"},"ParachutingMode":{"type":"struct FName","offset":"0x4c"}},"functions":{}}

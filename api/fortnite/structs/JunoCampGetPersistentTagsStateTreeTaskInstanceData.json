@@ -1,0 +1,1 @@
+{"name":"JunoCampGetPersistentTagsStateTreeTaskInstanceData","parent":"","size":"0x28","members":{"Value":{"type":"struct FGameplayTagContainer","offset":"0x0"},"UserActor":{"type":"class AActor*","offset":"0x20"}},"functions":{}}

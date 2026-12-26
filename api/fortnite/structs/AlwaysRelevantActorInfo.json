@@ -1,0 +1,1 @@
+{"name":"AlwaysRelevantActorInfo","parent":"","size":"0x18","members":{"Connection":{"type":"class UNetConnection*","offset":"0x0"},"LastViewer":{"type":"class AActor*","offset":"0x8"},"LastViewTarget":{"type":"class AActor*","offset":"0x10"}},"functions":{}}

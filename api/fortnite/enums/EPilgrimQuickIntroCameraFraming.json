@@ -1,0 +1,1 @@
+{"name":"EPilgrimQuickIntroCameraFraming","values":{"AllPlatforms":"0","FrontPlatformMedium":"1","None":"2","HasNotSeen":"3"},"content":"// Enum /Script/PilgrimQuickplayRuntime.EPilgrimQuickIntroCameraFraming\nenum class EPilgrimQuickIntroCameraFraming : uint8_t\n{\n\tAllPlatforms = 0,\n\tFrontPlatformMedium = 1,\n\tNone = 2,\n\tHasNotSeen = 3,\n};"}

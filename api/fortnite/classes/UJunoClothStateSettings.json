@@ -1,0 +1,1 @@
+{"name":"UJunoClothStateSettings","parent":"UDataAsset","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ClothStateSettings":{"type":"uint8_t>","offset":"0x28"},"WeatherWindSettings":{"type":"uint8_t>","offset":"0x38"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FRigUnit_UAFGetTimelineState","parent":"FRigUnit_AnimNextBase","size":"0x28","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TimelineState":{"type":"struct FUAFAnimNodeTimelineState","offset":"0x8"},"bValid":{"type":"bool","offset":"0x24"},"pad_25":{"type":"uint8_t","offset":"0x25"}},"functions":{}}

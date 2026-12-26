@@ -1,0 +1,1 @@
+{"name":"UConversationRegistry","parent":"UWorldSubsystem","size":"0xc0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ConversationChoiceDataStructCache":{"type":"struct FNetSerializeScriptStructCache_ConvVersion","offset":"0x40"},"pad_60":{"type":"uint8_t","offset":"0x60"}},"functions":{}}

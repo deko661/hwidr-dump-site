@@ -1,0 +1,1 @@
+{"name":"EUVLayoutPreviewSide","values":{"Left":"0","EUVLayoutPreviewSide_MAX":"1","AreaWeighted":"2"},"content":"// Enum /Script/ModelingComponents.EUVLayoutPreviewSide\nenum class EUVLayoutPreviewSide : uint8_t\n{\n\tLeft = 0,\n\tEUVLayoutPreviewSide_MAX = 1,\n\tAreaWeighted = 2,\n};"}

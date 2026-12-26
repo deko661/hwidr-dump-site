@@ -1,0 +1,1 @@
+{"name":"EWidgetAnimationEvent","values":{"Started":"0","EWidgetAnimationEvent_MAX":"1","Opaque":"2"},"content":"// Enum /Script/UMG.EWidgetAnimationEvent\nenum class EWidgetAnimationEvent : uint8_t\n{\n\tStarted = 0,\n\tEWidgetAnimationEvent_MAX = 1,\n\tOpaque = 2,\n};"}

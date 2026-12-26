@@ -1,0 +1,1 @@
+{"name":"UJunoTouchHUDTutorialState_InputAction","parent":"UJunoTouchHUDTutorialState","size":"0xa8","members":{"pad_81":{"type":"uint8_t","offset":"0x81"},"TutorializedInputAction":{"type":"class UInputAction*","offset":"0x88"},"TutorialInputActionTriggerEvent":{"type":"enum class ETriggerEvent","offset":"0x90"},"pad_91":{"type":"uint8_t","offset":"0x91"}},"functions":{}}

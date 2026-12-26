@@ -1,0 +1,1 @@
+{"name":"FNRedwoodContextualEvents","parent":"","size":"0x10","members":{"Events":{"type":"struct TArray<struct FMonologuePerceivedEvent>","offset":"0x0"}},"functions":{}}

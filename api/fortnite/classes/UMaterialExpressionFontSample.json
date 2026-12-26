@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionFontSample","parent":"UMaterialExpression","size":"0xc0","members":{"Font":{"type":"class UFont*","offset":"0xb0"},"FontTexturePage":{"type":"int32_t","offset":"0xb8"},"pad_bc":{"type":"uint8_t","offset":"0xbc"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortMassCharacterUpperBodyStance","values":{"Relaxed":"0","Targeting":"1","Fit":"2","EFortGenericMapAnchorMode_MAX":"3"},"content":"// Enum /Script/FortMassCharacters.EFortMassCharacterUpperBodyStance\nenum class EFortMassCharacterUpperBodyStance : uint8_t\n{\n\tRelaxed = 0,\n\tTargeting = 1,\n\tFit = 2,\n\tEFortGenericMapAnchorMode_MAX = 3,\n};"}

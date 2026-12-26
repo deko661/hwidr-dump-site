@@ -1,0 +1,1 @@
+{"name":"ERigTransformStackEntryType","values":{"TransformPose":"0","ControlShape":"1","ERigTransformStackEntryType_MAX":"2","Pose":"4"},"content":"// Enum /Script/ControlRig.ERigTransformStackEntryType\nenum class ERigTransformStackEntryType : uint8_t\n{\n\tTransformPose = 0,\n\tControlShape = 1,\n\tERigTransformStackEntryType_MAX = 2,\n\tPose = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EScriptedActionStatus","values":{"Pending":"0","Completed":"1","None":"2","Subscription":"3"},"content":"// Enum /Script/FortniteGame.EScriptedActionStatus\nenum class EScriptedActionStatus : uint8_t\n{\n\tPending = 0,\n\tCompleted = 1,\n\tNone = 2,\n\tSubscription = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"U_DropInLoadingManager","parent":"","size":"0xD8","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Dependencies":{"type":"std::uint8_t","offset":"0x30"},"PreloadManager":{"type":"void*","offset":"0x80"},"SubjectToIDMap":{"type":"std::uint8_t","offset":"0x88"}},"functions":{}}

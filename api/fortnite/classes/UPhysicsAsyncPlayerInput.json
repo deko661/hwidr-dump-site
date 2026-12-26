@@ -1,0 +1,1 @@
+{"name":"UPhysicsAsyncPlayerInput","parent":"UEnhancedPlayerInput","size":"0x570","members":{"pad_4f8":{"type":"uint8_t","offset":"0x4f8"},"ContinuousInjections":{"type":"uint8_t>","offset":"0x560"}},"functions":{}}

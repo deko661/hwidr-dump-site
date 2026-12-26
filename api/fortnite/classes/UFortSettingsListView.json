@@ -1,0 +1,1 @@
+{"name":"UFortSettingsListView","parent":"UCommonListView","size":"0x1060","members":{"pad_102c":{"type":"uint8_t","offset":"0x102c"},"VisualData":{"type":"class UFortSettingVisualData*","offset":"0x1030"},"pad_1038":{"type":"uint8_t","offset":"0x1038"}},"functions":{}}

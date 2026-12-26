@@ -1,0 +1,1 @@
+{"name":"FJunoGuidedBuildingRegisteredPlayerArray","parent":"FFastArraySerializer","size":"0x88","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"Entries":{"type":"struct TArray<struct FJunoGuidedBuildingRegisteredPlayer>","offset":"0x78"}},"functions":{}}

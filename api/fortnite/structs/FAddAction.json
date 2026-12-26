@@ -1,0 +1,1 @@
+{"name":"FAddAction","parent":"FDeltaAction","size":"0xb0","members":{"pad_1c":{"type":"uint8_t","offset":"0x1c"},"ActorClass":{"type":"uint8_t","offset":"0x20"},"JsonStringObjectForPropertyData":{"type":"class FString","offset":"0x40"},"Transform":{"type":"struct FTransform","offset":"0x50"}},"functions":{}}

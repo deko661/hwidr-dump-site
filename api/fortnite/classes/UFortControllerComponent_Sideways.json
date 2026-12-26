@@ -1,0 +1,1 @@
+{"name":"UFortControllerComponent_Sideways","parent":"UFortControllerComponent","size":"0xd0","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"UpdateClosestSidewaysHandle":{"type":"struct FTimerHandle","offset":"0xc0"}},"functions":{}}

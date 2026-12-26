@@ -1,0 +1,1 @@
+{"name":"UAthenaEventMatchSquadWidgetBase","parent":"UFortHUDElementWidget","size":"0x378","members":{"SquadData":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x370"}},"functions":{}}

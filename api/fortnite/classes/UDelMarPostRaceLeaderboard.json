@@ -1,0 +1,1 @@
+{"name":"UDelMarPostRaceLeaderboard","parent":"UDelMarScreenBase","size":"0x538","members":{"FilterDataTableRow":{"type":"struct FDataTableRowHandle","offset":"0x520"},"pad_530":{"type":"uint8_t","offset":"0x530"}},"functions":{}}

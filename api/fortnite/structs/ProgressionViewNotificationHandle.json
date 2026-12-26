@@ -1,0 +1,1 @@
+{"name":"ProgressionViewNotificationHandle","parent":"","size":"0x18","members":{"Notification":{"type":"struct FInstancedStruct","offset":"0x0"},"ArrivedAtUnixSeconds":{"type":"int64_t","offset":"0x10"}},"functions":{}}

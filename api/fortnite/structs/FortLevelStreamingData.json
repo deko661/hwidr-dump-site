@@ -1,0 +1,1 @@
+{"name":"FortLevelStreamingData","parent":"","size":"0x10","members":{"PackageName":{"type":"struct FName","offset":"0x0"},"UniquePackageName":{"type":"struct FName","offset":"0x4"},"bShouldClientBeginLevelLoad":{"type":"bool","offset":"0x8"},"pad_9":{"type":"uint8_t","offset":"0x9"}},"functions":{}}

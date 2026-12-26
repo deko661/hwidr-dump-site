@@ -1,0 +1,1 @@
+{"name":"UFortGliderAudioComponent","parent":"UFortLayeredAudioComponent","size":"0x9b0","members":{"pad_998":{"type":"uint8_t","offset":"0x998"},"bDebugIgnoreFullyDeployed":{"type":"bool","offset":"0x9a0"},"pad_9a1":{"type":"uint8_t","offset":"0x9a1"},"PlayerParachute":{"type":"class AFortPlayerParachute*","offset":"0x9a8"}},"functions":{}}

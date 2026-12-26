@@ -1,0 +1,1 @@
+{"name":"E_EAxis","values":{"None":"0","X":"1","Y":"2","Z":"3","EAxis_MAX":"4"},"content":"// Object index 9306\n    enum class E_EAxis : std::uint8_t\n    {\n        None = 0,\n        X = 1,\n        Y = 2,\n        Z = 3,\n        EAxis_MAX = 4,\n    };"}

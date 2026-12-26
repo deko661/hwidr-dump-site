@@ -1,0 +1,1 @@
+{"name":"UFortMobileActionButtonBehaviorExtension","parent":"UFortMobileHUDWidgetBehaviorExtension","size":"0x90","members":{"ActionNames":{"type":"struct TArray<struct FName>","offset":"0x70"},"ButtonBehaviorComponentsCached":{"type":"struct TArray<class UFortMobileButtonBehaviorComponent*>","offset":"0x80"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"WorldPartitionStreamingDescriptor","parent":"","size":"0x10","members":{"StreamingGrids":{"type":"struct TArray<struct FWorldPartitionStreamingDescriptorGrid>","offset":"0x0"}},"functions":{}}

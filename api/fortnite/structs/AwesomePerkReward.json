@@ -1,0 +1,1 @@
+{"name":"AwesomePerkReward","parent":"","size":"0x88","members":{"Title":{"type":"class FText","offset":"0x0"},"Description":{"type":"class FText","offset":"0x10"},"GameplayTags":{"type":"struct FGameplayTagContainer","offset":"0x20"},"OptionalTagQuery":{"type":"struct FGameplayTagQuery","offset":"0x40"}},"functions":{}}

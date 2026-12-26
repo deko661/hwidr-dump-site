@@ -1,0 +1,1 @@
+{"name":"GameSelectionButtonInfo","parent":"","size":"0x28","members":{"PrimaryText":{"type":"class FText","offset":"0x0"},"SecondaryText":{"type":"class FText","offset":"0x10"},"bIsEnabled":{"type":"bool","offset":"0x20"},"pad_21":{"type":"uint8_t","offset":"0x21"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EViewInteractionState","values":{"None":"0","Focused":"1","EViewInteractionState_MAX":"2","Average":"4"},"content":"// Enum /Script/InteractiveToolsFramework.EViewInteractionState\nenum class EViewInteractionState : uint8_t\n{\n\tNone = 0,\n\tFocused = 1,\n\tEViewInteractionState_MAX = 2,\n\tAverage = 4,\n};"}

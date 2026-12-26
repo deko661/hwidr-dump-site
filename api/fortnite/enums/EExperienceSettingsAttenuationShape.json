@@ -1,0 +1,1 @@
+{"name":"EExperienceSettingsAttenuationShape","values":{"Sphere":"0","Box":"1","EExperienceSettingsAttenuationShape_MAX":"2","Avg":"4"},"content":"// Enum /Script/ExperienceSettings.EExperienceSettingsAttenuationShape\nenum class EExperienceSettingsAttenuationShape : uint8_t\n{\n\tSphere = 0,\n\tBox = 1,\n\tEExperienceSettingsAttenuationShape_MAX = 2,\n\tAvg = 4,\n};"}

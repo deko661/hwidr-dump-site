@@ -1,0 +1,1 @@
+{"name":"UrgentQuestDataDescOverrides","parent":"","size":"0x38","members":{"OverrideTag":{"type":"struct FGameplayTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"EventDescription":{"type":"class FText","offset":"0x8"},"EventDescriptionGamepad":{"type":"class FText","offset":"0x18"},"EventDescriptionTouch":{"type":"class FText","offset":"0x28"}},"functions":{}}

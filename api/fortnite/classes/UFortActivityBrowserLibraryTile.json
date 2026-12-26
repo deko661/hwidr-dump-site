@@ -1,0 +1,1 @@
+{"name":"UFortActivityBrowserLibraryTile","parent":"UFortActivityBrowserTileBase","size":"0x1680","members":{"pad_15d0":{"type":"uint8_t","offset":"0x15d0"},"OnboardingTooltip":{"type":"class UFortSidebarOnboardTooltipWidget*","offset":"0x1640"},"pad_1648":{"type":"uint8_t","offset":"0x1648"}},"functions":{}}

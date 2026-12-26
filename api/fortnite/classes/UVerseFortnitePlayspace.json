@@ -1,0 +1,1 @@
+{"name":"UVerseFortnitePlayspace","parent":"UVerseFortniteActorWrapper","size":"0x88","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Extensions":{"type":"struct TArray<class UVerseFortnitePlayspaceExtensionBase*>","offset":"0x78"}},"functions":{}}

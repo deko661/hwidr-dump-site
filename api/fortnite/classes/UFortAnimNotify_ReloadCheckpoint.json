@@ -1,0 +1,1 @@
+{"name":"UFortAnimNotify_ReloadCheckpoint","parent":"UFortAnimNotify_WeaponReloadCheckpoint","size":"0x40","members":{"pad_3c":{"type":"uint8_t","offset":"0x3c"}},"functions":{}}

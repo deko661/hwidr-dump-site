@@ -1,0 +1,1 @@
+{"name":"ECameraResetAxes","values":{"Pitch":"0","Both":"1","Failure":"2","DelayedUntilPlaylistDataIsReady":"3"},"content":"// Enum /Script/FortniteGame.ECameraResetAxes\nenum class ECameraResetAxes : uint8_t\n{\n\tPitch = 0,\n\tBoth = 1,\n\tFailure = 2,\n\tDelayedUntilPlaylistDataIsReady = 3,\n};"}

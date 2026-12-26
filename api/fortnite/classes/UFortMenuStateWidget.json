@@ -1,0 +1,1 @@
+{"name":"UFortMenuStateWidget","parent":"UFortUIStateWidgetBase","size":"0x548","members":{"pad_520":{"type":"uint8_t","offset":"0x520"},"PreviousDomain":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x538"},"pad_540":{"type":"uint8_t","offset":"0x540"}},"functions":{}}

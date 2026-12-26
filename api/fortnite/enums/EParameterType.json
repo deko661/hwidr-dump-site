@@ -1,0 +1,1 @@
+{"name":"EParameterType","values":{"Bool":"0","Float":"1","Int16":"2","Int64":"3","String":"4","UInt16":"5","UInt64":"6","Invalid":"7"},"content":"// Enum /Script/HarmonixDsp.EParameterType\nenum class EParameterType : uint8_t\n{\n\tBool = 0,\n\tFloat = 1,\n\tInt16 = 2,\n\tInt64 = 3,\n\tString = 4,\n\tUInt16 = 5,\n\tUInt64 = 6,\n\tInvalid = 7,\n};"}

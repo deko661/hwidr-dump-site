@@ -1,0 +1,1 @@
+{"name":"ESoundModulationLFOShape","values":{"Sine":"0","DownSaw":"1","Triangle":"2","RandomSampleHold":"3","ESoundModulationLFOShape_MAX":"4"},"content":"// Enum /Script/AudioModulation.ESoundModulationLFOShape\nenum class ESoundModulationLFOShape : uint8_t\n{\n\tSine = 0,\n\tDownSaw = 1,\n\tTriangle = 2,\n\tRandomSampleHold = 3,\n\tESoundModulationLFOShape_MAX = 4,\n};"}

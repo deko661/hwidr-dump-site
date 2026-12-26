@@ -1,0 +1,1 @@
+{"name":"EARWorldAlignment","values":{"Gravity":"0","Camera":"1","None":"2","ShowFaceMesh":"3"},"content":"// Enum /Script/AugmentedReality.EARWorldAlignment\nenum class EARWorldAlignment : uint8_t\n{\n\tGravity = 0,\n\tCamera = 1,\n\tNone = 2,\n\tShowFaceMesh = 3,\n};"}

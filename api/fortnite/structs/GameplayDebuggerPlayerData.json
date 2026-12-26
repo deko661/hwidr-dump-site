@@ -1,0 +1,1 @@
+{"name":"GameplayDebuggerPlayerData","parent":"","size":"0x18","members":{"Controller":{"type":"class UGameplayDebuggerLocalController*","offset":"0x0"},"InputComponent":{"type":"class UInputComponent*","offset":"0x8"},"Replicator":{"type":"class AGameplayDebuggerCategoryReplicator*","offset":"0x10"}},"functions":{}}

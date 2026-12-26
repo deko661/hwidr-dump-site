@@ -1,0 +1,1 @@
+{"name":"FStateTreeBlueprintConsiderationWrapper","parent":"FStateTreeConsiderationBase","size":"0x30","members":{"pad_22":{"type":"uint8_t","offset":"0x22"},"ConsiderationClass":{"type":"class UStateTreeConsiderationBlueprintBase*","offset":"0x28"}},"functions":{}}

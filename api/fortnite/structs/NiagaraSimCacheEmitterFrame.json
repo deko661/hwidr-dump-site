@@ -1,0 +1,1 @@
+{"name":"NiagaraSimCacheEmitterFrame","parent":"","size":"0xd8","members":{"LocalBounds":{"type":"struct FBox","offset":"0x0"},"TotalSpawnedParticles":{"type":"int32_t","offset":"0x38"},"pad_3c":{"type":"uint8_t","offset":"0x3c"},"ParticleDataBuffers":{"type":"struct FNiagaraSimCacheDataBuffers","offset":"0x40"}},"functions":{}}

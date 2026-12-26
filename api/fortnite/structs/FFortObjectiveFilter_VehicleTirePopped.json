@@ -1,0 +1,1 @@
+{"name":"FFortObjectiveFilter_VehicleTirePopped","parent":"FFortObjectiveFilter_VehicleBase","size":"0x1c0","members":{"pad_1b4":{"type":"uint8_t","offset":"0x1b4"},"pad_1b9":{"type":"uint8_t","offset":"0x1b9"},"bRequireAllTiresPopped":{"type":"bool","offset":"0x1b8"}},"functions":{}}

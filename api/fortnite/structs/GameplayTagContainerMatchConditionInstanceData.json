@@ -1,0 +1,1 @@
+{"name":"GameplayTagContainerMatchConditionInstanceData","parent":"","size":"0x40","members":{"TagContainer":{"type":"struct FGameplayTagContainer","offset":"0x0"},"OtherContainer":{"type":"struct FGameplayTagContainer","offset":"0x20"}},"functions":{}}

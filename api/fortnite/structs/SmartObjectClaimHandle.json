@@ -1,0 +1,1 @@
+{"name":"SmartObjectClaimHandle","parent":"","size":"0x28","members":{"SmartObjectHandle":{"type":"struct FSmartObjectHandle","offset":"0x0"},"SlotHandle":{"type":"struct FSmartObjectSlotHandle","offset":"0x10"},"UserHandle":{"type":"struct FSmartObjectUserHandle","offset":"0x24"}},"functions":{}}

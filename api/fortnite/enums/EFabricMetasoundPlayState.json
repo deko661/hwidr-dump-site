@@ -1,0 +1,1 @@
+{"name":"EFabricMetasoundPlayState","values":{"Playing":"0","Paused":"1","EFabricMetasoundPlayState_MAX":"2","Never":"4"},"content":"// Enum /Script/FabricRuntime.EFabricMetasoundPlayState\nenum class EFabricMetasoundPlayState : uint8_t\n{\n\tPlaying = 0,\n\tPaused = 1,\n\tEFabricMetasoundPlayState_MAX = 2,\n\tNever = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UCustomCharacterPartAnimInstance_Sandcastle_Body_M","parent":"UCustomCharacterPartAnimInstance","size":"0x670","members":{"pad_658":{"type":"uint8_t","offset":"0x658"},"BicepLeftLengthAlpha":{"type":"float","offset":"0x660"},"BicepRightLengthAlpha":{"type":"float","offset":"0x664"},"pad_668":{"type":"uint8_t","offset":"0x668"}},"functions":{}}

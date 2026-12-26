@@ -1,0 +1,1 @@
+{"name":"UDelMarLoadingScreenHelper","parent":"UObject","size":"0x130","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"BackgroundDesiredSize":{"type":"struct FVector2D","offset":"0x28"},"CustomLoadingWidget":{"type":"uint8_t","offset":"0x38"},"ZoneConfig":{"type":"struct FZoneLoadingScreenConfig","offset":"0x58"}},"functions":{}}

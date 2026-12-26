@@ -1,0 +1,1 @@
+{"name":"E_EAxisBindingVerticalPosition","values":{"Above":"0","Below":"1","EAxisBindingVerticalPosition_MAX":"2"},"content":"// Object index 18299\n    enum class E_EAxisBindingVerticalPosition : std::uint8_t\n    {\n        Above = 0,\n        Below = 1,\n        EAxisBindingVerticalPosition_MAX = 2,\n    };"}

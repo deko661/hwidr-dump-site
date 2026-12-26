@@ -1,0 +1,1 @@
+{"name":"EPCGTextureMappingMethod","values":{"Planar":"0","EPCGTextureMappingMethod_MAX":"1","TextureObject":"2"},"content":"// Enum /Script/PCG.EPCGTextureMappingMethod\nenum class EPCGTextureMappingMethod : uint8_t\n{\n\tPlanar = 0,\n\tEPCGTextureMappingMethod_MAX = 1,\n\tTextureObject = 2,\n};"}

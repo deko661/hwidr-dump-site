@@ -1,0 +1,1 @@
+{"name":"ETrackedInputPointerStartType","values":{"Invalid":"0","EnterBounds":"1","Click":"2","ETutorialButtonInteractionType_MAX":"3"},"content":"// Enum /Script/FortniteUI.ETrackedInputPointerStartType\nenum class ETrackedInputPointerStartType : uint8_t\n{\n\tInvalid = 0,\n\tEnterBounds = 1,\n\tClick = 2,\n\tETutorialButtonInteractionType_MAX = 3,\n};"}

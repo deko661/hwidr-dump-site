@@ -1,0 +1,1 @@
+{"name":"RigUnit_SetMultiControlVector2D_Entry","parent":"","size":"0x18","members":{"Control":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Vector":{"type":"struct FVector2D","offset":"0x8"}},"functions":{}}

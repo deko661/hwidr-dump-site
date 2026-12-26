@@ -1,0 +1,1 @@
+{"name":"UFortQueryGenerator_ValidSpawnRiftActors","parent":"UEnvQueryGenerator","size":"0x88","members":{"pad_4d":{"type":"uint8_t","offset":"0x4d"},"NumAIForGroup":{"type":"struct FAIDataProviderIntValue","offset":"0x50"}},"functions":{}}

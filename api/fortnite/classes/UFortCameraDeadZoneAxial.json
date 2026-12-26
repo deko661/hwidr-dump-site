@@ -1,0 +1,1 @@
+{"name":"UFortCameraDeadZoneAxial","parent":"UFortCameraDeadZone","size":"0x90","members":{"pad_38":{"type":"uint8_t","offset":"0x38"},"DeadZoneDimensions":{"type":"struct FVector","offset":"0x48"},"bUseCameraSpace":{"type":"bool","offset":"0x60"},"pad_61":{"type":"uint8_t","offset":"0x61"}},"functions":{}}

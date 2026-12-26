@@ -1,0 +1,1 @@
+{"name":"EEQSActorSpawnerSpawnType","values":{"Actor":"0","Pickup":"1","Manual":"2","EEQSActorSpawnerTriggerType_MAX":"3"},"content":"// Enum /Script/FortniteGame.EEQSActorSpawnerSpawnType\nenum class EEQSActorSpawnerSpawnType : uint8_t\n{\n\tActor = 0,\n\tPickup = 1,\n\tManual = 2,\n\tEEQSActorSpawnerTriggerType_MAX = 3,\n};"}

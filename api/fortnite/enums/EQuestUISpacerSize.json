@@ -1,0 +1,1 @@
+{"name":"EQuestUISpacerSize","values":{"Small":"0","Large":"1","None":"2","Failed":"3"},"content":"// Enum /Script/QuestUI.EQuestUISpacerSize\nenum class EQuestUISpacerSize : uint8_t\n{\n\tSmall = 0,\n\tLarge = 1,\n\tNone = 2,\n\tFailed = 3,\n};"}

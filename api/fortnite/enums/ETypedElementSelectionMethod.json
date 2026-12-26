@@ -1,0 +1,1 @@
+{"name":"ETypedElementSelectionMethod","values":{"Primary":"0","FromSecondary":"1","UseClosest":"2","UseNext":"3"},"content":"// Enum /Script/TypedElementRuntime.ETypedElementSelectionMethod\nenum class ETypedElementSelectionMethod : uint8_t\n{\n\tPrimary = 0,\n\tFromSecondary = 1,\n\tUseClosest = 2,\n\tUseNext = 3,\n};"}

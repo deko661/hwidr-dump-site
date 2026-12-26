@@ -1,0 +1,1 @@
+{"name":"UInt64Property","parent":"UNumericProperty","size":"0x70","members":{"pad_30":{"type":"uint8_t","offset":"0x30"}},"functions":{}}

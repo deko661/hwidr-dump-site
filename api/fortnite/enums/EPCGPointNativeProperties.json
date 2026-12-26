@@ -1,0 +1,1 @@
+{"name":"EPCGPointNativeProperties","values":{"None":"0","Density":"1","BoundsMax":"2","Steepness":"4","MetadataEntry":"8","AllProperties":"16"},"content":"// Enum /Script/PCG.EPCGPointNativeProperties\nenum class EPCGPointNativeProperties : uint8_t\n{\n\tNone = 0,\n\tDensity = 1,\n\tBoundsMax = 2,\n\tSteepness = 4,\n\tMetadataEntry = 8,\n\tAllProperties = 16,\n};"}

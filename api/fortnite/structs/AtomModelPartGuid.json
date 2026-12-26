@@ -1,0 +1,1 @@
+{"name":"AtomModelPartGuid","parent":"","size":"0x14","members":{"Guid":{"type":"struct FGuid","offset":"0x0"},"PartIndex":{"type":"int32_t","offset":"0x10"}},"functions":{}}

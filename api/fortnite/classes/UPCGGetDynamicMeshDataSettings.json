@@ -1,0 +1,1 @@
+{"name":"UPCGGetDynamicMeshDataSettings","parent":"UPCGDataFromActorSettings","size":"0x188","members":{"Options":{"type":"struct FGeometryScriptCopyMeshFromComponentOptions","offset":"0x178"},"pad_184":{"type":"uint8_t","offset":"0x184"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UGizmoArrowComponent","parent":"UGizmoBaseComponent","size":"0x5e0","members":{"pad_5a0":{"type":"uint8_t","offset":"0x5a0"},"Direction":{"type":"struct FVector","offset":"0x5b0"},"Gap":{"type":"float","offset":"0x5c8"},"Length":{"type":"float","offset":"0x5cc"},"Thickness":{"type":"float","offset":"0x5d0"},"pad_5d4":{"type":"uint8_t","offset":"0x5d4"}},"functions":{}}

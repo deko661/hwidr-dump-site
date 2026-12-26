@@ -1,0 +1,1 @@
+{"name":"ESafeZoneStartUp","values":{"UseDefaultGameBehavior":"0","StartsWithAirCraft":"1","ESafeZoneStartUp_MAX":"2","None":"4"},"content":"// Enum /Script/FortniteGame.ESafeZoneStartUp\nenum class ESafeZoneStartUp : uint8_t\n{\n\tUseDefaultGameBehavior = 0,\n\tStartsWithAirCraft = 1,\n\tESafeZoneStartUp_MAX = 2,\n\tNone = 4,\n};"}

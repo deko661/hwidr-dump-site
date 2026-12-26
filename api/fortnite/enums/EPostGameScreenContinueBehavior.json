@@ -1,0 +1,1 @@
+{"name":"EPostGameScreenContinueBehavior","values":{"Next":"0","EPostGameScreenContinueBehavior_MAX":"1","Previous":"2"},"content":"// Enum /Script/FortniteUI.EPostGameScreenContinueBehavior\nenum class EPostGameScreenContinueBehavior : uint8_t\n{\n\tNext = 0,\n\tEPostGameScreenContinueBehavior_MAX = 1,\n\tPrevious = 2,\n};"}

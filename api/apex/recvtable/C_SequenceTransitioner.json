@@ -1,0 +1,1 @@
+{"name":"C_SequenceTransitioner","fields":[{"name":"m_sequenceTransitionerLayerCount","offset":"0x1a0"},{"name":"m_sequenceTransitionerLayers","offset":"0x50"}]}

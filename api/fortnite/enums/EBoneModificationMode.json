@@ -1,0 +1,1 @@
+{"name":"EBoneModificationMode","values":{"BMM_Ignore":"0","BMM_Additive":"1","DefaultWrapping":"2","ETextWrappingPolicy_MAX":"3"},"content":"// Enum /Script/AnimGraphRuntime.EBoneModificationMode\nenum class EBoneModificationMode : uint8_t\n{\n\tBMM_Ignore = 0,\n\tBMM_Additive = 1,\n\tDefaultWrapping = 2,\n\tETextWrappingPolicy_MAX = 3,\n};"}

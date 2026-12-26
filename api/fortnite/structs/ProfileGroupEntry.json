@@ -1,0 +1,1 @@
+{"name":"ProfileGroupEntry","parent":"","size":"0x28","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ProfileGroup":{"type":"class UMcpProfileGroup*","offset":"0x20"}},"functions":{}}

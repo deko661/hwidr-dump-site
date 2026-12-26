@@ -1,0 +1,1 @@
+{"name":"LoadoutSlotOverrideData","parent":"","size":"0x28","members":{"TemplateId":{"type":"class FString","offset":"0x0"},"bMainSlot":{"type":"bool","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"},"VariantOverrides":{"type":"struct TArray<struct FCustomizationInfoData>","offset":"0x18"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EPCGAssetListSource","values":{"Folder":"0","EPCGAssetListSource_MAX":"1","KeepSelectedAttributes":"2"},"content":"// Enum /Script/PCG.EPCGAssetListSource\nenum class EPCGAssetListSource : uint8_t\n{\n\tFolder = 0,\n\tEPCGAssetListSource_MAX = 1,\n\tKeepSelectedAttributes = 2,\n};"}

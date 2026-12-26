@@ -1,0 +1,1 @@
+{"name":"FortUpcomingTournamentData","parent":"","size":"0x40","members":{"Title":{"type":"class FText","offset":"0x0"},"EventId":{"type":"class FString","offset":"0x10"},"EventWindowId":{"type":"class FString","offset":"0x20"},"BeginTime":{"type":"struct FDateTime","offset":"0x30"},"EndTime":{"type":"struct FDateTime","offset":"0x38"}},"functions":{}}

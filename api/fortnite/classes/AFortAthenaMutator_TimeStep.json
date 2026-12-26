@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_TimeStep","parent":"AFortAthenaMutator","size":"0x2f0","members":{"pad_2e6":{"type":"uint8_t","offset":"0x2e6"},"TimeStep":{"type":"float","offset":"0x2e8"},"pad_2ec":{"type":"uint8_t","offset":"0x2ec"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ERankSeasonClause","values":{"SingleSeason":"0","ERankSeasonClause_MAX":"1","ExcludePanelsInFilter":"2"},"content":"// Enum /Script/CompeteUI.ERankSeasonClause\nenum class ERankSeasonClause : uint8_t\n{\n\tSingleSeason = 0,\n\tERankSeasonClause_MAX = 1,\n\tExcludePanelsInFilter = 2,\n};"}

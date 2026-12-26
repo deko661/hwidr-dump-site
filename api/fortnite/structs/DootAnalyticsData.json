@@ -1,0 +1,1 @@
+{"name":"DootAnalyticsData","parent":"","size":"0x40","members":{"TargetId":{"type":"class FString","offset":"0x0"},"DootMatchTime":{"type":"double","offset":"0x10"},"DootCoords":{"type":"struct FVector","offset":"0x18"},"DootItemSpawned":{"type":"class FString","offset":"0x30"}},"functions":{}}

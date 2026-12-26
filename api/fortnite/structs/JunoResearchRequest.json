@@ -1,0 +1,1 @@
+{"name":"JunoResearchRequest","parent":"","size":"0x20","members":{"Context":{"type":"struct FJunoResearchContext","offset":"0x0"},"ResearchTag":{"type":"struct FGameplayTag","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"},"RequestChunks":{"type":"struct TArray<struct FInstancedStruct>","offset":"0x10"}},"functions":{}}

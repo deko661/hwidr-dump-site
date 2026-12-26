@@ -1,0 +1,1 @@
+{"name":"UBasicQuestDefinition","parent":"UQuestDefinitionBase","size":"0xd8","members":{"pad_98":{"type":"uint8_t","offset":"0x98"},"ObjectiveDefinition":{"type":"class UObject*","offset":"0xc0"},"Rewards":{"type":"struct TArray<class UObject*>","offset":"0xc8"}},"functions":{}}

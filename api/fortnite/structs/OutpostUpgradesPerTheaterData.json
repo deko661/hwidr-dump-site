@@ -1,0 +1,1 @@
+{"name":"OutpostUpgradesPerTheaterData","parent":"","size":"0x10","members":{"TheaterSlot":{"type":"int32_t","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"OutpostUpgradesData":{"type":"class UDataTable*","offset":"0x8"}},"functions":{}}

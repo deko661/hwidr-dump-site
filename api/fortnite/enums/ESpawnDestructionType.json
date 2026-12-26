@@ -1,0 +1,1 @@
+{"name":"ESpawnDestructionType","values":{"None":"0","OnSpawnEdge":"1","WholeSpawnArea":"2","Default":"4","BeingUsed":"5"},"content":"// Enum /Script/FortniteGame.ESpawnDestructionType\nenum class ESpawnDestructionType : uint8_t\n{\n\tNone = 0,\n\tOnSpawnEdge = 1,\n\tWholeSpawnArea = 2,\n\tDefault = 4,\n\tBeingUsed = 5,\n};"}

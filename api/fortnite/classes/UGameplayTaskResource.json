@@ -1,0 +1,1 @@
+{"name":"UGameplayTaskResource","parent":"UObject","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ManualResourceID":{"type":"int32_t","offset":"0x28"},"AutoResourceID":{"type":"int8_t","offset":"0x2c"},"pad_2d":{"type":"uint8_t","offset":"0x2d"},"pad_31":{"type":"uint8_t","offset":"0x31"},"bManuallySetID":{"type":"bool","offset":"0x30"}},"functions":{}}

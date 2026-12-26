@@ -1,0 +1,1 @@
+{"name":"FortItemCustomAnimationBlendProfile","parent":"","size":"0x10","members":{"SourceProfile":{"type":"class UBlendProfileStandalone*","offset":"0x0"},"BakedProfile":{"type":"class UBlendProfile*","offset":"0x8"}},"functions":{}}

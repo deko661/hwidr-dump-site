@@ -1,0 +1,1 @@
+{"name":"EBeanAudioCategories","values":{"NONE":"0","VO":"1","Jump":"2","EBeanCharJumpDiveButtonBehaviour_MAX":"3"},"content":"// Enum /Script/BeanstalkRuntime.EBeanAudioCategories\nenum class EBeanAudioCategories : uint8_t\n{\n\tNONE = 0,\n\tVO = 1,\n\tJump = 2,\n\tEBeanCharJumpDiveButtonBehaviour_MAX = 3,\n};"}

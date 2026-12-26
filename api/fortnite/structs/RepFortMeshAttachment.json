@@ -1,0 +1,1 @@
+{"name":"RepFortMeshAttachment","parent":"","size":"0x10","members":{"SkeletalMesh":{"type":"class USkeletalMesh*","offset":"0x0"},"AnimBP":{"type":"class UAnimInstance*","offset":"0x8"}},"functions":{}}

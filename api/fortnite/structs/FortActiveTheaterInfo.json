@@ -1,0 +1,1 @@
+{"name":"FortActiveTheaterInfo","parent":"","size":"0x30","members":{"Theaters":{"type":"struct TArray<struct FFortTheaterMapData>","offset":"0x0"},"Missions":{"type":"struct TArray<struct FFortAvailableTheaterMissions>","offset":"0x10"},"MissionAlerts":{"type":"struct TArray<struct FFortAvailableMissionAlerts>","offset":"0x20"}},"functions":{}}

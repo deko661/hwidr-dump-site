@@ -1,0 +1,1 @@
+{"name":"F_ClusterUnionPendingAddData","parent":"","size":"0x20","members":{"BoneIds":{"type":"TArray<std::int32_t>","offset":"0x0"},"AccelerationPayloads":{"type":"TArray<void>","offset":"0x10"}},"functions":{}}

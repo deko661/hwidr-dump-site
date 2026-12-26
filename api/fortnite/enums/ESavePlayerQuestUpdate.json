@@ -1,0 +1,1 @@
+{"name":"ESavePlayerQuestUpdate","values":{"QuestGiven":"0","ESavePlayerQuestUpdate_MAX":"1","UnknownState":"2"},"content":"// Enum /Script/FortniteGame.ESavePlayerQuestUpdate\nenum class ESavePlayerQuestUpdate : uint8_t\n{\n\tQuestGiven = 0,\n\tESavePlayerQuestUpdate_MAX = 1,\n\tUnknownState = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EPhysicsAssetSolverType","values":{"RBAN":"0","EPhysicsAssetSolverType_MAX":"1","Test":"2"},"content":"// Enum /Script/Engine.EPhysicsAssetSolverType\nenum class EPhysicsAssetSolverType : uint8_t\n{\n\tRBAN = 0,\n\tEPhysicsAssetSolverType_MAX = 1,\n\tTest = 2,\n};"}

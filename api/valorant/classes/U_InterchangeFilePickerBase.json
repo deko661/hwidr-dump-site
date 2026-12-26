@@ -1,0 +1,1 @@
+{"name":"U_InterchangeFilePickerBase","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"ScriptedFilePickerForTranslatorAssetType":{"offset":"","flags":""},"ScriptedFilePickerForTranslatorType":{"offset":"","flags":""}}}

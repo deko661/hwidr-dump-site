@@ -1,0 +1,1 @@
+{"name":"EBeatMarkerType","values":{"None":"0","OnDownbeat":"1","Press":"2","EGemHitMethod_MAX":"3"},"content":"// Enum /Script/SparksCoreRuntime.EBeatMarkerType\nenum class EBeatMarkerType : uint8_t\n{\n\tNone = 0,\n\tOnDownbeat = 1,\n\tPress = 2,\n\tEGemHitMethod_MAX = 3,\n};"}

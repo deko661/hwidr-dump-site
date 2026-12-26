@@ -1,0 +1,1 @@
+{"name":"EObjectiveType","values":{"DestructionObjective":"0","EObjectiveType_MAX":"1","Off":"2"},"content":"// Enum /Script/FortniteGame.EObjectiveType\nenum class EObjectiveType : uint8_t\n{\n\tDestructionObjective = 0,\n\tEObjectiveType_MAX = 1,\n\tOff = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UJunoObservedAssetPathCache","parent":"UDataAsset","size":"0x58","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"FetchedListPath":{"type":"class FString","offset":"0x28"},"FallbackListPath":{"type":"class FString","offset":"0x38"},"pad_48":{"type":"uint8_t","offset":"0x48"}},"functions":{}}

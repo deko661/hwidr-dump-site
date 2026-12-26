@@ -1,0 +1,1 @@
+{"name":"UFortGameFeatureAction_ReplaceExistingActors","parent":"UGameFeatureAction","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ActorReplacementData":{"type":"struct TArray<struct FActorReplacementData>","offset":"0x28"},"PendingReplacements":{"type":"struct TArray<struct FActorReplacementPendingData>","offset":"0x38"}},"functions":{}}

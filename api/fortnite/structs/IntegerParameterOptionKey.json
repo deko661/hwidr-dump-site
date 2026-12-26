@@ -1,0 +1,1 @@
+{"name":"IntegerParameterOptionKey","parent":"","size":"0x20","members":{"ParameterName":{"type":"class FString","offset":"0x0"},"ParameterOption":{"type":"class FString","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FDelMarVehicleReplicatedState_Strafe","parent":"FDelMarVehicleReplicatedState_Ability","size":"0x10","members":{"bLeftSide":{"type":"bool","offset":"0x8"},"pad_9":{"type":"uint8_t","offset":"0x9"},"StrafeKeybindPressTime":{"type":"float","offset":"0xc"}},"functions":{}}

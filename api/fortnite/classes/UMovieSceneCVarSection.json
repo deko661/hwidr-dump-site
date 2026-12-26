@@ -1,0 +1,1 @@
+{"name":"UMovieSceneCVarSection","parent":"UMovieSceneSection","size":"0x168","members":{"pad_123":{"type":"uint8_t","offset":"0x123"},"ConsoleVariableCollections":{"type":"struct TArray<struct FMovieSceneConsoleVariableCollection>","offset":"0x148"},"ConsoleVariables":{"type":"struct FMovieSceneCVarOverrides","offset":"0x158"}},"functions":{}}

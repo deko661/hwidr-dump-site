@@ -1,0 +1,1 @@
+{"name":"NiagaraSimCacheSystemFrame","parent":"","size":"0xd0","members":{"LocalBounds":{"type":"struct FBox","offset":"0x0"},"SystemDataBuffers":{"type":"struct FNiagaraSimCacheDataBuffers","offset":"0x38"}},"functions":{}}

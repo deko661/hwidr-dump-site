@@ -1,0 +1,1 @@
+{"name":"JunoComponentCraftingRequestPart","parent":"","size":"0x10","members":{"PartTag":{"type":"struct FGameplayTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Ingredient":{"type":"class UItemDefinitionBase*","offset":"0x8"}},"functions":{}}

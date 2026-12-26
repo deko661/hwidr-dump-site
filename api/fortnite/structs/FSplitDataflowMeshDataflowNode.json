@@ -1,0 +1,1 @@
+{"name":"FSplitDataflowMeshDataflowNode","parent":"FDataflowNode","size":"0x108","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"InMesh":{"type":"class UDataflowMesh*","offset":"0xe8"},"Mesh":{"type":"class UDynamicMesh*","offset":"0xf0"},"MaterialArray":{"type":"struct TArray<class UMaterialInterface*>","offset":"0xf8"}},"functions":{}}

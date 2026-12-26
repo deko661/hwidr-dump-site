@@ -1,0 +1,1 @@
+{"name":"E_ENiagaraCVarConditionResponse","values":{"None":"0","Enable":"1","Disable":"2","ENiagaraCVarConditionResponse_MAX":"3"},"content":"// Object index 14805\n    enum class E_ENiagaraCVarConditionResponse : std::uint8_t\n    {\n        None = 0,\n        Enable = 1,\n        Disable = 2,\n        ENiagaraCVarConditionResponse_MAX = 3,\n    };"}

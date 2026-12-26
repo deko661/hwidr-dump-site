@@ -1,0 +1,1 @@
+{"name":"UIStateTreeAsyncLoader","parent":"UObject","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PathsToLoad":{"type":"struct TArray<struct FSoftObjectPath>","offset":"0x28"},"pad_38":{"type":"uint8_t","offset":"0x38"},"bHasNewlyCompletedRequests":{"type":"bool","offset":"0x48"},"pad_49":{"type":"uint8_t","offset":"0x49"}},"functions":{}}

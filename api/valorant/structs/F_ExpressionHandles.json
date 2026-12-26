@@ -1,0 +1,1 @@
+{"name":"F_ExpressionHandles","parent":"","size":"0x60","members":{"OrderedAssets":{"type":"TArray<void*>","offset":"0x0"},"Handles":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

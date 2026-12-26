@@ -1,0 +1,1 @@
+{"name":"UParticleModuleMeshRotation","parent":"UParticleModuleRotationBase","size":"0x98","members":{"pad_2b":{"type":"uint8_t","offset":"0x2b"},"StartRotation":{"type":"struct FRawDistributionVector","offset":"0x30"},"pad_91":{"type":"uint8_t","offset":"0x91"},"bInheritParent":{"type":"bool","offset":"0x90"}},"functions":{}}

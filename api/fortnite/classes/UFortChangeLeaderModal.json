@@ -1,0 +1,1 @@
+{"name":"UFortChangeLeaderModal","parent":"UCommonActivatableWidget","size":"0x4c8","members":{"pad_49c":{"type":"uint8_t","offset":"0x49c"},"MemberButtonClass":{"type":"class UCommonButtonBase*","offset":"0x4a0"},"Panel_PartyMembers":{"type":"class UPanelWidget*","offset":"0x4a8"},"pad_4b0":{"type":"uint8_t","offset":"0x4b0"}},"functions":{}}

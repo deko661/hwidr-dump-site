@@ -1,0 +1,1 @@
+{"name":"UFortPlayerFeedbackModalCategoryButton","parent":"UCommonButtonBase","size":"0x15f0","members":{"pad_15d0":{"type":"uint8_t","offset":"0x15d0"},"Text_Label":{"type":"class UCommonTextBlock*","offset":"0x15e0"},"DropdownWidget":{"type":"class UWidget*","offset":"0x15e8"}},"functions":{}}

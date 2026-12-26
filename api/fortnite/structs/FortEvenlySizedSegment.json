@@ -1,0 +1,1 @@
+{"name":"FortEvenlySizedSegment","parent":"","size":"0xa0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SplineMeshComponent":{"type":"class USplineMeshComponent*","offset":"0x88"},"CapsuleComponent":{"type":"class UCapsuleComponent*","offset":"0x90"},"pad_98":{"type":"uint8_t","offset":"0x98"}},"functions":{}}

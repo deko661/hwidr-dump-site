@@ -1,0 +1,1 @@
+{"name":"RigMapperFeatureRange","parent":"","size":"0x20","members":{"bHasLowerBound":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"LowerBound":{"type":"double","offset":"0x8"},"bHasUpperBound":{"type":"bool","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"},"UpperBound":{"type":"double","offset":"0x18"}},"functions":{}}

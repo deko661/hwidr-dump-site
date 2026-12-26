@@ -1,0 +1,1 @@
+{"name":"FMakeRotatorDataflowNode","parent":"FDataflowNode","size":"0x110","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"Pitch":{"type":"float","offset":"0xe8"},"Yaw":{"type":"float","offset":"0xec"},"Roll":{"type":"float","offset":"0xf0"},"pad_f4":{"type":"uint8_t","offset":"0xf4"},"Rotator":{"type":"struct FRotator","offset":"0xf8"}},"functions":{}}

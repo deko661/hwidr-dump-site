@@ -1,0 +1,1 @@
+{"name":"EmoteActivationTrigger","parent":"","size":"0xb8","members":{"EmoteTagQuery":{"type":"struct FGameplayTagQuery","offset":"0x0"},"PlayerTagQuery":{"type":"struct FGameplayTagQuery","offset":"0x48"},"TagsToApply":{"type":"struct FGameplayTagContainer","offset":"0x90"},"duration":{"type":"float","offset":"0xb0"},"pad_b4":{"type":"uint8_t","offset":"0xb4"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FortVerseRpcFrontendIsland","parent":"","size":"0x20","members":{"Environment":{"type":"class FString","offset":"0x0"},"LinkCode":{"type":"class FString","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UDualShockSpatializationSettings","parent":"USoundfieldEncodingSettingsBase","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Spread":{"type":"float","offset":"0x28"},"Priority":{"type":"int32_t","offset":"0x2c"},"Passthrough":{"type":"bool","offset":"0x30"},"pad_31":{"type":"uint8_t","offset":"0x31"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FTrackedObjectiveArray","parent":"FFastArraySerializer","size":"0x68","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"Objectives":{"type":"struct TArray<struct FTrackedObjective>","offset":"0x48"},"NextTrackedIndex":{"type":"int32_t","offset":"0x58"},"pad_5c":{"type":"uint8_t","offset":"0x5c"}},"functions":{}}

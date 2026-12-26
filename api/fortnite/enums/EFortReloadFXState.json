@@ -1,0 +1,1 @@
+{"name":"EFortReloadFXState","values":{"ReloadStart":"0","ReloadEnd":"1","EFortReloadFXState_MAX":"2","Elimination":"4"},"content":"// Enum /Script/FortniteGame.EFortReloadFXState\nenum class EFortReloadFXState : uint8_t\n{\n\tReloadStart = 0,\n\tReloadEnd = 1,\n\tEFortReloadFXState_MAX = 2,\n\tElimination = 4,\n};"}

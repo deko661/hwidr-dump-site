@@ -1,0 +1,1 @@
+{"name":"EPCGUnionDensityFunction","values":{"Maximum":"0","Binary":"1","LeftToRightPriority":"2","KeepAll":"3"},"content":"// Enum /Script/PCG.EPCGUnionDensityFunction\nenum class EPCGUnionDensityFunction : uint8_t\n{\n\tMaximum = 0,\n\tBinary = 1,\n\tLeftToRightPriority = 2,\n\tKeepAll = 3,\n};"}

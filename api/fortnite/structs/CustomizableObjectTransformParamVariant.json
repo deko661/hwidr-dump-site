@@ -1,0 +1,1 @@
+{"name":"CustomizableObjectTransformParamVariant","parent":"","size":"0x10","members":{"Parameters":{"type":"struct TArray<struct FCustomizableObjectTransformValue>","offset":"0x0"}},"functions":{}}

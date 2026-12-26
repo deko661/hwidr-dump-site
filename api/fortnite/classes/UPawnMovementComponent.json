@@ -1,0 +1,1 @@
+{"name":"UPawnMovementComponent","parent":"UNavMovementComponent","size":"0x180","members":{"PawnOwner":{"type":"class APawn*","offset":"0x178"}},"functions":{}}

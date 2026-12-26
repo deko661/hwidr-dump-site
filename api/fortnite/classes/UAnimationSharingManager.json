@@ -1,0 +1,1 @@
+{"name":"UAnimationSharingManager","parent":"UObject","size":"0x118","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Skeletons":{"type":"struct TArray<class Uskeleton*>","offset":"0x28"},"PerSkeletonData":{"type":"struct TArray<class UAnimSharingInstance*>","offset":"0x38"},"pad_48":{"type":"uint8_t","offset":"0x48"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"E_EWaveTableSamplingMode","values":{"FixedSampleRate":"0","FixedResolution":"1","COUNT":"2","EWaveTableSamplingMode_MAX":"3"},"content":"// Object index 18811\n    enum class E_EWaveTableSamplingMode : std::uint8_t\n    {\n        FixedSampleRate = 0,\n        FixedResolution = 1,\n        COUNT = 2,\n        EWaveTableSamplingMode_MAX = 3,\n    };"}

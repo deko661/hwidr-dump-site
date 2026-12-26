@@ -1,0 +1,1 @@
+{"name":"UModularQuest","parent":"UBasicQuest","size":"0x190","members":{"pad_178":{"type":"uint8_t","offset":"0x178"},"QuestExtensions":{"type":"struct TArray<struct TScriptInterface<class UObject>>","offset":"0x180"}},"functions":{}}

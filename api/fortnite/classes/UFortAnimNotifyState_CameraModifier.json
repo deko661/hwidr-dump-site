@@ -1,0 +1,1 @@
+{"name":"UFortAnimNotifyState_CameraModifier","parent":"UAnimNotifyState","size":"0x50","members":{"pad_2a":{"type":"uint8_t","offset":"0x2a"},"CameraModifierClass":{"type":"class UCameraModifier*","offset":"0x30"},"bFinishFadeOutByNotifyEnd":{"type":"bool","offset":"0x38"},"pad_39":{"type":"uint8_t","offset":"0x39"}},"functions":{}}

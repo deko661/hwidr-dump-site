@@ -1,0 +1,1 @@
+{"name":"EDynamicBuildingPlacementType","values":{"CountsTowardsBounds":"0","DestroyAnythingThatCollides":"1","Unknown":"2","Disabled":"3"},"content":"// Enum /Script/FortniteGame.EDynamicBuildingPlacementType\nenum class EDynamicBuildingPlacementType : uint8_t\n{\n\tCountsTowardsBounds = 0,\n\tDestroyAnythingThatCollides = 1,\n\tUnknown = 2,\n\tDisabled = 3,\n};"}

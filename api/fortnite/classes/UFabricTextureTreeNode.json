@@ -1,0 +1,1 @@
+{"name":"UFabricTextureTreeNode","parent":"UObject","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Children":{"type":"struct TArray<class UFabricTextureTreeNode*>","offset":"0x28"},"Texture":{"type":"struct FFabricTextureProviderTexture","offset":"0x38"}},"functions":{}}

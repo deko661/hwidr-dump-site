@@ -1,0 +1,1 @@
+{"name":"ULevelRecordSpawnerEntities","parent":"ULevelRecordSpawner","size":"0x440","members":{"pad_388":{"type":"uint8_t","offset":"0x388"},"SpawnedEntities":{"type":"struct TArray<class UObject*>","offset":"0x3e0"},"pad_3f0":{"type":"uint8_t","offset":"0x3f0"}},"functions":{}}

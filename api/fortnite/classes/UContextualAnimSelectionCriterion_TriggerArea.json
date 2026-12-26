@@ -1,0 +1,1 @@
+{"name":"UContextualAnimSelectionCriterion_TriggerArea","parent":"UContextualAnimSelectionCriterion","size":"0x48","members":{"pad_29":{"type":"uint8_t","offset":"0x29"},"PolygonPoints":{"type":"struct TArray<struct FVector>","offset":"0x30"},"Height":{"type":"float","offset":"0x40"},"pad_44":{"type":"uint8_t","offset":"0x44"}},"functions":{}}

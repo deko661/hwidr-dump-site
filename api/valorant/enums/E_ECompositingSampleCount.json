@@ -1,0 +1,1 @@
+{"name":"E_ECompositingSampleCount","values":{"One":"1","Two":"2","Four":"4","Eight":"8","ECompositingSampleCount_MAX":"9"},"content":"// Object index 11342\n    enum class E_ECompositingSampleCount : std::uint8_t\n    {\n        One = 1,\n        Two = 2,\n        Four = 4,\n        Eight = 8,\n        ECompositingSampleCount_MAX = 9,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"NDCGameplayBurstAttachmentSettings","parent":"","size":"0x38","members":{"SpeedThreshold":{"type":"float","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"GameplayTags":{"type":"struct FGameplayTagContainer","offset":"0x8"},"ComponentTypes":{"type":"struct TArray<class USceneComponent*>","offset":"0x28"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FPCGSoftISMComponentDescriptor","parent":"FSoftISMComponentDescriptor","size":"0x290","members":{"ComponentTags":{"type":"struct TArray<struct FName>","offset":"0x270"},"AdditionalCommaSeparatedTags":{"type":"class FString","offset":"0x280"}},"functions":{}}

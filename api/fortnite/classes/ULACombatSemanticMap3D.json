@@ -1,0 +1,1 @@
+{"name":"ULACombatSemanticMap3D","parent":"UActorComponent","size":"0x170","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"CellSize":{"type":"struct FVector","offset":"0xc8"},"GridOffset":{"type":"struct FVector","offset":"0xe0"},"MapSize":{"type":"struct FIntVector","offset":"0xf8"},"pad_104":{"type":"uint8_t","offset":"0x104"}},"functions":{}}

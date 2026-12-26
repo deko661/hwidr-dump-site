@@ -1,0 +1,1 @@
+{"name":"EDistanceWeightMode","values":{"Linear":"0","Cubic":"1","EDistanceWeightMode_MAX":"2","Full":"4"},"content":"// Enum /Script/RelativeIKOp.EDistanceWeightMode\nenum class EDistanceWeightMode : uint8_t\n{\n\tLinear = 0,\n\tCubic = 1,\n\tEDistanceWeightMode_MAX = 2,\n\tFull = 4,\n};"}

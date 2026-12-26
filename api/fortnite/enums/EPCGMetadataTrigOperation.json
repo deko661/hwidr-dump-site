@@ -1,0 +1,1 @@
+{"name":"EPCGMetadataTrigOperation","values":{"Acos":"0","Atan":"1","Cos":"2","Tan":"3","RadToDeg":"4"},"content":"// Enum /Script/PCG.EPCGMetadataTrigOperation\nenum class EPCGMetadataTrigOperation : uint8_t\n{\n\tAcos = 0,\n\tAtan = 1,\n\tCos = 2,\n\tTan = 3,\n\tRadToDeg = 4,\n};"}

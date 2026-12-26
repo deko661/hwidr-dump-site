@@ -1,0 +1,1 @@
+{"name":"AudioParameterTaskInstanceData","parent":"","size":"0x98","members":{"AudioComponent":{"type":"class UAudioComponent*","offset":"0x0"},"Parameter":{"type":"struct FAudioParameter","offset":"0x8"}},"functions":{}}

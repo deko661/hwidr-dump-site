@@ -1,0 +1,1 @@
+{"name":"UDelMarIntercomEvent","parent":"UObject","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"OwningPlayerState":{"type":"class AFortPlayerState*","offset":"0x28"},"OwningVehicle":{"type":"class ADelMarVehicle*","offset":"0x30"},"IntercomComponent":{"type":"class UDelMarIntercomComponent*","offset":"0x38"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"AFortWeaponRangedDemonFireMask","parent":"AFortWeaponRanged","size":"0x2d98","members":{"FortPlayerPawn":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x2d80"},"OutHits":{"type":"struct TArray<struct FHitResult>","offset":"0x2d88"}},"functions":{}}

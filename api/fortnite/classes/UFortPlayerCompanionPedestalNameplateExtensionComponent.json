@@ -1,0 +1,1 @@
+{"name":"UFortPlayerCompanionPedestalNameplateExtensionComponent","parent":"UFortPedestalNameplateExtensionComponent","size":"0xe0","members":{"CompanionInteractActionDisplayName":{"type":"class FText","offset":"0xb8"},"CompanionEmoteActionDisplayName":{"type":"class FText","offset":"0xc8"},"pad_d8":{"type":"uint8_t","offset":"0xd8"}},"functions":{}}

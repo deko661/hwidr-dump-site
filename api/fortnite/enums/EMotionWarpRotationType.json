@@ -1,0 +1,1 @@
+{"name":"EMotionWarpRotationType","values":{"Default":"0","OppositeDefault":"1","EMotionWarpRotationType_MAX":"2","Waiting":"4"},"content":"// Enum /Script/MotionWarping.EMotionWarpRotationType\nenum class EMotionWarpRotationType : uint8_t\n{\n\tDefault = 0,\n\tOppositeDefault = 1,\n\tEMotionWarpRotationType_MAX = 2,\n\tWaiting = 4,\n};"}

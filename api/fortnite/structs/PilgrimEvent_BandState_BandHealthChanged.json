@@ -1,0 +1,1 @@
+{"name":"PilgrimEvent_BandState_BandHealthChanged","parent":"","size":"0x10","members":{"LastBandHealth":{"type":"float","offset":"0x0"},"NewBandHealth":{"type":"float","offset":"0x4"},"LastBandHealthTier":{"type":"int32_t","offset":"0x8"},"NewBandHealthTier":{"type":"int32_t","offset":"0xc"}},"functions":{}}

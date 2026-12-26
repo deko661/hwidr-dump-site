@@ -1,0 +1,1 @@
+{"name":"EFortInputFilterLevel","values":{"None":"0","Gamepad":"1","EFortInputFilterLevel_MAX":"2","Mythic":"4"},"content":"// Enum /Script/FortniteGame.EFortInputFilterLevel\nenum class EFortInputFilterLevel : uint8_t\n{\n\tNone = 0,\n\tGamepad = 1,\n\tEFortInputFilterLevel_MAX = 2,\n\tMythic = 4,\n};"}

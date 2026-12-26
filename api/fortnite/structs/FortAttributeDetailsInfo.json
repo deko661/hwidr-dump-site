@@ -1,0 +1,1 @@
+{"name":"FortAttributeDetailsInfo","parent":"","size":"0x460","members":{"RequiredTags":{"type":"struct FGameplayTagContainer","offset":"0x0"},"Icon":{"type":"struct FFortMultiSizeBrush","offset":"0x20"},"DisplayName":{"type":"class FText","offset":"0x440"},"Description":{"type":"class FText","offset":"0x450"}},"functions":{}}

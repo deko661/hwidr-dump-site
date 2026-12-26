@@ -1,0 +1,1 @@
+{"name":"UAthenaBroadcastHUDMenuStatusBase","parent":"UFortActorIndicatorWidget","size":"0x4d8","members":{"pad_4b8":{"type":"uint8_t","offset":"0x4b8"},"ZOffset":{"type":"float","offset":"0x4d0"},"pad_4d4":{"type":"uint8_t","offset":"0x4d4"}},"functions":{}}

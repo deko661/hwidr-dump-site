@@ -1,0 +1,1 @@
+{"name":"F_TeamRankingDTO","parent":"","size":"0x18","members":{"Rank":{"type":"std::int32_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Teams":{"type":"TArray<void>","offset":"0x8"}},"functions":{}}

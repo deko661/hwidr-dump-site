@@ -1,0 +1,1 @@
+{"name":"ECodeBlockLanguage","values":{"Unspecified":"0","Verse":"1","Markdown":"2","CSS":"3","TypeScript":"4"},"content":"// Enum /Script/ToolsetRegistry.ECodeBlockLanguage\nenum class ECodeBlockLanguage : uint8_t\n{\n\tUnspecified = 0,\n\tVerse = 1,\n\tMarkdown = 2,\n\tCSS = 3,\n\tTypeScript = 4,\n};"}

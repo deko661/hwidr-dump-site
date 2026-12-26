@@ -1,0 +1,1 @@
+{"name":"EWaveTableBitDepth","values":{"PCM_16":"0","COUNT":"3","FixedSampleRate":"2"},"content":"// Enum /Script/WaveTable.EWaveTableBitDepth\nenum class EWaveTableBitDepth : uint8_t\n{\n\tPCM_16 = 0,\n\tCOUNT = 1,\n\tFixedSampleRate = 2,\n\tCOUNT = 3,\n};"}

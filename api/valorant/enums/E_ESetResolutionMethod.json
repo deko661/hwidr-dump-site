@@ -1,0 +1,1 @@
+{"name":"E_ESetResolutionMethod","values":{"Independent":"0","MaxAxis":"1","CellSize":"2","ESetResolutionMethod_MAX":"3"},"content":"// Object index 14782\n    enum class E_ESetResolutionMethod : std::uint8_t\n    {\n        Independent = 0,\n        MaxAxis = 1,\n        CellSize = 2,\n        ESetResolutionMethod_MAX = 3,\n    };"}

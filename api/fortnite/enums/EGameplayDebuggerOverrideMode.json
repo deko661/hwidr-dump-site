@@ -1,0 +1,1 @@
+{"name":"EGameplayDebuggerOverrideMode","values":{"Enable":"0","UseDefault":"1","Incompatible":"2","Promotable":"3"},"content":"// Enum /Script/GameplayDebugger.EGameplayDebuggerOverrideMode\nenum class EGameplayDebuggerOverrideMode : uint8_t\n{\n\tEnable = 0,\n\tUseDefault = 1,\n\tIncompatible = 2,\n\tPromotable = 3,\n};"}

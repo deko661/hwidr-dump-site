@@ -1,0 +1,1 @@
+{"name":"UDelMarRequestTrackerComponent","parent":"UDelMarRaceManagerComponent","size":"0xd8","members":{"PlayerReadyStates":{"type":"struct FDelMarEvent_TrackedPlayerReadyStates","offset":"0xb8"}},"functions":{}}

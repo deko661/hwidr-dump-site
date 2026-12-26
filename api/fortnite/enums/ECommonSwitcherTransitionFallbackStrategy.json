@@ -1,0 +1,1 @@
+{"name":"ECommonSwitcherTransitionFallbackStrategy","values":{"None":"0","Next":"1","Last":"2","Default":"4","Pressed":"5"},"content":"// Enum /Script/CommonUI.ECommonSwitcherTransitionFallbackStrategy\nenum class ECommonSwitcherTransitionFallbackStrategy : uint8_t\n{\n\tNone = 0,\n\tNext = 1,\n\tLast = 2,\n\tDefault = 4,\n\tPressed = 5,\n};"}

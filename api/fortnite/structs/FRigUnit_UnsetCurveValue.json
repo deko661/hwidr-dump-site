@@ -1,0 +1,1 @@
+{"name":"FRigUnit_UnsetCurveValue","parent":"FRigUnitMutable","size":"0x30","members":{"Curve":{"type":"struct FName","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"},"CachedCurveIndex":{"type":"struct FCachedRigElement","offset":"0x18"}},"functions":{}}

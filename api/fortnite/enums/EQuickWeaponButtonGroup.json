@@ -1,0 +1,1 @@
+{"name":"EQuickWeaponButtonGroup","values":{"DPad":"0","Both":"1","None":"2","PreviouslyEquipped":"3"},"content":"// Enum /Script/FortniteGame.EQuickWeaponButtonGroup\nenum class EQuickWeaponButtonGroup : uint8_t\n{\n\tDPad = 0,\n\tBoth = 1,\n\tNone = 2,\n\tPreviouslyEquipped = 3,\n};"}

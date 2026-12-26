@@ -1,0 +1,1 @@
+{"name":"FNRedwoodConversationTaskNode_DynamicOptions_Parent","parent":"UFortConversationTaskNode","size":"0x178","members":{"PromptTypeIdentifier":{"type":"struct FGameplayTag","offset":"0x170"},"pad_174":{"type":"uint8_t","offset":"0x174"}},"functions":{}}

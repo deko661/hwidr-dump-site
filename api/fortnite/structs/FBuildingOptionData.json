@@ -1,0 +1,1 @@
+{"name":"FBuildingOptionData","parent":"FRadialOptionData","size":"0x100","members":{"ClassSuffix":{"type":"class FString","offset":"0xe0"},"ClassMirrored":{"type":"bool","offset":"0xf0"},"pad_f1":{"type":"uint8_t","offset":"0xf1"}},"functions":{}}

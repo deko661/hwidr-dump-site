@@ -1,0 +1,1 @@
+{"name":"AudioCurveInfo","parent":"","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Curve":{"type":"struct FRichCurve","offset":"0x10"}},"functions":{}}

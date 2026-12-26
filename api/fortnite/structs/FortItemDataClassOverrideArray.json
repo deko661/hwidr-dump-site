@@ -1,0 +1,1 @@
+{"name":"FortItemDataClassOverrideArray","parent":"","size":"0x10","members":{"Array":{"type":"struct TArray<struct FFortItemDataClassOverride>","offset":"0x0"}},"functions":{}}

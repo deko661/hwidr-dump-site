@@ -1,0 +1,1 @@
+{"name":"DelMarVehicleController_WheelData","parent":"","size":"0x24","members":{"SuspensionBone":{"type":"struct FBoneReference","offset":"0x0"},"SteeringBone":{"type":"struct FBoneReference","offset":"0xc"},"RollBone":{"type":"struct FBoneReference","offset":"0x18"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FrontendLobbyActor","parent":"","size":"0x70","members":{"ActorClass":{"type":"uint8_t","offset":"0x0"},"LobbyPosition":{"type":"struct FLobbyPositionData","offset":"0x20"}},"functions":{}}

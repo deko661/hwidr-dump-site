@@ -1,0 +1,1 @@
+{"name":"EPannerMode","values":{"LegacyStereo":"0","Surround":"1","DirectAssignment":"2","Invalid":"3"},"content":"// Enum /Script/HarmonixDsp.EPannerMode\nenum class EPannerMode : uint8_t\n{\n\tLegacyStereo = 0,\n\tSurround = 1,\n\tDirectAssignment = 2,\n\tInvalid = 3,\n};"}

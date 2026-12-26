@@ -1,0 +1,1 @@
+{"name":"LensBloomSettings","parent":"","size":"0xc8","members":{"Intensity":{"type":"float","offset":"0x0"},"GaussianSum":{"type":"struct FGaussianSumBloomSettings","offset":"0x4"},"Convolution":{"type":"struct FConvolutionBloomSettings","offset":"0x88"},"Method":{"type":"uint8_t","offset":"0xc0"},"pad_c1":{"type":"uint8_t","offset":"0xc1"}},"functions":{}}

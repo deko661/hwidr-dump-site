@@ -1,0 +1,1 @@
+{"name":"CatalogCustomOfferInfo","parent":"","size":"0x28","members":{"ExperimentName":{"type":"class FString","offset":"0x0"},"ReplacesOfferIds":{"type":"struct TArray<class FString>","offset":"0x10"},"bLogExposureOnServer":{"type":"bool","offset":"0x20"},"bRestrictsGifting":{"type":"bool","offset":"0x21"},"pad_22":{"type":"uint8_t","offset":"0x22"}},"functions":{}}

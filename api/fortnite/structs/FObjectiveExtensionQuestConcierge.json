@@ -1,0 +1,1 @@
+{"name":"FObjectiveExtensionQuestConcierge","parent":"FObjectiveExtensionData","size":"0x48","members":{"ObjectivePlayerRequirement":{"type":"struct FGameplayTagQuery","offset":"0x0"}},"functions":{}}

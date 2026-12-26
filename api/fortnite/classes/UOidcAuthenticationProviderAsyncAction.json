@@ -1,0 +1,1 @@
+{"name":"UOidcAuthenticationProviderAsyncAction","parent":"UBlueprintAsyncActionBase","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"OnAuthenticationCompleted":{"type":"struct FMulticastScriptDelegate","offset":"0x30"},"OidcAuthenticationProvider":{"type":"class UOidcAuthenticationProvider*","offset":"0x40"}},"functions":{}}

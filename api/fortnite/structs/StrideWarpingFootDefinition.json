@@ -1,0 +1,1 @@
+{"name":"StrideWarpingFootDefinition","parent":"","size":"0x24","members":{"IKFootBone":{"type":"struct FBoneReference","offset":"0x0"},"FKFootBone":{"type":"struct FBoneReference","offset":"0xc"},"ThighBone":{"type":"struct FBoneReference","offset":"0x18"}},"functions":{}}

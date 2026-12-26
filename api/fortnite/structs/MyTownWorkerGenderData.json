@@ -1,0 +1,1 @@
+{"name":"MyTownWorkerGenderData","parent":"","size":"0x18","members":{"Gender":{"type":"uint8_t","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"SelectionWeight":{"type":"int32_t","offset":"0x4"},"PotraitData":{"type":"struct TArray<struct FMyTownWorkerPortraitData>","offset":"0x8"}},"functions":{}}

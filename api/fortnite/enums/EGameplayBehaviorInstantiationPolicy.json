@@ -1,0 +1,1 @@
+{"name":"EGameplayBehaviorInstantiationPolicy","values":{"Instantiate":"0","DontInstantiate":"1","Root":"2","ByTags":"3"},"content":"// Enum /Script/GameplayBehaviorsModule.EGameplayBehaviorInstantiationPolicy\nenum class EGameplayBehaviorInstantiationPolicy : uint8_t\n{\n\tInstantiate = 0,\n\tDontInstantiate = 1,\n\tRoot = 2,\n\tByTags = 3,\n};"}

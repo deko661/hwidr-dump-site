@@ -1,0 +1,1 @@
+{"name":"E_EAresSocialTriggerMode","values":{"Friend":"0","Party":"1","EAresSocialTriggerMode_MAX":"2"},"content":"// Object index 18398\n    enum class E_EAresSocialTriggerMode : std::uint8_t\n    {\n        Friend = 0,\n        Party = 1,\n        EAresSocialTriggerMode_MAX = 2,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"ETextTransformPolicy","values":{"None":"0","ToUpper":"1","Inherit":"2","SnapToPixel":"3"},"content":"// Enum /Script/SlateCore.ETextTransformPolicy\nenum class ETextTransformPolicy : uint8_t\n{\n\tNone = 0,\n\tToUpper = 1,\n\tInherit = 2,\n\tSnapToPixel = 3,\n};"}

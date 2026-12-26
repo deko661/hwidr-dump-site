@@ -1,0 +1,1 @@
+{"name":"EJunoRecipeSortType","values":{"BySet":"0","BySortPriority":"1","EJunoRecipeSortType_MAX":"2","InWorld":"4"},"content":"// Enum /Script/JunoCraftingBaseRuntime.EJunoRecipeSortType\nenum class EJunoRecipeSortType : uint8_t\n{\n\tBySet = 0,\n\tBySortPriority = 1,\n\tEJunoRecipeSortType_MAX = 2,\n\tInWorld = 4,\n};"}

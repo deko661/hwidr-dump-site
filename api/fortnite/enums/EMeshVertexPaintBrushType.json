@@ -1,0 +1,1 @@
+{"name":"EMeshVertexPaintBrushType","values":{"Paint":"0","Soften":"1","LastValue":"2","Red":"4","Blue":"5"},"content":"// Enum /Script/MeshModelingTools.EMeshVertexPaintBrushType\nenum class EMeshVertexPaintBrushType : uint8_t\n{\n\tPaint = 0,\n\tSoften = 1,\n\tLastValue = 2,\n\tRed = 4,\n\tBlue = 5,\n};"}

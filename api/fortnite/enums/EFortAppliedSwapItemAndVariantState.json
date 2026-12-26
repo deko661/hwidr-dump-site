@@ -1,0 +1,1 @@
+{"name":"EFortAppliedSwapItemAndVariantState","values":{"None":"0","Inactive":"1","Random":"2","EDefaultCharacterSelection_MAX":"3"},"content":"// Enum /Script/FortniteGame.EFortAppliedSwapItemAndVariantState\nenum class EFortAppliedSwapItemAndVariantState : uint8_t\n{\n\tNone = 0,\n\tInactive = 1,\n\tRandom = 2,\n\tEDefaultCharacterSelection_MAX = 3,\n};"}

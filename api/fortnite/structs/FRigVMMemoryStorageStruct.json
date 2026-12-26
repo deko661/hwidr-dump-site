@@ -1,0 +1,1 @@
+{"name":"FRigVMMemoryStorageStruct","parent":"FInstancedPropertyBag","size":"0x48","members":{"pad_10":{"type":"uint8_t","offset":"0x10"}},"functions":{}}

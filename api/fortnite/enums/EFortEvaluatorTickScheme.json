@@ -1,0 +1,1 @@
+{"name":"EFortEvaluatorTickScheme","values":{"Autonomous":"0","RequestedOrActive":"1","OneShot":"2","EFortOpportunityLifespanMode_MAX":"3"},"content":"// Enum /Script/FortniteAIServer.EFortEvaluatorTickScheme\nenum class EFortEvaluatorTickScheme : uint8_t\n{\n\tAutonomous = 0,\n\tRequestedOrActive = 1,\n\tOneShot = 2,\n\tEFortOpportunityLifespanMode_MAX = 3,\n};"}

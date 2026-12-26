@@ -1,0 +1,1 @@
+{"name":"ERespawnRequirements","values":{"RespawnOnly":"0","Both":"1","Spectate":"2","ERespawnSpectateBehavior_MAX":"3"},"content":"// Enum /Script/FortniteGame.ERespawnRequirements\nenum class ERespawnRequirements : uint8_t\n{\n\tRespawnOnly = 0,\n\tBoth = 1,\n\tSpectate = 2,\n\tERespawnSpectateBehavior_MAX = 3,\n};"}

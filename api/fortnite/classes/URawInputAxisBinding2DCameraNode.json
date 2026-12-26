@@ -1,0 +1,1 @@
+{"name":"URawInputAxisBinding2DCameraNode","parent":"UInput2DCameraNode","size":"0x68","members":{"pad_31":{"type":"uint8_t","offset":"0x31"},"AxisActions":{"type":"struct TArray<class UInputAction*>","offset":"0x38"},"Multiplier":{"type":"struct FVector2dCameraParameter","offset":"0x48"}},"functions":{}}

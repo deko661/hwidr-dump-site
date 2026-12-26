@@ -1,0 +1,1 @@
+{"name":"EMashPhase","values":{"NotStarted":"0","Survival":"1","Moving":"2","EndlessModePreparation":"3","Ended":"4"},"content":"// Enum /Script/FortniteGame.EMashPhase\nenum class EMashPhase : uint8_t\n{\n\tNotStarted = 0,\n\tSurvival = 1,\n\tMoving = 2,\n\tEndlessModePreparation = 3,\n\tEnded = 4,\n};"}

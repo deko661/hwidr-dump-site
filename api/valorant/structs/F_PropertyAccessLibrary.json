@@ -1,0 +1,1 @@
+{"name":"F_PropertyAccessLibrary","parent":"","size":"0x78","members":{"PathSegments":{"type":"TArray<void>","offset":"0x0"},"SrcPaths":{"type":"TArray<void>","offset":"0x10"},"DestPaths":{"type":"TArray<void>","offset":"0x20"},"CopyBatchArray":{"type":"TArray<void>","offset":"0x30"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

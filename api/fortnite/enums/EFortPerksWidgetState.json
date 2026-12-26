@@ -1,0 +1,1 @@
+{"name":"EFortPerksWidgetState","values":{"Normal":"0","Evolution":"1","CheckBox":"2","EFortPlayerSurveyResponseChoiceType_MAX":"3"},"content":"// Enum /Script/FortniteUI.EFortPerksWidgetState\nenum class EFortPerksWidgetState : uint8_t\n{\n\tNormal = 0,\n\tEvolution = 1,\n\tCheckBox = 2,\n\tEFortPlayerSurveyResponseChoiceType_MAX = 3,\n};"}

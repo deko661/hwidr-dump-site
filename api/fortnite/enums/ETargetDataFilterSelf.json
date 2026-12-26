@@ -1,0 +1,1 @@
+{"name":"ETargetDataFilterSelf","values":{"TDFS_Any":"0","TDFS_NoOthers":"1","WhenTrue":"2","EWaitGameplayTagQueryTriggerCondition_MAX":"3"},"content":"// Enum /Script/GameplayAbilities.ETargetDataFilterSelf\nenum class ETargetDataFilterSelf : uint8_t\n{\n\tTDFS_Any = 0,\n\tTDFS_NoOthers = 1,\n\tWhenTrue = 2,\n\tEWaitGameplayTagQueryTriggerCondition_MAX = 3,\n};"}

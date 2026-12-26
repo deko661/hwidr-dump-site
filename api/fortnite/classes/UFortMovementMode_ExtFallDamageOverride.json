@@ -1,0 +1,1 @@
+{"name":"UFortMovementMode_ExtFallDamageOverride","parent":"UFortMovementMode_ExtDamageLanding","size":"0x548","members":{"pad_514":{"type":"uint8_t","offset":"0x514"},"SendEventsPreActivationTags":{"type":"struct FGameplayTagContainer","offset":"0x528"}},"functions":{}}

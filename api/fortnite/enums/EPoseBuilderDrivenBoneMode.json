@@ -1,0 +1,1 @@
+{"name":"EPoseBuilderDrivenBoneMode","values":{"Default":"0","AimMath":"1","SPR":"2","EPoseBuilderDriverMode_MAX":"3"},"content":"// Enum /Script/PoseBuilder.EPoseBuilderDrivenBoneMode\nenum class EPoseBuilderDrivenBoneMode : uint8_t\n{\n\tDefault = 0,\n\tAimMath = 1,\n\tSPR = 2,\n\tEPoseBuilderDriverMode_MAX = 3,\n};"}

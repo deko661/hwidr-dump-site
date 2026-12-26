@@ -1,0 +1,1 @@
+{"name":"URetargetedBodyRules","parent":"UDataAsset","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"StateRules":{"type":"struct TArray<struct FRetargetedBodyStateRule>","offset":"0x28"},"WeaponRules":{"type":"struct TArray<struct FRetargetedBodyWeaponRule>","offset":"0x38"},"pad_48":{"type":"uint8_t","offset":"0x48"}},"functions":{}}

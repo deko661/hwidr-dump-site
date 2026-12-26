@@ -1,0 +1,1 @@
+{"name":"UKeyPlayerInfoWidget","parent":"UFortHUDElementWidget","size":"0x398","members":{"pad_370":{"type":"uint8_t","offset":"0x370"},"KeyStatusTag":{"type":"struct FGameplayTag","offset":"0x378"},"pad_37c":{"type":"uint8_t","offset":"0x37c"}},"functions":{}}

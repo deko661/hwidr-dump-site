@@ -1,0 +1,1 @@
+{"name":"F_AresIconButtonStyle","parent":"","size":"0x24","members":{"IconScale":{"type":"float","offset":"0x0"},"IconColor":{"type":"std::uint8_t","offset":"0x4"},"ButtonColor":{"type":"std::uint8_t","offset":"0x14"}},"functions":{}}

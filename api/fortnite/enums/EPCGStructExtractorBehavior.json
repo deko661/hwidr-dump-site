@@ -1,0 +1,1 @@
+{"name":"EPCGStructExtractorBehavior","values":{"ExtractRootOnly":"0","Extract":"1","Depth":"2","EPCGSubgraphDepthMode_MAX":"3"},"content":"// Enum /Script/PCG.EPCGStructExtractorBehavior\nenum class EPCGStructExtractorBehavior : uint8_t\n{\n\tExtractRootOnly = 0,\n\tExtract = 1,\n\tDepth = 2,\n\tEPCGSubgraphDepthMode_MAX = 3,\n};"}

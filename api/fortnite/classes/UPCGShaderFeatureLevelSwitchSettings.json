@@ -1,0 +1,1 @@
+{"name":"UPCGShaderFeatureLevelSwitchSettings","parent":"UPCGPlatformSwitchSettingsBase","size":"0xc0","members":{"pad_a4":{"type":"uint8_t","offset":"0xa4"},"RHIFeatureLevelOutputs":{"type":"struct TArray<struct FName>","offset":"0xa8"},"CookedFeatureLevel":{"type":"int32_t","offset":"0xb8"},"pad_bc":{"type":"uint8_t","offset":"0xbc"}},"functions":{}}

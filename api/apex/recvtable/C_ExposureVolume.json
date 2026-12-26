@@ -1,0 +1,1 @@
+{"name":"C_ExposureVolume","fields":[{"name":"m_exposurePriority","offset":"0x958"},{"name":"m_exposureTarget","offset":"0x948"},{"name":"m_exposureTargetName","offset":"0x950"},{"name":"m_volumeTester","offset":"0x940"}]}

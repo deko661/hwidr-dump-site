@@ -1,0 +1,1 @@
+{"name":"JetpackFlyingStatusConfig","parent":"","size":"0x30","members":{"Status":{"type":"enum class EBarnTowelFlyingStatus","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"CooldownTag":{"type":"struct FGameplayTag","offset":"0x4"},"CooldownDuration":{"type":"struct FScalableFloat","offset":"0x8"}},"functions":{}}

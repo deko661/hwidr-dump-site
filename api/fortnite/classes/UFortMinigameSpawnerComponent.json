@@ -1,0 +1,1 @@
+{"name":"UFortMinigameSpawnerComponent","parent":"UFortMinigameItemContainerComponent","size":"0x160","members":{"pad_128":{"type":"uint8_t","offset":"0x128"},"ToSpawnList":{"type":"struct TArray<struct FMinigameSpawnerSpawnParams>","offset":"0x150"}},"functions":{}}

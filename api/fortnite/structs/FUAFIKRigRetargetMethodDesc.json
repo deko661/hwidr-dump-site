@@ -1,0 +1,1 @@
+{"name":"FUAFIKRigRetargetMethodDesc","parent":"FUAFRetargetMethodDesc","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"IKRetargeter":{"type":"struct FBindableObject","offset":"0x8"},"VariableBindings":{"type":"struct FInstancedPropertyBag","offset":"0x28"}},"functions":{}}

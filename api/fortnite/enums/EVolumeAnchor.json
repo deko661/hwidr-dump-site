@@ -1,0 +1,1 @@
+{"name":"EVolumeAnchor","values":{"Bottom":"0","Center":"1","Linear":"2","SmoothStep":"3"},"content":"// Enum /Script/PelvisVolumeOp.EVolumeAnchor\nenum class EVolumeAnchor : uint8_t\n{\n\tBottom = 0,\n\tCenter = 1,\n\tLinear = 2,\n\tSmoothStep = 3,\n};"}

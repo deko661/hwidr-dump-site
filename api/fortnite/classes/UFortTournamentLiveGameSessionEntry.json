@@ -1,0 +1,1 @@
+{"name":"UFortTournamentLiveGameSessionEntry","parent":"UCommonButtonLegacy","size":"0x1640","members":{"pad_1620":{"type":"uint8_t","offset":"0x1620"},"Text_PlayerList":{"type":"class UCommonTextBlock*","offset":"0x1628"},"Text_GameTimeDuration":{"type":"class UCommonTextBlock*","offset":"0x1630"},"pad_1638":{"type":"uint8_t","offset":"0x1638"}},"functions":{}}

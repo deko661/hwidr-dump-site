@@ -1,0 +1,1 @@
+{"name":"EEventTournamentType","values":{"Online":"0","Test":"1","EEventTournamentType_MAX":"2"},"content":"// Enum /Script/FortniteGame.EEventTournamentType\nenum class EEventTournamentType : uint8_t\n{\n\tOnline = 0,\n\tTest = 1,\n\tEEventTournamentType_MAX = 2,\n};"}

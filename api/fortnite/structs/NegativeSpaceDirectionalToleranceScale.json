@@ -1,0 +1,1 @@
+{"name":"NegativeSpaceDirectionalToleranceScale","parent":"","size":"0x28","members":{"Direction":{"type":"struct FVector","offset":"0x0"},"AngleRange":{"type":"double","offset":"0x18"},"ScaleFactor":{"type":"double","offset":"0x20"}},"functions":{}}

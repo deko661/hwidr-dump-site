@@ -1,0 +1,1 @@
+{"name":"EBagelDifficulty","values":{"Easy":"0","Hard":"1","FlagUp":"2","EBarrierFlagState_MAX":"3"},"content":"// Enum /Script/FortniteGame.EBagelDifficulty\nenum class EBagelDifficulty : uint8_t\n{\n\tEasy = 0,\n\tHard = 1,\n\tFlagUp = 2,\n\tEBarrierFlagState_MAX = 3,\n};"}

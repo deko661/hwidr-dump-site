@@ -1,0 +1,1 @@
+{"name":"EConvertedType","values":{"NPC":"0","All":"1","EConvertedType_MAX":"2","Sight":"4"},"content":"// Enum /Script/FortniteAI.EConvertedType\nenum class EConvertedType : uint8_t\n{\n\tNPC = 0,\n\tAll = 1,\n\tEConvertedType_MAX = 2,\n\tSight = 4,\n};"}

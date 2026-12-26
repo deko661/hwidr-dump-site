@@ -1,0 +1,1 @@
+{"name":"FFortAICommandSOUsageData","parent":"FFortAICommandSOUsageDataBase","size":"0x10","members":{"pad_7":{"type":"uint8_t","offset":"0x7"},"SOActor":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x8"}},"functions":{}}

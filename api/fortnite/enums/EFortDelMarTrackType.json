@@ -1,0 +1,1 @@
+{"name":"EFortDelMarTrackType","values":{"Default":"0","Instance":"1"},"content":"// Enum /Script/FortDelMarTrackRuntime.EFortDelMarTrackType\nenum class EFortDelMarTrackType : uint8_t\n{\n\tDefault = 0,\n\tInstance = 1,\n};"}

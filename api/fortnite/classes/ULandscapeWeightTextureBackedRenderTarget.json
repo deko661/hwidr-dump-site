@@ -1,0 +1,1 @@
+{"name":"ULandscapeWeightTextureBackedRenderTarget","parent":"ULandscapeTextureBackedRenderTargetBase","size":"0x50","members":{"pad_42":{"type":"uint8_t","offset":"0x42"},"bUseAlphaChannel":{"type":"bool","offset":"0x48"},"pad_49":{"type":"uint8_t","offset":"0x49"}},"functions":{}}

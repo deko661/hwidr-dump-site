@@ -1,0 +1,1 @@
+{"name":"EMetaSoundOutputAudioFormat","values":{"Mono":"0","Quad":"1","SevenDotOne":"2","COUNT":"3"},"content":"// Enum /Script/MetasoundEngine.EMetaSoundOutputAudioFormat\nenum class EMetaSoundOutputAudioFormat : uint8_t\n{\n\tMono = 0,\n\tQuad = 1,\n\tSevenDotOne = 2,\n\tCOUNT = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FortClientEvent","parent":"","size":"0x18","members":{"CategoryName":{"type":"struct FName","offset":"0x0"},"EventName":{"type":"struct FName","offset":"0x4"},"EventSource":{"type":"class UObject*","offset":"0x8"},"EventFocus":{"type":"class UObject*","offset":"0x10"}},"functions":{}}

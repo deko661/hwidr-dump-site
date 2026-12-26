@@ -1,0 +1,1 @@
+{"name":"F_AnimBlueprintFunctionData","parent":"","size":"0x40","members":{"OutputPoseNodeProperty":{"type":"std::uint8_t","offset":"0x0"},"InputPoseNodeProperties":{"type":"TArray<void>","offset":"0x20"},"InputProperties":{"type":"TArray<void>","offset":"0x30"}},"functions":{}}

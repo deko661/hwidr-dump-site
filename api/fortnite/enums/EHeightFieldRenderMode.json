@@ -1,0 +1,1 @@
+{"name":"EHeightFieldRenderMode","values":{"Solid":"0","EHeightFieldRenderMode_MAX":"1","TotalCost":"2"},"content":"// Enum /Script/NavigationSystem.EHeightFieldRenderMode\nenum class EHeightFieldRenderMode : uint8_t\n{\n\tSolid = 0,\n\tEHeightFieldRenderMode_MAX = 1,\n\tTotalCost = 2,\n};"}

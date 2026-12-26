@@ -1,0 +1,1 @@
+{"name":"UFortAthenaCreativeMatchmakingWidget","parent":"UFortMatchmakingWidgetBase","size":"0x390","members":{"pad_370":{"type":"uint8_t","offset":"0x370"},"pad_389":{"type":"uint8_t","offset":"0x389"},"bIsCreativeHUD":{"type":"bool","offset":"0x388"}},"functions":{}}

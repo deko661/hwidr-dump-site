@@ -1,0 +1,1 @@
+{"name":"EJumpDirection","values":{"Forward":"0","Left":"1","EJumpDirection_MAX":"2","GreaterThan":"4"},"content":"// Enum /Script/EspressoGameplayRuntime.EJumpDirection\nenum class EJumpDirection : uint8_t\n{\n\tForward = 0,\n\tLeft = 1,\n\tEJumpDirection_MAX = 2,\n\tGreaterThan = 4,\n};"}

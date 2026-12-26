@@ -1,0 +1,1 @@
+{"name":"EGLTFMaterialVariantMode","values":{"None":"2","UseMeshData":"1","JPEG":"3"},"content":"// Enum /Script/GLTFExporter.EGLTFMaterialVariantMode\nenum class EGLTFMaterialVariantMode : uint8_t\n{\n\tNone = 0,\n\tUseMeshData = 1,\n\tNone = 2,\n\tJPEG = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UEnvQueryGenerator_SimpleGrid","parent":"UEnvQueryGenerator_ProjectedPoints","size":"0x108","members":{"GridSize":{"type":"struct FAIDataProviderFloatValue","offset":"0x90"},"SpaceBetween":{"type":"struct FAIDataProviderFloatValue","offset":"0xc8"},"GenerateAround":{"type":"class UEnvQueryContext*","offset":"0x100"}},"functions":{}}

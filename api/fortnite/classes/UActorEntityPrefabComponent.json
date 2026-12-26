@@ -1,0 +1,1 @@
+{"name":"UActorEntityPrefabComponent","parent":"UActorComponent","size":"0xd8","members":{"EntityClass":{"type":"uint8_t","offset":"0xb8"}},"functions":{}}

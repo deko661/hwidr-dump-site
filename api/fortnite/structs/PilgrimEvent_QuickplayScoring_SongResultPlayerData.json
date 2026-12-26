@@ -1,0 +1,1 @@
+{"name":"PilgrimEvent_QuickplayScoring_SongResultPlayerData","parent":"","size":"0x78","members":{"ForPlayer":{"type":"class AFortPlayerPawn*","offset":"0x0"},"SetlistIndex":{"type":"int32_t","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"},"SongResultData":{"type":"struct FPilgrimQuickplaySongResultData","offset":"0x10"}},"functions":{}}

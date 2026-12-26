@@ -1,0 +1,1 @@
+{"name":"ULiveLinkComponentSettings","parent":"UObject","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"DefaultControllerForRole":{"type":"uint8_t>","offset":"0x28"},"bUpdateSubjectsImmediatelyInPIE":{"type":"bool","offset":"0x38"},"pad_39":{"type":"uint8_t","offset":"0x39"}},"functions":{}}

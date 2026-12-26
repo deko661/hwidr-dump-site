@@ -1,0 +1,1 @@
+{"name":"FortItemEntryTestList","parent":"","size":"0x10","members":{"ItemList":{"type":"struct TArray<struct FFortItemEntryTestEntry>","offset":"0x0"}},"functions":{}}

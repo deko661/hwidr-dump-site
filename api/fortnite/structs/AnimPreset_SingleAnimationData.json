@@ -1,0 +1,1 @@
+{"name":"AnimPreset_SingleAnimationData","parent":"","size":"0x10","members":{"Animation":{"type":"class UAnimSequence*","offset":"0x0"},"PlayRate":{"type":"float","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"}},"functions":{}}

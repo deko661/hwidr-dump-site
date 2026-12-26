@@ -1,0 +1,1 @@
+{"name":"EAircraftLaunchReason","values":{"StdTimerAllPlayers":"0","StdTimerMostPlayers":"1","StdTimerFewPlayers":"2"},"content":"// Enum /Script/FortniteGame.EAircraftLaunchReason\nenum class EAircraftLaunchReason : uint8_t\n{\n\tStdTimerAllPlayers = 0,\n\tStdTimerMostPlayers = 1,\n\tStdTimerFewPlayers = 2,\n};"}

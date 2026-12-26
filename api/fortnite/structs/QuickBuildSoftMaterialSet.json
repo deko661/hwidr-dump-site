@@ -1,0 +1,1 @@
+{"name":"QuickBuildSoftMaterialSet","parent":"","size":"0x60","members":{"PreviewMaterial":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"PreviewMaterial_Underside":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x20"},"PreviewMaterial_CP":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x40"}},"functions":{}}

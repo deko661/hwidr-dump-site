@@ -1,0 +1,1 @@
+{"name":"UNiagaraDataInterfaceCamera","parent":"UNiagaraDataInterface","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PlayerControllerIndex":{"type":"int32_t","offset":"0x38"},"bRequireCurrentFrameData":{"type":"bool","offset":"0x3c"},"pad_3d":{"type":"uint8_t","offset":"0x3d"}},"functions":{}}

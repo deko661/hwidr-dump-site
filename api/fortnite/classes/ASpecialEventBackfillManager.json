@@ -1,0 +1,1 @@
+{"name":"ASpecialEventBackfillManager","parent":"AActor","size":"0x288","members":{"MeshNetworkComponent":{"type":"class UMeshNetworkComponent*","offset":"0x278"},"BackfillComponent":{"type":"class USpecialEventBackfillComponent*","offset":"0x280"}},"functions":{}}

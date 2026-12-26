@@ -1,0 +1,1 @@
+{"name":"FLaserGridConnectionEntry","parent":"FFastArraySerializerItem","size":"0x18","members":{"OutletConnection":{"type":"struct FLaserOutletConnection","offset":"0xc"},"State":{"type":"enum class ELaserConnectionState","offset":"0xe"},"pad_f":{"type":"uint8_t","offset":"0xf"},"LaserCapsuleComponent":{"type":"class ULaserCapsuleComponent*","offset":"0x10"}},"functions":{}}

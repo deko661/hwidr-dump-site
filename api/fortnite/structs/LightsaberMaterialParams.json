@@ -1,0 +1,1 @@
+{"name":"LightsaberMaterialParams","parent":"","size":"0x28","members":{"BladeHueLinear":{"type":"struct FLinearColor","offset":"0x0"},"EmissiveIntensity":{"type":"double","offset":"0x10"},"ArcIntensity":{"type":"double","offset":"0x18"},"Stability":{"type":"double","offset":"0x20"}},"functions":{}}

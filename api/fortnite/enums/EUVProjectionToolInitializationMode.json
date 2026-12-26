@@ -1,0 +1,1 @@
+{"name":"EUVProjectionToolInitializationMode","values":{"Default":"0","AutoFit":"1","EUVProjectionToolInitializationMode_MAX":"2"},"content":"// Enum /Script/MeshModelingTools.EUVProjectionToolInitializationMode\nenum class EUVProjectionToolInitializationMode : uint8_t\n{\n\tDefault = 0,\n\tAutoFit = 1,\n\tEUVProjectionToolInitializationMode_MAX = 2,\n};"}

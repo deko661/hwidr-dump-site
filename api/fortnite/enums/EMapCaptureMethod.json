@@ -1,0 +1,1 @@
+{"name":"EMapCaptureMethod","values":{"None":"2","StaticCapture":"1","SpecialActor":"3"},"content":"// Enum /Script/FortniteGame.EMapCaptureMethod\nenum class EMapCaptureMethod : uint8_t\n{\n\tNone = 0,\n\tStaticCapture = 1,\n\tNone = 2,\n\tSpecialActor = 3,\n};"}

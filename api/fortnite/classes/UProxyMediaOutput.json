@@ -1,0 +1,1 @@
+{"name":"UProxyMediaOutput","parent":"UMediaOutput","size":"0x48","members":{"pad_2c":{"type":"uint8_t","offset":"0x2c"},"DynamicProxy":{"type":"class UMediaOutput*","offset":"0x30"},"Proxy":{"type":"class UMediaOutput*","offset":"0x38"},"pad_40":{"type":"uint8_t","offset":"0x40"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UParticleModuleVelocity_Seeded","parent":"UParticleModuleVelocity","size":"0xe0","members":{"RandomSeedInfo":{"type":"struct FParticleRandomSeedInfo","offset":"0xc8"}},"functions":{}}

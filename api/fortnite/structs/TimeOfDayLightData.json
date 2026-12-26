@@ -1,0 +1,1 @@
+{"name":"TimeOfDayLightData","parent":"","size":"0x28","members":{"LightComponentName":{"type":"class FString","offset":"0x0"},"IntensityMultipliers":{"type":"struct FTimeOfDayFloats","offset":"0x10"},"LightFunctionMaterial":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x20"}},"functions":{}}

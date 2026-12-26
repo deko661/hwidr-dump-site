@@ -1,0 +1,1 @@
+{"name":"E_EAresClientDemoState","values":{"Inactive":"0","Recording":"1","Playback":"2","EAresClientDemoState_MAX":"3"},"content":"// Object index 17873\n    enum class E_EAresClientDemoState : std::uint8_t\n    {\n        Inactive = 0,\n        Recording = 1,\n        Playback = 2,\n        EAresClientDemoState_MAX = 3,\n    };"}

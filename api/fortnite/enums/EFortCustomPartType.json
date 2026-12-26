@@ -1,0 +1,1 @@
+{"name":"EFortCustomPartType","values":{"Head":"0","Hat":"1","MiscOrTail":"2","Gameplay":"3","Gameplay2":"4","EFortCustomPartType_MAX":"5"},"content":"// Enum /Script/FortniteGame.EFortCustomPartType\nenum class EFortCustomPartType : uint8_t\n{\n\tHead = 0,\n\tHat = 1,\n\tMiscOrTail = 2,\n\tGameplay = 3,\n\tGameplay2 = 4,\n\tEFortCustomPartType_MAX = 5,\n};"}

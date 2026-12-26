@@ -1,0 +1,1 @@
+{"name":"AConditionalReplicationFilterObject","parent":"AActor","size":"0x300","members":{"PhasedTransitions":{"type":"struct FConditionalParticipantPhaseArray","offset":"0x278"},"HashedID":{"type":"struct FConditionalTransitionHashedInstigatorId","offset":"0x2e0"},"pad_2e4":{"type":"uint8_t","offset":"0x2e4"}},"functions":{}}

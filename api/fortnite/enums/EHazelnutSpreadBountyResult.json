@@ -1,0 +1,1 @@
+{"name":"EHazelnutSpreadBountyResult","values":{"Won":"0","Poached":"1","Target":"2","ERivalGateBehavior_MAX":"3"},"content":"// Enum /Script/HazelnutSpread_RivalsCoreRuntime.EHazelnutSpreadBountyResult\nenum class EHazelnutSpreadBountyResult : uint8_t\n{\n\tWon = 0,\n\tPoached = 1,\n\tTarget = 2,\n\tERivalGateBehavior_MAX = 3,\n};"}

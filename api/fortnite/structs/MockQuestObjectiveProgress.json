@@ -1,0 +1,1 @@
+{"name":"MockQuestObjectiveProgress","parent":"","size":"0x18","members":{"StatName":{"type":"class FString","offset":"0x0"},"AchievedCount":{"type":"int32_t","offset":"0x10"},"RequiredCount":{"type":"int32_t","offset":"0x14"}},"functions":{}}

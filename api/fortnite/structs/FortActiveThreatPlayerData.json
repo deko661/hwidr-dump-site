@@ -1,0 +1,1 @@
+{"name":"FortActiveThreatPlayerData","parent":"","size":"0x10","members":{"PlayerController":{"type":"class AFortPlayerController*","offset":"0x0"},"Encounter":{"type":"class UFortAIEncounterInfo*","offset":"0x8"}},"functions":{}}

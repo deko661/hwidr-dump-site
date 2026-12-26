@@ -1,0 +1,1 @@
+{"name":"FChaosVDConstraintDataWrapperBase","parent":"FChaosVDWrapperDataBase","size":"0x10","members":{"pad_9":{"type":"uint8_t","offset":"0x9"}},"functions":{}}

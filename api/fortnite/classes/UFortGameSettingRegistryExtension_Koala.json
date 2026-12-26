@@ -1,0 +1,1 @@
+{"name":"UFortGameSettingRegistryExtension_Koala","parent":"UFortGameSettingRegistryExtension","size":"0x80","members":{"pad_30":{"type":"uint8_t","offset":"0x30"},"SettingExtensions":{"type":"struct FFortSettingNameExtensions","offset":"0x48"},"pad_60":{"type":"uint8_t","offset":"0x60"}},"functions":{}}

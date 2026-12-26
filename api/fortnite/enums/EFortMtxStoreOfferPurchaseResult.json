@@ -1,0 +1,1 @@
+{"name":"EFortMtxStoreOfferPurchaseResult","values":{"Succeeded":"0","Canceled":"1","New":"2","Completed":"3"},"content":"// Enum /Script/FortniteUI.EFortMtxStoreOfferPurchaseResult\nenum class EFortMtxStoreOfferPurchaseResult : uint8_t\n{\n\tSucceeded = 0,\n\tCanceled = 1,\n\tNew = 2,\n\tCompleted = 3,\n};"}

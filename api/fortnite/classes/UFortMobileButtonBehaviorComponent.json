@@ -1,0 +1,1 @@
+{"name":"UFortMobileButtonBehaviorComponent","parent":"UFortHUDWidgetBehaviorComponent","size":"0x58","members":{"pad_43":{"type":"uint8_t","offset":"0x43"},"ButtonBehavior":{"type":"class UFortMobileActionButtonBehavior*","offset":"0x48"},"bIsSpriteProxy":{"type":"bool","offset":"0x50"},"pad_51":{"type":"uint8_t","offset":"0x51"}},"functions":{}}

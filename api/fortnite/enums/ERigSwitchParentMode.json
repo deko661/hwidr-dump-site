@@ -1,0 +1,1 @@
+{"name":"ERigSwitchParentMode","values":{"World":"0","ParentItem":"1","Initial":"2","Max":"3"},"content":"// Enum /Script/ControlRig.ERigSwitchParentMode\nenum class ERigSwitchParentMode : uint8_t\n{\n\tWorld = 0,\n\tParentItem = 1,\n\tInitial = 2,\n\tMax = 3,\n};"}

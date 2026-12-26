@@ -1,0 +1,1 @@
+{"name":"FortGameDataClassOverride","parent":"","size":"0x50","members":{"Source":{"type":"class UGameFeatureAction*","offset":"0x0"},"ClassToOverride":{"type":"uint8_t","offset":"0x8"},"ClassToUse":{"type":"uint8_t","offset":"0x28"},"OverridePriority":{"type":"int32_t","offset":"0x48"},"pad_4c":{"type":"uint8_t","offset":"0x4c"}},"functions":{}}

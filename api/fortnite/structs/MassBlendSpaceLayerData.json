@@ -1,0 +1,1 @@
+{"name":"MassBlendSpaceLayerData","parent":"","size":"0x24","members":{"LayerIndex":{"type":"uint8_t","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"Data":{"type":"struct FAnimSequenceTrackBlendSpaceData","offset":"0x4"},"LayerWeight":{"type":"uint8_t","offset":"0x20"},"pad_21":{"type":"uint8_t","offset":"0x21"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UMassReplicationTrait","parent":"UMassEntityTraitBase","size":"0x88","members":{"pad_29":{"type":"uint8_t","offset":"0x29"},"Params":{"type":"struct FMassReplicationParameters","offset":"0x30"}},"functions":{}}

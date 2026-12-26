@@ -1,0 +1,1 @@
+{"name":"UFortToastWidget","parent":"UCommonUserWidget","size":"0x358","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"CachedNotification":{"type":"class UFortUINotification*","offset":"0x330"},"DefaultDisplayTime":{"type":"float","offset":"0x338"},"pad_33c":{"type":"uint8_t","offset":"0x33c"}},"functions":{}}

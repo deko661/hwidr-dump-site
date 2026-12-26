@@ -1,0 +1,1 @@
+{"name":"EValueMode","values":{"Index":"0","EValueMode_MAX":"1","Listener":"2"},"content":"// Enum /Script/PawnVATManagerRuntime.EValueMode\nenum class EValueMode : uint8_t\n{\n\tIndex = 0,\n\tEValueMode_MAX = 1,\n\tListener = 2,\n};"}

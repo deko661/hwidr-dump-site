@@ -1,0 +1,1 @@
+{"name":"UFortConsumableAccountItem","parent":"UFortAccountItem","size":"0x108","members":{"pad_106":{"type":"uint8_t","offset":"0x106"}},"functions":{}}

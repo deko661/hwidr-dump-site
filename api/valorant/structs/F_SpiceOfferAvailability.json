@@ -1,0 +1,1 @@
+{"name":"F_SpiceOfferAvailability","parent":"","size":"0x20","members":{"OfferId":{"type":"std::uint8_t","offset":"0x0"},"Status":{"type":"FString","offset":"0x10"}},"functions":{}}

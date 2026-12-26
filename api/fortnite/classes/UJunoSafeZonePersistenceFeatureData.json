@@ -1,0 +1,1 @@
+{"name":"UJunoSafeZonePersistenceFeatureData","parent":"UJunoBasePFWPersistenceFeatureData","size":"0x70","members":{"pad_52":{"type":"uint8_t","offset":"0x52"},"SavedZones":{"type":"struct TArray<struct FJunoSavedSafeZoneEntry>","offset":"0x60"}},"functions":{}}

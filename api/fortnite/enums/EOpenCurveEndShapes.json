@@ -1,0 +1,1 @@
+{"name":"EOpenCurveEndShapes","values":{"Square":"0","Butt":"1","PolyGroups":"2","ERecomputeUVsPropertiesIslandMode_MAX":"3"},"content":"// Enum /Script/ModelingOperators.EOpenCurveEndShapes\nenum class EOpenCurveEndShapes : uint8_t\n{\n\tSquare = 0,\n\tButt = 1,\n\tPolyGroups = 2,\n\tERecomputeUVsPropertiesIslandMode_MAX = 3,\n};"}

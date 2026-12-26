@@ -1,0 +1,1 @@
+{"name":"EFortDownloadPriorityPreset","values":{"VeryHigh":"0","Default":"1","VeryLow":"2","None":"4","OffHand":"5"},"content":"// Enum /Script/FortniteGame.EFortDownloadPriorityPreset\nenum class EFortDownloadPriorityPreset : uint8_t\n{\n\tVeryHigh = 0,\n\tDefault = 1,\n\tVeryLow = 2,\n\tNone = 4,\n\tOffHand = 5,\n};"}

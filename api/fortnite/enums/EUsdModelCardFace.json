@@ -1,0 +1,1 @@
+{"name":"EUsdModelCardFace","values":{"None":"0","YPos":"1","XNeg":"2","ZNeg":"4"},"content":"// Enum /Script/USDClasses.EUsdModelCardFace\nenum class EUsdModelCardFace : uint8_t\n{\n\tNone = 0,\n\tYPos = 1,\n\tXNeg = 2,\n\tZNeg = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FFortAbilityContextTargetData","parent":"FGameplayAbilityTargetData","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Instigator":{"type":"class UBaseEntity*","offset":"0x8"},"Participants":{"type":"struct TArray<class UBaseEntity*>","offset":"0x10"},"Targets":{"type":"struct TArray<class UBaseEntity*>","offset":"0x20"}},"functions":{}}

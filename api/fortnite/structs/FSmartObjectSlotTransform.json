@@ -1,0 +1,1 @@
+{"name":"FSmartObjectSlotTransform","parent":"FSmartObjectSlotStateData","size":"0x60","members":{"Transform":{"type":"struct FTransform","offset":"0x0"}},"functions":{}}

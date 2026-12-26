@@ -1,0 +1,1 @@
+{"name":"F_InitSystemTimings","parent":"","size":"0x10","members":{"ContentIndexInitializationTimeSecs":{"type":"double","offset":"0x0"},"PreloadManagerInitializationTimeSecs":{"type":"double","offset":"0x8"}},"functions":{}}

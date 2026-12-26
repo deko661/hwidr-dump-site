@@ -1,0 +1,1 @@
+{"name":"EDuelistType","values":{"Unknown":"0","Target":"1","EDuelistType_MAX":"2","Created":"4"},"content":"// Enum /Script/HazelnutSpreadRuntime.EDuelistType\nenum class EDuelistType : uint8_t\n{\n\tUnknown = 0,\n\tTarget = 1,\n\tEDuelistType_MAX = 2,\n\tCreated = 4,\n};"}

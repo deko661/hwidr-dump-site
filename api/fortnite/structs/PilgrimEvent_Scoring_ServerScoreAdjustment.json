@@ -1,0 +1,1 @@
+{"name":"PilgrimEvent_Scoring_ServerScoreAdjustment","parent":"","size":"0x18","members":{"OwningPlayerState":{"type":"class AFortPlayerState*","offset":"0x0"},"SourceActor":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x8"},"ScoreAdjustment":{"type":"float","offset":"0x10"},"OverdriveAdjustment":{"type":"float","offset":"0x14"}},"functions":{}}

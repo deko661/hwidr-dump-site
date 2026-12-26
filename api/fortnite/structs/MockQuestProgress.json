@@ -1,0 +1,1 @@
+{"name":"MockQuestProgress","parent":"","size":"0x38","members":{"ItemID":{"type":"class FString","offset":"0x0"},"TemplateId":{"type":"class FString","offset":"0x10"},"State":{"type":"enum class EQuestState","offset":"0x20"},"pad_21":{"type":"uint8_t","offset":"0x21"},"Objectives":{"type":"struct TArray<struct FMockQuestObjectiveProgress>","offset":"0x28"}},"functions":{}}

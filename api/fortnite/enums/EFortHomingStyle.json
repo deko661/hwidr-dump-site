@@ -1,0 +1,1 @@
+{"name":"EFortHomingStyle","values":{"None":"0","LaserTargeted":"1","DrunkArtillery":"2","Default":"4","Common":"5"},"content":"// Enum /Script/FortniteGame.EFortHomingStyle\nenum class EFortHomingStyle : uint8_t\n{\n\tNone = 0,\n\tLaserTargeted = 1,\n\tDrunkArtillery = 2,\n\tDefault = 4,\n\tCommon = 5,\n};"}

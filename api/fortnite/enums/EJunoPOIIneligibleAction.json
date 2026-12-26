@@ -1,0 +1,1 @@
+{"name":"EJunoPOIIneligibleAction","values":{"Nothing":"0","Replace":"1","Random":"2","Further":"3"},"content":"// Enum /Script/JunoProceduralWorld.EJunoPOIIneligibleAction\nenum class EJunoPOIIneligibleAction : uint8_t\n{\n\tNothing = 0,\n\tReplace = 1,\n\tRandom = 2,\n\tFurther = 3,\n};"}

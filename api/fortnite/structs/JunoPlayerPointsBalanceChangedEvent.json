@@ -1,0 +1,1 @@
+{"name":"JunoPlayerPointsBalanceChangedEvent","parent":"","size":"0x18","members":{"player":{"type":"class AFortPlayerState*","offset":"0x0"},"OldPointsBalance":{"type":"struct FJunoPointsBalance","offset":"0x8"},"NewPointsBalance":{"type":"struct FJunoPointsBalance","offset":"0x10"}},"functions":{}}

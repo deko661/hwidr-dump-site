@@ -1,0 +1,1 @@
+{"name":"EVLAInputDeviceType","values":{"Unknown":"0","Mouse":"1","EVLAInputDeviceType_MAX":"2","KeyDown":"4"},"content":"// Enum /Script/VLACaptureRuntime.EVLAInputDeviceType\nenum class EVLAInputDeviceType : uint8_t\n{\n\tUnknown = 0,\n\tMouse = 1,\n\tEVLAInputDeviceType_MAX = 2,\n\tKeyDown = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"PlacementContextData","parent":"","size":"0xf0","members":{"PlacementTransform":{"type":"struct FTransform","offset":"0x0"},"CameraTransform":{"type":"struct FTransform","offset":"0x60"},"CastRay":{"type":"struct FRay","offset":"0xc0"}},"functions":{}}

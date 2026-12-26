@@ -1,0 +1,1 @@
+{"name":"FRigUnit_AnimNextUserEvent","parent":"FRigUnit_AnimNextModuleEventBase","size":"0x130","members":{"Name":{"type":"struct FName","offset":"0x120"},"SortOrder":{"type":"int32_t","offset":"0x124"},"TickGroup":{"type":"uint8_t","offset":"0x128"},"EndTickGroup":{"type":"uint8_t","offset":"0x129"},"pad_12a":{"type":"uint8_t","offset":"0x12a"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FortDebugInfoCollector","parent":"","size":"0x30","members":{"KeyValueInfo":{"type":"struct TArray<struct FFortDebugInfoKeyValue>","offset":"0x0"},"KeyObjectPathInfo":{"type":"struct TArray<struct FFortDebugInfoKeyObjectPath>","offset":"0x10"},"NestedChildSections":{"type":"struct TArray<struct FChildDebugInfoCollectorSection>","offset":"0x20"}},"functions":{}}

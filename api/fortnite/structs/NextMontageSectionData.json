@@ -1,0 +1,1 @@
+{"name":"NextMontageSectionData","parent":"","size":"0x10","members":{"NextSection":{"type":"struct FGameplayTag","offset":"0x0"},"bUseCustomTransition":{"type":"bool","offset":"0x4"},"pad_5":{"type":"uint8_t","offset":"0x5"},"CustomUserCondition":{"type":"class USegmentedReloadCondition*","offset":"0x8"}},"functions":{}}

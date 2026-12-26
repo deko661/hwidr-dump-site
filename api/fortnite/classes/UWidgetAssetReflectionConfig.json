@@ -1,0 +1,1 @@
+{"name":"UWidgetAssetReflectionConfig","parent":"UObject","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ExcludedPackageRoots":{"type":"struct TArray<class FString>","offset":"0x28"}},"functions":{}}

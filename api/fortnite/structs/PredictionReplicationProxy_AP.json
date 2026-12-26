@@ -1,0 +1,1 @@
+{"name":"PredictionReplicationProxy_AP","parent":"","size":"0x18","members":{"ClientFrameNumber":{"type":"int32_t","offset":"0x0"},"ServerFrameNumber":{"type":"int32_t","offset":"0x4"},"Data":{"type":"struct TArray<uint8_t>","offset":"0x8"}},"functions":{}}

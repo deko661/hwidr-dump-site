@@ -1,0 +1,1 @@
+{"name":"ESproutPlayerVehiclesFilter","values":{"None":"0","UnlockedOnly":"1","Rank":"2","ESproutOnlinePollComparisonSource_MAX":"3"},"content":"// Enum /Script/SproutGameUI.ESproutPlayerVehiclesFilter\nenum class ESproutPlayerVehiclesFilter : uint8_t\n{\n\tNone = 0,\n\tUnlockedOnly = 1,\n\tRank = 2,\n\tESproutOnlinePollComparisonSource_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ELearningAgentsActivationFunction","values":{"ReLU":"0","TanH":"1","ELearningAgentsActivationFunction_MAX":"2"},"content":"// Enum /Script/LearningAgents.ELearningAgentsActivationFunction\nenum class ELearningAgentsActivationFunction : uint8_t\n{\n\tReLU = 0,\n\tTanH = 1,\n\tELearningAgentsActivationFunction_MAX = 2,\n};"}

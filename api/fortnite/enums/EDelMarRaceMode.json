@@ -1,0 +1,1 @@
+{"name":"EDelMarRaceMode","values":{"ChallengeMode":"0","DeathRaceMode":"1","Invalid":"2","SpawnAtMostRecentSplinePoint":"4","SpawnAtRaceStart":"5"},"content":"// Enum /Script/DelMarCore.EDelMarRaceMode\nenum class EDelMarRaceMode : uint8_t\n{\n\tChallengeMode = 0,\n\tDeathRaceMode = 1,\n\tInvalid = 2,\n\tSpawnAtMostRecentSplinePoint = 4,\n\tSpawnAtRaceStart = 5,\n};"}

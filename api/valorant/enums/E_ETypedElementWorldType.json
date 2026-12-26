@@ -1,0 +1,1 @@
+{"name":"E_ETypedElementWorldType","values":{"Game":"0","Editor":"1","ETypedElementWorldType_MAX":"2"},"content":"// Object index 11293\n    enum class E_ETypedElementWorldType : std::uint8_t\n    {\n        Game = 0,\n        Editor = 1,\n        ETypedElementWorldType_MAX = 2,\n    };"}

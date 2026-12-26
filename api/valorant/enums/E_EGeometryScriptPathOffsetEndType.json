@@ -1,0 +1,1 @@
+{"name":"E_EGeometryScriptPathOffsetEndType","values":{"Butt":"0","Square":"1","Round":"2","EGeometryScriptPathOffsetEndType_MAX":"3"},"content":"// Object index 14688\n    enum class E_EGeometryScriptPathOffsetEndType : std::uint8_t\n    {\n        Butt = 0,\n        Square = 1,\n        Round = 2,\n        EGeometryScriptPathOffsetEndType_MAX = 3,\n    };"}

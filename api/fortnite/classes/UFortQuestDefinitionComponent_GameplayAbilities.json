@@ -1,0 +1,1 @@
+{"name":"UFortQuestDefinitionComponent_GameplayAbilities","parent":"UFortQuestDefinitionComponent","size":"0x60","members":{"QuestGameplayAbilities":{"type":"struct TArray<uint8_t>","offset":"0x40"},"QuestGameplayEffects":{"type":"struct TArray<struct FGameplayEffectEventData>","offset":"0x50"}},"functions":{}}

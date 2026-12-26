@@ -1,0 +1,1 @@
+{"name":"EParticleSignificanceLevel","values":{"Low":"0","High":"1","Num":"2"},"content":"// Enum /Script/CascadeRuntime.EParticleSignificanceLevel\nenum class EParticleSignificanceLevel : uint8_t\n{\n\tLow = 0,\n\tHigh = 1,\n\tNum = 2,\n};"}

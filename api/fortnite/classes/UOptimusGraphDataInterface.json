@@ -1,0 +1,1 @@
+{"name":"UOptimusGraphDataInterface","parent":"UComputeDataInterface","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Variables":{"type":"struct TArray<struct FOptimusGraphVariableDescription>","offset":"0x28"},"ParameterBufferSize":{"type":"int32_t","offset":"0x38"},"pad_3c":{"type":"uint8_t","offset":"0x3c"}},"functions":{}}

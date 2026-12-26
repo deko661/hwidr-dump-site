@@ -1,0 +1,1 @@
+{"name":"UNativeCameraRigCameraModifierNode","parent":"UCameraNode","size":"0x50","members":{"pad_31":{"type":"uint8_t","offset":"0x31"},"InnerNode":{"type":"class UCameraRigCameraNode*","offset":"0x38"},"pad_40":{"type":"uint8_t","offset":"0x40"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UQuestPanelDebugToolOrganizationListView","parent":"UListView","size":"0x1050","members":{"pad_102c":{"type":"uint8_t","offset":"0x102c"},"OnCheckedTagsChanged":{"type":"struct FMulticastScriptDelegate","offset":"0x1030"},"RootNode":{"type":"class UQuestPanelDebugOrganizationNode*","offset":"0x1040"},"pad_1048":{"type":"uint8_t","offset":"0x1048"}},"functions":{}}

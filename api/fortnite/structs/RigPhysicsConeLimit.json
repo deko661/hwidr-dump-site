@@ -1,0 +1,1 @@
+{"name":"RigPhysicsConeLimit","parent":"","size":"0x20","members":{"ConeConstraint":{"type":"struct FConeConstraint","offset":"0x0"}},"functions":{}}

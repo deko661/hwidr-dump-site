@@ -1,0 +1,1 @@
+{"name":"FRigUnit_AnimNextSetNotifyContext","parent":"FRigUnit_AnimNextBase","size":"0x120","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SkeletalMeshComponent":{"type":"class USkeletalMeshComponent*","offset":"0x8"},"ExecuteContext":{"type":"struct FAnimNextExecuteContext","offset":"0x10"}},"functions":{}}

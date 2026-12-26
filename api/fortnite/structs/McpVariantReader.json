@@ -1,0 +1,1 @@
+{"name":"McpVariantReader","parent":"","size":"0x40","members":{"Channel":{"type":"class FString","offset":"0x0"},"Active":{"type":"class FString","offset":"0x10"},"Owned":{"type":"struct TArray<class FString>","offset":"0x20"},"Seen":{"type":"struct TArray<class FString>","offset":"0x30"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"F_EsportsMatchConnectionDTOV2","parent":"","size":"0x28","members":{"StructuralID":{"type":"FString","offset":"0x0"},"Type":{"type":"FString","offset":"0x10"},"Slot":{"type":"std::int8_t","offset":"0x20"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

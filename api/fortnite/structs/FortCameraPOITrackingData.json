@@ -1,0 +1,1 @@
+{"name":"FortCameraPOITrackingData","parent":"","size":"0x10","members":{"Weight":{"type":"float","offset":"0x0"},"ActorTracker":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x4"},"bOverridePrimaryTrackedActor":{"type":"bool","offset":"0xc"},"pad_d":{"type":"uint8_t","offset":"0xd"}},"functions":{}}

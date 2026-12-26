@@ -1,0 +1,1 @@
+{"name":"ERootMotionModifierState","values":{"Waiting":"0","MarkedForRemoval":"1","ERootMotionModifierState_MAX":"2","CancelFollow":"4"},"content":"// Enum /Script/MotionWarping.ERootMotionModifierState\nenum class ERootMotionModifierState : uint8_t\n{\n\tWaiting = 0,\n\tMarkedForRemoval = 1,\n\tERootMotionModifierState_MAX = 2,\n\tCancelFollow = 4,\n};"}

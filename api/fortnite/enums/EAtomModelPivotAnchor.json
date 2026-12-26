@@ -1,0 +1,1 @@
+{"name":"EAtomModelPivotAnchor","values":{"Original":"0","Center":"1","EAtomModelPivotAnchor_MAX":"2"},"content":"// Enum /Script/AtomRuntime.EAtomModelPivotAnchor\nenum class EAtomModelPivotAnchor : uint8_t\n{\n\tOriginal = 0,\n\tCenter = 1,\n\tEAtomModelPivotAnchor_MAX = 2,\n};"}

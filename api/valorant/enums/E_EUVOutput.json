@@ -1,0 +1,1 @@
+{"name":"E_EUVOutput","values":{"DoNotOutputChannel":"0","OutputChannel":"1","EUVOutput_MAX":"2"},"content":"// Object index 11319\n    enum class E_EUVOutput : std::uint8_t\n    {\n        DoNotOutputChannel = 0,\n        OutputChannel = 1,\n        EUVOutput_MAX = 2,\n    };"}

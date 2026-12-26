@@ -1,0 +1,1 @@
+{"name":"FFortCurieElementDefinition","parent":"FCurieElementDefinitionBase","size":"0x88","members":{"pad_79":{"type":"uint8_t","offset":"0x79"},"MaxIntensity":{"type":"float","offset":"0x80"},"IntensityDecayRate":{"type":"float","offset":"0x84"}},"functions":{}}

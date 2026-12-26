@@ -1,0 +1,1 @@
+{"name":"ItemComponentDataList","parent":"","size":"0x48","members":{"DataList":{"type":"struct TArray<struct FInstancedStruct>","offset":"0x0"},"pad_10":{"type":"uint8_t","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UVerseTelemetryFileSink","parent":"UVerseTelemetrySink","size":"0x100","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Filename":{"type":"class FString","offset":"0x28"},"MaxBytesPerSession":{"type":"int64_t","offset":"0x38"},"pad_40":{"type":"uint8_t","offset":"0x40"}},"functions":{}}

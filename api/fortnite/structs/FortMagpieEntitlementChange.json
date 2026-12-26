@@ -1,0 +1,1 @@
+{"name":"FortMagpieEntitlementChange","parent":"","size":"0x30","members":{"ModuleId":{"type":"class FString","offset":"0x0"},"EntitlementId":{"type":"class FString","offset":"0x10"},"Quantity":{"type":"int64_t","offset":"0x20"},"QuantityDelta":{"type":"int64_t","offset":"0x28"}},"functions":{}}

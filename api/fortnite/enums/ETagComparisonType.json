@@ -1,0 +1,1 @@
+{"name":"ETagComparisonType","values":{"HasAny":"0","HasNone":"1","HasAllExact":"2","Chat":"4","Message":"5"},"content":"// Enum /Script/FortniteUI.ETagComparisonType\nenum class ETagComparisonType : uint8_t\n{\n\tHasAny = 0,\n\tHasNone = 1,\n\tHasAllExact = 2,\n\tChat = 4,\n\tMessage = 5,\n};"}

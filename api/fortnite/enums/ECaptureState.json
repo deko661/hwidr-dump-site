@@ -1,0 +1,1 @@
+{"name":"ECaptureState","values":{"Neutral":"0","Contested":"1","Decapturing":"2","Deneutralizing":"3","ECaptureState_MAX":"4"},"content":"// Enum /Script/FortniteGame.ECaptureState\nenum class ECaptureState : uint8_t\n{\n\tNeutral = 0,\n\tContested = 1,\n\tDecapturing = 2,\n\tDeneutralizing = 3,\n\tECaptureState_MAX = 4,\n};"}

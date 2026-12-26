@@ -1,0 +1,1 @@
+{"name":"EPoseComponentDebugMode","values":{"None":"2","EPoseComponentDebugMode_MAX":"1"},"content":"// Enum /Script/AugmentedReality.EPoseComponentDebugMode\nenum class EPoseComponentDebugMode : uint8_t\n{\n\tNone = 0,\n\tEPoseComponentDebugMode_MAX = 1,\n\tNone = 2,\n};"}

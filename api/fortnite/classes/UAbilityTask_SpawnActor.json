@@ -1,0 +1,1 @@
+{"name":"UAbilityTask_SpawnActor","parent":"UAbilityTask","size":"0xc0","members":{"pad_70":{"type":"uint8_t","offset":"0x70"},"Success":{"type":"struct FMulticastScriptDelegate","offset":"0x78"},"DidNotSpawn":{"type":"struct FMulticastScriptDelegate","offset":"0x88"},"pad_98":{"type":"uint8_t","offset":"0x98"}},"functions":{}}

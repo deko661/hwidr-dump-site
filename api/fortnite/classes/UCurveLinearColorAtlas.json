@@ -1,0 +1,1 @@
+{"name":"UCurveLinearColorAtlas","parent":"UTexture2D","size":"0x150","members":{"pad_130":{"type":"uint8_t","offset":"0x130"},"TextureSize":{"type":"uint32_t","offset":"0x138"},"pad_13c":{"type":"uint8_t","offset":"0x13c"},"GradientCurves":{"type":"struct TArray<class UCurveLinearColor*>","offset":"0x140"}},"functions":{}}

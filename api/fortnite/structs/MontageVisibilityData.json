@@ -1,0 +1,1 @@
+{"name":"MontageVisibilityData","parent":"","size":"0x58","members":{"Rule":{"type":"enum class EMontageVisibilityRule","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"Item":{"type":"class UFortItemDefinition*","offset":"0x8"},"TagQuery":{"type":"struct FGameplayTagQuery","offset":"0x10"}},"functions":{}}

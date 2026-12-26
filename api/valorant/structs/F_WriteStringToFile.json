@@ -1,0 +1,1 @@
+{"name":"F_WriteStringToFile","parent":"","size":"0x110","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"bActive":{"type":"std::uint8_t","offset":"0xD0"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"FilePath":{"type":"FString","offset":"0xF0"},"FileContents":{"type":"FString","offset":"0x100"}},"functions":{}}

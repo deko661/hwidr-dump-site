@@ -1,0 +1,1 @@
+{"name":"EBoolComparisonOperator","values":{"Equal":"0","EBoolComparisonOperator_MAX":"1","InRange":"2"},"content":"// Enum /Script/CosmeticsFrameworkReactivity.EBoolComparisonOperator\nenum class EBoolComparisonOperator : uint8_t\n{\n\tEqual = 0,\n\tEBoolComparisonOperator_MAX = 1,\n\tInRange = 2,\n};"}

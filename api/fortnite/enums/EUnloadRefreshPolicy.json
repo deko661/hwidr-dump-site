@@ -1,0 +1,1 @@
+{"name":"EUnloadRefreshPolicy","values":{"ResolveLatest":"0","EUnloadRefreshPolicy_MAX":"1","RanOutOfTime_Or_CheckpointReached":"2"},"content":"// Enum /Script/FortniteGame.EUnloadRefreshPolicy\nenum class EUnloadRefreshPolicy : uint8_t\n{\n\tResolveLatest = 0,\n\tEUnloadRefreshPolicy_MAX = 1,\n\tRanOutOfTime_Or_CheckpointReached = 2,\n};"}

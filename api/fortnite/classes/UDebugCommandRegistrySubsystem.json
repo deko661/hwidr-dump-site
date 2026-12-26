@@ -1,0 +1,1 @@
+{"name":"UDebugCommandRegistrySubsystem","parent":"UGameInstanceSubsystem","size":"0x88","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"RegisteredDebugCommandClasses":{"type":"uint8_t>","offset":"0x78"}},"functions":{}}

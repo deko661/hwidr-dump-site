@@ -1,0 +1,1 @@
+{"name":"EJunoTrackRecipeUpdateType","values":{"None":"0","Crafted":"1","EJunoTrackRecipeUpdateType_MAX":"2","LocationChanged":"5"},"content":"// Enum /Script/JunoGameNative.EJunoTrackRecipeUpdateType\nenum class EJunoTrackRecipeUpdateType : uint8_t\n{\n\tNone = 0,\n\tCrafted = 1,\n\tEJunoTrackRecipeUpdateType_MAX = 2,\n\tLocationChanged = 5,\n};"}

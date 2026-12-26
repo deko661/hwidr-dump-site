@@ -1,0 +1,1 @@
+{"name":"EFortDamageZone","values":{"Light":"0","Critical":"1","Invulnerability":"2","EFortDamageZone_MAX":"3"},"content":"// Enum /Script/FortniteGame.EFortDamageZone\nenum class EFortDamageZone : uint8_t\n{\n\tLight = 0,\n\tCritical = 1,\n\tInvulnerability = 2,\n\tEFortDamageZone_MAX = 3,\n};"}

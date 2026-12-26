@@ -1,0 +1,1 @@
+{"name":"UMoveBrushOpProps","parent":"UMeshSculptBrushOpProps","size":"0x80","members":{"pad_69":{"type":"uint8_t","offset":"0x69"},"Strength":{"type":"float","offset":"0x70"},"Falloff":{"type":"float","offset":"0x74"},"AxisFilters":{"type":"struct FModelingToolsAxisFilter","offset":"0x78"},"pad_7b":{"type":"uint8_t","offset":"0x7b"}},"functions":{}}

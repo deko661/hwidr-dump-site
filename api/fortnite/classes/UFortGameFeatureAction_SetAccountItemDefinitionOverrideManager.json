@@ -1,0 +1,1 @@
+{"name":"UFortGameFeatureAction_SetAccountItemDefinitionOverrideManager","parent":"UGameFeatureAction","size":"0x68","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"OverrideItemsTags":{"type":"struct FGameplayTagContainer","offset":"0x28"},"AccountItemDefinitionOverrideManagerClass":{"type":"uint8_t","offset":"0x48"}},"functions":{}}

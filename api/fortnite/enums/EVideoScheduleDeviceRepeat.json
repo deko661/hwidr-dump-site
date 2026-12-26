@@ -1,0 +1,1 @@
+{"name":"EVideoScheduleDeviceRepeat","values":{"None":"0","Daily":"1","No_Stream":"2","Listener":"3"},"content":"// Enum /Script/CRD_VideoSchedule.EVideoScheduleDeviceRepeat\nenum class EVideoScheduleDeviceRepeat : uint8_t\n{\n\tNone = 0,\n\tDaily = 1,\n\tNo_Stream = 2,\n\tListener = 3,\n};"}

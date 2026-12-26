@@ -1,0 +1,1 @@
+{"name":"EFortCreativeLinearMoverMode","values":{"EFCLMM_Translation":"0","EFCLMM_MAX":"1","EFCLMPS_Overlap":"2"},"content":"// Enum /Script/FortniteGame.EFortCreativeLinearMoverMode\nenum class EFortCreativeLinearMoverMode : uint8_t\n{\n\tEFCLMM_Translation = 0,\n\tEFCLMM_MAX = 1,\n\tEFCLMPS_Overlap = 2,\n};"}

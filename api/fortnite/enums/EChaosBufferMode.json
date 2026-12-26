@@ -1,0 +1,1 @@
+{"name":"EChaosBufferMode","values":{"Double":"0","Num":"1","EChaosBufferMode_MAX":"2"},"content":"// Enum /Script/Chaos.EChaosBufferMode\nenum class EChaosBufferMode : uint8_t\n{\n\tDouble = 0,\n\tNum = 1,\n\tEChaosBufferMode_MAX = 2,\n};"}

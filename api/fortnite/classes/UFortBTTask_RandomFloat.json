@@ -1,0 +1,1 @@
+{"name":"UFortBTTask_RandomFloat","parent":"UBTTask_BlackboardBase","size":"0xc8","members":{"MinimumValue":{"type":"struct FValueOrBBKey_Float","offset":"0x98"},"MaximumValue":{"type":"struct FValueOrBBKey_Float","offset":"0xb0"}},"functions":{}}

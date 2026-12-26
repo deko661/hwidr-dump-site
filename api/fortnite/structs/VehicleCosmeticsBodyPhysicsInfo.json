@@ -1,0 +1,1 @@
+{"name":"VehicleCosmeticsBodyPhysicsInfo","parent":"","size":"0x38","members":{"CenterOfMass":{"type":"struct FVector","offset":"0x0"},"PhysicsAssetOverride":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x18"}},"functions":{}}

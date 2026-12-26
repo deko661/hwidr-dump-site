@@ -1,0 +1,1 @@
+{"name":"InputAxisProperties","parent":"","size":"0x10","members":{"DeadZone":{"type":"float","offset":"0x0"},"Sensitivity":{"type":"float","offset":"0x4"},"Exponent":{"type":"float","offset":"0x8"},"pad_d":{"type":"uint8_t","offset":"0xd"},"bInvert":{"type":"bool","offset":"0xc"}},"functions":{}}

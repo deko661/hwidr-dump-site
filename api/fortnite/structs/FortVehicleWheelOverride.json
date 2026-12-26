@@ -1,0 +1,1 @@
+{"name":"FortVehicleWheelOverride","parent":"","size":"0x14","members":{"Socket":{"type":"struct FName","offset":"0x0"},"Radius":{"type":"float","offset":"0x4"},"SpringLength":{"type":"float","offset":"0x8"},"SpringDamp":{"type":"float","offset":"0xc"},"SpringStiff":{"type":"float","offset":"0x10"}},"functions":{}}

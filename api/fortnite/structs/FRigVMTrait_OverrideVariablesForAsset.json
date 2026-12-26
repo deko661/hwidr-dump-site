@@ -1,0 +1,1 @@
+{"name":"FRigVMTrait_OverrideVariablesForAsset","parent":"FRigVMTrait_OverrideVariables","size":"0x30","members":{"Asset":{"type":"class UAFRigVMAsset*","offset":"0x28"}},"functions":{}}

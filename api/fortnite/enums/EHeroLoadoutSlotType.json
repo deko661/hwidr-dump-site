@@ -1,0 +1,1 @@
+{"name":"EHeroLoadoutSlotType","values":{"CommanderSlot":"0","CrewSlot":"1","EHeroLoadoutSlotType_MAX":"2","ByRating":"4"},"content":"// Enum /Script/SaveTheWorldUI.EHeroLoadoutSlotType\nenum class EHeroLoadoutSlotType : uint8_t\n{\n\tCommanderSlot = 0,\n\tCrewSlot = 1,\n\tEHeroLoadoutSlotType_MAX = 2,\n\tByRating = 4,\n};"}

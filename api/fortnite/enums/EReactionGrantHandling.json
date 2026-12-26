@@ -1,0 +1,1 @@
+{"name":"EReactionGrantHandling","values":{"HandlesReaction":"0","BlocksReactionGrant":"1","CheckStarted":"2","NotReady":"3"},"content":"// Enum /Script/FortniteGame.EReactionGrantHandling\nenum class EReactionGrantHandling : uint8_t\n{\n\tHandlesReaction = 0,\n\tBlocksReactionGrant = 1,\n\tCheckStarted = 2,\n\tNotReady = 3,\n};"}

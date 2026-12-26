@@ -1,0 +1,1 @@
+{"name":"FortBootUpBackgroundScreen","parent":"","size":"0x40","members":{"BackgroundImage":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"VerticalGradientImage":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EPCGSettingDefaultValueExtraFlags","values":{"None":"0","MultiLineText":"1","Ascending":"2","EPCGSortMethod_MAX":"3"},"content":"// Enum /Script/PCG.EPCGSettingDefaultValueExtraFlags\nenum class EPCGSettingDefaultValueExtraFlags : uint8_t\n{\n\tNone = 0,\n\tMultiLineText = 1,\n\tAscending = 2,\n\tEPCGSortMethod_MAX = 3,\n};"}

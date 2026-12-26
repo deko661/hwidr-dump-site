@@ -1,0 +1,1 @@
+{"name":"JunoPlayerAccountSaveData","parent":"","size":"0x18","members":{"GuestWorldsWithMCPBuildings":{"type":"struct TArray<struct FJunoMCPBuildingPlaced>","offset":"0x0"},"bHasSeenBuildingScreenItemShopCallout":{"type":"bool","offset":"0x10"},"bSnapPlacementEnabled":{"type":"bool","offset":"0x11"},"pad_12":{"type":"uint8_t","offset":"0x12"}},"functions":{}}

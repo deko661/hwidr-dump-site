@@ -1,0 +1,1 @@
+{"name":"ESpatialValueReductionMethod","values":{"MedianValue":"0","MinValue":"1","SumValue":"2","Unknown":"4","Write":"5"},"content":"// Enum /Script/SpatialMetricsCore.ESpatialValueReductionMethod\nenum class ESpatialValueReductionMethod : uint8_t\n{\n\tMedianValue = 0,\n\tMinValue = 1,\n\tSumValue = 2,\n\tUnknown = 4,\n\tWrite = 5,\n};"}

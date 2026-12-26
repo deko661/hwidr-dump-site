@@ -1,0 +1,1 @@
+{"name":"VkCreateForkRequest","parent":"","size":"0x50","members":{"Name":{"type":"class FString","offset":"0x0"},"Notes":{"type":"class FString","offset":"0x10"},"Owner":{"type":"struct FVkOwnerId","offset":"0x20"},"ParentId":{"type":"struct FVkForkId","offset":"0x38"},"pad_48":{"type":"uint8_t","offset":"0x48"}},"functions":{}}

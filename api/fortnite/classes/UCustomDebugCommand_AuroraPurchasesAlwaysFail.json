@@ -1,0 +1,1 @@
+{"name":"UCustomDebugCommand_AuroraPurchasesAlwaysFail","parent":"UCustomDebugCommand_Base","size":"0xe8","members":{"pad_91":{"type":"uint8_t","offset":"0x91"},"bAlwaysFailPurchases":{"type":"bool","offset":"0xe0"},"pad_e1":{"type":"uint8_t","offset":"0xe1"}},"functions":{}}

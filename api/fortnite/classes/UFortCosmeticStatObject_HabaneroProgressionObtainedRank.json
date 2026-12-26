@@ -1,0 +1,1 @@
+{"name":"UFortCosmeticStatObject_HabaneroProgressionObtainedRank","parent":"UFortCosmeticStatObject_HabaneroProgressionSeasonal","size":"0xb0","members":{"RankIndex":{"type":"int32_t","offset":"0xa8"},"pad_ac":{"type":"uint8_t","offset":"0xac"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EDynamicSoundOverride","values":{"Cue":"0","Class":"1","Actor":"2","Pickup":"3"},"content":"// Enum /Script/FortniteGame.EDynamicSoundOverride\nenum class EDynamicSoundOverride : uint8_t\n{\n\tCue = 0,\n\tClass = 1,\n\tActor = 2,\n\tPickup = 3,\n};"}

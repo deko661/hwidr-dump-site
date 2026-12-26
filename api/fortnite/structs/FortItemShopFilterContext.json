@@ -1,0 +1,1 @@
+{"name":"FortItemShopFilterContext","parent":"","size":"0x20","members":{"ActiveFilters":{"type":"struct TArray<class FString>","offset":"0x0"},"InactiveFilters":{"type":"struct TArray<class FString>","offset":"0x10"}},"functions":{}}

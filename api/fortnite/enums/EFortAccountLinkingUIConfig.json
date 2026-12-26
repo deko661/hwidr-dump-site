@@ -1,0 +1,1 @@
+{"name":"EFortAccountLinkingUIConfig","values":{"Disabled":"0","ExternalViewerOnly":"1","EFortAccountLinkingUIConfig_MAX":"2","None":"4"},"content":"// Enum /Script/FortniteGame.EFortAccountLinkingUIConfig\nenum class EFortAccountLinkingUIConfig : uint8_t\n{\n\tDisabled = 0,\n\tExternalViewerOnly = 1,\n\tEFortAccountLinkingUIConfig_MAX = 2,\n\tNone = 4,\n};"}

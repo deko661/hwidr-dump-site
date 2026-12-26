@@ -1,0 +1,1 @@
+{"name":"EFortRuntimeOptionTabState","values":{"Default":"0","Hidden":"1","All":"2","Secondary":"3"},"content":"// Enum /Script/FortniteGame.EFortRuntimeOptionTabState\nenum class EFortRuntimeOptionTabState : uint8_t\n{\n\tDefault = 0,\n\tHidden = 1,\n\tAll = 2,\n\tSecondary = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"F_FoliageDensityFalloff","parent":"","size":"0x90","members":{"bUseFalloffCurve":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"FalloffCurve":{"type":"std::uint8_t","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ENavPathEvent","values":{"Cleared":"0","UpdatedDueToGoalMoved":"1","Invalidated":"2","MetaPathUpdate":"3","ENavPathEvent_MAX":"4"},"content":"// Enum /Script/Engine.ENavPathEvent\nenum class ENavPathEvent : uint8_t\n{\n\tCleared = 0,\n\tUpdatedDueToGoalMoved = 1,\n\tInvalidated = 2,\n\tMetaPathUpdate = 3,\n\tENavPathEvent_MAX = 4,\n};"}

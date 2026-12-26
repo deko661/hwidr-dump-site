@@ -1,0 +1,1 @@
+{"name":"ERigMapperValidationSeverity","values":{"Warning":"0","ERigMapperValidationSeverity_MAX":"1","AlwaysEnabled":"2"},"content":"// Enum /Script/RigMapper.ERigMapperValidationSeverity\nenum class ERigMapperValidationSeverity : uint8_t\n{\n\tWarning = 0,\n\tERigMapperValidationSeverity_MAX = 1,\n\tAlwaysEnabled = 2,\n};"}

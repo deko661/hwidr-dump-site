@@ -1,0 +1,1 @@
+{"name":"FRigVMTrait_SetDeformerVectorVariable","parent":"FRigVMTrait_OptimusVariableBase","size":"0x30","members":{"Value":{"type":"struct FVector","offset":"0x18"}},"functions":{}}

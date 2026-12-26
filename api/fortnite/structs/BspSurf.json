@@ -1,0 +1,1 @@
+{"name":"BspSurf","parent":"","size":"0x50","members":{"Material":{"type":"class UMaterialInterface*","offset":"0x0"},"pad_8":{"type":"uint8_t","offset":"0x8"},"Actor":{"type":"class ABrush*","offset":"0x20"},"pad_28":{"type":"uint8_t","offset":"0x28"}},"functions":{}}

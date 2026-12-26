@@ -1,0 +1,1 @@
+{"name":"FFortItemComponentData_GadgetExtraCharacterParts","parent":"FFortItemComponentData","size":"0x18","members":{"Parts":{"type":"struct TArray<class UCustomCharacterPart*>","offset":"0x0"},"bPerformedSelection":{"type":"bool","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"}},"functions":{}}

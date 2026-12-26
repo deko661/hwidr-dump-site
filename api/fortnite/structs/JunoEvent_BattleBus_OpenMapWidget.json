@@ -1,0 +1,1 @@
+{"name":"JunoEvent_BattleBus_OpenMapWidget","parent":"","size":"0x10","members":{"OwningBusStop":{"type":"class AJunoBattleBusStop*","offset":"0x0"},"InstigatingPlayerState":{"type":"class AFortPlayerState*","offset":"0x8"}},"functions":{}}

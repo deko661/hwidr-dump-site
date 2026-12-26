@@ -1,0 +1,1 @@
+{"name":"ERootMotionFinishVelocityMode","values":{"MaintainLastRootMotionVelocity":"0","ClampVelocity":"1","RefPose":"2","Zero":"3"},"content":"// Enum /Script/Engine.ERootMotionFinishVelocityMode\nenum class ERootMotionFinishVelocityMode : uint8_t\n{\n\tMaintainLastRootMotionVelocity = 0,\n\tClampVelocity = 1,\n\tRefPose = 2,\n\tZero = 3,\n};"}

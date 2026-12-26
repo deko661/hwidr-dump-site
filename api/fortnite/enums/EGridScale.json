@@ -1,0 +1,1 @@
+{"name":"EGridScale","values":{"OneHundredPercent":"0","TwentyFivePercent":"1","AtLeaderPawn":"2","ManualOffsetRelativeToLeaderPawn":"3"},"content":"// Enum /Script/FortniteGame.EGridScale\nenum class EGridScale : uint8_t\n{\n\tOneHundredPercent = 0,\n\tTwentyFivePercent = 1,\n\tAtLeaderPawn = 2,\n\tManualOffsetRelativeToLeaderPawn = 3,\n};"}

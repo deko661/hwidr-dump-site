@@ -1,0 +1,1 @@
+{"name":"UFortAthenaAIRuntimeParameters_Marker","parent":"UFortAthenaAIRuntimeParameters","size":"0x38","members":{"pad_2c":{"type":"uint8_t","offset":"0x2c"},"pad_31":{"type":"uint8_t","offset":"0x31"},"MarkerPropagationMaxDistanceSQ":{"type":"float","offset":"0x34"},"bSupportsMarkerWithFaction":{"type":"bool","offset":"0x30"}},"functions":{}}

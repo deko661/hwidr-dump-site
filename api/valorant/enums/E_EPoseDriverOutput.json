@@ -1,0 +1,1 @@
+{"name":"E_EPoseDriverOutput","values":{"DrivePoses":"0","DriveCurves":"1","EPoseDriverOutput_MAX":"2"},"content":"// Object index 10452\n    enum class E_EPoseDriverOutput : std::uint8_t\n    {\n        DrivePoses = 0,\n        DriveCurves = 1,\n        EPoseDriverOutput_MAX = 2,\n    };"}

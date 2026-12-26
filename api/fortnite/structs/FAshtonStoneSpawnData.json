@@ -1,0 +1,1 @@
+{"name":"FAshtonStoneSpawnData","parent":"FFortPieSliceSpawnData","size":"0xc8","members":{"SpawnDelay":{"type":"struct FScalableFloat","offset":"0xa0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FCreativePersistenceComponentBaseInstanceData","parent":"FActorComponentInstanceData","size":"0x78","members":{"PersistenceId":{"type":"struct FGuid","offset":"0x68"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UGameplayEffectExecutionCalculation","parent":"UGameplayEffectCalculation","size":"0x40","members":{"bRequiresPassedInTags":{"type":"bool","offset":"0x38"},"pad_39":{"type":"uint8_t","offset":"0x39"}},"functions":{}}

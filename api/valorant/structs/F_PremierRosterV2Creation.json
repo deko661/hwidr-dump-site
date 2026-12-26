@@ -1,0 +1,1 @@
+{"name":"F_PremierRosterV2Creation","parent":"","size":"0x40","members":{"OwnerSubject":{"type":"FString","offset":"0x0"},"Name":{"type":"FString","offset":"0x10"},"Tag":{"type":"FString","offset":"0x20"},"Conference":{"type":"FString","offset":"0x30"}},"functions":{}}

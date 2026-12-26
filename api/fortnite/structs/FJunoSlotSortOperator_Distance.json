@@ -1,0 +1,1 @@
+{"name":"FJunoSlotSortOperator_Distance","parent":"FJunoSlotSortOperator","size":"0x10","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ReferenceDistance":{"type":"float","offset":"0x8"},"bFarthestFirst":{"type":"bool","offset":"0xc"},"pad_d":{"type":"uint8_t","offset":"0xd"}},"functions":{}}

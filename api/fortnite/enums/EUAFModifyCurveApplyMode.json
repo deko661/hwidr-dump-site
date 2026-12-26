@@ -1,0 +1,1 @@
+{"name":"EUAFModifyCurveApplyMode","values":{"Add":"0","Overwrite":"1","Accumulate":"2","Release":"3"},"content":"// Enum /Script/UAFAnimNode.EUAFModifyCurveApplyMode\nenum class EUAFModifyCurveApplyMode : uint8_t\n{\n\tAdd = 0,\n\tOverwrite = 1,\n\tAccumulate = 2,\n\tRelease = 3,\n};"}

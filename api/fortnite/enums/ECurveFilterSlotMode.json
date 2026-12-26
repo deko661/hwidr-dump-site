@@ -1,0 +1,1 @@
+{"name":"ECurveFilterSlotMode","values":{"Open":"0","ECurveFilterSlotMode_MAX":"1","NoFiltering":"2"},"content":"// Enum /Script/FortniteGame.ECurveFilterSlotMode\nenum class ECurveFilterSlotMode : uint8_t\n{\n\tOpen = 0,\n\tECurveFilterSlotMode_MAX = 1,\n\tNoFiltering = 2,\n};"}

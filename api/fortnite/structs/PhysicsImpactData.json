@@ -1,0 +1,1 @@
+{"name":"PhysicsImpactData","parent":"","size":"0x58","members":{"VolumeOutput":{"type":"struct FVector2D","offset":"0x0"},"PitchOutput":{"type":"struct FVector2D","offset":"0x10"},"Settings":{"type":"struct FFortContinuousModulatorConfig","offset":"0x20"},"Variations":{"type":"struct TArray<class USoundWave*>","offset":"0x48"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFNRedwoodRestrictionsUpdateReason","values":{"BeginPlay":"0","EFNRedwoodRestrictionsUpdateReason_MAX":"1","Static":"2"},"content":"// Enum /Script/FNRedwoodRuntime.EFNRedwoodRestrictionsUpdateReason\nenum class EFNRedwoodRestrictionsUpdateReason : uint8_t\n{\n\tBeginPlay = 0,\n\tEFNRedwoodRestrictionsUpdateReason_MAX = 1,\n\tStatic = 2,\n};"}

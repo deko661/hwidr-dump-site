@@ -1,0 +1,1 @@
+{"name":"AIPromptSubtitleViewModel","parent":"UMVVMViewModelBase","size":"0x80","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Text":{"type":"class FText","offset":"0x68"},"Show":{"type":"bool","offset":"0x78"},"AudioPlayback":{"type":"bool","offset":"0x79"},"pad_7a":{"type":"uint8_t","offset":"0x7a"}},"functions":{}}

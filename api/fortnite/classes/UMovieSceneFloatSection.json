@@ -1,0 +1,1 @@
+{"name":"UMovieSceneFloatSection","parent":"UMovieSceneSection","size":"0x228","members":{"pad_123":{"type":"uint8_t","offset":"0x123"},"FloatCurve":{"type":"struct FMovieSceneFloatChannel","offset":"0x150"},"OverrideRegistry":{"type":"class UMovieSceneSectionChannelOverrideRegistry*","offset":"0x220"}},"functions":{}}

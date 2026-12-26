@@ -1,0 +1,1 @@
+{"name":"U_SimpleConstructionScript","parent":"","size":"0xB8","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"RootNodes":{"type":"TArray<void*>","offset":"0x30"},"AllNodes":{"type":"TArray<void*>","offset":"0x40"},"DefaultSceneRootNode":{"type":"void*","offset":"0x50"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

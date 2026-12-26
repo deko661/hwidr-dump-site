@@ -1,0 +1,1 @@
+{"name":"UFortAthenaBTTask_DynamicBlueprint","parent":"UBTTaskNode","size":"0x80","members":{"pad_69":{"type":"uint8_t","offset":"0x69"},"DynamicBlueprintStatusKeyName":{"type":"struct FName","offset":"0x70"},"DynamicBlueprintActorKeyName":{"type":"struct FName","offset":"0x74"},"pad_78":{"type":"uint8_t","offset":"0x78"}},"functions":{}}

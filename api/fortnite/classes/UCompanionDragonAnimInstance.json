@@ -1,0 +1,1 @@
+{"name":"UCompanionDragonAnimInstance","parent":"UCompanionQuadrupedBaseAnimInstance","size":"0x7a0","members":{"pad_75c":{"type":"uint8_t","offset":"0x75c"},"bFlyStateActive":{"type":"bool","offset":"0x790"},"bIsFlying":{"type":"bool","offset":"0x791"},"pad_792":{"type":"uint8_t","offset":"0x792"}},"functions":{}}

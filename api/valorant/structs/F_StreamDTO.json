@@ -1,0 +1,1 @@
+{"name":"F_StreamDTO","parent":"","size":"0x60","members":{"ID":{"type":"FString","offset":"0x0"},"Locale":{"type":"FString","offset":"0x10"},"ProviderURL":{"type":"FString","offset":"0x20"},"MediaLocale":{"type":"std::uint8_t","offset":"0x30"}},"functions":{}}

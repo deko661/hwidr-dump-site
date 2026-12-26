@@ -1,0 +1,1 @@
+{"name":"VerseDoubleConstraints","parent":"","size":"0x10","members":{"ClampMin":{"type":"double","offset":"0x0"},"ClampMax":{"type":"double","offset":"0x8"}},"functions":{}}

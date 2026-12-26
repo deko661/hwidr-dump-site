@@ -1,0 +1,1 @@
+{"name":"EPolarisMotdButtonStyle","values":{"Main":"0","None":"1","OnCreate":"2","EBlendStackEvaluationFrequency_MAX":"3"},"content":"// Enum /Script/PolarisMotd.EPolarisMotdButtonStyle\nenum class EPolarisMotdButtonStyle : uint8_t\n{\n\tMain = 0,\n\tNone = 1,\n\tOnCreate = 2,\n\tEBlendStackEvaluationFrequency_MAX = 3,\n};"}

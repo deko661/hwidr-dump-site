@@ -1,0 +1,1 @@
+{"name":"FConvertStringConvertibleTypesDataflowNode","parent":"FDataflowNode","size":"0x108","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"In":{"type":"struct FDataflowStringConvertibleTypes","offset":"0xe8"},"Out":{"type":"struct FDataflowStringConvertibleTypes","offset":"0xf8"}},"functions":{}}

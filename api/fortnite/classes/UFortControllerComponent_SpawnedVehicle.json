@@ -1,0 +1,1 @@
+{"name":"UFortControllerComponent_SpawnedVehicle","parent":"UFortControllerComponent","size":"0x110","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"SpawnedVehicle":{"type":"struct TScriptInterface<class UObject>","offset":"0xc0"},"pad_d0":{"type":"uint8_t","offset":"0xd0"}},"functions":{}}

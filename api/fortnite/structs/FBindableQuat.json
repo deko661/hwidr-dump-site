@@ -1,0 +1,1 @@
+{"name":"FBindableQuat","parent":"FBindableValueBase","size":"0x30","members":{"ConstantValue":{"type":"struct FQuat","offset":"0x10"}},"functions":{}}

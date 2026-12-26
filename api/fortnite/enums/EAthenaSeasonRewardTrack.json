@@ -1,0 +1,1 @@
+{"name":"EAthenaSeasonRewardTrack","values":{"Invalid":"0","CompendiumFreeTrack":"1","CompendiumAdditionalTrack":"2","None":"4","Warning":"5"},"content":"// Enum /Script/FortniteGame.EAthenaSeasonRewardTrack\nenum class EAthenaSeasonRewardTrack : uint8_t\n{\n\tInvalid = 0,\n\tCompendiumFreeTrack = 1,\n\tCompendiumAdditionalTrack = 2,\n\tNone = 4,\n\tWarning = 5,\n};"}

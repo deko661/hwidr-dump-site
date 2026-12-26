@@ -1,0 +1,1 @@
+{"name":"SparksCameraPoolWrapper","parent":"","size":"0x10","members":{"ShotSelectionRule":{"type":"class USparksCameraShotSelectRuleBase*","offset":"0x0"},"Pool":{"type":"class USparksCameraShotPool*","offset":"0x8"}},"functions":{}}

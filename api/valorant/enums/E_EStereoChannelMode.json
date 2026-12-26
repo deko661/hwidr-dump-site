@@ -1,0 +1,1 @@
+{"name":"E_EStereoChannelMode","values":{"MidSide":"0","LeftRight":"1","count":"2","EStereoChannelMode_MAX":"3"},"content":"// Object index 18884\n    enum class E_EStereoChannelMode : std::uint8_t\n    {\n        MidSide = 0,\n        LeftRight = 1,\n        count = 2,\n        EStereoChannelMode_MAX = 3,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"FortDelMarEvent_GlobalLeaderboardNewPersonalBest","parent":"","size":"0x48","members":{"player":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x0"},"PersonalBest":{"type":"struct FFortDelMarGlobalLeaderboardEntry","offset":"0x8"}},"functions":{}}

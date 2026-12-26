@@ -1,0 +1,1 @@
+{"name":"FSproutHousingLotOwnershipEntry","parent":"FFastArraySerializerItem","size":"0xa0","members":{"pad_c":{"type":"uint8_t","offset":"0xc"},"OwnerData":{"type":"struct FSproutHousingLotOwnership","offset":"0x10"}},"functions":{}}

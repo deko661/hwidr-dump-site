@@ -1,0 +1,1 @@
+{"name":"EMinigameActivityStat","values":{"Score":"0","Distance":"1","CurrentLap":"2","BestLapTime":"3","EMinigameActivityStat_MAX":"4"},"content":"// Enum /Script/FortniteGame.EMinigameActivityStat\nenum class EMinigameActivityStat : uint8_t\n{\n\tScore = 0,\n\tDistance = 1,\n\tCurrentLap = 2,\n\tBestLapTime = 3,\n\tEMinigameActivityStat_MAX = 4,\n};"}

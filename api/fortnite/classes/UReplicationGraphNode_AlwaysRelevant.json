@@ -1,0 +1,1 @@
+{"name":"UReplicationGraphNode_AlwaysRelevant","parent":"UReplicationGraphNode","size":"0x68","members":{"pad_38":{"type":"uint8_t","offset":"0x38"},"ChildNode":{"type":"class UReplicationGraphNode*","offset":"0x50"},"pad_58":{"type":"uint8_t","offset":"0x58"}},"functions":{}}

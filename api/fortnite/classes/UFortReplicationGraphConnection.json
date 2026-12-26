@@ -1,0 +1,1 @@
+{"name":"UFortReplicationGraphConnection","parent":"UNetReplicationGraphConnection","size":"0x1a0","members":{"pad_118":{"type":"uint8_t","offset":"0x118"}},"functions":{}}

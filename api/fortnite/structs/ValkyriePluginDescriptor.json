@@ -1,0 +1,1 @@
+{"name":"ValkyriePluginDescriptor","parent":"","size":"0x1b8","members":{"ValkyrieSettings":{"type":"struct FValkyriePluginSettings","offset":"0x0"},"GameFeaturePluginDescriptor":{"type":"struct FGameFeaturePluginDescriptor","offset":"0x18"},"pad_19":{"type":"uint8_t","offset":"0x19"}},"functions":{}}

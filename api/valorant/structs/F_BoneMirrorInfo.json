@@ -1,0 +1,1 @@
+{"name":"F_BoneMirrorInfo","parent":"","size":"0x8","members":{"SourceIndex":{"type":"std::int32_t","offset":"0x0"},"BoneFlipAxis":{"type":"std::uint8_t","offset":"0x4"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

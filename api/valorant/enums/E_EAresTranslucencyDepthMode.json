@@ -1,0 +1,1 @@
+{"name":"E_EAresTranslucencyDepthMode","values":{"ATDM_None":"0","ATDM_ObjectTranslucency":"1","ATDM_DisableStencilTest":"2","ATDM_MAX":"3"},"content":"// Object index 10986\n    enum class E_EAresTranslucencyDepthMode : std::uint8_t\n    {\n        ATDM_None = 0,\n        ATDM_ObjectTranslucency = 1,\n        ATDM_DisableStencilTest = 2,\n        ATDM_MAX = 3,\n    };"}

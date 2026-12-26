@@ -1,0 +1,1 @@
+{"name":"EMeshVertexPaintBrushAreaType","values":{"Connected":"0","EMeshVertexPaintBrushAreaType_MAX":"1","Lerp":"2"},"content":"// Enum /Script/MeshModelingTools.EMeshVertexPaintBrushAreaType\nenum class EMeshVertexPaintBrushAreaType : uint8_t\n{\n\tConnected = 0,\n\tEMeshVertexPaintBrushAreaType_MAX = 1,\n\tLerp = 2,\n};"}

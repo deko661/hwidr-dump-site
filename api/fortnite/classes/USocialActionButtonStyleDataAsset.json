@@ -1,0 +1,1 @@
+{"name":"USocialActionButtonStyleDataAsset","parent":"UDataAsset","size":"0x3c0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Style":{"type":"struct FButtonStyle","offset":"0x30"}},"functions":{}}

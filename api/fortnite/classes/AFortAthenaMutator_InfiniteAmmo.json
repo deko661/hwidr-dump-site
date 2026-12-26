@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_InfiniteAmmo","parent":"AFortAthenaMutator","size":"0x2f8","members":{"pad_2e6":{"type":"uint8_t","offset":"0x2e6"},"bInfiniteAmmo":{"type":"bool","offset":"0x2f0"},"pad_2f1":{"type":"uint8_t","offset":"0x2f1"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UJunoSubWorldPersistenceContainerGeneric","parent":"UJunoBasePersistenceContainerGeneric","size":"0x1a0","members":{"pad_158":{"type":"uint8_t","offset":"0x158"},"SubWorldId":{"type":"struct FUniqueNetIdRepl","offset":"0x170"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UPlaylistUserTintedIconIntEnum","parent":"UPlaylistUserDualDataOptionBase","size":"0x1d8","members":{"OptionValues":{"type":"struct TArray<struct FPlaylistOptionTintedIconIntValue>","offset":"0x1c0"},"DefaultValueIndex":{"type":"int32_t","offset":"0x1d0"},"pad_1d4":{"type":"uint8_t","offset":"0x1d4"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EShellType","values":{"Small":"0","Large":"1","Energy":"2","EShellType_MAX":"3"},"content":"// Enum /Script/FortniteGame.EShellType\nenum class EShellType : uint8_t\n{\n\tSmall = 0,\n\tLarge = 1,\n\tEnergy = 2,\n\tEShellType_MAX = 3,\n};"}

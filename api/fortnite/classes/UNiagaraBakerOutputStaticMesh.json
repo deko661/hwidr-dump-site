@@ -1,0 +1,1 @@
+{"name":"UNiagaraBakerOutputStaticMesh","parent":"UNiagaraBakerOutput","size":"0x70","members":{"FramesAssetPathFormat":{"type":"class FString","offset":"0x38"},"ExportParameters":{"type":"struct FNiagaraRendererReadbackParameters","offset":"0x48"}},"functions":{}}

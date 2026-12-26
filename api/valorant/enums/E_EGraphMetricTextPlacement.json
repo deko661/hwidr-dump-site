@@ -1,0 +1,1 @@
+{"name":"E_EGraphMetricTextPlacement","values":{"Top":"0","Middle":"1","Bottom":"2","EnumCount":"3","EGraphMetricTextPlacement_MAX":"4"},"content":"// Object index 18190\n    enum class E_EGraphMetricTextPlacement : std::uint8_t\n    {\n        Top = 0,\n        Middle = 1,\n        Bottom = 2,\n        EnumCount = 3,\n        EGraphMetricTextPlacement_MAX = 4,\n    };"}

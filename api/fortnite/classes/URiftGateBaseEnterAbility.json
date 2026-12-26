@@ -1,0 +1,1 @@
+{"name":"URiftGateBaseEnterAbility","parent":"UFortGameplayAbility","size":"0xb58","members":{"WatchedPlayerController":{"type":"class AFortPlayerController*","offset":"0xb40"},"pad_b48":{"type":"uint8_t","offset":"0xb48"}},"functions":{}}

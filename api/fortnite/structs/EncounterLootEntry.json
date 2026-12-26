@@ -1,0 +1,1 @@
+{"name":"EncounterLootEntry","parent":"","size":"0x98","members":{"bUseLootSelectionTable":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"LootTierName":{"type":"struct FName","offset":"0x4"},"LootTierSelection":{"type":"struct FVariableSelections_String","offset":"0x8"}},"functions":{}}

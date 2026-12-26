@@ -1,0 +1,1 @@
+{"name":"EJunoQuestState","values":{"Invalid":"0","Rolled":"1","Completed":"2","None":"4","NPC":"5"},"content":"// Enum /Script/JunoGameNative.EJunoQuestState\nenum class EJunoQuestState : uint8_t\n{\n\tInvalid = 0,\n\tRolled = 1,\n\tCompleted = 2,\n\tNone = 4,\n\tNPC = 5,\n};"}

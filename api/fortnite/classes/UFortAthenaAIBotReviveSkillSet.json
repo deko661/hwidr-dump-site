@@ -1,0 +1,1 @@
+{"name":"UFortAthenaAIBotReviveSkillSet","parent":"UFortAthenaAIBotSkillSet","size":"0xa8","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"AllyEvaluationTime":{"type":"struct FScalableFloat","offset":"0x30"},"AllyEvaluationTimeDeviation":{"type":"struct FScalableFloat","offset":"0x58"},"CooldownOnCancel":{"type":"struct FScalableFloat","offset":"0x80"}},"functions":{}}

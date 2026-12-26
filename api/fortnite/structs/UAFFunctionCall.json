@@ -1,0 +1,1 @@
+{"name":"UAFFunctionCall","parent":"","size":"0x28","members":{"Function":{"type":"struct FAnimNextFunctionReference","offset":"0x0"},"Arguments":{"type":"struct TArray<struct FUAFFunctionArgument>","offset":"0x18"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"Box2D","parent":"","size":"0x28","members":{"min":{"type":"struct FVector2D","offset":"0x0"},"max":{"type":"struct FVector2D","offset":"0x10"},"bIsValid":{"type":"bool","offset":"0x20"},"pad_21":{"type":"uint8_t","offset":"0x21"}},"functions":{}}

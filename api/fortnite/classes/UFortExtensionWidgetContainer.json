@@ -1,0 +1,1 @@
+{"name":"UFortExtensionWidgetContainer","parent":"UUserWidget","size":"0x378","members":{"pad_2f0":{"type":"uint8_t","offset":"0x2f0"},"ExtensionSlot":{"type":"enum class EUIExtensionSlot","offset":"0x360"},"pad_361":{"type":"uint8_t","offset":"0x361"},"AdditionalSlots":{"type":"struct TArray<enum class EUIExtensionSlot>","offset":"0x368"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"E_ETrackingStatus","values":{"NotTracked":"0","InertialOnly":"1","Tracked":"2","ETrackingStatus_MAX":"3"},"content":"// Object index 9498\n    enum class E_ETrackingStatus : std::uint8_t\n    {\n        NotTracked = 0,\n        InertialOnly = 1,\n        Tracked = 2,\n        ETrackingStatus_MAX = 3,\n    };"}

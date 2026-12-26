@@ -1,0 +1,1 @@
+{"name":"UStemmedMusicAsset","parent":"UObject","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"MidiFile":{"type":"class UMidiFile*","offset":"0x30"},"StemConfiguration":{"type":"class UStemConfiguration*","offset":"0x38"}},"functions":{}}

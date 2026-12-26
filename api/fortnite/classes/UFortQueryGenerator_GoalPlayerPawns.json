@@ -1,0 +1,1 @@
+{"name":"UFortQueryGenerator_GoalPlayerPawns","parent":"UEnvQueryGenerator","size":"0x58","members":{"pad_4d":{"type":"uint8_t","offset":"0x4d"},"bOnlyAthenaGameParticipants":{"type":"bool","offset":"0x50"},"pad_51":{"type":"uint8_t","offset":"0x51"}},"functions":{}}

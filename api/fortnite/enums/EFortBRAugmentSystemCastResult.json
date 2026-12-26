@@ -1,0 +1,1 @@
+{"name":"EFortBRAugmentSystemCastResult","values":{"Valid":"0","EFortBRAugmentSystemCastResult_MAX":"1","Add":"2"},"content":"// Enum /Script/PlayerAugmentsCodeRuntime.EFortBRAugmentSystemCastResult\nenum class EFortBRAugmentSystemCastResult : uint8_t\n{\n\tValid = 0,\n\tEFortBRAugmentSystemCastResult_MAX = 1,\n\tAdd = 2,\n};"}

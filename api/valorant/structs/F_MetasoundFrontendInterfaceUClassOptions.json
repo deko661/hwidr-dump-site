@@ -1,0 +1,1 @@
+{"name":"F_MetasoundFrontendInterfaceUClassOptions","parent":"","size":"0x1C","members":{"ClassPath":{"type":"std::uint8_t","offset":"0x0"},"bIsModifiable":{"type":"std::uint8_t","offset":"0x18"},"bIsDefault":{"type":"std::uint8_t","offset":"0x19"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

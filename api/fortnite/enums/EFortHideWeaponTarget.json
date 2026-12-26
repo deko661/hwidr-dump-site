@@ -1,0 +1,1 @@
+{"name":"EFortHideWeaponTarget","values":{"AllWeapons":"0","OffHandOnly":"1","Always":"2","OnlyInThirdPerson":"3"},"content":"// Enum /Script/FortniteGame.EFortHideWeaponTarget\nenum class EFortHideWeaponTarget : uint8_t\n{\n\tAllWeapons = 0,\n\tOffHandOnly = 1,\n\tAlways = 2,\n\tOnlyInThirdPerson = 3,\n};"}

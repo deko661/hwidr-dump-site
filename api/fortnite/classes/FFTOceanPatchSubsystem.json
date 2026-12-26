@@ -1,0 +1,1 @@
+{"name":"FFTOceanPatchSubsystem","parent":"UTickableWorldSubsystem","size":"0x60","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Settings":{"type":"class UShallowWaterSettings*","offset":"0x48"},"pad_50":{"type":"uint8_t","offset":"0x50"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UVerseCreativeObject","parent":"UVerseMovableObjectBase","size":"0xc0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SavedActor":{"type":"class AActor*","offset":"0xa0"},"pad_a8":{"type":"uint8_t","offset":"0xa8"}},"functions":{}}

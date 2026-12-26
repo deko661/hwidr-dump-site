@@ -1,0 +1,1 @@
+{"name":"FSubsonicEventAction_GeneratorSourcePlay","parent":"FSubsonicEventActionBase","size":"0x48","members":{"Name":{"type":"struct FName","offset":"0x18"},"Scope":{"type":"enum class ESubsonicExecutionScope","offset":"0x1c"},"pad_1d":{"type":"uint8_t","offset":"0x1d"},"Context":{"type":"struct FGeneratorSourceContext","offset":"0x20"}},"functions":{}}

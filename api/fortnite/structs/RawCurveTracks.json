@@ -1,0 +1,1 @@
+{"name":"RawCurveTracks","parent":"","size":"0x10","members":{"FloatCurves":{"type":"struct TArray<struct FFloatCurve>","offset":"0x0"}},"functions":{}}

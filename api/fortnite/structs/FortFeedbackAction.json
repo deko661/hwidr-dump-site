@@ -1,0 +1,1 @@
+{"name":"FortFeedbackAction","parent":"","size":"0x28","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Handle":{"type":"struct FFortFeedbackHandle","offset":"0x8"},"Lines":{"type":"struct TArray<struct FFortFeedbackLine>","offset":"0x18"}},"functions":{}}

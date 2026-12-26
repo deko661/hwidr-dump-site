@@ -1,0 +1,1 @@
+{"name":"UFortLetoLayoutBorder","parent":"UCommonUserWidget","size":"0x338","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"Text_PlayerName":{"type":"class UCommonTextBlock*","offset":"0x330"}},"functions":{}}

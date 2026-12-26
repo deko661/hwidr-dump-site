@@ -1,0 +1,1 @@
+{"name":"EPCGPointExtentsModifierMode","values":{"Set":"0","Maximum":"1","Multiply":"2","Position":"4","SegmentIndex":"5"},"content":"// Enum /Script/PCG.EPCGPointExtentsModifierMode\nenum class EPCGPointExtentsModifierMode : uint8_t\n{\n\tSet = 0,\n\tMaximum = 1,\n\tMultiply = 2,\n\tPosition = 4,\n\tSegmentIndex = 5,\n};"}

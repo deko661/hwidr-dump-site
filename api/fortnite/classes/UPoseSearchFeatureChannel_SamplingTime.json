@@ -1,0 +1,1 @@
+{"name":"UPoseSearchFeatureChannel_SamplingTime","parent":"UPoseSearchFeatureChannel","size":"0x58","members":{"Weight":{"type":"float","offset":"0x50"},"TimeToMatch":{"type":"float","offset":"0x54"}},"functions":{}}

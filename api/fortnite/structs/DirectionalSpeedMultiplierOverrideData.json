@@ -1,0 +1,1 @@
+{"name":"DirectionalSpeedMultiplierOverrideData","parent":"","size":"0x18","members":{"Walking":{"type":"class UCurveFloat*","offset":"0x0"},"Running":{"type":"class UCurveFloat*","offset":"0x8"},"Crouching":{"type":"class UCurveFloat*","offset":"0x10"}},"functions":{}}

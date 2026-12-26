@@ -1,0 +1,1 @@
+{"name":"DamagerInfo","parent":"","size":"0x30","members":{"DamageCauser":{"type":"class AActor*","offset":"0x0"},"DamageAmount":{"type":"int32_t","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"},"SourceTags":{"type":"struct FGameplayTagContainer","offset":"0x10"}},"functions":{}}

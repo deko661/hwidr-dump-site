@@ -1,0 +1,1 @@
+{"name":"USystemTimeTimecodeProvider","parent":"UTimecodeProvider","size":"0x40","members":{"pad_2c":{"type":"uint8_t","offset":"0x2c"},"FrameRate":{"type":"struct FFrameRate","offset":"0x30"},"bGenerateFullFrame":{"type":"bool","offset":"0x38"},"bUseHighPerformanceClock":{"type":"bool","offset":"0x39"},"pad_3a":{"type":"uint8_t","offset":"0x3a"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UMassCharacterSubsystem","parent":"UMassRepresentationSubsystem","size":"0x178","members":{"pad_a8":{"type":"uint8_t","offset":"0xa8"},"SpawnerSystem":{"type":"class UMassSpawnerSubsystem*","offset":"0xe0"},"SimulationSystem":{"type":"class UMassSimulationSubsystem*","offset":"0xe8"},"pad_f0":{"type":"uint8_t","offset":"0xf0"}},"functions":{}}

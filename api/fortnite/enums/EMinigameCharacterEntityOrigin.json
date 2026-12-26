@@ -1,0 +1,1 @@
+{"name":"EMinigameCharacterEntityOrigin","values":{"Center":"0","EMinigameCharacterEntityOrigin_MAX":"1","ImportLiveData":"2"},"content":"// Enum /Script/FortniteGame.EMinigameCharacterEntityOrigin\nenum class EMinigameCharacterEntityOrigin : uint8_t\n{\n\tCenter = 0,\n\tEMinigameCharacterEntityOrigin_MAX = 1,\n\tImportLiveData = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UFortBTTask_Bark","parent":"UBTTaskNode","size":"0x90","members":{"pad_69":{"type":"uint8_t","offset":"0x69"},"BarkTag":{"type":"struct FValueOrBBKey_Struct","offset":"0x70"}},"functions":{}}

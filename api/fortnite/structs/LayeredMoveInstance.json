@@ -1,0 +1,1 @@
+{"name":"LayeredMoveInstance","parent":"","size":"0x20","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"MoveLogicClassType":{"type":"class UObject*","offset":"0x10"},"MoveLogic":{"type":"class ULayeredMoveLogic*","offset":"0x18"}},"functions":{}}

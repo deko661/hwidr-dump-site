@@ -1,0 +1,1 @@
+{"name":"JunoPlayerResearchSaveData","parent":"","size":"0x10","members":{"ResearchArray":{"type":"struct TArray<struct FJunoResearchSaveData>","offset":"0x0"}},"functions":{}}

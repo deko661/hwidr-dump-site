@@ -1,0 +1,1 @@
+{"name":"EUAFPoseAttributeRequestMode","values":{"GetOrAdd":"0","EUAFPoseAttributeRequestMode_MAX":"1","Time":"2"},"content":"// Enum /Script/UAFAnimNode.EUAFPoseAttributeRequestMode\nenum class EUAFPoseAttributeRequestMode : uint8_t\n{\n\tGetOrAdd = 0,\n\tEUAFPoseAttributeRequestMode_MAX = 1,\n\tTime = 2,\n};"}

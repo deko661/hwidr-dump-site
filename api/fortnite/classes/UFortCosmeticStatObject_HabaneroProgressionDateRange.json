@@ -1,0 +1,1 @@
+{"name":"UFortCosmeticStatObject_HabaneroProgressionDateRange","parent":"UFortCosmeticStatObject_HabaneroProgression","size":"0xb0","members":{"pad_99":{"type":"uint8_t","offset":"0x99"},"StartDateTime":{"type":"struct FDateTime","offset":"0xa0"},"EndDateTime":{"type":"struct FDateTime","offset":"0xa8"}},"functions":{}}

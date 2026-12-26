@@ -1,0 +1,1 @@
+{"name":"ERemoteSessionChannelChange","values":{"Created":"0","ERemoteSessionChannelChange_MAX":"1","Connected":"2"},"content":"// Enum /Script/RemoteSession.ERemoteSessionChannelChange\nenum class ERemoteSessionChannelChange : uint8_t\n{\n\tCreated = 0,\n\tERemoteSessionChannelChange_MAX = 1,\n\tConnected = 2,\n};"}

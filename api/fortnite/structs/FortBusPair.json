@@ -1,0 +1,1 @@
+{"name":"FortBusPair","parent":"","size":"0x18","members":{"SourceBus":{"type":"class USoundSourceBus*","offset":"0x0"},"AudioBus":{"type":"class UAudioBus*","offset":"0x8"},"SendAmount":{"type":"float","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

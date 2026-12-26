@@ -1,0 +1,1 @@
+{"name":"UPCGInstanceDataInterface","parent":"UPCGComputeDataInterface","size":"0x90","members":{"pad_78":{"type":"uint8_t","offset":"0x78"},"InputPinProvidingData":{"type":"struct FName","offset":"0x80"},"CullingCellExtent":{"type":"int32_t","offset":"0x84"},"bWritesSkinningData":{"type":"bool","offset":"0x88"},"pad_89":{"type":"uint8_t","offset":"0x89"}},"functions":{}}

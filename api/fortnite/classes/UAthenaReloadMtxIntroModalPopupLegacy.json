@@ -1,0 +1,1 @@
+{"name":"UAthenaReloadMtxIntroModalPopupLegacy","parent":"UFortActivatablePanel","size":"0x5a8","members":{"pad_571":{"type":"uint8_t","offset":"0x571"},"Button_Confirm":{"type":"class UCommonButtonLegacy*","offset":"0x5a0"}},"functions":{}}

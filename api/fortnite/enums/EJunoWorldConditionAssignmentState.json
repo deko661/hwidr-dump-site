@@ -1,0 +1,1 @@
+{"name":"EJunoWorldConditionAssignmentState","values":{"None":"4","Assigned":"1","EJunoWorldConditionAssignmentState_MAX":"2"},"content":"// Enum /Script/JunoGameNative.EJunoWorldConditionAssignmentState\nenum class EJunoWorldConditionAssignmentState : uint8_t\n{\n\tNone = 0,\n\tAssigned = 1,\n\tEJunoWorldConditionAssignmentState_MAX = 2,\n\tNone = 4,\n};"}

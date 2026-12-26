@@ -1,0 +1,1 @@
+{"name":"FortSystemConfigRequirementItem","parent":"","size":"0x38","members":{"DisplayName":{"type":"class FText","offset":"0x0"},"Status":{"type":"enum class EFortSystemConfigRequirementStatus","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"},"StatusLabel":{"type":"class FText","offset":"0x18"},"Reason":{"type":"class FText","offset":"0x28"}},"functions":{}}

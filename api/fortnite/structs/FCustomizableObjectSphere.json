@@ -1,0 +1,1 @@
+{"name":"FCustomizableObjectSphere","parent":"FCustomizableObjectPrimitive","size":"0x10","members":{"Position":{"type":"struct FVector3f","offset":"0x0"},"Radius":{"type":"float","offset":"0xc"}},"functions":{}}

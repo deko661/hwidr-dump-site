@@ -1,0 +1,1 @@
+{"name":"ENiagaraSimStageExecuteBehavior","values":{"Always":"0","NotOnSimulationReset":"1","Unset":"2","FNiagaraCompileEventSource_MAX":"3"},"content":"// Enum /Script/NiagaraShader.ENiagaraSimStageExecuteBehavior\nenum class ENiagaraSimStageExecuteBehavior : uint8_t\n{\n\tAlways = 0,\n\tNotOnSimulationReset = 1,\n\tUnset = 2,\n\tFNiagaraCompileEventSource_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FFortCosmeticHabaneroFilterParameter_Single","parent":"FFortCosmeticHabaneroFilterParameter","size":"0x20","members":{"TrackGuid":{"type":"class FString","offset":"0x10"}},"functions":{}}

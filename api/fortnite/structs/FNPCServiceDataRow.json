@@ -1,0 +1,1 @@
+{"name":"FNPCServiceDataRow","parent":"FTableRowBase","size":"0x60","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ServiceTags":{"type":"struct FGameplayTagContainer","offset":"0x8"},"PricingKey":{"type":"struct FName","offset":"0x28"},"pad_2c":{"type":"uint8_t","offset":"0x2c"},"ServiceData":{"type":"struct FNPCServiceData","offset":"0x30"}},"functions":{}}

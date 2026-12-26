@@ -1,0 +1,1 @@
+{"name":"AFortPlayspaceGameMode","parent":"AFortGameModeAthena","size":"0x1410","members":{"pad_13f8":{"type":"uint8_t","offset":"0x13f8"},"bAllowRestartFromPlayspaceGameStateComponent":{"type":"bool","offset":"0x1400"},"pad_1401":{"type":"uint8_t","offset":"0x1401"}},"functions":{}}

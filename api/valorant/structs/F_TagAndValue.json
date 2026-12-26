@@ -1,0 +1,1 @@
+{"name":"F_TagAndValue","parent":"","size":"0x20","members":{"Tag":{"type":"FName","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Value":{"type":"FString","offset":"0x10"}},"functions":{}}

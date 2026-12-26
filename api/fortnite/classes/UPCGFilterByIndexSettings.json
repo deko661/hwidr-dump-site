@@ -1,0 +1,1 @@
+{"name":"UPCGFilterByIndexSettings","parent":"UPCGFilterDataBaseSettings","size":"0xc8","members":{"pad_a9":{"type":"uint8_t","offset":"0xa9"},"bInvertFilter":{"type":"bool","offset":"0xb0"},"pad_b1":{"type":"uint8_t","offset":"0xb1"},"SelectedIndices":{"type":"class FString","offset":"0xb8"}},"functions":{}}

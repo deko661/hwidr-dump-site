@@ -1,0 +1,1 @@
+{"name":"FortPawnMaterialOverrideCopiedParameters","parent":"","size":"0x30","members":{"ScalarParamNames":{"type":"struct TArray<struct FName>","offset":"0x0"},"VectorParamNames":{"type":"struct TArray<struct FName>","offset":"0x10"},"TextureParamNames":{"type":"struct TArray<struct FName>","offset":"0x20"}},"functions":{}}

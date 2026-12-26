@@ -1,0 +1,1 @@
+{"name":"ENotificationResult","values":{"Confirmed":"0","Unknown":"1","NewPlayers":"2","EFortHUDPlayerAudience_MAX":"3"},"content":"// Enum /Script/FortniteUI.ENotificationResult\nenum class ENotificationResult : uint8_t\n{\n\tConfirmed = 0,\n\tUnknown = 1,\n\tNewPlayers = 2,\n\tEFortHUDPlayerAudience_MAX = 3,\n};"}

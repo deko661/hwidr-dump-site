@@ -1,0 +1,1 @@
+{"name":"USimpleCameraShakePattern","parent":"UCameraShakePattern","size":"0x58","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"duration":{"type":"float","offset":"0x28"},"BlendInTime":{"type":"float","offset":"0x2c"},"BlendOutTime":{"type":"float","offset":"0x30"},"pad_34":{"type":"uint8_t","offset":"0x34"}},"functions":{}}

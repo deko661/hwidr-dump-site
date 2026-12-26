@@ -1,0 +1,1 @@
+{"name":"UFortOutpostSubscreenBase","parent":"UCommonActivatableWidget","size":"0x4b8","members":{"pad_49c":{"type":"uint8_t","offset":"0x49c"},"BackActionInputRowHandle":{"type":"struct FDataTableRowHandle","offset":"0x4a0"},"pad_4b0":{"type":"uint8_t","offset":"0x4b0"}},"functions":{}}

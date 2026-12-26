@@ -1,0 +1,1 @@
+{"name":"FortVehicleCosmeticsLevelPreviewPaintedVariant","parent":"","size":"0x18","members":{"PaintName":{"type":"class FString","offset":"0x0"},"PreviewActor":{"type":"class AFortVehicleCosmeticsLevelPreviewActor*","offset":"0x10"}},"functions":{}}

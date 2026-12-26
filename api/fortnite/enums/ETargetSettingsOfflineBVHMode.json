@@ -1,0 +1,1 @@
+{"name":"ETargetSettingsOfflineBVHMode","values":{"Disabled":"2","MinimizeMemory":"1","Full":"3"},"content":"// Enum /Script/CoreUObject.ETargetSettingsOfflineBVHMode\nenum class ETargetSettingsOfflineBVHMode : uint8_t\n{\n\tDisabled = 0,\n\tMinimizeMemory = 1,\n\tDisabled = 2,\n\tFull = 3,\n};"}

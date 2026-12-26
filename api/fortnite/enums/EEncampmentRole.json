@@ -1,0 +1,1 @@
+{"name":"EEncampmentRole","values":{"Guard":"0","Count":"1","EvaluateAll":"2","EFortAthenaAIEvaluatorClearanceExecutionMode_MAX":"3"},"content":"// Enum /Script/FortniteAIServer.EEncampmentRole\nenum class EEncampmentRole : uint8_t\n{\n\tGuard = 0,\n\tCount = 1,\n\tEvaluateAll = 2,\n\tEFortAthenaAIEvaluatorClearanceExecutionMode_MAX = 3,\n};"}

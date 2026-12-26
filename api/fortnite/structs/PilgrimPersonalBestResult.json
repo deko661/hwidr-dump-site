@@ -1,0 +1,1 @@
+{"name":"PilgrimPersonalBestResult","parent":"","size":"0x160","members":{"BestSolo":{"type":"struct FPilgrimLeaderboardEntry","offset":"0x0"},"BestBand":{"type":"struct FPilgrimLeaderboardEntry","offset":"0x58"},"BestSpotlight":{"type":"struct FPilgrimLeaderboardEntry","offset":"0xb0"},"BestAlltime":{"type":"struct FPilgrimLeaderboardEntry","offset":"0x108"}},"functions":{}}

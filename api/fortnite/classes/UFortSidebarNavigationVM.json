@@ -1,0 +1,1 @@
+{"name":"UFortSidebarNavigationVM","parent":"UFortPerUserViewModel","size":"0x90","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"NavigationStack":{"type":"struct TArray<class UFortSidebarNavigationPoint*>","offset":"0x78"},"OverlayConfirmationActionID":{"type":"struct FName","offset":"0x88"},"pad_8c":{"type":"uint8_t","offset":"0x8c"}},"functions":{}}

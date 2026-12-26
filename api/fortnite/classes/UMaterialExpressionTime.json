@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionTime","parent":"UMaterialExpression","size":"0xb8","members":{"pad_b1":{"type":"uint8_t","offset":"0xb1"},"Period":{"type":"float","offset":"0xb4"},"bIgnorePause":{"type":"bool","offset":"0xb0"},"bOverride_Period":{"type":"bool","offset":"0xb0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortGenericMapBlockedDirection","values":{"Left":"0","Top":"1","EFortGenericMapBlockedDirection_MAX":"2"},"content":"// Enum /Script/FortGenericMapUI.EFortGenericMapBlockedDirection\nenum class EFortGenericMapBlockedDirection : uint8_t\n{\n\tLeft = 0,\n\tTop = 1,\n\tEFortGenericMapBlockedDirection_MAX = 2,\n};"}

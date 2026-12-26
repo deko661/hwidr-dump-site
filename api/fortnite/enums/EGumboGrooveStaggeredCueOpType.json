@@ -1,0 +1,1 @@
+{"name":"EGumboGrooveStaggeredCueOpType","values":{"Add":"0","Remove":"1","Float":"2","EMovieSceneNumericChannelType_MAX":"3"},"content":"// Enum /Script/ShowmanZap_GumboGrooveRuntime.EGumboGrooveStaggeredCueOpType\nenum class EGumboGrooveStaggeredCueOpType : uint8_t\n{\n\tAdd = 0,\n\tRemove = 1,\n\tFloat = 2,\n\tEMovieSceneNumericChannelType_MAX = 3,\n};"}

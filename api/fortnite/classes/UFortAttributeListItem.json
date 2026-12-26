@@ -1,0 +1,1 @@
+{"name":"UFortAttributeListItem","parent":"UUserWidget","size":"0x3f0","members":{"pad_2f0":{"type":"uint8_t","offset":"0x2f0"},"bHoverEnabled":{"type":"bool","offset":"0x308"},"pad_309":{"type":"uint8_t","offset":"0x309"}},"functions":{}}

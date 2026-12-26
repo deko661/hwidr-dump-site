@@ -1,0 +1,1 @@
+{"name":"EFortAccoladeSource","values":{"Mission":"0","EFortAccoladeSource_MAX":"1","Acknowledgement":"2"},"content":"// Enum /Script/FortniteGame.EFortAccoladeSource\nenum class EFortAccoladeSource : uint8_t\n{\n\tMission = 0,\n\tEFortAccoladeSource_MAX = 1,\n\tAcknowledgement = 2,\n};"}

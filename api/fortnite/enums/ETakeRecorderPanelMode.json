@@ -1,0 +1,1 @@
+{"name":"ETakeRecorderPanelMode","values":{"NewRecording":"0","EditingPreset":"1","ETakeRecorderPanelMode_MAX":"2","PreInitialization":"4"},"content":"// Enum /Script/TakeRecorder.ETakeRecorderPanelMode\nenum class ETakeRecorderPanelMode : uint8_t\n{\n\tNewRecording = 0,\n\tEditingPreset = 1,\n\tETakeRecorderPanelMode_MAX = 2,\n\tPreInitialization = 4,\n};"}

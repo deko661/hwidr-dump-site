@@ -1,0 +1,1 @@
+{"name":"UCustomDebugCommand_ChangeViewMode","parent":"UCustomDebugCommand_Base","size":"0xf0","members":{"pad_91":{"type":"uint8_t","offset":"0x91"},"CachedMinigame":{"type":"class AFortMinigame*","offset":"0xe0"},"ViewModeIndex":{"type":"enum class EDebugCommandViewModeIndex","offset":"0xe8"},"pad_e9":{"type":"uint8_t","offset":"0xe9"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UPersonaResonanceChatCompleter","parent":"UResonanceChatCompleter","size":"0x288","members":{"pad_d8":{"type":"uint8_t","offset":"0xd8"},"MonologuePawn":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x1d4"},"pad_1dc":{"type":"uint8_t","offset":"0x1dc"}},"functions":{}}

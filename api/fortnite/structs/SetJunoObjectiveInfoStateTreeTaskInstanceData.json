@@ -1,0 +1,1 @@
+{"name":"SetJunoObjectiveInfoStateTreeTaskInstanceData","parent":"","size":"0x30","members":{"ObjectiveInfo":{"type":"struct FJunoObjectiveInfo","offset":"0x0"},"UserActor":{"type":"class AActor*","offset":"0x28"}},"functions":{}}

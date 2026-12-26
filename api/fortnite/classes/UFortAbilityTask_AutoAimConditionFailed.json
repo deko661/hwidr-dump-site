@@ -1,0 +1,1 @@
+{"name":"UFortAbilityTask_AutoAimConditionFailed","parent":"UAbilityTask","size":"0xa8","members":{"pad_70":{"type":"uint8_t","offset":"0x70"},"OnAutoAimConditionFailed":{"type":"struct FMulticastScriptDelegate","offset":"0x78"},"CachedPawn":{"type":"class AFortPawn*","offset":"0x88"},"pad_90":{"type":"uint8_t","offset":"0x90"}},"functions":{}}

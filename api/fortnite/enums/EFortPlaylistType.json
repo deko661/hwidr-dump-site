@@ -1,0 +1,1 @@
+{"name":"EFortPlaylistType","values":{"Default":"0","Creative":"1","EFortPlaylistType_MAX":"2","InRange":"4"},"content":"// Enum /Script/FortniteGame.EFortPlaylistType\nenum class EFortPlaylistType : uint8_t\n{\n\tDefault = 0,\n\tCreative = 1,\n\tEFortPlaylistType_MAX = 2,\n\tInRange = 4,\n};"}

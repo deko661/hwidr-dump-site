@@ -1,0 +1,1 @@
+{"name":"USparksAnimNotifyDataRegistry","parent":"UActorComponent","size":"0xc8","members":{"RegisteredData":{"type":"struct TArray<struct FSparksAnimNotifyDataRegistryEntry>","offset":"0xb8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortWeaponAssistTargetType","values":{"Hostile":"0","HostileAndFriendly":"1","Default":"2","TwoHand":"3"},"content":"// Enum /Script/FortniteGame.EFortWeaponAssistTargetType\nenum class EFortWeaponAssistTargetType : uint8_t\n{\n\tHostile = 0,\n\tHostileAndFriendly = 1,\n\tDefault = 2,\n\tTwoHand = 3,\n};"}

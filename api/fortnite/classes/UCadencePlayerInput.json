@@ -1,0 +1,1 @@
+{"name":"UCadencePlayerInput","parent":"UEnhancedPlayerInput","size":"0x568","members":{"pad_4f8":{"type":"uint8_t","offset":"0x4f8"},"RecordedFrames":{"type":"struct TArray<struct FCadenceInputFrameRecord>","offset":"0x530"},"pad_540":{"type":"uint8_t","offset":"0x540"}},"functions":{}}

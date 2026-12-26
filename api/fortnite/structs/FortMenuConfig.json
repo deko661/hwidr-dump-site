@@ -1,0 +1,1 @@
+{"name":"FortMenuConfig","parent":"","size":"0x58","members":{"Root":{"type":"struct FConfigurableSoftPtr","offset":"0x0"},"Locations":{"type":"struct TArray<struct FConfigurableSoftPtrRoot>","offset":"0x48"}},"functions":{}}

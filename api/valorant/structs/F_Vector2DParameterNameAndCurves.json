@@ -1,0 +1,1 @@
+{"name":"F_Vector2DParameterNameAndCurves","parent":"","size":"0x230","members":{"ParameterName":{"type":"FName","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"XCurve":{"type":"std::uint8_t","offset":"0x10"},"YCurve":{"type":"std::uint8_t","offset":"0x120"}},"functions":{}}

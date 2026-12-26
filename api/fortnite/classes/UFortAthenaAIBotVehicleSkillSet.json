@@ -1,0 +1,1 @@
+{"name":"UFortAthenaAIBotVehicleSkillSet","parent":"UFortAthenaAIBotSkillSet","size":"0x428","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"NoMatchingVehicleDriving":{"type":"struct FVehicleDriving","offset":"0x30"},"VehicleDrivingArray":{"type":"struct TArray<struct FVehicleDrivingCategory>","offset":"0x418"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EEnvelopeFollowerPeakMode","values":{"MeanSquared":"0","Peak":"1","EEnvelopeFollowerPeakMode_MAX":"2"},"content":"// Enum /Script/Synthesis.EEnvelopeFollowerPeakMode\nenum class EEnvelopeFollowerPeakMode : uint8_t\n{\n\tMeanSquared = 0,\n\tPeak = 1,\n\tEEnvelopeFollowerPeakMode_MAX = 2,\n};"}

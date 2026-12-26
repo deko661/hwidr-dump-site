@@ -1,0 +1,1 @@
+{"name":"FortVehicleModWeaponSeatData","parent":"","size":"0x10","members":{"WeaponSeatComponentClass":{"type":"class UFortVehicleSeatWeaponComponent*","offset":"0x0"},"PrimaryFireAction":{"type":"class UInputAction*","offset":"0x8"}},"functions":{}}

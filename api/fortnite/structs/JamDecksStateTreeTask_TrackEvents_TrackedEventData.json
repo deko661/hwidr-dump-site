@@ -1,0 +1,1 @@
+{"name":"JamDecksStateTreeTask_TrackEvents_TrackedEventData","parent":"","size":"0x18","members":{"EventDescription":{"type":"struct FJamDecksStateTreeEventDesc","offset":"0x0"},"NewValue":{"type":"int32_t","offset":"0x10"},"bConsumeEvent":{"type":"bool","offset":"0x14"},"pad_15":{"type":"uint8_t","offset":"0x15"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortLockerPageDirection","values":{"Previous":"0","EFortLockerPageDirection_MAX":"1","Ended":"2"},"content":"// Enum /Script/FortniteUI.EFortLockerPageDirection\nenum class EFortLockerPageDirection : uint8_t\n{\n\tPrevious = 0,\n\tEFortLockerPageDirection_MAX = 1,\n\tEnded = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"F_RiotSocialFriendRequestPostBp","parent":"","size":"0x30","members":{"GameName":{"type":"FString","offset":"0x0"},"Puuid":{"type":"FString","offset":"0x10"},"TagLine":{"type":"FString","offset":"0x20"}},"functions":{}}

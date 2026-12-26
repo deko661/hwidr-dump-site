@@ -1,0 +1,1 @@
+{"name":"AAthenaHoldingArea","parent":"ABuildingGameplayActor","size":"0x9b0","members":{"MeshComp":{"type":"class UStaticMeshComponent*","offset":"0x940"},"pad_949":{"type":"uint8_t","offset":"0x949"},"IgnoredPlayerPawns":{"type":"struct FIgnoredPlayerPawnArray","offset":"0x950"},"bHoldingAreaActive":{"type":"bool","offset":"0x948"}},"functions":{}}

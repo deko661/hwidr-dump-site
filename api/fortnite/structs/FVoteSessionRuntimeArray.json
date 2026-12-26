@@ -1,0 +1,1 @@
+{"name":"FVoteSessionRuntimeArray","parent":"FFastArraySerializer","size":"0x60","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"WorldRef":{"type":"class UWorld*","offset":"0x48"},"VotingSessions":{"type":"struct TArray<struct FVoteSessionRuntime>","offset":"0x50"}},"functions":{}}

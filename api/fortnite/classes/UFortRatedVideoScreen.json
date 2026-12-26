@@ -1,0 +1,1 @@
+{"name":"UFortRatedVideoScreen","parent":"UCommonActivatableWidget","size":"0x4d8","members":{"pad_49c":{"type":"uint8_t","offset":"0x49c"},"FortVideoCycleWidget":{"type":"class UFortVideoCycleBase*","offset":"0x4a0"},"SqueegeeSlot_Bumper":{"type":"class UFortSqueegeeWidgetInjectionSlot*","offset":"0x4a8"},"pad_4b0":{"type":"uint8_t","offset":"0x4b0"}},"functions":{}}

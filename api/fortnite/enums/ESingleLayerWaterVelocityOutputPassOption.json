@@ -1,0 +1,1 @@
+{"name":"ESingleLayerWaterVelocityOutputPassOption","values":{"None":"0","BasePass":"1","Float":"2","NUInt8":"3"},"content":"// Enum /Script/Engine.ESingleLayerWaterVelocityOutputPassOption\nenum class ESingleLayerWaterVelocityOutputPassOption : uint8_t\n{\n\tNone = 0,\n\tBasePass = 1,\n\tFloat = 2,\n\tNUInt8 = 3,\n};"}

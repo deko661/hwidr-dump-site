@@ -1,0 +1,1 @@
+{"name":"SerializedLayoutProfileId","parent":"","size":"0x48","members":{"LayoutPresetId":{"type":"struct FLayoutPresetId","offset":"0x0"},"CustomLayoutProfileId":{"type":"struct FGuid","offset":"0x30"},"bIsPreset":{"type":"bool","offset":"0x40"},"pad_41":{"type":"uint8_t","offset":"0x41"}},"functions":{}}

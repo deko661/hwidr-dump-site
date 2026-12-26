@@ -1,0 +1,1 @@
+{"name":"WorldPartitionResolveData","parent":"","size":"0x18","members":{"ContainerID":{"type":"struct FActorContainerID","offset":"0x0"},"SourceWorldAssetPath":{"type":"struct FTopLevelAssetPath","offset":"0x10"}},"functions":{}}

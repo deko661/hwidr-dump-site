@@ -1,0 +1,1 @@
+{"name":"ESharedQuestScopePolicy","values":{"Party":"0","ESharedQuestScopePolicy_MAX":"1","MCP":"2"},"content":"// Enum /Script/FortniteGame.ESharedQuestScopePolicy\nenum class ESharedQuestScopePolicy : uint8_t\n{\n\tParty = 0,\n\tESharedQuestScopePolicy_MAX = 1,\n\tMCP = 2,\n};"}

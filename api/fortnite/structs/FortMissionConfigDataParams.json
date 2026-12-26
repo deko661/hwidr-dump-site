@@ -1,0 +1,1 @@
+{"name":"FortMissionConfigDataParams","parent":"","size":"0x10","members":{"ConfigParams":{"type":"struct TArray<struct FFortMissionConfigDataBucket>","offset":"0x0"}},"functions":{}}

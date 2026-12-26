@@ -1,0 +1,1 @@
+{"name":"USocialUserTreeView","parent":"USocialUserListView","size":"0x598","members":{"pad_538":{"type":"uint8_t","offset":"0x538"},"UserEntryWidgetClass":{"type":"class USocialListUserEntryBase*","offset":"0x568"},"InviteEntryWidgetClass":{"type":"class USocialListUserEntryBase*","offset":"0x570"},"pad_578":{"type":"uint8_t","offset":"0x578"}},"functions":{}}

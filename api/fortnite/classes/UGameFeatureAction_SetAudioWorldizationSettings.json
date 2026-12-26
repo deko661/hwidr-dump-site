@@ -1,0 +1,1 @@
+{"name":"UGameFeatureAction_SetAudioWorldizationSettings","parent":"UGameFeatureAction","size":"0xb8","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Settings":{"type":"struct FAudioWorldizationSettings","offset":"0x28"},"pad_a8":{"type":"uint8_t","offset":"0xa8"}},"functions":{}}

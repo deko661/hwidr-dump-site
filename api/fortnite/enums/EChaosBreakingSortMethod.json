@@ -1,0 +1,1 @@
+{"name":"EChaosBreakingSortMethod","values":{"SortNone":"4","SortByHighestSpeed":"5","Count":"2"},"content":"// Enum /Script/GeometryCollectionEngine.EChaosBreakingSortMethod\nenum class EChaosBreakingSortMethod : uint8_t\n{\n\tSortNone = 0,\n\tSortByHighestSpeed = 1,\n\tCount = 2,\n\tSortNone = 4,\n\tSortByHighestSpeed = 5,\n};"}

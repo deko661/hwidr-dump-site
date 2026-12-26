@@ -1,0 +1,1 @@
+{"name":"E_EUIGlobalsScreenType","values":{"SettingsScreen":"0","ExitGameScreen":"1","Count":"2","EUIGlobalsScreenType_MAX":"3"},"content":"// Object index 18333\n    enum class E_EUIGlobalsScreenType : std::uint8_t\n    {\n        SettingsScreen = 0,\n        ExitGameScreen = 1,\n        Count = 2,\n        EUIGlobalsScreenType_MAX = 3,\n    };"}

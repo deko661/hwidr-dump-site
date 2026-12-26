@@ -1,0 +1,1 @@
+{"name":"EUsdModelCardGeometry","values":{"Cross":"0","FromTexture":"1","NeverSave":"2","ShowPrompt":"3"},"content":"// Enum /Script/USDClasses.EUsdModelCardGeometry\nenum class EUsdModelCardGeometry : uint8_t\n{\n\tCross = 0,\n\tFromTexture = 1,\n\tNeverSave = 2,\n\tShowPrompt = 3,\n};"}

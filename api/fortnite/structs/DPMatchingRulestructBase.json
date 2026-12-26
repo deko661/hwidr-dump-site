@@ -1,0 +1,1 @@
+{"name":"DPMatchingRulestructBase","parent":"","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"RuleName":{"type":"class FString","offset":"0x8"},"IfConditions":{"type":"struct TArray<struct FDPMatchingIfCondition>","offset":"0x18"},"AppendFragments":{"type":"class FString","offset":"0x28"},"SetUserVar":{"type":"class FString","offset":"0x38"}},"functions":{}}

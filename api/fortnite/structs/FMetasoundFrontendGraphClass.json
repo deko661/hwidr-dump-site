@@ -1,0 +1,1 @@
+{"name":"FMetasoundFrontendGraphClass","parent":"FMetasoundFrontendClass","size":"0x90","members":{"PagedGraphs":{"type":"struct TArray<struct FMetasoundFrontendGraph>","offset":"0x80"}},"functions":{}}

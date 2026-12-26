@@ -1,0 +1,1 @@
+{"name":"UAthenaReplayActionFeedScreenBase","parent":"UFortActivatablePanel","size":"0x5d0","members":{"pad_571":{"type":"uint8_t","offset":"0x571"},"ListView_Entries":{"type":"class UCommonListView*","offset":"0x580"},"Button_Close":{"type":"class UCommonButtonLegacy*","offset":"0x588"},"pad_590":{"type":"uint8_t","offset":"0x590"}},"functions":{}}

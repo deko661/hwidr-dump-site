@@ -1,0 +1,1 @@
+{"name":"UFortConversationContextCondition_ParticipantHasOwnedTag","parent":"UFortConversationContextCondition","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ParticipantID":{"type":"struct FGameplayTag","offset":"0x28"},"OwnedTag":{"type":"struct FGameplayTag","offset":"0x2c"}},"functions":{}}

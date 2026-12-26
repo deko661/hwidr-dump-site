@@ -1,0 +1,1 @@
+{"name":"EGameplayCaptureSequenceCategory","values":{"Actor":"0","None":"1","Disabled":"2","UseMeshData":"3"},"content":"// Enum /Script/GameplayCaptureInterfaces.EGameplayCaptureSequenceCategory\nenum class EGameplayCaptureSequenceCategory : uint8_t\n{\n\tActor = 0,\n\tNone = 1,\n\tDisabled = 2,\n\tUseMeshData = 3,\n};"}

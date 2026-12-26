@@ -1,0 +1,1 @@
+{"name":"F_CatalogGiftingRMSPayload","parent":"","size":"0x50","members":{"GiftID":{"type":"FString","offset":"0x0"},"StoreID":{"type":"FString","offset":"0x10"},"CatalogEntryID":{"type":"FString","offset":"0x20"},"GiftState":{"type":"FString","offset":"0x30"},"MessageType":{"type":"FString","offset":"0x40"}},"functions":{}}

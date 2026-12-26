@@ -1,0 +1,1 @@
+{"name":"JunoRBANSettings","parent":"","size":"0xa0","members":{"GravityOverride":{"type":"struct FVector","offset":"0x0"},"JointName":{"type":"struct FName","offset":"0x18"},"WindMultiplier":{"type":"struct FJunoClothWindSettings","offset":"0x1c"},"SimSpaceSettings":{"type":"struct FSimSpaceSettings","offset":"0x38"}},"functions":{}}

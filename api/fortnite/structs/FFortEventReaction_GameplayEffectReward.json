@@ -1,0 +1,1 @@
+{"name":"FFortEventReaction_GameplayEffectReward","parent":"FFortEventReaction_Reward","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"GE_Rewards":{"type":"struct TArray<struct FRewardEntry_GameplayEffect>","offset":"0x8"}},"functions":{}}

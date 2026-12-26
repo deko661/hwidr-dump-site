@@ -1,0 +1,1 @@
+{"name":"EAssetCostPolicy","values":{"PayForFirstUseOnly":"0","EAssetCostPolicy_MAX":"1","UseCategoryName":"2"},"content":"// Enum /Script/FortniteGame.EAssetCostPolicy\nenum class EAssetCostPolicy : uint8_t\n{\n\tPayForFirstUseOnly = 0,\n\tEAssetCostPolicy_MAX = 1,\n\tUseCategoryName = 2,\n};"}

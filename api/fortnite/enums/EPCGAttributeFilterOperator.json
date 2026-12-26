@@ -1,0 +1,1 @@
+{"name":"EPCGAttributeFilterOperator","values":{"Greater":"0","Lesser":"1","Equal":"2","InRange":"3","Matches":"4"},"content":"// Enum /Script/PCG.EPCGAttributeFilterOperator\nenum class EPCGAttributeFilterOperator : uint8_t\n{\n\tGreater = 0,\n\tLesser = 1,\n\tEqual = 2,\n\tInRange = 3,\n\tMatches = 4,\n};"}

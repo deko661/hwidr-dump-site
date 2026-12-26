@@ -1,0 +1,1 @@
+{"name":"EFortIsFinalXpUpdate","values":{"Uninitialized":"0","Final":"1","Primary":"2","Tertiary":"3"},"content":"// Enum /Script/FortniteGame.EFortIsFinalXpUpdate\nenum class EFortIsFinalXpUpdate : uint8_t\n{\n\tUninitialized = 0,\n\tFinal = 1,\n\tPrimary = 2,\n\tTertiary = 3,\n};"}

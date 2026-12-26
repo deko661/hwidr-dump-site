@@ -1,0 +1,1 @@
+{"name":"EMassNavigationObstacleFlags","values":{"None":"0","EMassNavigationObstacleFlags_MAX":"1","ControlRotation":"2"},"content":"// Enum /Script/MassNavigation.EMassNavigationObstacleFlags\nenum class EMassNavigationObstacleFlags : uint8_t\n{\n\tNone = 0,\n\tEMassNavigationObstacleFlags_MAX = 1,\n\tControlRotation = 2,\n};"}

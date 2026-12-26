@@ -1,0 +1,1 @@
+{"name":"SavedAIData_RecruitmentRequirementsPlayerEntry","parent":"","size":"0x40","members":{"PlayerNetId":{"type":"struct FUniqueNetIdRepl","offset":"0x0"},"VerbRowCounts":{"type":"uint8_t>","offset":"0x30"}},"functions":{}}

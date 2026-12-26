@@ -1,0 +1,1 @@
+{"name":"ERoleSkillIncrementType","values":{"Single":"0","ERoleSkillIncrementType_MAX":"1","HasNoOutput":"2"},"content":"// Enum /Script/JunoPlayerRoles.ERoleSkillIncrementType\nenum class ERoleSkillIncrementType : uint8_t\n{\n\tSingle = 0,\n\tERoleSkillIncrementType_MAX = 1,\n\tHasNoOutput = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ENavPathRendererStatus","values":{"INVALID":"0","SUCCESS":"1","ENavPathRendererStatus_MAX":"2","UseMeshSettings":"4"},"content":"// Enum /Script/FortniteAI.ENavPathRendererStatus\nenum class ENavPathRendererStatus : uint8_t\n{\n\tINVALID = 0,\n\tSUCCESS = 1,\n\tENavPathRendererStatus_MAX = 2,\n\tUseMeshSettings = 4,\n};"}

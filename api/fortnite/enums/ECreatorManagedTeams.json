@@ -1,0 +1,1 @@
+{"name":"ECreatorManagedTeams","values":{"Enabled":"0","ECreatorManagedTeams_MAX":"1","NewPawnsOnly":"2"},"content":"// Enum /Script/FortniteGame.ECreatorManagedTeams\nenum class ECreatorManagedTeams : uint8_t\n{\n\tEnabled = 0,\n\tECreatorManagedTeams_MAX = 1,\n\tNewPawnsOnly = 2,\n};"}

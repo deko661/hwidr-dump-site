@@ -1,0 +1,1 @@
+{"name":"EDrawDebugTrace","values":{"None":"4","ForDuration":"1","EDrawDebugTrace_MAX":"2"},"content":"// Enum /Script/Engine.EDrawDebugTrace\nenum class EDrawDebugTrace : uint8_t\n{\n\tNone = 0,\n\tForDuration = 1,\n\tEDrawDebugTrace_MAX = 2,\n\tNone = 4,\n};"}

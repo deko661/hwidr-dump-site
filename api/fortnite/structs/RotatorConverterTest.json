@@ -1,0 +1,1 @@
+{"name":"RotatorConverterTest","parent":"","size":"0x38","members":{"TestRotator":{"type":"struct FRotator","offset":"0x0"},"TestOptionalRotator":{"type":"uint8_t","offset":"0x18"}},"functions":{}}

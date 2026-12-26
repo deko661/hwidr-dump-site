@@ -1,0 +1,1 @@
+{"name":"EHarmonixTextureFilterMode","values":{"Point":"0","Count":"1","EHarmonixTextureFilterMode_MAX":"2","None":"4"},"content":"// Enum /Script/HarmonixAudioReactivity.EHarmonixTextureFilterMode\nenum class EHarmonixTextureFilterMode : uint8_t\n{\n\tPoint = 0,\n\tCount = 1,\n\tEHarmonixTextureFilterMode_MAX = 2,\n\tNone = 4,\n};"}

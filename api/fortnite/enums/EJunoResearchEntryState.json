@@ -1,0 +1,1 @@
+{"name":"EJunoResearchEntryState","values":{"Locked":"0","Purchased":"1","SpecificItem":"2","EJunoRecycleInputOverrideType_MAX":"3"},"content":"// Enum /Script/JunoResearchUI.EJunoResearchEntryState\nenum class EJunoResearchEntryState : uint8_t\n{\n\tLocked = 0,\n\tPurchased = 1,\n\tSpecificItem = 2,\n\tEJunoRecycleInputOverrideType_MAX = 3,\n};"}

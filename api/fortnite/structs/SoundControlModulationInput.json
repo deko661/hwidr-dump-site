@@ -1,0 +1,1 @@
+{"name":"SoundControlModulationInput","parent":"","size":"0x90","members":{"pad_1":{"type":"uint8_t","offset":"0x1"},"Transform":{"type":"struct FSoundModulationTransform","offset":"0x8"},"Bus":{"type":"class USoundControlBus*","offset":"0x88"},"bSampleAndHold":{"type":"bool","offset":"0x0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortDataStoreReplicationComponent","parent":"UActorComponent","size":"0x118","members":{"ReplicatedDataStateList":{"type":"struct FFortReplicatedDataStateList","offset":"0xb8"}},"functions":{}}

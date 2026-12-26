@@ -1,0 +1,1 @@
+{"name":"UFortCosmeticMorphTargetVariant","parent":"UFortCosmeticVariantBackedByArray","size":"0x90","members":{"pad_79":{"type":"uint8_t","offset":"0x79"},"MorphTargetOptions":{"type":"struct TArray<struct FMorphTargetVariantDef>","offset":"0x80"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FJunoVerbMessage_RelationshipStateChanged","parent":"FVerbMessage","size":"0xc0","members":{"pad_60":{"type":"uint8_t","offset":"0x60"},"player":{"type":"struct FSubjectTagsPair","offset":"0x80"},"OldLevel":{"type":"struct FGameplayTag","offset":"0xb8"},"NewLevel":{"type":"struct FGameplayTag","offset":"0xbc"}},"functions":{}}

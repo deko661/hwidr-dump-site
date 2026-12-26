@@ -1,0 +1,1 @@
+{"name":"ECRSimPointForceType","values":{"Direction":"0","Dummy":"1"},"content":"// Enum /Script/ControlRig.ECRSimPointForceType\nenum class ECRSimPointForceType : uint8_t\n{\n\tDirection = 0,\n\tDummy = 1,\n};"}

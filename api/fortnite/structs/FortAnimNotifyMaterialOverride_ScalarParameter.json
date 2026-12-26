@@ -1,0 +1,1 @@
+{"name":"FortAnimNotifyMaterialOverride_ScalarParameter","parent":"","size":"0x18","members":{"TargetMaterials":{"type":"struct TArray<struct TSoftObjectPtr<class UObject>>","offset":"0x0"},"ParameterName":{"type":"struct FName","offset":"0x10"},"ParameterValue":{"type":"float","offset":"0x14"}},"functions":{}}

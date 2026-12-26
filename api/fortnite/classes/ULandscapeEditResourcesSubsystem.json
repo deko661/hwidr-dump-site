@@ -1,0 +1,1 @@
+{"name":"ULandscapeEditResourcesSubsystem","parent":"UEngineSubsystem","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ScratchRenderTargets":{"type":"struct TArray<class ULandscapeScratchRenderTarget*>","offset":"0x30"}},"functions":{}}

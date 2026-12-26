@@ -1,0 +1,1 @@
+{"name":"MovieSceneCameraShakeInstanceData","parent":"","size":"0x20","members":{"ShakeInstance":{"type":"class UCameraShakeBase*","offset":"0x0"},"SectionSignature":{"type":"struct FGuid","offset":"0x8"},"bManagedByPreviewer":{"type":"bool","offset":"0x18"},"pad_19":{"type":"uint8_t","offset":"0x19"}},"functions":{}}

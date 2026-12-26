@@ -1,0 +1,1 @@
+{"name":"F_ActivePingData","parent":"","size":"0x48","members":{"EffectID":{"type":"std::uint8_t","offset":"0x0"},"PingLocation":{"type":"std::uint8_t","offset":"0x18"},"PingData":{"type":"std::uint8_t","offset":"0x30"},"PingEndTimestamp":{"type":"float","offset":"0x40"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

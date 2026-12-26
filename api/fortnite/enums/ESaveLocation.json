@@ -1,0 +1,1 @@
+{"name":"ESaveLocation","values":{"Local_ForDevice":"0","TextToSoundV2":"1"},"content":"// Enum /Script/SaveDataSubsystem.ESaveLocation\nenum class ESaveLocation : uint8_t\n{\n\tLocal_ForDevice = 0,\n\tTextToSoundV2 = 1,\n};"}

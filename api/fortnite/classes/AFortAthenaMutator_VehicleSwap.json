@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_VehicleSwap","parent":"AFortAthenaMutator","size":"0x338","members":{"pad_2e6":{"type":"uint8_t","offset":"0x2e6"},"RequiredCalendarEvent":{"type":"class FString","offset":"0x2e8"},"OldVehicleClass":{"type":"uint8_t","offset":"0x2f8"},"NewVehicleClass":{"type":"uint8_t","offset":"0x318"}},"functions":{}}

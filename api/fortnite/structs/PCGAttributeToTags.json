@@ -1,0 +1,1 @@
+{"name":"PCGAttributeToTags","parent":"","size":"0x38","members":{"Tags":{"type":"struct FGameplayTagContainer","offset":"0x0"},"AttributeName":{"type":"struct FName","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"},"MinValue":{"type":"double","offset":"0x28"},"MaxValue":{"type":"double","offset":"0x30"}},"functions":{}}

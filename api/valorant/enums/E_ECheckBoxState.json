@@ -1,0 +1,1 @@
+{"name":"E_ECheckBoxState","values":{"Unchecked":"0","Checked":"1","Undetermined":"2","ECheckBoxState_MAX":"3"},"content":"// Object index 9364\n    enum class E_ECheckBoxState : std::uint8_t\n    {\n        Unchecked = 0,\n        Checked = 1,\n        Undetermined = 2,\n        ECheckBoxState_MAX = 3,\n    };"}

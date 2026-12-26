@@ -1,0 +1,1 @@
+{"name":"EPartyRiftPortalManagerValidityResult","values":{"Valid":"0","EPartyRiftPortalManagerValidityResult_MAX":"1","None":"2"},"content":"// Enum /Script/FortniteGame.EPartyRiftPortalManagerValidityResult\nenum class EPartyRiftPortalManagerValidityResult : uint8_t\n{\n\tValid = 0,\n\tEPartyRiftPortalManagerValidityResult_MAX = 1,\n\tNone = 2,\n};"}

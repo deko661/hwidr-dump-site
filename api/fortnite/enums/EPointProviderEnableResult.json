@@ -1,0 +1,1 @@
+{"name":"EPointProviderEnableResult","values":{"Enabled":"0","Failed":"1","INVALID":"2","NPCBounds":"3"},"content":"// Enum /Script/LagerRuntime.EPointProviderEnableResult\nenum class EPointProviderEnableResult : uint8_t\n{\n\tEnabled = 0,\n\tFailed = 1,\n\tINVALID = 2,\n\tNPCBounds = 3,\n};"}

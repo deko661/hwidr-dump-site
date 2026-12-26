@@ -1,0 +1,1 @@
+{"name":"EPCGTextureDensityFunction","values":{"Ignore":"0","EPCGTextureDensityFunction_MAX":"1","Point":"2"},"content":"// Enum /Script/PCG.EPCGTextureDensityFunction\nenum class EPCGTextureDensityFunction : uint8_t\n{\n\tIgnore = 0,\n\tEPCGTextureDensityFunction_MAX = 1,\n\tPoint = 2,\n};"}

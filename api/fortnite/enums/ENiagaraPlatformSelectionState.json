@@ -1,0 +1,1 @@
+{"name":"ENiagaraPlatformSelectionState","values":{"Default":"0","Disabled":"1","Never":"2","All":"3"},"content":"// Enum /Script/Niagara.ENiagaraPlatformSelectionState\nenum class ENiagaraPlatformSelectionState : uint8_t\n{\n\tDefault = 0,\n\tDisabled = 1,\n\tNever = 2,\n\tAll = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FortPointsOnCurve","parent":"","size":"0x30","members":{"Curve":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"RangesForPointsOnCurve":{"type":"struct TArray<struct FFortPointOnCurveRange>","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFabricAnalyticsUEFNMode","values":{"Play":"0","Invalid":"1","WaitingSpots":"2","HideCompanion":"3"},"content":"// Enum /Script/FabricRuntime.EFabricAnalyticsUEFNMode\nenum class EFabricAnalyticsUEFNMode : uint8_t\n{\n\tPlay = 0,\n\tInvalid = 1,\n\tWaitingSpots = 2,\n\tHideCompanion = 3,\n};"}

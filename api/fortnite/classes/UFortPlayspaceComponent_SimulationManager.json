@@ -1,0 +1,1 @@
+{"name":"UFortPlayspaceComponent_SimulationManager","parent":"UFortPlayspaceComponent","size":"0x1a8","members":{"pad_109":{"type":"uint8_t","offset":"0x109"},"GameLifetimeSimulationEntity":{"type":"class UObject*","offset":"0x180"},"RoundLifetimeSimulationEntity":{"type":"class UObject*","offset":"0x188"},"pad_190":{"type":"uint8_t","offset":"0x190"}},"functions":{}}

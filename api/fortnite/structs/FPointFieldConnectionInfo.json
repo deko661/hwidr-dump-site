@@ -1,0 +1,1 @@
+{"name":"FPointFieldConnectionInfo","parent":"FFieldConnectionInfo","size":"0x10","members":{"pad_1":{"type":"uint8_t","offset":"0x1"},"OneAxisRotation":{"type":"double","offset":"0x8"}},"functions":{}}

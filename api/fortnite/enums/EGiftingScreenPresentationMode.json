@@ -1,0 +1,1 @@
+{"name":"EGiftingScreenPresentationMode","values":{"ItemList":"0","EGiftingScreenPresentationMode_MAX":"1","Original":"2"},"content":"// Enum /Script/GiftingUI.EGiftingScreenPresentationMode\nenum class EGiftingScreenPresentationMode : uint8_t\n{\n\tItemList = 0,\n\tEGiftingScreenPresentationMode_MAX = 1,\n\tOriginal = 2,\n};"}

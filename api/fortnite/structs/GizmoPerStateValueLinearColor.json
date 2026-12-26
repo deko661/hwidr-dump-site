@@ -1,0 +1,1 @@
+{"name":"GizmoPerStateValueLinearColor","parent":"","size":"0x64","members":{"Default":{"type":"uint8_t","offset":"0x0"},"Hover":{"type":"uint8_t","offset":"0x14"},"Interact":{"type":"uint8_t","offset":"0x28"},"Select":{"type":"uint8_t","offset":"0x3c"},"Subdue":{"type":"uint8_t","offset":"0x50"}},"functions":{}}

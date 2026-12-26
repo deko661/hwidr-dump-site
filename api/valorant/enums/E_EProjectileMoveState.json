@@ -1,0 +1,1 @@
+{"name":"E_EProjectileMoveState","values":{"Moving":"0","Stopped":"1","Count":"2","EProjectileMoveState_MAX":"3"},"content":"// Object index 18392\n    enum class E_EProjectileMoveState : std::uint8_t\n    {\n        Moving = 0,\n        Stopped = 1,\n        Count = 2,\n        EProjectileMoveState_MAX = 3,\n    };"}

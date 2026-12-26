@@ -1,0 +1,1 @@
+{"name":"UBrightCalmRunFrontendViewModel","parent":"UBrightCalmRunBaseViewModel","size":"0x100","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"RunLevelModifiers":{"type":"class UBrightCalmWorldLevelModifiersViewModel*","offset":"0xe8"},"pad_f0":{"type":"uint8_t","offset":"0xf0"}},"functions":{}}

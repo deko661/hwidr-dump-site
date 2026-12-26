@@ -1,0 +1,1 @@
+{"name":"LiveLinkHubDisconnectMessage","parent":"","size":"0x30","members":{"ProviderName":{"type":"class FString","offset":"0x0"},"MachineName":{"type":"class FString","offset":"0x10"},"SourceGuid":{"type":"struct FGuid","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EItemPreviewMaterialParameterType","values":{"Scalar":"0","EItemPreviewMaterialParameterType_MAX":"1","AlwaysShowTargetCosmetic":"2"},"content":"// Enum /Script/ItemPreview.EItemPreviewMaterialParameterType\nenum class EItemPreviewMaterialParameterType : uint8_t\n{\n\tScalar = 0,\n\tEItemPreviewMaterialParameterType_MAX = 1,\n\tAlwaysShowTargetCosmetic = 2,\n};"}

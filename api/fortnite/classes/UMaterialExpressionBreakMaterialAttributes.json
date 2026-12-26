@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionBreakMaterialAttributes","parent":"UMaterialExpression","size":"0xe0","members":{"MaterialAttributes":{"type":"struct FMaterialAttributesInput","offset":"0xb0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FMassActiveSoundParametersFragment","parent":"FMassFragment","size":"0x20","members":{"Parameters":{"type":"struct TArray<struct FAudioParameter>","offset":"0x0"},"PendingTriggers":{"type":"struct TArray<struct FName>","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"TouchWidgetReplacementEntry","parent":"","size":"0x10","members":{"HUDWidgetTag":{"type":"struct FGameplayTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"ReplacementWidgetData":{"type":"class UTouchWidgetReplacementData*","offset":"0x8"}},"functions":{}}

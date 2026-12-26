@@ -1,0 +1,1 @@
+{"name":"EJobPendingGatingTaskCheck","values":{"Ignore":"2","NoGatingTaskPending":"1","UsingOldFlowWithTaskSpamming":"3"},"content":"// Enum /Script/SproutNativeRuntime.EJobPendingGatingTaskCheck\nenum class EJobPendingGatingTaskCheck : uint8_t\n{\n\tIgnore = 0,\n\tNoGatingTaskPending = 1,\n\tIgnore = 2,\n\tUsingOldFlowWithTaskSpamming = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"JunoItemPartData","parent":"","size":"0x10","members":{"PartTag":{"type":"struct FGameplayTag","offset":"0x0"},"SlotIndex":{"type":"int32_t","offset":"0x4"},"ItemDef":{"type":"class UItemDefinitionBase*","offset":"0x8"}},"functions":{}}

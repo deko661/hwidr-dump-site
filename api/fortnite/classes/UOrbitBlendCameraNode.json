@@ -1,0 +1,1 @@
+{"name":"UOrbitBlendCameraNode","parent":"UBlendCameraNode","size":"0x40","members":{"pad_31":{"type":"uint8_t","offset":"0x31"},"DrivingBlend":{"type":"class USimpleBlendCameraNode*","offset":"0x38"}},"functions":{}}

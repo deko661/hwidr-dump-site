@@ -1,0 +1,1 @@
+{"name":"EGatingQueryResult","values":{"NoGatingRun":"0","GatedOut":"1","EGatingQueryResult_MAX":"2","PluginLowPriority":"4"},"content":"// Enum /Script/FortniteGame.EGatingQueryResult\nenum class EGatingQueryResult : uint8_t\n{\n\tNoGatingRun = 0,\n\tGatedOut = 1,\n\tEGatingQueryResult_MAX = 2,\n\tPluginLowPriority = 4,\n};"}

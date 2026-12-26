@@ -1,0 +1,1 @@
+{"name":"FRigUnit_HasValidEvaluationModifier","parent":"FRigUnit_AnimNextBase","size":"0x28","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"InjectionData":{"type":"struct FAnimNextGraphInjectionData","offset":"0x8"},"bValue":{"type":"bool","offset":"0x20"},"pad_21":{"type":"uint8_t","offset":"0x21"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ECupState","values":{"Unavailable":"0","Bookmarked":"1","PastWeek":"2","UpcomingWeek":"3"},"content":"// Enum /Script/CompeteUI.ECupState\nenum class ECupState : uint8_t\n{\n\tUnavailable = 0,\n\tBookmarked = 1,\n\tPastWeek = 2,\n\tUpcomingWeek = 3,\n};"}

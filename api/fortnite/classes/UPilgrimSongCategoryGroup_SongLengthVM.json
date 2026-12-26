@@ -1,0 +1,1 @@
+{"name":"UPilgrimSongCategoryGroup_SongLengthVM","parent":"UPilgrimSongCategoryGroupVM","size":"0x128","members":{"pad_111":{"type":"uint8_t","offset":"0x111"},"MinMaxLengthInSec":{"type":"struct FInt32Range","offset":"0x118"}},"functions":{}}

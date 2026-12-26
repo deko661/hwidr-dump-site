@@ -1,0 +1,1 @@
+{"name":"AtomPrimitiveCollisionGeometryConvex","parent":"","size":"0xc0","members":{"VertexData":{"type":"struct TArray<struct FVector>","offset":"0x0"},"IndexData":{"type":"struct TArray<int32_t>","offset":"0x10"},"ElemBox":{"type":"struct FBox","offset":"0x20"},"pad_58":{"type":"uint8_t","offset":"0x58"},"Transform":{"type":"struct FTransform","offset":"0x60"}},"functions":{}}

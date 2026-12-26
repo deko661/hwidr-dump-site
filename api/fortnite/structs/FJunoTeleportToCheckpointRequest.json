@@ -1,0 +1,1 @@
+{"name":"FJunoTeleportToCheckpointRequest","parent":"FJunoBaseTeleportRequest","size":"0x28","members":{"pad_19":{"type":"uint8_t","offset":"0x19"},"player":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UCustomControlInputBindings_SideScrollerManual","parent":"UCustomControlInputBindings_SideScroller","size":"0xe0","members":{"pad_54":{"type":"uint8_t","offset":"0x54"},"AimOrbitalDistance":{"type":"float","offset":"0x90"},"TouchDirectionClamping":{"type":"float","offset":"0x94"},"pad_98":{"type":"uint8_t","offset":"0x98"}},"functions":{}}

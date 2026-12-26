@@ -1,0 +1,1 @@
+{"name":"AGameplayAbilityTargetActor_Trace","parent":"AGameplayAbilityTargetActor","size":"0x3d0","members":{"MaxRange":{"type":"float","offset":"0x3b0"},"TraceProfile":{"type":"struct FCollisionProfileName","offset":"0x3b4"},"bTraceAffectsAimPitch":{"type":"bool","offset":"0x3b8"},"pad_3b9":{"type":"uint8_t","offset":"0x3b9"}},"functions":{}}

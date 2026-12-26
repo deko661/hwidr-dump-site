@@ -1,0 +1,1 @@
+{"name":"USparksShotSelectRuleSequential","parent":"USparksCameraShotSelectRuleBase","size":"0x50","members":{"pad_4c":{"type":"uint8_t","offset":"0x4c"}},"functions":{}}

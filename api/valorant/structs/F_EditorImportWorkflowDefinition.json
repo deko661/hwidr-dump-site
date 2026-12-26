@@ -1,0 +1,1 @@
+{"name":"F_EditorImportWorkflowDefinition","parent":"","size":"0x20","members":{"ImportFilePath":{"type":"std::uint8_t","offset":"0x0"},"FactorySettings":{"type":"TArray<void>","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"AInteractableBuildingWall","parent":"ABuildingWall","size":"0xd48","members":{"pad_cd4":{"type":"uint8_t","offset":"0xcd4"}},"functions":{}}

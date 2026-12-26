@@ -1,0 +1,1 @@
+{"name":"EJunoInstancedActorsPlacementState","values":{"Idle":"0","Succeeded":"1","EJunoInstancedActorsPlacementState_MAX":"2","Always":"4"},"content":"// Enum /Script/JunoProceduralWorld.EJunoInstancedActorsPlacementState\nenum class EJunoInstancedActorsPlacementState : uint8_t\n{\n\tIdle = 0,\n\tSucceeded = 1,\n\tEJunoInstancedActorsPlacementState_MAX = 2,\n\tAlways = 4,\n};"}

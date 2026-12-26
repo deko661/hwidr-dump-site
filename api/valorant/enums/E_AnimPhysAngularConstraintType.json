@@ -1,0 +1,1 @@
+{"name":"E_AnimPhysAngularConstraintType","values":{"Angular":"0","Cone":"1","AnimPhysAngularConstraintType_MAX":"2"},"content":"// Object index 10456\n    enum class E_AnimPhysAngularConstraintType : std::uint8_t\n    {\n        Angular = 0,\n        Cone = 1,\n        AnimPhysAngularConstraintType_MAX = 2,\n    };"}

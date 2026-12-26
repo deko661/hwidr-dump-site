@@ -1,0 +1,1 @@
+{"name":"EMassEntityDebugShape","values":{"Box":"0","Cylinder":"1","MAX":"2","Instant":"4"},"content":"// Enum /Script/MassGameplayDebug.EMassEntityDebugShape\nenum class EMassEntityDebugShape : uint8_t\n{\n\tBox = 0,\n\tCylinder = 1,\n\tMAX = 2,\n\tInstant = 4,\n};"}

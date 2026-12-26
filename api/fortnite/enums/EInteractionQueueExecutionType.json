@@ -1,0 +1,1 @@
+{"name":"EInteractionQueueExecutionType","values":{"None":"0","Sequential":"1","EInteractionQueueExecutionType_MAX":"2","Reset":"4"},"content":"// Enum /Script/CRD_SkilledInteractionDevice.EInteractionQueueExecutionType\nenum class EInteractionQueueExecutionType : uint8_t\n{\n\tNone = 0,\n\tSequential = 1,\n\tEInteractionQueueExecutionType_MAX = 2,\n\tReset = 4,\n};"}

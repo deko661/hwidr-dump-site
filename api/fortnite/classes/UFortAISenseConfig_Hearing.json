@@ -1,0 +1,1 @@
+{"name":"UFortAISenseConfig_Hearing","parent":"AISenseConfig_Hearing","size":"0x68","members":{"bIgnoreNeutralFootsteps":{"type":"bool","offset":"0x60"},"bListenExtendedFootsteps":{"type":"bool","offset":"0x61"},"pad_62":{"type":"uint8_t","offset":"0x62"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EBarrierObjectiveDamageState","values":{"Health_75":"0","Health_25":"1","Health_5":"2","Health_3":"3","Health_1":"4"},"content":"// Enum /Script/FortniteGame.EBarrierObjectiveDamageState\nenum class EBarrierObjectiveDamageState : uint8_t\n{\n\tHealth_75 = 0,\n\tHealth_25 = 1,\n\tHealth_5 = 2,\n\tHealth_3 = 3,\n\tHealth_1 = 4,\n};"}

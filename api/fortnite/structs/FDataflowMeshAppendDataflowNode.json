@@ -1,0 +1,1 @@
+{"name":"FDataflowMeshAppendDataflowNode","parent":"FDataflowNode","size":"0xf8","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"Mesh":{"type":"class UDataflowMesh*","offset":"0xe8"},"AppendMesh":{"type":"class UDataflowMesh*","offset":"0xf0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"TakeRecorderRelevancyEvaluatorDefinition","parent":"","size":"0x30","members":{"EvaluatorClass":{"type":"uint8_t","offset":"0x0"},"Settings":{"type":"struct FInstancedPropertyBag","offset":"0x20"}},"functions":{}}

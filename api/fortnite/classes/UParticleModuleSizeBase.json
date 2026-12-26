@@ -1,0 +1,1 @@
+{"name":"UParticleModuleSizeBase","parent":"UParticleModule","size":"0x30","members":{"pad_2b":{"type":"uint8_t","offset":"0x2b"}},"functions":{}}

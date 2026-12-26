@@ -1,0 +1,1 @@
+{"name":"UCommonUISubsystemLegacy","parent":"UCommonUISubsystemBase","size":"0x70","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"OnInputSuspensionChanged":{"type":"struct FMulticastScriptDelegate","offset":"0x40"},"CommonInputManager":{"type":"class UCommonInputManagerLegacy*","offset":"0x50"},"pad_58":{"type":"uint8_t","offset":"0x58"}},"functions":{}}

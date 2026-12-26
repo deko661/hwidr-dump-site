@@ -1,0 +1,1 @@
+{"name":"ModuleReferenceData","parent":"","size":"0x68","members":{"ModulePath":{"type":"class FString","offset":"0x0"},"ReferencedModule":{"type":"struct FSoftClassPath","offset":"0x10"},"ReferencedModuleAsset":{"type":"struct FControlRigAssetSoftReference","offset":"0x28"}},"functions":{}}

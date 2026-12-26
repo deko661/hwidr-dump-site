@@ -1,0 +1,1 @@
+{"name":"ParameterTags","parent":"","size":"0x20","members":{"Tags":{"type":"struct TArray<class FString>","offset":"0x0"},"ParameterOptions":{"type":"uint8_t>","offset":"0x10"}},"functions":{}}

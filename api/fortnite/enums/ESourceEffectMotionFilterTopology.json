@@ -1,0 +1,1 @@
+{"name":"ESourceEffectMotionFilterTopology","values":{"SerialMode":"0","Count":"1","MidSide":"2","count":"3"},"content":"// Enum /Script/Synthesis.ESourceEffectMotionFilterTopology\nenum class ESourceEffectMotionFilterTopology : uint8_t\n{\n\tSerialMode = 0,\n\tCount = 1,\n\tMidSide = 2,\n\tcount = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UCreativePropertyEditWidgetMessageComponentBase","parent":"UCreativePropertyEditWidgetBase","size":"0x658","members":{"pad_620":{"type":"uint8_t","offset":"0x620"},"EditableText_NumericEntry":{"type":"class UEditableText*","offset":"0x648"},"pad_650":{"type":"uint8_t","offset":"0x650"}},"functions":{}}

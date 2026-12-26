@@ -1,0 +1,1 @@
+{"name":"ENiagaraCompileErrorSeverity","values":{"Ignore":"0","Warning":"1","ENiagaraCompileErrorSeverity_MAX":"2","Spawn":"4"},"content":"// Enum /Script/Niagara.ENiagaraCompileErrorSeverity\nenum class ENiagaraCompileErrorSeverity : uint8_t\n{\n\tIgnore = 0,\n\tWarning = 1,\n\tENiagaraCompileErrorSeverity_MAX = 2,\n\tSpawn = 4,\n};"}

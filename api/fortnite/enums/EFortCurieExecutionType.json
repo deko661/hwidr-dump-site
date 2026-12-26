@@ -1,0 +1,1 @@
+{"name":"EFortCurieExecutionType","values":{"Application":"0","EFortCurieExecutionType_MAX":"1","NeverDeactivate":"2"},"content":"// Enum /Script/FortniteGame.EFortCurieExecutionType\nenum class EFortCurieExecutionType : uint8_t\n{\n\tApplication = 0,\n\tEFortCurieExecutionType_MAX = 1,\n\tNeverDeactivate = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"MMERuntimeContext","parent":"","size":"0x10","members":{"DeltaTime":{"type":"float","offset":"0x0"},"TimeDilation":{"type":"float","offset":"0x4"},"pad_8":{"type":"uint8_t","offset":"0x8"}},"functions":{}}

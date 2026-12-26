@@ -1,0 +1,1 @@
+{"name":"NiagaraPlatformSet","parent":"","size":"0x30","members":{"DeviceProfileStates":{"type":"struct TArray<struct FNiagaraDeviceProfileStateEntry>","offset":"0x0"},"CVarConditions":{"type":"struct TArray<struct FNiagaraPlatformSetCVarCondition>","offset":"0x10"},"QualityLevelMask":{"type":"int32_t","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"}},"functions":{}}

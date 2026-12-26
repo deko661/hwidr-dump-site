@@ -1,0 +1,1 @@
+{"name":"EPCGGraphEditorFiltering","values":{"Allow":"0","EPCGGraphEditorFiltering_MAX":"1","Standard":"2"},"content":"// Enum /Script/PCG.EPCGGraphEditorFiltering\nenum class EPCGGraphEditorFiltering : uint8_t\n{\n\tAllow = 0,\n\tEPCGGraphEditorFiltering_MAX = 1,\n\tStandard = 2,\n};"}

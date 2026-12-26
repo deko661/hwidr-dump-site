@@ -1,0 +1,1 @@
+{"name":"ANarrowFleaObsidianBall","parent":"ABuildingGameplayActor","size":"0x958","members":{"BallCollision":{"type":"class USphereComponent*","offset":"0x940"},"DamageGameplayEffectClass":{"type":"class UGameplayEffect*","offset":"0x948"},"SetByCallerDamageTag":{"type":"struct FGameplayTag","offset":"0x950"},"pad_954":{"type":"uint8_t","offset":"0x954"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EMiniMapIconParameterDataType","values":{"None":"0","Vector":"1","EMiniMapIconParameterDataType_MAX":"2","Default":"4"},"content":"// Enum /Script/FortniteGame.EMiniMapIconParameterDataType\nenum class EMiniMapIconParameterDataType : uint8_t\n{\n\tNone = 0,\n\tVector = 1,\n\tEMiniMapIconParameterDataType_MAX = 2,\n\tDefault = 4,\n};"}

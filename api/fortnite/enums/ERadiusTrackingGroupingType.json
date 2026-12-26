@@ -1,0 +1,1 @@
+{"name":"ERadiusTrackingGroupingType","values":{"Global":"0","Squad":"1","Ignored":"2","Prohibited":"3"},"content":"// Enum /Script/FortniteGame.ERadiusTrackingGroupingType\nenum class ERadiusTrackingGroupingType : uint8_t\n{\n\tGlobal = 0,\n\tSquad = 1,\n\tIgnored = 2,\n\tProhibited = 3,\n};"}

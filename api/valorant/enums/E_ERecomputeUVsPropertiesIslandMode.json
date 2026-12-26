@@ -1,0 +1,1 @@
+{"name":"E_ERecomputeUVsPropertiesIslandMode","values":{"PolyGroups":"0","ExistingUVs":"1","ERecomputeUVsPropertiesIslandMode_MAX":"2"},"content":"// Object index 14587\n    enum class E_ERecomputeUVsPropertiesIslandMode : std::uint8_t\n    {\n        PolyGroups = 0,\n        ExistingUVs = 1,\n        ERecomputeUVsPropertiesIslandMode_MAX = 2,\n    };"}

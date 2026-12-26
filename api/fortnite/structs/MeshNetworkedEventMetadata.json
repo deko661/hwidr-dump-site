@@ -1,0 +1,1 @@
+{"name":"MeshNetworkedEventMetadata","parent":"","size":"0x18","members":{"CurrentValue":{"type":"int64_t","offset":"0x0"},"RequiredValue":{"type":"int64_t","offset":"0x8"},"DeltaMultiplier":{"type":"float","offset":"0x10"},"bHasInitialized":{"type":"bool","offset":"0x14"},"bHasCompleted":{"type":"bool","offset":"0x15"},"pad_16":{"type":"uint8_t","offset":"0x16"}},"functions":{}}

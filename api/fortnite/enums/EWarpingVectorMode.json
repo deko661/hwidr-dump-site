@@ -1,0 +1,1 @@
+{"name":"EWarpingVectorMode","values":{"ComponentSpaceVector":"0","WorldSpaceVector":"1","EWarpingVectorMode_MAX":"2","NonDropFrameTimecode":"4"},"content":"// Enum /Script/AnimGraphRuntime.EWarpingVectorMode\nenum class EWarpingVectorMode : uint8_t\n{\n\tComponentSpaceVector = 0,\n\tWorldSpaceVector = 1,\n\tEWarpingVectorMode_MAX = 2,\n\tNonDropFrameTimecode = 4,\n};"}

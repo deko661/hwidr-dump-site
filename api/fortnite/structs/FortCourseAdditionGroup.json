@@ -1,0 +1,1 @@
+{"name":"FortCourseAdditionGroup","parent":"","size":"0x18","members":{"GroupName":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Entries":{"type":"struct TArray<struct FFortCourseAdditionGroupEntry>","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"F_InWorldReclaimableEventHandle","parent":"","size":"0x8","members":{"RoundNumber":{"type":"std::int32_t","offset":"0x0"},"EventId":{"type":"std::int32_t","offset":"0x4"}},"functions":{}}

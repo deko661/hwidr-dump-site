@@ -1,0 +1,1 @@
+{"name":"PhotoCameraAimData","parent":"","size":"0x80","members":{"BackData":{"type":"struct FPhotoCameraFacingData","offset":"0x0"},"SelfieData":{"type":"struct FPhotoCameraFacingData","offset":"0x40"}},"functions":{}}

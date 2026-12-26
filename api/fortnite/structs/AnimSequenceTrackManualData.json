@@ -1,0 +1,1 @@
+{"name":"AnimSequenceTrackManualData","parent":"","size":"0x10","members":{"SequenceIndex":{"type":"int32_t","offset":"0x0"},"Position":{"type":"float","offset":"0x4"},"BlendTime":{"type":"float","offset":"0x8"},"LoopMode":{"type":"enum class EAnimSequenceTrackLoopMode","offset":"0xc"},"pad_d":{"type":"uint8_t","offset":"0xd"}},"functions":{}}

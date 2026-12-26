@@ -1,0 +1,1 @@
+{"name":"FortCosmeticLoadoutTagMapEntry","parent":"","size":"0x10","members":{"SlotTemplate":{"type":"class UCosmeticLoadoutSlotTemplate*","offset":"0x0"},"AssociatedSchema":{"type":"class UCosmeticLoadoutSchema*","offset":"0x8"}},"functions":{}}

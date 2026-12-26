@@ -1,0 +1,1 @@
+{"name":"BakedAnimationStateMachine","parent":"","size":"0x28","members":{"MachineName":{"type":"struct FName","offset":"0x0"},"InitialState":{"type":"int32_t","offset":"0x4"},"States":{"type":"struct TArray<struct FBakedAnimationState>","offset":"0x8"},"Transitions":{"type":"struct TArray<struct FAnimationTransitionBetweenStates>","offset":"0x18"}},"functions":{}}

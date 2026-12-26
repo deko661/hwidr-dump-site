@@ -1,0 +1,1 @@
+{"name":"EFortDamageVisualsState","values":{"UnDamaged":"0","DamagedAndStatic":"1","None":"2","Custom":"3"},"content":"// Enum /Script/FortniteGame.EFortDamageVisualsState\nenum class EFortDamageVisualsState : uint8_t\n{\n\tUnDamaged = 0,\n\tDamagedAndStatic = 1,\n\tNone = 2,\n\tCustom = 3,\n};"}

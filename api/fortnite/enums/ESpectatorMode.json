@@ -1,0 +1,1 @@
+{"name":"ESpectatorMode","values":{"None":"0","Pawn":"1","Never":"2","TeamEliminated":"3"},"content":"// Enum /Script/FortniteGame.ESpectatorMode\nenum class ESpectatorMode : uint8_t\n{\n\tNone = 0,\n\tPawn = 1,\n\tNever = 2,\n\tTeamEliminated = 3,\n};"}

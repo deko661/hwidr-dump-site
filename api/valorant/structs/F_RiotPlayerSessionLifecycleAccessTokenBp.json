@@ -1,0 +1,1 @@
+{"name":"F_RiotPlayerSessionLifecycleAccessTokenBp","parent":"","size":"0x30","members":{"Expiry":{"type":"FString","offset":"0x0"},"Scopes":{"type":"TArray<FString>","offset":"0x10"},"Token":{"type":"FString","offset":"0x20"}},"functions":{}}

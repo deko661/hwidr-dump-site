@@ -1,0 +1,1 @@
+{"name":"ENiagaraOcclusionQueryMode","values":{"Default":"0","AlwaysDisabled":"1","XAxis":"2","ZAxis":"3"},"content":"// Enum /Script/Niagara.ENiagaraOcclusionQueryMode\nenum class ENiagaraOcclusionQueryMode : uint8_t\n{\n\tDefault = 0,\n\tAlwaysDisabled = 1,\n\tXAxis = 2,\n\tZAxis = 3,\n};"}

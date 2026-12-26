@@ -1,0 +1,1 @@
+{"name":"ENiagaraLoopBehavior","values":{"Infinite":"0","Once":"1","Fixed":"2","ENiagaraLoopDurationMode_MAX":"3"},"content":"// Enum /Script/Niagara.ENiagaraLoopBehavior\nenum class ENiagaraLoopBehavior : uint8_t\n{\n\tInfinite = 0,\n\tOnce = 1,\n\tFixed = 2,\n\tENiagaraLoopDurationMode_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UPlayspaceComponent_CreativeInventory","parent":"UPlayspaceComponent_CreativeCollectionBase","size":"0x140","members":{"ExperimentalCollection":{"type":"class UFortCreativeActorCollection*","offset":"0x118"},"bFilterExperimental":{"type":"bool","offset":"0x120"},"pad_121":{"type":"uint8_t","offset":"0x121"}},"functions":{}}

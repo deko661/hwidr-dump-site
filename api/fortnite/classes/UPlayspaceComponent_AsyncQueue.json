@@ -1,0 +1,1 @@
+{"name":"UPlayspaceComponent_AsyncQueue","parent":"UFortPlayspaceComponent","size":"0x120","members":{"pad_109":{"type":"uint8_t","offset":"0x109"},"AsyncTraceQueue":{"type":"class UAsyncTraceQueue*","offset":"0x110"},"AsyncOverlapQueue":{"type":"class UAsyncOverlapQueue*","offset":"0x118"}},"functions":{}}

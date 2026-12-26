@@ -1,0 +1,1 @@
+{"name":"EAbilityTaskNetSyncType","values":{"BothWait":"0","OnlyClientWait":"1","WaitingOnGame":"2","WaitingOnAvatar":"3"},"content":"// Enum /Script/GameplayAbilities.EAbilityTaskNetSyncType\nenum class EAbilityTaskNetSyncType : uint8_t\n{\n\tBothWait = 0,\n\tOnlyClientWait = 1,\n\tWaitingOnGame = 2,\n\tWaitingOnAvatar = 3,\n};"}

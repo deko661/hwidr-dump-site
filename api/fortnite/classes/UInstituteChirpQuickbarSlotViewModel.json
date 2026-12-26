@@ -1,0 +1,1 @@
+{"name":"UInstituteChirpQuickbarSlotViewModel","parent":"UHUDQuickbarSlotViewModel","size":"0xa0","members":{"FuelViewModel":{"type":"class UInstituteChirpGadgetFuelViewModel*","offset":"0x90"},"QuickBarType":{"type":"enum class EFortQuickBars","offset":"0x98"},"pad_99":{"type":"uint8_t","offset":"0x99"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"F_AccoladeSeasonAccoladeDto","parent":"","size":"0x18","members":{"ID":{"type":"FString","offset":"0x0"},"TempC":{"type":"std::int32_t","offset":"0x10"},"TempB":{"type":"float","offset":"0x14"}},"functions":{}}

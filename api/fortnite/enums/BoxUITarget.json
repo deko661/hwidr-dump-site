@@ -1,0 +1,1 @@
+{"name":"BoxUITarget","values":{"TitleBorder":"0","TitleText":"1","BodyBackground":"2","ButtonHovered":"3","ButtonText":"4"},"content":"// Enum /Script/FortniteGame.BoxUITarget\nenum class BoxUITarget : uint8_t\n{\n\tTitleBorder = 0,\n\tTitleText = 1,\n\tBodyBackground = 2,\n\tButtonHovered = 3,\n\tButtonText = 4,\n};"}

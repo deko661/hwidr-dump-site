@@ -1,0 +1,1 @@
+{"name":"EFortRecoilCurveType","values":{"WithTime":"0","EFortRecoilCurveType_MAX":"1","Intro":"2"},"content":"// Enum /Script/FortniteGame.EFortRecoilCurveType\nenum class EFortRecoilCurveType : uint8_t\n{\n\tWithTime = 0,\n\tEFortRecoilCurveType_MAX = 1,\n\tIntro = 2,\n};"}

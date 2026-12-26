@@ -1,0 +1,1 @@
+{"name":"ClientQueuedReactionEntry","parent":"","size":"0x28","members":{"Reaction":{"type":"struct FInstancedStruct","offset":"0x0"},"ReactionSource":{"type":"class UObject*","offset":"0x10"},"ReactionTargets":{"type":"struct TArray<class UObject*>","offset":"0x18"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"JunoBuildingConnectionPoints","parent":"","size":"0x10","members":{"Value":{"type":"struct TArray<struct FJunoBuildingConnectionPoint>","offset":"0x0"}},"functions":{}}

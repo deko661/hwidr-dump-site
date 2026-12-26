@@ -1,0 +1,1 @@
+{"name":"EGeometryScriptGridSizingMethod","values":{"GridCellSize":"0","EGeometryScriptGridSizingMethod_MAX":"1","Random":"2"},"content":"// Enum /Script/GeometryScriptingCore.EGeometryScriptGridSizingMethod\nenum class EGeometryScriptGridSizingMethod : uint8_t\n{\n\tGridCellSize = 0,\n\tEGeometryScriptGridSizingMethod_MAX = 1,\n\tRandom = 2,\n};"}

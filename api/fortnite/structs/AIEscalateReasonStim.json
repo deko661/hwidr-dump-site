@@ -1,0 +1,1 @@
+{"name":"AIEscalateReasonStim","parent":"","size":"0x38","members":{"StimTag":{"type":"struct FName","offset":"0x0"},"StimGroupTag":{"type":"struct FName","offset":"0x4"},"IncreasePercentage":{"type":"struct FScalableFloat","offset":"0x8"},"EscalateTag":{"type":"struct FGameplayTag","offset":"0x30"},"pad_34":{"type":"uint8_t","offset":"0x34"}},"functions":{}}

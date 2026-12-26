@@ -1,0 +1,1 @@
+{"name":"EStoreCurrencyType","values":{"RealMoney":"0","GameItem":"1","MAX":"2","ParentalLimit":"4"},"content":"// Enum /Script/GameSubCatalog.EStoreCurrencyType\nenum class EStoreCurrencyType : uint8_t\n{\n\tRealMoney = 0,\n\tGameItem = 1,\n\tMAX = 2,\n\tParentalLimit = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ESceneCaptureUnlitViewmode","values":{"Disabled":"0","CaptureOrCustomRenderPass":"1","SDPG_World":"2","SDPG_MAX":"3"},"content":"// Enum /Script/Engine.ESceneCaptureUnlitViewmode\nenum class ESceneCaptureUnlitViewmode : uint8_t\n{\n\tDisabled = 0,\n\tCaptureOrCustomRenderPass = 1,\n\tSDPG_World = 2,\n\tSDPG_MAX = 3,\n};"}

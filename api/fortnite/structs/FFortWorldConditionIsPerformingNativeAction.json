@@ -1,0 +1,1 @@
+{"name":"FFortWorldConditionIsPerformingNativeAction","parent":"FWorldConditionFortPawnBase","size":"0x20","members":{"NativeActionGameplayTag":{"type":"struct FGameplayTag","offset":"0x18"},"pad_1c":{"type":"uint8_t","offset":"0x1c"}},"functions":{}}

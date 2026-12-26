@@ -1,0 +1,1 @@
+{"name":"ECustomControlsFacingMode","values":{"Movement":"0","Fixed":"1","TargetCursor":"2","ECustomControlsTwinStickMouseAimMode_MAX":"3"},"content":"// Enum /Script/CustomControlsRuntime.ECustomControlsFacingMode\nenum class ECustomControlsFacingMode : uint8_t\n{\n\tMovement = 0,\n\tFixed = 1,\n\tTargetCursor = 2,\n\tECustomControlsTwinStickMouseAimMode_MAX = 3,\n};"}

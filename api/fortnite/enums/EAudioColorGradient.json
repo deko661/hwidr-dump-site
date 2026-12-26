@@ -1,0 +1,1 @@
+{"name":"EAudioColorGradient","values":{"BlackToWhite":"0","EAudioColorGradient_MAX":"1","AD":"2"},"content":"// Enum /Script/AudioWidgets.EAudioColorGradient\nenum class EAudioColorGradient : uint8_t\n{\n\tBlackToWhite = 0,\n\tEAudioColorGradient_MAX = 1,\n\tAD = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"F_LandscapeMaterialTextureStreamingInfo","parent":"","size":"0x10","members":{"TextureName":{"type":"FName","offset":"0x0"},"TexelFactor":{"type":"float","offset":"0xC"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ESpeechAnimationAudioSourceType","values":{"Microphone":"0","SoundWave":"1","Warning":"2","ERigMapperValidationSeverity_MAX":"3"},"content":"// Enum /Script/SpeechAnimationStreaming.ESpeechAnimationAudioSourceType\nenum class ESpeechAnimationAudioSourceType : uint8_t\n{\n\tMicrophone = 0,\n\tSoundWave = 1,\n\tWarning = 2,\n\tERigMapperValidationSeverity_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"USproutDynamicRelevancyComponent","parent":"ULFNDynamicRelevancyComponent","size":"0x1f0","members":{"CullDistanceJobVolume":{"type":"struct FScalableFloat","offset":"0x180"},"RequiredJobLocationTagQuery":{"type":"struct FGameplayTagQuery","offset":"0x1a8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortStorefrontTileKind","values":{"Standard":"0","RMT":"1","Normal":"2","EFortSubscriptionContentInterfaceCloseReason_MAX":"3"},"content":"// Enum /Script/FortniteUI.EFortStorefrontTileKind\nenum class EFortStorefrontTileKind : uint8_t\n{\n\tStandard = 0,\n\tRMT = 1,\n\tNormal = 2,\n\tEFortSubscriptionContentInterfaceCloseReason_MAX = 3,\n};"}

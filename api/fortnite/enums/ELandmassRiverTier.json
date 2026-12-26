@@ -1,0 +1,1 @@
+{"name":"ELandmassRiverTier","values":{"Default":"0","OroMine":"1"},"content":"// Enum /Script/JunoProceduralWorld.ELandmassRiverTier\nenum class ELandmassRiverTier : uint8_t\n{\n\tDefault = 0,\n\tOroMine = 1,\n};"}

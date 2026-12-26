@@ -1,0 +1,1 @@
+{"name":"UFortCameraMode_FocalPoint","parent":"UFortCameraMode_ThirdPerson","size":"0x20a0","members":{"pad_2080":{"type":"uint8_t","offset":"0x2080"},"InterpolatedFOV":{"type":"float","offset":"0x2090"},"FOVInterpSpeed":{"type":"float","offset":"0x2094"},"pad_2098":{"type":"uint8_t","offset":"0x2098"}},"functions":{}}

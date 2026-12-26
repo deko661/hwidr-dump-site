@@ -1,0 +1,1 @@
+{"name":"EFMCalibrationProcessStage","values":{"None":"0","Video":"1","Committed":"2","ButtonMash":"4","Skipped":"5"},"content":"// Enum /Script/FMCalibrationRuntime.EFMCalibrationProcessStage\nenum class EFMCalibrationProcessStage : uint8_t\n{\n\tNone = 0,\n\tVideo = 1,\n\tCommitted = 2,\n\tButtonMash = 4,\n\tSkipped = 5,\n};"}

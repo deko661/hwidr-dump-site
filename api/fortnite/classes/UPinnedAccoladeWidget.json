@@ -1,0 +1,1 @@
+{"name":"UPinnedAccoladeWidget","parent":"UFortHUDElementWidget","size":"0x380","members":{"LazyImage_PinColor":{"type":"class UFortLazyImage*","offset":"0x370"},"NumAllowedDescCharacters":{"type":"int32_t","offset":"0x378"},"pad_37c":{"type":"uint8_t","offset":"0x37c"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UUniformGridSlot","parent":"UPanelSlot","size":"0x50","members":{"HorizontalAlignment":{"type":"uint8_t","offset":"0x38"},"VerticalAlignment":{"type":"uint8_t","offset":"0x39"},"pad_3a":{"type":"uint8_t","offset":"0x3a"},"Row":{"type":"int32_t","offset":"0x3c"},"Column":{"type":"int32_t","offset":"0x40"},"pad_44":{"type":"uint8_t","offset":"0x44"}},"functions":{}}

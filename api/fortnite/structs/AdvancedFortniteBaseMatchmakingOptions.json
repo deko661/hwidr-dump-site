@@ -1,0 +1,1 @@
+{"name":"AdvancedFortniteBaseMatchmakingOptions","parent":"","size":"0x18","members":{"ShowOptionToPlayers":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"CustomOptionOverride":{"type":"struct FInstancedStruct","offset":"0x8"}},"functions":{}}

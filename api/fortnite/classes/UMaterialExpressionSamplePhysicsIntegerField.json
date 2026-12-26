@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionSamplePhysicsIntegerField","parent":"UMaterialExpression","size":"0xe0","members":{"WorldPosition":{"type":"struct FExpressionInput","offset":"0xb0"},"WorldPositionOriginType":{"type":"enum class EPositionOrigin","offset":"0xd8"},"FieldTarget":{"type":"uint8_t","offset":"0xd9"},"pad_da":{"type":"uint8_t","offset":"0xda"}},"functions":{}}

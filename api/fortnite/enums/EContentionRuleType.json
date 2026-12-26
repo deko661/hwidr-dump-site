@@ -1,0 +1,1 @@
+{"name":"EContentionRuleType","values":{"MajorityWins":"0","EContentionRuleType_MAX":"1","RequireAll":"2"},"content":"// Enum /Script/FortniteGame.EContentionRuleType\nenum class EContentionRuleType : uint8_t\n{\n\tMajorityWins = 0,\n\tEContentionRuleType_MAX = 1,\n\tRequireAll = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"PaperTileMetadata","parent":"","size":"0x40","members":{"UserDataName":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"CollisionData":{"type":"struct FSpriteGeometryCollection","offset":"0x8"},"TerrainMembership":{"type":"uint8_t","offset":"0x38"},"pad_39":{"type":"uint8_t","offset":"0x39"}},"functions":{}}

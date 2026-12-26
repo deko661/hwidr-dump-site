@@ -1,0 +1,1 @@
+{"name":"SproutOnlinePollTally","parent":"","size":"0x18","members":{"OnlinePollId":{"type":"struct FGameplayTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Votes":{"type":"struct TArray<struct FSproutOnlinePollTallyVote>","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortPropertyOverridePropertyDataRedirects","parent":"UObject","size":"0x58","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PropertyOverridePropertyDataRedirects":{"type":"struct TArray<struct FPropertyOverridePropertyDataRedirect>","offset":"0x28"},"pad_38":{"type":"uint8_t","offset":"0x38"}},"functions":{}}

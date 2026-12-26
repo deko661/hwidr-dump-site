@@ -1,0 +1,1 @@
+{"name":"EDeathFailurePolicy","values":{"None":"0","EDeathFailurePolicy_MAX":"1","Notification":"2"},"content":"// Enum /Script/FortniteGame.EDeathFailurePolicy\nenum class EDeathFailurePolicy : uint8_t\n{\n\tNone = 0,\n\tEDeathFailurePolicy_MAX = 1,\n\tNotification = 2,\n};"}

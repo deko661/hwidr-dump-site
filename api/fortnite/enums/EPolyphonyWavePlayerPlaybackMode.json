@@ -1,0 +1,1 @@
+{"name":"EPolyphonyWavePlayerPlaybackMode","values":{"Standard":"0","EPolyphonyWavePlayerPlaybackMode_MAX":"1","Index":"2"},"content":"// Enum /Script/MetasoundPolyphonyInternal.EPolyphonyWavePlayerPlaybackMode\nenum class EPolyphonyWavePlayerPlaybackMode : uint8_t\n{\n\tStandard = 0,\n\tEPolyphonyWavePlayerPlaybackMode_MAX = 1,\n\tIndex = 2,\n};"}

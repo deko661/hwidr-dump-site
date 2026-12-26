@@ -1,0 +1,1 @@
+{"name":"FMaterialVectorVariant","parent":"FMaterialParamName","size":"0x14","members":{"Value":{"type":"struct FLinearColor","offset":"0x4"}},"functions":{}}

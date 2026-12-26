@@ -1,0 +1,1 @@
+{"name":"SourceEffectBitCrusherSettings","parent":"","size":"0x30","members":{"SampleRateModulation":{"type":"struct FSoundModulationDestinationSettings","offset":"0x0"},"BitModulation":{"type":"struct FSoundModulationDestinationSettings","offset":"0x18"}},"functions":{}}

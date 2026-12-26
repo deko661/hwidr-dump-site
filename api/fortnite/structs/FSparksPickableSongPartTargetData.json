@@ -1,0 +1,1 @@
+{"name":"FSparksPickableSongPartTargetData","parent":"FGameplayAbilityTargetData","size":"0x10","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SongShortName":{"type":"struct FName","offset":"0x8"},"PartLoopType":{"type":"enum class EFMJamLoopType","offset":"0xc"},"pad_d":{"type":"uint8_t","offset":"0xd"}},"functions":{}}

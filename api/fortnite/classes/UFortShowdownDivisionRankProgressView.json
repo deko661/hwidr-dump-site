@@ -1,0 +1,1 @@
+{"name":"UFortShowdownDivisionRankProgressView","parent":"UCommonUserWidget","size":"0x340","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"Image_DivisionIcon":{"type":"class UFortLazyImage*","offset":"0x330"},"Bar_DivisionProgress":{"type":"class UProgressBar*","offset":"0x338"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EDelMarPlaylistTypeInfo","values":{"Any":"0","Ranked":"1","None":"2","PassedByPlayer":"3"},"content":"// Enum /Script/DelMarCore.EDelMarPlaylistTypeInfo\nenum class EDelMarPlaylistTypeInfo : uint8_t\n{\n\tAny = 0,\n\tRanked = 1,\n\tNone = 2,\n\tPassedByPlayer = 3,\n};"}

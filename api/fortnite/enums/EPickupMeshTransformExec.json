@@ -1,0 +1,1 @@
+{"name":"EPickupMeshTransformExec","values":{"IsIdentity":"0","EPickupMeshTransformExec_MAX":"1","None":"2"},"content":"// Enum /Script/FortniteGame.EPickupMeshTransformExec\nenum class EPickupMeshTransformExec : uint8_t\n{\n\tIsIdentity = 0,\n\tEPickupMeshTransformExec_MAX = 1,\n\tNone = 2,\n};"}

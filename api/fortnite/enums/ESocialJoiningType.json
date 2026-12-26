@@ -1,0 +1,1 @@
+{"name":"ESocialJoiningType","values":{"Disabled":"0","ESocialJoiningType_MAX":"1","Solo":"2"},"content":"// Enum /Script/FortniteGame.ESocialJoiningType\nenum class ESocialJoiningType : uint8_t\n{\n\tDisabled = 0,\n\tESocialJoiningType_MAX = 1,\n\tSolo = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FDetailedDeviceTrackingInfo","parent":"FCreativeDeviceInstanceInfo","size":"0x98","members":{"pad_88":{"type":"uint8_t","offset":"0x88"},"pad_91":{"type":"uint8_t","offset":"0x91"},"bServerAndClientBindingsInSync":{"type":"bool","offset":"0x90"}},"functions":{}}

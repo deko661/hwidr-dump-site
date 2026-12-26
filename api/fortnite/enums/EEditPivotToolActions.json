@@ -1,0 +1,1 @@
+{"name":"EEditPivotToolActions","values":{"NoAction":"0","Bottom":"1","Left":"2","Front":"3","WorldOrigin":"4"},"content":"// Enum /Script/MeshModelingToolsExp.EEditPivotToolActions\nenum class EEditPivotToolActions : uint8_t\n{\n\tNoAction = 0,\n\tBottom = 1,\n\tLeft = 2,\n\tFront = 3,\n\tWorldOrigin = 4,\n};"}

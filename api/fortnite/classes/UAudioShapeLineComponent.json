@@ -1,0 +1,1 @@
+{"name":"UAudioShapeLineComponent","parent":"UAudioShapePrimitiveComponent","size":"0x210","members":{"pad_158":{"type":"uint8_t","offset":"0x158"},"StartPoint":{"type":"struct FVector","offset":"0x1e0"},"Endpoint":{"type":"struct FVector","offset":"0x1f8"}},"functions":{}}

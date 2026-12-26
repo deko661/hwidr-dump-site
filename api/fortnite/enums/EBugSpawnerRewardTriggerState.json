@@ -1,0 +1,1 @@
+{"name":"EBugSpawnerRewardTriggerState","values":{"PlayerHasApproached":"1","EBugSpawnerRewardTriggerState_MAX":"2","WaitingForRunData":"4"},"content":"// Enum /Script/BugBiomeGameplayRuntime.EBugSpawnerRewardTriggerState\nenum class EBugSpawnerRewardTriggerState : uint8_t\n{\n\tPlayerHasApproached = 1,\n\tEBugSpawnerRewardTriggerState_MAX = 2,\n\tWaitingForRunData = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UMLDeformerGraphDebugDataProvider","parent":"UComputeDataProvider","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"DeformerComponent":{"type":"class UMLDeformerComponent*","offset":"0x28"},"DeformerAsset":{"type":"class UMLDeformerAsset*","offset":"0x30"}},"functions":{}}

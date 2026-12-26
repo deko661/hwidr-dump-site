@@ -1,0 +1,1 @@
+{"name":"EConstructionBuildingType","values":{"Wall":"0","Stairs":"1","Brace":"2","Count":"3"},"content":"// Enum /Script/FortniteAI.EConstructionBuildingType\nenum class EConstructionBuildingType : uint8_t\n{\n\tWall = 0,\n\tStairs = 1,\n\tBrace = 2,\n\tCount = 3,\n};"}

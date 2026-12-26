@@ -1,0 +1,1 @@
+{"name":"ECustomizableObjectGroupType","values":{"COGT_TOGGLE":"0","COGT_ONE":"1","COGT_MAX":"2","None":"4"},"content":"// Enum /Script/CustomizableObject.ECustomizableObjectGroupType\nenum class ECustomizableObjectGroupType : uint8_t\n{\n\tCOGT_TOGGLE = 0,\n\tCOGT_ONE = 1,\n\tCOGT_MAX = 2,\n\tNone = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EJunoMagnetRollMode","values":{"Align":"0","NearestQuarterTurn":"1","EJunoMagnetRollMode_MAX":"2","Idle":"4"},"content":"// Enum /Script/JunoMagnet.EJunoMagnetRollMode\nenum class EJunoMagnetRollMode : uint8_t\n{\n\tAlign = 0,\n\tNearestQuarterTurn = 1,\n\tEJunoMagnetRollMode_MAX = 2,\n\tIdle = 4,\n};"}

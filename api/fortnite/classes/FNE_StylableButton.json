@@ -1,0 +1,1 @@
+{"name":"FNE_StylableButton","parent":"FNE_ModularButton","size":"0x1600","members":{"Text":{"type":"class FText","offset":"0x15e0"},"SecondaryText":{"type":"class FText","offset":"0x15f0"}},"functions":{"BP_SetSecondaryText":{"offset":"0x8e57c","flags":"RequiredAPI | Event | BlueprintPure"},"BP_SetText":{"offset":"0x8e57c","flags":"RequiredAPI | Event | BlueprintPure"}}}

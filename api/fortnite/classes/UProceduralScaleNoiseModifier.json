@@ -1,0 +1,1 @@
+{"name":"UProceduralScaleNoiseModifier","parent":"UProceduralScaleModifier","size":"0x40","members":{"pad_31":{"type":"uint8_t","offset":"0x31"},"Scale":{"type":"struct FFloatInterval","offset":"0x38"}},"functions":{}}

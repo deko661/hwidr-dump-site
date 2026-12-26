@@ -1,0 +1,1 @@
+{"name":"UBasicQuest","parent":"UQuestBase","size":"0x178","members":{"pad_130":{"type":"uint8_t","offset":"0x130"},"QuestObjective":{"type":"struct TScriptInterface<class UObject>","offset":"0x158"},"QuestRewards":{"type":"struct TArray<struct TScriptInterface<class UObject>>","offset":"0x168"}},"functions":{}}

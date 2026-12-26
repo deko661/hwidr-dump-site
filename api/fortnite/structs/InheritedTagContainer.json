@@ -1,0 +1,1 @@
+{"name":"InheritedTagContainer","parent":"","size":"0x60","members":{"CombinedTags":{"type":"struct FGameplayTagContainer","offset":"0x0"},"Added":{"type":"struct FGameplayTagContainer","offset":"0x20"},"Removed":{"type":"struct FGameplayTagContainer","offset":"0x40"}},"functions":{}}

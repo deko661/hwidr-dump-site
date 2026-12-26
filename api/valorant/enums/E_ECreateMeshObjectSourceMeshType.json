@@ -1,0 +1,1 @@
+{"name":"E_ECreateMeshObjectSourceMeshType","values":{"MeshDescription":"0","DynamicMesh":"1","ECreateMeshObjectSourceMeshType_MAX":"2"},"content":"// Object index 14626\n    enum class E_ECreateMeshObjectSourceMeshType : std::uint8_t\n    {\n        MeshDescription = 0,\n        DynamicMesh = 1,\n        ECreateMeshObjectSourceMeshType_MAX = 2,\n    };"}

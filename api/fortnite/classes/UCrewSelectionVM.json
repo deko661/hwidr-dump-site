@@ -1,0 +1,1 @@
+{"name":"UCrewSelectionVM","parent":"UFortPerUserViewModel","size":"0x88","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"HoveredBenefit":{"type":"class UCrewBenefitVM*","offset":"0x78"},"SelectedBenefit":{"type":"class UCrewBenefitVM*","offset":"0x80"}},"functions":{}}

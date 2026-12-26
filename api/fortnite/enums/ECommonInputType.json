@@ -1,0 +1,1 @@
+{"name":"ECommonInputType","values":{"MouseAndKeyboard":"0","Touch":"1","ECommonInputType_MAX":"2"},"content":"// Enum /Script/CommonInput.ECommonInputType\nenum class ECommonInputType : uint8_t\n{\n\tMouseAndKeyboard = 0,\n\tTouch = 1,\n\tECommonInputType_MAX = 2,\n};"}

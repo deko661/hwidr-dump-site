@@ -1,0 +1,1 @@
+{"name":"EJunoAIRecruitmentVerbPawnCategory","values":{"None":"0","Players":"1","ExecuteEveryTime":"2","ExecuteReloadOnly":"3"},"content":"// Enum /Script/JunoGameNative.EJunoAIRecruitmentVerbPawnCategory\nenum class EJunoAIRecruitmentVerbPawnCategory : uint8_t\n{\n\tNone = 0,\n\tPlayers = 1,\n\tExecuteEveryTime = 2,\n\tExecuteReloadOnly = 3,\n};"}

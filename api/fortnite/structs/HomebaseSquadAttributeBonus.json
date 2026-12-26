@@ -1,0 +1,1 @@
+{"name":"HomebaseSquadAttributeBonus","parent":"","size":"0x48","members":{"AttributeGranted":{"type":"struct FGameplayAttribute","offset":"0x0"},"BonusCurve":{"type":"struct FCurveTableRowHandle","offset":"0x38"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"PhysicsControlSetUpdates","parent":"","size":"0x20","members":{"ControlSetUpdates":{"type":"struct TArray<struct FPhysicsControlSetUpdate>","offset":"0x0"},"ModifierSetUpdates":{"type":"struct TArray<struct FPhysicsControlSetUpdate>","offset":"0x10"}},"functions":{}}

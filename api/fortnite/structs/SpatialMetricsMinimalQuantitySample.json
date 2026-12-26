@@ -1,0 +1,1 @@
+{"name":"SpatialMetricsMinimalQuantitySample","parent":"","size":"0x28","members":{"Values":{"type":"struct TArray<int32_t>","offset":"0x0"},"MetricClass":{"type":"struct FSoftClassPath","offset":"0x10"}},"functions":{}}

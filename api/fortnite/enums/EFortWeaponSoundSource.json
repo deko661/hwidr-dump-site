@@ -1,0 +1,1 @@
+{"name":"EFortWeaponSoundSource","values":{"None":"2","RemotePlayer":"1","NoFill":"3"},"content":"// Enum /Script/FortRichWeaponSoundLibrary.EFortWeaponSoundSource\nenum class EFortWeaponSoundSource : uint8_t\n{\n\tNone = 0,\n\tRemotePlayer = 1,\n\tNone = 2,\n\tNoFill = 3,\n};"}

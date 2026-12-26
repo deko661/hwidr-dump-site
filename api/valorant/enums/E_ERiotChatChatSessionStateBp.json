@@ -1,0 +1,1 @@
+{"name":"E_ERiotChatChatSessionStateBp","values":{"Disconnected":"0","Connecting":"1","Connected":"2","ERiotChatChatSessionStateBp_MAX":"3"},"content":"// Object index 11943\n    enum class E_ERiotChatChatSessionStateBp : std::uint8_t\n    {\n        Disconnected = 0,\n        Connecting = 1,\n        Connected = 2,\n        ERiotChatChatSessionStateBp_MAX = 3,\n    };"}

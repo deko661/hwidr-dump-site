@@ -1,0 +1,1 @@
+{"name":"EAtomPrimitiveApproximationShapeType","values":{"Auto":"4","ExtrudedConvexHull2D":"5","Extrusion":"2"},"content":"// Enum /Script/AtomRuntime.EAtomPrimitiveApproximationShapeType\nenum class EAtomPrimitiveApproximationShapeType : uint8_t\n{\n\tAuto = 0,\n\tExtrudedConvexHull2D = 1,\n\tExtrusion = 2,\n\tAuto = 4,\n\tExtrudedConvexHull2D = 5,\n};"}

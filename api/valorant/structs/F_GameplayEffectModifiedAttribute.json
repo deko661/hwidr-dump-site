@@ -1,0 +1,1 @@
+{"name":"F_GameplayEffectModifiedAttribute","parent":"","size":"0x40","members":{"Attribute":{"type":"std::uint8_t","offset":"0x0"},"TotalMagnitude":{"type":"float","offset":"0x38"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

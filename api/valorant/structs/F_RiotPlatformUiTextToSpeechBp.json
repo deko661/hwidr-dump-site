@@ -1,0 +1,1 @@
+{"name":"F_RiotPlatformUiTextToSpeechBp","parent":"","size":"0x20","members":{"Locale":{"type":"FString","offset":"0x0"},"Texts":{"type":"TArray<void>","offset":"0x10"}},"functions":{}}

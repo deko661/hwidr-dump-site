@@ -1,0 +1,1 @@
+{"name":"EFabricIslandSettingsMemoryModeType","values":{"Cables":"0","TopperVFX":"1","High":"2","EFabricMetaSoundPatchWrapperQuality_MAX":"3"},"content":"// Enum /Script/FabricRuntime.EFabricIslandSettingsMemoryModeType\nenum class EFabricIslandSettingsMemoryModeType : uint8_t\n{\n\tCables = 0,\n\tTopperVFX = 1,\n\tHigh = 2,\n\tEFabricMetaSoundPatchWrapperQuality_MAX = 3,\n};"}

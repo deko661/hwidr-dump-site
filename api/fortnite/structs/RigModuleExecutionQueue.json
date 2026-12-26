@@ -1,0 +1,1 @@
+{"name":"RigModuleExecutionQueue","parent":"","size":"0x18","members":{"Elements":{"type":"struct TArray<struct FRigModuleExecutionElement>","offset":"0x0"},"TotalDurationInMicroSeconds":{"type":"double","offset":"0x10"}},"functions":{}}

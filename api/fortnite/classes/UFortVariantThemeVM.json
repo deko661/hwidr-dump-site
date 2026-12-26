@@ -1,0 +1,1 @@
+{"name":"UFortVariantThemeVM","parent":"UFortPerUserViewModel","size":"0x88","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ThemeConfig":{"type":"class UFortVariantThemeConfig*","offset":"0x78"},"StyleGuideViewModel":{"type":"class UMVVMViewModelBase*","offset":"0x80"}},"functions":{}}

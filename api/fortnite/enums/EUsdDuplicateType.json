@@ -1,0 +1,1 @@
+{"name":"EUsdDuplicateType","values":{"FlattenComposedPrim":"0","AllLocalLayerSpecs":"1","Ignore":"2","ShowPrompt":"3"},"content":"// Enum /Script/USDClasses.EUsdDuplicateType\nenum class EUsdDuplicateType : uint8_t\n{\n\tFlattenComposedPrim = 0,\n\tAllLocalLayerSpecs = 1,\n\tIgnore = 2,\n\tShowPrompt = 3,\n};"}

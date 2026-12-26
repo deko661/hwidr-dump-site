@@ -1,0 +1,1 @@
+{"name":"USoundLibrarySimpleContext","parent":"USoundLibraryContext","size":"0xb0","members":{"pad_58":{"type":"uint8_t","offset":"0x58"},"Settings":{"type":"struct FSoundlibrarySimpleContextSettings","offset":"0x60"}},"functions":{}}

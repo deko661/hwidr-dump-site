@@ -1,0 +1,1 @@
+{"name":"AFortGameplayMutator_DestroyMapActors","parent":"AFortGameplayMutator","size":"0x2b8","members":{"pad_2b4":{"type":"uint8_t","offset":"0x2b4"}},"functions":{}}

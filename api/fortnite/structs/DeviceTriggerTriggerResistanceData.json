@@ -1,0 +1,1 @@
+{"name":"DeviceTriggerTriggerResistanceData","parent":"","size":"0x10","members":{"StartPosition":{"type":"int32_t","offset":"0x0"},"StartStrengh":{"type":"int32_t","offset":"0x4"},"EndPosition":{"type":"int32_t","offset":"0x8"},"EndStrengh":{"type":"int32_t","offset":"0xc"}},"functions":{}}

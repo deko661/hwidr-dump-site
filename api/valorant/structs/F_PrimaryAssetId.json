@@ -1,0 +1,1 @@
+{"name":"F_PrimaryAssetId","parent":"","size":"0x18","members":{"PrimaryAssetType":{"type":"std::uint8_t","offset":"0x0"},"PrimaryAssetName":{"type":"FName","offset":"0xC"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FKeyedPropertyInterfaceList","parent":"FFastArraySerializer","size":"0x60","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"KeyedPropertyInterfaces":{"type":"struct TArray<struct FKeyedPropertyInterface>","offset":"0x48"},"pad_58":{"type":"uint8_t","offset":"0x58"}},"functions":{}}

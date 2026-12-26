@@ -1,0 +1,1 @@
+{"name":"UFortAITask_AdjustToSlot","parent":"AITask","size":"0xc0","members":{"SlotLocation":{"type":"struct FVector","offset":"0x68"},"SlotDirection":{"type":"struct FVector","offset":"0x80"},"pad_98":{"type":"uint8_t","offset":"0x98"}},"functions":{}}

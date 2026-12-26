@@ -1,0 +1,1 @@
+{"name":"ERecastPartitioning","values":{"Monotone":"0","ChunkyMonotone":"1","Enable":"2","UseDefault":"3"},"content":"// Enum /Script/NavigationSystem.ERecastPartitioning\nenum class ERecastPartitioning : uint8_t\n{\n\tMonotone = 0,\n\tChunkyMonotone = 1,\n\tEnable = 2,\n\tUseDefault = 3,\n};"}

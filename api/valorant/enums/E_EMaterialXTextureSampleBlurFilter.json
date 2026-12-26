@@ -1,0 +1,1 @@
+{"name":"E_EMaterialXTextureSampleBlurFilter","values":{"Box":"0","Gaussian":"1","EMaterialXTextureSampleBlurFilter_MAX":"2"},"content":"// Object index 18784\n    enum class E_EMaterialXTextureSampleBlurFilter : std::uint8_t\n    {\n        Box = 0,\n        Gaussian = 1,\n        EMaterialXTextureSampleBlurFilter_MAX = 2,\n    };"}

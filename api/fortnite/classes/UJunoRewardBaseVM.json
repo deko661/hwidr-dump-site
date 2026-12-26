@@ -1,0 +1,1 @@
+{"name":"UJunoRewardBaseVM","parent":"UFortPerUserViewModel","size":"0xb0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Icon":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x78"},"Name":{"type":"class FText","offset":"0x98"},"Count":{"type":"int32_t","offset":"0xa8"},"pad_ac":{"type":"uint8_t","offset":"0xac"}},"functions":{}}

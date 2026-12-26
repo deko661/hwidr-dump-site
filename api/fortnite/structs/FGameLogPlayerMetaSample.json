@@ -1,0 +1,1 @@
+{"name":"FGameLogPlayerMetaSample","parent":"FGameLogPlayerSampleBase","size":"0x60","members":{"TheSample":{"type":"struct FPlayerMetaInfo","offset":"0x30"}},"functions":{}}

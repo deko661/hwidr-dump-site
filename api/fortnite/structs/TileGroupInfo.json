@@ -1,0 +1,1 @@
+{"name":"TileGroupInfo","parent":"","size":"0x18","members":{"TileGroup":{"type":"class UWorldTileGroup*","offset":"0x0"},"Weight":{"type":"int32_t","offset":"0x8"},"MinTiles":{"type":"int32_t","offset":"0xc"},"MaxTiles":{"type":"int32_t","offset":"0x10"},"pad_15":{"type":"uint8_t","offset":"0x15"},"bPlaceAdjacent":{"type":"bool","offset":"0x14"}},"functions":{}}

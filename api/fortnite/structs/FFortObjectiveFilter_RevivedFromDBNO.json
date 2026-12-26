@@ -1,0 +1,1 @@
+{"name":"FFortObjectiveFilter_RevivedFromDBNO","parent":"FObjectiveFilter","size":"0xf0","members":{"RevivingPlayer":{"type":"struct FObjectiveSubjectTags_Progressible","offset":"0xa0"}},"functions":{}}

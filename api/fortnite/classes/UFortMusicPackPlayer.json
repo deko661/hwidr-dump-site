@@ -1,0 +1,1 @@
+{"name":"UFortMusicPackPlayer","parent":"UObject","size":"0xd8","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"DesiredActiveMusicPack":{"type":"struct TScriptInterface<class UObject>","offset":"0x60"},"AudioComponentPlayer":{"type":"class UAudioComponent*","offset":"0x70"},"pad_78":{"type":"uint8_t","offset":"0x78"}},"functions":{}}

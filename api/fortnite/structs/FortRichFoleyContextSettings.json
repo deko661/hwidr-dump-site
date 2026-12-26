@@ -1,0 +1,1 @@
+{"name":"FortRichFoleyContextSettings","parent":"","size":"0x10","members":{"PlaybackSettingsChooser":{"type":"class UChooserTable*","offset":"0x0"},"MixingSettingsChooser":{"type":"class UChooserTable*","offset":"0x8"}},"functions":{}}

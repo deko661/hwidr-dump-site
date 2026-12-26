@@ -1,0 +1,1 @@
+{"name":"AFortMeshBeaconClient","parent":"AMeshBeaconClient","size":"0x3b0","members":{"pad_398":{"type":"uint8_t","offset":"0x398"},"GameplayTagIndexHash":{"type":"uint32_t","offset":"0x3a8"},"bIgnoreFailedUpdateLevelVisibilityValidation":{"type":"bool","offset":"0x3ac"},"pad_3ad":{"type":"uint8_t","offset":"0x3ad"}},"functions":{}}

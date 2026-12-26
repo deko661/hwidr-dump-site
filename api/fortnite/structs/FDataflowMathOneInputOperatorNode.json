@@ -1,0 +1,1 @@
+{"name":"FDataflowMathOneInputOperatorNode","parent":"FDataflowNode","size":"0xf8","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"A":{"type":"struct FDataflowNumericTypes","offset":"0xe8"},"Result":{"type":"struct FDataflowNumericTypes","offset":"0xf0"}},"functions":{}}

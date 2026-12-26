@@ -1,0 +1,1 @@
+{"name":"UBuiltInEmoteWheelCategoryConfig","parent":"UEmoteWheelLockerCategoryConfig","size":"0xd8","members":{"ExternalEmotes":{"type":"struct TArray<class UFortMontageItemDefinitionBase*>","offset":"0xc8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortAIModifierComponent","parent":"UFortControllerComponent","size":"0xd8","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"Modifiers":{"type":"struct TArray<class UFortAIModifier*>","offset":"0xc0"},"pad_d0":{"type":"uint8_t","offset":"0xd0"}},"functions":{}}

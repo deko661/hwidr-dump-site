@@ -1,0 +1,1 @@
+{"name":"BeamModifierType","values":{"PEB2MT_Source":"0","PEB2MT_MAX":"1","PMLPC_HEIGHTAXIS_X":"2"},"content":"// Enum /Script/CascadeRuntime.BeamModifierType\nenum class BeamModifierType : uint8_t\n{\n\tPEB2MT_Source = 0,\n\tPEB2MT_MAX = 1,\n\tPMLPC_HEIGHTAXIS_X = 2,\n};"}

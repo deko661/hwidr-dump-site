@@ -1,0 +1,1 @@
+{"name":"FortParticleAnimSet","parent":"","size":"0x20","members":{"PSC":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x0"},"ParamAnims":{"type":"struct TArray<struct FFortFloatParamAnimationInfo>","offset":"0x8"},"pad_18":{"type":"uint8_t","offset":"0x18"}},"functions":{}}

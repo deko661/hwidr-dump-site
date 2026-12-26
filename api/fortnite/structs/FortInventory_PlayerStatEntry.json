@@ -1,0 +1,1 @@
+{"name":"FortInventory_PlayerStatEntry","parent":"","size":"0x10","members":{"StatFilter":{"type":"class UFortMinigameStatFilter*","offset":"0x0"},"LastRoundValue":{"type":"int32_t","offset":"0x8"},"AllExceptLastRoundValue":{"type":"int32_t","offset":"0xc"}},"functions":{}}

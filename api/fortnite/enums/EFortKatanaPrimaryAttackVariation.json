@@ -1,0 +1,1 @@
+{"name":"EFortKatanaPrimaryAttackVariation","values":{"OnGroundFirst":"0","InAir":"1","Buy":"2","EJunoVendorShopMode_MAX":"3"},"content":"// Enum /Script/KatanaGameplayRuntime.EFortKatanaPrimaryAttackVariation\nenum class EFortKatanaPrimaryAttackVariation : uint8_t\n{\n\tOnGroundFirst = 0,\n\tInAir = 1,\n\tBuy = 2,\n\tEJunoVendorShopMode_MAX = 3,\n};"}

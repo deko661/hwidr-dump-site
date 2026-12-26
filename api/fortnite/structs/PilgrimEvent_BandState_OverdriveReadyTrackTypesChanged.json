@@ -1,0 +1,1 @@
+{"name":"PilgrimEvent_BandState_OverdriveReadyTrackTypesChanged","parent":"","size":"0x20","members":{"Membership":{"type":"struct FPilgrimTrackTypesStateMembership","offset":"0x0"}},"functions":{}}

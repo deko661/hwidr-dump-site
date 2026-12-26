@@ -1,0 +1,1 @@
+{"name":"EAtomAssemblyMode","values":{"InstantProgress":"0","ResetProgress":"1","MidiFile":"2","EFabricMidiSourceType_MAX":"3"},"content":"// Enum /Script/CRD_LimeAssembleRuntime.EAtomAssemblyMode\nenum class EAtomAssemblyMode : uint8_t\n{\n\tInstantProgress = 0,\n\tResetProgress = 1,\n\tMidiFile = 2,\n\tEFabricMidiSourceType_MAX = 3,\n};"}

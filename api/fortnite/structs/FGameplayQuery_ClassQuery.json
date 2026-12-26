@@ -1,0 +1,1 @@
+{"name":"FGameplayQuery_ClassQuery","parent":"FGameplayQuery","size":"0x38","members":{"pad_9":{"type":"uint8_t","offset":"0x9"},"ClassHandling":{"type":"enum class EClassQueryHandling","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"},"QueryClass":{"type":"uint8_t","offset":"0x18"}},"functions":{}}

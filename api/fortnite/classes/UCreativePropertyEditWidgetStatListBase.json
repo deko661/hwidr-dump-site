@@ -1,0 +1,1 @@
+{"name":"UCreativePropertyEditWidgetStatListBase","parent":"UCreativePropertyEditWidgetUserOptionBase","size":"0x660","members":{"StatOptions":{"type":"struct TArray<struct FCreativeStatOption>","offset":"0x650"}},"functions":{}}

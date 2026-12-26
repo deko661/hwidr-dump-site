@@ -1,0 +1,1 @@
+{"name":"ERankType","values":{"None":"6","Silver":"1","Platinum":"2","Elite":"3","ERankType_MAX":"4","NAC":"7","OCE":"8"},"content":"// Enum /Script/CompeteUI.ERankType\nenum class ERankType : uint8_t\n{\n\tNone = 0,\n\tSilver = 1,\n\tPlatinum = 2,\n\tElite = 3,\n\tERankType_MAX = 4,\n\tNone = 6,\n\tNAC = 7,\n\tOCE = 8,\n};"}

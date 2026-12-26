@@ -1,0 +1,1 @@
+{"name":"LootTierGroupTagOverride","parent":"","size":"0x78","members":{"IsEnabled":{"type":"struct FScalableFloat","offset":"0x0"},"OverrideLootTierGroup":{"type":"struct FName","offset":"0x28"},"pad_2c":{"type":"uint8_t","offset":"0x2c"},"PlayerTagQuery":{"type":"struct FGameplayTagQuery","offset":"0x30"}},"functions":{}}

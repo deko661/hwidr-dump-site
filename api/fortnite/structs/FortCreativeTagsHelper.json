@@ -1,0 +1,1 @@
+{"name":"FortCreativeTagsHelper","parent":"","size":"0x10","members":{"CreativeTags":{"type":"struct TArray<struct FName>","offset":"0x0"}},"functions":{}}

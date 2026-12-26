@@ -1,0 +1,1 @@
+{"name":"UFortQueryTest_GameplayTagsPerDifficulty","parent":"UEnvQueryTest","size":"0x208","members":{"pad_1f1":{"type":"uint8_t","offset":"0x1f1"},"TagQueriesPerDifficulty":{"type":"struct TArray<struct FFortGameplayTagQueryPerDifficulty>","offset":"0x1f8"}},"functions":{}}

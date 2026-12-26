@@ -1,0 +1,1 @@
+{"name":"JunoHUDVehicleFireEvent","parent":"","size":"0x18","members":{"AmmoInfo":{"type":"struct FJunoHUDVehicleAmmoInfo","offset":"0x0"},"CooldownDuration":{"type":"float","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

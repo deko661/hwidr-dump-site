@@ -1,0 +1,1 @@
+{"name":"UParticleModuleSizeScaleBySpeed","parent":"UParticleModuleSizeBase","size":"0x50","members":{"pad_2b":{"type":"uint8_t","offset":"0x2b"},"SpeedScale":{"type":"struct FVector2D","offset":"0x30"},"MaxScale":{"type":"struct FVector2D","offset":"0x40"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortControllerRequirement_CheckTimeSinceLastPlayedMatch","parent":"UFortControllerRequirement","size":"0x40","members":{"pad_29":{"type":"uint8_t","offset":"0x29"},"days":{"type":"int32_t","offset":"0x30"},"Hours":{"type":"int32_t","offset":"0x34"},"Minutes":{"type":"int32_t","offset":"0x38"},"Seconds":{"type":"int32_t","offset":"0x3c"}},"functions":{}}

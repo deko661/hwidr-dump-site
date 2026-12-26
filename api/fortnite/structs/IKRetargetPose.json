@@ -1,0 +1,1 @@
+{"name":"IKRetargetPose","parent":"","size":"0x30","members":{"RootTranslationOffset":{"type":"struct FVector","offset":"0x0"},"BoneRotationOffsets":{"type":"uint8_t>","offset":"0x18"},"pad_28":{"type":"uint8_t","offset":"0x28"}},"functions":{}}

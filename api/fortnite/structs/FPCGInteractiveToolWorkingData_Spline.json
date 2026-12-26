@@ -1,0 +1,1 @@
+{"name":"FPCGInteractiveToolWorkingData_Spline","parent":"FPCGInteractiveToolWorkingData","size":"0x30","members":{"pad_c":{"type":"uint8_t","offset":"0xc"},"SplineComponent":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x10"}},"functions":{}}

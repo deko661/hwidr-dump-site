@@ -1,0 +1,1 @@
+{"name":"EPolyphonyWavePlayerSequenceType","values":{"Step":"0","EPolyphonyWavePlayerSequenceType_MAX":"1","Accumulate":"2"},"content":"// Enum /Script/MetasoundPolyphonyInternal.EPolyphonyWavePlayerSequenceType\nenum class EPolyphonyWavePlayerSequenceType : uint8_t\n{\n\tStep = 0,\n\tEPolyphonyWavePlayerSequenceType_MAX = 1,\n\tAccumulate = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EFireEventsAtPosition","values":{"AtStartOfEvaluation":"0","AfterSpawn":"1","Visible":"2","ELevelVisibility_MAX":"3"},"content":"// Enum /Script/MovieSceneTracks.EFireEventsAtPosition\nenum class EFireEventsAtPosition : uint8_t\n{\n\tAtStartOfEvaluation = 0,\n\tAfterSpawn = 1,\n\tVisible = 2,\n\tELevelVisibility_MAX = 3,\n};"}

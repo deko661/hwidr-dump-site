@@ -1,0 +1,1 @@
+{"name":"UAFOutputPropertyBinding","parent":"","size":"0x48","members":{"TargetVariable":{"type":"struct FAnimNextVariableReference","offset":"0x0"},"SubPropertyPath":{"type":"struct FPropertyBindingPath","offset":"0x30"},"TargetType":{"type":"enum class EUAFBindingTargetType","offset":"0x40"},"pad_41":{"type":"uint8_t","offset":"0x41"}},"functions":{}}

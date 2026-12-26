@@ -1,0 +1,1 @@
+{"name":"UPoseSearchFeatureChannel_TimeToEvent","parent":"UPoseSearchFeatureChannel","size":"0x60","members":{"Weight":{"type":"float","offset":"0x50"},"SamplingAttributeId":{"type":"int32_t","offset":"0x54"},"pad_58":{"type":"uint8_t","offset":"0x58"}},"functions":{}}

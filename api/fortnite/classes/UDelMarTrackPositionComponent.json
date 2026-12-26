@@ -1,0 +1,1 @@
+{"name":"UDelMarTrackPositionComponent","parent":"USceneComponent","size":"0x310","members":{"pad_19e":{"type":"uint8_t","offset":"0x19e"},"ActiveTrackPosition":{"type":"struct FTrackPosition","offset":"0x270"},"TrackRadius":{"type":"float","offset":"0x290"},"pad_294":{"type":"uint8_t","offset":"0x294"}},"functions":{}}

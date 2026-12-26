@@ -1,0 +1,1 @@
+{"name":"UFortPawnComponent_PingCommand","parent":"UFortPawnComponent","size":"0x1d8","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"PingInfo":{"type":"struct FFortPingInfo","offset":"0xc0"},"pad_1c0":{"type":"uint8_t","offset":"0x1c0"}},"functions":{}}

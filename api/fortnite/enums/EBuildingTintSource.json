@@ -1,0 +1,1 @@
+{"name":"EBuildingTintSource","values":{"Disabled":"0","Table":"1","Primary":"2","Accent":"3"},"content":"// Enum /Script/FortniteGame.EBuildingTintSource\nenum class EBuildingTintSource : uint8_t\n{\n\tDisabled = 0,\n\tTable = 1,\n\tPrimary = 2,\n\tAccent = 3,\n};"}

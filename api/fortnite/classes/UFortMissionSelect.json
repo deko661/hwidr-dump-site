@@ -1,0 +1,1 @@
+{"name":"UFortMissionSelect","parent":"UCommonActivatablePanelLegacy","size":"0x580","members":{"pad_4cb":{"type":"uint8_t","offset":"0x4cb"},"OnNavigation":{"type":"struct FMulticastScriptDelegate","offset":"0x570"}},"functions":{}}

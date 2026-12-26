@@ -1,0 +1,1 @@
+{"name":"FGameplayConditional_Tracked","parent":"FGameplayConditionalBase","size":"0x30","members":{"TrackingType":{"type":"enum class EConditionalTrackingType","offset":"0x18"},"pad_19":{"type":"uint8_t","offset":"0x19"},"Threshold":{"type":"int32_t","offset":"0x1c"},"Conditionals":{"type":"struct TArray<struct FInstancedStruct>","offset":"0x20"}},"functions":{}}

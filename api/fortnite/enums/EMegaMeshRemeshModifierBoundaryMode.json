@@ -1,0 +1,1 @@
+{"name":"EMegaMeshRemeshModifierBoundaryMode","values":{"FullyConstrained":"0","Free":"1","UniformRings":"2","AdaptiveRegular":"3"},"content":"// Enum /Script/MeshPartition.EMegaMeshRemeshModifierBoundaryMode\nenum class EMegaMeshRemeshModifierBoundaryMode : uint8_t\n{\n\tFullyConstrained = 0,\n\tFree = 1,\n\tUniformRings = 2,\n\tAdaptiveRegular = 3,\n};"}

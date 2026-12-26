@@ -1,0 +1,1 @@
+{"name":"EChallengeBundleQuestExpireType","values":{"WithSchedule":"0","EChallengeBundleQuestExpireType_MAX":"1","Default":"2"},"content":"// Enum /Script/FortniteGame.EChallengeBundleQuestExpireType\nenum class EChallengeBundleQuestExpireType : uint8_t\n{\n\tWithSchedule = 0,\n\tEChallengeBundleQuestExpireType_MAX = 1,\n\tDefault = 2,\n};"}

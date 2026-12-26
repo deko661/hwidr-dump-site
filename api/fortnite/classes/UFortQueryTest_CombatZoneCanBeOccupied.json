@@ -1,0 +1,1 @@
+{"name":"UFortQueryTest_CombatZoneCanBeOccupied","parent":"UEnvQueryTest","size":"0x200","members":{"pad_1f1":{"type":"uint8_t","offset":"0x1f1"},"GroupActorContext":{"type":"class UEnvQueryContext*","offset":"0x1f8"}},"functions":{}}

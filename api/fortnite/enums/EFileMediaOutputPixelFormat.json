@@ -1,0 +1,1 @@
+{"name":"EFileMediaOutputPixelFormat","values":{"B8G8R8A8":"0","EFileMediaOutputPixelFormat_MAX":"1","Flush":"2"},"content":"// Enum /Script/MediaIOCore.EFileMediaOutputPixelFormat\nenum class EFileMediaOutputPixelFormat : uint8_t\n{\n\tB8G8R8A8 = 0,\n\tEFileMediaOutputPixelFormat_MAX = 1,\n\tFlush = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FortDadbroPickupDespawnData","parent":"","size":"0x10","members":{"DespawnTime":{"type":"float","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Pickup":{"type":"class AFortPickup*","offset":"0x8"}},"functions":{}}

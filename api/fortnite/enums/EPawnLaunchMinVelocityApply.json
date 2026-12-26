@@ -1,0 +1,1 @@
+{"name":"EPawnLaunchMinVelocityApply","values":{"Add":"0","EPawnLaunchMinVelocityApply_MAX":"1","DownloadPending":"2"},"content":"// Enum /Script/FortniteGame.EPawnLaunchMinVelocityApply\nenum class EPawnLaunchMinVelocityApply : uint8_t\n{\n\tAdd = 0,\n\tEPawnLaunchMinVelocityApply_MAX = 1,\n\tDownloadPending = 2,\n};"}

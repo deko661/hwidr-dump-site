@@ -1,0 +1,1 @@
+{"name":"UGameFeatureSetEmptyItemDefinitionsReplacement","parent":"UGameFeatureSetAssetReplacementMappingBase","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"EmptyItemDefinitionSets":{"type":"struct TArray<struct FGameFeatureSetEmptyItemDefinitionSet>","offset":"0x28"}},"functions":{}}

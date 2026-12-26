@@ -1,0 +1,1 @@
+{"name":"UGraphIsland","parent":"UGraphElement","size":"0xc0","members":{"pad_48":{"type":"uint8_t","offset":"0x48"},"Vertices":{"type":"struct TSet<uint8_t>","offset":"0xa8"},"AllowedOperations":{"type":"enum class EGraphIslandOperations","offset":"0xb8"},"pad_bc":{"type":"uint8_t","offset":"0xbc"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EPlacementOperationOptions","values":{"None":"0","DeleteActorsOnCancel":"1","Idling":"2","Charging":"3"},"content":"// Enum /Script/AtomRuntime.EPlacementOperationOptions\nenum class EPlacementOperationOptions : uint8_t\n{\n\tNone = 0,\n\tDeleteActorsOnCancel = 1,\n\tIdling = 2,\n\tCharging = 3,\n};"}

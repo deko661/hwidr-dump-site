@@ -1,0 +1,1 @@
+{"name":"UCustomRechargeAmmoAction","parent":"UObject","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"EnableCustomCheck":{"type":"struct FScalableFloat","offset":"0x28"}},"functions":{}}

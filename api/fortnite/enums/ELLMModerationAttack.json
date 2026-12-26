@@ -1,0 +1,1 @@
+{"name":"ELLMModerationAttack","values":{"None":"0","Jailbreaking":"1","PromptExtraction":"2","ShouldNotAnswer":"3","ELLMModerationAttack_MAX":"4"},"content":"// Enum /Script/MimicRuntime.ELLMModerationAttack\nenum class ELLMModerationAttack : uint8_t\n{\n\tNone = 0,\n\tJailbreaking = 1,\n\tPromptExtraction = 2,\n\tShouldNotAnswer = 3,\n\tELLMModerationAttack_MAX = 4,\n};"}

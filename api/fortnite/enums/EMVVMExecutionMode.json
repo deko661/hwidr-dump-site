@@ -1,0 +1,1 @@
+{"name":"EMVVMExecutionMode","values":{"Immediate":"0","Tick":"1","EMVVMExecutionMode_MAX":"2","None":"4"},"content":"// Enum /Script/ModelViewViewModel.EMVVMExecutionMode\nenum class EMVVMExecutionMode : uint8_t\n{\n\tImmediate = 0,\n\tTick = 1,\n\tEMVVMExecutionMode_MAX = 2,\n\tNone = 4,\n};"}

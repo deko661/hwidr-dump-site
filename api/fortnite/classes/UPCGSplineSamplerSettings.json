@@ -1,0 +1,1 @@
+{"name":"UPCGSplineSamplerSettings","parent":"UPCGSettings","size":"0x178","members":{"pad_a4":{"type":"uint8_t","offset":"0xa4"},"SamplerParams":{"type":"struct FPCGSplineSamplerParams","offset":"0xa8"}},"functions":{}}

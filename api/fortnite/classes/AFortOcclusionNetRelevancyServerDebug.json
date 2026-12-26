@@ -1,0 +1,1 @@
+{"name":"AFortOcclusionNetRelevancyServerDebug","parent":"AActor","size":"0x2d0","members":{"ServerCurrentStats":{"type":"struct FFortOcclusionNetRelevancyStats","offset":"0x278"},"pad_2c8":{"type":"uint8_t","offset":"0x2c8"}},"functions":{}}

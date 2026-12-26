@@ -1,0 +1,1 @@
+{"name":"AFortPvPPlayerStart","parent":"APlayerStart","size":"0x2b8","members":{"pad_2a4":{"type":"uint8_t","offset":"0x2a4"},"Team":{"type":"uint8_t","offset":"0x2b0"},"pad_2b1":{"type":"uint8_t","offset":"0x2b1"},"pad_2b5":{"type":"uint8_t","offset":"0x2b5"},"bDynamicStartLocation":{"type":"bool","offset":"0x2b4"}},"functions":{}}

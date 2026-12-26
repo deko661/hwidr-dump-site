@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionTextureSampleParameterSubUV","parent":"UMaterialExpressionTextureSampleParameter2D","size":"0x228","members":{"pad_21c":{"type":"uint8_t","offset":"0x21c"},"pad_221":{"type":"uint8_t","offset":"0x221"},"bBlend":{"type":"bool","offset":"0x220"}},"functions":{}}

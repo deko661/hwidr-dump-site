@@ -1,0 +1,1 @@
+{"name":"UFortCameraMode_Flying","parent":"UFortCameraMode_ThirdPerson","size":"0x20a0","members":{"pad_2080":{"type":"uint8_t","offset":"0x2080"},"LastActiveTimeSeconds":{"type":"float","offset":"0x2090"},"pad_2094":{"type":"uint8_t","offset":"0x2094"}},"functions":{}}

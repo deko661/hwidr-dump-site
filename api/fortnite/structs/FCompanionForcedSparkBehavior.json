@@ -1,0 +1,1 @@
+{"name":"FCompanionForcedSparkBehavior","parent":"FCompanionBehavior","size":"0x48","members":{"pad_20":{"type":"uint8_t","offset":"0x20"},"ReappearVolume":{"type":"struct TScriptInterface<class UObject>","offset":"0x30"},"ReappearSpot":{"type":"class AActor*","offset":"0x40"}},"functions":{}}

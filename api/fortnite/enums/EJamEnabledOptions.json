@@ -1,0 +1,1 @@
+{"name":"EJamEnabledOptions","values":{"Off":"0","Default":"1","SpawnDuringNewRound":"2","WatchOnly":"3"},"content":"// Enum /Script/FortniteGame.EJamEnabledOptions\nenum class EJamEnabledOptions : uint8_t\n{\n\tOff = 0,\n\tDefault = 1,\n\tSpawnDuringNewRound = 2,\n\tWatchOnly = 3,\n};"}

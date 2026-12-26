@@ -1,0 +1,1 @@
+{"name":"EPCGSpatialKeyTarget","values":{"Position":"0","AABB":"1","CollapseActors":"2","NoMerging":"3"},"content":"// Enum /Script/PCG.EPCGSpatialKeyTarget\nenum class EPCGSpatialKeyTarget : uint8_t\n{\n\tPosition = 0,\n\tAABB = 1,\n\tCollapseActors = 2,\n\tNoMerging = 3,\n};"}

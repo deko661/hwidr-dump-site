@@ -1,0 +1,1 @@
+{"name":"QualifiedFrameTime","parent":"","size":"0x10","members":{"time":{"type":"struct FFrameTime","offset":"0x0"},"Rate":{"type":"struct FFrameRate","offset":"0x8"}},"functions":{}}

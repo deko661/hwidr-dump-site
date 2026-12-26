@@ -1,0 +1,1 @@
+{"name":"UFortMobileActionButtonBehavior_RerollAugments","parent":"UFortMobileActionButtonBehavior","size":"0x2f0","members":{"RerollCurrency":{"type":"class UFortItemDefinition*","offset":"0x2e8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortComparisonType","values":{"None":"0","LowerValue":"1","EFortComparisonType_MAX":"2","Disabled":"4"},"content":"// Enum /Script/FortniteUI.EFortComparisonType\nenum class EFortComparisonType : uint8_t\n{\n\tNone = 0,\n\tLowerValue = 1,\n\tEFortComparisonType_MAX = 2,\n\tDisabled = 4,\n};"}

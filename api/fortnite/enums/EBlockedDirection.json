@@ -1,0 +1,1 @@
+{"name":"EBlockedDirection","values":{"Left":"0","Top":"1","EBlockedDirection_MAX":"2"},"content":"// Enum /Script/JunoGameUI.EBlockedDirection\nenum class EBlockedDirection : uint8_t\n{\n\tLeft = 0,\n\tTop = 1,\n\tEBlockedDirection_MAX = 2,\n};"}

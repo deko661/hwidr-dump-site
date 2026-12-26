@@ -1,0 +1,1 @@
+{"name":"FPlanarFieldConnectionInfo","parent":"FFieldConnectionInfo","size":"0x20","members":{"pad_1":{"type":"uint8_t","offset":"0x1"},"PointConnections":{"type":"struct TArray<struct FPlanarFieldPointConnectionInfo>","offset":"0x8"},"OverlapA":{"type":"uint32_t","offset":"0x18"},"OverlapB":{"type":"uint32_t","offset":"0x1c"}},"functions":{}}

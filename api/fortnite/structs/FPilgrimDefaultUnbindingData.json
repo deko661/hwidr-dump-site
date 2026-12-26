@@ -1,0 +1,1 @@
+{"name":"FPilgrimDefaultUnbindingData","parent":"FTableRowBase","size":"0x10","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"bDoUnbindPressed":{"type":"bool","offset":"0x8"},"bDoUnbindReleased":{"type":"bool","offset":"0x9"},"pad_a":{"type":"uint8_t","offset":"0xa"}},"functions":{}}

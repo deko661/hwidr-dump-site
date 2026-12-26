@@ -1,0 +1,1 @@
+{"name":"ClientModuleId","parent":"","size":"0x50","members":{"ClientName":{"type":"struct FUniqueNetIdRepl","offset":"0x0"},"ModuleId":{"type":"struct FGuid","offset":"0x30"},"ModuleVersion":{"type":"class FString","offset":"0x40"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UAthenaGenericHUDTimerWidgetBase","parent":"UFortHUDElementWidget","size":"0x3b8","members":{"pad_370":{"type":"uint8_t","offset":"0x370"},"TimeText":{"type":"class UTextBlock*","offset":"0x388"},"pad_390":{"type":"uint8_t","offset":"0x390"}},"functions":{}}

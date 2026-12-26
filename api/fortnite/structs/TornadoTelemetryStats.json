@@ -1,0 +1,1 @@
+{"name":"TornadoTelemetryStats","parent":"","size":"0x28","members":{"NumActorsEnteredByType":{"type":"uint8_t>","offset":"0x0"},"EnteredPlayerAccountIds":{"type":"struct TSet<uint8_t>","offset":"0x10"},"NumPreBuiltStructuresDestroyed":{"type":"int32_t","offset":"0x20"},"NumPlayerBuiltStructuresDestroyed":{"type":"int32_t","offset":"0x24"}},"functions":{}}

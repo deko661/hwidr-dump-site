@@ -1,0 +1,1 @@
+{"name":"ECubeSurfingTurnInputMode","values":{"OmniDirectional":"0","ECubeSurfingTurnInputMode_MAX":"1","Featured":"2"},"content":"// Enum /Script/CubeSurfingRuntime.ECubeSurfingTurnInputMode\nenum class ECubeSurfingTurnInputMode : uint8_t\n{\n\tOmniDirectional = 0,\n\tECubeSurfingTurnInputMode_MAX = 1,\n\tFeatured = 2,\n};"}

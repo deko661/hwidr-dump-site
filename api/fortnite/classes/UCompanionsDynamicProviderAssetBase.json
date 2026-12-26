@@ -1,0 +1,1 @@
+{"name":"UCompanionsDynamicProviderAssetBase","parent":"UDynamicProviderAssetBase","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CosmeticCompanionItemDefinition":{"type":"struct FPrimaryAssetId","offset":"0x28"}},"functions":{}}

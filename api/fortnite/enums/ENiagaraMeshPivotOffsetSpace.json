@@ -1,0 +1,1 @@
+{"name":"ENiagaraMeshPivotOffsetSpace","values":{"Mesh":"0","World":"1","ENiagaraMeshPivotOffsetSpace_MAX":"2","None":"4"},"content":"// Enum /Script/Niagara.ENiagaraMeshPivotOffsetSpace\nenum class ENiagaraMeshPivotOffsetSpace : uint8_t\n{\n\tMesh = 0,\n\tWorld = 1,\n\tENiagaraMeshPivotOffsetSpace_MAX = 2,\n\tNone = 4,\n};"}

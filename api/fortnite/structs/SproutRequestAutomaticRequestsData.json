@@ -1,0 +1,1 @@
+{"name":"SproutRequestAutomaticRequestsData","parent":"","size":"0x30","members":{"Weight":{"type":"enum class SproutRequestWeight","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"Condition":{"type":"struct FWorldConditionQueryDefinition","offset":"0x8"}},"functions":{}}

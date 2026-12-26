@@ -1,0 +1,1 @@
+{"name":"EBouncerForceVelocity","values":{"Force":"0","Invalid":"1","Default":"2","Off":"3"},"content":"// Enum /Script/FortniteGame.EBouncerForceVelocity\nenum class EBouncerForceVelocity : uint8_t\n{\n\tForce = 0,\n\tInvalid = 1,\n\tDefault = 2,\n\tOff = 3,\n};"}

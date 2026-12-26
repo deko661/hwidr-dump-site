@@ -1,0 +1,1 @@
+{"name":"UTournamentRequiresMFAErrorUI","parent":"UReadyUpErrorUI","size":"0x118","members":{"pad_79":{"type":"uint8_t","offset":"0x79"},"MfaModalClass":{"type":"uint8_t","offset":"0xe8"},"pad_108":{"type":"uint8_t","offset":"0x108"}},"functions":{}}

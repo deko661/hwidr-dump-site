@@ -1,0 +1,1 @@
+{"name":"APlateHawk","parent":"AFortCharacterVehicle","size":"0x6660","members":{"BlockedCount":{"type":"int32_t","offset":"0x6650"},"pad_6654":{"type":"uint8_t","offset":"0x6654"}},"functions":{}}

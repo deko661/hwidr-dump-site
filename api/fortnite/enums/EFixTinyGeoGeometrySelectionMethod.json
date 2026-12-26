@@ -1,0 +1,1 @@
+{"name":"EFixTinyGeoGeometrySelectionMethod","values":{"VolumeCubeRoot":"0","EFixTinyGeoGeometrySelectionMethod_MAX":"1","MergeGeometry":"2"},"content":"// Enum /Script/FractureEngine.EFixTinyGeoGeometrySelectionMethod\nenum class EFixTinyGeoGeometrySelectionMethod : uint8_t\n{\n\tVolumeCubeRoot = 0,\n\tEFixTinyGeoGeometrySelectionMethod_MAX = 1,\n\tMergeGeometry = 2,\n};"}

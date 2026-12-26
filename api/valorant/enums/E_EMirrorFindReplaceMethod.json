@@ -1,0 +1,1 @@
+{"name":"E_EMirrorFindReplaceMethod","values":{"Prefix":"0","Suffix":"1","RegularExpression":"2","EMirrorFindReplaceMethod_MAX":"3"},"content":"// Object index 11241\n    enum class E_EMirrorFindReplaceMethod : std::uint8_t\n    {\n        Prefix = 0,\n        Suffix = 1,\n        RegularExpression = 2,\n        EMirrorFindReplaceMethod_MAX = 3,\n    };"}

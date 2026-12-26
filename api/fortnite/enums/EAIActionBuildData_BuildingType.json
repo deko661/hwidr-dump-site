@@ -1,0 +1,1 @@
+{"name":"EAIActionBuildData_BuildingType","values":{"Wall":"0","FloorOnBottom":"1","Stairs":"2"},"content":"// Enum /Script/FortniteAIServer.EAIActionBuildData_BuildingType\nenum class EAIActionBuildData_BuildingType : uint8_t\n{\n\tWall = 0,\n\tFloorOnBottom = 1,\n\tStairs = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EFlipbookCollisionMode","values":{"NoCollision":"0","EachFrameCollision":"1","DilateBorder":"2","EPaperSpriteAtlasPadding_MAX":"3"},"content":"// Enum /Script/Paper2D.EFlipbookCollisionMode\nenum class EFlipbookCollisionMode : uint8_t\n{\n\tNoCollision = 0,\n\tEachFrameCollision = 1,\n\tDilateBorder = 2,\n\tEPaperSpriteAtlasPadding_MAX = 3,\n};"}

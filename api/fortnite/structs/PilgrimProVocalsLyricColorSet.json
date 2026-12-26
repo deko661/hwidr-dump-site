@@ -1,0 +1,1 @@
+{"name":"PilgrimProVocalsLyricColorSet","parent":"","size":"0x3c","members":{"Future":{"type":"struct FSlateColor","offset":"0x0"},"Current":{"type":"struct FSlateColor","offset":"0x14"},"Passed":{"type":"struct FSlateColor","offset":"0x28"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortBuildPreviewMarkerOptionalAdjustment","values":{"None":"3","FreeWallPieceOnBottom":"1","Placement":"2"},"content":"// Enum /Script/FortniteGame.EFortBuildPreviewMarkerOptionalAdjustment\nenum class EFortBuildPreviewMarkerOptionalAdjustment : uint8_t\n{\n\tNone = 0,\n\tFreeWallPieceOnBottom = 1,\n\tPlacement = 2,\n\tNone = 3,\n};"}

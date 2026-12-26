@@ -1,0 +1,1 @@
+{"name":"NiagaraBoundParameter","parent":"","size":"0x10","members":{"Parameter":{"type":"struct FNiagaraVariableBase","offset":"0x0"},"SrcOffset":{"type":"int32_t","offset":"0x8"},"DestOffset":{"type":"int32_t","offset":"0xc"}},"functions":{}}

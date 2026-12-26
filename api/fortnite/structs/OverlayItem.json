@@ -1,0 +1,1 @@
+{"name":"OverlayItem","parent":"","size":"0x30","members":{"StartTime":{"type":"struct FTimespan","offset":"0x0"},"EndTime":{"type":"struct FTimespan","offset":"0x8"},"Text":{"type":"class FString","offset":"0x10"},"Position":{"type":"struct FVector2D","offset":"0x20"}},"functions":{}}

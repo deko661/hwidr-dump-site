@@ -1,0 +1,1 @@
+{"name":"ReplicatedDataRegistry","parent":"","size":"0x20","members":{"ChildrenLists":{"type":"struct TArray<struct FSubObjectsOfParent>","offset":"0x0"},"pad_10":{"type":"uint8_t","offset":"0x10"}},"functions":{}}

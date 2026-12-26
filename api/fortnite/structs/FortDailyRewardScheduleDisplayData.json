@@ -1,0 +1,1 @@
+{"name":"FortDailyRewardScheduleDisplayData","parent":"","size":"0x40","members":{"Title":{"type":"class FText","offset":"0x0"},"Description":{"type":"class FText","offset":"0x10"},"ItemDescription":{"type":"class FText","offset":"0x20"},"EpicItemDescription":{"type":"class FText","offset":"0x30"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FActorEntityMappingArrayItem","parent":"FFastArraySerializerItem","size":"0x20","members":{"pad_c":{"type":"uint8_t","offset":"0xc"},"Entity":{"type":"class UBaseEntity*","offset":"0x10"},"Object":{"type":"class UObject*","offset":"0x18"}},"functions":{}}

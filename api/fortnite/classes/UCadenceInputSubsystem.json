@@ -1,0 +1,1 @@
+{"name":"UCadenceInputSubsystem","parent":"UWorldSubsystem","size":"0x2b8","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ApplyContexts":{"type":"struct TArray<struct FCadenceApplyContext>","offset":"0x270"},"pad_280":{"type":"uint8_t","offset":"0x280"}},"functions":{}}

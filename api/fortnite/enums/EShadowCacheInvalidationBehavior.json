@@ -1,0 +1,1 @@
+{"name":"EShadowCacheInvalidationBehavior","values":{"Auto":"0","Rigid":"1","EShadowCacheInvalidationBehavior_MAX":"2"},"content":"// Enum /Script/Engine.EShadowCacheInvalidationBehavior\nenum class EShadowCacheInvalidationBehavior : uint8_t\n{\n\tAuto = 0,\n\tRigid = 1,\n\tEShadowCacheInvalidationBehavior_MAX = 2,\n};"}

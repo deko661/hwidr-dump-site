@@ -1,0 +1,1 @@
+{"name":"FSpatialMetricsAvailableMetricsResponse","parent":"FSpatialMetricsConnectorResponse","size":"0x58","members":{"DescriptorSet":{"type":"struct FSpatialMetricsMetricDescriptorSet","offset":"0x38"}},"functions":{}}

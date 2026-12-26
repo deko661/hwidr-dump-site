@@ -1,0 +1,1 @@
+{"name":"ESwapRootBone","values":{"SwapRootBone_Component":"0","SwapRootBone_None":"1","Manual":"2","EWarpingEvaluationMode_MAX":"3"},"content":"// Enum /Script/AnimGraphRuntime.ESwapRootBone\nenum class ESwapRootBone : uint8_t\n{\n\tSwapRootBone_Component = 0,\n\tSwapRootBone_None = 1,\n\tManual = 2,\n\tEWarpingEvaluationMode_MAX = 3,\n};"}

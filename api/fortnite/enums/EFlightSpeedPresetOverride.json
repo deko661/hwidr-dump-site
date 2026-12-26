@@ -1,0 +1,1 @@
+{"name":"EFlightSpeedPresetOverride","values":{"FlightSpeed0":"0","FlightSpeed2":"1","FlightSpeed4":"2","FlightSpeed6":"3"},"content":"// Enum /Script/FortniteGame.EFlightSpeedPresetOverride\nenum class EFlightSpeedPresetOverride : uint8_t\n{\n\tFlightSpeed0 = 0,\n\tFlightSpeed2 = 1,\n\tFlightSpeed4 = 2,\n\tFlightSpeed6 = 3,\n};"}

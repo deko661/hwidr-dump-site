@@ -1,0 +1,1 @@
+{"name":"EButtonContext","values":{"NoButtonSelected":"0","StylingButtons":"1","NotVisible":"2","ECenterPopupMessageStateEnum_MAX":"3"},"content":"// Enum /Script/FortniteUI.EButtonContext\nenum class EButtonContext : uint8_t\n{\n\tNoButtonSelected = 0,\n\tStylingButtons = 1,\n\tNotVisible = 2,\n\tECenterPopupMessageStateEnum_MAX = 3,\n};"}

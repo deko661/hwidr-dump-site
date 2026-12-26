@@ -1,0 +1,1 @@
+{"name":"Uint64Vector4","parent":"","size":"0x20","members":{"X":{"type":"uint64_t","offset":"0x0"},"Y":{"type":"uint64_t","offset":"0x8"},"Z":{"type":"uint64_t","offset":"0x10"},"W":{"type":"uint64_t","offset":"0x18"}},"functions":{}}

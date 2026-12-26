@@ -1,0 +1,1 @@
+{"name":"EBrightCalmStayTogetherOutcome","values":{"WithSquad":"0","Cancelled":"1","Dissolved":"2","Unavailable":"4","Waiting":"5"},"content":"// Enum /Script/BrightCalmRuntime.EBrightCalmStayTogetherOutcome\nenum class EBrightCalmStayTogetherOutcome : uint8_t\n{\n\tWithSquad = 0,\n\tCancelled = 1,\n\tDissolved = 2,\n\tUnavailable = 4,\n\tWaiting = 5,\n};"}

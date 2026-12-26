@@ -1,0 +1,1 @@
+{"name":"ELiveLinkVisualBoneType","values":{"Joint":"0","ELiveLinkVisualBoneType_MAX":"1","None":"2"},"content":"// Enum /Script/LiveLink.ELiveLinkVisualBoneType\nenum class ELiveLinkVisualBoneType : uint8_t\n{\n\tJoint = 0,\n\tELiveLinkVisualBoneType_MAX = 1,\n\tNone = 2,\n};"}

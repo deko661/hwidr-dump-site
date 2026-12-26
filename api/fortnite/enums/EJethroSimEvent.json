@@ -1,0 +1,1 @@
+{"name":"EJethroSimEvent","values":{"FlightSlowdownCompleted":"0","Default":"1"},"content":"// Enum /Script/JethroVRuntime.EJethroSimEvent\nenum class EJethroSimEvent : uint8_t\n{\n\tFlightSlowdownCompleted = 0,\n\tDefault = 1,\n};"}

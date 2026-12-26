@@ -1,0 +1,1 @@
+{"name":"FFortQuestDrivenMission","parent":"FFortGlobalMission","size":"0x178","members":{"pad_16b":{"type":"uint8_t","offset":"0x16b"},"RequiredQuest":{"type":"class UFortQuestItemDefinition*","offset":"0x170"}},"functions":{}}

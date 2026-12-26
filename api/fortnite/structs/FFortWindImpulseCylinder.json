@@ -1,0 +1,1 @@
+{"name":"FFortWindImpulseCylinder","parent":"FFortWindImpulseCylinderRadial","size":"0x80","members":{"WindDirection":{"type":"struct FVector","offset":"0x68"}},"functions":{}}

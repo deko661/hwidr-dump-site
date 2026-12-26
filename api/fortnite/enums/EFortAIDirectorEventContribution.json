@@ -1,0 +1,1 @@
+{"name":"EFortAIDirectorEventContribution","values":{"Increment":"0","EFortAIDirectorEventContribution_MAX":"1","Direct":"2"},"content":"// Enum /Script/FortniteAI.EFortAIDirectorEventContribution\nenum class EFortAIDirectorEventContribution : uint8_t\n{\n\tIncrement = 0,\n\tEFortAIDirectorEventContribution_MAX = 1,\n\tDirect = 2,\n};"}

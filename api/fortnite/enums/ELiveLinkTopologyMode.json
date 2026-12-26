@@ -1,0 +1,1 @@
+{"name":"ELiveLinkTopologyMode","values":{"Hub":"0","UnrealClient":"1","ELiveLinkTopologyMode_MAX":"2","None":"4"},"content":"// Enum /Script/LiveLinkMessageBusFramework.ELiveLinkTopologyMode\nenum class ELiveLinkTopologyMode : uint8_t\n{\n\tHub = 0,\n\tUnrealClient = 1,\n\tELiveLinkTopologyMode_MAX = 2,\n\tNone = 4,\n};"}

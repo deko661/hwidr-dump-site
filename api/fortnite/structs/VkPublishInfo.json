@@ -1,0 +1,1 @@
+{"name":"VkPublishInfo","parent":"","size":"0x50","members":{"Title":{"type":"class FString","offset":"0x0"},"Description":{"type":"class FString","offset":"0x10"},"ImageSmall":{"type":"class FString","offset":"0x20"},"ImageMedium":{"type":"class FString","offset":"0x30"},"ImageLarge":{"type":"class FString","offset":"0x40"}},"functions":{}}

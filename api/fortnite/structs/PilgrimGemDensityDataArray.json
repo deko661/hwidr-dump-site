@@ -1,0 +1,1 @@
+{"name":"PilgrimGemDensityDataArray","parent":"","size":"0x10","members":{"GemDensityDataArray":{"type":"struct TArray<struct FPilgrimGemDensityData>","offset":"0x0"}},"functions":{}}

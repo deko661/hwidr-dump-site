@@ -1,0 +1,1 @@
+{"name":"EEnvDirection","values":{"TwoPoints":"0","EEnvDirection_MAX":"1","Box":"2"},"content":"// Enum /Script/AIModule.EEnvDirection\nenum class EEnvDirection : uint8_t\n{\n\tTwoPoints = 0,\n\tEEnvDirection_MAX = 1,\n\tBox = 2,\n};"}

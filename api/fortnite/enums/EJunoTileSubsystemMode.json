@@ -1,0 +1,1 @@
+{"name":"EJunoTileSubsystemMode","values":{"Disabled":"0","SingleTileProxy":"1","Invalid":"2","GameFeatureActivationTime":"3"},"content":"// Enum /Script/FortniteGame.EJunoTileSubsystemMode\nenum class EJunoTileSubsystemMode : uint8_t\n{\n\tDisabled = 0,\n\tSingleTileProxy = 1,\n\tInvalid = 2,\n\tGameFeatureActivationTime = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ESelfDamageWeaponTypePreset","values":{"PickaxeOnly":"0","RangedOnly":"1","ESelfDamageWeaponTypePreset_MAX":"2","Initializing":"4"},"content":"// Enum /Script/FortniteGame.ESelfDamageWeaponTypePreset\nenum class ESelfDamageWeaponTypePreset : uint8_t\n{\n\tPickaxeOnly = 0,\n\tRangedOnly = 1,\n\tESelfDamageWeaponTypePreset_MAX = 2,\n\tInitializing = 4,\n};"}

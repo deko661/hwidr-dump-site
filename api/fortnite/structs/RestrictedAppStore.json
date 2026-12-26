@@ -1,0 +1,1 @@
+{"name":"RestrictedAppStore","parent":"","size":"0x18","members":{"Currencies":{"type":"struct TArray<struct FRestrictedAppStoreCurrency>","offset":"0x0"},"bIsEmptyCountryCodeDisabled":{"type":"bool","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"}},"functions":{}}

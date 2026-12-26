@@ -1,0 +1,1 @@
+{"name":"EFortBrushSize","values":{"VeryVerySmall":"0","Small":"1","Large":"2","EFortBrushSize_MAX":"3","Memory":"4","Rendering":"5","Audio":"6"},"content":"// Enum /Script/FortniteGame.EFortBrushSize\nenum class EFortBrushSize : uint8_t\n{\n\tVeryVerySmall = 0,\n\tSmall = 1,\n\tLarge = 2,\n\tEFortBrushSize_MAX = 3,\n\tMemory = 4,\n\tRendering = 5,\n\tAudio = 6,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EComputeKernelFlags","values":{"IsDefaultKernel":"1","TriggerRenderCapture":"2","Scalar":"4","Matrix":"5"},"content":"// Enum /Script/ComputeFramework.EComputeKernelFlags\nenum class EComputeKernelFlags : uint8_t\n{\n\tIsDefaultKernel = 1,\n\tTriggerRenderCapture = 2,\n\tScalar = 4,\n\tMatrix = 5,\n};"}

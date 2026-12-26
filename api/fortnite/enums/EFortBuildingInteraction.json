@@ -1,0 +1,1 @@
+{"name":"EFortBuildingInteraction","values":{"None":"0","Repair":"1","Edit":"2","ConfirmEdit":"3","EFortBuildingInteraction_MAX":"4"},"content":"// Enum /Script/FortniteUI.EFortBuildingInteraction\nenum class EFortBuildingInteraction : uint8_t\n{\n\tNone = 0,\n\tRepair = 1,\n\tEdit = 2,\n\tConfirmEdit = 3,\n\tEFortBuildingInteraction_MAX = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"E_EAresBlockUnblockResponse","values":{"None":"0","Block":"1","Unblock":"2","EAresBlockUnblockResponse_MAX":"3"},"content":"// Object index 14950\n    enum class E_EAresBlockUnblockResponse : std::uint8_t\n    {\n        None = 0,\n        Block = 1,\n        Unblock = 2,\n        EAresBlockUnblockResponse_MAX = 3,\n    };"}

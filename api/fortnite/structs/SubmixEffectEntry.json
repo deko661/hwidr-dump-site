@@ -1,0 +1,1 @@
+{"name":"SubmixEffectEntry","parent":"","size":"0x30","members":{"TargetSubmix":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"EffectsToAdd":{"type":"struct TArray<struct TSoftObjectPtr<class UObject>>","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortAILevelRatingDisplayType","values":{"DisplayRatingBasedOnDifficulty":"0","DontDisplayRating":"1","FAPG_Default":"2","FAPG_Male":"3"},"content":"// Enum /Script/FortniteGame.EFortAILevelRatingDisplayType\nenum class EFortAILevelRatingDisplayType : uint8_t\n{\n\tDisplayRatingBasedOnDifficulty = 0,\n\tDontDisplayRating = 1,\n\tFAPG_Default = 2,\n\tFAPG_Male = 3,\n};"}

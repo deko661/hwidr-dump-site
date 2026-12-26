@@ -1,0 +1,1 @@
+{"name":"EStateTreeRecordTransitions","values":{"No":"0","EStateTreeRecordTransitions_MAX":"1","None":"2"},"content":"// Enum /Script/StateTreeModule.EStateTreeRecordTransitions\nenum class EStateTreeRecordTransitions : uint8_t\n{\n\tNo = 0,\n\tEStateTreeRecordTransitions_MAX = 1,\n\tNone = 2,\n};"}

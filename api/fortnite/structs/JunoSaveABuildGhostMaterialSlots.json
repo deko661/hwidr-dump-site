@@ -1,0 +1,1 @@
+{"name":"JunoSaveABuildGhostMaterialSlots","parent":"","size":"0x10","members":{"Slots":{"type":"struct TArray<class UMaterialInterface*>","offset":"0x0"}},"functions":{}}

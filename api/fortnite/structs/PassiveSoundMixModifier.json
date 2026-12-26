@@ -1,0 +1,1 @@
+{"name":"PassiveSoundMixModifier","parent":"","size":"0x10","members":{"SoundMix":{"type":"class USoundMix*","offset":"0x0"},"MinVolumeThreshold":{"type":"float","offset":"0x8"},"MaxVolumeThreshold":{"type":"float","offset":"0xc"}},"functions":{}}

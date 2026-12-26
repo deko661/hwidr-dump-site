@@ -1,0 +1,1 @@
+{"name":"FCurveScaledPayload","parent":"FCurvePayload","size":"0x10","members":{"Factor":{"type":"float","offset":"0x8"},"origin":{"type":"float","offset":"0xc"}},"functions":{}}

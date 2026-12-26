@@ -1,0 +1,1 @@
+{"name":"F_PropertyPathTestBed","parent":"","size":"0xB0","members":{"Object":{"type":"void*","offset":"0x0"},"ModifiedObject":{"type":"void*","offset":"0x8"},"ModifiedStruct":{"type":"std::uint8_t","offset":"0x10"},"DefaultStruct":{"type":"std::uint8_t","offset":"0x60"}},"functions":{}}

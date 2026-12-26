@@ -1,0 +1,1 @@
+{"name":"APhysicsControlActor","parent":"AActor","size":"0x288","members":{"ControlComponent":{"type":"class UPhysicsControlComponent*","offset":"0x278"},"ControlInitializerComponent":{"type":"class UPhysicsControlInitializerComponent*","offset":"0x280"}},"functions":{}}

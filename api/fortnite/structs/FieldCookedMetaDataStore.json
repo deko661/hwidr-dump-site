@@ -1,0 +1,1 @@
+{"name":"FieldCookedMetaDataStore","parent":"","size":"0x20","members":{"FieldMetaData":{"type":"uint8_t>","offset":"0x0"},"SubFieldMetaData":{"type":"uint8_t>","offset":"0x10"}},"functions":{}}

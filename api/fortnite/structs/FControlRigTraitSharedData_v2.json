@@ -1,0 +1,1 @@
+{"name":"FControlRigTraitSharedData_v2","parent":"FControlRigTraitSharedDataBase","size":"0xb8","members":{"ControlRigAssetReference":{"type":"struct FControlRigAssetStrongReference","offset":"0xa8"}},"functions":{}}

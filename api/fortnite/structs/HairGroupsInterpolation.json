@@ -1,0 +1,1 @@
+{"name":"HairGroupsInterpolation","parent":"","size":"0x28","members":{"DecimationSettings":{"type":"struct FHairDecimationSettings","offset":"0x0"},"InterpolationSettings":{"type":"struct FHairInterpolationSettings","offset":"0x8"},"RiggingSettings":{"type":"struct FHairDeformationSettings","offset":"0x1c"}},"functions":{}}

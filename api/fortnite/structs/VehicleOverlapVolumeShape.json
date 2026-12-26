@@ -1,0 +1,1 @@
+{"name":"VehicleOverlapVolumeShape","parent":"","size":"0x30","members":{"Extents":{"type":"struct FVector","offset":"0x0"},"LocalPosition":{"type":"struct FVector","offset":"0x18"}},"functions":{}}

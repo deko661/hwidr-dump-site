@@ -1,0 +1,1 @@
+{"name":"USocialChatMessageEntry","parent":"UUserWidget","size":"0x468","members":{"pad_2f0":{"type":"uint8_t","offset":"0x2f0"},"DefaultStyle":{"type":"struct FSocialChatMessageEntryStyle","offset":"0x320"},"RichText_Message":{"type":"class UCommonRichTextBlock*","offset":"0x458"},"Button_MessageButton":{"type":"class Ubutton*","offset":"0x460"}},"functions":{}}

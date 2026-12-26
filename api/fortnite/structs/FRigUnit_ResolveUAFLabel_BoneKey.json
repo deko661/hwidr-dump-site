@@ -1,0 +1,1 @@
+{"name":"FRigUnit_ResolveUAFLabel_BoneKey","parent":"FRigUnit_ResolveUAFLabelBase","size":"0x38","members":{"pad_9":{"type":"uint8_t","offset":"0x9"},"Label":{"type":"struct FUAFBoneTransformLabelBinding","offset":"0x10"},"Value":{"type":"struct FRigElementKey","offset":"0x30"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EQuestState","values":{"Inactive":"0","Completed":"1","EQuestState_MAX":"2","SetLevel":"4"},"content":"// Enum /Script/Quest.EQuestState\nenum class EQuestState : uint8_t\n{\n\tInactive = 0,\n\tCompleted = 1,\n\tEQuestState_MAX = 2,\n\tSetLevel = 4,\n};"}

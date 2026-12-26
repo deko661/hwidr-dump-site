@@ -1,0 +1,1 @@
+{"name":"ELocationBoneSocketSource","values":{"BONESOCKETSOURCE_Bones":"0","BONESOCKETSOURCE_MAX":"1","ELESM_Random":"2"},"content":"// Enum /Script/CascadeRuntime.ELocationBoneSocketSource\nenum class ELocationBoneSocketSource : uint8_t\n{\n\tBONESOCKETSOURCE_Bones = 0,\n\tBONESOCKETSOURCE_MAX = 1,\n\tELESM_Random = 2,\n};"}

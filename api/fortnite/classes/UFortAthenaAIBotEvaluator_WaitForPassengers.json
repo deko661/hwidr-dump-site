@@ -1,0 +1,1 @@
+{"name":"UFortAthenaAIBotEvaluator_WaitForPassengers","parent":"UFortAthenaAIBotEvaluator","size":"0xb0","members":{"WaitForPassengersStatusKeyName":{"type":"struct FName","offset":"0xa8"},"pad_ac":{"type":"uint8_t","offset":"0xac"}},"functions":{}}

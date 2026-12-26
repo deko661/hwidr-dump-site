@@ -1,0 +1,1 @@
+{"name":"UDelMarRacerState_Countdown","parent":"UDelMarRacerState","size":"0x38","members":{"pad_2c":{"type":"uint8_t","offset":"0x2c"},"Vehicle":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x30"}},"functions":{}}

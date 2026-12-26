@@ -1,0 +1,1 @@
+{"name":"EPilgrimProVocalsVocalTrackVolume","values":{"Full":"0","Low":"1","General":"2","EPresetLanesDifficulty_MAX":"3"},"content":"// Enum /Script/PilgrimSettingsRuntime.EPilgrimProVocalsVocalTrackVolume\nenum class EPilgrimProVocalsVocalTrackVolume : uint8_t\n{\n\tFull = 0,\n\tLow = 1,\n\tGeneral = 2,\n\tEPresetLanesDifficulty_MAX = 3,\n};"}

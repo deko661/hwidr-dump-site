@@ -1,0 +1,1 @@
+{"name":"UNoiseField","parent":"UFieldNodeFloat","size":"0x120","members":{"MinRange":{"type":"float","offset":"0xb8"},"MaxRange":{"type":"float","offset":"0xbc"},"Transform":{"type":"struct FTransform","offset":"0xc0"}},"functions":{}}

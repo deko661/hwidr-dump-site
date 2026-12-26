@@ -1,0 +1,1 @@
+{"name":"EPCGMetadataBooleanOperation","values":{"And":"0","Or":"1","Nand":"2","Xnor":"3","Nimply":"4"},"content":"// Enum /Script/PCG.EPCGMetadataBooleanOperation\nenum class EPCGMetadataBooleanOperation : uint8_t\n{\n\tAnd = 0,\n\tOr = 1,\n\tNand = 2,\n\tXnor = 3,\n\tNimply = 4,\n};"}

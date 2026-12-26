@@ -1,0 +1,1 @@
+{"name":"EDelMarNetModel","values":{"ClientAuthoritative":"0","EDelMarNetModel_MAX":"1","ThirtyHz":"2"},"content":"// Enum /Script/DelMarCore.EDelMarNetModel\nenum class EDelMarNetModel : uint8_t\n{\n\tClientAuthoritative = 0,\n\tEDelMarNetModel_MAX = 1,\n\tThirtyHz = 2,\n};"}

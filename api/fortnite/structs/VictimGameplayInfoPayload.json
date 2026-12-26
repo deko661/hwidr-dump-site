@@ -1,0 +1,1 @@
+{"name":"VictimGameplayInfoPayload","parent":"","size":"0x40","members":{"UCRN_DeathCauses":{"type":"struct TSet<uint8_t>","offset":"0x0"},"UCRN_VictimTags":{"type":"struct TSet<uint8_t>","offset":"0x10"},"UCRN_KillerTags":{"type":"struct TSet<uint8_t>","offset":"0x20"},"UCRN_DeathTags":{"type":"struct TSet<uint8_t>","offset":"0x30"}},"functions":{}}

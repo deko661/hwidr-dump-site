@@ -1,0 +1,1 @@
+{"name":"UPCGBlueprintPointProcessorSimpleElement","parent":"UPCGBlueprintBaseElement","size":"0x70","members":{"pad_53":{"type":"uint8_t","offset":"0x53"},"bInheritMetadata":{"type":"bool","offset":"0x68"},"bInheritSpatialData":{"type":"bool","offset":"0x69"},"pad_6a":{"type":"uint8_t","offset":"0x6a"},"PropertiesToAllocate":{"type":"int32_t","offset":"0x6c"}},"functions":{}}

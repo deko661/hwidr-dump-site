@@ -1,0 +1,1 @@
+{"name":"EFortDayPhasePrio","values":{"Default":"0","EFortDayPhasePrio_MAX":"1","Inactive":"2"},"content":"// Enum /Script/FortniteGame.EFortDayPhasePrio\nenum class EFortDayPhasePrio : uint8_t\n{\n\tDefault = 0,\n\tEFortDayPhasePrio_MAX = 1,\n\tInactive = 2,\n};"}

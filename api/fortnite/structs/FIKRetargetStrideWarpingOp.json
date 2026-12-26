@@ -1,0 +1,1 @@
+{"name":"FIKRetargetStrideWarpingOp","parent":"FIKRetargetOpBase","size":"0xa8","members":{"pad_11":{"type":"uint8_t","offset":"0x11"},"Settings":{"type":"struct FIKRetargetStrideWarpingOpSettings","offset":"0x18"},"pad_90":{"type":"uint8_t","offset":"0x90"}},"functions":{}}

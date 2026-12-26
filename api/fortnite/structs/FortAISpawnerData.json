@@ -1,0 +1,1 @@
+{"name":"FortAISpawnerData","parent":"","size":"0x78","members":{"SpawnGroupInstanceGuid":{"type":"struct FGuid","offset":"0x0"},"ReservedSpawnRequest":{"type":"struct FFortSpawnAIRequest","offset":"0x10"}},"functions":{}}

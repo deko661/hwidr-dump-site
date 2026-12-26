@@ -1,0 +1,1 @@
+{"name":"EQueueActionType","values":{"Plot":"0","EnvironmentActorRestoration":"1","MeshPreview":"2","Pips":"3"},"content":"// Enum /Script/FortniteGame.EQueueActionType\nenum class EQueueActionType : uint8_t\n{\n\tPlot = 0,\n\tEnvironmentActorRestoration = 1,\n\tMeshPreview = 2,\n\tPips = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EFortressAIType","values":{"FAT_Dormant":"0","FAT_DayWanderer":"1","FAT_DebugOnly":"2","FAT_MAX":"3"},"content":"// Enum /Script/FortniteGame.EFortressAIType\nenum class EFortressAIType : uint8_t\n{\n\tFAT_Dormant = 0,\n\tFAT_DayWanderer = 1,\n\tFAT_DebugOnly = 2,\n\tFAT_MAX = 3,\n};"}

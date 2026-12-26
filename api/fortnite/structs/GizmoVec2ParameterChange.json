@@ -1,0 +1,1 @@
+{"name":"GizmoVec2ParameterChange","parent":"","size":"0x20","members":{"InitialValue":{"type":"struct FVector2D","offset":"0x0"},"CurrentValue":{"type":"struct FVector2D","offset":"0x10"}},"functions":{}}

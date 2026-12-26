@@ -1,0 +1,1 @@
+{"name":"UJunoLivingWorldModifierManager","parent":"UGameStateComponent","size":"0xd8","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"OnModifierChangedDelegate":{"type":"struct FMulticastScriptDelegate","offset":"0xc8"}},"functions":{}}

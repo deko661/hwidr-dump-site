@@ -1,0 +1,1 @@
+{"name":"ESubmixEffectDynamicsPeakMode","values":{"MeanSquared":"0","Peak":"1","ESubmixEffectDynamicsPeakMode_MAX":"2","Compressor":"4"},"content":"// Enum /Script/AudioMixer.ESubmixEffectDynamicsPeakMode\nenum class ESubmixEffectDynamicsPeakMode : uint8_t\n{\n\tMeanSquared = 0,\n\tPeak = 1,\n\tESubmixEffectDynamicsPeakMode_MAX = 2,\n\tCompressor = 4,\n};"}

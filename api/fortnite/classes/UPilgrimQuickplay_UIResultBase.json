@@ -1,0 +1,1 @@
+{"name":"UPilgrimQuickplay_UIResultBase","parent":"UPilgrimCommonActivatableWidget","size":"0x508","members":{"pad_4a2":{"type":"uint8_t","offset":"0x4a2"},"ToggleQuestScreenAction":{"type":"struct FDataTableRowHandle","offset":"0x4b0"},"pad_4c0":{"type":"uint8_t","offset":"0x4c0"}},"functions":{}}

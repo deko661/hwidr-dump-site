@@ -1,0 +1,1 @@
+{"name":"FortMobileHUDContextLayoutSave","parent":"","size":"0x18","members":{"ContextLayoutTag":{"type":"struct FGameplayTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"HUDWidgetSchemas":{"type":"struct TArray<struct FFortMobileHUDWidgetSchemaSave>","offset":"0x8"}},"functions":{}}

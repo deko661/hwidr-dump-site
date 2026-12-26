@@ -1,0 +1,1 @@
+{"name":"EPackedMeshTransformPrecision","values":{"Compressed":"0","EPackedMeshTransformPrecision_MAX":"1","Unvisited":"2"},"content":"// Enum /Script/PackedMesh.EPackedMeshTransformPrecision\nenum class EPackedMeshTransformPrecision : uint8_t\n{\n\tCompressed = 0,\n\tEPackedMeshTransformPrecision_MAX = 1,\n\tUnvisited = 2,\n};"}

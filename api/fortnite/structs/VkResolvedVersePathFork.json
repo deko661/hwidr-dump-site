@@ -1,0 +1,1 @@
+{"name":"VkResolvedVersePathFork","parent":"","size":"0xa0","members":{"ID":{"type":"class FString","offset":"0x0"},"Content":{"type":"struct FVkResolvedVersePathForkContent","offset":"0x10"},"Publishing":{"type":"struct FVkPublishInfo","offset":"0x48"},"pad_98":{"type":"uint8_t","offset":"0x98"}},"functions":{}}

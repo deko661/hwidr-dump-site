@@ -1,0 +1,1 @@
+{"name":"FTestPayloadMessage","parent":"FTesterBaseMessage","size":"0x38","members":{"TestPlanIndex":{"type":"int32_t","offset":"0x20"},"PayloadId":{"type":"int32_t","offset":"0x24"},"Payload":{"type":"struct TArray<uint8_t>","offset":"0x28"}},"functions":{}}

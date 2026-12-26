@@ -1,0 +1,1 @@
+{"name":"UFortCampaignTeamMemberEntry","parent":"UFortTeamMemberEntryBase","size":"0x1660","members":{"pad_1620":{"type":"uint8_t","offset":"0x1620"},"RepresentedMemberIndex":{"type":"int32_t","offset":"0x1650"},"CurrentConnectionState":{"type":"enum class EFortMemberConnectionState","offset":"0x1654"},"pad_1655":{"type":"uint8_t","offset":"0x1655"}},"functions":{}}

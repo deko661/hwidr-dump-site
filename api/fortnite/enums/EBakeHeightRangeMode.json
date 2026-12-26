@@ -1,0 +1,1 @@
+{"name":"EBakeHeightRangeMode","values":{"Absolute":"0","EBakeHeightRangeMode_MAX":"1","Tangent":"2"},"content":"// Enum /Script/MeshModelingToolsExp.EBakeHeightRangeMode\nenum class EBakeHeightRangeMode : uint8_t\n{\n\tAbsolute = 0,\n\tEBakeHeightRangeMode_MAX = 1,\n\tTangent = 2,\n};"}

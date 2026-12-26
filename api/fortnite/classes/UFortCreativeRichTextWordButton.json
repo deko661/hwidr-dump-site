@@ -1,0 +1,1 @@
+{"name":"UFortCreativeRichTextWordButton","parent":"UCommonButtonBase","size":"0x1600","members":{"Rich_Text":{"type":"class URichTextBlock*","offset":"0x15d0"},"ButtonStyle":{"type":"class UCommonButtonStyle*","offset":"0x15d8"},"RawText":{"type":"class FString","offset":"0x15e0"},"pad_15f0":{"type":"uint8_t","offset":"0x15f0"}},"functions":{}}

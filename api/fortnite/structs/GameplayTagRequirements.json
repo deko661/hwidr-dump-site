@@ -1,0 +1,1 @@
+{"name":"GameplayTagRequirements","parent":"","size":"0x88","members":{"RequireTags":{"type":"struct FGameplayTagContainer","offset":"0x0"},"IgnoreTags":{"type":"struct FGameplayTagContainer","offset":"0x20"},"TagQuery":{"type":"struct FGameplayTagQuery","offset":"0x40"}},"functions":{}}

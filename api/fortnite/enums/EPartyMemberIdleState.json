@@ -1,0 +1,1 @@
+{"name":"EPartyMemberIdleState","values":{"Active":"0","Uninitialized":"1","Valid":"2","EPartyRiftPortalManagerValidityResult_MAX":"3"},"content":"// Enum /Script/FortniteGame.EPartyMemberIdleState\nenum class EPartyMemberIdleState : uint8_t\n{\n\tActive = 0,\n\tUninitialized = 1,\n\tValid = 2,\n\tEPartyRiftPortalManagerValidityResult_MAX = 3,\n};"}

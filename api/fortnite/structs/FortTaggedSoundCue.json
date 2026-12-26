@@ -1,0 +1,1 @@
+{"name":"FortTaggedSoundCue","parent":"","size":"0x50","members":{"Requirements":{"type":"struct FGameplayTagQuery","offset":"0x0"},"Sound":{"type":"class USoundBase*","offset":"0x48"}},"functions":{}}

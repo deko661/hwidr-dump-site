@@ -1,0 +1,1 @@
+{"name":"ERaDistanceRolloffModel","values":{"LOGARITHMIC":"0","NONE":"1","STEREO_PANNING":"2","ERaSpatializationMethod_MAX":"3"},"content":"// Enum /Script/ResonanceAudio.ERaDistanceRolloffModel\nenum class ERaDistanceRolloffModel : uint8_t\n{\n\tLOGARITHMIC = 0,\n\tNONE = 1,\n\tSTEREO_PANNING = 2,\n\tERaSpatializationMethod_MAX = 3,\n};"}

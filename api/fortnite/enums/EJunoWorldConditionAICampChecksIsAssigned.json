@@ -1,0 +1,1 @@
+{"name":"EJunoWorldConditionAICampChecksIsAssigned","values":{"None":"0","Unassigned":"1","Unset":"2","OneOrMore":"3"},"content":"// Enum /Script/JunoGameNative.EJunoWorldConditionAICampChecksIsAssigned\nenum class EJunoWorldConditionAICampChecksIsAssigned : uint8_t\n{\n\tNone = 0,\n\tUnassigned = 1,\n\tUnset = 2,\n\tOneOrMore = 3,\n};"}

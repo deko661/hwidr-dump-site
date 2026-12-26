@@ -1,0 +1,1 @@
+{"name":"U_LocalSingleClickInputBehavior","parent":"","size":"0x200","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"HitTestOnRelease":{"type":"std::uint8_t","offset":"0xC0"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

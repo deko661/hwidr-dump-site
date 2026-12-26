@@ -1,0 +1,1 @@
+{"name":"EFortWeaponSoundState","values":{"Normal":"0","Degraded":"1","EFortWeaponSoundState_MAX":"2","ForceOff":"4"},"content":"// Enum /Script/FortniteGame.EFortWeaponSoundState\nenum class EFortWeaponSoundState : uint8_t\n{\n\tNormal = 0,\n\tDegraded = 1,\n\tEFortWeaponSoundState_MAX = 2,\n\tForceOff = 4,\n};"}

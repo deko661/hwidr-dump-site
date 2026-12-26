@@ -1,0 +1,1 @@
+{"name":"UFortCameraMode_AthenaVehicle","parent":"UFortCameraMode_ThirdPerson","size":"0x20b0","members":{"pad_2080":{"type":"uint8_t","offset":"0x2080"},"CameraOriginOffset":{"type":"struct FVector","offset":"0x2090"},"pad_20a8":{"type":"uint8_t","offset":"0x20a8"}},"functions":{}}

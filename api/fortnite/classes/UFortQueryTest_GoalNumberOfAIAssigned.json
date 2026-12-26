@@ -1,0 +1,1 @@
+{"name":"UFortQueryTest_GoalNumberOfAIAssigned","parent":"UFortQueryTest_GoalBase","size":"0x270","members":{"TypeOfMatchToCount":{"type":"enum class ECountAIAssignedToType","offset":"0x268"},"pad_269":{"type":"uint8_t","offset":"0x269"}},"functions":{}}

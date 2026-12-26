@@ -1,0 +1,1 @@
+{"name":"UPCGProjectionSettings","parent":"UPCGSettings","size":"0xd0","members":{"pad_a4":{"type":"uint8_t","offset":"0xa4"},"ProjectionParams":{"type":"struct FPCGProjectionParams","offset":"0xa8"},"bForceCollapseToPoint":{"type":"bool","offset":"0xc8"},"bKeepZeroDensityPoints":{"type":"bool","offset":"0xc9"},"pad_ca":{"type":"uint8_t","offset":"0xca"}},"functions":{}}

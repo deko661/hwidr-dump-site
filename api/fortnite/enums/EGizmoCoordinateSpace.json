@@ -1,0 +1,1 @@
+{"name":"EGizmoCoordinateSpace","values":{"World":"0","EGizmoCoordinateSpace_MAX":"1","Manual":"2"},"content":"// Enum /Script/NaliSnap.EGizmoCoordinateSpace\nenum class EGizmoCoordinateSpace : uint8_t\n{\n\tWorld = 0,\n\tEGizmoCoordinateSpace_MAX = 1,\n\tManual = 2,\n};"}

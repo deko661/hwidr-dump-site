@@ -1,0 +1,1 @@
+{"name":"FilterMessageEventStateArgs","parent":"","size":"0x20","members":{"EventName":{"type":"class FString","offset":"0x0"},"FailReason":{"type":"class FString","offset":"0x10"}},"functions":{}}

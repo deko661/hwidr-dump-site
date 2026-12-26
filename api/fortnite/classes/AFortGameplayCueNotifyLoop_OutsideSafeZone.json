@@ -1,0 +1,1 @@
+{"name":"AFortGameplayCueNotifyLoop_OutsideSafeZone","parent":"AFortGameplayCueNotify_Loop","size":"0xe08","members":{"pad_e01":{"type":"uint8_t","offset":"0xe01"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"AGroomActor","parent":"AActor","size":"0x280","members":{"GroomComponent":{"type":"class UGroomComponent*","offset":"0x278"}},"functions":{}}

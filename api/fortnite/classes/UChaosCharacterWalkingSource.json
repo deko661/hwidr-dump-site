@@ -1,0 +1,1 @@
+{"name":"UChaosCharacterWalkingSource","parent":"UChaosMoverSourceBase","size":"0x68","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"bMaintainHorizontalGroundVelocity":{"type":"bool","offset":"0x48"},"pad_49":{"type":"uint8_t","offset":"0x49"}},"functions":{}}

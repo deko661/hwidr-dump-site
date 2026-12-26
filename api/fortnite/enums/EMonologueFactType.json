@@ -1,0 +1,1 @@
+{"name":"EMonologueFactType","values":{"Invalid":"0","Delegate":"1","Double":"2","Template":"3","EMonologueFactType_MAX":"4"},"content":"// Enum /Script/Monologue.EMonologueFactType\nenum class EMonologueFactType : uint8_t\n{\n\tInvalid = 0,\n\tDelegate = 1,\n\tDouble = 2,\n\tTemplate = 3,\n\tEMonologueFactType_MAX = 4,\n};"}

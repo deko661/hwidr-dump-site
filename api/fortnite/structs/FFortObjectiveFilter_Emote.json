@@ -1,0 +1,1 @@
+{"name":"FFortObjectiveFilter_Emote","parent":"FObjectiveFilter","size":"0x130","members":{"Emote":{"type":"struct FObjectiveSubjectTags","offset":"0xa0"},"Target":{"type":"struct FObjectiveSubjectTags","offset":"0xe8"}},"functions":{}}

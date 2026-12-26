@@ -1,0 +1,1 @@
+{"name":"EJunoPassiveCraftingState","values":{"ChooseRecipe":"0","EJunoPassiveCraftingState_MAX":"1","None":"2"},"content":"// Enum /Script/JunoComponentCraftingUI.EJunoPassiveCraftingState\nenum class EJunoPassiveCraftingState : uint8_t\n{\n\tChooseRecipe = 0,\n\tEJunoPassiveCraftingState_MAX = 1,\n\tNone = 2,\n};"}

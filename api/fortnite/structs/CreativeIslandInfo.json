@@ -1,0 +1,1 @@
+{"name":"CreativeIslandInfo","parent":"","size":"0x38","members":{"IslandTitle":{"type":"class FString","offset":"0x0"},"IslandIntroduction":{"type":"class FString","offset":"0x10"},"UserLocale":{"type":"class FString","offset":"0x20"},"bUseLegacyPublish":{"type":"bool","offset":"0x30"},"pad_31":{"type":"uint8_t","offset":"0x31"}},"functions":{}}

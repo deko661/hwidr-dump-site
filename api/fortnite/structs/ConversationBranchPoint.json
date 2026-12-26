@@ -1,0 +1,1 @@
+{"name":"ConversationBranchPoint","parent":"","size":"0x78","members":{"ReturnScopeStack":{"type":"struct TArray<struct FConversationNodeHandle>","offset":"0x0"},"ClientChoice":{"type":"struct FClientConversationOptionEntry","offset":"0x10"}},"functions":{}}

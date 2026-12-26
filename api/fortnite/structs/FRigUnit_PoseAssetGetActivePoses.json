@@ -1,0 +1,1 @@
+{"name":"FRigUnit_PoseAssetGetActivePoses","parent":"FRigUnit_PoseAssetBase","size":"0xa8","members":{"Items":{"type":"struct TArray<struct FRigElementKey>","offset":"0x10"},"ActivePoses":{"type":"struct TArray<struct FRigUnit_PoseAsset_PoseInfo>","offset":"0x20"},"WorkData":{"type":"struct FRigUnit_PoseAsset_WorkData","offset":"0x30"}},"functions":{}}

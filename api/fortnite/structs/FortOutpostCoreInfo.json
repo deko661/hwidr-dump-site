@@ -1,0 +1,1 @@
+{"name":"FortOutpostCoreInfo","parent":"","size":"0x28","members":{"PlacedBuildings":{"type":"struct TArray<struct FFortPlacedBuilding>","offset":"0x0"},"AccountsWithEditPermission":{"type":"struct TArray<class FString>","offset":"0x10"},"HighestEnduranceWaveReached":{"type":"uint32_t","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"}},"functions":{}}

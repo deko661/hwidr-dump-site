@@ -1,0 +1,1 @@
+{"name":"EJunoWeatherStates","values":{"None":"4","Cloudy":"1","Stormy":"2","MaxHealth":"5"},"content":"// Enum /Script/FigureCharacterNativeRuntime.EJunoWeatherStates\nenum class EJunoWeatherStates : uint8_t\n{\n\tNone = 0,\n\tCloudy = 1,\n\tStormy = 2,\n\tNone = 4,\n\tMaxHealth = 5,\n};"}

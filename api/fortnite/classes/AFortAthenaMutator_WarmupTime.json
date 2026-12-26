@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_WarmupTime","parent":"AFortAthenaMutator","size":"0x2f8","members":{"pad_2e6":{"type":"uint8_t","offset":"0x2e6"},"WarmupTime":{"type":"float","offset":"0x2f0"},"bAllowTransitionFromWarmup":{"type":"bool","offset":"0x2f4"},"pad_2f5":{"type":"uint8_t","offset":"0x2f5"}},"functions":{}}

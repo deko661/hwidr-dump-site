@@ -1,0 +1,1 @@
+{"name":"FortItemShopLayout","parent":"","size":"0x20","members":{"SectionId":{"type":"class FString","offset":"0x0"},"SubsectionId":{"type":"class FString","offset":"0x10"}},"functions":{}}

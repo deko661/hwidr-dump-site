@@ -1,0 +1,1 @@
+{"name":"DelMarTrackCapEntry","parent":"","size":"0x48","members":{"Tag":{"type":"struct FGameplayTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"StartCap":{"type":"uint8_t","offset":"0x8"},"EndCap":{"type":"uint8_t","offset":"0x28"}},"functions":{}}

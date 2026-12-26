@@ -1,0 +1,1 @@
+{"name":"UJunoShopBuildSetItemDetailsVM","parent":"UAthenaItemDetailsVM","size":"0x278","members":{"pad_22b":{"type":"uint8_t","offset":"0x22b"},"Parts":{"type":"struct TArray<struct FJunoShopBuildPartInfo>","offset":"0x258"},"ResourceRequirements":{"type":"struct TArray<struct FJunoShopBuildResourceRequirement>","offset":"0x268"}},"functions":{}}

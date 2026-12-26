@@ -1,0 +1,1 @@
+{"name":"LearningAgentsSharedMemoryCommunicatorSettings","parent":"","size":"0x28","members":{"Timeout":{"type":"float","offset":"0x0"},"bUseExternalTrainingProcess":{"type":"bool","offset":"0x4"},"pad_5":{"type":"uint8_t","offset":"0x5"},"ControlsGuid":{"type":"struct FGuid","offset":"0x8"},"ConfigPath":{"type":"struct FDirectoryPath","offset":"0x18"}},"functions":{}}

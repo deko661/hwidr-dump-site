@@ -1,0 +1,1 @@
+{"name":"EDamageLandingState","values":{"WaitingToLand":"0","Staggered":"1","EDamageLandingState_MAX":"2"},"content":"// Enum /Script/DamageLandingCode.EDamageLandingState\nenum class EDamageLandingState : uint8_t\n{\n\tWaitingToLand = 0,\n\tStaggered = 1,\n\tEDamageLandingState_MAX = 2,\n};"}

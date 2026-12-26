@@ -1,0 +1,1 @@
+{"name":"HUDLayoutToolV2_ToastNotificationContent","parent":"","size":"0x28","members":{"ToasterType":{"type":"enum class EHUDLayoutToolToasterType","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"TitleText":{"type":"class FText","offset":"0x8"},"DescriptionText":{"type":"class FText","offset":"0x18"}},"functions":{}}

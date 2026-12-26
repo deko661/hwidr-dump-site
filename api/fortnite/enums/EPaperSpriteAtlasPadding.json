@@ -1,0 +1,1 @@
+{"name":"EPaperSpriteAtlasPadding","values":{"DilateBorder":"0","EPaperSpriteAtlasPadding_MAX":"1","None":"2"},"content":"// Enum /Script/Paper2D.EPaperSpriteAtlasPadding\nenum class EPaperSpriteAtlasPadding : uint8_t\n{\n\tDilateBorder = 0,\n\tEPaperSpriteAtlasPadding_MAX = 1,\n\tNone = 2,\n};"}

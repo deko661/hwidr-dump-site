@@ -1,0 +1,1 @@
+{"name":"EJunoBarnAssignmentMode","values":{"AssignAndSetName":"0","EJunoBarnAssignmentMode_MAX":"1","PlaceItem":"2"},"content":"// Enum /Script/JunoCreature_TamingRuntime.EJunoBarnAssignmentMode\nenum class EJunoBarnAssignmentMode : uint8_t\n{\n\tAssignAndSetName = 0,\n\tEJunoBarnAssignmentMode_MAX = 1,\n\tPlaceItem = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EGeometryScriptBakeCurvatureClampMode","values":{"None":"0","OnlyNegative":"1","Grayscale":"2","RedGreenBlue":"3"},"content":"// Enum /Script/GeometryScriptingCore.EGeometryScriptBakeCurvatureClampMode\nenum class EGeometryScriptBakeCurvatureClampMode : uint8_t\n{\n\tNone = 0,\n\tOnlyNegative = 1,\n\tGrayscale = 2,\n\tRedGreenBlue = 3,\n};"}

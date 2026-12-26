@@ -1,0 +1,1 @@
+{"name":"UAthenaBroadcastPlayerEventScoreWidget","parent":"UFortHUDElementWidget","size":"0x380","members":{"PlayerEventScoreText":{"type":"class UCommonTextBlock*","offset":"0x370"},"PlayerEventScoreSwitcher":{"type":"class UCommonWidgetSwitcherLegacy*","offset":"0x378"}},"functions":{}}

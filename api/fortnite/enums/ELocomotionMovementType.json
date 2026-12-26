@@ -1,0 +1,1 @@
+{"name":"ELocomotionMovementType","values":{"Walk":"0","Run":"1","ELocomotionMovementType_MAX":"2","Default":"4"},"content":"// Enum /Script/CosmeticCompanionsRuntime.ELocomotionMovementType\nenum class ELocomotionMovementType : uint8_t\n{\n\tWalk = 0,\n\tRun = 1,\n\tELocomotionMovementType_MAX = 2,\n\tDefault = 4,\n};"}

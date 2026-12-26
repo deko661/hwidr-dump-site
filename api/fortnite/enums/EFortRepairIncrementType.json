@@ -1,0 +1,1 @@
+{"name":"EFortRepairIncrementType","values":{"Single":"0","PercentRepaired":"1","Default":"2","Max_None":"3"},"content":"// Enum /Script/FortniteGame.EFortRepairIncrementType\nenum class EFortRepairIncrementType : uint8_t\n{\n\tSingle = 0,\n\tPercentRepaired = 1,\n\tDefault = 2,\n\tMax_None = 3,\n};"}

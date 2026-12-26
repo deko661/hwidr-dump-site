@@ -1,0 +1,1 @@
+{"name":"EImpactOrDamage_ExecutionPin","values":{"LocalImpact":"0","OtherDamage":"1","None":"2","Players":"3"},"content":"// Enum /Script/JunoGameNative.EImpactOrDamage_ExecutionPin\nenum class EImpactOrDamage_ExecutionPin : uint8_t\n{\n\tLocalImpact = 0,\n\tOtherDamage = 1,\n\tNone = 2,\n\tPlayers = 3,\n};"}

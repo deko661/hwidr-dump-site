@@ -1,0 +1,1 @@
+{"name":"EProceduralDiscType","values":{"Disc":"0","EProceduralDiscType_MAX":"1","Rectangle":"2"},"content":"// Enum /Script/MeshModelingTools.EProceduralDiscType\nenum class EProceduralDiscType : uint8_t\n{\n\tDisc = 0,\n\tEProceduralDiscType_MAX = 1,\n\tRectangle = 2,\n};"}

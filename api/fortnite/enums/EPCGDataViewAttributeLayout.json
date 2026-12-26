@@ -1,0 +1,1 @@
+{"name":"EPCGDataViewAttributeLayout","values":{"ByElement":"0","EPCGDataViewAttributeLayout_MAX":"1","Name":"2"},"content":"// Enum /Script/PCG.EPCGDataViewAttributeLayout\nenum class EPCGDataViewAttributeLayout : uint8_t\n{\n\tByElement = 0,\n\tEPCGDataViewAttributeLayout_MAX = 1,\n\tName = 2,\n};"}

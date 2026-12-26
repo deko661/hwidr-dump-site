@@ -1,0 +1,1 @@
+{"name":"EForcedIntroTextDisplayState","values":{"Initialized":"0","WaitingForMatchmakingStartTime":"1","Matchmaking":"2","Failure":"3"},"content":"// Enum /Script/FortniteUI.EForcedIntroTextDisplayState\nenum class EForcedIntroTextDisplayState : uint8_t\n{\n\tInitialized = 0,\n\tWaitingForMatchmakingStartTime = 1,\n\tMatchmaking = 2,\n\tFailure = 3,\n};"}

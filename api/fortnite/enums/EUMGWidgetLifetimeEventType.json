@@ -1,0 +1,1 @@
+{"name":"EUMGWidgetLifetimeEventType","values":{"Constructed":"0","Rebuilt":"1","EUMGWidgetLifetimeEventType_MAX":"2","Default":"4"},"content":"// Enum /Script/UMG.EUMGWidgetLifetimeEventType\nenum class EUMGWidgetLifetimeEventType : uint8_t\n{\n\tConstructed = 0,\n\tRebuilt = 1,\n\tEUMGWidgetLifetimeEventType_MAX = 2,\n\tDefault = 4,\n};"}

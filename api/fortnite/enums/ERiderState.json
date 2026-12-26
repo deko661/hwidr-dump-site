@@ -1,0 +1,1 @@
+{"name":"ERiderState","values":{"None":"0","RequestToEnd":"1","ERiderState_MAX":"2"},"content":"// Enum /Script/PiggybackRuntime.ERiderState\nenum class ERiderState : uint8_t\n{\n\tNone = 0,\n\tRequestToEnd = 1,\n\tERiderState_MAX = 2,\n};"}

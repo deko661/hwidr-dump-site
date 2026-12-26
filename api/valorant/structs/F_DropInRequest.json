@@ -1,0 +1,1 @@
+{"name":"F_DropInRequest","parent":"","size":"0x20","members":{"MatchId":{"type":"FString","offset":"0x0"},"Players":{"type":"TArray<void>","offset":"0x10"}},"functions":{}}

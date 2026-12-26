@@ -1,0 +1,1 @@
+{"name":"ELandscapeTexturePatchFalloffMode","values":{"Circle":"0","ELandscapeTexturePatchFalloffMode_MAX":"1","Instant":"2"},"content":"// Enum /Script/LandscapePatch.ELandscapeTexturePatchFalloffMode\nenum class ELandscapeTexturePatchFalloffMode : uint8_t\n{\n\tCircle = 0,\n\tELandscapeTexturePatchFalloffMode_MAX = 1,\n\tInstant = 2,\n};"}

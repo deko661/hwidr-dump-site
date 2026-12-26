@@ -1,0 +1,1 @@
+{"name":"UProceduralSurfaceSlopeAngleMap","parent":"UProceduralFloatDataMap","size":"0x88","members":{"bNormalizedSlopeAngle":{"type":"bool","offset":"0x78"},"pad_79":{"type":"uint8_t","offset":"0x79"},"SlopeAngleRange":{"type":"struct FFloatInterval","offset":"0x7c"},"pad_84":{"type":"uint8_t","offset":"0x84"}},"functions":{}}

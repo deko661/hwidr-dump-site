@@ -1,0 +1,1 @@
+{"name":"UCreativeGameStreamDeviceCoordinatorComponent","parent":"UPlayspaceComponent","size":"0xd0","members":{"EndGameCreativeGameStreamDeviceComponentQueue":{"type":"struct TArray<struct TWeakObjectPtr<class UObject>>","offset":"0xb8"},"Minigame":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0xc8"}},"functions":{}}

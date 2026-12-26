@@ -1,0 +1,1 @@
+{"name":"EFortCreativeHeatmapDrawState","values":{"Visible":"0","NotVisible":"1","EFortCreativeHeatmapDrawState_MAX":"2","EFCLMCB_None":"4"},"content":"// Enum /Script/FortniteGame.EFortCreativeHeatmapDrawState\nenum class EFortCreativeHeatmapDrawState : uint8_t\n{\n\tVisible = 0,\n\tNotVisible = 1,\n\tEFortCreativeHeatmapDrawState_MAX = 2,\n\tEFCLMCB_None = 4,\n};"}

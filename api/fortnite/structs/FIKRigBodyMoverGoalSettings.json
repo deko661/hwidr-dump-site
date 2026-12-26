@@ -1,0 +1,1 @@
+{"name":"FIKRigBodyMoverGoalSettings","parent":"FIKRigGoalSettingsBase","size":"0x18","members":{"pad_c":{"type":"uint8_t","offset":"0xc"},"BoneName":{"type":"struct FName","offset":"0x10"},"InfluenceMultiplier":{"type":"float","offset":"0x14"}},"functions":{}}

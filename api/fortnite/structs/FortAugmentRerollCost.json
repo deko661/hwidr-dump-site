@@ -1,0 +1,1 @@
+{"name":"FortAugmentRerollCost","parent":"","size":"0x30","members":{"ResourceCurrency":{"type":"class UFortItemDefinition*","offset":"0x0"},"Amount":{"type":"struct FScalableFloat","offset":"0x8"}},"functions":{}}

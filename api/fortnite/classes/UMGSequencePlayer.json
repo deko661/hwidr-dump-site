@@ -1,0 +1,1 @@
+{"name":"UMGSequencePlayer","parent":"UObject","size":"0x118","members":{"pad_0":{"type":"uint8_t","offset":"0x0"}},"functions":{"GetUserTag":{"offset":"0xdb0e8a6","flags":"Final | Static | RequiredAPI | Native | BlueprintCallable | Const"},"SetUserTag":{"offset":"0x49e62f8","flags":"Final | Static | RequiredAPI | Native | BlueprintCallable"}}}

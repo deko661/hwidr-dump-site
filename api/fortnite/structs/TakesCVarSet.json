@@ -1,0 +1,1 @@
+{"name":"TakesCVarSet","parent":"","size":"0x10","members":{"CVars":{"type":"struct TSet<uint8_t>","offset":"0x0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FJunoBuildMenuExclusionDataRow","parent":"FTableRowBase","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PrimaryCategory":{"type":"struct FGameplayTag","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"},"SubCategories":{"type":"struct FGameplayTagContainer","offset":"0x10"}},"functions":{}}

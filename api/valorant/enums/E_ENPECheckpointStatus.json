@@ -1,0 +1,1 @@
+{"name":"E_ENPECheckpointStatus","values":{"Started":"0","Completed":"1","Abandoned":"2","ENPECheckpointStatus_MAX":"3"},"content":"// Object index 18296\n    enum class E_ENPECheckpointStatus : std::uint8_t\n    {\n        Started = 0,\n        Completed = 1,\n        Abandoned = 2,\n        ENPECheckpointStatus_MAX = 3,\n    };"}

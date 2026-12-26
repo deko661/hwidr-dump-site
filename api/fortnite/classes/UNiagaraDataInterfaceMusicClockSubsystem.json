@@ -1,0 +1,1 @@
+{"name":"UNiagaraDataInterfaceMusicClockSubsystem","parent":"UEngineSubsystem","size":"0x88","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"MusicClockSelectorMap":{"type":"uint8_t>","offset":"0x30"},"pad_40":{"type":"uint8_t","offset":"0x40"}},"functions":{}}

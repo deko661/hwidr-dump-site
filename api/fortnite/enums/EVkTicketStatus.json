@@ -1,0 +1,1 @@
+{"name":"EVkTicketStatus","values":{"None":"4","Running":"1","EVkTicketStatus_MAX":"2"},"content":"// Enum /Script/VkEngineTypes.EVkTicketStatus\nenum class EVkTicketStatus : uint8_t\n{\n\tNone = 0,\n\tRunning = 1,\n\tEVkTicketStatus_MAX = 2,\n\tNone = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UAthenaContextualChallengesWidget","parent":"UAthenaChallengesWidget","size":"0x3d0","members":{"pad_3cb":{"type":"uint8_t","offset":"0x3cb"}},"functions":{}}

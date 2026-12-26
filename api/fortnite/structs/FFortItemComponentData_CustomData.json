@@ -1,0 +1,1 @@
+{"name":"FFortItemComponentData_CustomData","parent":"FFortItemComponentData","size":"0x10","members":{"CustomItemData":{"type":"struct TArray<struct FFortCustomItemData>","offset":"0x0"}},"functions":{}}

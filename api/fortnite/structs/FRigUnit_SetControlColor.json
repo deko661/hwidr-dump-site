@@ -1,0 +1,1 @@
+{"name":"FRigUnit_SetControlColor","parent":"FRigUnitMutable","size":"0x40","members":{"Control":{"type":"struct FName","offset":"0x10"},"Color":{"type":"struct FLinearColor","offset":"0x14"},"pad_24":{"type":"uint8_t","offset":"0x24"},"CachedControlIndex":{"type":"struct FCachedRigElement","offset":"0x28"}},"functions":{}}

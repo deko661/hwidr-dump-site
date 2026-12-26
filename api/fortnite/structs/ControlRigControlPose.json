@@ -1,0 +1,1 @@
+{"name":"ControlRigControlPose","parent":"","size":"0x20","members":{"CopyOfControls":{"type":"struct TArray<struct FRigControlCopy>","offset":"0x0"},"pad_10":{"type":"uint8_t","offset":"0x10"}},"functions":{}}

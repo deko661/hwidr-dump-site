@@ -1,0 +1,1 @@
+{"name":"EMassSmartObjectInteractionStatus","values":{"Unset":"0","BehaviorCompleted":"1","Aborted":"2","None":"4","Processing":"5"},"content":"// Enum /Script/MassSmartObjects.EMassSmartObjectInteractionStatus\nenum class EMassSmartObjectInteractionStatus : uint8_t\n{\n\tUnset = 0,\n\tBehaviorCompleted = 1,\n\tAborted = 2,\n\tNone = 4,\n\tProcessing = 5,\n};"}

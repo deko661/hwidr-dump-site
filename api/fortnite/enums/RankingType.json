@@ -1,0 +1,1 @@
+{"name":"RankingType","values":{"StandardCompetition":"0","RankingType_MAX":"1","Art01":"2"},"content":"// Enum /Script/FortniteGame.RankingType\nenum class RankingType : uint8_t\n{\n\tStandardCompetition = 0,\n\tRankingType_MAX = 1,\n\tArt01 = 2,\n};"}

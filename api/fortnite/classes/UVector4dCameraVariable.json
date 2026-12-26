@@ -1,0 +1,1 @@
+{"name":"UVector4dCameraVariable","parent":"UCameraVariableAsset","size":"0x60","members":{"pad_3c":{"type":"uint8_t","offset":"0x3c"},"DefaultValue":{"type":"struct FVector4d","offset":"0x40"}},"functions":{}}

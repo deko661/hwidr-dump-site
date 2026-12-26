@@ -1,0 +1,1 @@
+{"name":"EFortPartyMemberReadyCheckStatus","values":{"None":"0","Complete":"1","EFortPartyMemberReadyCheckStatus_MAX":"2"},"content":"// Enum /Script/FortniteGame.EFortPartyMemberReadyCheckStatus\nenum class EFortPartyMemberReadyCheckStatus : uint8_t\n{\n\tNone = 0,\n\tComplete = 1,\n\tEFortPartyMemberReadyCheckStatus_MAX = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UJunoBuildingSnapEditorComponent","parent":"UActorComponent","size":"0xd0","members":{"SnapEntries":{"type":"struct TArray<struct FJunoBuildingSnapEntry>","offset":"0xb8"},"bShowUnselectedTargetingAreas":{"type":"bool","offset":"0xc8"},"pad_c9":{"type":"uint8_t","offset":"0xc9"}},"functions":{}}

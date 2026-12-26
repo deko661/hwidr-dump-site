@@ -1,0 +1,1 @@
+{"name":"FIKRetargetCurvesOpBase","parent":"FIKRetargetOpBase","size":"0x40","members":{"pad_11":{"type":"uint8_t","offset":"0x11"},"bTakeInputCurvesFromSourceAnimInstance":{"type":"bool","offset":"0x38"},"pad_39":{"type":"uint8_t","offset":"0x39"}},"functions":{}}

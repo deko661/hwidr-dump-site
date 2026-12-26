@@ -1,0 +1,1 @@
+{"name":"ETenacityType","values":{"Default":"0","Custom":"3","None":"2"},"content":"// Enum /Script/FortniteGame.ETenacityType\nenum class ETenacityType : uint8_t\n{\n\tDefault = 0,\n\tCustom = 1,\n\tNone = 2,\n\tCustom = 3,\n};"}

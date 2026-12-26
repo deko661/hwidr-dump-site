@@ -1,0 +1,1 @@
+{"name":"AISense_Team","parent":"AISense","size":"0x88","members":{"pad_38":{"type":"uint8_t","offset":"0x38"},"RegisteredEvents":{"type":"struct TArray<struct FAITeamStimulusEvent>","offset":"0x78"}},"functions":{}}

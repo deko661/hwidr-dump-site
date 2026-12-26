@@ -1,0 +1,1 @@
+{"name":"E_EGLTFTextureImageFormat","values":{"None":"0","PNG":"1","JPEG":"2","EGLTFTextureImageFormat_MAX":"3"},"content":"// Object index 18723\n    enum class E_EGLTFTextureImageFormat : std::uint8_t\n    {\n        None = 0,\n        PNG = 1,\n        JPEG = 2,\n        EGLTFTextureImageFormat_MAX = 3,\n    };"}

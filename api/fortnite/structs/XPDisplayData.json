@@ -1,0 +1,1 @@
+{"name":"XPDisplayData","parent":"","size":"0x30","members":{"XPType":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"TitleText":{"type":"class FText","offset":"0x8"},"DisplayText":{"type":"class FText","offset":"0x18"},"IconMaterial":{"type":"class UMaterialInterface*","offset":"0x28"}},"functions":{}}

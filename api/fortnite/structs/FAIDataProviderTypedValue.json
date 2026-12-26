@@ -1,0 +1,1 @@
+{"name":"FAIDataProviderTypedValue","parent":"FAIDataProviderValue","size":"0x30","members":{"pad_1c":{"type":"uint8_t","offset":"0x1c"},"PropertyType":{"type":"class UObject*","offset":"0x20"},"pad_28":{"type":"uint8_t","offset":"0x28"}},"functions":{}}

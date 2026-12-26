@@ -1,0 +1,1 @@
+{"name":"EAthenaAITrackedZoneType","values":{"Occluder":"0","EAthenaAITrackedZoneType_MAX":"1","FromName":"2"},"content":"// Enum /Script/FortniteAI.EAthenaAITrackedZoneType\nenum class EAthenaAITrackedZoneType : uint8_t\n{\n\tOccluder = 0,\n\tEAthenaAITrackedZoneType_MAX = 1,\n\tFromName = 2,\n};"}

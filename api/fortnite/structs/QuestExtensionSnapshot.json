@@ -1,0 +1,1 @@
+{"name":"QuestExtensionSnapshot","parent":"","size":"0x20","members":{"ExtensionTemplateId":{"type":"class FString","offset":"0x0"},"ExtendedData":{"type":"struct FInstancedStruct","offset":"0x10"}},"functions":{}}

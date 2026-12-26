@@ -1,0 +1,1 @@
+{"name":"AggregatedFunction","parent":"","size":"0x28","members":{"Function":{"type":"class UFunction*","offset":"0x0"},"pad_8":{"type":"uint8_t","offset":"0x8"}},"functions":{}}

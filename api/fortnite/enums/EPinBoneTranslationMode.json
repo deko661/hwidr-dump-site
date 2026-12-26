@@ -1,0 +1,1 @@
+{"name":"EPinBoneTranslationMode","values":{"CopyGlobalPosition":"0","CopyLocalPositionRelativeOffset":"1","CopyGlobalPositionAndMaintainOffset":"2"},"content":"// Enum /Script/IKRig.EPinBoneTranslationMode\nenum class EPinBoneTranslationMode : uint8_t\n{\n\tCopyGlobalPosition = 0,\n\tCopyLocalPositionRelativeOffset = 1,\n\tCopyGlobalPositionAndMaintainOffset = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FTrackingVolumeParticipantList","parent":"FFastArraySerializer","size":"0x78","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"TrackingVolumeParticipants":{"type":"struct TArray<struct FTrackingVolumeParticipant>","offset":"0x48"},"pad_58":{"type":"uint8_t","offset":"0x58"},"TrackingVolume":{"type":"class AFortQuestManagerVolume*","offset":"0x70"}},"functions":{}}

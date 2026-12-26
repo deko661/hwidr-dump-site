@@ -1,0 +1,1 @@
+{"name":"ERAEffectsRules","values":{"DontApplyEffects":"0","ApplyViaOverlap":"1"},"content":"// Enum /Script/RiftAnomaliesGameplayRuntime.ERAEffectsRules\nenum class ERAEffectsRules : uint8_t\n{\n\tDontApplyEffects = 0,\n\tApplyViaOverlap = 1,\n};"}

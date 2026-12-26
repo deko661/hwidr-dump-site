@@ -1,0 +1,1 @@
+{"name":"VerseProjectContainer","parent":"","size":"0x10","members":{"Packages":{"type":"struct TArray<struct FVersePackageContainer>","offset":"0x0"}},"functions":{}}

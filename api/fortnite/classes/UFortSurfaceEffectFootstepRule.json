@@ -1,0 +1,1 @@
+{"name":"UFortSurfaceEffectFootstepRule","parent":"USurfaceEffectRule","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PhysicalSurfaces":{"type":"enum class EFortFootstepSurface","offset":"0x28"},"pad_29":{"type":"uint8_t","offset":"0x29"}},"functions":{}}

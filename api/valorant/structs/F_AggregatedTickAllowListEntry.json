@@ -1,0 +1,1 @@
+{"name":"F_AggregatedTickAllowListEntry","parent":"","size":"0x68","members":{"AggregateType":{"type":"std::uint8_t","offset":"0x0"},"Aggregator":{"type":"std::uint8_t","offset":"0x30"},"bIncludeDerivedClasses":{"type":"std::uint8_t","offset":"0x60"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

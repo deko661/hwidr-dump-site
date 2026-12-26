@@ -1,0 +1,1 @@
+{"name":"UVerseRpcClientSettings","parent":"UObject","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"InvokerFactories":{"type":"struct TArray<struct FSoftClassPath>","offset":"0x28"},"StatsFactory":{"type":"struct FSoftClassPath","offset":"0x38"}},"functions":{}}

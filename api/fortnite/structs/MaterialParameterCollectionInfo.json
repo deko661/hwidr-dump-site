@@ -1,0 +1,1 @@
+{"name":"MaterialParameterCollectionInfo","parent":"","size":"0x18","members":{"StateId":{"type":"struct FGuid","offset":"0x0"},"ParameterCollection":{"type":"class UMaterialParameterCollection*","offset":"0x10"}},"functions":{}}

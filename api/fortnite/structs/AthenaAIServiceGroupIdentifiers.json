@@ -1,0 +1,1 @@
+{"name":"AthenaAIServiceGroupIdentifiers","parent":"","size":"0x28","members":{"Tags":{"type":"struct FGameplayTagContainer","offset":"0x0"},"pad_20":{"type":"uint8_t","offset":"0x20"}},"functions":{}}

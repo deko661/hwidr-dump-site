@@ -1,0 +1,1 @@
+{"name":"GameFeatureDataTableEntry","parent":"","size":"0x48","members":{"CompositeDataTables":{"type":"struct TArray<class UCompositeDataTable*>","offset":"0x0"},"ParentDataTables":{"type":"struct TArray<class UDataTable*>","offset":"0x10"},"pad_20":{"type":"uint8_t","offset":"0x20"}},"functions":{}}

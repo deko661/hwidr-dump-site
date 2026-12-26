@@ -1,0 +1,1 @@
+{"name":"ETickReason","values":{"None":"0","Forced":"1","TaskTicking":"2","TransitionRequest":"3","CompletedState":"4","Delegate":"5"},"content":"// Enum /Script/StateTreeModule.ETickReason\nenum class ETickReason : uint8_t\n{\n\tNone = 0,\n\tForced = 1,\n\tTaskTicking = 2,\n\tTransitionRequest = 3,\n\tCompletedState = 4,\n\tDelegate = 5,\n};"}

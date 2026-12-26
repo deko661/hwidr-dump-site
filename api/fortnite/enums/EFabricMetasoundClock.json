@@ -1,0 +1,1 @@
+{"name":"EFabricMetasoundClock","values":{"Metronome":"0","EFabricMetasoundClock_MAX":"1","ModulatedUserOption":"2"},"content":"// Enum /Script/FabricRuntime.EFabricMetasoundClock\nenum class EFabricMetasoundClock : uint8_t\n{\n\tMetronome = 0,\n\tEFabricMetasoundClock_MAX = 1,\n\tModulatedUserOption = 2,\n};"}

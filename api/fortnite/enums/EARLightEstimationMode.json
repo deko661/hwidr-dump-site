@@ -1,0 +1,1 @@
+{"name":"EARLightEstimationMode","values":{"None":"2","DirectionalLightEstimate":"1","VerticalPlaneDetection":"3"},"content":"// Enum /Script/AugmentedReality.EARLightEstimationMode\nenum class EARLightEstimationMode : uint8_t\n{\n\tNone = 0,\n\tDirectionalLightEstimate = 1,\n\tNone = 2,\n\tVerticalPlaneDetection = 3,\n};"}

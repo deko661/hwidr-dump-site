@@ -1,0 +1,1 @@
+{"name":"UFortPersistenceFrameworkServiceWrapper_InventoryService","parent":"UPersistenceFrameworkServiceWrapper","size":"0xf0","members":{"pad_98":{"type":"uint8_t","offset":"0x98"},"VkPersistenceManager":{"type":"class UVkPersistenceManager*","offset":"0xe8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"F_AntiDDoSPacketStats","parent":"","size":"0x70","members":{"ReceivedConnectionPackets":{"type":"std::uint8_t","offset":"0x0"},"ReceivedNonConnectionPackets":{"type":"std::uint8_t","offset":"0x1C"},"ReceivedBadPackets":{"type":"std::uint8_t","offset":"0x38"},"ReceivedErrorPackets":{"type":"std::uint8_t","offset":"0x54"}},"functions":{}}

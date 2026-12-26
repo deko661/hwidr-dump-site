@@ -1,0 +1,1 @@
+{"name":"UNiagaraDataInterfaceArrayDistributionInt","parent":"UNiagaraDataInterface","size":"0x60","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ArrayData":{"type":"struct TArray<struct FNDIDistributionIntArrayEntry>","offset":"0x40"},"BuiltTableData":{"type":"struct TArray<uint8_t>","offset":"0x50"}},"functions":{}}

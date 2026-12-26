@@ -1,0 +1,1 @@
+{"name":"EAudioWorldizationThresholdOperation","values":{"LessThan":"0","Equal":"1","GreaterThanOrEqual":"2"},"content":"// Enum /Script/AudioWorldization.EAudioWorldizationThresholdOperation\nenum class EAudioWorldizationThresholdOperation : uint8_t\n{\n\tLessThan = 0,\n\tEqual = 1,\n\tGreaterThanOrEqual = 2,\n};"}

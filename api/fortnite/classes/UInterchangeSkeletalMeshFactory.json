@@ -1,0 +1,1 @@
+{"name":"UInterchangeSkeletalMeshFactory","parent":"UInterchangeFactoryBase","size":"0xa0","members":{"pad_30":{"type":"uint8_t","offset":"0x30"}},"functions":{}}

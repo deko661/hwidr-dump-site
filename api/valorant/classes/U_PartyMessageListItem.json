@@ -1,0 +1,1 @@
+{"name":"U_PartyMessageListItem","parent":"","size":"0x48","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"PartyMessageModel":{"type":"void*","offset":"0x40"}},"functions":{"GetPartyMessageId":{"offset":"","flags":""}}}

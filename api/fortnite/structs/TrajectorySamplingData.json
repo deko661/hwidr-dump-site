@@ -1,0 +1,1 @@
+{"name":"TrajectorySamplingData","parent":"","size":"0x20","members":{"HistoryLengthSeconds":{"type":"float","offset":"0x0"},"HistorySamplesPerSecond":{"type":"int32_t","offset":"0x4"},"PredictionLengthSeconds":{"type":"float","offset":"0x8"},"PredictionSamplesPerSecond":{"type":"int32_t","offset":"0xc"},"pad_10":{"type":"uint8_t","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ERigExecutionType","values":{"Runtime":"0","Max":"1","Loop":"2","EMusicTimeDiscontinuityType_MAX":"3"},"content":"// Enum /Script/ControlRig.ERigExecutionType\nenum class ERigExecutionType : uint8_t\n{\n\tRuntime = 0,\n\tMax = 1,\n\tLoop = 2,\n\tEMusicTimeDiscontinuityType_MAX = 3,\n};"}

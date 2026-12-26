@@ -1,0 +1,1 @@
+{"name":"EEnvQueryHightlightMode","values":{"All":"0","Best25Pct":"1","Float":"2","Bool":"3"},"content":"// Enum /Script/AIModule.EEnvQueryHightlightMode\nenum class EEnvQueryHightlightMode : uint8_t\n{\n\tAll = 0,\n\tBest25Pct = 1,\n\tFloat = 2,\n\tBool = 3,\n};"}

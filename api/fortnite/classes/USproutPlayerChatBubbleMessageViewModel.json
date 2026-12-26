@@ -1,0 +1,1 @@
+{"name":"USproutPlayerChatBubbleMessageViewModel","parent":"UFortTextChatMessageVM","size":"0x1b8","members":{"pad_1ad":{"type":"uint8_t","offset":"0x1ad"},"IsWhisper":{"type":"bool","offset":"0x1b0"},"pad_1b1":{"type":"uint8_t","offset":"0x1b1"}},"functions":{}}

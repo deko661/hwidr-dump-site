@@ -1,0 +1,1 @@
+{"name":"UFortGiftingSocialUserListView","parent":"USocialUserListViewBase","size":"0x598","members":{"pad_4d4":{"type":"uint8_t","offset":"0x4d4"},"RefreshRecipientStatusDelay":{"type":"float","offset":"0x4d8"},"pad_4dc":{"type":"uint8_t","offset":"0x4dc"}},"functions":{}}

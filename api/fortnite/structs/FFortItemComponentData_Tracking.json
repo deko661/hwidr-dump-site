@@ -1,0 +1,1 @@
+{"name":"FFortItemComponentData_Tracking","parent":"FFortItemComponentData","size":"0x10","members":{"TrackerGuid":{"type":"struct FGuid","offset":"0x0"}},"functions":{}}

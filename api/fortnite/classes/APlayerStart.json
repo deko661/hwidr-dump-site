@@ -1,0 +1,1 @@
+{"name":"APlayerStart","parent":"ANavigationObjectBase","size":"0x2a8","members":{"pad_299":{"type":"uint8_t","offset":"0x299"},"PlayerStartTag":{"type":"struct FName","offset":"0x2a0"},"pad_2a4":{"type":"uint8_t","offset":"0x2a4"}},"functions":{}}

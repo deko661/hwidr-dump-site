@@ -1,0 +1,1 @@
+{"name":"ASpawnedParticleSystemReplication","parent":"AActor","size":"0x2c8","members":{"ParticleSystemRepData":{"type":"struct FVerseParticleSystemRepData","offset":"0x278"},"ParticleSystemComponent":{"type":"class UNiagaraComponent*","offset":"0x298"},"pad_2a0":{"type":"uint8_t","offset":"0x2a0"}},"functions":{}}

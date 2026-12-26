@@ -1,0 +1,1 @@
+{"name":"UBuildingActorViewModel","parent":"UMVVMViewModelBase","size":"0x78","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CurrentHealth":{"type":"float","offset":"0x68"},"CurrentHealthPercent":{"type":"float","offset":"0x6c"},"pad_70":{"type":"uint8_t","offset":"0x70"}},"functions":{}}

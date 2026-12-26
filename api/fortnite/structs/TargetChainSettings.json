@@ -1,0 +1,1 @@
+{"name":"TargetChainSettings","parent":"","size":"0xb8","members":{"FK":{"type":"struct FTargetChainFKSettings","offset":"0x0"},"pad_1c":{"type":"uint8_t","offset":"0x1c"},"IK":{"type":"struct FTargetChainIKSettings","offset":"0x20"},"SpeedPlanting":{"type":"struct FTargetChainSpeedPlantSettings","offset":"0xa0"},"pad_b4":{"type":"uint8_t","offset":"0xb4"}},"functions":{}}

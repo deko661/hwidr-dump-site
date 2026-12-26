@@ -1,0 +1,1 @@
+{"name":"UTransformableHandle","parent":"UObject","size":"0x60","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ConstraintBindingID":{"type":"struct FMovieSceneObjectBindingID","offset":"0x2c"},"pad_44":{"type":"uint8_t","offset":"0x44"}},"functions":{}}

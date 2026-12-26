@@ -1,0 +1,1 @@
+{"name":"UFortMtxWallets","parent":"UObject","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SharedWallets":{"type":"uint8_t>","offset":"0x28"},"SupportedDualBillingPlatformStores":{"type":"struct TArray<enum class EAppStore>","offset":"0x38"}},"functions":{}}

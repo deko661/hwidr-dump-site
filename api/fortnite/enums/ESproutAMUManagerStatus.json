@@ -1,0 +1,1 @@
+{"name":"ESproutAMUManagerStatus","values":{"Enabled":"0","Disabled":"1","Next":"2","ESproutActionBarShiftDirection_MAX":"3"},"content":"// Enum /Script/SproutNativeRuntime.ESproutAMUManagerStatus\nenum class ESproutAMUManagerStatus : uint8_t\n{\n\tEnabled = 0,\n\tDisabled = 1,\n\tNext = 2,\n\tESproutActionBarShiftDirection_MAX = 3,\n};"}

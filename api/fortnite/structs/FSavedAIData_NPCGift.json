@@ -1,0 +1,1 @@
+{"name":"FSavedAIData_NPCGift","parent":"FSavedAIData_BaseType","size":"0x10","members":{"Entries":{"type":"struct TArray<struct FSavedAIData_NPCGiftPlayerEntry>","offset":"0x0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EPCGSphereGeneration","values":{"Geodesic":"0","Segments":"1","Poisson":"2","NotAnIntersection":"4","IntersectionStart":"5"},"content":"// Enum /Script/PCG.EPCGSphereGeneration\nenum class EPCGSphereGeneration : uint8_t\n{\n\tGeodesic = 0,\n\tSegments = 1,\n\tPoisson = 2,\n\tNotAnIntersection = 4,\n\tIntersectionStart = 5,\n};"}

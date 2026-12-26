@@ -1,0 +1,1 @@
+{"name":"EChaosVDCollisionTraceFlag","values":{"UseDefault":"0","UseSimpleAsComplex":"1","MAX":"2","Unknown":"4"},"content":"// Enum /Script/ChaosVDRuntime.EChaosVDCollisionTraceFlag\nenum class EChaosVDCollisionTraceFlag : uint8_t\n{\n\tUseDefault = 0,\n\tUseSimpleAsComplex = 1,\n\tMAX = 2,\n\tUnknown = 4,\n};"}

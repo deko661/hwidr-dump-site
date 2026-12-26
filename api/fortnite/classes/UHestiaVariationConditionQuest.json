@@ -1,0 +1,1 @@
+{"name":"UHestiaVariationConditionQuest","parent":"UHestiaConditionControllerBased","size":"0x58","members":{"Quest":{"type":"class UFortQuestItemDefinition*","offset":"0x50"}},"functions":{}}

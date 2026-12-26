@@ -1,0 +1,1 @@
+{"name":"ERelativeBodyVolumeShapeType","values":{"Sphere":"0","Capsule":"1","HalfEllipsoid":"2"},"content":"// Enum /Script/RelativeBodyAnimInfo.ERelativeBodyVolumeShapeType\nenum class ERelativeBodyVolumeShapeType : uint8_t\n{\n\tSphere = 0,\n\tCapsule = 1,\n\tHalfEllipsoid = 2,\n};"}

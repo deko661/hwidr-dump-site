@@ -1,0 +1,1 @@
+{"name":"TestMappingArray","parent":"","size":"0x20","members":{"TestArray":{"type":"struct TArray<struct FTestPropertyToMap>","offset":"0x0"},"TestContainerArray":{"type":"struct TArray<struct FTestMappingPropertyContainer>","offset":"0x10"}},"functions":{}}

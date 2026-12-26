@@ -1,0 +1,1 @@
+{"name":"EMMESimProxyTickMode","values":{"Default":"0","PerformMovement":"1","Public":"2","EMMSPrivacy_MAX":"3"},"content":"// Enum /Script/FortniteGame.EMMESimProxyTickMode\nenum class EMMESimProxyTickMode : uint8_t\n{\n\tDefault = 0,\n\tPerformMovement = 1,\n\tPublic = 2,\n\tEMMSPrivacy_MAX = 3,\n};"}

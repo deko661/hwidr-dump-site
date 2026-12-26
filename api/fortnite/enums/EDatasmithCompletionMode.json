@@ -1,0 +1,1 @@
+{"name":"EDatasmithCompletionMode","values":{"KeepState":"0","ProjectDefault":"1","Wrap":"2","Mirror":"3"},"content":"// Enum /Script/DatasmithCore.EDatasmithCompletionMode\nenum class EDatasmithCompletionMode : uint8_t\n{\n\tKeepState = 0,\n\tProjectDefault = 1,\n\tWrap = 2,\n\tMirror = 3,\n};"}

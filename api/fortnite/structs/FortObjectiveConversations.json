@@ -1,0 +1,1 @@
+{"name":"FortObjectiveConversations","parent":"","size":"0x18","members":{"PlayType":{"type":"enum class EFortObjectiveConversationPlayType","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"Conversations":{"type":"struct TArray<struct TSoftObjectPtr<class UObject>>","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"CommunityVoteInfo","parent":"","size":"0x30","members":{"ElectionId":{"type":"class FString","offset":"0x0"},"VoteHistory":{"type":"uint8_t>","offset":"0x10"},"LastVoteGranted":{"type":"struct FDateTime","offset":"0x20"},"VotesRemaining":{"type":"int32_t","offset":"0x28"},"pad_2c":{"type":"uint8_t","offset":"0x2c"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EMoveToolPlacementCheckResult","values":{"Untested":"0","Invalid":"1","EMoveToolPlacementCheckResult_MAX":"2","None":"4"},"content":"// Enum /Script/FortniteGame.EMoveToolPlacementCheckResult\nenum class EMoveToolPlacementCheckResult : uint8_t\n{\n\tUntested = 0,\n\tInvalid = 1,\n\tEMoveToolPlacementCheckResult_MAX = 2,\n\tNone = 4,\n};"}

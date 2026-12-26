@@ -1,0 +1,1 @@
+{"name":"UCreateCustomizableWidgetOperation","parent":"UDragDropOperation","size":"0xc0","members":{"AvailableInstancesPool":{"type":"struct TSet<uint8_t>","offset":"0x90"},"Scene":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0xa0"}},"functions":{}}

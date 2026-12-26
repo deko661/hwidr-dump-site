@@ -1,0 +1,1 @@
+{"name":"UFortCloudSaveItemDefinition","parent":"UFortMetadataItemDefinition","size":"0xa8","members":{"pad_9b":{"type":"uint8_t","offset":"0x9b"},"ContentVersion":{"type":"int32_t","offset":"0xa0"},"pad_a4":{"type":"uint8_t","offset":"0xa4"}},"functions":{}}

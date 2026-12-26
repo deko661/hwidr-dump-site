@@ -1,0 +1,1 @@
+{"name":"UAthenaMapScreenContainerTabButton","parent":"UCommonButtonLegacy","size":"0x1640","members":{"LazyImage_Icon":{"type":"class UCommonLazyImage*","offset":"0x1620"},"Text_Title":{"type":"class UCommonTextBlock*","offset":"0x1628"},"ImageSize_Mobile":{"type":"struct FVector2D","offset":"0x1630"}},"functions":{}}

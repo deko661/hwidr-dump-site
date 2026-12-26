@@ -1,0 +1,1 @@
+{"name":"ECreativeKeyLockState","values":{"LOCKED":"0","INVALID":"1","Spawner":"2","Aircraft":"3"},"content":"// Enum /Script/FortniteGame.ECreativeKeyLockState\nenum class ECreativeKeyLockState : uint8_t\n{\n\tLOCKED = 0,\n\tINVALID = 1,\n\tSpawner = 2,\n\tAircraft = 3,\n};"}

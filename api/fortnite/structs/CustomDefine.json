@@ -1,0 +1,1 @@
+{"name":"CustomDefine","parent":"","size":"0x20","members":{"DefineName":{"type":"class FString","offset":"0x0"},"DefineValue":{"type":"class FString","offset":"0x10"}},"functions":{}}

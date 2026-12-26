@@ -1,0 +1,1 @@
+{"name":"ERBFVectorDistanceType","values":{"Euclidean":"0","ArcLength":"1","Point":"2","Max":"3"},"content":"// Enum /Script/RigVM.ERBFVectorDistanceType\nenum class ERBFVectorDistanceType : uint8_t\n{\n\tEuclidean = 0,\n\tArcLength = 1,\n\tPoint = 2,\n\tMax = 3,\n};"}

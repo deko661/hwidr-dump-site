@@ -1,0 +1,1 @@
+{"name":"UFortPurchaseHistoryBundleEntry","parent":"UFortPurchaseHistoryEntryBase","size":"0x16c0","members":{"bIsExpanded":{"type":"bool","offset":"0x16b0"},"pad_16b1":{"type":"uint8_t","offset":"0x16b1"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UAsyncAction_WaitForGlobalEventRouter","parent":"UCancellableAsyncAction","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"OnEventRouterAvailable":{"type":"struct FMulticastScriptDelegate","offset":"0x30"},"pad_40":{"type":"uint8_t","offset":"0x40"}},"functions":{}}

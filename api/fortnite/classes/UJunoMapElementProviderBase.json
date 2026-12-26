@@ -1,0 +1,1 @@
+{"name":"UJunoMapElementProviderBase","parent":"UObject","size":"0xb0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"LayerNames":{"type":"uint8_t>","offset":"0x28"},"TagQuery":{"type":"struct FGameplayTagQuery","offset":"0x38"},"pad_80":{"type":"uint8_t","offset":"0x80"}},"functions":{}}

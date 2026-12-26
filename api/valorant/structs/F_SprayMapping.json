@@ -1,0 +1,1 @@
+{"name":"F_SprayMapping","parent":"","size":"0x18","members":{"SprayEquipSlotDataAsset":{"type":"void*","offset":"0x0"},"SprayDataAsset":{"type":"void*","offset":"0x8"},"SprayLevelDataAsset":{"type":"void*","offset":"0x10"}},"functions":{}}

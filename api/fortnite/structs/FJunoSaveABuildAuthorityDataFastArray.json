@@ -1,0 +1,1 @@
+{"name":"FJunoSaveABuildAuthorityDataFastArray","parent":"FFastArraySerializer","size":"0x60","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"Entries":{"type":"struct TArray<struct FQuickBuildAuthorityDataEntry>","offset":"0x48"},"OwningActor":{"type":"class AJunoSaveABuildActor*","offset":"0x58"}},"functions":{}}

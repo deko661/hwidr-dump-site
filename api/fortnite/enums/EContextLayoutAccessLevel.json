@@ -1,0 +1,1 @@
+{"name":"EContextLayoutAccessLevel","values":{"Editable":"0","EContextLayoutAccessLevel_MAX":"1","NonMobile":"2"},"content":"// Enum /Script/FortniteUI.EContextLayoutAccessLevel\nenum class EContextLayoutAccessLevel : uint8_t\n{\n\tEditable = 0,\n\tEContextLayoutAccessLevel_MAX = 1,\n\tNonMobile = 2,\n};"}

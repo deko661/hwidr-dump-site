@@ -1,0 +1,1 @@
+{"name":"FRadialDamageEvent","parent":"FDamageEvent","size":"0x50","members":{"Params":{"type":"struct FRadialDamageParams","offset":"0x10"},"pad_24":{"type":"uint8_t","offset":"0x24"},"origin":{"type":"struct FVector","offset":"0x28"},"ComponentHits":{"type":"struct TArray<struct FHitResult>","offset":"0x40"}},"functions":{}}

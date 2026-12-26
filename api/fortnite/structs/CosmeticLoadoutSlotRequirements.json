@@ -1,0 +1,1 @@
+{"name":"CosmeticLoadoutSlotRequirements","parent":"","size":"0x50","members":{"RequiredTags":{"type":"struct FGameplayTagContainer","offset":"0x0"},"DeniedTags":{"type":"struct FGameplayTagContainer","offset":"0x20"},"AllowedItemTypes":{"type":"struct TArray<struct FPrimaryAssetType>","offset":"0x40"}},"functions":{}}

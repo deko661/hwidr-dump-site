@@ -1,0 +1,1 @@
+{"name":"F_ParticipantInfo","parent":"","size":"0x60","members":{"Name":{"type":"FString","offset":"0x0"},"Tag":{"type":"FString","offset":"0x10"},"Customization":{"type":"std::uint8_t","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"E_EEnvQueryParam","values":{"Float":"0","Int":"1","Bool":"2","EEnvQueryParam_MAX":"3"},"content":"// Object index 11724\n    enum class E_EEnvQueryParam : std::uint8_t\n    {\n        Float = 0,\n        Int = 1,\n        Bool = 2,\n        EEnvQueryParam_MAX = 3,\n    };"}

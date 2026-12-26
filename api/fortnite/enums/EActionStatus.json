@@ -1,0 +1,1 @@
+{"name":"EActionStatus","values":{"Pending":"0","Completed":"1","POL_FilterActorsWithoutVolumeReference":"2","POL_MAX":"3"},"content":"// Enum /Script/FortniteGame.EActionStatus\nenum class EActionStatus : uint8_t\n{\n\tPending = 0,\n\tCompleted = 1,\n\tPOL_FilterActorsWithoutVolumeReference = 2,\n\tPOL_MAX = 3,\n};"}

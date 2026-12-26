@@ -1,0 +1,1 @@
+{"name":"ECosmeticItemPreviewActorOverrideMethod","values":{"Explicit":"0","ECosmeticItemPreviewActorOverrideMethod_MAX":"1","Success":"2"},"content":"// Enum /Script/FortniteGame.ECosmeticItemPreviewActorOverrideMethod\nenum class ECosmeticItemPreviewActorOverrideMethod : uint8_t\n{\n\tExplicit = 0,\n\tECosmeticItemPreviewActorOverrideMethod_MAX = 1,\n\tSuccess = 2,\n};"}

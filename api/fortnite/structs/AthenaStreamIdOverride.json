@@ -1,0 +1,1 @@
+{"name":"AthenaStreamIdOverride","parent":"","size":"0x20","members":{"SourceName":{"type":"class FString","offset":"0x0"},"OverriddenId":{"type":"class FString","offset":"0x10"}},"functions":{}}

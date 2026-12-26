@@ -1,0 +1,1 @@
+{"name":"UFortSettingModel_Collection","parent":"UFortSettingModel_CollectionBase","size":"0x88","members":{"SettingModelClasses":{"type":"struct TArray<class UFortSettingValueModel*>","offset":"0x78"}},"functions":{}}

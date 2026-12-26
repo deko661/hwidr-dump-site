@@ -1,0 +1,1 @@
+{"name":"UImageSequenceProtocol_JPG","parent":"UCompressedImageSequenceProtocol","size":"0xa0","members":{"pad_9c":{"type":"uint8_t","offset":"0x9c"}},"functions":{}}

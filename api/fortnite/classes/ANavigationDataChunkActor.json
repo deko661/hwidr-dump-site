@@ -1,0 +1,1 @@
+{"name":"ANavigationDataChunkActor","parent":"APartitionActor","size":"0x2c0","members":{"NavDataChunks":{"type":"struct TArray<class UNavigationDataChunk*>","offset":"0x278"},"DataChunkActorBounds":{"type":"struct FBox","offset":"0x288"}},"functions":{}}

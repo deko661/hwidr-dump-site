@@ -1,0 +1,1 @@
+{"name":"UFortMenuFlowStep_TryShowSocialImport","parent":"UFortMenuFlowStep_StartupWidget","size":"0x50","members":{"SocialImportPanelClass":{"type":"class UFortSocialImportPanel*","offset":"0x48"}},"functions":{}}

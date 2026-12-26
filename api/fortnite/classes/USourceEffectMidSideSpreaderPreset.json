@@ -1,0 +1,1 @@
+{"name":"USourceEffectMidSideSpreaderPreset","parent":"USoundEffectSourcePreset","size":"0xa0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Settings":{"type":"struct FSourceEffectMidSideSpreaderSettings","offset":"0x98"}},"functions":{}}

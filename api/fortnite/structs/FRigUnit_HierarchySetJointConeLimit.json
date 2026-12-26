@@ -1,0 +1,1 @@
+{"name":"FRigUnit_HierarchySetJointConeLimit","parent":"FRigUnit_PhysicsBaseMutable","size":"0x40","members":{"PhysicsJointComponentKey":{"type":"struct FRigComponentKey","offset":"0x10"},"ConeLimit":{"type":"struct FRigPhysicsConeLimit","offset":"0x1c"},"pad_3c":{"type":"uint8_t","offset":"0x3c"}},"functions":{}}

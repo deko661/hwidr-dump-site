@@ -1,0 +1,1 @@
+{"name":"ELayeredAudioTriggerDirection","values":{"AnyDirection":"0","Sideways":"1","Count":"2"},"content":"// Enum /Script/FortniteGame.ELayeredAudioTriggerDirection\nenum class ELayeredAudioTriggerDirection : uint8_t\n{\n\tAnyDirection = 0,\n\tSideways = 1,\n\tCount = 2,\n};"}

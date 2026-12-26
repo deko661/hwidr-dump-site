@@ -1,0 +1,1 @@
+{"name":"ESoundGeneratorPlayerChannelCount","values":{"Mono":"1","ESoundGeneratorPlayerChannelCount_MAX":"2","AwaitingEvents":"3"},"content":"// Enum /Script/SoundGeneratorPlayer.ESoundGeneratorPlayerChannelCount\nenum class ESoundGeneratorPlayerChannelCount : uint8_t\n{\n\tMono = 1,\n\tESoundGeneratorPlayerChannelCount_MAX = 2,\n\tAwaitingEvents = 3,\n};"}

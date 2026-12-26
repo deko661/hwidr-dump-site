@@ -1,0 +1,1 @@
+{"name":"PlayerAbilitiesOnGamePhaseAbilityList","parent":"","size":"0x20","members":{"AbilitySetsToAdd":{"type":"struct TArray<class UFortAbilitySet*>","offset":"0x0"},"AbilitySetsToRemove":{"type":"struct TArray<class UFortAbilitySet*>","offset":"0x10"}},"functions":{}}

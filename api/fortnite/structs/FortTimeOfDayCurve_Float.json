@@ -1,0 +1,1 @@
+{"name":"FortTimeOfDayCurve_Float","parent":"","size":"0x10","members":{"Curve":{"type":"class UCurveFloat*","offset":"0x0"},"FlatValue":{"type":"float","offset":"0x8"},"bUseCurve":{"type":"bool","offset":"0xc"},"pad_d":{"type":"uint8_t","offset":"0xd"}},"functions":{}}

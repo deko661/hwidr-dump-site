@@ -1,0 +1,1 @@
+{"name":"FortMappingContextOverlapFilter","parent":"","size":"0x28","members":{"MappingContextTag":{"type":"struct FGameplayTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"OverlappingMappingContexts":{"type":"struct FGameplayTagContainer","offset":"0x8"}},"functions":{}}

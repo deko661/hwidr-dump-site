@@ -1,0 +1,1 @@
+{"name":"ECustomControlsTargetingType","values":{"None":"4","Windup":"1","ECustomControlsTargetingType_MAX":"2"},"content":"// Enum /Script/CustomControlsRuntime.ECustomControlsTargetingType\nenum class ECustomControlsTargetingType : uint8_t\n{\n\tNone = 0,\n\tWindup = 1,\n\tECustomControlsTargetingType_MAX = 2,\n\tNone = 4,\n};"}

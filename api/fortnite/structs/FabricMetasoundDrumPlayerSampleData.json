@@ -1,0 +1,1 @@
+{"name":"FabricMetasoundDrumPlayerSampleData","parent":"","size":"0x18","members":{"SampleLabel":{"type":"class FText","offset":"0x0"},"WaveAsset":{"type":"class USoundWave*","offset":"0x10"}},"functions":{}}

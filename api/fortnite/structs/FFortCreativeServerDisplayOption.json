@@ -1,0 +1,1 @@
+{"name":"FFortCreativeServerDisplayOption","parent":"FTableRowBase","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Image":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x8"},"Color":{"type":"struct FLinearColor","offset":"0x28"}},"functions":{}}

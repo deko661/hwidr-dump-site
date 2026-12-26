@@ -1,0 +1,1 @@
+{"name":"EDynamicVolumeDeactivationPolicy","values":{"UnloadContent":"0","KeepContentReloadLevel":"1","Unloaded":"2","Loaded":"3"},"content":"// Enum /Script/DynamicVolume.EDynamicVolumeDeactivationPolicy\nenum class EDynamicVolumeDeactivationPolicy : uint8_t\n{\n\tUnloadContent = 0,\n\tKeepContentReloadLevel = 1,\n\tUnloaded = 2,\n\tLoaded = 3,\n};"}

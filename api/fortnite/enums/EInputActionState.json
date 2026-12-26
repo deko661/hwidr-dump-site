@@ -1,0 +1,1 @@
+{"name":"EInputActionState","values":{"Enabled":"0","Hidden":"1","EInputActionState_MAX":"2","Linear":"4"},"content":"// Enum /Script/CommonUI.EInputActionState\nenum class EInputActionState : uint8_t\n{\n\tEnabled = 0,\n\tHidden = 1,\n\tEInputActionState_MAX = 2,\n\tLinear = 4,\n};"}

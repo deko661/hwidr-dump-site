@@ -1,0 +1,1 @@
+{"name":"EFortHandIKOverrideType","values":{"UseDefault":"0","ForceIK":"1","EFortHandIKOverrideType_MAX":"2","Single":"4"},"content":"// Enum /Script/FortniteGame.EFortHandIKOverrideType\nenum class EFortHandIKOverrideType : uint8_t\n{\n\tUseDefault = 0,\n\tForceIK = 1,\n\tEFortHandIKOverrideType_MAX = 2,\n\tSingle = 4,\n};"}

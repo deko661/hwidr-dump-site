@@ -1,0 +1,1 @@
+{"name":"PlayerAugmentsPersistenceData","parent":"","size":"0x18","members":{"roll_count_since_last_unlock":{"type":"int32_t","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"carry_over_player_augments":{"type":"struct TArray<struct FCarryOverPlayerAugmentPersistenceData>","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"LightProperty_Color","parent":"","size":"0x18","members":{"bEnabled":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"Color":{"type":"struct FLinearColor","offset":"0x4"},"bUsingSRGB":{"type":"bool","offset":"0x14"},"pad_15":{"type":"uint8_t","offset":"0x15"}},"functions":{}}

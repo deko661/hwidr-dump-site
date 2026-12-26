@@ -1,0 +1,1 @@
+{"name":"FortShopStorefront","parent":"","size":"0x20","members":{"SectionGroups":{"type":"struct TArray<struct FFortStorefrontSectionGroup>","offset":"0x0"},"ID":{"type":"class FString","offset":"0x10"}},"functions":{}}

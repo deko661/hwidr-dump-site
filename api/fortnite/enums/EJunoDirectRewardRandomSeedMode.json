@@ -1,0 +1,1 @@
+{"name":"EJunoDirectRewardRandomSeedMode","values":{"FullyRandom":"0","EJunoDirectRewardRandomSeedMode_MAX":"1","Equipped":"2"},"content":"// Enum /Script/JunoGameNative.EJunoDirectRewardRandomSeedMode\nenum class EJunoDirectRewardRandomSeedMode : uint8_t\n{\n\tFullyRandom = 0,\n\tEJunoDirectRewardRandomSeedMode_MAX = 1,\n\tEquipped = 2,\n};"}

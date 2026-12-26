@@ -1,0 +1,1 @@
+{"name":"USproutPlayerStateComp_Neighborhood","parent":"UFortPlayerStateComponent","size":"0xd8","members":{"OnHomeNeighborhoodIdChanged":{"type":"struct FMulticastScriptDelegate","offset":"0xb8"},"HomeNeighborhoodId":{"type":"struct FGuid","offset":"0xc8"}},"functions":{}}

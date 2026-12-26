@@ -1,0 +1,1 @@
+{"name":"EFortActorIndicatorContainerWidget","values":{"Top":"0","Bottom":"1","ServerAuthoritative":"2","EFortActorSpawnerAuthority_MAX":"3"},"content":"// Enum /Script/FortniteGame.EFortActorIndicatorContainerWidget\nenum class EFortActorIndicatorContainerWidget : uint8_t\n{\n\tTop = 0,\n\tBottom = 1,\n\tServerAuthoritative = 2,\n\tEFortActorSpawnerAuthority_MAX = 3,\n};"}

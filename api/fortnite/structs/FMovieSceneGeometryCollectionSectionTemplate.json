@@ -1,0 +1,1 @@
+{"name":"FMovieSceneGeometryCollectionSectionTemplate","parent":"FMovieSceneEvalTemplate","size":"0x58","members":{"pad_1c":{"type":"uint8_t","offset":"0x1c"},"Params":{"type":"struct FMovieSceneGeometryCollectionSectionTemplateParameters","offset":"0x20"}},"functions":{}}

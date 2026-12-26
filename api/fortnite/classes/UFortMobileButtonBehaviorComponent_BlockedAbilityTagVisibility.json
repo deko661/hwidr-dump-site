@@ -1,0 +1,1 @@
+{"name":"UFortMobileButtonBehaviorComponent_BlockedAbilityTagVisibility","parent":"UFortMobileButtonBehaviorComponent_TagVisibility","size":"0x70","members":{"AbilitySystemComponent":{"type":"class UFortAbilitySystemComponent*","offset":"0x68"}},"functions":{}}

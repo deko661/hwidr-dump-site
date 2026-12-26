@@ -1,0 +1,1 @@
+{"name":"EJunoHudMenuScreen","values":{"InventoryScreen":"0","CollectionScreen":"1","Max_None":"2","None":"4","SelectedDestination":"5"},"content":"// Enum /Script/JunoGameUI.EJunoHudMenuScreen\nenum class EJunoHudMenuScreen : uint8_t\n{\n\tInventoryScreen = 0,\n\tCollectionScreen = 1,\n\tMax_None = 2,\n\tNone = 4,\n\tSelectedDestination = 5,\n};"}

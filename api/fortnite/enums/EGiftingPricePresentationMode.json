@@ -1,0 +1,1 @@
+{"name":"EGiftingPricePresentationMode","values":{"MtxCurrency":"0","Hidden":"1","ItemList":"2","EGiftingScreenPresentationMode_MAX":"3"},"content":"// Enum /Script/GiftingUI.EGiftingPricePresentationMode\nenum class EGiftingPricePresentationMode : uint8_t\n{\n\tMtxCurrency = 0,\n\tHidden = 1,\n\tItemList = 2,\n\tEGiftingScreenPresentationMode_MAX = 3,\n};"}

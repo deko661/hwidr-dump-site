@@ -1,0 +1,1 @@
+{"name":"AddEncounterPrefabTagStateTreeTaskInstanceData","parent":"","size":"0x10","members":{"PrefabTag":{"type":"struct FGameplayTag","offset":"0x0"},"bRemoveOnExit":{"type":"bool","offset":"0x4"},"pad_5":{"type":"uint8_t","offset":"0x5"},"UserActor":{"type":"class AActor*","offset":"0x8"}},"functions":{}}

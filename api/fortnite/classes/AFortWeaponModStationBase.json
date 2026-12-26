@@ -1,0 +1,1 @@
+{"name":"AFortWeaponModStationBase","parent":"ABuildingProp","size":"0xc28","members":{"pad_b49":{"type":"uint8_t","offset":"0xb49"},"MarkerDisplay":{"type":"struct FMarkedActorDisplayInfo","offset":"0xb50"},"MarkerPositionOffset":{"type":"struct FVector","offset":"0xc00"},"OnForceEndInteractionDelegate":{"type":"struct FMulticastScriptDelegate","offset":"0xc18"}},"functions":{}}

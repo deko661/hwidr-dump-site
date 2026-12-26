@@ -1,0 +1,1 @@
+{"name":"UNamedInterfaces","parent":"UObject","size":"0x60","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"NamedInterfaces":{"type":"struct TArray<struct FNamedInterface>","offset":"0x28"},"NamedInterfaceDefs":{"type":"struct TArray<struct FNamedInterfaceDef>","offset":"0x38"},"pad_48":{"type":"uint8_t","offset":"0x48"}},"functions":{}}

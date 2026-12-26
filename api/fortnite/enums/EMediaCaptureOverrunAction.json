@@ -1,0 +1,1 @@
+{"name":"EMediaCaptureOverrunAction","values":{"Flush":"0","EMediaCaptureOverrunAction_MAX":"1","Texture":"2"},"content":"// Enum /Script/MediaIOCore.EMediaCaptureOverrunAction\nenum class EMediaCaptureOverrunAction : uint8_t\n{\n\tFlush = 0,\n\tEMediaCaptureOverrunAction_MAX = 1,\n\tTexture = 2,\n};"}

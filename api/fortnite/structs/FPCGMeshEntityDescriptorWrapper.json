@@ -1,0 +1,1 @@
+{"name":"FPCGMeshEntityDescriptorWrapper","parent":"FPCGMeshDescriptorWrapperBase","size":"0x58","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Descriptor":{"type":"struct FPCGMeshEntityComponentDescriptor","offset":"0x8"},"pad_48":{"type":"uint8_t","offset":"0x48"}},"functions":{}}

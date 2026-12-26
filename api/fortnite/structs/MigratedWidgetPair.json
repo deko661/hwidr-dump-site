@@ -1,0 +1,1 @@
+{"name":"MigratedWidgetPair","parent":"","size":"0x18","members":{"RuntimeWidget":{"type":"class UHLTV2WidgetWrapper*","offset":"0x0"},"ProxyWidget":{"type":"uint8_t","offset":"0x8"}},"functions":{}}

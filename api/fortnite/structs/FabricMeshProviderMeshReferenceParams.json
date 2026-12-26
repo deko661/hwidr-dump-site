@@ -1,0 +1,1 @@
+{"name":"FabricMeshProviderMeshReferenceParams","parent":"","size":"0x28","members":{"UniformScale":{"type":"double","offset":"0x0"},"ScalarParams":{"type":"struct TArray<struct FFabricMeshProviderMeshReferenceParamInfo_Scalar>","offset":"0x8"},"ColorParams":{"type":"struct TArray<struct FFabricMeshProviderMeshReferenceParamInfo_Color>","offset":"0x18"}},"functions":{}}

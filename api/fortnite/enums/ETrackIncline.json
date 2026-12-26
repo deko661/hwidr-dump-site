@@ -1,0 +1,1 @@
+{"name":"ETrackIncline","values":{"NoNeighbor":"0","Up":"1","GradualUp":"2","Max_None":"3"},"content":"// Enum /Script/FortniteGame.ETrackIncline\nenum class ETrackIncline : uint8_t\n{\n\tNoNeighbor = 0,\n\tUp = 1,\n\tGradualUp = 2,\n\tMax_None = 3,\n};"}

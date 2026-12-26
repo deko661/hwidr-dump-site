@@ -1,0 +1,1 @@
+{"name":"TextureSourceLayerColorInfo","parent":"","size":"0x20","members":{"ColorMin":{"type":"struct FLinearColor","offset":"0x0"},"ColorMax":{"type":"struct FLinearColor","offset":"0x10"}},"functions":{}}

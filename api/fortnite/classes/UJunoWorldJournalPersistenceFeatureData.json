@@ -1,0 +1,1 @@
+{"name":"UJunoWorldJournalPersistenceFeatureData","parent":"UJunoBasePFWPersistenceFeatureData","size":"0x68","members":{"pad_52":{"type":"uint8_t","offset":"0x52"},"JournalSaveData":{"type":"struct FJunoWorldJournalSaveData","offset":"0x58"}},"functions":{}}

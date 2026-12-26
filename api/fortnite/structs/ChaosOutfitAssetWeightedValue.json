@@ -1,0 +1,1 @@
+{"name":"ChaosOutfitAssetWeightedValue","parent":"","size":"0x20","members":{"bIsAnimatable":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"Low":{"type":"float","offset":"0x4"},"High":{"type":"float","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"},"WeightMap":{"type":"class FString","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"JunoKnowledgeRecipeStateFastEntry","parent":"","size":"0x18","members":{"RecipeGUID":{"type":"struct FGuid","offset":"0x0"},"CurrentState":{"type":"enum class EJunoKnowledgeState","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"}},"functions":{}}

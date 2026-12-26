@@ -1,0 +1,1 @@
+{"name":"EConvexHullSimplifyMethod","values":{"MeshQSlim":"0","EConvexHullSimplifyMethod_MAX":"1","VolumeCubeRoot":"2"},"content":"// Enum /Script/FractureEngine.EConvexHullSimplifyMethod\nenum class EConvexHullSimplifyMethod : uint8_t\n{\n\tMeshQSlim = 0,\n\tEConvexHullSimplifyMethod_MAX = 1,\n\tVolumeCubeRoot = 2,\n};"}

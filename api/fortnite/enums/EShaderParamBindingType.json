@@ -1,0 +1,1 @@
+{"name":"EShaderParamBindingType","values":{"None":"4","ReadOnlyResource":"1","EShaderParamBindingType_MAX":"2"},"content":"// Enum /Script/ComputeFramework.EShaderParamBindingType\nenum class EShaderParamBindingType : uint8_t\n{\n\tNone = 0,\n\tReadOnlyResource = 1,\n\tEShaderParamBindingType_MAX = 2,\n\tNone = 4,\n};"}

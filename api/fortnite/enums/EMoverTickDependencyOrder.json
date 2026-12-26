@@ -1,0 +1,1 @@
+{"name":"EMoverTickDependencyOrder","values":{"Before":"0","EMoverTickDependencyOrder_MAX":"1","UseClosestGeometry":"2"},"content":"// Enum /Script/Mover.EMoverTickDependencyOrder\nenum class EMoverTickDependencyOrder : uint8_t\n{\n\tBefore = 0,\n\tEMoverTickDependencyOrder_MAX = 1,\n\tUseClosestGeometry = 2,\n};"}

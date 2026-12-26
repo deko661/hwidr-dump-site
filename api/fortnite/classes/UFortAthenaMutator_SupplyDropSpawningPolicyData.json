@@ -1,0 +1,1 @@
+{"name":"UFortAthenaMutator_SupplyDropSpawningPolicyData","parent":"UFortAthenaMutator_SpawningPolicyData","size":"0xc0","members":{"pad_94":{"type":"uint8_t","offset":"0x94"},"SupplyDropInfo":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x98"},"CachedGameState":{"type":"class AFortGameStateAthena*","offset":"0xb8"}},"functions":{}}

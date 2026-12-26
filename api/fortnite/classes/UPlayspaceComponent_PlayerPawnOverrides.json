@@ -1,0 +1,1 @@
+{"name":"UPlayspaceComponent_PlayerPawnOverrides","parent":"UFortPlayspaceComponent","size":"0x118","members":{"pad_109":{"type":"uint8_t","offset":"0x109"},"bAllowPlayersUnderLandscape":{"type":"bool","offset":"0x110"},"pad_111":{"type":"uint8_t","offset":"0x111"}},"functions":{}}

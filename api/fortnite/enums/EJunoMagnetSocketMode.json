@@ -1,0 +1,1 @@
+{"name":"EJunoMagnetSocketMode","values":{"Fixed":"0","EJunoMagnetSocketMode_MAX":"1","Visit":"2"},"content":"// Enum /Script/JunoMagnet.EJunoMagnetSocketMode\nenum class EJunoMagnetSocketMode : uint8_t\n{\n\tFixed = 0,\n\tEJunoMagnetSocketMode_MAX = 1,\n\tVisit = 2,\n};"}

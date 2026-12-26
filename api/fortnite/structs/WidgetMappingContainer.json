@@ -1,0 +1,1 @@
+{"name":"WidgetMappingContainer","parent":"","size":"0x68","members":{"LegacyTag":{"type":"struct FGameplayTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"DefaultMapping":{"type":"struct FWidgetMapping","offset":"0x8"},"ContextMappings":{"type":"struct TArray<struct FWidgetMapping>","offset":"0x58"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FDelMarObjectiveFilter_DriftBoostDeactivated","parent":"FDelMarObjectiveFilterBase","size":"0x1b0","members":{"RequiredTotalDistance":{"type":"struct FDoubleRange","offset":"0x190"}},"functions":{}}

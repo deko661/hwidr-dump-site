@@ -1,0 +1,1 @@
+{"name":"AtomModelSelectionSet","parent":"","size":"0x28","members":{"PrimitiveIds":{"type":"struct TSet<uint8_t>","offset":"0x0"},"SelectionSetName":{"type":"struct FName","offset":"0x10"},"ImportedName":{"type":"struct FName","offset":"0x14"},"ID":{"type":"struct FGuid","offset":"0x18"}},"functions":{}}

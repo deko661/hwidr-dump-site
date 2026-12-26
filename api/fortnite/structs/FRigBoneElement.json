@@ -1,0 +1,1 @@
+{"name":"FRigBoneElement","parent":"FRigSingleParentElement","size":"0x80","members":{"pad_20":{"type":"uint8_t","offset":"0x20"},"BoneType":{"type":"enum class ERigBoneType","offset":"0x78"},"pad_79":{"type":"uint8_t","offset":"0x79"}},"functions":{}}

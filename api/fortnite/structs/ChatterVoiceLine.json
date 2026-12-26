@@ -1,0 +1,1 @@
+{"name":"ChatterVoiceLine","parent":"","size":"0x38","members":{"Text":{"type":"class FText","offset":"0x0"},"VoiceSound":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x10"},"Weight":{"type":"float","offset":"0x30"},"pad_34":{"type":"uint8_t","offset":"0x34"}},"functions":{}}

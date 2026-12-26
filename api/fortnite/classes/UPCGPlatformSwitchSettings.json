@@ -1,0 +1,1 @@
+{"name":"UPCGPlatformSwitchSettings","parent":"UPCGPlatformSwitchSettingsBase","size":"0xc0","members":{"pad_a4":{"type":"uint8_t","offset":"0xa4"},"PlatformOutputs":{"type":"struct TArray<struct FName>","offset":"0xa8"},"CookedPlatform":{"type":"struct FName","offset":"0xb8"},"CookedPlatformGroup":{"type":"struct FName","offset":"0xbc"}},"functions":{}}

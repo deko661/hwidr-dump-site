@@ -1,0 +1,1 @@
+{"name":"UFortAthenaAIBotCharacterCustomization","parent":"UObject","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CustomizationLoadout":{"type":"struct FCosmeticLoadout","offset":"0x28"}},"functions":{}}

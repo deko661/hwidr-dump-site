@@ -1,0 +1,1 @@
+{"name":"UAthenaCharacterPartItemDefinition","parent":"UAthenaCosmeticItemDefinition","size":"0x400","members":{"CharacterParts":{"type":"struct TArray<struct TSoftObjectPtr<class UObject>>","offset":"0x3f0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"AFirePetalTurtleHeadActor","parent":"AActor","size":"0x2b0","members":{"DistanceToAlwaysTickPose":{"type":"struct FScalableFloat","offset":"0x278"},"pad_2a0":{"type":"uint8_t","offset":"0x2a0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"POIPersistentActorEntry","parent":"","size":"0x40","members":{"SpawnedActor":{"type":"struct FPersistenceFrameworkLevelSaveSpawnablePtr","offset":"0x0"},"IdentifierTags":{"type":"struct FGameplayTagContainer","offset":"0x20"}},"functions":{}}

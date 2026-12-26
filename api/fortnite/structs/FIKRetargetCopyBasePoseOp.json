@@ -1,0 +1,1 @@
+{"name":"FIKRetargetCopyBasePoseOp","parent":"FIKRetargetOpBase","size":"0x88","members":{"pad_11":{"type":"uint8_t","offset":"0x11"},"Settings":{"type":"struct FIKRetargetCopyBasePoseOpSettings","offset":"0x18"},"pad_68":{"type":"uint8_t","offset":"0x68"}},"functions":{}}

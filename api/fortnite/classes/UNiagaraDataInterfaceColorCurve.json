@@ -1,0 +1,1 @@
+{"name":"UNiagaraDataInterfaceColorCurve","parent":"UNiagaraDataInterfaceCurveBase","size":"0x170","members":{"RedCurve":{"type":"struct FRichCurve","offset":"0x70"},"GreenCurve":{"type":"struct FRichCurve","offset":"0xb0"},"BlueCurve":{"type":"struct FRichCurve","offset":"0xf0"},"AlphaCurve":{"type":"struct FRichCurve","offset":"0x130"}},"functions":{}}

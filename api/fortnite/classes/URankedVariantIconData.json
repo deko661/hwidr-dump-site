@@ -1,0 +1,1 @@
+{"name":"URankedVariantIconData","parent":"UDataAsset","size":"0x58","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"UnlockRequirements":{"type":"class FText","offset":"0x28"},"RankedVariantIcons":{"type":"uint8_t>","offset":"0x38"},"RankedVariantNames":{"type":"uint8_t>","offset":"0x48"}},"functions":{}}

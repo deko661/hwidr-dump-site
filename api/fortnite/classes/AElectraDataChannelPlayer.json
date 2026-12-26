@@ -1,0 +1,1 @@
+{"name":"AElectraDataChannelPlayer","parent":"AActor","size":"0x2a8","members":{"OnTerminalError":{"type":"struct FMulticastScriptDelegate","offset":"0x278"},"pad_288":{"type":"uint8_t","offset":"0x288"}},"functions":{}}

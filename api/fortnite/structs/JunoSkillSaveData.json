@@ -1,0 +1,1 @@
+{"name":"JunoSkillSaveData","parent":"","size":"0x18","members":{"SkillTag":{"type":"struct FGameplayTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"SkillUpgrades":{"type":"struct TArray<struct FGameplayTag>","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FRigUnit_GetItemsInNameSpace","parent":"FRigUnit_RigModulesBase","size":"0x20","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TypeToSearch":{"type":"enum class ERigElementType","offset":"0x8"},"pad_9":{"type":"uint8_t","offset":"0x9"},"Items":{"type":"struct TArray<struct FRigElementKey>","offset":"0x10"}},"functions":{}}

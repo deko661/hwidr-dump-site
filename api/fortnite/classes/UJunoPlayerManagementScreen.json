@@ -1,0 +1,1 @@
+{"name":"UJunoPlayerManagementScreen","parent":"UCommonActivatableWidget","size":"0x4f0","members":{"pad_49c":{"type":"uint8_t","offset":"0x49c"},"Button_Close":{"type":"class UCommonButtonBase*","offset":"0x4e8"}},"functions":{}}

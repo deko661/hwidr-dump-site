@@ -1,0 +1,1 @@
+{"name":"UFortCampaignTeamMemberItemTracker","parent":"UFortCampaignTeamMemberEntry","size":"0x1670","members":{"pad_1655":{"type":"uint8_t","offset":"0x1655"},"TemplateIdsToTrack":{"type":"struct TArray<class FString>","offset":"0x1660"}},"functions":{}}

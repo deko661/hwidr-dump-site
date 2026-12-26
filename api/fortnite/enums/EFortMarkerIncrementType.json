@@ -1,0 +1,1 @@
+{"name":"EFortMarkerIncrementType","values":{"Single":"0","StackSize":"1","Initial":"2","Playing":"3"},"content":"// Enum /Script/FortniteGame.EFortMarkerIncrementType\nenum class EFortMarkerIncrementType : uint8_t\n{\n\tSingle = 0,\n\tStackSize = 1,\n\tInitial = 2,\n\tPlaying = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UFabricMetaSoundSplitterPatchWrapper","parent":"UFabricMetaSoundPatchWrapper","size":"0x4b0","members":{"pad_480":{"type":"uint8_t","offset":"0x480"},"SplitterNodes":{"type":"uint8_t>","offset":"0x4a0"}},"functions":{}}

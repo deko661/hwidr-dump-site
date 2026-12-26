@@ -1,0 +1,1 @@
+{"name":"VkEncryptionKeyResponse","parent":"","size":"0x30","members":{"Type":{"type":"class FString","offset":"0x0"},"Key":{"type":"struct FVkEncryptionKey","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ETournamentType","values":{"None":"0","FNCS":"1","VictoryCup":"2","ShopCup":"3","Next":"4","Direct":"5","PageLoad":"6"},"content":"// Enum /Script/CompeteUI.ETournamentType\nenum class ETournamentType : uint8_t\n{\n\tNone = 0,\n\tFNCS = 1,\n\tVictoryCup = 2,\n\tShopCup = 3,\n\tNext = 4,\n\tDirect = 5,\n\tPageLoad = 6,\n};"}

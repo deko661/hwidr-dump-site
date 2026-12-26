@@ -1,0 +1,1 @@
+{"name":"FMonologueFactTableRow","parent":"FTableRowBase","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Fact":{"type":"struct FMonologueFact","offset":"0x8"}},"functions":{}}

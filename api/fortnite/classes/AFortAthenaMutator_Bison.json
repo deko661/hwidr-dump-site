@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_Bison","parent":"AFortAthenaMutator","size":"0x350","members":{"pad_2e6":{"type":"uint8_t","offset":"0x2e6"},"GameMsg_IntroMessage":{"type":"struct FAthenaGameMessageData","offset":"0x2e8"},"pad_330":{"type":"uint8_t","offset":"0x330"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UDelMarPreviewCameraComponent","parent":"UCameraComponent","size":"0xae0","members":{"PreviewSlot":{"type":"struct FGameplayTag","offset":"0xad0"},"PreviewType":{"type":"enum class EDelMarPreviewCameraType","offset":"0xad4"},"pad_ad5":{"type":"uint8_t","offset":"0xad5"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ETeamChatRoomState","values":{"NotCreated":"0","Created":"1","ETeamChatRoomState_MAX":"2"},"content":"// Enum /Script/FortniteGame.ETeamChatRoomState\nenum class ETeamChatRoomState : uint8_t\n{\n\tNotCreated = 0,\n\tCreated = 1,\n\tETeamChatRoomState_MAX = 2,\n};"}

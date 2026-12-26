@@ -1,0 +1,1 @@
+{"name":"UDelMarFlowAnalyticsControllerComponent","parent":"UControllerComponent","size":"0xd0","members":{"FlowAnalyicsEventName":{"type":"class FString","offset":"0xb8"},"PlayerController":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0xc8"}},"functions":{}}

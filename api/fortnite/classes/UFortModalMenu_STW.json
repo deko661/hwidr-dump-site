@@ -1,0 +1,1 @@
+{"name":"UFortModalMenu_STW","parent":"UCommonActivatableWidget","size":"0x4a8","members":{"pad_49c":{"type":"uint8_t","offset":"0x49c"},"ContextProvidingObject":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x4a0"}},"functions":{}}

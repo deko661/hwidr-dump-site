@@ -1,0 +1,1 @@
+{"name":"PFWExtension_SaveFramework_SaveTargetMapping","parent":"","size":"0x18","members":{"MappedSaveTargetTypeNames":{"type":"struct TArray<struct FName>","offset":"0x0"},"InventoryVersionControllerName":{"type":"struct FName","offset":"0x10"},"FlushTargetsControllerName":{"type":"struct FName","offset":"0x14"}},"functions":{}}

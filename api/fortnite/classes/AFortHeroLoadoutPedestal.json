@@ -1,0 +1,1 @@
+{"name":"AFortHeroLoadoutPedestal","parent":"AFortItemPreviewPedestal","size":"0x528","members":{"SlotName":{"type":"struct FName","offset":"0x4e8"},"HeroLoadout":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x4ec"},"bIsSlotFocusedInUI":{"type":"bool","offset":"0x4f4"},"pad_4f5":{"type":"uint8_t","offset":"0x4f5"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EBTDecoratorLogic","values":{"Invalid":"0","And":"1","Not":"2","None":"4","Self":"5"},"content":"// Enum /Script/AIModule.EBTDecoratorLogic\nenum class EBTDecoratorLogic : uint8_t\n{\n\tInvalid = 0,\n\tAnd = 1,\n\tNot = 2,\n\tNone = 4,\n\tSelf = 5,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ENiagaraPlatformSetState","values":{"Disabled":"0","Active":"1","ENiagaraPlatformSetState_MAX":"2","AutoDetect":"4"},"content":"// Enum /Script/Niagara.ENiagaraPlatformSetState\nenum class ENiagaraPlatformSetState : uint8_t\n{\n\tDisabled = 0,\n\tActive = 1,\n\tENiagaraPlatformSetState_MAX = 2,\n\tAutoDetect = 4,\n};"}

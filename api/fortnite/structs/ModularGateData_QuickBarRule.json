@@ -1,0 +1,1 @@
+{"name":"ModularGateData_QuickBarRule","parent":"","size":"0x28","members":{"QuickBarRules":{"type":"struct TArray<struct FModularGateQuickBarRulePair>","offset":"0x0"},"RequiredItemsRange":{"type":"struct FInt32Range","offset":"0x10"},"pad_21":{"type":"uint8_t","offset":"0x21"},"bCountGateAsClosedIfNoSubjectMatches":{"type":"bool","offset":"0x20"}},"functions":{}}

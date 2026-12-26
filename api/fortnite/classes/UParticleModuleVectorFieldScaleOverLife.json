@@ -1,0 +1,1 @@
+{"name":"UParticleModuleVectorFieldScaleOverLife","parent":"UParticleModuleVectorFieldBase","size":"0x68","members":{"pad_2b":{"type":"uint8_t","offset":"0x2b"},"VectorFieldScaleOverLife":{"type":"class UDistributionFloat*","offset":"0x30"},"VectorFieldScaleOverLifeRaw":{"type":"struct FRawDistributionFloat","offset":"0x38"}},"functions":{}}

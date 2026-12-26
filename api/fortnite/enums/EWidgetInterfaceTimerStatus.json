@@ -1,0 +1,1 @@
+{"name":"EWidgetInterfaceTimerStatus","values":{"None":"4","Paused":"1","EWidgetInterfaceTimerStatus_MAX":"2"},"content":"// Enum /Script/FortniteGame.EWidgetInterfaceTimerStatus\nenum class EWidgetInterfaceTimerStatus : uint8_t\n{\n\tNone = 0,\n\tPaused = 1,\n\tEWidgetInterfaceTimerStatus_MAX = 2,\n\tNone = 4,\n};"}

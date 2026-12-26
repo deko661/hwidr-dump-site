@@ -1,0 +1,1 @@
+{"name":"FortVolumeDaySequenceModifierData","parent":"","size":"0x68","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Overrides":{"type":"struct FTimeOfDayDirectOverrides","offset":"0x8"},"TimeOfDay":{"type":"float","offset":"0x60"},"TimeOfDaySpeed":{"type":"float","offset":"0x64"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"PCGVirtualTexturePrimingInfo","parent":"","size":"0x28","members":{"VirtualTexture":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"Grid":{"type":"enum class EPCGHiGenGrid","offset":"0x20"},"WorldTexelSize":{"type":"float","offset":"0x24"}},"functions":{}}

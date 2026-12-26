@@ -1,0 +1,1 @@
+{"name":"FChaosMovementSettingsOverrides","parent":"FMoverDataStructBase","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ModeName":{"type":"struct FName","offset":"0x8"},"MaxSpeedOverride":{"type":"float","offset":"0xc"},"AccelerationOverride":{"type":"float","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

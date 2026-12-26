@@ -1,0 +1,1 @@
+{"name":"EGroomBindingType","values":{"NoneBinding":"0","Skinning":"1","None":"2","Guides":"3"},"content":"// Enum /Script/HairStrandsCore.EGroomBindingType\nenum class EGroomBindingType : uint8_t\n{\n\tNoneBinding = 0,\n\tSkinning = 1,\n\tNone = 2,\n\tGuides = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UFortHBMenuLocation","parent":"UFortMenuLocationDynamicUIScene","size":"0x90","members":{"bKeepWarm":{"type":"bool","offset":"0x50"},"pad_51":{"type":"uint8_t","offset":"0x51"},"SubPathRoutes":{"type":"uint8_t>","offset":"0x58"},"WarmUpConfig":{"type":"struct FFortHBMenuWarmUpConfig","offset":"0x68"}},"functions":{}}

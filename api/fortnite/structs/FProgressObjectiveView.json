@@ -1,0 +1,1 @@
+{"name":"FProgressObjectiveView","parent":"FObjectiveView","size":"0x90","members":{"AchievedCount":{"type":"double","offset":"0x80"},"RequiredCount":{"type":"double","offset":"0x88"}},"functions":{}}

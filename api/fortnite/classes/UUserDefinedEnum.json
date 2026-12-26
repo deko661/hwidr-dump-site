@@ -1,0 +1,1 @@
+{"name":"UUserDefinedEnum","parent":"UEnum","size":"0x78","members":{"pad_30":{"type":"uint8_t","offset":"0x30"},"DisplayNameMap":{"type":"uint8_t>","offset":"0x68"}},"functions":{}}

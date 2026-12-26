@@ -1,0 +1,1 @@
+{"name":"EBuildingActorComponentCreationPolicy","values":{"Never":"0","Always":"1","None":"2","SnapToCenter":"3"},"content":"// Enum /Script/FortniteGame.EBuildingActorComponentCreationPolicy\nenum class EBuildingActorComponentCreationPolicy : uint8_t\n{\n\tNever = 0,\n\tAlways = 1,\n\tNone = 2,\n\tSnapToCenter = 3,\n};"}

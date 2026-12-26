@@ -1,0 +1,1 @@
+{"name":"ETrimSide","values":{"RemoveInside":"0","ETrimSide_MAX":"1","Button":"2"},"content":"// Enum /Script/ModelingOperators.ETrimSide\nenum class ETrimSide : uint8_t\n{\n\tRemoveInside = 0,\n\tETrimSide_MAX = 1,\n\tButton = 2,\n};"}

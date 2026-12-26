@@ -1,0 +1,1 @@
+{"name":"ENetworkPredictionTickPhaseMode","values":{"UnifiedWorldPreActorTick":"0","ENetworkPredictionTickPhaseMode_MAX":"1","Independent":"2"},"content":"// Enum /Script/NetworkPrediction.ENetworkPredictionTickPhaseMode\nenum class ENetworkPredictionTickPhaseMode : uint8_t\n{\n\tUnifiedWorldPreActorTick = 0,\n\tENetworkPredictionTickPhaseMode_MAX = 1,\n\tIndependent = 2,\n};"}

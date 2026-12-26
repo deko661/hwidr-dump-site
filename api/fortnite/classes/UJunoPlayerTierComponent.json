@@ -1,0 +1,1 @@
+{"name":"UJunoPlayerTierComponent","parent":"UFortControllerComponent","size":"0x108","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"PlayerTierValueChanged":{"type":"struct FMulticastScriptDelegate","offset":"0xc0"},"PlayerTierComparisonOffset":{"type":"struct FScalableFloat","offset":"0xd0"},"pad_f8":{"type":"uint8_t","offset":"0xf8"}},"functions":{}}

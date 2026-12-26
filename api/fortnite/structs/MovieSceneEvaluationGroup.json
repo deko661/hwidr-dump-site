@@ -1,0 +1,1 @@
+{"name":"MovieSceneEvaluationGroup","parent":"","size":"0x30","members":{"LUTIndices":{"type":"struct TArray<struct FMovieSceneEvaluationGroupLUTIndex>","offset":"0x0"},"TrackLUT":{"type":"struct TArray<struct FMovieSceneFieldEntry_EvaluationTrack>","offset":"0x10"},"SectionLUT":{"type":"struct TArray<struct FMovieSceneFieldEntry_ChildTemplate>","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ESocialImportPanelType","values":{"Athena":"0","ESocialImportPanelType_MAX":"1","None":"2"},"content":"// Enum /Script/FortniteUI.ESocialImportPanelType\nenum class ESocialImportPanelType : uint8_t\n{\n\tAthena = 0,\n\tESocialImportPanelType_MAX = 1,\n\tNone = 2,\n};"}

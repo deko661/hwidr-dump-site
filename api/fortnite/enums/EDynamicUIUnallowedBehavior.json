@@ -1,0 +1,1 @@
+{"name":"EDynamicUIUnallowedBehavior","values":{"Hide":"0","Destroy":"1","Unparent":"2","EWidgetSlottingRemovalType_MAX":"3"},"content":"// Enum /Script/DynamicUI.EDynamicUIUnallowedBehavior\nenum class EDynamicUIUnallowedBehavior : uint8_t\n{\n\tHide = 0,\n\tDestroy = 1,\n\tUnparent = 2,\n\tEWidgetSlottingRemovalType_MAX = 3,\n};"}

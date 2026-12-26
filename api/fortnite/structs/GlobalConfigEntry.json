@@ -1,0 +1,1 @@
+{"name":"GlobalConfigEntry","parent":"","size":"0x18","members":{"Value":{"type":"class FString","offset":"0x0"},"LastAccessed":{"type":"struct FDateTime","offset":"0x10"}},"functions":{}}

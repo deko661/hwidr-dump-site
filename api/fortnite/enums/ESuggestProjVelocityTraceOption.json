@@ -1,0 +1,1 @@
+{"name":"ESuggestProjVelocityTraceOption","values":{"DoNotTrace":"0","OnlyTraceWhileAscending":"1","Drive":"2","Disabled":"3"},"content":"// Enum /Script/Engine.ESuggestProjVelocityTraceOption\nenum class ESuggestProjVelocityTraceOption : uint8_t\n{\n\tDoNotTrace = 0,\n\tOnlyTraceWhileAscending = 1,\n\tDrive = 2,\n\tDisabled = 3,\n};"}

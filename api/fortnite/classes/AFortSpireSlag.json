@@ -1,0 +1,1 @@
+{"name":"AFortSpireSlag","parent":"ABuildingContainer","size":"0xde0","members":{"pad_dc9":{"type":"uint8_t","offset":"0xdc9"},"bUseDamageSet":{"type":"bool","offset":"0xdc8"}},"functions":{}}

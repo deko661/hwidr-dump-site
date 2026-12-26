@@ -1,0 +1,1 @@
+{"name":"DaySequenceBindingReferences","parent":"","size":"0x40","members":{"BindingIdToReferences":{"type":"uint8_t>","offset":"0x0"},"AnimSequenceInstances":{"type":"struct TSet<uint8_t>","offset":"0x10"},"SpecializedReferenceToGuid":{"type":"uint8_t>","offset":"0x20"},"GuidToSpecializedReference":{"type":"uint8_t>","offset":"0x30"}},"functions":{}}

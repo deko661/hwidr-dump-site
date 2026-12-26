@@ -1,0 +1,1 @@
+{"name":"UFortItemGroupingRule_ItemTagQuery","parent":"UFortItemGroupingRule","size":"0x70","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ItemTagQuery":{"type":"struct FGameplayTagQuery","offset":"0x28"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortMissionInfoIndicator","parent":"UFortSlateHUDIndicator","size":"0xf0","members":{"pad_7a":{"type":"uint8_t","offset":"0x7a"}},"functions":{}}

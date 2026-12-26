@@ -1,0 +1,1 @@
+{"name":"EEpicLeaderboardTimeWindow","values":{"Daily":"0","Monthly":"1","EEpicLeaderboardTimeWindow_MAX":"2","Min":"4"},"content":"// Enum /Script/EpicGameplayStatsRuntime.EEpicLeaderboardTimeWindow\nenum class EEpicLeaderboardTimeWindow : uint8_t\n{\n\tDaily = 0,\n\tMonthly = 1,\n\tEEpicLeaderboardTimeWindow_MAX = 2,\n\tMin = 4,\n};"}

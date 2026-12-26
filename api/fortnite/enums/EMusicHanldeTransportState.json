@@ -1,0 +1,1 @@
+{"name":"EMusicHanldeTransportState","values":{"PreparingToPlay":"0","Playing":"1","Stale":"2","DirectMapped":"4","NearestQuantizedPosition":"5"},"content":"// Enum /Script/MusicEnvironment.EMusicHanldeTransportState\nenum class EMusicHanldeTransportState : uint8_t\n{\n\tPreparingToPlay = 0,\n\tPlaying = 1,\n\tStale = 2,\n\tDirectMapped = 4,\n\tNearestQuantizedPosition = 5,\n};"}

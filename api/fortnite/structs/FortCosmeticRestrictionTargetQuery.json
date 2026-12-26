@@ -1,0 +1,1 @@
+{"name":"FortCosmeticRestrictionTargetQuery","parent":"","size":"0x50","members":{"TagQuery":{"type":"struct FGameplayTagQuery","offset":"0x0"},"ItemPrimaryAssetType":{"type":"struct FPrimaryAssetType","offset":"0x48"},"pad_4c":{"type":"uint8_t","offset":"0x4c"}},"functions":{}}

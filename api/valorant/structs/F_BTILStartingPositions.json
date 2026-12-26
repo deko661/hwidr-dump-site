@@ -1,0 +1,1 @@
+{"name":"F_BTILStartingPositions","parent":"","size":"0x20","members":{"Positions":{"type":"TArray<void>","offset":"0x0"},"YawsDegrees":{"type":"TArray<float>","offset":"0x10"}},"functions":{}}

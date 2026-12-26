@@ -1,0 +1,1 @@
+{"name":"AFortGamePvPBase","parent":"AFortGameModeZone","size":"0xae0","members":{"pad_a8c":{"type":"uint8_t","offset":"0xa8c"},"NumTeams":{"type":"uint8_t","offset":"0xad0"},"pad_ad1":{"type":"uint8_t","offset":"0xad1"}},"functions":{}}

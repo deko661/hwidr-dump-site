@@ -1,0 +1,1 @@
+{"name":"UFortGameplayAbility_ZiplineSmashBase","parent":"UFortGameplayAbility","size":"0xb80","members":{"ZipliningTags":{"type":"struct FGameplayTagContainer","offset":"0xb40"},"pad_b60":{"type":"uint8_t","offset":"0xb60"}},"functions":{}}

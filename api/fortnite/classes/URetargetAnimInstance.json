@@ -1,0 +1,1 @@
+{"name":"URetargetAnimInstance","parent":"UAnimInstance","size":"0x660","members":{"pad_178":{"type":"uint8_t","offset":"0x178"},"RetargetNode":{"type":"struct FAnimNode_RetargetPoseFromMesh","offset":"0x270"}},"functions":{}}

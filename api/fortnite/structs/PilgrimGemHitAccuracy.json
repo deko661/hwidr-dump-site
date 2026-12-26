@@ -1,0 +1,1 @@
+{"name":"PilgrimGemHitAccuracy","parent":"","size":"0x28","members":{"AccuracyMs":{"type":"float","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"AccuracyTier":{"type":"struct FPilgrimAccuracyTier","offset":"0x8"},"TierIndex":{"type":"int32_t","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"}},"functions":{}}

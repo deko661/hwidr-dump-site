@@ -1,0 +1,1 @@
+{"name":"EChooserEvaluationFrequency","values":{"OnInitialUpdate":"0","OnLoop":"1","EChooserEvaluationFrequency_MAX":"2","MatchEqual":"4"},"content":"// Enum /Script/Chooser.EChooserEvaluationFrequency\nenum class EChooserEvaluationFrequency : uint8_t\n{\n\tOnInitialUpdate = 0,\n\tOnLoop = 1,\n\tEChooserEvaluationFrequency_MAX = 2,\n\tMatchEqual = 4,\n};"}

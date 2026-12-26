@@ -1,0 +1,1 @@
+{"name":"EConditionalExpressionType","values":{"Any":"0","EConditionalExpressionType_MAX":"1","Single":"2"},"content":"// Enum /Script/FortniteGame.EConditionalExpressionType\nenum class EConditionalExpressionType : uint8_t\n{\n\tAny = 0,\n\tEConditionalExpressionType_MAX = 1,\n\tSingle = 2,\n};"}

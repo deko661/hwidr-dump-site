@@ -1,0 +1,1 @@
+{"name":"FFortItemComponentData_Tooltip","parent":"FFortItemComponentData","size":"0x40","members":{"TooltipClass":{"type":"uint8_t","offset":"0x0"},"StatList":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x20"}},"functions":{}}

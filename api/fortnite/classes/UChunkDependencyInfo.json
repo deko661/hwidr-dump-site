@@ -1,0 +1,1 @@
+{"name":"UChunkDependencyInfo","parent":"UObject","size":"0x78","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"DependencyArray":{"type":"struct TArray<struct FChunkDependency>","offset":"0x28"},"pad_38":{"type":"uint8_t","offset":"0x38"}},"functions":{}}

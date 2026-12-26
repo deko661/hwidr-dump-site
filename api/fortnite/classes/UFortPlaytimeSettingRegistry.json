@@ -1,0 +1,1 @@
+{"name":"UFortPlaytimeSettingRegistry","parent":"UFortSettingRegistry","size":"0x1c0","members":{"pad_d0":{"type":"uint8_t","offset":"0xd0"},"PlaytimeSettings":{"type":"class UFortSettingCollection*","offset":"0x1a8"},"pad_1b0":{"type":"uint8_t","offset":"0x1b0"}},"functions":{}}

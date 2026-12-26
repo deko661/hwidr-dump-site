@@ -1,0 +1,1 @@
+{"name":"USoundModulationParameterVolume","parent":"USoundModulationParameter","size":"0x40","members":{"MinVolume":{"type":"float","offset":"0x38"},"VolumeLimit":{"type":"float","offset":"0x3c"}},"functions":{}}

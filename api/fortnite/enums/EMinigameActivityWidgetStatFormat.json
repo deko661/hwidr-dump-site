@@ -1,0 +1,1 @@
+{"name":"EMinigameActivityWidgetStatFormat","values":{"Score":"0","AddTime":"1","Laps":"2","ExtraSmall":"4","Medium":"5"},"content":"// Enum /Script/FortniteUI.EMinigameActivityWidgetStatFormat\nenum class EMinigameActivityWidgetStatFormat : uint8_t\n{\n\tScore = 0,\n\tAddTime = 1,\n\tLaps = 2,\n\tExtraSmall = 4,\n\tMedium = 5,\n};"}

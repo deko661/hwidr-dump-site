@@ -1,0 +1,1 @@
+{"name":"ChromeRoute","parent":"","size":"0xd0","members":{"SquadStartSearchParam":{"type":"struct FFortSquadStartSearchParamData","offset":"0x0"},"FinishPOITags":{"type":"struct TArray<struct FGameplayTag>","offset":"0xc0"}},"functions":{}}

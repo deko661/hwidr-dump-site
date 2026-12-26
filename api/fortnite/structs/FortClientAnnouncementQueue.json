@@ -1,0 +1,1 @@
+{"name":"FortClientAnnouncementQueue","parent":"","size":"0x10","members":{"Announcements":{"type":"struct TArray<class AFortClientAnnouncement*>","offset":"0x0"}},"functions":{}}

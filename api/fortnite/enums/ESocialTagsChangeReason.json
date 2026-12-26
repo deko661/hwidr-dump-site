@@ -1,0 +1,1 @@
+{"name":"ESocialTagsChangeReason","values":{"Service":"0","ESocialTagsChangeReason_MAX":"1","AtMaxDistance":"2"},"content":"// Enum /Script/FortniteGame.ESocialTagsChangeReason\nenum class ESocialTagsChangeReason : uint8_t\n{\n\tService = 0,\n\tESocialTagsChangeReason_MAX = 1,\n\tAtMaxDistance = 2,\n};"}

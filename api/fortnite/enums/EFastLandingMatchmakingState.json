@@ -1,0 +1,1 @@
+{"name":"EFastLandingMatchmakingState","values":{"None":"0","Preparing":"1","Matchmaking":"2","Invalid":"4","InstantDisabled":"5"},"content":"// Enum /Script/FastLandingRuntime.EFastLandingMatchmakingState\nenum class EFastLandingMatchmakingState : uint8_t\n{\n\tNone = 0,\n\tPreparing = 1,\n\tMatchmaking = 2,\n\tInvalid = 4,\n\tInstantDisabled = 5,\n};"}

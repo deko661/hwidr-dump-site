@@ -1,0 +1,1 @@
+{"name":"DynamicUISceneRequest","parent":"","size":"0x10","members":{"Requester":{"type":"class UObject*","offset":"0x0"},"Scene":{"type":"class UDynamicUIScene*","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UDefaultModularVehicleInputModifier","parent":"UObject","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"RiseRate":{"type":"float","offset":"0x28"},"FallRate":{"type":"float","offset":"0x2c"},"InputCurveFunction":{"type":"enum class EFunctionType","offset":"0x30"},"pad_31":{"type":"uint8_t","offset":"0x31"}},"functions":{}}

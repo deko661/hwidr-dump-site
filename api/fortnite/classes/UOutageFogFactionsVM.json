@@ -1,0 +1,1 @@
+{"name":"UOutageFogFactionsVM","parent":"UFortPerUserViewModel","size":"0x88","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"OwnFaction":{"type":"class UOutageFogFactionInfoVM*","offset":"0x78"},"RivalFaction":{"type":"class UOutageFogFactionInfoVM*","offset":"0x80"}},"functions":{}}

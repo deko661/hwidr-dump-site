@@ -1,0 +1,1 @@
+{"name":"EReloadMtxExperimentBucketType","values":{"Disabled":"0","ReloadMtxStatic":"1","RequireAll":"2","ERequirementMatchPolicy_MAX":"3"},"content":"// Enum /Script/FortniteGame.EReloadMtxExperimentBucketType\nenum class EReloadMtxExperimentBucketType : uint8_t\n{\n\tDisabled = 0,\n\tReloadMtxStatic = 1,\n\tRequireAll = 2,\n\tERequirementMatchPolicy_MAX = 3,\n};"}

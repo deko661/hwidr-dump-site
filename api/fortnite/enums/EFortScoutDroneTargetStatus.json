@@ -1,0 +1,1 @@
+{"name":"EFortScoutDroneTargetStatus","values":{"None":"0","Pending":"1","EFortScoutDroneTargetStatus_MAX":"2","Invalid":"4"},"content":"// Enum /Script/ScoutDroneRuntime.EFortScoutDroneTargetStatus\nenum class EFortScoutDroneTargetStatus : uint8_t\n{\n\tNone = 0,\n\tPending = 1,\n\tEFortScoutDroneTargetStatus_MAX = 2,\n\tInvalid = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"LACombatTargetVelocityScales","parent":"","size":"0x38","members":{"TargetVelocityScale":{"type":"float","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"TargetVelocityScales":{"type":"struct FVector","offset":"0x8"},"TargetVelocityBias":{"type":"struct FVector","offset":"0x20"}},"functions":{}}

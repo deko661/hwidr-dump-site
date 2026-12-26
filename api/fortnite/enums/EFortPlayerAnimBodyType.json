@@ -1,0 +1,1 @@
+{"name":"EFortPlayerAnimBodyType","values":{"Small":"0","Large":"1","EFortPlayerAnimBodyType_MAX":"2","Default":"4"},"content":"// Enum /Script/FortniteGame.EFortPlayerAnimBodyType\nenum class EFortPlayerAnimBodyType : uint8_t\n{\n\tSmall = 0,\n\tLarge = 1,\n\tEFortPlayerAnimBodyType_MAX = 2,\n\tDefault = 4,\n};"}

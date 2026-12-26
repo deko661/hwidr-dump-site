@@ -1,0 +1,1 @@
+{"name":"UPCGStaticMeshDataProvider","parent":"UPCGComputeDataProvider","size":"0x80","members":{"pad_60":{"type":"uint8_t","offset":"0x60"},"LoadedStaticMesh":{"type":"class UStaticMesh*","offset":"0x68"},"pad_70":{"type":"uint8_t","offset":"0x70"}},"functions":{}}

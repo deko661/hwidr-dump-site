@@ -1,0 +1,1 @@
+{"name":"EThresholdRequirement","values":{"LessThan":"0","Equal":"1","GreaterThanOrEqual":"2","Enabled":"4","Paused":"5"},"content":"// Enum /Script/FortniteGame.EThresholdRequirement\nenum class EThresholdRequirement : uint8_t\n{\n\tLessThan = 0,\n\tEqual = 1,\n\tGreaterThanOrEqual = 2,\n\tEnabled = 4,\n\tPaused = 5,\n};"}

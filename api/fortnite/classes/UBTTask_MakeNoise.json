@@ -1,0 +1,1 @@
+{"name":"UBTTask_MakeNoise","parent":"UBTTaskNode","size":"0x88","members":{"pad_69":{"type":"uint8_t","offset":"0x69"},"Loudnes":{"type":"struct FValueOrBBKey_Float","offset":"0x70"}},"functions":{}}

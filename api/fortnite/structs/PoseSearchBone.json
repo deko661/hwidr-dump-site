@@ -1,0 +1,1 @@
+{"name":"PoseSearchBone","parent":"","size":"0x10","members":{"Reference":{"type":"struct FBoneReference","offset":"0x0"},"Flags":{"type":"int32_t","offset":"0xc"}},"functions":{}}

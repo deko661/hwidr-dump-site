@@ -1,0 +1,1 @@
+{"name":"UFortProfileStatsRow","parent":"UCommonUserWidget","size":"0x360","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"Name":{"type":"class UCommonTextBlock*","offset":"0x330"},"Value":{"type":"class UCommonTextBlock*","offset":"0x338"},"StatName":{"type":"class FText","offset":"0x340"},"BaseGameplayTag":{"type":"class FString","offset":"0x350"}},"functions":{}}

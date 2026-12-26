@@ -1,0 +1,1 @@
+{"name":"CylinderHeightAxis","values":{"PMLPC_HEIGHTAXIS_X":"0","PMLPC_HEIGHTAXIS_Z":"1","EAPSM_Random":"2","EAPSM_MAX":"3"},"content":"// Enum /Script/CascadeRuntime.CylinderHeightAxis\nenum class CylinderHeightAxis : uint8_t\n{\n\tPMLPC_HEIGHTAXIS_X = 0,\n\tPMLPC_HEIGHTAXIS_Z = 1,\n\tEAPSM_Random = 2,\n\tEAPSM_MAX = 3,\n};"}

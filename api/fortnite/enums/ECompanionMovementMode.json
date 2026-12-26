@@ -1,0 +1,1 @@
+{"name":"ECompanionMovementMode","values":{"Stopped":"0","Running":"1","ECompanionMovementMode_MAX":"2","Default":"4"},"content":"// Enum /Script/CosmeticCompanionsRuntime.ECompanionMovementMode\nenum class ECompanionMovementMode : uint8_t\n{\n\tStopped = 0,\n\tRunning = 1,\n\tECompanionMovementMode_MAX = 2,\n\tDefault = 4,\n};"}

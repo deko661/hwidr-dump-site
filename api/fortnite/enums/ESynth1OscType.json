@@ -1,0 +1,1 @@
+{"name":"ESynth1OscType","values":{"Sine":"0","Triangle":"1","Noise":"2","ESynth1OscType_MAX":"3","LFO1":"4","Envelope":"5","Count":"6"},"content":"// Enum /Script/Synthesis.ESynth1OscType\nenum class ESynth1OscType : uint8_t\n{\n\tSine = 0,\n\tTriangle = 1,\n\tNoise = 2,\n\tESynth1OscType_MAX = 3,\n\tLFO1 = 4,\n\tEnvelope = 5,\n\tCount = 6,\n};"}

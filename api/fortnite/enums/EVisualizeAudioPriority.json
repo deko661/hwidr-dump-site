@@ -1,0 +1,1 @@
+{"name":"EVisualizeAudioPriority","values":{"HighPriority":"0","EVisualizeAudioPriority_MAX":"1","Hide":"2"},"content":"// Enum /Script/FortniteGame.EVisualizeAudioPriority\nenum class EVisualizeAudioPriority : uint8_t\n{\n\tHighPriority = 0,\n\tEVisualizeAudioPriority_MAX = 1,\n\tHide = 2,\n};"}

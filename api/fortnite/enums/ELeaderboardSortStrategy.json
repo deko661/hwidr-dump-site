@@ -1,0 +1,1 @@
+{"name":"ELeaderboardSortStrategy","values":{"HighestFirst":"0","ELeaderboardSortStrategy_MAX":"1","Default":"2"},"content":"// Enum /Script/SpecialEventGameplayRuntime.ELeaderboardSortStrategy\nenum class ELeaderboardSortStrategy : uint8_t\n{\n\tHighestFirst = 0,\n\tELeaderboardSortStrategy_MAX = 1,\n\tDefault = 2,\n};"}

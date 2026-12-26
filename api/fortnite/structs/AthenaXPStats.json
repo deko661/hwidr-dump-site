@@ -1,0 +1,1 @@
+{"name":"AthenaXPStats","parent":"","size":"0x10","members":{"Stat":{"type":"struct FName","offset":"0x0"},"Count":{"type":"int32_t","offset":"0x4"},"GainedXP":{"type":"int32_t","offset":"0x8"},"SubType":{"type":"enum class EFortAccoladeSubtype","offset":"0xc"},"pad_d":{"type":"uint8_t","offset":"0xd"}},"functions":{}}

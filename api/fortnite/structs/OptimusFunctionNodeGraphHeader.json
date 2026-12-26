@@ -1,0 +1,1 @@
+{"name":"OptimusFunctionNodeGraphHeader","parent":"","size":"0x28","members":{"GraphPath":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"FunctionName":{"type":"struct FName","offset":"0x20"},"Category":{"type":"struct FName","offset":"0x24"}},"functions":{}}

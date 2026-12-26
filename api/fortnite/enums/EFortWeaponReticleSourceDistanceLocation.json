@@ -1,0 +1,1 @@
+{"name":"EFortWeaponReticleSourceDistanceLocation","values":{"Character":"0","EFortWeaponReticleSourceDistanceLocation_MAX":"1","None":"2"},"content":"// Enum /Script/FortniteGame.EFortWeaponReticleSourceDistanceLocation\nenum class EFortWeaponReticleSourceDistanceLocation : uint8_t\n{\n\tCharacter = 0,\n\tEFortWeaponReticleSourceDistanceLocation_MAX = 1,\n\tNone = 2,\n};"}

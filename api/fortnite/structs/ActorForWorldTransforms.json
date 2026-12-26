@@ -1,0 +1,1 @@
+{"name":"ActorForWorldTransforms","parent":"","size":"0x14","members":{"Actor":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x0"},"Component":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x8"},"SocketName":{"type":"struct FName","offset":"0x10"}},"functions":{}}

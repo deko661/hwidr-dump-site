@@ -1,0 +1,1 @@
+{"name":"PartyMemberPlatformData","parent":"","size":"0x98","members":{"Platform":{"type":"struct FUserPlatform","offset":"0x0"},"UniqueID":{"type":"struct FUniqueNetIdRepl","offset":"0x58"},"SessionID":{"type":"class FString","offset":"0x88"}},"functions":{}}

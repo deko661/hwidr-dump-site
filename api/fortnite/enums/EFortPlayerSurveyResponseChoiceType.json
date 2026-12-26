@@ -1,0 +1,1 @@
+{"name":"EFortPlayerSurveyResponseChoiceType","values":{"CheckBox":"0","EFortPlayerSurveyResponseChoiceType_MAX":"1","Mtx":"2"},"content":"// Enum /Script/FortniteUI.EFortPlayerSurveyResponseChoiceType\nenum class EFortPlayerSurveyResponseChoiceType : uint8_t\n{\n\tCheckBox = 0,\n\tEFortPlayerSurveyResponseChoiceType_MAX = 1,\n\tMtx = 2,\n};"}

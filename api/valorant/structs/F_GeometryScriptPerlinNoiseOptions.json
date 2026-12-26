@@ -1,0 +1,1 @@
+{"name":"F_GeometryScriptPerlinNoiseOptions","parent":"","size":"0x30","members":{"BaseLayer":{"type":"std::uint8_t","offset":"0x0"},"bApplyAlongNormal":{"type":"std::uint8_t","offset":"0x28"},"EmptyBehavior":{"type":"std::uint8_t","offset":"0x29"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

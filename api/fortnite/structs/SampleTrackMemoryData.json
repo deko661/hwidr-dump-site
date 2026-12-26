@@ -1,0 +1,1 @@
+{"name":"SampleTrackMemoryData","parent":"","size":"0x30","members":{"Buffer":{"type":"struct TArray<uint8_t>","offset":"0x0"},"Names":{"type":"struct TArray<struct FName>","offset":"0x10"},"ObjectPaths":{"type":"struct TArray<class FString>","offset":"0x20"}},"functions":{}}

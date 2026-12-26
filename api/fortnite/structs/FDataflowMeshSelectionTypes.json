@@ -1,0 +1,1 @@
+{"name":"FDataflowMeshSelectionTypes","parent":"FDataflowAnyType","size":"0x28","members":{"Value":{"type":"struct FDataflowSelection","offset":"0x0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortAudioAnalysisSettings","parent":"UPrimaryDataAsset","size":"0xa0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"AnalysisSubmix":{"type":"class USoundSubmix*","offset":"0x28"},"AnalysisData":{"type":"struct FFortSubmixAnalyzerData","offset":"0x30"},"DebugWidgetClass":{"type":"class UFortAudioAnalysisDebugWidget*","offset":"0x98"}},"functions":{}}

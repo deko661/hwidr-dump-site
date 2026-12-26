@@ -1,0 +1,1 @@
+{"name":"EBulkDataForm","values":{"All":"0","Range":"1","Class":"2","EIadSeedKind_MAX":"3"},"content":"// Enum /Script/IAX.EBulkDataForm\nenum class EBulkDataForm : uint8_t\n{\n\tAll = 0,\n\tRange = 1,\n\tClass = 2,\n\tEIadSeedKind_MAX = 3,\n};"}

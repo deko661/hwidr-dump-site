@@ -1,0 +1,1 @@
+{"name":"UFortCosmeticLoadoutSubsystem","parent":"UCosmeticLoadoutSubsystem","size":"0x90","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"LoadoutContext":{"type":"class UBasicCosmeticLoadoutContext*","offset":"0x60"},"LockerSubsystem":{"type":"class ULockerServiceSubsystem*","offset":"0x68"},"pad_70":{"type":"uint8_t","offset":"0x70"}},"functions":{}}

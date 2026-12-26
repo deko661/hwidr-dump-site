@@ -1,0 +1,1 @@
+{"name":"UAFBlendSpaceTraceInfo","parent":"","size":"0x18","members":{"Asset":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x0"},"InputX":{"type":"float","offset":"0x8"},"InputY":{"type":"float","offset":"0xc"},"FilteredX":{"type":"float","offset":"0x10"},"FilteredY":{"type":"float","offset":"0x14"}},"functions":{}}

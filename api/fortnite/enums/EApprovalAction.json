@@ -1,0 +1,1 @@
+{"name":"EApprovalAction","values":{"Approve":"0","EnqueueAndStartBeacon":"1","EApprovalAction_MAX":"2","NoSelection":"4"},"content":"// Enum /Script/Party.EApprovalAction\nenum class EApprovalAction : uint8_t\n{\n\tApprove = 0,\n\tEnqueueAndStartBeacon = 1,\n\tEApprovalAction_MAX = 2,\n\tNoSelection = 4,\n};"}

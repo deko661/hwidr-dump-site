@@ -1,0 +1,1 @@
+{"name":"EFortStatType","values":{"Fortitude":"0","Resistance":"1","Fortitude_Team":"2","Resistance_Team":"3","Invalid":"4"},"content":"// Enum /Script/FortniteGame.EFortStatType\nenum class EFortStatType : uint8_t\n{\n\tFortitude = 0,\n\tResistance = 1,\n\tFortitude_Team = 2,\n\tResistance_Team = 3,\n\tInvalid = 4,\n};"}

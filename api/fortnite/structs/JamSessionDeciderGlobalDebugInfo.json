@@ -1,0 +1,1 @@
+{"name":"JamSessionDeciderGlobalDebugInfo","parent":"","size":"0x18","members":{"OverlapPolicy":{"type":"class FString","offset":"0x0"},"TickInterval":{"type":"float","offset":"0x10"},"bIsDeciderInUse":{"type":"bool","offset":"0x14"},"bRespectsPlayspaces":{"type":"bool","offset":"0x15"},"pad_16":{"type":"uint8_t","offset":"0x16"}},"functions":{}}

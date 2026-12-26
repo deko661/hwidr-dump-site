@@ -1,0 +1,1 @@
+{"name":"PCGDummyGetPropertyStruct","parent":"","size":"0x28","members":{"IntArrayProperty":{"type":"struct TArray<int32_t>","offset":"0x0"},"FloatProperty":{"type":"float","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"},"Level2Struct":{"type":"struct FPCGDummyGetPropertyLevel2Struct","offset":"0x18"}},"functions":{}}

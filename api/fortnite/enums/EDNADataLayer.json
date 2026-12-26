@@ -1,0 +1,1 @@
+{"name":"EDNADataLayer","values":{"None":"0","Definition":"1","Geometry":"3","MachineLearnedBehavior":"7","All":"11"},"content":"// Enum /Script/RigLogicModule.EDNADataLayer\nenum class EDNADataLayer : uint8_t\n{\n\tNone = 0,\n\tDefinition = 1,\n\tGeometry = 3,\n\tMachineLearnedBehavior = 7,\n\tAll = 11,\n};"}

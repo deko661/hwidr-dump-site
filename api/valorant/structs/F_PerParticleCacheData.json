@@ -1,0 +1,1 @@
+{"name":"F_PerParticleCacheData","parent":"","size":"0x98","members":{"TransformData":{"type":"std::uint8_t","offset":"0x0"},"CurveData":{"type":"std::uint8_t","offset":"0x48"}},"functions":{}}

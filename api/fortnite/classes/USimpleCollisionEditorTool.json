@@ -1,0 +1,1 @@
+{"name":"USimpleCollisionEditorTool","parent":"USingleSelectionMeshEditingTool","size":"0xf8","members":{"pad_c8":{"type":"uint8_t","offset":"0xc8"},"ActionProperties":{"type":"class USimpleCollisionEditorToolActionProperties*","offset":"0xd0"},"pad_d8":{"type":"uint8_t","offset":"0xd8"}},"functions":{}}

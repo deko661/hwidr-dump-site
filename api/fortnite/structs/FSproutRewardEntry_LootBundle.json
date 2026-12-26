@@ -1,0 +1,1 @@
+{"name":"FSproutRewardEntry_LootBundle","parent":"FFortRewardEntry","size":"0x30","members":{"pad_9":{"type":"uint8_t","offset":"0x9"},"LootBundleIdentifiers":{"type":"struct FGameplayTagContainer","offset":"0x10"}},"functions":{}}

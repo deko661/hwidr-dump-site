@@ -1,0 +1,1 @@
+{"name":"NaliSnapDuplicateRequest","parent":"","size":"0x48","members":{"Offset":{"type":"struct FVector","offset":"0x0"},"ActorPaths":{"type":"struct TArray<class FString>","offset":"0x18"},"EntityPaths":{"type":"struct TArray<class FString>","offset":"0x28"},"RequestID":{"type":"struct FGuid","offset":"0x38"}},"functions":{}}

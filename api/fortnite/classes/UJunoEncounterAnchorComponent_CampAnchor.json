@@ -1,0 +1,1 @@
+{"name":"UJunoEncounterAnchorComponent_CampAnchor","parent":"UGameFrameworkComponent","size":"0xd8","members":{"SupportedCampTags":{"type":"struct FGameplayTagContainer","offset":"0xb8"}},"functions":{}}

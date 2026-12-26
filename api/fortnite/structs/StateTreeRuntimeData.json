@@ -1,0 +1,1 @@
+{"name":"StateTreeRuntimeData","parent":"","size":"0x30","members":{"Owner":{"type":"class UObject*","offset":"0x0"},"StateTree":{"type":"class UStateTree*","offset":"0x8"},"StateTreeInstanceData":{"type":"struct FStateTreeInstanceData","offset":"0x10"},"pad_20":{"type":"uint8_t","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ESpawnLocationType","values":{"AtMaxDistance":"0","ESpawnLocationType_MAX":"1","Consume":"2"},"content":"// Enum /Script/FortniteGame.ESpawnLocationType\nenum class ESpawnLocationType : uint8_t\n{\n\tAtMaxDistance = 0,\n\tESpawnLocationType_MAX = 1,\n\tConsume = 2,\n};"}

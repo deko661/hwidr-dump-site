@@ -1,0 +1,1 @@
+{"name":"FJunoEventReaction_RecipeKnowledgeState","parent":"FFortEventReaction_Reward","size":"0x20","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"RecipeUnlockTypes":{"type":"struct TArray<struct FInstancedStruct>","offset":"0x8"},"NewState":{"type":"enum class EJunoKnowledgeState","offset":"0x18"},"pad_19":{"type":"uint8_t","offset":"0x19"}},"functions":{}}

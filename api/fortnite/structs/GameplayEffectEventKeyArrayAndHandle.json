@@ -1,0 +1,1 @@
+{"name":"GameplayEffectEventKeyArrayAndHandle","parent":"","size":"0x28","members":{"EffectHandle":{"type":"struct FActiveGameplayEffectHandle","offset":"0x0"},"Level":{"type":"float","offset":"0x14"},"EventKeys":{"type":"struct TArray<struct FName>","offset":"0x18"}},"functions":{}}

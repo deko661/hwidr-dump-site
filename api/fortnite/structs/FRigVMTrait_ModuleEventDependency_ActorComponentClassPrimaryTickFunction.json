@@ -1,0 +1,1 @@
+{"name":"FRigVMTrait_ModuleEventDependency_ActorComponentClassPrimaryTickFunction","parent":"FRigVMTrait_ModuleEventDependency","size":"0x28","members":{"ComponentClass":{"type":"class UActorComponent*","offset":"0x20"}},"functions":{}}

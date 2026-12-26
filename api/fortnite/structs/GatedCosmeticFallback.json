@@ -1,0 +1,1 @@
+{"name":"GatedCosmeticFallback","parent":"","size":"0x98","members":{"CosmeticLoadoutSlotQuery":{"type":"struct FGameplayTagQuery","offset":"0x0"},"CosmeticPortQuery":{"type":"struct FCosmeticPortQuery","offset":"0x48"},"CosmeticFallback":{"type":"class UPrimaryDataAsset*","offset":"0x90"}},"functions":{}}

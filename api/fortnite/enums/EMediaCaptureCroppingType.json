@@ -1,0 +1,1 @@
+{"name":"EMediaCaptureCroppingType","values":{"None":"0","TopLeft":"1","EMediaCaptureCroppingType_MAX":"2","BeforePostProcessing":"4"},"content":"// Enum /Script/MediaIOCore.EMediaCaptureCroppingType\nenum class EMediaCaptureCroppingType : uint8_t\n{\n\tNone = 0,\n\tTopLeft = 1,\n\tEMediaCaptureCroppingType_MAX = 2,\n\tBeforePostProcessing = 4,\n};"}

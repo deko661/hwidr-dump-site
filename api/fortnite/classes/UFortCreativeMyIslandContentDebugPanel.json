@@ -1,0 +1,1 @@
+{"name":"UFortCreativeMyIslandContentDebugPanel","parent":"UFortMatchmakingKnobsModal","size":"0x658","members":{"pad_5d8":{"type":"uint8_t","offset":"0x5d8"},"OwnerPermissionAllowList":{"type":"struct TArray<class FString>","offset":"0x648"}},"functions":{}}

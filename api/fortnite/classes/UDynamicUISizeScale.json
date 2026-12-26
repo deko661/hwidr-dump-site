@@ -1,0 +1,1 @@
+{"name":"UDynamicUISizeScale","parent":"UDynamicUISizeBase","size":"0x68","members":{"pad_59":{"type":"uint8_t","offset":"0x59"},"Scale":{"type":"struct FVector2f","offset":"0x60"}},"functions":{}}

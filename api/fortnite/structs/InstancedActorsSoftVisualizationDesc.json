@@ -1,0 +1,1 @@
+{"name":"InstancedActorsSoftVisualizationDesc","parent":"","size":"0x10","members":{"ISMComponentDescriptors":{"type":"struct TArray<struct FSoftISMComponentDescriptor>","offset":"0x0"}},"functions":{}}

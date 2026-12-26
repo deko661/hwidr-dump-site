@@ -1,0 +1,1 @@
+{"name":"QuestCompletionSegment","parent":"","size":"0x18","members":{"CompletionNodes":{"type":"struct TArray<struct FQuestCompletionNode>","offset":"0x0"},"RequiredNodeCompletions":{"type":"int32_t","offset":"0x10"},"bSegmentCommitment":{"type":"bool","offset":"0x14"},"pad_15":{"type":"uint8_t","offset":"0x15"}},"functions":{}}

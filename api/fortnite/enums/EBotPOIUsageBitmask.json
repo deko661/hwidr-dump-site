@@ -1,0 +1,1 @@
+{"name":"EBotPOIUsageBitmask","values":{"None":"0","BotNavigation":"1","EBotPOIUsageBitmask_MAX":"2","Auto":"5"},"content":"// Enum /Script/FortniteAI.EBotPOIUsageBitmask\nenum class EBotPOIUsageBitmask : uint8_t\n{\n\tNone = 0,\n\tBotNavigation = 1,\n\tEBotPOIUsageBitmask_MAX = 2,\n\tAuto = 5,\n};"}

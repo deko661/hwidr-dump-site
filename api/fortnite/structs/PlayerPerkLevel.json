@@ -1,0 +1,1 @@
+{"name":"PlayerPerkLevel","parent":"","size":"0x10","members":{"PlayerPerks":{"type":"struct TArray<class UFortSpyTechItemDefinition*>","offset":"0x0"}},"functions":{}}

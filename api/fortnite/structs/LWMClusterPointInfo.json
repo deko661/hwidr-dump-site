@@ -1,0 +1,1 @@
+{"name":"LWMClusterPointInfo","parent":"","size":"0x20","members":{"PointProvider":{"type":"class UJunoLivingWorldLightStaticPointProvider*","offset":"0x0"},"SupportedAgents":{"type":"struct FNavAgentSelector","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"BrightCalmArrivalAssetPreload","parent":"","size":"0x18","members":{"Assets":{"type":"struct TArray<struct TSoftObjectPtr<class UObject>>","offset":"0x0"},"KeepSecondsAfterRelease":{"type":"float","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

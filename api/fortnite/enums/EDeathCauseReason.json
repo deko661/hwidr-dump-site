@@ -1,0 +1,1 @@
+{"name":"EDeathCauseReason","values":{"SelfInflicted":"0","Eliminated":"1","EDeathCauseReason_MAX":"2"},"content":"// Enum /Script/FortniteGame.EDeathCauseReason\nenum class EDeathCauseReason : uint8_t\n{\n\tSelfInflicted = 0,\n\tEliminated = 1,\n\tEDeathCauseReason_MAX = 2,\n};"}

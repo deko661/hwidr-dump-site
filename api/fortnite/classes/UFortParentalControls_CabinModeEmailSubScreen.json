@@ -1,0 +1,1 @@
+{"name":"UFortParentalControls_CabinModeEmailSubScreen","parent":"UFortParentalControlsSubScreen","size":"0x4d0","members":{"pad_49c":{"type":"uint8_t","offset":"0x49c"},"CabinEmailManagementWidget":{"type":"class UFortCabinEmailManagementWidget*","offset":"0x4c8"}},"functions":{}}

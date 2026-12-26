@@ -1,0 +1,1 @@
+{"name":"FortMtxGradient","parent":"","size":"0x20","members":{"Start":{"type":"struct FLinearColor","offset":"0x0"},"Stop":{"type":"struct FLinearColor","offset":"0x10"}},"functions":{}}

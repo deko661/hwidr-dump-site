@@ -1,0 +1,1 @@
+{"name":"EEnvQueryRunMode","values":{"SingleResult":"0","RandomBest25Pct":"1","EEnvQueryRunMode_MAX":"2","Processing":"4"},"content":"// Enum /Script/AIModule.EEnvQueryRunMode\nenum class EEnvQueryRunMode : uint8_t\n{\n\tSingleResult = 0,\n\tRandomBest25Pct = 1,\n\tEEnvQueryRunMode_MAX = 2,\n\tProcessing = 4,\n};"}

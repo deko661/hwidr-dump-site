@@ -1,0 +1,1 @@
+{"name":"UFortGameStateComponent_StateDrivenReplication","parent":"UFortGameStateComponent","size":"0xd8","members":{"InstanceToActiveState":{"type":"uint8_t>","offset":"0xb8"},"LatestRecordedStateTreeTransitionResults":{"type":"struct TArray<struct FLatestWorldRecordedStateTreeTransitionResult>","offset":"0xc8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EOnBouncedTrigger","values":{"PlayersOnly":"0","Invalid":"1","Alter":"2","NumFactions":"3"},"content":"// Enum /Script/FortniteGame.EOnBouncedTrigger\nenum class EOnBouncedTrigger : uint8_t\n{\n\tPlayersOnly = 0,\n\tInvalid = 1,\n\tAlter = 2,\n\tNumFactions = 3,\n};"}

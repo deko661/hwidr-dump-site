@@ -1,0 +1,1 @@
+{"name":"MovieSceneSequenceHierarchyNode","parent":"","size":"0x18","members":{"ParentId":{"type":"struct FMovieSceneSequenceID","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Children":{"type":"struct TArray<struct FMovieSceneSequenceID>","offset":"0x8"}},"functions":{}}

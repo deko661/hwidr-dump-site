@@ -1,0 +1,1 @@
+{"name":"E_EWidgetTimingPolicy","values":{"RealTime":"0","GameTime":"1","EWidgetTimingPolicy_MAX":"2"},"content":"// Object index 10841\n    enum class E_EWidgetTimingPolicy : std::uint8_t\n    {\n        RealTime = 0,\n        GameTime = 1,\n        EWidgetTimingPolicy_MAX = 2,\n    };"}

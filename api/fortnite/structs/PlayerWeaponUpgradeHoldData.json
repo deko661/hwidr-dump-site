@@ -1,0 +1,1 @@
+{"name":"PlayerWeaponUpgradeHoldData","parent":"","size":"0x10","members":{"InteractingPC":{"type":"class AFortPlayerController*","offset":"0x0"},"UpgradeTargetWeapon":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x8"}},"functions":{}}

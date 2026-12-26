@@ -1,0 +1,1 @@
+{"name":"EOptionalJunoFrontendExperienceFlowSteps","values":{"TryShowCinematicTrailer":"0","NoAction":"1"},"content":"// Enum /Script/JunoFrontendUI.EOptionalJunoFrontendExperienceFlowSteps\nenum class EOptionalJunoFrontendExperienceFlowSteps : uint8_t\n{\n\tTryShowCinematicTrailer = 0,\n\tNoAction = 1,\n};"}

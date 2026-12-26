@@ -1,0 +1,1 @@
+{"name":"EPoppedTireReactionStates","values":{"None":"0","VeerRight":"1","Yaw90":"2","FlipRoll":"3"},"content":"// Enum /Script/ValetRuntime.EPoppedTireReactionStates\nenum class EPoppedTireReactionStates : uint8_t\n{\n\tNone = 0,\n\tVeerRight = 1,\n\tYaw90 = 2,\n\tFlipRoll = 3,\n};"}

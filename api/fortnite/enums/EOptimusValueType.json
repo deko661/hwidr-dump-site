@@ -1,0 +1,1 @@
+{"name":"EOptimusValueType","values":{"Invalid":"0","Variable":"1","None":"2","GPU":"3"},"content":"// Enum /Script/OptimusCore.EOptimusValueType\nenum class EOptimusValueType : uint8_t\n{\n\tInvalid = 0,\n\tVariable = 1,\n\tNone = 2,\n\tGPU = 3,\n};"}

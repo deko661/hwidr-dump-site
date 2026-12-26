@@ -1,0 +1,1 @@
+{"name":"UFortCurieCableSignalManager","parent":"UFortCurieManagerComponent","size":"0x88","members":{"PrimaryManagerTick":{"type":"struct FFortCurieCableSignalManagerTickFunction","offset":"0x30"},"InternalManagerConfig":{"type":"class UFortCurieCableSignalManagerConfig*","offset":"0x60"},"pad_68":{"type":"uint8_t","offset":"0x68"}},"functions":{}}

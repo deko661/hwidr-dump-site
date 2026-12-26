@@ -1,0 +1,1 @@
+{"name":"UAthenaReadyUpScreenWidget","parent":"UFortPostGameScreen","size":"0x550","members":{"pad_4ab":{"type":"uint8_t","offset":"0x4ab"},"ReadyUpOverlay":{"type":"class UAthenaReadyUpScreenOverlay*","offset":"0x540"},"KeepPlayingTogetherOverlay":{"type":"class UAthenaKeepPlayingTogetherScreenOverlay*","offset":"0x548"}},"functions":{}}

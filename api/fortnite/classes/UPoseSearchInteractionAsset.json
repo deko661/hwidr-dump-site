@@ -1,0 +1,1 @@
+{"name":"UPoseSearchInteractionAsset","parent":"UMultiAnimAsset","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Items":{"type":"struct TArray<struct FPoseSearchInteractionAssetItem>","offset":"0x28"},"WarpingBankingWeight":{"type":"float","offset":"0x38"},"MinimalTranslationWeight":{"type":"float","offset":"0x3c"}},"functions":{}}

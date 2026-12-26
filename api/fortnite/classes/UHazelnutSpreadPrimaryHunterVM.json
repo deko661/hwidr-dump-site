@@ -1,0 +1,1 @@
+{"name":"UHazelnutSpreadPrimaryHunterVM","parent":"UHazelnutSpreadParticipantVM","size":"0xf0","members":{"pad_80":{"type":"uint8_t","offset":"0x80"}},"functions":{}}

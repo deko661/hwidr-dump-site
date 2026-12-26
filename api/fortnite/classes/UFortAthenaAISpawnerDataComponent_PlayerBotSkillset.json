@@ -1,0 +1,1 @@
+{"name":"UFortAthenaAISpawnerDataComponent_PlayerBotSkillset","parent":"UFortAthenaAISpawnerDataComponent_AIBotSkillset","size":"0x130","members":{"pad_124":{"type":"uint8_t","offset":"0x124"},"WarmUpSkillSet":{"type":"class UFortAthenaAIBotWarmupSkillSet*","offset":"0x128"}},"functions":{}}

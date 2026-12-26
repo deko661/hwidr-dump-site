@@ -1,0 +1,1 @@
+{"name":"AFortCosmeticReactivePreview","parent":"AActor","size":"0x2a8","members":{"pad_278":{"type":"uint8_t","offset":"0x278"},"PotentiallyResponsiveObjects":{"type":"struct TArray<class UObject*>","offset":"0x280"},"ActiveLoops":{"type":"struct TArray<struct FCRP_LoopingUpdate>","offset":"0x290"},"pad_2a0":{"type":"uint8_t","offset":"0x2a0"}},"functions":{}}

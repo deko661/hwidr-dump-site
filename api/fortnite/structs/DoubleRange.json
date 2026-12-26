@@ -1,0 +1,1 @@
+{"name":"DoubleRange","parent":"","size":"0x20","members":{"LowerBound":{"type":"struct FDoubleRangeBound","offset":"0x0"},"UpperBound":{"type":"struct FDoubleRangeBound","offset":"0x10"}},"functions":{}}

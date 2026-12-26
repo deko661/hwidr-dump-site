@@ -1,0 +1,1 @@
+{"name":"EDynamicFoundationEnabledState","values":{"Unknown":"0","Disabled":"1","Cue":"2","Class":"3"},"content":"// Enum /Script/FortniteGame.EDynamicFoundationEnabledState\nenum class EDynamicFoundationEnabledState : uint8_t\n{\n\tUnknown = 0,\n\tDisabled = 1,\n\tCue = 2,\n\tClass = 3,\n};"}

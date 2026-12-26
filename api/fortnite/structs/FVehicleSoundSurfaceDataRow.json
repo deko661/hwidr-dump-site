@@ -1,0 +1,1 @@
+{"name":"FVehicleSoundSurfaceDataRow","parent":"FTableRowBase","size":"0x20","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SurfaceType":{"type":"uint8_t","offset":"0x8"},"pad_9":{"type":"uint8_t","offset":"0x9"},"SurfaceSounds":{"type":"struct TArray<class USoundBase*>","offset":"0x10"}},"functions":{}}

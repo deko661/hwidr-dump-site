@@ -1,0 +1,1 @@
+{"name":"UBRSeasonGameplayData","parent":"UPrimaryDataAsset","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SeasonDataTables":{"type":"uint8_t>","offset":"0x28"},"SeasonDataAssets":{"type":"uint8_t>","offset":"0x38"},"PlayerAugmentDefinition":{"type":"class UFortPlayerAugmentsAccountItemDefinition*","offset":"0x48"}},"functions":{}}

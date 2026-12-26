@@ -1,0 +1,1 @@
+{"name":"EFortBadMatchTriggerOperation","values":{"LessThan":"0","Equal":"1","GreaterThanOrEqual":"2","Unspecified":"4","LargeTeam":"5"},"content":"// Enum /Script/FortniteGame.EFortBadMatchTriggerOperation\nenum class EFortBadMatchTriggerOperation : uint8_t\n{\n\tLessThan = 0,\n\tEqual = 1,\n\tGreaterThanOrEqual = 2,\n\tUnspecified = 4,\n\tLargeTeam = 5,\n};"}

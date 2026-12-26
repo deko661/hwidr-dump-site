@@ -1,0 +1,1 @@
+{"name":"UFortCreativeIslandMultipleIPSelect","parent":"UFortCreativeIslandMultipleIPUIBase","size":"0x600","members":{"pad_5f0":{"type":"uint8_t","offset":"0x5f0"},"ListView_IslandList":{"type":"class UCommonListView*","offset":"0x5f8"}},"functions":{}}

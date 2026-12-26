@@ -1,0 +1,1 @@
+{"name":"EMusicalBeatType","values":{"Downbeat":"0","Normal":"1","ClockValid":"2","EMusicHanldeClockValidity_MAX":"3"},"content":"// Enum /Script/HarmonixMidi.EMusicalBeatType\nenum class EMusicalBeatType : uint8_t\n{\n\tDownbeat = 0,\n\tNormal = 1,\n\tClockValid = 2,\n\tEMusicHanldeClockValidity_MAX = 3,\n};"}

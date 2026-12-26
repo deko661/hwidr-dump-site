@@ -1,0 +1,1 @@
+{"name":"EFortTextChatGroupContextMenuAction","values":{"StartParty":"0","Report":"1","MAX_NUM":"2"},"content":"// Enum /Script/FortniteUI.EFortTextChatGroupContextMenuAction\nenum class EFortTextChatGroupContextMenuAction : uint8_t\n{\n\tStartParty = 0,\n\tReport = 1,\n\tMAX_NUM = 2,\n};"}

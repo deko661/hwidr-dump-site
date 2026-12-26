@@ -1,0 +1,1 @@
+{"name":"EJunoWorldConditionPawnType","values":{"None":"0","Villager":"1","Creature":"2","Idle":"8","Jump":"9"},"content":"// Enum /Script/JunoGameNative.EJunoWorldConditionPawnType\nenum class EJunoWorldConditionPawnType : uint8_t\n{\n\tNone = 0,\n\tVillager = 1,\n\tCreature = 2,\n\tIdle = 8,\n\tJump = 9,\n};"}

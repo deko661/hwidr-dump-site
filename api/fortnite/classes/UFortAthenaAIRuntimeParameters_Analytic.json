@@ -1,0 +1,1 @@
+{"name":"UFortAthenaAIRuntimeParameters_Analytic","parent":"UFortAthenaAIRuntimeParameters","size":"0x50","members":{"pad_2c":{"type":"uint8_t","offset":"0x2c"},"OnDeathGameplayTags":{"type":"struct FGameplayTagContainer","offset":"0x30"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortSpaghettiVehicleConfigs","parent":"UFortOctopusVehicleConfigs","size":"0x9f0","members":{"pad_9e4":{"type":"uint8_t","offset":"0x9e4"},"UnusedProp":{"type":"float","offset":"0x9e8"},"pad_9ec":{"type":"uint8_t","offset":"0x9ec"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EGeometryScriptBakeVertexTopology","values":{"CreateNew":"0","EGeometryScriptBakeVertexTopology_MAX":"1","Uniform":"2"},"content":"// Enum /Script/GeometryScriptingCore.EGeometryScriptBakeVertexTopology\nenum class EGeometryScriptBakeVertexTopology : uint8_t\n{\n\tCreateNew = 0,\n\tEGeometryScriptBakeVertexTopology_MAX = 1,\n\tUniform = 2,\n};"}

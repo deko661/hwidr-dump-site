@@ -1,0 +1,1 @@
+{"name":"UEnvQueryTest_InsideWaterBody","parent":"UEnvQueryTest","size":"0x200","members":{"pad_1f1":{"type":"uint8_t","offset":"0x1f1"},"bIncludeWaves":{"type":"bool","offset":"0x1f8"},"bSimpleWaves":{"type":"bool","offset":"0x1f9"},"bIgnoreExclusionVolumes":{"type":"bool","offset":"0x1fa"},"pad_1fb":{"type":"uint8_t","offset":"0x1fb"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EGfeSDKHighlightSignificance","values":{"NONE":"0","VeryBad":"1","Neutral":"2","VeryGood":"4","MAX":"8"},"content":"// Enum /Script/NVIDIAGfeSDK.EGfeSDKHighlightSignificance\nenum class EGfeSDKHighlightSignificance : uint8_t\n{\n\tNONE = 0,\n\tVeryBad = 1,\n\tNeutral = 2,\n\tVeryGood = 4,\n\tMAX = 8,\n};"}

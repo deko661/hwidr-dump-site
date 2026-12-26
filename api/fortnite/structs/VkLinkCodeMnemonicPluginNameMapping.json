@@ -1,0 +1,1 @@
+{"name":"VkLinkCodeMnemonicPluginNameMapping","parent":"","size":"0x10","members":{"LinkCodeMnemonicToPluginName":{"type":"struct TArray<struct FVkLinkCodeMnemonicPluginName>","offset":"0x0"}},"functions":{}}

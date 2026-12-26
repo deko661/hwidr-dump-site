@@ -1,0 +1,1 @@
+{"name":"ARTrackedPose","parent":"ARTrackedGeometry","size":"0x1b0","members":{"pad_144":{"type":"uint8_t","offset":"0x144"},"TrackedPose":{"type":"struct FARPose3D","offset":"0x160"}},"functions":{"GetTrackedPoseData":{"offset":"0xfbb635e","flags":"Final | Static | Native | BlueprintCallable | Const"}}}

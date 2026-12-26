@@ -1,0 +1,1 @@
+{"name":"FPassiveResourcesGathererRow","parent":"FTableRowBase","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"RequiredRole":{"type":"struct FGameplayTag","offset":"0x8"},"MinutesToGenerate":{"type":"float","offset":"0xc"},"MaxLootCalls":{"type":"int32_t","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

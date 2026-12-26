@@ -1,0 +1,1 @@
+{"name":"UAthenaMapSquadEliminationsWidget","parent":"UFortHUDElementWidget","size":"0x388","members":{"EntryBox_SquadElims":{"type":"class UDynamicEntryBox*","offset":"0x370"},"pad_378":{"type":"uint8_t","offset":"0x378"}},"functions":{}}

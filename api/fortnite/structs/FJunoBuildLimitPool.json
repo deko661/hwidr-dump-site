@@ -1,0 +1,1 @@
+{"name":"FJunoBuildLimitPool","parent":"FTableRowBase","size":"0x28","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TargetClasses":{"type":"struct TArray<uint8_t>","offset":"0x8"},"MaxInstanceCount":{"type":"int32_t","offset":"0x18"},"pad_1c":{"type":"uint8_t","offset":"0x1c"},"BuildLimitGetterClass":{"type":"class UJunoBuildLimitGetter*","offset":"0x20"}},"functions":{}}

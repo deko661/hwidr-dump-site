@@ -1,0 +1,1 @@
+{"name":"E_ParticleReplayState","values":{"PRS_Disabled":"0","PRS_Capturing":"1","PRS_Replaying":"2","PRS_MAX":"3"},"content":"// Object index 11108\n    enum class E_ParticleReplayState : std::uint8_t\n    {\n        PRS_Disabled = 0,\n        PRS_Capturing = 1,\n        PRS_Replaying = 2,\n        PRS_MAX = 3,\n    };"}

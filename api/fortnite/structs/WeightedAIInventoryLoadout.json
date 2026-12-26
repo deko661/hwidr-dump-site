@@ -1,0 +1,1 @@
+{"name":"WeightedAIInventoryLoadout","parent":"","size":"0x38","members":{"Weight":{"type":"struct FScalableFloat","offset":"0x0"},"Items":{"type":"struct TArray<struct FItemAndCount>","offset":"0x28"}},"functions":{}}

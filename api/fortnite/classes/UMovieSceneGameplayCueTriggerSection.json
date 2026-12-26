@@ -1,0 +1,1 @@
+{"name":"UMovieSceneGameplayCueTriggerSection","parent":"UMovieSceneHookSection","size":"0x210","members":{"pad_151":{"type":"uint8_t","offset":"0x151"},"Channel":{"type":"struct FMovieSceneGameplayCueChannel","offset":"0x158"}},"functions":{}}

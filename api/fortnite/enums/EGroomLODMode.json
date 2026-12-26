@@ -1,0 +1,1 @@
+{"name":"EGroomLODMode","values":{"Default":"0","Auto":"2","Disable":"3"},"content":"// Enum /Script/HairStrandsCore.EGroomLODMode\nenum class EGroomLODMode : uint8_t\n{\n\tDefault = 0,\n\tAuto = 1,\n\tAuto = 2,\n\tDisable = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FortAthenaLivingWorldTagDensityGridData","parent":"","size":"0x58","members":{"Tag":{"type":"struct FGameplayTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"GridCellSize":{"type":"struct FScalableFloat","offset":"0x8"},"SparseToDenseRatio":{"type":"struct FScalableFloat","offset":"0x30"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ERigVMUserWorkflowType","values":{"Invalid":"0","PinContext":"1","NodeContextButton":"2","ERigVMUserWorkflowType_MAX":"4"},"content":"// Enum /Script/RigVM.ERigVMUserWorkflowType\nenum class ERigVMUserWorkflowType : uint8_t\n{\n\tInvalid = 0,\n\tPinContext = 1,\n\tNodeContextButton = 2,\n\tERigVMUserWorkflowType_MAX = 4,\n};"}

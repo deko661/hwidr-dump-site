@@ -1,0 +1,1 @@
+{"name":"EMLDeformerSkinningMode","values":{"Linear":"0","EMLDeformerSkinningMode_MAX":"1","TrainingData":"2"},"content":"// Enum /Script/MLDeformerFramework.EMLDeformerSkinningMode\nenum class EMLDeformerSkinningMode : uint8_t\n{\n\tLinear = 0,\n\tEMLDeformerSkinningMode_MAX = 1,\n\tTrainingData = 2,\n};"}

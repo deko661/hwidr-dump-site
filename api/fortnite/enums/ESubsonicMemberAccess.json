@@ -1,0 +1,1 @@
+{"name":"ESubsonicMemberAccess","values":{"Private":"0","ESubsonicMemberAccess_MAX":"1","Merge":"2"},"content":"// Enum /Script/SubsonicCore.ESubsonicMemberAccess\nenum class ESubsonicMemberAccess : uint8_t\n{\n\tPrivate = 0,\n\tESubsonicMemberAccess_MAX = 1,\n\tMerge = 2,\n};"}

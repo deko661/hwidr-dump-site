@@ -1,0 +1,1 @@
+{"name":"VkContentManifest","parent":"","size":"0x10","members":{"Content":{"type":"struct TArray<struct FVkResolvedModule>","offset":"0x0"}},"functions":{}}

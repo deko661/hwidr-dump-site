@@ -1,0 +1,1 @@
+{"name":"UEnvQueryTest_JunoIsUnderCeiling","parent":"UEnvQueryTest","size":"0x260","members":{"pad_1f1":{"type":"uint8_t","offset":"0x1f1"},"SweepData":{"type":"struct FEnvOverlapData","offset":"0x1f8"},"SweepHeight":{"type":"struct FAIDataProviderFloatValue","offset":"0x228"}},"functions":{}}

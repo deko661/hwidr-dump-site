@@ -1,0 +1,1 @@
+{"name":"FOctopusOutPersistent","parent":"FFortVehicleOutPersistent","size":"0x610","members":{"pad_28":{"type":"uint8_t","offset":"0x28"},"ShellRotation":{"type":"struct FQuat","offset":"0x5f0"}},"functions":{}}

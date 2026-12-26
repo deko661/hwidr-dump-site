@@ -1,0 +1,1 @@
+{"name":"AlterationWeightData","parent":"","size":"0x28","members":{"AID":{"type":"class FString","offset":"0x0"},"InitialRollWeight":{"type":"int32_t","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"},"ExclusionNames":{"type":"struct TArray<class FString>","offset":"0x18"}},"functions":{}}

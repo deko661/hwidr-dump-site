@@ -1,0 +1,1 @@
+{"name":"VkProfileBuildResult_Server","parent":"","size":"0x30","members":{"BuildID":{"type":"class FString","offset":"0x0"},"Platform":{"type":"class FString","offset":"0x10"},"Stat":{"type":"uint8_t>","offset":"0x20"}},"functions":{}}

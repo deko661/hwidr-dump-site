@@ -1,0 +1,1 @@
+{"name":"F_GeometryCollectionCollisionParticleData","parent":"","size":"0x8","members":{"CollisionParticlesFraction":{"type":"float","offset":"0x0"},"MaximumCollisionParticles":{"type":"std::int32_t","offset":"0x4"}},"functions":{}}

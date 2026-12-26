@@ -1,0 +1,1 @@
+{"name":"ELockOnState","values":{"NoTarget":"0","LockingOnToTarget":"1","Cooldown":"2","ELockOnState_MAX":"3"},"content":"// Enum /Script/FortniteGame.ELockOnState\nenum class ELockOnState : uint8_t\n{\n\tNoTarget = 0,\n\tLockingOnToTarget = 1,\n\tCooldown = 2,\n\tELockOnState_MAX = 3,\n};"}

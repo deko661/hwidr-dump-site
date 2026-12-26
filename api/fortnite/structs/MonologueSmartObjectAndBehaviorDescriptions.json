@@ -1,0 +1,1 @@
+{"name":"MonologueSmartObjectAndBehaviorDescriptions","parent":"","size":"0x30","members":{"SmartObjectDescription":{"type":"struct FMonologueSmartObjectDescription","offset":"0x0"},"SmartObjectBehaviorDescriptions":{"type":"uint8_t>","offset":"0x20"}},"functions":{}}

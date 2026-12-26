@@ -1,0 +1,1 @@
+{"name":"FIKRigBodyMoverSolver","parent":"FIKRigSolverBase","size":"0x60","members":{"pad_9":{"type":"uint8_t","offset":"0x9"},"Settings":{"type":"struct FIKRigBodyMoverSettings","offset":"0x10"},"AllGoalSettings":{"type":"struct TArray<struct FIKRigBodyMoverGoalSettings>","offset":"0x48"},"pad_58":{"type":"uint8_t","offset":"0x58"}},"functions":{}}

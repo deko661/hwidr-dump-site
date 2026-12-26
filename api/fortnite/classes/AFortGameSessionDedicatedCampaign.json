@@ -1,0 +1,1 @@
+{"name":"AFortGameSessionDedicatedCampaign","parent":"AFortGameSessionDedicated","size":"0x8f0","members":{"pad_8d9":{"type":"uint8_t","offset":"0x8d9"}},"functions":{}}

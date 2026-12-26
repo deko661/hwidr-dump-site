@@ -1,0 +1,1 @@
+{"name":"UFortSocialProfileMutualCount","parent":"UFortSocialProfileSubPanel","size":"0x388","members":{"pad_350":{"type":"uint8_t","offset":"0x350"},"Text_MutualCount":{"type":"class UCommonTextBlock*","offset":"0x380"}},"functions":{}}

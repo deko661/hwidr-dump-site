@@ -1,0 +1,1 @@
+{"name":"EPCGUserParameterSource","values":{"Current":"0","Root":"1","NoTagFilter":"2","ExcludeTagged":"3"},"content":"// Enum /Script/PCG.EPCGUserParameterSource\nenum class EPCGUserParameterSource : uint8_t\n{\n\tCurrent = 0,\n\tRoot = 1,\n\tNoTagFilter = 2,\n\tExcludeTagged = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UFortAthenaAIEvaluatorPositioningData","parent":"UDataAsset","size":"0x130","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Positioning":{"type":"struct FFortAthenaAIEvaluatorPositioningConfig","offset":"0x28"},"Interval":{"type":"struct FScalableFloat","offset":"0xe0"},"RandomDeviation":{"type":"struct FScalableFloat","offset":"0x108"}},"functions":{}}

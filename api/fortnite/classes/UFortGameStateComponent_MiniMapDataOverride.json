@@ -1,0 +1,1 @@
+{"name":"UFortGameStateComponent_MiniMapDataOverride","parent":"UGameStateComponent","size":"0xd8","members":{"MiniMapDataOverrides":{"type":"struct TArray<struct FMiniMapDataOverride>","offset":"0xb8"},"MiniMapDataOverrideRepDatas":{"type":"struct TArray<struct FMiniMapDataOverrideRepData>","offset":"0xc8"}},"functions":{}}

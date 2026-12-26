@@ -1,0 +1,1 @@
+{"name":"ECharacterLook","values":{"FortniteCharacter":"0","FortniteCompanion":"1","ECharacterLook_MAX":"2","Never":"4"},"content":"// Enum /Script/VerseFortniteAI.ECharacterLook\nenum class ECharacterLook : uint8_t\n{\n\tFortniteCharacter = 0,\n\tFortniteCompanion = 1,\n\tECharacterLook_MAX = 2,\n\tNever = 4,\n};"}

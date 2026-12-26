@@ -1,0 +1,1 @@
+{"name":"UVerseDeviceSubsystem","parent":"UWorldSubsystem","size":"0x68","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"DeviceClassToVerseClassMap":{"type":"uint8_t>","offset":"0x38"},"pad_48":{"type":"uint8_t","offset":"0x48"}},"functions":{}}

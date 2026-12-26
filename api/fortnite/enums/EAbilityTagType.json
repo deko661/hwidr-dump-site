@@ -1,0 +1,1 @@
+{"name":"EAbilityTagType","values":{"Ability":"0","EAbilityTagType_MAX":"1","NoneBound":"2"},"content":"// Enum /Script/FortniteUI.EAbilityTagType\nenum class EAbilityTagType : uint8_t\n{\n\tAbility = 0,\n\tEAbilityTagType_MAX = 1,\n\tNoneBound = 2,\n};"}

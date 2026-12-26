@@ -1,0 +1,1 @@
+{"name":"Guid","parent":"","size":"0x10","members":{"A":{"type":"int32_t","offset":"0x0"},"B":{"type":"int32_t","offset":"0x4"},"C":{"type":"int32_t","offset":"0x8"},"D":{"type":"int32_t","offset":"0xc"}},"functions":{}}

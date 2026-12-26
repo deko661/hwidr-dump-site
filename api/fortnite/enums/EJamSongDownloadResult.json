@@ -1,0 +1,1 @@
+{"name":"EJamSongDownloadResult","values":{"Failed":"0","SuccessCached":"1","Public":"2","Num":"3"},"content":"// Enum /Script/FMJamCatalogRuntime.EJamSongDownloadResult\nenum class EJamSongDownloadResult : uint8_t\n{\n\tFailed = 0,\n\tSuccessCached = 1,\n\tPublic = 2,\n\tNum = 3,\n};"}

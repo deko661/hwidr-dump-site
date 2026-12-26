@@ -1,0 +1,1 @@
+{"name":"PlaysetBaseContext","parent":"","size":"0x18","members":{"EventOwner":{"type":"class AActor*","offset":"0x0"},"Playset":{"type":"class UFortPlaysetItemDefinition*","offset":"0x8"},"LevelRecordSpawner":{"type":"class ULevelRecordSpawner*","offset":"0x10"}},"functions":{}}

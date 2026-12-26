@@ -1,0 +1,1 @@
+{"name":"FRigVMFunction_MathTransformToEulerTransform","parent":"FRigVMFunction_MathTransformBase","size":"0xc0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Value":{"type":"struct FTransform","offset":"0x10"},"Result":{"type":"struct FEulerTransform","offset":"0x70"},"pad_b8":{"type":"uint8_t","offset":"0xb8"}},"functions":{}}

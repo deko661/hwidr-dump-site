@@ -1,0 +1,1 @@
+{"name":"FReplicatedPlayerRelevancyEntry","parent":"FFastArraySerializerItem","size":"0x48","members":{"pad_c":{"type":"uint8_t","offset":"0xc"},"PlayerID":{"type":"struct FUniqueNetIdRepl","offset":"0x10"},"RelevancyGroupIndex":{"type":"int32_t","offset":"0x40"},"PlayerIndex":{"type":"int32_t","offset":"0x44"}},"functions":{}}

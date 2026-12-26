@@ -1,0 +1,1 @@
+{"name":"UFortEventPurchaseTrackerItem","parent":"UFortAccountItem","size":"0x128","members":{"pad_106":{"type":"uint8_t","offset":"0x106"},"event_instance_id":{"type":"class FString","offset":"0x108"},"event_purchases":{"type":"uint8_t>","offset":"0x118"}},"functions":{}}

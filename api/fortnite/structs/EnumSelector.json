@@ -1,0 +1,1 @@
+{"name":"EnumSelector","parent":"","size":"0x10","members":{"Class":{"type":"class UEnum*","offset":"0x0"},"Value":{"type":"int64_t","offset":"0x8"}},"functions":{}}

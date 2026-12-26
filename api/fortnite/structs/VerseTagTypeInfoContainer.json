@@ -1,0 +1,1 @@
+{"name":"VerseTagTypeInfoContainer","parent":"","size":"0x10","members":{"InternalTags":{"type":"struct TArray<struct FVerseTagTypeInfo>","offset":"0x0"}},"functions":{}}

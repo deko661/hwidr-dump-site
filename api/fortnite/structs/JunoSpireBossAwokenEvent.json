@@ -1,0 +1,1 @@
+{"name":"JunoSpireBossAwokenEvent","parent":"","size":"0x18","members":{"Spire":{"type":"class AActor*","offset":"0x0"},"PlayerController":{"type":"class APlayerController*","offset":"0x8"},"bInProximity":{"type":"bool","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"}},"functions":{}}

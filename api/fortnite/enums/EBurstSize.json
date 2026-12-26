@@ -1,0 +1,1 @@
+{"name":"EBurstSize","values":{"Small":"0","Big":"1","None":"2","Perfect":"3"},"content":"// Enum /Script/FMDanceSpotlightRuntime.EBurstSize\nenum class EBurstSize : uint8_t\n{\n\tSmall = 0,\n\tBig = 1,\n\tNone = 2,\n\tPerfect = 3,\n};"}

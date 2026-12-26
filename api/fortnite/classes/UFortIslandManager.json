@@ -1,0 +1,1 @@
+{"name":"UFortIslandManager","parent":"UObject","size":"0xf40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"JoinInProgress":{"type":"class UFortJoinInProgress*","offset":"0xce0"},"ReadyUpErrorsExtension":{"type":"class UReadyUpErrorsExtension*","offset":"0xce8"},"pad_cf0":{"type":"uint8_t","offset":"0xcf0"}},"functions":{}}

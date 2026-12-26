@@ -1,0 +1,1 @@
+{"name":"ESplineWaterAudioWindingOrder","values":{"Clockwise":"0","ESplineWaterAudioWindingOrder_MAX":"1","Uninitialized":"2"},"content":"// Enum /Script/FortniteGame.ESplineWaterAudioWindingOrder\nenum class ESplineWaterAudioWindingOrder : uint8_t\n{\n\tClockwise = 0,\n\tESplineWaterAudioWindingOrder_MAX = 1,\n\tUninitialized = 2,\n};"}

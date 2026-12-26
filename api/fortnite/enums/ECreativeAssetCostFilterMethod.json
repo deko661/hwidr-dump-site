@@ -1,0 +1,1 @@
+{"name":"ECreativeAssetCostFilterMethod","values":{"IncludeOnly":"0","ECreativeAssetCostFilterMethod_MAX":"1","DontOverride":"2"},"content":"// Enum /Script/FortniteGame.ECreativeAssetCostFilterMethod\nenum class ECreativeAssetCostFilterMethod : uint8_t\n{\n\tIncludeOnly = 0,\n\tECreativeAssetCostFilterMethod_MAX = 1,\n\tDontOverride = 2,\n};"}

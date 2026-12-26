@@ -1,0 +1,1 @@
+{"name":"PilgrimServerScoringChangeRecord","parent":"","size":"0x10","members":{"SourceActor":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x0"},"ScoreAdjustment":{"type":"float","offset":"0x8"},"OverdriveAdjustment":{"type":"float","offset":"0xc"}},"functions":{}}

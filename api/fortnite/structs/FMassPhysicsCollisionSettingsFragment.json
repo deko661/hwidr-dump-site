@@ -1,0 +1,1 @@
+{"name":"FMassPhysicsCollisionSettingsFragment","parent":"FMassConstSharedFragment","size":"0x42","members":{"CollisionType":{"type":"uint8_t","offset":"0x0"},"CollisionResponse":{"type":"struct FCollisionResponseContainer","offset":"0x1"},"bCanAffectNavigation":{"type":"bool","offset":"0x41"}},"functions":{}}

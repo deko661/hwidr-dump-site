@@ -1,0 +1,1 @@
+{"name":"PlayerWithIndicatorState","parent":"","size":"0x130","members":{"PlayerState":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x0"},"IndicatorState":{"type":"enum class EPlayerIndicatorFlags","offset":"0x8"},"pad_9":{"type":"uint8_t","offset":"0x9"}},"functions":{}}

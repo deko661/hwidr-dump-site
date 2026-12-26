@@ -1,0 +1,1 @@
+{"name":"E_DebugTeleportMode","values":{"Nearest":"0","NearestFriend":"1","NearestEnemy":"2","Location":"3","DebugTeleportMode_MAX":"4"},"content":"// Object index 18315\n    enum class E_DebugTeleportMode : std::uint8_t\n    {\n        Nearest = 0,\n        NearestFriend = 1,\n        NearestEnemy = 2,\n        Location = 3,\n        DebugTeleportMode_MAX = 4,\n    };"}

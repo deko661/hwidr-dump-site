@@ -1,0 +1,1 @@
+{"name":"UFortGameStateComponent_UserOptionValuesFilter","parent":"UFortGameStateComponent","size":"0xc8","members":{"BlockedWordsList":{"type":"struct TArray<class FString>","offset":"0xb8"}},"functions":{}}

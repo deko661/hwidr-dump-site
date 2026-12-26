@@ -1,0 +1,1 @@
+{"name":"FChaosCharacterApplyVelocityEffect","parent":"FInstantMovementEffect","size":"0x28","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"VelocityOrImpulseToApply":{"type":"struct FVector","offset":"0x8"},"Mode":{"type":"enum class EChaosMoverVelocityEffectMode","offset":"0x20"},"pad_21":{"type":"uint8_t","offset":"0x21"}},"functions":{}}

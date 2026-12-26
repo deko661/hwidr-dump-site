@@ -1,0 +1,1 @@
+{"name":"EModularGatePlatformTypes","values":{"None":"0","Console":"1","All":"2","NotSet":"7","CharacterParts":"8"},"content":"// Enum /Script/FortniteGame.EModularGatePlatformTypes\nenum class EModularGatePlatformTypes : uint8_t\n{\n\tNone = 0,\n\tConsole = 1,\n\tAll = 2,\n\tNotSet = 7,\n\tCharacterParts = 8,\n};"}

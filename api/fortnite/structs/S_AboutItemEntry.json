@@ -1,0 +1,1 @@
+{"name":"S_AboutItemEntry","parent":"","size":"0x40","members":{"Title_6_ADBC34B1451F5BB52FB6BDBFC1392CE6":{"type":"class FText","offset":"0x0"},"BodyText_7_9C3E745B4AA0B5E1BB47D8A1A42A5DA2":{"type":"class FText","offset":"0x10"},"Image_8_4A21ADB9493EA795BAE156847AD889D0":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x20"}},"functions":{}}

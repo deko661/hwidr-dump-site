@@ -1,0 +1,1 @@
+{"name":"PilgrimEvent_PlayerState_HasConnectedPeripheralChanged","parent":"","size":"0x10","members":{"ForPlayer":{"type":"class AFortPlayerState*","offset":"0x0"},"PeripheralType":{"type":"enum class EFMPeripheralInputMode","offset":"0x8"},"HasConnectedPeripheral":{"type":"bool","offset":"0x9"},"pad_a":{"type":"uint8_t","offset":"0xa"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UPCGTransformPointsDataProvider","parent":"UPCGComputeDataProvider","size":"0x70","members":{"pad_60":{"type":"uint8_t","offset":"0x60"},"AttributeId":{"type":"int32_t","offset":"0x68"},"pad_6c":{"type":"uint8_t","offset":"0x6c"}},"functions":{}}

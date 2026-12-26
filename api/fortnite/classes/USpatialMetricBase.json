@@ -1,0 +1,1 @@
+{"name":"USpatialMetricBase","parent":"USpatialMetricInterface","size":"0x1070","members":{"pad_48":{"type":"uint8_t","offset":"0x48"},"SamplingFrequencyInSeconds":{"type":"float","offset":"0x1068"},"pad_106c":{"type":"uint8_t","offset":"0x106c"}},"functions":{}}

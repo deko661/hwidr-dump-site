@@ -1,0 +1,1 @@
+{"name":"UFireModeCustomOptionButton","parent":"UCommonButtonBase","size":"0x15e0","members":{"Text_CustomOptionName":{"type":"class UCommonTextBlock*","offset":"0x15d0"},"pad_15d8":{"type":"uint8_t","offset":"0x15d8"}},"functions":{}}

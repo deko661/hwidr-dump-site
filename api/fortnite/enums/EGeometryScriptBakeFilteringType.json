@@ -1,0 +1,1 @@
+{"name":"EGeometryScriptBakeFilteringType","values":{"BSpline":"0","EGeometryScriptBakeFilteringType_MAX":"1","Absolute":"2"},"content":"// Enum /Script/GeometryScriptingCore.EGeometryScriptBakeFilteringType\nenum class EGeometryScriptBakeFilteringType : uint8_t\n{\n\tBSpline = 0,\n\tEGeometryScriptBakeFilteringType_MAX = 1,\n\tAbsolute = 2,\n};"}

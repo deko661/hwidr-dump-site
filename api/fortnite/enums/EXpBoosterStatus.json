@@ -1,0 +1,1 @@
+{"name":"EXpBoosterStatus","values":{"Active":"0","FilteredByProductQuery":"1","NoDefinition":"2","None":"4","Playtime":"5"},"content":"// Enum /Script/FortniteGame.EXpBoosterStatus\nenum class EXpBoosterStatus : uint8_t\n{\n\tActive = 0,\n\tFilteredByProductQuery = 1,\n\tNoDefinition = 2,\n\tNone = 4,\n\tPlaytime = 5,\n};"}

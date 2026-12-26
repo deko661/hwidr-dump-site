@@ -1,0 +1,1 @@
+{"name":"UFortSlideMechanicConfig","parent":"UFortPawnMechanicConfig","size":"0xa0","members":{"MaxSlideSpeed":{"type":"float","offset":"0x98"},"bSlideKick":{"type":"bool","offset":"0x9c"},"pad_9d":{"type":"uint8_t","offset":"0x9d"}},"functions":{}}

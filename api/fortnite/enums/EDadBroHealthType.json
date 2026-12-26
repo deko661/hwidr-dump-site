@@ -1,0 +1,1 @@
+{"name":"EDadBroHealthType","values":{"None":"0","Horn":"1","EDadBroHealthType_MAX":"2"},"content":"// Enum /Script/FortniteGame.EDadBroHealthType\nenum class EDadBroHealthType : uint8_t\n{\n\tNone = 0,\n\tHorn = 1,\n\tEDadBroHealthType_MAX = 2,\n};"}

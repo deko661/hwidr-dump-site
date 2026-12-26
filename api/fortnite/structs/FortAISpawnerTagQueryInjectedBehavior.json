@@ -1,0 +1,1 @@
+{"name":"FortAISpawnerTagQueryInjectedBehavior","parent":"","size":"0x58","members":{"SpawnerTagsQuery":{"type":"struct FGameplayTagQuery","offset":"0x0"},"InjectedBehaviors":{"type":"struct TArray<struct FFortInjectedBehaviorEntry>","offset":"0x48"}},"functions":{}}

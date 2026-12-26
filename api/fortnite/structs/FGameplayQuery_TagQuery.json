@@ -1,0 +1,1 @@
+{"name":"FGameplayQuery_TagQuery","parent":"FGameplayQuery","size":"0x58","members":{"pad_9":{"type":"uint8_t","offset":"0x9"},"TagQuery":{"type":"struct FGameplayTagQuery","offset":"0x10"}},"functions":{}}

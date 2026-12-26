@@ -1,0 +1,1 @@
+{"name":"PackedRemoteObjectPathName","parent":"","size":"0x20","members":{"RemoteIds":{"type":"struct TArray<uint16_t>","offset":"0x0"},"Names":{"type":"struct TArray<uint16_t>","offset":"0x10"}},"functions":{}}

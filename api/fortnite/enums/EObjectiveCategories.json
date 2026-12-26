@@ -1,0 +1,1 @@
+{"name":"EObjectiveCategories","values":{"Default":"0","Resource":"1","Ranked":"2","StatEquals":"4","StatLessThan":"5"},"content":"// Enum /Script/FortniteGame.EObjectiveCategories\nenum class EObjectiveCategories : uint8_t\n{\n\tDefault = 0,\n\tResource = 1,\n\tRanked = 2,\n\tStatEquals = 4,\n\tStatLessThan = 5,\n};"}

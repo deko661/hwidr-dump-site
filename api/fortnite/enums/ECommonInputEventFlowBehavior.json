@@ -1,0 +1,1 @@
+{"name":"ECommonInputEventFlowBehavior","values":{"BlockIfActive":"0","NeverBlock":"1","Menu":"2","All":"3"},"content":"// Enum /Script/CommonInput.ECommonInputEventFlowBehavior\nenum class ECommonInputEventFlowBehavior : uint8_t\n{\n\tBlockIfActive = 0,\n\tNeverBlock = 1,\n\tMenu = 2,\n\tAll = 3,\n};"}

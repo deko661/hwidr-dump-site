@@ -1,0 +1,1 @@
+{"name":"UMovieSceneSkeletalAnimationTrack","parent":"UMovieSceneCommonAnimationTrack","size":"0x1b0","members":{"pad_191":{"type":"uint8_t","offset":"0x191"},"bUseLegacySectionIndexBlend":{"type":"bool","offset":"0x1a0"},"SwapRootBone":{"type":"enum class ESwapRootBone","offset":"0x1a1"},"pad_1a2":{"type":"uint8_t","offset":"0x1a2"}},"functions":{}}

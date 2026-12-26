@@ -1,0 +1,1 @@
+{"name":"TargetingDefaultResultData","parent":"","size":"0x100","members":{"HitResult":{"type":"struct FHitResult","offset":"0x0"},"Score":{"type":"float","offset":"0xf8"},"pad_fc":{"type":"uint8_t","offset":"0xfc"}},"functions":{}}

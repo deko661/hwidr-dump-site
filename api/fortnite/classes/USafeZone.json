@@ -1,0 +1,1 @@
+{"name":"USafeZone","parent":"UContentWidget","size":"0x1d0","members":{"pad_180":{"type":"uint8_t","offset":"0x180"},"PadLeft":{"type":"bool","offset":"0x1b8"},"PadRight":{"type":"bool","offset":"0x1b9"},"PadTop":{"type":"bool","offset":"0x1ba"},"PadBottom":{"type":"bool","offset":"0x1bb"},"pad_1bc":{"type":"uint8_t","offset":"0x1bc"}},"functions":{}}

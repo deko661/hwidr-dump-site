@@ -1,0 +1,1 @@
+{"name":"UFortMenuLocationMenuConfig","parent":"UFortMenuLocation","size":"0xa0","members":{"MenuConfig":{"type":"struct FFortMenuConfig","offset":"0x48"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"JunoReplicatedSkill","parent":"","size":"0x28","members":{"SkillTag":{"type":"struct FGameplayTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"SkillUpgradeTags":{"type":"struct FGameplayTagContainer","offset":"0x8"}},"functions":{}}

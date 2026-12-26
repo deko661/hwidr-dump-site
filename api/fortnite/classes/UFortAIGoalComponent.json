@@ -1,0 +1,1 @@
+{"name":"UFortAIGoalComponent","parent":"AIGoalComponent","size":"0x138","members":{"pad_108":{"type":"uint8_t","offset":"0x108"},"AssignmentUpdatePeriods":{"type":"uint8_t>","offset":"0x128"}},"functions":{}}

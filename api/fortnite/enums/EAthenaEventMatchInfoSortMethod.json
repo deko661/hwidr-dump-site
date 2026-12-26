@@ -1,0 +1,1 @@
+{"name":"EAthenaEventMatchInfoSortMethod","values":{"Eliminations":"0","Count":"1","None":"2","SpecialEvent2":"3"},"content":"// Enum /Script/FortniteUI.EAthenaEventMatchInfoSortMethod\nenum class EAthenaEventMatchInfoSortMethod : uint8_t\n{\n\tEliminations = 0,\n\tCount = 1,\n\tNone = 2,\n\tSpecialEvent2 = 3,\n};"}

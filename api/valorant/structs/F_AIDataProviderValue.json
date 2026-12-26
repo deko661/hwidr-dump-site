@@ -1,0 +1,1 @@
+{"name":"F_AIDataProviderValue","parent":"","size":"0x28","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"DataBinding":{"type":"void*","offset":"0x10"},"DataField":{"type":"FName","offset":"0x18"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

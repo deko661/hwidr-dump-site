@@ -1,0 +1,1 @@
+{"name":"DelMarEvent_TutorialSectionChanged","parent":"","size":"0xa0","members":{"CurrentSection":{"type":"struct FDelMarTutorialSection","offset":"0x0"},"CurrentSectionIndex":{"type":"int32_t","offset":"0x98"},"pad_9c":{"type":"uint8_t","offset":"0x9c"}},"functions":{}}

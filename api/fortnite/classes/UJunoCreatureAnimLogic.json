@@ -1,0 +1,1 @@
+{"name":"UJunoCreatureAnimLogic","parent":"UJunoCreatureAnimInstance","size":"0x850","members":{"pad_750":{"type":"uint8_t","offset":"0x750"},"CurrentMovementParameters":{"type":"struct FJunoAIAnimParameters","offset":"0x840"},"pad_84c":{"type":"uint8_t","offset":"0x84c"}},"functions":{}}

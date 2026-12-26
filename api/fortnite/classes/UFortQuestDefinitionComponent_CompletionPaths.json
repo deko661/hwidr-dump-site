@@ -1,0 +1,1 @@
+{"name":"UFortQuestDefinitionComponent_CompletionPaths","parent":"UFortQuestDefinitionComponent","size":"0x60","members":{"CompletionPaths":{"type":"struct TArray<struct FQuestCompletionPath>","offset":"0x40"},"CompletionPathResults":{"type":"struct TArray<struct FQuestCompletionResult>","offset":"0x50"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortCosmeticStatObject","parent":"UObject","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"StatName":{"type":"struct FName","offset":"0x28"},"pad_2c":{"type":"uint8_t","offset":"0x2c"},"CachedStatValues":{"type":"uint8_t>","offset":"0x30"},"OwningSubsystem":{"type":"class UFortCosmeticStatSubsystem*","offset":"0x40"}},"functions":{}}

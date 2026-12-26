@@ -1,0 +1,1 @@
+{"name":"PFWNPCReactions_TriggeredReactions_PersistentInfoData","parent":"","size":"0x10","members":{"TriggeredReactionRowNames":{"type":"struct TArray<class FString>","offset":"0x0"}},"functions":{}}

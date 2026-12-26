@@ -1,0 +1,1 @@
+{"name":"UJunoStaticMeshPoolSubsystem","parent":"UWorldSubsystem","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"StaticMeshPoolActor":{"type":"class AJunoStaticMeshPoolActor*","offset":"0x38"}},"functions":{}}

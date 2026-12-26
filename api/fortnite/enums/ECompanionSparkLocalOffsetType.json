@@ -1,0 +1,1 @@
+{"name":"ECompanionSparkLocalOffsetType","values":{"None":"0","Vehicle":"1","ClosestPointOnSurface":"2","ETransferBoneWeightsMethod_MAX":"3"},"content":"// Enum /Script/PlayerCompanionRuntime.ECompanionSparkLocalOffsetType\nenum class ECompanionSparkLocalOffsetType : uint8_t\n{\n\tNone = 0,\n\tVehicle = 1,\n\tClosestPointOnSurface = 2,\n\tETransferBoneWeightsMethod_MAX = 3,\n};"}

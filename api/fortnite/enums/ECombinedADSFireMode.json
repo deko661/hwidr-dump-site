@@ -1,0 +1,1 @@
+{"name":"ECombinedADSFireMode","values":{"Disabled":"0","WhileHeld":"1","Any":"2","EConditionalExpressionType_MAX":"3"},"content":"// Enum /Script/FortniteGame.ECombinedADSFireMode\nenum class ECombinedADSFireMode : uint8_t\n{\n\tDisabled = 0,\n\tWhileHeld = 1,\n\tAny = 2,\n\tEConditionalExpressionType_MAX = 3,\n};"}

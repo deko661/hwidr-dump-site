@@ -1,0 +1,1 @@
+{"name":"EMusicFadeStyles","values":{"CrossFade":"0","Max_None":"1","Disabled":"2","EMusicTrackPlayback_MAX":"3"},"content":"// Enum /Script/FortniteGame.EMusicFadeStyles\nenum class EMusicFadeStyles : uint8_t\n{\n\tCrossFade = 0,\n\tMax_None = 1,\n\tDisabled = 2,\n\tEMusicTrackPlayback_MAX = 3,\n};"}

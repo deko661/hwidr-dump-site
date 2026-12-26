@@ -1,0 +1,1 @@
+{"name":"SkeletalMeshSamplingInfo","parent":"","size":"0x30","members":{"Regions":{"type":"struct TArray<struct FSkeletalMeshSamplingRegion>","offset":"0x0"},"BuiltData":{"type":"struct FSkeletalMeshSamplingBuiltData","offset":"0x10"}},"functions":{}}

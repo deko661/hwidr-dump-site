@@ -1,0 +1,1 @@
+{"name":"LiveLinkFrameData","parent":"","size":"0x50","members":{"Transforms":{"type":"struct TArray<struct FTransform>","offset":"0x0"},"CurveElements":{"type":"struct TArray<struct FLiveLinkCurveElement>","offset":"0x10"},"WorldTime":{"type":"struct FLiveLinkWorldTime","offset":"0x20"},"MetaData":{"type":"struct FLiveLinkMetaData","offset":"0x30"}},"functions":{}}

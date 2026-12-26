@@ -1,0 +1,1 @@
+{"name":"CustomizableObjectMaterialParameterValue","parent":"","size":"0x38","members":{"ParameterName":{"type":"class FString","offset":"0x0"},"ParameterValue":{"type":"class UMaterialInterface*","offset":"0x10"},"ID":{"type":"struct FGuid","offset":"0x18"},"ParameterRangeValues":{"type":"struct TArray<class UMaterialInterface*>","offset":"0x28"}},"functions":{}}

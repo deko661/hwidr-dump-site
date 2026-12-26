@@ -1,0 +1,1 @@
+{"name":"CRSimPointForce","parent":"","size":"0x28","members":{"ForceType":{"type":"enum class ECRSimPointForceType","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"Vector":{"type":"struct FVector","offset":"0x8"},"Coefficient":{"type":"float","offset":"0x20"},"bNormalize":{"type":"bool","offset":"0x24"},"pad_25":{"type":"uint8_t","offset":"0x25"}},"functions":{}}

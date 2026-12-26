@@ -1,0 +1,1 @@
+{"name":"UDoubleIIRValueInterpolator","parent":"UCameraValueInterpolator","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PrimarySpeed":{"type":"float","offset":"0x28"},"IntermediateSpeed":{"type":"float","offset":"0x2c"},"bUseFixedStep":{"type":"bool","offset":"0x30"},"pad_31":{"type":"uint8_t","offset":"0x31"}},"functions":{}}

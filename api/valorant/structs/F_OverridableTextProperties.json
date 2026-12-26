@@ -1,0 +1,1 @@
+{"name":"F_OverridableTextProperties","parent":"","size":"0x8","members":{"Size":{"type":"std::int32_t","offset":"0x0"},"Tracking":{"type":"std::int32_t","offset":"0x4"}},"functions":{}}

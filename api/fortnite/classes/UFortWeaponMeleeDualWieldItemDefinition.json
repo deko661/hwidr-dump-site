@@ -1,0 +1,1 @@
+{"name":"UFortWeaponMeleeDualWieldItemDefinition","parent":"UFortWeaponMeleeItemDefinition","size":"0x640","members":{"WeaponMeshOffhandOverride":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x620"}},"functions":{}}

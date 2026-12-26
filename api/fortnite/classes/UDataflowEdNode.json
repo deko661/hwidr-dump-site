@@ -1,0 +1,1 @@
+{"name":"UDataflowEdNode","parent":"UEdGraphNode","size":"0xd8","members":{"pad_98":{"type":"uint8_t","offset":"0x98"},"bRenderInAssetEditor":{"type":"bool","offset":"0xb9"},"bRenderWireframeInAssetEditor":{"type":"bool","offset":"0xba"},"bCanEnableRenderWireframe":{"type":"bool","offset":"0xbb"},"pad_bc":{"type":"uint8_t","offset":"0xbc"}},"functions":{}}

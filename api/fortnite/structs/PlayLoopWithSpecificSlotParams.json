@@ -1,0 +1,1 @@
+{"name":"PlayLoopWithSpecificSlotParams","parent":"","size":"0x10","members":{"WasSinglePlayer":{"type":"uint8_t","offset":"0x0"},"ForceAudioState":{"type":"uint8_t","offset":"0x2"},"IsAutoJammer":{"type":"uint8_t","offset":"0x4"},"pad_6":{"type":"uint8_t","offset":"0x6"},"PlayingActorOverride":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x8"}},"functions":{}}

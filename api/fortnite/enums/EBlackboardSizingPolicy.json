@@ -1,0 +1,1 @@
+{"name":"EBlackboardSizingPolicy","values":{"FixedDeclaredSize":"0","SingleEntry":"1","MaintainLastRootMotionVelocity":"2","ClampVelocity":"3"},"content":"// Enum /Script/Mover.EBlackboardSizingPolicy\nenum class EBlackboardSizingPolicy : uint8_t\n{\n\tFixedDeclaredSize = 0,\n\tSingleEntry = 1,\n\tMaintainLastRootMotionVelocity = 2,\n\tClampVelocity = 3,\n};"}

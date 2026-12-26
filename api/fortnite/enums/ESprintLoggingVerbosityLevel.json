@@ -1,0 +1,1 @@
+{"name":"ESprintLoggingVerbosityLevel","values":{"Error":"0","Display":"1","Verbose":"2","ESprintLoggingVerbosityLevel_MAX":"3"},"content":"// Enum /Script/TacticalSprintRuntime.ESprintLoggingVerbosityLevel\nenum class ESprintLoggingVerbosityLevel : uint8_t\n{\n\tError = 0,\n\tDisplay = 1,\n\tVerbose = 2,\n\tESprintLoggingVerbosityLevel_MAX = 3,\n};"}

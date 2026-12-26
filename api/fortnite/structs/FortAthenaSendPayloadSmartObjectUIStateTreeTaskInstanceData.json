@@ -1,0 +1,1 @@
+{"name":"FortAthenaSendPayloadSmartObjectUIStateTreeTaskInstanceData","parent":"","size":"0x20","members":{"Actor":{"type":"class AActor*","offset":"0x0"},"UIId":{"type":"struct FFortUISmartObjectUIId","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"},"Payloads":{"type":"struct TArray<struct FFortUISmartObjectUIPayload>","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"DelMarVehicleConfigOverride_Drive","parent":"","size":"0x14","members":{"MaxBaseForwardSpeedScalar":{"type":"float","offset":"0x0"},"AccelerationScalar":{"type":"float","offset":"0x4"},"DecelerationScalar":{"type":"float","offset":"0x8"},"BrakeScalar":{"type":"float","offset":"0xc"},"MaxAerialSpeedScalar":{"type":"float","offset":"0x10"}},"functions":{}}

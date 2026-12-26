@@ -1,0 +1,1 @@
+{"name":"UAimAtCameraAction","parent":"UBaseAimAtCameraAction","size":"0x68","members":{"TargetLocation":{"type":"struct FVector","offset":"0x50"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortStatValueDisplayType","values":{"BasicPaired":"0","Unique":"1","ElementalIce":"2","EFortStatValueDisplayType_MAX":"3"},"content":"// Enum /Script/FortniteUI.EFortStatValueDisplayType\nenum class EFortStatValueDisplayType : uint8_t\n{\n\tBasicPaired = 0,\n\tUnique = 1,\n\tElementalIce = 2,\n\tEFortStatValueDisplayType_MAX = 3,\n};"}

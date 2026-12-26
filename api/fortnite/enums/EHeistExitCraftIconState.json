@@ -1,0 +1,1 @@
+{"name":"EHeistExitCraftIconState","values":{"None":"4","Spawned":"1","EHeistExitCraftIconState_MAX":"2"},"content":"// Enum /Script/FortniteUI.EHeistExitCraftIconState\nenum class EHeistExitCraftIconState : uint8_t\n{\n\tNone = 0,\n\tSpawned = 1,\n\tEHeistExitCraftIconState_MAX = 2,\n\tNone = 4,\n};"}

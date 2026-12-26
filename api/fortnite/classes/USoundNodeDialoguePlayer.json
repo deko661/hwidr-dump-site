@@ -1,0 +1,1 @@
+{"name":"USoundNodeDialoguePlayer","parent":"USoundNode","size":"0x70","members":{"pad_38":{"type":"uint8_t","offset":"0x38"},"DialogueWaveParameter":{"type":"struct FDialogueWaveParameter","offset":"0x48"},"pad_69":{"type":"uint8_t","offset":"0x69"},"bLooping":{"type":"bool","offset":"0x68"}},"functions":{}}

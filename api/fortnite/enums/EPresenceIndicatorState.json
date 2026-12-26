@@ -1,0 +1,1 @@
+{"name":"EPresenceIndicatorState","values":{"Online":"0","Offline":"1","EPresenceIndicatorState_MAX":"2","None":"4"},"content":"// Enum /Script/FortniteUI.EPresenceIndicatorState\nenum class EPresenceIndicatorState : uint8_t\n{\n\tOnline = 0,\n\tOffline = 1,\n\tEPresenceIndicatorState_MAX = 2,\n\tNone = 4,\n};"}

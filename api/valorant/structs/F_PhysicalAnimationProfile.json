@@ -1,0 +1,1 @@
+{"name":"F_PhysicalAnimationProfile","parent":"","size":"0x34","members":{"ProfileName":{"type":"FName","offset":"0x0"},"PhysicalAnimationData":{"type":"std::uint8_t","offset":"0xC"}},"functions":{}}

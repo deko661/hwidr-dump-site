@@ -1,0 +1,1 @@
+{"name":"ESparksSectionGeneratorResult","values":{"Success":"0","SuccessTooLong":"1","ESparksSectionGeneratorResult_MAX":"2","Idle":"4"},"content":"// Enum /Script/SparksCameraDirectorRuntime.ESparksSectionGeneratorResult\nenum class ESparksSectionGeneratorResult : uint8_t\n{\n\tSuccess = 0,\n\tSuccessTooLong = 1,\n\tESparksSectionGeneratorResult_MAX = 2,\n\tIdle = 4,\n};"}

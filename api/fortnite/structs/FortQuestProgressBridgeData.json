@@ -1,0 +1,1 @@
+{"name":"FortQuestProgressBridgeData","parent":"","size":"0x28","members":{"QuestVerb":{"type":"class FString","offset":"0x0"},"SubjectTag":{"type":"class FString","offset":"0x10"},"Count":{"type":"int32_t","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"}},"functions":{}}

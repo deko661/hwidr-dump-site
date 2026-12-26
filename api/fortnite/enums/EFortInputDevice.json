@@ -1,0 +1,1 @@
+{"name":"EFortInputDevice","values":{"Mouse":"0","Gamepad":"1","EFortInputDevice_MAX":"2","None":"4"},"content":"// Enum /Script/FortniteGame.EFortInputDevice\nenum class EFortInputDevice : uint8_t\n{\n\tMouse = 0,\n\tGamepad = 1,\n\tEFortInputDevice_MAX = 2,\n\tNone = 4,\n};"}

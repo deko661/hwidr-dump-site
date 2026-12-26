@@ -1,0 +1,1 @@
+{"name":"FLayeredMove_TransformTrajectory","parent":"FLayeredMoveBase","size":"0x50","members":{"Trajectory":{"type":"struct FTransformTrajectory","offset":"0x38"},"bCorrectDrift":{"type":"bool","offset":"0x48"},"pad_49":{"type":"uint8_t","offset":"0x49"}},"functions":{}}

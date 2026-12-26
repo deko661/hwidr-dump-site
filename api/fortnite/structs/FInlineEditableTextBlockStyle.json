@@ -1,0 +1,1 @@
+{"name":"FInlineEditableTextBlockStyle","parent":"FSlateWidgetStyle","size":"0xf70","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"EditableTextBoxStyle":{"type":"struct FEditableTextBoxStyle","offset":"0x10"},"TextStyle":{"type":"struct FTextBlockStyle","offset":"0xc90"}},"functions":{}}

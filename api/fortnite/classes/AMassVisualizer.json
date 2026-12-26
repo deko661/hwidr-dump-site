@@ -1,0 +1,1 @@
+{"name":"AMassVisualizer","parent":"AActor","size":"0x280","members":{"VisComponent":{"type":"class UMassVisualizationComponent*","offset":"0x278"}},"functions":{}}

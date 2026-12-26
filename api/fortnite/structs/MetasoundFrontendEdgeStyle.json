@@ -1,0 +1,1 @@
+{"name":"MetasoundFrontendEdgeStyle","parent":"","size":"0x28","members":{"NodeId":{"type":"struct FGuid","offset":"0x0"},"OutputName":{"type":"struct FName","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"},"LiteralColorPairs":{"type":"struct TArray<struct FMetasoundFrontendEdgeStyleLiteralColorPair>","offset":"0x18"}},"functions":{}}

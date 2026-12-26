@@ -1,0 +1,1 @@
+{"name":"EGameInputDeviceFamily","values":{"None":"0","Unknown":"1","Xbox360":"2","I8042":"4","All":"8"},"content":"// Enum /Script/GameInputBase.EGameInputDeviceFamily\nenum class EGameInputDeviceFamily : uint8_t\n{\n\tNone = 0,\n\tUnknown = 1,\n\tXbox360 = 2,\n\tI8042 = 4,\n\tAll = 8,\n};"}

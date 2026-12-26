@@ -1,0 +1,1 @@
+{"name":"UJamSessionComponent_DeckMotion","parent":"UActorComponent","size":"0x1d8","members":{"DefaultSettings":{"type":"struct FJamDeckMotionSettings","offset":"0xb8"},"TeleportDistance":{"type":"float","offset":"0x10c"},"SettingsOverride":{"type":"struct FJamDeckMotionSettingsOverride","offset":"0x110"},"pad_168":{"type":"uint8_t","offset":"0x168"}},"functions":{}}

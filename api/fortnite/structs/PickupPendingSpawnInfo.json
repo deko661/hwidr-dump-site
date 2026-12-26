@@ -1,0 +1,1 @@
+{"name":"PickupPendingSpawnInfo","parent":"","size":"0xe8","members":{"PickupClass":{"type":"uint8_t","offset":"0x0"},"PickupInfo":{"type":"struct FPickupPersistenceInfo","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FRigVMTrait_SetDeformerFloatVariable","parent":"FRigVMTrait_OptimusVariableBase","size":"0x20","members":{"Value":{"type":"double","offset":"0x18"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EPropertyVariantType","values":{"Value":"0","EPropertyVariantType_MAX":"1","Standard":"2"},"content":"// Enum /Script/MetasoundPolyphonyInternal.EPropertyVariantType\nenum class EPropertyVariantType : uint8_t\n{\n\tValue = 0,\n\tEPropertyVariantType_MAX = 1,\n\tStandard = 2,\n};"}

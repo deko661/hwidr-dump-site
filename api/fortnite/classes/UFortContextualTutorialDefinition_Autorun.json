@@ -1,0 +1,1 @@
+{"name":"UFortContextualTutorialDefinition_Autorun","parent":"UFortContextualTutorialDefinition","size":"0xf8","members":{"PreTriggerActivationDelay":{"type":"float","offset":"0xf0"},"pad_f4":{"type":"uint8_t","offset":"0xf4"}},"functions":{}}

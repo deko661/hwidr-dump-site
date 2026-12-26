@@ -1,0 +1,1 @@
+{"name":"EFortPlayspaceUserAcceptanceType","values":{"CustomLogic":"0","VolumeBased":"1","HostDied":"2","Ejected":"3"},"content":"// Enum /Script/FortniteGame.EFortPlayspaceUserAcceptanceType\nenum class EFortPlayspaceUserAcceptanceType : uint8_t\n{\n\tCustomLogic = 0,\n\tVolumeBased = 1,\n\tHostDied = 2,\n\tEjected = 3,\n};"}

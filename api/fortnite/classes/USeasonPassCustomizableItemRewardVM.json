@@ -1,0 +1,1 @@
+{"name":"USeasonPassCustomizableItemRewardVM","parent":"USeasonPassElementBaseVM","size":"0x178","members":{"Label":{"type":"class FText","offset":"0x140"},"Cosmetics":{"type":"struct TArray<class USeasonPassCustomizableCosmeticVM*>","offset":"0x150"},"ItemVM":{"type":"class UFortItemVM*","offset":"0x160"},"pad_168":{"type":"uint8_t","offset":"0x168"}},"functions":{}}

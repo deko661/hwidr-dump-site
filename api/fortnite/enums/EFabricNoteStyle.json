@@ -1,0 +1,1 @@
+{"name":"EFabricNoteStyle","values":{"Straight":"0","Dotted":"1","Free":"2","EFabricWaveSyncType_MAX":"3"},"content":"// Enum /Script/FabricRuntime.EFabricNoteStyle\nenum class EFabricNoteStyle : uint8_t\n{\n\tStraight = 0,\n\tDotted = 1,\n\tFree = 2,\n\tEFabricWaveSyncType_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"CuratedSetlistListenerDelegate","parent":"","size":"0x20","members":{"UpdateRetryCounter":{"type":"int32_t","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"}},"functions":{}}

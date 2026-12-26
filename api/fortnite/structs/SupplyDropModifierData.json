@@ -1,0 +1,1 @@
+{"name":"SupplyDropModifierData","parent":"","size":"0x18","members":{"SupplyDropID":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"ModifierList":{"type":"struct TArray<struct FSupplyDropSubPhaseModifier>","offset":"0x8"}},"functions":{}}

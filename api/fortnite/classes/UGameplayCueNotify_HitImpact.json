@@ -1,0 +1,1 @@
+{"name":"UGameplayCueNotify_HitImpact","parent":"UGameplayCueNotify_Static","size":"0x48","members":{"pad_31":{"type":"uint8_t","offset":"0x31"},"Sound":{"type":"class USoundBase*","offset":"0x38"},"ParticleSystem":{"type":"class UParticleSystem*","offset":"0x40"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FortUIPickerTrapSortScores","parent":"","size":"0x14","members":{"UniqueTrapBonus":{"type":"float","offset":"0x0"},"SlottedBonus":{"type":"float","offset":"0x4"},"FavoriteBonus":{"type":"float","offset":"0x8"},"MaxTrackedTrapBonusTime":{"type":"float","offset":"0xc"},"TrackedTrapBonusMultiplier":{"type":"float","offset":"0x10"}},"functions":{}}

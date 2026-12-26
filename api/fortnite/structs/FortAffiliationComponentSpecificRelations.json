@@ -1,0 +1,1 @@
+{"name":"FortAffiliationComponentSpecificRelations","parent":"","size":"0x20","members":{"Identifiers":{"type":"struct FFortAffiliationActorIdentifierList","offset":"0x0"},"Components":{"type":"struct TArray<class UFortActorComponent_Affiliation*>","offset":"0x10"}},"functions":{}}

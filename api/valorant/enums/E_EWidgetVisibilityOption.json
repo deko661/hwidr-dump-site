@@ -1,0 +1,1 @@
+{"name":"E_EWidgetVisibilityOption","values":{"Inherit":"0","Visible":"1","Hidden":"2","COUNT":"3","EWidgetVisibilityOption_MAX":"4"},"content":"// Object index 16857\n    enum class E_EWidgetVisibilityOption : std::uint8_t\n    {\n        Inherit = 0,\n        Visible = 1,\n        Hidden = 2,\n        COUNT = 3,\n        EWidgetVisibilityOption_MAX = 4,\n    };"}

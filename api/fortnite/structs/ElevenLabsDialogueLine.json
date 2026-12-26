@@ -1,0 +1,1 @@
+{"name":"ElevenLabsDialogueLine","parent":"","size":"0x48","members":{"Voice":{"type":"struct FElevenLabsVoice","offset":"0x0"},"DialogueText":{"type":"class FString","offset":"0x38"}},"functions":{}}

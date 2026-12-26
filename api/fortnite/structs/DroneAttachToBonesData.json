@@ -1,0 +1,1 @@
+{"name":"DroneAttachToBonesData","parent":"","size":"0x40","members":{"PlayerBoneName":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"RelativeOffsetFromBone":{"type":"struct FVector","offset":"0x8"},"RelativeRotationToBone":{"type":"struct FQuat","offset":"0x20"}},"functions":{}}

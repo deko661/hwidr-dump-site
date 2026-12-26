@@ -1,0 +1,1 @@
+{"name":"E_ETrimOperation","values":{"TrimA":"0","TrimB":"1","ETrimOperation_MAX":"2"},"content":"// Object index 14603\n    enum class E_ETrimOperation : std::uint8_t\n    {\n        TrimA = 0,\n        TrimB = 1,\n        ETrimOperation_MAX = 2,\n    };"}

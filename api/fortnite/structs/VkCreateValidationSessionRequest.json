@@ -1,0 +1,1 @@
+{"name":"VkCreateValidationSessionRequest","parent":"","size":"0x30","members":{"Candidates":{"type":"struct TArray<struct FVkValidationSessionCandidate>","offset":"0x0"},"ForkId":{"type":"struct FVkForkId","offset":"0x10"},"Resolutions":{"type":"uint8_t>","offset":"0x20"}},"functions":{}}

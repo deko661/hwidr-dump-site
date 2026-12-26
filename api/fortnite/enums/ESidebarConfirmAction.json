@@ -1,0 +1,1 @@
+{"name":"ESidebarConfirmAction","values":{"None":"0","QuitGame":"1","BackToLobby":"2","LeaveGroup":"3","ESidebarConfirmAction_MAX":"4"},"content":"// Enum /Script/SidebarUI.ESidebarConfirmAction\nenum class ESidebarConfirmAction : uint8_t\n{\n\tNone = 0,\n\tQuitGame = 1,\n\tBackToLobby = 2,\n\tLeaveGroup = 3,\n\tESidebarConfirmAction_MAX = 4,\n};"}

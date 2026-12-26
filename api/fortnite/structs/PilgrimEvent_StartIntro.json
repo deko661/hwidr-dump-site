@@ -1,0 +1,1 @@
+{"name":"PilgrimEvent_StartIntro","parent":"","size":"0x10","members":{"Players":{"type":"struct TArray<struct FPilgrimPlayerIntroInfo>","offset":"0x0"}},"functions":{}}

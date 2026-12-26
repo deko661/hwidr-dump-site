@@ -1,0 +1,1 @@
+{"name":"EVkForkUnlisted","values":{"OnEviction":"0","Other":"1","Download":"2","Max_None":"3"},"content":"// Enum /Script/VkEngineTypes.EVkForkUnlisted\nenum class EVkForkUnlisted : uint8_t\n{\n\tOnEviction = 0,\n\tOther = 1,\n\tDownload = 2,\n\tMax_None = 3,\n};"}

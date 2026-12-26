@@ -1,0 +1,1 @@
+{"name":"VkProjectPlaytestAccessRequest","parent":"","size":"0x20","members":{"Users":{"type":"struct TArray<class FString>","offset":"0x0"},"PlaytestGroupId":{"type":"class FString","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"NetworkPhysicsStateNetSerializerDebugData","parent":"","size":"0x60","members":{"Force":{"type":"struct FVector","offset":"0x0"},"Torque":{"type":"struct FVector","offset":"0x18"},"LinearImpulse":{"type":"struct FVector","offset":"0x30"},"AngularImpulse":{"type":"struct FVector","offset":"0x48"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FRigUnit_DrawContainerSetTransform","parent":"FRigUnitMutable","size":"0x80","members":{"InstructionName":{"type":"struct FName","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"},"Transform":{"type":"struct FTransform","offset":"0x20"}},"functions":{}}

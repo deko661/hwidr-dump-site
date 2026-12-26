@@ -1,0 +1,1 @@
+{"name":"FStateDrivenEvent_Timer","parent":"FStateDrivenEvent","size":"0x38","members":{"pad_14":{"type":"uint8_t","offset":"0x14"},"duration":{"type":"struct FStateDrivenFloat","offset":"0x18"},"StateDrivenEventTimerHelper":{"type":"class UStateDrivenEventTimerHelper*","offset":"0x30"}},"functions":{}}

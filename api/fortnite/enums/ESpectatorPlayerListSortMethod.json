@@ -1,0 +1,1 @@
+{"name":"ESpectatorPlayerListSortMethod","values":{"SquadId":"0","Eliminations":"1","State":"2","ESpectatorPlayerListSortMethod_MAX":"3"},"content":"// Enum /Script/FortniteUI.ESpectatorPlayerListSortMethod\nenum class ESpectatorPlayerListSortMethod : uint8_t\n{\n\tSquadId = 0,\n\tEliminations = 1,\n\tState = 2,\n\tESpectatorPlayerListSortMethod_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FAnimNode_BlendSpacePlayerBase","parent":"FAnimNode_AssetPlayerBase","size":"0x70","members":{"pad_30":{"type":"uint8_t","offset":"0x30"},"PreviousBlendSpace":{"type":"class UBlendSpace*","offset":"0x68"}},"functions":{}}

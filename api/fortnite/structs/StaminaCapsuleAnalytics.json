@@ -1,0 +1,1 @@
+{"name":"StaminaCapsuleAnalytics","parent":"","size":"0x38","members":{"LandTime":{"type":"float","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Location":{"type":"struct FVector","offset":"0x8"},"PlayerID":{"type":"class FString","offset":"0x20"},"OpenTime":{"type":"float","offset":"0x30"},"pad_34":{"type":"uint8_t","offset":"0x34"}},"functions":{}}

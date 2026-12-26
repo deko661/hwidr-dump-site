@@ -1,0 +1,1 @@
+{"name":"UVariantScriptedAction","parent":"UVariantTypeBase","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"VariantActions":{"type":"struct TArray<struct FScriptedActionVariant>","offset":"0x28"}},"functions":{}}

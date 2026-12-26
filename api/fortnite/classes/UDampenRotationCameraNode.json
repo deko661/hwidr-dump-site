@@ -1,0 +1,1 @@
+{"name":"UDampenRotationCameraNode","parent":"UCameraNode","size":"0x68","members":{"pad_31":{"type":"uint8_t","offset":"0x31"},"YawDampingFactor":{"type":"struct FFloatCameraParameter","offset":"0x38"},"PitchDampingFactor":{"type":"struct FFloatCameraParameter","offset":"0x48"},"RollDampingFactor":{"type":"struct FFloatCameraParameter","offset":"0x58"}},"functions":{}}

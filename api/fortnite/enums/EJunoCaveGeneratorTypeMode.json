@@ -1,0 +1,1 @@
+{"name":"EJunoCaveGeneratorTypeMode","values":{"Single":"0","EJunoCaveGeneratorTypeMode_MAX":"1","Above":"2"},"content":"// Enum /Script/JunoProceduralWorld.EJunoCaveGeneratorTypeMode\nenum class EJunoCaveGeneratorTypeMode : uint8_t\n{\n\tSingle = 0,\n\tEJunoCaveGeneratorTypeMode_MAX = 1,\n\tAbove = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EFortSynchedActionEndMovementMode","values":{"PhysFalling":"0","EFortSynchedActionEndMovementMode_MAX":"1","Overlap":"2"},"content":"// Enum /Script/FortniteGame.EFortSynchedActionEndMovementMode\nenum class EFortSynchedActionEndMovementMode : uint8_t\n{\n\tPhysFalling = 0,\n\tEFortSynchedActionEndMovementMode_MAX = 1,\n\tOverlap = 2,\n};"}

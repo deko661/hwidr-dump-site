@@ -1,0 +1,1 @@
+{"name":"FRigUnit_HierarchySetDynamicsSolverSpaceMotion","parent":"FRigUnit_DynamicsBaseMutable","size":"0x110","members":{"DynamicsSolverComponentKey":{"type":"struct FRigComponentKey","offset":"0x10"},"pad_1c":{"type":"uint8_t","offset":"0x1c"},"SpaceMotion":{"type":"struct FRigDynamicsSimulationSpaceMotion","offset":"0x20"}},"functions":{}}

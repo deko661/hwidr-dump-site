@@ -1,0 +1,1 @@
+{"name":"FFortObjectiveFilter_CompletedNPCConversation","parent":"FObjectiveFilter","size":"0x138","members":{"ConversingNPC":{"type":"struct FObjectiveSubjectTags_Progressible","offset":"0xa0"},"ServiceProviderIDTag":{"type":"struct FGameplayTagQuery","offset":"0xf0"}},"functions":{}}

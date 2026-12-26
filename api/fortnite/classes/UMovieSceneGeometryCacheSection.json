@@ -1,0 +1,1 @@
+{"name":"UMovieSceneGeometryCacheSection","parent":"UMovieSceneSection","size":"0x180","members":{"pad_123":{"type":"uint8_t","offset":"0x123"},"Params":{"type":"struct FMovieSceneGeometryCacheParams","offset":"0x140"}},"functions":{}}

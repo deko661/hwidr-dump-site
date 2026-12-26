@@ -1,0 +1,1 @@
+{"name":"FortSimpleWidgetMaterialScalarAnimation","parent":"","size":"0x18","members":{"MaterialParameter":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"ScalarCurve":{"type":"class UCurveFloat*","offset":"0x8"},"pad_10":{"type":"uint8_t","offset":"0x10"}},"functions":{}}

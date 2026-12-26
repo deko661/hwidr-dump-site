@@ -1,0 +1,1 @@
+{"name":"EGameplayEffectAttributeCaptureSource","values":{"Source":"0","EGameplayEffectAttributeCaptureSource_MAX":"1","Instant":"2"},"content":"// Enum /Script/GameplayAbilities.EGameplayEffectAttributeCaptureSource\nenum class EGameplayEffectAttributeCaptureSource : uint8_t\n{\n\tSource = 0,\n\tEGameplayEffectAttributeCaptureSource_MAX = 1,\n\tInstant = 2,\n};"}

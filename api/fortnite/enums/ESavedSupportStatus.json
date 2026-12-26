@@ -1,0 +1,1 @@
+{"name":"ESavedSupportStatus","values":{"UnknownState":"0","UnSupported":"1","AddOrModify":"2","Count":"3"},"content":"// Enum /Script/FortniteGame.ESavedSupportStatus\nenum class ESavedSupportStatus : uint8_t\n{\n\tUnknownState = 0,\n\tUnSupported = 1,\n\tAddOrModify = 2,\n\tCount = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"AnimTrack","parent":"","size":"0x10","members":{"AnimSegments":{"type":"struct TArray<struct FAnimSegment>","offset":"0x0"}},"functions":{}}

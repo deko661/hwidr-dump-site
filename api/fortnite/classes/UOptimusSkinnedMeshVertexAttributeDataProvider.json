@@ -1,0 +1,1 @@
+{"name":"UOptimusSkinnedMeshVertexAttributeDataProvider","parent":"UComputeDataProvider","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"AttributeName":{"type":"struct FName","offset":"0x38"},"DefaultValue":{"type":"float","offset":"0x3c"},"pad_40":{"type":"uint8_t","offset":"0x40"}},"functions":{}}

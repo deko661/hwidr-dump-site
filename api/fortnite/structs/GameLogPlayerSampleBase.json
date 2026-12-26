@@ -1,0 +1,1 @@
+{"name":"GameLogPlayerSampleBase","parent":"","size":"0x30","members":{"PlayerID":{"type":"struct FUniqueNetIdRepl","offset":"0x0"}},"functions":{}}

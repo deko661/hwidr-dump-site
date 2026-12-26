@@ -1,0 +1,1 @@
+{"name":"ERigVMDrawSettings","values":{"Points":"0","LineStrip":"1","Text":"2","Work":"4","External":"5"},"content":"// Enum /Script/RigVM.ERigVMDrawSettings\nenum class ERigVMDrawSettings : uint8_t\n{\n\tPoints = 0,\n\tLineStrip = 1,\n\tText = 2,\n\tWork = 4,\n\tExternal = 5,\n};"}

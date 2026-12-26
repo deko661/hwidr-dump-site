@@ -1,0 +1,1 @@
+{"name":"EFortFortMobileShareButtonOS","values":{"Android":"0","EFortFortMobileShareButtonOS_MAX":"1","Normal":"2"},"content":"// Enum /Script/FortniteUI.EFortFortMobileShareButtonOS\nenum class EFortFortMobileShareButtonOS : uint8_t\n{\n\tAndroid = 0,\n\tEFortFortMobileShareButtonOS_MAX = 1,\n\tNormal = 2,\n};"}

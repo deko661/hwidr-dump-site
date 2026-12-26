@@ -1,0 +1,1 @@
+{"name":"PlanarFieldPointInfo","parent":"","size":"0x20","members":{"PointLocation":{"type":"struct FVector","offset":"0x0"},"PointType":{"type":"enum class EConnectionPointType","offset":"0x18"},"IsAvailable":{"type":"bool","offset":"0x19"},"pad_1a":{"type":"uint8_t","offset":"0x1a"}},"functions":{}}

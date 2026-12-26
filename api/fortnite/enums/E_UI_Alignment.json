@@ -1,0 +1,1 @@
+{"name":"E_UI_Alignment","values":{"NewEnumerator0":"0","NewEnumerator2":"1","E_UI_MAX":"2"},"content":"// Enum /FortUILibrary/Systems/Tabs/Data/E_UI_Alignment.E_UI_Alignment\nenum class E_UI_Alignment : uint8_t\n{\n\tNewEnumerator0 = 0,\n\tNewEnumerator2 = 1,\n\tE_UI_MAX = 2,\n};"}

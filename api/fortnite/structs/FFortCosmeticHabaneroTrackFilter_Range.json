@@ -1,0 +1,1 @@
+{"name":"FFortCosmeticHabaneroTrackFilter_Range","parent":"FFortCosmeticHabaneroTrackFilter","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Parameters":{"type":"struct TArray<struct FFortCosmeticHabaneroFilterParameter_Range>","offset":"0x8"}},"functions":{}}

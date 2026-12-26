@@ -1,0 +1,1 @@
+{"name":"EFlagStatus","values":{"FlagPresent":"0","EFlagStatus_MAX":"1","Percentage":"2"},"content":"// Enum /Script/FortniteUI.EFlagStatus\nenum class EFlagStatus : uint8_t\n{\n\tFlagPresent = 0,\n\tEFlagStatus_MAX = 1,\n\tPercentage = 2,\n};"}

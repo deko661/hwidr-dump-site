@@ -1,0 +1,1 @@
+{"name":"PaintedVertex","parent":"","size":"0x40","members":{"Position":{"type":"struct FVector","offset":"0x0"},"Color":{"type":"struct FColor","offset":"0x18"},"pad_1c":{"type":"uint8_t","offset":"0x1c"},"Normal":{"type":"struct FVector4","offset":"0x20"}},"functions":{}}

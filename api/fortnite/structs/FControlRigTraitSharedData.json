@@ -1,0 +1,1 @@
+{"name":"FControlRigTraitSharedData","parent":"FControlRigTraitSharedDataBase","size":"0xb0","members":{"ControlRigClass":{"type":"class UControlRig*","offset":"0xa8"}},"functions":{}}

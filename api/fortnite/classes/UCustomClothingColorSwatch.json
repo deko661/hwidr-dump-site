@@ -1,0 +1,1 @@
+{"name":"UCustomClothingColorSwatch","parent":"UCustomColorSwatch","size":"0x50","members":{"pad_2a":{"type":"uint8_t","offset":"0x2a"},"AccessoryColors":{"type":"struct FLinearColor","offset":"0x30"},"pad_40":{"type":"uint8_t","offset":"0x40"}},"functions":{}}

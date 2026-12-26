@@ -1,0 +1,1 @@
+{"name":"EActivatePanelOption","values":{"Show":"0","PlatformDefault":"1","Eliminations":"2","Count":"3"},"content":"// Enum /Script/FortniteUI.EActivatePanelOption\nenum class EActivatePanelOption : uint8_t\n{\n\tShow = 0,\n\tPlatformDefault = 1,\n\tEliminations = 2,\n\tCount = 3,\n};"}

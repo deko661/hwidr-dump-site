@@ -1,0 +1,1 @@
+{"name":"UTournamentListEntryData","parent":"UObject","size":"0x140","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"bHideItemRow":{"type":"bool","offset":"0x138"},"pad_139":{"type":"uint8_t","offset":"0x139"}},"functions":{}}

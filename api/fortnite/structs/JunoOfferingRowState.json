@@ -1,0 +1,1 @@
+{"name":"JunoOfferingRowState","parent":"","size":"0x108","members":{"Row":{"type":"struct FJunoNPCOfferingRow","offset":"0x0"},"bPlayerHasMatchingItem":{"type":"bool","offset":"0x100"},"bDiscovered":{"type":"bool","offset":"0x101"},"pad_102":{"type":"uint8_t","offset":"0x102"}},"functions":{}}

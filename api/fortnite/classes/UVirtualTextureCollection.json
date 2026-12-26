@@ -1,0 +1,1 @@
+{"name":"UVirtualTextureCollection","parent":"UTextureCollection","size":"0x50","members":{"pad_38":{"type":"uint8_t","offset":"0x38"},"bAllowFormatConversion":{"type":"bool","offset":"0x48"},"bIsSRGB":{"type":"bool","offset":"0x49"},"RuntimePixelFormat":{"type":"uint8_t","offset":"0x4a"},"pad_4b":{"type":"uint8_t","offset":"0x4b"}},"functions":{}}

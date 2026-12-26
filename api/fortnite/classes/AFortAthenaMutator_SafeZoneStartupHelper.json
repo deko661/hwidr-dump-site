@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_SafeZoneStartupHelper","parent":"AFortAthenaMutator","size":"0x308","members":{"pad_2e6":{"type":"uint8_t","offset":"0x2e6"},"EventName":{"type":"class FString","offset":"0x2f0"},"OverrideSafeZoneType":{"type":"enum class ESafeZoneStartUp","offset":"0x300"},"pad_301":{"type":"uint8_t","offset":"0x301"}},"functions":{}}

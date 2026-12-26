@@ -1,0 +1,1 @@
+{"name":"ELayoutRequirementStatus","values":{"Inactive_Invisible":"0","Active_Visible":"1","NotReady":"2","Leecher":"3"},"content":"// Enum /Script/FortniteGame.ELayoutRequirementStatus\nenum class ELayoutRequirementStatus : uint8_t\n{\n\tInactive_Invisible = 0,\n\tActive_Visible = 1,\n\tNotReady = 2,\n\tLeecher = 3,\n};"}

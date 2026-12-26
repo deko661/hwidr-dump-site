@@ -1,0 +1,1 @@
+{"name":"EFortSimulatedXPSize","values":{"None":"4","Small":"1","Large":"2","EFortSimulatedXPSize_MAX":"3","Navmesh":"5","AttachTo":"6"},"content":"// Enum /Script/FortniteGame.EFortSimulatedXPSize\nenum class EFortSimulatedXPSize : uint8_t\n{\n\tNone = 0,\n\tSmall = 1,\n\tLarge = 2,\n\tEFortSimulatedXPSize_MAX = 3,\n\tNone = 4,\n\tNavmesh = 5,\n\tAttachTo = 6,\n};"}

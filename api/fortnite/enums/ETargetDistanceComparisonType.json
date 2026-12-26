@@ -1,0 +1,1 @@
+{"name":"ETargetDistanceComparisonType","values":{"TwoDimensions":"0","CollisionHalfHeightMultiplier":"1","Owned":"2","Invalid":"3"},"content":"// Enum /Script/FortniteAI.ETargetDistanceComparisonType\nenum class ETargetDistanceComparisonType : uint8_t\n{\n\tTwoDimensions = 0,\n\tCollisionHalfHeightMultiplier = 1,\n\tOwned = 2,\n\tInvalid = 3,\n};"}

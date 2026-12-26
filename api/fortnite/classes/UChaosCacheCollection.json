@@ -1,0 +1,1 @@
+{"name":"UChaosCacheCollection","parent":"UObject","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Caches":{"type":"struct TArray<class UChaosCache*>","offset":"0x28"},"InterpolationMode":{"type":"enum class EChaosCacheInterpolationMode","offset":"0x38"},"pad_39":{"type":"uint8_t","offset":"0x39"}},"functions":{}}

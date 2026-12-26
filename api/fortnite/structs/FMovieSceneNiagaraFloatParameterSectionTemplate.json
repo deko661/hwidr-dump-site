@@ -1,0 +1,1 @@
+{"name":"FMovieSceneNiagaraFloatParameterSectionTemplate","parent":"FMovieSceneNiagaraParameterSectionTemplate","size":"0x108","members":{"FloatChannel":{"type":"struct FMovieSceneFloatChannel","offset":"0x38"}},"functions":{}}

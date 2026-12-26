@@ -1,0 +1,1 @@
+{"name":"UMeshSelectionSet","parent":"USelectionSet","size":"0x80","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Vertices":{"type":"struct TArray<int32_t>","offset":"0x40"},"Edges":{"type":"struct TArray<int32_t>","offset":"0x50"},"Faces":{"type":"struct TArray<int32_t>","offset":"0x60"},"Groups":{"type":"struct TArray<int32_t>","offset":"0x70"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"SerializedPlanarConnection","parent":"","size":"0x30","members":{"Connection":{"type":"struct FPlanarFieldConnectionInfo","offset":"0x0"},"FieldA":{"type":"struct FConnectivityFieldReference","offset":"0x20"},"FieldB":{"type":"struct FConnectivityFieldReference","offset":"0x28"}},"functions":{}}

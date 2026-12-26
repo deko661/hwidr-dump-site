@@ -1,0 +1,1 @@
+{"name":"UAthenaRespawnTimer","parent":"UFortHUDElementWidget","size":"0x3e0","members":{"pad_370":{"type":"uint8_t","offset":"0x370"},"MinUpdateTime":{"type":"float","offset":"0x3c8"},"CreativeMinUpdateTime":{"type":"float","offset":"0x3cc"},"pad_3d0":{"type":"uint8_t","offset":"0x3d0"},"Text_Time":{"type":"class UCommonTextBlock*","offset":"0x3d8"}},"functions":{}}

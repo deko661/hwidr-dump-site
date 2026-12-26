@@ -1,0 +1,1 @@
+{"name":"MassCharacterStanceAnimSet","parent":"","size":"0x28","members":{"IdleAnimation":{"type":"struct FAnimSequenceTrackAutoPlayData","offset":"0x0"},"pad_14":{"type":"uint8_t","offset":"0x14"},"DirectionalAnimations":{"type":"struct TArray<struct FMassCharacterDirectionalAnimationEntry>","offset":"0x18"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"VkValidationSessionCandidateResults","parent":"","size":"0x20","members":{"Created":{"type":"struct TArray<struct FVkValidationSessionCandidateSuccess>","offset":"0x0"},"Failed":{"type":"struct TArray<struct FVkValidationSessionCandidateFailure>","offset":"0x10"}},"functions":{}}

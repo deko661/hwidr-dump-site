@@ -1,0 +1,1 @@
+{"name":"FMassCharacterLocomotionParameters","parent":"FMassConstSharedFragment","size":"0x48","members":{"StandAnimSet":{"type":"struct FMassCharacterStanceAnimSet","offset":"0x0"},"Tuning":{"type":"struct FMassCharacterLocomotionTuning","offset":"0x28"},"FacingAlignSpeed":{"type":"float","offset":"0x40"},"FacingAlignMinSpeed":{"type":"float","offset":"0x44"}},"functions":{}}

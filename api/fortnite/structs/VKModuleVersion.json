@@ -1,0 +1,1 @@
+{"name":"VKModuleVersion","parent":"","size":"0x14","members":{"ModuleId":{"type":"struct FVkModuleId","offset":"0x0"},"Version":{"type":"int32_t","offset":"0x10"}},"functions":{}}

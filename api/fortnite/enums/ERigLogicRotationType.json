@@ -1,0 +1,1 @@
+{"name":"ERigLogicRotationType","values":{"None":"4","Quaternions":"3","ERigLogicScaleType_MAX":"5"},"content":"// Enum /Script/RigLogicModule.ERigLogicRotationType\nenum class ERigLogicRotationType : uint8_t\n{\n\tNone = 0,\n\tQuaternions = 3,\n\tNone = 4,\n\tERigLogicScaleType_MAX = 5,\n};"}

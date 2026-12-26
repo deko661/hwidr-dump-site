@@ -1,0 +1,1 @@
+{"name":"EObjectiveStatusUpdateType","values":{"Always":"0","OnComplete":"1","EObjectiveStatusUpdateType_MAX":"2"},"content":"// Enum /Script/FortniteGame.EObjectiveStatusUpdateType\nenum class EObjectiveStatusUpdateType : uint8_t\n{\n\tAlways = 0,\n\tOnComplete = 1,\n\tEObjectiveStatusUpdateType_MAX = 2,\n};"}

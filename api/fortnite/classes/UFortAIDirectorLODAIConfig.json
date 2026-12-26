@@ -1,0 +1,1 @@
+{"name":"UFortAIDirectorLODAIConfig","parent":"UObject","size":"0x78","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SingleAIUnitCost":{"type":"struct FScalableFloat","offset":"0x28"},"Priority":{"type":"struct FScalableFloat","offset":"0x50"}},"functions":{}}

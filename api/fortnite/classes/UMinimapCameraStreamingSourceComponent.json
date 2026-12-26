@@ -1,0 +1,1 @@
+{"name":"UMinimapCameraStreamingSourceComponent","parent":"UWorldPartitionStreamingSourceComponent","size":"0x110","members":{"pad_10b":{"type":"uint8_t","offset":"0x10b"}},"functions":{}}

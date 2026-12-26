@@ -1,0 +1,1 @@
+{"name":"HLODInstancingPackedMappingData","parent":"","size":"0x30","members":{"ISMCs":{"type":"struct TArray<class UHLODInstancedStaticMeshComponent*>","offset":"0x0"},"ComponentsMapping":{"type":"struct TArray<struct FComponentInstanceMapping>","offset":"0x10"},"PerActorMappingData":{"type":"uint8_t>","offset":"0x20"}},"functions":{}}

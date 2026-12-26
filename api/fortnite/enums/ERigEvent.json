@@ -1,0 +1,1 @@
+{"name":"ERigEvent","values":{"None":"4","OpenUndoBracket":"1","Max":"2","Parent":"5"},"content":"// Enum /Script/ControlRig.ERigEvent\nenum class ERigEvent : uint8_t\n{\n\tNone = 0,\n\tOpenUndoBracket = 1,\n\tMax = 2,\n\tNone = 4,\n\tParent = 5,\n};"}

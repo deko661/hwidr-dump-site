@@ -1,0 +1,1 @@
+{"name":"EMeshTopologySelectionMechanicDragTool","values":{"None":"0","Lasso":"1","SimpleGrid":"2","FixedScreenAreaGrid":"3"},"content":"// Enum /Script/ModelingComponents.EMeshTopologySelectionMechanicDragTool\nenum class EMeshTopologySelectionMechanicDragTool : uint8_t\n{\n\tNone = 0,\n\tLasso = 1,\n\tSimpleGrid = 2,\n\tFixedScreenAreaGrid = 3,\n};"}

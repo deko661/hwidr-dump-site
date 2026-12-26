@@ -1,0 +1,1 @@
+{"name":"UFortPlayerAugmentHUDQuickbarWidget","parent":"UCommonUserWidget","size":"0x378","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"HiddenAugmentGameplayTags":{"type":"struct FGameplayTagContainer","offset":"0x330"},"NumAugmentGrantRoundsForPlaylist":{"type":"struct FScalableFloat","offset":"0x350"}},"functions":{}}

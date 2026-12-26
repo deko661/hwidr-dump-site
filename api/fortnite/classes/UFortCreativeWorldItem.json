@@ -1,0 +1,1 @@
+{"name":"UFortCreativeWorldItem","parent":"UFortWorldItem","size":"0x290","members":{"pad_1fc":{"type":"uint8_t","offset":"0x1fc"},"MaxRegenStacks":{"type":"int32_t","offset":"0x288"},"pad_28c":{"type":"uint8_t","offset":"0x28c"}},"functions":{}}

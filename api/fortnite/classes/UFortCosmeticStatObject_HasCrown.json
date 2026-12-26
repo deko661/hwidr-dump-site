@@ -1,0 +1,1 @@
+{"name":"UFortCosmeticStatObject_HasCrown","parent":"UFortCosmeticStatObject","size":"0x50","members":{"VictoryCrownAccountItemDefinition":{"type":"class UFortVictoryCrownAccountItemDefinition*","offset":"0x48"}},"functions":{}}

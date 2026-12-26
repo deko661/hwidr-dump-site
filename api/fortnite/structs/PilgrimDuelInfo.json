@@ -1,0 +1,1 @@
+{"name":"PilgrimDuelInfo","parent":"","size":"0x40","members":{"EventMessage":{"type":"struct FGameplayTag","offset":"0x0"},"Pawn":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x4"},"pad_c":{"type":"uint8_t","offset":"0xc"},"OriginalLocation":{"type":"struct FVector","offset":"0x10"},"OriginalRotation":{"type":"struct FRotator","offset":"0x28"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UMassActiveSmartObjectSignalProcessor","parent":"UMassSignalProcessorBase","size":"0x1440","members":{"pad_5e":{"type":"uint8_t","offset":"0x5e"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FOutputStructColumn","parent":"FChooserColumnBase","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"InputValue":{"type":"struct FInstancedStruct","offset":"0x8"},"FallbackValue":{"type":"struct FInstancedStruct","offset":"0x18"},"RowValues":{"type":"struct TArray<struct FInstancedStruct>","offset":"0x28"}},"functions":{}}

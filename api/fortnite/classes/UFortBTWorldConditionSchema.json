@@ -1,0 +1,1 @@
+{"name":"UFortBTWorldConditionSchema","parent":"UWorldConditionSchema","size":"0x50","members":{"pad_38":{"type":"uint8_t","offset":"0x38"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FortCurieGlowFadeRequest","parent":"","size":"0x14","members":{"CurieComponent":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x0"},"FxTag":{"type":"struct FGameplayTag","offset":"0x8"},"StartTimestamp":{"type":"float","offset":"0xc"},"bIsFadeIn":{"type":"bool","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"}},"functions":{}}

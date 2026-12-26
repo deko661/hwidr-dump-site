@@ -1,0 +1,1 @@
+{"name":"EBeam2Method","values":{"PEB2M_Distance":"0","PEB2M_Branch":"1","PEBTM_None":"2","PEBTM_Partial":"3"},"content":"// Enum /Script/CascadeRuntime.EBeam2Method\nenum class EBeam2Method : uint8_t\n{\n\tPEB2M_Distance = 0,\n\tPEB2M_Branch = 1,\n\tPEBTM_None = 2,\n\tPEBTM_Partial = 3,\n};"}

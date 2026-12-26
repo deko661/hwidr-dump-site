@@ -1,0 +1,1 @@
+{"name":"KeyboardInputDeviceState","parent":"","size":"0x20","members":{"ActiveKey":{"type":"struct FDeviceButtonState","offset":"0x0"}},"functions":{}}

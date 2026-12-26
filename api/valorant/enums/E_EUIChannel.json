@@ -1,0 +1,1 @@
+{"name":"E_EUIChannel","values":{"GameDriven":"0","UserDriven":"1","Chat":"2","Count":"3","Invalid":"254","EUIChannel_MAX":"255"},"content":"// Object index 18382\n    enum class E_EUIChannel : std::uint8_t\n    {\n        GameDriven = 0,\n        UserDriven = 1,\n        Chat = 2,\n        Count = 3,\n        Invalid = 254,\n        EUIChannel_MAX = 255,\n    };"}

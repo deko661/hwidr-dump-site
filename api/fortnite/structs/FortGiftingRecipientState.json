@@ -1,0 +1,1 @@
+{"name":"FortGiftingRecipientState","parent":"","size":"0xa0","members":{"Price":{"type":"struct FCatalogItemPrice","offset":"0x0"},"Items":{"type":"struct TArray<struct FItemQuantity>","offset":"0x58"},"Ownership":{"type":"struct TArray<struct FFortGiftingOwnershipInfo>","offset":"0x68"},"pad_78":{"type":"uint8_t","offset":"0x78"}},"functions":{}}

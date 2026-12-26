@@ -1,0 +1,1 @@
+{"name":"EDelMarKickflipDirection","values":{"None":"0","Down":"1","Right":"2","DownLeft":"3","DownRight":"4"},"content":"// Enum /Script/DelMarCore.EDelMarKickflipDirection\nenum class EDelMarKickflipDirection : uint8_t\n{\n\tNone = 0,\n\tDown = 1,\n\tRight = 2,\n\tDownLeft = 3,\n\tDownRight = 4,\n};"}

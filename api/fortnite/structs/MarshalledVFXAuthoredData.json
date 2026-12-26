@@ -1,0 +1,1 @@
+{"name":"MarshalledVFXAuthoredData","parent":"","size":"0x30","members":{"NiagaraVFX":{"type":"struct TArray<struct FMarshalledVFXData>","offset":"0x0"},"CascadeVFX":{"type":"struct TArray<struct FMarshalledVFXData>","offset":"0x10"},"NameReplacements":{"type":"uint8_t>","offset":"0x20"}},"functions":{}}

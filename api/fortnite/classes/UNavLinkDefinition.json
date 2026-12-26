@@ -1,0 +1,1 @@
+{"name":"UNavLinkDefinition","parent":"UObject","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Links":{"type":"struct TArray<struct FNavigationLink>","offset":"0x28"},"SegmentLinks":{"type":"struct TArray<struct FNavigationSegmentLink>","offset":"0x38"},"pad_48":{"type":"uint8_t","offset":"0x48"}},"functions":{}}

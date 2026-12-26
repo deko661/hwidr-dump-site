@@ -1,0 +1,1 @@
+{"name":"UParticleModuleAccelerationConstant","parent":"UParticleModuleAccelerationBase","size":"0x50","members":{"pad_31":{"type":"uint8_t","offset":"0x31"},"Acceleration":{"type":"struct FVector","offset":"0x38"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"JunoRoleChangedEvent","parent":"","size":"0x10","members":{"player":{"type":"class AFortPlayerController*","offset":"0x0"},"NewRole":{"type":"struct FGameplayTag","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UJunoPlayerStateComponent_PlayerReactionsManager","parent":"UFortPlayerStateComponent_PlayerReactionsManager","size":"0x1c8","members":{"CachedTriggeredReactions":{"type":"struct TArray<struct FName>","offset":"0x1a8"},"pad_1b8":{"type":"uint8_t","offset":"0x1b8"}},"functions":{}}

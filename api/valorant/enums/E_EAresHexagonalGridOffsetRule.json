@@ -1,0 +1,1 @@
+{"name":"E_EAresHexagonalGridOffsetRule","values":{"Odd":"0","Even":"1","EAresHexagonalGridOffsetRule_MAX":"2"},"content":"// Object index 18284\n    enum class E_EAresHexagonalGridOffsetRule : std::uint8_t\n    {\n        Odd = 0,\n        Even = 1,\n        EAresHexagonalGridOffsetRule_MAX = 2,\n    };"}

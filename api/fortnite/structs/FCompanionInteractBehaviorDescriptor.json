@@ -1,0 +1,1 @@
+{"name":"FCompanionInteractBehaviorDescriptor","parent":"FCompanionBehaviorDescriptor","size":"0x10","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"StationaryTimeAfterInteraction":{"type":"struct FFloatInterval","offset":"0x8"}},"functions":{}}

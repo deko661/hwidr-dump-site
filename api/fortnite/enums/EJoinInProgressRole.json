@@ -1,0 +1,1 @@
+{"name":"EJoinInProgressRole","values":{"None":"0","PartyMember":"1","Broadcaster":"2","Inactive":"4","Tutorial":"5"},"content":"// Enum /Script/FortniteGame.EJoinInProgressRole\nenum class EJoinInProgressRole : uint8_t\n{\n\tNone = 0,\n\tPartyMember = 1,\n\tBroadcaster = 2,\n\tInactive = 4,\n\tTutorial = 5,\n};"}

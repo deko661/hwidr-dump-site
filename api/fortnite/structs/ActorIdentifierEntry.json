@@ -1,0 +1,1 @@
+{"name":"ActorIdentifierEntry","parent":"","size":"0x28","members":{"IdentifierTags":{"type":"struct FGameplayTagContainer","offset":"0x0"},"TargetActor":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x20"}},"functions":{}}

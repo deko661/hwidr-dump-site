@@ -1,0 +1,1 @@
+{"name":"EEditModeMirrorIntent","values":{"Unchanged":"0","NotMirrored":"1","World":"2","EGizmoCoordinateSpace_MAX":"3"},"content":"// Enum /Script/NaliSnap.EEditModeMirrorIntent\nenum class EEditModeMirrorIntent : uint8_t\n{\n\tUnchanged = 0,\n\tNotMirrored = 1,\n\tWorld = 2,\n\tEGizmoCoordinateSpace_MAX = 3,\n};"}

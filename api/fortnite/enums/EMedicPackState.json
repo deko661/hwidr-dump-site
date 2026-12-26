@@ -1,0 +1,1 @@
+{"name":"EMedicPackState","values":{"Idle":"0","None":"1","GatheringActorList":"2","EMegaStormState_MAX":"3"},"content":"// Enum /Script/FortniteGame.EMedicPackState\nenum class EMedicPackState : uint8_t\n{\n\tIdle = 0,\n\tNone = 1,\n\tGatheringActorList = 2,\n\tEMegaStormState_MAX = 3,\n};"}

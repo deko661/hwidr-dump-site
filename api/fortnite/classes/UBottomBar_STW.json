@@ -1,0 +1,1 @@
+{"name":"UBottomBar_STW","parent":"UCommonUserWidget","size":"0x338","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"BoundActionBar_STW":{"type":"class UBoundActionBarSTW*","offset":"0x330"}},"functions":{}}

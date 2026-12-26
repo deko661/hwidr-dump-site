@@ -1,0 +1,1 @@
+{"name":"IgnoreCollisionActor","parent":"","size":"0x10","members":{"IgnoreActor":{"type":"class AActor*","offset":"0x0"},"TimeIgnoreStarted":{"type":"float","offset":"0x8"},"IgnoreDuration":{"type":"float","offset":"0xc"}},"functions":{}}

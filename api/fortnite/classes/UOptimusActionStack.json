@@ -1,0 +1,1 @@
+{"name":"UOptimusActionStack","parent":"UObject","size":"0xc0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TransactedActionIndex":{"type":"int32_t","offset":"0x28"},"pad_2c":{"type":"uint8_t","offset":"0x2c"}},"functions":{}}

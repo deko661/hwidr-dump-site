@@ -1,0 +1,1 @@
+{"name":"UReplicationGraphNode_FortVolumeGlobalRelevancyNode","parent":"UReplicationGraphNode","size":"0x60","members":{"pad_38":{"type":"uint8_t","offset":"0x38"},"NeverDormantOrAwakeList":{"type":"class UReplicationGraphNode_ActorList*","offset":"0x50"},"DormantNode":{"type":"class UReplicationGraphNode_DormancyNode*","offset":"0x58"}},"functions":{}}

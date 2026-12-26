@@ -1,0 +1,1 @@
+{"name":"OnUnrecoverableErrorMessage","parent":"","size":"0x28","members":{"Timestamp":{"type":"struct FDateTime","offset":"0x0"},"TitleStr":{"type":"class FText","offset":"0x8"},"MessageStr":{"type":"class FText","offset":"0x18"}},"functions":{}}

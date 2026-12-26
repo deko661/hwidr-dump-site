@@ -1,0 +1,1 @@
+{"name":"SkelMeshComponentLODInfo","parent":"","size":"0x38","members":{"HiddenMaterials":{"type":"struct TArray<bool>","offset":"0x0"},"pad_10":{"type":"uint8_t","offset":"0x10"}},"functions":{}}

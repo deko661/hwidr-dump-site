@@ -1,0 +1,1 @@
+{"name":"UPanelWidget","parent":"UWidget","size":"0x1b8","members":{"pad_148":{"type":"uint8_t","offset":"0x148"},"Slots":{"type":"struct TArray<class UPanelSlot*>","offset":"0x170"},"pad_180":{"type":"uint8_t","offset":"0x180"}},"functions":{}}

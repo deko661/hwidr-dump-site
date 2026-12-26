@@ -1,0 +1,1 @@
+{"name":"EFortProximityChatConditionMatchPolicy","values":{"All":"0","EFortProximityChatConditionMatchPolicy_MAX":"1","Top":"2"},"content":"// Enum /Script/FortniteGame.EFortProximityChatConditionMatchPolicy\nenum class EFortProximityChatConditionMatchPolicy : uint8_t\n{\n\tAll = 0,\n\tEFortProximityChatConditionMatchPolicy_MAX = 1,\n\tTop = 2,\n};"}

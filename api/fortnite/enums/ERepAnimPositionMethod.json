@@ -1,0 +1,1 @@
+{"name":"ERepAnimPositionMethod","values":{"Position":"0","ERepAnimPositionMethod_MAX":"1","AlignFromTargetToSource":"2"},"content":"// Enum /Script/GameplayAbilities.ERepAnimPositionMethod\nenum class ERepAnimPositionMethod : uint8_t\n{\n\tPosition = 0,\n\tERepAnimPositionMethod_MAX = 1,\n\tAlignFromTargetToSource = 2,\n};"}

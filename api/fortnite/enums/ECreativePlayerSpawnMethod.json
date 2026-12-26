@@ -1,0 +1,1 @@
+{"name":"ECreativePlayerSpawnMethod","values":{"Spawner":"0","Aircraft":"1","Valid":"2","ECreativePortalManagerValidityResult_MAX":"3"},"content":"// Enum /Script/FortniteGame.ECreativePlayerSpawnMethod\nenum class ECreativePlayerSpawnMethod : uint8_t\n{\n\tSpawner = 0,\n\tAircraft = 1,\n\tValid = 2,\n\tECreativePortalManagerValidityResult_MAX = 3,\n};"}

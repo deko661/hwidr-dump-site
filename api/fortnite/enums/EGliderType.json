@@ -1,0 +1,1 @@
+{"name":"EGliderType","values":{"HangGlider":"0","Surfing":"1","Cape":"2","NoGlider":"3","Inactive":"4","BlendingIn":"5","EGlobalWeatherState_MAX":"6"},"content":"// Enum /Script/FortniteGame.EGliderType\nenum class EGliderType : uint8_t\n{\n\tHangGlider = 0,\n\tSurfing = 1,\n\tCape = 2,\n\tNoGlider = 3,\n\tInactive = 4,\n\tBlendingIn = 5,\n\tEGlobalWeatherState_MAX = 6,\n};"}

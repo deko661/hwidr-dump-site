@@ -1,0 +1,1 @@
+{"name":"EDeferredDeepLinkFailCause","values":{"None":"0","ClipboardInvalid":"1","InvalidUrl":"2","BuildSpace":"4","PlotSpace":"5"},"content":"// Enum /Script/FortniteGame.EDeferredDeepLinkFailCause\nenum class EDeferredDeepLinkFailCause : uint8_t\n{\n\tNone = 0,\n\tClipboardInvalid = 1,\n\tInvalidUrl = 2,\n\tBuildSpace = 4,\n\tPlotSpace = 5,\n};"}

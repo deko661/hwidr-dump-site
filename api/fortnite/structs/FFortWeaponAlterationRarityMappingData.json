@@ -1,0 +1,1 @@
+{"name":"FFortWeaponAlterationRarityMappingData","parent":"FTableRowBase","size":"0x28","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SlotRarityValues":{"type":"class FString","offset":"0x8"},"LowSlotRarityValues":{"type":"class FString","offset":"0x18"}},"functions":{}}

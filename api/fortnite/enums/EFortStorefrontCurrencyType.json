@@ -1,0 +1,1 @@
+{"name":"EFortStorefrontCurrencyType","values":{"MtxCurrency":"0","EFortStorefrontCurrencyType_MAX":"1","Standard":"2"},"content":"// Enum /Script/FortniteUI.EFortStorefrontCurrencyType\nenum class EFortStorefrontCurrencyType : uint8_t\n{\n\tMtxCurrency = 0,\n\tEFortStorefrontCurrencyType_MAX = 1,\n\tStandard = 2,\n};"}

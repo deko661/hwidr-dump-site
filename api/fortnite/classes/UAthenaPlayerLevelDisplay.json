@@ -1,0 +1,1 @@
+{"name":"UAthenaPlayerLevelDisplay","parent":"UFortAccountWidgetBase","size":"0x370","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"Text_Level":{"type":"class UCommonTextBlock*","offset":"0x360"},"RewardIcon":{"type":"class UAthenaSeasonItemRewardIcon*","offset":"0x368"}},"functions":{}}

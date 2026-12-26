@@ -1,0 +1,1 @@
+{"name":"ScoutDroneCapsuleSizeData","parent":"","size":"0x50","members":{"CapsuleHalfHeight":{"type":"struct FScalableFloat","offset":"0x0"},"CapsuleRadius":{"type":"struct FScalableFloat","offset":"0x28"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ERigPromiseStoreFlags","values":{"CRP_None":"0","CRP_StableIDs":"1","World":"2","ParentItem":"3"},"content":"// Enum /Script/ControlRig.ERigPromiseStoreFlags\nenum class ERigPromiseStoreFlags : uint8_t\n{\n\tCRP_None = 0,\n\tCRP_StableIDs = 1,\n\tWorld = 2,\n\tParentItem = 3,\n};"}

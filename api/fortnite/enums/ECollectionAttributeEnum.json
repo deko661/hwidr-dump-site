@@ -1,0 +1,1 @@
+{"name":"ECollectionAttributeEnum","values":{"Chaos_Active":"0","Chaos_CollisionGroup":"1","Chaos_Max":"2","HideNone":"4"},"content":"// Enum /Script/GeometryCollectionEngine.ECollectionAttributeEnum\nenum class ECollectionAttributeEnum : uint8_t\n{\n\tChaos_Active = 0,\n\tChaos_CollisionGroup = 1,\n\tChaos_Max = 2,\n\tHideNone = 4,\n};"}

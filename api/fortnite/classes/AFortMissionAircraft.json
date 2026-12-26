@@ -1,0 +1,1 @@
+{"name":"AFortMissionAircraft","parent":"AFortMission","size":"0x5a8","members":{"pad_558":{"type":"uint8_t","offset":"0x558"},"Aircraft":{"type":"class AFortAircraft*","offset":"0x5a0"}},"functions":{}}

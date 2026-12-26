@@ -1,0 +1,1 @@
+{"name":"GameTravelEvent_ServerTravelInfoChange","parent":"","size":"0x38","members":{"CurrentGameTravelInfo":{"type":"struct FLFNGameTravelInfo","offset":"0x0"},"PlayerController":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x30"}},"functions":{}}

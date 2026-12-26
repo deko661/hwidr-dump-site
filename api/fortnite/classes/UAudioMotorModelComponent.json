@@ -1,0 +1,1 @@
+{"name":"UAudioMotorModelComponent","parent":"UActorComponent","size":"0x120","members":{"SimComponents":{"type":"struct TArray<struct FMotorSimEntry>","offset":"0xb8"},"AudioComponents":{"type":"struct TArray<struct TScriptInterface<class UObject>>","offset":"0xc8"},"pad_d8":{"type":"uint8_t","offset":"0xd8"}},"functions":{}}

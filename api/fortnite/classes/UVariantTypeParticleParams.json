@@ -1,0 +1,1 @@
+{"name":"UVariantTypeParticleParams","parent":"UVariantTypeBase","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"VariantParticleParams":{"type":"struct TArray<struct FParticleParamterVariant>","offset":"0x28"}},"functions":{}}

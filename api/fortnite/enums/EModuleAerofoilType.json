@@ -1,0 +1,1 @@
+{"name":"EModuleAerofoilType","values":{"Fixed":"0","Rudder":"1","EModuleAerofoilType_MAX":"2"},"content":"// Enum /Script/ChaosModularVehicleEngine.EModuleAerofoilType\nenum class EModuleAerofoilType : uint8_t\n{\n\tFixed = 0,\n\tRudder = 1,\n\tEModuleAerofoilType_MAX = 2,\n};"}

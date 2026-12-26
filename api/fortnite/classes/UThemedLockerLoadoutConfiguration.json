@@ -1,0 +1,1 @@
+{"name":"UThemedLockerLoadoutConfiguration","parent":"UConfigurable","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"LoadoutSchemas":{"type":"struct TArray<class UCosmeticLoadoutSchema*>","offset":"0x28"},"SlotAvailability":{"type":"uint8_t>","offset":"0x38"}},"functions":{}}

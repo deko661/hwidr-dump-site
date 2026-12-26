@@ -1,0 +1,1 @@
+{"name":"EFortFrontEndFeatureState","values":{"Enabled":"0","Hidden":"1","EFortFrontEndFeatureState_MAX":"2","ACLCL_Lowest":"4"},"content":"// Enum /Script/FortniteUI.EFortFrontEndFeatureState\nenum class EFortFrontEndFeatureState : uint8_t\n{\n\tEnabled = 0,\n\tHidden = 1,\n\tEFortFrontEndFeatureState_MAX = 2,\n\tACLCL_Lowest = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UFortMenuFlowStep_TryShowSurveys","parent":"UFortMenuFlowStep_RunOnInit","size":"0x78","members":{"PlayerSurveyWidgetClass":{"type":"uint8_t","offset":"0x48"},"pad_68":{"type":"uint8_t","offset":"0x68"}},"functions":{}}

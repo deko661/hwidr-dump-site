@@ -1,0 +1,1 @@
+{"name":"WidgetSlottingRegistryEntry","parent":"","size":"0x30","members":{"CommonCollection":{"type":"struct FWidgetSlottingHostCollection","offset":"0x0"},"PlayerCollections":{"type":"uint8_t>","offset":"0x20"}},"functions":{}}

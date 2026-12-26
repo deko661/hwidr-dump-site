@@ -1,0 +1,1 @@
+{"name":"ULevelCapture","parent":"UMovieSceneCapture","size":"0x208","members":{"pad_110":{"type":"uint8_t","offset":"0x110"},"bAutoStartCapture":{"type":"bool","offset":"0x1e8"},"pad_1e9":{"type":"uint8_t","offset":"0x1e9"},"PrerequisiteActorId":{"type":"struct FGuid","offset":"0x1f4"},"pad_204":{"type":"uint8_t","offset":"0x204"}},"functions":{}}

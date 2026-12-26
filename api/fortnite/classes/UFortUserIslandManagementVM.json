@@ -1,0 +1,1 @@
+{"name":"UFortUserIslandManagementVM","parent":"UFortPerUserViewModel","size":"0x90","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"pad_79":{"type":"uint8_t","offset":"0x79"},"OwnedIslandsList":{"type":"struct TArray<struct FCreativeIslandData>","offset":"0x80"},"bIsValid":{"type":"bool","offset":"0x78"}},"functions":{}}

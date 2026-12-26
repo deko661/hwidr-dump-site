@@ -1,0 +1,1 @@
+{"name":"EFortMinigameStatOperation","values":{"Equal":"0","Greater":"1","GreaterOrEqual":"2","EFML_PrePOIText":"4","EFML_PostSpecialActors":"5"},"content":"// Enum /Script/FortniteGame.EFortMinigameStatOperation\nenum class EFortMinigameStatOperation : uint8_t\n{\n\tEqual = 0,\n\tGreater = 1,\n\tGreaterOrEqual = 2,\n\tEFML_PrePOIText = 4,\n\tEFML_PostSpecialActors = 5,\n};"}

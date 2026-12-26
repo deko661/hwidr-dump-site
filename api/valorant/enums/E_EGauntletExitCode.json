@@ -1,0 +1,1 @@
+{"name":"E_EGauntletExitCode","values":{"Success":"0","Failure":"1","FailWantsRetry":"2","EGauntletExitCode_MAX":"3"},"content":"// Object index 17822\n    enum class E_EGauntletExitCode : std::uint8_t\n    {\n        Success = 0,\n        Failure = 1,\n        FailWantsRetry = 2,\n        EGauntletExitCode_MAX = 3,\n    };"}

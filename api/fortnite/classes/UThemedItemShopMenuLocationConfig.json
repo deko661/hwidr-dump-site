@@ -1,0 +1,1 @@
+{"name":"UThemedItemShopMenuLocationConfig","parent":"UFortMenuLocationConfig","size":"0xb0","members":{"pad_7a":{"type":"uint8_t","offset":"0x7a"},"ShopTheme":{"type":"struct FConfigurablePtr","offset":"0x80"},"PocketLevel":{"type":"struct FConfigurablePtr","offset":"0x90"},"WidgetVariants":{"type":"struct TArray<struct FConfigurablePtr>","offset":"0xa0"}},"functions":{}}

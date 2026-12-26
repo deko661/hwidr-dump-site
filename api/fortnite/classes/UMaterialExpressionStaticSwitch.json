@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionStaticSwitch","parent":"UMaterialExpression","size":"0x130","members":{"pad_b1":{"type":"uint8_t","offset":"0xb1"},"A":{"type":"struct FExpressionInput","offset":"0xb8"},"B":{"type":"struct FExpressionInput","offset":"0xe0"},"Value":{"type":"struct FExpressionInput","offset":"0x108"},"DefaultValue":{"type":"bool","offset":"0xb0"}},"functions":{}}

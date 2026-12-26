@@ -1,0 +1,1 @@
+{"name":"SplineCurvesInfo","parent":"","size":"0x18","members":{"Name":{"type":"class FString","offset":"0x0"},"PointsNum":{"type":"uint32_t","offset":"0x10"},"Length":{"type":"float","offset":"0x14"}},"functions":{}}

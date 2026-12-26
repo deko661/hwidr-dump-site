@@ -1,0 +1,1 @@
+{"name":"UMovieSceneStringSection","parent":"UMovieSceneSection","size":"0x218","members":{"pad_123":{"type":"uint8_t","offset":"0x123"},"StringCurve":{"type":"struct FMovieSceneStringChannel","offset":"0x148"}},"functions":{}}

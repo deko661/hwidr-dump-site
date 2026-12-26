@@ -1,0 +1,1 @@
+{"name":"UCreativePowerBarComponent","parent":"UActorComponent","size":"0xd0","members":{"StartTime":{"type":"float","offset":"0xb8"},"bLoop":{"type":"bool","offset":"0xbc"},"pad_bd":{"type":"uint8_t","offset":"0xbd"},"PowerCurve":{"type":"class UCurveFloat*","offset":"0xc0"},"pad_c8":{"type":"uint8_t","offset":"0xc8"}},"functions":{}}

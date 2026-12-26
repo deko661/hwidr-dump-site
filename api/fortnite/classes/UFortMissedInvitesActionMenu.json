@@ -1,0 +1,1 @@
+{"name":"UFortMissedInvitesActionMenu","parent":"USocialActionMenu","size":"0x4e8","members":{"pad_49c":{"type":"uint8_t","offset":"0x49c"},"Button_NeverShowAgain":{"type":"class UCommonButtonLegacy*","offset":"0x4e0"}},"functions":{}}

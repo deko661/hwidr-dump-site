@@ -1,0 +1,1 @@
+{"name":"EControlRigType","values":{"IndependentRig":"0","ModularRig":"1","Direction":"2","EControlRigVectorKind_MAX":"3"},"content":"// Enum /Script/ControlRig.EControlRigType\nenum class EControlRigType : uint8_t\n{\n\tIndependentRig = 0,\n\tModularRig = 1,\n\tDirection = 2,\n\tEControlRigVectorKind_MAX = 3,\n};"}

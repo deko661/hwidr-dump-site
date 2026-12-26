@@ -1,0 +1,1 @@
+{"name":"EFortMontageInputType","values":{"WindowClickOrHold":"0","InstantClick":"1","Yaw":"2","EFortMotionYawAxis_MAX":"3"},"content":"// Enum /Script/FortniteGame.EFortMontageInputType\nenum class EFortMontageInputType : uint8_t\n{\n\tWindowClickOrHold = 0,\n\tInstantClick = 1,\n\tYaw = 2,\n\tEFortMotionYawAxis_MAX = 3,\n};"}

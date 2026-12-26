@@ -1,0 +1,1 @@
+{"name":"EGizmoElementHitSortType","values":{"Closest":"1","Surface":"2","EGizmoElementHitSortType_MAX":"4","None":"8"},"content":"// Enum /Script/InteractiveToolsFramework.EGizmoElementHitSortType\nenum class EGizmoElementHitSortType : uint8_t\n{\n\tClosest = 1,\n\tSurface = 2,\n\tEGizmoElementHitSortType_MAX = 4,\n\tNone = 8,\n};"}

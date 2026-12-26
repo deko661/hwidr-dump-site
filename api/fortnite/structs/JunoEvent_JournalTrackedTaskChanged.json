@@ -1,0 +1,1 @@
+{"name":"JunoEvent_JournalTrackedTaskChanged","parent":"","size":"0x18","members":{"PlayerState":{"type":"class APlayerState*","offset":"0x0"},"JournalUserData":{"type":"class UJunoPlayerStateComponent_JournalUserData*","offset":"0x8"},"TrackedTaskName":{"type":"struct FName","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

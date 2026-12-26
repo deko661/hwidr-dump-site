@@ -1,0 +1,1 @@
+{"name":"EFortLinkPublishingPartyType","values":{"FirstParty":"0","ThirdParty":"1","No":"2","HologramOnly":"3"},"content":"// Enum /Script/FortniteGame.EFortLinkPublishingPartyType\nenum class EFortLinkPublishingPartyType : uint8_t\n{\n\tFirstParty = 0,\n\tThirdParty = 1,\n\tNo = 2,\n\tHologramOnly = 3,\n};"}

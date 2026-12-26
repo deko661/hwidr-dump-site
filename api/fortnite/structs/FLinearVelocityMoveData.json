@@ -1,0 +1,1 @@
+{"name":"FLinearVelocityMoveData","parent":"FLayeredMoveInstancedData","size":"0x38","members":{"Velocity":{"type":"struct FVector","offset":"0x18"},"SettingsFlags":{"type":"uint8_t","offset":"0x30"},"pad_31":{"type":"uint8_t","offset":"0x31"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"E_EChatPresenceState","values":{"CHAT":"0","AWAY":"1","DND":"2","OFFLINE":"3","UNKNOWN":"4","EChatPresenceState_MAX":"5"},"content":"// Object index 18218\n    enum class E_EChatPresenceState : std::uint8_t\n    {\n        CHAT = 0,\n        AWAY = 1,\n        DND = 2,\n        OFFLINE = 3,\n        UNKNOWN = 4,\n        EChatPresenceState_MAX = 5,\n    };"}

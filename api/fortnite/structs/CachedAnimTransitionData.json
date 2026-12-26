@@ -1,0 +1,1 @@
+{"name":"CachedAnimTransitionData","parent":"","size":"0x18","members":{"StateMachineName":{"type":"struct FName","offset":"0x0"},"FromStateName":{"type":"struct FName","offset":"0x4"},"ToStateName":{"type":"struct FName","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"}},"functions":{}}

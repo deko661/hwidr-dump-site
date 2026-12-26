@@ -1,0 +1,1 @@
+{"name":"GrindingRequestCalculationData","parent":"","size":"0x38","members":{"ResultActorLocation":{"type":"struct FVector","offset":"0x0"},"ResultActorDirection":{"type":"struct FVector","offset":"0x18"},"ResultDistanceOnSpline":{"type":"float","offset":"0x30"},"ResultSpeed":{"type":"float","offset":"0x34"}},"functions":{}}

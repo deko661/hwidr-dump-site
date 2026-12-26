@@ -1,0 +1,1 @@
+{"name":"EPartyType","values":{"Public":"0","Private":"1","Primary":"2","MAX":"3"},"content":"// Enum /Script/Party.EPartyType\nenum class EPartyType : uint8_t\n{\n\tPublic = 0,\n\tPrivate = 1,\n\tPrimary = 2,\n\tMAX = 3,\n};"}

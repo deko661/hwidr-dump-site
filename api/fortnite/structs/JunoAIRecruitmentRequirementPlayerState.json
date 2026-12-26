@@ -1,0 +1,1 @@
+{"name":"JunoAIRecruitmentRequirementPlayerState","parent":"","size":"0x48","members":{"PlayerNetId":{"type":"struct FUniqueNetIdRepl","offset":"0x0"},"bIsPresent":{"type":"bool","offset":"0x30"},"pad_31":{"type":"uint8_t","offset":"0x31"},"VerbResults":{"type":"struct TArray<struct FJunoAIRecruitmentRequirementResult>","offset":"0x38"}},"functions":{}}

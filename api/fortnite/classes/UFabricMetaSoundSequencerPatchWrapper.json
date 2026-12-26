@@ -1,0 +1,1 @@
+{"name":"UFabricMetaSoundSequencerPatchWrapper","parent":"UFabricMetaSoundPatchWrapper","size":"0x4a0","members":{"pad_480":{"type":"uint8_t","offset":"0x480"},"CurrentStepSequence":{"type":"class UMidiStepSequence*","offset":"0x498"}},"functions":{}}

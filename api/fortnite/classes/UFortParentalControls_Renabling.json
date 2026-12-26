@@ -1,0 +1,1 @@
+{"name":"UFortParentalControls_Renabling","parent":"UFortParentalControls_SettingModifyingSubScreen","size":"0x520","members":{"pad_49c":{"type":"uint8_t","offset":"0x49c"},"Text_ReEnableFail":{"type":"class UCommonTextBlock*","offset":"0x518"}},"functions":{}}

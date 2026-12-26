@@ -1,0 +1,1 @@
+{"name":"UFortBTTask_AlwaysFail","parent":"UBTTaskNode","size":"0x70","members":{"pad_69":{"type":"uint8_t","offset":"0x69"}},"functions":{}}

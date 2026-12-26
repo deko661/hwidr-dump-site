@@ -1,0 +1,1 @@
+{"name":"UFortSprayManager","parent":"UWorldSubsystem","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"RegisteredSprays":{"type":"struct TArray<class AFortSprayDecalInstance*>","offset":"0x40"}},"functions":{}}

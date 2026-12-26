@@ -1,0 +1,1 @@
+{"name":"EFortFacialAnimTypes","values":{"Default":"0","FullHead":"1","Max":"2","CurrentValue_Direct":"4","AverageValue_Direct":"5"},"content":"// Enum /Script/FortniteGame.EFortFacialAnimTypes\nenum class EFortFacialAnimTypes : uint8_t\n{\n\tDefault = 0,\n\tFullHead = 1,\n\tMax = 2,\n\tCurrentValue_Direct = 4,\n\tAverageValue_Direct = 5,\n};"}

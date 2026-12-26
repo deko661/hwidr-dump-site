@@ -1,0 +1,1 @@
+{"name":"WorldPartitionRuntimeCellDebugInfo","parent":"","size":"0x30","members":{"Name":{"type":"class FString","offset":"0x0"},"GridName":{"type":"struct FName","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"},"CoordX":{"type":"int64_t","offset":"0x18"},"CoordY":{"type":"int64_t","offset":"0x20"},"CoordZ":{"type":"int64_t","offset":"0x28"}},"functions":{}}

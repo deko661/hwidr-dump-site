@@ -1,0 +1,1 @@
+{"name":"MovieSceneSequenceReplProperties","parent":"","size":"0x14","members":{"LastKnownPosition":{"type":"struct FFrameTime","offset":"0x0"},"LastKnownStatus":{"type":"uint8_t","offset":"0x8"},"pad_9":{"type":"uint8_t","offset":"0x9"},"LastKnownNumLoops":{"type":"int32_t","offset":"0xc"},"LastKnownSerialNumber":{"type":"int32_t","offset":"0x10"}},"functions":{}}

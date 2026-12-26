@@ -1,0 +1,1 @@
+{"name":"UFortAthenaQuestGameplayAbility","parent":"UFortGameplayAbility","size":"0xb50","members":{"BoundQuestItems":{"type":"struct TArray<class UFortQuestItem*>","offset":"0xb40"}},"functions":{}}

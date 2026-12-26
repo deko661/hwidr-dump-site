@@ -1,0 +1,1 @@
+{"name":"CustomVerbEntry","parent":"","size":"0x28","members":{"Tag":{"type":"struct FGameplayTag","offset":"0x0"},"Amount":{"type":"int32_t","offset":"0x4"},"Subjects":{"type":"struct TArray<struct FCustomVerbSubjectEntry>","offset":"0x8"},"Values":{"type":"struct TArray<struct FCustomVerbValueEntry>","offset":"0x18"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EPinBoneType","values":{"FullTransform":"0","RotateOnly":"1","EPinBoneType_MAX":"2","Interpolated":"4"},"content":"// Enum /Script/IKRig.EPinBoneType\nenum class EPinBoneType : uint8_t\n{\n\tFullTransform = 0,\n\tRotateOnly = 1,\n\tEPinBoneType_MAX = 2,\n\tInterpolated = 4,\n};"}

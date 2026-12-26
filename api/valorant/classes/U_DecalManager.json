@@ -1,0 +1,1 @@
+{"name":"U_DecalManager","parent":"","size":"0xA0","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"DecalEntryArray":{"type":"TArray<void>","offset":"0x30"},"ProxyEntryArray":{"type":"TArray<void>","offset":"0x40"},"PooledDecals":{"type":"std::uint8_t","offset":"0x50"}},"functions":{}}

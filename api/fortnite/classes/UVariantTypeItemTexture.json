@@ -1,0 +1,1 @@
+{"name":"UVariantTypeItemTexture","parent":"UVariantTypeBase","size":"0x80","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"VariantItemTextures":{"type":"struct FItemTextureVariant","offset":"0x28"}},"functions":{}}

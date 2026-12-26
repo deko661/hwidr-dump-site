@@ -1,0 +1,1 @@
+{"name":"FRockVehicleAbilityInContinuous_AirControl","parent":"FRockVehicleAbilityInContinuous","size":"0x48","members":{"bAnyWheelsOnGround":{"type":"bool","offset":"0x40"},"bDodgeActive":{"type":"bool","offset":"0x41"},"bAutoUprightActive":{"type":"bool","offset":"0x42"},"pad_43":{"type":"uint8_t","offset":"0x43"}},"functions":{}}

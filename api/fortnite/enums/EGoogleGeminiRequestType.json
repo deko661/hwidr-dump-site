@@ -1,0 +1,1 @@
+{"name":"EGoogleGeminiRequestType","values":{"Shared":"0","EGoogleGeminiRequestType_MAX":"1","All":"2"},"content":"// Enum /Script/GoogleGemini.EGoogleGeminiRequestType\nenum class EGoogleGeminiRequestType : uint8_t\n{\n\tShared = 0,\n\tEGoogleGeminiRequestType_MAX = 1,\n\tAll = 2,\n};"}

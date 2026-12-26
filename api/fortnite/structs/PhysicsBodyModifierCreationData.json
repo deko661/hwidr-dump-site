@@ -1,0 +1,1 @@
+{"name":"PhysicsBodyModifierCreationData","parent":"","size":"0x28","members":{"modifier":{"type":"struct FPhysicsBodyModifier","offset":"0x0"},"pad_14":{"type":"uint8_t","offset":"0x14"},"Sets":{"type":"struct TArray<struct FName>","offset":"0x18"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UAthenaFrontEndMapIconsOverlay","parent":"UAthenaMapIconsOverlay","size":"0x420","members":{"pad_3a0":{"type":"uint8_t","offset":"0x3a0"},"AthenaMapPoiIconClass":{"type":"class UAthenaFrontEndMapPoiIcon*","offset":"0x410"},"EventLevelInstance":{"type":"class UFortGameStateComponent_EventLevel*","offset":"0x418"}},"functions":{}}

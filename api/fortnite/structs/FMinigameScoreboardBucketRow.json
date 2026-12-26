@@ -1,0 +1,1 @@
+{"name":"FMinigameScoreboardBucketRow","parent":"FMingiameScoreboardRow","size":"0x48","members":{"pad_2d":{"type":"uint8_t","offset":"0x2d"},"Standing":{"type":"int32_t","offset":"0x30"},"BucketIndex":{"type":"int32_t","offset":"0x34"},"PlayerRows":{"type":"struct TArray<struct FMinigameScoreboardPlayerRow>","offset":"0x38"}},"functions":{}}

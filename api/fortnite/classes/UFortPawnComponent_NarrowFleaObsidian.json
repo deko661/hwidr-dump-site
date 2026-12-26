@@ -1,0 +1,1 @@
+{"name":"UFortPawnComponent_NarrowFleaObsidian","parent":"UFortPawnComponent","size":"0xf8","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"bAirBlastConsumed":{"type":"bool","offset":"0xf0"},"pad_f1":{"type":"uint8_t","offset":"0xf1"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UPCGFortRuntimeLandscapeGetLandscapeDataSettings","parent":"UPCGSettings","size":"0xc0","members":{"pad_a4":{"type":"uint8_t","offset":"0xa4"},"bGetAllWeightmaps":{"type":"bool","offset":"0xa8"},"pad_a9":{"type":"uint8_t","offset":"0xa9"},"Weightmaps":{"type":"struct TSet<uint8_t>","offset":"0xb0"}},"functions":{}}

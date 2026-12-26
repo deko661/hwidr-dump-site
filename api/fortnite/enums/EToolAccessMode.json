@@ -1,0 +1,1 @@
+{"name":"EToolAccessMode","values":{"Read":"0","Execute":"1","Off":"2","EToolsetEditCondMode_MAX":"3"},"content":"// Enum /Script/ToolsetRegistry.EToolAccessMode\nenum class EToolAccessMode : uint8_t\n{\n\tRead = 0,\n\tExecute = 1,\n\tOff = 2,\n\tEToolsetEditCondMode_MAX = 3,\n};"}

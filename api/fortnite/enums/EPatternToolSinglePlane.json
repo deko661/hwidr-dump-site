@@ -1,0 +1,1 @@
+{"name":"EPatternToolSinglePlane","values":{"XYPlane":"0","YZPlane":"1","NoAction":"2","FlipPlane":"3"},"content":"// Enum /Script/MeshModelingToolsExp.EPatternToolSinglePlane\nenum class EPatternToolSinglePlane : uint8_t\n{\n\tXYPlane = 0,\n\tYZPlane = 1,\n\tNoAction = 2,\n\tFlipPlane = 3,\n};"}

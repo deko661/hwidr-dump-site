@@ -1,0 +1,1 @@
+{"name":"FortMassCharacterWeaponClassLayerConfig","parent":"","size":"0x54","members":{"Relaxed":{"type":"struct FFortMassCharacterUpperBodyLayerConfig","offset":"0x0"},"WeaponRaised":{"type":"struct FFortMassCharacterUpperBodyLayerConfig","offset":"0x1c"},"Targeting":{"type":"struct FFortMassCharacterUpperBodyLayerConfig","offset":"0x38"}},"functions":{}}

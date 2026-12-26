@@ -1,0 +1,1 @@
+{"name":"GFPClientSkippedPreloadTypes","parent":"","size":"0x20","members":{"Plugin":{"type":"class FString","offset":"0x0"},"PrimaryAssetTypes":{"type":"struct TArray<struct FName>","offset":"0x10"}},"functions":{}}

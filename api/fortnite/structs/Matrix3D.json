@@ -1,0 +1,1 @@
+{"name":"Matrix3D","parent":"","size":"0x48","members":{"Row0":{"type":"struct FVector","offset":"0x0"},"Row1":{"type":"struct FVector","offset":"0x18"},"Row2":{"type":"struct FVector","offset":"0x30"}},"functions":{}}

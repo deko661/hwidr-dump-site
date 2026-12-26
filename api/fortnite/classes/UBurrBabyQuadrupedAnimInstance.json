@@ -1,0 +1,1 @@
+{"name":"UBurrBabyQuadrupedAnimInstance","parent":"UAnimInstance","size":"0x280","members":{"pad_178":{"type":"uint8_t","offset":"0x178"},"bCustomEmoteRetarget":{"type":"bool","offset":"0x270"},"pad_271":{"type":"uint8_t","offset":"0x271"}},"functions":{}}

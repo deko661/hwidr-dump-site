@@ -1,0 +1,1 @@
+{"name":"EOptimusDataDomainType","values":{"Dimensional":"0","EOptimusDataDomainType_MAX":"1","None":"2"},"content":"// Enum /Script/OptimusCore.EOptimusDataDomainType\nenum class EOptimusDataDomainType : uint8_t\n{\n\tDimensional = 0,\n\tEOptimusDataDomainType_MAX = 1,\n\tNone = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EMediaAudioCaptureDeviceFilter","values":{"None":"0","Microphone":"1","Unknown":"2","Audio":"8","Metadata":"9"},"content":"// Enum /Script/MediaAssets.EMediaAudioCaptureDeviceFilter\nenum class EMediaAudioCaptureDeviceFilter : uint8_t\n{\n\tNone = 0,\n\tMicrophone = 1,\n\tUnknown = 2,\n\tAudio = 8,\n\tMetadata = 9,\n};"}

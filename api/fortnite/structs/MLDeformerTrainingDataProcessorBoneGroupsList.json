@@ -1,0 +1,1 @@
+{"name":"MLDeformerTrainingDataProcessorBoneGroupsList","parent":"","size":"0x10","members":{"Groups":{"type":"struct TArray<struct FMLDeformerTrainingDataProcessorBoneGroup>","offset":"0x0"}},"functions":{}}

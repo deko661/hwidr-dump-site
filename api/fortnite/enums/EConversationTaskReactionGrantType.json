@@ -1,0 +1,1 @@
+{"name":"EConversationTaskReactionGrantType","values":{"GrantToPlayerParticipant":"0","EConversationTaskReactionGrantType_MAX":"1","Direct":"2"},"content":"// Enum /Script/FortniteGame.EConversationTaskReactionGrantType\nenum class EConversationTaskReactionGrantType : uint8_t\n{\n\tGrantToPlayerParticipant = 0,\n\tEConversationTaskReactionGrantType_MAX = 1,\n\tDirect = 2,\n};"}

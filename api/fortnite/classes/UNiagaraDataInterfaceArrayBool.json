@@ -1,0 +1,1 @@
+{"name":"UNiagaraDataInterfaceArrayBool","parent":"UNiagaraDataInterfaceArray","size":"0x60","members":{"BoolData":{"type":"struct TArray<bool>","offset":"0x50"}},"functions":{}}

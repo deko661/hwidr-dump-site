@@ -1,0 +1,1 @@
+{"name":"EPolarisMotdInteractionType","values":{"SeenTeaser":"0","ButtonPressed":"1","EPolarisMotdInteractionType_MAX":"2","None":"4"},"content":"// Enum /Script/PolarisMotd.EPolarisMotdInteractionType\nenum class EPolarisMotdInteractionType : uint8_t\n{\n\tSeenTeaser = 0,\n\tButtonPressed = 1,\n\tEPolarisMotdInteractionType_MAX = 2,\n\tNone = 4,\n};"}

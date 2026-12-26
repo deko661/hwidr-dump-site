@@ -1,0 +1,1 @@
+{"name":"FRigVMFunction_VisualLogObject","parent":"FRigVMFunction_VisualLogBase","size":"0x40","members":{"pad_2c":{"type":"uint8_t","offset":"0x2c"},"ObjectColor":{"type":"struct FLinearColor","offset":"0x30"}},"functions":{}}

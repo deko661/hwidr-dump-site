@@ -1,0 +1,1 @@
+{"name":"EArithmeticKeyOperation","values":{"Equal":"0","Less":"1","Greater":"2","EArithmeticKeyOperation_MAX":"3"},"content":"// Enum /Script/AIModule.EArithmeticKeyOperation\nenum class EArithmeticKeyOperation : uint8_t\n{\n\tEqual = 0,\n\tLess = 1,\n\tGreater = 2,\n\tEArithmeticKeyOperation_MAX = 3,\n};"}

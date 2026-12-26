@@ -1,0 +1,1 @@
+{"name":"ItemPreviewTransitionCurves","parent":"","size":"0x18","members":{"CameraArc":{"type":"class UCurveFloat*","offset":"0x0"},"FOV":{"type":"class UCurveFloat*","offset":"0x8"},"ItemRotation":{"type":"class UCurveFloat*","offset":"0x10"}},"functions":{}}

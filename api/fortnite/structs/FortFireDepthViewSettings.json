@@ -1,0 +1,1 @@
+{"name":"FortFireDepthViewSettings","parent":"","size":"0x40","members":{"KickScale":{"type":"float","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Pivot":{"type":"struct FVector","offset":"0x8"},"Tip":{"type":"struct FVector","offset":"0x20"},"TipSuppression":{"type":"float","offset":"0x38"},"ForwardTranslationScale":{"type":"float","offset":"0x3c"}},"functions":{}}

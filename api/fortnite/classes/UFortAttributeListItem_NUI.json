@@ -1,0 +1,1 @@
+{"name":"UFortAttributeListItem_NUI","parent":"UCommonUserWidget","size":"0x420","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"bHoverEnabled":{"type":"bool","offset":"0x338"},"pad_339":{"type":"uint8_t","offset":"0x339"},"StatTag":{"type":"struct FGameplayTag","offset":"0x33c"},"pad_340":{"type":"uint8_t","offset":"0x340"}},"functions":{}}

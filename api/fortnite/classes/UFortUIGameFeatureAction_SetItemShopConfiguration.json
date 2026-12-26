@@ -1,0 +1,1 @@
+{"name":"UFortUIGameFeatureAction_SetItemShopConfiguration","parent":"UFortUIGameFeatureAction","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ItemShopConfiguration":{"type":"class UAthenaItemShopConfiguration*","offset":"0x28"}},"functions":{}}

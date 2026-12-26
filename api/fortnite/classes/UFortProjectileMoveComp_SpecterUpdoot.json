@@ -1,0 +1,1 @@
+{"name":"UFortProjectileMoveComp_SpecterUpdoot","parent":"UFortProjectileMovementComponent","size":"0x450","members":{"CollideDistanceToTarget":{"type":"float","offset":"0x440"},"pad_444":{"type":"uint8_t","offset":"0x444"}},"functions":{}}

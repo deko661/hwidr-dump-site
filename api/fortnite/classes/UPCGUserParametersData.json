@@ -1,0 +1,1 @@
+{"name":"UPCGUserParametersData","parent":"UPCGData","size":"0x78","members":{"pad_40":{"type":"uint8_t","offset":"0x40"},"UserParameters":{"type":"struct FInstancedStruct","offset":"0x48"},"UpstreamData":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x58"}},"functions":{}}

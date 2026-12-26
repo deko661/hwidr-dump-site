@@ -1,0 +1,1 @@
+{"name":"EPathfinderNodeState","values":{"Normal":"0","Warp":"1","EPathfinderNodeState_MAX":"2","Source":"4"},"content":"// Enum /Script/JunoProceduralWorld.EPathfinderNodeState\nenum class EPathfinderNodeState : uint8_t\n{\n\tNormal = 0,\n\tWarp = 1,\n\tEPathfinderNodeState_MAX = 2,\n\tSource = 4,\n};"}

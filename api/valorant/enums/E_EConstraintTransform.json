@@ -1,0 +1,1 @@
+{"name":"E_EConstraintTransform","values":{"Absolute":"0","Relative":"1","EConstraintTransform_MAX":"2"},"content":"// Object index 11243\n    enum class E_EConstraintTransform : std::uint8_t\n    {\n        Absolute = 0,\n        Relative = 1,\n        EConstraintTransform_MAX = 2,\n    };"}

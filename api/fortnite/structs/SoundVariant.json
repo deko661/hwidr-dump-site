@@ -1,0 +1,1 @@
+{"name":"SoundVariant","parent":"","size":"0x48","members":{"SoundToSwap":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"ComponentToOverride":{"type":"struct FName","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"},"OverrideSound":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x28"}},"functions":{}}

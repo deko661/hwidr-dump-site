@@ -1,0 +1,1 @@
+{"name":"UJunoBattleBusLoadingScreen","parent":"UJunoBattleBusMapWidget","size":"0xc10","members":{"pad_988":{"type":"uint8_t","offset":"0x988"},"bZoomToFit":{"type":"bool","offset":"0xc00"},"pad_c01":{"type":"uint8_t","offset":"0xc01"}},"functions":{}}

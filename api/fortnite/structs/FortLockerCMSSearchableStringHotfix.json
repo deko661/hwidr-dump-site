@@ -1,0 +1,1 @@
+{"name":"FortLockerCMSSearchableStringHotfix","parent":"","size":"0x20","members":{"ItemTemplateId":{"type":"class FString","offset":"0x0"},"StringActions":{"type":"struct TArray<struct FFortLockerCMSStringAction>","offset":"0x10"}},"functions":{}}

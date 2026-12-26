@@ -1,0 +1,1 @@
+{"name":"AIAnimationComponentData","parent":"AIComponentData","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PlayAnimGameplayAbility":{"type":"class UGameplayAbility_PlayAnim*","offset":"0x28"}},"functions":{}}

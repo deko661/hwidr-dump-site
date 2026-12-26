@@ -1,0 +1,1 @@
+{"name":"UFortDeathExtensionComponent_CargoLyingSpriteExtraction","parent":"UFortActorComponent_FortDeathExtension","size":"0x1a8","members":{"pad_199":{"type":"uint8_t","offset":"0x199"},"RequiredKillerExtractableTag":{"type":"struct FGameplayTag","offset":"0x1a0"},"pad_1a4":{"type":"uint8_t","offset":"0x1a4"}},"functions":{}}

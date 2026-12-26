@@ -1,0 +1,1 @@
+{"name":"FMakeLiteralFloatDataflowNode","parent":"FDataflowNode","size":"0xf0","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"Value":{"type":"float","offset":"0xe8"},"float":{"type":"float","offset":"0xec"}},"functions":{}}

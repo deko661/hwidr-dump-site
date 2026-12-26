@@ -1,0 +1,1 @@
+{"name":"UJunoAbilitySlotsContentComponent","parent":"UFortMobileHudWidgetContentComponent","size":"0xf0","members":{"ContentWidgetClass":{"type":"uint8_t","offset":"0x78"},"AbilitySelectorTagQuery":{"type":"struct FGameplayTagQuery","offset":"0x98"},"ContentWidget":{"type":"class UUserWidget*","offset":"0xe0"},"pad_e8":{"type":"uint8_t","offset":"0xe8"}},"functions":{}}

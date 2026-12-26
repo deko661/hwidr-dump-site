@@ -1,0 +1,1 @@
+{"name":"EFortWeakPointState","values":{"Uninitialized":"0","Active":"1","EFortWeakPointState_MAX":"2","RemovedFromInventory":"4"},"content":"// Enum /Script/FortniteGame.EFortWeakPointState\nenum class EFortWeakPointState : uint8_t\n{\n\tUninitialized = 0,\n\tActive = 1,\n\tEFortWeakPointState_MAX = 2,\n\tRemovedFromInventory = 4,\n};"}

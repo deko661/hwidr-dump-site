@@ -1,0 +1,1 @@
+{"name":"EDelMarTrackSnapComponentMode","values":{"SetTransform":"0","EDelMarTrackSnapComponentMode_MAX":"1","StartingPoint":"2"},"content":"// Enum /Script/DelMarTrackRuntime.EDelMarTrackSnapComponentMode\nenum class EDelMarTrackSnapComponentMode : uint8_t\n{\n\tSetTransform = 0,\n\tEDelMarTrackSnapComponentMode_MAX = 1,\n\tStartingPoint = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"QosSubspaceComparisonParams","parent":"","size":"0x10","members":{"MaxNonSubspacePingMs":{"type":"int32_t","offset":"0x0"},"MinSubspacePingMs":{"type":"int32_t","offset":"0x4"},"ConstantMaxToleranceMs":{"type":"int32_t","offset":"0x8"},"ScaledMaxTolerancePct":{"type":"float","offset":"0xc"}},"functions":{}}

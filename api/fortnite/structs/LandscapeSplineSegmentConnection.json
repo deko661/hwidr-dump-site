@@ -1,0 +1,1 @@
+{"name":"LandscapeSplineSegmentConnection","parent":"","size":"0x10","members":{"ControlPoint":{"type":"class ULandscapeSplineControlPoint*","offset":"0x0"},"TangentLen":{"type":"float","offset":"0x8"},"SocketName":{"type":"struct FName","offset":"0xc"}},"functions":{}}

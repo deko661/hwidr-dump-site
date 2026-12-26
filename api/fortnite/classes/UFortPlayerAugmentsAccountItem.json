@@ -1,0 +1,1 @@
+{"name":"UFortPlayerAugmentsAccountItem","parent":"UFortAccountItem","size":"0x120","members":{"pad_106":{"type":"uint8_t","offset":"0x106"},"Data":{"type":"struct FPlayerAugmentsPersistenceData","offset":"0x108"}},"functions":{}}

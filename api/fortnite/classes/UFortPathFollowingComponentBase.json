@@ -1,0 +1,1 @@
+{"name":"UFortPathFollowingComponentBase","parent":"UCrowdFollowingComponent","size":"0x3b0","members":{"pad_358":{"type":"uint8_t","offset":"0x358"},"AIController":{"type":"class AIController*","offset":"0x378"},"pad_380":{"type":"uint8_t","offset":"0x380"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EAIPingCommandType","values":{"None":"0","PingHoldPosition":"1","EAIPingCommandType_MAX":"2","SingleWall":"4"},"content":"// Enum /Script/FortniteGame.EAIPingCommandType\nenum class EAIPingCommandType : uint8_t\n{\n\tNone = 0,\n\tPingHoldPosition = 1,\n\tEAIPingCommandType_MAX = 2,\n\tSingleWall = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EParticleAllocationMode","values":{"AutomaticEstimate":"0","FixedCount":"1","Left":"2","Right":"3"},"content":"// Enum /Script/Niagara.EParticleAllocationMode\nenum class EParticleAllocationMode : uint8_t\n{\n\tAutomaticEstimate = 0,\n\tFixedCount = 1,\n\tLeft = 2,\n\tRight = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FMilestoneQuestTableRow","parent":"FTableRowBase","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Quest":{"type":"struct TScriptInterface<class UObject>","offset":"0x8"}},"functions":{}}

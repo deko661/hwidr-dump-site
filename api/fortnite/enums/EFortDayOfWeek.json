@@ -1,0 +1,1 @@
+{"name":"EFortDayOfWeek","values":{"None":"0","Tuesday":"1","Thursday":"2","Saturday":"4","All":"8"},"content":"// Enum /Script/FortniteGame.EFortDayOfWeek\nenum class EFortDayOfWeek : uint8_t\n{\n\tNone = 0,\n\tTuesday = 1,\n\tThursday = 2,\n\tSaturday = 4,\n\tAll = 8,\n};"}

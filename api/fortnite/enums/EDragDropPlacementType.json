@@ -1,0 +1,1 @@
+{"name":"EDragDropPlacementType","values":{"None":"0","Middle":"1","EDragDropPlacementType_MAX":"2","Unknown":"4"},"content":"// Enum /Script/QuestUI.EDragDropPlacementType\nenum class EDragDropPlacementType : uint8_t\n{\n\tNone = 0,\n\tMiddle = 1,\n\tEDragDropPlacementType_MAX = 2,\n\tUnknown = 4,\n};"}

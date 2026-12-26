@@ -1,0 +1,1 @@
+{"name":"AdsrSettingsArray","parent":"","size":"0x240","members":{"Array":{"type":"struct FAdsrSettings","offset":"0x0"},"pad_120":{"type":"uint8_t","offset":"0x120"}},"functions":{}}

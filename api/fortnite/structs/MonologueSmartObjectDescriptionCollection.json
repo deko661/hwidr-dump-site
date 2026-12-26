@@ -1,0 +1,1 @@
+{"name":"MonologueSmartObjectDescriptionCollection","parent":"","size":"0x18","members":{"Descriptions":{"type":"uint8_t>","offset":"0x0"},"Hash":{"type":"int64_t","offset":"0x10"}},"functions":{}}

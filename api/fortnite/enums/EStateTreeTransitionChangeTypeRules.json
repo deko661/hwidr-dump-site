@@ -1,0 +1,1 @@
+{"name":"EStateTreeTransitionChangeTypeRules","values":{"ForceChanged":"0","Default":"1","Succeeds":"2","Completes":"3"},"content":"// Enum /Script/StateTreeModule.EStateTreeTransitionChangeTypeRules\nenum class EStateTreeTransitionChangeTypeRules : uint8_t\n{\n\tForceChanged = 0,\n\tDefault = 1,\n\tSucceeds = 2,\n\tCompletes = 3,\n};"}

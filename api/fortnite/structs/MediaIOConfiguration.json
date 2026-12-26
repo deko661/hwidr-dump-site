@@ -1,0 +1,1 @@
+{"name":"MediaIOConfiguration","parent":"","size":"0x34","members":{"bIsInput":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"MediaConnection":{"type":"struct FMediaIOConnection","offset":"0x4"},"MediaMode":{"type":"struct FMediaIOMode","offset":"0x1c"}},"functions":{}}

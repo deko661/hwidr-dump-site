@@ -1,0 +1,1 @@
+{"name":"EStateTreeQuestGrantType","values":{"GrantToParticipants":"0","GrantToTarget":"1","EStateTreeQuestGrantType_MAX":"2","ChallengeMode":"4"},"content":"// Enum /Script/EncountersRuntime.EStateTreeQuestGrantType\nenum class EStateTreeQuestGrantType : uint8_t\n{\n\tGrantToParticipants = 0,\n\tGrantToTarget = 1,\n\tEStateTreeQuestGrantType_MAX = 2,\n\tChallengeMode = 4,\n};"}

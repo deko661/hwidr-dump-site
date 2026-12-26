@@ -1,0 +1,1 @@
+{"name":"FLiveLinkSpeechAnimationStaticData","parent":"FLiveLinkSkeletonStaticData","size":"0x38","members":{"SampleRate":{"type":"int32_t","offset":"0x30"},"NumChannels":{"type":"int32_t","offset":"0x34"}},"functions":{}}

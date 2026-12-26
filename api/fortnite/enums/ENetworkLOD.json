@@ -1,0 +1,1 @@
+{"name":"ENetworkLOD","values":{"Interpolated":"1","ForwardPredict":"2","ENetworkLOD_MAX":"4","None":"8"},"content":"// Enum /Script/NetworkPrediction.ENetworkLOD\nenum class ENetworkLOD : uint8_t\n{\n\tInterpolated = 1,\n\tForwardPredict = 2,\n\tENetworkLOD_MAX = 4,\n\tNone = 8,\n};"}

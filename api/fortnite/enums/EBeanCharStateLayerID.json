@@ -1,0 +1,1 @@
+{"name":"EBeanCharStateLayerID","values":{"Lower":"0","Count":"1","None":"2","Right":"3"},"content":"// Enum /Script/BeanstalkRuntime.EBeanCharStateLayerID\nenum class EBeanCharStateLayerID : uint8_t\n{\n\tLower = 0,\n\tCount = 1,\n\tNone = 2,\n\tRight = 3,\n};"}

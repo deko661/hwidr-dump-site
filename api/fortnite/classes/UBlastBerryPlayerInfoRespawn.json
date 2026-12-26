@@ -1,0 +1,1 @@
+{"name":"UBlastBerryPlayerInfoRespawn","parent":"UFortHUDElementWidget","size":"0x3a0","members":{"pad_370":{"type":"uint8_t","offset":"0x370"},"WeakPlayerStateAthena_RepresentedPlayer":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x378"},"Text_Time":{"type":"class UCommonTextBlock*","offset":"0x380"},"pad_388":{"type":"uint8_t","offset":"0x388"}},"functions":{}}

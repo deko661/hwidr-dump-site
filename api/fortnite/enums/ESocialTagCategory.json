@@ -1,0 +1,1 @@
+{"name":"ESocialTagCategory","values":{"GameModes":"0","Utility":"1","Other":"2","All":"4","LocalUser":"5"},"content":"// Enum /Script/FortniteUI.ESocialTagCategory\nenum class ESocialTagCategory : uint8_t\n{\n\tGameModes = 0,\n\tUtility = 1,\n\tOther = 2,\n\tAll = 4,\n\tLocalUser = 5,\n};"}

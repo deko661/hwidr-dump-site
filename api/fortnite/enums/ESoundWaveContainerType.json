@@ -1,0 +1,1 @@
+{"name":"ESoundWaveContainerType","values":{"Standard":"0","ESoundWaveContainerType_MAX":"1","SpeedUp":"2"},"content":"// Enum /Script/MetasoundPolyphonyInternal.ESoundWaveContainerType\nenum class ESoundWaveContainerType : uint8_t\n{\n\tStandard = 0,\n\tESoundWaveContainerType_MAX = 1,\n\tSpeedUp = 2,\n};"}

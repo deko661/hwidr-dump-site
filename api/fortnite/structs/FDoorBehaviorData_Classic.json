@@ -1,0 +1,1 @@
+{"name":"FDoorBehaviorData_Classic","parent":"FDoorBehaviorData","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"bOpenAwayFromUser":{"type":"bool","offset":"0x19"},"pad_1a":{"type":"uint8_t","offset":"0x1a"},"DoorDesiredRotation":{"type":"struct FRotator","offset":"0x20"}},"functions":{}}

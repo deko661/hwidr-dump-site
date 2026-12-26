@@ -1,0 +1,1 @@
+{"name":"EPostpartyClippingState","values":{"Unset":"0","Enabled":"1","Configured":"2","Disabled":"3"},"content":"// Enum /Script/FortniteGame.EPostpartyClippingState\nenum class EPostpartyClippingState : uint8_t\n{\n\tUnset = 0,\n\tEnabled = 1,\n\tConfigured = 2,\n\tDisabled = 3,\n};"}

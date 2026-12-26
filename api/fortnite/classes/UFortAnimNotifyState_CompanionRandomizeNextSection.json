@@ -1,0 +1,1 @@
+{"name":"UFortAnimNotifyState_CompanionRandomizeNextSection","parent":"UFortAnimNotifyState_RandomizeNextSection","size":"0x50","members":{"bIsLoopingEmote":{"type":"bool","offset":"0x48"},"pad_49":{"type":"uint8_t","offset":"0x49"}},"functions":{}}

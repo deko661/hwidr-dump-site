@@ -1,0 +1,1 @@
+{"name":"E_ECacheMode","values":{"None":"0","Play":"1","Record":"2","ECacheMode_MAX":"3"},"content":"// Object index 18728\n    enum class E_ECacheMode : std::uint8_t\n    {\n        None = 0,\n        Play = 1,\n        Record = 2,\n        ECacheMode_MAX = 3,\n    };"}

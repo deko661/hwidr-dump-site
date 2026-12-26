@@ -1,0 +1,1 @@
+{"name":"UPilgrimGameplayLog","parent":"UObject","size":"0xb8","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"OwningPlayerState":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x48"},"CurrentSongData":{"type":"class UPilgrimSongData*","offset":"0x50"},"pad_58":{"type":"uint8_t","offset":"0x58"}},"functions":{}}

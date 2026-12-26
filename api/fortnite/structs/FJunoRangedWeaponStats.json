@@ -1,0 +1,1 @@
+{"name":"FJunoRangedWeaponStats","parent":"FFortRangedWeaponStats","size":"0x5f8","members":{"ArmorPenetration":{"type":"float","offset":"0x5e8"},"AfflictionMultiplier":{"type":"float","offset":"0x5ec"},"ChargeAmount":{"type":"float","offset":"0x5f0"},"pad_5f4":{"type":"uint8_t","offset":"0x5f4"}},"functions":{}}

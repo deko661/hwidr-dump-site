@@ -1,0 +1,1 @@
+{"name":"AJunoEncountersPOILevelInstance","parent":"AFortLevelInstancePrefab","size":"0x790","members":{"LevelToLoad":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x770"}},"functions":{}}

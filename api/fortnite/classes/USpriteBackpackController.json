@@ -1,0 +1,1 @@
+{"name":"USpriteBackpackController","parent":"UActorComponent","size":"0xf0","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"bServerHiddenState":{"type":"bool","offset":"0xd0"},"pad_d1":{"type":"uint8_t","offset":"0xd1"},"ReplicatedBackpackData":{"type":"struct FBackpackData","offset":"0xd8"}},"functions":{}}

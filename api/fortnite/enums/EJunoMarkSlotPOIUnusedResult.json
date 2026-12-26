@@ -1,0 +1,1 @@
+{"name":"EJunoMarkSlotPOIUnusedResult","values":{"Success":"0","EJunoMarkSlotPOIUnusedResult_MAX":"1","Transient":"2"},"content":"// Enum /Script/JunoProceduralWorld.EJunoMarkSlotPOIUnusedResult\nenum class EJunoMarkSlotPOIUnusedResult : uint8_t\n{\n\tSuccess = 0,\n\tEJunoMarkSlotPOIUnusedResult_MAX = 1,\n\tTransient = 2,\n};"}

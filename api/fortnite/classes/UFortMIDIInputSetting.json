@@ -1,0 +1,1 @@
+{"name":"UFortMIDIInputSetting","parent":"UFortSettingValue","size":"0x270","members":{"pad_178":{"type":"uint8_t","offset":"0x178"},"InputKeyBindings":{"type":"struct FFortMIDIInputKeyBindings","offset":"0x250"},"pad_25c":{"type":"uint8_t","offset":"0x25c"}},"functions":{}}

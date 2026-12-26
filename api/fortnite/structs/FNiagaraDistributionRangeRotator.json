@@ -1,0 +1,1 @@
+{"name":"FNiagaraDistributionRangeRotator","parent":"FNiagaraDistributionBase","size":"0x40","members":{"min":{"type":"struct FRotator3f","offset":"0x28"},"max":{"type":"struct FRotator3f","offset":"0x34"}},"functions":{}}

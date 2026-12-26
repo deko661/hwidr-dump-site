@@ -1,0 +1,1 @@
+{"name":"EOptimusValueUsage","values":{"None":"0","GPU":"1","Never":"2","Always":"3"},"content":"// Enum /Script/OptimusCore.EOptimusValueUsage\nenum class EOptimusValueUsage : uint8_t\n{\n\tNone = 0,\n\tGPU = 1,\n\tNever = 2,\n\tAlways = 3,\n};"}

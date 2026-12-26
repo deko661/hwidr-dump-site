@@ -1,0 +1,1 @@
+{"name":"EMinigameWinCondition","values":{"MostRoundWins":"0","EMinigameWinCondition_MAX":"1","Handled":"2"},"content":"// Enum /Script/FortniteGame.EMinigameWinCondition\nenum class EMinigameWinCondition : uint8_t\n{\n\tMostRoundWins = 0,\n\tEMinigameWinCondition_MAX = 1,\n\tHandled = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EWeaponModWorkbenchState","values":{"Closed":"0","EWeaponModWorkbenchState_MAX":"1","Launching":"2"},"content":"// Enum /Script/WeaponModStationUI.EWeaponModWorkbenchState\nenum class EWeaponModWorkbenchState : uint8_t\n{\n\tClosed = 0,\n\tEWeaponModWorkbenchState_MAX = 1,\n\tLaunching = 2,\n};"}

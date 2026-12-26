@@ -1,0 +1,1 @@
+{"name":"EnvQueryInstanceContextCacheItem","parent":"","size":"0x28","members":{"Class":{"type":"class UObject*","offset":"0x0"},"ContextData":{"type":"struct FEnvQueryContextData","offset":"0x8"}},"functions":{}}

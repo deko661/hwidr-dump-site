@@ -1,0 +1,1 @@
+{"name":"UMassAgentComponent","parent":"UActorComponent","size":"0x238","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"EntityConfig":{"type":"struct FMassEntityConfig","offset":"0x1d8"},"pad_208":{"type":"uint8_t","offset":"0x208"},"NetID":{"type":"struct FMassNetworkID","offset":"0x234"}},"functions":{}}

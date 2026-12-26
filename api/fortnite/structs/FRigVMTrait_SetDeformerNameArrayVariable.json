@@ -1,0 +1,1 @@
+{"name":"FRigVMTrait_SetDeformerNameArrayVariable","parent":"FRigVMTrait_OptimusVariableBase","size":"0x28","members":{"Value":{"type":"struct TArray<struct FName>","offset":"0x18"}},"functions":{}}

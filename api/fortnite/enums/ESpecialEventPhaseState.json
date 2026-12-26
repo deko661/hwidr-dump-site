@@ -1,0 +1,1 @@
+{"name":"ESpecialEventPhaseState","values":{"Unregistered":"0","Active":"1","ESpecialEventPhaseState_MAX":"2","FirstAvailable":"4"},"content":"// Enum /Script/SpecialEventGameplayRuntime.ESpecialEventPhaseState\nenum class ESpecialEventPhaseState : uint8_t\n{\n\tUnregistered = 0,\n\tActive = 1,\n\tESpecialEventPhaseState_MAX = 2,\n\tFirstAvailable = 4,\n};"}

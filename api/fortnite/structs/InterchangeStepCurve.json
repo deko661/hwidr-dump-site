@@ -1,0 +1,1 @@
+{"name":"InterchangeStepCurve","parent":"","size":"0x70","members":{"KeyTimes":{"type":"struct TArray<float>","offset":"0x0"},"pad_10":{"type":"uint8_t","offset":"0x10"},"ChannelName":{"type":"class FString","offset":"0x60"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UMovieSceneTimeWarpDecoration","parent":"UObject","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Sources":{"type":"struct TArray<struct TScriptInterface<class UObject>>","offset":"0x30"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortMobileEditableText","parent":"UEditableText","size":"0x500","members":{"pad_4e2":{"type":"uint8_t","offset":"0x4e2"},"MobileFontSizeMultiplier":{"type":"float","offset":"0x4f0"},"pad_4f4":{"type":"uint8_t","offset":"0x4f4"}},"functions":{}}

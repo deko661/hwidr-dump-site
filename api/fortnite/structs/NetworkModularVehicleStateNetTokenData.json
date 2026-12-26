@@ -1,0 +1,1 @@
+{"name":"NetworkModularVehicleStateNetTokenData","parent":"","size":"0x30","members":{"Hashes":{"type":"struct TArray<uint32_t>","offset":"0x0"},"Indexes":{"type":"struct TArray<int32_t>","offset":"0x10"},"ModuleShouldSerialize":{"type":"struct TArray<bool>","offset":"0x20"}},"functions":{}}

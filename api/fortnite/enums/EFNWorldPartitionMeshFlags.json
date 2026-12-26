@@ -1,0 +1,1 @@
+{"name":"EFNWorldPartitionMeshFlags","values":{"None":"0","CommonPartCullDistanceBoost":"1","Box":"2","EInstancedActorsVolumeShape_MAX":"3"},"content":"// Enum /Script/FNCellTransformer.EFNWorldPartitionMeshFlags\nenum class EFNWorldPartitionMeshFlags : uint8_t\n{\n\tNone = 0,\n\tCommonPartCullDistanceBoost = 1,\n\tBox = 2,\n\tEInstancedActorsVolumeShape_MAX = 3,\n};"}

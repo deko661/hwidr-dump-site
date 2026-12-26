@@ -1,0 +1,1 @@
+{"name":"ECollabDialogExitResult","values":{"None":"2","Continue":"1","Lime":"3"},"content":"// Enum /Script/FortniteUI.ECollabDialogExitResult\nenum class ECollabDialogExitResult : uint8_t\n{\n\tNone = 0,\n\tContinue = 1,\n\tNone = 2,\n\tLime = 3,\n};"}

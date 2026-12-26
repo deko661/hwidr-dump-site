@@ -1,0 +1,1 @@
+{"name":"FortAthenaAIEvaluatorClearanceData","parent":"","size":"0x18","members":{"Queries":{"type":"struct TArray<struct FFortAthenaAIEvaluatorClearanceQuery>","offset":"0x0"},"ExecutionMode":{"type":"enum class EFortAthenaAIEvaluatorClearanceExecutionMode","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"}},"functions":{}}

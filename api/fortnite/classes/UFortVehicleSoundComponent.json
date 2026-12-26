@@ -1,0 +1,1 @@
+{"name":"UFortVehicleSoundComponent","parent":"UActorComponent","size":"0xd8","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"OwningVehicleData":{"type":"struct TScriptInterface<class UObject>","offset":"0xc0"},"pad_d0":{"type":"uint8_t","offset":"0xd0"}},"functions":{}}

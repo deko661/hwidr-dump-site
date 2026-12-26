@@ -1,0 +1,1 @@
+{"name":"F_TeamScoreText","parent":"","size":"0x88","members":{"DrawOffset":{"type":"std::uint8_t","offset":"0x0"},"FontParams":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

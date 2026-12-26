@@ -1,0 +1,1 @@
+{"name":"EncounterGetVariantTagQueryStateTreeTaskInstanceData","parent":"","size":"0x98","members":{"BaseTagQuery":{"type":"struct FGameplayTagQuery","offset":"0x0"},"Value":{"type":"struct FGameplayTagQuery","offset":"0x48"},"UserActor":{"type":"class AActor*","offset":"0x90"}},"functions":{}}

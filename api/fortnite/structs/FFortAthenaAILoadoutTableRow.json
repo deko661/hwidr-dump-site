@@ -1,0 +1,1 @@
+{"name":"FFortAthenaAILoadoutTableRow","parent":"FTableRowBase","size":"0x28","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Items":{"type":"struct TArray<struct FSoftItemAndCount>","offset":"0x8"},"LootInfo":{"type":"struct FDataTableRowHandle","offset":"0x18"}},"functions":{}}

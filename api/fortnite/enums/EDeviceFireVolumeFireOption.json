@@ -1,0 +1,1 @@
+{"name":"EDeviceFireVolumeFireOption","values":{"None":"0","Yes":"1","EDeviceFireVolumeFireOption_MAX":"2","Undefined":"4"},"content":"// Enum /Script/FortniteGame.EDeviceFireVolumeFireOption\nenum class EDeviceFireVolumeFireOption : uint8_t\n{\n\tNone = 0,\n\tYes = 1,\n\tEDeviceFireVolumeFireOption_MAX = 2,\n\tUndefined = 4,\n};"}

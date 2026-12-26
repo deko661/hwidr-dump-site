@@ -1,0 +1,1 @@
+{"name":"UExtractionReadyUpErrorUI","parent":"UReadyUpErrorUI","size":"0xf0","members":{"pad_79":{"type":"uint8_t","offset":"0x79"},"FeatureToRedirectTo":{"type":"enum class EFortUIFeature","offset":"0xe8"},"Destination":{"type":"enum class EExtractionFrontendNavigationDestination","offset":"0xe9"},"pad_ea":{"type":"uint8_t","offset":"0xea"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EGenericAICheck","values":{"Less":"0","Equal":"1","GreaterOrEqual":"2","IsTrue":"3","Error":"4","DirectMove":"5","PathToGoal":"6"},"content":"// Enum /Script/AIModule.EGenericAICheck\nenum class EGenericAICheck : uint8_t\n{\n\tLess = 0,\n\tEqual = 1,\n\tGreaterOrEqual = 2,\n\tIsTrue = 3,\n\tError = 4,\n\tDirectMove = 5,\n\tPathToGoal = 6,\n};"}

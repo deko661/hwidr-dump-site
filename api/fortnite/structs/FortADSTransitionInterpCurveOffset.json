@@ -1,0 +1,1 @@
+{"name":"FortADSTransitionInterpCurveOffset","parent":"","size":"0x10","members":{"SampleCurves":{"type":"struct TArray<struct FFortInterpCurveOffsetData>","offset":"0x0"}},"functions":{}}

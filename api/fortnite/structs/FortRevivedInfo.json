@@ -1,0 +1,1 @@
+{"name":"FortRevivedInfo","parent":"","size":"0x30","members":{"RevivedLocation":{"type":"struct FVector","offset":"0x0"},"ReviverUniqueID":{"type":"class FString","offset":"0x18"},"ReviverTeam":{"type":"uint8_t","offset":"0x28"},"pad_29":{"type":"uint8_t","offset":"0x29"}},"functions":{}}

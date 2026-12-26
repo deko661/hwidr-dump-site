@@ -1,0 +1,1 @@
+{"name":"EOffsetMeshSelectionInteractionMode","values":{"Fixed":"0","Output":"1"},"content":"// Enum /Script/MeshModelingToolsExp.EOffsetMeshSelectionInteractionMode\nenum class EOffsetMeshSelectionInteractionMode : uint8_t\n{\n\tFixed = 0,\n\tOutput = 1,\n};"}

@@ -1,0 +1,1 @@
+{"name":"SparksGameplayEventAsyncActionHelper","parent":"","size":"0x10","members":{"CancellableHandles":{"type":"struct TArray<class UCancellableAsyncAction*>","offset":"0x0"}},"functions":{}}

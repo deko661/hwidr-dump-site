@@ -1,0 +1,1 @@
+{"name":"EFortLeaderboardMetric","values":{"Score":"0","TeamScore":"1","FirstParty":"2","ThirdParty":"3"},"content":"// Enum /Script/FortniteGame.EFortLeaderboardMetric\nenum class EFortLeaderboardMetric : uint8_t\n{\n\tScore = 0,\n\tTeamScore = 1,\n\tFirstParty = 2,\n\tThirdParty = 3,\n};"}

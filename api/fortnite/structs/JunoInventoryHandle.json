@@ -1,0 +1,1 @@
+{"name":"JunoInventoryHandle","parent":"","size":"0x24","members":{"Guid":{"type":"struct FGuid","offset":"0x0"},"Inventory":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x10"},"pad_18":{"type":"uint8_t","offset":"0x18"}},"functions":{}}

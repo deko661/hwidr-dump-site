@@ -1,0 +1,1 @@
+{"name":"CompositeBool","parent":"","size":"0x18","members":{"bDefaultValue":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"ModifyingObjects":{"type":"struct TArray<struct TSoftObjectPtr<class UObject>>","offset":"0x8"}},"functions":{}}

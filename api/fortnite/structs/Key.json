@@ -1,0 +1,1 @@
+{"name":"Key","parent":"","size":"0x18","members":{"KeyName":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"}},"functions":{}}

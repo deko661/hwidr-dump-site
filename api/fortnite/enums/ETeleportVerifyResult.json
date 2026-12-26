@@ -1,0 +1,1 @@
+{"name":"ETeleportVerifyResult","values":{"Unverified":"4","PawnNotResolved":"1","ETeleportVerifyResult_MAX":"2"},"content":"// Enum /Script/VerseTestingUtilities.ETeleportVerifyResult\nenum class ETeleportVerifyResult : uint8_t\n{\n\tUnverified = 0,\n\tPawnNotResolved = 1,\n\tETeleportVerifyResult_MAX = 2,\n\tUnverified = 4,\n};"}

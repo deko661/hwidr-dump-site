@@ -1,0 +1,1 @@
+{"name":"TTTrackBase","parent":"","size":"0x10","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TrackName":{"type":"struct FName","offset":"0x8"},"bIsExternalCurve":{"type":"bool","offset":"0xc"},"pad_d":{"type":"uint8_t","offset":"0xd"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortSnapOnSurfaceSubsystem","parent":"UWorldSubsystem","size":"0x70","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"LandscapeClampingHelper":{"type":"class UFortLandscapeClampingHelperBase*","offset":"0x38"},"LandscapeHelperClass":{"type":"class UFortLandscapeClampingHelperBase*","offset":"0x40"},"pad_48":{"type":"uint8_t","offset":"0x48"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FortInventory_SaveEntryItemStacked","parent":"","size":"0xa8","members":{"ItemEntry":{"type":"struct FFortItemEntry","offset":"0x0"},"StacksPerInstance":{"type":"struct TArray<int32_t>","offset":"0x98"}},"functions":{}}

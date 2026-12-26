@@ -1,0 +1,1 @@
+{"name":"EventsTimeline","parent":"","size":"0x18","members":{"CacheExpire":{"type":"struct FDateTime","offset":"0x0"},"States":{"type":"struct TArray<struct FEventChannelState>","offset":"0x8"}},"functions":{}}

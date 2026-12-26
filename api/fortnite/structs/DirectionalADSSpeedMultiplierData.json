@@ -1,0 +1,1 @@
+{"name":"DirectionalADSSpeedMultiplierData","parent":"","size":"0x10","members":{"ADSWalking":{"type":"class UCurveFloat*","offset":"0x0"},"ADSCrouching":{"type":"class UCurveFloat*","offset":"0x8"}},"functions":{}}

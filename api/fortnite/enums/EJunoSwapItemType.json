@@ -1,0 +1,1 @@
+{"name":"EJunoSwapItemType","values":{"None":"0","SelectedDestination":"1","GearDestinationInvalid":"2","CanCraft":"4","InputAndProcessingEmpty":"5"},"content":"// Enum /Script/JunoGameUI.EJunoSwapItemType\nenum class EJunoSwapItemType : uint8_t\n{\n\tNone = 0,\n\tSelectedDestination = 1,\n\tGearDestinationInvalid = 2,\n\tCanCraft = 4,\n\tInputAndProcessingEmpty = 5,\n};"}

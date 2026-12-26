@@ -1,0 +1,1 @@
+{"name":"UExtractSplineToolProperties","parent":"UInteractiveToolPropertySet","size":"0x70","members":{"pad_49":{"type":"uint8_t","offset":"0x49"},"ExtractionMode":{"type":"enum class EExtractSplineMode","offset":"0x68"},"pad_69":{"type":"uint8_t","offset":"0x69"}},"functions":{}}

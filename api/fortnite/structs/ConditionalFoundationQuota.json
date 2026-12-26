@@ -1,0 +1,1 @@
+{"name":"ConditionalFoundationQuota","parent":"","size":"0x10","members":{"Tiers":{"type":"struct TArray<struct FConditionalFoundationQuotaTier>","offset":"0x0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FortHoistDBNOActorStateTreeTaskInstanceData","parent":"","size":"0x10","members":{"Hoister":{"type":"class AActor*","offset":"0x0"},"Hoistee":{"type":"class AActor*","offset":"0x8"}},"functions":{}}

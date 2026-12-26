@@ -1,0 +1,1 @@
+{"name":"FRigPhysicsCollisionCapsule","parent":"FRigPhysicsCollisionShape","size":"0x80","members":{"pad_9":{"type":"uint8_t","offset":"0x9"},"TM":{"type":"struct FTransform","offset":"0x10"},"Radius":{"type":"float","offset":"0x70"},"Length":{"type":"float","offset":"0x74"},"pad_78":{"type":"uint8_t","offset":"0x78"}},"functions":{}}

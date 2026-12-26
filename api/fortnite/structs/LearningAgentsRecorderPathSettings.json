@@ -1,0 +1,1 @@
+{"name":"LearningAgentsRecorderPathSettings","parent":"","size":"0x20","members":{"IntermediateRelativePath":{"type":"struct FDirectoryPath","offset":"0x0"},"RecordingsSubdirectory":{"type":"class FString","offset":"0x10"}},"functions":{}}

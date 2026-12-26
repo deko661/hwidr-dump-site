@@ -1,0 +1,1 @@
+{"name":"SpectatorActorToOptionsKeyValue","parent":"","size":"0x48","members":{"DeviceActor":{"type":"class AActor*","offset":"0x0"},"Options":{"type":"struct FSpectatorModeGeneralOptions","offset":"0x8"}},"functions":{}}

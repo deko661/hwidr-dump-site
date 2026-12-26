@@ -1,0 +1,1 @@
+{"name":"E_EDrawDebugTrace","values":{"None":"0","ForOneFrame":"1","ForDuration":"2","Persistent":"3","EDrawDebugTrace_MAX":"4"},"content":"// Object index 9767\n    enum class E_EDrawDebugTrace : std::uint8_t\n    {\n        None = 0,\n        ForOneFrame = 1,\n        ForDuration = 2,\n        Persistent = 3,\n        EDrawDebugTrace_MAX = 4,\n    };"}

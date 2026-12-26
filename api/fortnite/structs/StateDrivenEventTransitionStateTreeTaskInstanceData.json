@@ -1,0 +1,1 @@
+{"name":"StateDrivenEventTransitionStateTreeTaskInstanceData","parent":"","size":"0x58","members":{"StateData":{"type":"struct FStateDrivenState","offset":"0x0"},"UserActor":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x40"},"InstigatorActor":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x48"},"pad_50":{"type":"uint8_t","offset":"0x50"}},"functions":{}}

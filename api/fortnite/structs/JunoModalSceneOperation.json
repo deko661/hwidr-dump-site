@@ -1,0 +1,1 @@
+{"name":"JunoModalSceneOperation","parent":"","size":"0x10","members":{"ModalScene":{"type":"class UDynamicUIScene*","offset":"0x0"},"Payload":{"type":"class UObject*","offset":"0x8"}},"functions":{}}

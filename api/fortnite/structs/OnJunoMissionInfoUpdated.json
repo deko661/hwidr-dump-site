@@ -1,0 +1,1 @@
+{"name":"OnJunoMissionInfoUpdated","parent":"","size":"0x190","members":{"MissionInfo":{"type":"struct FJunoMissionInfo","offset":"0x0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UAthenaSeasonItemData_CustomSkin","parent":"UAthenaSeasonItemData_BattlePass","size":"0xa0","members":{"CustomSkinCID":{"type":"struct FAthenaRewardItemReference","offset":"0x38"},"Categories":{"type":"struct TArray<struct FAthenaSeasonItemCustomSkinCategoryData>","offset":"0x90"}},"functions":{}}

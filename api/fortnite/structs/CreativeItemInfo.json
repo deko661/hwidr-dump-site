@@ -1,0 +1,1 @@
+{"name":"CreativeItemInfo","parent":"","size":"0x20","members":{"ItemDefinition":{"type":"class UItemDefinitionBase*","offset":"0x0"},"Guid":{"type":"struct FGuid","offset":"0x8"},"DesiredSlot":{"type":"int32_t","offset":"0x18"},"bUseVolumeToSpawn":{"type":"bool","offset":"0x1c"},"pad_1d":{"type":"uint8_t","offset":"0x1d"}},"functions":{}}

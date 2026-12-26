@@ -1,0 +1,1 @@
+{"name":"UNiagaraStatelessModule_CameraOffset","parent":"UNiagaraStatelessModule","size":"0x70","members":{"pad_29":{"type":"uint8_t","offset":"0x29"},"CameraOffsetDistribution":{"type":"struct FNiagaraDistributionFloat","offset":"0x30"}},"functions":{}}

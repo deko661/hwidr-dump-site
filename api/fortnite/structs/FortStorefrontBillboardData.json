@@ -1,0 +1,1 @@
+{"name":"FortStorefrontBillboardData","parent":"","size":"0xb8","members":{"Images":{"type":"struct FFortStorefrontBillboardImages","offset":"0x0"},"Settings":{"type":"struct FFortStorefrontBillboardSettings","offset":"0x30"},"Text":{"type":"struct FFortStorefrontBillboardText","offset":"0x88"}},"functions":{}}

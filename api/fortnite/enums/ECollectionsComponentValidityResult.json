@@ -1,0 +1,1 @@
+{"name":"ECollectionsComponentValidityResult","values":{"IsValid":"0","ECollectionsComponentValidityResult_MAX":"1","Disabled":"2"},"content":"// Enum /Script/FortniteGame.ECollectionsComponentValidityResult\nenum class ECollectionsComponentValidityResult : uint8_t\n{\n\tIsValid = 0,\n\tECollectionsComponentValidityResult_MAX = 1,\n\tDisabled = 2,\n};"}

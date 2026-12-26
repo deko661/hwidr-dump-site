@@ -1,0 +1,1 @@
+{"name":"E_EAresCustomGameSelectionType","values":{"Map":"0","Mode":"1","Options":"2","EAresCustomGameSelectionType_MAX":"3"},"content":"// Object index 17980\n    enum class E_EAresCustomGameSelectionType : std::uint8_t\n    {\n        Map = 0,\n        Mode = 1,\n        Options = 2,\n        EAresCustomGameSelectionType_MAX = 3,\n    };"}

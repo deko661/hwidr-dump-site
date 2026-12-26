@@ -1,0 +1,1 @@
+{"name":"UBTDecorator_TimeLimit","parent":"UBTDecorator","size":"0x80","members":{"pad_65":{"type":"uint8_t","offset":"0x65"},"TimeLimit":{"type":"struct FValueOrBBKey_Float","offset":"0x68"}},"functions":{}}

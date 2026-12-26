@@ -1,0 +1,1 @@
+{"name":"FJunoEventReaction_GrantRoleDataTableReward","parent":"FJunoEventReaction_RewardBase","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"RoleDataTableRewards":{"type":"struct TArray<struct FDataRegistryOrTableRow>","offset":"0x8"}},"functions":{}}

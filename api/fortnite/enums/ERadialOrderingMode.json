@@ -1,0 +1,1 @@
+{"name":"ERadialOrderingMode","values":{"CounterClockwise":"0","Cardinal":"1","ERadialOrderingMode_MAX":"2","InvalidCode":"4"},"content":"// Enum /Script/FortniteUI.ERadialOrderingMode\nenum class ERadialOrderingMode : uint8_t\n{\n\tCounterClockwise = 0,\n\tCardinal = 1,\n\tERadialOrderingMode_MAX = 2,\n\tInvalidCode = 4,\n};"}

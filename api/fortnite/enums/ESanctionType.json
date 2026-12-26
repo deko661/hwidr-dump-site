@@ -1,0 +1,1 @@
+{"name":"ESanctionType","values":{"OwnerWithoutPartyMultiplayerBan":"0","KeyHolderBan":"1","None":"4","PendingAction":"5"},"content":"// Enum /Script/LegoCoreUI.ESanctionType\nenum class ESanctionType : uint8_t\n{\n\tOwnerWithoutPartyMultiplayerBan = 0,\n\tKeyHolderBan = 1,\n\tNone = 2,\n\tNone = 4,\n\tPendingAction = 5,\n};"}

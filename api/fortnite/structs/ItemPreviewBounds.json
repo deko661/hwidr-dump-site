@@ -1,0 +1,1 @@
+{"name":"ItemPreviewBounds","parent":"","size":"0x20","members":{"origin":{"type":"struct FVector","offset":"0x0"},"HalfHeight":{"type":"float","offset":"0x18"},"Radius":{"type":"float","offset":"0x1c"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EMeshGroupPaintVisibilityType","values":{"None":"0","Unoccluded":"1","NoAction":"2","EMeshSpaceDeformerToolAction_MAX":"3"},"content":"// Enum /Script/MeshModelingTools.EMeshGroupPaintVisibilityType\nenum class EMeshGroupPaintVisibilityType : uint8_t\n{\n\tNone = 0,\n\tUnoccluded = 1,\n\tNoAction = 2,\n\tEMeshSpaceDeformerToolAction_MAX = 3,\n};"}

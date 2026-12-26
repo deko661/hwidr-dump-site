@@ -1,0 +1,1 @@
+{"name":"VariantSwapMontagePartRequirement","parent":"","size":"0x28","members":{"PartType":{"type":"uint8_t","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"Part":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x8"}},"functions":{}}

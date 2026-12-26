@@ -1,0 +1,1 @@
+{"name":"UParticleModuleAccelerationDrag","parent":"UParticleModuleAccelerationBase","size":"0x70","members":{"pad_31":{"type":"uint8_t","offset":"0x31"},"DragCoefficient":{"type":"class UDistributionFloat*","offset":"0x38"},"DragCoefficientRaw":{"type":"struct FRawDistributionFloat","offset":"0x40"}},"functions":{}}

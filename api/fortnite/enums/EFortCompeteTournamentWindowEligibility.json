@@ -1,0 +1,1 @@
+{"name":"EFortCompeteTournamentWindowEligibility","values":{"Unknown":"0","Private":"1","EFortCompeteTournamentWindowEligibility_MAX":"2"},"content":"// Enum /Script/CompeteUI.EFortCompeteTournamentWindowEligibility\nenum class EFortCompeteTournamentWindowEligibility : uint8_t\n{\n\tUnknown = 0,\n\tPrivate = 1,\n\tEFortCompeteTournamentWindowEligibility_MAX = 2,\n};"}

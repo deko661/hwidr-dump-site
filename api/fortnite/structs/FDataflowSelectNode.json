@@ -1,0 +1,1 @@
+{"name":"FDataflowSelectNode","parent":"FDataflowNode","size":"0x100","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"Inputs":{"type":"struct TArray<struct FDataflowAnyType>","offset":"0xe8"},"SelectedIndex":{"type":"int32_t","offset":"0xf8"},"Result":{"type":"struct FDataflowAnyType","offset":"0xfc"},"pad_fd":{"type":"uint8_t","offset":"0xfd"}},"functions":{}}

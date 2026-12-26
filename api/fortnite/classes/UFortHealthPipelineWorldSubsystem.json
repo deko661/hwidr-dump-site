@@ -1,0 +1,1 @@
+{"name":"UFortHealthPipelineWorldSubsystem","parent":"UWorldSubsystem","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"DamageEffect":{"type":"class UGameplayEffect*","offset":"0x40"},"HealEffect":{"type":"class UGameplayEffect*","offset":"0x48"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_YokeHopKeeper","parent":"AFortAthenaMutator_GameModeBase","size":"0x418","members":{"pad_3d0":{"type":"uint8_t","offset":"0x3d0"}},"functions":{}}

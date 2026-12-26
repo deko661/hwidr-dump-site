@@ -1,0 +1,1 @@
+{"name":"ENiagaraNumericOutputTypeSelectionMode","values":{"None":"4","Smallest":"1","Custom":"2","OnActivated":"5"},"content":"// Enum /Script/Niagara.ENiagaraNumericOutputTypeSelectionMode\nenum class ENiagaraNumericOutputTypeSelectionMode : uint8_t\n{\n\tNone = 0,\n\tSmallest = 1,\n\tCustom = 2,\n\tNone = 4,\n\tOnActivated = 5,\n};"}

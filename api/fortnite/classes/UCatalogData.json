@@ -1,0 +1,1 @@
+{"name":"UCatalogData","parent":"UObject","size":"0x1d0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"bFromHotfix":{"type":"bool","offset":"0x28"},"pad_29":{"type":"uint8_t","offset":"0x29"},"DataEntry":{"type":"struct FSparksSongCatalogEntry","offset":"0x30"},"pad_1c8":{"type":"uint8_t","offset":"0x1c8"}},"functions":{}}

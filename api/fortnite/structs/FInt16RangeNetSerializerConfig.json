@@ -1,0 +1,1 @@
+{"name":"FInt16RangeNetSerializerConfig","parent":"FNetSerializerConfig","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"LowerBound":{"type":"int16_t","offset":"0x10"},"UpperBound":{"type":"int16_t","offset":"0x12"},"BitCount":{"type":"uint8_t","offset":"0x14"},"pad_15":{"type":"uint8_t","offset":"0x15"}},"functions":{}}

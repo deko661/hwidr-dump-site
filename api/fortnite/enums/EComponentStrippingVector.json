@@ -1,0 +1,1 @@
+{"name":"EComponentStrippingVector","values":{"None":"0","StripZ":"1","UseCharacterPose":"2","EInputQueryPose_MAX":"3"},"content":"// Enum /Script/PoseSearch.EComponentStrippingVector\nenum class EComponentStrippingVector : uint8_t\n{\n\tNone = 0,\n\tStripZ = 1,\n\tUseCharacterPose = 2,\n\tEInputQueryPose_MAX = 3,\n};"}

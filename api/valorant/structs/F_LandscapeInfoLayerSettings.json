@@ -1,0 +1,1 @@
+{"name":"F_LandscapeInfoLayerSettings","parent":"","size":"0x18","members":{"LayerInfoObj":{"type":"void*","offset":"0x0"},"LayerName":{"type":"FName","offset":"0x8"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

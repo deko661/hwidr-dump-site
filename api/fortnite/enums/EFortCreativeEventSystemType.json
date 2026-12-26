@@ -1,0 +1,1 @@
+{"name":"EFortCreativeEventSystemType","values":{"Channels":"0","DirectBinding":"1","All":"2","Percentage":"3"},"content":"// Enum /Script/FortniteGame.EFortCreativeEventSystemType\nenum class EFortCreativeEventSystemType : uint8_t\n{\n\tChannels = 0,\n\tDirectBinding = 1,\n\tAll = 2,\n\tPercentage = 3,\n};"}

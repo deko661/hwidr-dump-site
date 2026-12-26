@@ -1,0 +1,1 @@
+{"name":"EGravityGunHolderRotationAxis","values":{"XZ":"0","ZX":"1","OneHundredPercent":"2","TwentyFivePercent":"3"},"content":"// Enum /Script/FortniteGame.EGravityGunHolderRotationAxis\nenum class EGravityGunHolderRotationAxis : uint8_t\n{\n\tXZ = 0,\n\tZX = 1,\n\tOneHundredPercent = 2,\n\tTwentyFivePercent = 3,\n};"}

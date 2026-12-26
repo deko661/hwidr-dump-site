@@ -1,0 +1,1 @@
+{"name":"EDynamicFoundationType","values":{"Static":"0","StartEnabled_Dynamic":"1","EDynamicFoundationType_MAX":"2","Inactive":"4"},"content":"// Enum /Script/FortniteGame.EDynamicFoundationType\nenum class EDynamicFoundationType : uint8_t\n{\n\tStatic = 0,\n\tStartEnabled_Dynamic = 1,\n\tEDynamicFoundationType_MAX = 2,\n\tInactive = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EEnvTestFilterType","values":{"Minimum":"0","Range":"1","EEnvTestFilterType_MAX":"2","Linear":"4"},"content":"// Enum /Script/AIModule.EEnvTestFilterType\nenum class EEnvTestFilterType : uint8_t\n{\n\tMinimum = 0,\n\tRange = 1,\n\tEEnvTestFilterType_MAX = 2,\n\tLinear = 4,\n};"}

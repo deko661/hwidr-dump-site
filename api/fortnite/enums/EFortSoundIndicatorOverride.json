@@ -1,0 +1,1 @@
+{"name":"EFortSoundIndicatorOverride","values":{"DoNotOverride":"0","Custom":"1","PostPlaylistLoad":"2","EFortSpawnActorTime_MAX":"3"},"content":"// Enum /Script/FortniteGame.EFortSoundIndicatorOverride\nenum class EFortSoundIndicatorOverride : uint8_t\n{\n\tDoNotOverride = 0,\n\tCustom = 1,\n\tPostPlaylistLoad = 2,\n\tEFortSpawnActorTime_MAX = 3,\n};"}

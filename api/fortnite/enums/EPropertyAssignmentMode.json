@@ -1,0 +1,1 @@
+{"name":"EPropertyAssignmentMode","values":{"Accumulate":"0","EPropertyAssignmentMode_MAX":"1","Value":"2"},"content":"// Enum /Script/MetasoundPolyphonyInternal.EPropertyAssignmentMode\nenum class EPropertyAssignmentMode : uint8_t\n{\n\tAccumulate = 0,\n\tEPropertyAssignmentMode_MAX = 1,\n\tValue = 2,\n};"}

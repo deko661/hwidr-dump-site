@@ -1,0 +1,1 @@
+{"name":"PCGSoftGraphExecutionSource","parent":"","size":"0x38","members":{"SoftObjectPtr":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"pad_20":{"type":"uint8_t","offset":"0x20"}},"functions":{}}

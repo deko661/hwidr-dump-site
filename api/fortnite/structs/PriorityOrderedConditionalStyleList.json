@@ -1,0 +1,1 @@
+{"name":"PriorityOrderedConditionalStyleList","parent":"","size":"0x10","members":{"Styles":{"type":"struct TArray<struct FConditionalMaterialStyle>","offset":"0x0"}},"functions":{}}

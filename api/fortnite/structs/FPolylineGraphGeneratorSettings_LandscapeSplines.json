@@ -1,0 +1,1 @@
+{"name":"FPolylineGraphGeneratorSettings_LandscapeSplines","parent":"FPolylineGraphGeneratorSettings","size":"0x20","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SplineInfo":{"type":"struct TArray<struct FLandscapePolylineGraphSplineInfo>","offset":"0x8"},"SplineSampleCount":{"type":"int32_t","offset":"0x18"},"pad_1c":{"type":"uint8_t","offset":"0x1c"}},"functions":{}}

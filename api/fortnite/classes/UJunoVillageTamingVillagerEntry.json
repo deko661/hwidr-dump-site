@@ -1,0 +1,1 @@
+{"name":"UJunoVillageTamingVillagerEntry","parent":"UCommonButtonBase","size":"0x1950","members":{"pad_15d0":{"type":"uint8_t","offset":"0x15d0"},"VillagerInfo":{"type":"struct FJunoVillageTamingVillagerEntryInfo","offset":"0x15d8"},"ParentVillageUIData":{"type":"struct FJunoVillageUIData","offset":"0x1720"},"pad_1948":{"type":"uint8_t","offset":"0x1948"}},"functions":{}}

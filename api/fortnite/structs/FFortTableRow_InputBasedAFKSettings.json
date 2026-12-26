@@ -1,0 +1,1 @@
+{"name":"FFortTableRow_InputBasedAFKSettings","parent":"FTableRowBase","size":"0x88","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Settings":{"type":"struct FInputBasedAFKDetectionParameters","offset":"0x8"}},"functions":{}}

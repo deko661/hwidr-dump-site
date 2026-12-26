@@ -1,0 +1,1 @@
+{"name":"EOratorCatchUpPolicy","values":{"Default":"0","PerformFromCurrent":"1","EOratorCatchUpPolicy_MAX":"2","NoOverride":"4"},"content":"// Enum /Script/OratorRuntime.EOratorCatchUpPolicy\nenum class EOratorCatchUpPolicy : uint8_t\n{\n\tDefault = 0,\n\tPerformFromCurrent = 1,\n\tEOratorCatchUpPolicy_MAX = 2,\n\tNoOverride = 4,\n};"}

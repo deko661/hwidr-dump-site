@@ -1,0 +1,1 @@
+{"name":"RigVMMirrorSettings","parent":"","size":"0x28","members":{"MirrorAxis":{"type":"uint8_t","offset":"0x0"},"AxisToFlip":{"type":"uint8_t","offset":"0x1"},"pad_2":{"type":"uint8_t","offset":"0x2"},"SearchString":{"type":"class FString","offset":"0x8"},"ReplaceString":{"type":"class FString","offset":"0x18"}},"functions":{}}

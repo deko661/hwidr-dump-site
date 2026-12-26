@@ -1,0 +1,1 @@
+{"name":"URagdollCameraMode","parent":"UFortCameraMode_ThirdPerson","size":"0x20b0","members":{"pad_2080":{"type":"uint8_t","offset":"0x2080"},"BoneToTrack":{"type":"struct FName","offset":"0x2090"},"pad_2094":{"type":"uint8_t","offset":"0x2094"}},"functions":{}}

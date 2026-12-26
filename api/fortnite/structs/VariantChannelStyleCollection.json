@@ -1,0 +1,1 @@
+{"name":"VariantChannelStyleCollection","parent":"","size":"0x10","members":{"VariantChannelsStyle":{"type":"struct TArray<struct FVariantChannelsStyleDescriptor>","offset":"0x0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FMassCharacterCrouchLocomotionParameters","parent":"FMassConstSharedFragment","size":"0x48","members":{"CrouchAnimSet":{"type":"struct FMassCharacterStanceAnimSet","offset":"0x0"},"Tuning":{"type":"struct FMassCharacterLocomotionTuning","offset":"0x28"},"StanceIndex":{"type":"uint8_t","offset":"0x40"},"pad_41":{"type":"uint8_t","offset":"0x41"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"USocialChatChannelTab","parent":"UCommonButtonLegacy","size":"0x1630","members":{"ChatChannel":{"type":"class USocialChatChannel*","offset":"0x1620"},"CommonText_ChannelName":{"type":"class UCommonTextBlock*","offset":"0x1628"}},"functions":{}}

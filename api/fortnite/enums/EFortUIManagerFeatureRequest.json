@@ -1,0 +1,1 @@
+{"name":"EFortUIManagerFeatureRequest","values":{"TimeLimitsSidebar":"0","EFortUIManagerFeatureRequest_MAX":"1","LoadCloudFile":"2"},"content":"// Enum /Script/FortniteGame.EFortUIManagerFeatureRequest\nenum class EFortUIManagerFeatureRequest : uint8_t\n{\n\tTimeLimitsSidebar = 0,\n\tEFortUIManagerFeatureRequest_MAX = 1,\n\tLoadCloudFile = 2,\n};"}

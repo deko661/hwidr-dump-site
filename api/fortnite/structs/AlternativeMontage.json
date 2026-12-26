@@ -1,0 +1,1 @@
+{"name":"AlternativeMontage","parent":"","size":"0x70","members":{"bisFrontEnd":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"RequiredQuery":{"type":"struct FGameplayTagQuery","offset":"0x8"},"SoftMontage":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x50"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UQuickJoinButtonBehaviorExtension","parent":"UFortMobileActionButtonBehaviorExtension","size":"0xd8","members":{"QuickJoinTagQuery":{"type":"struct FGameplayTagQuery","offset":"0x90"}},"functions":{}}

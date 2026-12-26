@@ -1,0 +1,1 @@
+{"name":"F_AsyncPhysicsTimestamp","parent":"","size":"0x8","members":{"ServerFrame":{"type":"std::int32_t","offset":"0x0"},"LocalFrame":{"type":"std::int32_t","offset":"0x4"}},"functions":{}}

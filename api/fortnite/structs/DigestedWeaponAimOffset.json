@@ -1,0 +1,1 @@
+{"name":"DigestedWeaponAimOffset","parent":"","size":"0x60","members":{"TagQuery":{"type":"struct FGameplayTagQuery","offset":"0x0"},"AimOffset":{"type":"struct FVector","offset":"0x48"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EMinigameStatSavePolicy","values":{"Never":"0","OnlyIfLower":"1","EMinigameStatSavePolicy_MAX":"2","None":"4"},"content":"// Enum /Script/FortniteGame.EMinigameStatSavePolicy\nenum class EMinigameStatSavePolicy : uint8_t\n{\n\tNever = 0,\n\tOnlyIfLower = 1,\n\tEMinigameStatSavePolicy_MAX = 2,\n\tNone = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"RigVehicleSuspensionShock","parent":"","size":"0x28","members":{"UpperBone":{"type":"struct FRigElementKey","offset":"0x0"},"LowerBone":{"type":"struct FRigElementKey","offset":"0x8"},"AimAxis":{"type":"struct FVector","offset":"0x10"}},"functions":{}}

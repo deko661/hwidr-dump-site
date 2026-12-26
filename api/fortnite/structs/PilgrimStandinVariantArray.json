@@ -1,0 +1,1 @@
+{"name":"PilgrimStandinVariantArray","parent":"","size":"0x18","members":{"Item":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x0"},"VariantData":{"type":"struct TArray<struct FMcpVariantChannelInfo>","offset":"0x8"}},"functions":{}}

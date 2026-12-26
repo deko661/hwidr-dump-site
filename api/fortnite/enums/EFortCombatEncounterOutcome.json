@@ -1,0 +1,1 @@
+{"name":"EFortCombatEncounterOutcome","values":{"Interrupted":"0","GotKnock":"1","Downed":"2","Died":"3"},"content":"// Enum /Script/CombatEncounterAnalyticsRuntime.EFortCombatEncounterOutcome\nenum class EFortCombatEncounterOutcome : uint8_t\n{\n\tInterrupted = 0,\n\tGotKnock = 1,\n\tDowned = 2,\n\tDied = 3,\n};"}

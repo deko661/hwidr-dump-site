@@ -1,0 +1,1 @@
+{"name":"FApplyVelocityEffect","parent":"FInstantMovementEffect","size":"0x28","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"VelocityToApply":{"type":"struct FVector","offset":"0x8"},"bAdditiveVelocity":{"type":"bool","offset":"0x20"},"pad_21":{"type":"uint8_t","offset":"0x21"},"ForceMovementMode":{"type":"struct FName","offset":"0x24"}},"functions":{}}

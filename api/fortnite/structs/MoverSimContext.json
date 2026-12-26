@@ -1,0 +1,1 @@
+{"name":"MoverSimContext","parent":"","size":"0x20","members":{"Simulation":{"type":"class UMoverSimulation*","offset":"0x0"},"Blackboard":{"type":"struct FRollbackBlackboardSimWrapper","offset":"0x8"},"SimulationOwner":{"type":"class UObject*","offset":"0x18"}},"functions":{}}

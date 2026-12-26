@@ -1,0 +1,1 @@
+{"name":"UFortHoldingObjectComponent","parent":"UActorComponent","size":"0xe8","members":{"HoldingObjectData":{"type":"struct FHoldingObjectData","offset":"0xb8"}},"functions":{}}

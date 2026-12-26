@@ -1,0 +1,1 @@
+{"name":"ELiveLinkCameraProjectionMode","values":{"Perspective":"0","ELiveLinkCameraProjectionMode_MAX":"1","Latest":"2"},"content":"// Enum /Script/LiveLinkInterface.ELiveLinkCameraProjectionMode\nenum class ELiveLinkCameraProjectionMode : uint8_t\n{\n\tPerspective = 0,\n\tELiveLinkCameraProjectionMode_MAX = 1,\n\tLatest = 2,\n};"}

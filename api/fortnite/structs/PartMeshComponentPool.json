@@ -1,0 +1,1 @@
+{"name":"PartMeshComponentPool","parent":"","size":"0x20","members":{"AvailableComponents":{"type":"struct TSet<uint8_t>","offset":"0x0"},"InUseComponents":{"type":"struct TSet<uint8_t>","offset":"0x10"}},"functions":{}}

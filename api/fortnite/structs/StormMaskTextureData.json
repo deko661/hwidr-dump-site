@@ -1,0 +1,1 @@
+{"name":"StormMaskTextureData","parent":"","size":"0x60","members":{"StormMaskTexture":{"type":"class UTexture2DDynamic*","offset":"0x0"},"RT_BlurFirstPass":{"type":"class UTextureRenderTarget2D*","offset":"0x8"},"RT_BlurSecondPass":{"type":"class UTextureRenderTarget2D*","offset":"0x10"},"pad_18":{"type":"uint8_t","offset":"0x18"}},"functions":{}}

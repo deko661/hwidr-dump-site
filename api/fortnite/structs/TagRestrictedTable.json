@@ -1,0 +1,1 @@
+{"name":"TagRestrictedTable","parent":"","size":"0x68","members":{"SoftTablePtr":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"TagQuery":{"type":"struct FGameplayTagQuery","offset":"0x20"}},"functions":{}}

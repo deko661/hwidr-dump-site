@@ -1,0 +1,1 @@
+{"name":"F_PropagationProgressDebugInfo","parent":"","size":"0x8","members":{"NodeNeighborIndex":{"type":"std::int32_t","offset":"0x0"},"DistanceTravelled":{"type":"float","offset":"0x4"}},"functions":{}}

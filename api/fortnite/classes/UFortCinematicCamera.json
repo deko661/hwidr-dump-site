@@ -1,0 +1,1 @@
+{"name":"UFortCinematicCamera","parent":"UFortCameraMode","size":"0xa8","members":{"pad_91":{"type":"uint8_t","offset":"0x91"},"SpectatorPC":{"type":"class AFortPlayerControllerSpectating*","offset":"0xa0"}},"functions":{}}

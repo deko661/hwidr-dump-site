@@ -1,0 +1,1 @@
+{"name":"ETechAudioToolsPitchUnit","values":{"Semitones":"0","ETechAudioToolsPitchUnit_MAX":"1","Decibels":"2"},"content":"// Enum /Script/TechAudioTools.ETechAudioToolsPitchUnit\nenum class ETechAudioToolsPitchUnit : uint8_t\n{\n\tSemitones = 0,\n\tETechAudioToolsPitchUnit_MAX = 1,\n\tDecibels = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EMakeMeshPlacementType","values":{"GroundPlane":"0","AtOrigin":"1","PerShape":"2","PerQuad":"3"},"content":"// Enum /Script/MeshModelingTools.EMakeMeshPlacementType\nenum class EMakeMeshPlacementType : uint8_t\n{\n\tGroundPlane = 0,\n\tAtOrigin = 1,\n\tPerShape = 2,\n\tPerQuad = 3,\n};"}

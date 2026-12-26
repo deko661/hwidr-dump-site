@@ -1,0 +1,1 @@
+{"name":"EMultipassMode","values":{"Unknown":"4","Quarter":"1","EMultipassMode_MAX":"2"},"content":"// Enum /Script/AVCodecsCore.EMultipassMode\nenum class EMultipassMode : uint8_t\n{\n\tUnknown = 0,\n\tQuarter = 1,\n\tEMultipassMode_MAX = 2,\n\tUnknown = 4,\n};"}

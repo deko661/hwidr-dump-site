@@ -1,0 +1,1 @@
+{"name":"NiagaraSimpleClientInfo","parent":"","size":"0x40","members":{"Systems":{"type":"struct TArray<class FString>","offset":"0x0"},"Actors":{"type":"struct TArray<class FString>","offset":"0x10"},"Components":{"type":"struct TArray<class FString>","offset":"0x20"},"Emitters":{"type":"struct TArray<class FString>","offset":"0x30"}},"functions":{}}

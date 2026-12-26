@@ -1,0 +1,1 @@
+{"name":"FGameplayQuery_DistanceInRange","parent":"FGameplayQuery","size":"0x38","members":{"pad_9":{"type":"uint8_t","offset":"0x9"},"DistanceRange":{"type":"struct FDoubleRange","offset":"0x10"},"bUse2DDistance":{"type":"bool","offset":"0x30"},"pad_31":{"type":"uint8_t","offset":"0x31"}},"functions":{}}

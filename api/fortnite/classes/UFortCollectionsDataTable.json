@@ -1,0 +1,1 @@
+{"name":"UFortCollectionsDataTable","parent":"UDataAsset","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Collections":{"type":"struct TArray<struct FFortCollectionDataMapping>","offset":"0x28"},"SeasonNum":{"type":"int32_t","offset":"0x38"},"pad_3c":{"type":"uint8_t","offset":"0x3c"}},"functions":{}}

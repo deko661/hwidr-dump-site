@@ -1,0 +1,1 @@
+{"name":"EFortCombatEventContribution","values":{"Linear":"0","Accumulator":"1","EFortCombatEventContribution_MAX":"2","Low":"4"},"content":"// Enum /Script/FortniteGame.EFortCombatEventContribution\nenum class EFortCombatEventContribution : uint8_t\n{\n\tLinear = 0,\n\tAccumulator = 1,\n\tEFortCombatEventContribution_MAX = 2,\n\tLow = 4,\n};"}

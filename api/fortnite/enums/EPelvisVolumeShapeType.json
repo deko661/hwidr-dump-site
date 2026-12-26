@@ -1,0 +1,1 @@
+{"name":"EPelvisVolumeShapeType","values":{"Box":"0","EPelvisVolumeShapeType_MAX":"1","Bottom":"2"},"content":"// Enum /Script/PelvisVolumeOp.EPelvisVolumeShapeType\nenum class EPelvisVolumeShapeType : uint8_t\n{\n\tBox = 0,\n\tEPelvisVolumeShapeType_MAX = 1,\n\tBottom = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"U_GameSessionSettings","parent":"","size":"0x40","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"MaxSpectators":{"type":"std::int32_t","offset":"0x30"},"MaxPlayers":{"type":"std::int32_t","offset":"0x34"},"bRequiresPushToTalk":{"type":"std::uint8_t","offset":"0x38"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortControllerEffect_GiveResource","parent":"UFortControllerEffect","size":"0x58","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ResourceItemDefinition":{"type":"class UFortResourceItemDefinition*","offset":"0x28"},"Quantity":{"type":"struct FScalableFloat","offset":"0x30"}},"functions":{}}

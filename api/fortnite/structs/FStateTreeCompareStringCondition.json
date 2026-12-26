@@ -1,0 +1,1 @@
+{"name":"FStateTreeCompareStringCondition","parent":"FStateTreeConditionCommonBase","size":"0x30","members":{"pad_23":{"type":"uint8_t","offset":"0x23"},"bInvert":{"type":"bool","offset":"0x28"},"bCaseSensitive":{"type":"bool","offset":"0x29"},"pad_2a":{"type":"uint8_t","offset":"0x2a"}},"functions":{}}

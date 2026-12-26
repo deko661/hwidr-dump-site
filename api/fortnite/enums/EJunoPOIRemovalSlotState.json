@@ -1,0 +1,1 @@
+{"name":"EJunoPOIRemovalSlotState","values":{"Unused":"0","EJunoPOIRemovalSlotState_MAX":"1","All":"2"},"content":"// Enum /Script/JunoProceduralWorld.EJunoPOIRemovalSlotState\nenum class EJunoPOIRemovalSlotState : uint8_t\n{\n\tUnused = 0,\n\tEJunoPOIRemovalSlotState_MAX = 1,\n\tAll = 2,\n};"}

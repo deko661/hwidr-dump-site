@@ -1,0 +1,1 @@
+{"name":"ECooldownType","values":{"OnActionTriggered":"0","OnActionSucceeded":"1","OnDecisionInitialization":"2","ECooldownType_MAX":"3"},"content":"// Enum /Script/FortniteAIServer.ECooldownType\nenum class ECooldownType : uint8_t\n{\n\tOnActionTriggered = 0,\n\tOnActionSucceeded = 1,\n\tOnDecisionInitialization = 2,\n\tECooldownType_MAX = 3,\n};"}

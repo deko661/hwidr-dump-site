@@ -1,0 +1,1 @@
+{"name":"ELiteActionInteractionType","values":{"None":"0","Hold":"1","Repetitive":"2","NotStarted":"4","Failed":"5"},"content":"// Enum /Script/LiteUIKit.ELiteActionInteractionType\nenum class ELiteActionInteractionType : uint8_t\n{\n\tNone = 0,\n\tHold = 1,\n\tRepetitive = 2,\n\tNotStarted = 4,\n\tFailed = 5,\n};"}

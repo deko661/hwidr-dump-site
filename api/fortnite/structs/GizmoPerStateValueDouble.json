@@ -1,0 +1,1 @@
+{"name":"GizmoPerStateValueDouble","parent":"","size":"0x50","members":{"Default":{"type":"uint8_t","offset":"0x0"},"Hover":{"type":"uint8_t","offset":"0x10"},"Interact":{"type":"uint8_t","offset":"0x20"},"Select":{"type":"uint8_t","offset":"0x30"},"Subdue":{"type":"uint8_t","offset":"0x40"}},"functions":{}}

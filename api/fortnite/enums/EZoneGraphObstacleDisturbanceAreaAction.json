@@ -1,0 +1,1 @@
+{"name":"EZoneGraphObstacleDisturbanceAreaAction","values":{"Add":"0","EZoneGraphObstacleDisturbanceAreaAction_MAX":"1","LevelEditor":"2"},"content":"// Enum /Script/ZoneGraphAnnotations.EZoneGraphObstacleDisturbanceAreaAction\nenum class EZoneGraphObstacleDisturbanceAreaAction : uint8_t\n{\n\tAdd = 0,\n\tEZoneGraphObstacleDisturbanceAreaAction_MAX = 1,\n\tLevelEditor = 2,\n};"}

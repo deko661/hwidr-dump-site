@@ -1,0 +1,1 @@
+{"name":"EFortSelfHealingHandling","values":{"Allowed":"0","Prohibited":"1","AudioAsset":"2","EFortSentenceAudioPreference_MAX":"3"},"content":"// Enum /Script/FortniteGame.EFortSelfHealingHandling\nenum class EFortSelfHealingHandling : uint8_t\n{\n\tAllowed = 0,\n\tProhibited = 1,\n\tAudioAsset = 2,\n\tEFortSentenceAudioPreference_MAX = 3,\n};"}

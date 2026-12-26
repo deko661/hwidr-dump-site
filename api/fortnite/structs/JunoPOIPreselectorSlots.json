@@ -1,0 +1,1 @@
+{"name":"JunoPOIPreselectorSlots","parent":"","size":"0x10","members":{"Slots":{"type":"struct TArray<struct FJunoPOIManagerSlot>","offset":"0x0"}},"functions":{}}

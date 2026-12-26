@@ -1,0 +1,1 @@
+{"name":"UFortAbilitySystemComponentTooltip","parent":"UFortTooltip","size":"0x50","members":{"pad_38":{"type":"uint8_t","offset":"0x38"},"CachedContext":{"type":"class UFortTooltipContext*","offset":"0x48"}},"functions":{}}

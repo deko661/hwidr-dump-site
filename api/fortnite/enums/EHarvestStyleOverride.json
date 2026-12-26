@@ -1,0 +1,1 @@
+{"name":"EHarvestStyleOverride","values":{"None":"4","BattleRoyale":"1","EHarvestStyleOverride_MAX":"2"},"content":"// Enum /Script/FortniteGame.EHarvestStyleOverride\nenum class EHarvestStyleOverride : uint8_t\n{\n\tNone = 0,\n\tBattleRoyale = 1,\n\tEHarvestStyleOverride_MAX = 2,\n\tNone = 4,\n};"}

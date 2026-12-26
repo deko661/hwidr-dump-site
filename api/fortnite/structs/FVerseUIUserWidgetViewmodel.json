@@ -1,0 +1,1 @@
+{"name":"FVerseUIUserWidgetViewmodel","parent":"FFastArraySerializerItem","size":"0x28","members":{"Name":{"type":"struct FName","offset":"0xc"},"Instance":{"type":"class UObject*","offset":"0x10"},"AuthorityInstance":{"type":"class UObject*","offset":"0x18"},"pad_20":{"type":"uint8_t","offset":"0x20"}},"functions":{}}

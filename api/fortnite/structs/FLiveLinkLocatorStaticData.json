@@ -1,0 +1,1 @@
+{"name":"FLiveLinkLocatorStaticData","parent":"FLiveLinkBaseStaticData","size":"0x28","members":{"LocatorNames":{"type":"struct TArray<struct FName>","offset":"0x10"},"bUnlabelledData":{"type":"bool","offset":"0x20"},"pad_21":{"type":"uint8_t","offset":"0x21"}},"functions":{}}

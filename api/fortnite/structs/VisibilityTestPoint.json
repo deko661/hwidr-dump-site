@@ -1,0 +1,1 @@
+{"name":"VisibilityTestPoint","parent":"","size":"0x20","members":{"Location":{"type":"struct FVector","offset":"0x0"},"Component":{"type":"class UPrimitiveComponent*","offset":"0x18"}},"functions":{}}

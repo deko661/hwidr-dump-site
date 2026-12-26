@@ -1,0 +1,1 @@
+{"name":"FModularGateComponent_ResetGateData","parent":"FModularGateComponent_ResetData","size":"0x10","members":{"pad_a":{"type":"uint8_t","offset":"0xa"}},"functions":{}}

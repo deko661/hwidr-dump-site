@@ -1,0 +1,1 @@
+{"name":"EFortMapNavigationDirection","values":{"North":"0","East":"1","South":"2","West":"3","Invalid":"4"},"content":"// Enum /Script/FortniteGame.EFortMapNavigationDirection\nenum class EFortMapNavigationDirection : uint8_t\n{\n\tNorth = 0,\n\tEast = 1,\n\tSouth = 2,\n\tWest = 3,\n\tInvalid = 4,\n};"}

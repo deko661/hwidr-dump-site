@@ -1,0 +1,1 @@
+{"name":"EPilgrimAnalyticsSongEndReason","values":{"SongFinished":"0","PlayerDisconnected":"1","None":"2","Normalize":"3"},"content":"// Enum /Script/PilgrimCoreRuntime.EPilgrimAnalyticsSongEndReason\nenum class EPilgrimAnalyticsSongEndReason : uint8_t\n{\n\tSongFinished = 0,\n\tPlayerDisconnected = 1,\n\tNone = 2,\n\tNormalize = 3,\n};"}

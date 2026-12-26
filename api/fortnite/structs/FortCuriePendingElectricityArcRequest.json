@@ -1,0 +1,1 @@
+{"name":"FortCuriePendingElectricityArcRequest","parent":"","size":"0x10","members":{"RequestingComponent":{"type":"class UFortCurieComponent*","offset":"0x0"},"ExecutionTime":{"type":"float","offset":"0x8"},"bIsFirstIteration":{"type":"bool","offset":"0xc"},"pad_d":{"type":"uint8_t","offset":"0xd"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EAutoMapChainType","values":{"Exact":"0","Clear":"1","PreInitialize":"2","ECopyOpSettingsContext_MAX":"3"},"content":"// Enum /Script/IKRig.EAutoMapChainType\nenum class EAutoMapChainType : uint8_t\n{\n\tExact = 0,\n\tClear = 1,\n\tPreInitialize = 2,\n\tECopyOpSettingsContext_MAX = 3,\n};"}

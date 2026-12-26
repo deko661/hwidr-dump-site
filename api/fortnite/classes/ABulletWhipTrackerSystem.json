@@ -1,0 +1,1 @@
+{"name":"ABulletWhipTrackerSystem","parent":"AInfo","size":"0x290","members":{"SystemDataMap":{"type":"uint8_t>","offset":"0x278"},"pad_288":{"type":"uint8_t","offset":"0x288"}},"functions":{}}

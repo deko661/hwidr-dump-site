@@ -1,0 +1,1 @@
+{"name":"BeatMap","parent":"","size":"0x28","members":{"TicksPerQuarterNote":{"type":"int32_t","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Points":{"type":"struct TArray<struct FBeatMapPoint>","offset":"0x8"},"Bars":{"type":"struct TArray<struct FPulseBar>","offset":"0x18"}},"functions":{}}

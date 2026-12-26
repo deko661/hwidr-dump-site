@@ -1,0 +1,1 @@
+{"name":"UBTComposite_SimpleParallel","parent":"UBTCompositeNode","size":"0x88","members":{"pad_79":{"type":"uint8_t","offset":"0x79"},"FinishMode":{"type":"uint8_t","offset":"0x80"},"pad_81":{"type":"uint8_t","offset":"0x81"}},"functions":{}}

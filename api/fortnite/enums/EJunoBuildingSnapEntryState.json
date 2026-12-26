@@ -1,0 +1,1 @@
+{"name":"EJunoBuildingSnapEntryState","values":{"Incompatible":"0","InRangeRejected":"1","Connected":"2"},"content":"// Enum /Script/JunoBuildingCosmeticsRuntime.EJunoBuildingSnapEntryState\nenum class EJunoBuildingSnapEntryState : uint8_t\n{\n\tIncompatible = 0,\n\tInRangeRejected = 1,\n\tConnected = 2,\n};"}

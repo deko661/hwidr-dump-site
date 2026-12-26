@@ -1,0 +1,1 @@
+{"name":"FCustomizableObjectPlane","parent":"FCustomizableObjectPrimitive","size":"0x18","members":{"Position":{"type":"struct FVector3f","offset":"0x0"},"Normal":{"type":"struct FVector3f","offset":"0xc"}},"functions":{}}

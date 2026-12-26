@@ -1,0 +1,1 @@
+{"name":"UGameFeatureAction_AddPlayspaceComponent","parent":"UGameFeatureAction","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PlayspaceComponentDataList":{"type":"struct TArray<struct FPlayspaceComponentConfiguration>","offset":"0x28"},"pad_38":{"type":"uint8_t","offset":"0x38"}},"functions":{}}

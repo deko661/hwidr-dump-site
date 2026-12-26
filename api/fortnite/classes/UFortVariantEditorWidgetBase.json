@@ -1,0 +1,1 @@
+{"name":"UFortVariantEditorWidgetBase","parent":"UCommonUserWidget","size":"0x3c8","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"LogicalOuter":{"type":"class UWidget*","offset":"0x330"},"pad_338":{"type":"uint8_t","offset":"0x338"}},"functions":{}}

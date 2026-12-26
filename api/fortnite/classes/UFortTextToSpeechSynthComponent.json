@@ -1,0 +1,1 @@
+{"name":"UFortTextToSpeechSynthComponent","parent":"USynthComponent","size":"0x640","members":{"pad_5f8":{"type":"uint8_t","offset":"0x5f8"}},"functions":{}}

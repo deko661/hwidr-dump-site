@@ -1,0 +1,1 @@
+{"name":"UJunoBridgePOISelectorComponent","parent":"UGameFrameworkComponent","size":"0x100","members":{"Params":{"type":"struct FJunoBridgePOISelectorParams","offset":"0xb8"},"DataRegistryType":{"type":"struct FDataRegistryType","offset":"0xf0"},"pad_f4":{"type":"uint8_t","offset":"0xf4"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FortHttpRequestCompletedAnalyticsFilter","parent":"","size":"0x30","members":{"UrlSubstring":{"type":"class FString","offset":"0x0"},"ErrorCodes":{"type":"struct TArray<class FString>","offset":"0x10"},"StatusCodes":{"type":"struct TArray<int32_t>","offset":"0x20"}},"functions":{}}

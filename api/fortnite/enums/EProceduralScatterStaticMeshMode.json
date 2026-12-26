@@ -1,0 +1,1 @@
+{"name":"EProceduralScatterStaticMeshMode","values":{"FromStaticMesh":"0","EProceduralScatterStaticMeshMode_MAX":"1","PseudoRandom":"2"},"content":"// Enum /Script/Procedural.EProceduralScatterStaticMeshMode\nenum class EProceduralScatterStaticMeshMode : uint8_t\n{\n\tFromStaticMesh = 0,\n\tEProceduralScatterStaticMeshMode_MAX = 1,\n\tPseudoRandom = 2,\n};"}

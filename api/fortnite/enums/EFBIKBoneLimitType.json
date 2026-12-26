@@ -1,0 +1,1 @@
+{"name":"EFBIKBoneLimitType","values":{"Free":"0","Locked":"1","Direction":"2","EPoleVectorOption_MAX":"3"},"content":"// Enum /Script/FullBodyIK.EFBIKBoneLimitType\nenum class EFBIKBoneLimitType : uint8_t\n{\n\tFree = 0,\n\tLocked = 1,\n\tDirection = 2,\n\tEPoleVectorOption_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionArctangent2","parent":"UMaterialExpression","size":"0x100","members":{"Y":{"type":"struct FExpressionInput","offset":"0xb0"},"X":{"type":"struct FExpressionInput","offset":"0xd8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EBouncerDirection","values":{"Vertical":"0","Invalid":"3","Force":"2"},"content":"// Enum /Script/FortniteGame.EBouncerDirection\nenum class EBouncerDirection : uint8_t\n{\n\tVertical = 0,\n\tInvalid = 1,\n\tForce = 2,\n\tInvalid = 3,\n};"}

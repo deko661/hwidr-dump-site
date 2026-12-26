@@ -1,0 +1,1 @@
+{"name":"ENPCServiceSupportState","values":{"ServiceNotSupported":"0","ServiceSupported":"1","None":"2","Cache":"3"},"content":"// Enum /Script/FortniteGame.ENPCServiceSupportState\nenum class ENPCServiceSupportState : uint8_t\n{\n\tServiceNotSupported = 0,\n\tServiceSupported = 1,\n\tNone = 2,\n\tCache = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FortStateStyle","parent":"","size":"0x440","members":{"Brush":{"type":"struct FFortMultiSizeBrush","offset":"0x0"},"PrimaryColor":{"type":"struct FLinearColor","offset":"0x420"},"SecondaryColor":{"type":"struct FLinearColor","offset":"0x430"}},"functions":{}}

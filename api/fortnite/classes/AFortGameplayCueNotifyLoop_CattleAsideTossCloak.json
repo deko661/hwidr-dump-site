@@ -1,0 +1,1 @@
+{"name":"AFortGameplayCueNotifyLoop_CattleAsideTossCloak","parent":"AFortGameplayCueNotify_Loop","size":"0xf18","members":{"pad_e01":{"type":"uint8_t","offset":"0xe01"},"CloakedMaterialSlots":{"type":"struct TArray<struct FCattleAsideTossCloakedMaterialSlot>","offset":"0xe08"},"pad_e18":{"type":"uint8_t","offset":"0xe18"}},"functions":{}}

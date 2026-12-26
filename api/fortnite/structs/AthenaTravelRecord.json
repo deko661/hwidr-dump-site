@@ -1,0 +1,1 @@
+{"name":"AthenaTravelRecord","parent":"","size":"0x10","members":{"log":{"type":"struct TArray<struct FAthenaTravelLogEntry>","offset":"0x0"}},"functions":{}}

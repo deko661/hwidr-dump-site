@@ -1,0 +1,1 @@
+{"name":"ETimestampEventType","values":{"NamedEvent":"0","Max_None":"1","Default":"2","ETireStates_MAX":"3"},"content":"// Enum /Script/FortniteGame.ETimestampEventType\nenum class ETimestampEventType : uint8_t\n{\n\tNamedEvent = 0,\n\tMax_None = 1,\n\tDefault = 2,\n\tETireStates_MAX = 3,\n};"}

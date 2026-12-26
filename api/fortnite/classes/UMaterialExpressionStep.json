@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionStep","parent":"UMaterialExpression","size":"0x108","members":{"Y":{"type":"struct FExpressionInput","offset":"0xb0"},"X":{"type":"struct FExpressionInput","offset":"0xd8"},"ConstY":{"type":"float","offset":"0x100"},"ConstX":{"type":"float","offset":"0x104"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FloatRange","parent":"","size":"0x10","members":{"LowerBound":{"type":"struct FFloatRangeBound","offset":"0x0"},"UpperBound":{"type":"struct FFloatRangeBound","offset":"0x8"}},"functions":{}}

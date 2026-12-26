@@ -1,0 +1,1 @@
+{"name":"ETrackedInputPointerEndType","values":{"Unknown":"0","Cancelled":"1","ETrackedInputPointerEndType_MAX":"2","WellBelowCapacity":"4"},"content":"// Enum /Script/FortniteUI.ETrackedInputPointerEndType\nenum class ETrackedInputPointerEndType : uint8_t\n{\n\tUnknown = 0,\n\tCancelled = 1,\n\tETrackedInputPointerEndType_MAX = 2,\n\tWellBelowCapacity = 4,\n};"}

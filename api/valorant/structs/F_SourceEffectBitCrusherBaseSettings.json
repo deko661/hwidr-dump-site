@@ -1,0 +1,1 @@
+{"name":"F_SourceEffectBitCrusherBaseSettings","parent":"","size":"0x8","members":{"SampleRate":{"type":"float","offset":"0x0"},"BitDepth":{"type":"float","offset":"0x4"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ESpaceCurveControlPointFalloffType","values":{"Linear":"0","ESpaceCurveControlPointFalloffType_MAX":"1","Shared":"2"},"content":"// Enum /Script/ModelingComponents.ESpaceCurveControlPointFalloffType\nenum class ESpaceCurveControlPointFalloffType : uint8_t\n{\n\tLinear = 0,\n\tESpaceCurveControlPointFalloffType_MAX = 1,\n\tShared = 2,\n};"}

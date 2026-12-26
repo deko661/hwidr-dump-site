@@ -1,0 +1,1 @@
+{"name":"TaggedInLightProperties","parent":"","size":"0x1c","members":{"Tag":{"type":"struct FName","offset":"0x0"},"ColorSubstitute":{"type":"struct FLightProperty_Color","offset":"0x4"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EJunoMapMarkerCustomizationEntryType","values":{"Icon":"0","EJunoMapMarkerCustomizationEntryType_MAX":"1","HealthOnly":"2"},"content":"// Enum /Script/JunoGameUI.EJunoMapMarkerCustomizationEntryType\nenum class EJunoMapMarkerCustomizationEntryType : uint8_t\n{\n\tIcon = 0,\n\tEJunoMapMarkerCustomizationEntryType_MAX = 1,\n\tHealthOnly = 2,\n};"}

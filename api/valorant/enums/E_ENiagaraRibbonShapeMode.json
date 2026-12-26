@@ -1,0 +1,1 @@
+{"name":"E_ENiagaraRibbonShapeMode","values":{"Plane":"0","MultiPlane":"1","Tube":"2","Custom":"3","ENiagaraRibbonShapeMode_MAX":"4"},"content":"// Object index 14813\n    enum class E_ENiagaraRibbonShapeMode : std::uint8_t\n    {\n        Plane = 0,\n        MultiPlane = 1,\n        Tube = 2,\n        Custom = 3,\n        ENiagaraRibbonShapeMode_MAX = 4,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"FJunoVerbMessage_JournalTaskUpdate","parent":"FVerbMessage","size":"0x88","members":{"pad_60":{"type":"uint8_t","offset":"0x60"},"SourceActorGameplayTag":{"type":"struct FGameplayTag","offset":"0x80"},"TaskState":{"type":"enum class EJunoJournalTaskState","offset":"0x84"},"pad_85":{"type":"uint8_t","offset":"0x85"}},"functions":{}}

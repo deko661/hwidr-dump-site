@@ -1,0 +1,1 @@
+{"name":"EJsonStringifyFlags","values":{"Default":"0","DisableDeltaEncoding":"1","FilterUnstableMemberInitialization":"2"},"content":"// Enum /Script/JsonObjectGraph.EJsonStringifyFlags\nenum class EJsonStringifyFlags : uint8_t\n{\n\tDefault = 0,\n\tDisableDeltaEncoding = 1,\n\tFilterUnstableMemberInitialization = 2,\n};"}

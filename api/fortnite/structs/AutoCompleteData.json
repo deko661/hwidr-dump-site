@@ -1,0 +1,1 @@
+{"name":"AutoCompleteData","parent":"","size":"0x10","members":{"BuildingDataIndex":{"type":"int32_t","offset":"0x0"},"SpawnedActor":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x4"},"bAutoComplete":{"type":"bool","offset":"0xc"},"pad_d":{"type":"uint8_t","offset":"0xd"}},"functions":{}}

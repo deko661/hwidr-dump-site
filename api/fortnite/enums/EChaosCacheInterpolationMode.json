@@ -1,0 +1,1 @@
+{"name":"EChaosCacheInterpolationMode","values":{"QuatInterp":"0","DualQuatInterp":"1","Timed":"2","EStartMode_MAX":"3"},"content":"// Enum /Script/ChaosCaching.EChaosCacheInterpolationMode\nenum class EChaosCacheInterpolationMode : uint8_t\n{\n\tQuatInterp = 0,\n\tDualQuatInterp = 1,\n\tTimed = 2,\n\tEStartMode_MAX = 3,\n};"}

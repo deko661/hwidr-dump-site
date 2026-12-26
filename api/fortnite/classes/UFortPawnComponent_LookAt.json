@@ -1,0 +1,1 @@
+{"name":"UFortPawnComponent_LookAt","parent":"UFortPawnComponent","size":"0xc8","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"CurrentTarget":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0xc0"}},"functions":{}}

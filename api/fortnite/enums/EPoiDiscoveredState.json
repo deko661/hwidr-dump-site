@@ -1,0 +1,1 @@
+{"name":"EPoiDiscoveredState","values":{"Undiscovered":"0","ForceDiscovered":"1","DesignerPlacedOnly":"2","All":"3"},"content":"// Enum /Script/FortniteGame.EPoiDiscoveredState\nenum class EPoiDiscoveredState : uint8_t\n{\n\tUndiscovered = 0,\n\tForceDiscovered = 1,\n\tDesignerPlacedOnly = 2,\n\tAll = 3,\n};"}

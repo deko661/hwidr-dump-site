@@ -1,0 +1,1 @@
+{"name":"ENiagaraEmitterMode","values":{"Standard":"0","ENiagaraEmitterMode_MAX":"1","NoDebug":"2"},"content":"// Enum /Script/Niagara.ENiagaraEmitterMode\nenum class ENiagaraEmitterMode : uint8_t\n{\n\tStandard = 0,\n\tENiagaraEmitterMode_MAX = 1,\n\tNoDebug = 2,\n};"}

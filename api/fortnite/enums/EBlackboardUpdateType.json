@@ -1,0 +1,1 @@
+{"name":"EBlackboardUpdateType","values":{"NoUpdate":"0","UpdateNextTick":"1","None":"2","EBuildingFloorRailing_MAX":"3"},"content":"// Enum /Script/FortniteAI.EBlackboardUpdateType\nenum class EBlackboardUpdateType : uint8_t\n{\n\tNoUpdate = 0,\n\tUpdateNextTick = 1,\n\tNone = 2,\n\tEBuildingFloorRailing_MAX = 3,\n};"}

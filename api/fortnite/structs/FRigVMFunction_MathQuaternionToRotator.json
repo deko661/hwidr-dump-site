@@ -1,0 +1,1 @@
+{"name":"FRigVMFunction_MathQuaternionToRotator","parent":"FRigVMFunction_MathQuaternionBase","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Value":{"type":"struct FQuat","offset":"0x10"},"Result":{"type":"struct FRotator","offset":"0x30"},"pad_48":{"type":"uint8_t","offset":"0x48"}},"functions":{}}

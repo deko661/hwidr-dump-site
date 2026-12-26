@@ -1,0 +1,1 @@
+{"name":"FortRotationalContentEventsState","parent":"","size":"0x40","members":{"ActiveStorefronts":{"type":"struct TSet<uint8_t>","offset":"0x0"},"ActiveEventFlags":{"type":"struct TSet<uint8_t>","offset":"0x10"},"EventNamedWeights":{"type":"uint8_t>","offset":"0x20"},"ExpirationTimes":{"type":"struct TSet<uint8_t>","offset":"0x30"}},"functions":{}}

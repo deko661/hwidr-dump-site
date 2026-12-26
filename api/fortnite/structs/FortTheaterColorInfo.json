@@ -1,0 +1,1 @@
+{"name":"FortTheaterColorInfo","parent":"","size":"0x18","members":{"bUseDifficultyToDetermineColor":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"Color":{"type":"struct FSlateColor","offset":"0x4"}},"functions":{}}

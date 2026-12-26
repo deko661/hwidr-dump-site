@@ -1,0 +1,1 @@
+{"name":"UBlackboardKeyType_Class","parent":"UBlackboardKeyType","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"BaseClass":{"type":"class UObject*","offset":"0x30"},"DefaultValue":{"type":"class UObject*","offset":"0x38"}},"functions":{}}

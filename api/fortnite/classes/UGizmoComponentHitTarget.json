@@ -1,0 +1,1 @@
+{"name":"UGizmoComponentHitTarget","parent":"UObject","size":"0x130","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Component":{"type":"class UPrimitiveComponent*","offset":"0x30"},"pad_38":{"type":"uint8_t","offset":"0x38"}},"functions":{}}

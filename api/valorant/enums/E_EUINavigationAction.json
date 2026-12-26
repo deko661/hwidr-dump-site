@@ -1,0 +1,1 @@
+{"name":"E_EUINavigationAction","values":{"Accept":"0","Back":"1","Num":"2","Invalid":"3","EUINavigationAction_MAX":"4"},"content":"// Object index 9333\n    enum class E_EUINavigationAction : std::uint8_t\n    {\n        Accept = 0,\n        Back = 1,\n        Num = 2,\n        Invalid = 3,\n        EUINavigationAction_MAX = 4,\n    };"}

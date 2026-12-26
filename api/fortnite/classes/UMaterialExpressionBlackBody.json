@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionBlackBody","parent":"UMaterialExpression","size":"0xd8","members":{"Temp":{"type":"struct FExpressionInput","offset":"0xb0"}},"functions":{}}

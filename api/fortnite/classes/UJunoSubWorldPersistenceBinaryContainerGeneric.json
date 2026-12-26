@@ -1,0 +1,1 @@
+{"name":"UJunoSubWorldPersistenceBinaryContainerGeneric","parent":"UJunoSubWorldPersistenceContainerGeneric","size":"0x1a8","members":{"pad_1a0":{"type":"uint8_t","offset":"0x1a0"}},"functions":{}}

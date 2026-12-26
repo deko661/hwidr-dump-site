@@ -1,0 +1,1 @@
+{"name":"EDataflowWeightMapOverrideType","values":{"ReplaceAll":"0","ReplaceChanged":"1","Sphere":"2","Cylinder":"3"},"content":"// Enum /Script/DataflowNodes.EDataflowWeightMapOverrideType\nenum class EDataflowWeightMapOverrideType : uint8_t\n{\n\tReplaceAll = 0,\n\tReplaceChanged = 1,\n\tSphere = 2,\n\tCylinder = 3,\n};"}

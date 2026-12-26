@@ -1,0 +1,1 @@
+{"name":"AtomPrimitiveInstanceData","parent":"","size":"0x30","members":{"MaterialAssignments":{"type":"struct TArray<struct FAtomPrimitiveMaterialAssignment>","offset":"0x0"},"MeshOverride":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x10"}},"functions":{}}

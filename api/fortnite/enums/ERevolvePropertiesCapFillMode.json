@@ -1,0 +1,1 @@
+{"name":"ERevolvePropertiesCapFillMode","values":{"None":"0","Delaunay":"1","ERevolvePropertiesCapFillMode_MAX":"2","PerShape":"4"},"content":"// Enum /Script/MeshModelingTools.ERevolvePropertiesCapFillMode\nenum class ERevolvePropertiesCapFillMode : uint8_t\n{\n\tNone = 0,\n\tDelaunay = 1,\n\tERevolvePropertiesCapFillMode_MAX = 2,\n\tPerShape = 4,\n};"}

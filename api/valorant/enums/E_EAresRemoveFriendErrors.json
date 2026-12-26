@@ -1,0 +1,1 @@
+{"name":"E_EAresRemoveFriendErrors","values":{"FriendNotFound":"0","InternalError":"1","EAresRemoveFriendErrors_MAX":"2"},"content":"// Object index 16750\n    enum class E_EAresRemoveFriendErrors : std::uint8_t\n    {\n        FriendNotFound = 0,\n        InternalError = 1,\n        EAresRemoveFriendErrors_MAX = 2,\n    };"}

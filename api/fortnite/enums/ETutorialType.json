@@ -1,0 +1,1 @@
+{"name":"ETutorialType","values":{"None":"4","GuardScreen":"1","Highlight":"2","EndPlay":"5"},"content":"// Enum /Script/FortniteGame.ETutorialType\nenum class ETutorialType : uint8_t\n{\n\tNone = 0,\n\tGuardScreen = 1,\n\tHighlight = 2,\n\tNone = 4,\n\tEndPlay = 5,\n};"}

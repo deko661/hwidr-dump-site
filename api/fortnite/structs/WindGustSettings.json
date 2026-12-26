@@ -1,0 +1,1 @@
+{"name":"WindGustSettings","parent":"","size":"0x14","members":{"ElapsedTime":{"type":"float","offset":"0x0"},"TimeBetweenGusts":{"type":"float","offset":"0x4"},"GustStrength":{"type":"float","offset":"0x8"},"GustDuration":{"type":"float","offset":"0xc"},"FinalGustStrengthLocal":{"type":"float","offset":"0x10"}},"functions":{}}

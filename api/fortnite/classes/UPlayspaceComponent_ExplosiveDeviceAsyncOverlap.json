@@ -1,0 +1,1 @@
+{"name":"UPlayspaceComponent_ExplosiveDeviceAsyncOverlap","parent":"UFortPlayspaceComponent","size":"0x118","members":{"pad_109":{"type":"uint8_t","offset":"0x109"},"AsyncOverlapQueue":{"type":"class UExplosiveDeviceAsyncOverlapQueue*","offset":"0x110"}},"functions":{}}

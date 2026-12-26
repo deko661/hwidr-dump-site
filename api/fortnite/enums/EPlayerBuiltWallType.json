@@ -1,0 +1,1 @@
+{"name":"EPlayerBuiltWallType","values":{"Solid":"0","WindowC":"1","DoorC":"2","DoorSide":"3","ArchwayLarge":"4","EPlayerBuiltWallType_MAX":"5"},"content":"// Enum /Script/ClamberingCodeRuntime.EPlayerBuiltWallType\nenum class EPlayerBuiltWallType : uint8_t\n{\n\tSolid = 0,\n\tWindowC = 1,\n\tDoorC = 2,\n\tDoorSide = 3,\n\tArchwayLarge = 4,\n\tEPlayerBuiltWallType_MAX = 5,\n};"}

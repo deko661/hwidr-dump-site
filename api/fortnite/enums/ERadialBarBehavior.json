@@ -1,0 +1,1 @@
+{"name":"ERadialBarBehavior","values":{"FillBar":"0","ERadialBarBehavior_MAX":"1","AddFriend":"2"},"content":"// Enum /Script/FortniteUI.ERadialBarBehavior\nenum class ERadialBarBehavior : uint8_t\n{\n\tFillBar = 0,\n\tERadialBarBehavior_MAX = 1,\n\tAddFriend = 2,\n};"}

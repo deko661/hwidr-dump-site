@@ -1,0 +1,1 @@
+{"name":"EBrushFalloffMode","values":{"Angle":"0","EBrushFalloffMode_MAX":"1","AnyMember":"2"},"content":"// Enum /Script/Landmass.EBrushFalloffMode\nenum class EBrushFalloffMode : uint8_t\n{\n\tAngle = 0,\n\tEBrushFalloffMode_MAX = 1,\n\tAnyMember = 2,\n};"}

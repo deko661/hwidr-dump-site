@@ -1,0 +1,1 @@
+{"name":"FortStorefrontBundleItem","parent":"","size":"0x20","members":{"AlreadyOwnedPriceReduction":{"type":"double","offset":"0x0"},"Item":{"type":"struct FFortStorefrontItemRef","offset":"0x8"},"RegularPrice":{"type":"double","offset":"0x18"}},"functions":{}}

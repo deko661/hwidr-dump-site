@@ -1,0 +1,1 @@
+{"name":"UNaliSnapDesignModeShortcuts","parent":"ULocalPlayerSubsystem","size":"0x70","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SettingsMappingContext":{"type":"class UInputMappingContext*","offset":"0x48"},"RowActions":{"type":"struct TArray<class UNaliSnapInputAction*>","offset":"0x50"},"pad_60":{"type":"uint8_t","offset":"0x60"}},"functions":{}}

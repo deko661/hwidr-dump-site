@@ -1,0 +1,1 @@
+{"name":"ETacticalSprintInputSource","values":{"Unknown":"0","Gamepad":"1","TouchMoveStick":"2","Add":"4","Set":"5"},"content":"// Enum /Script/FortniteGame.ETacticalSprintInputSource\nenum class ETacticalSprintInputSource : uint8_t\n{\n\tUnknown = 0,\n\tGamepad = 1,\n\tTouchMoveStick = 2,\n\tAdd = 4,\n\tSet = 5,\n};"}

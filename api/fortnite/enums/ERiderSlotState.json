@@ -1,0 +1,1 @@
+{"name":"ERiderSlotState","values":{"Inactive":"0","Active":"1","ERiderSlotState_MAX":"2","None":"4"},"content":"// Enum /Script/RidingCodeRuntime.ERiderSlotState\nenum class ERiderSlotState : uint8_t\n{\n\tInactive = 0,\n\tActive = 1,\n\tERiderSlotState_MAX = 2,\n\tNone = 4,\n};"}

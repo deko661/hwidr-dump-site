@@ -1,0 +1,1 @@
+{"name":"UStatePerObjectConfig","parent":"UObject","size":"0x68","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PerObjectConfigSection":{"type":"class FString","offset":"0x50"},"bEnabled":{"type":"bool","offset":"0x60"},"pad_61":{"type":"uint8_t","offset":"0x61"}},"functions":{}}

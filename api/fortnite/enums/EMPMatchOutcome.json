@@ -1,0 +1,1 @@
+{"name":"EMPMatchOutcome","values":{"None":"0","Won":"1","Tied":"2","First":"3","Third":"4","EMPMatchOutcome_MAX":"5"},"content":"// Enum /Script/OnlineSubsystem.EMPMatchOutcome\nenum class EMPMatchOutcome : uint8_t\n{\n\tNone = 0,\n\tWon = 1,\n\tTied = 2,\n\tFirst = 3,\n\tThird = 4,\n\tEMPMatchOutcome_MAX = 5,\n};"}

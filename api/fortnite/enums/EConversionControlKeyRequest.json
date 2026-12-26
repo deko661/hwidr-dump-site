@@ -1,0 +1,1 @@
+{"name":"EConversionControlKeyRequest","values":{"AllKeys":"0","ConsumableKeys":"1","None":"2","Gen1":"3"},"content":"// Enum /Script/FortniteUI.EConversionControlKeyRequest\nenum class EConversionControlKeyRequest : uint8_t\n{\n\tAllKeys = 0,\n\tConsumableKeys = 1,\n\tNone = 2,\n\tGen1 = 3,\n};"}

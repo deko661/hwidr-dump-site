@@ -1,0 +1,1 @@
+{"name":"EFabricWaveSyncType","values":{"Free":"0","EFabricWaveSyncType_MAX":"1","Disconnected":"2"},"content":"// Enum /Script/FabricRuntime.EFabricWaveSyncType\nenum class EFabricWaveSyncType : uint8_t\n{\n\tFree = 0,\n\tEFabricWaveSyncType_MAX = 1,\n\tDisconnected = 2,\n};"}

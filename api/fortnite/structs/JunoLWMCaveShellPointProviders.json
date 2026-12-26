@@ -1,0 +1,1 @@
+{"name":"JunoLWMCaveShellPointProviders","parent":"","size":"0x10","members":{"PointProviders":{"type":"struct TArray<struct TWeakObjectPtr<class UObject>>","offset":"0x0"}},"functions":{}}

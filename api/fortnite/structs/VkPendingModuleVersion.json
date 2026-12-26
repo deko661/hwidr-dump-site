@@ -1,0 +1,1 @@
+{"name":"VkPendingModuleVersion","parent":"","size":"0x20","members":{"ModuleId":{"type":"struct FVkModuleId","offset":"0x0"},"TicketId":{"type":"class FString","offset":"0x10"}},"functions":{}}

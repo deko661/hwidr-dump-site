@@ -1,0 +1,1 @@
+{"name":"AFortPrefabSpawner","parent":"AActor","size":"0x2a8","members":{"pad_278":{"type":"uint8_t","offset":"0x278"},"RequiredProperties":{"type":"struct FGameplayTagContainer","offset":"0x280"},"bWorldReadyCalled":{"type":"bool","offset":"0x2a0"},"pad_2a1":{"type":"uint8_t","offset":"0x2a1"}},"functions":{}}

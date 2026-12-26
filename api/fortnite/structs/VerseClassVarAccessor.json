@@ -1,0 +1,1 @@
+{"name":"VerseClassVarAccessor","parent":"","size":"0x10","members":{"Func":{"type":"class UFunction*","offset":"0x0"},"bIsInstanceMember":{"type":"bool","offset":"0x8"},"bIsFallible":{"type":"bool","offset":"0x9"},"pad_a":{"type":"uint8_t","offset":"0xa"}},"functions":{}}

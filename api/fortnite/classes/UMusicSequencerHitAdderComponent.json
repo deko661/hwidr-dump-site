@@ -1,0 +1,1 @@
+{"name":"UMusicSequencerHitAdderComponent","parent":"UPlayspaceComponent","size":"0xc8","members":{"MusicSequencerHitActorClass":{"type":"class AMusicSequencerHitActor*","offset":"0xb8"},"MusicSequencerHitActor":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0xc0"}},"functions":{}}

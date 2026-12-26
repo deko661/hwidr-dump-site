@@ -1,0 +1,1 @@
+{"name":"UFortAIComponent_Voice","parent":"UActorComponent","size":"0xc0","members":{"VoiceSoundBank":{"type":"class UFortTaggedSoundBank*","offset":"0xb8"}},"functions":{}}

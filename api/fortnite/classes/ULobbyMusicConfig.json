@@ -1,0 +1,1 @@
+{"name":"ULobbyMusicConfig","parent":"UFortGameFeatureActionSingletonAsset","size":"0x68","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"MusicPackPreviewActorClass":{"type":"uint8_t","offset":"0x28"},"MusicEventsToStop":{"type":"struct FGameplayTagContainer","offset":"0x48"}},"functions":{}}

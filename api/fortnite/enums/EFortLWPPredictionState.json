@@ -1,0 +1,1 @@
+{"name":"EFortLWPPredictionState","values":{"Inactive":"0","Finished":"1","Midi":"2","EColorPaletteType_MAX":"3"},"content":"// Enum /Script/SpiresGameplayRuntime.EFortLWPPredictionState\nenum class EFortLWPPredictionState : uint8_t\n{\n\tInactive = 0,\n\tFinished = 1,\n\tMidi = 2,\n\tEColorPaletteType_MAX = 3,\n};"}

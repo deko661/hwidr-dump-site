@@ -1,0 +1,1 @@
+{"name":"E_EChunkSeekTableMode","values":{"ConstantSamplesPerEntry":"0","VariableSamplesPerEntry":"1","EChunkSeekTableMode_MAX":"2"},"content":"// Object index 11161\n    enum class E_EChunkSeekTableMode : std::uint8_t\n    {\n        ConstantSamplesPerEntry = 0,\n        VariableSamplesPerEntry = 1,\n        EChunkSeekTableMode_MAX = 2,\n    };"}

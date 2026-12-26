@@ -1,0 +1,1 @@
+{"name":"FRigUnit_AnimNextNotifyEventBase","parent":"FRigUnit_AnimNextBase","size":"0x1b0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ExecuteContext":{"type":"struct FAnimNextExecuteContext","offset":"0x10"},"Payload":{"type":"struct FUAFNotifyPayload","offset":"0x120"},"pad_1a8":{"type":"uint8_t","offset":"0x1a8"}},"functions":{}}

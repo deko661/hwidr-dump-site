@@ -1,0 +1,1 @@
+{"name":"FUAFModifyCurveNodeDesc","parent":"FUAFOverlayModifierWeightDesc","size":"0xe8","members":{"ApplyMode":{"type":"struct FBindableEnum","offset":"0xb8"},"ModifyCurveParameters":{"type":"struct TArray<struct FUAFModifyCurveParameters>","offset":"0xd8"}},"functions":{}}

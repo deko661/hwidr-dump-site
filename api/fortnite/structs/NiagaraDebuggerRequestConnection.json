@@ -1,0 +1,1 @@
+{"name":"NiagaraDebuggerRequestConnection","parent":"","size":"0x20","members":{"SessionID":{"type":"struct FGuid","offset":"0x0"},"InstanceID":{"type":"struct FGuid","offset":"0x10"}},"functions":{}}

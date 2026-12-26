@@ -1,0 +1,1 @@
+{"name":"JunoAdditionalPOIAssignmentData_v0","parent":"","size":"0x30","members":{"AdditionalPOIs":{"type":"struct TArray<struct FDataRegistryId>","offset":"0x0"},"FailedAdditionalPOIs":{"type":"struct TArray<struct FName>","offset":"0x10"},"Blockers":{"type":"struct TArray<struct FJunoAdditionalPOIBlocker>","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UPilgrimSessionPlayerCountVM","parent":"UPilgrimEventDrivenVM","size":"0xa0","members":{"bIsSoloUserSession":{"type":"bool","offset":"0x90"},"pad_91":{"type":"uint8_t","offset":"0x91"},"SessionPlayerCountComp":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x94"},"pad_9c":{"type":"uint8_t","offset":"0x9c"}},"functions":{}}

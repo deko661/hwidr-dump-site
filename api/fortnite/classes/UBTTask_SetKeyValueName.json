@@ -1,0 +1,1 @@
+{"name":"UBTTask_SetKeyValueName","parent":"UBTTask_BlackboardBase","size":"0xb0","members":{"Value":{"type":"struct FValueOrBBKey_Name","offset":"0x98"}},"functions":{}}

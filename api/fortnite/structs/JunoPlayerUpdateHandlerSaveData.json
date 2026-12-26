@@ -1,0 +1,1 @@
+{"name":"JunoPlayerUpdateHandlerSaveData","parent":"","size":"0x10","members":{"ProcessedTasks":{"type":"struct TArray<struct FGameplayTag>","offset":"0x0"}},"functions":{}}

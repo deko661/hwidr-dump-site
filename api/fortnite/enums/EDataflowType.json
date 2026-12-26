@@ -1,0 +1,1 @@
+{"name":"EDataflowType","values":{"Construction":"0","EDataflowType_MAX":"1","Inactive":"2"},"content":"// Enum /Script/DataflowEngine.EDataflowType\nenum class EDataflowType : uint8_t\n{\n\tConstruction = 0,\n\tEDataflowType_MAX = 1,\n\tInactive = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"AFortInspectorCameraCreative","parent":"ACameraActor","size":"0xa60","members":{"CreativeLinkComponent":{"type":"class UFortCreativeVolumeLinkComponent*","offset":"0xa50"},"pad_a58":{"type":"uint8_t","offset":"0xa58"}},"functions":{}}

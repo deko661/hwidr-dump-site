@@ -1,0 +1,1 @@
+{"name":"GroomCacheInfo","parent":"","size":"0x28","members":{"Version":{"type":"int32_t","offset":"0x0"},"Type":{"type":"enum class EGroomCacheType","offset":"0x4"},"pad_5":{"type":"uint8_t","offset":"0x5"},"AnimationInfo":{"type":"struct FGroomAnimationInfo","offset":"0x8"}},"functions":{}}

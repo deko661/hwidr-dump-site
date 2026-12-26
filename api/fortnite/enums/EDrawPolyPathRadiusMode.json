@@ -1,0 +1,1 @@
+{"name":"EDrawPolyPathRadiusMode","values":{"Fixed":"2","EDrawPolyPathRadiusMode_MAX":"1"},"content":"// Enum /Script/MeshModelingToolsExp.EDrawPolyPathRadiusMode\nenum class EDrawPolyPathRadiusMode : uint8_t\n{\n\tFixed = 0,\n\tEDrawPolyPathRadiusMode_MAX = 1,\n\tFixed = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"F_GameModeName","parent":"","size":"0x38","members":{"Name":{"type":"FString","offset":"0x0"},"GameMode":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

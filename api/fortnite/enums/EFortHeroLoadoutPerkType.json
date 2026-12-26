@@ -1,0 +1,1 @@
+{"name":"EFortHeroLoadoutPerkType","values":{"Commander":"0","EFortHeroLoadoutPerkType_MAX":"1","AllWeapons":"2"},"content":"// Enum /Script/FortniteGame.EFortHeroLoadoutPerkType\nenum class EFortHeroLoadoutPerkType : uint8_t\n{\n\tCommander = 0,\n\tEFortHeroLoadoutPerkType_MAX = 1,\n\tAllWeapons = 2,\n};"}

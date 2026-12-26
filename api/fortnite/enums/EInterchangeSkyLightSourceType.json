@@ -1,0 +1,1 @@
+{"name":"EInterchangeSkyLightSourceType","values":{"CapturedScene":"0","EInterchangeSkyLightSourceType_MAX":"1","Wrap":"2"},"content":"// Enum /Script/InterchangeNodes.EInterchangeSkyLightSourceType\nenum class EInterchangeSkyLightSourceType : uint8_t\n{\n\tCapturedScene = 0,\n\tEInterchangeSkyLightSourceType_MAX = 1,\n\tWrap = 2,\n};"}

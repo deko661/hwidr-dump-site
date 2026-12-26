@@ -1,0 +1,1 @@
+{"name":"PoseSearchHistory","parent":"","size":"0x78","members":{"Trajectory":{"type":"struct FTransformTrajectory","offset":"0x0"},"MaxNumPoses":{"type":"int32_t","offset":"0x10"},"SamplingInterval":{"type":"float","offset":"0x14"},"TrajectorySpeedMultiplier":{"type":"float","offset":"0x18"},"pad_1c":{"type":"uint8_t","offset":"0x1c"}},"functions":{}}

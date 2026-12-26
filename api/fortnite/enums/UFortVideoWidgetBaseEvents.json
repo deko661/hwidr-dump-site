@@ -1,0 +1,1 @@
+{"name":"UFortVideoWidgetBaseEvents","values":{"Finished":"0","UFortVideoWidgetBaseEvents_MAX":"1","Default":"2"},"content":"// Enum /Script/FortniteUI.UFortVideoWidgetBaseEvents\nenum class UFortVideoWidgetBaseEvents : uint8_t\n{\n\tFinished = 0,\n\tUFortVideoWidgetBaseEvents_MAX = 1,\n\tDefault = 2,\n};"}

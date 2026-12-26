@@ -1,0 +1,1 @@
+{"name":"DynamicLandData","parent":"","size":"0xe0","members":{"Name":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"WorldPosition":{"type":"struct FVector","offset":"0x8"},"Rotation":{"type":"float","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"},"LandBrush":{"type":"struct FSlateBrush","offset":"0x30"}},"functions":{}}

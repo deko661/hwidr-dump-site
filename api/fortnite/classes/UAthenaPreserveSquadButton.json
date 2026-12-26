@@ -1,0 +1,1 @@
+{"name":"UAthenaPreserveSquadButton","parent":"UCommonUserWidget","size":"0x338","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"Button_Internal":{"type":"class UCommonButtonBase*","offset":"0x330"}},"functions":{}}

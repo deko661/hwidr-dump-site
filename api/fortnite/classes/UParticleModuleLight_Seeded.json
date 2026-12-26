@@ -1,0 +1,1 @@
+{"name":"UParticleModuleLight_Seeded","parent":"UParticleModuleLight","size":"0x158","members":{"pad_13e":{"type":"uint8_t","offset":"0x13e"},"RandomSeedInfo":{"type":"struct FParticleRandomSeedInfo","offset":"0x140"}},"functions":{}}

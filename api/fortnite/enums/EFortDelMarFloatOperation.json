@@ -1,0 +1,1 @@
+{"name":"EFortDelMarFloatOperation","values":{"DMFO_Set":"0","DMFO_Subtract":"1","DMFO_BaseMultiply":"2","DMFO_Min":"3","DMFO_Max":"4"},"content":"// Enum /Script/FortDelMarCore.EFortDelMarFloatOperation\nenum class EFortDelMarFloatOperation : uint8_t\n{\n\tDMFO_Set = 0,\n\tDMFO_Subtract = 1,\n\tDMFO_BaseMultiply = 2,\n\tDMFO_Min = 3,\n\tDMFO_Max = 4,\n};"}

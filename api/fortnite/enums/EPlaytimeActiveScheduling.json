@@ -1,0 +1,1 @@
+{"name":"EPlaytimeActiveScheduling","values":{"None":"4","WindowsOnly":"1","EPlaytimeActiveScheduling_MAX":"2"},"content":"// Enum /Script/CilantroUI.EPlaytimeActiveScheduling\nenum class EPlaytimeActiveScheduling : uint8_t\n{\n\tNone = 0,\n\tWindowsOnly = 1,\n\tEPlaytimeActiveScheduling_MAX = 2,\n\tNone = 4,\n};"}

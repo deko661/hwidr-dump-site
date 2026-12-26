@@ -1,0 +1,1 @@
+{"name":"RollerSetups","parent":"","size":"0x70","members":{"FrontRightRoller":{"type":"struct FRollerSetup","offset":"0x0"},"BackRightRoller":{"type":"struct FRollerSetup","offset":"0x14"},"FrontLeftRoller":{"type":"struct FRollerSetup","offset":"0x28"},"BackLeftRoller":{"type":"struct FRollerSetup","offset":"0x3c"},"pad_50":{"type":"uint8_t","offset":"0x50"}},"functions":{}}

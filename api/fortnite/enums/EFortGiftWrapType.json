@@ -1,0 +1,1 @@
+{"name":"EFortGiftWrapType","values":{"System":"0","UserUnlock":"1","Message":"2","EFortGiftWrapType_MAX":"3"},"content":"// Enum /Script/FortniteGame.EFortGiftWrapType\nenum class EFortGiftWrapType : uint8_t\n{\n\tSystem = 0,\n\tUserUnlock = 1,\n\tMessage = 2,\n\tEFortGiftWrapType_MAX = 3,\n};"}

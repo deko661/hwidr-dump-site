@@ -1,0 +1,1 @@
+{"name":"ObjectCostVersion","parent":"","size":"0x18","members":{"MajorVersion":{"type":"int32_t","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Timestamp":{"type":"int64_t","offset":"0x8"},"MinorVersionStringHash":{"type":"uint32_t","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

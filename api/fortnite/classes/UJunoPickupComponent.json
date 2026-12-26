@@ -1,0 +1,1 @@
+{"name":"UJunoPickupComponent","parent":"UGameFrameworkComponent","size":"0xd0","members":{"CraftingSourceTable":{"type":"struct FDataTableRowHandle","offset":"0xb8"},"ResourceDataTable":{"type":"class UDataTable*","offset":"0xc8"}},"functions":{}}

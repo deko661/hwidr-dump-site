@@ -1,0 +1,1 @@
+{"name":"EReimportStrategyFlags","values":{"ApplyNoProperties":"0","ApplyEditorChangedProperties":"1","Free":"2","Locked":"3"},"content":"// Enum /Script/InterchangeCore.EReimportStrategyFlags\nenum class EReimportStrategyFlags : uint8_t\n{\n\tApplyNoProperties = 0,\n\tApplyEditorChangedProperties = 1,\n\tFree = 2,\n\tLocked = 3,\n};"}

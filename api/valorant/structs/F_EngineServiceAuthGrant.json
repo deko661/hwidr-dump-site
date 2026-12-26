@@ -1,0 +1,1 @@
+{"name":"F_EngineServiceAuthGrant","parent":"","size":"0x20","members":{"Username":{"type":"FString","offset":"0x0"},"UserToGrant":{"type":"FString","offset":"0x10"}},"functions":{}}

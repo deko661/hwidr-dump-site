@@ -1,0 +1,1 @@
+{"name":"E_EParticleDetailMode","values":{"PDM_Low":"0","PDM_Medium":"1","PDM_High":"2","PDM_Epic":"3","PDM_MAX":"4"},"content":"// Object index 11071\n    enum class E_EParticleDetailMode : std::uint8_t\n    {\n        PDM_Low = 0,\n        PDM_Medium = 1,\n        PDM_High = 2,\n        PDM_Epic = 3,\n        PDM_MAX = 4,\n    };"}

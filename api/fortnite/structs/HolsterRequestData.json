@@ -1,0 +1,1 @@
+{"name":"HolsterRequestData","parent":"","size":"0x18","members":{"HolsterSource":{"type":"struct TScriptInterface<class UObject>","offset":"0x0"},"HolsterId":{"type":"struct FName","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

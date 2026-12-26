@@ -1,0 +1,1 @@
+{"name":"SourceEffectPhaserSettings","parent":"","size":"0x10","members":{"WetLevel":{"type":"float","offset":"0x0"},"Frequency":{"type":"float","offset":"0x4"},"Feedback":{"type":"float","offset":"0x8"},"LFOType":{"type":"enum class EPhaserLFOType","offset":"0xc"},"UseQuadraturePhase":{"type":"bool","offset":"0xd"},"pad_e":{"type":"uint8_t","offset":"0xe"}},"functions":{}}

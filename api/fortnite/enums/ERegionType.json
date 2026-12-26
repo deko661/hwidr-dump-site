@@ -1,0 +1,1 @@
+{"name":"ERegionType","values":{"None":"0","NAC":"1","OCE":"2","ME":"3","BR":"4"},"content":"// Enum /Script/CompeteUI.ERegionType\nenum class ERegionType : uint8_t\n{\n\tNone = 0,\n\tNAC = 1,\n\tOCE = 2,\n\tME = 3,\n\tBR = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UGiftBoxGameFeatureAction_OverrideGiftPurchaseScreen","parent":"UFortUIGameFeatureAction_OverrideGiftPurchaseScreen","size":"0x60","members":{"pad_59":{"type":"uint8_t","offset":"0x59"}},"functions":{}}

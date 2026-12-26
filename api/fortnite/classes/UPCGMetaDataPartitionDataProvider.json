@@ -1,0 +1,1 @@
+{"name":"UPCGMetaDataPartitionDataProvider","parent":"UPCGComputeDataProvider","size":"0xa0","members":{"pad_60":{"type":"uint8_t","offset":"0x60"}},"functions":{}}

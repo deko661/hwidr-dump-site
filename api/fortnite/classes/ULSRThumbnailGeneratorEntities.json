@@ -1,0 +1,1 @@
+{"name":"ULSRThumbnailGeneratorEntities","parent":"ULevelSaveRecordThumbnailGenerator","size":"0x180","members":{"pad_90":{"type":"uint8_t","offset":"0x90"},"SpawnedEntities":{"type":"struct TArray<class UObject*>","offset":"0x170"}},"functions":{}}

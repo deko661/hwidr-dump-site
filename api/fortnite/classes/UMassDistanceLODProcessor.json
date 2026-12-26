@@ -1,0 +1,1 @@
+{"name":"UMassDistanceLODProcessor","parent":"UMassProcessor","size":"0x13d0","members":{"pad_5e":{"type":"uint8_t","offset":"0x5e"},"FilterTag":{"type":"class UScriptStruct*","offset":"0x13c8"}},"functions":{}}

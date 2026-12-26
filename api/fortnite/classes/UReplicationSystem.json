@@ -1,0 +1,1 @@
+{"name":"UReplicationSystem","parent":"UObject","size":"0x60","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ReplicationBridge":{"type":"class UObjectReplicationBridge*","offset":"0x38"},"pad_40":{"type":"uint8_t","offset":"0x40"},"NetRefHandleGenerator":{"type":"class UNetRefHandleGenerator*","offset":"0x58"}},"functions":{}}

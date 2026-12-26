@@ -1,0 +1,1 @@
+{"name":"UFortWeaponComponent_TargetingHUDVisibility","parent":"UFortWeaponComponent","size":"0xc0","members":{"HUDVisibilityTag":{"type":"struct FGameplayTag","offset":"0xb8"},"pad_bc":{"type":"uint8_t","offset":"0xbc"}},"functions":{}}

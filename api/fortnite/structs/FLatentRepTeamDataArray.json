@@ -1,0 +1,1 @@
+{"name":"FLatentRepTeamDataArray","parent":"FFastArraySerializer","size":"0x60","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"PlayerData":{"type":"struct TArray<struct FLatentRepPlayerData>","offset":"0x48"},"CurrPlayerUpdateIndex":{"type":"int32_t","offset":"0x58"},"pad_5c":{"type":"uint8_t","offset":"0x5c"}},"functions":{}}

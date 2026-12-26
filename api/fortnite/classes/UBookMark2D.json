@@ -1,0 +1,1 @@
+{"name":"UBookMark2D","parent":"UBookmarkBase","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Zoom2D":{"type":"float","offset":"0x28"},"Location":{"type":"struct FIntPoint","offset":"0x2c"},"pad_34":{"type":"uint8_t","offset":"0x34"}},"functions":{}}

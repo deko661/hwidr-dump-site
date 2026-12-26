@@ -1,0 +1,1 @@
+{"name":"ESequenceEvalReinit","values":{"NoReset":"0","ExplicitTime":"1","ComponentSpace":"2","BaseBoneSpace":"3"},"content":"// Enum /Script/AnimGraphRuntime.ESequenceEvalReinit\nenum class ESequenceEvalReinit : uint8_t\n{\n\tNoReset = 0,\n\tExplicitTime = 1,\n\tComponentSpace = 2,\n\tBaseBoneSpace = 3,\n};"}

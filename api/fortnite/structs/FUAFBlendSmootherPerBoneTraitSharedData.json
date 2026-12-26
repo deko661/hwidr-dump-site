@@ -1,0 +1,1 @@
+{"name":"FUAFBlendSmootherPerBoneTraitSharedData","parent":"FAnimNextBlendSmootherPerBoneCoreTraitSharedData","size":"0x10","members":{"BlendProfiles":{"type":"struct TArray<class UAFBlendProfile*>","offset":"0x0"}},"functions":{}}

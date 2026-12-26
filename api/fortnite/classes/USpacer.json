@@ -1,0 +1,1 @@
+{"name":"USpacer","parent":"UWidget","size":"0x188","members":{"pad_148":{"type":"uint8_t","offset":"0x148"},"Size":{"type":"struct FVector2D","offset":"0x168"},"pad_178":{"type":"uint8_t","offset":"0x178"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"MovieSceneObjectPathChannelKeyValue","parent":"","size":"0x28","members":{"SoftPtr":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"HardPtr":{"type":"class UObject*","offset":"0x20"}},"functions":{}}

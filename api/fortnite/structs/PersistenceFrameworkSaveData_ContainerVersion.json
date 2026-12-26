@@ -1,0 +1,1 @@
+{"name":"PersistenceFrameworkSaveData_ContainerVersion","parent":"","size":"0x10","members":{"Guid":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Version":{"type":"uint64_t","offset":"0x8"}},"functions":{}}

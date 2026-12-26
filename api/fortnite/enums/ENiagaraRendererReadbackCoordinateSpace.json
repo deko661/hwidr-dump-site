@@ -1,0 +1,1 @@
+{"name":"ENiagaraRendererReadbackCoordinateSpace","values":{"World":"0","ENiagaraRendererReadbackCoordinateSpace_MAX":"1","Default":"2"},"content":"// Enum /Script/Niagara.ENiagaraRendererReadbackCoordinateSpace\nenum class ENiagaraRendererReadbackCoordinateSpace : uint8_t\n{\n\tWorld = 0,\n\tENiagaraRendererReadbackCoordinateSpace_MAX = 1,\n\tDefault = 2,\n};"}

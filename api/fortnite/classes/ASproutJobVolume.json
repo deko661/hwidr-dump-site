@@ -1,0 +1,1 @@
+{"name":"ASproutJobVolume","parent":"AActor","size":"0x2e0","members":{"pad_278":{"type":"uint8_t","offset":"0x278"},"AssociatedJobTags":{"type":"struct FGameplayTagContainer","offset":"0x280"},"LocationTags":{"type":"struct FGameplayTagContainer","offset":"0x2a0"},"pad_2c0":{"type":"uint8_t","offset":"0x2c0"}},"functions":{}}

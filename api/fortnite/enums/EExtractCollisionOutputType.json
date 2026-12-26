@@ -1,0 +1,1 @@
+{"name":"EExtractCollisionOutputType","values":{"Simple":"0","EExtractCollisionOutputType_MAX":"1","PlaneCut":"2"},"content":"// Enum /Script/MeshModelingToolsExp.EExtractCollisionOutputType\nenum class EExtractCollisionOutputType : uint8_t\n{\n\tSimple = 0,\n\tEExtractCollisionOutputType_MAX = 1,\n\tPlaneCut = 2,\n};"}

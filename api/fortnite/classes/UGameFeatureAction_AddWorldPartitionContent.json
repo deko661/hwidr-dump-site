@@ -1,0 +1,1 @@
+{"name":"UGameFeatureAction_AddWorldPartitionContent","parent":"UGameFeatureAction","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ExternalDataLayerAsset":{"type":"class UExternalDataLayerAsset*","offset":"0x28"},"RequiredCVar":{"type":"struct FName","offset":"0x30"},"pad_34":{"type":"uint8_t","offset":"0x34"}},"functions":{}}

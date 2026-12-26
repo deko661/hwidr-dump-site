@@ -1,0 +1,1 @@
+{"name":"EPCGWorldQueryFilterByTag","values":{"NoTagFilter":"0","ExcludeTagged":"1","Exclude":"2","Require":"3"},"content":"// Enum /Script/PCG.EPCGWorldQueryFilterByTag\nenum class EPCGWorldQueryFilterByTag : uint8_t\n{\n\tNoTagFilter = 0,\n\tExcludeTagged = 1,\n\tExclude = 2,\n\tRequire = 3,\n};"}

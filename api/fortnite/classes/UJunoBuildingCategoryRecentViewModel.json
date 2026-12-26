@@ -1,0 +1,1 @@
+{"name":"UJunoBuildingCategoryRecentViewModel","parent":"UJunoBuildingCategoryViewModel","size":"0xc8","members":{"MaxRecentRecipes":{"type":"int32_t","offset":"0xc0"},"pad_c4":{"type":"uint8_t","offset":"0xc4"}},"functions":{}}

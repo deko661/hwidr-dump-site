@@ -1,0 +1,1 @@
+{"name":"FortRichTextDecoratorExtension","parent":"","size":"0x30","members":{"TargetClass":{"type":"uint8_t","offset":"0x0"},"Decorators":{"type":"struct TArray<uint8_t>","offset":"0x20"}},"functions":{}}

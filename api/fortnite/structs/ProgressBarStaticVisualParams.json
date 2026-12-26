@@ -1,0 +1,1 @@
+{"name":"ProgressBarStaticVisualParams","parent":"","size":"0x94","members":{"MaterialSettings":{"type":"struct FProgressBarMaterialParams","offset":"0x0"},"Padding":{"type":"struct FMargin","offset":"0x34"},"FadeSettings":{"type":"struct FProgressBarFadeParams","offset":"0x44"},"DeltaSettings":{"type":"struct FProgressBarDeltaParams","offset":"0x60"}},"functions":{}}

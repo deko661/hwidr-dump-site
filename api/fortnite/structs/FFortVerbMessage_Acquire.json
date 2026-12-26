@@ -1,0 +1,1 @@
+{"name":"FFortVerbMessage_Acquire","parent":"FVerbMessage","size":"0xb0","members":{"pad_60":{"type":"uint8_t","offset":"0x60"},"ItemsAcquired":{"type":"struct TArray<struct FAcquireRewardPair>","offset":"0x80"},"AcquireSource":{"type":"struct FGameplayTagContainer","offset":"0x90"}},"functions":{}}

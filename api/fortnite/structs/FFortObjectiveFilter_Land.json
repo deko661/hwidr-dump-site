@@ -1,0 +1,1 @@
+{"name":"FFortObjectiveFilter_Land","parent":"FObjectiveFilter","size":"0xc0","members":{"AllowedSurfaces":{"type":"struct TSet<uint8_t>","offset":"0xa0"},"ExcludedSurfaces":{"type":"struct TSet<uint8_t>","offset":"0xb0"}},"functions":{}}

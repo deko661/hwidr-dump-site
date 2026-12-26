@@ -1,0 +1,1 @@
+{"name":"F_UserWidgetPool","parent":"","size":"0x88","members":{"ActiveWidgets":{"type":"TArray<void*>","offset":"0x0"},"InactiveWidgets":{"type":"TArray<void*>","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

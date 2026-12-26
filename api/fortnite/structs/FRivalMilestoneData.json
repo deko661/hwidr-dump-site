@@ -1,0 +1,1 @@
+{"name":"FRivalMilestoneData","parent":"FTableRowBase","size":"0x28","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"RequiredCount":{"type":"int64_t","offset":"0x8"},"RequiredCalendarEvent":{"type":"struct FName","offset":"0x10"},"OwningAct":{"type":"int32_t","offset":"0x14"},"FactionGameplayEvents":{"type":"uint8_t>","offset":"0x18"}},"functions":{}}

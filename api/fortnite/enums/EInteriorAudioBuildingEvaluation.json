@@ -1,0 +1,1 @@
+{"name":"EInteriorAudioBuildingEvaluation","values":{"Invalid":"0","Solid":"1","BrandNew":"2","PreviouslyGathered":"3"},"content":"// Enum /Script/FortniteGame.EInteriorAudioBuildingEvaluation\nenum class EInteriorAudioBuildingEvaluation : uint8_t\n{\n\tInvalid = 0,\n\tSolid = 1,\n\tBrandNew = 2,\n\tPreviouslyGathered = 3,\n};"}

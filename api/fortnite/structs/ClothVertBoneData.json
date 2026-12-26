@@ -1,0 +1,1 @@
+{"name":"ClothVertBoneData","parent":"","size":"0x4c","members":{"NumInfluences":{"type":"int32_t","offset":"0x0"},"BoneIndices":{"type":"uint16_t","offset":"0x4"},"pad_6":{"type":"uint8_t","offset":"0x6"},"BoneWeights":{"type":"float","offset":"0x1c"},"pad_20":{"type":"uint8_t","offset":"0x20"}},"functions":{}}

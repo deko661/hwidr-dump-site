@@ -1,0 +1,1 @@
+{"name":"EncounterRewardBehavior","parent":"","size":"0x80","members":{"RewardOffset":{"type":"struct FVector","offset":"0x0"},"RewardDirection":{"type":"struct FVector","offset":"0x18"},"RewardConeAngle":{"type":"struct FScalableFloat","offset":"0x30"},"RewardFlingMagnitude":{"type":"struct FScalableFloat","offset":"0x58"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ELearningAgentsMemoryCell","values":{"NoMemoryCell":"0","StandardGRU":"1","Manual":"2","AutoPerDimension":"3"},"content":"// Enum /Script/LearningAgents.ELearningAgentsMemoryCell\nenum class ELearningAgentsMemoryCell : uint8_t\n{\n\tNoMemoryCell = 0,\n\tStandardGRU = 1,\n\tManual = 2,\n\tAutoPerDimension = 3,\n};"}

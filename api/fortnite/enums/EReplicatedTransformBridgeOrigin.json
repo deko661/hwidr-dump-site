@@ -1,0 +1,1 @@
+{"name":"EReplicatedTransformBridgeOrigin","values":{"Unset":"0","Ground":"1","Viewport":"2","EUIFrameworkGameLayerType_MAX":"3"},"content":"// Enum /Script/ActorEntity.EReplicatedTransformBridgeOrigin\nenum class EReplicatedTransformBridgeOrigin : uint8_t\n{\n\tUnset = 0,\n\tGround = 1,\n\tViewport = 2,\n\tEUIFrameworkGameLayerType_MAX = 3,\n};"}

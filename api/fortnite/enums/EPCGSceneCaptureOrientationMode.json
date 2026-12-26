@@ -1,0 +1,1 @@
+{"name":"EPCGSceneCaptureOrientationMode","values":{"FromExecutionSource":"0","Explicit":"1","Client":"2","All":"3"},"content":"// Enum /Script/PCG.EPCGSceneCaptureOrientationMode\nenum class EPCGSceneCaptureOrientationMode : uint8_t\n{\n\tFromExecutionSource = 0,\n\tExplicit = 1,\n\tClient = 2,\n\tAll = 3,\n};"}

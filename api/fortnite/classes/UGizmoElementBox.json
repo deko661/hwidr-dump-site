@@ -1,0 +1,1 @@
+{"name":"UGizmoElementBox","parent":"UGizmoElementBase","size":"0x220","members":{"pad_1b1":{"type":"uint8_t","offset":"0x1b1"},"Center":{"type":"struct FVector","offset":"0x1c0"},"Dimensions":{"type":"struct FVector","offset":"0x1d8"},"UpDirection":{"type":"struct FVector","offset":"0x1f0"},"SideDirection":{"type":"struct FVector","offset":"0x208"}},"functions":{}}

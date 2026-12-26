@@ -1,0 +1,1 @@
+{"name":"FRigVMFunction_MathIntToDouble","parent":"FRigVMFunction_MathIntBase","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Value":{"type":"int32_t","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"},"Result":{"type":"double","offset":"0x10"}},"functions":{}}

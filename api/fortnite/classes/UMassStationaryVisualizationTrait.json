@@ -1,0 +1,1 @@
+{"name":"UMassStationaryVisualizationTrait","parent":"UMassVisualizationTrait","size":"0x1f0","members":{"pad_1d1":{"type":"uint8_t","offset":"0x1d1"}},"functions":{}}

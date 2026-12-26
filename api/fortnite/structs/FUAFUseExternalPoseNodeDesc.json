@@ -1,0 +1,1 @@
+{"name":"FUAFUseExternalPoseNodeDesc","parent":"FUAFAnimNodeDesc","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"InputPose":{"type":"struct FUAFInputVariableReference","offset":"0x8"},"RetargetMethod":{"type":"struct FInstancedStruct","offset":"0x38"}},"functions":{}}

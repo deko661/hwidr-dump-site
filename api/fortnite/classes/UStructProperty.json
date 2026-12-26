@@ -1,0 +1,1 @@
+{"name":"UStructProperty","parent":"UProperty","size":"0x78","members":{"pad_30":{"type":"uint8_t","offset":"0x30"},"Struct":{"type":"class UScriptStruct*","offset":"0x70"}},"functions":{}}

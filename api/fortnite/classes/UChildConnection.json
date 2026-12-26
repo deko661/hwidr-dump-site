@@ -1,0 +1,1 @@
+{"name":"UChildConnection","parent":"UNetConnection","size":"0x19f0","members":{"pad_1568":{"type":"uint8_t","offset":"0x1568"},"Parent":{"type":"class UNetConnection*","offset":"0x19e0"},"pad_19e8":{"type":"uint8_t","offset":"0x19e8"}},"functions":{}}

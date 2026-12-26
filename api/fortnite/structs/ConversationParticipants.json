@@ -1,0 +1,1 @@
+{"name":"ConversationParticipants","parent":"","size":"0x10","members":{"List":{"type":"struct TArray<struct FConversationParticipantEntry>","offset":"0x0"}},"functions":{}}

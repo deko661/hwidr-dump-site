@@ -1,0 +1,1 @@
+{"name":"ENiagaraDebugHUDPerfGraphMode","values":{"GameThread":"0","GPU":"1","FrameTotal":"2","ENiagaraDebugHUDPerfSampleMode_MAX":"3"},"content":"// Enum /Script/Niagara.ENiagaraDebugHUDPerfGraphMode\nenum class ENiagaraDebugHUDPerfGraphMode : uint8_t\n{\n\tGameThread = 0,\n\tGPU = 1,\n\tFrameTotal = 2,\n\tENiagaraDebugHUDPerfSampleMode_MAX = 3,\n};"}

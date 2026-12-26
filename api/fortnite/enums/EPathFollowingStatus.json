@@ -1,0 +1,1 @@
+{"name":"EPathFollowingStatus","values":{"Idle":"0","Paused":"1","EPathFollowingStatus_MAX":"2","Equal":"4"},"content":"// Enum /Script/AIModule.EPathFollowingStatus\nenum class EPathFollowingStatus : uint8_t\n{\n\tIdle = 0,\n\tPaused = 1,\n\tEPathFollowingStatus_MAX = 2,\n\tEqual = 4,\n};"}

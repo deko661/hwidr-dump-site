@@ -1,0 +1,1 @@
+{"name":"FGetNumElementsInSelectionDataflowNode","parent":"FDataflowNode","size":"0x118","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"Selection":{"type":"struct FDataflowSelectionTypes","offset":"0xe8"},"NumElements":{"type":"int32_t","offset":"0x110"},"NumSelectedElements":{"type":"int32_t","offset":"0x114"}},"functions":{}}

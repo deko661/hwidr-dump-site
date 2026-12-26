@@ -1,0 +1,1 @@
+{"name":"FortOutpostPOSTInfo","parent":"","size":"0x10","members":{"DepositedPostItems":{"type":"struct TArray<struct FFortDepositedResources>","offset":"0x0"}},"functions":{}}

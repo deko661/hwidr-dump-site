@@ -1,0 +1,1 @@
+{"name":"BuffetFlyingRicochetReplicatedData","parent":"","size":"0x20","members":{"StartTime":{"type":"float","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Velocity":{"type":"struct FVector","offset":"0x8"}},"functions":{}}

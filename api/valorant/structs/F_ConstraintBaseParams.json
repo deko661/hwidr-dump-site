@@ -1,0 +1,1 @@
+{"name":"F_ConstraintBaseParams","parent":"","size":"0x14","members":{"Stiffness":{"type":"float","offset":"0x0"},"Damping":{"type":"float","offset":"0x4"},"Restitution":{"type":"float","offset":"0x8"},"ContactDistance":{"type":"float","offset":"0xC"},"bSoftConstraint":{"type":"std::uint8_t","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

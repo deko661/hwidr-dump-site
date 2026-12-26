@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionGetMaterialAttributes","parent":"UMaterialExpression","size":"0xf0","members":{"MaterialAttributes":{"type":"struct FMaterialAttributesInput","offset":"0xb0"},"AttributeGetTypes":{"type":"struct TArray<struct FGuid>","offset":"0xe0"}},"functions":{}}

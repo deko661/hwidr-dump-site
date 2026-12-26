@@ -1,0 +1,1 @@
+{"name":"UNearestNeighborNetworkLayer","parent":"UObject","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"NumInputs":{"type":"int32_t","offset":"0x28"},"NumOutputs":{"type":"int32_t","offset":"0x2c"},"Parameters":{"type":"struct TArray<struct FNearestNeighborNetworkParameter>","offset":"0x30"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EProximityContactMethod","values":{"MinOverlapInProjectionToMajorAxes":"0","ConvexHullAreaContact":"1","Precise":"2","EProximityMethod_MAX":"3"},"content":"// Enum /Script/Chaos.EProximityContactMethod\nenum class EProximityContactMethod : uint8_t\n{\n\tMinOverlapInProjectionToMajorAxes = 0,\n\tConvexHullAreaContact = 1,\n\tPrecise = 2,\n\tEProximityMethod_MAX = 3,\n};"}

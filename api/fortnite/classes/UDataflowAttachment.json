@@ -1,0 +1,1 @@
+{"name":"UDataflowAttachment","parent":"UAssetUserData","size":"0xa0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Instance":{"type":"struct FDataflowInstance","offset":"0x50"}},"functions":{}}

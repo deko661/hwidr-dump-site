@@ -1,0 +1,1 @@
+{"name":"TornadoObjectForceModifiers","parent":"","size":"0x10","members":{"TangentVelocityMultiplier":{"type":"float","offset":"0x0"},"HeightVelocityMultiplier":{"type":"float","offset":"0x4"},"DragMultiplier":{"type":"float","offset":"0x8"},"TorqueMultiplier":{"type":"float","offset":"0xc"}},"functions":{}}

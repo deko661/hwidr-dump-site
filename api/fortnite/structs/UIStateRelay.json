@@ -1,0 +1,1 @@
+{"name":"UIStateRelay","parent":"","size":"0x28","members":{"AvailableBatons":{"type":"struct TArray<struct FUIStateRelayBaton>","offset":"0x0"},"ClaimedBatons":{"type":"struct TArray<struct FUIStateRelayBaton>","offset":"0x10"},"pad_20":{"type":"uint8_t","offset":"0x20"}},"functions":{}}

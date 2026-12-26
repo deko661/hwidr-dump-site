@@ -1,0 +1,1 @@
+{"name":"PropertyBindingPath","parent":"","size":"0x10","members":{"Segments":{"type":"struct TArray<struct FPropertyBindingPathSegment>","offset":"0x0"}},"functions":{}}

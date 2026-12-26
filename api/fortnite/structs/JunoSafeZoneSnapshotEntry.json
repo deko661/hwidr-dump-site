@@ -1,0 +1,1 @@
+{"name":"JunoSafeZoneSnapshotEntry","parent":"","size":"0x40","members":{"Key":{"type":"struct FGuid","offset":"0x0"},"Location":{"type":"struct FVector","offset":"0x10"},"ActorName":{"type":"class FString","offset":"0x28"},"bLiveOnServer":{"type":"bool","offset":"0x38"},"pad_39":{"type":"uint8_t","offset":"0x39"}},"functions":{}}

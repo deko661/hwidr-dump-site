@@ -1,0 +1,1 @@
+{"name":"EInputCaptureSide","values":{"None":"0","Right":"1","Any":"2","Begin":"99","End":"100"},"content":"// Enum /Script/InteractiveToolsFramework.EInputCaptureSide\nenum class EInputCaptureSide : uint8_t\n{\n\tNone = 0,\n\tRight = 1,\n\tAny = 2,\n\tBegin = 99,\n\tEnd = 100,\n};"}

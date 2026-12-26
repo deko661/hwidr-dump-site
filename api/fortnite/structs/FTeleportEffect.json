@@ -1,0 +1,1 @@
+{"name":"FTeleportEffect","parent":"FInstantMovementEffect","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TargetLocation":{"type":"struct FVector","offset":"0x8"},"bUseActorRotation":{"type":"bool","offset":"0x20"},"pad_21":{"type":"uint8_t","offset":"0x21"},"TargetRotation":{"type":"struct FRotator","offset":"0x28"}},"functions":{}}

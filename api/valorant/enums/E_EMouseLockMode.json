@@ -1,0 +1,1 @@
+{"name":"E_EMouseLockMode","values":{"DoNotLock":"0","LockOnCapture":"1","LockAlways":"2","LockInFullscreen":"3","EMouseLockMode_MAX":"4"},"content":"// Object index 10826\n    enum class E_EMouseLockMode : std::uint8_t\n    {\n        DoNotLock = 0,\n        LockOnCapture = 1,\n        LockAlways = 2,\n        LockInFullscreen = 3,\n        EMouseLockMode_MAX = 4,\n    };"}

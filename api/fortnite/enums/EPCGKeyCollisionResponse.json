@@ -1,0 +1,1 @@
+{"name":"EPCGKeyCollisionResponse","values":{"DoNothing":"0","Warning":"1","EPCGKeyCollisionResponse_MAX":"2","Invalid":"4"},"content":"// Enum /Script/PCG.EPCGKeyCollisionResponse\nenum class EPCGKeyCollisionResponse : uint8_t\n{\n\tDoNothing = 0,\n\tWarning = 1,\n\tEPCGKeyCollisionResponse_MAX = 2,\n\tInvalid = 4,\n};"}

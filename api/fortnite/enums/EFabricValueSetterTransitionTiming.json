@@ -1,0 +1,1 @@
+{"name":"EFabricValueSetterTransitionTiming","values":{"Immediate":"0","NextBar":"1","EFabricValueSetterTransitionTiming_MAX":"2","Sine":"4"},"content":"// Enum /Script/FabricRuntime.EFabricValueSetterTransitionTiming\nenum class EFabricValueSetterTransitionTiming : uint8_t\n{\n\tImmediate = 0,\n\tNextBar = 1,\n\tEFabricValueSetterTransitionTiming_MAX = 2,\n\tSine = 4,\n};"}

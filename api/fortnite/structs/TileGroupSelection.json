@@ -1,0 +1,1 @@
+{"name":"TileGroupSelection","parent":"","size":"0x10","members":{"TileGroupOptions":{"type":"struct TArray<struct FTileGroupInfo>","offset":"0x0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UConditionalProxyRegistrationHandler","parent":"UBudgetCategoryRegistrationHandler","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ConditionalHandlers":{"type":"struct TArray<struct FConditionalHandlerEntry>","offset":"0x30"},"ResolvedHandler":{"type":"class UBudgetCategoryRegistrationHandler*","offset":"0x40"}},"functions":{}}

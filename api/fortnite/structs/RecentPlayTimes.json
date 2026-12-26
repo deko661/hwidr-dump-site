@@ -1,0 +1,1 @@
+{"name":"RecentPlayTimes","parent":"","size":"0x10","members":{"RecentPlayTimes":{"type":"struct TArray<float>","offset":"0x0"}},"functions":{}}

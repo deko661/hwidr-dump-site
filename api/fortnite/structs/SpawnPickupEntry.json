@@ -1,0 +1,1 @@
+{"name":"SpawnPickupEntry","parent":"","size":"0x18","members":{"Name":{"type":"class FString","offset":"0x0"},"PickupClass":{"type":"class AActor*","offset":"0x10"}},"functions":{}}

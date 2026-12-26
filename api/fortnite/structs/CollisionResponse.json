@@ -1,0 +1,1 @@
+{"name":"CollisionResponse","parent":"","size":"0x50","members":{"ResponseToChannels":{"type":"struct FCollisionResponseContainer","offset":"0x0"},"ResponseArray":{"type":"struct TArray<struct FResponseChannel>","offset":"0x40"}},"functions":{}}

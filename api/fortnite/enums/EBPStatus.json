@@ -1,0 +1,1 @@
+{"name":"EBPStatus","values":{"UnpurchasedBP":"0","EBPStatus_MAX":"1","Disabled":"2"},"content":"// Enum /Script/FortniteUI.EBPStatus\nenum class EBPStatus : uint8_t\n{\n\tUnpurchasedBP = 0,\n\tEBPStatus_MAX = 1,\n\tDisabled = 2,\n};"}

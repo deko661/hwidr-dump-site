@@ -1,0 +1,1 @@
+{"name":"EFortNativeCurieFXCueResponse","values":{"IgnoreCue":"0","OverrideCue":"1","Disabled":"2","Window":"3"},"content":"// Enum /Script/FortniteGame.EFortNativeCurieFXCueResponse\nenum class EFortNativeCurieFXCueResponse : uint8_t\n{\n\tIgnoreCue = 0,\n\tOverrideCue = 1,\n\tDisabled = 2,\n\tWindow = 3,\n};"}

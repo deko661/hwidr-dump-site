@@ -1,0 +1,1 @@
+{"name":"UFortBuildingActorSet","parent":"UFortHealthSet","size":"0x708","members":{"pad_4f8":{"type":"uint8_t","offset":"0x4f8"},"BuildTime":{"type":"struct FFortGameplayAttributeData","offset":"0x6b8"},"RepairTime":{"type":"struct FFortGameplayAttributeData","offset":"0x6e0"}},"functions":{}}

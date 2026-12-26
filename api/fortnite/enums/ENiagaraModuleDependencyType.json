@@ -1,0 +1,1 @@
+{"name":"ENiagaraModuleDependencyType","values":{"PreDependency":"0","ENiagaraModuleDependencyType_MAX":"1","Default":"2"},"content":"// Enum /Script/Niagara.ENiagaraModuleDependencyType\nenum class ENiagaraModuleDependencyType : uint8_t\n{\n\tPreDependency = 0,\n\tENiagaraModuleDependencyType_MAX = 1,\n\tDefault = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EFortOctopusSimEvent","values":{"BeginBoostCooldown":"0","Jumped":"1"},"content":"// Enum /Script/FortniteGame.EFortOctopusSimEvent\nenum class EFortOctopusSimEvent : uint8_t\n{\n\tBeginBoostCooldown = 0,\n\tJumped = 1,\n};"}

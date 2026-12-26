@@ -1,0 +1,1 @@
+{"name":"FortStWRewards","parent":"","size":"0x20","members":{"ItemList":{"type":"struct TArray<struct FFortItemInstanceQuantityPair>","offset":"0x0"},"Overrides":{"type":"uint8_t>","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EPCGDifferenceMode","values":{"Inferred":"0","Discrete":"1","FromFirstOutputPin":"2","FromProductOfInputPins":"3"},"content":"// Enum /Script/PCG.EPCGDifferenceMode\nenum class EPCGDifferenceMode : uint8_t\n{\n\tInferred = 0,\n\tDiscrete = 1,\n\tFromFirstOutputPin = 2,\n\tFromProductOfInputPins = 3,\n};"}

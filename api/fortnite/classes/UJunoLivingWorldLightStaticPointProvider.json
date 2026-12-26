@@ -1,0 +1,1 @@
+{"name":"UJunoLivingWorldLightStaticPointProvider","parent":"UFortAthenaLivingWorldLightStaticPointProvider","size":"0x1f0","members":{"pad_188":{"type":"uint8_t","offset":"0x188"},"EventLimiter":{"type":"struct FJunoLivingWorldPointProviderEventLimiter","offset":"0x1c0"},"SavedActorGuid":{"type":"struct FGuid","offset":"0x1e0"}},"functions":{}}

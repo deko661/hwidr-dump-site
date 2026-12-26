@@ -1,0 +1,1 @@
+{"name":"EDynamicMeshComponentRenderUpdateMode","values":{"NoUpdate":"0","FastUpdate":"1","DynamicDraw":"2","EDynamicMeshDrawPath_MAX":"3"},"content":"// Enum /Script/GeometryFramework.EDynamicMeshComponentRenderUpdateMode\nenum class EDynamicMeshComponentRenderUpdateMode : uint8_t\n{\n\tNoUpdate = 0,\n\tFastUpdate = 1,\n\tDynamicDraw = 2,\n\tEDynamicMeshDrawPath_MAX = 3,\n};"}

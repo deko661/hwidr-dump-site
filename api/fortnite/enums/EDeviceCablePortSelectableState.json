@@ -1,0 +1,1 @@
+{"name":"EDeviceCablePortSelectableState","values":{"Selectable":"0","EDeviceCablePortSelectableState_MAX":"1","Spin":"2"},"content":"// Enum /Script/FMDeviceCablesRuntime.EDeviceCablePortSelectableState\nenum class EDeviceCablePortSelectableState : uint8_t\n{\n\tSelectable = 0,\n\tEDeviceCablePortSelectableState_MAX = 1,\n\tSpin = 2,\n};"}

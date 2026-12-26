@@ -1,0 +1,1 @@
+{"name":"ETargetContext","values":{"Default":"0","OutsideOfLeash":"1","None":"2","EQSScoreDetails":"3"},"content":"// Enum /Script/FortniteAIServer.ETargetContext\nenum class ETargetContext : uint8_t\n{\n\tDefault = 0,\n\tOutsideOfLeash = 1,\n\tNone = 2,\n\tEQSScoreDetails = 3,\n};"}

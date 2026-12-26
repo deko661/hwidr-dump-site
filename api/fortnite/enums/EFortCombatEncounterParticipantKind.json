@@ -1,0 +1,1 @@
+{"name":"EFortCombatEncounterParticipantKind","values":{"Human":"0","NPC":"1","Alive":"2","Dead":"3"},"content":"// Enum /Script/CombatEncounterAnalyticsRuntime.EFortCombatEncounterParticipantKind\nenum class EFortCombatEncounterParticipantKind : uint8_t\n{\n\tHuman = 0,\n\tNPC = 1,\n\tAlive = 2,\n\tDead = 3,\n};"}

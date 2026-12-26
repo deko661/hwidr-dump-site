@@ -1,0 +1,1 @@
+{"name":"EJunoCaveGeneratorShellSize","values":{"Small":"0","Large":"1","EJunoCaveGeneratorShellSize_MAX":"2","BearCave":"4"},"content":"// Enum /Script/JunoProceduralWorld.EJunoCaveGeneratorShellSize\nenum class EJunoCaveGeneratorShellSize : uint8_t\n{\n\tSmall = 0,\n\tLarge = 1,\n\tEJunoCaveGeneratorShellSize_MAX = 2,\n\tBearCave = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EGeometryScriptBakeOutputMode","values":{"RGBA":"0","EGeometryScriptBakeOutputMode_MAX":"1","CreateNew":"2"},"content":"// Enum /Script/GeometryScriptingCore.EGeometryScriptBakeOutputMode\nenum class EGeometryScriptBakeOutputMode : uint8_t\n{\n\tRGBA = 0,\n\tEGeometryScriptBakeOutputMode_MAX = 1,\n\tCreateNew = 2,\n};"}

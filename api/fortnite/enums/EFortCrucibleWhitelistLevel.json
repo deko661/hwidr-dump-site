@@ -1,0 +1,1 @@
+{"name":"EFortCrucibleWhitelistLevel","values":{"None":"0","Advanced":"1","Application":"2","EFortCurieExecutionType_MAX":"3"},"content":"// Enum /Script/FortniteGame.EFortCrucibleWhitelistLevel\nenum class EFortCrucibleWhitelistLevel : uint8_t\n{\n\tNone = 0,\n\tAdvanced = 1,\n\tApplication = 2,\n\tEFortCurieExecutionType_MAX = 3,\n};"}

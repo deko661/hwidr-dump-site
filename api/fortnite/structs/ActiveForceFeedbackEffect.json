@@ -1,0 +1,1 @@
+{"name":"ActiveForceFeedbackEffect","parent":"","size":"0x30","members":{"ForceFeedbackEffect":{"type":"class UForceFeedbackEffect*","offset":"0x0"},"pad_8":{"type":"uint8_t","offset":"0x8"},"ActiveDeviceProperties":{"type":"struct TSet<uint8_t>","offset":"0x20"}},"functions":{}}

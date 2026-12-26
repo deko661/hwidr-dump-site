@@ -1,0 +1,1 @@
+{"name":"UDelMarRankedVMContextResolver","parent":"UMVVMViewModelContextResolver","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"RankedDisplayData":{"type":"class UFortHabaneroDisplayData*","offset":"0x28"},"DevelopmentRankedKey":{"type":"class FString","offset":"0x30"}},"functions":{}}

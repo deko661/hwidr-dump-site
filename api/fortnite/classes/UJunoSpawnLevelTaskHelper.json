@@ -1,0 +1,1 @@
+{"name":"UJunoSpawnLevelTaskHelper","parent":"USpawnActorTaskHelper","size":"0x58","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"LevelToLoad":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x38"}},"functions":{}}

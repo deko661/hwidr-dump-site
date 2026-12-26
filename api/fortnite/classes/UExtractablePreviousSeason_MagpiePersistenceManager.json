@@ -1,0 +1,1 @@
+{"name":"UExtractablePreviousSeason_MagpiePersistenceManager","parent":"UExtractable_MagpiePersistenceManager","size":"0x270","members":{"pad_e8":{"type":"uint8_t","offset":"0xe8"},"MagpieCatalogProviderClass":{"type":"class UObject*","offset":"0x260"},"pad_268":{"type":"uint8_t","offset":"0x268"}},"functions":{}}

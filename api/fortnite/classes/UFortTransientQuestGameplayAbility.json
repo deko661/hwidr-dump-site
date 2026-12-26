@@ -1,0 +1,1 @@
+{"name":"UFortTransientQuestGameplayAbility","parent":"UFortGameplayAbility","size":"0xb48","members":{"QuestItemDefinition":{"type":"class UFortQuestItemDefinition_Athena*","offset":"0xb40"}},"functions":{}}

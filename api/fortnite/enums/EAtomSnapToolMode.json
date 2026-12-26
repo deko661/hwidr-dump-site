@@ -1,0 +1,1 @@
+{"name":"EAtomSnapToolMode","values":{"DragSnap":"0","DirectSnap":"1","Tiny":"2","Large":"3"},"content":"// Enum /Script/AtomRuntime.EAtomSnapToolMode\nenum class EAtomSnapToolMode : uint8_t\n{\n\tDragSnap = 0,\n\tDirectSnap = 1,\n\tTiny = 2,\n\tLarge = 3,\n};"}

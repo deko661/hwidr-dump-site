@@ -1,0 +1,1 @@
+{"name":"EPoseBuilderEditMode","values":{"None":"0","DrivenBone":"1","DriverOperation":"2","Distance":"4","Reference":"5"},"content":"// Enum /Script/PoseBuilder.EPoseBuilderEditMode\nenum class EPoseBuilderEditMode : uint8_t\n{\n\tNone = 0,\n\tDrivenBone = 1,\n\tDriverOperation = 2,\n\tDistance = 4,\n\tReference = 5,\n};"}

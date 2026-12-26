@@ -1,0 +1,1 @@
+{"name":"USeasonPassSharedRequirementExtension","parent":"USeasonPassPageDataExtension","size":"0x58","members":{"SharedRequirements":{"type":"struct TArray<class USeasonPassRequirements*>","offset":"0x48"}},"functions":{}}

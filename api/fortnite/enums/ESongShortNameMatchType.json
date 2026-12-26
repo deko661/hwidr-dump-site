@@ -1,0 +1,1 @@
+{"name":"ESongShortNameMatchType","values":{"MatchAny":"0","ESongShortNameMatchType_MAX":"1","None":"2"},"content":"// Enum /Script/SparksCoreRuntime.ESongShortNameMatchType\nenum class ESongShortNameMatchType : uint8_t\n{\n\tMatchAny = 0,\n\tESongShortNameMatchType_MAX = 1,\n\tNone = 2,\n};"}

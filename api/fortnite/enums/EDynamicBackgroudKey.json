@@ -1,0 +1,1 @@
+{"name":"EDynamicBackgroudKey","values":{"Lobby":"0","Max_None":"1","CountsTowardsBounds":"2","DestroyAnythingThatCollides":"3"},"content":"// Enum /Script/FortniteGame.EDynamicBackgroudKey\nenum class EDynamicBackgroudKey : uint8_t\n{\n\tLobby = 0,\n\tMax_None = 1,\n\tCountsTowardsBounds = 2,\n\tDestroyAnythingThatCollides = 3,\n};"}

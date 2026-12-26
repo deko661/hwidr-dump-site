@@ -1,0 +1,1 @@
+{"name":"GameplayMutatorEventData","parent":"","size":"0x10","members":{"EventId":{"type":"int32_t","offset":"0x0"},"EventParam1":{"type":"int32_t","offset":"0x4"},"EventParam2":{"type":"int32_t","offset":"0x8"},"EventParam3":{"type":"int32_t","offset":"0xc"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EAthenaSpectatorNameplateDetailState","values":{"High":"0","Arrow":"1","EAthenaSpectatorNameplateDetailState_MAX":"2"},"content":"// Enum /Script/FortniteUI.EAthenaSpectatorNameplateDetailState\nenum class EAthenaSpectatorNameplateDetailState : uint8_t\n{\n\tHigh = 0,\n\tArrow = 1,\n\tEAthenaSpectatorNameplateDetailState_MAX = 2,\n};"}

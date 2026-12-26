@@ -1,0 +1,1 @@
+{"name":"ECompanionXPEarnIncrement","values":{"Single":"0","ECompanionXPEarnIncrement_MAX":"1","CMS":"2"},"content":"// Enum /Script/CosmeticCompanionsRuntime.ECompanionXPEarnIncrement\nenum class ECompanionXPEarnIncrement : uint8_t\n{\n\tSingle = 0,\n\tECompanionXPEarnIncrement_MAX = 1,\n\tCMS = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"GameplayDebuggerDataPackHeader","parent":"","size":"0x10","members":{"DataVersion":{"type":"int16_t","offset":"0x0"},"SyncCounter":{"type":"int16_t","offset":"0x2"},"DataSize":{"type":"int32_t","offset":"0x4"},"DataOffset":{"type":"int32_t","offset":"0x8"},"pad_d":{"type":"uint8_t","offset":"0xd"},"bIsCompressed":{"type":"bool","offset":"0xc"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FortDownloadError","parent":"","size":"0x28","members":{"ErrorCode":{"type":"int32_t","offset":"0x0"},"ModuleId":{"type":"int32_t","offset":"0x4"},"ErrorString":{"type":"class FString","offset":"0x8"},"ErrorMessage":{"type":"class FText","offset":"0x18"}},"functions":{}}

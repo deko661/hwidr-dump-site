@@ -1,0 +1,1 @@
+{"name":"E_ENiagaraPlatformSetState","values":{"Disabled":"0","Enabled":"1","Active":"2","Unknown":"3","ENiagaraPlatformSetState_MAX":"4"},"content":"// Object index 14804\n    enum class E_ENiagaraPlatformSetState : std::uint8_t\n    {\n        Disabled = 0,\n        Enabled = 1,\n        Active = 2,\n        Unknown = 3,\n        ENiagaraPlatformSetState_MAX = 4,\n    };"}

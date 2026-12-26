@@ -1,0 +1,1 @@
+{"name":"ELightFunctionAtlasPixelFormat","values":{"LFAPF_R8":"0","LFAPF_MAX":"1","LMPT_NormalPadding":"2"},"content":"// Enum /Script/Engine.ELightFunctionAtlasPixelFormat\nenum class ELightFunctionAtlasPixelFormat : uint8_t\n{\n\tLFAPF_R8 = 0,\n\tLFAPF_MAX = 1,\n\tLMPT_NormalPadding = 2,\n};"}

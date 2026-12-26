@@ -1,0 +1,1 @@
+{"name":"UDelMarMatchEventSystemComponent","parent":"UDelMarRaceManagerComponent","size":"0xe0","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"EnabledMatchEventTags":{"type":"struct TSet<uint8_t>","offset":"0xd0"}},"functions":{}}

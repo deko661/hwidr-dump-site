@@ -1,0 +1,1 @@
+{"name":"UFortMovementMode_BloomingPledgeRumorRuntimeData","parent":"UFortMovementMode_FlyingRuntimeData","size":"0xf0","members":{"pad_80":{"type":"uint8_t","offset":"0x80"}},"functions":{}}

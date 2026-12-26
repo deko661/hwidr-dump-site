@@ -1,0 +1,1 @@
+{"name":"UIStateTreePushLocationInstanceData","parent":"","size":"0x50","members":{"MenuLocation":{"type":"struct FConfigurableSoftPtr","offset":"0x0"},"LocationVM":{"type":"class UFortMenuLocationVM*","offset":"0x48"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EPCGMeshSamplingMethod","values":{"OnePointPerTriangle":"0","PoissonSampling":"1","None":"2","EPCGLoadAlembicStandardSetup_MAX":"3"},"content":"// Enum /Script/PCGGeometryScriptInterop.EPCGMeshSamplingMethod\nenum class EPCGMeshSamplingMethod : uint8_t\n{\n\tOnePointPerTriangle = 0,\n\tPoissonSampling = 1,\n\tNone = 2,\n\tEPCGLoadAlembicStandardSetup_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UJunoAbilitiesBarViewModel","parent":"UFortPerUserViewModel","size":"0xd0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"AbilitySlots":{"type":"struct TArray<class UJunoAbilitySlotViewModel*>","offset":"0x78"},"pad_88":{"type":"uint8_t","offset":"0x88"}},"functions":{}}

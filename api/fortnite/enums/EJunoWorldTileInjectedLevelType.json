@@ -1,0 +1,1 @@
+{"name":"EJunoWorldTileInjectedLevelType","values":{"POI":"0","EJunoWorldTileInjectedLevelType_MAX":"1","None":"2"},"content":"// Enum /Script/JunoProceduralWorld.EJunoWorldTileInjectedLevelType\nenum class EJunoWorldTileInjectedLevelType : uint8_t\n{\n\tPOI = 0,\n\tEJunoWorldTileInjectedLevelType_MAX = 1,\n\tNone = 2,\n};"}

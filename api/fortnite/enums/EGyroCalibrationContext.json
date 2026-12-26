@@ -1,0 +1,1 @@
+{"name":"EGyroCalibrationContext","values":{"Always":"0","Never":"1","Local":"2","World":"3"},"content":"// Enum /Script/FortniteGame.EGyroCalibrationContext\nenum class EGyroCalibrationContext : uint8_t\n{\n\tAlways = 0,\n\tNever = 1,\n\tLocal = 2,\n\tWorld = 3,\n};"}

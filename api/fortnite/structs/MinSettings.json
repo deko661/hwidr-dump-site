@@ -1,0 +1,1 @@
+{"name":"MinSettings","parent":"","size":"0x14","members":{"MinAttrValue":{"type":"float","offset":"0x0"},"MinColor":{"type":"struct FLinearColor","offset":"0x4"}},"functions":{}}

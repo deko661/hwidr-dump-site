@@ -1,0 +1,1 @@
+{"name":"UPlaylistUserOptionExponentialFloatRange","parent":"UPlaylistUserOptionFloatRange","size":"0x210","members":{"pad_204":{"type":"uint8_t","offset":"0x204"},"ValueResolution":{"type":"int32_t","offset":"0x208"},"ValueCurve":{"type":"float","offset":"0x20c"}},"functions":{}}

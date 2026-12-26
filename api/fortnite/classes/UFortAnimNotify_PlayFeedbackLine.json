@@ -1,0 +1,1 @@
+{"name":"UFortAnimNotify_PlayFeedbackLine","parent":"UAnimNotify","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Event":{"type":"struct FFortFeedbackHandle","offset":"0x38"},"bAllowReplication":{"type":"bool","offset":"0x48"},"pad_49":{"type":"uint8_t","offset":"0x49"}},"functions":{}}

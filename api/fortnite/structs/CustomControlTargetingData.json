@@ -1,0 +1,1 @@
+{"name":"CustomControlTargetingData","parent":"","size":"0x48","members":{"CommonTargetingData":{"type":"struct FCustomControlCommonTargetingData","offset":"0x0"},"StateDependentTargetingData":{"type":"struct FCustomControlStateDependentTargetingData","offset":"0x30"},"pad_44":{"type":"uint8_t","offset":"0x44"}},"functions":{}}

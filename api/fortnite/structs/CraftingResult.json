@@ -1,0 +1,1 @@
+{"name":"CraftingResult","parent":"","size":"0x18","members":{"ResultLootTierKey":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Results":{"type":"struct TArray<struct FItemAndCount>","offset":"0x8"}},"functions":{}}

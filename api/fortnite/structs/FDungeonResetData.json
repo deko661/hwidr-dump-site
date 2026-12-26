@@ -1,0 +1,1 @@
+{"name":"FDungeonResetData","parent":"FTableRowBase","size":"0x10","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"DungeonEventTag":{"type":"struct FGameplayTag","offset":"0x8"},"TimeInMinutes":{"type":"int32_t","offset":"0xc"}},"functions":{}}

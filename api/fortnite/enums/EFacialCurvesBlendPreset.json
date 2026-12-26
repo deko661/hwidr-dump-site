@@ -1,0 +1,1 @@
+{"name":"EFacialCurvesBlendPreset","values":{"BlinksAndEyeDarts":"0","Blend":"1","EFacialCurvesBlendPreset_MAX":"2"},"content":"// Enum /Script/FortniteGame.EFacialCurvesBlendPreset\nenum class EFacialCurvesBlendPreset : uint8_t\n{\n\tBlinksAndEyeDarts = 0,\n\tBlend = 1,\n\tEFacialCurvesBlendPreset_MAX = 2,\n};"}

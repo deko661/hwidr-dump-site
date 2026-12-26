@@ -1,0 +1,1 @@
+{"name":"EFortAnnouncementDisplayPreference","values":{"Default_HUD":"0","QuestJournal":"1","Team1":"2","Max_None":"3"},"content":"// Enum /Script/FortniteGame.EFortAnnouncementDisplayPreference\nenum class EFortAnnouncementDisplayPreference : uint8_t\n{\n\tDefault_HUD = 0,\n\tQuestJournal = 1,\n\tTeam1 = 2,\n\tMax_None = 3,\n};"}

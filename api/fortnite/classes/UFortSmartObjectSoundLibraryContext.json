@@ -1,0 +1,1 @@
+{"name":"UFortSmartObjectSoundLibraryContext","parent":"USoundLibraryAnimContext","size":"0xd0","members":{"Target":{"type":"enum class EFortSmartObjectSoundTarget","offset":"0xc8"},"bForwardToSmartObjectAttachments":{"type":"bool","offset":"0xc9"},"pad_ca":{"type":"uint8_t","offset":"0xca"}},"functions":{}}

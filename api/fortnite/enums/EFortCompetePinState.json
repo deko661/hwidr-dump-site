@@ -1,0 +1,1 @@
+{"name":"EFortCompetePinState","values":{"None":"0","Unlocked":"1","LoadingScreen":"2","SquarePosterImage":"3"},"content":"// Enum /Script/CompeteUI.EFortCompetePinState\nenum class EFortCompetePinState : uint8_t\n{\n\tNone = 0,\n\tUnlocked = 1,\n\tLoadingScreen = 2,\n\tSquarePosterImage = 3,\n};"}

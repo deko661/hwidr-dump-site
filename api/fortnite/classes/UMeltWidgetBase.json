@@ -1,0 +1,1 @@
+{"name":"UMeltWidgetBase","parent":"ULTMWidgetBase","size":"0x3f0","members":{"pad_3c3":{"type":"uint8_t","offset":"0x3c3"},"CachedFillMutator":{"type":"class AFortAthenaMutator_Fill*","offset":"0x3e0"},"pad_3e8":{"type":"uint8_t","offset":"0x3e8"}},"functions":{}}

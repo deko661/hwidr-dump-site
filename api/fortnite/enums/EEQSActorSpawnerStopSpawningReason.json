@@ -1,0 +1,1 @@
+{"name":"EEQSActorSpawnerStopSpawningReason","values":{"Success":"0","Requeued":"1","EEQSActorSpawnerStopSpawningReason_MAX":"2","None":"4"},"content":"// Enum /Script/FortniteGame.EEQSActorSpawnerStopSpawningReason\nenum class EEQSActorSpawnerStopSpawningReason : uint8_t\n{\n\tSuccess = 0,\n\tRequeued = 1,\n\tEEQSActorSpawnerStopSpawningReason_MAX = 2,\n\tNone = 4,\n};"}

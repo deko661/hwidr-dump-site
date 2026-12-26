@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionComposite","parent":"UMaterialExpression","size":"0xd0","members":{"SubGraphName":{"type":"class FString","offset":"0xb0"},"InputExpressions":{"type":"class UMaterialExpressionPinBase*","offset":"0xc0"},"OutputExpressions":{"type":"class UMaterialExpressionPinBase*","offset":"0xc8"}},"functions":{}}

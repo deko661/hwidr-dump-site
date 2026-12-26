@@ -1,0 +1,1 @@
+{"name":"EPCGAppendMeshesFromPointsMode","values":{"SingleStaticMesh":"0","DynamicMesh":"1","EachAWithEachB":"2","EachAWithEveryB":"3"},"content":"// Enum /Script/PCGGeometryScriptInterop.EPCGAppendMeshesFromPointsMode\nenum class EPCGAppendMeshesFromPointsMode : uint8_t\n{\n\tSingleStaticMesh = 0,\n\tDynamicMesh = 1,\n\tEachAWithEachB = 2,\n\tEachAWithEveryB = 3,\n};"}

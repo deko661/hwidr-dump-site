@@ -1,0 +1,1 @@
+{"name":"EUAFOverlayDisabledMode","values":{"SkipAnimOp":"0","EUAFOverlayDisabledMode_MAX":"1","Coherent":"2"},"content":"// Enum /Script/UAFAnimNode.EUAFOverlayDisabledMode\nenum class EUAFOverlayDisabledMode : uint8_t\n{\n\tSkipAnimOp = 0,\n\tEUAFOverlayDisabledMode_MAX = 1,\n\tCoherent = 2,\n};"}

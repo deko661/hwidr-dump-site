@@ -1,0 +1,1 @@
+{"name":"EUAFVariableScope","values":{"Input":"0","Local":"1","EUAFVariableScope_MAX":"2"},"content":"// Enum /Script/UAF.EUAFVariableScope\nenum class EUAFVariableScope : uint8_t\n{\n\tInput = 0,\n\tLocal = 1,\n\tEUAFVariableScope_MAX = 2,\n};"}

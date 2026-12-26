@@ -1,0 +1,1 @@
+{"name":"PickupTypePersistenceInfo","parent":"","size":"0x10","members":{"PersistentPickupList":{"type":"struct TArray<struct FPickupPersistenceInfo>","offset":"0x0"}},"functions":{}}

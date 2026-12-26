@@ -1,0 +1,1 @@
+{"name":"UFortSimpleWidgetAnimationsPanel","parent":"UContentWidget","size":"0x1e8","members":{"pad_180":{"type":"uint8_t","offset":"0x180"},"OnAnimationsFinished":{"type":"struct FMulticastScriptDelegate","offset":"0x1b8"},"Animations":{"type":"struct TArray<struct FFortSimpleWidgetAnimations>","offset":"0x1c8"},"pad_1d8":{"type":"uint8_t","offset":"0x1d8"}},"functions":{}}

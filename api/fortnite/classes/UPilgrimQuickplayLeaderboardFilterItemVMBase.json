@@ -1,0 +1,1 @@
+{"name":"UPilgrimQuickplayLeaderboardFilterItemVMBase","parent":"UFortOptionItemVM","size":"0xa0","members":{"OppositeLabel":{"type":"class FText","offset":"0x80"},"bIsSelectable":{"type":"bool","offset":"0x90"},"pad_91":{"type":"uint8_t","offset":"0x91"},"TabBinding":{"type":"class UPilgrimQuickplayLeaderboardTabBinding*","offset":"0x98"}},"functions":{}}

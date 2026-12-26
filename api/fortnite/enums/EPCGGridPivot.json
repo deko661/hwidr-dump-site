@@ -1,0 +1,1 @@
+{"name":"EPCGGridPivot","values":{"Global":"0","LocalComponent":"1","Self":"2","Template":"3"},"content":"// Enum /Script/PCG.EPCGGridPivot\nenum class EPCGGridPivot : uint8_t\n{\n\tGlobal = 0,\n\tLocalComponent = 1,\n\tSelf = 2,\n\tTemplate = 3,\n};"}

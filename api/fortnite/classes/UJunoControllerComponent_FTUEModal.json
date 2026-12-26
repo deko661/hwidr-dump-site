@@ -1,0 +1,1 @@
+{"name":"UJunoControllerComponent_FTUEModal","parent":"UFortControllerComponent","size":"0x108","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"CurrentReleaseModalDelaySeconds":{"type":"float","offset":"0xe4"},"CurrentFTUEModalViewModel":{"type":"class UJunoFTUEModalViewModel*","offset":"0xe8"},"pad_f0":{"type":"uint8_t","offset":"0xf0"}},"functions":{}}

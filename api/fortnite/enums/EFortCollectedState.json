@@ -1,0 +1,1 @@
+{"name":"EFortCollectedState","values":{"Unknown":"0","Known":"1","Collected":"2","NewRecord":"3","NewlyCompleted":"4","EFortCollectedState_MAX":"5"},"content":"// Enum /Script/FortniteGame.EFortCollectedState\nenum class EFortCollectedState : uint8_t\n{\n\tUnknown = 0,\n\tKnown = 1,\n\tCollected = 2,\n\tNewRecord = 3,\n\tNewlyCompleted = 4,\n\tEFortCollectedState_MAX = 5,\n};"}

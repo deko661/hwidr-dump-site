@@ -1,0 +1,1 @@
+{"name":"EExtractSplineMode","values":{"PlaneCut":"1","PolygroupLoops":"2","Interactive":"3","EExtrudeMeshSelectionInteractionMode_MAX":"4"},"content":"// Enum /Script/MeshModelingToolsExp.EExtractSplineMode\nenum class EExtractSplineMode : uint8_t\n{\n\tPlaneCut = 1,\n\tPolygroupLoops = 2,\n\tInteractive = 3,\n\tEExtrudeMeshSelectionInteractionMode_MAX = 4,\n};"}

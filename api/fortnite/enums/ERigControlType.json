@@ -1,0 +1,1 @@
+{"name":"ERigControlType","values":{"Bool":"0","Integer":"1","Position":"2","Rotator":"3","TransformNoScale":"4","ScaleFloat":"5","Invalid":"6"},"content":"// Enum /Script/ControlRig.ERigControlType\nenum class ERigControlType : uint8_t\n{\n\tBool = 0,\n\tInteger = 1,\n\tPosition = 2,\n\tRotator = 3,\n\tTransformNoScale = 4,\n\tScaleFloat = 5,\n\tInvalid = 6,\n};"}

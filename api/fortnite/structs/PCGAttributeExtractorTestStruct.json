@@ -1,0 +1,1 @@
+{"name":"PCGAttributeExtractorTestStruct","parent":"","size":"0x10","members":{"DepthStruct":{"type":"struct FPCGAttributeExtractorTestStructDepth1","offset":"0x0"},"Object":{"type":"class UPCGAttributeExtractorTestObject*","offset":"0x8"}},"functions":{}}

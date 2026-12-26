@@ -1,0 +1,1 @@
+{"name":"BouncyChassisVehicleInstance","parent":"","size":"0x128","members":{"Spring":{"type":"struct FBouncyChassisVehicleBoxSpring","offset":"0x0"},"pad_b8":{"type":"uint8_t","offset":"0xb8"}},"functions":{}}

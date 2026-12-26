@@ -1,0 +1,1 @@
+{"name":"ENiagaraBoolDisplayMode","values":{"DisplayAlways":"0","DisplayIfFalse":"1","None":"2","Disable":"3"},"content":"// Enum /Script/Niagara.ENiagaraBoolDisplayMode\nenum class ENiagaraBoolDisplayMode : uint8_t\n{\n\tDisplayAlways = 0,\n\tDisplayIfFalse = 1,\n\tNone = 2,\n\tDisable = 3,\n};"}

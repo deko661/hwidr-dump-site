@@ -1,0 +1,1 @@
+{"name":"FItemComponentData_AddActorComponents","parent":"FItemComponentData","size":"0x10","members":{"ComponentsToAdd":{"type":"struct TArray<struct FItemDefinitionActorComponentToAdd>","offset":"0x0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortLlamaStoreDetailsBase","parent":"UCommonUserWidget","size":"0x350","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"OfferInfo":{"type":"class UFortStoreFrontOfferInfo*","offset":"0x330"},"ItemTileView":{"type":"class UCommonTileView*","offset":"0x338"},"pad_340":{"type":"uint8_t","offset":"0x340"}},"functions":{}}

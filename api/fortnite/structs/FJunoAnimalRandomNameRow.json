@@ -1,0 +1,1 @@
+{"name":"FJunoAnimalRandomNameRow","parent":"FTableRowBase","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"AnimalNames":{"type":"struct TArray<class FText>","offset":"0x8"},"AllowedAIDescriptorTags":{"type":"struct FGameplayTagContainer","offset":"0x18"}},"functions":{}}

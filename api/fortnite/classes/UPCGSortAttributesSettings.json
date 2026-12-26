@@ -1,0 +1,1 @@
+{"name":"UPCGSortAttributesSettings","parent":"UPCGSettings","size":"0xc0","members":{"pad_a4":{"type":"uint8_t","offset":"0xa4"},"SortAttributes":{"type":"struct TArray<struct FPCGSortAttributeEntry>","offset":"0xa8"},"bUseStableSort":{"type":"bool","offset":"0xb8"},"pad_b9":{"type":"uint8_t","offset":"0xb9"}},"functions":{}}

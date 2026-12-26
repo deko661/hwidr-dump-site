@@ -1,0 +1,1 @@
+{"name":"ReplayDataMoveSnapshot","parent":"","size":"0x20","members":{"Position":{"type":"struct FVector_NetQuantize","offset":"0x0"},"MovementStyle":{"type":"uint8_t","offset":"0x18"},"pad_19":{"type":"uint8_t","offset":"0x19"},"WorldTime":{"type":"uint16_t","offset":"0x1a"},"pad_1c":{"type":"uint8_t","offset":"0x1c"}},"functions":{}}

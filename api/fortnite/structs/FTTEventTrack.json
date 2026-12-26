@@ -1,0 +1,1 @@
+{"name":"FTTEventTrack","parent":"FTTTrackBase","size":"0x20","members":{"pad_d":{"type":"uint8_t","offset":"0xd"},"FunctionName":{"type":"struct FName","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"},"CurveKeys":{"type":"class UCurveFloat*","offset":"0x18"}},"functions":{}}

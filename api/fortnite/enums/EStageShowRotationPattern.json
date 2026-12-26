@@ -1,0 +1,1 @@
+{"name":"EStageShowRotationPattern","values":{"None":"0","Circle":"1","YouMustSelectGameModeFirst":"2","ESparksReadyUpErrors_MAX":"3"},"content":"// Enum /Script/SparksStageShowRuntime.EStageShowRotationPattern\nenum class EStageShowRotationPattern : uint8_t\n{\n\tNone = 0,\n\tCircle = 1,\n\tYouMustSelectGameModeFirst = 2,\n\tESparksReadyUpErrors_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"AtomPlacementResult","parent":"","size":"0x410","members":{"TransformDelta":{"type":"struct FTransform","offset":"0x0"},"ConnectionProxy":{"type":"struct FAtomConnectionProxy","offset":"0x60"},"PlacementType":{"type":"enum class EAtomPlacementType","offset":"0x400"},"pad_401":{"type":"uint8_t","offset":"0x401"}},"functions":{}}

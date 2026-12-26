@@ -1,0 +1,1 @@
+{"name":"FFortObjectiveFilter_HealingReceived","parent":"FFortObjectiveFilter_HealingBase","size":"0x170","members":{"pad_11c":{"type":"uint8_t","offset":"0x11c"},"pad_121":{"type":"uint8_t","offset":"0x121"},"HealSource":{"type":"struct FObjectiveSubjectTags","offset":"0x128"},"bRequireHealingReceivedFromTeammate":{"type":"bool","offset":"0x120"}},"functions":{}}

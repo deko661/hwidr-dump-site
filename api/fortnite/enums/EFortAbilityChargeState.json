@@ -1,0 +1,1 @@
+{"name":"EFortAbilityChargeState","values":{"None":"0","MaxCharge":"1","ChargingDown":"2","Stamina":"4","AmmoMagazine":"5"},"content":"// Enum /Script/FortniteGame.EFortAbilityChargeState\nenum class EFortAbilityChargeState : uint8_t\n{\n\tNone = 0,\n\tMaxCharge = 1,\n\tChargingDown = 2,\n\tStamina = 4,\n\tAmmoMagazine = 5,\n};"}

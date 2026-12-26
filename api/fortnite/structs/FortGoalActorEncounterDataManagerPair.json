@@ -1,0 +1,1 @@
+{"name":"FortGoalActorEncounterDataManagerPair","parent":"","size":"0x10","members":{"GoalActor":{"type":"class AActor*","offset":"0x0"},"EncounterDataManager":{"type":"class AFortAIDirectorDataManager*","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EParticleKey","values":{"Activate":"0","Trigger":"1","Static":"2","EEvaluationMethod_MAX":"3"},"content":"// Enum /Script/MovieSceneTracks.EParticleKey\nenum class EParticleKey : uint8_t\n{\n\tActivate = 0,\n\tTrigger = 1,\n\tStatic = 2,\n\tEEvaluationMethod_MAX = 3,\n};"}

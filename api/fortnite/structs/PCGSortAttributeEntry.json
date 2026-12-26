@@ -1,0 +1,1 @@
+{"name":"PCGSortAttributeEntry","parent":"","size":"0x38","members":{"InputSource":{"type":"struct FPCGAttributePropertyInputSelector","offset":"0x0"},"SortMethod":{"type":"enum class EPCGSortMethod","offset":"0x30"},"pad_31":{"type":"uint8_t","offset":"0x31"}},"functions":{}}

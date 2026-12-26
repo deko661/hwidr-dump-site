@@ -1,0 +1,1 @@
+{"name":"UFocusButton","parent":"UBacchusActionButton","size":"0x4c8","members":{"pad_499":{"type":"uint8_t","offset":"0x499"},"StartFocusingSprite":{"type":"class UPaperSprite*","offset":"0x4b8"},"StopFocusingSprite":{"type":"class UPaperSprite*","offset":"0x4c0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortMtxStoreOfferType","values":{"FoundersPack":"0","Unknown":"1","EFortMtxStoreOfferType_MAX":"2","Auto":"4"},"content":"// Enum /Script/FortniteUI.EFortMtxStoreOfferType\nenum class EFortMtxStoreOfferType : uint8_t\n{\n\tFoundersPack = 0,\n\tUnknown = 1,\n\tEFortMtxStoreOfferType_MAX = 2,\n\tAuto = 4,\n};"}

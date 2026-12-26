@@ -1,0 +1,1 @@
+{"name":"F_RGISocialSharedGameNameAndTag","parent":"","size":"0x50","members":{"GameName":{"type":"FString","offset":"0x0"},"Tag":{"type":"FString","offset":"0x10"},"FirstPartyAAlias":{"type":"FString","offset":"0x20"},"FirstPartyBAlias":{"type":"FString","offset":"0x30"},"FirstPartyBSuffix":{"type":"FString","offset":"0x40"}},"functions":{}}

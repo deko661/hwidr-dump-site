@@ -1,0 +1,1 @@
+{"name":"EFortConversationPartyState","values":{"None":"0","Active":"1","Joined":"2","Invitable":"3","Invited":"4"},"content":"// Enum /Script/FortniteUI.EFortConversationPartyState\nenum class EFortConversationPartyState : uint8_t\n{\n\tNone = 0,\n\tActive = 1,\n\tJoined = 2,\n\tInvitable = 3,\n\tInvited = 4,\n};"}

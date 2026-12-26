@@ -1,0 +1,1 @@
+{"name":"HitBuildingDamageOverride","parent":"","size":"0x58","members":{"VehicleDriverTagQuery":{"type":"struct FGameplayTagQuery","offset":"0x0"},"DestructionAngle":{"type":"float","offset":"0x48"},"MinDestructionSpeedKmh":{"type":"float","offset":"0x4c"},"DamageGE":{"type":"class UGameplayEffect*","offset":"0x50"}},"functions":{}}

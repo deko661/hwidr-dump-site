@@ -1,0 +1,1 @@
+{"name":"AExtractionCoreMenu","parent":"AImGuiDebugMenuBase","size":"0x450","members":{"pad_2a0":{"type":"uint8_t","offset":"0x2a0"},"ActiveExtension":{"type":"class UExtractionCoreMenuExtension*","offset":"0x448"}},"functions":{}}

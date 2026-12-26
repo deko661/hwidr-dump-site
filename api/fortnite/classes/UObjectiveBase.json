@@ -1,0 +1,1 @@
+{"name":"UObjectiveBase","parent":"UObject","size":"0x98","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"OwningDefinition":{"type":"struct TScriptInterface<class UObject>","offset":"0x88"}},"functions":{}}

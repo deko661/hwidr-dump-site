@@ -1,0 +1,1 @@
+{"name":"UZoneGraphDisturbanceAnnotationTest","parent":"UZoneGraphAnnotationTest","size":"0x50","members":{"Offset":{"type":"struct FVector","offset":"0x30"},"duration":{"type":"float","offset":"0x48"},"DangerRadius":{"type":"float","offset":"0x4c"}},"functions":{}}

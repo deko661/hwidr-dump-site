@@ -1,0 +1,1 @@
+{"name":"FLiveLinkTransformFrameData","parent":"FLiveLinkBaseFrameData","size":"0xc0","members":{"pad_5c":{"type":"uint8_t","offset":"0x5c"},"Transform":{"type":"struct FTransform","offset":"0x60"}},"functions":{}}

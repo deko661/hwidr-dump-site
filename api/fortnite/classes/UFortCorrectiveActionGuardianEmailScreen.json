@@ -1,0 +1,1 @@
+{"name":"UFortCorrectiveActionGuardianEmailScreen","parent":"UFortCorrectiveActionScreen","size":"0x4e0","members":{"pad_4d0":{"type":"uint8_t","offset":"0x4d0"},"InputField_GuardianEmailEntry":{"type":"class UFortInputField*","offset":"0x4d8"}},"functions":{}}

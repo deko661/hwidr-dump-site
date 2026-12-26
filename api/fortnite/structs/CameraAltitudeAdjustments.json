@@ -1,0 +1,1 @@
+{"name":"CameraAltitudeAdjustments","parent":"","size":"0x10","members":{"Altitude":{"type":"float","offset":"0x0"},"FogHeightFalloff":{"type":"float","offset":"0x4"},"HeightFogZOffset":{"type":"float","offset":"0x8"},"FogDensity":{"type":"float","offset":"0xc"}},"functions":{}}

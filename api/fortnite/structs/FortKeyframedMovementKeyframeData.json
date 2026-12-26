@@ -1,0 +1,1 @@
+{"name":"FortKeyframedMovementKeyframeData","parent":"","size":"0x90","members":{"Transform":{"type":"struct FTransform","offset":"0x0"},"CubicBezierEasingParameters":{"type":"struct FVector4","offset":"0x60"},"time":{"type":"float","offset":"0x80"},"pad_84":{"type":"uint8_t","offset":"0x84"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FortRuntimeLandscapeCachedPlatformData","parent":"","size":"0xe8","members":{"PrecachedSettings":{"type":"struct FFortRuntimeLandscapeComponentPrecacheSettings","offset":"0x0"},"PrecachedData":{"type":"struct FFortRuntimeLandscapeComponentPrecachedData","offset":"0x20"}},"functions":{}}

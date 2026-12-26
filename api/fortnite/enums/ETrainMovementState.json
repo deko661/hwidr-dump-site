@@ -1,0 +1,1 @@
+{"name":"ETrainMovementState","values":{"Moving":"0","Express":"1","Stopped":"2","North":"4","East":"5"},"content":"// Enum /Script/TrainCoreRuntime.ETrainMovementState\nenum class ETrainMovementState : uint8_t\n{\n\tMoving = 0,\n\tExpress = 1,\n\tStopped = 2,\n\tNorth = 4,\n\tEast = 5,\n};"}

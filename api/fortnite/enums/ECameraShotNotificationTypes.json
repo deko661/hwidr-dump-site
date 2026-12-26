@@ -1,0 +1,1 @@
+{"name":"ECameraShotNotificationTypes","values":{"Notification":"0","TitleScreen":"1","None":"2","ECampaignCustomizationCategory_MAX":"3"},"content":"// Enum /Script/FortniteGame.ECameraShotNotificationTypes\nenum class ECameraShotNotificationTypes : uint8_t\n{\n\tNotification = 0,\n\tTitleScreen = 1,\n\tNone = 2,\n\tECampaignCustomizationCategory_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EFortInstigatorOwnerHandlingHandling","values":{"Allowed":"0","Prohibited":"1","ActualIntensity":"2","Max_None":"3"},"content":"// Enum /Script/FortniteGame.EFortInstigatorOwnerHandlingHandling\nenum class EFortInstigatorOwnerHandlingHandling : uint8_t\n{\n\tAllowed = 0,\n\tProhibited = 1,\n\tActualIntensity = 2,\n\tMax_None = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"XpBoosterCalculator","parent":"","size":"0x60","members":{"Instances":{"type":"struct TArray<struct FXpBoosterInstance>","offset":"0x0"},"BoosterDefinitionCache":{"type":"uint8_t>","offset":"0x10"},"pad_20":{"type":"uint8_t","offset":"0x20"}},"functions":{}}

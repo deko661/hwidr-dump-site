@@ -1,0 +1,1 @@
+{"name":"LLMFacts","parent":"","size":"0x18","members":{"RegistryType":{"type":"struct FDataRegistryType","offset":"0x0"},"KnowledgeType":{"type":"enum class EFactKnowledgeType","offset":"0x4"},"pad_5":{"type":"uint8_t","offset":"0x5"},"FactMap":{"type":"uint8_t>","offset":"0x8"}},"functions":{}}

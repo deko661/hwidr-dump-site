@@ -1,0 +1,1 @@
+{"name":"EMediaIOInputType","values":{"Fill":"0","EMediaIOInputType_MAX":"1","TopFieldFirst":"2"},"content":"// Enum /Script/MediaIOCore.EMediaIOInputType\nenum class EMediaIOInputType : uint8_t\n{\n\tFill = 0,\n\tEMediaIOInputType_MAX = 1,\n\tTopFieldFirst = 2,\n};"}

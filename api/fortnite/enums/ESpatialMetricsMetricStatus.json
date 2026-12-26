@@ -1,0 +1,1 @@
+{"name":"ESpatialMetricsMetricStatus","values":{"Good":"0","Critical":"1","ESpatialMetricsMetricStatus_MAX":"2","None":"4"},"content":"// Enum /Script/SpatialMetricsCore.ESpatialMetricsMetricStatus\nenum class ESpatialMetricsMetricStatus : uint8_t\n{\n\tGood = 0,\n\tCritical = 1,\n\tESpatialMetricsMetricStatus_MAX = 2,\n\tNone = 4,\n};"}

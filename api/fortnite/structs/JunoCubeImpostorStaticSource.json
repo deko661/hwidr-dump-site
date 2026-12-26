@@ -1,0 +1,1 @@
+{"name":"JunoCubeImpostorStaticSource","parent":"","size":"0x18","members":{"SourcePackage":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Pieces":{"type":"struct TArray<struct FJunoCubeImpostorStaticPiece>","offset":"0x8"}},"functions":{}}

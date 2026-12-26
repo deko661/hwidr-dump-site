@@ -1,0 +1,1 @@
+{"name":"EPriorityInsertion","values":{"AfterReferenceTag":"0","EPriorityInsertion_MAX":"1","Overlap":"2"},"content":"// Enum /Script/FortniteGame.EPriorityInsertion\nenum class EPriorityInsertion : uint8_t\n{\n\tAfterReferenceTag = 0,\n\tEPriorityInsertion_MAX = 1,\n\tOverlap = 2,\n};"}

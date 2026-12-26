@@ -1,0 +1,1 @@
+{"name":"EJunoMinifigNeckAccConstraint","values":{"NoConstraint":"0","EJunoMinifigNeckAccConstraint_MAX":"1","None":"2"},"content":"// Enum /Script/FigureCharacterNativeRuntime.EJunoMinifigNeckAccConstraint\nenum class EJunoMinifigNeckAccConstraint : uint8_t\n{\n\tNoConstraint = 0,\n\tEJunoMinifigNeckAccConstraint_MAX = 1,\n\tNone = 2,\n};"}

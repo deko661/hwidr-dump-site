@@ -1,0 +1,1 @@
+{"name":"EOffOnCustom","values":{"Off":"0","Custom":"1","Home":"2","MAX":"3"},"content":"// Enum /Script/FortniteGame.EOffOnCustom\nenum class EOffOnCustom : uint8_t\n{\n\tOff = 0,\n\tCustom = 1,\n\tHome = 2,\n\tMAX = 3,\n};"}

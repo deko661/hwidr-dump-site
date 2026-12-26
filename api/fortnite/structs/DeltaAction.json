@@ -1,0 +1,1 @@
+{"name":"DeltaAction","parent":"","size":"0x20","members":{"ActorGuid":{"type":"struct FGuid","offset":"0x0"},"CommitTime":{"type":"struct FDateTime","offset":"0x10"},"DataHash":{"type":"uint32_t","offset":"0x18"},"pad_1c":{"type":"uint8_t","offset":"0x1c"}},"functions":{}}

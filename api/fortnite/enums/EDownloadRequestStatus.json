@@ -1,0 +1,1 @@
+{"name":"EDownloadRequestStatus","values":{"InProgress":"0","EDownloadRequestStatus_MAX":"1","Default":"2"},"content":"// Enum /Script/FortniteGame.EDownloadRequestStatus\nenum class EDownloadRequestStatus : uint8_t\n{\n\tInProgress = 0,\n\tEDownloadRequestStatus_MAX = 1,\n\tDefault = 2,\n};"}

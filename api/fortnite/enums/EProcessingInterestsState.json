@@ -1,0 +1,1 @@
+{"name":"EProcessingInterestsState","values":{"None":"0","Completed":"1","EProcessingInterestsState_MAX":"2","NoProgress":"4"},"content":"// Enum /Script/FortniteUI.EProcessingInterestsState\nenum class EProcessingInterestsState : uint8_t\n{\n\tNone = 0,\n\tCompleted = 1,\n\tEProcessingInterestsState_MAX = 2,\n\tNoProgress = 4,\n};"}

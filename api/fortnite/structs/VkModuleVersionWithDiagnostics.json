@@ -1,0 +1,1 @@
+{"name":"VkModuleVersionWithDiagnostics","parent":"","size":"0x20","members":{"Version":{"type":"struct FVKModuleVersion","offset":"0x0"},"Diagnostics":{"type":"struct FVkVerseDiagnostics","offset":"0x14"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FallDamageBlockedData","parent":"","size":"0x30","members":{"BlockedBy":{"type":"struct FGameplayTagContainer","offset":"0x0"},"TotalDamage":{"type":"float","offset":"0x20"},"BlockedDamage":{"type":"float","offset":"0x24"},"Count":{"type":"uint8_t","offset":"0x28"},"pad_29":{"type":"uint8_t","offset":"0x29"}},"functions":{}}

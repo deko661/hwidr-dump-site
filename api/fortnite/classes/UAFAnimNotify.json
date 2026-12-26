@@ -1,0 +1,1 @@
+{"name":"UAFAnimNotify","parent":"UAnimNotify","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Handler":{"type":"class UAFNotifyHandler*","offset":"0x38"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ETakeAssetSnapshotFailureReason","values":{"Unknown":"0","ConnectionFailed":"1","ETakeAssetSnapshotFailureReason_MAX":"2","None":"4"},"content":"// Enum /Script/MemorySnapshot.ETakeAssetSnapshotFailureReason\nenum class ETakeAssetSnapshotFailureReason : uint8_t\n{\n\tUnknown = 0,\n\tConnectionFailed = 1,\n\tETakeAssetSnapshotFailureReason_MAX = 2,\n\tNone = 4,\n};"}

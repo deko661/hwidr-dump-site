@@ -1,0 +1,1 @@
+{"name":"UFortCosmeticItemTexture","parent":"UFortCosmeticVariantBackedByArray","size":"0x1e0","members":{"pad_79":{"type":"uint8_t","offset":"0x79"},"ItemTextureVar":{"type":"struct FItemTextureVariantDef","offset":"0x80"}},"functions":{}}

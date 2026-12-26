@@ -1,0 +1,1 @@
+{"name":"UFortMobileButtonBehaviorComponent_RegistryFlagVisibility","parent":"UFortMobileButtonBehaviorComponent_Visibility","size":"0x90","members":{"pad_51":{"type":"uint8_t","offset":"0x51"},"LevelToTest":{"type":"float","offset":"0x60"},"pad_64":{"type":"uint8_t","offset":"0x64"},"RegistryToTest":{"type":"struct FScalableFloat","offset":"0x68"}},"functions":{}}

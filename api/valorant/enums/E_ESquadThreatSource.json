@@ -1,0 +1,1 @@
+{"name":"E_ESquadThreatSource","values":{"Sight":"0","Sound":"1","Damage":"2","GameMode":"3","ESquadThreatSource_MAX":"4"},"content":"// Object index 17938\n    enum class E_ESquadThreatSource : std::uint8_t\n    {\n        Sight = 0,\n        Sound = 1,\n        Damage = 2,\n        GameMode = 3,\n        ESquadThreatSource_MAX = 4,\n    };"}

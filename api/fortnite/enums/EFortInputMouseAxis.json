@@ -1,0 +1,1 @@
+{"name":"EFortInputMouseAxis","values":{"X":"0","Both":"1","Move":"2","MAX":"3"},"content":"// Enum /Script/FortniteGame.EFortInputMouseAxis\nenum class EFortInputMouseAxis : uint8_t\n{\n\tX = 0,\n\tBoth = 1,\n\tMove = 2,\n\tMAX = 3,\n};"}

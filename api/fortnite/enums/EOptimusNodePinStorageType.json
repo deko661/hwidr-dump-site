@@ -1,0 +1,1 @@
+{"name":"EOptimusNodePinStorageType","values":{"Value":"0","EOptimusNodePinStorageType_MAX":"1","Undefined":"2"},"content":"// Enum /Script/OptimusCore.EOptimusNodePinStorageType\nenum class EOptimusNodePinStorageType : uint8_t\n{\n\tValue = 0,\n\tEOptimusNodePinStorageType_MAX = 1,\n\tUndefined = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"RollbackNetStartupActorInfo","parent":"","size":"0x90","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Archetype":{"type":"class UObject*","offset":"0x8"},"pad_10":{"type":"uint8_t","offset":"0x10"},"ObjReferences":{"type":"struct TArray<class UObject*>","offset":"0x80"}},"functions":{}}

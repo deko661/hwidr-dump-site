@@ -1,0 +1,1 @@
+{"name":"UFortSocialInteractionVM","parent":"UFortPerUserViewModel","size":"0xa0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"InteractionType":{"type":"enum class ESocialInteractionType","offset":"0x78"},"pad_79":{"type":"uint8_t","offset":"0x79"}},"functions":{}}

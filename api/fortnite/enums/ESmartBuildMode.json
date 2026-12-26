@@ -1,0 +1,1 @@
+{"name":"ESmartBuildMode","values":{"None":"0","Box":"1","Tower":"2","ESmartBuildMode_MAX":"3","Facebook":"4","Steam":"5","Playstation":"6"},"content":"// Enum /Script/FortniteGame.ESmartBuildMode\nenum class ESmartBuildMode : uint8_t\n{\n\tNone = 0,\n\tBox = 1,\n\tTower = 2,\n\tESmartBuildMode_MAX = 3,\n\tFacebook = 4,\n\tSteam = 5,\n\tPlaystation = 6,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UFortPickupComponent_ItemAttachedActor","parent":"UActorComponent","size":"0xc0","members":{"AttachedActor":{"type":"class AActor*","offset":"0xb8"}},"functions":{}}

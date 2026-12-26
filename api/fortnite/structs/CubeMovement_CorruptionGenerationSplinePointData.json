@@ -1,0 +1,1 @@
+{"name":"CubeMovement_CorruptionGenerationSplinePointData","parent":"","size":"0x70","members":{"SplinePointTransform":{"type":"struct FTransform","offset":"0x0"},"SplinePercentComplete":{"type":"float","offset":"0x60"},"pad_64":{"type":"uint8_t","offset":"0x64"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortPopupModal","parent":"UUserWidget","size":"0x318","members":{"pad_2f0":{"type":"uint8_t","offset":"0x2f0"},"IconTextButton_Close":{"type":"class UCommonButtonBase*","offset":"0x308"},"Button_CloseTouch":{"type":"class UCommonButtonBase*","offset":"0x310"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EPlacementConflictKind","values":{"PlacementCategory":"0","EPlacementConflictKind_MAX":"1","Classic":"2"},"content":"// Enum /Script/FortniteGame.EPlacementConflictKind\nenum class EPlacementConflictKind : uint8_t\n{\n\tPlacementCategory = 0,\n\tEPlacementConflictKind_MAX = 1,\n\tClassic = 2,\n};"}

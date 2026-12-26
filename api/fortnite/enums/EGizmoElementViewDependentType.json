@@ -1,0 +1,1 @@
+{"name":"EGizmoElementViewDependentType","values":{"None":"0","Plane":"1","Begin":"2","EInputCaptureRequestType_MAX":"3"},"content":"// Enum /Script/InteractiveToolsFramework.EGizmoElementViewDependentType\nenum class EGizmoElementViewDependentType : uint8_t\n{\n\tNone = 0,\n\tPlane = 1,\n\tBegin = 2,\n\tEInputCaptureRequestType_MAX = 3,\n};"}

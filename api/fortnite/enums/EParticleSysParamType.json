@@ -1,0 +1,1 @@
+{"name":"EParticleSysParamType","values":{"PSPT_None":"0","PSPT_ScalarRand":"1","PSPT_VectorRand":"2","PSPT_Actor":"3","PSPT_VectorUnitRand":"4"},"content":"// Enum /Script/CascadeRuntime.EParticleSysParamType\nenum class EParticleSysParamType : uint8_t\n{\n\tPSPT_None = 0,\n\tPSPT_ScalarRand = 1,\n\tPSPT_VectorRand = 2,\n\tPSPT_Actor = 3,\n\tPSPT_VectorUnitRand = 4,\n};"}

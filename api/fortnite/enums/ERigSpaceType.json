@@ -1,0 +1,1 @@
+{"name":"ERigSpaceType","values":{"Global":"0","Control":"1","ERigSpaceType_MAX":"2","TransformPose":"4"},"content":"// Enum /Script/ControlRig.ERigSpaceType\nenum class ERigSpaceType : uint8_t\n{\n\tGlobal = 0,\n\tControl = 1,\n\tERigSpaceType_MAX = 2,\n\tTransformPose = 4,\n};"}

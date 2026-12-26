@@ -1,0 +1,1 @@
+{"name":"EInputAliasInhibitorFlags","values":{"None":"65","IsPending":"1","Default":"64","Animatable":"129"},"content":"// Enum /Script/InputPromptManagerRuntime.EInputAliasInhibitorFlags\nenum class EInputAliasInhibitorFlags : uint8_t\n{\n\tNone = 0,\n\tIsPending = 1,\n\tDefault = 64,\n\tNone = 65,\n\tAnimatable = 129,\n};"}

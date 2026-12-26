@@ -1,0 +1,1 @@
+{"name":"ChatCompletionUsage","parent":"","size":"0x50","members":{"PromptTokenCount":{"type":"uint8_t","offset":"0x0"},"CompletionTokenCount":{"type":"uint8_t","offset":"0x10"},"TotalTokenCount":{"type":"uint8_t","offset":"0x20"},"ThinkingTokenCount":{"type":"uint8_t","offset":"0x30"},"CachedPromptTokenCount":{"type":"uint8_t","offset":"0x40"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortSidebarCollectionScreenEditTags","parent":"UAthenaCollectionScreenBase","size":"0x750","members":{"SocialTagCollectionData":{"type":"class UFortCollectionDataSocialTag*","offset":"0x6e0"},"SocialTagCategory":{"type":"enum class ESocialTagCategory","offset":"0x6e8"},"pad_6e9":{"type":"uint8_t","offset":"0x6e9"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"E_ENiagaraAgeUpdateMode","values":{"TickDeltaTime":"0","DesiredAge":"1","DesiredAgeNoSeek":"2","ENiagaraAgeUpdateMode_MAX":"3"},"content":"// Object index 14738\n    enum class E_ENiagaraAgeUpdateMode : std::uint8_t\n    {\n        TickDeltaTime = 0,\n        DesiredAge = 1,\n        DesiredAgeNoSeek = 2,\n        ENiagaraAgeUpdateMode_MAX = 3,\n    };"}

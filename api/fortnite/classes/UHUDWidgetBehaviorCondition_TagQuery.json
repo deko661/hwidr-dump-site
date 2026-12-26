@@ -1,0 +1,1 @@
+{"name":"UHUDWidgetBehaviorCondition_TagQuery","parent":"UHUDWidgetBehaviorConditionBase","size":"0x98","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"ContainerMonitor":{"type":"class UButtonBehaviorComponentTagContainerMonitor*","offset":"0x48"},"TagQuery":{"type":"struct FGameplayTagQuery","offset":"0x50"}},"functions":{}}

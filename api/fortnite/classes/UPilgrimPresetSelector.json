@@ -1,0 +1,1 @@
+{"name":"UPilgrimPresetSelector","parent":"UPilgrimPresetSelectorBase","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PilgrimPresetConfiguration":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x28"},"OwningPlayer":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x30"},"pad_38":{"type":"uint8_t","offset":"0x38"}},"functions":{}}

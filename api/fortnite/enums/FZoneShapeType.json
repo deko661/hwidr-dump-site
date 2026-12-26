@@ -1,0 +1,1 @@
+{"name":"FZoneShapeType","values":{"Spline":"0","FZoneShapeType_MAX":"1","Off":"2"},"content":"// Enum /script/ZoneGraph.FZoneShapeType\nenum class FZoneShapeType : uint8_t\n{\n\tSpline = 0,\n\tFZoneShapeType_MAX = 1,\n\tOff = 2,\n};"}

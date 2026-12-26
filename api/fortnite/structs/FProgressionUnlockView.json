@@ -1,0 +1,1 @@
+{"name":"FProgressionUnlockView","parent":"FProgressionView","size":"0x90","members":{"State":{"type":"struct FProgressionUnlockState","offset":"0x38"},"Description":{"type":"struct FProgressionViewDescription","offset":"0x40"},"Icon":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x70"}},"functions":{}}

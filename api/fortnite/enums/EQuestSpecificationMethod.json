@@ -1,0 +1,1 @@
+{"name":"EQuestSpecificationMethod","values":{"Static":"0","ServiceProvider":"1","Hide":"2","Custom":"3"},"content":"// Enum /Script/FortniteGame.EQuestSpecificationMethod\nenum class EQuestSpecificationMethod : uint8_t\n{\n\tStatic = 0,\n\tServiceProvider = 1,\n\tHide = 2,\n\tCustom = 3,\n};"}

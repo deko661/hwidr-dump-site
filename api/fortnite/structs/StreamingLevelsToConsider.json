@@ -1,0 +1,1 @@
+{"name":"StreamingLevelsToConsider","parent":"","size":"0x28","members":{"StreamingLevels":{"type":"struct TArray<class ULevelStreaming*>","offset":"0x0"},"pad_10":{"type":"uint8_t","offset":"0x10"}},"functions":{}}

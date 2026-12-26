@@ -1,0 +1,1 @@
+{"name":"EFortTeam","values":{"Spectator":"0","Monster":"1","HumanPvP_Team2":"2","None":"4","AddPersistentConversation":"255"},"content":"// Enum /Script/FortniteGame.EFortTeam\nenum class EFortTeam : uint8_t\n{\n\tSpectator = 0,\n\tMonster = 1,\n\tHumanPvP_Team2 = 2,\n\tNone = 4,\n\tAddPersistentConversation = 255,\n};"}

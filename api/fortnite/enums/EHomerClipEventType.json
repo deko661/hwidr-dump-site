@@ -1,0 +1,1 @@
+{"name":"EHomerClipEventType","values":{"Emote":"0","COUNT":"1","DefeatTarget":"2","EDuelGoal_MAX":"3"},"content":"// Enum /Script/HomerUI.EHomerClipEventType\nenum class EHomerClipEventType : uint8_t\n{\n\tEmote = 0,\n\tCOUNT = 1,\n\tDefeatTarget = 2,\n\tEDuelGoal_MAX = 3,\n};"}

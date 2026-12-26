@@ -1,0 +1,1 @@
+{"name":"UAudioWorldizationData","parent":"UDataAsset","size":"0xa8","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Settings":{"type":"struct FAudioWorldizationSettings","offset":"0x28"}},"functions":{}}

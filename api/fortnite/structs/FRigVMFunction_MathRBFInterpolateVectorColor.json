@@ -1,0 +1,1 @@
+{"name":"FRigVMFunction_MathRBFInterpolateVectorColor","parent":"FRigVMFunction_MathRBFInterpolateVectorBase","size":"0xd0","members":{"Targets":{"type":"struct TArray<struct FMathRBFInterpolateVectorColor_Target>","offset":"0xb0"},"Output":{"type":"struct FLinearColor","offset":"0xc0"}},"functions":{}}

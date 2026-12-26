@@ -1,0 +1,1 @@
+{"name":"FFortObjectiveFilter_AnyRevive","parent":"FObjectiveFilter","size":"0x140","members":{"RevivingPlayer":{"type":"struct FObjectiveSubjectTags_Progressible","offset":"0xa0"},"AllowedReviveTypes":{"type":"int32_t","offset":"0xf0"},"pad_f4":{"type":"uint8_t","offset":"0xf4"},"AllowedRespawnReasons":{"type":"struct FGameplayTagQuery","offset":"0xf8"}},"functions":{}}

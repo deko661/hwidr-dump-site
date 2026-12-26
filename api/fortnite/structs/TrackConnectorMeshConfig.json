@@ -1,0 +1,1 @@
+{"name":"TrackConnectorMeshConfig","parent":"","size":"0x10","members":{"InclineSideA":{"type":"enum class ETrackIncline","offset":"0x0"},"InclineSideB":{"type":"enum class ETrackIncline","offset":"0x1"},"pad_2":{"type":"uint8_t","offset":"0x2"},"Mesh":{"type":"class UStaticMesh*","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"DeleteActorRecord","parent":"","size":"0x30","members":{"RecordID":{"type":"uint64_t","offset":"0x0"},"ActorID":{"type":"struct FName","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"},"ActorClass":{"type":"uint8_t","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortQuestDefinitionComponent_UrgentQuest","parent":"UFortQuestDefinitionComponent","size":"0x1d0","members":{"UrgentQuestSettings":{"type":"struct FUrgentQuestSettings","offset":"0x40"}},"functions":{}}

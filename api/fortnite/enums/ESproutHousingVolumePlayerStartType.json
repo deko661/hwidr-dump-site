@@ -1,0 +1,1 @@
+{"name":"ESproutHousingVolumePlayerStartType","values":{"None":"2","Priority":"1","NPC":"3"},"content":"// Enum /Script/SproutNativeRuntime.ESproutHousingVolumePlayerStartType\nenum class ESproutHousingVolumePlayerStartType : uint8_t\n{\n\tNone = 0,\n\tPriority = 1,\n\tNone = 2,\n\tNPC = 3,\n};"}

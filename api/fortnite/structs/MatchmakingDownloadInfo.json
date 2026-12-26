@@ -1,0 +1,1 @@
+{"name":"MatchmakingDownloadInfo","parent":"","size":"0x10","members":{"bIsDownloading":{"type":"bool","offset":"0x0"},"DownloadType":{"type":"enum class EFortUIDownloadType","offset":"0x1"},"pad_2":{"type":"uint8_t","offset":"0x2"},"Progress":{"type":"float","offset":"0x4"},"DownloadSize":{"type":"int64_t","offset":"0x8"}},"functions":{}}

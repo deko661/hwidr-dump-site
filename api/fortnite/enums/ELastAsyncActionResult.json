@@ -1,0 +1,1 @@
+{"name":"ELastAsyncActionResult","values":{"None":"0","Success":"1","ELastAsyncActionResult_MAX":"2"},"content":"// Enum /Script/FortniteUI.ELastAsyncActionResult\nenum class ELastAsyncActionResult : uint8_t\n{\n\tNone = 0,\n\tSuccess = 1,\n\tELastAsyncActionResult_MAX = 2,\n};"}

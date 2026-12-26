@@ -1,0 +1,1 @@
+{"name":"UParticipantDefinitionComponent","parent":"UFortUserOptionContainerComponent","size":"0x1a0","members":{"pad_170":{"type":"uint8_t","offset":"0x170"},"ParticipantDefinition":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x178"},"RequiredTag":{"type":"struct FGameplayTag","offset":"0x198"},"NavMeshTag":{"type":"struct FName","offset":"0x19c"}},"functions":{}}

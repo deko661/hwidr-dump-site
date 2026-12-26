@@ -1,0 +1,1 @@
+{"name":"UExtractableCollectionFilterItemVM","parent":"UFortFilterItemVM","size":"0x88","members":{"FilterType":{"type":"enum class EExtractableCollectionFilter","offset":"0x80"},"pad_81":{"type":"uint8_t","offset":"0x81"},"SeasonBaseVersion":{"type":"int32_t","offset":"0x84"}},"functions":{}}

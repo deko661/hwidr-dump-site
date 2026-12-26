@@ -1,0 +1,1 @@
+{"name":"UFortTournamentSeriesVM","parent":"UMVVMViewModelBase","size":"0xa0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CachedTournaments":{"type":"struct TArray<class UFortTournamentVM*>","offset":"0x68"},"pad_78":{"type":"uint8_t","offset":"0x78"},"FakeData":{"type":"uint8_t","offset":"0x88"}},"functions":{}}

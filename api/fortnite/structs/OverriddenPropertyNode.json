@@ -1,0 +1,1 @@
+{"name":"OverriddenPropertyNode","parent":"","size":"0x50","members":{"NodeId":{"type":"struct FOverriddenPropertyNodeID","offset":"0x0"},"Operation":{"type":"enum class EOverriddenPropertyOperation","offset":"0x38"},"pad_39":{"type":"uint8_t","offset":"0x39"}},"functions":{}}

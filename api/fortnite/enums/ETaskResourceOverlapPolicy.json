@@ -1,0 +1,1 @@
+{"name":"ETaskResourceOverlapPolicy","values":{"StartOnTop":"0","RequestCancelAndStartOnTop":"1","ETaskResourceOverlapPolicy_MAX":"2","Offset":"4"},"content":"// Enum /Script/GameplayTasks.ETaskResourceOverlapPolicy\nenum class ETaskResourceOverlapPolicy : uint8_t\n{\n\tStartOnTop = 0,\n\tRequestCancelAndStartOnTop = 1,\n\tETaskResourceOverlapPolicy_MAX = 2,\n\tOffset = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ECommonNumericType","values":{"Number":"0","Seconds":"1","ECommonNumericType_MAX":"2","FadeOnly":"4"},"content":"// Enum /Script/CommonUI.ECommonNumericType\nenum class ECommonNumericType : uint8_t\n{\n\tNumber = 0,\n\tSeconds = 1,\n\tECommonNumericType_MAX = 2,\n\tFadeOnly = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FortContinuousModulatorConfig","parent":"","size":"0x28","members":{"VolumeRange":{"type":"struct FVector2D","offset":"0x0"},"PitchRange":{"type":"struct FVector2D","offset":"0x10"},"VolumeMode":{"type":"uint8_t","offset":"0x20"},"PitchMode":{"type":"uint8_t","offset":"0x21"},"pad_22":{"type":"uint8_t","offset":"0x22"}},"functions":{}}

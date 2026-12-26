@@ -1,0 +1,1 @@
+{"name":"UNiagaraSimulationStageBase","parent":"UNiagaraMergeable","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Script":{"type":"class UNiagaraScript*","offset":"0x28"},"SimulationStageName":{"type":"struct FName","offset":"0x30"},"pad_35":{"type":"uint8_t","offset":"0x35"},"bEnabled":{"type":"bool","offset":"0x34"}},"functions":{}}

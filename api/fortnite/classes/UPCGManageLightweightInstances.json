@@ -1,0 +1,1 @@
+{"name":"UPCGManageLightweightInstances","parent":"UPCGManagedActors","size":"0x70","members":{"GeneratedLWIs":{"type":"struct TSet<uint8_t>","offset":"0x60"}},"functions":{}}

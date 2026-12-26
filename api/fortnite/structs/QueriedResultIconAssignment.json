@@ -1,0 +1,1 @@
+{"name":"QueriedResultIconAssignment","parent":"","size":"0x18","members":{"SpriteToUse":{"type":"class UPaperSprite*","offset":"0x0"},"QueriedIconComponents":{"type":"struct TArray<class UFortMobileButtonBehaviorComponent_IconPicker*>","offset":"0x8"}},"functions":{}}

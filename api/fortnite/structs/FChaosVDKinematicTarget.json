@@ -1,0 +1,1 @@
+{"name":"FChaosVDKinematicTarget","parent":"FChaosVDWrapperDataBase","size":"0x50","members":{"pad_9":{"type":"uint8_t","offset":"0x9"},"Rotation":{"type":"struct FQuat","offset":"0x10"},"Position":{"type":"struct FVector","offset":"0x30"},"Mode":{"type":"enum class EChaosVDKinematicTargetMode","offset":"0x48"},"pad_4c":{"type":"uint8_t","offset":"0x4c"}},"functions":{}}

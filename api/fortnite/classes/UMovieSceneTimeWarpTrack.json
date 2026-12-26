@@ -1,0 +1,1 @@
+{"name":"UMovieSceneTimeWarpTrack","parent":"UMovieSceneTrack","size":"0x118","members":{"pad_f8":{"type":"uint8_t","offset":"0xf8"},"Sections":{"type":"struct TArray<class UMovieSceneSection*>","offset":"0x100"},"bIsActiveTimeWarp":{"type":"bool","offset":"0x110"},"pad_111":{"type":"uint8_t","offset":"0x111"}},"functions":{}}

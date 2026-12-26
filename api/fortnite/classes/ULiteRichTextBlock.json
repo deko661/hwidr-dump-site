@@ -1,0 +1,1 @@
+{"name":"ULiteRichTextBlock","parent":"UCommonRichTextBlock","size":"0x810","members":{"pad_7dc":{"type":"uint8_t","offset":"0x7dc"},"RichTextTags":{"type":"struct FLiteRichTextTags","offset":"0x7f0"}},"functions":{}}

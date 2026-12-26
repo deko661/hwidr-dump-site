@@ -1,0 +1,1 @@
+{"name":"F_RigUnit_BoneHarmonics_WorkData","parent":"","size":"0x28","members":{"CachedItems":{"type":"TArray<void>","offset":"0x0"},"WaveTime":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

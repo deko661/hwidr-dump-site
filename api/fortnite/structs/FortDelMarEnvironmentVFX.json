@@ -1,0 +1,1 @@
+{"name":"FortDelMarEnvironmentVFX","parent":"","size":"0x18","members":{"OnAppliedFX":{"type":"class UNiagaraSystem*","offset":"0x0"},"WhileAppliedFX":{"type":"class UNiagaraSystem*","offset":"0x8"},"OnRemovedFX":{"type":"class UNiagaraSystem*","offset":"0x10"}},"functions":{}}

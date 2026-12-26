@@ -1,0 +1,1 @@
+{"name":"EFortRpcCategory","values":{"ActorInfo":"0","GameplayActions":"1","WaspActions":"2","PilotCommands":"3","UICommands":"4","Unknown":"5"},"content":"// Enum /Script/FortniteGame.EFortRpcCategory\nenum class EFortRpcCategory : uint8_t\n{\n\tActorInfo = 0,\n\tGameplayActions = 1,\n\tWaspActions = 2,\n\tPilotCommands = 3,\n\tUICommands = 4,\n\tUnknown = 5,\n};"}

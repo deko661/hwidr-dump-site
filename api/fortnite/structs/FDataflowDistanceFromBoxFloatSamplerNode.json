@@ -1,0 +1,1 @@
+{"name":"FDataflowDistanceFromBoxFloatSamplerNode","parent":"FDataflowNode","size":"0x140","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"Sampler":{"type":"struct FDataflowFloatSampler","offset":"0xe8"},"DistanceFromBoxSampler":{"type":"struct FDataflowDistanceFromBoxFloatSampler","offset":"0x100"}},"functions":{}}

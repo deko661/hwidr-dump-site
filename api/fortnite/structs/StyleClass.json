@@ -1,0 +1,1 @@
+{"name":"StyleClass","parent":"","size":"0x58","members":{"StylePropertyBag":{"type":"struct FInstancedPropertyBag","offset":"0x0"},"PropertyAnimations":{"type":"uint8_t>","offset":"0x10"},"MaterialParameters":{"type":"uint8_t>","offset":"0x20"},"SlotProperties":{"type":"struct FInstancedPropertyBag","offset":"0x30"},"pad_40":{"type":"uint8_t","offset":"0x40"}},"functions":{}}

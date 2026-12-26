@@ -1,0 +1,1 @@
+{"name":"F_GizmoFloatParameterChange","parent":"","size":"0x8","members":{"InitialValue":{"type":"float","offset":"0x0"},"CurrentValue":{"type":"float","offset":"0x4"}},"functions":{}}

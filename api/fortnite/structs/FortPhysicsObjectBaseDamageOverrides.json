@@ -1,0 +1,1 @@
+{"name":"FortPhysicsObjectBaseDamageOverrides","parent":"","size":"0x10","members":{"PlayerDamageOverride":{"type":"float","offset":"0x0"},"VehicleDamageOverride":{"type":"float","offset":"0x4"},"EnvironmentDamageOverride":{"type":"float","offset":"0x8"},"WildlifeDamageOverride":{"type":"float","offset":"0xc"}},"functions":{}}

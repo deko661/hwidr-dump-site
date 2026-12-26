@@ -1,0 +1,1 @@
+{"name":"VerbProcessorEventManagerDebugInfoSnapshot","parent":"","size":"0x20","members":{"EventManagerTitleDebugInfo":{"type":"class FString","offset":"0x0"},"EventManagerEventsDebugInfo":{"type":"class FString","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortShopClickElement","values":{"OfferTile":"0","EFortShopClickElement_MAX":"1","Complete":"2"},"content":"// Enum /Script/FortniteUI.EFortShopClickElement\nenum class EFortShopClickElement : uint8_t\n{\n\tOfferTile = 0,\n\tEFortShopClickElement_MAX = 1,\n\tComplete = 2,\n};"}

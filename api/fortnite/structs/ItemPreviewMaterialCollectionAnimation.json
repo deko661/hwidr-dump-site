@@ -1,0 +1,1 @@
+{"name":"ItemPreviewMaterialCollectionAnimation","parent":"","size":"0x18","members":{"Collection":{"type":"class UMaterialParameterCollection*","offset":"0x0"},"Parameters":{"type":"struct TArray<struct FItemPreviewMaterialParameterAnimation>","offset":"0x8"}},"functions":{}}

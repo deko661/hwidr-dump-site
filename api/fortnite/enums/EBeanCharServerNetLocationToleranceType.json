@@ -1,0 +1,1 @@
+{"name":"EBeanCharServerNetLocationToleranceType","values":{"Minimum":"0","Grabbing":"1","COUNT":"2","None":"4","Upper":"5"},"content":"// Enum /Script/BeanstalkRuntime.EBeanCharServerNetLocationToleranceType\nenum class EBeanCharServerNetLocationToleranceType : uint8_t\n{\n\tMinimum = 0,\n\tGrabbing = 1,\n\tCOUNT = 2,\n\tNone = 4,\n\tUpper = 5,\n};"}

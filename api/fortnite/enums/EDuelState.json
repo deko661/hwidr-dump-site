@@ -1,0 +1,1 @@
+{"name":"EDuelState","values":{"Started":"0","Lost":"1","Lobby":"2","Max_None":"3"},"content":"// Enum /Script/FortniteGame.EDuelState\nenum class EDuelState : uint8_t\n{\n\tStarted = 0,\n\tLost = 1,\n\tLobby = 2,\n\tMax_None = 3,\n};"}

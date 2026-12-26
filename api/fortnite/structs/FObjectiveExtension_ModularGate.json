@@ -1,0 +1,1 @@
+{"name":"FObjectiveExtension_ModularGate","parent":"FObjectiveExtensionData","size":"0x30","members":{"GateLogic":{"type":"struct FGateLogic","offset":"0x0"},"ModularGatesMap":{"type":"uint8_t>","offset":"0x20"}},"functions":{}}

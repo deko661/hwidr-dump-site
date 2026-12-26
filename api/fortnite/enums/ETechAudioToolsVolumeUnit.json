@@ -1,0 +1,1 @@
+{"name":"ETechAudioToolsVolumeUnit","values":{"Decibels":"0","ETechAudioToolsVolumeUnit_MAX":"1","CameraRotationNoTrace":"2"},"content":"// Enum /Script/TechAudioTools.ETechAudioToolsVolumeUnit\nenum class ETechAudioToolsVolumeUnit : uint8_t\n{\n\tDecibels = 0,\n\tETechAudioToolsVolumeUnit_MAX = 1,\n\tCameraRotationNoTrace = 2,\n};"}

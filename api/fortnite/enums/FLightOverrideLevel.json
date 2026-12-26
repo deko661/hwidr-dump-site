@@ -1,0 +1,1 @@
+{"name":"FLightOverrideLevel","values":{"Default":"0","Count":"1","Hold":"2","Contract":"3"},"content":"// Enum /Script/FortniteGame.FLightOverrideLevel\nenum class FLightOverrideLevel : uint8_t\n{\n\tDefault = 0,\n\tCount = 1,\n\tHold = 2,\n\tContract = 3,\n};"}

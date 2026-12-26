@@ -1,0 +1,1 @@
+{"name":"UAthenaEventMatchScoreboardSquadWidget","parent":"UAthenaEventMatchSquadWidgetBase","size":"0x380","members":{"pad_378":{"type":"uint8_t","offset":"0x378"}},"functions":{}}

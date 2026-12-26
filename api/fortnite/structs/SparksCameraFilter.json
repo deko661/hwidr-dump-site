@@ -1,0 +1,1 @@
+{"name":"SparksCameraFilter","parent":"","size":"0x60","members":{"Required":{"type":"struct FGameplayTagContainer","offset":"0x0"},"Preferred":{"type":"struct FGameplayTagContainer","offset":"0x20"},"Excluded":{"type":"struct FGameplayTagContainer","offset":"0x40"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UJunoMapElementProvider_Markers","parent":"UJunoMapElementProviderBase","size":"0xe8","members":{"pad_80":{"type":"uint8_t","offset":"0x80"},"DefaultMarkerLayerName":{"type":"class FString","offset":"0xb0"},"PendingIconPlaceholder":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0xc0"},"pad_e0":{"type":"uint8_t","offset":"0xe0"}},"functions":{}}

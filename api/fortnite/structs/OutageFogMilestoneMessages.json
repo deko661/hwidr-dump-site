@@ -1,0 +1,1 @@
+{"name":"OutageFogMilestoneMessages","parent":"","size":"0x20","members":{"OwnSide":{"type":"class FText","offset":"0x0"},"OpposingSide":{"type":"class FText","offset":"0x10"}},"functions":{}}

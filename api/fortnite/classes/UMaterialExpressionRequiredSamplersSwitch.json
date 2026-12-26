@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionRequiredSamplersSwitch","parent":"UMaterialExpression","size":"0x108","members":{"InputTrue":{"type":"struct FExpressionInput","offset":"0xb0"},"InputFalse":{"type":"struct FExpressionInput","offset":"0xd8"},"RequiredSamplers":{"type":"uint32_t","offset":"0x100"},"pad_104":{"type":"uint8_t","offset":"0x104"}},"functions":{}}

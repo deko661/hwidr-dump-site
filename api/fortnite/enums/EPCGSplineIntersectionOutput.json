@@ -1,0 +1,1 @@
+{"name":"EPCGSplineIntersectionOutput","values":{"IntersectionPointsOnly":"0","EPCGSplineIntersectionOutput_MAX":"1","Self":"2"},"content":"// Enum /Script/PCG.EPCGSplineIntersectionOutput\nenum class EPCGSplineIntersectionOutput : uint8_t\n{\n\tIntersectionPointsOnly = 0,\n\tEPCGSplineIntersectionOutput_MAX = 1,\n\tSelf = 2,\n};"}

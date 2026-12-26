@@ -1,0 +1,1 @@
+{"name":"EMVVMBindingMode","values":{"OneTimeToDestination":"0","TwoWay":"1","OneWayToSource":"2","Immediate":"4","Tick":"5"},"content":"// Enum /Script/ModelViewViewModel.EMVVMBindingMode\nenum class EMVVMBindingMode : uint8_t\n{\n\tOneTimeToDestination = 0,\n\tTwoWay = 1,\n\tOneWayToSource = 2,\n\tImmediate = 4,\n\tTick = 5,\n};"}

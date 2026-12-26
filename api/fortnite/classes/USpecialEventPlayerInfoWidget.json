@@ -1,0 +1,1 @@
+{"name":"USpecialEventPlayerInfoWidget","parent":"UFortHUDElementWidget","size":"0x390","members":{"pad_370":{"type":"uint8_t","offset":"0x370"},"OnRepresentedPlayerStateChanged":{"type":"struct FMulticastScriptDelegate","offset":"0x378"},"pad_388":{"type":"uint8_t","offset":"0x388"}},"functions":{}}

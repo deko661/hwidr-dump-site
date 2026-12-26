@@ -1,0 +1,1 @@
+{"name":"USocialChatChromeColorSchemeDataAsset","parent":"UDataAsset","size":"0x78","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Style":{"type":"struct FChatChromeColorScheme","offset":"0x28"}},"functions":{}}

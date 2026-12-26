@@ -1,0 +1,1 @@
+{"name":"UFortCountdownTimerVM","parent":"UMVVMViewModelBase","size":"0xb0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TimerState":{"type":"enum class ECountdownTimerState","offset":"0x68"},"pad_69":{"type":"uint8_t","offset":"0x69"},"TimeLeftText":{"type":"class FText","offset":"0x70"},"pad_80":{"type":"uint8_t","offset":"0x80"}},"functions":{}}

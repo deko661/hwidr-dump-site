@@ -1,0 +1,1 @@
+{"name":"EWrapPreviewCamera","values":{"Weapon":"0","Vehicle":"1","IgnoreLockerConfiguration":"2","UnsupportedWeaponsOnly":"3"},"content":"// Enum /Script/FortniteGame.EWrapPreviewCamera\nenum class EWrapPreviewCamera : uint8_t\n{\n\tWeapon = 0,\n\tVehicle = 1,\n\tIgnoreLockerConfiguration = 2,\n\tUnsupportedWeaponsOnly = 3,\n};"}

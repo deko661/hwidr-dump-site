@@ -1,0 +1,1 @@
+{"name":"JunoCustomMusicPlayerComponentRepData","parent":"","size":"0x48","members":{"OwnerController":{"type":"class AController*","offset":"0x0"},"OwningPlayerID":{"type":"struct FUniqueNetIdRepl","offset":"0x8"},"Setlist":{"type":"struct TArray<struct FName>","offset":"0x38"}},"functions":{}}

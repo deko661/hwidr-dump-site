@@ -1,0 +1,1 @@
+{"name":"EPhysicalStrainHealthMode","values":{"Disabled":"0","ZeroIntegrity":"1","EPhysicalStrainHealthMode_MAX":"2","Always":"4"},"content":"// Enum /Script/JunoGameNative.EPhysicalStrainHealthMode\nenum class EPhysicalStrainHealthMode : uint8_t\n{\n\tDisabled = 0,\n\tZeroIntegrity = 1,\n\tEPhysicalStrainHealthMode_MAX = 2,\n\tAlways = 4,\n};"}

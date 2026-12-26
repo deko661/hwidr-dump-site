@@ -1,0 +1,1 @@
+{"name":"FIKRetargetStretchChainOp","parent":"FIKRetargetOpBase","size":"0x88","members":{"pad_11":{"type":"uint8_t","offset":"0x11"},"Settings":{"type":"struct FIKRetargetStretchChainOpSettings","offset":"0x18"},"ChainMapping":{"type":"struct FRetargetChainMapping","offset":"0x58"},"pad_78":{"type":"uint8_t","offset":"0x78"}},"functions":{}}

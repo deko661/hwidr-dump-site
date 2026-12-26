@@ -1,0 +1,1 @@
+{"name":"EGlideMovementType","values":{"GlideMovementLinear":"0","GlideMovementSerpentine":"1","GlideBackAndForth":"2"},"content":"// Enum /Script/FortniteAIServer.EGlideMovementType\nenum class EGlideMovementType : uint8_t\n{\n\tGlideMovementLinear = 0,\n\tGlideMovementSerpentine = 1,\n\tGlideBackAndForth = 2,\n};"}

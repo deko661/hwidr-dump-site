@@ -1,0 +1,1 @@
+{"name":"FNSingleFeelingStateRuntime","parent":"","size":"0x40","members":{"FeelingTag":{"type":"struct FGameplayTag","offset":"0x0"},"Value":{"type":"float","offset":"0x4"},"LastReceivedPushData":{"type":"struct FNFeelingsPushData","offset":"0x8"},"LastIncreaseTime":{"type":"float","offset":"0x38"},"LastDecreaseTime":{"type":"float","offset":"0x3c"}},"functions":{}}

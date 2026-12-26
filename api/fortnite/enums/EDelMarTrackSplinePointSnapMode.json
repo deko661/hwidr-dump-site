@@ -1,0 +1,1 @@
+{"name":"EDelMarTrackSplinePointSnapMode","values":{"StartingPoint":"0","CustomPoint":"1","Primary":"2","Cosmetic":"3"},"content":"// Enum /Script/DelMarTrackRuntime.EDelMarTrackSplinePointSnapMode\nenum class EDelMarTrackSplinePointSnapMode : uint8_t\n{\n\tStartingPoint = 0,\n\tCustomPoint = 1,\n\tPrimary = 2,\n\tCosmetic = 3,\n};"}

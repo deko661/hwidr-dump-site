@@ -1,0 +1,1 @@
+{"name":"ActiveVehicleUI","parent":"","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ActiveWidget":{"type":"class UUserWidget*","offset":"0x10"}},"functions":{}}

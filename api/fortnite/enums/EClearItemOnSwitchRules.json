@@ -1,0 +1,1 @@
+{"name":"EClearItemOnSwitchRules","values":{"NeverClear":"0","ClearOnClassSwitch":"1","EClearItemOnSwitchRules_MAX":"2","Uninitialized":"4"},"content":"// Enum /Script/FortniteGame.EClearItemOnSwitchRules\nenum class EClearItemOnSwitchRules : uint8_t\n{\n\tNeverClear = 0,\n\tClearOnClassSwitch = 1,\n\tEClearItemOnSwitchRules_MAX = 2,\n\tUninitialized = 4,\n};"}

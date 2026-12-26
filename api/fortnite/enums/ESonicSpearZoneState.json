@@ -1,0 +1,1 @@
+{"name":"ESonicSpearZoneState","values":{"NeverActive":"0","PreviouslyActive":"1","ESonicSpearZoneState_MAX":"2","Default":"4"},"content":"// Enum /Script/SonicSpearGameplayRuntime.ESonicSpearZoneState\nenum class ESonicSpearZoneState : uint8_t\n{\n\tNeverActive = 0,\n\tPreviouslyActive = 1,\n\tESonicSpearZoneState_MAX = 2,\n\tDefault = 4,\n};"}

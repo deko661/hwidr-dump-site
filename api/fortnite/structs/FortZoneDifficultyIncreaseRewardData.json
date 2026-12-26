@@ -1,0 +1,1 @@
+{"name":"FortZoneDifficultyIncreaseRewardData","parent":"","size":"0x10","members":{"Rewards":{"type":"struct TArray<struct FFortItemQuantityPair>","offset":"0x0"}},"functions":{}}

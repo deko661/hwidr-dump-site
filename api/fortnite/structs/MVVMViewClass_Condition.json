@@ -1,0 +1,1 @@
+{"name":"MVVMViewClass_Condition","parent":"","size":"0x10","members":{"UserWidgetFunctionName":{"type":"struct FName","offset":"0x0"},"SourceToReevaluate":{"type":"struct FMVVMViewClass_SourceKey","offset":"0x4"},"SourceBitField":{"type":"uint64_t","offset":"0x8"}},"functions":{}}

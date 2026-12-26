@@ -1,0 +1,1 @@
+{"name":"InterchangeDialogOverride","parent":"","size":"0x18","members":{"bShowImportDialog":{"type":"bool","offset":"0x0"},"bShowReimportDialog":{"type":"bool","offset":"0x1"},"pad_2":{"type":"uint8_t","offset":"0x2"},"PerTranslatorImportDialogOverride":{"type":"struct TArray<struct FInterchangePerTranslatorDialogOverride>","offset":"0x8"}},"functions":{}}

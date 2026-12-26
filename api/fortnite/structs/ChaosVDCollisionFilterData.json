@@ -1,0 +1,1 @@
+{"name":"ChaosVDCollisionFilterData","parent":"","size":"0x10","members":{"Word0":{"type":"uint32_t","offset":"0x0"},"Word1":{"type":"uint32_t","offset":"0x4"},"Word2":{"type":"uint32_t","offset":"0x8"},"Word3":{"type":"uint32_t","offset":"0xc"}},"functions":{}}

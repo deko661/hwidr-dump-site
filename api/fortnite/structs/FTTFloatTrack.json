@@ -1,0 +1,1 @@
+{"name":"FTTFloatTrack","parent":"FTTPropertyTrack","size":"0x20","members":{"pad_14":{"type":"uint8_t","offset":"0x14"},"CurveFloat":{"type":"class UCurveFloat*","offset":"0x18"}},"functions":{}}

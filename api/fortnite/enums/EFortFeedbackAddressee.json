@@ -1,0 +1,1 @@
+{"name":"EFortFeedbackAddressee","values":{"FFA_Instigator":"0","FFA_All":"1","None":"2","AimDownSights":"3"},"content":"// Enum /Script/FortniteGame.EFortFeedbackAddressee\nenum class EFortFeedbackAddressee : uint8_t\n{\n\tFFA_Instigator = 0,\n\tFFA_All = 1,\n\tNone = 2,\n\tAimDownSights = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"AJunoCubeImpostorSpatialManager","parent":"AActor","size":"0x348","members":{"pad_278":{"type":"uint8_t","offset":"0x278"},"MetaData":{"type":"struct FJunoCubeImpostorSpatialMetadata","offset":"0x2b0"},"CubeEntries":{"type":"struct FJunoCubeImpostorSpatialEntryArray","offset":"0x2d0"}},"functions":{}}

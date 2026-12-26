@@ -1,0 +1,1 @@
+{"name":"Box","parent":"","size":"0x38","members":{"min":{"type":"struct FVector","offset":"0x0"},"max":{"type":"struct FVector","offset":"0x18"},"IsValid":{"type":"bool","offset":"0x30"},"pad_31":{"type":"uint8_t","offset":"0x31"}},"functions":{}}

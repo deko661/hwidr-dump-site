@@ -1,0 +1,1 @@
+{"name":"UFortCosmeticLockerItemDefinition","parent":"UFortProfileItemDefinition","size":"0xc8","members":{"LockerSlots":{"type":"struct TArray<struct FFortCosmeticLockerSlotInformation>","offset":"0xb8"}},"functions":{}}

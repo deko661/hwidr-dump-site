@@ -1,0 +1,1 @@
+{"name":"UFortAttributeSet_DashCharges","parent":"UFortAttributeSet","size":"0x98","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CurrentDashCharges":{"type":"struct FFortGameplayAttributeData","offset":"0x48"},"MaxDashCharges":{"type":"struct FFortGameplayAttributeData","offset":"0x70"}},"functions":{}}

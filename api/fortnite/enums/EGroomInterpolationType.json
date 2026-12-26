@@ -1,0 +1,1 @@
+{"name":"EGroomInterpolationType","values":{"None":"0","OffsetTransform":"2","EGroomInterpolationType_MAX":"4","Parametric":"9"},"content":"// Enum /Script/HairStrandsCore.EGroomInterpolationType\nenum class EGroomInterpolationType : uint8_t\n{\n\tNone = 0,\n\tOffsetTransform = 2,\n\tEGroomInterpolationType_MAX = 4,\n\tParametric = 9,\n};"}

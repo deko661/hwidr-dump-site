@@ -1,0 +1,1 @@
+{"name":"FFortEventReaction_STWScenarioComplete","parent":"FEventReactionBase","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"bSuccess":{"type":"bool","offset":"0x8"},"MissionType":{"type":"uint8_t","offset":"0x9"},"pad_a":{"type":"uint8_t","offset":"0xa"},"ScenarioTags":{"type":"struct FGameplayTagContainer","offset":"0x10"}},"functions":{}}

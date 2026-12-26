@@ -1,0 +1,1 @@
+{"name":"UParticleModuleColor_Seeded","parent":"UParticleModuleColor","size":"0xe0","members":{"pad_c1":{"type":"uint8_t","offset":"0xc1"},"RandomSeedInfo":{"type":"struct FParticleRandomSeedInfo","offset":"0xc8"}},"functions":{}}

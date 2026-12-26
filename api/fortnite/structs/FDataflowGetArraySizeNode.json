@@ -1,0 +1,1 @@
+{"name":"FDataflowGetArraySizeNode","parent":"FDataflowNode","size":"0xf0","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"Array":{"type":"struct FDataflowArrayTypes","offset":"0xe8"},"pad_e9":{"type":"uint8_t","offset":"0xe9"},"Size":{"type":"int32_t","offset":"0xec"}},"functions":{}}

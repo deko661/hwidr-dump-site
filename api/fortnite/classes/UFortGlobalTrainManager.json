@@ -1,0 +1,1 @@
+{"name":"UFortGlobalTrainManager","parent":"UGameStateComponent","size":"0x110","members":{"PreferredUpdatesPerTick":{"type":"struct FScalableFloat","offset":"0xb8"},"pad_e0":{"type":"uint8_t","offset":"0xe0"}},"functions":{}}

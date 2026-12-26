@@ -1,0 +1,1 @@
+{"name":"AutoInteractFrustumRangeCheckSettings","parent":"","size":"0x10","members":{"NearDist":{"type":"float","offset":"0x0"},"FarDist":{"type":"float","offset":"0x4"},"NearRadius":{"type":"float","offset":"0x8"},"FarRadius":{"type":"float","offset":"0xc"}},"functions":{}}

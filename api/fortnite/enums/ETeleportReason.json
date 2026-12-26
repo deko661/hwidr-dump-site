@@ -1,0 +1,1 @@
+{"name":"ETeleportReason","values":{"AgentNotOnNavmesh":"0","AgentStuckInRepetitivePartialPaths":"1","AgentNoPathFound":"2","ETeleportReason_MAX":"3"},"content":"// Enum /Script/FortniteAI.ETeleportReason\nenum class ETeleportReason : uint8_t\n{\n\tAgentNotOnNavmesh = 0,\n\tAgentStuckInRepetitivePartialPaths = 1,\n\tAgentNoPathFound = 2,\n\tETeleportReason_MAX = 3,\n};"}

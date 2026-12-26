@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_MatchCondition_ConnectedTeams","parent":"AFortAthenaMutator_MatchCondition","size":"0x370","members":{"MinConnectedTeams":{"type":"struct FScalableFloat","offset":"0x348"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EQuickEditPreviewMethod","values":{"MeshPreview":"0","Pips":"1","DPad":"2","Both":"3"},"content":"// Enum /Script/FortniteGame.EQuickEditPreviewMethod\nenum class EQuickEditPreviewMethod : uint8_t\n{\n\tMeshPreview = 0,\n\tPips = 1,\n\tDPad = 2,\n\tBoth = 3,\n};"}

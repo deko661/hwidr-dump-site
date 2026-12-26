@@ -1,0 +1,1 @@
+{"name":"UFortAthenaPawnComponent_AIJump","parent":"UFortPawnComponent_AIJump","size":"0x118","members":{"pad_114":{"type":"uint8_t","offset":"0x114"}},"functions":{}}

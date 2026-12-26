@@ -1,0 +1,1 @@
+{"name":"UFortServerActionTile","parent":"UFortServerTileBase","size":"0x1670","members":{"pad_1668":{"type":"uint8_t","offset":"0x1668"}},"functions":{}}

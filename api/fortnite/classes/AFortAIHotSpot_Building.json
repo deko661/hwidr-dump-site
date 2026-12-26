@@ -1,0 +1,1 @@
+{"name":"AFortAIHotSpot_Building","parent":"AFortAIHotSpot","size":"0x490","members":{"pad_360":{"type":"uint8_t","offset":"0x360"},"ExtraTypeConfig":{"type":"class AIHotSpotConfig*","offset":"0x3a0"},"pad_3a8":{"type":"uint8_t","offset":"0x3a8"}},"functions":{}}

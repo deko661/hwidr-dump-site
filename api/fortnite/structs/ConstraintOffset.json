@@ -1,0 +1,1 @@
+{"name":"ConstraintOffset","parent":"","size":"0xc0","members":{"Translation":{"type":"struct FVector","offset":"0x0"},"pad_18":{"type":"uint8_t","offset":"0x18"},"Rotation":{"type":"struct FQuat","offset":"0x20"},"Scale":{"type":"struct FVector","offset":"0x40"},"pad_58":{"type":"uint8_t","offset":"0x58"},"Parent":{"type":"struct FTransform","offset":"0x60"}},"functions":{}}

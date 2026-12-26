@@ -1,0 +1,1 @@
+{"name":"FortPooledInstanceList","parent":"","size":"0x18","members":{"Class":{"type":"class UObject*","offset":"0x0"},"Instances":{"type":"struct TArray<class UObject*>","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EPCGPolygonOperationMetadataMode","values":{"None":"0","Full":"1","Source":"2","Both":"3"},"content":"// Enum /Script/PCG.EPCGPolygonOperationMetadataMode\nenum class EPCGPolygonOperationMetadataMode : uint8_t\n{\n\tNone = 0,\n\tFull = 1,\n\tSource = 2,\n\tBoth = 3,\n};"}

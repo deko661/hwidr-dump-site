@@ -1,0 +1,1 @@
+{"name":"ETerrainCoordMappingType","values":{"TCMT_Auto":"0","TCMT_XZ":"1","TCMT_MAX":"2","HCGM_Rec709":"4"},"content":"// Enum /Script/Landscape.ETerrainCoordMappingType\nenum class ETerrainCoordMappingType : uint8_t\n{\n\tTCMT_Auto = 0,\n\tTCMT_XZ = 1,\n\tTCMT_MAX = 2,\n\tHCGM_Rec709 = 4,\n};"}

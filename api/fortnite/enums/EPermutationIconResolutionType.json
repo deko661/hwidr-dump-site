@@ -1,0 +1,1 @@
+{"name":"EPermutationIconResolutionType","values":{"Small":"0","EPermutationIconResolutionType_MAX":"1","Finished":"2"},"content":"// Enum /Script/FortniteGame.EPermutationIconResolutionType\nenum class EPermutationIconResolutionType : uint8_t\n{\n\tSmall = 0,\n\tEPermutationIconResolutionType_MAX = 1,\n\tFinished = 2,\n};"}

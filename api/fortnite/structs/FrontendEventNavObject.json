@@ -1,0 +1,1 @@
+{"name":"FrontendEventNavObject","parent":"","size":"0x28","members":{"NavObject_3_57ECB58D4FC87E30BB0CF9BE2A1EFD37":{"type":"class AFortEventLevelNavigationActor*","offset":"0x0"},"Tags_7_5052298D454ECF4EF5ED9384264716EB":{"type":"struct FGameplayTagContainer","offset":"0x8"}},"functions":{}}

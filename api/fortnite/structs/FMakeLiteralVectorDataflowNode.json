@@ -1,0 +1,1 @@
+{"name":"FMakeLiteralVectorDataflowNode","parent":"FDataflowNode","size":"0x110","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"X":{"type":"float","offset":"0xe8"},"Y":{"type":"float","offset":"0xec"},"Z":{"type":"float","offset":"0xf0"},"pad_f4":{"type":"uint8_t","offset":"0xf4"},"Vector":{"type":"struct FVector","offset":"0xf8"}},"functions":{}}

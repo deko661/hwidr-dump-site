@@ -1,0 +1,1 @@
+{"name":"ETeamPerformanceMessageTrackingStat","values":{"TeamScore":"0","ETeamPerformanceMessageTrackingStat_MAX":"1","Ignored":"2"},"content":"// Enum /Script/FortniteGame.ETeamPerformanceMessageTrackingStat\nenum class ETeamPerformanceMessageTrackingStat : uint8_t\n{\n\tTeamScore = 0,\n\tETeamPerformanceMessageTrackingStat_MAX = 1,\n\tIgnored = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"F_AbilityEndedData","parent":"","size":"0x10","members":{"AbilityThatEnded":{"type":"void*","offset":"0x0"},"AbilitySpecHandle":{"type":"std::uint8_t","offset":"0x8"},"bReplicateEndAbility":{"type":"std::uint8_t","offset":"0xC"},"bWasCancelled":{"type":"std::uint8_t","offset":"0xD"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

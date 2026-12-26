@@ -1,0 +1,1 @@
+{"name":"U_AsyncActionLoadPrimaryAssetClassList","parent":"","size":"0x90","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Completed":{"type":"std::uint8_t","offset":"0x80"}},"functions":{"AsyncLoadPrimaryAssetClassList":{"offset":"","flags":""}}}

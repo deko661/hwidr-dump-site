@@ -1,0 +1,1 @@
+{"name":"EAREye","values":{"LeftEye":"0","EAREye_MAX":"1","FaceRelative":"2"},"content":"// Enum /Script/AugmentedReality.EAREye\nenum class EAREye : uint8_t\n{\n\tLeftEye = 0,\n\tEAREye_MAX = 1,\n\tFaceRelative = 2,\n};"}

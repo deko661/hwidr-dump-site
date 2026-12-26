@@ -1,0 +1,1 @@
+{"name":"EOutageFogFactionMilestone","values":{"TookTheLead":"0","FinalPoint":"1","EOutageFogFactionMilestone_MAX":"2"},"content":"// Enum /Script/OutageFogRuntime.EOutageFogFactionMilestone\nenum class EOutageFogFactionMilestone : uint8_t\n{\n\tTookTheLead = 0,\n\tFinalPoint = 1,\n\tEOutageFogFactionMilestone_MAX = 2,\n};"}

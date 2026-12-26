@@ -1,0 +1,1 @@
+{"name":"EModifyCurveApplyMode","values":{"Add":"0","Blend":"1","RemapCurve":"2"},"content":"// Enum /Script/AnimGraphRuntime.EModifyCurveApplyMode\nenum class EModifyCurveApplyMode : uint8_t\n{\n\tAdd = 0,\n\tBlend = 1,\n\tRemapCurve = 2,\n};"}

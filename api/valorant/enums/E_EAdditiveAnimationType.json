@@ -1,0 +1,1 @@
+{"name":"E_EAdditiveAnimationType","values":{"AAT_None":"0","AAT_LocalSpaceBase":"1","AAT_RotationOffsetMeshSpace":"2","AAT_MAX":"3"},"content":"// Object index 10917\n    enum class E_EAdditiveAnimationType : std::uint8_t\n    {\n        AAT_None = 0,\n        AAT_LocalSpaceBase = 1,\n        AAT_RotationOffsetMeshSpace = 2,\n        AAT_MAX = 3,\n    };"}

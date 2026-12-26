@@ -1,0 +1,1 @@
+{"name":"EBundleStyleColor","values":{"Primary":"0","Accent":"1","ForceEnable":"2","ECalendarDrivenState_MAX":"3"},"content":"// Enum /Script/FortniteGame.EBundleStyleColor\nenum class EBundleStyleColor : uint8_t\n{\n\tPrimary = 0,\n\tAccent = 1,\n\tForceEnable = 2,\n\tECalendarDrivenState_MAX = 3,\n};"}

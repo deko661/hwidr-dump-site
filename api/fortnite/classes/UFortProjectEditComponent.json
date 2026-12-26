@@ -1,0 +1,1 @@
+{"name":"UFortProjectEditComponent","parent":"UFortProjectPlayComponent","size":"0x4c8","members":{"pad_248":{"type":"uint8_t","offset":"0x248"},"bRestrictContentToTeamMembers":{"type":"bool","offset":"0x359"},"pad_35a":{"type":"uint8_t","offset":"0x35a"}},"functions":{}}

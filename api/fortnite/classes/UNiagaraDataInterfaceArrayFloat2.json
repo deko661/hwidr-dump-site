@@ -1,0 +1,1 @@
+{"name":"UNiagaraDataInterfaceArrayFloat2","parent":"UNiagaraDataInterfaceArray","size":"0x60","members":{"InternalFloatData":{"type":"struct TArray<struct FVector2f>","offset":"0x50"}},"functions":{}}

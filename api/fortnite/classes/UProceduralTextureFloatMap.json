@@ -1,0 +1,1 @@
+{"name":"UProceduralTextureFloatMap","parent":"UProceduralFloatDataMap","size":"0xb8","members":{"Channel":{"type":"enum class EProceduralTextureColorChannel","offset":"0x78"},"pad_79":{"type":"uint8_t","offset":"0x79"},"Source":{"type":"struct FProceduralTextureSource","offset":"0x80"}},"functions":{}}

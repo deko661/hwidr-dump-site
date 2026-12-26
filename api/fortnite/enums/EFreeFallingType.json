@@ -1,0 +1,1 @@
+{"name":"EFreeFallingType","values":{"Invalid":"0","Parachute":"1","Default":"2"},"content":"// Enum /Script/FortniteAIServer.EFreeFallingType\nenum class EFreeFallingType : uint8_t\n{\n\tInvalid = 0,\n\tParachute = 1,\n\tDefault = 2,\n};"}

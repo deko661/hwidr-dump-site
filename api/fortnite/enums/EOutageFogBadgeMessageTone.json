@@ -1,0 +1,1 @@
+{"name":"EOutageFogBadgeMessageTone","values":{"None":"4","Negative":"1","Lost":"2","Won":"5"},"content":"// Enum /Script/OutageFogUI.EOutageFogBadgeMessageTone\nenum class EOutageFogBadgeMessageTone : uint8_t\n{\n\tNone = 0,\n\tNegative = 1,\n\tLost = 2,\n\tNone = 4,\n\tWon = 5,\n};"}

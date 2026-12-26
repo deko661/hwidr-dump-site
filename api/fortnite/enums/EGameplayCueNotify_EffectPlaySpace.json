@@ -1,0 +1,1 @@
+{"name":"EGameplayCueNotify_EffectPlaySpace","values":{"WorldSpace":"0","EGameplayCueNotify_MAX":"1","Always":"2"},"content":"// Enum /Script/GameplayAbilities.EGameplayCueNotify_EffectPlaySpace\nenum class EGameplayCueNotify_EffectPlaySpace : uint8_t\n{\n\tWorldSpace = 0,\n\tEGameplayCueNotify_MAX = 1,\n\tAlways = 2,\n};"}

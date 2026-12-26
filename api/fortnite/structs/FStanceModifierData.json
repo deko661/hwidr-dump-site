@@ -1,0 +1,1 @@
+{"name":"FStanceModifierData","parent":"FMovementModifierInstancedData","size":"0x20","members":{"ActiveStance":{"type":"enum class EStanceMode","offset":"0x18"},"pad_19":{"type":"uint8_t","offset":"0x19"}},"functions":{}}

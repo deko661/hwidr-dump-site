@@ -1,0 +1,1 @@
+{"name":"UJunoTouchHUDTutorialState_TagQueryAndInputAction","parent":"UJunoTouchHUDTutorialState","size":"0xe8","members":{"pad_81":{"type":"uint8_t","offset":"0x81"},"TutorializedInputAction":{"type":"class UInputAction*","offset":"0x88"},"TagQuery":{"type":"struct FGameplayTagQuery","offset":"0x90"},"pad_d8":{"type":"uint8_t","offset":"0xd8"}},"functions":{}}

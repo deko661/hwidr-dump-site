@@ -1,0 +1,1 @@
+{"name":"EGeometryScriptSamplingDistributionMode","values":{"Uniform":"0","Larger":"1","WeightToRadius":"2","WeightedRandom":"3"},"content":"// Enum /Script/GeometryScriptingCore.EGeometryScriptSamplingDistributionMode\nenum class EGeometryScriptSamplingDistributionMode : uint8_t\n{\n\tUniform = 0,\n\tLarger = 1,\n\tWeightToRadius = 2,\n\tWeightedRandom = 3,\n};"}

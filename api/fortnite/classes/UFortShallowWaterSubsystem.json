@@ -1,0 +1,1 @@
+{"name":"UFortShallowWaterSubsystem","parent":"UShallowWaterSubsystem","size":"0x1a8","members":{"pad_168":{"type":"uint8_t","offset":"0x168"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"CreateMeshObjectResult","parent":"","size":"0x20","members":{"ResultCode":{"type":"enum class ECreateModelingObjectResult","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"NewActor":{"type":"class AActor*","offset":"0x8"},"NewComponent":{"type":"class UPrimitiveComponent*","offset":"0x10"},"NewAsset":{"type":"class UObject*","offset":"0x18"}},"functions":{}}

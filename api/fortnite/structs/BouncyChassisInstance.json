@@ -1,0 +1,1 @@
+{"name":"BouncyChassisInstance","parent":"","size":"0x118","members":{"Spring":{"type":"struct FRockBoxSpring","offset":"0x0"},"pad_b0":{"type":"uint8_t","offset":"0xb0"}},"functions":{}}

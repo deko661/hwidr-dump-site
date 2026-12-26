@@ -1,0 +1,1 @@
+{"name":"PredictProjectilePathResult","parent":"","size":"0x140","members":{"PathData":{"type":"struct TArray<struct FPredictProjectilePathPointData>","offset":"0x0"},"LastTraceDestination":{"type":"struct FPredictProjectilePathPointData","offset":"0x10"},"HitResult":{"type":"struct FHitResult","offset":"0x48"}},"functions":{}}

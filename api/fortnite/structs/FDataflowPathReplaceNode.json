@@ -1,0 +1,1 @@
+{"name":"FDataflowPathReplaceNode","parent":"FDataflowNode","size":"0x118","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"Path":{"type":"class FString","offset":"0xe8"},"PathRules":{"type":"struct TArray<struct FDataflowPathReplaceRule>","offset":"0xf8"},"NameRules":{"type":"struct TArray<struct FDataflowPathReplaceRule>","offset":"0x108"}},"functions":{}}

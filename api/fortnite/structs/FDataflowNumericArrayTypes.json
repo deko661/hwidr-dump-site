@@ -1,0 +1,1 @@
+{"name":"FDataflowNumericArrayTypes","parent":"FDataflowAnyType","size":"0x10","members":{"Value":{"type":"struct TArray<double>","offset":"0x0"}},"functions":{}}

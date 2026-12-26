@@ -1,0 +1,1 @@
+{"name":"BTCompositeChild","parent":"","size":"0x30","members":{"ChildComposite":{"type":"class UBTCompositeNode*","offset":"0x0"},"ChildTask":{"type":"class UBTTaskNode*","offset":"0x8"},"Decorators":{"type":"struct TArray<class UBTDecorator*>","offset":"0x10"},"DecoratorOps":{"type":"struct TArray<struct FBTDecoratorLogic>","offset":"0x20"}},"functions":{}}

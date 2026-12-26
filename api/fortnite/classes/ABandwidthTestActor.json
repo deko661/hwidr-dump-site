@@ -1,0 +1,1 @@
+{"name":"ABandwidthTestActor","parent":"AActor","size":"0x298","members":{"BandwidthGenerator":{"type":"struct FBandwidthTestGenerator","offset":"0x278"}},"functions":{}}

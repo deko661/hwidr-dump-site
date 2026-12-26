@@ -1,0 +1,1 @@
+{"name":"EOutputTargetMeshBones","values":{"SourceBones":"0","EOutputTargetMeshBones_MAX":"1","Vertex":"2"},"content":"// Enum /Script/GeometryScriptingCore.EOutputTargetMeshBones\nenum class EOutputTargetMeshBones : uint8_t\n{\n\tSourceBones = 0,\n\tEOutputTargetMeshBones_MAX = 1,\n\tVertex = 2,\n};"}

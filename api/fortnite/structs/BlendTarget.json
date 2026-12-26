@@ -1,0 +1,1 @@
+{"name":"BlendTarget","parent":"","size":"0x70","members":{"Transform":{"type":"struct FTransform","offset":"0x0"},"Weight":{"type":"float","offset":"0x60"},"pad_64":{"type":"uint8_t","offset":"0x64"}},"functions":{}}

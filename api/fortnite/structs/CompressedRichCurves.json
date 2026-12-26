@@ -1,0 +1,1 @@
+{"name":"CompressedRichCurves","parent":"","size":"0x10","members":{"CompressedRichCurves":{"type":"struct TArray<struct FCompressedRichCurve>","offset":"0x0"}},"functions":{}}

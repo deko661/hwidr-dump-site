@@ -1,0 +1,1 @@
+{"name":"UOnlineSessionClient","parent":"UOnlineSession","size":"0x160","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"bIsFromInvite":{"type":"bool","offset":"0x158"},"bHandlingDisconnect":{"type":"bool","offset":"0x159"},"pad_15a":{"type":"uint8_t","offset":"0x15a"}},"functions":{}}

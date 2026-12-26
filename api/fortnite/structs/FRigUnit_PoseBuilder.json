@@ -1,0 +1,1 @@
+{"name":"FRigUnit_PoseBuilder","parent":"FRigUnit_HighlevelBaseMutable","size":"0x268","members":{"PoseBuilderAsset":{"type":"class UPoseBuilderAsset*","offset":"0x10"},"WorkData":{"type":"struct FRigUnit_PoseBuilder_WorkData","offset":"0x18"}},"functions":{}}

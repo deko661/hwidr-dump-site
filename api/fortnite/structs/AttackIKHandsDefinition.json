@@ -1,0 +1,1 @@
+{"name":"AttackIKHandsDefinition","parent":"","size":"0x20","members":{"IKHandBone":{"type":"struct FBoneReference","offset":"0x0"},"AttackTargetBone":{"type":"struct FBoneReference","offset":"0xc"},"TargetBoneOffset":{"type":"float","offset":"0x18"},"HandOnGroundCurveName":{"type":"struct FName","offset":"0x1c"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ENavMeshClusterColorMode","values":{"PerCluster":"0","AverageDistance":"1","ENavMeshClusterColorMode_MAX":"2","None":"4"},"content":"// Enum /Script/VisibilityGraphRuntime.ENavMeshClusterColorMode\nenum class ENavMeshClusterColorMode : uint8_t\n{\n\tPerCluster = 0,\n\tAverageDistance = 1,\n\tENavMeshClusterColorMode_MAX = 2,\n\tNone = 4,\n};"}

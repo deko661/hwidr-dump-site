@@ -1,0 +1,1 @@
+{"name":"EJunoWorldSettingOptions_Difficulty","values":{"Normal":"0","Easy":"1","On":"2","EJunoWorldSettingOptions_MAX":"3"},"content":"// Enum /Script/JunoWorldManagement.EJunoWorldSettingOptions_Difficulty\nenum class EJunoWorldSettingOptions_Difficulty : uint8_t\n{\n\tNormal = 0,\n\tEasy = 1,\n\tOn = 2,\n\tEJunoWorldSettingOptions_MAX = 3,\n};"}

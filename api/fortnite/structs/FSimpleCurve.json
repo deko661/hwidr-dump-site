@@ -1,0 +1,1 @@
+{"name":"FSimpleCurve","parent":"FRealCurve","size":"0x48","members":{"pad_2e":{"type":"uint8_t","offset":"0x2e"},"InterpMode":{"type":"uint8_t","offset":"0x30"},"pad_31":{"type":"uint8_t","offset":"0x31"},"Keys":{"type":"struct TArray<struct FSimpleCurveKey>","offset":"0x38"}},"functions":{}}

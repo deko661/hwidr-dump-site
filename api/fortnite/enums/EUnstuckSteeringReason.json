@@ -1,0 +1,1 @@
+{"name":"EUnstuckSteeringReason","values":{"Unknown":"0","IsolatedIsland":"1","NoPathFound":"2"},"content":"// Enum /Script/FortniteAI.EUnstuckSteeringReason\nenum class EUnstuckSteeringReason : uint8_t\n{\n\tUnknown = 0,\n\tIsolatedIsland = 1,\n\tNoPathFound = 2,\n};"}

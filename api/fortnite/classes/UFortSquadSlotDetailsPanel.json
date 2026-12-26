@@ -1,0 +1,1 @@
+{"name":"UFortSquadSlotDetailsPanel","parent":"UCommonUserWidget","size":"0x388","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"ItemDetailsPanel":{"type":"class UFortSquadSlotItemDetailsHostPanel*","offset":"0x350"},"ItemViewContext":{"type":"struct TScriptInterface<class UObject>","offset":"0x358"},"pad_368":{"type":"uint8_t","offset":"0x368"}},"functions":{}}

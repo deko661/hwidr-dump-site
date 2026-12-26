@@ -1,0 +1,1 @@
+{"name":"E_ENiagaraOcclusionQueryMode","values":{"Default":"0","AlwaysEnabled":"1","AlwaysDisabled":"2","ENiagaraOcclusionQueryMode_MAX":"3"},"content":"// Object index 14778\n    enum class E_ENiagaraOcclusionQueryMode : std::uint8_t\n    {\n        Default = 0,\n        AlwaysEnabled = 1,\n        AlwaysDisabled = 2,\n        ENiagaraOcclusionQueryMode_MAX = 3,\n    };"}

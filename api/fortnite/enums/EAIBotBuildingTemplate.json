@@ -1,0 +1,1 @@
+{"name":"EAIBotBuildingTemplate","values":{"SingleWall":"0","SingleRoof":"1","SingleWallWindow":"2"},"content":"// Enum /Script/FortniteAI.EAIBotBuildingTemplate\nenum class EAIBotBuildingTemplate : uint8_t\n{\n\tSingleWall = 0,\n\tSingleRoof = 1,\n\tSingleWallWindow = 2,\n};"}

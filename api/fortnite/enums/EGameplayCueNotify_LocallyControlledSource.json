@@ -1,0 +1,1 @@
+{"name":"EGameplayCueNotify_LocallyControlledSource","values":{"InstigatorActor":"0","EGameplayCueNotify_MAX":"1","CueParameters":"2"},"content":"// Enum /Script/GameplayAbilities.EGameplayCueNotify_LocallyControlledSource\nenum class EGameplayCueNotify_LocallyControlledSource : uint8_t\n{\n\tInstigatorActor = 0,\n\tEGameplayCueNotify_MAX = 1,\n\tCueParameters = 2,\n};"}

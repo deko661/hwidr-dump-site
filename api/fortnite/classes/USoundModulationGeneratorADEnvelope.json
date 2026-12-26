@@ -1,0 +1,1 @@
+{"name":"USoundModulationGeneratorADEnvelope","parent":"USoundModulationGenerator","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Params":{"type":"struct FSoundModulationADEnvelopeParams","offset":"0x30"},"pad_44":{"type":"uint8_t","offset":"0x44"}},"functions":{}}

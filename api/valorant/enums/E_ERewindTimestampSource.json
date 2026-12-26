@@ -1,0 +1,1 @@
+{"name":"E_ERewindTimestampSource","values":{"Equippable":"0","Movement":"1","Manual":"2","ERewindTimestampSource_MAX":"3"},"content":"// Object index 18298\n    enum class E_ERewindTimestampSource : std::uint8_t\n    {\n        Equippable = 0,\n        Movement = 1,\n        Manual = 2,\n        ERewindTimestampSource_MAX = 3,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"EResourceSizeMemoryCategory","values":{"None":"0","Video":"1","All":"2","Pending":"7","Failed":"8"},"content":"// Enum /Script/SpatialMetrics.EResourceSizeMemoryCategory\nenum class EResourceSizeMemoryCategory : uint8_t\n{\n\tNone = 0,\n\tVideo = 1,\n\tAll = 2,\n\tPending = 7,\n\tFailed = 8,\n};"}

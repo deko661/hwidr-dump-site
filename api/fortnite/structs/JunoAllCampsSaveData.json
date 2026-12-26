@@ -1,0 +1,1 @@
+{"name":"JunoAllCampsSaveData","parent":"","size":"0x10","members":{"Camps":{"type":"struct TArray<struct FJunoCampSaveData>","offset":"0x0"}},"functions":{}}

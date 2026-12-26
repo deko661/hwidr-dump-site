@@ -1,0 +1,1 @@
+{"name":"UMassSignalSubsystem","parent":"UMassTickableSubsystemBase","size":"0x78","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CachedWorld":{"type":"class UWorld*","offset":"0x70"}},"functions":{}}

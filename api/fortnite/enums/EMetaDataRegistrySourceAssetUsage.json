@@ -1,0 +1,1 @@
+{"name":"EMetaDataRegistrySourceAssetUsage","values":{"NoAssets":"0","RegisterAssets":"1","EMetaDataRegistrySourceAssetUsage_MAX":"2"},"content":"// Enum /Script/DataRegistry.EMetaDataRegistrySourceAssetUsage\nenum class EMetaDataRegistrySourceAssetUsage : uint8_t\n{\n\tNoAssets = 0,\n\tRegisterAssets = 1,\n\tEMetaDataRegistrySourceAssetUsage_MAX = 2,\n};"}

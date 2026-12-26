@@ -1,0 +1,1 @@
+{"name":"AFortNavModifierVolume","parent":"ANavModifierVolume","size":"0x2e0","members":{"pad_2ca":{"type":"uint8_t","offset":"0x2ca"},"EnableOnlyForNavmeshClasses":{"type":"struct TArray<class ANavigationData*>","offset":"0x2d0"}},"functions":{}}

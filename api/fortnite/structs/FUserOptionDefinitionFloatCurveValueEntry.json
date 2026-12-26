@@ -1,0 +1,1 @@
+{"name":"FUserOptionDefinitionFloatCurveValueEntry","parent":"FTableRowBase","size":"0x80","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Value":{"type":"struct FRuntimeFloatCurve","offset":"0x8"},"DisplayName":{"type":"class FText","offset":"0x50"},"GrantedContextTags":{"type":"struct FGameplayTagContainer","offset":"0x60"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortScaleboxUpdater","parent":"UCommonUserWidget","size":"0x338","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"ScaleBox":{"type":"class UScaleBox*","offset":"0x330"}},"functions":{}}

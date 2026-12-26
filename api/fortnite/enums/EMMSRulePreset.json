@@ -1,0 +1,1 @@
+{"name":"EMMSRulePreset","values":{"RespectParties":"0","Off":"1","PartyChoice":"2","EMMSTeamFillOption_MAX":"3"},"content":"// Enum /Script/FortniteGame.EMMSRulePreset\nenum class EMMSRulePreset : uint8_t\n{\n\tRespectParties = 0,\n\tOff = 1,\n\tPartyChoice = 2,\n\tEMMSTeamFillOption_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EContextualAnimCriterionConeMode","values":{"ToPrimary":"0","EContextualAnimCriterionConeMode_MAX":"1","Distance_3D":"2"},"content":"// Enum /Script/ContextualAnimation.EContextualAnimCriterionConeMode\nenum class EContextualAnimCriterionConeMode : uint8_t\n{\n\tToPrimary = 0,\n\tEContextualAnimCriterionConeMode_MAX = 1,\n\tDistance_3D = 2,\n};"}

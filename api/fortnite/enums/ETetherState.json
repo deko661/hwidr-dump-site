@@ -1,0 +1,1 @@
+{"name":"ETetherState","values":{"None":"0","Active":"1","RequestToEnd":"2","Default":"4","Volume":"5"},"content":"// Enum /Script/TowHookWeaponRuntime.ETetherState\nenum class ETetherState : uint8_t\n{\n\tNone = 0,\n\tActive = 1,\n\tRequestToEnd = 2,\n\tDefault = 4,\n\tVolume = 5,\n};"}

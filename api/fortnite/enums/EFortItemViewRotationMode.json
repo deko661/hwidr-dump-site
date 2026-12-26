@@ -1,0 +1,1 @@
+{"name":"EFortItemViewRotationMode","values":{"None":"4","World":"1","Self":"2","SprintTrigger":"5"},"content":"// Enum /Script/FortniteGame.EFortItemViewRotationMode\nenum class EFortItemViewRotationMode : uint8_t\n{\n\tNone = 0,\n\tWorld = 1,\n\tSelf = 2,\n\tNone = 4,\n\tSprintTrigger = 5,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EPackageSaveResolutionType","values":{"None":"0","ReusedFile":"1","UnableToOverride":"2"},"content":"// Enum /Script/CustomizableObject.EPackageSaveResolutionType\nenum class EPackageSaveResolutionType : uint8_t\n{\n\tNone = 0,\n\tReusedFile = 1,\n\tUnableToOverride = 2,\n};"}

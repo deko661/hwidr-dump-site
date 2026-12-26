@@ -1,0 +1,1 @@
+{"name":"UMassNetClientApplyProcessor","parent":"UMassProcessor","size":"0x130","members":{"pad_5e":{"type":"uint8_t","offset":"0x5e"},"NetSubsystem":{"type":"class UMassNetClientSubsystem*","offset":"0x128"}},"functions":{}}

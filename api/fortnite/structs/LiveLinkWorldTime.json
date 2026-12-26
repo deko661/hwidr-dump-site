@@ -1,0 +1,1 @@
+{"name":"LiveLinkWorldTime","parent":"","size":"0x10","members":{"time":{"type":"double","offset":"0x0"},"Offset":{"type":"double","offset":"0x8"}},"functions":{}}

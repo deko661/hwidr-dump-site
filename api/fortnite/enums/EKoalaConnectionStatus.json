@@ -1,0 +1,1 @@
+{"name":"EKoalaConnectionStatus","values":{"Pending":"0","Connected":"1","EKoalaConnectionStatus_MAX":"2","None":"4"},"content":"// Enum /Script/KoalaUI.EKoalaConnectionStatus\nenum class EKoalaConnectionStatus : uint8_t\n{\n\tPending = 0,\n\tConnected = 1,\n\tEKoalaConnectionStatus_MAX = 2,\n\tNone = 4,\n};"}

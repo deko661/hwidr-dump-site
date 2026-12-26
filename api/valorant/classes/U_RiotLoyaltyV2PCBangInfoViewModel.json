@@ -1,0 +1,1 @@
+{"name":"U_RiotLoyaltyV2PCBangInfoViewModel","parent":"","size":"0x78","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"PcbId":{"type":"std::int64_t","offset":"0x70"}},"functions":{"GetPcbId":{"offset":"","flags":""},"SetPcbId":{"offset":"","flags":""},"UpdateViewModel":{"offset":"","flags":""}}}

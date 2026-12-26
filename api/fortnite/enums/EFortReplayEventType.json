@@ -1,0 +1,1 @@
+{"name":"EFortReplayEventType","values":{"Elimination":"0","DBNO":"1","MAX":"2","Restricted":"4"},"content":"// Enum /Script/FortniteGame.EFortReplayEventType\nenum class EFortReplayEventType : uint8_t\n{\n\tElimination = 0,\n\tDBNO = 1,\n\tMAX = 2,\n\tRestricted = 4,\n};"}

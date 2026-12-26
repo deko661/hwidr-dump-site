@@ -1,0 +1,1 @@
+{"name":"UFortWinterfestLobbyHeader","parent":"UCommonActivatableWidget","size":"0x4e0","members":{"pad_49c":{"type":"uint8_t","offset":"0x49c"},"Button_Purchase":{"type":"class UCommonButtonLegacy*","offset":"0x4d0"},"Button_Gift":{"type":"class UCommonButtonLegacy*","offset":"0x4d8"}},"functions":{}}

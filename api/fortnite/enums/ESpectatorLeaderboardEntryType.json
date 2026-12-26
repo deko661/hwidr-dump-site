@@ -1,0 +1,1 @@
+{"name":"ESpectatorLeaderboardEntryType","values":{"ScoreWithEndScore":"0","Time":"1","ESpectatorLeaderboardEntryType_MAX":"2","SquadId":"4"},"content":"// Enum /Script/FortniteUI.ESpectatorLeaderboardEntryType\nenum class ESpectatorLeaderboardEntryType : uint8_t\n{\n\tScoreWithEndScore = 0,\n\tTime = 1,\n\tESpectatorLeaderboardEntryType_MAX = 2,\n\tSquadId = 4,\n};"}

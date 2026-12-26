@@ -1,0 +1,1 @@
+{"name":"SlateIMGraphLineValuesParams","parent":"","size":"0x38","members":{"ViewRange":{"type":"struct FDoubleRange","offset":"0x0"},"LineColor":{"type":"struct FLinearColor","offset":"0x20"},"LineThickness":{"type":"float","offset":"0x30"},"pad_34":{"type":"uint8_t","offset":"0x34"}},"functions":{}}

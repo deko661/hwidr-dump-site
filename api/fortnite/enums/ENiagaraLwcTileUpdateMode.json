@@ -1,0 +1,1 @@
+{"name":"ENiagaraLwcTileUpdateMode","values":{"ResetSimulation":"0","RebaseOrResetSimulation":"1","Simulation":"2","Local":"3"},"content":"// Enum /Script/Niagara.ENiagaraLwcTileUpdateMode\nenum class ENiagaraLwcTileUpdateMode : uint8_t\n{\n\tResetSimulation = 0,\n\tRebaseOrResetSimulation = 1,\n\tSimulation = 2,\n\tLocal = 3,\n};"}

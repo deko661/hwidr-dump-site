@@ -1,0 +1,1 @@
+{"name":"UJunoPOIScenarioAssignmentComponent","parent":"UFortGameStateComponent","size":"0xc8","members":{"PendingScenarioAssignments":{"type":"uint8_t>","offset":"0xb8"}},"functions":{}}

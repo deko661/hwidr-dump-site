@@ -1,0 +1,1 @@
+{"name":"ELayoutDataType","values":{"Custom":"0","DefaultGameLayout":"1","CustomCloudLayout":"2"},"content":"// Enum /Script/FortniteGame.ELayoutDataType\nenum class ELayoutDataType : uint8_t\n{\n\tCustom = 0,\n\tDefaultGameLayout = 1,\n\tCustomCloudLayout = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EStyleRequirementMatchPolicy","values":{"RequireAll":"0","EStyleRequirementMatchPolicy_MAX":"1","StyleSetLookup":"2"},"content":"// Enum /Script/FortniteGame.EStyleRequirementMatchPolicy\nenum class EStyleRequirementMatchPolicy : uint8_t\n{\n\tRequireAll = 0,\n\tEStyleRequirementMatchPolicy_MAX = 1,\n\tStyleSetLookup = 2,\n};"}

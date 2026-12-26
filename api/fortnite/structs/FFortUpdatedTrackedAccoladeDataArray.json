@@ -1,0 +1,1 @@
+{"name":"FFortUpdatedTrackedAccoladeDataArray","parent":"FFastArraySerializer","size":"0x60","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"UpdatedTrackedAccolades":{"type":"struct TArray<struct FFortUpdatedTrackedAccoladeData>","offset":"0x50"}},"functions":{}}

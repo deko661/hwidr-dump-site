@@ -1,0 +1,1 @@
+{"name":"EDelMarInputInjectionState","values":{"FIRST_PRESSED":"0","RELEASED":"1","EDelMarInputInjectionState_MAX":"2","None":"4"},"content":"// Enum /Script/DelMarUI.EDelMarInputInjectionState\nenum class EDelMarInputInjectionState : uint8_t\n{\n\tFIRST_PRESSED = 0,\n\tRELEASED = 1,\n\tEDelMarInputInjectionState_MAX = 2,\n\tNone = 4,\n};"}

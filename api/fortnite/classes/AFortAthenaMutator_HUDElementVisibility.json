@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_HUDElementVisibility","parent":"AFortAthenaMutator","size":"0x330","members":{"pad_2e6":{"type":"uint8_t","offset":"0x2e6"},"PriorityStacksRepData":{"type":"struct FHUDElementVisibilityPriorityStacks","offset":"0x2f0"},"pad_300":{"type":"uint8_t","offset":"0x300"}},"functions":{}}

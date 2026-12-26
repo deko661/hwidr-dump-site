@@ -1,0 +1,1 @@
+{"name":"UPartyMemberCurrentIslandVM","parent":"UFortSocialUserViewModel","size":"0x98","members":{"pad_70":{"type":"uint8_t","offset":"0x70"},"CurrentIslandVM":{"type":"class UFortActivityViewModel*","offset":"0x78"},"RichPresenceText":{"type":"class FText","offset":"0x80"},"pad_90":{"type":"uint8_t","offset":"0x90"}},"functions":{}}

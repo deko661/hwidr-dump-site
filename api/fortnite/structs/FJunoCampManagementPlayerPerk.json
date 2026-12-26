@@ -1,0 +1,1 @@
+{"name":"FJunoCampManagementPlayerPerk","parent":"FJunoCampManagementPerk","size":"0xc8","members":{"SelectionPreconditions":{"type":"struct FWorldConditionQueryDefinition","offset":"0xa0"}},"functions":{}}

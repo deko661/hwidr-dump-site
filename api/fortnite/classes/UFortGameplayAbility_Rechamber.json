@@ -1,0 +1,1 @@
+{"name":"UFortGameplayAbility_Rechamber","parent":"UFortGameplayAbility","size":"0xb60","members":{"pad_b40":{"type":"uint8_t","offset":"0xb40"}},"functions":{}}

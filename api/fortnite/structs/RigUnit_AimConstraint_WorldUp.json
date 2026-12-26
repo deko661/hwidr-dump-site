@@ -1,0 +1,1 @@
+{"name":"RigUnit_AimConstraint_WorldUp","parent":"","size":"0x28","members":{"Target":{"type":"struct FVector","offset":"0x0"},"Kind":{"type":"enum class EControlRigVectorKind","offset":"0x18"},"pad_19":{"type":"uint8_t","offset":"0x19"},"Space":{"type":"struct FRigElementKey","offset":"0x1c"},"pad_24":{"type":"uint8_t","offset":"0x24"}},"functions":{}}

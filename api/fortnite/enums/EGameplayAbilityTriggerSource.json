@@ -1,0 +1,1 @@
+{"name":"EGameplayAbilityTriggerSource","values":{"GameplayEvent":"0","OwnedTagPresent":"1","DoNotAttach":"2","EGameplayCueNotify_MAX":"3"},"content":"// Enum /Script/GameplayAbilities.EGameplayAbilityTriggerSource\nenum class EGameplayAbilityTriggerSource : uint8_t\n{\n\tGameplayEvent = 0,\n\tOwnedTagPresent = 1,\n\tDoNotAttach = 2,\n\tEGameplayCueNotify_MAX = 3,\n};"}

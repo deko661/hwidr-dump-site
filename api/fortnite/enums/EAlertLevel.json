@@ -1,0 +1,1 @@
+{"name":"EAlertLevel","values":{"Unaware":"0","LostTarget":"1","Count":"2"},"content":"// Enum /Script/FortniteAI.EAlertLevel\nenum class EAlertLevel : uint8_t\n{\n\tUnaware = 0,\n\tLostTarget = 1,\n\tCount = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EBakeScaleMethod","values":{"BakeFullScale":"0","DoNotBakeScale":"1","RGBA":"2","EBakeVertexOutput_MAX":"3"},"content":"// Enum /Script/MeshModelingToolsExp.EBakeScaleMethod\nenum class EBakeScaleMethod : uint8_t\n{\n\tBakeFullScale = 0,\n\tDoNotBakeScale = 1,\n\tRGBA = 2,\n\tEBakeVertexOutput_MAX = 3,\n};"}

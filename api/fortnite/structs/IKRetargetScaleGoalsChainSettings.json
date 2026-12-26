@@ -1,0 +1,1 @@
+{"name":"IKRetargetScaleGoalsChainSettings","parent":"","size":"0x20","members":{"TargetChainName":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"ScaleVertical":{"type":"double","offset":"0x8"},"ScaleHorizontal":{"type":"double","offset":"0x10"},"ScaleAlongChain":{"type":"double","offset":"0x18"}},"functions":{}}

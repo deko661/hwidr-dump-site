@@ -1,0 +1,1 @@
+{"name":"UDelMarTurboBonusZoneWidget","parent":"UDelMarUserWidget","size":"0x3b0","members":{"CachedDelMarVehicle":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x3a8"}},"functions":{}}

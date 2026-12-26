@@ -1,0 +1,1 @@
+{"name":"JunoActorWorldLocationPersistenceFeatureData_InGameClass_PersistentInfo","parent":"","size":"0x10","members":{"ActorWorldLocationSaveData":{"type":"struct FJunoActorLocationSaveData","offset":"0x0"}},"functions":{}}

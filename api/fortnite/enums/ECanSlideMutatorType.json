@@ -1,0 +1,1 @@
+{"name":"ECanSlideMutatorType","values":{"Unset":"0","No":"1","Ping":"2","ConfirmingMarker":"3"},"content":"// Enum /Script/FortniteGame.ECanSlideMutatorType\nenum class ECanSlideMutatorType : uint8_t\n{\n\tUnset = 0,\n\tNo = 1,\n\tPing = 2,\n\tConfirmingMarker = 3,\n};"}

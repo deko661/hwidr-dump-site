@@ -1,0 +1,1 @@
+{"name":"UMicroTransactionBase","parent":"UPlatformInterfaceBase","size":"0x68","members":{"AvailableProducts":{"type":"struct TArray<struct FPurchaseInfo>","offset":"0x38"},"LastError":{"type":"class FString","offset":"0x48"},"LastErrorSolution":{"type":"class FString","offset":"0x58"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"JunoReplicatedRoleLevels","parent":"","size":"0x14","members":{"RoleTag":{"type":"struct FGameplayTag","offset":"0x0"},"Level":{"type":"int32_t","offset":"0x4"},"XP":{"type":"int32_t","offset":"0x8"},"UnspentPoints":{"type":"int32_t","offset":"0xc"},"SpentPoints":{"type":"int32_t","offset":"0x10"}},"functions":{}}

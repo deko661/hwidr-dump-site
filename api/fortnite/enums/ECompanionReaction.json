@@ -1,0 +1,1 @@
+{"name":"ECompanionReaction","values":{"Happy":"0","Emote":"1","Worried":"2","HitReact":"3","Eat":"4"},"content":"// Enum /Script/VerseFortniteAI.ECompanionReaction\nenum class ECompanionReaction : uint8_t\n{\n\tHappy = 0,\n\tEmote = 1,\n\tWorried = 2,\n\tHitReact = 3,\n\tEat = 4,\n};"}

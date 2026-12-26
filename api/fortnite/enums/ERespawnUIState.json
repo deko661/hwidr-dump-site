@@ -1,0 +1,1 @@
+{"name":"ERespawnUIState","values":{"Hidden":"0","ShowRespawnDisabled":"1","Small":"2","Expanded":"3"},"content":"// Enum /Script/FortniteUI.ERespawnUIState\nenum class ERespawnUIState : uint8_t\n{\n\tHidden = 0,\n\tShowRespawnDisabled = 1,\n\tSmall = 2,\n\tExpanded = 3,\n};"}

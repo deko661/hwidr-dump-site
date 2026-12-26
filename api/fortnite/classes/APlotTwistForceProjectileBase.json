@@ -1,0 +1,1 @@
+{"name":"APlotTwistForceProjectileBase","parent":"AFortProjectileBase","size":"0xb00","members":{"bNativeShouldPlaySpawnFX":{"type":"bool","offset":"0xaf8"},"bNativeShouldUseSpawnOffset":{"type":"bool","offset":"0xaf9"},"pad_afa":{"type":"uint8_t","offset":"0xafa"}},"functions":{}}

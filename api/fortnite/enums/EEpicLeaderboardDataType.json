@@ -1,0 +1,1 @@
+{"name":"EEpicLeaderboardDataType","values":{"Integer":"0","EEpicLeaderboardDataType_MAX":"1","None":"2"},"content":"// Enum /Script/EpicGameplayStatsRuntime.EEpicLeaderboardDataType\nenum class EEpicLeaderboardDataType : uint8_t\n{\n\tInteger = 0,\n\tEEpicLeaderboardDataType_MAX = 1,\n\tNone = 2,\n};"}

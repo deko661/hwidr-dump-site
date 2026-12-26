@@ -1,0 +1,1 @@
+{"name":"UFortMTXButton","parent":"UCommonButtonLegacy","size":"0x1630","members":{"Text_Amount":{"type":"class UCommonNumericTextBlock*","offset":"0x1620"},"pad_1628":{"type":"uint8_t","offset":"0x1628"}},"functions":{}}

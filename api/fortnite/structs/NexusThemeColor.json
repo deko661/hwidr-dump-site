@@ -1,0 +1,1 @@
+{"name":"NexusThemeColor","parent":"","size":"0x38","members":{"Name":{"type":"class FString","offset":"0x0"},"ColorString":{"type":"class FString","offset":"0x10"},"Color":{"type":"struct FSlateColor","offset":"0x20"},"pad_34":{"type":"uint8_t","offset":"0x34"}},"functions":{}}

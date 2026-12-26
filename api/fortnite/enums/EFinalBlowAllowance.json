@@ -1,0 +1,1 @@
+{"name":"EFinalBlowAllowance","values":{"WhenPassingFilter":"0","Never":"1","WeaponRelativeToCamera":"2","EFirstPersonAnimationMode_MAX":"3"},"content":"// Enum /Script/FortniteGame.EFinalBlowAllowance\nenum class EFinalBlowAllowance : uint8_t\n{\n\tWhenPassingFilter = 0,\n\tNever = 1,\n\tWeaponRelativeToCamera = 2,\n\tEFirstPersonAnimationMode_MAX = 3,\n};"}

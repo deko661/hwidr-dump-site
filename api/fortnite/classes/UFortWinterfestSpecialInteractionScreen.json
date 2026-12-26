@@ -1,0 +1,1 @@
+{"name":"UFortWinterfestSpecialInteractionScreen","parent":"UFortActivatablePanel","size":"0x5d0","members":{"pad_571":{"type":"uint8_t","offset":"0x571"},"Button_Open":{"type":"class UFortWinterfestButton*","offset":"0x598"},"Text_ReasonCannotOpen":{"type":"class UCommonTextBlock*","offset":"0x5a0"},"pad_5a8":{"type":"uint8_t","offset":"0x5a8"}},"functions":{}}

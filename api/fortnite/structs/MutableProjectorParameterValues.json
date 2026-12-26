@@ -1,0 +1,1 @@
+{"name":"MutableProjectorParameterValues","parent":"","size":"0x48","members":{"Value":{"type":"struct FCustomizableObjectProjector","offset":"0x0"},"ID":{"type":"struct FGuid","offset":"0x38"}},"functions":{}}

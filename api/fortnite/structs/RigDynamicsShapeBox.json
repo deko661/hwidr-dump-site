@@ -1,0 +1,1 @@
+{"name":"RigDynamicsShapeBox","parent":"","size":"0x90","members":{"Name":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"TM":{"type":"struct FTransform","offset":"0x10"},"Extents":{"type":"struct FVector","offset":"0x70"},"pad_88":{"type":"uint8_t","offset":"0x88"}},"functions":{}}

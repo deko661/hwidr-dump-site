@@ -1,0 +1,1 @@
+{"name":"WeaponModMeshLocationData","parent":"","size":"0x70","members":{"SocketName":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"RelativeTransform":{"type":"struct FTransform","offset":"0x10"}},"functions":{}}

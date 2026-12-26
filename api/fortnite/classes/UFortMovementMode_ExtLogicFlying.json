@@ -1,0 +1,1 @@
+{"name":"UFortMovementMode_ExtLogicFlying","parent":"UFortMovementMode_BaseExtLogic","size":"0x250","members":{"pad_20c":{"type":"uint8_t","offset":"0x20c"},"bEnableInput":{"type":"bool","offset":"0x248"},"pad_249":{"type":"uint8_t","offset":"0x249"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UAthenaSpatialCustomizationChoiceButton","parent":"UCommonButtonLegacy","size":"0x1650","members":{"Choice":{"type":"class UAthenaSpatialCustomizationChoice*","offset":"0x1620"},"Image_Selected":{"type":"class UFortLazyImage*","offset":"0x1628"},"SelectedImage":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x1630"}},"functions":{}}

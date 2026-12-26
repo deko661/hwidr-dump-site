@@ -1,0 +1,1 @@
+{"name":"F_GameplayCueTranslatorNode","parent":"","size":"0x80","members":{"Links":{"type":"TArray<void>","offset":"0x0"},"CachedIndex":{"type":"std::uint8_t","offset":"0x10"},"CachedGameplayTag":{"type":"std::uint8_t","offset":"0x14"},"CachedGameplayTagName":{"type":"FName","offset":"0x20"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"MovieSceneDoubleValue","parent":"","size":"0x20","members":{"Value":{"type":"double","offset":"0x0"},"Tangent":{"type":"struct FMovieSceneTangentData","offset":"0x8"},"InterpMode":{"type":"uint8_t","offset":"0x1c"},"TangentMode":{"type":"uint8_t","offset":"0x1d"},"PaddingByte":{"type":"uint8_t","offset":"0x1e"},"pad_1f":{"type":"uint8_t","offset":"0x1f"}},"functions":{}}

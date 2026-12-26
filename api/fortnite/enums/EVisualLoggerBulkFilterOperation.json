@@ -1,0 +1,1 @@
+{"name":"EVisualLoggerBulkFilterOperation","values":{"ApplyToAll":"0","EVisualLoggerBulkFilterOperation_MAX":"1","Actor":"2"},"content":"// Enum /Script/RewindDebuggerVLogRuntime.EVisualLoggerBulkFilterOperation\nenum class EVisualLoggerBulkFilterOperation : uint8_t\n{\n\tApplyToAll = 0,\n\tEVisualLoggerBulkFilterOperation_MAX = 1,\n\tActor = 2,\n};"}

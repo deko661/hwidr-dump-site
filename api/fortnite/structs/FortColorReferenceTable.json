@@ -1,0 +1,1 @@
+{"name":"FortColorReferenceTable","parent":"","size":"0x10","members":{"NamedColors":{"type":"struct TArray<struct FFortNamedColorReference>","offset":"0x0"}},"functions":{}}

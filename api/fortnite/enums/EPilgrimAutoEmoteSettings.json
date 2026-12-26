@@ -1,0 +1,1 @@
+{"name":"EPilgrimAutoEmoteSettings","values":{"Off":"0","FavoritesOnly":"1","EPilgrimAutoEmoteSettings_MAX":"2","Red":"4"},"content":"// Enum /Script/PilgrimSettingsRuntime.EPilgrimAutoEmoteSettings\nenum class EPilgrimAutoEmoteSettings : uint8_t\n{\n\tOff = 0,\n\tFavoritesOnly = 1,\n\tEPilgrimAutoEmoteSettings_MAX = 2,\n\tRed = 4,\n};"}

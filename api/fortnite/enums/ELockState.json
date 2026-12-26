@@ -1,0 +1,1 @@
+{"name":"ELockState","values":{"INVALID":"0","LOCKED":"1","ShowAll":"2","ELockedWidgetDisplayQuantity_MAX":"3"},"content":"// Enum /Script/FortniteGame.ELockState\nenum class ELockState : uint8_t\n{\n\tINVALID = 0,\n\tLOCKED = 1,\n\tShowAll = 2,\n\tELockedWidgetDisplayQuantity_MAX = 3,\n};"}

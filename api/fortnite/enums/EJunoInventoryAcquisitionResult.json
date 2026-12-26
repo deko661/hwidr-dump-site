@@ -1,0 +1,1 @@
+{"name":"EJunoInventoryAcquisitionResult","values":{"Failure":"0","InventoryCreated":"1","EJunoInventoryAcquisitionResult_MAX":"2","Added":"4"},"content":"// Enum /Script/JunoGameNative.EJunoInventoryAcquisitionResult\nenum class EJunoInventoryAcquisitionResult : uint8_t\n{\n\tFailure = 0,\n\tInventoryCreated = 1,\n\tEJunoInventoryAcquisitionResult_MAX = 2,\n\tAdded = 4,\n};"}

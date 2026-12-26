@@ -1,0 +1,1 @@
+{"name":"UUsdAssetUserData","parent":"UAssetUserData","size":"0x58","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PrimPaths":{"type":"struct TArray<class FString>","offset":"0x28"},"StageIdentifierToMetadata":{"type":"uint8_t>","offset":"0x38"},"OriginalHash":{"type":"class FString","offset":"0x48"}},"functions":{}}

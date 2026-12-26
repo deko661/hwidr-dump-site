@@ -1,0 +1,1 @@
+{"name":"UserOptionDefinitionTeamTypeEntry","parent":"","size":"0x38","members":{"Value":{"type":"enum class ECreativeTeamType","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"DisplayName":{"type":"class FText","offset":"0x8"},"GrantedContextTags":{"type":"struct FGameplayTagContainer","offset":"0x18"}},"functions":{}}

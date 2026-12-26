@@ -1,0 +1,1 @@
+{"name":"GeneratorSourceContext","parent":"","size":"0x28","members":{"Sound":{"type":"class USoundWave*","offset":"0x0"},"SourceParameters":{"type":"struct FGeneratorSourceParameterStore","offset":"0x8"}},"functions":{}}

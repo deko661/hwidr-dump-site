@@ -1,0 +1,1 @@
+{"name":"FTransformCurve","parent":"FAnimCurveBase","size":"0x260","members":{"TranslationCurve":{"type":"struct FVectorCurve","offset":"0x8"},"RotationCurve":{"type":"struct FVectorCurve","offset":"0xd0"},"ScaleCurve":{"type":"struct FVectorCurve","offset":"0x198"}},"functions":{}}

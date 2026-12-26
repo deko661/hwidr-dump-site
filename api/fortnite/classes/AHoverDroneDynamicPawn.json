@@ -1,0 +1,1 @@
+{"name":"AHoverDroneDynamicPawn","parent":"AHoverDronePawn","size":"0x4c0","members":{"pad_4b0":{"type":"uint8_t","offset":"0x4b0"}},"functions":{}}

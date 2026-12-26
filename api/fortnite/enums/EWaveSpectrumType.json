@@ -1,0 +1,1 @@
+{"name":"EWaveSpectrumType","values":{"Phillips":"0","JONSWAP":"1","Angle":"2","EBrushFalloffMode_MAX":"3"},"content":"// Enum /Script/Water.EWaveSpectrumType\nenum class EWaveSpectrumType : uint8_t\n{\n\tPhillips = 0,\n\tJONSWAP = 1,\n\tAngle = 2,\n\tEBrushFalloffMode_MAX = 3,\n};"}

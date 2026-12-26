@@ -1,0 +1,1 @@
+{"name":"EMeshInspectorToolDrawIndexMode","values":{"None":"0","TriangleID":"1","EdgeID":"2"},"content":"// Enum /Script/MeshModelingToolsExp.EMeshInspectorToolDrawIndexMode\nenum class EMeshInspectorToolDrawIndexMode : uint8_t\n{\n\tNone = 0,\n\tTriangleID = 1,\n\tEdgeID = 2,\n};"}

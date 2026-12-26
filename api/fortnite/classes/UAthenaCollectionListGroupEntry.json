@@ -1,0 +1,1 @@
+{"name":"UAthenaCollectionListGroupEntry","parent":"UCommonUserWidget","size":"0x3b8","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"EntryBox_ListEntries":{"type":"class UDynamicEntryBox*","offset":"0x338"},"pad_340":{"type":"uint8_t","offset":"0x340"}},"functions":{}}

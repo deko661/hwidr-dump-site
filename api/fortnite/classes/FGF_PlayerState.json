@@ -1,0 +1,1 @@
+{"name":"FGF_PlayerState","parent":"APlayerState","size":"0x368","members":{"pad_320":{"type":"uint8_t","offset":"0x320"}},"functions":{}}

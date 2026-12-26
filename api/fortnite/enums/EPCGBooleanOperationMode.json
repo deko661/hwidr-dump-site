@@ -1,0 +1,1 @@
+{"name":"EPCGBooleanOperationMode","values":{"EachAWithEachB":"0","EachAWithEveryB":"1","Both":"2","B":"3"},"content":"// Enum /Script/PCGGeometryScriptInterop.EPCGBooleanOperationMode\nenum class EPCGBooleanOperationMode : uint8_t\n{\n\tEachAWithEachB = 0,\n\tEachAWithEveryB = 1,\n\tBoth = 2,\n\tB = 3,\n};"}

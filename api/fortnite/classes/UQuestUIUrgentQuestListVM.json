@@ -1,0 +1,1 @@
+{"name":"UQuestUIUrgentQuestListVM","parent":"UFortPerUserViewModel","size":"0x168","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Cards":{"type":"struct TArray<class UQuestUIUrgentQuestVM*>","offset":"0x78"},"OwnedCards":{"type":"struct TArray<class UQuestUIUrgentQuestVM*>","offset":"0x88"},"pad_98":{"type":"uint8_t","offset":"0x98"}},"functions":{}}

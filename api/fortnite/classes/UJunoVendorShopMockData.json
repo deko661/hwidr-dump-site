@@ -1,0 +1,1 @@
+{"name":"UJunoVendorShopMockData","parent":"UJunoMockDataAsset","size":"0xa0","members":{"pad_4c":{"type":"uint8_t","offset":"0x4c"},"VendorName":{"type":"class FText","offset":"0x50"},"BuyVendorOffers":{"type":"struct FJunoVendorOfferList","offset":"0x60"},"SellVendorOffers":{"type":"struct FJunoVendorOfferList","offset":"0x80"}},"functions":{}}

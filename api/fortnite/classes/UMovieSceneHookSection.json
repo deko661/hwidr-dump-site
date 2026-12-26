@@ -1,0 +1,1 @@
+{"name":"UMovieSceneHookSection","parent":"UMovieSceneSection","size":"0x158","members":{"pad_123":{"type":"uint8_t","offset":"0x123"},"pad_151":{"type":"uint8_t","offset":"0x151"},"bRequiresRangedHook":{"type":"bool","offset":"0x150"},"bRequiresTriggerHooks":{"type":"bool","offset":"0x150"}},"functions":{}}

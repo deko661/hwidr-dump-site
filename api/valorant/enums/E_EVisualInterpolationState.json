@@ -1,0 +1,1 @@
+{"name":"E_EVisualInterpolationState","values":{"Steady":"0","OvershootTarget":"1","FallbackToTarget":"2","EVisualInterpolationState_MAX":"3"},"content":"// Object index 17924\n    enum class E_EVisualInterpolationState : std::uint8_t\n    {\n        Steady = 0,\n        OvershootTarget = 1,\n        FallbackToTarget = 2,\n        EVisualInterpolationState_MAX = 3,\n    };"}

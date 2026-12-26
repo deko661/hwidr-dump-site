@@ -1,0 +1,1 @@
+{"name":"Photo2DElement","parent":"","size":"0x20","members":{"ElementTag":{"type":"struct FGameplayTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Position":{"type":"struct FVector2D","offset":"0x8"},"Scale":{"type":"float","offset":"0x18"},"Rotation":{"type":"float","offset":"0x1c"}},"functions":{}}

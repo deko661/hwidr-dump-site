@@ -1,0 +1,1 @@
+{"name":"EStreamingSourceTargetBehavior","values":{"Include":"0","EStreamingSourceTargetBehavior_MAX":"1","Loaded":"2"},"content":"// Enum /Script/Engine.EStreamingSourceTargetBehavior\nenum class EStreamingSourceTargetBehavior : uint8_t\n{\n\tInclude = 0,\n\tEStreamingSourceTargetBehavior_MAX = 1,\n\tLoaded = 2,\n};"}

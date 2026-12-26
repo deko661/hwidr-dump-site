@@ -1,0 +1,1 @@
+{"name":"EMutatorListInitState","values":{"Default":"2","Disabled":"1","EMutatorOverrideSource_MAX":"3"},"content":"// Enum /Script/FortniteGame.EMutatorListInitState\nenum class EMutatorListInitState : uint8_t\n{\n\tDefault = 0,\n\tDisabled = 1,\n\tDefault = 2,\n\tEMutatorOverrideSource_MAX = 3,\n};"}

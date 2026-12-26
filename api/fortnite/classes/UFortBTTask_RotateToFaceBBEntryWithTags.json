@@ -1,0 +1,1 @@
+{"name":"UFortBTTask_RotateToFaceBBEntryWithTags","parent":"UBTTask_RotateToFaceBBEntry","size":"0xd0","members":{"TagsToApply":{"type":"struct FGameplayTagContainer","offset":"0xb0"}},"functions":{}}

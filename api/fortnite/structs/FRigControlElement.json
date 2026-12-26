@@ -1,0 +1,1 @@
+{"name":"FRigControlElement","parent":"FRigMultiParentElement","size":"0x270","members":{"pad_20":{"type":"uint8_t","offset":"0x20"},"PreferredEulerAngles":{"type":"struct FRigPreferredEulerAngles","offset":"0x98"},"TopologyControlSettings":{"type":"struct FControlSettingsTopology","offset":"0xd0"},"pad_228":{"type":"uint8_t","offset":"0x228"}},"functions":{}}

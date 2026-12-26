@@ -1,0 +1,1 @@
+{"name":"UInputAccumulator2DCameraNode","parent":"UCameraRigInput2DSlot","size":"0xf8","members":{"pad_ec":{"type":"uint8_t","offset":"0xec"},"InputSlot":{"type":"class UInput2DCameraNode*","offset":"0xf0"}},"functions":{}}

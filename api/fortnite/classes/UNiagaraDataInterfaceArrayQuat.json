@@ -1,0 +1,1 @@
+{"name":"UNiagaraDataInterfaceArrayQuat","parent":"UNiagaraDataInterfaceArray","size":"0x60","members":{"InternalQuatData":{"type":"struct TArray<struct FQuat4f>","offset":"0x50"}},"functions":{}}

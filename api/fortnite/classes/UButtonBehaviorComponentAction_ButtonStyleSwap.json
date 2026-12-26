@@ -1,0 +1,1 @@
+{"name":"UButtonBehaviorComponentAction_ButtonStyleSwap","parent":"UButtonBehaviorComponentActionBase","size":"0x50","members":{"pad_39":{"type":"uint8_t","offset":"0x39"},"ButtonStyleOverrides":{"type":"uint8_t>","offset":"0x40"}},"functions":{}}

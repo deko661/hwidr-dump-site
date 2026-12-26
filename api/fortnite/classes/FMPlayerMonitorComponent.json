@@ -1,0 +1,1 @@
+{"name":"FMPlayerMonitorComponent","parent":"UGameFrameworkComponent","size":"0x148","members":{"PlayerEnteredHandle":{"type":"struct FGameplayEventListenerBackwardCompatibleHandle","offset":"0xb8"},"PlayerExitedHandle":{"type":"struct FGameplayEventListenerBackwardCompatibleHandle","offset":"0x100"}},"functions":{}}

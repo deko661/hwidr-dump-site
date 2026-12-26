@@ -1,0 +1,1 @@
+{"name":"EPilgrimScoreEventMessageType","values":{"BandScore":"0","Count":"1","None":"2","Daily":"3"},"content":"// Enum /Script/SparksPermanentQuestsRuntime.EPilgrimScoreEventMessageType\nenum class EPilgrimScoreEventMessageType : uint8_t\n{\n\tBandScore = 0,\n\tCount = 1,\n\tNone = 2,\n\tDaily = 3,\n};"}

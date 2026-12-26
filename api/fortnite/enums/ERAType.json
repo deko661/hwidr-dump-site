@@ -1,0 +1,1 @@
+{"name":"ERAType","values":{"SafeZoneRA":"0","ERAType_MAX":"1","LOGARITHMIC":"2"},"content":"// Enum /Script/RiftAnomaliesGameplayRuntime.ERAType\nenum class ERAType : uint8_t\n{\n\tSafeZoneRA = 0,\n\tERAType_MAX = 1,\n\tLOGARITHMIC = 2,\n};"}

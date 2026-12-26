@@ -1,0 +1,1 @@
+{"name":"ACLVisualFidelity","values":{"Highest":"0","Lowest":"1","Dispatched":"2","Failed":"3"},"content":"// Enum /Script/ACLPlugin.ACLVisualFidelity\nenum class ACLVisualFidelity : uint8_t\n{\n\tHighest = 0,\n\tLowest = 1,\n\tDispatched = 2,\n\tFailed = 3,\n};"}

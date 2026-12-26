@@ -1,0 +1,1 @@
+{"name":"ExtractableItemSnapshot","parent":"","size":"0x18","members":{"Definition":{"type":"class UExtractableItemDefinition*","offset":"0x0"},"Level":{"type":"int32_t","offset":"0x8"},"Experience":{"type":"int32_t","offset":"0xc"},"ProgressToNextLevel":{"type":"float","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

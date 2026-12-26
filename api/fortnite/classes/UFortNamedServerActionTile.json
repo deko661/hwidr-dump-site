@@ -1,0 +1,1 @@
+{"name":"UFortNamedServerActionTile","parent":"UFortServerActionTile","size":"0x1690","members":{"pad_1668":{"type":"uint8_t","offset":"0x1668"},"Text_ActionTitle":{"type":"class UCommonTextBlock*","offset":"0x1678"},"Text_ActionDescription":{"type":"class UCommonTextBlock*","offset":"0x1680"},"Image_Background":{"type":"class UImage*","offset":"0x1688"}},"functions":{}}

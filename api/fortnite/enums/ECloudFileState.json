@@ -1,0 +1,1 @@
+{"name":"ECloudFileState","values":{"Unitialized":"0","Loading":"1","ECloudFileState_MAX":"2"},"content":"// Enum /Script/FortniteGame.ECloudFileState\nenum class ECloudFileState : uint8_t\n{\n\tUnitialized = 0,\n\tLoading = 1,\n\tECloudFileState_MAX = 2,\n};"}

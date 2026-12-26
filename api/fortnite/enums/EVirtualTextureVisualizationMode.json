@@ -1,0 +1,1 @@
+{"name":"EVirtualTextureVisualizationMode","values":{"None":"0","StackCount":"1","Low16000Hz":"2","EVoiceSampleRate_MAX":"3"},"content":"// Enum /Script/Engine.EVirtualTextureVisualizationMode\nenum class EVirtualTextureVisualizationMode : uint8_t\n{\n\tNone = 0,\n\tStackCount = 1,\n\tLow16000Hz = 2,\n\tEVoiceSampleRate_MAX = 3,\n};"}

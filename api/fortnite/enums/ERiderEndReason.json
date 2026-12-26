@@ -1,0 +1,1 @@
+{"name":"ERiderEndReason","values":{"None":"0","Thrown":"1","Error":"2"},"content":"// Enum /Script/PiggybackRuntime.ERiderEndReason\nenum class ERiderEndReason : uint8_t\n{\n\tNone = 0,\n\tThrown = 1,\n\tError = 2,\n};"}

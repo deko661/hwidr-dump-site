@@ -1,0 +1,1 @@
+{"name":"UFortSocialButton","parent":"UCommonButtonLegacy","size":"0x1650","members":{"pad_1620":{"type":"uint8_t","offset":"0x1620"},"Text_NumFriends":{"type":"class UCommonTextBlock*","offset":"0x1638"},"Image_ActiveInviteBang":{"type":"class UImage*","offset":"0x1640"},"pad_1648":{"type":"uint8_t","offset":"0x1648"}},"functions":{}}

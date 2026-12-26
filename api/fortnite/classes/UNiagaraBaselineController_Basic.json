@@ -1,0 +1,1 @@
+{"name":"UNiagaraBaselineController_Basic","parent":"UNiagaraBaselineController","size":"0x78","members":{"NumInstances":{"type":"int32_t","offset":"0x60"},"pad_64":{"type":"uint8_t","offset":"0x64"},"SpawnedComponents":{"type":"struct TArray<class UNiagaraComponent*>","offset":"0x68"}},"functions":{}}

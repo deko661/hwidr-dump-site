@@ -1,0 +1,1 @@
+{"name":"ENiagaraModuleDependencyUsage","values":{"None":"4","Update":"1","SimulationStage":"2","Smallest":"5"},"content":"// Enum /Script/Niagara.ENiagaraModuleDependencyUsage\nenum class ENiagaraModuleDependencyUsage : uint8_t\n{\n\tNone = 0,\n\tUpdate = 1,\n\tSimulationStage = 2,\n\tNone = 4,\n\tSmallest = 5,\n};"}

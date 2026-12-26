@@ -1,0 +1,1 @@
+{"name":"EQuestVisibilityResponse","values":{"Hide":"0","Custom":"1","Plot":"2","EnvironmentActorRestoration":"3"},"content":"// Enum /Script/FortniteGame.EQuestVisibilityResponse\nenum class EQuestVisibilityResponse : uint8_t\n{\n\tHide = 0,\n\tCustom = 1,\n\tPlot = 2,\n\tEnvironmentActorRestoration = 3,\n};"}

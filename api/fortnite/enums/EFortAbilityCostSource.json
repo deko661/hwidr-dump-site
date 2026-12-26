@@ -1,0 +1,1 @@
+{"name":"EFortAbilityCostSource","values":{"Stamina":"0","AmmoMagazine":"1","Item":"2","Camera":"4","PawnTowardsFocus":"5"},"content":"// Enum /Script/FortniteGame.EFortAbilityCostSource\nenum class EFortAbilityCostSource : uint8_t\n{\n\tStamina = 0,\n\tAmmoMagazine = 1,\n\tItem = 2,\n\tCamera = 4,\n\tPawnTowardsFocus = 5,\n};"}

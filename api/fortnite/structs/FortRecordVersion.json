@@ -1,0 +1,1 @@
+{"name":"FortRecordVersion","parent":"","size":"0x40","members":{"DataVersion":{"type":"int32_t","offset":"0x0"},"PackageFileVersion":{"type":"int32_t","offset":"0x4"},"EngineVersion":{"type":"struct FReflectedEngineVersion","offset":"0x8"},"pad_28":{"type":"uint8_t","offset":"0x28"}},"functions":{}}

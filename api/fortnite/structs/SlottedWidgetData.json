@@ -1,0 +1,1 @@
+{"name":"SlottedWidgetData","parent":"","size":"0x10","members":{"Slot":{"type":"enum class EUIExtensionSlot","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"WidgetClass":{"type":"class UUserWidget*","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"MovieScenePreAnimatedMaterialParameters","parent":"","size":"0x28","members":{"PreviousMaterial":{"type":"class UMaterialInterface*","offset":"0x0"},"SoftPreviousMaterial":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x8"}},"functions":{}}

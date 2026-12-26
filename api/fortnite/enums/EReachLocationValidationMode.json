@@ -1,0 +1,1 @@
+{"name":"EReachLocationValidationMode","values":{"None":"0","Leash":"1","EReachLocationValidationMode_MAX":"2"},"content":"// Enum /Script/FortniteAI.EReachLocationValidationMode\nenum class EReachLocationValidationMode : uint8_t\n{\n\tNone = 0,\n\tLeash = 1,\n\tEReachLocationValidationMode_MAX = 2,\n};"}

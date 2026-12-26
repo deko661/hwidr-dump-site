@@ -1,0 +1,1 @@
+{"name":"NavAgentData","parent":"","size":"0x28","members":{"AgentName":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"BuildingActorHealthToNavAreaStrengthHandle":{"type":"struct FCurveTableRowHandle","offset":"0x8"},"PlayerBuiltBuildingActorHealthToNavAreaStrengthHandle":{"type":"struct FCurveTableRowHandle","offset":"0x18"}},"functions":{}}

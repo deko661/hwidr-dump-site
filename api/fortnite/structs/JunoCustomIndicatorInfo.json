@@ -1,0 +1,1 @@
+{"name":"JunoCustomIndicatorInfo","parent":"","size":"0x60","members":{"IndicatedActor":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"pad_20":{"type":"uint8_t","offset":"0x20"},"IndicatorWidgetClass":{"type":"class UFortActorIndicatorWidget*","offset":"0x28"},"pad_30":{"type":"uint8_t","offset":"0x30"}},"functions":{}}

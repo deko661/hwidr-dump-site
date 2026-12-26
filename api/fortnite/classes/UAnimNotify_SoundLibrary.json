@@ -1,0 +1,1 @@
+{"name":"UAnimNotify_SoundLibrary","parent":"UAnimNotify","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SoundContext":{"type":"class USoundLibraryContext*","offset":"0x38"},"NotifyHelper":{"type":"class USoundLibraryAnimNotifyHelper*","offset":"0x40"}},"functions":{}}

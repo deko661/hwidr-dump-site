@@ -1,0 +1,1 @@
+{"name":"EFortCommunityHighlightTileSource","values":{"IslandDetails":"0","Following":"1","Discover":"2","None":"4","LowerValue":"5"},"content":"// Enum /Script/FortniteUI.EFortCommunityHighlightTileSource\nenum class EFortCommunityHighlightTileSource : uint8_t\n{\n\tIslandDetails = 0,\n\tFollowing = 1,\n\tDiscover = 2,\n\tNone = 4,\n\tLowerValue = 5,\n};"}

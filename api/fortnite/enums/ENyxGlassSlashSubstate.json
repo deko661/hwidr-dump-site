@@ -1,0 +1,1 @@
+{"name":"ENyxGlassSlashSubstate","values":{"MovingToTarget":"0","LeapingBack":"1","None":"2","LineTrace":"3"},"content":"// Enum /Script/DryBoxRuntime.ENyxGlassSlashSubstate\nenum class ENyxGlassSlashSubstate : uint8_t\n{\n\tMovingToTarget = 0,\n\tLeapingBack = 1,\n\tNone = 2,\n\tLineTrace = 3,\n};"}

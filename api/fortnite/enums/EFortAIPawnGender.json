@@ -1,0 +1,1 @@
+{"name":"EFortAIPawnGender","values":{"FAPG_Default":"0","FAPG_Male":"1","NoWeaponUsage":"2","UsesMeleeWeapon":"3"},"content":"// Enum /Script/FortniteGame.EFortAIPawnGender\nenum class EFortAIPawnGender : uint8_t\n{\n\tFAPG_Default = 0,\n\tFAPG_Male = 1,\n\tNoWeaponUsage = 2,\n\tUsesMeleeWeapon = 3,\n};"}

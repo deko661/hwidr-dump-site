@@ -1,0 +1,1 @@
+{"name":"UPCGManagedModifierResource","parent":"UPCGManagedComponent","size":"0x68","members":{"SettingsCrc":{"type":"struct FPCGCrc","offset":"0x58"},"bSupportsComponentReset":{"type":"bool","offset":"0x60"},"pad_61":{"type":"uint8_t","offset":"0x61"}},"functions":{}}

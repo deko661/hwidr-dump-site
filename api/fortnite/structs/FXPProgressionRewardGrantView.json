@@ -1,0 +1,1 @@
+{"name":"FXPProgressionRewardGrantView","parent":"FProgressionRewardGrantView","size":"0x98","members":{"pad_71":{"type":"uint8_t","offset":"0x71"},"LevelUID":{"type":"struct FProgressionUID","offset":"0x78"},"LevelLabel":{"type":"struct FName","offset":"0x88"},"pad_8c":{"type":"uint8_t","offset":"0x8c"},"Amount":{"type":"int64_t","offset":"0x90"}},"functions":{}}

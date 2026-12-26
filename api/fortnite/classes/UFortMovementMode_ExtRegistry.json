@@ -1,0 +1,1 @@
+{"name":"UFortMovementMode_ExtRegistry","parent":"UObject","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"RegisteredExtLogic":{"type":"struct TSet<uint8_t>","offset":"0x28"},"RegisteredMovementModeExtensionLogic":{"type":"uint8_t>","offset":"0x38"}},"functions":{}}

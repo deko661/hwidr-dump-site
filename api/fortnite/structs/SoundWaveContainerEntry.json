@@ -1,0 +1,1 @@
+{"name":"SoundWaveContainerEntry","parent":"","size":"0x20","members":{"SoundWave":{"type":"class USoundWave*","offset":"0x0"},"Properties":{"type":"struct FInstancedPropertyBag","offset":"0x8"},"Weight":{"type":"float","offset":"0x18"},"pad_1c":{"type":"uint8_t","offset":"0x1c"}},"functions":{}}

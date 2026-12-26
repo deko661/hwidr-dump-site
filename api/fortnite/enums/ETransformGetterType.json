@@ -1,0 +1,1 @@
+{"name":"ETransformGetterType","values":{"Initial":"0","Max":"1","Ignore":"2","ECommonButtonAcceptKeyHandling_MAX":"3"},"content":"// Enum /Script/ControlRig.ETransformGetterType\nenum class ETransformGetterType : uint8_t\n{\n\tInitial = 0,\n\tMax = 1,\n\tIgnore = 2,\n\tECommonButtonAcceptKeyHandling_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FortRandomPrefabData","parent":"","size":"0x50","members":{"Prefab":{"type":"class AFortLevelInstancePrefab*","offset":"0x0"},"Tags":{"type":"struct FGameplayTagContainer","offset":"0x8"},"bEnabled":{"type":"struct FScalableFloat","offset":"0x28"}},"functions":{}}

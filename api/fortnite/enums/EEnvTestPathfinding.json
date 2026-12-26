@@ -1,0 +1,1 @@
+{"name":"EEnvTestPathfinding","values":{"PathExist":"0","PathLength":"1","Filter":"2","FilterAndScore":"3"},"content":"// Enum /Script/AIModule.EEnvTestPathfinding\nenum class EEnvTestPathfinding : uint8_t\n{\n\tPathExist = 0,\n\tPathLength = 1,\n\tFilter = 2,\n\tFilterAndScore = 3,\n};"}

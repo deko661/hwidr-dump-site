@@ -1,0 +1,1 @@
+{"name":"UReticleDualWeaponBase","parent":"UFortWeaponReticleExtensionWidgetBase","size":"0x3e8","members":{"pad_3a8":{"type":"uint8_t","offset":"0x3a8"},"HideAmmoBarsDefaultDelayTime":{"type":"float","offset":"0x3c0"},"pad_3c4":{"type":"uint8_t","offset":"0x3c4"}},"functions":{}}

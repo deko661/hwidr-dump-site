@@ -1,0 +1,1 @@
+{"name":"EControlsPrototypes","values":{"CameraSteering":"0","HybridCameraSteering":"1","EControlsPrototypes_MAX":"2","None":"4"},"content":"// Enum /Script/ValetRuntime.EControlsPrototypes\nenum class EControlsPrototypes : uint8_t\n{\n\tCameraSteering = 0,\n\tHybridCameraSteering = 1,\n\tEControlsPrototypes_MAX = 2,\n\tNone = 4,\n};"}

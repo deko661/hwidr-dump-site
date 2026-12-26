@@ -1,0 +1,1 @@
+{"name":"EventHotfixForPlaylistData","parent":"","size":"0x30","members":{"PlaylistTags":{"type":"struct FGameplayTagContainer","offset":"0x0"},"TableHotfixSyntax":{"type":"struct TArray<class FString>","offset":"0x20"}},"functions":{}}

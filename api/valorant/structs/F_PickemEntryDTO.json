@@ -1,0 +1,1 @@
+{"name":"F_PickemEntryDTO","parent":"","size":"0x30","members":{"Index":{"type":"std::int32_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Correctness":{"type":"FString","offset":"0x8"},"ParticipantID":{"type":"FString","offset":"0x18"},"Points":{"type":"std::int32_t","offset":"0x28"},"Rank":{"type":"std::int32_t","offset":"0x2C"}},"functions":{}}

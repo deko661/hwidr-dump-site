@@ -1,0 +1,1 @@
+{"name":"FortGiftBoxFortmatData","parent":"","size":"0x20","members":{"StringAssetType":{"type":"class FString","offset":"0x0"},"StringData":{"type":"class FString","offset":"0x10"}},"functions":{}}

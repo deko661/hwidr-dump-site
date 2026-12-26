@@ -1,0 +1,1 @@
+{"name":"U_BTAuxiliaryNode","parent":"","size":"0x68","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"NodeName":{"type":"FString","offset":"0x38"},"TreeAsset":{"type":"void*","offset":"0x48"},"ParentNode":{"type":"void*","offset":"0x50"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

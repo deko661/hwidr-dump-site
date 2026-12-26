@@ -1,0 +1,1 @@
+{"name":"FFloatToDoubleDataflowNode","parent":"FDataflowNode","size":"0xf8","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"float":{"type":"float","offset":"0xe8"},"pad_ec":{"type":"uint8_t","offset":"0xec"},"Double":{"type":"double","offset":"0xf0"}},"functions":{}}

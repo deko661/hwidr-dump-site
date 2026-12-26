@@ -1,0 +1,1 @@
+{"name":"ElevenLabsMusicCompositionPlan","parent":"","size":"0x30","members":{"PositiveStyles":{"type":"struct TArray<class FString>","offset":"0x0"},"NegativeStyles":{"type":"struct TArray<class FString>","offset":"0x10"},"Sections":{"type":"struct TArray<struct FElevenLabsMusicCompositionSection>","offset":"0x20"}},"functions":{}}

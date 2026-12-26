@@ -1,0 +1,1 @@
+{"name":"AFortWeaponRangedPropSpawner","parent":"AFortWeaponRanged","size":"0x2d88","members":{"bForceSyncAmmoForLocalPropSpawnerWeapon":{"type":"bool","offset":"0x2d80"},"pad_2d81":{"type":"uint8_t","offset":"0x2d81"}},"functions":{}}

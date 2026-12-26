@@ -1,0 +1,1 @@
+{"name":"ERatingsEnforcementType","values":{"Default":"0","IgnoreParty":"1","ERatingsEnforcementType_MAX":"2","None":"4"},"content":"// Enum /Script/FortniteAI.ERatingsEnforcementType\nenum class ERatingsEnforcementType : uint8_t\n{\n\tDefault = 0,\n\tIgnoreParty = 1,\n\tERatingsEnforcementType_MAX = 2,\n\tNone = 4,\n};"}

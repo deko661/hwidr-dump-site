@@ -1,0 +1,1 @@
+{"name":"UDelMarVehicleStateTagManagerComponent","parent":"UActorComponent","size":"0xc8","members":{"CachedVehicle":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0xb8"},"CachedASC":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0xc0"}},"functions":{}}

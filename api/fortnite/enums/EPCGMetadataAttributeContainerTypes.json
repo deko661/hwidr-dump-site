@@ -1,0 +1,1 @@
+{"name":"EPCGMetadataAttributeContainerTypes","values":{"None":"0","Set":"1","EPCGMetadataAttributeContainerTypes_MAX":"2","And":"4"},"content":"// Enum /Script/PCG.EPCGMetadataAttributeContainerTypes\nenum class EPCGMetadataAttributeContainerTypes : uint8_t\n{\n\tNone = 0,\n\tSet = 1,\n\tEPCGMetadataAttributeContainerTypes_MAX = 2,\n\tAnd = 4,\n};"}

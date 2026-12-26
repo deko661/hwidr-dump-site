@@ -1,0 +1,1 @@
+{"name":"EFortOptionGenerationResult","values":{"NoOptionsGenerated":"0","ExistingOptionsGenerated":"1","Unset":"2","Disabled":"3"},"content":"// Enum /Script/FortniteGame.EFortOptionGenerationResult\nenum class EFortOptionGenerationResult : uint8_t\n{\n\tNoOptionsGenerated = 0,\n\tExistingOptionsGenerated = 1,\n\tUnset = 2,\n\tDisabled = 3,\n};"}

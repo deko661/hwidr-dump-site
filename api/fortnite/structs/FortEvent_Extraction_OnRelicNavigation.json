@@ -1,0 +1,1 @@
+{"name":"FortEvent_Extraction_OnRelicNavigation","parent":"","size":"0x10","members":{"Direction":{"type":"enum class EExtractableActorNavDirection","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"ExtractableItemDefinition":{"type":"class UExtractableItemDefinition*","offset":"0x8"}},"functions":{}}

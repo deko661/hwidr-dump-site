@@ -1,0 +1,1 @@
+{"name":"UPersistableManagerTest_Quest","parent":"UObject","size":"0x168","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"OwningManager":{"type":"struct TScriptInterface<class UObject>","offset":"0x148"},"OwningCollection":{"type":"struct TScriptInterface<class UObject>","offset":"0x158"}},"functions":{}}

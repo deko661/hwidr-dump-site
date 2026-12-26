@@ -1,0 +1,1 @@
+{"name":"ENSMSubUVAnimation_Mode","values":{"DirectSet":"0","Linear":"1","ENSMSubUVAnimation_MAX":"2","Box":"4"},"content":"// Enum /Script/Niagara.ENSMSubUVAnimation_Mode\nenum class ENSMSubUVAnimation_Mode : uint8_t\n{\n\tDirectSet = 0,\n\tLinear = 1,\n\tENSMSubUVAnimation_MAX = 2,\n\tBox = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EPlaneComponentDebugMode","values":{"None":"2","ShowClassification":"1","EPoseComponentDebugMode_MAX":"3"},"content":"// Enum /Script/AugmentedReality.EPlaneComponentDebugMode\nenum class EPlaneComponentDebugMode : uint8_t\n{\n\tNone = 0,\n\tShowClassification = 1,\n\tNone = 2,\n\tEPoseComponentDebugMode_MAX = 3,\n};"}

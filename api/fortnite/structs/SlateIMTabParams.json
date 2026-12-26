@@ -1,0 +1,1 @@
+{"name":"SlateIMTabParams","parent":"","size":"0x20","members":{"TabIcon":{"type":"struct FSlateIMIcon","offset":"0x0"},"TabTitle":{"type":"class FText","offset":"0x10"}},"functions":{}}

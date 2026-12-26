@@ -1,0 +1,1 @@
+{"name":"F_ObjectReplicationBridgeFilterConfig","parent":"","size":"0x18","members":{"ClassName":{"type":"FName","offset":"0x0"},"DynamicFilterName":{"type":"FName","offset":"0xC"}},"functions":{}}

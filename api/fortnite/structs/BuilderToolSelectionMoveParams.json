@@ -1,0 +1,1 @@
+{"name":"BuilderToolSelectionMoveParams","parent":"","size":"0x70","members":{"SelectedActors":{"type":"struct TArray<struct FBuilderToolSelectedActor>","offset":"0x0"},"SelectionWorldTransform":{"type":"struct FTransform","offset":"0x10"}},"functions":{}}

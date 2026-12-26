@@ -1,0 +1,1 @@
+{"name":"ESquadSlotSortType","values":{"ByRating":"0","ByRarity":"1","ByMatch":"2"},"content":"// Enum /Script/SaveTheWorldUI.ESquadSlotSortType\nenum class ESquadSlotSortType : uint8_t\n{\n\tByRating = 0,\n\tByRarity = 1,\n\tByMatch = 2,\n};"}

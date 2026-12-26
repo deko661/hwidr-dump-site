@@ -1,0 +1,1 @@
+{"name":"FDataflowModuloVectorSampler","parent":"FDataflowVectorSamplerBase","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"base":{"type":"struct FVector","offset":"0x8"},"Offset":{"type":"struct FVector","offset":"0x20"},"pad_38":{"type":"uint8_t","offset":"0x38"}},"functions":{}}

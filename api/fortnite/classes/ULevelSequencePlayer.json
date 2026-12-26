@@ -1,0 +1,1 @@
+{"name":"ULevelSequencePlayer","parent":"UMovieSceneSequencePlayer","size":"0x480","members":{"pad_2c0":{"type":"uint8_t","offset":"0x2c0"},"OnCameraCut":{"type":"struct FMulticastScriptDelegate","offset":"0x380"},"pad_390":{"type":"uint8_t","offset":"0x390"}},"functions":{}}

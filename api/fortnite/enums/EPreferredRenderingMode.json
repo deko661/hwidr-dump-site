@@ -1,0 +1,1 @@
+{"name":"EPreferredRenderingMode","values":{"MaximizeFrameRate":"0","EPreferredRenderingMode_MAX":"1","StateChart":"2"},"content":"// Enum /Script/VerseFortnite.EPreferredRenderingMode\nenum class EPreferredRenderingMode : uint8_t\n{\n\tMaximizeFrameRate = 0,\n\tEPreferredRenderingMode_MAX = 1,\n\tStateChart = 2,\n};"}

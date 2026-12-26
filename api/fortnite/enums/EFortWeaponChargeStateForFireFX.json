@@ -1,0 +1,1 @@
+{"name":"EFortWeaponChargeStateForFireFX","values":{"Partial":"0","Over":"1","EFortWeaponChargeStateForFireFX_MAX":"2","None":"4"},"content":"// Enum /Script/FortniteGame.EFortWeaponChargeStateForFireFX\nenum class EFortWeaponChargeStateForFireFX : uint8_t\n{\n\tPartial = 0,\n\tOver = 1,\n\tEFortWeaponChargeStateForFireFX_MAX = 2,\n\tNone = 4,\n};"}

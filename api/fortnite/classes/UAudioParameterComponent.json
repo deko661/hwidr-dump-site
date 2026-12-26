@@ -1,0 +1,1 @@
+{"name":"UAudioParameterComponent","parent":"UAudioGameplayComponent","size":"0xf0","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"ActiveComponents":{"type":"struct TArray<struct TWeakObjectPtr<class UObject>>","offset":"0xd0"},"Parameters":{"type":"struct TArray<struct FAudioParameter>","offset":"0xe0"}},"functions":{}}

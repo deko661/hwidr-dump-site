@@ -1,0 +1,1 @@
+{"name":"EPCGTexturePatchBlendMode","values":{"Set":"0","Min":"1","EPCGTexturePatchBlendMode_MAX":"2","Red":"4"},"content":"// Enum /Script/PCGMeshPartitionInterop.EPCGTexturePatchBlendMode\nenum class EPCGTexturePatchBlendMode : uint8_t\n{\n\tSet = 0,\n\tMin = 1,\n\tEPCGTexturePatchBlendMode_MAX = 2,\n\tRed = 4,\n};"}

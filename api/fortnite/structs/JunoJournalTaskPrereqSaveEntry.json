@@ -1,0 +1,1 @@
+{"name":"JunoJournalTaskPrereqSaveEntry","parent":"","size":"0x28","members":{"bIsCompleted":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"QuestProgress":{"type":"struct FPersistenceFrameworkSaveData_Quest","offset":"0x8"}},"functions":{}}

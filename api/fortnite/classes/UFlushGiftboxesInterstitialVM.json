@@ -1,0 +1,1 @@
+{"name":"UFlushGiftboxesInterstitialVM","parent":"UPolarisInterstitialVM","size":"0xe0","members":{"pad_69":{"type":"uint8_t","offset":"0x69"},"DisplayCategory":{"type":"class FString","offset":"0xb8"},"pad_c8":{"type":"uint8_t","offset":"0xc8"}},"functions":{}}

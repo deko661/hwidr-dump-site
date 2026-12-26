@@ -1,0 +1,1 @@
+{"name":"EPCGAttributeReduceOperation","values":{"Average":"0","Min":"1","Join":"2","X":"4","Z":"5"},"content":"// Enum /Script/PCG.EPCGAttributeReduceOperation\nenum class EPCGAttributeReduceOperation : uint8_t\n{\n\tAverage = 0,\n\tMin = 1,\n\tJoin = 2,\n\tX = 4,\n\tZ = 5,\n};"}

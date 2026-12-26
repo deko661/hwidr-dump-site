@@ -1,0 +1,1 @@
+{"name":"F_RigVMSimPoint","parent":"","size":"0x40","members":{"Mass":{"type":"float","offset":"0x0"},"Size":{"type":"float","offset":"0x4"},"LinearDamping":{"type":"float","offset":"0x8"},"InheritMotion":{"type":"float","offset":"0xC"},"Position":{"type":"std::uint8_t","offset":"0x10"},"LinearVelocity":{"type":"std::uint8_t","offset":"0x28"}},"functions":{}}

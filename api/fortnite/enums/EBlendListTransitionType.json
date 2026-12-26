@@ -1,0 +1,1 @@
+{"name":"EBlendListTransitionType","values":{"StandardBlend":"0","EBlendListTransitionType_MAX":"1","BMM_Ignore":"2"},"content":"// Enum /Script/AnimGraphRuntime.EBlendListTransitionType\nenum class EBlendListTransitionType : uint8_t\n{\n\tStandardBlend = 0,\n\tEBlendListTransitionType_MAX = 1,\n\tBMM_Ignore = 2,\n};"}

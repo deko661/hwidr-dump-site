@@ -1,0 +1,1 @@
+{"name":"EClientModuleType","values":{"Local":"0","NoGFP":"1","Unknown":"2","CloudStorage":"3"},"content":"// Enum /Script/FortniteGame.EClientModuleType\nenum class EClientModuleType : uint8_t\n{\n\tLocal = 0,\n\tNoGFP = 1,\n\tUnknown = 2,\n\tCloudStorage = 3,\n};"}

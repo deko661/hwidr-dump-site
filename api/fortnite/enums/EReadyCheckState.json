@@ -1,0 +1,1 @@
+{"name":"EReadyCheckState","values":{"CheckStarted":"0","NotReady":"1","CustomOffsetFromCorner":"2","ERealEstateOffsetType_MAX":"3"},"content":"// Enum /Script/FortniteGame.EReadyCheckState\nenum class EReadyCheckState : uint8_t\n{\n\tCheckStarted = 0,\n\tNotReady = 1,\n\tCustomOffsetFromCorner = 2,\n\tERealEstateOffsetType_MAX = 3,\n};"}

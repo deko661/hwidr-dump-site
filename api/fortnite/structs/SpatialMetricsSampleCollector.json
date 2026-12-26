@@ -1,0 +1,1 @@
+{"name":"SpatialMetricsSampleCollector","parent":"","size":"0xb0","members":{"Sample":{"type":"struct FSpatialMetricsSampleSet","offset":"0x0"},"QuantityIndices":{"type":"uint8_t>","offset":"0x98"},"ValueCapacity":{"type":"int32_t","offset":"0xa8"},"WriteIndex":{"type":"int32_t","offset":"0xac"}},"functions":{}}

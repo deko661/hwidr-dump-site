@@ -1,0 +1,1 @@
+{"name":"MinimapGoalByTagColorsData","parent":"","size":"0x30","members":{"GoalTags":{"type":"struct FGameplayTagContainer","offset":"0x0"},"MinimapColor":{"type":"struct FLinearColor","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"AJunoGuidedBuildingDisplayActor","parent":"AActor","size":"0x298","members":{"pad_278":{"type":"uint8_t","offset":"0x278"},"DataArray":{"type":"struct TArray<struct FJunoGuidedBuildingDisplayActorDataEntry>","offset":"0x280"},"GuidedBuildingRecipe":{"type":"struct FName","offset":"0x290"},"pad_294":{"type":"uint8_t","offset":"0x294"}},"functions":{}}

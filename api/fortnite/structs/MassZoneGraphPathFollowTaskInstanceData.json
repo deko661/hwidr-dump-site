@@ -1,0 +1,1 @@
+{"name":"MassZoneGraphPathFollowTaskInstanceData","parent":"","size":"0x1c","members":{"TargetLocation":{"type":"struct FStateTreePropertyRef","offset":"0x0"},"pad_2":{"type":"uint8_t","offset":"0x2"},"MovementStyle":{"type":"struct FMassMovementStyleRef","offset":"0x4"},"SpeedScale":{"type":"float","offset":"0x18"}},"functions":{}}

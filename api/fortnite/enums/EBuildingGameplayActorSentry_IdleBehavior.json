@@ -1,0 +1,1 @@
+{"name":"EBuildingGameplayActorSentry_IdleBehavior","values":{"Oscillates":"0","ContinuouslyTurnRight":"1","BRT_None":"2","BRT_Upgrade":"3"},"content":"// Enum /Script/FortniteGame.EBuildingGameplayActorSentry_IdleBehavior\nenum class EBuildingGameplayActorSentry_IdleBehavior : uint8_t\n{\n\tOscillates = 0,\n\tContinuouslyTurnRight = 1,\n\tBRT_None = 2,\n\tBRT_Upgrade = 3,\n};"}

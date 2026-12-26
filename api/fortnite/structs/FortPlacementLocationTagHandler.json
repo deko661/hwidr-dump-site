@@ -1,0 +1,1 @@
+{"name":"FortPlacementLocationTagHandler","parent":"","size":"0x30","members":{"SpawnLocationBuildingActor":{"type":"class ABuildingActor*","offset":"0x0"},"SpawnedActor":{"type":"class AActor*","offset":"0x8"},"TagsToRemove":{"type":"struct FGameplayTagContainer","offset":"0x10"}},"functions":{}}

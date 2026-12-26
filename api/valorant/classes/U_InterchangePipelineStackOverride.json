@@ -1,0 +1,1 @@
+{"name":"U_InterchangePipelineStackOverride","parent":"","size":"0x40","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"OverridePipelines":{"type":"TArray<void>","offset":"0x30"}},"functions":{"AddBlueprintPipeline":{"offset":"","flags":""},"AddPipeline":{"offset":"","flags":""},"AddPythonPipeline":{"offset":"","flags":""}}}

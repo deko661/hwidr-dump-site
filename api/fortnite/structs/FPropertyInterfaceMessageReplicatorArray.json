@@ -1,0 +1,1 @@
+{"name":"FPropertyInterfaceMessageReplicatorArray","parent":"FFastArraySerializer","size":"0x60","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"Items":{"type":"struct TArray<struct FPropertyInterfaceMessageReplicatorItem>","offset":"0x50"}},"functions":{}}

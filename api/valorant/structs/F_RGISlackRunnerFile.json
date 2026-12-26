@@ -1,0 +1,1 @@
+{"name":"F_RGISlackRunnerFile","parent":"","size":"0x60","members":{"Title":{"type":"FString","offset":"0x0"},"Text":{"type":"FString","offset":"0x10"},"Filename":{"type":"FString","offset":"0x20"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

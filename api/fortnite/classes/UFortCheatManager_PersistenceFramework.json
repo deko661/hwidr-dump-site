@@ -1,0 +1,1 @@
+{"name":"UFortCheatManager_PersistenceFramework","parent":"UChildCheatManager","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TestActionsQueue":{"type":"class UPersistenceFrameworkActionQueue*","offset":"0x28"},"TestClass":{"type":"class UPFWCheatTestSetup*","offset":"0x30"},"AvailableCheatClasses":{"type":"uint8_t>","offset":"0x38"}},"functions":{}}

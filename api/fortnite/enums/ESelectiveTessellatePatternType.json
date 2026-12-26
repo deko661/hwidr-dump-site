@@ -1,0 +1,1 @@
+{"name":"ESelectiveTessellatePatternType","values":{"ConcentricRings":"0","GFP_BaseInstallRoot":"1"},"content":"// Enum /Script/GeometryScriptingCore.ESelectiveTessellatePatternType\nenum class ESelectiveTessellatePatternType : uint8_t\n{\n\tConcentricRings = 0,\n\tGFP_BaseInstallRoot = 1,\n};"}

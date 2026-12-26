@@ -1,0 +1,1 @@
+{"name":"USproutBuildLimitViewModel","parent":"UFortPerUserViewModel","size":"0x80","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Current":{"type":"int32_t","offset":"0x78"},"max":{"type":"int32_t","offset":"0x7c"}},"functions":{}}

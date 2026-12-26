@@ -1,0 +1,1 @@
+{"name":"ConditionalCostProviderEntry","parent":"","size":"0x18","members":{"CVarName":{"type":"class FString","offset":"0x0"},"CostProvider":{"type":"class UBudgetCategoryCostProvider*","offset":"0x10"}},"functions":{}}

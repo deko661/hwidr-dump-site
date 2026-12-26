@@ -1,0 +1,1 @@
+{"name":"ESproutHousingEditPermissionFlag","values":{"None":"5","Neighbors":"1","ESproutHousingEditPermissionFlag_MAX":"2"},"content":"// Enum /Script/SproutNativeRuntime.ESproutHousingEditPermissionFlag\nenum class ESproutHousingEditPermissionFlag : uint8_t\n{\n\tNone = 0,\n\tNeighbors = 1,\n\tESproutHousingEditPermissionFlag_MAX = 2,\n\tNone = 5,\n};"}

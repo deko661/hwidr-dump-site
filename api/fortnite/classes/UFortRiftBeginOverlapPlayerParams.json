@@ -1,0 +1,1 @@
+{"name":"UFortRiftBeginOverlapPlayerParams","parent":"UFortMissionEventParams","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Rift":{"type":"class ABuildingRift*","offset":"0x28"},"player":{"type":"class AFortPlayerPawn*","offset":"0x30"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EARGeoTrackingAccuracy","values":{"Undetermined":"0","Medium":"1","EARGeoTrackingAccuracy_MAX":"2","Initializing":"4"},"content":"// Enum /Script/AugmentedReality.EARGeoTrackingAccuracy\nenum class EARGeoTrackingAccuracy : uint8_t\n{\n\tUndetermined = 0,\n\tMedium = 1,\n\tEARGeoTrackingAccuracy_MAX = 2,\n\tInitializing = 4,\n};"}

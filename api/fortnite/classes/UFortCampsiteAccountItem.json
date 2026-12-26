@@ -1,0 +1,1 @@
+{"name":"UFortCampsiteAccountItem","parent":"UFortAccountItem","size":"0x130","members":{"pad_106":{"type":"uint8_t","offset":"0x106"},"campsite_account_data":{"type":"struct FCampsiteAccountData","offset":"0x108"}},"functions":{}}

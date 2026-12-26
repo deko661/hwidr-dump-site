@@ -1,0 +1,1 @@
+{"name":"EExtractionFrontendNavigationDestination","values":{"FTUE":"0","Collection":"1","Loading":"2","Num":"3"},"content":"// Enum /Script/SpriteExtractionReadyUpErrorsUI.EExtractionFrontendNavigationDestination\nenum class EExtractionFrontendNavigationDestination : uint8_t\n{\n\tFTUE = 0,\n\tCollection = 1,\n\tLoading = 2,\n\tNum = 3,\n};"}

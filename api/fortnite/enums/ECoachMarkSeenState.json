@@ -1,0 +1,1 @@
+{"name":"ECoachMarkSeenState","values":{"None":"0","HasNotSeen":"1","DefaultProcessing":"2","EGemReleaseHandlingBehavior_MAX":"3"},"content":"// Enum /Script/PilgrimCoreRuntime.ECoachMarkSeenState\nenum class ECoachMarkSeenState : uint8_t\n{\n\tNone = 0,\n\tHasNotSeen = 1,\n\tDefaultProcessing = 2,\n\tEGemReleaseHandlingBehavior_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ARectLight","parent":"ALight","size":"0x290","members":{"pad_281":{"type":"uint8_t","offset":"0x281"},"RectLightComponent":{"type":"class URectLightComponent*","offset":"0x288"}},"functions":{}}

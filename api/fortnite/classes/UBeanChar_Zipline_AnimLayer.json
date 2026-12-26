@@ -1,0 +1,1 @@
+{"name":"UBeanChar_Zipline_AnimLayer","parent":"UAnimInstance","size":"0x280","members":{"pad_178":{"type":"uint8_t","offset":"0x178"},"BeanCharacterConfig":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x270"},"pad_278":{"type":"uint8_t","offset":"0x278"}},"functions":{}}

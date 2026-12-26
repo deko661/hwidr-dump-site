@@ -1,0 +1,1 @@
+{"name":"DeviceEventBinding","parent":"","size":"0x50","members":{"SourceDevicePath":{"type":"struct FSoftObjectPath","offset":"0x0"},"SourceEvent":{"type":"class FString","offset":"0x18"},"TargetDevicePath":{"type":"struct FSoftObjectPath","offset":"0x28"},"TargetFunction":{"type":"class FString","offset":"0x40"}},"functions":{}}

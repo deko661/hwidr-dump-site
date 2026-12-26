@@ -1,0 +1,1 @@
+{"name":"EGameplayEffectStackingType","values":{"None":"0","AggregateByTarget":"1","NewOrRemoved":"2","EGameplayTagEventType_MAX":"3"},"content":"// Enum /Script/GameplayAbilities.EGameplayEffectStackingType\nenum class EGameplayEffectStackingType : uint8_t\n{\n\tNone = 0,\n\tAggregateByTarget = 1,\n\tNewOrRemoved = 2,\n\tEGameplayTagEventType_MAX = 3,\n};"}

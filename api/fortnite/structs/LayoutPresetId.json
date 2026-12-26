@@ -1,0 +1,1 @@
+{"name":"LayoutPresetId","parent":"","size":"0x30","members":{"LayoutPreset":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"ResolutionGuid":{"type":"struct FGuid","offset":"0x20"}},"functions":{}}

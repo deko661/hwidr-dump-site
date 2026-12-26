@@ -1,0 +1,1 @@
+{"name":"EJetpackLaunchState","values":{"WindUp":"0","Flying":"1","EJetpackLaunchState_MAX":"2","Uninitialized":"4"},"content":"// Enum /Script/JetPackRuntime.EJetpackLaunchState\nenum class EJetpackLaunchState : uint8_t\n{\n\tWindUp = 0,\n\tFlying = 1,\n\tEJetpackLaunchState_MAX = 2,\n\tUninitialized = 4,\n};"}

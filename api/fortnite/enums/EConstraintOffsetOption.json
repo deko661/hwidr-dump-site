@@ -1,0 +1,1 @@
+{"name":"EConstraintOffsetOption","values":{"None":"0","EConstraintOffsetOption_MAX":"1","AddToInput":"2"},"content":"// Enum /Script/AnimGraphRuntime.EConstraintOffsetOption\nenum class EConstraintOffsetOption : uint8_t\n{\n\tNone = 0,\n\tEConstraintOffsetOption_MAX = 1,\n\tAddToInput = 2,\n};"}

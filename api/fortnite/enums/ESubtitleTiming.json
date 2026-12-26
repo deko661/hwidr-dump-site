@@ -1,0 +1,1 @@
+{"name":"ESubtitleTiming","values":{"InternallyTimed":"0","ESubtitleTiming_MAX":"1","Subtitle":"2"},"content":"// Enum /Script/Engine.ESubtitleTiming\nenum class ESubtitleTiming : uint8_t\n{\n\tInternallyTimed = 0,\n\tESubtitleTiming_MAX = 1,\n\tSubtitle = 2,\n};"}

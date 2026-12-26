@@ -1,0 +1,1 @@
+{"name":"MovieSceneDeterminismData","parent":"","size":"0x18","members":{"Fences":{"type":"struct TArray<struct FMovieSceneDeterminismFence>","offset":"0x0"},"bParentSequenceRequiresLowerFence":{"type":"bool","offset":"0x10"},"bParentSequenceRequiresUpperFence":{"type":"bool","offset":"0x11"},"pad_12":{"type":"uint8_t","offset":"0x12"}},"functions":{}}

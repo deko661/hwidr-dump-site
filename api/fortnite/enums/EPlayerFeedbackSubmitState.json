@@ -1,0 +1,1 @@
+{"name":"EPlayerFeedbackSubmitState","values":{"Start":"0","SubmitFailed":"1","EPlayerFeedbackSubmitState_MAX":"2","SignInPage":"4"},"content":"// Enum /Script/FortniteUI.EPlayerFeedbackSubmitState\nenum class EPlayerFeedbackSubmitState : uint8_t\n{\n\tStart = 0,\n\tSubmitFailed = 1,\n\tEPlayerFeedbackSubmitState_MAX = 2,\n\tSignInPage = 4,\n};"}

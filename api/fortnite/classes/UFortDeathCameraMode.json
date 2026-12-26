@@ -1,0 +1,1 @@
+{"name":"UFortDeathCameraMode","parent":"UFortCameraMode","size":"0x140","members":{"pad_91":{"type":"uint8_t","offset":"0x91"},"FOV":{"type":"float","offset":"0x9c"},"TimeToTrackTarget":{"type":"float","offset":"0xa0"},"TrackToTargetSpeed":{"type":"float","offset":"0xa4"},"pad_a8":{"type":"uint8_t","offset":"0xa8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EARLineTraceChannels","values":{"None":"0","GroundPlane":"1","PlaneUsingBoundaryPolygon":"2","UnknownError":"8","UnknownTimedOut":"9"},"content":"// Enum /Script/AugmentedReality.EARLineTraceChannels\nenum class EARLineTraceChannels : uint8_t\n{\n\tNone = 0,\n\tGroundPlane = 1,\n\tPlaneUsingBoundaryPolygon = 2,\n\tUnknownError = 8,\n\tUnknownTimedOut = 9,\n};"}

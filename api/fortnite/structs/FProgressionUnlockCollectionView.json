@@ -1,0 +1,1 @@
+{"name":"FProgressionUnlockCollectionView","parent":"FProgressionView","size":"0x48","members":{"Unlocks":{"type":"struct TArray<struct FProgressionUnlockViewEntry>","offset":"0x38"}},"functions":{}}

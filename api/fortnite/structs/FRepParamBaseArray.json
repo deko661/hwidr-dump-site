@@ -1,0 +1,1 @@
+{"name":"FRepParamBaseArray","parent":"FFastArraySerializer","size":"0x50","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"CachedRepParamHelperComponent":{"type":"class UActorComponent_ReplicatedParamHelper*","offset":"0x48"}},"functions":{}}

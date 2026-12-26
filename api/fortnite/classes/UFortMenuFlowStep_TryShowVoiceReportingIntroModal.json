@@ -1,0 +1,1 @@
+{"name":"UFortMenuFlowStep_TryShowVoiceReportingIntroModal","parent":"UFortMenuFlowStep_RunOnInit","size":"0x50","members":{"bShowPastelDeNataTutorialAtStartup":{"type":"bool","offset":"0x48"},"pad_49":{"type":"uint8_t","offset":"0x49"}},"functions":{}}

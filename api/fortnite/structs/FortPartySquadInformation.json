@@ -1,0 +1,1 @@
+{"name":"FortPartySquadInformation","parent":"","size":"0x20","members":{"RawSquadAssignments":{"type":"struct TArray<struct FFortPartySquadAssignment>","offset":"0x0"},"SquadData":{"type":"struct TArray<struct FFortPartySquadDataRepl>","offset":"0x10"}},"functions":{}}

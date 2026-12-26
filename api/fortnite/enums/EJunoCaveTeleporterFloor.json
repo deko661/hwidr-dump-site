@@ -1,0 +1,1 @@
+{"name":"EJunoCaveTeleporterFloor","values":{"Above":"0","EJunoCaveTeleporterFloor_MAX":"1","UseWPStreamingSources":"2"},"content":"// Enum /Script/JunoProceduralWorld.EJunoCaveTeleporterFloor\nenum class EJunoCaveTeleporterFloor : uint8_t\n{\n\tAbove = 0,\n\tEJunoCaveTeleporterFloor_MAX = 1,\n\tUseWPStreamingSources = 2,\n};"}

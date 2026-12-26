@@ -1,0 +1,1 @@
+{"name":"EAuxIndicatorStates","values":{"AIS_GuidingArrow":"0","AIS_Inactive":"1","AIS_MAX":"2"},"content":"// Enum /Script/FortniteGame.EAuxIndicatorStates\nenum class EAuxIndicatorStates : uint8_t\n{\n\tAIS_GuidingArrow = 0,\n\tAIS_Inactive = 1,\n\tAIS_MAX = 2,\n};"}

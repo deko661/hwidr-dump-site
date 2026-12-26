@@ -1,0 +1,1 @@
+{"name":"EFortMovementModeExt_UpdateResult","values":{"Updating":"0","Active_Layered":"1","EFortMovementModeExt_MAX":"2","DebugLog":"4"},"content":"// Enum /Script/FortniteGame.EFortMovementModeExt_UpdateResult\nenum class EFortMovementModeExt_UpdateResult : uint8_t\n{\n\tUpdating = 0,\n\tActive_Layered = 1,\n\tEFortMovementModeExt_MAX = 2,\n\tDebugLog = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EGameplayCameraComponentActivationMode","values":{"Push":"0","EGameplayCameraComponentActivationMode_MAX":"1","ObjectResult":"2"},"content":"// Enum /Script/GameplayCameras.EGameplayCameraComponentActivationMode\nenum class EGameplayCameraComponentActivationMode : uint8_t\n{\n\tPush = 0,\n\tEGameplayCameraComponentActivationMode_MAX = 1,\n\tObjectResult = 2,\n};"}

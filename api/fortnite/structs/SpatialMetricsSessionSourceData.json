@@ -1,0 +1,1 @@
+{"name":"SpatialMetricsSessionSourceData","parent":"","size":"0xb8","members":{"Label":{"type":"class FText","offset":"0x0"},"Sample":{"type":"struct FSpatialMetricsSampleSet","offset":"0x10"},"MetaData":{"type":"uint8_t>","offset":"0xa8"}},"functions":{}}

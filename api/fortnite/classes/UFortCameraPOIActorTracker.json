@@ -1,0 +1,1 @@
+{"name":"UFortCameraPOIActorTracker","parent":"UObject","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TrackedActorsUpdated":{"type":"struct FMulticastScriptDelegate","offset":"0x28"},"TrackedActors":{"type":"struct TArray<struct TWeakObjectPtr<class UObject>>","offset":"0x38"}},"functions":{}}

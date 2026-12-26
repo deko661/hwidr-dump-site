@@ -1,0 +1,1 @@
+{"name":"AISenseConfig_Prediction","parent":"AISenseConfig","size":"0x48","members":{"pad_31":{"type":"uint8_t","offset":"0x31"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UEmoteWheelLockerWidget","parent":"UUserWidget","size":"0x330","members":{"pad_2f0":{"type":"uint8_t","offset":"0x2f0"},"GamepadDeadZone":{"type":"float","offset":"0x308"},"pad_30c":{"type":"uint8_t","offset":"0x30c"},"CurrentNavigation":{"type":"class UEmoteWheelLockerNavigationBase*","offset":"0x310"},"pad_318":{"type":"uint8_t","offset":"0x318"}},"functions":{}}

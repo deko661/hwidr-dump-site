@@ -1,0 +1,1 @@
+{"name":"EProjectModifierFalloffMode","values":{"Linear":"0","CustomCurve":"1","NotRelevant":"2","RelevantToClients":"3"},"content":"// Enum /Script/MeshPartition.EProjectModifierFalloffMode\nenum class EProjectModifierFalloffMode : uint8_t\n{\n\tLinear = 0,\n\tCustomCurve = 1,\n\tNotRelevant = 2,\n\tRelevantToClients = 3,\n};"}

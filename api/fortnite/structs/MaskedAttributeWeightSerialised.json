@@ -1,0 +1,1 @@
+{"name":"MaskedAttributeWeightSerialised","parent":"","size":"0x10","members":{"AttributeNamespace":{"type":"struct FName","offset":"0x0"},"AttributeName":{"type":"struct FName","offset":"0x4"},"AttributeIndex":{"type":"int32_t","offset":"0x8"},"Weight":{"type":"float","offset":"0xc"}},"functions":{}}

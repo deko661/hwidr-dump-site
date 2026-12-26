@@ -1,0 +1,1 @@
+{"name":"EPlayerBuiltWallMaterialType","values":{"Wood":"0","Stone":"1","Self":"2","ECherrySmokeHeroRankScoreSource_MAX":"3"},"content":"// Enum /Script/ClamberingCodeRuntime.EPlayerBuiltWallMaterialType\nenum class EPlayerBuiltWallMaterialType : uint8_t\n{\n\tWood = 0,\n\tStone = 1,\n\tSelf = 2,\n\tECherrySmokeHeroRankScoreSource_MAX = 3,\n};"}

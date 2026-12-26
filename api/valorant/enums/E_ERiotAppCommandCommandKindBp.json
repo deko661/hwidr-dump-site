@@ -1,0 +1,1 @@
+{"name":"E_ERiotAppCommandCommandKindBp","values":{"Unknown":"0","AuthV1":"1","Vng":"2","ERiotAppCommandCommandKindBp_MAX":"3"},"content":"// Object index 11861\n    enum class E_ERiotAppCommandCommandKindBp : std::uint8_t\n    {\n        Unknown = 0,\n        AuthV1 = 1,\n        Vng = 2,\n        ERiotAppCommandCommandKindBp_MAX = 3,\n    };"}

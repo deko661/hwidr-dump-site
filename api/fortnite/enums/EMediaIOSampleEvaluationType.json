@@ -1,0 +1,1 @@
+{"name":"EMediaIOSampleEvaluationType","values":{"Latest":"0","Timecode":"1","Progressive":"2","ProgressiveSegmentedFrame":"3"},"content":"// Enum /Script/MediaIOCore.EMediaIOSampleEvaluationType\nenum class EMediaIOSampleEvaluationType : uint8_t\n{\n\tLatest = 0,\n\tTimecode = 1,\n\tProgressive = 2,\n\tProgressiveSegmentedFrame = 3,\n};"}

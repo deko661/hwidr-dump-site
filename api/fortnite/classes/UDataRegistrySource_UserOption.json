@@ -1,0 +1,1 @@
+{"name":"UDataRegistrySource_UserOption","parent":"UDataRegistrySource","size":"0x48","members":{"RuntimeUserOptions":{"type":"uint8_t>","offset":"0x38"}},"functions":{}}

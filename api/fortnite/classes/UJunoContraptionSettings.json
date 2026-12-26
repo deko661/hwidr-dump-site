@@ -1,0 +1,1 @@
+{"name":"UJunoContraptionSettings","parent":"UDeveloperSettings","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ToyActorClasses":{"type":"struct TArray<uint8_t>","offset":"0x30"},"ToyComponentClasses":{"type":"struct TArray<uint8_t>","offset":"0x40"}},"functions":{}}

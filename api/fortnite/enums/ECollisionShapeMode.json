@@ -1,0 +1,1 @@
+{"name":"ECollisionShapeMode","values":{"Mesh":"0","Capsule":"1","ECollisionShapeMode_MAX":"2","Cube":"4"},"content":"// Enum /Script/EntityActor.ECollisionShapeMode\nenum class ECollisionShapeMode : uint8_t\n{\n\tMesh = 0,\n\tCapsule = 1,\n\tECollisionShapeMode_MAX = 2,\n\tCube = 4,\n};"}

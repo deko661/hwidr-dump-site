@@ -1,0 +1,1 @@
+{"name":"EPCGTagFilterOperation","values":{"KeepOnlySelectedTags":"0","EPCGTagFilterOperation_MAX":"1","Clamp":"2"},"content":"// Enum /Script/PCG.EPCGTagFilterOperation\nenum class EPCGTagFilterOperation : uint8_t\n{\n\tKeepOnlySelectedTags = 0,\n\tEPCGTagFilterOperation_MAX = 1,\n\tClamp = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"F_GridBlendSample","parent":"","size":"0x1C","members":{"GridElement":{"type":"std::uint8_t","offset":"0x0"},"BlendWeight":{"type":"float","offset":"0x18"}},"functions":{}}

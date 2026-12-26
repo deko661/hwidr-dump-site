@@ -1,0 +1,1 @@
+{"name":"LKFSNRTResults","parent":"","size":"0x14","members":{"Channel":{"type":"int32_t","offset":"0x0"},"Timestamp":{"type":"float","offset":"0x4"},"Energy":{"type":"float","offset":"0x8"},"Loudness":{"type":"float","offset":"0xc"},"ShortTermLoudness":{"type":"float","offset":"0x10"}},"functions":{}}

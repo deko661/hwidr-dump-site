@@ -1,0 +1,1 @@
+{"name":"UFortBTTask_TakerMoveToNavmesh","parent":"UBTTask_MoveTo","size":"0x1b0","members":{"pad_1a9":{"type":"uint8_t","offset":"0x1a9"}},"functions":{}}

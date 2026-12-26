@@ -1,0 +1,1 @@
+{"name":"EAttachmentRule","values":{"KeepRelative":"0","SnapToTarget":"1","Speaker":"2","ControllerFallbackToSpeaker":"3"},"content":"// Enum /Script/Engine.EAttachmentRule\nenum class EAttachmentRule : uint8_t\n{\n\tKeepRelative = 0,\n\tSnapToTarget = 1,\n\tSpeaker = 2,\n\tControllerFallbackToSpeaker = 3,\n};"}

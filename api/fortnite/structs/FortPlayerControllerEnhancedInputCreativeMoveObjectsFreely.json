@@ -1,0 +1,1 @@
+{"name":"FortPlayerControllerEnhancedInputCreativeMoveObjectsFreely","parent":"","size":"0x68","members":{"InputActionCreativeMoveObjectsFreelyPush":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"InputMappingData":{"type":"struct FFortEnhancedInputScalableData","offset":"0x20"}},"functions":{}}

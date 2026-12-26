@@ -1,0 +1,1 @@
+{"name":"EUpdateAnimationTimer_ExecutionPin","values":{"Active":"0","EUpdateAnimationTimer_MAX":"1","Undefined":"2"},"content":"// Enum /Script/JunoGameNative.EUpdateAnimationTimer_ExecutionPin\nenum class EUpdateAnimationTimer_ExecutionPin : uint8_t\n{\n\tActive = 0,\n\tEUpdateAnimationTimer_MAX = 1,\n\tUndefined = 2,\n};"}

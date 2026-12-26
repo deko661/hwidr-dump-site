@@ -1,0 +1,1 @@
+{"name":"PlatformPrefixIcon","parent":"","size":"0x18","members":{"Platform":{"type":"class FString","offset":"0x0"},"PrefixIcon":{"type":"class UTexture2D*","offset":"0x10"}},"functions":{}}

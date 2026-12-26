@@ -1,0 +1,1 @@
+{"name":"UDynamicMeshBrushTool","parent":"UBaseBrushTool","size":"0x3a8","members":{"pad_298":{"type":"uint8_t","offset":"0x298"},"PreviewMesh":{"type":"class UPreviewMesh*","offset":"0x2b8"},"pad_2c0":{"type":"uint8_t","offset":"0x2c0"}},"functions":{}}

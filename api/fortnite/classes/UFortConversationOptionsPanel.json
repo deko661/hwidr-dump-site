@@ -1,0 +1,1 @@
+{"name":"UFortConversationOptionsPanel","parent":"UPanelWidget","size":"0x1d0","members":{"pad_180":{"type":"uint8_t","offset":"0x180"},"MaxRows":{"type":"int32_t","offset":"0x1c8"},"MiddleColumnWidth":{"type":"int32_t","offset":"0x1cc"}},"functions":{}}

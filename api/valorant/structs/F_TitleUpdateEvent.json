@@ -1,0 +1,1 @@
+{"name":"F_TitleUpdateEvent","parent":"","size":"0x30","members":{"Subject":{"type":"FString","offset":"0x0"},"TitleEventType":{"type":"FString","offset":"0x10"},"GameFlowState":{"type":"FString","offset":"0x20"}},"functions":{}}

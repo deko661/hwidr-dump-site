@@ -1,0 +1,1 @@
+{"name":"EFortEventConditionType","values":{"EFEC_StatCompare":"0","CanEarnMtx":"1"},"content":"// Enum /Script/FortniteGame.EFortEventConditionType\nenum class EFortEventConditionType : uint8_t\n{\n\tEFEC_StatCompare = 0,\n\tCanEarnMtx = 1,\n};"}

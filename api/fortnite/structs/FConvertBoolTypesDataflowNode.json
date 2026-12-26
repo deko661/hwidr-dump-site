@@ -1,0 +1,1 @@
+{"name":"FConvertBoolTypesDataflowNode","parent":"FDataflowNode","size":"0xf0","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"In":{"type":"struct FDataflowBoolTypes","offset":"0xe8"},"Out":{"type":"struct FDataflowBoolTypes","offset":"0xe9"},"pad_ea":{"type":"uint8_t","offset":"0xea"}},"functions":{}}

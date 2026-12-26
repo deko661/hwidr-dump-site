@@ -1,0 +1,1 @@
+{"name":"WeightedAIPerk","parent":"","size":"0x30","members":{"PerkClass":{"type":"class UFortAIPerkBase*","offset":"0x0"},"RandomWeight":{"type":"struct FScalableFloat","offset":"0x8"}},"functions":{}}

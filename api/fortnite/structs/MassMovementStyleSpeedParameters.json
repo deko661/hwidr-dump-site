@@ -1,0 +1,1 @@
+{"name":"MassMovementStyleSpeedParameters","parent":"","size":"0x10","members":{"Speed":{"type":"float","offset":"0x0"},"Variance":{"type":"float","offset":"0x4"},"Probability":{"type":"float","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"}},"functions":{}}

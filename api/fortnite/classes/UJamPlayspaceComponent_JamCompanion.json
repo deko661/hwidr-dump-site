@@ -1,0 +1,1 @@
+{"name":"UJamPlayspaceComponent_JamCompanion","parent":"UPlayspaceComponent","size":"0x140","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"bOverrideShouldPlaySongAlone":{"type":"bool","offset":"0xd0"},"bForceShouldPlaySongAlone":{"type":"bool","offset":"0xd1"},"pad_d2":{"type":"uint8_t","offset":"0xd2"}},"functions":{}}

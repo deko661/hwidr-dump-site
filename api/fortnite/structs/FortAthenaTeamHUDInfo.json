@@ -1,0 +1,1 @@
+{"name":"FortAthenaTeamHUDInfo","parent":"","size":"0x20","members":{"DisplayName":{"type":"class FText","offset":"0x0"},"Color":{"type":"struct FLinearColor","offset":"0x10"}},"functions":{}}

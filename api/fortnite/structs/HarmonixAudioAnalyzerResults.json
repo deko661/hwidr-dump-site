@@ -1,0 +1,1 @@
+{"name":"HarmonixAudioAnalyzerResults","parent":"","size":"0x20","members":{"FFTResults":{"type":"struct FHarmonixFFTAnalyzerResults","offset":"0x0"},"ArbitraryTextureData":{"type":"struct TArray<float>","offset":"0x10"}},"functions":{}}

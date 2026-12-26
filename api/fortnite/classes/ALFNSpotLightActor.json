@@ -1,0 +1,1 @@
+{"name":"ALFNSpotLightActor","parent":"AActor","size":"0x288","members":{"SpotLightComponent":{"type":"class ULFNSpotLightComponent*","offset":"0x278"},"ScalabilityComponent":{"type":"class ULFNScalabilityComponent*","offset":"0x280"}},"functions":{}}

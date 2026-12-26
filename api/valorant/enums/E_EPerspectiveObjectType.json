@@ -1,0 +1,1 @@
+{"name":"E_EPerspectiveObjectType","values":{"FXC_Owner":"0","FXC_ContextObject":"1","FXC_EffectDataObject":"2","FXC_MAX":"3"},"content":"// Object index 17997\n    enum class E_EPerspectiveObjectType : std::uint8_t\n    {\n        FXC_Owner = 0,\n        FXC_ContextObject = 1,\n        FXC_EffectDataObject = 2,\n        FXC_MAX = 3,\n    };"}

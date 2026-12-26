@@ -1,0 +1,1 @@
+{"name":"EUAFSequenceSampleMode","values":{"Time":"0","EUAFSequenceSampleMode_MAX":"1","None":"2"},"content":"// Enum /Script/UAFAnimNode.EUAFSequenceSampleMode\nenum class EUAFSequenceSampleMode : uint8_t\n{\n\tTime = 0,\n\tEUAFSequenceSampleMode_MAX = 1,\n\tNone = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"AFortWeaponRangedTowHook","parent":"AFortWeaponRanged","size":"0x2e88","members":{"TowHook":{"type":"class AFortPhysicsTowHook*","offset":"0x2d80"},"TowHookParams":{"type":"struct FTowHookParams","offset":"0x2d88"},"pad_2e58":{"type":"uint8_t","offset":"0x2e58"}},"functions":{}}

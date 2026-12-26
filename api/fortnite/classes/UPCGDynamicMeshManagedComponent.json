@@ -1,0 +1,1 @@
+{"name":"UPCGDynamicMeshManagedComponent","parent":"UPCGManagedComponent","size":"0x60","members":{"DataUID":{"type":"uint64_t","offset":"0x58"}},"functions":{}}

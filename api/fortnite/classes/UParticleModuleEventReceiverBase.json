@@ -1,0 +1,1 @@
+{"name":"UParticleModuleEventReceiverBase","parent":"UParticleModuleEventBase","size":"0x38","members":{"pad_2b":{"type":"uint8_t","offset":"0x2b"},"EventGeneratorType":{"type":"uint8_t","offset":"0x30"},"pad_31":{"type":"uint8_t","offset":"0x31"},"EventName":{"type":"struct FName","offset":"0x34"}},"functions":{}}

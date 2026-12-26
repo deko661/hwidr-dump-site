@@ -1,0 +1,1 @@
+{"name":"ECategoryItemAvailability","values":{"Hidden":"0","Available":"1","WithSchedule":"2","EChallengeBundleQuestExpireType_MAX":"3"},"content":"// Enum /Script/FortniteGame.ECategoryItemAvailability\nenum class ECategoryItemAvailability : uint8_t\n{\n\tHidden = 0,\n\tAvailable = 1,\n\tWithSchedule = 2,\n\tEChallengeBundleQuestExpireType_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"F_SearchActorResponse","parent":"","size":"0x10","members":{"Actors":{"type":"TArray<void>","offset":"0x0"}},"functions":{}}

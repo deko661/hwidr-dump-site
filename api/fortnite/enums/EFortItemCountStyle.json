@@ -1,0 +1,1 @@
+{"name":"EFortItemCountStyle","values":{"StackCount":"0","StackCountOverOverride":"1","Details":"2","Mulch":"3"},"content":"// Enum /Script/FortniteUI.EFortItemCountStyle\nenum class EFortItemCountStyle : uint8_t\n{\n\tStackCount = 0,\n\tStackCountOverOverride = 1,\n\tDetails = 2,\n\tMulch = 3,\n};"}

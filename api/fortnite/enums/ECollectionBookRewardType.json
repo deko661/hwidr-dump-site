@@ -1,0 +1,1 @@
+{"name":"ECollectionBookRewardType","values":{"Uninitialized":"0","Page":"1","ECollectionBookRewardType_MAX":"2","TierAsIndex":"4"},"content":"// Enum /Script/FortniteGame.ECollectionBookRewardType\nenum class ECollectionBookRewardType : uint8_t\n{\n\tUninitialized = 0,\n\tPage = 1,\n\tECollectionBookRewardType_MAX = 2,\n\tTierAsIndex = 4,\n};"}

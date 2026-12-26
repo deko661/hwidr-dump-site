@@ -1,0 +1,1 @@
+{"name":"EGameplayContainerMatchType","values":{"Any":"0","EGameplayContainerMatchType_MAX":"1","DoNotOverride":"2"},"content":"// Enum /Script/GameplayTags.EGameplayContainerMatchType\nenum class EGameplayContainerMatchType : uint8_t\n{\n\tAny = 0,\n\tEGameplayContainerMatchType_MAX = 1,\n\tDoNotOverride = 2,\n};"}

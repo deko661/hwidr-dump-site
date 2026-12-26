@@ -1,0 +1,1 @@
+{"name":"FFortEventReaction_IncreaseCherrySmokeHeroRank","parent":"FEventReactionBase","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Context":{"type":"struct FGameplayTag","offset":"0x8"},"PointsAwarded":{"type":"float","offset":"0xc"},"bIgnoreMultiplier":{"type":"bool","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"}},"functions":{}}

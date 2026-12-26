@@ -1,0 +1,1 @@
+{"name":"U_EditableRewardSpray","parent":"","size":"0x68","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"bHighlighted":{"type":"std::uint8_t","offset":"0x30"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"Spray":{"type":"std::uint8_t","offset":"0x38"}},"functions":{}}

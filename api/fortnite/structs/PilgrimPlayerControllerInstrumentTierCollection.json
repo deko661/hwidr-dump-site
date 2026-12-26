@@ -1,0 +1,1 @@
+{"name":"PilgrimPlayerControllerInstrumentTierCollection","parent":"","size":"0x20","members":{"InstrumentCollection":{"type":"uint8_t>","offset":"0x0"},"TrackOrder":{"type":"struct TArray<enum class EPilgrimTrackType>","offset":"0x10"}},"functions":{}}

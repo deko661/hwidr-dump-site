@@ -1,0 +1,1 @@
+{"name":"UFortQueryTest_HotspotSlotState","parent":"UEnvQueryTest","size":"0x200","members":{"pad_1f1":{"type":"uint8_t","offset":"0x1f1"},"SlotState":{"type":"enum class EAIHotSpotSlot","offset":"0x1f8"},"pad_1f9":{"type":"uint8_t","offset":"0x1f9"}},"functions":{}}

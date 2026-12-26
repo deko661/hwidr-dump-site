@@ -1,0 +1,1 @@
+{"name":"UJunoLowMemoryFallbackGameStateComponent","parent":"UFortGameStateComponent","size":"0xd8","members":{"TriggeredStrategies":{"type":"struct TArray<struct FJunoLowMemoryFallbackTriggeredStrategy>","offset":"0xb8"},"ActiveStrategies":{"type":"struct TArray<class ULowMemoryFallbackStrategy*>","offset":"0xc8"}},"functions":{}}

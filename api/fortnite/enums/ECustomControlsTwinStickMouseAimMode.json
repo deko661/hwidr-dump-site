@@ -1,0 +1,1 @@
+{"name":"ECustomControlsTwinStickMouseAimMode","values":{"TargetCursor":"0","ECustomControlsTwinStickMouseAimMode_MAX":"1","Disabled":"2"},"content":"// Enum /Script/CustomControlsRuntime.ECustomControlsTwinStickMouseAimMode\nenum class ECustomControlsTwinStickMouseAimMode : uint8_t\n{\n\tTargetCursor = 0,\n\tECustomControlsTwinStickMouseAimMode_MAX = 1,\n\tDisabled = 2,\n};"}

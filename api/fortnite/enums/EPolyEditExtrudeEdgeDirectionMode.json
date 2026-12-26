@@ -1,0 +1,1 @@
+{"name":"EPolyEditExtrudeEdgeDirectionMode","values":{"LocalExtrudeFrames":"0","EPolyEditExtrudeEdgeDirectionMode_MAX":"1","Fixed":"2"},"content":"// Enum /Script/MeshModelingTools.EPolyEditExtrudeEdgeDirectionMode\nenum class EPolyEditExtrudeEdgeDirectionMode : uint8_t\n{\n\tLocalExtrudeFrames = 0,\n\tEPolyEditExtrudeEdgeDirectionMode_MAX = 1,\n\tFixed = 2,\n};"}

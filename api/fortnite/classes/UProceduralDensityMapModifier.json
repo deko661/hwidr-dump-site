@@ -1,0 +1,1 @@
+{"name":"UProceduralDensityMapModifier","parent":"UProceduralDensityModifier","size":"0x40","members":{"pad_31":{"type":"uint8_t","offset":"0x31"},"Map":{"type":"class UProceduralFloatDataMap*","offset":"0x38"}},"functions":{}}

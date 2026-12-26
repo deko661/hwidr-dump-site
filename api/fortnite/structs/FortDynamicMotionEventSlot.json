@@ -1,0 +1,1 @@
+{"name":"FortDynamicMotionEventSlot","parent":"","size":"0xe0","members":{"Shared":{"type":"class UFortDynamicMotionEventData*","offset":"0x0"},"Inline":{"type":"struct FFortDynamicMotionEvent","offset":"0x8"}},"functions":{}}

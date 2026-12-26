@@ -1,0 +1,1 @@
+{"name":"EBrightCalmStayTogetherState","values":{"Unavailable":"0","Waiting":"1","EBrightCalmStayTogetherState_MAX":"2","Outro":"4"},"content":"// Enum /Script/BrightCalmRuntime.EBrightCalmStayTogetherState\nenum class EBrightCalmStayTogetherState : uint8_t\n{\n\tUnavailable = 0,\n\tWaiting = 1,\n\tEBrightCalmStayTogetherState_MAX = 2,\n\tOutro = 4,\n};"}

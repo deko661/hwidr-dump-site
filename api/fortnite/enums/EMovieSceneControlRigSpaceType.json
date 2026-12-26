@@ -1,0 +1,1 @@
+{"name":"EMovieSceneControlRigSpaceType","values":{"Parent":"0","ControlRig":"1","All":"2","SelectedModules":"3"},"content":"// Enum /Script/ControlRig.EMovieSceneControlRigSpaceType\nenum class EMovieSceneControlRigSpaceType : uint8_t\n{\n\tParent = 0,\n\tControlRig = 1,\n\tAll = 2,\n\tSelectedModules = 3,\n};"}

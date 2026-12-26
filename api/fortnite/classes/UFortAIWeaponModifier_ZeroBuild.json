@@ -1,0 +1,1 @@
+{"name":"UFortAIWeaponModifier_ZeroBuild","parent":"UFortAIWeaponModifierBase","size":"0xa8","members":{"PickaxeSlapTagQuery":{"type":"struct FGameplayTagQuery","offset":"0x38"},"InfiniteAmmoDelay":{"type":"struct FScalableFloat","offset":"0x80"}},"functions":{}}

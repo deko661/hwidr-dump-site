@@ -1,0 +1,1 @@
+{"name":"ULinedNotebookRiverWeaponAnimInstance","parent":"UFortWeaponAnimInstance","size":"0x3b0","members":{"pad_388":{"type":"uint8_t","offset":"0x388"},"InAirMontages":{"type":"struct TArray<struct TSoftObjectPtr<class UObject>>","offset":"0x390"},"bIsAirLand":{"type":"bool","offset":"0x3a0"},"pad_3a1":{"type":"uint8_t","offset":"0x3a1"}},"functions":{}}

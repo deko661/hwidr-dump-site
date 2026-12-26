@@ -1,0 +1,1 @@
+{"name":"ItemAbilityCooldownState","parent":"","size":"0x18","members":{"bIsActive":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"Progress":{"type":"float","offset":"0x4"},"PredictedTimeLeft":{"type":"float","offset":"0x8"},"PredictedProgressPerSecond":{"type":"float","offset":"0xc"},"TimeLastUpdated":{"type":"double","offset":"0x10"}},"functions":{}}

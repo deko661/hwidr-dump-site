@@ -1,0 +1,1 @@
+{"name":"FRigVMFunction_StringReplace","parent":"FRigVMFunction_StringBase","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Name":{"type":"class FString","offset":"0x8"},"Old":{"type":"class FString","offset":"0x18"},"New":{"type":"class FString","offset":"0x28"},"Result":{"type":"class FString","offset":"0x38"}},"functions":{}}

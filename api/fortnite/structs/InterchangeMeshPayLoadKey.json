@@ -1,0 +1,1 @@
+{"name":"InterchangeMeshPayLoadKey","parent":"","size":"0x18","members":{"UniqueID":{"type":"class FString","offset":"0x0"},"Type":{"type":"enum class EInterchangeMeshPayLoadType","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"},"FrameNumber":{"type":"int32_t","offset":"0x14"}},"functions":{}}

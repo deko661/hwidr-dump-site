@@ -1,0 +1,1 @@
+{"name":"FReplicatedPlayPauseStopActors","parent":"FFastArraySerializer","size":"0x60","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"Owner":{"type":"class UPlayspaceComponent_PlayStopPauseManager*","offset":"0x48"},"PlayPauseStopActors":{"type":"struct TArray<struct FReplicatedPlayPauseStopActor>","offset":"0x50"}},"functions":{}}

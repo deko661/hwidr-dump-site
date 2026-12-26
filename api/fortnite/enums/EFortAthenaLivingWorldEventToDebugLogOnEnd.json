@@ -1,0 +1,1 @@
+{"name":"EFortAthenaLivingWorldEventToDebugLogOnEnd","values":{"Yes":"0","EFortAthenaLivingWorldEventToDebugLogOnEnd_MAX":"1","Once":"2"},"content":"// Enum /Script/LagerRuntime.EFortAthenaLivingWorldEventToDebugLogOnEnd\nenum class EFortAthenaLivingWorldEventToDebugLogOnEnd : uint8_t\n{\n\tYes = 0,\n\tEFortAthenaLivingWorldEventToDebugLogOnEnd_MAX = 1,\n\tOnce = 2,\n};"}

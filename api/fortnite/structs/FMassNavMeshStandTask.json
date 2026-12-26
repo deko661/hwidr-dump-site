@@ -1,0 +1,1 @@
+{"name":"FMassNavMeshStandTask","parent":"FMassStateTreeTaskBase","size":"0x48","members":{"pad_23":{"type":"uint8_t","offset":"0x23"}},"functions":{}}

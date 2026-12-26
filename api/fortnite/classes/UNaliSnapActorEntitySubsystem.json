@@ -1,0 +1,1 @@
+{"name":"UNaliSnapActorEntitySubsystem","parent":"UActorEntitySubsystem","size":"0xd8","members":{"ActorEntityRules":{"type":"struct TArray<struct FActorEntityInteropRules>","offset":"0xc0"},"pad_d0":{"type":"uint8_t","offset":"0xd0"}},"functions":{}}

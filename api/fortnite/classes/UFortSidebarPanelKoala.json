@@ -1,0 +1,1 @@
+{"name":"UFortSidebarPanelKoala","parent":"UCommonActivatableWidget","size":"0x4d8","members":{"pad_49c":{"type":"uint8_t","offset":"0x49c"},"Button_KoalaDummy":{"type":"class UCommonButtonBase*","offset":"0x4b8"},"QRCodeImage":{"type":"class UFortLazyImage*","offset":"0x4c0"},"QRCodeURL":{"type":"class FString","offset":"0x4c8"}},"functions":{}}

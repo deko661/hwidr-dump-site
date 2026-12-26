@@ -1,0 +1,1 @@
+{"name":"UFortItemManagementEquipSlot","parent":"UFortUserWidget","size":"0x328","members":{"pad_311":{"type":"uint8_t","offset":"0x311"},"SlotIndex":{"type":"int32_t","offset":"0x318"},"pad_31c":{"type":"uint8_t","offset":"0x31c"}},"functions":{}}

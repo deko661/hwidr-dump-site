@@ -1,0 +1,1 @@
+{"name":"EGuidedMotionDurationType","values":{"Timed":"0","EGuidedMotionDurationType_MAX":"1","AlignFromTargetToSource":"2"},"content":"// Enum /Script/FortniteGame.EGuidedMotionDurationType\nenum class EGuidedMotionDurationType : uint8_t\n{\n\tTimed = 0,\n\tEGuidedMotionDurationType_MAX = 1,\n\tAlignFromTargetToSource = 2,\n};"}

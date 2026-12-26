@@ -1,0 +1,1 @@
+{"name":"UFortEmporiumItemInfo","parent":"UCommonUserWidget","size":"0x340","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"HiddenTags":{"type":"struct TArray<struct FName>","offset":"0x330"}},"functions":{}}

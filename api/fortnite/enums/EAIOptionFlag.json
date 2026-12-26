@@ -1,0 +1,1 @@
+{"name":"EAIOptionFlag","values":{"Default":"0","Disable":"1","Float":"2","Bool":"3"},"content":"// Enum /Script/AIModule.EAIOptionFlag\nenum class EAIOptionFlag : uint8_t\n{\n\tDefault = 0,\n\tDisable = 1,\n\tFloat = 2,\n\tBool = 3,\n};"}

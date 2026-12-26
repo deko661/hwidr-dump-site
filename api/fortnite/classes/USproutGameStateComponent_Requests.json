@@ -1,0 +1,1 @@
+{"name":"USproutGameStateComponent_Requests","parent":"UGameStateComponent","size":"0xd8","members":{"PerCategoryRequestsDataRegistryType":{"type":"uint8_t>","offset":"0xb8"},"PerCategoryRequestsDataDigested":{"type":"struct TArray<struct FSproutAllRequestsPerCategory>","offset":"0xc8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"TournamentsFilterSection","parent":"","size":"0x28","members":{"SectionName":{"type":"class FText","offset":"0x0"},"FilterOptions":{"type":"struct TArray<struct FTournamentTypeWithName>","offset":"0x10"},"bRadioType":{"type":"bool","offset":"0x20"},"pad_21":{"type":"uint8_t","offset":"0x21"}},"functions":{}}

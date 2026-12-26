@@ -1,0 +1,1 @@
+{"name":"FFortVerbMessage_SmartObjectUsed","parent":"FVerbMessage","size":"0xf0","members":{"pad_60":{"type":"uint8_t","offset":"0x60"},"SmartObject":{"type":"struct FSubjectTagsPair","offset":"0x80"},"SmartObjectSlot":{"type":"struct FSubjectTagsPair","offset":"0xb8"}},"functions":{}}

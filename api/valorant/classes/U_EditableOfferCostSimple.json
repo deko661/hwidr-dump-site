@@ -1,0 +1,1 @@
+{"name":"U_EditableOfferCostSimple","parent":"","size":"0x68","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Currency":{"type":"std::uint8_t","offset":"0x30"},"BaseCost":{"type":"std::int32_t","offset":"0x60"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

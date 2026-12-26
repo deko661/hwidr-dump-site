@@ -1,0 +1,1 @@
+{"name":"FCustomizableObjectTransformValue","parent":"FCustomizableObjectValueBase","size":"0x70","members":{"Value":{"type":"struct FTransform","offset":"0x10"}},"functions":{}}

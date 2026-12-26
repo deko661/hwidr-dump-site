@@ -1,0 +1,1 @@
+{"name":"EWorldRestoreBlockedReason","values":{"None":"0","PendingAction":"1","PermadeathEnabled":"2","EWorldRestoreBlockedReason_MAX":"3"},"content":"// Enum /Script/LegoCoreUI.EWorldRestoreBlockedReason\nenum class EWorldRestoreBlockedReason : uint8_t\n{\n\tNone = 0,\n\tPendingAction = 1,\n\tPermadeathEnabled = 2,\n\tEWorldRestoreBlockedReason_MAX = 3,\n};"}

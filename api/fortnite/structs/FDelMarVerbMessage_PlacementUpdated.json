@@ -1,0 +1,1 @@
+{"name":"FDelMarVerbMessage_PlacementUpdated","parent":"FDelMarVerbMessageBase","size":"0x148","members":{"CurrentPosition":{"type":"uint8_t","offset":"0x140"},"PositionChangeInfo":{"type":"enum class EDelMarPositionChangeInfo","offset":"0x141"},"pad_142":{"type":"uint8_t","offset":"0x142"}},"functions":{}}

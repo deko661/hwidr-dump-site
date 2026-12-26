@@ -1,0 +1,1 @@
+{"name":"UFortQuestVolumeComponent_QueuedReactions","parent":"UFortGameFrameworkComponent_QueuedReactionsManager","size":"0x200","members":{"pad_1e0":{"type":"uint8_t","offset":"0x1e0"}},"functions":{}}

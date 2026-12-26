@@ -1,0 +1,1 @@
+{"name":"FFortFeedbackActionBankDefined","parent":"FFortFeedbackAction","size":"0x30","members":{"MinReplayTime":{"type":"float","offset":"0x28"},"MinReplayTimeForSpeaker":{"type":"float","offset":"0x2c"}},"functions":{}}

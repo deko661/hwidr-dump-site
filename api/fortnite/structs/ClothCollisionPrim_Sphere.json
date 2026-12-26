@@ -1,0 +1,1 @@
+{"name":"ClothCollisionPrim_Sphere","parent":"","size":"0x20","members":{"BoneIndex":{"type":"int32_t","offset":"0x0"},"Radius":{"type":"float","offset":"0x4"},"LocalPosition":{"type":"struct FVector","offset":"0x8"}},"functions":{}}

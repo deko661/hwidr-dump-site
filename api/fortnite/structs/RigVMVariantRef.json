@@ -1,0 +1,1 @@
+{"name":"RigVMVariantRef","parent":"","size":"0x38","members":{"ObjectPath":{"type":"struct FSoftObjectPath","offset":"0x0"},"Variant":{"type":"struct FRigVMVariant","offset":"0x18"}},"functions":{}}

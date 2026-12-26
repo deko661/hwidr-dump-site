@@ -1,0 +1,1 @@
+{"name":"ESceneSnapQueryType","values":{"Position":"1","RotationAngle":"2","Transform":"3","Replace":"5","Remove":"6"},"content":"// Enum /Script/InteractiveToolsFramework.ESceneSnapQueryType\nenum class ESceneSnapQueryType : uint8_t\n{\n\tPosition = 1,\n\tRotationAngle = 2,\n\tTransform = 3,\n\tReplace = 5,\n\tRemove = 6,\n};"}

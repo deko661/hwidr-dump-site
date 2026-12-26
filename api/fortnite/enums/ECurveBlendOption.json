@@ -1,0 +1,1 @@
+{"name":"ECurveBlendOption","values":{"Override":"0","NormalizeByWeight":"1","UseBasePose":"2","UseMinValue":"3"},"content":"// Enum /Script/Engine.ECurveBlendOption\nenum class ECurveBlendOption : uint8_t\n{\n\tOverride = 0,\n\tNormalizeByWeight = 1,\n\tUseBasePose = 2,\n\tUseMinValue = 3,\n};"}

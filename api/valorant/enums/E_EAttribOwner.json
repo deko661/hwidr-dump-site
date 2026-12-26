@@ -1,0 +1,1 @@
+{"name":"E_EAttribOwner","values":{"Invalid":"-1","Vertex":"0","Point":"1","Prim":"2","Detail":"3","EAttribOwner_MAX":"4"},"content":"// Object index 18547\n    enum class E_EAttribOwner : std::int64_t\n    {\n        Invalid = -1,\n        Vertex = 0,\n        Point = 1,\n        Prim = 2,\n        Detail = 3,\n        EAttribOwner_MAX = 4,\n    };"}

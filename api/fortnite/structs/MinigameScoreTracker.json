@@ -1,0 +1,1 @@
+{"name":"MinigameScoreTracker","parent":"","size":"0x28","members":{"GroupScore":{"type":"struct FMinigameScoreData","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"TeamScores":{"type":"struct TArray<struct FMinigameTeamScoreData>","offset":"0x8"},"SoloScores":{"type":"struct TArray<struct FMinigameSoloScoreData>","offset":"0x18"}},"functions":{}}

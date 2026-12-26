@@ -1,0 +1,1 @@
+{"name":"USubsurfaceProfile","parent":"UObject","size":"0xe0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Settings":{"type":"struct FSubsurfaceProfileStruct","offset":"0x28"},"Guid":{"type":"struct FGuid","offset":"0xcc"},"pad_dc":{"type":"uint8_t","offset":"0xdc"}},"functions":{}}

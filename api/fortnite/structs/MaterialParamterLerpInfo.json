@@ -1,0 +1,1 @@
+{"name":"MaterialParamterLerpInfo","parent":"","size":"0x14","members":{"MaterialInstance":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x0"},"PropertyName":{"type":"struct FName","offset":"0x8"},"StartValue":{"type":"float","offset":"0xc"},"EndValue":{"type":"float","offset":"0x10"}},"functions":{}}

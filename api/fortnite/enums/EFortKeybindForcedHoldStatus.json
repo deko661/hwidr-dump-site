@@ -1,0 +1,1 @@
+{"name":"EFortKeybindForcedHoldStatus","values":{"NoForcedHold":"0","NeverShowHold":"1","None":"2","MAX":"3"},"content":"// Enum /Script/FortniteUI.EFortKeybindForcedHoldStatus\nenum class EFortKeybindForcedHoldStatus : uint8_t\n{\n\tNoForcedHold = 0,\n\tNeverShowHold = 1,\n\tNone = 2,\n\tMAX = 3,\n};"}

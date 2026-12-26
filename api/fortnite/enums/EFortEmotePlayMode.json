@@ -1,0 +1,1 @@
+{"name":"EFortEmotePlayMode","values":{"CheckIfOwned":"0","EFortEmotePlayMode_MAX":"1","Spawn":"2"},"content":"// Enum /Script/FortniteGame.EFortEmotePlayMode\nenum class EFortEmotePlayMode : uint8_t\n{\n\tCheckIfOwned = 0,\n\tEFortEmotePlayMode_MAX = 1,\n\tSpawn = 2,\n};"}

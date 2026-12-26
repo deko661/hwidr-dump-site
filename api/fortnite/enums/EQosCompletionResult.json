@@ -1,0 +1,1 @@
+{"name":"EQosCompletionResult","values":{"Invalid":"0","Failure":"1","EQosCompletionResult_MAX":"2","Normal":"4"},"content":"// Enum /Script/Qos.EQosCompletionResult\nenum class EQosCompletionResult : uint8_t\n{\n\tInvalid = 0,\n\tFailure = 1,\n\tEQosCompletionResult_MAX = 2,\n\tNormal = 4,\n};"}

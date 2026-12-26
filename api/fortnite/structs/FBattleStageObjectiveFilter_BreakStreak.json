@@ -1,0 +1,1 @@
+{"name":"FBattleStageObjectiveFilter_BreakStreak","parent":"FPilgrimObjectiveFilterBase","size":"0x1d8","members":{"pad_1b9":{"type":"uint8_t","offset":"0x1b9"},"RequiredVictimPreBreakMultiplier":{"type":"struct FInt32Range","offset":"0x1c0"},"pad_1d0":{"type":"uint8_t","offset":"0x1d0"}},"functions":{}}

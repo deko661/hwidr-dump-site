@@ -1,0 +1,1 @@
+{"name":"AFortLobbyBeaconClient","parent":"ALobbyBeaconClient","size":"0x3b0","members":{"pad_33a":{"type":"uint8_t","offset":"0x33a"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FireMontageOverrideEntry","parent":"","size":"0x10","members":{"PlayerFireMontage":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x0"},"WeaponFireMontage":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x8"}},"functions":{}}

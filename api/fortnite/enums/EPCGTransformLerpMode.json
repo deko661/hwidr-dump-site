@@ -1,0 +1,1 @@
+{"name":"EPCGTransformLerpMode","values":{"QuatInterp":"0","DualQuatInterp":"1","WorldAxes":"2","EPCGTrapezoidLocalOrientation_MAX":"3"},"content":"// Enum /Script/PCG.EPCGTransformLerpMode\nenum class EPCGTransformLerpMode : uint8_t\n{\n\tQuatInterp = 0,\n\tDualQuatInterp = 1,\n\tWorldAxes = 2,\n\tEPCGTrapezoidLocalOrientation_MAX = 3,\n};"}

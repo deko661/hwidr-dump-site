@@ -1,0 +1,1 @@
+{"name":"ADelMarCompetitiveRaceManager","parent":"ADelMarRaceManager","size":"0x450","members":{"FinishRaceAfterFirstPlayerFinishedSeconds":{"type":"float","offset":"0x430"},"pad_434":{"type":"uint8_t","offset":"0x434"},"FirstPlayerFinishedTimestamp":{"type":"double","offset":"0x448"}},"functions":{}}

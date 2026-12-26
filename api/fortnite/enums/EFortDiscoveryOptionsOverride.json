@@ -1,0 +1,1 @@
+{"name":"EFortDiscoveryOptionsOverride","values":{"Undefined":"0","FillOnly":"1","EFortDiscoveryOptionsOverride_MAX":"2","Unknown":"4"},"content":"// Enum /Script/FortniteGame.EFortDiscoveryOptionsOverride\nenum class EFortDiscoveryOptionsOverride : uint8_t\n{\n\tUndefined = 0,\n\tFillOnly = 1,\n\tEFortDiscoveryOptionsOverride_MAX = 2,\n\tUnknown = 4,\n};"}

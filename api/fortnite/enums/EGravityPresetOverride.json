@@ -1,0 +1,1 @@
+{"name":"EGravityPresetOverride","values":{"Normal":"0","VeryLow":"1","VeryHigh":"2"},"content":"// Enum /Script/FortniteGame.EGravityPresetOverride\nenum class EGravityPresetOverride : uint8_t\n{\n\tNormal = 0,\n\tVeryLow = 1,\n\tVeryHigh = 2,\n};"}

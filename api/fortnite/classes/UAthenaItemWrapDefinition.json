@@ -1,0 +1,1 @@
+{"name":"UAthenaItemWrapDefinition","parent":"UAthenaCosmeticItemDefinition","size":"0x430","members":{"ItemWrapModifierBlueprint":{"type":"uint8_t","offset":"0x3f0"},"ItemWrapMaterial":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x410"}},"functions":{}}

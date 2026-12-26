@@ -1,0 +1,1 @@
+{"name":"ESproutJobTaskType","values":{"Invalid":"0","Interim":"1","Gating":"2","None":"4","InvalidSpawnLocation":"5"},"content":"// Enum /Script/SproutNativeRuntime.ESproutJobTaskType\nenum class ESproutJobTaskType : uint8_t\n{\n\tInvalid = 0,\n\tInterim = 1,\n\tGating = 2,\n\tNone = 4,\n\tInvalidSpawnLocation = 5,\n};"}

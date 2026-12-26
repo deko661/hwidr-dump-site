@@ -1,0 +1,1 @@
+{"name":"EPCGTextureResourceType","values":{"TextureObject":"0","Invalid":"1","QuatInterp":"2","DualQuatInterp":"3"},"content":"// Enum /Script/PCG.EPCGTextureResourceType\nenum class EPCGTextureResourceType : uint8_t\n{\n\tTextureObject = 0,\n\tInvalid = 1,\n\tQuatInterp = 2,\n\tDualQuatInterp = 3,\n};"}

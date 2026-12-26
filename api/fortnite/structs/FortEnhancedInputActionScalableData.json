@@ -1,0 +1,1 @@
+{"name":"FortEnhancedInputActionScalableData","parent":"","size":"0x28","members":{"InputAction":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"PressedEvent":{"type":"enum class EFortEnhancedInputActionPressedBoundEventType","offset":"0x20"},"pad_21":{"type":"uint8_t","offset":"0x21"}},"functions":{}}

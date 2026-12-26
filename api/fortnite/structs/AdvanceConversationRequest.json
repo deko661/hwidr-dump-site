@@ -1,0 +1,1 @@
+{"name":"AdvanceConversationRequest","parent":"","size":"0x30","members":{"Choice":{"type":"struct FConversationChoiceReference","offset":"0x0"},"UserParameters":{"type":"struct TArray<struct FConversationNodeParameterPair>","offset":"0x20"}},"functions":{}}

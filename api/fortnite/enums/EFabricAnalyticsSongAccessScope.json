@@ -1,0 +1,1 @@
+{"name":"EFabricAnalyticsSongAccessScope","values":{"None":"0","Party":"1","EFabricAnalyticsSongAccessScope_MAX":"2","SongFinished":"4"},"content":"// Enum /Script/FabricRuntime.EFabricAnalyticsSongAccessScope\nenum class EFabricAnalyticsSongAccessScope : uint8_t\n{\n\tNone = 0,\n\tParty = 1,\n\tEFabricAnalyticsSongAccessScope_MAX = 2,\n\tSongFinished = 4,\n};"}

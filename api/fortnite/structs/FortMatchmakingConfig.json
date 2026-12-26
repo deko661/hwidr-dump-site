@@ -1,0 +1,1 @@
+{"name":"FortMatchmakingConfig","parent":"","size":"0x10","members":{"ChanceToHostOverride":{"type":"float","offset":"0x0"},"ChanceToHostIncrease":{"type":"float","offset":"0x4"},"MaxSearchResultsOverride":{"type":"int32_t","offset":"0x8"},"MaxProcessedSearchResults":{"type":"int32_t","offset":"0xc"}},"functions":{}}

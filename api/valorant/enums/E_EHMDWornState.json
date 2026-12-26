@@ -1,0 +1,1 @@
+{"name":"E_EHMDWornState","values":{"Unknown":"0","Worn":"1","NotWorn":"2","EHMDWornState_MAX":"3"},"content":"// Object index 9491\n    enum class E_EHMDWornState : std::uint8_t\n    {\n        Unknown = 0,\n        Worn = 1,\n        NotWorn = 2,\n        EHMDWornState_MAX = 3,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"LevelSequenceBindingReference","parent":"","size":"0x38","members":{"PackageName":{"type":"class FString","offset":"0x0"},"ExternalObjectPath":{"type":"struct FSoftObjectPath","offset":"0x10"},"ObjectPath":{"type":"class FString","offset":"0x28"}},"functions":{}}

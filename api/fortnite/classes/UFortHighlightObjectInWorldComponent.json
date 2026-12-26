@@ -1,0 +1,1 @@
+{"name":"UFortHighlightObjectInWorldComponent","parent":"UActorComponent","size":"0xd0","members":{"HighlightData":{"type":"struct TArray<struct FHighlightObjectData>","offset":"0xb8"},"pad_c8":{"type":"uint8_t","offset":"0xc8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortDynamicNodeType","values":{"AI":"0","Vehicle":"1","EFortDynamicNodeType_MAX":"2","None":"4"},"content":"// Enum /Script/FortniteGame.EFortDynamicNodeType\nenum class EFortDynamicNodeType : uint8_t\n{\n\tAI = 0,\n\tVehicle = 1,\n\tEFortDynamicNodeType_MAX = 2,\n\tNone = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"SimpleDestructiblePropDynamicAttachmentData","parent":"","size":"0x80","members":{"PropId":{"type":"int32_t","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"RelativeTransform":{"type":"struct FTransform","offset":"0x10"},"pad_71":{"type":"uint8_t","offset":"0x71"},"bDynamicClampCollisionResponses":{"type":"bool","offset":"0x70"}},"functions":{}}

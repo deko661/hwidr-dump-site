@@ -1,0 +1,1 @@
+{"name":"EProceduralTextureColorChannel","values":{"Red":"0","Blue":"1","EProceduralTextureColorChannel_MAX":"2","Loading":"4"},"content":"// Enum /Script/Procedural.EProceduralTextureColorChannel\nenum class EProceduralTextureColorChannel : uint8_t\n{\n\tRed = 0,\n\tBlue = 1,\n\tEProceduralTextureColorChannel_MAX = 2,\n\tLoading = 4,\n};"}

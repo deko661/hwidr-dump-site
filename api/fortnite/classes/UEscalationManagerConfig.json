@@ -1,0 +1,1 @@
+{"name":"UEscalationManagerConfig","parent":"UStatePerObjectConfig","size":"0x88","members":{"pad_61":{"type":"uint8_t","offset":"0x61"},"EscalationSeverity":{"type":"struct TArray<class FString>","offset":"0x68"},"pad_78":{"type":"uint8_t","offset":"0x78"}},"functions":{}}

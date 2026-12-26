@@ -1,0 +1,1 @@
+{"name":"MetasoundFrontendNodeInterface","parent":"","size":"0x30","members":{"Inputs":{"type":"struct TArray<struct FMetasoundFrontendVertex>","offset":"0x0"},"Outputs":{"type":"struct TArray<struct FMetasoundFrontendVertex>","offset":"0x10"},"Environment":{"type":"struct TArray<struct FMetasoundFrontendVertex>","offset":"0x20"}},"functions":{}}

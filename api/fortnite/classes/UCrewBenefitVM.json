@@ -1,0 +1,1 @@
+{"name":"UCrewBenefitVM","parent":"UFortPerUserViewModel","size":"0x128","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CrewPackItems":{"type":"struct TArray<class UFortItemVM*>","offset":"0x110"},"pad_120":{"type":"uint8_t","offset":"0x120"}},"functions":{}}

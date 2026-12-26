@@ -1,0 +1,1 @@
+{"name":"UNiagaraDataInterfaceArrayInt32","parent":"UNiagaraDataInterfaceArray","size":"0x60","members":{"IntData":{"type":"struct TArray<int32_t>","offset":"0x50"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EJunoCreateLevelResult","values":{"Success":"2","EJunoCreateLevelResult_MAX":"1"},"content":"// Enum /Script/JunoProceduralWorld.EJunoCreateLevelResult\nenum class EJunoCreateLevelResult : uint8_t\n{\n\tSuccess = 0,\n\tEJunoCreateLevelResult_MAX = 1,\n\tSuccess = 2,\n};"}

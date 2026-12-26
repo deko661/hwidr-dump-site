@@ -1,0 +1,1 @@
+{"name":"F_CompetitiveSeasonConfigArchiveCatalogData","parent":"","size":"0x20","members":{"Archives":{"type":"TArray<void>","offset":"0x0"},"CompleteMasteryArchiveID":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ETemporalInputResourceName","values":{"Color":"0","Normal":"1","Output":"2","ObjectInLevel":"4","FindByTag":"5"},"content":"// Enum /Script/NNEDenoiser.ETemporalInputResourceName\nenum class ETemporalInputResourceName : uint8_t\n{\n\tColor = 0,\n\tNormal = 1,\n\tOutput = 2,\n\tObjectInLevel = 4,\n\tFindByTag = 5,\n};"}

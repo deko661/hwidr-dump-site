@@ -1,0 +1,1 @@
+{"name":"UPhysicalRimLightComponent","parent":"USpotLightComponent","size":"0x4c0","members":{"pad_428":{"type":"uint8_t","offset":"0x428"},"PlayerPawn":{"type":"class AFortPlayerPawnAthena*","offset":"0x430"},"pad_438":{"type":"uint8_t","offset":"0x438"}},"functions":{}}

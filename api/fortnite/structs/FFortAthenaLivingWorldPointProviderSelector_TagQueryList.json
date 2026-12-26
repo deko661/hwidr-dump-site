@@ -1,0 +1,1 @@
+{"name":"FFortAthenaLivingWorldPointProviderSelector_TagQueryList","parent":"FFortAthenaLivingWorldPointProviderSelector","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TagQueryList":{"type":"struct TArray<struct FGameplayTagQuery>","offset":"0x8"}},"functions":{}}

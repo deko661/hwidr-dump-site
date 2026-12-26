@@ -1,0 +1,1 @@
+{"name":"F_GameplayEffectCue","parent":"","size":"0x60","members":{"MagnitudeAttribute":{"type":"std::uint8_t","offset":"0x0"},"MinLevel":{"type":"float","offset":"0x38"},"MaxLevel":{"type":"float","offset":"0x3C"},"GameplayCueTags":{"type":"std::uint8_t","offset":"0x40"}},"functions":{}}

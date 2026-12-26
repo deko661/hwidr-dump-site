@@ -1,0 +1,1 @@
+{"name":"UStreamMediaSource","parent":"UBaseMediaSource","size":"0x58","members":{"pad_44":{"type":"uint8_t","offset":"0x44"},"StreamUrl":{"type":"class FString","offset":"0x48"}},"functions":{}}

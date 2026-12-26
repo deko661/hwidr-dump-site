@@ -1,0 +1,1 @@
+{"name":"EBakeVertexOutput","values":{"RGBA":"0","EBakeVertexOutput_MAX":"1","CreateNew":"2"},"content":"// Enum /Script/MeshModelingToolsExp.EBakeVertexOutput\nenum class EBakeVertexOutput : uint8_t\n{\n\tRGBA = 0,\n\tEBakeVertexOutput_MAX = 1,\n\tCreateNew = 2,\n};"}

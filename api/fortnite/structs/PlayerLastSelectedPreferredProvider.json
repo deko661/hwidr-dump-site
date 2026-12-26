@@ -1,0 +1,1 @@
+{"name":"PlayerLastSelectedPreferredProvider","parent":"","size":"0x38","members":{"LocalUserId":{"type":"struct FUniqueNetIdRepl","offset":"0x0"},"PreferredProvider":{"type":"enum class EAppStore","offset":"0x30"},"pad_31":{"type":"uint8_t","offset":"0x31"}},"functions":{}}

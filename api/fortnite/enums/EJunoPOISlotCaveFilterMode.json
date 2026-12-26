@@ -1,0 +1,1 @@
+{"name":"EJunoPOISlotCaveFilterMode","values":{"All":"3","NoCaves":"1","PopulatedOnly":"2"},"content":"// Enum /Script/JunoProceduralWorld.EJunoPOISlotCaveFilterMode\nenum class EJunoPOISlotCaveFilterMode : uint8_t\n{\n\tAll = 0,\n\tNoCaves = 1,\n\tPopulatedOnly = 2,\n\tAll = 3,\n};"}

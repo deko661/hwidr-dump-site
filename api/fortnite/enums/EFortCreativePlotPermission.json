@@ -1,0 +1,1 @@
+{"name":"EFortCreativePlotPermission","values":{"Private":"0","EFortCreativePlotPermission_MAX":"1","None":"2"},"content":"// Enum /Script/FortniteGame.EFortCreativePlotPermission\nenum class EFortCreativePlotPermission : uint8_t\n{\n\tPrivate = 0,\n\tEFortCreativePlotPermission_MAX = 1,\n\tNone = 2,\n};"}

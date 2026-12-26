@@ -1,0 +1,1 @@
+{"name":"EFortMovementMode_TactSprintState","values":{"Created":"0","RequestToEnd":"1","Active":"2","Cooling":"3"},"content":"// Enum /Script/TacticalSprintRuntime.EFortMovementMode_TactSprintState\nenum class EFortMovementMode_TactSprintState : uint8_t\n{\n\tCreated = 0,\n\tRequestToEnd = 1,\n\tActive = 2,\n\tCooling = 3,\n};"}

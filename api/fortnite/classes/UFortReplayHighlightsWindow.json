@@ -1,0 +1,1 @@
+{"name":"UFortReplayHighlightsWindow","parent":"UFortActivatablePanel","size":"0x590","members":{"pad_571":{"type":"uint8_t","offset":"0x571"},"HighlightItemClass":{"type":"class UFortReplayHighlightItemBase*","offset":"0x580"},"VerticalBox_ItemContainer":{"type":"class UVerticalBox*","offset":"0x588"}},"functions":{}}

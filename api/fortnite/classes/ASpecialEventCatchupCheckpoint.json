@@ -1,0 +1,1 @@
+{"name":"ASpecialEventCatchupCheckpoint","parent":"AActor","size":"0x290","members":{"TeleportPoints":{"type":"struct TArray<class USpecialEventPlayerSpawnLocationComponent*>","offset":"0x278"},"CheckpointPathName":{"type":"struct FGameplayTag","offset":"0x288"},"pad_28c":{"type":"uint8_t","offset":"0x28c"}},"functions":{}}

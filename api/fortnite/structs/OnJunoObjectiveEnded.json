@@ -1,0 +1,1 @@
+{"name":"OnJunoObjectiveEnded","parent":"","size":"0x30","members":{"ObjectiveIdentifier":{"type":"struct FGameplayTagContainer","offset":"0x0"},"bWithSuccess":{"type":"bool","offset":"0x20"},"pad_21":{"type":"uint8_t","offset":"0x21"},"CurrentObjective":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x24"},"pad_2c":{"type":"uint8_t","offset":"0x2c"}},"functions":{}}

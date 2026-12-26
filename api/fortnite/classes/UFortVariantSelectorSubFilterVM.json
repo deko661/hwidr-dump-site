@@ -1,0 +1,1 @@
+{"name":"UFortVariantSelectorSubFilterVM","parent":"UMVVMViewModelBase","size":"0x118","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Icon":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0xe0"},"Label":{"type":"class FText","offset":"0x100"},"ZoomLevel":{"type":"float","offset":"0x110"},"pad_114":{"type":"uint8_t","offset":"0x114"}},"functions":{}}

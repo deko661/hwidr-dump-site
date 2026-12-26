@@ -1,0 +1,1 @@
+{"name":"AFortAthenaExitCraftBalloon","parent":"AActor","size":"0x288","members":{"RootMeshComp":{"type":"class UStaticMeshComponent*","offset":"0x278"},"PhysicsComp":{"type":"class UPhysicsConstraintComponent*","offset":"0x280"}},"functions":{}}

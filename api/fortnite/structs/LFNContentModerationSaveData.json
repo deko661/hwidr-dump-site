@@ -1,0 +1,1 @@
+{"name":"LFNContentModerationSaveData","parent":"","size":"0x10","members":{"UGCOwners":{"type":"struct TArray<struct FUniqueNetIdRepl>","offset":"0x0"}},"functions":{}}

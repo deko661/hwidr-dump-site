@@ -1,0 +1,1 @@
+{"name":"UGameFeatureAction_AddComponents","parent":"UGameFeatureAction","size":"0x68","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ComponentList":{"type":"struct TArray<struct FGameFeatureComponentEntry>","offset":"0x28"},"pad_38":{"type":"uint8_t","offset":"0x38"}},"functions":{}}

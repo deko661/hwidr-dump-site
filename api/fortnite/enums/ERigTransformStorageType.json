@@ -1,0 +1,1 @@
+{"name":"ERigTransformStorageType","values":{"Pose":"0","Shape":"1","ERigTransformStorageType_MAX":"2","InitialLocal":"4"},"content":"// Enum /Script/ControlRig.ERigTransformStorageType\nenum class ERigTransformStorageType : uint8_t\n{\n\tPose = 0,\n\tShape = 1,\n\tERigTransformStorageType_MAX = 2,\n\tInitialLocal = 4,\n};"}

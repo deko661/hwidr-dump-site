@@ -1,0 +1,1 @@
+{"name":"AProceduralGenerationVolume","parent":"AVolume","size":"0x2b8","members":{"ProceduralComponent":{"type":"class UProceduralGenerationComponent*","offset":"0x2b0"}},"functions":{}}

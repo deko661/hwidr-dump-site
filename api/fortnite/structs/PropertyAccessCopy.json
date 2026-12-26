@@ -1,0 +1,1 @@
+{"name":"PropertyAccessCopy","parent":"","size":"0x10","members":{"AccessIndex":{"type":"int32_t","offset":"0x0"},"DestAccessStartIndex":{"type":"int32_t","offset":"0x4"},"DestAccessEndIndex":{"type":"int32_t","offset":"0x8"},"Type":{"type":"enum class EPropertyAccessCopyType","offset":"0xc"},"pad_d":{"type":"uint8_t","offset":"0xd"}},"functions":{}}

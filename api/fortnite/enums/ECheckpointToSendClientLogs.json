@@ -1,0 +1,1 @@
+{"name":"ECheckpointToSendClientLogs","values":{"None":"0","RMTPurchase":"1","Unknown":"2","Allowed":"3"},"content":"// Enum /Script/GameSubCatalog.ECheckpointToSendClientLogs\nenum class ECheckpointToSendClientLogs : uint8_t\n{\n\tNone = 0,\n\tRMTPurchase = 1,\n\tUnknown = 2,\n\tAllowed = 3,\n};"}

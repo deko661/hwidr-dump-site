@@ -1,0 +1,1 @@
+{"name":"EFortCreativeDiscoverySkippedEntries","values":{"None":"0","ByPercent":"1","Channels":"2","DirectBinding":"3"},"content":"// Enum /Script/FortniteGame.EFortCreativeDiscoverySkippedEntries\nenum class EFortCreativeDiscoverySkippedEntries : uint8_t\n{\n\tNone = 0,\n\tByPercent = 1,\n\tChannels = 2,\n\tDirectBinding = 3,\n};"}

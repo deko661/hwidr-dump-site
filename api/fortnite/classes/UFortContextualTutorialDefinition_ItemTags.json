@@ -1,0 +1,1 @@
+{"name":"UFortContextualTutorialDefinition_ItemTags","parent":"UFortContextualTutorialDefinition","size":"0x130","members":{"ItemTags":{"type":"struct FGameplayTagContainer","offset":"0xf0"},"BlockedTags":{"type":"struct FGameplayTagContainer","offset":"0x110"}},"functions":{}}

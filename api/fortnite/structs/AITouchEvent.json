@@ -1,0 +1,1 @@
+{"name":"AITouchEvent","parent":"","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TouchReceiver":{"type":"class AActor*","offset":"0x18"},"OtherActor":{"type":"class AActor*","offset":"0x20"},"pad_28":{"type":"uint8_t","offset":"0x28"}},"functions":{}}

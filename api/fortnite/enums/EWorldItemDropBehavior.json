@@ -1,0 +1,1 @@
+{"name":"EWorldItemDropBehavior","values":{"DropAsPickup":"0","DropAsPickupDestroyOnEmpty":"1","EWorldItemDropBehavior_MAX":"2","NearReticle":"4"},"content":"// Enum /Script/FortniteGame.EWorldItemDropBehavior\nenum class EWorldItemDropBehavior : uint8_t\n{\n\tDropAsPickup = 0,\n\tDropAsPickupDestroyOnEmpty = 1,\n\tEWorldItemDropBehavior_MAX = 2,\n\tNearReticle = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FortClaimedDifficultyIncreaseRewardNotification","parent":"","size":"0x20","members":{"LootGranted":{"type":"struct FMcpLootResult","offset":"0x0"}},"functions":{}}

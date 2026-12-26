@@ -1,0 +1,1 @@
+{"name":"ThresholdTestConfig","parent":"","size":"0x30","members":{"Requirement":{"type":"enum class EThresholdRequirement","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"Quantity":{"type":"struct FScalableFloat","offset":"0x8"}},"functions":{}}

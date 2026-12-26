@@ -1,0 +1,1 @@
+{"name":"EApparatusState","values":{"Invalid":"0","PickedUp":"1","TimerActive":"2","Disabling":"3","EApparatusState_MAX":"4"},"content":"// Enum /Script/FeralCorgiGameplayRuntime.EApparatusState\nenum class EApparatusState : uint8_t\n{\n\tInvalid = 0,\n\tPickedUp = 1,\n\tTimerActive = 2,\n\tDisabling = 3,\n\tEApparatusState_MAX = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ULevelStreamingDynamic","parent":"ULevelStreaming","size":"0x1d0","members":{"pad_190":{"type":"uint8_t","offset":"0x190"},"pad_1c1":{"type":"uint8_t","offset":"0x1c1"},"bInitiallyLoaded":{"type":"bool","offset":"0x1c0"},"bInitiallyVisible":{"type":"bool","offset":"0x1c0"}},"functions":{}}

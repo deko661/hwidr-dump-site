@@ -1,0 +1,1 @@
+{"name":"U_BracketColumnModel","parent":"","size":"0x40","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Cells":{"type":"TArray<void*>","offset":"0x30"}},"functions":{}}

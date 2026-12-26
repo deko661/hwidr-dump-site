@@ -1,0 +1,1 @@
+{"name":"CombatThresholdData","parent":"","size":"0x70","members":{"HeatLevel":{"type":"struct FScalableFloat","offset":"0x0"},"ExitHeatLevel":{"type":"struct FScalableFloat","offset":"0x28"},"ThresholdName":{"type":"class FString","offset":"0x50"},"DebugGraphColor":{"type":"struct FLinearColor","offset":"0x60"}},"functions":{}}

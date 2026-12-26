@@ -1,0 +1,1 @@
+{"name":"MovieSceneGameplayEvent","parent":"","size":"0x40","members":{"GameplayEventFunctionProperty":{"type":"struct FMemberReference","offset":"0x0"},"Payload":{"type":"struct FInstancedPropertyBag","offset":"0x30"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FJunoResearchAbilitySetReward","parent":"FJunoResearchReward","size":"0x10","members":{"RewardAbilitySets":{"type":"struct TArray<class UFortAbilitySet*>","offset":"0x0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"LiveLinkPingMessage","parent":"","size":"0x18","members":{"PollRequest":{"type":"struct FGuid","offset":"0x0"},"LiveLinkVersion":{"type":"int32_t","offset":"0x10"},"DiscoveryProtocolVersion":{"type":"int32_t","offset":"0x14"}},"functions":{}}

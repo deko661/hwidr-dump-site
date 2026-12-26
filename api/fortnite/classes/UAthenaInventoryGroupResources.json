@@ -1,0 +1,1 @@
+{"name":"UAthenaInventoryGroupResources","parent":"UAthenaInventoryGroupBase","size":"0x3f0","members":{"pad_368":{"type":"uint8_t","offset":"0x368"},"CurrencyItemTags":{"type":"struct FGameplayTagContainer","offset":"0x3b0"},"IngredientItemTags":{"type":"struct FGameplayTagContainer","offset":"0x3d0"}},"functions":{}}

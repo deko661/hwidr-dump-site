@@ -1,0 +1,1 @@
+{"name":"F_PickemMatchDTO","parent":"","size":"0x48","members":{"ID":{"type":"FString","offset":"0x0"},"EldsMatchID":{"type":"FString","offset":"0x10"},"BaselinePoints":{"type":"std::int32_t","offset":"0x20"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"CorrectPick":{"type":"FString","offset":"0x28"},"ResultState":{"type":"FString","offset":"0x38"}},"functions":{}}

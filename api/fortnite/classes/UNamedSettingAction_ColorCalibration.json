@@ -1,0 +1,1 @@
+{"name":"UNamedSettingAction_ColorCalibration","parent":"UNamedSettingAction_PushWidgetAsActivatablePanel","size":"0x58","members":{"pad_4c":{"type":"uint8_t","offset":"0x4c"},"bSetupForColorConfiguration":{"type":"bool","offset":"0x50"},"bSetupForFullRangeTest":{"type":"bool","offset":"0x51"},"pad_52":{"type":"uint8_t","offset":"0x52"}},"functions":{}}

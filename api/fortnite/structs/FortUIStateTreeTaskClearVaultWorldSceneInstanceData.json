@@ -1,0 +1,1 @@
+{"name":"FortUIStateTreeTaskClearVaultWorldSceneInstanceData","parent":"","size":"0x28","members":{"VaultWorldTags":{"type":"struct FGameplayTagContainer","offset":"0x0"},"bClearSceneOnEnterState":{"type":"bool","offset":"0x20"},"bClearSceneOnExitState":{"type":"bool","offset":"0x21"},"pad_22":{"type":"uint8_t","offset":"0x22"}},"functions":{}}

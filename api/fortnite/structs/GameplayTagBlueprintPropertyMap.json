@@ -1,0 +1,1 @@
+{"name":"GameplayTagBlueprintPropertyMap","parent":"","size":"0x20","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PropertyMappings":{"type":"struct TArray<struct FGameplayTagBlueprintPropertyMapping>","offset":"0x10"}},"functions":{}}

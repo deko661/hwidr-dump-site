@@ -1,0 +1,1 @@
+{"name":"OctArmsNoClimbBox","parent":"","size":"0x50","members":{"Center":{"type":"struct FVector","offset":"0x0"},"Extent":{"type":"struct FVector","offset":"0x18"},"Rotation":{"type":"struct FQuat","offset":"0x30"}},"functions":{}}

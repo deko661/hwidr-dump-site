@@ -1,0 +1,1 @@
+{"name":"UContextualAnimPreloadSphereComponent","parent":"USphereComponent","size":"0x5c0","members":{"pad_594":{"type":"uint8_t","offset":"0x594"},"SceneActorComponent":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x5a0"},"pad_5a8":{"type":"uint8_t","offset":"0x5a8"}},"functions":{}}

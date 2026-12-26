@@ -1,0 +1,1 @@
+{"name":"F_TopLevelPatchNoteElement","parent":"","size":"0x38","members":{"Type":{"type":"FString","offset":"0x0"},"content":{"type":"FString","offset":"0x10"},"Title":{"type":"std::uint8_t","offset":"0x20"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Items":{"type":"TArray<void>","offset":"0x28"}},"functions":{}}

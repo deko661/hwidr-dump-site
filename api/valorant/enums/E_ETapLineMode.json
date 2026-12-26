@@ -1,0 +1,1 @@
+{"name":"E_ETapLineMode","values":{"SendToChannel":"0","Panning":"1","Disabled":"2","ETapLineMode_MAX":"3"},"content":"// Object index 18896\n    enum class E_ETapLineMode : std::uint8_t\n    {\n        SendToChannel = 0,\n        Panning = 1,\n        Disabled = 2,\n        ETapLineMode_MAX = 3,\n    };"}

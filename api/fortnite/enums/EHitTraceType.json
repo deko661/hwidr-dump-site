@@ -1,0 +1,1 @@
+{"name":"EHitTraceType","values":{"Single":"0","EHitTraceType_MAX":"1","Gadget":"2"},"content":"// Enum /Script/FortniteGame.EHitTraceType\nenum class EHitTraceType : uint8_t\n{\n\tSingle = 0,\n\tEHitTraceType_MAX = 1,\n\tGadget = 2,\n};"}

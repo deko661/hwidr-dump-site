@@ -1,0 +1,1 @@
+{"name":"UCustomizableWidgetCanvas","parent":"UHLTV2WidgetWrapper","size":"0x410","members":{"pad_359":{"type":"uint8_t","offset":"0x359"},"DefaultLayout":{"type":"struct FAnchorData","offset":"0x368"},"DefaultSize":{"type":"float","offset":"0x3a8"},"SizePropertyTag":{"type":"struct FGameplayTag","offset":"0x3ac"},"pad_3b0":{"type":"uint8_t","offset":"0x3b0"}},"functions":{}}

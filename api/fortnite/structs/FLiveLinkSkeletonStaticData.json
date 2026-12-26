@@ -1,0 +1,1 @@
+{"name":"FLiveLinkSkeletonStaticData","parent":"FLiveLinkBaseStaticData","size":"0x30","members":{"BoneNames":{"type":"struct TArray<struct FName>","offset":"0x10"},"BoneParents":{"type":"struct TArray<int32_t>","offset":"0x20"}},"functions":{}}

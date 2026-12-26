@@ -1,0 +1,1 @@
+{"name":"AbilityActivatedByInputData","parent":"","size":"0x50","members":{"ability":{"type":"class UFortGameplayAbility*","offset":"0x0"},"ActivationTagQuery":{"type":"struct FGameplayTagQuery","offset":"0x8"}},"functions":{}}

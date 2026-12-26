@@ -1,0 +1,1 @@
+{"name":"EPilgrimSongChallengeProgressionState","values":{"NotActive":"0","Completed":"1","Invalid":"2","LocalMetasounds":"3"},"content":"// Enum /Script/PilgrimCoreRuntime.EPilgrimSongChallengeProgressionState\nenum class EPilgrimSongChallengeProgressionState : uint8_t\n{\n\tNotActive = 0,\n\tCompleted = 1,\n\tInvalid = 2,\n\tLocalMetasounds = 3,\n};"}

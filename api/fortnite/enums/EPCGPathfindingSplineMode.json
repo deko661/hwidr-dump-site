@@ -1,0 +1,1 @@
+{"name":"EPCGPathfindingSplineMode","values":{"Curve":"0","EPCGPathfindingSplineMode_MAX":"1","Input":"2"},"content":"// Enum /Script/PCG.EPCGPathfindingSplineMode\nenum class EPCGPathfindingSplineMode : uint8_t\n{\n\tCurve = 0,\n\tEPCGPathfindingSplineMode_MAX = 1,\n\tInput = 2,\n};"}

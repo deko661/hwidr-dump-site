@@ -1,0 +1,1 @@
+{"name":"EPersistentValueScope","values":{"Encounter":"0","Always":"1","GrantToParticipants":"2","EStateTreeReactionGrantType_MAX":"3"},"content":"// Enum /Script/EncountersRuntime.EPersistentValueScope\nenum class EPersistentValueScope : uint8_t\n{\n\tEncounter = 0,\n\tAlways = 1,\n\tGrantToParticipants = 2,\n\tEStateTreeReactionGrantType_MAX = 3,\n};"}

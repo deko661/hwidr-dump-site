@@ -1,0 +1,1 @@
+{"name":"UJunoBuildingSpatialMetricComponent","parent":"UGameStateComponent","size":"0xe0","members":{"JunoBuildingMetricClass":{"type":"uint8_t","offset":"0xb8"},"JunoBuildingMetric":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0xd8"}},"functions":{}}

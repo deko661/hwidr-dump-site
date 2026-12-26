@@ -1,0 +1,1 @@
+{"name":"ActiveRigSlot","parent":"","size":"0x90","members":{"Class":{"type":"class AItemPreviewRig*","offset":"0x0"},"Rig":{"type":"class AItemPreviewRig*","offset":"0x8"},"Values":{"type":"struct FItemPreviewRigValues","offset":"0x10"},"Transform":{"type":"struct FTransform","offset":"0x30"}},"functions":{}}

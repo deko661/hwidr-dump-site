@@ -1,0 +1,1 @@
+{"name":"ClamberingMovementConfig_Ledge","parent":"","size":"0x50","members":{"duration":{"type":"struct FScalableFloat","offset":"0x0"},"BlockCheckTickRate":{"type":"struct FScalableFloat","offset":"0x28"}},"functions":{}}

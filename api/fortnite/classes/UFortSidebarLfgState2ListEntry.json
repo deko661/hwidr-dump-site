@@ -1,0 +1,1 @@
+{"name":"UFortSidebarLfgState2ListEntry","parent":"USocialListInteractableEntryBase","size":"0x1660","members":{"ButtonText":{"type":"class UCommonTextBlock*","offset":"0x1650"},"pad_1658":{"type":"uint8_t","offset":"0x1658"}},"functions":{}}

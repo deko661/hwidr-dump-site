@@ -1,0 +1,1 @@
+{"name":"FFakeKillRelevancyPlayerDataArray","parent":"FFastArraySerializer","size":"0x60","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"Entries":{"type":"struct TArray<struct FFakeKillRelevancyPlayerDataEntry>","offset":"0x48"},"ControllerComponent":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x58"}},"functions":{}}

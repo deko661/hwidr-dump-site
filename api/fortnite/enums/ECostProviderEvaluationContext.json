@@ -1,0 +1,1 @@
+{"name":"ECostProviderEvaluationContext","values":{"Live":"0","ECostProviderEvaluationContext_MAX":"1","CandidateAddition":"2"},"content":"// Enum /Script/CosmeticsFrameworkBudgeting.ECostProviderEvaluationContext\nenum class ECostProviderEvaluationContext : uint8_t\n{\n\tLive = 0,\n\tECostProviderEvaluationContext_MAX = 1,\n\tCandidateAddition = 2,\n};"}

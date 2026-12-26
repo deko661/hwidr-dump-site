@@ -1,0 +1,1 @@
+{"name":"EStatTeamAggregateFunction","values":{"Add":"0","Min":"1","NotSSD":"2","WargameSimulation":"3"},"content":"// Enum /Script/FortniteGame.EStatTeamAggregateFunction\nenum class EStatTeamAggregateFunction : uint8_t\n{\n\tAdd = 0,\n\tMin = 1,\n\tNotSSD = 2,\n\tWargameSimulation = 3,\n};"}

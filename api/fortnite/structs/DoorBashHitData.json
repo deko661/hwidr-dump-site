@@ -1,0 +1,1 @@
+{"name":"DoorBashHitData","parent":"","size":"0x120","members":{"BashHitResult":{"type":"struct FHitResult","offset":"0x0"},"FXLocation":{"type":"struct FVector","offset":"0xf8"},"BashedActor":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x110"},"bBashOpen":{"type":"bool","offset":"0x118"},"pad_119":{"type":"uint8_t","offset":"0x119"}},"functions":{}}

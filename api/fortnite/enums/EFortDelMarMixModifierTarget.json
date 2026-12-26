@@ -1,0 +1,1 @@
+{"name":"EFortDelMarMixModifierTarget","values":{"Volume":"0","LowpassFrequency":"1","DMSP_Allow":"2","DMSP_ClearOthers":"3"},"content":"// Enum /Script/FortDelMarCore.EFortDelMarMixModifierTarget\nenum class EFortDelMarMixModifierTarget : uint8_t\n{\n\tVolume = 0,\n\tLowpassFrequency = 1,\n\tDMSP_Allow = 2,\n\tDMSP_ClearOthers = 3,\n};"}

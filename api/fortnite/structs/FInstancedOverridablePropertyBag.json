@@ -1,0 +1,1 @@
+{"name":"FInstancedOverridablePropertyBag","parent":"FInstancedPropertyBag","size":"0x20","members":{"OverridenPropertyIDs":{"type":"struct TArray<struct FGuid>","offset":"0x10"}},"functions":{}}

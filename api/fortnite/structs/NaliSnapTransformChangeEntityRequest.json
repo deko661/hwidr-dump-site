@@ -1,0 +1,1 @@
+{"name":"NaliSnapTransformChangeEntityRequest","parent":"","size":"0xd0","members":{"EntityPath":{"type":"class FString","offset":"0x0"},"InitialTransform":{"type":"struct FTransform","offset":"0x10"},"FinalTransform":{"type":"struct FTransform","offset":"0x70"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UMassNetReplicationTrait","parent":"UMassEntityTraitBase","size":"0x40","members":{"pad_29":{"type":"uint8_t","offset":"0x29"},"ReplicationConfig":{"type":"struct FMassNetReplicationConfig","offset":"0x30"},"pad_3c":{"type":"uint8_t","offset":"0x3c"}},"functions":{}}

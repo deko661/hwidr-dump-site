@@ -1,0 +1,1 @@
+{"name":"EFortMusicPlaybackType","values":{"Normal":"0","Stems":"1","EFortMusicPlaybackType_MAX":"2"},"content":"// Enum /Script/FortniteMusic.EFortMusicPlaybackType\nenum class EFortMusicPlaybackType : uint8_t\n{\n\tNormal = 0,\n\tStems = 1,\n\tEFortMusicPlaybackType_MAX = 2,\n};"}

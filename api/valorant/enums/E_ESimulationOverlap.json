@@ -1,0 +1,1 @@
+{"name":"E_ESimulationOverlap","values":{"CollisionOverlap":"0","ShadeOverlap":"1","None":"2","ESimulationOverlap_MAX":"3"},"content":"// Object index 9505\n    enum class E_ESimulationOverlap : std::uint8_t\n    {\n        CollisionOverlap = 0,\n        ShadeOverlap = 1,\n        None = 2,\n        ESimulationOverlap_MAX = 3,\n    };"}

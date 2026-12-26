@@ -1,0 +1,1 @@
+{"name":"FFortItemComponentData_WeaponChargeToBurst","parent":"FFortItemComponentData","size":"0x10","members":{"ChargeToBurstRoundsCurve":{"type":"class UCurveFloat*","offset":"0x0"},"ChargeToBurstFireRateCurve":{"type":"class UCurveFloat*","offset":"0x8"}},"functions":{}}

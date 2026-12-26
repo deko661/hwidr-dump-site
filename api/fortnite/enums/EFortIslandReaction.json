@@ -1,0 +1,1 @@
+{"name":"EFortIslandReaction","values":{"None":"0","Disliked":"1","StackCount":"2","StackCountOverOverride":"3"},"content":"// Enum /Script/FortniteUI.EFortIslandReaction\nenum class EFortIslandReaction : uint8_t\n{\n\tNone = 0,\n\tDisliked = 1,\n\tStackCount = 2,\n\tStackCountOverOverride = 3,\n};"}

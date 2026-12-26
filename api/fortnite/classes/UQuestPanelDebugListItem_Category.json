@@ -1,0 +1,1 @@
+{"name":"UQuestPanelDebugListItem_Category","parent":"UQuestPanelDebugListItem","size":"0xb0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CategoryData":{"type":"class UQuestCategoryData*","offset":"0x98"},"pad_a0":{"type":"uint8_t","offset":"0xa0"}},"functions":{}}

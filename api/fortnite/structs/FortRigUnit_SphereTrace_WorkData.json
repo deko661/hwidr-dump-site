@@ -1,0 +1,1 @@
+{"name":"FortRigUnit_SphereTrace_WorkData","parent":"","size":"0x38","members":{"Hash":{"type":"uint32_t","offset":"0x0"},"bHit":{"type":"bool","offset":"0x4"},"bInitialOverlap":{"type":"bool","offset":"0x5"},"pad_6":{"type":"uint8_t","offset":"0x6"},"HitLocation":{"type":"struct FVector","offset":"0x8"},"HitNormal":{"type":"struct FVector","offset":"0x20"}},"functions":{}}

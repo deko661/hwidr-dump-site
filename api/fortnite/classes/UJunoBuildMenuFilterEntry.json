@@ -1,0 +1,1 @@
+{"name":"UJunoBuildMenuFilterEntry","parent":"UCommonButtonBase","size":"0x15e0","members":{"pad_15d0":{"type":"uint8_t","offset":"0x15d0"},"FilterListObject":{"type":"class UJunoBuildMenuFilterListObject*","offset":"0x15d8"}},"functions":{}}

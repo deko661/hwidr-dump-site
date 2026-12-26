@@ -1,0 +1,1 @@
+{"name":"PilgrimQuestDisplayInfo","parent":"","size":"0x80","members":{"Name":{"type":"class FText","offset":"0x0"},"Description":{"type":"class FText","offset":"0x10"},"ShortDescription":{"type":"class FText","offset":"0x20"},"CompletionText":{"type":"class FText","offset":"0x30"},"RewardInfo":{"type":"struct FFortRewardInfo","offset":"0x40"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EProgressionLevelOp","values":{"SetLevel":"0","SetXP":"1","Clear":"2","Precise":"4","UserDefined":"5"},"content":"// Enum /Script/ProgressionLevel.EProgressionLevelOp\nenum class EProgressionLevelOp : uint8_t\n{\n\tSetLevel = 0,\n\tSetXP = 1,\n\tClear = 2,\n\tPrecise = 4,\n\tUserDefined = 5,\n};"}

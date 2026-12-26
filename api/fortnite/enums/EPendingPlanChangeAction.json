@@ -1,0 +1,1 @@
+{"name":"EPendingPlanChangeAction","values":{"Downgrade":"0","MAX":"1","None":"2"},"content":"// Enum /Script/GameSubCatalog.EPendingPlanChangeAction\nenum class EPendingPlanChangeAction : uint8_t\n{\n\tDowngrade = 0,\n\tMAX = 1,\n\tNone = 2,\n};"}

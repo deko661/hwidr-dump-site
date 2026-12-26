@@ -1,0 +1,1 @@
+{"name":"UFortCurieElementAttachHandlerIce","parent":"UFortCurieElementAttachHandler","size":"0xa8","members":{"MinWaterContentOnDetach":{"type":"float","offset":"0x90"},"ShatterDamageThreshold":{"type":"float","offset":"0x94"},"AggregateDamagePerActor":{"type":"uint8_t>","offset":"0x98"}},"functions":{}}

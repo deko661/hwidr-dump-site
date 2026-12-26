@@ -1,0 +1,1 @@
+{"name":"FReplicatedPlayPauseStopActor","parent":"FFastArraySerializerItem","size":"0x18","members":{"Actor":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0xc"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

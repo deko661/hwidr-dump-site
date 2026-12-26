@@ -1,0 +1,1 @@
+{"name":"U_InterchangePhysicsAssetFactoryNode","parent":"","size":"0x178","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetCustomSkeletalMeshUid":{"offset":"","flags":""},"GetObjectClass":{"offset":"","flags":""},"InitializePhysicsAssetNode":{"offset":"","flags":""},"SetCustomSkeletalMeshUid":{"offset":"","flags":""}}}

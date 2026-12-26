@@ -1,0 +1,1 @@
+{"name":"EProjectedHullAxis","values":{"X":"0","Z":"1","SmallestVolume":"2","CombineAll":"4","PerMeshComponent":"5"},"content":"// Enum /Script/MeshModelingToolsExp.EProjectedHullAxis\nenum class EProjectedHullAxis : uint8_t\n{\n\tX = 0,\n\tZ = 1,\n\tSmallestVolume = 2,\n\tCombineAll = 4,\n\tPerMeshComponent = 5,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EDelMarVehicleWheelIndex","values":{"FrontLeft":"0","BackLeft":"1","Num":"2","NotActive":"4","GainingSpeed":"5"},"content":"// Enum /Script/DelMarCore.EDelMarVehicleWheelIndex\nenum class EDelMarVehicleWheelIndex : uint8_t\n{\n\tFrontLeft = 0,\n\tBackLeft = 1,\n\tNum = 2,\n\tNotActive = 4,\n\tGainingSpeed = 5,\n};"}

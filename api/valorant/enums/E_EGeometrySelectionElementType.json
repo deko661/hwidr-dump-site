@@ -1,0 +1,1 @@
+{"name":"E_EGeometrySelectionElementType","values":{"Vertex":"1","Edge":"2","Face":"4","EGeometrySelectionElementType_MAX":"5"},"content":"// Object index 14617\n    enum class E_EGeometrySelectionElementType : std::uint8_t\n    {\n        Vertex = 1,\n        Edge = 2,\n        Face = 4,\n        EGeometrySelectionElementType_MAX = 5,\n    };"}

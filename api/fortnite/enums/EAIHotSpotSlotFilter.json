@@ -1,0 +1,1 @@
+{"name":"EAIHotSpotSlotFilter","values":{"All":"0","UnavailableOnly":"1","Disabled":"2","EAIScalableFloatScalingType_MAX":"3"},"content":"// Enum /Script/FortniteAI.EAIHotSpotSlotFilter\nenum class EAIHotSpotSlotFilter : uint8_t\n{\n\tAll = 0,\n\tUnavailableOnly = 1,\n\tDisabled = 2,\n\tEAIScalableFloatScalingType_MAX = 3,\n};"}

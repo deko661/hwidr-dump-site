@@ -1,0 +1,1 @@
+{"name":"EFortMontageMotionWarpRotationMethod","values":{"None":"0","StaticRotation":"1","Started":"2","Failed":"3"},"content":"// Enum /Script/MontageMotionCodeRuntime.EFortMontageMotionWarpRotationMethod\nenum class EFortMontageMotionWarpRotationMethod : uint8_t\n{\n\tNone = 0,\n\tStaticRotation = 1,\n\tStarted = 2,\n\tFailed = 3,\n};"}

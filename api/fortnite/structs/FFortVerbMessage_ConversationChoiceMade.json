@@ -1,0 +1,1 @@
+{"name":"FFortVerbMessage_ConversationChoiceMade","parent":"FVerbMessage","size":"0xd8","members":{"pad_60":{"type":"uint8_t","offset":"0x60"},"NPC":{"type":"struct FSubjectTagsPair","offset":"0x80"},"ConversationChoiceTags":{"type":"struct FGameplayTagContainer","offset":"0xb8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"VersePersistentVar","parent":"","size":"0x48","members":{"Path":{"type":"class FString","offset":"0x0"},"RelativePath":{"type":"class FString","offset":"0x10"},"ExternalAccess":{"type":"enum class EPersistenceExternalAccess","offset":"0x20"},"pad_21":{"type":"uint8_t","offset":"0x21"},"Property":{"type":"struct FFieldPath","offset":"0x28"}},"functions":{}}

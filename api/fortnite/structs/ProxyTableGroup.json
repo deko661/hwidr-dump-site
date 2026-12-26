@@ -1,0 +1,1 @@
+{"name":"ProxyTableGroup","parent":"","size":"0x30","members":{"GroupID":{"type":"struct FGuid","offset":"0x0"},"GroupName":{"type":"class FString","offset":"0x10"},"RowGuids":{"type":"struct TArray<struct FGuid>","offset":"0x20"}},"functions":{}}

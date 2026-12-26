@@ -1,0 +1,1 @@
+{"name":"UFortLobbyAddPlayer","parent":"UFortTeamMemberEntryBase","size":"0x1680","members":{"pad_1620":{"type":"uint8_t","offset":"0x1620"},"Button_EmptySlot":{"type":"class UCommonButtonLegacy*","offset":"0x1668"},"PartySuggestion":{"type":"class UFortPartySuggestionButton*","offset":"0x1670"},"pad_1678":{"type":"uint8_t","offset":"0x1678"}},"functions":{}}

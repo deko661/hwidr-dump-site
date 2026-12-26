@@ -1,0 +1,1 @@
+{"name":"FRigUnit_CollectionItemAtIndex","parent":"FRigUnit_CollectionBase","size":"0x28","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Collection":{"type":"struct FRigElementKeyCollection","offset":"0x8"},"Index":{"type":"int32_t","offset":"0x18"},"Item":{"type":"struct FRigElementKey","offset":"0x1c"},"pad_24":{"type":"uint8_t","offset":"0x24"}},"functions":{}}

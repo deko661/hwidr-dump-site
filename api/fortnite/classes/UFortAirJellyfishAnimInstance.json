@@ -1,0 +1,1 @@
+{"name":"UFortAirJellyfishAnimInstance","parent":"UFortAnimInstance","size":"0x4a0","members":{"pad_478":{"type":"uint8_t","offset":"0x478"},"RotatorLerpRate":{"type":"float","offset":"0x480"},"VelocityDirectionScalar":{"type":"float","offset":"0x484"},"RootRotation":{"type":"struct FRotator","offset":"0x488"}},"functions":{}}

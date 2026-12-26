@@ -1,0 +1,1 @@
+{"name":"EFortIdleDetectionState","values":{"Disabled":"0","Suspicious":"1","Inactive":"2","Press":"4","Hold":"5"},"content":"// Enum /Script/FortniteGame.EFortIdleDetectionState\nenum class EFortIdleDetectionState : uint8_t\n{\n\tDisabled = 0,\n\tSuspicious = 1,\n\tInactive = 2,\n\tPress = 4,\n\tHold = 5,\n};"}

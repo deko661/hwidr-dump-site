@@ -1,0 +1,1 @@
+{"name":"ProceduralHitPoint","parent":"","size":"0x40","members":{"bIsTraceDone":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"Position":{"type":"struct FVector","offset":"0x8"},"Normal":{"type":"struct FVector","offset":"0x20"},"Component":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x38"}},"functions":{}}

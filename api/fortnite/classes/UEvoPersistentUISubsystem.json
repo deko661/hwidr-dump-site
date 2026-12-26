@@ -1,0 +1,1 @@
+{"name":"UEvoPersistentUISubsystem","parent":"UFortLocalPlayerSubsystem","size":"0x68","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"OnCompactChatStateChanged":{"type":"struct FMulticastScriptDelegate","offset":"0x48"},"PersistentUIRequests":{"type":"struct TSet<uint8_t>","offset":"0x58"}},"functions":{}}

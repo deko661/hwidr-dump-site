@@ -1,0 +1,1 @@
+{"name":"EFortGenericMapAnchorMode","values":{"Fit":"0","EFortGenericMapAnchorMode_MAX":"1","Solid":"2"},"content":"// Enum /Script/FortGenericMapUI.EFortGenericMapAnchorMode\nenum class EFortGenericMapAnchorMode : uint8_t\n{\n\tFit = 0,\n\tEFortGenericMapAnchorMode_MAX = 1,\n\tSolid = 2,\n};"}

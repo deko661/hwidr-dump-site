@@ -1,0 +1,1 @@
+{"name":"F_MenuStackMediaSourceParams","parent":"","size":"0x38","members":{"MediaSourceAsset":{"type":"std::uint8_t","offset":"0x0"},"PlayOnOpen":{"type":"std::uint8_t","offset":"0x30"},"Loop":{"type":"std::uint8_t","offset":"0x31"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EMissionStormShieldState","values":{"IDLE":"0","SHRINKING":"1","All":"2","LandscapeOnly":"3"},"content":"// Enum /Script/FortniteGame.EMissionStormShieldState\nenum class EMissionStormShieldState : uint8_t\n{\n\tIDLE = 0,\n\tSHRINKING = 1,\n\tAll = 2,\n\tLandscapeOnly = 3,\n};"}

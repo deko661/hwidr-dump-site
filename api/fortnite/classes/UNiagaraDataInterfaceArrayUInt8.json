@@ -1,0 +1,1 @@
+{"name":"UNiagaraDataInterfaceArrayUInt8","parent":"UNiagaraDataInterfaceArray","size":"0x60","members":{"InternalIntData":{"type":"struct TArray<uint8_t>","offset":"0x50"}},"functions":{}}

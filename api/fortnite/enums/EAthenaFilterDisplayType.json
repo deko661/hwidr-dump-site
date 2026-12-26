@@ -1,0 +1,1 @@
+{"name":"EAthenaFilterDisplayType","values":{"UseCategoryName":"0","EAthenaFilterDisplayType_MAX":"1","None":"2"},"content":"// Enum /Script/FortniteGame.EAthenaFilterDisplayType\nenum class EAthenaFilterDisplayType : uint8_t\n{\n\tUseCategoryName = 0,\n\tEAthenaFilterDisplayType_MAX = 1,\n\tNone = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FortGameplayEventObjectHandle","parent":"","size":"0x20","members":{"ObjectRef":{"type":"struct FSoftObjectPath","offset":"0x0"},"ObjectTrackingGUID":{"type":"int32_t","offset":"0x18"},"pad_1c":{"type":"uint8_t","offset":"0x1c"}},"functions":{}}

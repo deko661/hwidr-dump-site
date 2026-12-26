@@ -1,0 +1,1 @@
+{"name":"EArchetype","values":{"Asian":"0","Caucasian":"1","Alien":"2","EArchetype_MAX":"3"},"content":"// Enum /Script/RigLogicModule.EArchetype\nenum class EArchetype : uint8_t\n{\n\tAsian = 0,\n\tCaucasian = 1,\n\tAlien = 2,\n\tEArchetype_MAX = 3,\n};"}

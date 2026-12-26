@@ -1,0 +1,1 @@
+{"name":"FGetIntOverrideFromAssetDataflowNode","parent":"FDataflowOverrideNode","size":"0x110","members":{"pad_101":{"type":"uint8_t","offset":"0x101"},"Int":{"type":"int32_t","offset":"0x108"},"IntDefault":{"type":"int32_t","offset":"0x10c"}},"functions":{}}

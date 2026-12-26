@@ -1,0 +1,1 @@
+{"name":"ETakeRecorderSpawnableOverwriteBehavior","values":{"ProjectDefault":"0","CreateNew":"1","All":"2","UserDefined":"3"},"content":"// Enum /Script/TakesCore.ETakeRecorderSpawnableOverwriteBehavior\nenum class ETakeRecorderSpawnableOverwriteBehavior : uint8_t\n{\n\tProjectDefault = 0,\n\tCreateNew = 1,\n\tAll = 2,\n\tUserDefined = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EFortVoteArbitratorType","values":{"Invalid":"0","Unanimous":"1","None":"2","ReplicatedTag":"3"},"content":"// Enum /Script/FortniteGame.EFortVoteArbitratorType\nenum class EFortVoteArbitratorType : uint8_t\n{\n\tInvalid = 0,\n\tUnanimous = 1,\n\tNone = 2,\n\tReplicatedTag = 3,\n};"}

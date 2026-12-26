@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_IsPlayerTriggeredRespawnAllowed","parent":"AFortAthenaMutator","size":"0x2f0","members":{"pad_2e6":{"type":"uint8_t","offset":"0x2e6"},"bIsPlayerTriggeredRespawnAllowed":{"type":"bool","offset":"0x2e8"},"pad_2e9":{"type":"uint8_t","offset":"0x2e9"}},"functions":{}}

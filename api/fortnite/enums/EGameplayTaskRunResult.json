@@ -1,0 +1,1 @@
+{"name":"EGameplayTaskRunResult","values":{"Error":"0","Success_Paused":"1","Success_Finished":"2","Uninitialized":"4","Paused":"5"},"content":"// Enum /Script/GameplayTasks.EGameplayTaskRunResult\nenum class EGameplayTaskRunResult : uint8_t\n{\n\tError = 0,\n\tSuccess_Paused = 1,\n\tSuccess_Finished = 2,\n\tUninitialized = 4,\n\tPaused = 5,\n};"}

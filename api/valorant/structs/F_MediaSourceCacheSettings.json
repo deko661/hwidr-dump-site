@@ -1,0 +1,1 @@
+{"name":"F_MediaSourceCacheSettings","parent":"","size":"0x8","members":{"bOverride":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"TimeToLookAhead":{"type":"float","offset":"0x4"}},"functions":{}}

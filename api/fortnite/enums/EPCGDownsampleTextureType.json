@@ -1,0 +1,1 @@
+{"name":"EPCGDownsampleTextureType","values":{"Texture2D":"0","EPCGDownsampleTextureType_MAX":"1","Normal":"2"},"content":"// Enum /Script/PCG.EPCGDownsampleTextureType\nenum class EPCGDownsampleTextureType : uint8_t\n{\n\tTexture2D = 0,\n\tEPCGDownsampleTextureType_MAX = 1,\n\tNormal = 2,\n};"}

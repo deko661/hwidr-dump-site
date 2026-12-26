@@ -1,0 +1,1 @@
+{"name":"UCustomAccessoryColorSwatch","parent":"UCustomDynamicColorSwatch","size":"0x90","members":{"AccessoryColors":{"type":"struct FLinearColor","offset":"0x60"},"pad_70":{"type":"uint8_t","offset":"0x70"}},"functions":{}}

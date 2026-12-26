@@ -1,0 +1,1 @@
+{"name":"GameplayInteractionMatchSlotTagsConditionInstanceData","parent":"","size":"0x38","members":{"Slot":{"type":"struct FSmartObjectSlotHandle","offset":"0x0"},"pad_14":{"type":"uint8_t","offset":"0x14"},"TagsToMatch":{"type":"struct FGameplayTagContainer","offset":"0x18"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortAIFaunaLayerAnimInstance","parent":"UFortBaseLayerAnimInstance","size":"0x380","members":{"pad_369":{"type":"uint8_t","offset":"0x369"},"MainAnimBP":{"type":"class UAnimInstance*","offset":"0x370"},"pad_378":{"type":"uint8_t","offset":"0x378"}},"functions":{}}

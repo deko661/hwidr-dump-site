@@ -1,0 +1,1 @@
+{"name":"CreativeIconOption","parent":"","size":"0x40","members":{"SmallIcon":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"LargeIcon":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x20"}},"functions":{}}

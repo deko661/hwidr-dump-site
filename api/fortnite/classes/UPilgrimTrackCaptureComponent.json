@@ -1,0 +1,1 @@
+{"name":"UPilgrimTrackCaptureComponent","parent":"USceneCaptureComponent2D","size":"0xf10","members":{"pad_c1c":{"type":"uint8_t","offset":"0xc1c"},"LayoutDefinitions":{"type":"class UPilgrimTrackCaptureLayoutDefinitions*","offset":"0xc40"},"ViewportOrigin":{"type":"struct FVector2f","offset":"0xc48"},"pad_c50":{"type":"uint8_t","offset":"0xc50"}},"functions":{}}

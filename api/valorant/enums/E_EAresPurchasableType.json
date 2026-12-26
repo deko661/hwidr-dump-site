@@ -1,0 +1,1 @@
+{"name":"E_EAresPurchasableType","values":{"Equippable":"0","Ammo":"1","Upgrade":"2","Count":"3","EAresPurchasableType_MAX":"4"},"content":"// Object index 17875\n    enum class E_EAresPurchasableType : std::uint8_t\n    {\n        Equippable = 0,\n        Ammo = 1,\n        Upgrade = 2,\n        Count = 3,\n        EAresPurchasableType_MAX = 4,\n    };"}

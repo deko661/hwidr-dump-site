@@ -1,0 +1,1 @@
+{"name":"FlyCameraSensitivities","parent":"","size":"0x28","members":{"Mouse":{"type":"double","offset":"0x0"},"Orbit":{"type":"double","offset":"0x8"},"Gamepad":{"type":"double","offset":"0x10"},"Touch":{"type":"double","offset":"0x18"},"TouchDragDegreesPerInch":{"type":"double","offset":"0x20"}},"functions":{}}

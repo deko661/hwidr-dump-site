@@ -1,0 +1,1 @@
+{"name":"NiagaraSimCacheDataBuffers","parent":"","size":"0x98","members":{"NumInstances":{"type":"uint32_t","offset":"0x0"},"IDAcquireTag":{"type":"uint32_t","offset":"0x4"},"IDToIndexTableElements":{"type":"uint32_t","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"}},"functions":{}}

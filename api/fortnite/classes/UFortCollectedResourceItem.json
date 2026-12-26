@@ -1,0 +1,1 @@
+{"name":"UFortCollectedResourceItem","parent":"UFortAccountItem","size":"0x128","members":{"pad_106":{"type":"uint8_t","offset":"0x106"},"stored_value":{"type":"double","offset":"0x108"},"last_updated":{"type":"class FString","offset":"0x110"},"PayoutResource":{"type":"class UFortItemDefinition*","offset":"0x120"}},"functions":{}}

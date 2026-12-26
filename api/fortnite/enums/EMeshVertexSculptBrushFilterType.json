@@ -1,0 +1,1 @@
+{"name":"EMeshVertexSculptBrushFilterType","values":{"None":"0","PolyGroup":"1","Bend":"2","Twist":"3"},"content":"// Enum /Script/MeshModelingTools.EMeshVertexSculptBrushFilterType\nenum class EMeshVertexSculptBrushFilterType : uint8_t\n{\n\tNone = 0,\n\tPolyGroup = 1,\n\tBend = 2,\n\tTwist = 3,\n};"}

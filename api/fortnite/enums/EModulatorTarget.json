@@ -1,0 +1,1 @@
+{"name":"EModulatorTarget","values":{"StartPoint":"0","Num":"1","EModulatorTarget_MAX":"2"},"content":"// Enum /Script/HarmonixDsp.EModulatorTarget\nenum class EModulatorTarget : uint8_t\n{\n\tStartPoint = 0,\n\tNum = 1,\n\tEModulatorTarget_MAX = 2,\n};"}

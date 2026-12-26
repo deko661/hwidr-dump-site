@@ -1,0 +1,1 @@
+{"name":"HeldObjectThrownData","parent":"","size":"0x50","members":{"MaxSpeed":{"type":"struct FScalableFloat","offset":"0x0"},"GravityScale":{"type":"struct FScalableFloat","offset":"0x28"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"CosmeticPortQueryToHatTypeMapping","parent":"","size":"0x50","members":{"CosmeticPortQuery":{"type":"struct FCosmeticPortQuery","offset":"0x0"},"HatType":{"type":"uint8_t","offset":"0x48"},"pad_49":{"type":"uint8_t","offset":"0x49"}},"functions":{}}

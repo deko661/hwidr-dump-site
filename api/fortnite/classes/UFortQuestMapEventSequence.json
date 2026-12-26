@@ -1,0 +1,1 @@
+{"name":"UFortQuestMapEventSequence","parent":"UCommonUserWidget","size":"0x348","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"HorizontalBox_DotBox":{"type":"class UHorizontalBox*","offset":"0x330"},"DotWidgetClass":{"type":"class UFortQuestMapEventDot*","offset":"0x338"},"pad_340":{"type":"uint8_t","offset":"0x340"}},"functions":{}}

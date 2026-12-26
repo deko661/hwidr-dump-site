@@ -1,0 +1,1 @@
+{"name":"ESubtitleDisplayBackgroundOpacity","values":{"Clear":"0","Medium":"5","Solid":"2","ExtraSmall":"4"},"content":"// Enum /Script/SubtitlesWidgets.ESubtitleDisplayBackgroundOpacity\nenum class ESubtitleDisplayBackgroundOpacity : uint8_t\n{\n\tClear = 0,\n\tMedium = 1,\n\tSolid = 2,\n\tExtraSmall = 4,\n\tMedium = 5,\n};"}

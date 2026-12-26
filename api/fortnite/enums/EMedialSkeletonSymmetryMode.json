@@ -1,0 +1,1 @@
+{"name":"EMedialSkeletonSymmetryMode","values":{"AsShapeAllows":"0","ExactMirror":"1","Uniform":"2","NavigableVoxelSearch":"3"},"content":"// Enum /Script/GeometryCollectionNodes.EMedialSkeletonSymmetryMode\nenum class EMedialSkeletonSymmetryMode : uint8_t\n{\n\tAsShapeAllows = 0,\n\tExactMirror = 1,\n\tUniform = 2,\n\tNavigableVoxelSearch = 3,\n};"}

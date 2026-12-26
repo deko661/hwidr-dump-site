@@ -1,0 +1,1 @@
+{"name":"USmartObjectSimpleQueryTest","parent":"USmartObjectTest","size":"0x140","members":{"Request":{"type":"struct FSmartObjectRequest","offset":"0x30"},"Results":{"type":"struct TArray<struct FSmartObjectRequestResult>","offset":"0x130"}},"functions":{}}

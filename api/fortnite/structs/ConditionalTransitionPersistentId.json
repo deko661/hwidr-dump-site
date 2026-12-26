@@ -1,0 +1,1 @@
+{"name":"ConditionalTransitionPersistentId","parent":"","size":"0x10","members":{"PersistentGuid":{"type":"struct FGuid","offset":"0x0"}},"functions":{}}

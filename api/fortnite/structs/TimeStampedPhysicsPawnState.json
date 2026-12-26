@@ -1,0 +1,1 @@
+{"name":"TimeStampedPhysicsPawnState","parent":"","size":"0x90","members":{"WorldTime":{"type":"float","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"PhysicsPawnState":{"type":"struct FReplicatedPhysicsPawnState","offset":"0x10"}},"functions":{}}

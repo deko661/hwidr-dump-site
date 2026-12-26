@@ -1,0 +1,1 @@
+{"name":"UAthenaSeasonStats","parent":"UObject","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CumulativeStats":{"type":"class UAthenaStatsSet*","offset":"0x28"},"Buckets":{"type":"uint8_t>","offset":"0x30"},"SeasonDefinition":{"type":"class UFortSeasonItemDefinition*","offset":"0x40"}},"functions":{}}

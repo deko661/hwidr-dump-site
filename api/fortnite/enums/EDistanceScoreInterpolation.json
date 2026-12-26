@@ -1,0 +1,1 @@
+{"name":"EDistanceScoreInterpolation","values":{"Interpolated":"0","EDistanceScoreInterpolation_MAX":"1","GroundControls":"2"},"content":"// Enum /Script/FortniteGame.EDistanceScoreInterpolation\nenum class EDistanceScoreInterpolation : uint8_t\n{\n\tInterpolated = 0,\n\tEDistanceScoreInterpolation_MAX = 1,\n\tGroundControls = 2,\n};"}

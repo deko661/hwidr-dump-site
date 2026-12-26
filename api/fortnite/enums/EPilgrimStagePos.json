@@ -1,0 +1,1 @@
+{"name":"EPilgrimStagePos","values":{"Back":"0","Left":"1","None":"2","Finished":"4","Errored":"5"},"content":"// Enum /Script/PilgrimQuickplayRuntime.EPilgrimStagePos\nenum class EPilgrimStagePos : uint8_t\n{\n\tBack = 0,\n\tLeft = 1,\n\tNone = 2,\n\tFinished = 4,\n\tErrored = 5,\n};"}

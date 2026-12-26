@@ -1,0 +1,1 @@
+{"name":"UNiagaraPreviewAxis_InterpParamBase","parent":"UNiagaraPreviewAxis","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Param":{"type":"struct FName","offset":"0x28"},"Count":{"type":"int32_t","offset":"0x2c"}},"functions":{}}

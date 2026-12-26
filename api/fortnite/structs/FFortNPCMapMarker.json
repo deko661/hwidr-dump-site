@@ -1,0 +1,1 @@
+{"name":"FFortNPCMapMarker","parent":"FFastArraySerializerItem","size":"0x28","members":{"UniqueNPCTag":{"type":"struct FGameplayTag","offset":"0xc"},"Location":{"type":"struct FVector_NetQuantize10","offset":"0x10"}},"functions":{}}

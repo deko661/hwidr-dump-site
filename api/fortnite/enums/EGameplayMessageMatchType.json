@@ -1,0 +1,1 @@
+{"name":"EGameplayMessageMatchType","values":{"ExactMatch":"0","EGameplayMessageMatchType_MAX":"1","Slug":"2"},"content":"// Enum /Script/GameplayMessages.EGameplayMessageMatchType\nenum class EGameplayMessageMatchType : uint8_t\n{\n\tExactMatch = 0,\n\tEGameplayMessageMatchType_MAX = 1,\n\tSlug = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FortMantisTechniqueMetadata","parent":"","size":"0x40","members":{"IntValues":{"type":"uint8_t>","offset":"0x0"},"FloatValues":{"type":"uint8_t>","offset":"0x10"},"VectorValues":{"type":"uint8_t>","offset":"0x20"},"StringValues":{"type":"uint8_t>","offset":"0x30"}},"functions":{}}

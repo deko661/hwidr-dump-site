@@ -1,0 +1,1 @@
+{"name":"TournamentLeaderboardPayoutTableData","parent":"","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"bIsMainWindowLeaderboard":{"type":"bool","offset":"0x31"},"pad_32":{"type":"uint8_t","offset":"0x32"},"PayoutThresholdsData":{"type":"struct TArray<struct FTournamentPayoutThresholdData>","offset":"0x38"}},"functions":{}}

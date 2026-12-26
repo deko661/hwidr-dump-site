@@ -1,0 +1,1 @@
+{"name":"ControlPointAssetData","parent":"","size":"0x50","members":{"CapturePointClass":{"type":"class AAthenaCapturePoint*","offset":"0x0"},"SpawnDistanceFromGround":{"type":"struct FScalableFloat","offset":"0x8"},"MiniMapIconScale":{"type":"struct FVector2D","offset":"0x30"},"CompassIconScale":{"type":"struct FVector2D","offset":"0x40"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EPCGControlPointFuseMode","values":{"KeepFirst":"0","Merge":"1","EPCGControlPointFuseMode_MAX":"2","Uninitialized":"4"},"content":"// Enum /Script/PCG.EPCGControlPointFuseMode\nenum class EPCGControlPointFuseMode : uint8_t\n{\n\tKeepFirst = 0,\n\tMerge = 1,\n\tEPCGControlPointFuseMode_MAX = 2,\n\tUninitialized = 4,\n};"}

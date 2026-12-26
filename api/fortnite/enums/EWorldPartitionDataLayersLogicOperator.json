@@ -1,0 +1,1 @@
+{"name":"EWorldPartitionDataLayersLogicOperator","values":{"Or":"0","EWorldPartitionDataLayersLogicOperator_MAX":"1","None":"2"},"content":"// Enum /Script/Engine.EWorldPartitionDataLayersLogicOperator\nenum class EWorldPartitionDataLayersLogicOperator : uint8_t\n{\n\tOr = 0,\n\tEWorldPartitionDataLayersLogicOperator_MAX = 1,\n\tNone = 2,\n};"}

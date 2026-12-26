@@ -1,0 +1,1 @@
+{"name":"PCGJunoFractalDensityMode","values":{"Ignore":"0","Add":"1","PCGJunoFractalDensityMode_MAX":"2","Perlin":"4"},"content":"// Enum /Script/JunoProceduralWorld.PCGJunoFractalDensityMode\nenum class PCGJunoFractalDensityMode : uint8_t\n{\n\tIgnore = 0,\n\tAdd = 1,\n\tPCGJunoFractalDensityMode_MAX = 2,\n\tPerlin = 4,\n};"}

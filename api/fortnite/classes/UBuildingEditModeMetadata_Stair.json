@@ -1,0 +1,1 @@
+{"name":"UBuildingEditModeMetadata_Stair","parent":"UBuildingEditModeMetadata","size":"0x118","members":{"TileData":{"type":"struct TArray<int32_t>","offset":"0x108"}},"functions":{}}

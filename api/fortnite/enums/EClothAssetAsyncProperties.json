@@ -1,0 +1,1 @@
+{"name":"EClothAssetAsyncProperties","values":{"None":"4","ImportedModel":"2","All":"4","RefSkeleton":"4294967296"},"content":"// Enum /Script/ChaosClothAssetEngine.EClothAssetAsyncProperties\nenum class EClothAssetAsyncProperties : uint64_t\n{\n\tNone = 0,\n\tImportedModel = 2,\n\tAll = 4,\n\tNone = 4,\n\tRefSkeleton = 4294967296,\n};"}

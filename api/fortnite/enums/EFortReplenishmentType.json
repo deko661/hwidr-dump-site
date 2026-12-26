@@ -1,0 +1,1 @@
+{"name":"EFortReplenishmentType","values":{"Restricted":"0","Add":"1","EFortReplenishmentType_MAX":"2","Dawn":"4"},"content":"// Enum /Script/FortniteGame.EFortReplenishmentType\nenum class EFortReplenishmentType : uint8_t\n{\n\tRestricted = 0,\n\tAdd = 1,\n\tEFortReplenishmentType_MAX = 2,\n\tDawn = 4,\n};"}

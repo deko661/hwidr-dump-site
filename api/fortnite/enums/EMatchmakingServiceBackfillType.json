@@ -1,0 +1,1 @@
+{"name":"EMatchmakingServiceBackfillType","values":{"Disabled":"0","EMatchmakingServiceBackfillType_MAX":"1","NoFill":"2"},"content":"// Enum /Script/FortniteGame.EMatchmakingServiceBackfillType\nenum class EMatchmakingServiceBackfillType : uint8_t\n{\n\tDisabled = 0,\n\tEMatchmakingServiceBackfillType_MAX = 1,\n\tNoFill = 2,\n};"}

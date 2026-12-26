@@ -1,0 +1,1 @@
+{"name":"E_EAresLocalNavigationGridSourceShape","values":{"Box":"0","Cylinder":"1","EAresLocalNavigationGridSourceShape_MAX":"2"},"content":"// Object index 17850\n    enum class E_EAresLocalNavigationGridSourceShape : std::uint8_t\n    {\n        Box = 0,\n        Cylinder = 1,\n        EAresLocalNavigationGridSourceShape_MAX = 2,\n    };"}

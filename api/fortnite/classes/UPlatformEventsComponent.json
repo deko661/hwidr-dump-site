@@ -1,0 +1,1 @@
+{"name":"UPlatformEventsComponent","parent":"UActorComponent","size":"0xd8","members":{"PlatformChangedToLaptopModeDelegate":{"type":"struct FMulticastScriptDelegate","offset":"0xb8"},"PlatformChangedToTabletModeDelegate":{"type":"struct FMulticastScriptDelegate","offset":"0xc8"}},"functions":{}}

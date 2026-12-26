@@ -1,0 +1,1 @@
+{"name":"UJunoRoleAttributeSet","parent":"UFortAttributeSet","size":"0xc0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"RoleEnergy":{"type":"struct FFortGameplayAttributeData","offset":"0x48"},"MaxRoleEnergy":{"type":"struct FFortGameplayAttributeData","offset":"0x70"},"XPMultiplier":{"type":"struct FFortGameplayAttributeData","offset":"0x98"}},"functions":{}}

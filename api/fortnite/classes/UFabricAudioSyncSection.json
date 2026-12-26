@@ -1,0 +1,1 @@
+{"name":"UFabricAudioSyncSection","parent":"UMovieSceneAudioSection","size":"0x558","members":{"SyncSoundVolume":{"type":"struct FMovieSceneFloatChannel","offset":"0x488"}},"functions":{}}

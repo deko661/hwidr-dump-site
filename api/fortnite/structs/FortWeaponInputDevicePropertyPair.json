@@ -1,0 +1,1 @@
+{"name":"FortWeaponInputDevicePropertyPair","parent":"","size":"0x18","members":{"DevicePropertyClass":{"type":"class UInputDeviceProperty*","offset":"0x0"},"DevicePropertyInstance":{"type":"class UInputDeviceProperty*","offset":"0x8"},"bIsLooping":{"type":"bool","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"}},"functions":{}}

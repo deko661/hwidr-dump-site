@@ -1,0 +1,1 @@
+{"name":"FAntelopeOutPersistent","parent":"FFortVehicleOutPersistent","size":"0x58","members":{"LeanPositionBack":{"type":"struct FVector","offset":"0x28"},"LeanPositionTargetBack":{"type":"struct FVector","offset":"0x40"}},"functions":{}}

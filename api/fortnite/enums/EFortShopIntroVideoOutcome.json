@@ -1,0 +1,1 @@
+{"name":"EFortShopIntroVideoOutcome","values":{"Completed":"0","Failed":"1","Disabled":"2","NotRequested":"4","Success":"5"},"content":"// Enum /Script/FortniteUI.EFortShopIntroVideoOutcome\nenum class EFortShopIntroVideoOutcome : uint8_t\n{\n\tCompleted = 0,\n\tFailed = 1,\n\tDisabled = 2,\n\tNotRequested = 4,\n\tSuccess = 5,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FJunoVerbFilter_GuidedBuildStageCompleted","parent":"FObjectiveFilter","size":"0xf8","members":{"GuidedBuilding":{"type":"struct FObjectiveSubjectTags_Progressible","offset":"0xa0"},"StageKey":{"type":"struct FJunoStageKey","offset":"0xf0"}},"functions":{}}

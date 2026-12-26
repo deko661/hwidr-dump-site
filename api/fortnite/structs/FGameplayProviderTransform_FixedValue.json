@@ -1,0 +1,1 @@
+{"name":"FGameplayProviderTransform_FixedValue","parent":"FGameplayProviderTransform","size":"0x70","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TransformValue":{"type":"struct FTransform","offset":"0x10"}},"functions":{}}

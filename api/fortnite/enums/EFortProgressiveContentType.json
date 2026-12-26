@@ -1,0 +1,1 @@
+{"name":"EFortProgressiveContentType","values":{"ProgressiveTableOfContentsScreen":"0","EFortProgressiveContentType_MAX":"1","NotCancellable":"2"},"content":"// Enum /Script/CrewUI.EFortProgressiveContentType\nenum class EFortProgressiveContentType : uint8_t\n{\n\tProgressiveTableOfContentsScreen = 0,\n\tEFortProgressiveContentType_MAX = 1,\n\tNotCancellable = 2,\n};"}

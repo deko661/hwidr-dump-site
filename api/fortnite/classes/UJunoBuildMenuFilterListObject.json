@@ -1,0 +1,1 @@
+{"name":"UJunoBuildMenuFilterListObject","parent":"UObject","size":"0x78","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CraftingCategoryFilterViewModel":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x6c"},"pad_74":{"type":"uint8_t","offset":"0x74"}},"functions":{}}

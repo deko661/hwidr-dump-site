@@ -1,0 +1,1 @@
+{"name":"EPlayerFeedback_EpicQAState","values":{"SignInPage":"0","SigningIn":"1","EPlayerFeedback_MAX":"2","Catch_None":"4"},"content":"// Enum /Script/FortniteUI.EPlayerFeedback_EpicQAState\nenum class EPlayerFeedback_EpicQAState : uint8_t\n{\n\tSignInPage = 0,\n\tSigningIn = 1,\n\tEPlayerFeedback_MAX = 2,\n\tCatch_None = 4,\n};"}

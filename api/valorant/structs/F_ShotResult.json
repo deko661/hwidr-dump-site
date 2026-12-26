@@ -1,0 +1,1 @@
+{"name":"F_ShotResult","parent":"","size":"0x148","members":{"ClientShotMetadata":{"type":"std::uint8_t","offset":"0x0"},"ServerShotMetadata":{"type":"std::uint8_t","offset":"0xA0"},"bReceivedServerResults":{"type":"std::uint8_t","offset":"0x140"},"bReceivedClientResults":{"type":"std::uint8_t","offset":"0x141"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EVaultItemLimitStatus","values":{"WellBelowCapacity":"0","AtCapacity":"1","EVaultItemLimitStatus_MAX":"2","Low":"4"},"content":"// Enum /Script/FortniteUI.EVaultItemLimitStatus\nenum class EVaultItemLimitStatus : uint8_t\n{\n\tWellBelowCapacity = 0,\n\tAtCapacity = 1,\n\tEVaultItemLimitStatus_MAX = 2,\n\tLow = 4,\n};"}

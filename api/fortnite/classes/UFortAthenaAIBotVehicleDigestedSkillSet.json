@@ -1,0 +1,1 @@
+{"name":"UFortAthenaAIBotVehicleDigestedSkillSet","parent":"UFortAthenaAIBotDigestedSkillSet","size":"0x150","members":{"pad_2c":{"type":"uint8_t","offset":"0x2c"},"NoMatchingVehicleDriving":{"type":"struct FDigestedVehicleDriving","offset":"0x38"},"VehicleDrivingArray":{"type":"struct TArray<struct FDigestedVehicleDrivingCategory>","offset":"0x140"}},"functions":{}}

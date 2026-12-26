@@ -1,0 +1,1 @@
+{"name":"PerParticleCacheData","parent":"","size":"0x58","members":{"TransformData":{"type":"struct FParticleTransformTrack","offset":"0x0"},"CurveData":{"type":"uint8_t>","offset":"0x48"}},"functions":{}}

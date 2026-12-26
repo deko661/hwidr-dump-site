@@ -1,0 +1,1 @@
+{"name":"ESkyTubeMovementDirection","values":{"BothWays":"0","Reverse":"1","Unknown":"2","Protected":"3"},"content":"// Enum /Script/FortniteGame.ESkyTubeMovementDirection\nenum class ESkyTubeMovementDirection : uint8_t\n{\n\tBothWays = 0,\n\tReverse = 1,\n\tUnknown = 2,\n\tProtected = 3,\n};"}

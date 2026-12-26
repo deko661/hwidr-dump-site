@@ -1,0 +1,1 @@
+{"name":"EIKRigGoalSpace","values":{"Component":"0","World":"1","Manual":"2","ActorComponent":"3"},"content":"// Enum /Script/IKRig.EIKRigGoalSpace\nenum class EIKRigGoalSpace : uint8_t\n{\n\tComponent = 0,\n\tWorld = 1,\n\tManual = 2,\n\tActorComponent = 3,\n};"}

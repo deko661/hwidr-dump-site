@@ -1,0 +1,1 @@
+{"name":"ELogTimes","values":{"None":"0","SinceGStartTime":"1","ELogTimes_MAX":"2","CriticalError":"4"},"content":"// Enum /Script/CoreUObject.ELogTimes\nenum class ELogTimes : uint8_t\n{\n\tNone = 0,\n\tSinceGStartTime = 1,\n\tELogTimes_MAX = 2,\n\tCriticalError = 4,\n};"}

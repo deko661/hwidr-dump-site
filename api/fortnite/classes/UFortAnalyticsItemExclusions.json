@@ -1,0 +1,1 @@
+{"name":"UFortAnalyticsItemExclusions","parent":"UDataAsset","size":"0x68","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ExcludedRarities":{"type":"struct TSet<uint8_t>","offset":"0x28"},"ExcludedItemTypes":{"type":"struct TSet<uint8_t>","offset":"0x38"},"ExcludedItemTags":{"type":"struct FGameplayTagContainer","offset":"0x48"}},"functions":{}}

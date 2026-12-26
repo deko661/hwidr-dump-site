@@ -1,0 +1,1 @@
+{"name":"SproutCanvasElementInstance","parent":"","size":"0x10","members":{"Row":{"type":"int32_t","offset":"0x0"},"Column":{"type":"int32_t","offset":"0x4"},"ComponentIndex":{"type":"int32_t","offset":"0x8"},"InstanceID":{"type":"struct FPrimitiveInstanceId","offset":"0xc"}},"functions":{}}

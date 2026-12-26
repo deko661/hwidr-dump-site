@@ -1,0 +1,1 @@
+{"name":"EIndexObjectRegisterLogType","values":{"Off":"0","Verbose":"1","AlwaysShow":"2","EIndicatorLineOfSightMode_MAX":"3"},"content":"// Enum /Script/FortniteGame.EIndexObjectRegisterLogType\nenum class EIndexObjectRegisterLogType : uint8_t\n{\n\tOff = 0,\n\tVerbose = 1,\n\tAlwaysShow = 2,\n\tEIndicatorLineOfSightMode_MAX = 3,\n};"}

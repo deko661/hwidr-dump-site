@@ -1,0 +1,1 @@
+{"name":"UFieldOfViewCameraNode","parent":"UCameraNode","size":"0x48","members":{"pad_31":{"type":"uint8_t","offset":"0x31"},"FieldOfView":{"type":"struct FFloatCameraParameter","offset":"0x38"}},"functions":{}}

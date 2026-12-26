@@ -1,0 +1,1 @@
+{"name":"EControlChannelInputType","values":{"Switch":"0","Analog":"1","EControlChannelInputType":"2","PerCluster":"4","AverageDistance":"5"},"content":"// Enum /Script/CommChannelsRuntime.EControlChannelInputType\nenum class EControlChannelInputType : uint8_t\n{\n\tSwitch = 0,\n\tAnalog = 1,\n\tEControlChannelInputType = 2,\n\tPerCluster = 4,\n\tAverageDistance = 5,\n};"}

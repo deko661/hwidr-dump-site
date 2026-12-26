@@ -1,0 +1,1 @@
+{"name":"FFortProgressiveSetVariantLookupHotfix","parent":"FFortProgressiveSetVariantLookupValue","size":"0x14","members":{"AssetID":{"type":"struct FName","offset":"0x8"},"ChannelTag":{"type":"struct FName","offset":"0xc"},"VariantTag":{"type":"struct FName","offset":"0x10"}},"functions":{}}

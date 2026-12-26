@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_OverrideFrontendPlaylist","parent":"AFortAthenaMutator_GameModeBase","size":"0x438","members":{"pad_3d0":{"type":"uint8_t","offset":"0x3d0"},"PlaylistsToApplyOverride":{"type":"struct FFortGameFeaturePlaylistActivationTable","offset":"0x418"},"PlaylistOverrideMnemonic":{"type":"class FString","offset":"0x428"}},"functions":{}}

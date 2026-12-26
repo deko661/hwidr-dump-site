@@ -1,0 +1,1 @@
+{"name":"EEnvTestWeight","values":{"None":"0","Inverse":"1","Constant":"2","EEnvTestWeight_MAX":"3","Line":"4","Sphere":"5","EEnvTraceShape_MAX":"6"},"content":"// Enum /Script/AIModule.EEnvTestWeight\nenum class EEnvTestWeight : uint8_t\n{\n\tNone = 0,\n\tInverse = 1,\n\tConstant = 2,\n\tEEnvTestWeight_MAX = 3,\n\tLine = 4,\n\tSphere = 5,\n\tEEnvTraceShape_MAX = 6,\n};"}

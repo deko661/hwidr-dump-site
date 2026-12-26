@@ -1,0 +1,1 @@
+{"name":"FortStorefrontGradient","parent":"","size":"0x30","members":{"Color1":{"type":"class FString","offset":"0x0"},"Color2":{"type":"class FString","offset":"0x10"},"Color3":{"type":"class FString","offset":"0x20"}},"functions":{}}

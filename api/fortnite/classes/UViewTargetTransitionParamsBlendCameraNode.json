@@ -1,0 +1,1 @@
+{"name":"UViewTargetTransitionParamsBlendCameraNode","parent":"USimpleBlendCameraNode","size":"0x48","members":{"pad_31":{"type":"uint8_t","offset":"0x31"},"TransitionParams":{"type":"struct FViewTargetTransitionParams","offset":"0x38"}},"functions":{}}

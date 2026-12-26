@@ -1,0 +1,1 @@
+{"name":"UFortCompeteDisplaySubsystem","parent":"UGameInstanceSubsystem","size":"0x400","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"HabaneroModeAnimatedMessage":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x3bc"},"pad_3c4":{"type":"uint8_t","offset":"0x3c4"}},"functions":{}}

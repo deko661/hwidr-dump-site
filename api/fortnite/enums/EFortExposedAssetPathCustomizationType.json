@@ -1,0 +1,1 @@
+{"name":"EFortExposedAssetPathCustomizationType","values":{"FullPath":"0","NameOnly":"1","Friendly":"2","Hostile":"3"},"content":"// Enum /Script/FortniteGame.EFortExposedAssetPathCustomizationType\nenum class EFortExposedAssetPathCustomizationType : uint8_t\n{\n\tFullPath = 0,\n\tNameOnly = 1,\n\tFriendly = 2,\n\tHostile = 3,\n};"}

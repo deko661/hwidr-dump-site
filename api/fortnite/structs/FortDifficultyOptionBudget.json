@@ -1,0 +1,1 @@
+{"name":"FortDifficultyOptionBudget","parent":"","size":"0x30","members":{"BudgetTypeTags":{"type":"struct FGameplayTagContainer","offset":"0x0"},"DifficultyOptionPointsCurve":{"type":"struct FCurveTableRowHandle","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FFortCheckpointObjectiveFilterBase","parent":"FObjectiveFilter","size":"0x128","members":{"Course":{"type":"struct FObjectiveSubjectTags","offset":"0xa0"},"RequiredTimeElapsed":{"type":"struct FDoubleRange","offset":"0xe8"},"RequiredTimeRemaining":{"type":"struct FDoubleRange","offset":"0x108"}},"functions":{}}

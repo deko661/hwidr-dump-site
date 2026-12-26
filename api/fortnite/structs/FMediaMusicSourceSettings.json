@@ -1,0 +1,1 @@
+{"name":"FMediaMusicSourceSettings","parent":"FMusicSourceSettings","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TempoMap":{"type":"class UMidiFile*","offset":"0x8"},"MediaSoundComponent":{"type":"class UMediaSoundComponent*","offset":"0x10"}},"functions":{}}

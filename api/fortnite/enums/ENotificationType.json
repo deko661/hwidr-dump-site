@@ -1,0 +1,1 @@
+{"name":"ENotificationType","values":{"Basic":"0","ENotificationType_MAX":"1","Adding":"2"},"content":"// Enum /Script/FortniteUI.ENotificationType\nenum class ENotificationType : uint8_t\n{\n\tBasic = 0,\n\tENotificationType_MAX = 1,\n\tAdding = 2,\n};"}

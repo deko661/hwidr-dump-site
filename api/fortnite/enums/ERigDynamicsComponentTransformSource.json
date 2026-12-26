@@ -1,0 +1,1 @@
+{"name":"ERigDynamicsComponentTransformSource","values":{"Live":"0","PredictOnStall":"1","World":"2","SpaceBone":"3"},"content":"// Enum /Script/ControlRigDynamics.ERigDynamicsComponentTransformSource\nenum class ERigDynamicsComponentTransformSource : uint8_t\n{\n\tLive = 0,\n\tPredictOnStall = 1,\n\tWorld = 2,\n\tSpaceBone = 3,\n};"}

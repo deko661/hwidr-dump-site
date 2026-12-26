@@ -1,0 +1,1 @@
+{"name":"UFortConversationTaskNode_DuelNPC","parent":"UFortConversationTaskNode_Service","size":"0x1b8","members":{"pad_189":{"type":"uint8_t","offset":"0x189"},"DuelObserverAbility":{"type":"uint8_t","offset":"0x190"},"bEnableKnockBack":{"type":"bool","offset":"0x1b0"},"pad_1b1":{"type":"uint8_t","offset":"0x1b1"}},"functions":{}}

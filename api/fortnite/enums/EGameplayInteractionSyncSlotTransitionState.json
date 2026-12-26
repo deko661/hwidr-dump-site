@@ -1,0 +1,1 @@
+{"name":"EGameplayInteractionSyncSlotTransitionState","values":{"WaitingForFromTag":"0","Completed":"1","Default":"2","Denied":"3"},"content":"// Enum /script/GameplayInteractionsModule.EGameplayInteractionSyncSlotTransitionState\nenum class EGameplayInteractionSyncSlotTransitionState : uint8_t\n{\n\tWaitingForFromTag = 0,\n\tCompleted = 1,\n\tDefault = 2,\n\tDenied = 3,\n};"}

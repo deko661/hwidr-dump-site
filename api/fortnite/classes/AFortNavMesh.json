@@ -1,0 +1,1 @@
+{"name":"AFortNavMesh","parent":"ARecastNavMesh","size":"0x638","members":{"pad_56c":{"type":"uint8_t","offset":"0x56c"},"HotspotManager":{"type":"class UFortAIHotSpotManager*","offset":"0x630"}},"functions":{}}

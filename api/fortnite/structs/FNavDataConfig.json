@@ -1,0 +1,1 @@
+{"name":"FNavDataConfig","parent":"FNavAgentProperties","size":"0x70","members":{"Name":{"type":"struct FName","offset":"0x30"},"Color":{"type":"struct FColor","offset":"0x34"},"DefaultQueryExtent":{"type":"struct FVector","offset":"0x38"},"NavDataClass":{"type":"uint8_t","offset":"0x50"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"DecorReinitEntry","parent":"","size":"0x28","members":{"ActorToCorrect":{"type":"uint8_t","offset":"0x0"},"CorrectedItemDefinition":{"type":"struct FPrimaryAssetId","offset":"0x20"}},"functions":{}}

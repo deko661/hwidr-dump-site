@@ -1,0 +1,1 @@
+{"name":"AthenaRewardSchedule","parent":"","size":"0x10","members":{"Levels":{"type":"struct TArray<struct FAthenaRewardScheduleLevel>","offset":"0x0"}},"functions":{}}

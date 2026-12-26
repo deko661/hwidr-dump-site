@@ -1,0 +1,1 @@
+{"name":"EFMMEModifyValueOperationType","values":{"Add":"0","Divide":"1","FinalMultiply":"2","BlinksAndEyeDarts":"4","Blend":"5"},"content":"// Enum /Script/FortniteGame.EFMMEModifyValueOperationType\nenum class EFMMEModifyValueOperationType : uint8_t\n{\n\tAdd = 0,\n\tDivide = 1,\n\tFinalMultiply = 2,\n\tBlinksAndEyeDarts = 4,\n\tBlend = 5,\n};"}

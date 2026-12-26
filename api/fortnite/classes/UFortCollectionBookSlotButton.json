@@ -1,0 +1,1 @@
+{"name":"UFortCollectionBookSlotButton","parent":"UCommonButtonBase","size":"0x1610","members":{"CollectionBookSlotWidget":{"type":"class UFortCollectionBookSlotWidget*","offset":"0x15d0"},"PopupMenuAnchor":{"type":"class UMenuAnchor*","offset":"0x15d8"},"pad_15e0":{"type":"uint8_t","offset":"0x15e0"}},"functions":{}}

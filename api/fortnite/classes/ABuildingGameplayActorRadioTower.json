@@ -1,0 +1,1 @@
+{"name":"ABuildingGameplayActorRadioTower","parent":"ABuildingGameplayActor","size":"0x968","members":{"MarkLinkedRadioTowerTerminal":{"type":"struct FScalableFloat","offset":"0x940"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UAthenaInventoryDualItemStatEntry","parent":"UAthenaInventoryItemStatEntry","size":"0x370","members":{"Text_SecondaryStatValue":{"type":"class UCommonTextBlock*","offset":"0x360"},"Text_SecondaryStatDeltaValue":{"type":"class UCommonTextBlock*","offset":"0x368"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EPCGTypeConversion","values":{"NoConversionRequired":"0","Filter":"1","SplineToSurface":"2","EPCGTypeConversion_MAX":"3"},"content":"// Enum /Script/PCG.EPCGTypeConversion\nenum class EPCGTypeConversion : uint8_t\n{\n\tNoConversionRequired = 0,\n\tFilter = 1,\n\tSplineToSurface = 2,\n\tEPCGTypeConversion_MAX = 3,\n};"}

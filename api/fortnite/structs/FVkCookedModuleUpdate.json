@@ -1,0 +1,1 @@
+{"name":"FVkCookedModuleUpdate","parent":"FVKModuleVersion","size":"0x40","members":{"pad_14":{"type":"uint8_t","offset":"0x14"},"ArtifactId":{"type":"class FString","offset":"0x18"},"CookJobId":{"type":"class FString","offset":"0x28"},"IsComplete":{"type":"bool","offset":"0x38"},"pad_39":{"type":"uint8_t","offset":"0x39"}},"functions":{}}

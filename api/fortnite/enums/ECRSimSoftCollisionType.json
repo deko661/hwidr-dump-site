@@ -1,0 +1,1 @@
+{"name":"ECRSimSoftCollisionType","values":{"Plane":"0","Cone":"1","Primary":"2","EConnectorType_MAX":"3"},"content":"// Enum /Script/ControlRig.ECRSimSoftCollisionType\nenum class ECRSimSoftCollisionType : uint8_t\n{\n\tPlane = 0,\n\tCone = 1,\n\tPrimary = 2,\n\tEConnectorType_MAX = 3,\n};"}

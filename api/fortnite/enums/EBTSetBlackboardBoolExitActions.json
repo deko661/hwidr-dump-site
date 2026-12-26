@@ -1,0 +1,1 @@
+{"name":"EBTSetBlackboardBoolExitActions","values":{"Invert":"0","Keep":"1","Goal":"2","Assignment":"3"},"content":"// Enum /Script/FortniteAIServer.EBTSetBlackboardBoolExitActions\nenum class EBTSetBlackboardBoolExitActions : uint8_t\n{\n\tInvert = 0,\n\tKeep = 1,\n\tGoal = 2,\n\tAssignment = 3,\n};"}

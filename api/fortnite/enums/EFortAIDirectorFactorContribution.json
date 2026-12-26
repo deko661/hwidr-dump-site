@@ -1,0 +1,1 @@
+{"name":"EFortAIDirectorFactorContribution","values":{"Direct":"0","EFortAIDirectorFactorContribution_MAX":"1","Ignore":"2"},"content":"// Enum /Script/FortniteAI.EFortAIDirectorFactorContribution\nenum class EFortAIDirectorFactorContribution : uint8_t\n{\n\tDirect = 0,\n\tEFortAIDirectorFactorContribution_MAX = 1,\n\tIgnore = 2,\n};"}

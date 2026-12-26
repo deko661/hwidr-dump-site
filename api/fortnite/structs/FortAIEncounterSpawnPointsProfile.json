@@ -1,0 +1,1 @@
+{"name":"FortAIEncounterSpawnPointsProfile","parent":"","size":"0x40","members":{"EncounterTypeTags":{"type":"struct FGameplayTagContainer","offset":"0x0"},"MaxSpawnPointsPerPlayerCount":{"type":"struct TArray<struct FCurveTableRowHandle>","offset":"0x20"},"MinSpawnPointsPerPlayerCount":{"type":"struct TArray<struct FCurveTableRowHandle>","offset":"0x30"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EUAFCallFunctionSite","values":{"OnCreate":"0","PostUpdate":"1","Source":"2","EUAFMakeDynamicAdditivePoseRole_MAX":"3"},"content":"// Enum /Script/UAFAnimNode.EUAFCallFunctionSite\nenum class EUAFCallFunctionSite : uint8_t\n{\n\tOnCreate = 0,\n\tPostUpdate = 1,\n\tSource = 2,\n\tEUAFMakeDynamicAdditivePoseRole_MAX = 3,\n};"}

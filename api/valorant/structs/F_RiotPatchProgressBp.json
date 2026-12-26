@@ -1,0 +1,1 @@
+{"name":"F_RiotPatchProgressBp","parent":"","size":"0xF0","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Phase":{"type":"std::uint8_t","offset":"0x28"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"Progress":{"type":"double","offset":"0x30"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

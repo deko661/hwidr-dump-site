@@ -1,0 +1,1 @@
+{"name":"ECustomMaterialClipInstruction","values":{"CMCI_Search":"0","CMCI_No":"1","DBT_A":"2","DBT_C":"3"},"content":"// Enum /Script/Engine.ECustomMaterialClipInstruction\nenum class ECustomMaterialClipInstruction : uint8_t\n{\n\tCMCI_Search = 0,\n\tCMCI_No = 1,\n\tDBT_A = 2,\n\tDBT_C = 3,\n};"}

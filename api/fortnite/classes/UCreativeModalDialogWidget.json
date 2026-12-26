@@ -1,0 +1,1 @@
+{"name":"UCreativeModalDialogWidget","parent":"UCommonActivatableWidget","size":"0x4b0","members":{"pad_49c":{"type":"uint8_t","offset":"0x49c"},"MainMenuInputRowHandle":{"type":"struct FDataTableRowHandle","offset":"0x4a0"}},"functions":{}}

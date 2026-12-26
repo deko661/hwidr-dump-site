@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionAbsorptionMediumMaterialOutput","parent":"UMaterialExpressionCustomOutput","size":"0xd8","members":{"TransmittanceColor":{"type":"struct FExpressionInput","offset":"0xb0"}},"functions":{}}

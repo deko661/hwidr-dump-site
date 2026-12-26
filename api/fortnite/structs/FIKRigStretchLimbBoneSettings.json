@@ -1,0 +1,1 @@
+{"name":"FIKRigStretchLimbBoneSettings","parent":"FIKRigBoneSettingsBase","size":"0x30","members":{"pad_c":{"type":"uint8_t","offset":"0xc"},"SquashDirection":{"type":"struct FVector","offset":"0x10"},"pad_28":{"type":"uint8_t","offset":"0x28"}},"functions":{}}

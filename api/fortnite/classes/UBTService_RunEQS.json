@@ -1,0 +1,1 @@
+{"name":"UBTService_RunEQS","parent":"UBTService_BlackboardBase","size":"0xf8","members":{"EQSRequest":{"type":"struct FEQSParametrizedQueryExecutionRequest","offset":"0x98"},"bUpdateBBOnFail":{"type":"bool","offset":"0xe0"},"pad_e1":{"type":"uint8_t","offset":"0xe1"}},"functions":{}}

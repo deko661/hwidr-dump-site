@@ -1,0 +1,1 @@
+{"name":"U_RCBehaviourOnValueChangedNode","parent":"","size":"0x60","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"DisplayName":{"type":"std::uint8_t","offset":"0x30"},"BehaviorDescription":{"type":"std::uint8_t","offset":"0x48"}},"functions":{"Execute":{"offset":"","flags":""},"IsSupported":{"offset":"","flags":""}}}

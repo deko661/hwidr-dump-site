@@ -1,0 +1,1 @@
+{"name":"EPCGGridStreamingDependencyMode","values":{"AllGridsExceptUnbounded":"0","SpecificGrids":"1","EPCGGridStreamingDependencyMode_MAX":"2"},"content":"// Enum /Script/PCG.EPCGGridStreamingDependencyMode\nenum class EPCGGridStreamingDependencyMode : uint8_t\n{\n\tAllGridsExceptUnbounded = 0,\n\tSpecificGrids = 1,\n\tEPCGGridStreamingDependencyMode_MAX = 2,\n};"}

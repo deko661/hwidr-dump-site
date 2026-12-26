@@ -1,0 +1,1 @@
+{"name":"FortAthenaAIBotNameRegionData","parent":"","size":"0x30","members":{"RegionId":{"type":"class FString","offset":"0x0"},"NameDataTable":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x10"}},"functions":{}}

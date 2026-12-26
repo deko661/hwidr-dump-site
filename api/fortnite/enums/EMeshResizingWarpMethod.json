@@ -1,0 +1,1 @@
+{"name":"EMeshResizingWarpMethod","values":{"WrapDeform":"0","EMeshResizingWarpMethod_MAX":"1","ExponentialMap":"2"},"content":"// Enum /Script/MeshResizingDataflowNodes.EMeshResizingWarpMethod\nenum class EMeshResizingWarpMethod : uint8_t\n{\n\tWrapDeform = 0,\n\tEMeshResizingWarpMethod_MAX = 1,\n\tExponentialMap = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UPFWCheat_RootArea","values":{"Player":"0","World":"1","Perspective":"2","ELiveLinkCameraProjectionMode_MAX":"3"},"content":"// Enum /Script/FortniteGame.UPFWCheat_RootArea\nenum class UPFWCheat_RootArea : uint8_t\n{\n\tPlayer = 0,\n\tWorld = 1,\n\tPerspective = 2,\n\tELiveLinkCameraProjectionMode_MAX = 3,\n};"}

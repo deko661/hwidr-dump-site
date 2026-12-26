@@ -1,0 +1,1 @@
+{"name":"EFortLimeGameplayAnalyticsEvents","values":{"None":"2","PlayerContextLocationPerMinute":"1","UEFN_ProjectSessionSummary":"3"},"content":"// Enum /Script/LimeNative.EFortLimeGameplayAnalyticsEvents\nenum class EFortLimeGameplayAnalyticsEvents : uint8_t\n{\n\tNone = 0,\n\tPlayerContextLocationPerMinute = 1,\n\tNone = 2,\n\tUEFN_ProjectSessionSummary = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FRigUnit_HierarchyAddControlInteger","parent":"FRigUnit_HierarchyAddControlElement","size":"0x180","members":{"pad_91":{"type":"uint8_t","offset":"0x91"},"InitialValue":{"type":"int32_t","offset":"0xa0"},"pad_a4":{"type":"uint8_t","offset":"0xa4"},"Settings":{"type":"struct FRigUnit_HierarchyAddControlInteger_Settings","offset":"0xb0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"Vector3dCameraParameter","parent":"","size":"0x28","members":{"Value":{"type":"struct FVector","offset":"0x0"},"VariableID":{"type":"struct FCameraVariableID","offset":"0x18"},"pad_1c":{"type":"uint8_t","offset":"0x1c"},"Variable":{"type":"class UVector3dCameraVariable*","offset":"0x20"}},"functions":{}}

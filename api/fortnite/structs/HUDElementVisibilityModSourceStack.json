@@ -1,0 +1,1 @@
+{"name":"HUDElementVisibilityModSourceStack","parent":"","size":"0x10","members":{"HUDElementVisbilityModSources":{"type":"struct TArray<struct FHUDElementVisibilityRepData>","offset":"0x0"}},"functions":{}}

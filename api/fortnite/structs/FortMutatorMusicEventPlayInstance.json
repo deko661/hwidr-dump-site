@@ -1,0 +1,1 @@
+{"name":"FortMutatorMusicEventPlayInstance","parent":"","size":"0x18","members":{"AudioComponent":{"type":"class UAudioComponent*","offset":"0x0"},"LoopTimerHandle":{"type":"struct FTimerHandle","offset":"0x8"}},"functions":{}}

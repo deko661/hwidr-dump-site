@@ -1,0 +1,1 @@
+{"name":"ESplineModulationColorMask","values":{"Red":"0","Blue":"1","ESplineModulationColorMask_MAX":"2","TCMT_Auto":"4"},"content":"// Enum /Script/Landscape.ESplineModulationColorMask\nenum class ESplineModulationColorMask : uint8_t\n{\n\tRed = 0,\n\tBlue = 1,\n\tESplineModulationColorMask_MAX = 2,\n\tTCMT_Auto = 4,\n};"}

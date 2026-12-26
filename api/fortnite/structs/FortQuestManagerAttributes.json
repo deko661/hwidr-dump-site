@@ -1,0 +1,1 @@
+{"name":"FortQuestManagerAttributes","parent":"","size":"0x20","members":{"DailyLoginInterval":{"type":"struct FDateTime","offset":"0x0"},"DailyQuestRerolls":{"type":"int32_t","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"},"QuestPoolStats":{"type":"struct FFortQuestPoolStats","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortVehicleLayerAnimInstance_ATVPassenger","parent":"UFortVehicleLayerAnimInstance","size":"0x520","members":{"pad_491":{"type":"uint8_t","offset":"0x491"},"QuadVehicleInput":{"type":"struct FFortAnimInput_Quad","offset":"0x4a0"}},"functions":{}}

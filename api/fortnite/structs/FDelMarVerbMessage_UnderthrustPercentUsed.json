@@ -1,0 +1,1 @@
+{"name":"FDelMarVerbMessage_UnderthrustPercentUsed","parent":"FDelMarVerbMessageBase","size":"0x148","members":{"PercentUsed":{"type":"float","offset":"0x140"},"pad_144":{"type":"uint8_t","offset":"0x144"}},"functions":{}}

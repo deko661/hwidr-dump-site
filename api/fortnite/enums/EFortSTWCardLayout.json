@@ -1,0 +1,1 @@
+{"name":"EFortSTWCardLayout","values":{"Generic":"0","Schematic":"1","Small":"2","EUpgradeInfoImageSize_MAX":"3"},"content":"// Enum /Script/SaveTheWorldUI.EFortSTWCardLayout\nenum class EFortSTWCardLayout : uint8_t\n{\n\tGeneric = 0,\n\tSchematic = 1,\n\tSmall = 2,\n\tEUpgradeInfoImageSize_MAX = 3,\n};"}

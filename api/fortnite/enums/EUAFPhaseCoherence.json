@@ -1,0 +1,1 @@
+{"name":"EUAFPhaseCoherence","values":{"Coherent":"0","RightIncoherent":"1","GetOrAdd":"2","EUAFPoseAttributeRequestMode_MAX":"3"},"content":"// Enum /Script/UAFAnimNode.EUAFPhaseCoherence\nenum class EUAFPhaseCoherence : uint8_t\n{\n\tCoherent = 0,\n\tRightIncoherent = 1,\n\tGetOrAdd = 2,\n\tEUAFPoseAttributeRequestMode_MAX = 3,\n};"}

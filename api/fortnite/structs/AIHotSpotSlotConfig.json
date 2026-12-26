@@ -1,0 +1,1 @@
+{"name":"AIHotSpotSlotConfig","parent":"","size":"0x38","members":{"Offset":{"type":"struct FVector","offset":"0x0"},"Direction":{"type":"struct FVector","offset":"0x18"},"SlotType":{"type":"enum class EFortHotSpotSlot","offset":"0x30"},"pad_31":{"type":"uint8_t","offset":"0x31"}},"functions":{}}

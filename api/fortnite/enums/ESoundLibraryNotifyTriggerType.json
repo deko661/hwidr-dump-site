@@ -1,0 +1,1 @@
+{"name":"ESoundLibraryNotifyTriggerType","values":{"Play":"0","None":"1","Euclidean":"2","ArcLength":"3"},"content":"// Enum /Script/SoundLibrary.ESoundLibraryNotifyTriggerType\nenum class ESoundLibraryNotifyTriggerType : uint8_t\n{\n\tPlay = 0,\n\tNone = 1,\n\tEuclidean = 2,\n\tArcLength = 3,\n};"}

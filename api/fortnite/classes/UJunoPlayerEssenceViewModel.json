@@ -1,0 +1,1 @@
+{"name":"UJunoPlayerEssenceViewModel","parent":"UMVVMViewModelBase","size":"0x78","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"RuneRollComponent":{"type":"class UJunoControllerComponent_RuneRoll*","offset":"0x68"},"FortPlayerController":{"type":"class AFortPlayerController*","offset":"0x70"}},"functions":{}}

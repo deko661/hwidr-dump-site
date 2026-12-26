@@ -1,0 +1,1 @@
+{"name":"EFortRiftSpawnSlotSelectionMode","values":{"Random":"0","EFortRiftSpawnSlotSelectionMode_MAX":"1","FilterByItemCategory":"2"},"content":"// Enum /Script/FortniteGame.EFortRiftSpawnSlotSelectionMode\nenum class EFortRiftSpawnSlotSelectionMode : uint8_t\n{\n\tRandom = 0,\n\tEFortRiftSpawnSlotSelectionMode_MAX = 1,\n\tFilterByItemCategory = 2,\n};"}

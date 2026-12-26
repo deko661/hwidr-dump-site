@@ -1,0 +1,1 @@
+{"name":"UFortPlaysetWorldItem","parent":"UFortWorldItem","size":"0x280","members":{"pad_1fc":{"type":"uint8_t","offset":"0x1fc"},"PlaysetToSpawn":{"type":"class UItemDefinitionBase*","offset":"0x270"},"bUseVolumeToSpawn":{"type":"bool","offset":"0x278"},"pad_279":{"type":"uint8_t","offset":"0x279"}},"functions":{}}

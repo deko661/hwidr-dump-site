@@ -1,0 +1,1 @@
+{"name":"EBuildingGameplayActorAircraftSpawnSide","values":{"None":"0","Side2":"1","Oscillates":"2","ContinuouslyTurnRight":"3"},"content":"// Enum /Script/FortniteGame.EBuildingGameplayActorAircraftSpawnSide\nenum class EBuildingGameplayActorAircraftSpawnSide : uint8_t\n{\n\tNone = 0,\n\tSide2 = 1,\n\tOscillates = 2,\n\tContinuouslyTurnRight = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FCurveAlphaInputTraitArgs","parent":"FAnimNextTraitSharedData","size":"0x34","members":{"AlphaScaleBiasClamp":{"type":"struct FInputScaleBiasClamp","offset":"0x0"},"AlphaCurveName":{"type":"struct FName","offset":"0x30"}},"functions":{}}

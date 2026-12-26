@@ -1,0 +1,1 @@
+{"name":"USoundNodeModulatorContinuous","parent":"USoundNode","size":"0x80","members":{"pad_38":{"type":"uint8_t","offset":"0x38"},"PitchModulationParams":{"type":"struct FModulatorContinuousParams","offset":"0x48"},"VolumeModulationParams":{"type":"struct FModulatorContinuousParams","offset":"0x64"}},"functions":{}}

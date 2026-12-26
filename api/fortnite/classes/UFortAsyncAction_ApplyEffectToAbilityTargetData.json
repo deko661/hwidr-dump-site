@@ -1,0 +1,1 @@
+{"name":"UFortAsyncAction_ApplyEffectToAbilityTargetData","parent":"UFortAsyncAction_ApplyEffectBase","size":"0x88","members":{"pad_70":{"type":"uint8_t","offset":"0x70"}},"functions":{}}

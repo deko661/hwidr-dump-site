@@ -1,0 +1,1 @@
+{"name":"EDragPivot","values":{"MouseDown":"0","TopCenter":"1","CenterLeft":"2","CenterRight":"3","BottomCenter":"4","EDragPivot_MAX":"5"},"content":"// Enum /Script/UMG.EDragPivot\nenum class EDragPivot : uint8_t\n{\n\tMouseDown = 0,\n\tTopCenter = 1,\n\tCenterLeft = 2,\n\tCenterRight = 3,\n\tBottomCenter = 4,\n\tEDragPivot_MAX = 5,\n};"}

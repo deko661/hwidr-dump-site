@@ -1,0 +1,1 @@
+{"name":"EAthenaConfirmationResult","values":{"Confirmed":"0","Canceled":"1","EAthenaConfirmationResult_MAX":"2","UnsatisfiedExclusiveItem":"4"},"content":"// Enum /Script/FortniteUI.EAthenaConfirmationResult\nenum class EAthenaConfirmationResult : uint8_t\n{\n\tConfirmed = 0,\n\tCanceled = 1,\n\tEAthenaConfirmationResult_MAX = 2,\n\tUnsatisfiedExclusiveItem = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"U_RGIOPHttpSettings","parent":"","size":"0x50","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"DefaultNumRetries":{"type":"std::int32_t","offset":"0x48"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

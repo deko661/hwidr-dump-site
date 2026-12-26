@@ -1,0 +1,1 @@
+{"name":"FortPlayerSurveyCMSCustomTextReplacement","parent":"","size":"0x20","members":{"TextReplacementTag":{"type":"class FString","offset":"0x0"},"TextReplacementValues":{"type":"struct TArray<struct FFortPlayerSurveyLocalizableText>","offset":"0x10"}},"functions":{}}

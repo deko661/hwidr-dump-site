@@ -1,0 +1,1 @@
+{"name":"UJunoBTService_HedgeMaltOffNavigationDataDespawn","parent":"UBTService","size":"0xc8","members":{"pad_69":{"type":"uint8_t","offset":"0x69"},"AgentIsOffNavigationDataKey":{"type":"struct FBlackboardKeySelector","offset":"0x70"},"OffNavigationDespawnTime":{"type":"struct FScalableFloat","offset":"0x98"},"pad_c0":{"type":"uint8_t","offset":"0xc0"}},"functions":{}}

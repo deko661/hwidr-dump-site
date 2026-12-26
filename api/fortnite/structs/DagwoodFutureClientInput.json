@@ -1,0 +1,1 @@
+{"name":"DagwoodFutureClientInput","parent":"","size":"0x38","members":{"Frame":{"type":"int32_t","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"InputCmd":{"type":"struct FFortDagwoodCmd","offset":"0x8"}},"functions":{}}

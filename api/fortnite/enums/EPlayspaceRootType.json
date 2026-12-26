@@ -1,0 +1,1 @@
+{"name":"EPlayspaceRootType","values":{"ShouldBeRoot":"0","EPlayspaceRootType_MAX":"1","UseOverlaps":"2"},"content":"// Enum /Script/PlayspaceSystem.EPlayspaceRootType\nenum class EPlayspaceRootType : uint8_t\n{\n\tShouldBeRoot = 0,\n\tEPlayspaceRootType_MAX = 1,\n\tUseOverlaps = 2,\n};"}

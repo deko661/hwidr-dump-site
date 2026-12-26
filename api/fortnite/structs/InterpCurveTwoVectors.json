@@ -1,0 +1,1 @@
+{"name":"InterpCurveTwoVectors","parent":"","size":"0x18","members":{"Points":{"type":"struct TArray<struct FInterpCurvePointTwoVectors>","offset":"0x0"},"bIsLooped":{"type":"bool","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"},"LoopKeyOffset":{"type":"float","offset":"0x14"}},"functions":{}}

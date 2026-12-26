@@ -1,0 +1,1 @@
+{"name":"UNiagaraDataInterfacePropertyInterface","parent":"UNiagaraDataInterface","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"InterfaceName":{"type":"struct FName","offset":"0x38"},"InterfacePath":{"type":"struct FName","offset":"0x3c"},"InterfacePackage":{"type":"struct FName","offset":"0x40"},"pad_44":{"type":"uint8_t","offset":"0x44"}},"functions":{}}

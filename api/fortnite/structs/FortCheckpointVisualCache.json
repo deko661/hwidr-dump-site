@@ -1,0 +1,1 @@
+{"name":"FortCheckpointVisualCache","parent":"","size":"0x30","members":{"States":{"type":"struct TArray<enum class EFortCheckpointVisualState>","offset":"0x0"},"NotifiedStates":{"type":"struct TArray<enum class EFortCheckpointVisualState>","offset":"0x10"},"HoldUntilWorldTime":{"type":"struct TArray<double>","offset":"0x20"}},"functions":{}}

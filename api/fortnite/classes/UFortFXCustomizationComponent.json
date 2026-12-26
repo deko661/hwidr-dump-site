@@ -1,0 +1,1 @@
+{"name":"UFortFXCustomizationComponent","parent":"UGameFrameworkComponent","size":"0xd8","members":{"OnFXCustomizationApplied":{"type":"struct FMulticastScriptDelegate","offset":"0xb8"},"ParticleParams":{"type":"struct TArray<struct FParticleParamterVariant>","offset":"0xc8"}},"functions":{}}

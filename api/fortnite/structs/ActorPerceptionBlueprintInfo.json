@@ -1,0 +1,1 @@
+{"name":"ActorPerceptionBlueprintInfo","parent":"","size":"0x20","members":{"Target":{"type":"class AActor*","offset":"0x0"},"LastSensedStimuli":{"type":"struct TArray<struct FAIStimulus>","offset":"0x8"},"pad_19":{"type":"uint8_t","offset":"0x19"},"bIsHostile":{"type":"bool","offset":"0x18"},"bIsFriendly":{"type":"bool","offset":"0x18"}},"functions":{}}

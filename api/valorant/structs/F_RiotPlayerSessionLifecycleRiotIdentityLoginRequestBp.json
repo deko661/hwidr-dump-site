@@ -1,0 +1,1 @@
+{"name":"F_RiotPlayerSessionLifecycleRiotIdentityLoginRequestBp","parent":"","size":"0x70","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Password":{"type":"FString","offset":"0x48"},"bRemember":{"type":"std::uint8_t","offset":"0x58"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"Username":{"type":"FString","offset":"0x60"}},"functions":{}}

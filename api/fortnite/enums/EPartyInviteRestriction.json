@@ -1,0 +1,1 @@
+{"name":"EPartyInviteRestriction","values":{"AnyMember":"0","NoInvites":"1","Public":"2","Private":"3"},"content":"// Enum /Script/Party.EPartyInviteRestriction\nenum class EPartyInviteRestriction : uint8_t\n{\n\tAnyMember = 0,\n\tNoInvites = 1,\n\tPublic = 2,\n\tPrivate = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UEntityProxyActorComponent","parent":"UActorComponent","size":"0xc8","members":{"Entity":{"type":"class UObject*","offset":"0xb8"},"EntityComponent":{"type":"class UObject*","offset":"0xc0"}},"functions":{}}

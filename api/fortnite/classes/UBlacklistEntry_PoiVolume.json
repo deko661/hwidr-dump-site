@@ -1,0 +1,1 @@
+{"name":"UBlacklistEntry_PoiVolume","parent":"UBlacklistEntryBase","size":"0xb0","members":{"POITag":{"type":"struct FGameplayTag","offset":"0x78"},"pad_7c":{"type":"uint8_t","offset":"0x7c"},"CheckRadius":{"type":"struct FScalableFloat","offset":"0x80"},"RelevantVolume":{"type":"class AFortPoiVolume*","offset":"0xa8"}},"functions":{}}

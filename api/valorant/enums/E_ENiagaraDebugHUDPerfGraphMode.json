@@ -1,0 +1,1 @@
+{"name":"E_ENiagaraDebugHUDPerfGraphMode","values":{"GameThread":"0","RenderThread":"1","GPU":"2","ENiagaraDebugHUDPerfGraphMode_MAX":"3"},"content":"// Object index 14791\n    enum class E_ENiagaraDebugHUDPerfGraphMode : std::uint8_t\n    {\n        GameThread = 0,\n        RenderThread = 1,\n        GPU = 2,\n        ENiagaraDebugHUDPerfGraphMode_MAX = 3,\n    };"}

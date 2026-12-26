@@ -1,0 +1,1 @@
+{"name":"EARAltitudeSource","values":{"Precise":"0","UserDefined":"1","EARAltitudeSource_MAX":"2"},"content":"// Enum /Script/AugmentedReality.EARAltitudeSource\nenum class EARAltitudeSource : uint8_t\n{\n\tPrecise = 0,\n\tUserDefined = 1,\n\tEARAltitudeSource_MAX = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UFortCameraMode_Motorcycle","parent":"UFortCameraMode_AthenaVehicle","size":"0x20b0","members":{"pad_20a8":{"type":"uint8_t","offset":"0x20a8"}},"functions":{}}

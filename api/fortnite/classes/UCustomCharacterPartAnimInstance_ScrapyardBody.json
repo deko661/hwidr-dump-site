@@ -1,0 +1,1 @@
+{"name":"UCustomCharacterPartAnimInstance_ScrapyardBody","parent":"UCustomCharacterPartAnimInstance","size":"0x680","members":{"pad_658":{"type":"uint8_t","offset":"0x658"},"ShoulderpadRightRot":{"type":"struct FRotator","offset":"0x660"},"SkydivingAlpha":{"type":"float","offset":"0x678"},"SkydivingInvertedAlpha":{"type":"float","offset":"0x67c"}},"functions":{}}

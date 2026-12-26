@@ -1,0 +1,1 @@
+{"name":"F_SourceEffectWaveShaperSettings","parent":"","size":"0x8","members":{"Amount":{"type":"float","offset":"0x0"},"OutputGainDb":{"type":"float","offset":"0x4"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UCustomCharacterPartAnimInstance_Pirate02Backpack","parent":"UCustomCharacterPartAnimInstance","size":"0x690","members":{"pad_658":{"type":"uint8_t","offset":"0x658"},"BackpackRotation":{"type":"struct FRotator","offset":"0x660"},"BackpackTranslation":{"type":"struct FVector","offset":"0x678"}},"functions":{}}

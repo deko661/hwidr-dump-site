@@ -1,0 +1,1 @@
+{"name":"MathRBFInterpolateQuatColor_Target","parent":"","size":"0x30","members":{"Target":{"type":"struct FQuat","offset":"0x0"},"Value":{"type":"struct FLinearColor","offset":"0x20"}},"functions":{}}

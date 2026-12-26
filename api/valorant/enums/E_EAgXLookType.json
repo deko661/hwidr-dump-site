@@ -1,0 +1,1 @@
+{"name":"E_EAgXLookType","values":{"Default":"0","Golden":"1","Punchy":"2","EAgXLookType_MAX":"3"},"content":"// Object index 18696\n    enum class E_EAgXLookType : std::uint8_t\n    {\n        Default = 0,\n        Golden = 1,\n        Punchy = 2,\n        EAgXLookType_MAX = 3,\n    };\n}\n\n#pragma pack(pop)"}

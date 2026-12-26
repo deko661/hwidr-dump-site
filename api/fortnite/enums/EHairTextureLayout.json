@@ -1,0 +1,1 @@
+{"name":"EHairTextureLayout","values":{"Layout0":"0","Layout2":"1","EHairTextureLayout_MAX":"2","ChaosNiagara_DataSortType_NoSorting":"4"},"content":"// Enum /Script/HairStrandsCore.EHairTextureLayout\nenum class EHairTextureLayout : uint8_t\n{\n\tLayout0 = 0,\n\tLayout2 = 1,\n\tEHairTextureLayout_MAX = 2,\n\tChaosNiagara_DataSortType_NoSorting = 4,\n};"}

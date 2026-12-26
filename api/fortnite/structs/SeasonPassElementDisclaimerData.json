@@ -1,0 +1,1 @@
+{"name":"SeasonPassElementDisclaimerData","parent":"","size":"0x60","members":{"Header":{"type":"class FText","offset":"0x0"},"Text":{"type":"class FText","offset":"0x10"},"Icon":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x20"},"Background":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x40"}},"functions":{}}

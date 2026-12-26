@@ -1,0 +1,1 @@
+{"name":"ERollLandingState","values":{"WaitingToLand":"0","WaitToStartAnim":"1","RequestToEnd":"2"},"content":"// Enum /Script/RollLandingCodeRuntime.ERollLandingState\nenum class ERollLandingState : uint8_t\n{\n\tWaitingToLand = 0,\n\tWaitToStartAnim = 1,\n\tRequestToEnd = 2,\n};"}

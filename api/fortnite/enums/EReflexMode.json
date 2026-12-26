@@ -1,0 +1,1 @@
+{"name":"EReflexMode","values":{"Disabled":"0","EnabledPlusBoost":"1","NoCap":"3","UseLastSectionForCap":"4"},"content":"// Enum /Script/Reflex.EReflexMode\nenum class EReflexMode : uint8_t\n{\n\tDisabled = 0,\n\tEnabledPlusBoost = 1,\n\tNoCap = 3,\n\tUseLastSectionForCap = 4,\n};"}

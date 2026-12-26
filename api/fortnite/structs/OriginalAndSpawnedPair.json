@@ -1,0 +1,1 @@
+{"name":"OriginalAndSpawnedPair","parent":"","size":"0x18","members":{"OriginalActor":{"type":"class AActor*","offset":"0x0"},"SpawnedActor":{"type":"class AActor*","offset":"0x8"},"bSpawnedActorIsForPreview":{"type":"bool","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"}},"functions":{}}

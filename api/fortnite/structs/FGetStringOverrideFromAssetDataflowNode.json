@@ -1,0 +1,1 @@
+{"name":"FGetStringOverrideFromAssetDataflowNode","parent":"FDataflowOverrideNode","size":"0x128","members":{"pad_101":{"type":"uint8_t","offset":"0x101"},"String":{"type":"class FString","offset":"0x108"},"StringDefault":{"type":"class FString","offset":"0x118"}},"functions":{}}

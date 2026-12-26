@@ -1,0 +1,1 @@
+{"name":"FPersistenceFrameworkLevelSaveSpawnablePtr","parent":"FWeakPersistenceFrameworkObjectPtr","size":"0x20","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"InternalUID":{"type":"struct FGuid","offset":"0x10"}},"functions":{}}

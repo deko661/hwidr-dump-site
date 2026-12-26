@@ -1,0 +1,1 @@
+{"name":"ETimeSyncOption","values":{"None":"0","SpeedScale":"1","ETimeSyncOption_MAX":"2"},"content":"// Enum /Script/HarmonixDsp.ETimeSyncOption\nenum class ETimeSyncOption : uint8_t\n{\n\tNone = 0,\n\tSpeedScale = 1,\n\tETimeSyncOption_MAX = 2,\n};"}

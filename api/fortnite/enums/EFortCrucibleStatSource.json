@@ -1,0 +1,1 @@
+{"name":"EFortCrucibleStatSource","values":{"None":"2","CurrentSession":"1","Advanced":"3"},"content":"// Enum /Script/FortniteGame.EFortCrucibleStatSource\nenum class EFortCrucibleStatSource : uint8_t\n{\n\tNone = 0,\n\tCurrentSession = 1,\n\tNone = 2,\n\tAdvanced = 3,\n};"}

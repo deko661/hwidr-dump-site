@@ -1,0 +1,1 @@
+{"name":"UFortPlayerCompanionContextualAnimSceneActorComponent","parent":"UFortContextualAnimSceneActorComponent","size":"0x5d0","members":{"PlayerInteractingWithCompanionTag":{"type":"struct FGameplayTag","offset":"0x5c0"},"pad_5c4":{"type":"uint8_t","offset":"0x5c4"}},"functions":{}}

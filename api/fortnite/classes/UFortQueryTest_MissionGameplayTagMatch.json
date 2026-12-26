@@ -1,0 +1,1 @@
+{"name":"UFortQueryTest_MissionGameplayTagMatch","parent":"UEnvQueryTest","size":"0x260","members":{"pad_1f1":{"type":"uint8_t","offset":"0x1f1"},"MissionPlacementActorTagQuery":{"type":"struct FGameplayTagQuery","offset":"0x1f8"},"GameplayTagsToMatch":{"type":"struct FGameplayTagContainer","offset":"0x240"}},"functions":{}}

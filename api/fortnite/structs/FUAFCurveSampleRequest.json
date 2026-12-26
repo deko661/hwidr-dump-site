@@ -1,0 +1,1 @@
+{"name":"FUAFCurveSampleRequest","parent":"FUAFPoseAttributeRequest","size":"0x10","members":{"pad_9":{"type":"uint8_t","offset":"0x9"},"CurveName":{"type":"struct FName","offset":"0xc"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FSubsonicEventAction_AudioComponentSetModulationRouting","parent":"FSubsonicEventAction_AudioComponentModifierActionBase","size":"0x40","members":{"pad_1e":{"type":"uint8_t","offset":"0x1e"},"modifier":{"type":"struct FSubsonicEventAction_AudioComponentModifier_SetModulationRouting","offset":"0x20"}},"functions":{}}

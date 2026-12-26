@@ -1,0 +1,1 @@
+{"name":"PFWWorldReactions_WorldStates_PersistentInfoData","parent":"","size":"0x10","members":{"WorldStatTags":{"type":"struct TArray<class FString>","offset":"0x0"}},"functions":{}}

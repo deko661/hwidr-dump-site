@@ -1,0 +1,1 @@
+{"name":"ENiagaraInterpolatedSpawnMode","values":{"NoInterpolation":"0","Interpolation":"1","FromCentre":"2","FromSecond":"3"},"content":"// Enum /Script/Niagara.ENiagaraInterpolatedSpawnMode\nenum class ENiagaraInterpolatedSpawnMode : uint8_t\n{\n\tNoInterpolation = 0,\n\tInterpolation = 1,\n\tFromCentre = 2,\n\tFromSecond = 3,\n};"}

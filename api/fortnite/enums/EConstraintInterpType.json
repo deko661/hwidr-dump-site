@@ -1,0 +1,1 @@
+{"name":"EConstraintInterpType","values":{"Average":"0","Max":"1","Input":"2","EControlRigComponentMapDirection_MAX":"3"},"content":"// Enum /Script/ControlRig.EConstraintInterpType\nenum class EConstraintInterpType : uint8_t\n{\n\tAverage = 0,\n\tMax = 1,\n\tInput = 2,\n\tEControlRigComponentMapDirection_MAX = 3,\n};"}

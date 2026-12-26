@@ -1,0 +1,1 @@
+{"name":"PlayerDamageData","parent":"","size":"0x10","members":{"Damage":{"type":"float","offset":"0x0"},"TeamIndex":{"type":"uint8_t","offset":"0x4"},"pad_5":{"type":"uint8_t","offset":"0x5"},"TeamMMR":{"type":"float","offset":"0x8"},"ReceiverId":{"type":"int32_t","offset":"0xc"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortEmporiumItem","parent":"UFortItem","size":"0xb0","members":{"pad_80":{"type":"uint8_t","offset":"0x80"},"ItemDefinition":{"type":"class UFortEmporiumItemDefinition*","offset":"0xa8"}},"functions":{}}

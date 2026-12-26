@@ -1,0 +1,1 @@
+{"name":"EStateTreeTransitionSourceType","values":{"Unset":"0","ExternalRequest":"1","EStateTreeTransitionSourceType_MAX":"2","None":"4"},"content":"// Enum /Script/StateTreeModule.EStateTreeTransitionSourceType\nenum class EStateTreeTransitionSourceType : uint8_t\n{\n\tUnset = 0,\n\tExternalRequest = 1,\n\tEStateTreeTransitionSourceType_MAX = 2,\n\tNone = 4,\n};"}

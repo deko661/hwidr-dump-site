@@ -1,0 +1,1 @@
+{"name":"ProgressionRewardReceivedGrantView","parent":"","size":"0x28","members":{"RewardSourceId":{"type":"class FString","offset":"0x0"},"ReceivedAtUnixSeconds":{"type":"int64_t","offset":"0x10"},"Grant":{"type":"struct FInstancedStruct","offset":"0x18"}},"functions":{}}

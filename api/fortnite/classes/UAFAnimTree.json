@@ -1,0 +1,1 @@
+{"name":"UAFAnimTree","parent":"UAFSharedVariables","size":"0x5a0","members":{"pad_588":{"type":"uint8_t","offset":"0x588"},"NodeDesc":{"type":"struct FUAFAnimNodeDescEx","offset":"0x590"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UReplicationGraphNode_ConnectionDormancyNode","parent":"UReplicationGraphNode_ActorList","size":"0x150","members":{"pad_38":{"type":"uint8_t","offset":"0x38"}},"functions":{}}

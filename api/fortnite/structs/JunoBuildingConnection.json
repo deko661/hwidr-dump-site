@@ -1,0 +1,1 @@
+{"name":"JunoBuildingConnection","parent":"","size":"0x1d0","members":{"Candidate":{"type":"struct FJunoBuildingConnectionPoint","offset":"0x0"},"Target":{"type":"struct FJunoBuildingConnectionPoint","offset":"0xe0"},"Locations":{"type":"struct TArray<struct FVector>","offset":"0x1c0"}},"functions":{}}

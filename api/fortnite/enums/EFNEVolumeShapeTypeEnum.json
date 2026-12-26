@@ -1,0 +1,1 @@
+{"name":"EFNEVolumeShapeTypeEnum","values":{"BoxVolume":"0","SphereVolume":"1","EFNEVolumeShapeTypeEnum_MAX":"2"},"content":"// Enum /Script/FNE_VolumeRuntime.EFNEVolumeShapeTypeEnum\nenum class EFNEVolumeShapeTypeEnum : uint8_t\n{\n\tBoxVolume = 0,\n\tSphereVolume = 1,\n\tEFNEVolumeShapeTypeEnum_MAX = 2,\n};"}

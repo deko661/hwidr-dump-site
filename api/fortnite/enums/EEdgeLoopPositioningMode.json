@@ -1,0 +1,1 @@
+{"name":"EEdgeLoopPositioningMode","values":{"Even":"0","DistanceOffset":"1","SinMode":"2","TriangleMode":"3"},"content":"// Enum /Script/MeshModelingTools.EEdgeLoopPositioningMode\nenum class EEdgeLoopPositioningMode : uint8_t\n{\n\tEven = 0,\n\tDistanceOffset = 1,\n\tSinMode = 2,\n\tTriangleMode = 3,\n};"}

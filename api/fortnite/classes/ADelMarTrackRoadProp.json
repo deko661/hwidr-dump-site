@@ -1,0 +1,1 @@
+{"name":"ADelMarTrackRoadProp","parent":"ABuildingProp","size":"0xb60","members":{"pad_b49":{"type":"uint8_t","offset":"0xb49"},"RoadPropType":{"type":"enum class EDelMarTrackRoadPropType","offset":"0xb50"},"pad_b51":{"type":"uint8_t","offset":"0xb51"},"SnapToComponent":{"type":"class UDelMarTrackSnapToComponent*","offset":"0xb58"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EMobileScreenAllowedOrientation","values":{"All":"0","LandscapeOnly":"1","None":"2","Remove":"3"},"content":"// Enum /Script/FortniteGame.EMobileScreenAllowedOrientation\nenum class EMobileScreenAllowedOrientation : uint8_t\n{\n\tAll = 0,\n\tLandscapeOnly = 1,\n\tNone = 2,\n\tRemove = 3,\n};"}

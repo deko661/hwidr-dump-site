@@ -1,0 +1,1 @@
+{"name":"ESubsonicAudioComponentAccess","values":{"Add":"0","Find":"1","Global":"2","ESubsonicExecutionScope_MAX":"3"},"content":"// Enum /Script/SubsonicEngine.ESubsonicAudioComponentAccess\nenum class ESubsonicAudioComponentAccess : uint8_t\n{\n\tAdd = 0,\n\tFind = 1,\n\tGlobal = 2,\n\tESubsonicExecutionScope_MAX = 3,\n};"}

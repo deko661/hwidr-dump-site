@@ -1,0 +1,1 @@
+{"name":"EPCGQueryType","values":{"Base":"0","IntermediateLayer":"1","EPCGQueryType_MAX":"2","Set":"4"},"content":"// Enum /Script/PCGMeshPartitionInterop.EPCGQueryType\nenum class EPCGQueryType : uint8_t\n{\n\tBase = 0,\n\tIntermediateLayer = 1,\n\tEPCGQueryType_MAX = 2,\n\tSet = 4,\n};"}

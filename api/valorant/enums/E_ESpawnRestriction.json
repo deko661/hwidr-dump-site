@@ -1,0 +1,1 @@
+{"name":"E_ESpawnRestriction","values":{"None":"0","PlayerOnly":"1","NonPlayerBotOnly":"2","ESpawnRestriction_MAX":"3"},"content":"// Object index 18352\n    enum class E_ESpawnRestriction : std::uint8_t\n    {\n        None = 0,\n        PlayerOnly = 1,\n        NonPlayerBotOnly = 2,\n        ESpawnRestriction_MAX = 3,\n    };"}

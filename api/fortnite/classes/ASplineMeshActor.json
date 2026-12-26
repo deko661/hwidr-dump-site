@@ -1,0 +1,1 @@
+{"name":"ASplineMeshActor","parent":"AActor","size":"0x280","members":{"SplineMeshComponent":{"type":"class USplineMeshComponent*","offset":"0x278"}},"functions":{}}

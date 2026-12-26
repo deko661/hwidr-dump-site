@@ -1,0 +1,1 @@
+{"name":"FMassDistanceLODParameters","parent":"FMassConstSharedFragment","size":"0x20","members":{"LODDistance":{"type":"float","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"BufferHysteresisOnDistancePercentage":{"type":"float","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"},"FilterTag":{"type":"class UScriptStruct*","offset":"0x18"}},"functions":{}}

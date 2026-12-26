@@ -1,0 +1,1 @@
+{"name":"PropertyOverrideScope","parent":"","size":"0x10","members":{"PropertyOverrides":{"type":"struct TArray<struct FPropertyOverride>","offset":"0x0"}},"functions":{}}

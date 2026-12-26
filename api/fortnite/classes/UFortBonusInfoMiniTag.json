@@ -1,0 +1,1 @@
+{"name":"UFortBonusInfoMiniTag","parent":"UUserWidget","size":"0x320","members":{"pad_2f0":{"type":"uint8_t","offset":"0x2f0"},"JunoTag":{"type":"struct FGameplayTag","offset":"0x308"},"DelMarTag":{"type":"struct FGameplayTag","offset":"0x30c"},"SparksAssetTypes":{"type":"struct TArray<struct FPrimaryAssetType>","offset":"0x310"}},"functions":{}}

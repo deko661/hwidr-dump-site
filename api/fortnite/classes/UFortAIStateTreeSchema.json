@@ -1,0 +1,1 @@
+{"name":"UFortAIStateTreeSchema","parent":"UStateTreeSchema","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ControllerClass":{"type":"class AIController*","offset":"0x28"},"PawnClass":{"type":"class AFortPawn*","offset":"0x30"},"ContextDataDescs":{"type":"struct TArray<struct FStateTreeExternalDataDesc>","offset":"0x38"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ULayer","parent":"UObject","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"LayerName":{"type":"struct FName","offset":"0x28"},"pad_2d":{"type":"uint8_t","offset":"0x2d"},"ActorStats":{"type":"struct TArray<struct FLayerActorStats>","offset":"0x30"},"bIsVisible":{"type":"bool","offset":"0x2c"}},"functions":{}}

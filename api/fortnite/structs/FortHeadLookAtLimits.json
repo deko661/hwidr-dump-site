@@ -1,0 +1,1 @@
+{"name":"FortHeadLookAtLimits","parent":"","size":"0x10","members":{"YawDisableLimit":{"type":"float","offset":"0x0"},"YawEnableLimit":{"type":"float","offset":"0x4"},"PitchDisableLimit":{"type":"float","offset":"0x8"},"PitchEnableLimit":{"type":"float","offset":"0xc"}},"functions":{}}

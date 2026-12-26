@@ -1,0 +1,1 @@
+{"name":"EPreviewUngatedMode","values":{"IgnoreContextSpecificRulesWhenPreviewing":"0","EPreviewUngatedMode_MAX":"1","AfterReferenceTag":"2"},"content":"// Enum /Script/FortniteGame.EPreviewUngatedMode\nenum class EPreviewUngatedMode : uint8_t\n{\n\tIgnoreContextSpecificRulesWhenPreviewing = 0,\n\tEPreviewUngatedMode_MAX = 1,\n\tAfterReferenceTag = 2,\n};"}

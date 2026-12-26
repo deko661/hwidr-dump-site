@@ -1,0 +1,1 @@
+{"name":"EMetaSoundMessageLevel","values":{"Error":"0","Info":"1","PCM_16":"2","COUNT":"3"},"content":"// Enum /Script/MetasoundEngine.EMetaSoundMessageLevel\nenum class EMetaSoundMessageLevel : uint8_t\n{\n\tError = 0,\n\tInfo = 1,\n\tPCM_16 = 2,\n\tCOUNT = 3,\n};"}

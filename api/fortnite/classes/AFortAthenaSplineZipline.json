@@ -1,0 +1,1 @@
+{"name":"AFortAthenaSplineZipline","parent":"AFortAthenaZipline","size":"0xc28","members":{"bIgnoreZiplineEndLaunch":{"type":"bool","offset":"0xbf0"},"pad_bf1":{"type":"uint8_t","offset":"0xbf1"},"ZiplineSpline":{"type":"class USplineComponent*","offset":"0xbf8"},"AttachLinesToPolesHotfix":{"type":"struct FScalableFloat","offset":"0xc00"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortSocialPanelType","values":{"Join":"0","Max":"1","Never":"2","Always":"3"},"content":"// Enum /Script/FortniteUI.EFortSocialPanelType\nenum class EFortSocialPanelType : uint8_t\n{\n\tJoin = 0,\n\tMax = 1,\n\tNever = 2,\n\tAlways = 3,\n};"}

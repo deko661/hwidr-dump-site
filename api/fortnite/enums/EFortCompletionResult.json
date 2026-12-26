@@ -1,0 +1,1 @@
+{"name":"EFortCompletionResult","values":{"Win":"0","Draw":"1","EFortCompletionResult_MAX":"2","Front":"4"},"content":"// Enum /Script/FortniteGame.EFortCompletionResult\nenum class EFortCompletionResult : uint8_t\n{\n\tWin = 0,\n\tDraw = 1,\n\tEFortCompletionResult_MAX = 2,\n\tFront = 4,\n};"}

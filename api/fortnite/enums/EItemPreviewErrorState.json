@@ -1,0 +1,1 @@
+{"name":"EItemPreviewErrorState","values":{"None":"0","Major":"1","Common":"2","Athena":"3"},"content":"// Enum /Script/FortniteGame.EItemPreviewErrorState\nenum class EItemPreviewErrorState : uint8_t\n{\n\tNone = 0,\n\tMajor = 1,\n\tCommon = 2,\n\tAthena = 3,\n};"}

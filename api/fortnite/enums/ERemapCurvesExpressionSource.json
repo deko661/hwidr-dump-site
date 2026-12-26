@@ -1,0 +1,1 @@
+{"name":"ERemapCurvesExpressionSource","values":{"ExpressionList":"0","ExpressionMap":"1","RespectPlayerSetting":"2","Hold":"3"},"content":"// Enum /Script/CurveExpression.ERemapCurvesExpressionSource\nenum class ERemapCurvesExpressionSource : uint8_t\n{\n\tExpressionList = 0,\n\tExpressionMap = 1,\n\tRespectPlayerSetting = 2,\n\tHold = 3,\n};"}

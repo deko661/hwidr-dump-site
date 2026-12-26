@@ -1,0 +1,1 @@
+{"name":"EFortActivityImageStyle","values":{"Default":"0","Count":"3","ViewDetails":"2"},"content":"// Enum /Script/FortniteUI.EFortActivityImageStyle\nenum class EFortActivityImageStyle : uint8_t\n{\n\tDefault = 0,\n\tCount = 1,\n\tViewDetails = 2,\n\tCount = 3,\n};"}

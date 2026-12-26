@@ -1,0 +1,1 @@
+{"name":"ECommonPlatformType","values":{"PC":"0","PS4":"1","IOS":"2","Switch":"3","XSX":"4","Count":"5"},"content":"// Enum /Script/CommonUILegacy.ECommonPlatformType\nenum class ECommonPlatformType : uint8_t\n{\n\tPC = 0,\n\tPS4 = 1,\n\tIOS = 2,\n\tSwitch = 3,\n\tXSX = 4,\n\tCount = 5,\n};"}

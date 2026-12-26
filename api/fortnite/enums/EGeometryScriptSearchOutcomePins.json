@@ -1,0 +1,1 @@
+{"name":"EGeometryScriptSearchOutcomePins","values":{"Found":"0","EGeometryScriptSearchOutcomePins_MAX":"1","DirectDistance":"2"},"content":"// Enum /Script/GeometryScriptingCore.EGeometryScriptSearchOutcomePins\nenum class EGeometryScriptSearchOutcomePins : uint8_t\n{\n\tFound = 0,\n\tEGeometryScriptSearchOutcomePins_MAX = 1,\n\tDirectDistance = 2,\n};"}

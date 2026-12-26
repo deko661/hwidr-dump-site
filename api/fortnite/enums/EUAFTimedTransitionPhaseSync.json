@@ -1,0 +1,1 @@
+{"name":"EUAFTimedTransitionPhaseSync","values":{"None":"0","OnStart":"1","Auto":"2","ForceNonLoop":"3"},"content":"// Enum /Script/UAFAnimNode.EUAFTimedTransitionPhaseSync\nenum class EUAFTimedTransitionPhaseSync : uint8_t\n{\n\tNone = 0,\n\tOnStart = 1,\n\tAuto = 2,\n\tForceNonLoop = 3,\n};"}

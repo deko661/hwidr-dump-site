@@ -1,0 +1,1 @@
+{"name":"FRigVMFunction_VisualLogOrientedBox","parent":"FRigVMFunction_VisualLogWireframeOptional","size":"0xe0","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"Box":{"type":"struct FBox","offset":"0x48"},"Transform":{"type":"struct FTransform","offset":"0x80"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EPerceptionSoundType","values":{"Default":"0","ProjectileFlyBy":"1","WeaponFiring":"2","MeleeImpact":"3","Footstep":"4"},"content":"// Enum /Script/FortniteAI.EPerceptionSoundType\nenum class EPerceptionSoundType : uint8_t\n{\n\tDefault = 0,\n\tProjectileFlyBy = 1,\n\tWeaponFiring = 2,\n\tMeleeImpact = 3,\n\tFootstep = 4,\n};"}

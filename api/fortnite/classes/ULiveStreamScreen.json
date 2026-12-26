@@ -1,0 +1,1 @@
+{"name":"ULiveStreamScreen","parent":"UFortActivatableVideoPanel","size":"0x680","members":{"StreamMediaSource":{"type":"class UFortStreamMediaSource*","offset":"0x668"},"pad_670":{"type":"uint8_t","offset":"0x670"}},"functions":{}}

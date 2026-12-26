@@ -1,0 +1,1 @@
+{"name":"ECameraNodeOriginPosition","values":{"CameraPose":"4","OwningContext":"5","Pawn":"2"},"content":"// Enum /Script/GameplayCameras.ECameraNodeOriginPosition\nenum class ECameraNodeOriginPosition : uint8_t\n{\n\tCameraPose = 0,\n\tOwningContext = 1,\n\tPawn = 2,\n\tCameraPose = 4,\n\tOwningContext = 5,\n};"}

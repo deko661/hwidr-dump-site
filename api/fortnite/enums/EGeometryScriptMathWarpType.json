@@ -1,0 +1,1 @@
+{"name":"EGeometryScriptMathWarpType","values":{"SinWave1D":"0","SinWave3D":"1","PreserveExisting":"2","SetConstant":"3"},"content":"// Enum /Script/GeometryScriptingCore.EGeometryScriptMathWarpType\nenum class EGeometryScriptMathWarpType : uint8_t\n{\n\tSinWave1D = 0,\n\tSinWave3D = 1,\n\tPreserveExisting = 2,\n\tSetConstant = 3,\n};"}

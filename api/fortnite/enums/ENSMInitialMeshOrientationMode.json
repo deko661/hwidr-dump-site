@@ -1,0 +1,1 @@
+{"name":"ENSMInitialMeshOrientationMode","values":{"None":"0","OrientToAxis":"1","Standard":"2","ENSMMeshIndexSelectionMode_MAX":"3"},"content":"// Enum /Script/Niagara.ENSMInitialMeshOrientationMode\nenum class ENSMInitialMeshOrientationMode : uint8_t\n{\n\tNone = 0,\n\tOrientToAxis = 1,\n\tStandard = 2,\n\tENSMMeshIndexSelectionMode_MAX = 3,\n};"}

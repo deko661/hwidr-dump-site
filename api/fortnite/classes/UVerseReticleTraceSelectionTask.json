@@ -1,0 +1,1 @@
+{"name":"UVerseReticleTraceSelectionTask","parent":"UTargetingSelectionTask_Trace_FromCamera","size":"0x180","members":{"pad_171":{"type":"uint8_t","offset":"0x171"},"TraceRange":{"type":"float","offset":"0x178"},"pad_17c":{"type":"uint8_t","offset":"0x17c"}},"functions":{}}

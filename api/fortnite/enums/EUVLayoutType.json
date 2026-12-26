@@ -1,0 +1,1 @@
+{"name":"EUVLayoutType","values":{"Transform":"0","Repack":"1","EUVLayoutType_MAX":"2","Box":"4"},"content":"// Enum /Script/ModelingOperators.EUVLayoutType\nenum class EUVLayoutType : uint8_t\n{\n\tTransform = 0,\n\tRepack = 1,\n\tEUVLayoutType_MAX = 2,\n\tBox = 4,\n};"}

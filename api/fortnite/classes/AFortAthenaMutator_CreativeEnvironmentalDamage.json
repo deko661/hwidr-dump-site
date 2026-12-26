@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_CreativeEnvironmentalDamage","parent":"AFortAthenaMutator_EnvironmentalDamage","size":"0x358","members":{"pad_34e":{"type":"uint8_t","offset":"0x34e"},"AllowedToEditFilter":{"type":"enum class EAllowedToEdit","offset":"0x350"},"pad_351":{"type":"uint8_t","offset":"0x351"}},"functions":{}}

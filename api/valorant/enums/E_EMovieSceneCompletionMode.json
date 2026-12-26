@@ -1,0 +1,1 @@
+{"name":"E_EMovieSceneCompletionMode","values":{"KeepState":"0","RestoreState":"1","ProjectDefault":"2","EMovieSceneCompletionMode_MAX":"3"},"content":"// Object index 9533\n    enum class E_EMovieSceneCompletionMode : std::uint8_t\n    {\n        KeepState = 0,\n        RestoreState = 1,\n        ProjectDefault = 2,\n        EMovieSceneCompletionMode_MAX = 3,\n    };"}

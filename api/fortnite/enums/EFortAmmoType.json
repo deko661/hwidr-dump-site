@@ -1,0 +1,1 @@
+{"name":"EFortAmmoType","values":{"Pistol":"0","Assault":"1","Energy":"2","Primary":"4","Tutorial":"5"},"content":"// Enum /Script/FortniteGame.EFortAmmoType\nenum class EFortAmmoType : uint8_t\n{\n\tPistol = 0,\n\tAssault = 1,\n\tEnergy = 2,\n\tPrimary = 4,\n\tTutorial = 5,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EQuestProgressStyle","values":{"Default":"0","EQuestProgressStyle_MAX":"1","Static":"2"},"content":"// Enum /Script/FortniteGame.EQuestProgressStyle\nenum class EQuestProgressStyle : uint8_t\n{\n\tDefault = 0,\n\tEQuestProgressStyle_MAX = 1,\n\tStatic = 2,\n};"}

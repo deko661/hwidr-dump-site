@@ -1,0 +1,1 @@
+{"name":"UFortEventPlayerStatProfileSelector","parent":"UFortActivatablePanel","size":"0x590","members":{"pad_571":{"type":"uint8_t","offset":"0x571"},"ProfileList":{"type":"class UCommonListView*","offset":"0x580"},"HoveredName":{"type":"class UCommonTextBlock*","offset":"0x588"}},"functions":{}}

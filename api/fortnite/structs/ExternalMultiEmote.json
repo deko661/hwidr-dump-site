@@ -1,0 +1,1 @@
+{"name":"ExternalMultiEmote","parent":"","size":"0x10","members":{"Emotes":{"type":"struct TArray<struct FEmoteActionBinding>","offset":"0x0"}},"functions":{}}

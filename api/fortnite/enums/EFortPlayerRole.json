@@ -1,0 +1,1 @@
+{"name":"EFortPlayerRole","values":{"Player":"0","ReplaySpectator":"1","EFortPlayerRole_MAX":"2","Solo":"4"},"content":"// Enum /Script/FortniteGame.EFortPlayerRole\nenum class EFortPlayerRole : uint8_t\n{\n\tPlayer = 0,\n\tReplaySpectator = 1,\n\tEFortPlayerRole_MAX = 2,\n\tSolo = 4,\n};"}

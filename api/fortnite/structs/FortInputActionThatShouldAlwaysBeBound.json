@@ -1,0 +1,1 @@
+{"name":"FortInputActionThatShouldAlwaysBeBound","parent":"","size":"0x18","members":{"ActionName":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"AlternateActionNames":{"type":"struct TArray<struct FName>","offset":"0x8"}},"functions":{}}

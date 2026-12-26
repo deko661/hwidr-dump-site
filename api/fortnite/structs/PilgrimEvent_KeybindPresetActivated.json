@@ -1,0 +1,1 @@
+{"name":"PilgrimEvent_KeybindPresetActivated","parent":"","size":"0x10","members":{"InputMappingContextGamepad":{"type":"class UInputMappingContext*","offset":"0x0"},"InputMappingContextKeyboard":{"type":"class UInputMappingContext*","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortAthenaAISpawnerDataComponent_LOD","parent":"UFortAthenaAISpawnerDataComponent_LODBase","size":"0x328","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"LODSettings":{"type":"class UFortAthenaAILODSettingsContainer*","offset":"0x30"},"ClientLODSettings":{"type":"struct FClientAILODSettings","offset":"0x38"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"RenderableTriangleVertex","parent":"","size":"0x48","members":{"Position":{"type":"struct FVector","offset":"0x0"},"UV":{"type":"struct FVector2D","offset":"0x18"},"Normal":{"type":"struct FVector","offset":"0x28"},"Color":{"type":"struct FColor","offset":"0x40"},"pad_44":{"type":"uint8_t","offset":"0x44"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ChaosVDDataChannelState","parent":"","size":"0x18","members":{"ChannelName":{"type":"class FString","offset":"0x0"},"bIsEnabled":{"type":"bool","offset":"0x10"},"bCanChangeChannelState":{"type":"bool","offset":"0x11"},"pad_12":{"type":"uint8_t","offset":"0x12"}},"functions":{}}

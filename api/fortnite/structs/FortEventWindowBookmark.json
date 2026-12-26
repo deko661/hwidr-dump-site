@@ -1,0 +1,1 @@
+{"name":"FortEventWindowBookmark","parent":"","size":"0x18","members":{"ID":{"type":"class FString","offset":"0x0"},"WindowEndTime":{"type":"struct FDateTime","offset":"0x10"}},"functions":{}}

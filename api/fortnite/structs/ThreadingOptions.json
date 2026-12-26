@@ -1,0 +1,1 @@
+{"name":"ThreadingOptions","parent":"","size":"0x10","members":{"bUseGlobalThreadPool":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"IntraOpNumThreads":{"type":"int32_t","offset":"0x4"},"InterOpNumThreads":{"type":"int32_t","offset":"0x8"},"ExecutionMode":{"type":"uint8_t","offset":"0xc"},"pad_d":{"type":"uint8_t","offset":"0xd"}},"functions":{}}

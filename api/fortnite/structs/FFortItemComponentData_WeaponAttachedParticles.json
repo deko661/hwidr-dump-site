@@ -1,0 +1,1 @@
+{"name":"FFortItemComponentData_WeaponAttachedParticles","parent":"FFortItemComponentData","size":"0x10","members":{"ParticleComponentsDefs":{"type":"struct TArray<struct FAttachedParticleComponentDef>","offset":"0x0"}},"functions":{}}

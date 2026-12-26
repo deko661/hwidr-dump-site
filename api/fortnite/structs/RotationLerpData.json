@@ -1,0 +1,1 @@
+{"name":"RotationLerpData","parent":"","size":"0x90","members":{"RotationLerp_Start":{"type":"struct FQuat","offset":"0x0"},"RotationLerp_End":{"type":"struct FQuat","offset":"0x20"},"RotationLerp_Target":{"type":"struct FQuat","offset":"0x40"},"TotalLerpTime":{"type":"float","offset":"0x60"},"pad_64":{"type":"uint8_t","offset":"0x64"}},"functions":{}}

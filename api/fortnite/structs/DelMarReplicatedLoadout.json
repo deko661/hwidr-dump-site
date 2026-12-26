@@ -1,0 +1,1 @@
+{"name":"DelMarReplicatedLoadout","parent":"","size":"0x10","members":{"Items":{"type":"struct TArray<class UDelMarCosmeticItemDefinition*>","offset":"0x0"}},"functions":{}}

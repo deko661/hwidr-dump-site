@@ -1,0 +1,1 @@
+{"name":"ERABehavior","values":{"SafeZoneOrientedRA":"0","ERABehavior_MAX":"1","DontApplyEffects":"2"},"content":"// Enum /Script/RiftAnomaliesGameplayRuntime.ERABehavior\nenum class ERABehavior : uint8_t\n{\n\tSafeZoneOrientedRA = 0,\n\tERABehavior_MAX = 1,\n\tDontApplyEffects = 2,\n};"}

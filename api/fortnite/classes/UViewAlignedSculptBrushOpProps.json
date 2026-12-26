@@ -1,0 +1,1 @@
+{"name":"UViewAlignedSculptBrushOpProps","parent":"UMeshSculptBrushOpProps","size":"0x78","members":{"pad_69":{"type":"uint8_t","offset":"0x69"},"Strength":{"type":"float","offset":"0x70"},"Falloff":{"type":"float","offset":"0x74"}},"functions":{}}

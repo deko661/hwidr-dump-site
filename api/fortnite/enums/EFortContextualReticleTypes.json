@@ -1,0 +1,1 @@
+{"name":"EFortContextualReticleTypes","values":{"FCR_GenericFailure":"0","FCR_Repair":"1","FCR_Placement":"2","FCR_NoTarget":"3","FCR_None":"4"},"content":"// Enum /Script/FortniteGame.EFortContextualReticleTypes\nenum class EFortContextualReticleTypes : uint8_t\n{\n\tFCR_GenericFailure = 0,\n\tFCR_Repair = 1,\n\tFCR_Placement = 2,\n\tFCR_NoTarget = 3,\n\tFCR_None = 4,\n};"}

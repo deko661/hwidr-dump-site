@@ -1,0 +1,1 @@
+{"name":"ASproutInteriorVolumeLoader","parent":"AGameplayVolume","size":"0x358","members":{"pad_308":{"type":"uint8_t","offset":"0x308"},"RootSceneComponent":{"type":"class USceneComponent*","offset":"0x340"},"EntranceBoxComponent":{"type":"class UBoxComponent*","offset":"0x348"},"EntranceOverlapComponent":{"type":"class UOverlapComponent*","offset":"0x350"}},"functions":{}}

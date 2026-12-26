@@ -1,0 +1,1 @@
+{"name":"UShallowWaterSimulationDataSparse","parent":"UShallowWaterSimulationDataBase","size":"0x90","members":{"BlockValues":{"type":"struct TArray<uint16_t>","offset":"0x70"},"GridIndexToBlockIndex":{"type":"uint8_t>","offset":"0x80"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FortAIAssignmentIdentifier","parent":"","size":"0x30","members":{"AssignmentType":{"type":"enum class EAssignmentType","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"AssignmentGameplayTags":{"type":"struct FGameplayTagContainer","offset":"0x8"},"AssignmentTeam":{"type":"uint8_t","offset":"0x28"},"pad_29":{"type":"uint8_t","offset":"0x29"}},"functions":{}}

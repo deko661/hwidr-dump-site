@@ -1,0 +1,1 @@
+{"name":"UFortGameFeatureAction_UpdateGlobalRepGraphActorClassSettings","parent":"UGameFeatureAction","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"NewClassRepInfos":{"type":"struct TArray<struct FCustomClassRepInfo>","offset":"0x28"},"bApplyNewSettings":{"type":"bool","offset":"0x38"},"pad_39":{"type":"uint8_t","offset":"0x39"}},"functions":{}}

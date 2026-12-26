@@ -1,0 +1,1 @@
+{"name":"FIKRigLimbSolver","parent":"FIKRigSolverBase","size":"0x78","members":{"pad_9":{"type":"uint8_t","offset":"0x9"},"Settings":{"type":"struct FIKRigLimbSolverSettings","offset":"0x10"},"pad_50":{"type":"uint8_t","offset":"0x50"}},"functions":{}}

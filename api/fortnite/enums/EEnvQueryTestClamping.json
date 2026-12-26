@@ -1,0 +1,1 @@
+{"name":"EEnvQueryTestClamping","values":{"None":"0","FilterThreshold":"1","Low":"2","High":"3"},"content":"// Enum /Script/AIModule.EEnvQueryTestClamping\nenum class EEnvQueryTestClamping : uint8_t\n{\n\tNone = 0,\n\tFilterThreshold = 1,\n\tLow = 2,\n\tHigh = 3,\n};"}

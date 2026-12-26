@@ -1,0 +1,1 @@
+{"name":"MovieSceneBindingOverrideData","parent":"","size":"0x40","members":{"ObjectBindingID":{"type":"struct FMovieSceneObjectBindingID","offset":"0x0"},"Object":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x18"},"bOverridesDefault":{"type":"bool","offset":"0x38"},"pad_39":{"type":"uint8_t","offset":"0x39"}},"functions":{}}

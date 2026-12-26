@@ -1,0 +1,1 @@
+{"name":"UFortPostGameMenuEntry","parent":"UCommonButtonLegacy","size":"0x1650","members":{"pad_1620":{"type":"uint8_t","offset":"0x1620"},"HoldInputAction":{"type":"struct FDataTableRowHandle","offset":"0x1628"},"pad_1638":{"type":"uint8_t","offset":"0x1638"},"Overlay_Entry":{"type":"class UFortCTAButton*","offset":"0x1648"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"CompactStateTreeParameters","parent":"","size":"0x20","members":{"Parameters":{"type":"struct FInstancedPropertyBag","offset":"0x0"},"InstancedParameters":{"type":"struct FInstancedStruct","offset":"0x10"}},"functions":{}}

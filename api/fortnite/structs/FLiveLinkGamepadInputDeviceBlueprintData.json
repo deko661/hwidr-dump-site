@@ -1,0 +1,1 @@
+{"name":"FLiveLinkGamepadInputDeviceBlueprintData","parent":"FLiveLinkBaseBlueprintData","size":"0xf8","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"StaticData":{"type":"struct FLiveLinkGamepadInputDeviceStaticData","offset":"0x8"},"FrameData":{"type":"struct FLiveLinkGamepadInputDeviceFrameData","offset":"0x18"}},"functions":{}}

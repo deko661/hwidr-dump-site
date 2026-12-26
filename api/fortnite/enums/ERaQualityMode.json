@@ -1,0 +1,1 @@
+{"name":"ERaQualityMode","values":{"STEREO_PANNING":"0","BINAURAL_MEDIUM":"1","ERaQualityMode_MAX":"2","StereoPanning":"4"},"content":"// Enum /Script/ResonanceAudio.ERaQualityMode\nenum class ERaQualityMode : uint8_t\n{\n\tSTEREO_PANNING = 0,\n\tBINAURAL_MEDIUM = 1,\n\tERaQualityMode_MAX = 2,\n\tStereoPanning = 4,\n};"}

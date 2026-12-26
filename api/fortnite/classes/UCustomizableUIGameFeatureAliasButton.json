@@ -1,0 +1,1 @@
+{"name":"UCustomizableUIGameFeatureAliasButton","parent":"UCustomizableUISceneSetButton","size":"0x338","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"EntryBox_UISceneSetEntries":{"type":"class UFortDynamicEntryBox*","offset":"0x330"}},"functions":{}}

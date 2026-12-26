@@ -1,0 +1,1 @@
+{"name":"UPCGEngineSettings","parent":"UDeveloperSettingsBackedByCVars","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"VolumeScale":{"type":"struct FVector","offset":"0x30"},"bGenerateOnDrop":{"type":"bool","offset":"0x48"},"bDisplayCullingStateWhenDebugging":{"type":"bool","offset":"0x49"},"pad_4a":{"type":"uint8_t","offset":"0x4a"}},"functions":{}}

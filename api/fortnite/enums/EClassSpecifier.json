@@ -1,0 +1,1 @@
+{"name":"EClassSpecifier","values":{"Abstract":"0","Concrete":"1","FinalSuper":"2","Unique":"3"},"content":"// Enum /Script/VerseTypeEditorRuntime.EClassSpecifier\nenum class EClassSpecifier : uint8_t\n{\n\tAbstract = 0,\n\tConcrete = 1,\n\tFinalSuper = 2,\n\tUnique = 3,\n};"}

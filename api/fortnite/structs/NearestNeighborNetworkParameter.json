@@ -1,0 +1,1 @@
+{"name":"NearestNeighborNetworkParameter","parent":"","size":"0x20","members":{"Values":{"type":"struct TArray<float>","offset":"0x0"},"Shape":{"type":"struct TArray<int32_t>","offset":"0x10"}},"functions":{}}

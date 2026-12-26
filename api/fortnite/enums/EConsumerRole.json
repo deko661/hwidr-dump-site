@@ -1,0 +1,1 @@
+{"name":"EConsumerRole","values":{"Server":"0","Editor":"1","Initial":"2","EValkyrieRedirectListFormatVersion_MAX":"3"},"content":"// Enum /Script/VkEngineTypes.EConsumerRole\nenum class EConsumerRole : uint8_t\n{\n\tServer = 0,\n\tEditor = 1,\n\tInitial = 2,\n\tEValkyrieRedirectListFormatVersion_MAX = 3,\n};"}

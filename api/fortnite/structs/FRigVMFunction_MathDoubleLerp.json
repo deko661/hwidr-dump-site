@@ -1,0 +1,1 @@
+{"name":"FRigVMFunction_MathDoubleLerp","parent":"FRigVMFunction_MathDoubleBase","size":"0x28","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"A":{"type":"double","offset":"0x8"},"B":{"type":"double","offset":"0x10"},"T":{"type":"double","offset":"0x18"},"Result":{"type":"double","offset":"0x20"}},"functions":{}}

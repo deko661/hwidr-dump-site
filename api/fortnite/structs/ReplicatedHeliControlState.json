@@ -1,0 +1,1 @@
+{"name":"ReplicatedHeliControlState","parent":"","size":"0x30","members":{"Up":{"type":"struct FVector_NetQuantizeNormal","offset":"0x0"},"Forward":{"type":"struct FVector_NetQuantizeNormal","offset":"0x18"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FFortDelMarVehicleReplicatedState_Drafting","parent":"FFortDelMarVehicleReplicatedState_BonusSpeedAbility","size":"0x18","members":{"AccumulatedLosingSpeedSeconds":{"type":"float","offset":"0xc"},"AccumulatedStartDraftingSeconds":{"type":"float","offset":"0x10"},"TotalEarnedBonusSpeed":{"type":"float","offset":"0x14"}},"functions":{}}

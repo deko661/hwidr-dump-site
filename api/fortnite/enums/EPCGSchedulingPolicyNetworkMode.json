@@ -1,0 +1,1 @@
+{"name":"EPCGSchedulingPolicyNetworkMode","values":{"Client":"0","All":"1","None":"2","MultiLineText":"3"},"content":"// Enum /Script/PCG.EPCGSchedulingPolicyNetworkMode\nenum class EPCGSchedulingPolicyNetworkMode : uint8_t\n{\n\tClient = 0,\n\tAll = 1,\n\tNone = 2,\n\tMultiLineText = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ECatalogRequirementType","values":{"RequireFulfillment":"0","RequireItemOwnership":"1","ECatalogRequirementType_MAX":"2","NotOnSale":"4"},"content":"// Enum /Script/GameSubCatalog.ECatalogRequirementType\nenum class ECatalogRequirementType : uint8_t\n{\n\tRequireFulfillment = 0,\n\tRequireItemOwnership = 1,\n\tECatalogRequirementType_MAX = 2,\n\tNotOnSale = 4,\n};"}

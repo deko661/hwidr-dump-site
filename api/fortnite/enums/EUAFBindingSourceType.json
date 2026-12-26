@@ -1,0 +1,1 @@
+{"name":"EUAFBindingSourceType","values":{"Variable":"2","Function":"1","EUAFBindingTargetType_MAX":"3"},"content":"// Enum /Script/UAF.EUAFBindingSourceType\nenum class EUAFBindingSourceType : uint8_t\n{\n\tVariable = 0,\n\tFunction = 1,\n\tVariable = 2,\n\tEUAFBindingTargetType_MAX = 3,\n};"}

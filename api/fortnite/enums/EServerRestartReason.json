@@ -1,0 +1,1 @@
+{"name":"EServerRestartReason","values":{"HotfixApplied":"0","BeaconJoinDelayRestart":"1","EServerRestartReason_MAX":"2","Stable":"4"},"content":"// Enum /Script/FortniteGame.EServerRestartReason\nenum class EServerRestartReason : uint8_t\n{\n\tHotfixApplied = 0,\n\tBeaconJoinDelayRestart = 1,\n\tEServerRestartReason_MAX = 2,\n\tStable = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EStandardToolContextMaterials","values":{"VertexColorMaterial":"1","Icosahedron":"2"},"content":"// Enum /Script/InteractiveToolsFramework.EStandardToolContextMaterials\nenum class EStandardToolContextMaterials : uint8_t\n{\n\tVertexColorMaterial = 1,\n\tIcosahedron = 2,\n};"}

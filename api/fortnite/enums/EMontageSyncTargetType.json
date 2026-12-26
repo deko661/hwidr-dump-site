@@ -1,0 +1,1 @@
+{"name":"EMontageSyncTargetType","values":{"Pet":"0","Weapon":"1","OffhandWeapon":"2"},"content":"// Enum /Script/FortniteGame.EMontageSyncTargetType\nenum class EMontageSyncTargetType : uint8_t\n{\n\tPet = 0,\n\tWeapon = 1,\n\tOffhandWeapon = 2,\n};"}

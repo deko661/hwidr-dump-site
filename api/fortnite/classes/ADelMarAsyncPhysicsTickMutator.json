@@ -1,0 +1,1 @@
+{"name":"ADelMarAsyncPhysicsTickMutator","parent":"ADelMarMutator","size":"0x308","members":{"pad_2e6":{"type":"uint8_t","offset":"0x2e6"},"AsyncTickRate":{"type":"float","offset":"0x2f0"},"pad_2f4":{"type":"uint8_t","offset":"0x2f4"}},"functions":{}}

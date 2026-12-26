@@ -1,0 +1,1 @@
+{"name":"CosmeticCustomizableObjectTransformParameter","parent":"","size":"0x70","members":{"ParameterName":{"type":"class FString","offset":"0x0"},"ParameterValue":{"type":"struct FTransform","offset":"0x10"}},"functions":{}}

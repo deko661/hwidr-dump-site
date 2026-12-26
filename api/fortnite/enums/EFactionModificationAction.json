@@ -1,0 +1,1 @@
+{"name":"EFactionModificationAction","values":{"ExclusiveSet":"0","Remove":"1","Encounter":"2","Always":"3"},"content":"// Enum /Script/EncountersRuntime.EFactionModificationAction\nenum class EFactionModificationAction : uint8_t\n{\n\tExclusiveSet = 0,\n\tRemove = 1,\n\tEncounter = 2,\n\tAlways = 3,\n};"}

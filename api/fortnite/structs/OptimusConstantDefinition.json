@@ -1,0 +1,1 @@
+{"name":"OptimusConstantDefinition","parent":"","size":"0x20","members":{"ReferencedConstant":{"type":"struct FOptimusConstantIdentifier","offset":"0x0"},"pad_c":{"type":"uint8_t","offset":"0xc"},"Expression":{"type":"class FString","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"E_EEquipType","values":{"Equip":"0","Unequip":"1","AutoEquip":"2","Count":"3","EEquipType_MAX":"4"},"content":"// Object index 18261\n    enum class E_EEquipType : std::uint8_t\n    {\n        Equip = 0,\n        Unequip = 1,\n        AutoEquip = 2,\n        Count = 3,\n        EEquipType_MAX = 4,\n    };"}

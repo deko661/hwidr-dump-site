@@ -1,0 +1,1 @@
+{"name":"MoverResolvedWarpTarget","parent":"","size":"0x40","members":{"Name":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Location":{"type":"struct FVector","offset":"0x8"},"Rotation":{"type":"struct FQuat","offset":"0x20"}},"functions":{}}

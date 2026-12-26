@@ -1,0 +1,1 @@
+{"name":"EGravityGunHolderState","values":{"Invalid":"0","Catching":"1","Detached":"2","Normal":"4","VeryLow":"5"},"content":"// Enum /Script/FortniteGame.EGravityGunHolderState\nenum class EGravityGunHolderState : uint8_t\n{\n\tInvalid = 0,\n\tCatching = 1,\n\tDetached = 2,\n\tNormal = 4,\n\tVeryLow = 5,\n};"}

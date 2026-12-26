@@ -1,0 +1,1 @@
+{"name":"FUserOptionDefinitionColorValueEntry","parent":"FTableRowBase","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Value":{"type":"struct FLinearColor","offset":"0x8"},"DisplayName":{"type":"class FText","offset":"0x18"},"GrantedContextTags":{"type":"struct FGameplayTagContainer","offset":"0x28"}},"functions":{}}

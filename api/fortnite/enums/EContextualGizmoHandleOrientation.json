@@ -1,0 +1,1 @@
+{"name":"EContextualGizmoHandleOrientation","values":{"AxisAligned":"0","AxisAlignedFacingCamera":"1","EContextualGizmoHandleOrientation_MAX":"2"},"content":"// Enum /Script/NaliSnap.EContextualGizmoHandleOrientation\nenum class EContextualGizmoHandleOrientation : uint8_t\n{\n\tAxisAligned = 0,\n\tAxisAlignedFacingCamera = 1,\n\tEContextualGizmoHandleOrientation_MAX = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ETargetingAOEShape","values":{"Box":"0","Sphere":"1","SourceComponent":"2","CreateAccountCompleted":"3","Line":"4","Capsule":"5"},"content":"// Enum /Script/TargetingSystem.ETargetingAOEShape\nenum class ETargetingAOEShape : uint8_t\n{\n\tBox = 0,\n\tSphere = 1,\n\tSourceComponent = 2,\n\tCreateAccountCompleted = 3,\n\tLine = 4,\n\tCapsule = 5,\n};"}

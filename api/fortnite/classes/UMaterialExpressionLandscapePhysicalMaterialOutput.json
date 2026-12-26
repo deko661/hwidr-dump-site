@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionLandscapePhysicalMaterialOutput","parent":"UMaterialExpressionCustomOutput","size":"0xc0","members":{"Inputs":{"type":"struct TArray<struct FPhysicalMaterialInput>","offset":"0xb0"}},"functions":{}}

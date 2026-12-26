@@ -1,0 +1,1 @@
+{"name":"UQuestUICompatibilityVM","parent":"UQuestUIBaseContentVM","size":"0x140","members":{"pad_a9":{"type":"uint8_t","offset":"0xa9"},"DisplayName":{"type":"class FText","offset":"0x120"},"DebugWarning":{"type":"class FText","offset":"0x130"}},"functions":{}}

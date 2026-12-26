@@ -1,0 +1,1 @@
+{"name":"EShareActorWithMask","values":{"None":"0","AllTeam":"1","EShareActorWithMask_MAX":"2"},"content":"// Enum /Script/FortniteGame.EShareActorWithMask\nenum class EShareActorWithMask : uint8_t\n{\n\tNone = 0,\n\tAllTeam = 1,\n\tEShareActorWithMask_MAX = 2,\n};"}

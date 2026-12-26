@@ -1,0 +1,1 @@
+{"name":"EDeviceCableActivatedState","values":{"Active":"0","EDeviceCableActivatedState_MAX":"1","Free":"2"},"content":"// Enum /Script/FMDeviceCablesRuntime.EDeviceCableActivatedState\nenum class EDeviceCableActivatedState : uint8_t\n{\n\tActive = 0,\n\tEDeviceCableActivatedState_MAX = 1,\n\tFree = 2,\n};"}

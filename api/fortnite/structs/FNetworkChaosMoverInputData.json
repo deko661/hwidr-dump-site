@@ -1,0 +1,1 @@
+{"name":"FNetworkChaosMoverInputData","parent":"FNetworkPhysicsData","size":"0x40","members":{"pad_c":{"type":"uint8_t","offset":"0xc"},"InputCmdContext":{"type":"struct FMoverInputCmdContext","offset":"0x30"}},"functions":{}}

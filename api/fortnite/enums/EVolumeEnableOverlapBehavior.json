@@ -1,0 +1,1 @@
+{"name":"EVolumeEnableOverlapBehavior","values":{"Never":"0","Always":"1","Off":"2","Music":"3"},"content":"// Enum /Script/FNE_VolumeRuntime.EVolumeEnableOverlapBehavior\nenum class EVolumeEnableOverlapBehavior : uint8_t\n{\n\tNever = 0,\n\tAlways = 1,\n\tOff = 2,\n\tMusic = 3,\n};"}

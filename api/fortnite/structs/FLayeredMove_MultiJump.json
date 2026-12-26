@@ -1,0 +1,1 @@
+{"name":"FLayeredMove_MultiJump","parent":"FLayeredMoveBase","size":"0x50","members":{"MaximumInAirJumps":{"type":"int32_t","offset":"0x38"},"UpwardsSpeed":{"type":"float","offset":"0x3c"},"JumpsInAirRemaining":{"type":"int32_t","offset":"0x40"},"pad_44":{"type":"uint8_t","offset":"0x44"},"TimeOfLastJumpMS":{"type":"double","offset":"0x48"}},"functions":{}}

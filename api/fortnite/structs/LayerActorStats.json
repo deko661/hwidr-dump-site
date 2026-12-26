@@ -1,0 +1,1 @@
+{"name":"LayerActorStats","parent":"","size":"0x10","members":{"Type":{"type":"class UObject*","offset":"0x0"},"Total":{"type":"int32_t","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UCrewItemShopDataVM","parent":"UMVVMViewModelBase","size":"0x90","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"HighlightText":{"type":"class FText","offset":"0x68"},"HighlightIntensity":{"type":"enum class EViolatorIntensity","offset":"0x78"},"pad_79":{"type":"uint8_t","offset":"0x79"},"TileImageURL":{"type":"class FString","offset":"0x80"}},"functions":{}}

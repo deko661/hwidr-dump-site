@@ -1,0 +1,1 @@
+{"name":"ESceneCaptureModeGroup","values":{"ViewModes":"0","Buffer":"1","GameViewport":"2","ESceneCaptureRecordingSource_MAX":"3"},"content":"// Enum /Script/SceneCaptureToolset.ESceneCaptureModeGroup\nenum class ESceneCaptureModeGroup : uint8_t\n{\n\tViewModes = 0,\n\tBuffer = 1,\n\tGameViewport = 2,\n\tESceneCaptureRecordingSource_MAX = 3,\n};"}

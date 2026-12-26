@@ -1,0 +1,1 @@
+{"name":"EBTFlowAbortMode","values":{"None":"0","Self":"1","EBTFlowAbortMode_MAX":"2","Succeeded":"4"},"content":"// Enum /Script/AIModule.EBTFlowAbortMode\nenum class EBTFlowAbortMode : uint8_t\n{\n\tNone = 0,\n\tSelf = 1,\n\tEBTFlowAbortMode_MAX = 2,\n\tSucceeded = 4,\n};"}

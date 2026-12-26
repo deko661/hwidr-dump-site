@@ -1,0 +1,1 @@
+{"name":"UPanningFramingCameraNode","parent":"UBaseFramingCameraNode","size":"0x1a0","members":{"CanPanLaterally":{"type":"struct FBooleanCameraParameter","offset":"0x180"},"CanPanVertically":{"type":"struct FBooleanCameraParameter","offset":"0x190"}},"functions":{}}

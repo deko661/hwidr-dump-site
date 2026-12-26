@@ -1,0 +1,1 @@
+{"name":"ItemGuidAndCount","parent":"","size":"0x14","members":{"Count":{"type":"int32_t","offset":"0x0"},"ItemGuid":{"type":"struct FGuid","offset":"0x4"}},"functions":{}}

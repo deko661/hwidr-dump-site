@@ -1,0 +1,1 @@
+{"name":"EGiftBoxDeferralBehavior","values":{"NotSet":"0","LoginFlow":"1","Default":"2","Hidden":"3"},"content":"// Enum /Script/FortniteGame.EGiftBoxDeferralBehavior\nenum class EGiftBoxDeferralBehavior : uint8_t\n{\n\tNotSet = 0,\n\tLoginFlow = 1,\n\tDefault = 2,\n\tHidden = 3,\n};"}

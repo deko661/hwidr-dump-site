@@ -1,0 +1,1 @@
+{"name":"FRigUnit_BinaryQuaternionOp","parent":"FRigUnit","size":"0x70","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Argument0":{"type":"struct FQuat","offset":"0x10"},"Argument1":{"type":"struct FQuat","offset":"0x30"},"Result":{"type":"struct FQuat","offset":"0x50"}},"functions":{}}

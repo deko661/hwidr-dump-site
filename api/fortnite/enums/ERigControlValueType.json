@@ -1,0 +1,1 @@
+{"name":"ERigControlValueType","values":{"Initial":"0","Minimum":"1","ERigControlValueType_MAX":"2","Unknown":"4"},"content":"// Enum /Script/ControlRig.ERigControlValueType\nenum class ERigControlValueType : uint8_t\n{\n\tInitial = 0,\n\tMinimum = 1,\n\tERigControlValueType_MAX = 2,\n\tUnknown = 4,\n};"}

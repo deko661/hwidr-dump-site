@@ -1,0 +1,1 @@
+{"name":"UGenericFortPrioritizedWidgetBase","parent":"UFortHUDElementWidget","size":"0x3b8","members":{"pad_370":{"type":"uint8_t","offset":"0x370"},"PrioritizationData":{"type":"struct FFortPrioritizedWidgetData","offset":"0x3b0"},"pad_3b2":{"type":"uint8_t","offset":"0x3b2"}},"functions":{}}

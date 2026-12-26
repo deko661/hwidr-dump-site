@@ -1,0 +1,1 @@
+{"name":"FortEvent_BrightCalmChampionSquadWiped","parent":"","size":"0x18","members":{"Champion":{"type":"class APlayerState*","offset":"0x0"},"Squad":{"type":"struct TArray<class APlayerState*>","offset":"0x8"}},"functions":{}}

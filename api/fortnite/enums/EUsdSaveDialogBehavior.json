@@ -1,0 +1,1 @@
+{"name":"EUsdSaveDialogBehavior","values":{"NeverSave":"0","ShowPrompt":"1","YAxis":"2","EUsdUpAxis_MAX":"3"},"content":"// Enum /Script/USDClasses.EUsdSaveDialogBehavior\nenum class EUsdSaveDialogBehavior : uint8_t\n{\n\tNeverSave = 0,\n\tShowPrompt = 1,\n\tYAxis = 2,\n\tEUsdUpAxis_MAX = 3,\n};"}

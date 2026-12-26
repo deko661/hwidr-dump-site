@@ -1,0 +1,1 @@
+{"name":"FWaxPlayerDataArray","parent":"FFastArraySerializer","size":"0x60","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"OwningMutator":{"type":"class AFortAthenaMutator_Wax*","offset":"0x48"},"Entries":{"type":"struct TArray<struct FWaxPlayerDataEntry>","offset":"0x50"}},"functions":{}}

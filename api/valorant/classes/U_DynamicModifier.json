@@ -1,0 +1,1 @@
+{"name":"U_DynamicModifier","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"Apply":{"offset":"","flags":""},"GetAssetPaths":{"offset":"","flags":""},"K2_Apply":{"offset":"","flags":""},"K2_GetAssetPaths":{"offset":"","flags":""}}}

@@ -1,0 +1,1 @@
+{"name":"CachedAnimRelevancyData","parent":"","size":"0x14","members":{"StateMachineName":{"type":"struct FName","offset":"0x0"},"StateName":{"type":"struct FName","offset":"0x4"},"pad_8":{"type":"uint8_t","offset":"0x8"}},"functions":{}}

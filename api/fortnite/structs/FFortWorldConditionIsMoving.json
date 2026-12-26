@@ -1,0 +1,1 @@
+{"name":"FFortWorldConditionIsMoving","parent":"FWorldConditionPawnBase","size":"0x48","members":{"SpeedThreshold":{"type":"struct FScalableFloat","offset":"0x18"},"Operation":{"type":"uint8_t","offset":"0x40"},"pad_41":{"type":"uint8_t","offset":"0x41"}},"functions":{}}

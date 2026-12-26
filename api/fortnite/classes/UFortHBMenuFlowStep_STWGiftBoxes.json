@@ -1,0 +1,1 @@
+{"name":"UFortHBMenuFlowStep_STWGiftBoxes","parent":"UFortHBMenuFlowStep","size":"0x90","members":{"PendingRemovalGiftBoxes":{"type":"struct TArray<class UFortGiftBoxItem*>","offset":"0x48"},"pad_58":{"type":"uint8_t","offset":"0x58"}},"functions":{}}

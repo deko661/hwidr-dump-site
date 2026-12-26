@@ -1,0 +1,1 @@
+{"name":"EFortMemberConnectionState","values":{"Open":"0","Connected":"1","EFortMemberConnectionState_MAX":"2","Default":"4"},"content":"// Enum /Script/FortniteUI.EFortMemberConnectionState\nenum class EFortMemberConnectionState : uint8_t\n{\n\tOpen = 0,\n\tConnected = 1,\n\tEFortMemberConnectionState_MAX = 2,\n\tDefault = 4,\n};"}

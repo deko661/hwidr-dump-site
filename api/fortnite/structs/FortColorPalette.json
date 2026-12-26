@@ -1,0 +1,1 @@
+{"name":"FortColorPalette","parent":"","size":"0x50","members":{"Color1":{"type":"struct FLinearColor","offset":"0x0"},"Color2":{"type":"struct FLinearColor","offset":"0x10"},"Color3":{"type":"struct FLinearColor","offset":"0x20"},"Color4":{"type":"struct FLinearColor","offset":"0x30"},"Color5":{"type":"struct FLinearColor","offset":"0x40"}},"functions":{}}

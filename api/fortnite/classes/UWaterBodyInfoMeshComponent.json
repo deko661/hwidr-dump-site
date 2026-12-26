@@ -1,0 +1,1 @@
+{"name":"UWaterBodyInfoMeshComponent","parent":"UWaterBodyMeshComponent","size":"0x6c0","members":{"pad_690":{"type":"uint8_t","offset":"0x690"},"bIsDilatedMesh":{"type":"bool","offset":"0x6b0"},"bIsConservativeRasterCompatible":{"type":"bool","offset":"0x6b1"},"pad_6b2":{"type":"uint8_t","offset":"0x6b2"}},"functions":{}}

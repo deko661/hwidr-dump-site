@@ -1,0 +1,1 @@
+{"name":"ESlatePostResolution","values":{"Full":"0","ESlatePostResolution_MAX":"1","None":"2"},"content":"// Enum /Script/SlateRHIRenderer.ESlatePostResolution\nenum class ESlatePostResolution : uint8_t\n{\n\tFull = 0,\n\tESlatePostResolution_MAX = 1,\n\tNone = 2,\n};"}

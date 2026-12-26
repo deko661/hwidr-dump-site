@@ -1,0 +1,1 @@
+{"name":"UFortPickupInteractOverrideComponent_ModdableWeapons","parent":"UFortPickupInteractOverrideComponent","size":"0xe8","members":{"pad_d2":{"type":"uint8_t","offset":"0xd2"},"OnAttemptSecondInteractDelegate":{"type":"struct FMulticastScriptDelegate","offset":"0xd8"}},"functions":{}}

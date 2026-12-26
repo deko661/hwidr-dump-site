@@ -1,0 +1,1 @@
+{"name":"IKRigGoalInput","parent":"","size":"0x80","members":{"GoalName":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Transform":{"type":"struct FTransform","offset":"0x10"},"PositionAlpha":{"type":"double","offset":"0x70"},"RotationAlpha":{"type":"double","offset":"0x78"}},"functions":{}}

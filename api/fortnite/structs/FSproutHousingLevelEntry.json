@@ -1,0 +1,1 @@
+{"name":"FSproutHousingLevelEntry","parent":"FFastArraySerializerItem","size":"0xa0","members":{"pad_c":{"type":"uint8_t","offset":"0xc"},"Value":{"type":"struct FSproutHousingLevel","offset":"0x10"}},"functions":{}}

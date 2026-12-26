@@ -1,0 +1,1 @@
+{"name":"UFortWeaponComponent_TargetModeSelector_Zoom","parent":"UFortWeaponComponent_TargetModeSelector","size":"0x190","members":{"pad_168":{"type":"uint8_t","offset":"0x168"},"MaterialLerpInfo":{"type":"struct TArray<struct FMaterialParamterLerpInfo>","offset":"0x180"}},"functions":{}}

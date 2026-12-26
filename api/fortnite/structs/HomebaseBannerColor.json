@@ -1,0 +1,1 @@
+{"name":"HomebaseBannerColor","parent":"","size":"0x20","members":{"PrimaryColor":{"type":"struct FLinearColor","offset":"0x0"},"SecondaryColor":{"type":"struct FLinearColor","offset":"0x10"}},"functions":{}}

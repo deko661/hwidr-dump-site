@@ -1,0 +1,1 @@
+{"name":"UFortBTTask_InjectionPoint","parent":"UBTTaskNode","size":"0x98","members":{"pad_69":{"type":"uint8_t","offset":"0x69"},"InjectionTag":{"type":"struct FGameplayTag","offset":"0x70"},"pad_74":{"type":"uint8_t","offset":"0x74"},"InjectedAction":{"type":"struct FValueOrBBKey_Object","offset":"0x78"}},"functions":{}}

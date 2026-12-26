@@ -1,0 +1,1 @@
+{"name":"EShallowWaterCollisionContextType","values":{"Pawn":"0","Custom":"1","Concatenate":"2","Mix":"3"},"content":"// Enum /Script/WaterAdvanced.EShallowWaterCollisionContextType\nenum class EShallowWaterCollisionContextType : uint8_t\n{\n\tPawn = 0,\n\tCustom = 1,\n\tConcatenate = 2,\n\tMix = 3,\n};"}

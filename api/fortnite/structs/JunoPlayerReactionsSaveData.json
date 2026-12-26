@@ -1,0 +1,1 @@
+{"name":"JunoPlayerReactionsSaveData","parent":"","size":"0x20","members":{"TriggeredReactionRowNames":{"type":"struct TArray<struct FName>","offset":"0x0"},"QuestData":{"type":"struct TArray<struct FPersistenceFrameworkSaveData_Quest>","offset":"0x10"}},"functions":{}}

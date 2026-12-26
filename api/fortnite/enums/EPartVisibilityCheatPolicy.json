@@ -1,0 +1,1 @@
+{"name":"EPartVisibilityCheatPolicy","values":{"LocalPawn":"0","AllPawns":"1","PartyMemberBanned":"2","EPartyMemberBanReadyUpErrors_MAX":"3"},"content":"// Enum /Script/FortniteGame.EPartVisibilityCheatPolicy\nenum class EPartVisibilityCheatPolicy : uint8_t\n{\n\tLocalPawn = 0,\n\tAllPawns = 1,\n\tPartyMemberBanned = 2,\n\tEPartyMemberBanReadyUpErrors_MAX = 3,\n};"}

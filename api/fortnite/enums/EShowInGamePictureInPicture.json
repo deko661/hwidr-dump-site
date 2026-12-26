@@ -1,0 +1,1 @@
+{"name":"EShowInGamePictureInPicture","values":{"Default":"0","Show":"1","Total":"2","Off":"3"},"content":"// Enum /Script/FortniteGame.EShowInGamePictureInPicture\nenum class EShowInGamePictureInPicture : uint8_t\n{\n\tDefault = 0,\n\tShow = 1,\n\tTotal = 2,\n\tOff = 3,\n};"}

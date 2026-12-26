@@ -1,0 +1,1 @@
+{"name":"UAthenaTrapAIPerceptionStimuliSourceComponent","parent":"AIPerceptionStimuliSourceComponent","size":"0xe8","members":{"TrapDiscoverabilityMap":{"type":"uint8_t>","offset":"0xd0"},"pad_e1":{"type":"uint8_t","offset":"0xe1"},"bEnablePerceptionSystemOnTrap":{"type":"bool","offset":"0xe0"}},"functions":{}}

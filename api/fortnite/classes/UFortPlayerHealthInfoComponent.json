@@ -1,0 +1,1 @@
+{"name":"UFortPlayerHealthInfoComponent","parent":"UActorComponent","size":"0xd8","members":{"TeamHealthInfoArray":{"type":"struct TArray<struct TWeakObjectPtr<class UObject>>","offset":"0xb8"},"pad_c8":{"type":"uint8_t","offset":"0xc8"}},"functions":{}}

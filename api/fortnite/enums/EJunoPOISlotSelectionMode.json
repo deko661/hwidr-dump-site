@@ -1,0 +1,1 @@
+{"name":"EJunoPOISlotSelectionMode","values":{"Default":"0","CosmeticPOI":"1","Success":"2","EJunoRemovePOIResult_MAX":"3"},"content":"// Enum /Script/JunoProceduralWorld.EJunoPOISlotSelectionMode\nenum class EJunoPOISlotSelectionMode : uint8_t\n{\n\tDefault = 0,\n\tCosmeticPOI = 1,\n\tSuccess = 2,\n\tEJunoRemovePOIResult_MAX = 3,\n};"}

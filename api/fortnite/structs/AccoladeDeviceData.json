@@ -1,0 +1,1 @@
+{"name":"AccoladeDeviceData","parent":"","size":"0x40","members":{"Guid":{"type":"class FString","offset":"0x0"},"Name":{"type":"class FString","offset":"0x10"},"Description":{"type":"class FString","offset":"0x20"},"Weight":{"type":"class FString","offset":"0x30"}},"functions":{}}

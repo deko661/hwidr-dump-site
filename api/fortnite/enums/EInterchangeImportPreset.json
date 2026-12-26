@@ -1,0 +1,1 @@
+{"name":"EInterchangeImportPreset","values":{"Never":"0","Reimport":"1","EInterchangeImportPreset_MAX":"2","Cancel":"4"},"content":"// Enum /Script/InterchangeEngine.EInterchangeImportPreset\nenum class EInterchangeImportPreset : uint8_t\n{\n\tNever = 0,\n\tReimport = 1,\n\tEInterchangeImportPreset_MAX = 2,\n\tCancel = 4,\n};"}

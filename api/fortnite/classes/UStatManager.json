@@ -1,0 +1,1 @@
+{"name":"UStatManager","parent":"UBaseStatManager","size":"0x60","members":{"pad_50":{"type":"uint8_t","offset":"0x50"}},"functions":{}}

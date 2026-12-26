@@ -1,0 +1,1 @@
+{"name":"UAthenaBroadcastGamePhaseWidget","parent":"UAthenaGamePhaseWidgetBase","size":"0x3d8","members":{"pad_38c":{"type":"uint8_t","offset":"0x38c"},"MinigameOverride":{"type":"class AFortMinigame*","offset":"0x3d0"}},"functions":{}}

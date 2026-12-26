@@ -1,0 +1,1 @@
+{"name":"SimpleVideoEncoderConfig","parent":"","size":"0x14","members":{"Width":{"type":"int32_t","offset":"0x0"},"Height":{"type":"int32_t","offset":"0x4"},"TargetFramerate":{"type":"int32_t","offset":"0x8"},"targetBitrate":{"type":"int32_t","offset":"0xc"},"MaxBitrate":{"type":"int32_t","offset":"0x10"}},"functions":{}}

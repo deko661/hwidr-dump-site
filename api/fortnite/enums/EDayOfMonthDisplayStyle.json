@@ -1,0 +1,1 @@
+{"name":"EDayOfMonthDisplayStyle","values":{"Numeric":"0","EDayOfMonthDisplayStyle_MAX":"1","Island":"2"},"content":"// Enum /Script/FortniteUI.EDayOfMonthDisplayStyle\nenum class EDayOfMonthDisplayStyle : uint8_t\n{\n\tNumeric = 0,\n\tEDayOfMonthDisplayStyle_MAX = 1,\n\tIsland = 2,\n};"}

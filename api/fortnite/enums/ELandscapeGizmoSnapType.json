@@ -1,0 +1,1 @@
+{"name":"ELandscapeGizmoSnapType","values":{"None":"0","Texel":"1","LGT_None":"2","LGT_Weight":"3"},"content":"// Enum /Script/Landscape.ELandscapeGizmoSnapType\nenum class ELandscapeGizmoSnapType : uint8_t\n{\n\tNone = 0,\n\tTexel = 1,\n\tLGT_None = 2,\n\tLGT_Weight = 3,\n};"}

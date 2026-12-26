@@ -1,0 +1,1 @@
+{"name":"EPlayerMappableKeySettingBehaviors","values":{"InheritSettingsFromAction":"0","IgnoreSettings":"1","None":"2","Triggered":"3"},"content":"// Enum /Script/EnhancedInput.EPlayerMappableKeySettingBehaviors\nenum class EPlayerMappableKeySettingBehaviors : uint8_t\n{\n\tInheritSettingsFromAction = 0,\n\tIgnoreSettings = 1,\n\tNone = 2,\n\tTriggered = 3,\n};"}

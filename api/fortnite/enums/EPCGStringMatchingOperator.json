@@ -1,0 +1,1 @@
+{"name":"EPCGStringMatchingOperator","values":{"Equal":"0","Matches":"1","ExtractRootOnly":"2","Extract":"3"},"content":"// Enum /Script/PCG.EPCGStringMatchingOperator\nenum class EPCGStringMatchingOperator : uint8_t\n{\n\tEqual = 0,\n\tMatches = 1,\n\tExtractRootOnly = 2,\n\tExtract = 3,\n};"}

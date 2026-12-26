@@ -1,0 +1,1 @@
+{"name":"U_EndMatchCallbackProxy","parent":"","size":"0x88","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"OnSuccess":{"type":"std::uint8_t","offset":"0x38"},"OnFailure":{"type":"std::uint8_t","offset":"0x48"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"EndMatch":{"offset":"","flags":""}}}

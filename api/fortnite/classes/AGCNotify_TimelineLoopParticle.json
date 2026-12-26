@@ -1,0 +1,1 @@
+{"name":"AGCNotify_TimelineLoopParticle","parent":"AGameplayCueNotify_Looping","size":"0xe70","members":{"pad_e58":{"type":"uint8_t","offset":"0xe58"},"SpawnedInstances":{"type":"uint8_t>","offset":"0xe60"}},"functions":{}}

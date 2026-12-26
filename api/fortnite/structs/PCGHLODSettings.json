@@ -1,0 +1,1 @@
+{"name":"PCGHLODSettings","parent":"","size":"0x10","members":{"HLODSourceType":{"type":"enum class EPCGHLODSource","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"HLODLayer":{"type":"class UHLODLayer*","offset":"0x8"}},"functions":{}}

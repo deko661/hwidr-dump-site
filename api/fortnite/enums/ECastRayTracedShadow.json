@@ -1,0 +1,1 @@
+{"name":"ECastRayTracedShadow","values":{"Disabled":"0","Enabled":"1","ConstantSamplesPerEntry":"2","EChunkSeekTableMode_MAX":"3"},"content":"// Enum /Script/Engine.ECastRayTracedShadow\nenum class ECastRayTracedShadow : uint8_t\n{\n\tDisabled = 0,\n\tEnabled = 1,\n\tConstantSamplesPerEntry = 2,\n\tEChunkSeekTableMode_MAX = 3,\n};"}

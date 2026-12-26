@@ -1,0 +1,1 @@
+{"name":"EFortBuffState","values":{"NoChange":"0","Worse":"1","Never":"2","Always":"3"},"content":"// Enum /Script/FortniteUI.EFortBuffState\nenum class EFortBuffState : uint8_t\n{\n\tNoChange = 0,\n\tWorse = 1,\n\tNever = 2,\n\tAlways = 3,\n};"}

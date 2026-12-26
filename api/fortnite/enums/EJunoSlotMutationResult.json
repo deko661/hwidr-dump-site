@@ -1,0 +1,1 @@
+{"name":"EJunoSlotMutationResult","values":{"Skip":"0","Remove":"1","EJunoSlotMutationResult_MAX":"2","PlacementDefault":"4"},"content":"// Enum /Script/JunoProceduralWorld.EJunoSlotMutationResult\nenum class EJunoSlotMutationResult : uint8_t\n{\n\tSkip = 0,\n\tRemove = 1,\n\tEJunoSlotMutationResult_MAX = 2,\n\tPlacementDefault = 4,\n};"}

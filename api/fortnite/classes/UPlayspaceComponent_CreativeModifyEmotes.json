@@ -1,0 +1,1 @@
+{"name":"UPlayspaceComponent_CreativeModifyEmotes","parent":"UFortPlayspaceComponent","size":"0x158","members":{"pad_109":{"type":"uint8_t","offset":"0x109"},"EmoteDataRegistryName":{"type":"struct FName","offset":"0x150"},"pad_154":{"type":"uint8_t","offset":"0x154"}},"functions":{}}

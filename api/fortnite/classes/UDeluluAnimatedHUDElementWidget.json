@@ -1,0 +1,1 @@
+{"name":"UDeluluAnimatedHUDElementWidget","parent":"UFortHUDElementWidget","size":"0x3a0","members":{"pad_370":{"type":"uint8_t","offset":"0x370"},"Anim_Intro":{"type":"class UWidgetAnimation*","offset":"0x390"},"Anim_Outro":{"type":"class UWidgetAnimation*","offset":"0x398"}},"functions":{}}

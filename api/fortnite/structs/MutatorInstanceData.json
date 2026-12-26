@@ -1,0 +1,1 @@
+{"name":"MutatorInstanceData","parent":"","size":"0x30","members":{"Target":{"type":"enum class EMutatorAddTarget","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"MutatorInstance":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x8"},"pad_28":{"type":"uint8_t","offset":"0x28"}},"functions":{}}

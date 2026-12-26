@@ -1,0 +1,1 @@
+{"name":"ViewportAnnotations","parent":"","size":"0x20","members":{"Grid":{"type":"struct FViewportGrid","offset":"0x0"},"pad_c":{"type":"uint8_t","offset":"0xc"},"LabeledActors":{"type":"struct TArray<struct FViewportLabel>","offset":"0x10"}},"functions":{}}

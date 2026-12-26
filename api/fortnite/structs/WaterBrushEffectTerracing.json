@@ -1,0 +1,1 @@
+{"name":"WaterBrushEffectTerracing","parent":"","size":"0x14","members":{"TerraceAlpha":{"type":"float","offset":"0x0"},"TerraceSpacing":{"type":"float","offset":"0x4"},"TerraceSmoothness":{"type":"float","offset":"0x8"},"MaskLength":{"type":"float","offset":"0xc"},"MaskStartOffset":{"type":"float","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ItemPreviewCameraSettings","parent":"","size":"0x38","members":{"CameraOffset":{"type":"struct FVector","offset":"0x0"},"CameraRotation":{"type":"struct FRotator","offset":"0x18"},"FieldOfView":{"type":"float","offset":"0x30"},"pad_34":{"type":"uint8_t","offset":"0x34"}},"functions":{}}

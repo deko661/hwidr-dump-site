@@ -1,0 +1,1 @@
+{"name":"UProceduralCylinderToolProperties","parent":"UProceduralShapeToolProperties","size":"0x88","members":{"pad_73":{"type":"uint8_t","offset":"0x73"},"Radius":{"type":"float","offset":"0x78"},"Height":{"type":"float","offset":"0x7c"},"RadialSlices":{"type":"int32_t","offset":"0x80"},"HeightSubdivisions":{"type":"int32_t","offset":"0x84"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EARCaptureType","values":{"Camera":"0","SpatialMapping":"1","HandMesh":"2"},"content":"// Enum /Script/AugmentedReality.EARCaptureType\nenum class EARCaptureType : uint8_t\n{\n\tCamera = 0,\n\tSpatialMapping = 1,\n\tHandMesh = 2,\n};"}

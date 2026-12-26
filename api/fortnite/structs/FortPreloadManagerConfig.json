@@ -1,0 +1,1 @@
+{"name":"FortPreloadManagerConfig","parent":"","size":"0x40","members":{"ProductTagsAllowed":{"type":"struct FGameplayTagContainer","offset":"0x0"},"ProductTagsDisallowed":{"type":"struct FGameplayTagContainer","offset":"0x20"}},"functions":{}}

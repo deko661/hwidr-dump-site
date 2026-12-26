@@ -1,0 +1,1 @@
+{"name":"EColorBlindMode","values":{"Off":"0","Protanope":"1","EColorBlindMode_MAX":"2","EColorSwatchType_Skin":"4"},"content":"// Enum /Script/FortniteGame.EColorBlindMode\nenum class EColorBlindMode : uint8_t\n{\n\tOff = 0,\n\tProtanope = 1,\n\tEColorBlindMode_MAX = 2,\n\tEColorSwatchType_Skin = 4,\n};"}

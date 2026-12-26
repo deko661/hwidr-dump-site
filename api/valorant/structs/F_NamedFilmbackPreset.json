@@ -1,0 +1,1 @@
+{"name":"F_NamedFilmbackPreset","parent":"","size":"0x20","members":{"Name":{"type":"FString","offset":"0x0"},"FilmbackSettings":{"type":"std::uint8_t","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

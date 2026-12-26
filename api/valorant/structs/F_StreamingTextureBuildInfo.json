@@ -1,0 +1,1 @@
+{"name":"F_StreamingTextureBuildInfo","parent":"","size":"0xC","members":{"PackedRelativeBox":{"type":"std::uint32_t","offset":"0x0"},"TextureLevelIndex":{"type":"std::int32_t","offset":"0x4"},"TexelFactor":{"type":"float","offset":"0x8"}},"functions":{}}

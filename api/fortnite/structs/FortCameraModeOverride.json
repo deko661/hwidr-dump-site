@@ -1,0 +1,1 @@
+{"name":"FortCameraModeOverride","parent":"","size":"0x10","members":{"OriginalClass":{"type":"class UFortCameraMode*","offset":"0x0"},"ClassOverride":{"type":"class UFortCameraMode*","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EProviderVectorOperators","values":{"Plus":"0","Times":"1","EProviderVectorOperators_MAX":"2"},"content":"// Enum /Script/FortniteGame.EProviderVectorOperators\nenum class EProviderVectorOperators : uint8_t\n{\n\tPlus = 0,\n\tTimes = 1,\n\tEProviderVectorOperators_MAX = 2,\n};"}

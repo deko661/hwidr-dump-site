@@ -1,0 +1,1 @@
+{"name":"ELogicStartSpecifier","values":{"LogicCanStart":"0","LogicIsPendingReplication":"1","ELogicStartSpecifier_MAX":"2","Front":"4"},"content":"// Enum /Script/ConditionalTransitionsRuntime.ELogicStartSpecifier\nenum class ELogicStartSpecifier : uint8_t\n{\n\tLogicCanStart = 0,\n\tLogicIsPendingReplication = 1,\n\tELogicStartSpecifier_MAX = 2,\n\tFront = 4,\n};"}

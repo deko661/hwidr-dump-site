@@ -1,0 +1,1 @@
+{"name":"EFortQueuedActionUserStatus","values":{"Succeeded":"0","WaitingForCloudRequest":"1","EFortQueuedActionUserStatus_MAX":"2"},"content":"// Enum /Script/FortniteGame.EFortQueuedActionUserStatus\nenum class EFortQueuedActionUserStatus : uint8_t\n{\n\tSucceeded = 0,\n\tWaitingForCloudRequest = 1,\n\tEFortQueuedActionUserStatus_MAX = 2,\n};"}

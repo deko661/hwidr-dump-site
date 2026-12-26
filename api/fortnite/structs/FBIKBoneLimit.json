@@ -1,0 +1,1 @@
+{"name":"FBIKBoneLimit","parent":"","size":"0x20","members":{"LimitType_X":{"type":"enum class EFBIKBoneLimitType","offset":"0x0"},"LimitType_Y":{"type":"enum class EFBIKBoneLimitType","offset":"0x1"},"LimitType_Z":{"type":"enum class EFBIKBoneLimitType","offset":"0x2"},"pad_3":{"type":"uint8_t","offset":"0x3"},"Limit":{"type":"struct FVector","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"GameplayCueNotify_InputDevicePropertyInfo","parent":"","size":"0x10","members":{"DeviceProperties":{"type":"struct TArray<class UInputDeviceProperty*>","offset":"0x0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"WeaponModItemDefinitionWeightData","parent":"","size":"0x48","members":{"WeaponMod":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"Weight":{"type":"struct FScalableFloat","offset":"0x20"}},"functions":{}}

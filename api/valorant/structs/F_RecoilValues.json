@@ -1,0 +1,1 @@
+{"name":"F_RecoilValues","parent":"","size":"0x8","members":{"Pitch":{"type":"float","offset":"0x0"},"Yaw":{"type":"float","offset":"0x4"}},"functions":{}}

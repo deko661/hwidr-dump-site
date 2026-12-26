@@ -1,0 +1,1 @@
+{"name":"JunoFogOfWarPersistenceFeatureData_InGameClass_PersistentInfo","parent":"","size":"0x20","members":{"FogOfWarSaveData":{"type":"struct FJunoFogOfWarSaveData","offset":"0x0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"E_ERemeshSmoothingType","values":{"Uniform":"0","Cotangent":"1","MeanValue":"2","ERemeshSmoothingType_MAX":"3"},"content":"// Object index 14601\n    enum class E_ERemeshSmoothingType : std::uint8_t\n    {\n        Uniform = 0,\n        Cotangent = 1,\n        MeanValue = 2,\n        ERemeshSmoothingType_MAX = 3,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"UJunoControllerRequirement_HasCompletedNumQuestObjectives","parent":"UFortControllerRequirement","size":"0x78","members":{"pad_29":{"type":"uint8_t","offset":"0x29"},"QuestDefinition":{"type":"struct FSoftObjectPath","offset":"0x30"},"RequiredCount":{"type":"struct FThresholdTestConfig","offset":"0x48"}},"functions":{}}

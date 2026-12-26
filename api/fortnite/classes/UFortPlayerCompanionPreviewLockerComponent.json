@@ -1,0 +1,1 @@
+{"name":"UFortPlayerCompanionPreviewLockerComponent","parent":"UActorComponent","size":"0x180","members":{"CompanionActorClass":{"type":"uint8_t","offset":"0xb8"},"CompanionActor":{"type":"class AFortPlayerCompanionPreviewActor*","offset":"0xd8"},"LockerOffset":{"type":"struct FTransform","offset":"0xe0"},"pad_140":{"type":"uint8_t","offset":"0x140"}},"functions":{}}

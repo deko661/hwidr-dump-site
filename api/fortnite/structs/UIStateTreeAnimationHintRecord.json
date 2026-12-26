@@ -1,0 +1,1 @@
+{"name":"UIStateTreeAnimationHintRecord","parent":"","size":"0x48","members":{"AnimationHints":{"type":"struct FGameplayTagContainer","offset":"0x0"},"IncompatibleAnimationHints":{"type":"struct FGameplayTagContainer","offset":"0x20"},"ProcessedFrame":{"type":"uint64_t","offset":"0x40"}},"functions":{}}

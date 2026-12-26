@@ -1,0 +1,1 @@
+{"name":"ELandscapePatchPriorityInitialization","values":{"AcquireHighest":"0","SmallIncrement":"1","ZeroToOne":"2","NativePackedHeight":"3"},"content":"// Enum /Script/LandscapePatch.ELandscapePatchPriorityInitialization\nenum class ELandscapePatchPriorityInitialization : uint8_t\n{\n\tAcquireHighest = 0,\n\tSmallIncrement = 1,\n\tZeroToOne = 2,\n\tNativePackedHeight = 3,\n};"}

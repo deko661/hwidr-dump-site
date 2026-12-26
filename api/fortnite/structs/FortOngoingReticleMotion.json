@@ -1,0 +1,1 @@
+{"name":"FortOngoingReticleMotion","parent":"","size":"0x358","members":{"SwayPacket":{"type":"struct FFortWeaponSwayPacket","offset":"0x0"},"DynamicMotion":{"type":"struct FFortDynamicMotionSettings","offset":"0x30"},"pad_330":{"type":"uint8_t","offset":"0x330"}},"functions":{}}

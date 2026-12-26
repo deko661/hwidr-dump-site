@@ -1,0 +1,1 @@
+{"name":"ENDISkelMesh_GpuMaxInfluences","values":{"AllowMax4":"0","Unlimited":"1","Full":"2","Limited_23_9":"3"},"content":"// Enum /Script/Niagara.ENDISkelMesh_GpuMaxInfluences\nenum class ENDISkelMesh_GpuMaxInfluences : uint8_t\n{\n\tAllowMax4 = 0,\n\tUnlimited = 1,\n\tFull = 2,\n\tLimited_23_9 = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UFabricCarouselViewModel","parent":"UFabricInteractableViewModel","size":"0x98","members":{"pad_8a":{"type":"uint8_t","offset":"0x8a"},"bPresetEnabled":{"type":"bool","offset":"0x90"},"bShowBorder":{"type":"bool","offset":"0x91"},"pad_92":{"type":"uint8_t","offset":"0x92"},"CurrentOptionIndex":{"type":"int32_t","offset":"0x94"}},"functions":{}}

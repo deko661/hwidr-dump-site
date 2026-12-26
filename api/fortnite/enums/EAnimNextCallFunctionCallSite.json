@@ -1,0 +1,1 @@
+{"name":"EAnimNextCallFunctionCallSite","values":{"BecomeRelevant":"0","PostUpdate":"1","Standard":"2","EAnimNextInjectionBlendMode_MAX":"3"},"content":"// Enum /Script/UAFAnimGraph.EAnimNextCallFunctionCallSite\nenum class EAnimNextCallFunctionCallSite : uint8_t\n{\n\tBecomeRelevant = 0,\n\tPostUpdate = 1,\n\tStandard = 2,\n\tEAnimNextInjectionBlendMode_MAX = 3,\n};"}

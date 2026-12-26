@@ -1,0 +1,1 @@
+{"name":"UFortLobbySTW","parent":"UFortLobbyWidget","size":"0x738","members":{"pad_6f0":{"type":"uint8_t","offset":"0x6f0"},"NewEmoteWheelOnSTWInputAction":{"type":"struct FDataTableRowHandle","offset":"0x708"},"pad_718":{"type":"uint8_t","offset":"0x718"}},"functions":{}}

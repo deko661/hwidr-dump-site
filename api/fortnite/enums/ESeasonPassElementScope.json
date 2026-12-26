@@ -1,0 +1,1 @@
+{"name":"ESeasonPassElementScope","values":{"None":"4","Reward":"1","Page":"2","Pass":"3","SeasonPassRequired":"5","ReachLevel":"6"},"content":"// Enum /Script/SeasonPass.ESeasonPassElementScope\nenum class ESeasonPassElementScope : uint8_t\n{\n\tNone = 0,\n\tReward = 1,\n\tPage = 2,\n\tPass = 3,\n\tNone = 4,\n\tSeasonPassRequired = 5,\n\tReachLevel = 6,\n};"}

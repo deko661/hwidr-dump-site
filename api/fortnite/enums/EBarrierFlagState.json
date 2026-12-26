@@ -1,0 +1,1 @@
+{"name":"EBarrierFlagState","values":{"FlagUp":"0","EBarrierFlagState_MAX":"1","Burger":"2"},"content":"// Enum /Script/FortniteGame.EBarrierFlagState\nenum class EBarrierFlagState : uint8_t\n{\n\tFlagUp = 0,\n\tEBarrierFlagState_MAX = 1,\n\tBurger = 2,\n};"}

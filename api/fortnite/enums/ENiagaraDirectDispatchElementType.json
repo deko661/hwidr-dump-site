@@ -1,0 +1,1 @@
+{"name":"ENiagaraDirectDispatchElementType","values":{"NumThreads":"0","NumGroups":"1","Always":"2","NotOnSimulationReset":"3"},"content":"// Enum /Script/NiagaraShader.ENiagaraDirectDispatchElementType\nenum class ENiagaraDirectDispatchElementType : uint8_t\n{\n\tNumThreads = 0,\n\tNumGroups = 1,\n\tAlways = 2,\n\tNotOnSimulationReset = 3,\n};"}

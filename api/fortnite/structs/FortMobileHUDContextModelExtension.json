@@ -1,0 +1,1 @@
+{"name":"FortMobileHUDContextModelExtension","parent":"","size":"0x28","members":{"ContextLayoutTag":{"type":"struct FGameplayTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"UseableHUDWidgetTags":{"type":"struct FGameplayTagContainer","offset":"0x8"}},"functions":{}}

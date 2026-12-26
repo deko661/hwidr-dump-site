@@ -1,0 +1,1 @@
+{"name":"FortActorMetadata","parent":"","size":"0xb0","members":{"AssetDependencyData":{"type":"struct FFortAssetDependencyData","offset":"0x0"},"ActorTemplateData":{"type":"struct FFortActorTemplateData","offset":"0x30"},"PlaysetTemplateData":{"type":"struct FFortPlaysetTemplateData","offset":"0x90"}},"functions":{}}

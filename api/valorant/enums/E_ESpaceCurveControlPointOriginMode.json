@@ -1,0 +1,1 @@
+{"name":"E_ESpaceCurveControlPointOriginMode","values":{"Shared":"0","First":"1","Last":"2","ESpaceCurveControlPointOriginMode_MAX":"3"},"content":"// Object index 14622\n    enum class E_ESpaceCurveControlPointOriginMode : std::uint8_t\n    {\n        Shared = 0,\n        First = 1,\n        Last = 2,\n        ESpaceCurveControlPointOriginMode_MAX = 3,\n    };"}

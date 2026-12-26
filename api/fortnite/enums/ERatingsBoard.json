@@ -1,0 +1,1 @@
+{"name":"ERatingsBoard","values":{"ESRB":"0","USK":"1","IARC":"2","ClassInd":"3","CERO":"4","GCAM":"5","DGSC":"6","IGRS":"7","ERatingsBoard_MAX":"8"},"content":"// Enum /Script/FortniteGame.ERatingsBoard\nenum class ERatingsBoard : uint8_t\n{\n\tESRB = 0,\n\tUSK = 1,\n\tIARC = 2,\n\tClassInd = 3,\n\tCERO = 4,\n\tGCAM = 5,\n\tDGSC = 6,\n\tIGRS = 7,\n\tERatingsBoard_MAX = 8,\n};"}

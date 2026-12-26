@@ -1,0 +1,1 @@
+{"name":"ERewardSource","values":{"Invalid":"0","SeasonLevelUp":"1","MatchXP":"2","ERewardSource_MAX":"3","AutoUpdate":"4","Active":"5","NotBusy":"6"},"content":"// Enum /Script/FortniteGame.ERewardSource\nenum class ERewardSource : uint8_t\n{\n\tInvalid = 0,\n\tSeasonLevelUp = 1,\n\tMatchXP = 2,\n\tERewardSource_MAX = 3,\n\tAutoUpdate = 4,\n\tActive = 5,\n\tNotBusy = 6,\n};"}

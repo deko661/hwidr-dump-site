@@ -1,0 +1,1 @@
+{"name":"SlotDescription","parent":"","size":"0x10","members":{"SlotName":{"type":"struct FName","offset":"0x0"},"ColumnCount":{"type":"int32_t","offset":"0x4"},"RowCount":{"type":"int32_t","offset":"0x8"},"bUseFeaturedTextStyle":{"type":"bool","offset":"0xc"},"bEnableAutoScroll":{"type":"bool","offset":"0xd"},"pad_e":{"type":"uint8_t","offset":"0xe"}},"functions":{}}

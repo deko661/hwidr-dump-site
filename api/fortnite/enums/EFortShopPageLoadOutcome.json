@@ -1,0 +1,1 @@
+{"name":"EFortShopPageLoadOutcome","values":{"Complete":"0","Failed":"1","None":"2","Unlocked":"3"},"content":"// Enum /Script/FortniteUI.EFortShopPageLoadOutcome\nenum class EFortShopPageLoadOutcome : uint8_t\n{\n\tComplete = 0,\n\tFailed = 1,\n\tNone = 2,\n\tUnlocked = 3,\n};"}

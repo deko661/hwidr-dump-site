@@ -1,0 +1,1 @@
+{"name":"UAnimationAsset","parent":"UObject","size":"0x80","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"skeleton":{"type":"class Uskeleton*","offset":"0x38"},"pad_40":{"type":"uint8_t","offset":"0x40"},"MetaData":{"type":"struct TArray<class UAnimMetaData*>","offset":"0x60"},"AssetUserData":{"type":"struct TArray<class UAssetUserData*>","offset":"0x70"}},"functions":{}}

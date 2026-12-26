@@ -1,0 +1,1 @@
+{"name":"ERollModifierOperation","values":{"Add":"0","Zero":"1","Unknown":"2","Locked":"3"},"content":"// Enum /Script/DynamicRollTablesRuntime.ERollModifierOperation\nenum class ERollModifierOperation : uint8_t\n{\n\tAdd = 0,\n\tZero = 1,\n\tUnknown = 2,\n\tLocked = 3,\n};"}

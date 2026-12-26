@@ -1,0 +1,1 @@
+{"name":"FDataflowColorRampSamplerNode","parent":"FDataflowNode","size":"0x258","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"Sampler":{"type":"struct FDataflowFloatSampler","offset":"0xe8"},"ColorSampler":{"type":"struct FDataflowVectorSampler","offset":"0x100"},"ColorRampSampler":{"type":"struct FDataflowColorRampVectorSampler","offset":"0x118"}},"functions":{}}

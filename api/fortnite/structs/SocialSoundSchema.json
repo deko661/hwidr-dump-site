@@ -1,0 +1,1 @@
+{"name":"SocialSoundSchema","parent":"","size":"0x30","members":{"MessageReceivedSound":{"type":"struct FSlateSound","offset":"0x0"},"FriendInviteReceivedSound":{"type":"struct FSlateSound","offset":"0x18"}},"functions":{}}

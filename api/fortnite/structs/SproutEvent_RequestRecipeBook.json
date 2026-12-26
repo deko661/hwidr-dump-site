@@ -1,0 +1,1 @@
+{"name":"SproutEvent_RequestRecipeBook","parent":"","size":"0x18","members":{"Recipes":{"type":"struct TArray<struct FSproutRecipeData>","offset":"0x0"},"bOpen":{"type":"bool","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"}},"functions":{}}

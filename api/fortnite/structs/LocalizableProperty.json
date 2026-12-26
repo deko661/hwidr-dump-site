@@ -1,0 +1,1 @@
+{"name":"LocalizableProperty","parent":"","size":"0x38","members":{"Message":{"type":"struct FLocalizableMessage","offset":"0x0"},"Name":{"type":"struct FName","offset":"0x30"},"MaxLocalizedLength":{"type":"int32_t","offset":"0x34"}},"functions":{}}

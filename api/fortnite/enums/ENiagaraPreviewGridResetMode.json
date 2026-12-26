@@ -1,0 +1,1 @@
+{"name":"ENiagaraPreviewGridResetMode","values":{"Never":"0","All":"1","None":"2","DirectTextEntry":"3"},"content":"// Enum /Script/Niagara.ENiagaraPreviewGridResetMode\nenum class ENiagaraPreviewGridResetMode : uint8_t\n{\n\tNever = 0,\n\tAll = 1,\n\tNone = 2,\n\tDirectTextEntry = 3,\n};"}

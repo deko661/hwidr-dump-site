@@ -1,0 +1,1 @@
+{"name":"JunoWorldMetadata","parent":"","size":"0x70","members":{"ID":{"type":"class FString","offset":"0x0"},"Game":{"type":"struct FJunoWorldGameMetadata","offset":"0x10"}},"functions":{}}

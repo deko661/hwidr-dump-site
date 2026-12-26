@@ -1,0 +1,1 @@
+{"name":"EFortGliderType","values":{"Glider":"0","EFortGliderType_MAX":"1","DoNotOverride":"2"},"content":"// Enum /Script/FortniteGame.EFortGliderType\nenum class EFortGliderType : uint8_t\n{\n\tGlider = 0,\n\tEFortGliderType_MAX = 1,\n\tDoNotOverride = 2,\n};"}

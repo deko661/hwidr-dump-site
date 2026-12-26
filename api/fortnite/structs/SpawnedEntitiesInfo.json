@@ -1,0 +1,1 @@
+{"name":"SpawnedEntitiesInfo","parent":"","size":"0x28","members":{"EntityInfo":{"type":"struct FLearningAgentsEntityInfo","offset":"0x0"},"SpawnedEntities":{"type":"struct TArray<struct TScriptInterface<class UObject>>","offset":"0x18"}},"functions":{}}

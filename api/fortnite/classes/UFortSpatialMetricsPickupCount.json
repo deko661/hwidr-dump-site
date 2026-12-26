@@ -1,0 +1,1 @@
+{"name":"UFortSpatialMetricsPickupCount","parent":"UFortSpatialMetricsActorCount","size":"0x4a8","members":{"pad_4a0":{"type":"uint8_t","offset":"0x4a0"}},"functions":{}}

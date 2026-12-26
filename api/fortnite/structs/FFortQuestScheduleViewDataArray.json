@@ -1,0 +1,1 @@
+{"name":"FFortQuestScheduleViewDataArray","parent":"FFastArraySerializer","size":"0x60","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"QuestScheduleViewData":{"type":"struct TArray<struct FFortReplicatedQuestScheduleViewData>","offset":"0x50"}},"functions":{}}

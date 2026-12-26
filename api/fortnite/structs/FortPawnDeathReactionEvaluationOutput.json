@@ -1,0 +1,1 @@
+{"name":"FortPawnDeathReactionEvaluationOutput","parent":"","size":"0x10","members":{"Montage":{"type":"class UAnimMontage*","offset":"0x0"},"SectionName":{"type":"struct FName","offset":"0x8"},"AnimRootMotionScale":{"type":"float","offset":"0xc"}},"functions":{}}

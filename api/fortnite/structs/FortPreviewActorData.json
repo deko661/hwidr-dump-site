@@ -1,0 +1,1 @@
+{"name":"FortPreviewActorData","parent":"","size":"0x58","members":{"ActorClass":{"type":"uint8_t","offset":"0x0"},"RelativeLocation":{"type":"struct FVector","offset":"0x20"},"RelativeRotation":{"type":"struct FRotator","offset":"0x38"},"InfluenceDistance":{"type":"float","offset":"0x50"},"ActorTemplateID":{"type":"int32_t","offset":"0x54"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"RegisterServerStepRetryConfig","parent":"","size":"0x18","members":{"base":{"type":"float","offset":"0x0"},"ExponentBias":{"type":"float","offset":"0x4"},"MinCoefficient":{"type":"float","offset":"0x8"},"MaxCoefficient":{"type":"float","offset":"0xc"},"MaxBackoffSeconds":{"type":"float","offset":"0x10"},"MaxAttempts":{"type":"int32_t","offset":"0x14"}},"functions":{}}

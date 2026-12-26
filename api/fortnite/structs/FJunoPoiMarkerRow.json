@@ -1,0 +1,1 @@
+{"name":"FJunoPoiMarkerRow","parent":"FTableRowBase","size":"0x1d8","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PoiTagQuery":{"type":"struct FGameplayTagQuery","offset":"0x8"},"Marker":{"type":"struct FJunoMarker","offset":"0x50"},"Beacon":{"type":"struct FJunoBeaconConfig","offset":"0x160"}},"functions":{}}

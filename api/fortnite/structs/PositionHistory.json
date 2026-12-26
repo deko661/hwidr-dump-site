@@ -1,0 +1,1 @@
+{"name":"PositionHistory","parent":"","size":"0x30","members":{"Positions":{"type":"struct TArray<struct FVector>","offset":"0x0"},"Range":{"type":"float","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

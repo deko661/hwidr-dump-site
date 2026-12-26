@@ -1,0 +1,1 @@
+{"name":"BatchedConditionalTransitionEntry","parent":"","size":"0x14","members":{"TransitionComponent":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x0"},"InstigatorObject":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x8"},"PhaseName":{"type":"struct FName","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EInterchangeFrameAlignment","values":{"None":"0","SnapToClosest":"1","EInterchangeFrameAlignment_MAX":"2","Local":"4"},"content":"// Enum /Script/InterchangePipelines.EInterchangeFrameAlignment\nenum class EInterchangeFrameAlignment : uint8_t\n{\n\tNone = 0,\n\tSnapToClosest = 1,\n\tEInterchangeFrameAlignment_MAX = 2,\n\tLocal = 4,\n};"}

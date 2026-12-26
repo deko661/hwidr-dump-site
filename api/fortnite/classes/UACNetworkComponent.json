@@ -1,0 +1,1 @@
+{"name":"UACNetworkComponent","parent":"UActorComponent","size":"0x138","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"}},"functions":{"SendPacketToClient":{"offset":"0x5928bce","flags":"Static | NetReliable | NetRequest | Native | Event"},"SendPacketToServer":{"offset":"0x5928d58","flags":"Static | NetReliable | NetRequest | Native | Event"}}}

@@ -1,0 +1,1 @@
+{"name":"ECalibratedMusicTimebase","values":{"AudioRenderTime":"0","VideoRenderTime":"1","Count":"2","OneTimeToDestination":"4","TwoWay":"5"},"content":"// Enum /Script/Harmonix.ECalibratedMusicTimebase\nenum class ECalibratedMusicTimebase : uint8_t\n{\n\tAudioRenderTime = 0,\n\tVideoRenderTime = 1,\n\tCount = 2,\n\tOneTimeToDestination = 4,\n\tTwoWay = 5,\n};"}

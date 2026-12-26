@@ -1,0 +1,1 @@
+{"name":"FFortSettingLocalization_AutoSprintLockZone","parent":"FFortSettingLocalization","size":"0x28","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TextWithoutAutoSprint":{"type":"class FText","offset":"0x8"},"TextWithAutoSprint":{"type":"class FText","offset":"0x18"}},"functions":{}}

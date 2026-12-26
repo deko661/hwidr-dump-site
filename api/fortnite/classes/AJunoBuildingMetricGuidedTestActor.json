@@ -1,0 +1,1 @@
+{"name":"AJunoBuildingMetricGuidedTestActor","parent":"AJunoGuidedBuildingActor","size":"0x1110","members":{"pad_1108":{"type":"uint8_t","offset":"0x1108"}},"functions":{}}

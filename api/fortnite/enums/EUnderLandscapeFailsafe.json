@@ -1,0 +1,1 @@
+{"name":"EUnderLandscapeFailsafe","values":{"Disabled":"0","Kill":"1","ResolveLatest":"2","EUnloadRefreshPolicy_MAX":"3"},"content":"// Enum /Script/FortniteGame.EUnderLandscapeFailsafe\nenum class EUnderLandscapeFailsafe : uint8_t\n{\n\tDisabled = 0,\n\tKill = 1,\n\tResolveLatest = 2,\n\tEUnloadRefreshPolicy_MAX = 3,\n};"}

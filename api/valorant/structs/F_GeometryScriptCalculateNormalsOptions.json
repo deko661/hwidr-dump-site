@@ -1,0 +1,1 @@
+{"name":"F_GeometryScriptCalculateNormalsOptions","parent":"","size":"0x2","members":{"bAngleWeighted":{"type":"std::uint8_t","offset":"0x0"},"bAreaWeighted":{"type":"std::uint8_t","offset":"0x1"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FIKRetargetAlignPoleVectorOpSettings","parent":"FIKRetargetOpSettingsBase","size":"0x48","members":{"pad_19":{"type":"uint8_t","offset":"0x19"},"IKRigAsset":{"type":"class UIKRigDefinition*","offset":"0x28"},"ChainsToAlign":{"type":"struct TArray<struct FRetargetPoleVectorSettings>","offset":"0x30"},"Alpha":{"type":"double","offset":"0x40"}},"functions":{}}

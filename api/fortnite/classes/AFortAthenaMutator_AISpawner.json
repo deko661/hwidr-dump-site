@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_AISpawner","parent":"AFortAthenaMutator_GameModeBase","size":"0x428","members":{"pad_3d0":{"type":"uint8_t","offset":"0x3d0"}},"functions":{}}

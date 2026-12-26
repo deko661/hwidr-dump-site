@@ -1,0 +1,1 @@
+{"name":"SproutEvent_BuildingSelectionSpawned","parent":"","size":"0x30","members":{"BuilderTool":{"type":"class ABuilderTool*","offset":"0x0"},"Behavior":{"type":"class USproutBuildingBehavior*","offset":"0x8"},"SelectionGUID":{"type":"struct FGuid","offset":"0x10"},"SpawnedActors":{"type":"struct TArray<class AActor*>","offset":"0x20"}},"functions":{}}

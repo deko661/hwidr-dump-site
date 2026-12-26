@@ -1,0 +1,1 @@
+{"name":"EFortAccoladeSubtype","values":{"NotSet":"0","Discovery":"1","EFortAccoladeSubtype_MAX":"2","Disabled":"4"},"content":"// Enum /Script/FortniteGame.EFortAccoladeSubtype\nenum class EFortAccoladeSubtype : uint8_t\n{\n\tNotSet = 0,\n\tDiscovery = 1,\n\tEFortAccoladeSubtype_MAX = 2,\n\tDisabled = 4,\n};"}

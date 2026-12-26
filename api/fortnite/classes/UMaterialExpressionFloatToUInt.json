@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionFloatToUInt","parent":"UMaterialExpression","size":"0xe0","members":{"Input":{"type":"struct FExpressionInput","offset":"0xb0"},"Mode":{"type":"enum class EFloatToIntMode","offset":"0xd8"},"pad_d9":{"type":"uint8_t","offset":"0xd9"}},"functions":{}}

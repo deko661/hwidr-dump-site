@@ -1,0 +1,1 @@
+{"name":"UVerseFortniteUtilitiesComponent","parent":"UControllerComponent","size":"0xc0","members":{"PreferredRenderingMode":{"type":"enum class EPreferredRenderingMode","offset":"0xb8"},"pad_b9":{"type":"uint8_t","offset":"0xb9"}},"functions":{}}

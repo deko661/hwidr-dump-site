@@ -1,0 +1,1 @@
+{"name":"VariantUid","parent":"","size":"0x10","members":{"ChannelTag":{"type":"struct FGameplayTag","offset":"0x0"},"VariantTag":{"type":"struct FGameplayTag","offset":"0x4"},"TemplateId":{"type":"struct FPrimaryAssetId","offset":"0x8"}},"functions":{}}

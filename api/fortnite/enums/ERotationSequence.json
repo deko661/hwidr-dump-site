@@ -1,0 +1,1 @@
+{"name":"ERotationSequence","values":{"XYZ":"0","YXZ":"1","ZXY":"2","ERotationSequence_MAX":"3"},"content":"// Enum /Script/RigLogicModule.ERotationSequence\nenum class ERotationSequence : uint8_t\n{\n\tXYZ = 0,\n\tYXZ = 1,\n\tZXY = 2,\n\tERotationSequence_MAX = 3,\n};"}

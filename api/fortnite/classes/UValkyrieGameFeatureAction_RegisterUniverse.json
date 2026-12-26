@@ -1,0 +1,1 @@
+{"name":"UValkyrieGameFeatureAction_RegisterUniverse","parent":"UGameFeatureAction","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Universe":{"type":"class UValkyrieUniverse*","offset":"0x28"}},"functions":{}}

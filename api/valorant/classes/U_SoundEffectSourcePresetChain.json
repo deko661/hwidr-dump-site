@@ -1,0 +1,1 @@
+{"name":"U_SoundEffectSourcePresetChain","parent":"","size":"0x48","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Chain":{"type":"TArray<void>","offset":"0x30"},"bPlayEffectChainTails":{"type":"std::uint8_t","offset":"0x40"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

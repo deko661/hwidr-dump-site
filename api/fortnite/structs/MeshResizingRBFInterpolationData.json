@@ -1,0 +1,1 @@
+{"name":"MeshResizingRBFInterpolationData","parent":"","size":"0x30","members":{"SampleIndices":{"type":"struct TArray<int32_t>","offset":"0x0"},"SampleRestPositions":{"type":"struct TArray<struct FVector3f>","offset":"0x10"},"InterpolationWeights":{"type":"struct TArray<float>","offset":"0x20"}},"functions":{}}

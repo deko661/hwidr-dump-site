@@ -1,0 +1,1 @@
+{"name":"UMapDelta","parent":"UObject","size":"0x70","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PackageToApplyTo":{"type":"class FString","offset":"0x30"},"AddActions":{"type":"uint8_t>","offset":"0x40"},"UpdateActions":{"type":"struct TArray<struct FUpdateAction>","offset":"0x50"},"DeleteActions":{"type":"uint8_t>","offset":"0x60"}},"functions":{}}

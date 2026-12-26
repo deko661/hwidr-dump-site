@@ -1,0 +1,1 @@
+{"name":"RigVMPinCategory","parent":"","size":"0x28","members":{"Path":{"type":"class FString","offset":"0x0"},"Elements":{"type":"struct TArray<class FString>","offset":"0x10"},"bExpandedByDefault":{"type":"bool","offset":"0x20"},"pad_21":{"type":"uint8_t","offset":"0x21"}},"functions":{}}

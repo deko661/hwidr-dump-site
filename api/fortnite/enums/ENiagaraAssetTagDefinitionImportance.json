@@ -1,0 +1,1 @@
+{"name":"ENiagaraAssetTagDefinitionImportance","values":{"Primary":"0","Internal":"1","DisplayAlways":"2","DisplayIfFalse":"3"},"content":"// Enum /Script/Niagara.ENiagaraAssetTagDefinitionImportance\nenum class ENiagaraAssetTagDefinitionImportance : uint8_t\n{\n\tPrimary = 0,\n\tInternal = 1,\n\tDisplayAlways = 2,\n\tDisplayIfFalse = 3,\n};"}

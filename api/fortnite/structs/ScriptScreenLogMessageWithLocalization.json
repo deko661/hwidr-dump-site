@@ -1,0 +1,1 @@
+{"name":"ScriptScreenLogMessageWithLocalization","parent":"","size":"0x50","members":{"Timestamp":{"type":"struct FDateTime","offset":"0x0"},"Message":{"type":"struct FLocalizableMessage","offset":"0x8"},"Prefix":{"type":"class FString","offset":"0x38"},"ScreenColor":{"type":"struct FColor","offset":"0x48"},"DisplayDuration":{"type":"float","offset":"0x4c"}},"functions":{}}

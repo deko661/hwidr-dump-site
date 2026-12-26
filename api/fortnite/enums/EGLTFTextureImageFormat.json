@@ -1,0 +1,1 @@
+{"name":"EGLTFTextureImageFormat","values":{"None":"0","JPEG":"1","Auto":"2","RelativeError":"3"},"content":"// Enum /Script/GLTFExporter.EGLTFTextureImageFormat\nenum class EGLTFTextureImageFormat : uint8_t\n{\n\tNone = 0,\n\tJPEG = 1,\n\tAuto = 2,\n\tRelativeError = 3,\n};"}

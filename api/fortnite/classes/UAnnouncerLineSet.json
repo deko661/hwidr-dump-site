@@ -1,0 +1,1 @@
+{"name":"UAnnouncerLineSet","parent":"UPrimaryDataAsset","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"LineTable":{"type":"class UDataTable*","offset":"0x28"},"SoundClassOverride":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x30"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ASpectatorPawn","parent":"ADefaultPawn","size":"0x320","members":{"pad_319":{"type":"uint8_t","offset":"0x319"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortAthenaAISpawnerDataComponent_VoiceBase","parent":"UFortAthenaAISpawnerDataComponent","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Barks":{"type":"struct TArray<struct FFortAthenaBarkVoiceEntry>","offset":"0x30"},"CooldownSettings":{"type":"struct FVOCooldownSettings","offset":"0x40"},"pad_44":{"type":"uint8_t","offset":"0x44"}},"functions":{}}

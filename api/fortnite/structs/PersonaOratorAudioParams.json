@@ -1,0 +1,1 @@
+{"name":"PersonaOratorAudioParams","parent":"","size":"0x30","members":{"AttenuationPath":{"type":"struct FSoftObjectPath","offset":"0x0"},"SoundClassPath":{"type":"struct FSoftObjectPath","offset":"0x18"}},"functions":{}}

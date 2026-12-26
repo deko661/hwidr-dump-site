@@ -1,0 +1,1 @@
+{"name":"EFabricMetasoundPlayStrategy","values":{"Delayed":"0","EFabricMetasoundPlayStrategy_MAX":"1","None":"2"},"content":"// Enum /Script/FabricRuntime.EFabricMetasoundPlayStrategy\nenum class EFabricMetasoundPlayStrategy : uint8_t\n{\n\tDelayed = 0,\n\tEFabricMetasoundPlayStrategy_MAX = 1,\n\tNone = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"PhysicsControlCreationData","parent":"","size":"0xd8","members":{"Control":{"type":"struct FPhysicsControl","offset":"0x0"},"Sets":{"type":"struct TArray<struct FName>","offset":"0xc8"}},"functions":{}}

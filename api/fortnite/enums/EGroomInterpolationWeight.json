@@ -1,0 +1,1 @@
+{"name":"EGroomInterpolationWeight","values":{"Parametric":"0","Index":"1","EGroomInterpolationWeight_MAX":"2"},"content":"// Enum /Script/HairStrandsCore.EGroomInterpolationWeight\nenum class EGroomInterpolationWeight : uint8_t\n{\n\tParametric = 0,\n\tIndex = 1,\n\tEGroomInterpolationWeight_MAX = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"E_ERGISocialSharedUpdatePresenceErrors","values":{"NoPlayerPUUID":"0","InternalError":"1","ERGISocialSharedUpdatePresenceErrors_MAX":"2"},"content":"// Object index 14443\n    enum class E_ERGISocialSharedUpdatePresenceErrors : std::uint8_t\n    {\n        NoPlayerPUUID = 0,\n        InternalError = 1,\n        ERGISocialSharedUpdatePresenceErrors_MAX = 2,\n    };"}

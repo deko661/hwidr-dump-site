@@ -1,0 +1,1 @@
+{"name":"UFortCosmeticParticleVariant","parent":"UFortCosmeticVariantBackedByArray","size":"0xb0","members":{"pad_79":{"type":"uint8_t","offset":"0x79"},"ParticleOptions":{"type":"struct TArray<struct FParticleVariantDef>","offset":"0x80"},"ParticleToAlterForAllVariantParticleParams":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x90"}},"functions":{}}

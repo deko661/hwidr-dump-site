@@ -1,0 +1,1 @@
+{"name":"PFWWorldReactions_PersistentInfo","parent":"","size":"0x20","members":{"TriggeredReactions_PersistentInfoData":{"type":"struct FPFWWorldReactions_TriggeredReactions_PersistentInfoData","offset":"0x0"},"WorldStates_PersistentInfoData":{"type":"struct FPFWWorldReactions_WorldStates_PersistentInfoData","offset":"0x10"}},"functions":{}}

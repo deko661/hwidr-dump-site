@@ -1,0 +1,1 @@
+{"name":"EPCGElementDimension","values":{"One":"0","Three":"1","EPCGElementDimension_MAX":"2","Trivial":"4"},"content":"// Enum /Script/PCG.EPCGElementDimension\nenum class EPCGElementDimension : uint8_t\n{\n\tOne = 0,\n\tThree = 1,\n\tEPCGElementDimension_MAX = 2,\n\tTrivial = 4,\n};"}

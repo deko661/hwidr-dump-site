@@ -1,0 +1,1 @@
+{"name":"EFortLoadoutActionType","values":{"Rename":"0","SaveNew":"1","Delete":"2","LoginStatus":"4","LoginInteractions":"5"},"content":"// Enum /Script/FortniteUI.EFortLoadoutActionType\nenum class EFortLoadoutActionType : uint8_t\n{\n\tRename = 0,\n\tSaveNew = 1,\n\tDelete = 2,\n\tLoginStatus = 4,\n\tLoginInteractions = 5,\n};"}

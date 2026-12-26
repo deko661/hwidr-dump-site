@@ -1,0 +1,1 @@
+{"name":"MassSmartObjectCandidateSlots","parent":"","size":"0xa4","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"NumSlots":{"type":"uint8_t","offset":"0xa0"},"pad_a1":{"type":"uint8_t","offset":"0xa1"}},"functions":{}}

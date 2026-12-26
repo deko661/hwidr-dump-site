@@ -1,0 +1,1 @@
+{"name":"GameplayEventGlobalRouterPendingListenerData","parent":"","size":"0xc0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"EventType":{"type":"class UScriptStruct*","offset":"0xb0"},"EventContext":{"type":"class UObject*","offset":"0xb8"}},"functions":{}}

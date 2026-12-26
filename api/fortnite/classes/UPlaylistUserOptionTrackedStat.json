@@ -1,0 +1,1 @@
+{"name":"UPlaylistUserOptionTrackedStat","parent":"UPlaylistUserOptionBase","size":"0x1c8","members":{"OptionValues":{"type":"struct TArray<struct FCreativeStatOption>","offset":"0x1b0"},"DefaultValueIndex":{"type":"int32_t","offset":"0x1c0"},"bIncludePlayerDefined":{"type":"bool","offset":"0x1c4"},"pad_1c5":{"type":"uint8_t","offset":"0x1c5"}},"functions":{}}

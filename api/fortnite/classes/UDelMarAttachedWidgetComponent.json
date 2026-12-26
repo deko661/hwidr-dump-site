@@ -1,0 +1,1 @@
+{"name":"UDelMarAttachedWidgetComponent","parent":"UControllerComponent","size":"0xd8","members":{"AttachedWidgetActorsClass":{"type":"struct TArray<class ADelMarAttachedWidgetActor*>","offset":"0xb8"},"AttachedWidgetActors":{"type":"struct TArray<class ADelMarAttachedWidgetActor*>","offset":"0xc8"}},"functions":{}}

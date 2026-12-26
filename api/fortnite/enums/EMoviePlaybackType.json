@@ -1,0 +1,1 @@
+{"name":"EMoviePlaybackType","values":{"MT_Normal":"0","MT_LoadingLoop":"1","AxisX":"2","AxisZ":"3"},"content":"// Enum /Script/MoviePlayer.EMoviePlaybackType\nenum class EMoviePlaybackType : uint8_t\n{\n\tMT_Normal = 0,\n\tMT_LoadingLoop = 1,\n\tAxisX = 2,\n\tAxisZ = 3,\n};"}

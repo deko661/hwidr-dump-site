@@ -1,0 +1,1 @@
+{"name":"BuildingAttachmentInfo","parent":"","size":"0x20","members":{"ChildAttachments":{"type":"struct TArray<struct FBuildingAttachment>","offset":"0x0"},"ParentAttachments":{"type":"struct TArray<struct FBuildingAttachment>","offset":"0x10"}},"functions":{}}

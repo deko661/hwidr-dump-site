@@ -1,0 +1,1 @@
+{"name":"UFortAthenaAISpawnerDataComponent_SpawnParamsMover","parent":"UFortAthenaAISpawnerDataComponent_SpawnParams","size":"0x100","members":{"pad_e5":{"type":"uint8_t","offset":"0xe5"},"PawnClassWithMover":{"type":"class APawn*","offset":"0xf0"},"pad_f8":{"type":"uint8_t","offset":"0xf8"}},"functions":{}}

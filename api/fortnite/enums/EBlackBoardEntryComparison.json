@@ -1,0 +1,1 @@
+{"name":"EBlackBoardEntryComparison","values":{"Equal":"0","EBlackBoardEntryComparison_MAX":"1","Absolute":"2"},"content":"// Enum /Script/AIModule.EBlackBoardEntryComparison\nenum class EBlackBoardEntryComparison : uint8_t\n{\n\tEqual = 0,\n\tEBlackBoardEntryComparison_MAX = 1,\n\tAbsolute = 2,\n};"}

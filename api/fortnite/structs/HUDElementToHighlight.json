@@ -1,0 +1,1 @@
+{"name":"HUDElementToHighlight","parent":"","size":"0x60","members":{"HUDElementToHighlight":{"type":"struct FGameplayTagContainer","offset":"0x0"},"HUDSubElementToHighlight":{"type":"struct FGameplayTagContainer","offset":"0x20"},"UniqueHUDElementToHighlight":{"type":"struct FGameplayTagContainer","offset":"0x40"}},"functions":{}}

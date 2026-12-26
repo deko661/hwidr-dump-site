@@ -1,0 +1,1 @@
+{"name":"AKoalaUIDirector","parent":"ADynamicUIDirectorBase","size":"0x2b8","members":{"OnPostPartyConnectionChanged":{"type":"struct FMulticastScriptDelegate","offset":"0x2a8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortCreativeWeaponMeleeItemDefinition","parent":"UFortWeaponMeleeItemDefinition","size":"0x640","members":{"pad_620":{"type":"uint8_t","offset":"0x620"},"ItemOptions":{"type":"class UPlaylistUserOptions*","offset":"0x628"},"ItemTemplateClass":{"type":"class UFortCreativeItemTemplate*","offset":"0x630"},"pad_638":{"type":"uint8_t","offset":"0x638"}},"functions":{}}

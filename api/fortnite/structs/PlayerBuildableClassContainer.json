@@ -1,0 +1,1 @@
+{"name":"PlayerBuildableClassContainer","parent":"","size":"0x10","members":{"BuildingClasses":{"type":"struct TArray<class ABuildingSMActor*>","offset":"0x0"}},"functions":{}}

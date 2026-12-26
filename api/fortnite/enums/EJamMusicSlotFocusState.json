@@ -1,0 +1,1 @@
+{"name":"EJamMusicSlotFocusState","values":{"NotFocused":"0","EJamMusicSlotFocusState_MAX":"1","SlotIdle":"2"},"content":"// Enum /Script/FMJamUI.EJamMusicSlotFocusState\nenum class EJamMusicSlotFocusState : uint8_t\n{\n\tNotFocused = 0,\n\tEJamMusicSlotFocusState_MAX = 1,\n\tSlotIdle = 2,\n};"}

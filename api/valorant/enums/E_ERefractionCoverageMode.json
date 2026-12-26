@@ -1,0 +1,1 @@
+{"name":"E_ERefractionCoverageMode","values":{"RCM_CoverageIgnored":"0","RCM_CoverageAccountedFor":"1","RCM_MAX":"2"},"content":"// Object index 10972\n    enum class E_ERefractionCoverageMode : std::uint8_t\n    {\n        RCM_CoverageIgnored = 0,\n        RCM_CoverageAccountedFor = 1,\n        RCM_MAX = 2,\n    };"}

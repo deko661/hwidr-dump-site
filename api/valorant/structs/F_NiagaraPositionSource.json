@@ -1,0 +1,1 @@
+{"name":"F_NiagaraPositionSource","parent":"","size":"0x28","members":{"Name":{"type":"FName","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Value":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

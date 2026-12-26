@@ -1,0 +1,1 @@
+{"name":"UFortAthenaAIBotEvaluator_Augments","parent":"UFortAthenaAIBotEvaluator","size":"0xb8","members":{"AugmentStatusKeyName":{"type":"struct FName","offset":"0xa8"},"AugmentItemKeyName":{"type":"struct FName","offset":"0xac"},"pad_b0":{"type":"uint8_t","offset":"0xb0"}},"functions":{}}

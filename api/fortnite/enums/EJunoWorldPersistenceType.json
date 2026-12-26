@@ -1,0 +1,1 @@
+{"name":"EJunoWorldPersistenceType","values":{"Online":"0","EJunoWorldPersistenceType_MAX":"1","No":"2"},"content":"// Enum /Script/JunoPersistence.EJunoWorldPersistenceType\nenum class EJunoWorldPersistenceType : uint8_t\n{\n\tOnline = 0,\n\tEJunoWorldPersistenceType_MAX = 1,\n\tNo = 2,\n};"}

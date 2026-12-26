@@ -1,0 +1,1 @@
+{"name":"EDisplaceMeshToolSubdivisionType","values":{"Flat":"0","EDisplaceMeshToolSubdivisionType_MAX":"1","None":"2"},"content":"// Enum /Script/MeshModelingTools.EDisplaceMeshToolSubdivisionType\nenum class EDisplaceMeshToolSubdivisionType : uint8_t\n{\n\tFlat = 0,\n\tEDisplaceMeshToolSubdivisionType_MAX = 1,\n\tNone = 2,\n};"}

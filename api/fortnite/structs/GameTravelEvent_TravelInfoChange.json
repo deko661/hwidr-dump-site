@@ -1,0 +1,1 @@
+{"name":"GameTravelEvent_TravelInfoChange","parent":"","size":"0x30","members":{"CurrentGameTravelInfo":{"type":"struct FLFNGameTravelInfo","offset":"0x0"}},"functions":{}}

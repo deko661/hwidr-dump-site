@@ -1,0 +1,1 @@
+{"name":"ENDISkelMesh_AdjacencyTriangleIndexFormat","values":{"Full":"0","ENDISkelMesh_MAX":"1","AllowMax4":"2"},"content":"// Enum /Script/Niagara.ENDISkelMesh_AdjacencyTriangleIndexFormat\nenum class ENDISkelMesh_AdjacencyTriangleIndexFormat : uint8_t\n{\n\tFull = 0,\n\tENDISkelMesh_MAX = 1,\n\tAllowMax4 = 2,\n};"}

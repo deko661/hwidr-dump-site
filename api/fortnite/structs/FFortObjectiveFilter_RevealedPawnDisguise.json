@@ -1,0 +1,1 @@
+{"name":"FFortObjectiveFilter_RevealedPawnDisguise","parent":"FObjectiveFilter","size":"0x118","members":{"RevealedPawn":{"type":"struct FObjectiveSubjectTags_Progressible","offset":"0xa0"},"pad_f1":{"type":"uint8_t","offset":"0xf1"},"Distance":{"type":"struct FDoubleRange","offset":"0xf8"},"bUseDistance":{"type":"bool","offset":"0xf0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortQuestDefinitionComponent_QuestConcierge","parent":"UFortQuestDefinitionComponent","size":"0x88","members":{"QuestPlayerRequirement":{"type":"struct FGameplayTagQuery","offset":"0x40"}},"functions":{}}

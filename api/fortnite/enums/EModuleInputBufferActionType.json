@@ -1,0 +1,1 @@
+{"name":"EModuleInputBufferActionType","values":{"Override":"0","Average":"1","Default_16Bits":"2","EModuleInputQuantizationType_MAX":"3"},"content":"// Enum /Script/ChaosVehiclesCore.EModuleInputBufferActionType\nenum class EModuleInputBufferActionType : uint8_t\n{\n\tOverride = 0,\n\tAverage = 1,\n\tDefault_16Bits = 2,\n\tEModuleInputQuantizationType_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UCustomCharacterFaceData","parent":"UCustomCharacterAccessoryData","size":"0x180","members":{"pad_120":{"type":"uint8_t","offset":"0x120"},"PartAttachedToOverride":{"type":"uint8_t","offset":"0x130"},"pad_131":{"type":"uint8_t","offset":"0x131"},"HatMorphData":{"type":"struct FCustomAccessoryHatReactiveMorphs","offset":"0x138"}},"functions":{}}

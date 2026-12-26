@@ -1,0 +1,1 @@
+{"name":"UFortActivityScalingTextBlock","parent":"UCommonTextBlock","size":"0x360","members":{"pad_339":{"type":"uint8_t","offset":"0x339"},"Scaling":{"type":"class UFortActivityScaleFontList*","offset":"0x350"},"pad_358":{"type":"uint8_t","offset":"0x358"}},"functions":{}}

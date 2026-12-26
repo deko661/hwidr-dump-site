@@ -1,0 +1,1 @@
+{"name":"PilgrimEvent_PlayerState_PartPickingStateChanged","parent":"","size":"0x10","members":{"PlayerState":{"type":"class APlayerState*","offset":"0x0"},"PartPickingState":{"type":"enum class EPartPickingState","offset":"0x8"},"PreviousState":{"type":"enum class EPartPickingState","offset":"0x9"},"pad_a":{"type":"uint8_t","offset":"0xa"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EBTChildIndex","values":{"FirstNode":"0","EBTChildIndex_MAX":"1","AbortBackground":"2"},"content":"// Enum /Script/AIModule.EBTChildIndex\nenum class EBTChildIndex : uint8_t\n{\n\tFirstNode = 0,\n\tEBTChildIndex_MAX = 1,\n\tAbortBackground = 2,\n};"}

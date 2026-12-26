@@ -1,0 +1,1 @@
+{"name":"EInterchangeMaterialXEDF","values":{"Uniform":"0","Measured":"1","EInterchangeMaterialXEDF_MAX":"2","NONE":"4"},"content":"// Enum /Script/InterchangeCommon.EInterchangeMaterialXEDF\nenum class EInterchangeMaterialXEDF : uint8_t\n{\n\tUniform = 0,\n\tMeasured = 1,\n\tEInterchangeMaterialXEDF_MAX = 2,\n\tNONE = 4,\n};"}

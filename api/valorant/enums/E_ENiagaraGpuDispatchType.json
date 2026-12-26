@@ -1,0 +1,1 @@
+{"name":"E_ENiagaraGpuDispatchType","values":{"OneD":"0","TwoD":"1","ThreeD":"2","Custom":"3","ENiagaraGpuDispatchType_MAX":"4"},"content":"// Object index 14716\n    enum class E_ENiagaraGpuDispatchType : std::uint8_t\n    {\n        OneD = 0,\n        TwoD = 1,\n        ThreeD = 2,\n        Custom = 3,\n        ENiagaraGpuDispatchType_MAX = 4,\n    };"}

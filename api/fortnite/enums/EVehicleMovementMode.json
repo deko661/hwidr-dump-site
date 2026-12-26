@@ -1,0 +1,1 @@
+{"name":"EVehicleMovementMode","values":{"OnGround":"0","WipeOut":"1","EVehicleMovementMode_MAX":"2"},"content":"// Enum /Script/FortniteGame.EVehicleMovementMode\nenum class EVehicleMovementMode : uint8_t\n{\n\tOnGround = 0,\n\tWipeOut = 1,\n\tEVehicleMovementMode_MAX = 2,\n};"}

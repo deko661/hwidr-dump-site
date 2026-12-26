@@ -1,0 +1,1 @@
+{"name":"ESceneCaptureViewportKind","values":{"LevelEditor":"0","ESceneCaptureViewportKind_MAX":"1","Raw":"2"},"content":"// Enum /Script/SceneCaptureToolset.ESceneCaptureViewportKind\nenum class ESceneCaptureViewportKind : uint8_t\n{\n\tLevelEditor = 0,\n\tESceneCaptureViewportKind_MAX = 1,\n\tRaw = 2,\n};"}

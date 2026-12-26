@@ -1,0 +1,1 @@
+{"name":"FortScoutDroneDiveTransitionData","parent":"","size":"0x30","members":{"Curve":{"type":"class UCurveFloat*","offset":"0x0"},"TransitionDuration":{"type":"struct FScalableFloat","offset":"0x8"}},"functions":{}}

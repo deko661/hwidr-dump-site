@@ -1,0 +1,1 @@
+{"name":"UFortConversationTaskNode_ShowFutureStormCircle","parent":"UFortConversationTaskNode_Service","size":"0x1a0","members":{"pad_189":{"type":"uint8_t","offset":"0x189"},"GrantedAbility":{"type":"class UFortGameplayAbility*","offset":"0x190"},"Level":{"type":"int32_t","offset":"0x198"},"pad_19c":{"type":"uint8_t","offset":"0x19c"}},"functions":{}}

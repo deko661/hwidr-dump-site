@@ -1,0 +1,1 @@
+{"name":"UFortAISpawnGroupUpgradeProbabilities","parent":"UObject","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"bIsGuaranteedUpgrade":{"type":"bool","offset":"0x28"},"pad_29":{"type":"uint8_t","offset":"0x29"},"UpgradeProbabilities":{"type":"struct TArray<struct FFortAIPawnUpgradeProbability>","offset":"0x30"}},"functions":{}}

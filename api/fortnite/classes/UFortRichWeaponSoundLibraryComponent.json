@@ -1,0 +1,1 @@
+{"name":"UFortRichWeaponSoundLibraryComponent","parent":"UFortWeaponSoundLibraryComponentBase","size":"0x1b0","members":{"pad_1a0":{"type":"uint8_t","offset":"0x1a0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"VkCreateModuleRequest","parent":"","size":"0x60","members":{"ModuleName":{"type":"class FString","offset":"0x0"},"Meta":{"type":"struct FJsonObjectWrapper","offset":"0x10"},"ContentType":{"type":"class FString","offset":"0x30"},"Relevance":{"type":"uint8_t>","offset":"0x40"},"DesiredModuleId":{"type":"struct FVkModuleId","offset":"0x50"}},"functions":{}}

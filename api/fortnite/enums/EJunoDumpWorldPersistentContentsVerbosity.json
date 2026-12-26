@@ -1,0 +1,1 @@
+{"name":"EJunoDumpWorldPersistentContentsVerbosity","values":{"Compact":"0","Verbose":"1","None":"2","All":"3"},"content":"// Enum /Script/JunoPersistence.EJunoDumpWorldPersistentContentsVerbosity\nenum class EJunoDumpWorldPersistentContentsVerbosity : uint8_t\n{\n\tCompact = 0,\n\tVerbose = 1,\n\tNone = 2,\n\tAll = 3,\n};"}

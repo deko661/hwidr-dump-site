@@ -1,0 +1,1 @@
+{"name":"EFortAbilityAnimLayer","values":{"FullBody":"0","EFortAbilityAnimLayer_MAX":"1","Initial":"2"},"content":"// Enum /Script/VerseFortniteAbilities.EFortAbilityAnimLayer\nenum class EFortAbilityAnimLayer : uint8_t\n{\n\tFullBody = 0,\n\tEFortAbilityAnimLayer_MAX = 1,\n\tInitial = 2,\n};"}

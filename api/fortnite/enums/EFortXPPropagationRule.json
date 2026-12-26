@@ -1,0 +1,1 @@
+{"name":"EFortXPPropagationRule","values":{"Self":"0","Squad":"1","Manual":"2","Target":"3"},"content":"// Enum /Script/FortniteGame.EFortXPPropagationRule\nenum class EFortXPPropagationRule : uint8_t\n{\n\tSelf = 0,\n\tSquad = 1,\n\tManual = 2,\n\tTarget = 3,\n};"}

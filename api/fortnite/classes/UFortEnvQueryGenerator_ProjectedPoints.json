@@ -1,0 +1,1 @@
+{"name":"UFortEnvQueryGenerator_ProjectedPoints","parent":"UEnvQueryGenerator_ProjectedPoints","size":"0x98","members":{"OverridenAgentNameForNavmesh":{"type":"struct FName","offset":"0x90"},"pad_94":{"type":"uint8_t","offset":"0x94"}},"functions":{}}

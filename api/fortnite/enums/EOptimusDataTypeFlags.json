@@ -1,0 +1,1 @@
+{"name":"EOptimusDataTypeFlags","values":{"None":"0","ShowElements":"1","AfterDefaultDeformer":"2","BeforeDefaultDeformer":"3"},"content":"// Enum /Script/OptimusCore.EOptimusDataTypeFlags\nenum class EOptimusDataTypeFlags : uint8_t\n{\n\tNone = 0,\n\tShowElements = 1,\n\tAfterDefaultDeformer = 2,\n\tBeforeDefaultDeformer = 3,\n};"}

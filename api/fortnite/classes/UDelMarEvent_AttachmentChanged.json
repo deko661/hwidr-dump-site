@@ -1,0 +1,1 @@
+{"name":"UDelMarEvent_AttachmentChanged","parent":"UObject","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PlayerAttachedTo":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x28"},"PrevPlayerAttachedTo":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x30"}},"functions":{}}

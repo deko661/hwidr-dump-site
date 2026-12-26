@@ -1,0 +1,1 @@
+{"name":"FCreativeSelectedEntityInfo","parent":"FCreativeSelectedObjectInfo","size":"0xf0","members":{"pad_9c":{"type":"uint8_t","offset":"0x9c"},"EntitySoftPath":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0xa8"},"pad_c8":{"type":"uint8_t","offset":"0xc8"}},"functions":{}}

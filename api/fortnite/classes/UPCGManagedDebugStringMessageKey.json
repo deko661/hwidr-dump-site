@@ -1,0 +1,1 @@
+{"name":"UPCGManagedDebugStringMessageKey","parent":"UPCGManagedResource","size":"0x40","members":{"pad_31":{"type":"uint8_t","offset":"0x31"},"HashKey":{"type":"uint64_t","offset":"0x38"}},"functions":{}}

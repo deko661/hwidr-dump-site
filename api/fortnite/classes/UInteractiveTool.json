@@ -1,0 +1,1 @@
+{"name":"UInteractiveTool","parent":"UObject","size":"0xb0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"InputBehaviors":{"type":"class UInputBehaviorSet*","offset":"0x60"},"ToolPropertyObjects":{"type":"struct TArray<class UObject*>","offset":"0x68"},"pad_78":{"type":"uint8_t","offset":"0x78"}},"functions":{}}

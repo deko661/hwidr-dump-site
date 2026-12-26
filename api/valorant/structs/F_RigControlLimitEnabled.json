@@ -1,0 +1,1 @@
+{"name":"F_RigControlLimitEnabled","parent":"","size":"0x2","members":{"bMinimum":{"type":"std::uint8_t","offset":"0x0"},"bMaximum":{"type":"std::uint8_t","offset":"0x1"}},"functions":{}}

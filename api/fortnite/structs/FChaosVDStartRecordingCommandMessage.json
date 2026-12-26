@@ -1,0 +1,1 @@
+{"name":"FChaosVDStartRecordingCommandMessage","parent":"FStartRecordingCommandMessage","size":"0x38","members":{"pad_22":{"type":"uint8_t","offset":"0x22"},"DataChannelsEnabledOverrideList":{"type":"struct TArray<class FString>","offset":"0x28"}},"functions":{}}

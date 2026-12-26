@@ -1,0 +1,1 @@
+{"name":"FortEdgeInfo","parent":"","size":"0x38","members":{"V0":{"type":"struct FVector3f","offset":"0x0"},"V1":{"type":"struct FVector3f","offset":"0xc"},"Normal":{"type":"struct FVector3f","offset":"0x18"},"EdgeType":{"type":"enum class EFortNavigationEdgesType","offset":"0x24"},"pad_25":{"type":"uint8_t","offset":"0x25"}},"functions":{}}

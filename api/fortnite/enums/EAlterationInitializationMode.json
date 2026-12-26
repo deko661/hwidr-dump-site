@@ -1,0 +1,1 @@
+{"name":"EAlterationInitializationMode","values":{"None":"0","Explicit":"1","Hidden":"2","UnacquiredBang":"3"},"content":"// Enum /Script/JunoComponentCrafting.EAlterationInitializationMode\nenum class EAlterationInitializationMode : uint8_t\n{\n\tNone = 0,\n\tExplicit = 1,\n\tHidden = 2,\n\tUnacquiredBang = 3,\n};"}

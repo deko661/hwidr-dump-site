@@ -1,0 +1,1 @@
+{"name":"ESubtitleDisplayTextSize","values":{"ExtraSmall":"0","Medium":"1","ExtraLarge":"2","Inactive":"4","PostProcessWithBlendMaterial":"5"},"content":"// Enum /Script/SubtitlesWidgets.ESubtitleDisplayTextSize\nenum class ESubtitleDisplayTextSize : uint8_t\n{\n\tExtraSmall = 0,\n\tMedium = 1,\n\tExtraLarge = 2,\n\tInactive = 4,\n\tPostProcessWithBlendMaterial = 5,\n};"}

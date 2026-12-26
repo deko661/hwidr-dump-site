@@ -1,0 +1,1 @@
+{"name":"FPCGInteractiveToolWorkingData_Actors","parent":"FPCGInteractiveToolWorkingData","size":"0x18","members":{"pad_c":{"type":"uint8_t","offset":"0xc"},"SelectedActorsData":{"type":"class UPCGParamData*","offset":"0x10"}},"functions":{}}

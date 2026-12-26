@@ -1,0 +1,1 @@
+{"name":"UFortSidebarFeatureConfig","parent":"UPrimaryDataAsset","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Features":{"type":"struct TArray<struct FFortSidebarFeatureDefinition>","offset":"0x28"}},"functions":{}}

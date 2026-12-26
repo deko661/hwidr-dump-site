@@ -1,0 +1,1 @@
+{"name":"UPCGBasePointData","parent":"UPCGSpatialData","size":"0xd8","members":{"pad_88":{"type":"uint8_t","offset":"0x88"}},"functions":{}}

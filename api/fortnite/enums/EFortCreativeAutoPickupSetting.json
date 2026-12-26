@@ -1,0 +1,1 @@
+{"name":"EFortCreativeAutoPickupSetting","values":{"IsFalse":"0","AutoOnly":"1","EFortCreativeAutoPickupSetting_MAX":"2","Always":"256"},"content":"// Enum /Script/FortniteGame.EFortCreativeAutoPickupSetting\nenum class EFortCreativeAutoPickupSetting : uint16_t\n{\n\tIsFalse = 0,\n\tAutoOnly = 1,\n\tEFortCreativeAutoPickupSetting_MAX = 2,\n\tAlways = 256,\n};"}

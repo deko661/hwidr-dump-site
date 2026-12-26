@@ -1,0 +1,1 @@
+{"name":"LiveLinkRefSkeleton","parent":"","size":"0x20","members":{"BoneNames":{"type":"struct TArray<struct FName>","offset":"0x0"},"BoneParents":{"type":"struct TArray<int32_t>","offset":"0x10"}},"functions":{}}

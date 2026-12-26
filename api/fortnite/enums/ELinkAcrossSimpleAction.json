@@ -1,0 +1,1 @@
+{"name":"ELinkAcrossSimpleAction","values":{"AddToAll":"0","Custom":"1","ELinkAcrossSimpleAction_MAX":"2"},"content":"// Enum /Script/FortniteUI.ELinkAcrossSimpleAction\nenum class ELinkAcrossSimpleAction : uint8_t\n{\n\tAddToAll = 0,\n\tCustom = 1,\n\tELinkAcrossSimpleAction_MAX = 2,\n};"}

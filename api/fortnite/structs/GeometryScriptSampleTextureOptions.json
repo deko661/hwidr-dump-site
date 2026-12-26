@@ -1,0 +1,1 @@
+{"name":"GeometryScriptSampleTextureOptions","parent":"","size":"0x28","members":{"SamplingMethod":{"type":"enum class EGeometryScriptPixelSamplingMethod","offset":"0x0"},"bWrap":{"type":"bool","offset":"0x1"},"pad_2":{"type":"uint8_t","offset":"0x2"},"UVScale":{"type":"struct FVector2D","offset":"0x8"},"UVOffset":{"type":"struct FVector2D","offset":"0x18"}},"functions":{}}

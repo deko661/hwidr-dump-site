@@ -1,0 +1,1 @@
+{"name":"UFortUIGameFeatureAction_ExtendRankedWidget","parent":"UFortUIGameFeatureAction","size":"0x68","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ExtensionClass":{"type":"uint8_t","offset":"0x28"},"ActiveRankedWidgetExtensions":{"type":"struct TArray<struct TWeakObjectPtr<class UObject>>","offset":"0x48"},"pad_58":{"type":"uint8_t","offset":"0x58"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"PrimarySafeZoneData","parent":"","size":"0x40","members":{"SafeZoneCenters":{"type":"struct TArray<struct FVector>","offset":"0x0"},"SafeZoneRadii":{"type":"struct TArray<float>","offset":"0x10"},"WaitTimes":{"type":"struct TArray<float>","offset":"0x20"},"ShrinkTimes":{"type":"struct TArray<float>","offset":"0x30"}},"functions":{}}

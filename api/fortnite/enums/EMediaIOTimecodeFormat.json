@@ -1,0 +1,1 @@
+{"name":"EMediaIOTimecodeFormat","values":{"None":"0","VITC":"1","Forward":"2","EOpenColorIOViewTransformDirection_MAX":"3"},"content":"// Enum /Script/MediaIOCore.EMediaIOTimecodeFormat\nenum class EMediaIOTimecodeFormat : uint8_t\n{\n\tNone = 0,\n\tVITC = 1,\n\tForward = 2,\n\tEOpenColorIOViewTransformDirection_MAX = 3,\n};"}

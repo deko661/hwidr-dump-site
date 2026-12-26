@@ -1,0 +1,1 @@
+{"name":"UPiggybackDanceItemDefinition","parent":"UAthenaDanceItemDefinition","size":"0x638","members":{"AbilityTag":{"type":"struct FGameplayTag","offset":"0x630"},"pad_634":{"type":"uint8_t","offset":"0x634"}},"functions":{}}

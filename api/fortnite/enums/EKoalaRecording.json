@@ -1,0 +1,1 @@
+{"name":"EKoalaRecording","values":{"Pending":"0","Recording":"1","EKoalaRecording_MAX":"2","Unknown":"4"},"content":"// Enum /Script/KoalaUI.EKoalaRecording\nenum class EKoalaRecording : uint8_t\n{\n\tPending = 0,\n\tRecording = 1,\n\tEKoalaRecording_MAX = 2,\n\tUnknown = 4,\n};"}

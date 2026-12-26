@@ -1,0 +1,1 @@
+{"name":"FMidiNotePoolEventListenerParams","parent":"FMidiEventListenerParams","size":"0x38","members":{"pad_5":{"type":"uint8_t","offset":"0x5"},"EventNotes":{"type":"struct TArray<uint8_t>","offset":"0x8"},"WatchNotes":{"type":"struct TArray<uint8_t>","offset":"0x18"},"DelayPools":{"type":"struct TArray<struct FMidiNoteEvent_DelayPool>","offset":"0x28"}},"functions":{}}

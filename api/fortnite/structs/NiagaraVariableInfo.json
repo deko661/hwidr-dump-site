@@ -1,0 +1,1 @@
+{"name":"NiagaraVariableInfo","parent":"","size":"0x30","members":{"Variable":{"type":"struct FNiagaraVariable","offset":"0x0"},"Definition":{"type":"class FText","offset":"0x18"},"DataInterface":{"type":"class UNiagaraDataInterface*","offset":"0x28"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortAthenaTeam","parent":"UFortLocalTeam","size":"0xb0","members":{"pad_38":{"type":"uint8_t","offset":"0x38"},"bIncludeBots":{"type":"bool","offset":"0x50"},"pad_51":{"type":"uint8_t","offset":"0x51"}},"functions":{}}

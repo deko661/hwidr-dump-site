@@ -1,0 +1,1 @@
+{"name":"ECMSDownloadPriority","values":{"Normal":"0","VeryHigh":"1","ECMSDownloadPriority_MAX":"2","Mesh":"4"},"content":"// Enum /Script/EpicCMS.ECMSDownloadPriority\nenum class ECMSDownloadPriority : uint8_t\n{\n\tNormal = 0,\n\tVeryHigh = 1,\n\tECMSDownloadPriority_MAX = 2,\n\tMesh = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"PropertyBindingBindableStructDescriptor","parent":"","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Struct":{"type":"class UStruct*","offset":"0x8"},"Name":{"type":"struct FName","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

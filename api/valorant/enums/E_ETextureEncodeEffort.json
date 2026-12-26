@@ -1,0 +1,1 @@
+{"name":"E_ETextureEncodeEffort","values":{"Default":"0","Low":"10","Normal":"20","High":"30","ETextureEncodeEffort_MAX":"31"},"content":"// Object index 11382\n    enum class E_ETextureEncodeEffort : std::uint8_t\n    {\n        Default = 0,\n        Low = 10,\n        Normal = 20,\n        High = 30,\n        ETextureEncodeEffort_MAX = 31,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"NDIDataChannelWriteSimCacheFrameBuffer","parent":"","size":"0x20","members":{"Data":{"type":"struct TArray<uint8_t>","offset":"0x0"},"Size":{"type":"int32_t","offset":"0x10"},"SourceVar":{"type":"struct FNiagaraVariableBase","offset":"0x14"},"pad_1c":{"type":"uint8_t","offset":"0x1c"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EItemStateFilter","values":{"InInventory":"0","EItemStateFilter_MAX":"1","Runtime":"2"},"content":"// Enum /Script/ItemizationCoreRuntime.EItemStateFilter\nenum class EItemStateFilter : uint8_t\n{\n\tInInventory = 0,\n\tEItemStateFilter_MAX = 1,\n\tRuntime = 2,\n};"}

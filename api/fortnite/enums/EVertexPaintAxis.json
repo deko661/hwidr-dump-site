@@ -1,0 +1,1 @@
+{"name":"EVertexPaintAxis","values":{"X":"0","Z":"1","VTBlendOrder_Base":"2","VTBlendOrder_MAX":"3"},"content":"// Enum /Script/Engine.EVertexPaintAxis\nenum class EVertexPaintAxis : uint8_t\n{\n\tX = 0,\n\tZ = 1,\n\tVTBlendOrder_Base = 2,\n\tVTBlendOrder_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"AssetBundleEntry","parent":"","size":"0x18","members":{"BundleName":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"AssetPaths":{"type":"struct TArray<struct FTopLevelAssetPath>","offset":"0x8"}},"functions":{}}

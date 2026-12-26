@@ -1,0 +1,1 @@
+{"name":"E_EWaitGameplayTagQueryTriggerCondition","values":{"WhenTrue":"0","WhenFalse":"1","EWaitGameplayTagQueryTriggerCondition_MAX":"2"},"content":"// Object index 11641\n    enum class E_EWaitGameplayTagQueryTriggerCondition : std::uint8_t\n    {\n        WhenTrue = 0,\n        WhenFalse = 1,\n        EWaitGameplayTagQueryTriggerCondition_MAX = 2,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"UFortStatEventManager","parent":"UObject","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"FPC":{"type":"class AFortPlayerController*","offset":"0x28"},"StatEvents":{"type":"struct TArray<struct FFortStatEvent>","offset":"0x30"},"StatEventSequences":{"type":"struct TArray<struct FFortStatEventSequence>","offset":"0x40"}},"functions":{}}

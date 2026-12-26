@@ -1,0 +1,1 @@
+{"name":"FCompassMarkHandle","parent":"FFastArraySerializerItem","size":"0x18","members":{"ID":{"type":"struct FName","offset":"0xc"},"FortPlayerStateAthena":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x10"}},"functions":{}}

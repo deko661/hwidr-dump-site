@@ -1,0 +1,1 @@
+{"name":"NavigationToolSaveState","parent":"","size":"0x78","members":{"SerializedTree":{"type":"struct FNavigationToolSerializedTree","offset":"0x0"},"ItemColorMap":{"type":"uint8_t>","offset":"0x48"},"ToolViewSaveStates":{"type":"struct TArray<struct FNavigationToolViewSaveState>","offset":"0x58"},"ContextPath":{"type":"class FString","offset":"0x68"}},"functions":{}}

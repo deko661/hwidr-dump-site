@@ -1,0 +1,1 @@
+{"name":"AISense_Damage","parent":"AISense","size":"0x88","members":{"pad_38":{"type":"uint8_t","offset":"0x38"},"RegisteredEvents":{"type":"struct TArray<struct FAIDamageEvent>","offset":"0x78"}},"functions":{"ReportDamageEvent":{"offset":"0x513b310","flags":"Final | Static | RequiredAPI | Native | NetServer | BlueprintCallable"}}}

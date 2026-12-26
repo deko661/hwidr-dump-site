@@ -1,0 +1,1 @@
+{"name":"FortVariantConflictRule","parent":"","size":"0x30","members":{"WhenSelected":{"type":"struct TArray<struct FCosmeticVariantInfo>","offset":"0x0"},"DisabledOptions":{"type":"struct TArray<struct FCosmeticVariantInfo>","offset":"0x10"},"ConflictReason":{"type":"class FText","offset":"0x20"}},"functions":{}}

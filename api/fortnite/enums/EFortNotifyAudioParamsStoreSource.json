@@ -1,0 +1,1 @@
+{"name":"EFortNotifyAudioParamsStoreSource","values":{"Weapon":"0","Controller":"1","Optional":"2","RequiredButCanFail":"3"},"content":"// Enum /Script/FortniteGame.EFortNotifyAudioParamsStoreSource\nenum class EFortNotifyAudioParamsStoreSource : uint8_t\n{\n\tWeapon = 0,\n\tController = 1,\n\tOptional = 2,\n\tRequiredButCanFail = 3,\n};"}

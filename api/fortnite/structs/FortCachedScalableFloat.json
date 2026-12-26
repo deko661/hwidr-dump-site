@@ -1,0 +1,1 @@
+{"name":"FortCachedScalableFloat","parent":"","size":"0x30","members":{"ScalableFloat":{"type":"struct FScalableFloat","offset":"0x0"},"CachedValue":{"type":"float","offset":"0x28"},"pad_2c":{"type":"uint8_t","offset":"0x2c"}},"functions":{}}

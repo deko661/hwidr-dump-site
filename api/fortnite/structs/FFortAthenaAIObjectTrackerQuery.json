@@ -1,0 +1,1 @@
+{"name":"FFortAthenaAIObjectTrackerQuery","parent":"FFortAthenaAIObjectTrackerQuerySimplified","size":"0x98","members":{"pad_70":{"type":"uint8_t","offset":"0x70"},"StartLocation":{"type":"struct FVector","offset":"0x80"}},"functions":{}}

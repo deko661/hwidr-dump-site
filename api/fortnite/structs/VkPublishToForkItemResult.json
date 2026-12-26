@@ -1,0 +1,1 @@
+{"name":"VkPublishToForkItemResult","parent":"","size":"0x50","members":{"ModuleId":{"type":"struct FVkModuleId","offset":"0x0"},"ProjectID":{"type":"struct FVkProjectId","offset":"0x10"},"Status":{"type":"class FString","offset":"0x20"},"ErrorCode":{"type":"class FString","offset":"0x30"},"Message":{"type":"class FString","offset":"0x40"}},"functions":{}}

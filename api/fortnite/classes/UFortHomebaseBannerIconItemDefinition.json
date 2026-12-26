@@ -1,0 +1,1 @@
+{"name":"UFortHomebaseBannerIconItemDefinition","parent":"UAthenaCosmeticItemDefinition","size":"0x408","members":{"Category":{"type":"struct FDataTableRowHandle","offset":"0x3f0"},"pad_401":{"type":"uint8_t","offset":"0x401"},"bFullUsageRights":{"type":"bool","offset":"0x400"}},"functions":{}}

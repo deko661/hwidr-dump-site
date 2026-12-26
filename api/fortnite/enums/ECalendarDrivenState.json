@@ -1,0 +1,1 @@
+{"name":"ECalendarDrivenState","values":{"ForceEnable":"0","ECalendarDrivenState_MAX":"1","XForward":"2"},"content":"// Enum /Script/FortniteGame.ECalendarDrivenState\nenum class ECalendarDrivenState : uint8_t\n{\n\tForceEnable = 0,\n\tECalendarDrivenState_MAX = 1,\n\tXForward = 2,\n};"}

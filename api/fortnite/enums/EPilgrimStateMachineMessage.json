@@ -1,0 +1,1 @@
+{"name":"EPilgrimStateMachineMessage","values":{"None":"0","Solo_PlayNextSong":"1","Multiplayer_LeaveStage":"2","VeryBad":"4","Okay":"5"},"content":"// Enum /Script/PilgrimCoreRuntime.EPilgrimStateMachineMessage\nenum class EPilgrimStateMachineMessage : uint8_t\n{\n\tNone = 0,\n\tSolo_PlayNextSong = 1,\n\tMultiplayer_LeaveStage = 2,\n\tVeryBad = 4,\n\tOkay = 5,\n};"}

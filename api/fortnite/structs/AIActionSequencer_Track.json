@@ -1,0 +1,1 @@
+{"name":"AIActionSequencer_Track","parent":"","size":"0x18","members":{"Actions":{"type":"struct TArray<struct FAIActionSequencer_Action>","offset":"0x0"},"TrackHandle":{"type":"uint32_t","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

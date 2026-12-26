@@ -1,0 +1,1 @@
+{"name":"ETeamAttitude","values":{"Friendly":"0","Hostile":"1","Distance3D":"2","DistanceZ":"3"},"content":"// Enum /Script/AIModule.ETeamAttitude\nenum class ETeamAttitude : uint8_t\n{\n\tFriendly = 0,\n\tHostile = 1,\n\tDistance3D = 2,\n\tDistanceZ = 3,\n};"}

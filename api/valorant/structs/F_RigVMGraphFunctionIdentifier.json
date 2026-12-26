@@ -1,0 +1,1 @@
+{"name":"F_RigVMGraphFunctionIdentifier","parent":"","size":"0x50","members":{"LibraryNode":{"type":"std::uint8_t","offset":"0x0"},"HostObject":{"type":"std::uint8_t","offset":"0x28"}},"functions":{}}

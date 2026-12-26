@@ -1,0 +1,1 @@
+{"name":"SubjectTagsPair","parent":"","size":"0x38","members":{"Subject":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x0"},"Tags":{"type":"struct FGameplayTagContainer","offset":"0x8"},"pad_28":{"type":"uint8_t","offset":"0x28"}},"functions":{}}

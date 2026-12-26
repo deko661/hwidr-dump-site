@@ -1,0 +1,1 @@
+{"name":"FortItemFilterDefinition","parent":"","size":"0x50","members":{"ItemTypeFilters":{"type":"struct TArray<enum class EFortItemType>","offset":"0x0"},"pad_10":{"type":"uint8_t","offset":"0x10"},"bRequiresItemDetails":{"type":"bool","offset":"0x40"},"pad_41":{"type":"uint8_t","offset":"0x41"}},"functions":{}}

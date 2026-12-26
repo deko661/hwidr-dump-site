@@ -1,0 +1,1 @@
+{"name":"ERedeemRealMoneyPurchaseRefreshType","values":{"Default":"0","ForceAll":"1","MAX":"2","RealMoney":"4"},"content":"// Enum /Script/GameSubCatalog.ERedeemRealMoneyPurchaseRefreshType\nenum class ERedeemRealMoneyPurchaseRefreshType : uint8_t\n{\n\tDefault = 0,\n\tForceAll = 1,\n\tMAX = 2,\n\tRealMoney = 4,\n};"}

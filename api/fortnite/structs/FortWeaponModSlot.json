@@ -1,0 +1,1 @@
+{"name":"FortWeaponModSlot","parent":"","size":"0x10","members":{"WeaponMod":{"type":"class UFortWeaponModItemDefinition*","offset":"0x0"},"bIsDynamic":{"type":"bool","offset":"0x8"},"pad_9":{"type":"uint8_t","offset":"0x9"}},"functions":{}}

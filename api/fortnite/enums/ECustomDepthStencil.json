@@ -1,0 +1,1 @@
+{"name":"ECustomDepthStencil","values":{"Disabled":"0","EnabledOnDemand":"1","ECustomDepthStencil_MAX":"2","CMOT_Float1":"4"},"content":"// Enum /Script/Engine.ECustomDepthStencil\nenum class ECustomDepthStencil : uint8_t\n{\n\tDisabled = 0,\n\tEnabledOnDemand = 1,\n\tECustomDepthStencil_MAX = 2,\n\tCMOT_Float1 = 4,\n};"}

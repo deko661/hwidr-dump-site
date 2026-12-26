@@ -1,0 +1,1 @@
+{"name":"E_EAresCommsMethod","values":{"Unknown":"0","Voice":"1","Ping":"2","Text":"3","EAresCommsMethod_MAX":"4"},"content":"// Object index 17962\n    enum class E_EAresCommsMethod : std::uint8_t\n    {\n        Unknown = 0,\n        Voice = 1,\n        Ping = 2,\n        Text = 3,\n        EAresCommsMethod_MAX = 4,\n    };"}

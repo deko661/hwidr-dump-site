@@ -1,0 +1,1 @@
+{"name":"VolumetricLightMapGridCell","parent":"","size":"0x68","members":{"Bounds":{"type":"struct FBox","offset":"0x0"},"pad_38":{"type":"uint8_t","offset":"0x38"},"CellId":{"type":"uint32_t","offset":"0x60"},"pad_64":{"type":"uint8_t","offset":"0x64"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortItemShopLoadingState","values":{"Uninitialized":"0","ContentOutdated":"1","Ready":"2","TileGrid":"4","Billboard":"5"},"content":"// Enum /Script/FortniteUI.EFortItemShopLoadingState\nenum class EFortItemShopLoadingState : uint8_t\n{\n\tUninitialized = 0,\n\tContentOutdated = 1,\n\tReady = 2,\n\tTileGrid = 4,\n\tBillboard = 5,\n};"}

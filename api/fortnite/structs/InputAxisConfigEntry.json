@@ -1,0 +1,1 @@
+{"name":"InputAxisConfigEntry","parent":"","size":"0x14","members":{"AxisKeyName":{"type":"struct FName","offset":"0x0"},"AxisProperties":{"type":"struct FInputAxisProperties","offset":"0x4"}},"functions":{}}

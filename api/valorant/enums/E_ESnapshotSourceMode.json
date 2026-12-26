@@ -1,0 +1,1 @@
+{"name":"E_ESnapshotSourceMode","values":{"NamedSnapshot":"0","SnapshotPin":"1","ESnapshotSourceMode_MAX":"2"},"content":"// Object index 10453\n    enum class E_ESnapshotSourceMode : std::uint8_t\n    {\n        NamedSnapshot = 0,\n        SnapshotPin = 1,\n        ESnapshotSourceMode_MAX = 2,\n    };"}

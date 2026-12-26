@@ -1,0 +1,1 @@
+{"name":"FRigUnit_HierarchySetDynamicsSolverSettings","parent":"FRigUnit_DynamicsBaseMutable","size":"0x70","members":{"DynamicsSolverComponentKey":{"type":"struct FRigComponentKey","offset":"0x10"},"pad_1c":{"type":"uint8_t","offset":"0x1c"},"Settings":{"type":"struct FRigDynamicsSolverSettings","offset":"0x20"}},"functions":{}}

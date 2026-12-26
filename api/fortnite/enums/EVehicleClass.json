@@ -1,0 +1,1 @@
+{"name":"EVehicleClass","values":{"Sedan":"0","PickupTruck":"1","EVehicleClass_MAX":"2","FullSpline":"4"},"content":"// Enum /Script/ValetRuntime.EVehicleClass\nenum class EVehicleClass : uint8_t\n{\n\tSedan = 0,\n\tPickupTruck = 1,\n\tEVehicleClass_MAX = 2,\n\tFullSpline = 4,\n};"}

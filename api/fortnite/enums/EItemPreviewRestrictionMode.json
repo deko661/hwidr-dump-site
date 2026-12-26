@@ -1,0 +1,1 @@
+{"name":"EItemPreviewRestrictionMode","values":{"AlwaysShowTargetCosmetic":"0","EItemPreviewRestrictionMode_MAX":"1","None":"2"},"content":"// Enum /Script/ItemPreview.EItemPreviewRestrictionMode\nenum class EItemPreviewRestrictionMode : uint8_t\n{\n\tAlwaysShowTargetCosmetic = 0,\n\tEItemPreviewRestrictionMode_MAX = 1,\n\tNone = 2,\n};"}

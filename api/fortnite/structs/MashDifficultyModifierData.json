@@ -1,0 +1,1 @@
+{"name":"MashDifficultyModifierData","parent":"","size":"0x58","members":{"SetByCallerTag":{"type":"struct FGameplayTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"MultiplierByDifficulty":{"type":"struct FScalableFloat","offset":"0x8"},"MultiplierByPlayerCount":{"type":"struct FScalableFloat","offset":"0x30"}},"functions":{}}

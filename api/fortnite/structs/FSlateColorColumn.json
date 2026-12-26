@@ -1,0 +1,1 @@
+{"name":"FSlateColorColumn","parent":"FEditorDataStorageColumn","size":"0x14","members":{"Color":{"type":"struct FSlateColor","offset":"0x0"}},"functions":{}}

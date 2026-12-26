@@ -1,0 +1,1 @@
+{"name":"ENiagaraStatEvaluationType","values":{"Average":"0","ENiagaraStatEvaluationType_MAX":"1","Burst":"2"},"content":"// Enum /Script/Niagara.ENiagaraStatEvaluationType\nenum class ENiagaraStatEvaluationType : uint8_t\n{\n\tAverage = 0,\n\tENiagaraStatEvaluationType_MAX = 1,\n\tBurst = 2,\n};"}

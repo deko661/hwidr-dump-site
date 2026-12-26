@@ -1,0 +1,1 @@
+{"name":"ERowSpacerType","values":{"None":"0","Below":"1","ERowSpacerType_MAX":"2","Small":"4"},"content":"// Enum /Script/FortniteUI.ERowSpacerType\nenum class ERowSpacerType : uint8_t\n{\n\tNone = 0,\n\tBelow = 1,\n\tERowSpacerType_MAX = 2,\n\tSmall = 4,\n};"}

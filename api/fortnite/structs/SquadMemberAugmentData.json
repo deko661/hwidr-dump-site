@@ -1,0 +1,1 @@
+{"name":"SquadMemberAugmentData","parent":"","size":"0x18","members":{"AugmentSystem":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x0"},"ActiveAugments":{"type":"struct TArray<class UFortPlayerAugmentItemDefinition*>","offset":"0x8"}},"functions":{}}

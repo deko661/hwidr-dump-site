@@ -1,0 +1,1 @@
+{"name":"LevelStreamedDeleteActorRecord","parent":"","size":"0xb0","members":{"ActorID":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Transform":{"type":"struct FTransform","offset":"0x10"},"ActorClass":{"type":"uint8_t","offset":"0x70"},"OwningLevel":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x90"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortContentEncryptionAllowedReferences","values":{"None":"0","Any":"1","Individual":"2","ByCosmeticSet":"3"},"content":"// Enum /Script/FortniteGame.EFortContentEncryptionAllowedReferences\nenum class EFortContentEncryptionAllowedReferences : uint8_t\n{\n\tNone = 0,\n\tAny = 1,\n\tIndividual = 2,\n\tByCosmeticSet = 3,\n};"}

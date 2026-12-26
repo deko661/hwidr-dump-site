@@ -1,0 +1,1 @@
+{"name":"FBeatSyncedAnimMusicClockSettings","parent":"FMusicClockSettingsBase","size":"0x28","members":{"pad_15":{"type":"uint8_t","offset":"0x15"},"AnimInstance":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x18"},"AnimMontage":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x20"}},"functions":{}}

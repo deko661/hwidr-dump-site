@@ -1,0 +1,1 @@
+{"name":"UIKRetargetGlobalSettings","parent":"UObject","size":"0x58","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Settings":{"type":"struct FRetargetGlobalSettings","offset":"0x28"},"pad_54":{"type":"uint8_t","offset":"0x54"}},"functions":{}}

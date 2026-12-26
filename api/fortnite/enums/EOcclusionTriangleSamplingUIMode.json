@@ -1,0 +1,1 @@
+{"name":"EOcclusionTriangleSamplingUIMode","values":{"Vertices":"0","EOcclusionTriangleSamplingUIMode_MAX":"1","Iterative":"2"},"content":"// Enum /Script/MeshModelingTools.EOcclusionTriangleSamplingUIMode\nenum class EOcclusionTriangleSamplingUIMode : uint8_t\n{\n\tVertices = 0,\n\tEOcclusionTriangleSamplingUIMode_MAX = 1,\n\tIterative = 2,\n};"}

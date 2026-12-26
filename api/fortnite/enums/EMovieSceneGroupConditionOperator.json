@@ -1,0 +1,1 @@
+{"name":"EMovieSceneGroupConditionOperator","values":{"And":"0","Xor":"1","Local":"2","Unused":"3"},"content":"// Enum /Script/MovieScene.EMovieSceneGroupConditionOperator\nenum class EMovieSceneGroupConditionOperator : uint8_t\n{\n\tAnd = 0,\n\tXor = 1,\n\tLocal = 2,\n\tUnused = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"E_EAkChannelConfigType","values":{"Anonymous":"0","Standard":"1","Ambisonic":"2","EAkChannelConfigType_MAX":"3"},"content":"// Object index 14425\n    enum class E_EAkChannelConfigType : std::uint8_t\n    {\n        Anonymous = 0,\n        Standard = 1,\n        Ambisonic = 2,\n        EAkChannelConfigType_MAX = 3,\n    };"}

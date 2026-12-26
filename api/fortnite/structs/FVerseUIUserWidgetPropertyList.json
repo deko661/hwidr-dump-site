@@ -1,0 +1,1 @@
+{"name":"FVerseUIUserWidgetPropertyList","parent":"FFastArraySerializer","size":"0x70","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"Properties":{"type":"struct TArray<struct FUserWidgetProperty>","offset":"0x48"},"Owner":{"type":"class UVerseUIUserWidget*","offset":"0x58"},"pad_60":{"type":"uint8_t","offset":"0x60"}},"functions":{}}

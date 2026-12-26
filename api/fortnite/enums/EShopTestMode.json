@@ -1,0 +1,1 @@
+{"name":"EShopTestMode","values":{"MCP":"0","Boutique":"1","Default":"2","Show":"3"},"content":"// Enum /Script/FortniteGame.EShopTestMode\nenum class EShopTestMode : uint8_t\n{\n\tMCP = 0,\n\tBoutique = 1,\n\tDefault = 2,\n\tShow = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EPrimitiveGeometrySectionFlag","values":{"None":"0","InsideDetails":"1","OtherCap":"2","OtherParts":"4","Default":"8"},"content":"// Enum /Script/AtomRuntime.EPrimitiveGeometrySectionFlag\nenum class EPrimitiveGeometrySectionFlag : uint8_t\n{\n\tNone = 0,\n\tInsideDetails = 1,\n\tOtherCap = 2,\n\tOtherParts = 4,\n\tDefault = 8,\n};"}

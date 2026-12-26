@@ -1,0 +1,1 @@
+{"name":"UPolarisMotdBackgroundVM","parent":"UMVVMViewModelBase","size":"0x80","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ImageUrl":{"type":"class FString","offset":"0x68"},"ImageWidth":{"type":"int32_t","offset":"0x78"},"ImageHeight":{"type":"int32_t","offset":"0x7c"}},"functions":{}}

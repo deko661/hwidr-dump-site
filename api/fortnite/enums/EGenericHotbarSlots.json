@@ -1,0 +1,1 @@
+{"name":"EGenericHotbarSlots","values":{"Slot1":"0","Slot3":"1","Slot5":"2","Slot7":"3","Slot9":"4","EGenericHotbarSlots_MAX":"5"},"content":"// Enum /Script/FortniteGame.EGenericHotbarSlots\nenum class EGenericHotbarSlots : uint8_t\n{\n\tSlot1 = 0,\n\tSlot3 = 1,\n\tSlot5 = 2,\n\tSlot7 = 3,\n\tSlot9 = 4,\n\tEGenericHotbarSlots_MAX = 5,\n};"}

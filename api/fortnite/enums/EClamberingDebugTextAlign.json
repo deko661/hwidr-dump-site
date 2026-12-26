@@ -1,0 +1,1 @@
+{"name":"EClamberingDebugTextAlign","values":{"Left":"0","Center":"1","Invalid":"2","Window":"3"},"content":"// Enum /Script/ClamberingCodeRuntime.EClamberingDebugTextAlign\nenum class EClamberingDebugTextAlign : uint8_t\n{\n\tLeft = 0,\n\tCenter = 1,\n\tInvalid = 2,\n\tWindow = 3,\n};"}

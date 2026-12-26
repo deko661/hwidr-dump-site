@@ -1,0 +1,1 @@
+{"name":"EGliderReleaseSkydivingState","values":{"None":"0","Falling":"1","EGliderReleaseSkydivingState_MAX":"2","WaitingForForceOpen":"4"},"content":"// Enum /Script/GliderReleaseRuntime.EGliderReleaseSkydivingState\nenum class EGliderReleaseSkydivingState : uint8_t\n{\n\tNone = 0,\n\tFalling = 1,\n\tEGliderReleaseSkydivingState_MAX = 2,\n\tWaitingForForceOpen = 4,\n};"}

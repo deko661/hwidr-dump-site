@@ -1,0 +1,1 @@
+{"name":"SessionHouseReaction","parent":"","size":"0x48","members":{"TargetPlayer":{"type":"struct FUniqueNetIdRepl","offset":"0x0"},"HouseSaveID":{"type":"struct FGuid","offset":"0x30"},"ReactionType":{"type":"struct FGameplayTag","offset":"0x40"},"pad_44":{"type":"uint8_t","offset":"0x44"}},"functions":{}}

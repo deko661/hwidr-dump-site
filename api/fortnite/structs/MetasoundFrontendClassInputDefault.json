@@ -1,0 +1,1 @@
+{"name":"MetasoundFrontendClassInputDefault","parent":"","size":"0x68","members":{"Literal":{"type":"struct FMetasoundFrontendLiteral","offset":"0x0"},"PageId":{"type":"struct FGuid","offset":"0x58"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"PhoneixXPStats","parent":"","size":"0x20","members":{"CalendarEventFlag":{"type":"class FString","offset":"0x0"},"MaxLevelXP":{"type":"int32_t","offset":"0x10"},"MaxLevel":{"type":"int32_t","offset":"0x14"},"NumOverlevelRewards":{"type":"int32_t","offset":"0x18"},"pad_1c":{"type":"uint8_t","offset":"0x1c"}},"functions":{}}

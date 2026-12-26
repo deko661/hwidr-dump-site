@@ -1,0 +1,1 @@
+{"name":"GroundTrailsMap","parent":"","size":"0x18","members":{"DefaultTrails":{"type":"class UNiagaraSystem*","offset":"0x0"},"GroundTrails":{"type":"struct TArray<struct FGroundTrailsData>","offset":"0x8"}},"functions":{}}

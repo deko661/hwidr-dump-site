@@ -1,0 +1,1 @@
+{"name":"UNiagaraDataInterfaceMaterialParameterCollection","parent":"UNiagaraDataInterface","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"DefaultCollection":{"type":"class UMaterialParameterCollection*","offset":"0x38"},"CollectionBinding":{"type":"struct FNiagaraParameterBinding","offset":"0x40"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"GameplayDebuggerDebugActor","parent":"","size":"0x10","members":{"Actor":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x0"},"ActorName":{"type":"struct FName","offset":"0x8"},"SyncCounter":{"type":"int16_t","offset":"0xc"},"pad_e":{"type":"uint8_t","offset":"0xe"}},"functions":{}}

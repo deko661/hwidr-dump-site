@@ -1,0 +1,1 @@
+{"name":"DoubleInterval","parent":"","size":"0x10","members":{"min":{"type":"double","offset":"0x0"},"max":{"type":"double","offset":"0x8"}},"functions":{}}

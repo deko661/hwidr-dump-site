@@ -1,0 +1,1 @@
+{"name":"EFortWeaponReloadType","values":{"ReloadWholeClip":"0","ReloadBasedOnAmmoCostPerFire":"1","EFortWeaponReloadType_MAX":"2","None":"4"},"content":"// Enum /Script/FortniteGame.EFortWeaponReloadType\nenum class EFortWeaponReloadType : uint8_t\n{\n\tReloadWholeClip = 0,\n\tReloadBasedOnAmmoCostPerFire = 1,\n\tEFortWeaponReloadType_MAX = 2,\n\tNone = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"SquadComsQuickChatEntry","parent":"","size":"0xd0","members":{"Label":{"type":"class FText","offset":"0x0"},"Brush":{"type":"struct FSlateBrush","offset":"0x10"},"Action":{"type":"enum class EFortSquadComsQuickChatAction","offset":"0xc0"},"MarkerType":{"type":"enum class EFortWorldMarkerType","offset":"0xc1"},"pad_c2":{"type":"uint8_t","offset":"0xc2"}},"functions":{}}

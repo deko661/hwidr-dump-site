@@ -1,0 +1,1 @@
+{"name":"F_MetasoundFrontendVertexHandle","parent":"","size":"0x20","members":{"NodeId":{"type":"std::uint8_t","offset":"0x0"},"VertexID":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

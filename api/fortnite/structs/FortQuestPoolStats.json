@@ -1,0 +1,1 @@
+{"name":"FortQuestPoolStats","parent":"","size":"0x10","members":{"PoolStats":{"type":"struct TArray<struct FFortQuestPoolStats_PerPool>","offset":"0x0"}},"functions":{}}

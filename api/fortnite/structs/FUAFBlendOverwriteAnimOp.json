@@ -1,0 +1,1 @@
+{"name":"FUAFBlendOverwriteAnimOp","parent":"FUAFAnimOp","size":"0x18","members":{"pad_a":{"type":"uint8_t","offset":"0xa"},"ScaleFactor":{"type":"float","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

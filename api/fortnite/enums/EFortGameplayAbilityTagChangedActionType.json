@@ -1,0 +1,1 @@
+{"name":"EFortGameplayAbilityTagChangedActionType","values":{"Cancel":"0"},"content":"// Enum /Script/FortniteGame.EFortGameplayAbilityTagChangedActionType\nenum class EFortGameplayAbilityTagChangedActionType : uint8_t\n{\n\tCancel = 0,\n};"}

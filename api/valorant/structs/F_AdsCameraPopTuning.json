@@ -1,0 +1,1 @@
+{"name":"F_AdsCameraPopTuning","parent":"","size":"0x8","members":{"WeaponPitchCameraPopPercent":{"type":"float","offset":"0x0"},"WeaponYawCameraPopPercent":{"type":"float","offset":"0x4"}},"functions":{}}

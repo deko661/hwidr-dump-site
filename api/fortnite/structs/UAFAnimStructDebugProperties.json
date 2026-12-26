@@ -1,0 +1,1 @@
+{"name":"UAFAnimStructDebugProperties","parent":"","size":"0x10","members":{"ID":{"type":"int64_t","offset":"0x0"},"GraphInstanceId":{"type":"int64_t","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortSafeZoneState","values":{"None":"0","Holding":"1","EFortSafeZoneState_MAX":"2","FrontEnd":"4"},"content":"// Enum /Script/FortniteGame.EFortSafeZoneState\nenum class EFortSafeZoneState : uint8_t\n{\n\tNone = 0,\n\tHolding = 1,\n\tEFortSafeZoneState_MAX = 2,\n\tFrontEnd = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EBeamTaperMethod","values":{"PEBTM_None":"0","PEBTM_Partial":"1","ENM_CameraFacing":"2","ENM_Cylindrical":"3"},"content":"// Enum /Script/CascadeRuntime.EBeamTaperMethod\nenum class EBeamTaperMethod : uint8_t\n{\n\tPEBTM_None = 0,\n\tPEBTM_Partial = 1,\n\tENM_CameraFacing = 2,\n\tENM_Cylindrical = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionSkyAtmosphereViewLuminance","parent":"UMaterialExpressionExternalCodeBase","size":"0xe8","members":{"WorldDirection":{"type":"struct FExpressionInput","offset":"0xc0"}},"functions":{}}

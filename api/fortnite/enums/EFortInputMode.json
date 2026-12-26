@@ -1,0 +1,1 @@
+{"name":"EFortInputMode","values":{"Frontend":"0","InGameCursor":"1","IsValid":"2","EFortIslandManagementVMValidityResult_MAX":"3"},"content":"// Enum /Script/FortniteUI.EFortInputMode\nenum class EFortInputMode : uint8_t\n{\n\tFrontend = 0,\n\tInGameCursor = 1,\n\tIsValid = 2,\n\tEFortIslandManagementVMValidityResult_MAX = 3,\n};"}

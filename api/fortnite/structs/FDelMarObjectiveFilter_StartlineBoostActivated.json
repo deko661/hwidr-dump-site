@@ -1,0 +1,1 @@
+{"name":"FDelMarObjectiveFilter_StartlineBoostActivated","parent":"FDelMarObjectiveFilterBase","size":"0x1b0","members":{"RequiredStartlineBoostPercent":{"type":"struct FDoubleRange","offset":"0x190"}},"functions":{}}

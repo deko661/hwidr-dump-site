@@ -1,0 +1,1 @@
+{"name":"EAimControls","values":{"Facing":"0","FullRangeMovement":"1","EAimControls_MAX":"2","None":"4"},"content":"// Enum /Script/CustomControlsRuntime.EAimControls\nenum class EAimControls : uint8_t\n{\n\tFacing = 0,\n\tFullRangeMovement = 1,\n\tEAimControls_MAX = 2,\n\tNone = 4,\n};"}

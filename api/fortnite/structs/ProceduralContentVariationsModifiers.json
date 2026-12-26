@@ -1,0 +1,1 @@
+{"name":"ProceduralContentVariationsModifiers","parent":"","size":"0x10","members":{"Modifiers":{"type":"struct TArray<class UProceduralContentVariationsWeightsModifier*>","offset":"0x0"}},"functions":{}}

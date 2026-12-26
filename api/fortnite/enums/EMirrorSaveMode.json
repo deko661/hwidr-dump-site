@@ -1,0 +1,1 @@
+{"name":"EMirrorSaveMode","values":{"InputObjects":"0","EMirrorSaveMode_MAX":"1","SingleStaticMesh":"2"},"content":"// Enum /Script/MeshModelingToolsExp.EMirrorSaveMode\nenum class EMirrorSaveMode : uint8_t\n{\n\tInputObjects = 0,\n\tEMirrorSaveMode_MAX = 1,\n\tSingleStaticMesh = 2,\n};"}

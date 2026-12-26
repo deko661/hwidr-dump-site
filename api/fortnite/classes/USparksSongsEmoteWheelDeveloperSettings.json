@@ -1,0 +1,1 @@
+{"name":"USparksSongsEmoteWheelDeveloperSettings","parent":"UDeveloperSettings","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"bOverrideJamSongLoadout":{"type":"bool","offset":"0x30"},"pad_31":{"type":"uint8_t","offset":"0x31"},"JamSongLoadout":{"type":"struct TArray<struct FName>","offset":"0x38"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"U_WorldPartitionSubsystem","parent":"","size":"0x2E8","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"IsAllStreamingCompleted":{"offset":"","flags":""},"IsStreamingCompleted":{"offset":"","flags":""}}}

@@ -1,0 +1,1 @@
+{"name":"EFortAthenaAISpawnerDataComponentTriBool","values":{"Yes":"0","DoNotModify":"1","Low":"2","High":"3"},"content":"// Enum /Script/FortniteAI.EFortAthenaAISpawnerDataComponentTriBool\nenum class EFortAthenaAISpawnerDataComponentTriBool : uint8_t\n{\n\tYes = 0,\n\tDoNotModify = 1,\n\tLow = 2,\n\tHigh = 3,\n};"}

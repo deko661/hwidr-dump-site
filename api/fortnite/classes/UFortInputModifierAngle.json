@@ -1,0 +1,1 @@
+{"name":"UFortInputModifierAngle","parent":"UInputModifier","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ReferenceVector":{"type":"struct FVector2D","offset":"0x28"},"bIsSigned":{"type":"bool","offset":"0x38"},"bUseDegrees":{"type":"bool","offset":"0x39"},"pad_3a":{"type":"uint8_t","offset":"0x3a"}},"functions":{}}

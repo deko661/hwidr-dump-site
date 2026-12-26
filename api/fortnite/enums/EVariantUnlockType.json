@@ -1,0 +1,1 @@
+{"name":"EVariantUnlockType","values":{"UnlockAll":"0","EVariantUnlockType_MAX":"1","Forward":"2"},"content":"// Enum /Script/FortniteGame.EVariantUnlockType\nenum class EVariantUnlockType : uint8_t\n{\n\tUnlockAll = 0,\n\tEVariantUnlockType_MAX = 1,\n\tForward = 2,\n};"}

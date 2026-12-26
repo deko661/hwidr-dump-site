@@ -1,0 +1,1 @@
+{"name":"ELandscapeLODFalloff","values":{"Linear":"0","ELandscapeLODFalloff_MAX":"1","Unset":"2"},"content":"// Enum /Script/Landscape.ELandscapeLODFalloff\nenum class ELandscapeLODFalloff : uint8_t\n{\n\tLinear = 0,\n\tELandscapeLODFalloff_MAX = 1,\n\tUnset = 2,\n};"}

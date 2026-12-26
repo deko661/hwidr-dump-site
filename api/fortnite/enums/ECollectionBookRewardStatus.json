@@ -1,0 +1,1 @@
+{"name":"ECollectionBookRewardStatus","values":{"Unknown":"0","Claimed":"1","SlotSelect":"2","ECollectionBookSectionNavTarget_MAX":"3"},"content":"// Enum /Script/SaveTheWorldUI.ECollectionBookRewardStatus\nenum class ECollectionBookRewardStatus : uint8_t\n{\n\tUnknown = 0,\n\tClaimed = 1,\n\tSlotSelect = 2,\n\tECollectionBookSectionNavTarget_MAX = 3,\n};"}

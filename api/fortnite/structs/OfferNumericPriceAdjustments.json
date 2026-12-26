@@ -1,0 +1,1 @@
+{"name":"OfferNumericPriceAdjustments","parent":"","size":"0x10","members":{"OfferPriceAdjustments":{"type":"struct TArray<struct FOfferNumericPriceAdjustment>","offset":"0x0"}},"functions":{}}

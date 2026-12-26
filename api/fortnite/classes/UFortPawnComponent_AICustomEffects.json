@@ -1,0 +1,1 @@
+{"name":"UFortPawnComponent_AICustomEffects","parent":"UPawnComponent","size":"0xd8","members":{"CustomEffects":{"type":"struct TArray<struct FNPCCustomEffect>","offset":"0xb8"},"TrackedFXComponent":{"type":"struct TArray<class UNiagaraComponent*>","offset":"0xc8"}},"functions":{}}

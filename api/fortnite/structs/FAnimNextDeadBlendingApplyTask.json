@@ -1,0 +1,1 @@
+{"name":"FAnimNextDeadBlendingApplyTask","parent":"FAnimNextEvaluationTask","size":"0x28","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CustomBlendCurve":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x1c"},"pad_24":{"type":"uint8_t","offset":"0x24"}},"functions":{}}

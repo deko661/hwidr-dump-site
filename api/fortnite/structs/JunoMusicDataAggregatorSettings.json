@@ -1,0 +1,1 @@
+{"name":"JunoMusicDataAggregatorSettings","parent":"","size":"0x10","members":{"JunoMusicDataCollectors":{"type":"struct TArray<class UJunoMusicDataCollector*>","offset":"0x0"}},"functions":{}}

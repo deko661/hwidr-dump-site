@@ -1,0 +1,1 @@
+{"name":"VehicleCosmeticsRestrictionDefinition","parent":"","size":"0x88","members":{"RequiredTagQuery":{"type":"struct FGameplayTagQuery","offset":"0x0"},"RequiredBodyItem":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x48"},"ItemLockerRestrictedText":{"type":"class FText","offset":"0x68"},"pad_78":{"type":"uint8_t","offset":"0x78"}},"functions":{}}

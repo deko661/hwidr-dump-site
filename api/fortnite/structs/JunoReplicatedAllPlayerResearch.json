@@ -1,0 +1,1 @@
+{"name":"JunoReplicatedAllPlayerResearch","parent":"","size":"0x10","members":{"ResearchArray":{"type":"struct TArray<struct FJunoReplicatedPlayerResearch>","offset":"0x0"}},"functions":{}}

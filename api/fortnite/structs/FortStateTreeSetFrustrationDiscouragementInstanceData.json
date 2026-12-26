@@ -1,0 +1,1 @@
+{"name":"FortStateTreeSetFrustrationDiscouragementInstanceData","parent":"","size":"0x18","members":{"AIController":{"type":"class AIController*","offset":"0x0"},"TargetActor":{"type":"class AActor*","offset":"0x8"},"DiscouragementDuration":{"type":"float","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

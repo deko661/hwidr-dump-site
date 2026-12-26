@@ -1,0 +1,1 @@
+{"name":"UJunoRolledCraftingComponent","parent":"UGameFrameworkComponent","size":"0xd8","members":{"TossOffset":{"type":"struct FVector","offset":"0xb8"},"TossAngle":{"type":"float","offset":"0xd0"},"TossSpeed":{"type":"float","offset":"0xd4"}},"functions":{}}

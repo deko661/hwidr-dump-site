@@ -1,0 +1,1 @@
+{"name":"EModularGateNearbyTrackingType","values":{"Pawn":"0","EModularGateNearbyTrackingType_MAX":"1","Any":"2"},"content":"// Enum /Script/FortniteGame.EModularGateNearbyTrackingType\nenum class EModularGateNearbyTrackingType : uint8_t\n{\n\tPawn = 0,\n\tEModularGateNearbyTrackingType_MAX = 1,\n\tAny = 2,\n};"}

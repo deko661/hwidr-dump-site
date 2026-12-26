@@ -1,0 +1,1 @@
+{"name":"MediaIOInputConfiguration","parent":"","size":"0x3c","members":{"MediaConfiguration":{"type":"struct FMediaIOConfiguration","offset":"0x0"},"InputType":{"type":"enum class EMediaIOInputType","offset":"0x34"},"KeyPortIdentifier":{"type":"int32_t","offset":"0x38"}},"functions":{}}

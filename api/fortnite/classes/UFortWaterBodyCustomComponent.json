@@ -1,0 +1,1 @@
+{"name":"UFortWaterBodyCustomComponent","parent":"UWaterBodyCustomComponent","size":"0x1700","members":{"pad_16e8":{"type":"uint8_t","offset":"0x16e8"},"FortWaterBodyCommon":{"type":"class UFortWaterBodyComponentCommon*","offset":"0x16f0"},"pad_16f8":{"type":"uint8_t","offset":"0x16f8"}},"functions":{}}

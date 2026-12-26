@@ -1,0 +1,1 @@
+{"name":"FortDifficultyIncreaseRewardRecord","parent":"","size":"0x10","members":{"PendingRewards":{"type":"struct TArray<struct FFortDifficultyIncreaseRewardEntry>","offset":"0x0"}},"functions":{}}

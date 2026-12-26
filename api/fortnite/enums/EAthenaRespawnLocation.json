@@ -1,0 +1,1 @@
+{"name":"EAthenaRespawnLocation","values":{"LastDeath":"0","EAthenaRespawnLocation_MAX":"1","None":"2"},"content":"// Enum /Script/FortniteGame.EAthenaRespawnLocation\nenum class EAthenaRespawnLocation : uint8_t\n{\n\tLastDeath = 0,\n\tEAthenaRespawnLocation_MAX = 1,\n\tNone = 2,\n};"}

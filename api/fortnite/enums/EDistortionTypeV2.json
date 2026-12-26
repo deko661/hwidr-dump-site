@@ -1,0 +1,1 @@
+{"name":"EDistortionTypeV2","values":{"Clean":"0","Clip":"1","Asymmetric":"2","CaptCrunch":"3","Num":"4"},"content":"// Enum /Script/HarmonixDsp.EDistortionTypeV2\nenum class EDistortionTypeV2 : uint8_t\n{\n\tClean = 0,\n\tClip = 1,\n\tAsymmetric = 2,\n\tCaptCrunch = 3,\n\tNum = 4,\n};"}

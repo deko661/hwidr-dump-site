@@ -1,0 +1,1 @@
+{"name":"E_EControlRigFKRigExecuteMode","values":{"Replace":"0","Additive":"1","Direct":"2","Max":"3","EControlRigFKRigExecuteMode_MAX":"4"},"content":"// Object index 18668\n    enum class E_EControlRigFKRigExecuteMode : std::uint8_t\n    {\n        Replace = 0,\n        Additive = 1,\n        Direct = 2,\n        Max = 3,\n        EControlRigFKRigExecuteMode_MAX = 4,\n    };"}

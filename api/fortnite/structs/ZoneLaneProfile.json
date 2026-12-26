@@ -1,0 +1,1 @@
+{"name":"ZoneLaneProfile","parent":"","size":"0x28","members":{"Name":{"type":"struct FName","offset":"0x0"},"ID":{"type":"struct FGuid","offset":"0x4"},"pad_14":{"type":"uint8_t","offset":"0x14"},"Lanes":{"type":"struct TArray<struct FZoneLaneDesc>","offset":"0x18"}},"functions":{}}

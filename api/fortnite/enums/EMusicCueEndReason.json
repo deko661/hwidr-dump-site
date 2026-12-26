@@ -1,0 +1,1 @@
+{"name":"EMusicCueEndReason","values":{"NaturalFinish":"0","Deinitialize":"1","Snap":"2","FixedRate":"3"},"content":"// Enum /Script/MusicCueRouter.EMusicCueEndReason\nenum class EMusicCueEndReason : uint8_t\n{\n\tNaturalFinish = 0,\n\tDeinitialize = 1,\n\tSnap = 2,\n\tFixedRate = 3,\n};"}

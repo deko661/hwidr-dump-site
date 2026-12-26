@@ -1,0 +1,1 @@
+{"name":"EGeometryScriptBakeSamplesPerPixel","values":{"Sample1":"0","Sample16":"1","Samples256":"2","Union":"4","Subtract":"5"},"content":"// Enum /Script/GeometryScriptingCore.EGeometryScriptBakeSamplesPerPixel\nenum class EGeometryScriptBakeSamplesPerPixel : uint8_t\n{\n\tSample1 = 0,\n\tSample16 = 1,\n\tSamples256 = 2,\n\tUnion = 4,\n\tSubtract = 5,\n};"}

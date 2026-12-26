@@ -1,0 +1,1 @@
+{"name":"AFortRuntimeLandscapeProxy","parent":"AActor","size":"0x2c0","members":{"CachedLocalBounds":{"type":"struct FBox","offset":"0x278"},"CachingComponents":{"type":"struct TArray<class UFortRuntimeLandscapeCachingComponent*>","offset":"0x2b0"}},"functions":{}}

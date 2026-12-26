@@ -1,0 +1,1 @@
+{"name":"AFortOnlineBeaconHost","parent":"AOnlineBeaconHost","size":"0x308","members":{"pad_2e8":{"type":"uint8_t","offset":"0x2e8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EMontageSelectionPredicateType","values":{"NotSet":"0","CharacterParts":"1","Invalid":"2","Pet":"4","Weapon":"5"},"content":"// Enum /Script/FortniteGame.EMontageSelectionPredicateType\nenum class EMontageSelectionPredicateType : uint8_t\n{\n\tNotSet = 0,\n\tCharacterParts = 1,\n\tInvalid = 2,\n\tPet = 4,\n\tWeapon = 5,\n};"}

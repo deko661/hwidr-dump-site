@@ -1,0 +1,1 @@
+{"name":"E_ECollisionLimitType","values":{"None":"0","Spherical":"1","Capsule":"2","Box":"3","Planar":"4","ECollisionLimitType_MAX":"5"},"content":"// Object index 18684\n    enum class E_ECollisionLimitType : std::uint8_t\n    {\n        None = 0,\n        Spherical = 1,\n        Capsule = 2,\n        Box = 3,\n        Planar = 4,\n        ECollisionLimitType_MAX = 5,\n    };"}

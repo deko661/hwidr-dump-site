@@ -1,0 +1,1 @@
+{"name":"FJunoMutationRulesetRow","parent":"FTableRowBase","size":"0x210","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Priority":{"type":"int32_t","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"},"ActivationCondition":{"type":"struct FJunoMutationActivationCondition","offset":"0x10"},"Rule":{"type":"struct FJunoRuleEntry","offset":"0x28"}},"functions":{}}

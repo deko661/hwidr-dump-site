@@ -1,0 +1,1 @@
+{"name":"BattleMapHoveredReason","values":{"None":"0","Code":"1","Art01":"2","ConversationDeviceMaterialSelection_MAX":"3"},"content":"// Enum /Script/FortniteGame.BattleMapHoveredReason\nenum class BattleMapHoveredReason : uint8_t\n{\n\tNone = 0,\n\tCode = 1,\n\tArt01 = 2,\n\tConversationDeviceMaterialSelection_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"MidiInputDeviceConfiguration","parent":"","size":"0x18","members":{"VendorId":{"type":"uint16_t","offset":"0x0"},"ProductId":{"type":"uint16_t","offset":"0x2"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Description":{"type":"class FString","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFastLandingScreenProvider","parent":"ULocalPlayerSubsystem","size":"0x1a0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PlayRequestState":{"type":"class UFastLandingPlayRequestState*","offset":"0xe8"},"ModeRoutedTracker":{"type":"class UFastLandingModeRoutedTracker*","offset":"0xf0"},"pad_f8":{"type":"uint8_t","offset":"0xf8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EConstantQFFTSizeEnum","values":{"Min":"0","XSmall":"1","Medium":"2","XLarge":"3","Max":"4"},"content":"// Enum /Script/AudioSynesthesia.EConstantQFFTSizeEnum\nenum class EConstantQFFTSizeEnum : uint8_t\n{\n\tMin = 0,\n\tXSmall = 1,\n\tMedium = 2,\n\tXLarge = 3,\n\tMax = 4,\n};"}

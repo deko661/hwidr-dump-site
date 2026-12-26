@@ -1,0 +1,1 @@
+{"name":"UJunoBuildingActorCountMetricComponent","parent":"UGameStateComponent","size":"0xc8","members":{"JunoBuildingMetricClass":{"type":"class UJunoBuildingActorCountMetric*","offset":"0xb8"},"JunoBuildingMetric":{"type":"class UJunoBuildingActorCountMetric*","offset":"0xc0"}},"functions":{}}

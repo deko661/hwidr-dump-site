@@ -1,0 +1,1 @@
+{"name":"UVehicleCosmeticsActorSpawnLogic_AttachTo","parent":"UVehicleCosmeticsActorSpawnLogic","size":"0x38","members":{"pad_29":{"type":"uint8_t","offset":"0x29"},"AttachSocket":{"type":"struct FName","offset":"0x30"},"pad_34":{"type":"uint8_t","offset":"0x34"}},"functions":{}}

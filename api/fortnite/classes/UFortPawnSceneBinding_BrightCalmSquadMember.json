@@ -1,0 +1,1 @@
+{"name":"UFortPawnSceneBinding_BrightCalmSquadMember","parent":"UFortPawnMovieSceneReplaceableActorBinding","size":"0x90","members":{"MannequinIndex":{"type":"int32_t","offset":"0x70"},"FallbackMannequin":{"type":"struct FMovieSceneObjectBindingID","offset":"0x74"},"pad_8c":{"type":"uint8_t","offset":"0x8c"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"WidgetLayoutProxy","parent":"","size":"0x58","members":{"Key":{"type":"struct FGameplayTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"AnchorData":{"type":"struct FAnchorData","offset":"0x8"},"DefaultContentSize":{"type":"struct FVector2D","offset":"0x48"}},"functions":{}}

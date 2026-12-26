@@ -1,0 +1,1 @@
+{"name":"EAthenaBroadcastKillFeedEntryType","values":{"Elimination":"0","FallDamage":"1","DBNO":"2","Hidden":"4","DaysRemaining":"5"},"content":"// Enum /Script/FortniteGame.EAthenaBroadcastKillFeedEntryType\nenum class EAthenaBroadcastKillFeedEntryType : uint8_t\n{\n\tElimination = 0,\n\tFallDamage = 1,\n\tDBNO = 2,\n\tHidden = 4,\n\tDaysRemaining = 5,\n};"}

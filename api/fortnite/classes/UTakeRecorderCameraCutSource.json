@@ -1,0 +1,1 @@
+{"name":"UTakeRecorderCameraCutSource","parent":"UTakeRecorderSource","size":"0x68","members":{"pad_34":{"type":"uint8_t","offset":"0x34"},"World":{"type":"class UWorld*","offset":"0x38"},"RootLevelSequence":{"type":"class ULevelSequence*","offset":"0x40"},"pad_48":{"type":"uint8_t","offset":"0x48"}},"functions":{}}

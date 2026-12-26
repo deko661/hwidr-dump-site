@@ -1,0 +1,1 @@
+{"name":"AAthenaChromeTraversePoint","parent":"AAthenaLTMTraversePoint","size":"0xb10","members":{"HoldingArea":{"type":"class AAthenaHoldingArea*","offset":"0xb00"},"pad_b08":{"type":"uint8_t","offset":"0xb08"}},"functions":{}}

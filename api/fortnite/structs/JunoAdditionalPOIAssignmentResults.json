@@ -1,0 +1,1 @@
+{"name":"JunoAdditionalPOIAssignmentResults","parent":"","size":"0x38","members":{"CellAssignment":{"type":"uint8_t>","offset":"0x0"},"SkippedAdditionalPOIs":{"type":"struct TArray<struct FName>","offset":"0x10"},"ActorLocationInfos":{"type":"uint8_t>","offset":"0x20"},"Error":{"type":"double","offset":"0x30"}},"functions":{}}

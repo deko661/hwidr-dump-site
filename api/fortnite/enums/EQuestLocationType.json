@@ -1,0 +1,1 @@
+{"name":"EQuestLocationType","values":{"ExactLocation":"0","NoLocation":"1","Complete":"2","Incomplete":"3"},"content":"// Enum /Script/QuestUI.EQuestLocationType\nenum class EQuestLocationType : uint8_t\n{\n\tExactLocation = 0,\n\tNoLocation = 1,\n\tComplete = 2,\n\tIncomplete = 3,\n};"}

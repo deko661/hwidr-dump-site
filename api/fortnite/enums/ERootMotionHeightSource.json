@@ -1,0 +1,1 @@
+{"name":"ERootMotionHeightSource","values":{"CopyHeightFromSource":"0","ERootMotionHeightSource_MAX":"1","CopyFromSourceRoot":"2"},"content":"// Enum /Script/IKRig.ERootMotionHeightSource\nenum class ERootMotionHeightSource : uint8_t\n{\n\tCopyHeightFromSource = 0,\n\tERootMotionHeightSource_MAX = 1,\n\tCopyFromSourceRoot = 2,\n};"}

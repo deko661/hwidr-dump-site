@@ -1,0 +1,1 @@
+{"name":"EPoseDriverOutput","values":{"DrivePoses":"0","EPoseDriverOutput_MAX":"1","Rotation":"2"},"content":"// Enum /Script/AnimGraphRuntime.EPoseDriverOutput\nenum class EPoseDriverOutput : uint8_t\n{\n\tDrivePoses = 0,\n\tEPoseDriverOutput_MAX = 1,\n\tRotation = 2,\n};"}

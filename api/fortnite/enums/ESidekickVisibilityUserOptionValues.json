@@ -1,0 +1,1 @@
+{"name":"ESidekickVisibilityUserOptionValues","values":{"Owner":"0","Squad":"1","None":"2","NotEnough":"3"},"content":"// Enum /Script/CreativeCompanionRuntime.ESidekickVisibilityUserOptionValues\nenum class ESidekickVisibilityUserOptionValues : uint8_t\n{\n\tOwner = 0,\n\tSquad = 1,\n\tNone = 2,\n\tNotEnough = 3,\n};"}

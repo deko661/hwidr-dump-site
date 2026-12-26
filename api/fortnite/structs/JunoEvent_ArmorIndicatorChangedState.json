@@ -1,0 +1,1 @@
+{"name":"JunoEvent_ArmorIndicatorChangedState","parent":"","size":"0x28","members":{"DamagableActor":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x0"},"IndicatorState":{"type":"enum class EJunoCustomIndicatorState","offset":"0x8"},"pad_9":{"type":"uint8_t","offset":"0x9"},"RelativeLocation":{"type":"struct FVector","offset":"0x10"}},"functions":{}}

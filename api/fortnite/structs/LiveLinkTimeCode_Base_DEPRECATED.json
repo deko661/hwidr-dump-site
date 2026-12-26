@@ -1,0 +1,1 @@
+{"name":"LiveLinkTimeCode_Base_DEPRECATED","parent":"","size":"0x10","members":{"Seconds":{"type":"int32_t","offset":"0x0"},"Frames":{"type":"int32_t","offset":"0x4"},"FrameRate":{"type":"struct FLiveLinkFrameRate","offset":"0x8"}},"functions":{}}

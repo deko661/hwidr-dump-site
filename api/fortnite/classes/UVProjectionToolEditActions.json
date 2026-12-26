@@ -1,0 +1,1 @@
+{"name":"UVProjectionToolEditActions","parent":"UInteractiveToolPropertySet","size":"0x70","members":{"pad_49":{"type":"uint8_t","offset":"0x49"}},"functions":{"AutoFit":{"offset":"0x13013284","flags":"Final | Static | Native"},"AutoFitAlign":{"offset":"0x130132d2","flags":"Final | Static | Native"},"Reset":{"offset":"0x12fab8ba","flags":"Final | Static | Native"}}}

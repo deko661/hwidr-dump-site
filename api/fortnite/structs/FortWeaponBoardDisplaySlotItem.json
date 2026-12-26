@@ -1,0 +1,1 @@
+{"name":"FortWeaponBoardDisplaySlotItem","parent":"","size":"0xa0","members":{"DisplaySlot":{"type":"struct FFortWeaponBoardDisplaySlot","offset":"0x0"},"pad_90":{"type":"uint8_t","offset":"0x90"}},"functions":{}}

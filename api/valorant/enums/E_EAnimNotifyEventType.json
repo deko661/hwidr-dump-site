@@ -1,0 +1,1 @@
+{"name":"E_EAnimNotifyEventType","values":{"Begin":"0","End":"1","EAnimNotifyEventType_MAX":"2"},"content":"// Object index 11219\n    enum class E_EAnimNotifyEventType : std::uint8_t\n    {\n        Begin = 0,\n        End = 1,\n        EAnimNotifyEventType_MAX = 2,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"EPCGApplyHierarchyOption","values":{"Always":"0","OptInByAttribute":"1","EPCGApplyHierarchyOption_MAX":"2"},"content":"// Enum /Script/PCG.EPCGApplyHierarchyOption\nenum class EPCGApplyHierarchyOption : uint8_t\n{\n\tAlways = 0,\n\tOptInByAttribute = 1,\n\tEPCGApplyHierarchyOption_MAX = 2,\n};"}

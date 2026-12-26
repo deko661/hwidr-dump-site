@@ -1,0 +1,1 @@
+{"name":"MinimalGameplayCueReplicationProxy","parent":"","size":"0x2c0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Owner":{"type":"class UAbilitySystemComponent*","offset":"0x2b0"},"pad_2b8":{"type":"uint8_t","offset":"0x2b8"}},"functions":{}}

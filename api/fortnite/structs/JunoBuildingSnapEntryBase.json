@@ -1,0 +1,1 @@
+{"name":"JunoBuildingSnapEntryBase","parent":"","size":"0x28","members":{"RequiredTags":{"type":"struct FGameplayTagContainer","offset":"0x0"},"Radius":{"type":"float","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"}},"functions":{}}

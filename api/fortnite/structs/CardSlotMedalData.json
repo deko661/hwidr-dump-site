@@ -1,0 +1,1 @@
+{"name":"CardSlotMedalData","parent":"","size":"0x10","members":{"AccoladeForSlot":{"type":"class UFortAccoladeItemDefinition*","offset":"0x0"},"SlotIndex":{"type":"int32_t","offset":"0x8"},"bLoadedFromMcp":{"type":"bool","offset":"0xc"},"bPunched":{"type":"bool","offset":"0xd"},"pad_e":{"type":"uint8_t","offset":"0xe"}},"functions":{}}

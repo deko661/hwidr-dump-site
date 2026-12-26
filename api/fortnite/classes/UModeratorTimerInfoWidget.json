@@ -1,0 +1,1 @@
+{"name":"UModeratorTimerInfoWidget","parent":"UUserWidget","size":"0x318","members":{"pad_2f0":{"type":"uint8_t","offset":"0x2f0"},"ActiveCount":{"type":"class UTextBlock*","offset":"0x308"},"SkipAllButton":{"type":"class Ubutton*","offset":"0x310"}},"functions":{}}

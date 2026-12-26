@@ -1,0 +1,1 @@
+{"name":"GameplayTagContainerNetSerializerSerializationHelper","parent":"","size":"0x10","members":{"GameplayTags":{"type":"struct TArray<struct FGameplayTag>","offset":"0x0"}},"functions":{}}

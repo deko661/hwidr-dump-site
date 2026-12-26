@@ -1,0 +1,1 @@
+{"name":"ItemsToGive","parent":"","size":"0x30","members":{"ItemToDrop":{"type":"class UFortWorldItemDefinition*","offset":"0x0"},"NumberToGive":{"type":"struct FScalableFloat","offset":"0x8"}},"functions":{}}

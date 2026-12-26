@@ -1,0 +1,1 @@
+{"name":"AFortPlacementActor","parent":"ABuildingActor","size":"0x6c0","members":{"OccupyingActor":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x6b8"}},"functions":{}}

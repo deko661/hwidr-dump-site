@@ -1,0 +1,1 @@
+{"name":"EFortCreativeResourceNodeDepletionMode","values":{"Destroy":"0","RestockOverTime":"1","None":"2","Entered":"4","Enabled":"5"},"content":"// Enum /Script/FortniteGame.EFortCreativeResourceNodeDepletionMode\nenum class EFortCreativeResourceNodeDepletionMode : uint8_t\n{\n\tDestroy = 0,\n\tRestockOverTime = 1,\n\tNone = 2,\n\tEntered = 4,\n\tEnabled = 5,\n};"}

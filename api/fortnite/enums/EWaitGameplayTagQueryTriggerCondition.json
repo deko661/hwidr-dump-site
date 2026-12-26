@@ -1,0 +1,1 @@
+{"name":"EWaitGameplayTagQueryTriggerCondition","values":{"WhenTrue":"0","EWaitGameplayTagQueryTriggerCondition_MAX":"1","PEB2MT_Source":"2"},"content":"// Enum /Script/GameplayAbilities.EWaitGameplayTagQueryTriggerCondition\nenum class EWaitGameplayTagQueryTriggerCondition : uint8_t\n{\n\tWhenTrue = 0,\n\tEWaitGameplayTagQueryTriggerCondition_MAX = 1,\n\tPEB2MT_Source = 2,\n};"}

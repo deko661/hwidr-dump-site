@@ -1,0 +1,1 @@
+{"name":"UFortEnhancedInputSettingCollection","parent":"UFortSettingCollection","size":"0x238","members":{"pad_210":{"type":"uint8_t","offset":"0x210"},"InputMappingContexts":{"type":"struct TArray<struct TWeakObjectPtr<class UObject>>","offset":"0x220"},"pad_230":{"type":"uint8_t","offset":"0x230"}},"functions":{}}

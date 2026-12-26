@@ -1,0 +1,1 @@
+{"name":"EDataDrivenEffectRecipient","values":{"Player":"0","EDataDrivenEffectRecipient_MAX":"1","StockCountDriven":"2"},"content":"// Enum /Script/FortniteGame.EDataDrivenEffectRecipient\nenum class EDataDrivenEffectRecipient : uint8_t\n{\n\tPlayer = 0,\n\tEDataDrivenEffectRecipient_MAX = 1,\n\tStockCountDriven = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"TrackPieceConfig","parent":"","size":"0x38","members":{"Type":{"type":"enum class ETrackPieceType","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"Rotation":{"type":"struct FRotator","offset":"0x8"},"Scale":{"type":"struct FVector","offset":"0x20"}},"functions":{}}

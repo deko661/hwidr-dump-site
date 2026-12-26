@@ -1,0 +1,1 @@
+{"name":"EIKRetargetQualitySource","values":{"LevelOfDetail":"0","WorseQualityOfBoth":"1","EIKRetargetQualitySource_MAX":"2"},"content":"// Enum /Script/IKRig.EIKRetargetQualitySource\nenum class EIKRetargetQualitySource : uint8_t\n{\n\tLevelOfDetail = 0,\n\tWorseQualityOfBoth = 1,\n\tEIKRetargetQualitySource_MAX = 2,\n};"}

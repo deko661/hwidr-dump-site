@@ -1,0 +1,1 @@
+{"name":"EFortSentenceAudioPreference","values":{"AudioAsset":"0","EFortSentenceAudioPreference_MAX":"1","AtInterrupt":"2"},"content":"// Enum /Script/FortniteGame.EFortSentenceAudioPreference\nenum class EFortSentenceAudioPreference : uint8_t\n{\n\tAudioAsset = 0,\n\tEFortSentenceAudioPreference_MAX = 1,\n\tAtInterrupt = 2,\n};"}

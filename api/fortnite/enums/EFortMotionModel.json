@@ -1,0 +1,1 @@
+{"name":"EFortMotionModel","values":{"Linear":"0","Ballistic":"1","EFortMotionModel_MAX":"2","Floor":"4"},"content":"// Enum /Script/FortniteAI.EFortMotionModel\nenum class EFortMotionModel : uint8_t\n{\n\tLinear = 0,\n\tBallistic = 1,\n\tEFortMotionModel_MAX = 2,\n\tFloor = 4,\n};"}

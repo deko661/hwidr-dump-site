@@ -1,0 +1,1 @@
+{"name":"FMakeColorPaletteFromTextureDataflowNode","parent":"FDataflowNode","size":"0x108","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"Texture":{"type":"class UTexture2D*","offset":"0xe8"},"Tolerance":{"type":"double","offset":"0xf0"},"ColorPalette":{"type":"struct TArray<struct FLinearColor>","offset":"0xf8"}},"functions":{}}

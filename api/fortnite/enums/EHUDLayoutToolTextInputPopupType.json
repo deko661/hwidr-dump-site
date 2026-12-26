@@ -1,0 +1,1 @@
+{"name":"EHUDLayoutToolTextInputPopupType","values":{"Rename":"0","EHUDLayoutToolTextInputPopupType_MAX":"1","ESquareHighlight":"2"},"content":"// Enum /Script/FortniteUI.EHUDLayoutToolTextInputPopupType\nenum class EHUDLayoutToolTextInputPopupType : uint8_t\n{\n\tRename = 0,\n\tEHUDLayoutToolTextInputPopupType_MAX = 1,\n\tESquareHighlight = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_SpawningPolicySafezone","parent":"AFortAthenaMutator_SpawningPolicyEQS","size":"0x440","members":{"pad_410":{"type":"uint8_t","offset":"0x410"},"ItemSpawningMutatorPerSafeZonePhase":{"type":"struct TArray<class UFortAthenaMutator_SpawningPolicyData*>","offset":"0x430"}},"functions":{}}

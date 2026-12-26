@@ -1,0 +1,1 @@
+{"name":"UMonologueSmartObjectDescriber","parent":"UMonologueSmartObjectDescriberBase","size":"0x58","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Description":{"type":"struct FMonologueSmartObjectDescription","offset":"0x28"},"Identifier":{"type":"class FText","offset":"0x48"}},"functions":{}}

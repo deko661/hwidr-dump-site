@@ -1,0 +1,1 @@
+{"name":"FortSeasonalFilterCMSAppearance","parent":"","size":"0x20","members":{"Color":{"type":"class FString","offset":"0x0"},"CustomTexture":{"type":"class FString","offset":"0x10"}},"functions":{}}

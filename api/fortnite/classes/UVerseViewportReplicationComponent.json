@@ -1,0 +1,1 @@
+{"name":"UVerseViewportReplicationComponent","parent":"UActorComponent","size":"0x210","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"Snapshot":{"type":"struct FVerseViewportSnapshot","offset":"0xc0"},"bHasServerSnapshot":{"type":"bool","offset":"0x200"},"pad_201":{"type":"uint8_t","offset":"0x201"}},"functions":{}}

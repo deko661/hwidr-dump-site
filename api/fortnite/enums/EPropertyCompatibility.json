@@ -1,0 +1,1 @@
+{"name":"EPropertyCompatibility","values":{"Incompatible":"0","Promotable":"1","None":"2","Up":"3"},"content":"// Enum /script/PropertyBindingUtils.EPropertyCompatibility\nenum class EPropertyCompatibility : uint8_t\n{\n\tIncompatible = 0,\n\tPromotable = 1,\n\tNone = 2,\n\tUp = 3,\n};"}

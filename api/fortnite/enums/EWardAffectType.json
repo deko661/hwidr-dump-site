@@ -1,0 +1,1 @@
+{"name":"EWardAffectType","values":{"AffectsBothStartAndEndPoints":"0","AffectsOnlyEndPoints":"1","None":"2","Code":"3"},"content":"// Enum /Script/FortniteAI.EWardAffectType\nenum class EWardAffectType : uint8_t\n{\n\tAffectsBothStartAndEndPoints = 0,\n\tAffectsOnlyEndPoints = 1,\n\tNone = 2,\n\tCode = 3,\n};"}

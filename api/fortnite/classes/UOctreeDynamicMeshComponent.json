@@ -1,0 +1,1 @@
+{"name":"UOctreeDynamicMeshComponent","parent":"UBaseDynamicMeshComponent","size":"0x720","members":{"pad_650":{"type":"uint8_t","offset":"0x650"},"MeshObject":{"type":"class UDynamicMesh*","offset":"0x6a0"},"pad_6a8":{"type":"uint8_t","offset":"0x6a8"}},"functions":{}}

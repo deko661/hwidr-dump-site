@@ -1,0 +1,1 @@
+{"name":"EDelMarDemolishedProcessorInfo","values":{"None":"0","WithDemolish":"1","Top":"2","Friend":"3"},"content":"// Enum /Script/DelMarCore.EDelMarDemolishedProcessorInfo\nenum class EDelMarDemolishedProcessorInfo : uint8_t\n{\n\tNone = 0,\n\tWithDemolish = 1,\n\tTop = 2,\n\tFriend = 3,\n};"}

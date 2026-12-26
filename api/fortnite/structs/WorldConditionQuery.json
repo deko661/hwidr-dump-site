@@ -1,0 +1,1 @@
+{"name":"WorldConditionQuery","parent":"","size":"0x58","members":{"QueryDefinition":{"type":"struct FWorldConditionQueryDefinition","offset":"0x0"},"QueryState":{"type":"struct FWorldConditionQueryState","offset":"0x28"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"AIActionSequencer_Action","parent":"","size":"0x18","members":{"StartTime":{"type":"float","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"ActionData":{"type":"class AIActionData*","offset":"0x8"},"ActionHandle":{"type":"uint32_t","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EJunoVerbValueChangeDirection","values":{"None":"2","Decrease":"1","Unassigned":"3"},"content":"// Enum /Script/JunoGameNative.EJunoVerbValueChangeDirection\nenum class EJunoVerbValueChangeDirection : uint8_t\n{\n\tNone = 0,\n\tDecrease = 1,\n\tNone = 2,\n\tUnassigned = 3,\n};"}

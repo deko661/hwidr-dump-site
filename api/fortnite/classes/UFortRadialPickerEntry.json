@@ -1,0 +1,1 @@
+{"name":"UFortRadialPickerEntry","parent":"UFortRadialSlot","size":"0x1690","members":{"HorizontalBox_EntryName":{"type":"class UHorizontalBox*","offset":"0x1670"},"Text_Center":{"type":"class UCommonTextBlock*","offset":"0x1678"},"HorizontalBox_CenterText":{"type":"class UHorizontalBox*","offset":"0x1680"},"pad_1688":{"type":"uint8_t","offset":"0x1688"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_ImmunityCarriage","parent":"AFortAthenaMutator_GameModeBase","size":"0x418","members":{"pad_3d0":{"type":"uint8_t","offset":"0x3d0"},"ReviveInProgressTag":{"type":"struct FGameplayTag","offset":"0x410"},"pad_414":{"type":"uint8_t","offset":"0x414"}},"functions":{}}

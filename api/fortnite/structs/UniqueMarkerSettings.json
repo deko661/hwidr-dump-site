@@ -1,0 +1,1 @@
+{"name":"UniqueMarkerSettings","parent":"","size":"0x20","members":{"OriginalSettings":{"type":"struct FDataTableRowHandle","offset":"0x0"},"ReplacementSettings":{"type":"struct FDataTableRowHandle","offset":"0x10"}},"functions":{}}

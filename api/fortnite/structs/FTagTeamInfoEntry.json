@@ -1,0 +1,1 @@
+{"name":"FTagTeamInfoEntry","parent":"FFastArraySerializerItem","size":"0x18","members":{"TeamNum":{"type":"uint8_t","offset":"0xc"},"pad_d":{"type":"uint8_t","offset":"0xd"},"PlayerCount":{"type":"int32_t","offset":"0x10"},"PreviousPlayerCount":{"type":"int32_t","offset":"0x14"}},"functions":{}}

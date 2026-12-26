@@ -1,0 +1,1 @@
+{"name":"ERemoteSessionReadyState","values":{"Ready":"0","ERemoteSessionReadyState_MAX":"1","None":"2"},"content":"// Enum /Script/TraceBasedDebuggers.ERemoteSessionReadyState\nenum class ERemoteSessionReadyState : uint8_t\n{\n\tReady = 0,\n\tERemoteSessionReadyState_MAX = 1,\n\tNone = 2,\n};"}

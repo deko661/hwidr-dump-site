@@ -1,0 +1,1 @@
+{"name":"UMassStateTreeSchema","parent":"UStateTreeSchema","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Dependencies":{"type":"struct TArray<struct FMassStateTreeDependency>","offset":"0x28"}},"functions":{}}

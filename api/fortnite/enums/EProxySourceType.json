@@ -1,0 +1,1 @@
+{"name":"EProxySourceType","values":{"All":"0","EProxySourceType_MAX":"1","ChannelBits8":"2"},"content":"// Enum /Script/DataflowNodes.EProxySourceType\nenum class EProxySourceType : uint8_t\n{\n\tAll = 0,\n\tEProxySourceType_MAX = 1,\n\tChannelBits8 = 2,\n};"}

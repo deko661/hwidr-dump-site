@@ -1,0 +1,1 @@
+{"name":"UMassSteeringTrait","parent":"UMassEntityTraitBase","size":"0x60","members":{"pad_29":{"type":"uint8_t","offset":"0x29"},"MovingSteering":{"type":"struct FMassMovingSteeringParameters","offset":"0x30"},"StandingSteering":{"type":"struct FMassStandingSteeringParameters","offset":"0x40"},"pad_5c":{"type":"uint8_t","offset":"0x5c"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UGroomCreateFollicleMaskOptions","parent":"UObject","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Resolution":{"type":"int32_t","offset":"0x28"},"RootRadius":{"type":"int32_t","offset":"0x2c"},"Grooms":{"type":"struct TArray<struct FFollicleMaskOptions>","offset":"0x30"}},"functions":{}}

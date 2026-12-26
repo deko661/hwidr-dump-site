@@ -1,0 +1,1 @@
+{"name":"ULevelSaveRecordWithIslandSettingsAndConflict","parent":"ULevelSaveRecord","size":"0x3f8","members":{"pad_3a0":{"type":"uint8_t","offset":"0x3a0"},"MinigameSettingsOverrides":{"type":"uint8_t>","offset":"0x3e0"},"ConflictCategory":{"type":"struct FName","offset":"0x3f0"},"pad_3f4":{"type":"uint8_t","offset":"0x3f4"}},"functions":{}}

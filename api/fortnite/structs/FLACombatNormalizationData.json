@@ -1,0 +1,1 @@
+{"name":"FLACombatNormalizationData","parent":"FLACombatElementDataBase","size":"0x28","members":{"Normalization":{"type":"enum class ELearningAgentsNormalization","offset":"0x1"},"pad_2":{"type":"uint8_t","offset":"0x2"},"Scales":{"type":"struct TArray<float>","offset":"0x8"},"Offsets":{"type":"struct TArray<float>","offset":"0x18"}},"functions":{}}

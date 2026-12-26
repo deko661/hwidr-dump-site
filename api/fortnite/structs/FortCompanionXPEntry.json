@@ -1,0 +1,1 @@
+{"name":"FortCompanionXPEntry","parent":"","size":"0x30","members":{"Amount":{"type":"int32_t","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"CompanionItemDefinition":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x8"},"pad_29":{"type":"uint8_t","offset":"0x29"},"bGrantToEquippedCompanion":{"type":"bool","offset":"0x28"}},"functions":{}}

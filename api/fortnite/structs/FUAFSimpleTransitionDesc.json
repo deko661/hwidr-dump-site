@@ -1,0 +1,1 @@
+{"name":"FUAFSimpleTransitionDesc","parent":"FUAFTransitionDesc","size":"0x60","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"duration":{"type":"struct FBindableFloat","offset":"0x8"},"BlendOption":{"type":"struct FBindableEnum","offset":"0x20"},"PhaseSync":{"type":"struct FBindableEnum","offset":"0x40"}},"functions":{}}

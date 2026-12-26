@@ -1,0 +1,1 @@
+{"name":"AFortDecoPreview_GenericTrap","parent":"AFortDecoPreview_GenericBuildingSMActor","size":"0x3d0","members":{"TrapRangeMeshComponent":{"type":"class UStaticMeshComponent*","offset":"0x3c8"}},"functions":{}}

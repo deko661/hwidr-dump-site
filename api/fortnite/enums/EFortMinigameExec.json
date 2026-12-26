@@ -1,0 +1,1 @@
+{"name":"EFortMinigameExec","values":{"Yes":"0","EFortMinigameExec_MAX":"1","IslandStart":"2"},"content":"// Enum /Script/FortniteGame.EFortMinigameExec\nenum class EFortMinigameExec : uint8_t\n{\n\tYes = 0,\n\tEFortMinigameExec_MAX = 1,\n\tIslandStart = 2,\n};"}

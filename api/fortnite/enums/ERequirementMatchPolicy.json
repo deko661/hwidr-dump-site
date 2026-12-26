@@ -1,0 +1,1 @@
+{"name":"ERequirementMatchPolicy","values":{"RequireAll":"0","ERequirementMatchPolicy_MAX":"1","Objective":"2"},"content":"// Enum /Script/FortniteGame.ERequirementMatchPolicy\nenum class ERequirementMatchPolicy : uint8_t\n{\n\tRequireAll = 0,\n\tERequirementMatchPolicy_MAX = 1,\n\tObjective = 2,\n};"}

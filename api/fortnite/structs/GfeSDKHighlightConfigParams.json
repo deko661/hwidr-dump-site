@@ -1,0 +1,1 @@
+{"name":"GfeSDKHighlightConfigParams","parent":"","size":"0x20","members":{"HighlightDefinitions":{"type":"struct TArray<struct FGfeSDKHighlightDefinition>","offset":"0x0"},"DefaultLocale":{"type":"class FString","offset":"0x10"}},"functions":{}}

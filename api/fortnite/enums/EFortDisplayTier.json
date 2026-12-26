@@ -1,0 +1,1 @@
+{"name":"EFortDisplayTier","values":{"Invalid":"0","Copper":"1","Malachite":"2","Brightcore":"3","Shadowshard":"4","Moonglow":"5"},"content":"// Enum /Script/FortniteGame.EFortDisplayTier\nenum class EFortDisplayTier : uint8_t\n{\n\tInvalid = 0,\n\tCopper = 1,\n\tMalachite = 2,\n\tBrightcore = 3,\n\tShadowshard = 4,\n\tMoonglow = 5,\n};"}

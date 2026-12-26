@@ -1,0 +1,1 @@
+{"name":"TimeStretchCurve","parent":"","size":"0x28","members":{"SamplingRate":{"type":"float","offset":"0x0"},"CurveValueMinPrecision":{"type":"float","offset":"0x4"},"Markers":{"type":"struct TArray<struct FTimeStretchCurveMarker>","offset":"0x8"},"Sum_dT_i_by_C_i":{"type":"float","offset":"0x18"},"pad_1c":{"type":"uint8_t","offset":"0x1c"}},"functions":{}}

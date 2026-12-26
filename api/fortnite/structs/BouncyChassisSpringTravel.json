@@ -1,0 +1,1 @@
+{"name":"BouncyChassisSpringTravel","parent":"","size":"0x20","members":{"Default":{"type":"struct FFloatInterval","offset":"0x0"},"Popped":{"type":"struct FFloatInterval","offset":"0x8"},"TireModded":{"type":"struct FFloatInterval","offset":"0x10"},"TireModPopped":{"type":"struct FFloatInterval","offset":"0x18"}},"functions":{}}

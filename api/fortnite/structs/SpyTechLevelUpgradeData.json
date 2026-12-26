@@ -1,0 +1,1 @@
+{"name":"SpyTechLevelUpgradeData","parent":"","size":"0x70","members":{"LevelUpgradeTags":{"type":"struct FGameplayTagContainer","offset":"0x0"},"IsLevelUpgradeEnabled":{"type":"struct FScalableFloat","offset":"0x20"},"MaxLevelUpgrade":{"type":"struct FScalableFloat","offset":"0x48"}},"functions":{}}

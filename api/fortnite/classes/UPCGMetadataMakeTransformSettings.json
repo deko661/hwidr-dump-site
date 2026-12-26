@@ -1,0 +1,1 @@
+{"name":"UPCGMetadataMakeTransformSettings","parent":"UPCGMetadataSettingsBase","size":"0x198","members":{"InputSource1":{"type":"struct FPCGAttributePropertyInputSelector","offset":"0x108"},"InputSource2":{"type":"struct FPCGAttributePropertyInputSelector","offset":"0x138"},"InputSource3":{"type":"struct FPCGAttributePropertyInputSelector","offset":"0x168"}},"functions":{}}

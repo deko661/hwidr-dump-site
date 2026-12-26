@@ -1,0 +1,1 @@
+{"name":"EFortBuildingHealthDisplayRule","values":{"Never":"0","Always":"1","AllInList":"2","EFortButtonBoundActionsMatch_MAX":"3"},"content":"// Enum /Script/FortniteUI.EFortBuildingHealthDisplayRule\nenum class EFortBuildingHealthDisplayRule : uint8_t\n{\n\tNever = 0,\n\tAlways = 1,\n\tAllInList = 2,\n\tEFortButtonBoundActionsMatch_MAX = 3,\n};"}

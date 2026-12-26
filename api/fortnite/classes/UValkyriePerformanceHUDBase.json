@@ -1,0 +1,1 @@
+{"name":"UValkyriePerformanceHUDBase","parent":"UFortHUDElementWidget","size":"0x3a0","members":{"ThermometerMemoryThreshold":{"type":"struct FScalableFloat","offset":"0x370"},"ViewModel":{"type":"class UVkPerformanceViewModel*","offset":"0x398"}},"functions":{}}

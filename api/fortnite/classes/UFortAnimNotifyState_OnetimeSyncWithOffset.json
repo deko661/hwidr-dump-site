@@ -1,0 +1,1 @@
+{"name":"UFortAnimNotifyState_OnetimeSyncWithOffset","parent":"UAnimNotifyState","size":"0x38","members":{"pad_2a":{"type":"uint8_t","offset":"0x2a"},"SyncOffsetUpperBound":{"type":"float","offset":"0x30"},"pad_34":{"type":"uint8_t","offset":"0x34"}},"functions":{}}

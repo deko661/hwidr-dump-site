@@ -1,0 +1,1 @@
+{"name":"EPostGamePlacement","values":{"Win":"0","Tie":"1","EPostGamePlacement_MAX":"2","Online":"4"},"content":"// Enum /Script/FortniteUI.EPostGamePlacement\nenum class EPostGamePlacement : uint8_t\n{\n\tWin = 0,\n\tTie = 1,\n\tEPostGamePlacement_MAX = 2,\n\tOnline = 4,\n};"}

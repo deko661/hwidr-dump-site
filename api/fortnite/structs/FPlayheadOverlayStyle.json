@@ -1,0 +1,1 @@
+{"name":"FPlayheadOverlayStyle","parent":"FSlateWidgetStyle","size":"0x28","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PlayheadColor":{"type":"struct FSlateColor","offset":"0x8"},"PlayheadWidth":{"type":"float","offset":"0x1c"},"DesiredWidth":{"type":"float","offset":"0x20"},"DesiredHeight":{"type":"float","offset":"0x24"}},"functions":{}}

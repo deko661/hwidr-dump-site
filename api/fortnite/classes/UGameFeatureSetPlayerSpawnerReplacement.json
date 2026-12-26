@@ -1,0 +1,1 @@
+{"name":"UGameFeatureSetPlayerSpawnerReplacement","parent":"UGameFeatureSetAssetReplacementMappingBase","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PlayerSpawnerClass":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x28"}},"functions":{}}

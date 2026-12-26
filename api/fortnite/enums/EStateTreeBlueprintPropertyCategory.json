@@ -1,0 +1,1 @@
+{"name":"EStateTreeBlueprintPropertyCategory","values":{"NotSet":"0","Parameter":"1","ContextObject":"2","Unset":"4","OnExit":"5"},"content":"// Enum /Script/StateTreeModule.EStateTreeBlueprintPropertyCategory\nenum class EStateTreeBlueprintPropertyCategory : uint8_t\n{\n\tNotSet = 0,\n\tParameter = 1,\n\tContextObject = 2,\n\tUnset = 4,\n\tOnExit = 5,\n};"}

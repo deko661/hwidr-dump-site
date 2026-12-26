@@ -1,0 +1,1 @@
+{"name":"DT_DynamicBreachableGlass","fields":[{"name":"DT_DynamicBreachableGlass","offset":"0x0"},{"name":"m_buildTime","offset":"0x15d0"},{"name":"m_deathTime","offset":"0x15d4"},{"name":"m_iHealth","offset":"0x330"},{"name":"m_shape","offset":"0x15e4"}]}

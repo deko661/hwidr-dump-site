@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_OverrideInventoryOnce","parent":"AFortAthenaMutator_InventoryOverride","size":"0x560","members":{"pad_530":{"type":"uint8_t","offset":"0x530"},"AlreadyProcessedPlayerStates":{"type":"struct TSet<uint8_t>","offset":"0x550"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"E_ENiagaraCullProxyMode","values":{"None":"0","Instanced_Rendered":"1","ENiagaraCullProxyMode_MAX":"2"},"content":"// Object index 14796\n    enum class E_ENiagaraCullProxyMode : std::uint8_t\n    {\n        None = 0,\n        Instanced_Rendered = 1,\n        ENiagaraCullProxyMode_MAX = 2,\n    };"}

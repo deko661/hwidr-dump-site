@@ -1,0 +1,1 @@
+{"name":"EConnectionFieldSuperType","values":{"Planar":"0","Point":"1","DragDrop":"2","Paint":"3"},"content":"// Enum /Script/AtomRuntime.EConnectionFieldSuperType\nenum class EConnectionFieldSuperType : uint8_t\n{\n\tPlanar = 0,\n\tPoint = 1,\n\tDragDrop = 2,\n\tPaint = 3,\n};"}

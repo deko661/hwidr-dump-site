@@ -1,0 +1,1 @@
+{"name":"MonologuePOVFact","parent":"","size":"0xd8","members":{"FirstPerson":{"type":"struct FMonologueFact","offset":"0x0"},"SecondPerson":{"type":"struct FMonologueFact","offset":"0x48"},"ThirdPerson":{"type":"struct FMonologueFact","offset":"0x90"}},"functions":{}}

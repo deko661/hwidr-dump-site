@@ -1,0 +1,1 @@
+{"name":"EClothingWindMethodNv","values":{"Legacy":"2","EClothingWindMethodNv_MAX":"1"},"content":"// Enum /Script/ClothingSystemRuntimeNv.EClothingWindMethodNv\nenum class EClothingWindMethodNv : uint8_t\n{\n\tLegacy = 0,\n\tEClothingWindMethodNv_MAX = 1,\n\tLegacy = 2,\n};"}

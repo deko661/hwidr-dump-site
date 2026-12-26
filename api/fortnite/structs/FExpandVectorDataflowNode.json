@@ -1,0 +1,1 @@
+{"name":"FExpandVectorDataflowNode","parent":"FDataflowNode","size":"0x110","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"Vector":{"type":"struct FVector","offset":"0xe8"},"X":{"type":"float","offset":"0x100"},"Y":{"type":"float","offset":"0x104"},"Z":{"type":"float","offset":"0x108"},"pad_10c":{"type":"uint8_t","offset":"0x10c"}},"functions":{}}

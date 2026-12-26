@@ -1,0 +1,1 @@
+{"name":"UFortControllerRequirement_HasQuestToTurnIn","parent":"UFortControllerRequirement","size":"0x58","members":{"pad_29":{"type":"uint8_t","offset":"0x29"},"bResolveQuestDetailsFromServiceProvider":{"type":"bool","offset":"0x30"},"pad_31":{"type":"uint8_t","offset":"0x31"},"SoftQuestToTurnIn":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x38"}},"functions":{}}

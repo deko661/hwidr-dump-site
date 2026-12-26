@@ -1,0 +1,1 @@
+{"name":"FortAssignedObjectiveSquadData","parent":"","size":"0x20","members":{"SquadId":{"type":"uint8_t","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"CachedSquadAvgLocation":{"type":"struct FVector","offset":"0x8"}},"functions":{}}

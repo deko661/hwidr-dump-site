@@ -1,0 +1,1 @@
+{"name":"UMovieScenePlatformCondition","parent":"UMovieSceneCondition","size":"0x70","members":{"pad_59":{"type":"uint8_t","offset":"0x59"},"ValidPlatforms":{"type":"struct TArray<struct FName>","offset":"0x60"}},"functions":{}}

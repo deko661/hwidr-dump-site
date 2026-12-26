@@ -1,0 +1,1 @@
+{"name":"UFoundationDMRMythicLayerAnimInstance","parent":"UFortPlayerAnimInstanceProxy","size":"0x11c0","members":{"pad_11a2":{"type":"uint8_t","offset":"0x11a2"},"bOnChargeEnd":{"type":"bool","offset":"0x11b0"},"bOnChargeStart":{"type":"bool","offset":"0x11b1"},"pad_11b2":{"type":"uint8_t","offset":"0x11b2"}},"functions":{}}

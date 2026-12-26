@@ -1,0 +1,1 @@
+{"name":"UFortMixModComponent","parent":"UAudioGameplayComponent","size":"0xe0","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"SoundMixModifiers":{"type":"struct TArray<class USoundMix*>","offset":"0xc8"},"bIsPassive":{"type":"bool","offset":"0xd8"},"bIsRetrigger":{"type":"bool","offset":"0xd9"},"pad_da":{"type":"uint8_t","offset":"0xda"}},"functions":{}}

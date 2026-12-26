@@ -1,0 +1,1 @@
+{"name":"CameraAssetInterface","parent":"","size":"0x10","members":{"Parameters":{"type":"struct TArray<class UCameraAssetInterfaceParameter*>","offset":"0x0"}},"functions":{}}

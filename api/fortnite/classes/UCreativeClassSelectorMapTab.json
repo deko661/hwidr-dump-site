@@ -1,0 +1,1 @@
+{"name":"UCreativeClassSelectorMapTab","parent":"UCommonActivatableWidget","size":"0x510","members":{"pad_49c":{"type":"uint8_t","offset":"0x49c"},"MapTabInfo":{"type":"struct FAthenaMapScreenContainerTabInfo","offset":"0x4c8"},"CreativeClassSelector":{"type":"class UCreativeClassSelector*","offset":"0x508"}},"functions":{}}

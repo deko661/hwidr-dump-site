@@ -1,0 +1,1 @@
+{"name":"ABuildingFoundationSlab","parent":"ABuildingFoundation","size":"0xf70","members":{"pad_f5c":{"type":"uint8_t","offset":"0xf5c"},"CreatorName":{"type":"class FText","offset":"0xf60"}},"functions":{}}

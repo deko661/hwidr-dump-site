@@ -1,0 +1,1 @@
+{"name":"BoneChain","parent":"","size":"0x20","members":{"ChainName":{"type":"struct FName","offset":"0x0"},"StartBone":{"type":"struct FBoneReference","offset":"0x4"},"EndBone":{"type":"struct FBoneReference","offset":"0x10"},"IKGoalName":{"type":"struct FName","offset":"0x1c"}},"functions":{}}

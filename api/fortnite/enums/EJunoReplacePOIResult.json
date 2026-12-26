@@ -1,0 +1,1 @@
+{"name":"EJunoReplacePOIResult","values":{"Success":"0","PartialFailure":"1","EJunoReplacePOIResult_MAX":"2","Skip":"4"},"content":"// Enum /Script/JunoProceduralWorld.EJunoReplacePOIResult\nenum class EJunoReplacePOIResult : uint8_t\n{\n\tSuccess = 0,\n\tPartialFailure = 1,\n\tEJunoReplacePOIResult_MAX = 2,\n\tSkip = 4,\n};"}

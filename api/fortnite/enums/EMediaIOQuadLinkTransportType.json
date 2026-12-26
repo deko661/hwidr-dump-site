@@ -1,0 +1,1 @@
+{"name":"EMediaIOQuadLinkTransportType","values":{"SquareDivision":"0","EMediaIOQuadLinkTransportType_MAX":"1","FreeRun":"2"},"content":"// Enum /Script/MediaIOCore.EMediaIOQuadLinkTransportType\nenum class EMediaIOQuadLinkTransportType : uint8_t\n{\n\tSquareDivision = 0,\n\tEMediaIOQuadLinkTransportType_MAX = 1,\n\tFreeRun = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UPCGBranchSettings","parent":"UPCGControlFlowSettings","size":"0xb0","members":{"pad_a4":{"type":"uint8_t","offset":"0xa4"},"bOutputToB":{"type":"bool","offset":"0xa8"},"pad_a9":{"type":"uint8_t","offset":"0xa9"}},"functions":{}}

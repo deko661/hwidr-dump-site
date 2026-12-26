@@ -1,0 +1,1 @@
+{"name":"ELandscapeCustomizedCoordType","values":{"LCCT_None":"0","LCCT_CustomUV1":"1","LCCT_WeightMapUV":"2","Default":"4","UserSpecific":"5"},"content":"// Enum /Script/Landscape.ELandscapeCustomizedCoordType\nenum class ELandscapeCustomizedCoordType : uint8_t\n{\n\tLCCT_None = 0,\n\tLCCT_CustomUV1 = 1,\n\tLCCT_WeightMapUV = 2,\n\tDefault = 4,\n\tUserSpecific = 5,\n};"}

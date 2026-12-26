@@ -1,0 +1,1 @@
+{"name":"F_RigUnit_SetMultiControlVector2D_Entry","parent":"","size":"0x20","members":{"Control":{"type":"FName","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Vector":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FFortAthenaMakeIntVariableStateTreeTask","parent":"FStateTreeTaskCommonBase","size":"0x30","members":{"pad_23":{"type":"uint8_t","offset":"0x23"},"bResetOnReselect":{"type":"bool","offset":"0x28"},"pad_29":{"type":"uint8_t","offset":"0x29"}},"functions":{}}

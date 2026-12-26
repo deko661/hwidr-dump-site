@@ -1,0 +1,1 @@
+{"name":"E_EJuiceRewardType","values":{"NONE":"0","SKIN":"1","LEVEL":"2","VARIANT":"3","COUNT":"4","EJuiceRewardType_MAX":"5"},"content":"// Object index 18119\n    enum class E_EJuiceRewardType : std::uint8_t\n    {\n        NONE = 0,\n        SKIN = 1,\n        LEVEL = 2,\n        VARIANT = 3,\n        COUNT = 4,\n        EJuiceRewardType_MAX = 5,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"PCGDataLayerReferenceSelector","parent":"","size":"0x48","members":{"bAsInput":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"Attribute":{"type":"struct FPCGAttributePropertyInputSelector","offset":"0x8"},"DataLayers":{"type":"struct TArray<struct TSoftObjectPtr<class UObject>>","offset":"0x38"}},"functions":{}}

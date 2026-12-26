@@ -1,0 +1,1 @@
+{"name":"EFortQuestState","values":{"Inactive":"0","Completed":"1","EFortQuestState_MAX":"2"},"content":"// Enum /Script/FortniteGame.EFortQuestState\nenum class EFortQuestState : uint8_t\n{\n\tInactive = 0,\n\tCompleted = 1,\n\tEFortQuestState_MAX = 2,\n};"}

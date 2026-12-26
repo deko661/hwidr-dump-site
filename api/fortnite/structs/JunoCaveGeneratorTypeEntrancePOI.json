@@ -1,0 +1,1 @@
+{"name":"JunoCaveGeneratorTypeEntrancePOI","parent":"","size":"0x50","members":{"POIQuery":{"type":"struct FGameplayTagQuery","offset":"0x0"},"RuleName":{"type":"struct FName","offset":"0x48"},"pad_4c":{"type":"uint8_t","offset":"0x4c"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EJournalReactionGrantType","values":{"GrantToParticipants":"0","EJournalReactionGrantType_MAX":"1","None":"2"},"content":"// Enum /Script/JunoJournal.EJournalReactionGrantType\nenum class EJournalReactionGrantType : uint8_t\n{\n\tGrantToParticipants = 0,\n\tEJournalReactionGrantType_MAX = 1,\n\tNone = 2,\n};"}

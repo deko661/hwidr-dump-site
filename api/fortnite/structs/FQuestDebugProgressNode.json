@@ -1,0 +1,1 @@
+{"name":"FQuestDebugProgressNode","parent":"FQuestDebugObjectiveNode","size":"0x50","members":{"Current":{"type":"int32_t","offset":"0x48"},"Required":{"type":"int32_t","offset":"0x4c"}},"functions":{}}

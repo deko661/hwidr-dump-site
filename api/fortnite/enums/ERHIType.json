@@ -1,0 +1,1 @@
+{"name":"ERHIType","values":{"D3D11":"0","Performance":"1","ERHIType_MAX":"2"},"content":"// Enum /Script/FortniteGame.ERHIType\nenum class ERHIType : uint8_t\n{\n\tD3D11 = 0,\n\tPerformance = 1,\n\tERHIType_MAX = 2,\n};"}

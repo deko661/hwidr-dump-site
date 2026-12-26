@@ -1,0 +1,1 @@
+{"name":"USproutBuildingItemDefinition","parent":"USproutCoreBuildingItemDefinition","size":"0xa8","members":{"pad_9b":{"type":"uint8_t","offset":"0x9b"}},"functions":{}}

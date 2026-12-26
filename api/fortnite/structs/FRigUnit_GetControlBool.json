@@ -1,0 +1,1 @@
+{"name":"FRigUnit_GetControlBool","parent":"FRigUnit","size":"0x28","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Control":{"type":"struct FName","offset":"0x8"},"BoolValue":{"type":"bool","offset":"0xc"},"pad_d":{"type":"uint8_t","offset":"0xd"},"CachedControlIndex":{"type":"struct FCachedRigElement","offset":"0x10"}},"functions":{}}

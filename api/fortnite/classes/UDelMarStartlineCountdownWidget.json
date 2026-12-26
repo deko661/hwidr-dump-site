@@ -1,0 +1,1 @@
+{"name":"UDelMarStartlineCountdownWidget","parent":"UDelMarUserWidget","size":"0x3f0","members":{"CachedDelMarVehicle":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x3a8"},"CurrentViewTarget":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x3b0"},"pad_3b8":{"type":"uint8_t","offset":"0x3b8"}},"functions":{}}

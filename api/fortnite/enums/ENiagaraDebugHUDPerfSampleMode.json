@@ -1,0 +1,1 @@
+{"name":"ENiagaraDebugHUDPerfSampleMode","values":{"FrameTotal":"0","ENiagaraDebugHUDPerfSampleMode_MAX":"1","Microseconds":"2"},"content":"// Enum /Script/Niagara.ENiagaraDebugHUDPerfSampleMode\nenum class ENiagaraDebugHUDPerfSampleMode : uint8_t\n{\n\tFrameTotal = 0,\n\tENiagaraDebugHUDPerfSampleMode_MAX = 1,\n\tMicroseconds = 2,\n};"}

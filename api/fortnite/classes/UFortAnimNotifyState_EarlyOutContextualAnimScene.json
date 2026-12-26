@@ -1,0 +1,1 @@
+{"name":"UFortAnimNotifyState_EarlyOutContextualAnimScene","parent":"UAnimNotifyState","size":"0x38","members":{"pad_2a":{"type":"uint8_t","offset":"0x2a"},"bTestMovement":{"type":"bool","offset":"0x30"},"bTestPrimaryInput":{"type":"bool","offset":"0x31"},"bStopEveryone":{"type":"bool","offset":"0x32"},"pad_33":{"type":"uint8_t","offset":"0x33"}},"functions":{}}

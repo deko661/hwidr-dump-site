@@ -1,0 +1,1 @@
+{"name":"UParticleModuleLocation","parent":"UParticleModuleLocationBase","size":"0x98","members":{"pad_2b":{"type":"uint8_t","offset":"0x2b"},"StartLocation":{"type":"struct FRawDistributionVector","offset":"0x30"},"DistributeOverNPoints":{"type":"float","offset":"0x90"},"DistributeThreshold":{"type":"float","offset":"0x94"}},"functions":{}}

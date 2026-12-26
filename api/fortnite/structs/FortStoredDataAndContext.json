@@ -1,0 +1,1 @@
+{"name":"FortStoredDataAndContext","parent":"","size":"0x18","members":{"Data":{"type":"struct FInstancedStruct","offset":"0x0"},"Context":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x10"}},"functions":{}}

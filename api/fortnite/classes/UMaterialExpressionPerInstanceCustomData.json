@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionPerInstanceCustomData","parent":"UMaterialExpressionExternalCodeBase","size":"0xf0","members":{"DefaultValue":{"type":"struct FExpressionInput","offset":"0xc0"},"ConstDefaultValue":{"type":"float","offset":"0xe8"},"DataIndex":{"type":"uint32_t","offset":"0xec"}},"functions":{}}

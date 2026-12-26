@@ -1,0 +1,1 @@
+{"name":"AtomModelPrimitive","parent":"","size":"0x28","members":{"Parts":{"type":"struct TArray<struct FAtomModelPart>","offset":"0x0"},"DesignId":{"type":"int32_t","offset":"0x10"},"Uuid":{"type":"struct FGuid","offset":"0x14"},"DesignName":{"type":"struct FName","offset":"0x24"}},"functions":{}}

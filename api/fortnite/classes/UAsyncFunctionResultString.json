@@ -1,0 +1,1 @@
+{"name":"UAsyncFunctionResultString","parent":"UAsyncFunctionResult","size":"0xa0","members":{"pad_50":{"type":"uint8_t","offset":"0x50"},"Value":{"type":"class FString","offset":"0x90"}},"functions":{}}

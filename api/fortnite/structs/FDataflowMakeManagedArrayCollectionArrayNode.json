@@ -1,0 +1,1 @@
+{"name":"FDataflowMakeManagedArrayCollectionArrayNode","parent":"FDataflowNode","size":"0x128","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"Array":{"type":"struct TArray<struct FManagedArrayCollection>","offset":"0xe8"},"Element":{"type":"struct FManagedArrayCollection","offset":"0xf8"}},"functions":{}}

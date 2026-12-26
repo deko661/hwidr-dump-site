@@ -1,0 +1,1 @@
+{"name":"ECaptureAreaItemFilters","values":{"None":"0","ForPeriodicScoring":"1","ECaptureAreaItemFilters_MAX":"2","Idle":"4"},"content":"// Enum /Script/FortniteGame.ECaptureAreaItemFilters\nenum class ECaptureAreaItemFilters : uint8_t\n{\n\tNone = 0,\n\tForPeriodicScoring = 1,\n\tECaptureAreaItemFilters_MAX = 2,\n\tIdle = 4,\n};"}

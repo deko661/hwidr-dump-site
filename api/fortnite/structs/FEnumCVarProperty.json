@@ -1,0 +1,1 @@
+{"name":"FEnumCVarProperty","parent":"FChooserParameterEnumBase","size":"0x20","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"VariableName":{"type":"class FString","offset":"0x8"},"Enum":{"type":"class UEnum*","offset":"0x18"}},"functions":{}}

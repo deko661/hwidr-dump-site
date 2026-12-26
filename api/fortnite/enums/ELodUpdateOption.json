@@ -1,0 +1,1 @@
+{"name":"ELodUpdateOption","values":{"LOD0Only":"0","LOD1AndHigher":"1","ELodUpdateOption_MAX":"2","Unspecified":"4"},"content":"// Enum /Script/RigLogicModule.ELodUpdateOption\nenum class ELodUpdateOption : uint8_t\n{\n\tLOD0Only = 0,\n\tLOD1AndHigher = 1,\n\tELodUpdateOption_MAX = 2,\n\tUnspecified = 4,\n};"}

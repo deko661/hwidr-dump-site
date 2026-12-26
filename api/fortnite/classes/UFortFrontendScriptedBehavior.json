@@ -1,0 +1,1 @@
+{"name":"UFortFrontendScriptedBehavior","parent":"UFortScriptedBehaviorRunner","size":"0x88","members":{"FrontendTemplateActions":{"type":"struct TArray<struct FFrontendScriptedAction>","offset":"0x68"},"FrontendScriptedBehaviors":{"type":"struct TArray<struct FFrontendScriptedBehavior>","offset":"0x78"}},"functions":{}}

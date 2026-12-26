@@ -1,0 +1,1 @@
+{"name":"EFortLimeUefnAnalyticsEvents","values":{"None":"0","UEFN_ProjectSessionSummary":"1","Default":"2","Sad":"3"},"content":"// Enum /Script/LimeNative.EFortLimeUefnAnalyticsEvents\nenum class EFortLimeUefnAnalyticsEvents : uint8_t\n{\n\tNone = 0,\n\tUEFN_ProjectSessionSummary = 1,\n\tDefault = 2,\n\tSad = 3,\n};"}

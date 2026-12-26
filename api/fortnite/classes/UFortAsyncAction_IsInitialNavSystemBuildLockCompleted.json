@@ -1,0 +1,1 @@
+{"name":"UFortAsyncAction_IsInitialNavSystemBuildLockCompleted","parent":"UBlueprintAsyncActionBase","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"OnInitialNavSystemBuildLockCompleted":{"type":"struct FMulticastScriptDelegate","offset":"0x30"},"World":{"type":"class UWorld*","offset":"0x40"}},"functions":{}}

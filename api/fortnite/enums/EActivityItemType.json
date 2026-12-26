@@ -1,0 +1,1 @@
+{"name":"EActivityItemType","values":{"Island":"0","PlayingNow":"1","IPTile":"2","CommunityHighlight":"3","Max":"4"},"content":"// Enum /Script/FortniteUI.EActivityItemType\nenum class EActivityItemType : uint8_t\n{\n\tIsland = 0,\n\tPlayingNow = 1,\n\tIPTile = 2,\n\tCommunityHighlight = 3,\n\tMax = 4,\n};"}

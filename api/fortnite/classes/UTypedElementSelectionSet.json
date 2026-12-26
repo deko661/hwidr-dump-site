@@ -1,0 +1,1 @@
+{"name":"UTypedElementSelectionSet","parent":"UObject","size":"0x8a0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"OnPreSelectionChange":{"type":"struct FMulticastScriptDelegate","offset":"0x828"},"OnSelectionChange":{"type":"struct FMulticastScriptDelegate","offset":"0x838"},"pad_848":{"type":"uint8_t","offset":"0x848"}},"functions":{}}

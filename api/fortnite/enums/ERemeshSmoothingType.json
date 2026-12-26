@@ -1,0 +1,1 @@
+{"name":"ERemeshSmoothingType","values":{"Uniform":"0","MeanValue":"1","Standard":"2","NormalFlow":"3"},"content":"// Enum /Script/ModelingOperators.ERemeshSmoothingType\nenum class ERemeshSmoothingType : uint8_t\n{\n\tUniform = 0,\n\tMeanValue = 1,\n\tStandard = 2,\n\tNormalFlow = 3,\n};"}

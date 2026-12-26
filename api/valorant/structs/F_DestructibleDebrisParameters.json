@@ -1,0 +1,1 @@
+{"name":"F_DestructibleDebrisParameters","parent":"","size":"0x48","members":{"DebrisLifetimeMin":{"type":"float","offset":"0x0"},"DebrisLifetimeMax":{"type":"float","offset":"0x4"},"DebrisMaxSeparationMin":{"type":"float","offset":"0x8"},"DebrisMaxSeparationMax":{"type":"float","offset":"0xC"},"ValidBounds":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

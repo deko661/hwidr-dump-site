@@ -1,0 +1,1 @@
+{"name":"FortQuestItemHotfixEntry","parent":"","size":"0x20","members":{"ItemID":{"type":"class FString","offset":"0x0"},"ObjectiveHotfixEntries":{"type":"struct TArray<struct FFortQuestItemObjectiveHotfixEntry>","offset":"0x10"}},"functions":{}}

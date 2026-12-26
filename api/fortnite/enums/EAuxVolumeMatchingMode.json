@@ -1,0 +1,1 @@
+{"name":"EAuxVolumeMatchingMode","values":{"MatchSource":"0","EAuxVolumeMatchingMode_MAX":"1","ComponentSpace":"2"},"content":"// Enum /Script/PelvisVolumeOp.EAuxVolumeMatchingMode\nenum class EAuxVolumeMatchingMode : uint8_t\n{\n\tMatchSource = 0,\n\tEAuxVolumeMatchingMode_MAX = 1,\n\tComponentSpace = 2,\n};"}

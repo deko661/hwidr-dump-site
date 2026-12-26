@@ -1,0 +1,1 @@
+{"name":"EGameReadiness","values":{"NotReady":"0","Reevaluating":"1","Away":"2","EGameReadiness_MAX":"3","OldSchool":"4","CombatPro":"5","Custom":"6"},"content":"// Enum /Script/FortniteGame.EGameReadiness\nenum class EGameReadiness : uint8_t\n{\n\tNotReady = 0,\n\tReevaluating = 1,\n\tAway = 2,\n\tEGameReadiness_MAX = 3,\n\tOldSchool = 4,\n\tCombatPro = 5,\n\tCustom = 6,\n};"}

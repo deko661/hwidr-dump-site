@@ -1,0 +1,1 @@
+{"name":"CurrencyConversionInfo","parent":"","size":"0x38","members":{"RegionCode":{"type":"class FString","offset":"0x0"},"CurrencyCode":{"type":"class FString","offset":"0x10"},"ConversionRate":{"type":"double","offset":"0x20"},"SecondCurrencyCode":{"type":"class FString","offset":"0x28"}},"functions":{}}

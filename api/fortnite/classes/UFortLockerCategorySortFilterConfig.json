@@ -1,0 +1,1 @@
+{"name":"UFortLockerCategorySortFilterConfig","parent":"UObject","size":"0xf0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Name":{"type":"class FText","offset":"0x28"},"pad_38":{"type":"uint8_t","offset":"0x38"},"Icon":{"type":"struct FSlateBrush","offset":"0x40"}},"functions":{}}

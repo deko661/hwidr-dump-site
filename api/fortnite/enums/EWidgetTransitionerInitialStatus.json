@@ -1,0 +1,1 @@
+{"name":"EWidgetTransitionerInitialStatus","values":{"Hidden":"0","EWidgetTransitionerInitialStatus_MAX":"1","None":"2"},"content":"// Enum /Script/WidgetTransitioning.EWidgetTransitionerInitialStatus\nenum class EWidgetTransitionerInitialStatus : uint8_t\n{\n\tHidden = 0,\n\tEWidgetTransitionerInitialStatus_MAX = 1,\n\tNone = 2,\n};"}

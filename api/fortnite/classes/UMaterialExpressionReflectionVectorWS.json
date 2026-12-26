@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionReflectionVectorWS","parent":"UMaterialExpression","size":"0xe0","members":{"CustomWorldNormal":{"type":"struct FExpressionInput","offset":"0xb0"},"pad_d9":{"type":"uint8_t","offset":"0xd9"},"bNormalizeCustomWorldNormal":{"type":"bool","offset":"0xd8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EOctArmsJumpSurface","values":{"Ground":"0","WallBack":"1","WallRight":"2","EOctArmsJumpSurface_MAX":"3"},"content":"// Enum /Script/OctArmsRuntime.EOctArmsJumpSurface\nenum class EOctArmsJumpSurface : uint8_t\n{\n\tGround = 0,\n\tWallBack = 1,\n\tWallRight = 2,\n\tEOctArmsJumpSurface_MAX = 3,\n};"}

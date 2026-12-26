@@ -1,0 +1,1 @@
+{"name":"EStructuralSupportCheck","values":{"Stable":"0","Max_None":"1","ReplaceActive":"2","QueueFront":"3"},"content":"// Enum /Script/FortniteGame.EStructuralSupportCheck\nenum class EStructuralSupportCheck : uint8_t\n{\n\tStable = 0,\n\tMax_None = 1,\n\tReplaceActive = 2,\n\tQueueFront = 3,\n};"}

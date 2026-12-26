@@ -1,0 +1,1 @@
+{"name":"EJunoEquipmentChangedFilterState","values":{"Equipped":"0","Any":"1","None":"2","GeneratePersistenceAssetsReport":"3"},"content":"// Enum /Script/JunoGameNative.EJunoEquipmentChangedFilterState\nenum class EJunoEquipmentChangedFilterState : uint8_t\n{\n\tEquipped = 0,\n\tAny = 1,\n\tNone = 2,\n\tGeneratePersistenceAssetsReport = 3,\n};"}

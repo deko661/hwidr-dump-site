@@ -1,0 +1,1 @@
+{"name":"UJunoWeatherLocationComponent","parent":"UGameFrameworkComponent","size":"0x150","members":{"OnLocationChanged":{"type":"struct FMulticastScriptDelegate","offset":"0xb8"},"pad_c8":{"type":"uint8_t","offset":"0xc8"},"Location":{"type":"struct FJunoWeatherLocation","offset":"0xe8"}},"functions":{}}

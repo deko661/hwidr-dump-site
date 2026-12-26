@@ -1,0 +1,1 @@
+{"name":"UFortPocketLevelConfig","parent":"UConfigurable","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"World":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x28"},"SphereBounds":{"type":"float","offset":"0x48"},"pad_4c":{"type":"uint8_t","offset":"0x4c"}},"functions":{}}

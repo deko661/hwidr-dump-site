@@ -1,0 +1,1 @@
+{"name":"FFortPrivateAccountInfo","parent":"FFortPublicAccountInfo","size":"0x30","members":{"MtxBalance":{"type":"int32_t","offset":"0x2c"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"AFortGameModeDeployableBase","parent":"AFortGameModePvE","size":"0xbd0","members":{"pad_b98":{"type":"uint8_t","offset":"0xb98"}},"functions":{}}

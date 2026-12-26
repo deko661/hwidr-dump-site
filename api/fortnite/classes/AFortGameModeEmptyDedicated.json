@@ -1,0 +1,1 @@
+{"name":"AFortGameModeEmptyDedicated","parent":"AFortGameMode","size":"0x710","members":{"FortGameSessionDedicated":{"type":"class AFortGameSessionDedicated*","offset":"0x708"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"MoverAuxStateContext","parent":"","size":"0x10","members":{"AuxStateCollection":{"type":"struct FMoverDataCollection","offset":"0x0"}},"functions":{}}

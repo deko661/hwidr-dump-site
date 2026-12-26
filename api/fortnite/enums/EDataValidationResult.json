@@ -1,0 +1,1 @@
+{"name":"EDataValidationResult","values":{"Invalid":"0","NotValidated":"1","CenterOfMass":"2","EChaosSoftsLocalDampingSpace_MAX":"3"},"content":"// Enum /Script/CoreUObject.EDataValidationResult\nenum class EDataValidationResult : uint8_t\n{\n\tInvalid = 0,\n\tNotValidated = 1,\n\tCenterOfMass = 2,\n\tEChaosSoftsLocalDampingSpace_MAX = 3,\n};"}

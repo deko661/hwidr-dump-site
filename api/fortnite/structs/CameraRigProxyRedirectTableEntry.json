@@ -1,0 +1,1 @@
+{"name":"CameraRigProxyRedirectTableEntry","parent":"","size":"0x10","members":{"CameraRigProxy":{"type":"class UCameraRigProxyAsset*","offset":"0x0"},"CameraRig":{"type":"class UCameraRigAsset*","offset":"0x8"}},"functions":{}}

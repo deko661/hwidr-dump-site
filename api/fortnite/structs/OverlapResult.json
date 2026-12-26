@@ -1,0 +1,1 @@
+{"name":"OverlapResult","parent":"","size":"0x48","members":{"OverlapObjectHandle":{"type":"struct FActorInstanceHandle","offset":"0x0"},"Component":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x20"},"pad_28":{"type":"uint8_t","offset":"0x28"},"pad_41":{"type":"uint8_t","offset":"0x41"},"bBlockingHit":{"type":"bool","offset":"0x40"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"VerseFortniteUIViewportWidgetRootData","parent":"","size":"0x10","members":{"ActivatableWidgetEntityContainer":{"type":"class UVerseFortniteWidgetEntityActivatableContainer*","offset":"0x0"},"DynamicUIScene":{"type":"class UDynamicUIScene*","offset":"0x8"}},"functions":{}}

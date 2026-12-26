@@ -1,0 +1,1 @@
+{"name":"ESubUVBoundingVertexCount","values":{"BVC_FourVertices":"0","BVC_MAX":"1","PostDistanceAttenuation":"2"},"content":"// Enum /Script/Engine.ESubUVBoundingVertexCount\nenum class ESubUVBoundingVertexCount : uint8_t\n{\n\tBVC_FourVertices = 0,\n\tBVC_MAX = 1,\n\tPostDistanceAttenuation = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UFortCurieEntityStateBehavior_Drying","parent":"UFortCurieEntityStateBehavior","size":"0xe8","members":{"DryingRate":{"type":"float","offset":"0xe0"},"pad_e4":{"type":"uint8_t","offset":"0xe4"}},"functions":{}}

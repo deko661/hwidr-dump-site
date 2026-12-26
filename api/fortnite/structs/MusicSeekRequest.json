@@ -1,0 +1,1 @@
+{"name":"MusicSeekRequest","parent":"","size":"0x14","members":{"EmmediateIfPastFromPoint":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"FromPoint":{"type":"struct FMusicTimestamp","offset":"0x4"},"ToPoint":{"type":"struct FMusicTimestamp","offset":"0xc"}},"functions":{}}

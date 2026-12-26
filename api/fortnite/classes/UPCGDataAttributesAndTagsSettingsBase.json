@@ -1,0 +1,1 @@
+{"name":"UPCGDataAttributesAndTagsSettingsBase","parent":"UPCGSettings","size":"0xc0","members":{"pad_a4":{"type":"uint8_t","offset":"0xa4"},"AttributesTagsMapping":{"type":"uint8_t>","offset":"0xa8"},"bDeleteInputsAfterOperation":{"type":"bool","offset":"0xb8"},"pad_b9":{"type":"uint8_t","offset":"0xb9"}},"functions":{}}

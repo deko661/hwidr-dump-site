@@ -1,0 +1,1 @@
+{"name":"UFortGameplayAbility_ScubaBondOak_Use","parent":"UFortGameplayAbility_SBO_AntiCheatChecked","size":"0xb70","members":{"AscensionBlockersTargetingPreset":{"type":"class UTargetingPreset*","offset":"0xb68"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EDelayFilterType","values":{"LowPass":"0","BandPass":"1","EDelayFilterType_MAX":"2","Default":"4"},"content":"// Enum /Script/HarmonixDsp.EDelayFilterType\nenum class EDelayFilterType : uint8_t\n{\n\tLowPass = 0,\n\tBandPass = 1,\n\tEDelayFilterType_MAX = 2,\n\tDefault = 4,\n};"}

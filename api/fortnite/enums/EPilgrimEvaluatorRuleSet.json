@@ -1,0 +1,1 @@
+{"name":"EPilgrimEvaluatorRuleSet","values":{"standard":"0","EPilgrimEvaluatorRuleSet_MAX":"1","Lane":"2"},"content":"// Enum /Script/PilgrimCoreRuntime.EPilgrimEvaluatorRuleSet\nenum class EPilgrimEvaluatorRuleSet : uint8_t\n{\n\tstandard = 0,\n\tEPilgrimEvaluatorRuleSet_MAX = 1,\n\tLane = 2,\n};"}

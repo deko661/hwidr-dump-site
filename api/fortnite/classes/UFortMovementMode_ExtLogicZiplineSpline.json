@@ -1,0 +1,1 @@
+{"name":"UFortMovementMode_ExtLogicZiplineSpline","parent":"UFortMovementMode_ExtLogicZiplineBase","size":"0x630","members":{"XYVelocityClampMaxValue":{"type":"struct FScalableFloat","offset":"0x600"},"VerticalZiplineUseSweepDelay":{"type":"float","offset":"0x628"},"pad_62c":{"type":"uint8_t","offset":"0x62c"}},"functions":{}}

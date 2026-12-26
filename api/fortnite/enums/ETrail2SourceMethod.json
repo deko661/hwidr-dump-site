@@ -1,0 +1,1 @@
+{"name":"ETrail2SourceMethod","values":{"PET2SRCM_Default":"0","PET2SRCM_Actor":"1","Trails_CameraUp":"2","Trails_WorldUp":"3"},"content":"// Enum /Script/CascadeRuntime.ETrail2SourceMethod\nenum class ETrail2SourceMethod : uint8_t\n{\n\tPET2SRCM_Default = 0,\n\tPET2SRCM_Actor = 1,\n\tTrails_CameraUp = 2,\n\tTrails_WorldUp = 3,\n};"}

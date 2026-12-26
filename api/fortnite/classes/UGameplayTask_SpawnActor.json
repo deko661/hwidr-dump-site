@@ -1,0 +1,1 @@
+{"name":"UGameplayTask_SpawnActor","parent":"UGameplayTask","size":"0xb8","members":{"Success":{"type":"struct FMulticastScriptDelegate","offset":"0x60"},"DidNotSpawn":{"type":"struct FMulticastScriptDelegate","offset":"0x70"},"pad_80":{"type":"uint8_t","offset":"0x80"},"ClassToSpawn":{"type":"class AActor*","offset":"0xb0"}},"functions":{}}

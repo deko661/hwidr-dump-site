@@ -1,0 +1,1 @@
+{"name":"JunoPlayspacePickupFeatureData_InGameClass_PersistentInfo","parent":"","size":"0x10","members":{"PlayspacePickupSaveData":{"type":"struct FJunoPlayspacePickupSaveData","offset":"0x0"}},"functions":{}}

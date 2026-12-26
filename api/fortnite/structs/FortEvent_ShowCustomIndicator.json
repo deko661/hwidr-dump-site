@@ -1,0 +1,1 @@
+{"name":"FortEvent_ShowCustomIndicator","parent":"","size":"0x28","members":{"IndicatedActor":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x0"},"CustomIndicatorTag":{"type":"struct FGameplayTag","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"},"WorldOffset":{"type":"struct FVector","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EPhotoOrientation","values":{"Square":"0","Portrait":"1","Forward":"2","EBotShockwaveThrowType_MAX":"3"},"content":"// Enum /Script/PhotoModeRuntime.EPhotoOrientation\nenum class EPhotoOrientation : uint8_t\n{\n\tSquare = 0,\n\tPortrait = 1,\n\tForward = 2,\n\tEBotShockwaveThrowType_MAX = 3,\n};"}

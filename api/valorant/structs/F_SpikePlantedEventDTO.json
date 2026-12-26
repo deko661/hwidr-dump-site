@@ -1,0 +1,1 @@
+{"name":"F_SpikePlantedEventDTO","parent":"","size":"0x10","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"EventGroup":{"type":"std::uint8_t","offset":"0x8"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"Time":{"type":"float","offset":"0xC"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ERigParticleSimulationConstraintType","values":{"Hard":"0","ERigParticleSimulationConstraintType_MAX":"1","Kinematic":"2"},"content":"// Enum /Script/ControlRigDynamics.ERigParticleSimulationConstraintType\nenum class ERigParticleSimulationConstraintType : uint8_t\n{\n\tHard = 0,\n\tERigParticleSimulationConstraintType_MAX = 1,\n\tKinematic = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FortSpeechBubbleInfo","parent":"","size":"0x18","members":{"SelectedTextIndex":{"type":"uint8_t","offset":"0x1"},"pad_2":{"type":"uint8_t","offset":"0x2"},"CustomText":{"type":"class FText","offset":"0x8"},"bIsSpeaking":{"type":"bool","offset":"0x0"},"bIsValidSelectedText":{"type":"bool","offset":"0x0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortAnimNotifyState_ItemAnimationOverride","parent":"UAnimNotifyState","size":"0x40","members":{"pad_2a":{"type":"uint8_t","offset":"0x2a"},"ProxyTable":{"type":"class UProxyTable*","offset":"0x30"},"AnimationSet":{"type":"class UFortWeaponAnimSet*","offset":"0x38"}},"functions":{}}

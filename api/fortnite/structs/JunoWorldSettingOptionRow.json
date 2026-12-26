@@ -1,0 +1,1 @@
+{"name":"JunoWorldSettingOptionRow","parent":"","size":"0x30","members":{"ID":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Name":{"type":"class FText","offset":"0x8"},"Description":{"type":"class FText","offset":"0x18"},"OptionTag":{"type":"struct FGameplayTag","offset":"0x28"},"pad_2c":{"type":"uint8_t","offset":"0x2c"}},"functions":{}}

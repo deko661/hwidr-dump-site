@@ -1,0 +1,1 @@
+{"name":"UStreamlineFeature","values":{"DLSSG":"0","Count":"1","Disabled":"2","EnabledPlusBoost":"3"},"content":"// Enum /Script/StreamlineBlueprint.UStreamlineFeature\nenum class UStreamlineFeature : uint8_t\n{\n\tDLSSG = 0,\n\tCount = 1,\n\tDisabled = 2,\n\tEnabledPlusBoost = 3,\n};"}

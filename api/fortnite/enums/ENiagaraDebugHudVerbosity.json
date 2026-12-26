@@ -1,0 +1,1 @@
+{"name":"ENiagaraDebugHudVerbosity","values":{"None":"0","Verbose":"1","Play":"2","ENiagaraDebugPlaybackMode_MAX":"3"},"content":"// Enum /Script/Niagara.ENiagaraDebugHudVerbosity\nenum class ENiagaraDebugHudVerbosity : uint8_t\n{\n\tNone = 0,\n\tVerbose = 1,\n\tPlay = 2,\n\tENiagaraDebugPlaybackMode_MAX = 3,\n};"}

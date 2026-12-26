@@ -1,0 +1,1 @@
+{"name":"EJamPrivacySetting","values":{"Public":"0","Num":"1","Bar":"2","Off":"3"},"content":"// Enum /Script/FMJamCoreRuntime.EJamPrivacySetting\nenum class EJamPrivacySetting : uint8_t\n{\n\tPublic = 0,\n\tNum = 1,\n\tBar = 2,\n\tOff = 3,\n};"}

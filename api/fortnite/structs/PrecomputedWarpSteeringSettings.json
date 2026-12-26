@@ -1,0 +1,1 @@
+{"name":"PrecomputedWarpSteeringSettings","parent":"","size":"0x10","members":{"bEnableSmoothing":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"SmoothStiffness":{"type":"float","offset":"0x4"},"SmoothDamping":{"type":"float","offset":"0x8"},"AngleThreshold":{"type":"float","offset":"0xc"}},"functions":{}}

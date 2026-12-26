@@ -1,0 +1,1 @@
+{"name":"ClothCollisionPrim_ConvexFace","parent":"","size":"0x30","members":{"Plane":{"type":"struct FPlane","offset":"0x0"},"Indices":{"type":"struct TArray<int32_t>","offset":"0x20"}},"functions":{}}

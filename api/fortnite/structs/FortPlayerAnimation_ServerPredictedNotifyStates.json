@@ -1,0 +1,1 @@
+{"name":"FortPlayerAnimation_ServerPredictedNotifyStates","parent":"","size":"0x10","members":{"NotifyStatesToInject":{"type":"struct TArray<struct FAnimNotifyEvent>","offset":"0x0"}},"functions":{}}

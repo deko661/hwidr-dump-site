@@ -1,0 +1,1 @@
+{"name":"FIKRetargetPinBoneOp","parent":"FIKRetargetOpBase","size":"0x130","members":{"pad_11":{"type":"uint8_t","offset":"0x11"},"Settings":{"type":"struct FIKRetargetPinBoneOpSettings","offset":"0x20"},"pad_120":{"type":"uint8_t","offset":"0x120"}},"functions":{}}

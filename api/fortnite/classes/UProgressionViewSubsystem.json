@@ -1,0 +1,1 @@
+{"name":"UProgressionViewSubsystem","parent":"UWorldSubsystem","size":"0xb0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Cache":{"type":"uint8_t>","offset":"0x38"},"pad_48":{"type":"uint8_t","offset":"0x48"}},"functions":{}}

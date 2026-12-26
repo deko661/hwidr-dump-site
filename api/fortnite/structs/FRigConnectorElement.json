@@ -1,0 +1,1 @@
+{"name":"FRigConnectorElement","parent":"FRigBaseElement","size":"0x68","members":{"pad_20":{"type":"uint8_t","offset":"0x20"},"Settings":{"type":"struct FRigConnectorSettings","offset":"0x40"}},"functions":{}}

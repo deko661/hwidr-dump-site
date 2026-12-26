@@ -1,0 +1,1 @@
+{"name":"ERouteAvoidancePrimitiveType","values":{"Disc":"0","ProceduralRoutes":"1","Inactive":"2","Dormant":"3"},"content":"// Enum /Script/JunoProceduralWorld.ERouteAvoidancePrimitiveType\nenum class ERouteAvoidancePrimitiveType : uint8_t\n{\n\tDisc = 0,\n\tProceduralRoutes = 1,\n\tInactive = 2,\n\tDormant = 3,\n};"}

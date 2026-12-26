@@ -1,0 +1,1 @@
+{"name":"AthenaSuperChargedBonusQuestLevel","parent":"","size":"0x28","members":{"PercentOfGoldenPath":{"type":"float","offset":"0x0"},"MinimumDaysSinceSeasonStart":{"type":"int32_t","offset":"0x4"},"BonusQuest":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x8"}},"functions":{}}

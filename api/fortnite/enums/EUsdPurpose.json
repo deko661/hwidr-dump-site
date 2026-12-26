@@ -1,0 +1,1 @@
+{"name":"EUsdPurpose","values":{"Default":"0","Render":"1","EUsdPurpose_MAX":"2","Ignore":"5"},"content":"// Enum /Script/UnrealUSDWrapper.EUsdPurpose\nenum class EUsdPurpose : uint8_t\n{\n\tDefault = 0,\n\tRender = 1,\n\tEUsdPurpose_MAX = 2,\n\tIgnore = 5,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EHighlightReelTypes","values":{"Generic":"0","ExtendedGameSummary":"1","FastMover":"2","Multikill":"3","EHighlightReelTypes_MAX":"4"},"content":"// Enum /Script/FortniteGame.EHighlightReelTypes\nenum class EHighlightReelTypes : uint8_t\n{\n\tGeneric = 0,\n\tExtendedGameSummary = 1,\n\tFastMover = 2,\n\tMultikill = 3,\n\tEHighlightReelTypes_MAX = 4,\n};"}

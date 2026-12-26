@@ -1,0 +1,1 @@
+{"name":"TempestReplicatedMovementData","parent":"","size":"0x50","members":{"TargetServerLocation":{"type":"struct FVector","offset":"0x0"},"LastServerLocation":{"type":"struct FVector","offset":"0x18"},"LastServerRotation":{"type":"struct FQuat","offset":"0x30"}},"functions":{}}

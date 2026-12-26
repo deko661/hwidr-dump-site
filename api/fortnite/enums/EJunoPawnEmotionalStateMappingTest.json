@@ -1,0 +1,1 @@
+{"name":"EJunoPawnEmotionalStateMappingTest","values":{"LessOrEqual":"0","EJunoPawnEmotionalStateMappingTest_MAX":"1","None":"2"},"content":"// Enum /Script/JunoGameNative.EJunoPawnEmotionalStateMappingTest\nenum class EJunoPawnEmotionalStateMappingTest : uint8_t\n{\n\tLessOrEqual = 0,\n\tEJunoPawnEmotionalStateMappingTest_MAX = 1,\n\tNone = 2,\n};"}

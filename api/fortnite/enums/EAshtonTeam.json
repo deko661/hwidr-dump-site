@@ -1,0 +1,1 @@
+{"name":"EAshtonTeam","values":{"Heroes":"0","Invalid":"1","PayForFirstUseOnly":"2","EAssetCostPolicy_MAX":"3"},"content":"// Enum /Script/FortniteGame.EAshtonTeam\nenum class EAshtonTeam : uint8_t\n{\n\tHeroes = 0,\n\tInvalid = 1,\n\tPayForFirstUseOnly = 2,\n\tEAssetCostPolicy_MAX = 3,\n};"}

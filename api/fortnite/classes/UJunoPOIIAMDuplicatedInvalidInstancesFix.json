@@ -1,0 +1,1 @@
+{"name":"UJunoPOIIAMDuplicatedInvalidInstancesFix","parent":"UPCGJunoStreamingGameplayVolumePersistenceMigration","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"MapNameFilter":{"type":"class FString","offset":"0x28"},"ActorsToMigrateNames":{"type":"struct TArray<class FString>","offset":"0x38"}},"functions":{}}

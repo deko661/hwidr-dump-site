@@ -1,0 +1,1 @@
+{"name":"F_NiagaraSimCacheLayout","parent":"","size":"0xC8","members":{"SystemLayout":{"type":"std::uint8_t","offset":"0x0"},"EmitterLayouts":{"type":"TArray<void>","offset":"0xB8"}},"functions":{}}

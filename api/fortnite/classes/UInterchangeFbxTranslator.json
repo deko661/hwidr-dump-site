@@ -1,0 +1,1 @@
+{"name":"UInterchangeFbxTranslator","parent":"UInterchangeTranslatorBase","size":"0xb8","members":{"pad_38":{"type":"uint8_t","offset":"0x38"},"CacheFbxTranslatorSettings":{"type":"class UInterchangeFbxTranslatorSettings*","offset":"0x60"},"pad_68":{"type":"uint8_t","offset":"0x68"}},"functions":{}}

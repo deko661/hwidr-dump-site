@@ -1,0 +1,1 @@
+{"name":"EFortSyncedEmoteAlignMode","values":{"LowerToMatch":"0","Midpoint":"1","PhysFalling":"2","EFortSynchedActionEndMovementMode_MAX":"3"},"content":"// Enum /Script/FortniteGame.EFortSyncedEmoteAlignMode\nenum class EFortSyncedEmoteAlignMode : uint8_t\n{\n\tLowerToMatch = 0,\n\tMidpoint = 1,\n\tPhysFalling = 2,\n\tEFortSynchedActionEndMovementMode_MAX = 3,\n};"}

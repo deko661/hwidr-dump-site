@@ -1,0 +1,1 @@
+{"name":"EAtomPrimitiveDetailTextureType","values":{"None":"0","AlphaMask":"1","TechnicStateMask":"2","Unknown":"4","Knob":"5"},"content":"// Enum /Script/AtomRuntime.EAtomPrimitiveDetailTextureType\nenum class EAtomPrimitiveDetailTextureType : uint8_t\n{\n\tNone = 0,\n\tAlphaMask = 1,\n\tTechnicStateMask = 2,\n\tUnknown = 4,\n\tKnob = 5,\n};"}

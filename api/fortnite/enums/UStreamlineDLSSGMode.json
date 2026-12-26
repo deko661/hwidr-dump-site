@@ -1,0 +1,1 @@
+{"name":"UStreamlineDLSSGMode","values":{"Off":"0","UStreamlineDLSSGMode_MAX":"1","DLSSG":"2"},"content":"// Enum /Script/StreamlineBlueprint.UStreamlineDLSSGMode\nenum class UStreamlineDLSSGMode : uint8_t\n{\n\tOff = 0,\n\tUStreamlineDLSSGMode_MAX = 1,\n\tDLSSG = 2,\n};"}

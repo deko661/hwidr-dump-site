@@ -1,0 +1,1 @@
+{"name":"EVkEditStatus","values":{"DEFAULT":"0","RefreshRequested":"1","Uploading":"2","Preparing":"3","LoadingProject":"4","NumStatuses":"5"},"content":"// Enum /Script/FortniteGame.EVkEditStatus\nenum class EVkEditStatus : uint8_t\n{\n\tDEFAULT = 0,\n\tRefreshRequested = 1,\n\tUploading = 2,\n\tPreparing = 3,\n\tLoadingProject = 4,\n\tNumStatuses = 5,\n};"}

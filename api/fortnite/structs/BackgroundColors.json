@@ -1,0 +1,1 @@
+{"name":"BackgroundColors","parent":"","size":"0x20","members":{"Main":{"type":"struct FLinearColor","offset":"0x0"},"Sub":{"type":"struct FLinearColor","offset":"0x10"}},"functions":{}}

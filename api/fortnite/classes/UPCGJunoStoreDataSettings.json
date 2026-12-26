@@ -1,0 +1,1 @@
+{"name":"UPCGJunoStoreDataSettings","parent":"UPCGSettings","size":"0xb8","members":{"pad_a4":{"type":"uint8_t","offset":"0xa4"},"ExpectedPins":{"type":"struct TArray<struct FPCGJunoStoreDataPin>","offset":"0xa8"}},"functions":{}}

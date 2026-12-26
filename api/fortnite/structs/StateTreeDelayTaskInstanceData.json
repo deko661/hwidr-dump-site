@@ -1,0 +1,1 @@
+{"name":"StateTreeDelayTaskInstanceData","parent":"","size":"0x14","members":{"duration":{"type":"float","offset":"0x0"},"RandomDeviation":{"type":"float","offset":"0x4"},"bRunForever":{"type":"bool","offset":"0x8"},"pad_9":{"type":"uint8_t","offset":"0x9"}},"functions":{}}

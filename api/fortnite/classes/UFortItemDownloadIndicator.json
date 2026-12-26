@@ -1,0 +1,1 @@
+{"name":"UFortItemDownloadIndicator","parent":"UCommonUserWidget","size":"0x368","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"Image_DownloadSpinner":{"type":"class UImage*","offset":"0x358"},"CurrentDisplayedItem":{"type":"class UFortAccountItemDefinition*","offset":"0x360"}},"functions":{}}

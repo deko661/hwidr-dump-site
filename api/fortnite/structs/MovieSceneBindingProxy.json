@@ -1,0 +1,1 @@
+{"name":"MovieSceneBindingProxy","parent":"","size":"0x18","members":{"BindingId":{"type":"struct FGuid","offset":"0x0"},"Sequence":{"type":"class UMovieSceneSequence*","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"VehicleCosmeticsBodySchemaOverride","parent":"","size":"0x40","members":{"BodyItem":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"BodySchema":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x20"}},"functions":{}}

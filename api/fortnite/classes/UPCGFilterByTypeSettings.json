@@ -1,0 +1,1 @@
+{"name":"UPCGFilterByTypeSettings","parent":"UPCGFilterDataBaseSettings","size":"0xd0","members":{"pad_a9":{"type":"uint8_t","offset":"0xa9"},"TargetType":{"type":"struct FPCGDataTypeIdentifier","offset":"0xb0"},"bShowOutsideFilter":{"type":"bool","offset":"0xc8"},"pad_c9":{"type":"uint8_t","offset":"0xc9"}},"functions":{}}

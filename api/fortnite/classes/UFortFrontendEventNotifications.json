@@ -1,0 +1,1 @@
+{"name":"UFortFrontendEventNotifications","parent":"UFortGameEventNotifications","size":"0x498","members":{"pad_42a":{"type":"uint8_t","offset":"0x42a"}},"functions":{}}

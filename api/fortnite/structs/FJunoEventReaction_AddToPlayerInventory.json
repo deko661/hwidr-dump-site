@@ -1,0 +1,1 @@
+{"name":"FJunoEventReaction_AddToPlayerInventory","parent":"FJunoEventReaction_RewardBase","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Items":{"type":"struct TArray<struct FJunoRewardItem>","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EChannelCollectionUVLayoutMethod","values":{"FastBoxProject":"1","VolumeEncoded":"2","KeepSource":"3","Root":"5","Edge":"6"},"content":"// Enum /Script/MeshPartition.EChannelCollectionUVLayoutMethod\nenum class EChannelCollectionUVLayoutMethod : uint8_t\n{\n\tFastBoxProject = 1,\n\tVolumeEncoded = 2,\n\tKeepSource = 3,\n\tRoot = 5,\n\tEdge = 6,\n};"}

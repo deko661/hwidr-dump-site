@@ -1,0 +1,1 @@
+{"name":"EDeployableTurretState","values":{"Collapsed":"0","Scanning":"1","Attacking":"2","WindUp":"3","EDeployableTurretState_MAX":"4"},"content":"// Enum /Script/DeployableTurretGameplayRuntime.EDeployableTurretState\nenum class EDeployableTurretState : uint8_t\n{\n\tCollapsed = 0,\n\tScanning = 1,\n\tAttacking = 2,\n\tWindUp = 3,\n\tEDeployableTurretState_MAX = 4,\n};"}

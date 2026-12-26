@@ -1,0 +1,1 @@
+{"name":"EDrawPolyPathWidthMode","values":{"Fixed":"0","EDrawPolyPathWidthMode_MAX":"1","Align":"2"},"content":"// Enum /Script/MeshModelingToolsExp.EDrawPolyPathWidthMode\nenum class EDrawPolyPathWidthMode : uint8_t\n{\n\tFixed = 0,\n\tEDrawPolyPathWidthMode_MAX = 1,\n\tAlign = 2,\n};"}

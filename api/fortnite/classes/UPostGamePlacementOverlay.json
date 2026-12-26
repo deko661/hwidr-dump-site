@@ -1,0 +1,1 @@
+{"name":"UPostGamePlacementOverlay","parent":"UFortHUDElementWidget","size":"0x3f0","members":{"pad_370":{"type":"uint8_t","offset":"0x370"},"MutatorClassToWaitFor":{"type":"class AFortGameplayMutator*","offset":"0x3c8"},"pad_3d0":{"type":"uint8_t","offset":"0x3d0"}},"functions":{}}

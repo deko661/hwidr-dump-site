@@ -1,0 +1,1 @@
+{"name":"Box3f","parent":"","size":"0x1c","members":{"min":{"type":"struct FVector3f","offset":"0x0"},"max":{"type":"struct FVector3f","offset":"0xc"},"IsValid":{"type":"bool","offset":"0x18"},"pad_19":{"type":"uint8_t","offset":"0x19"}},"functions":{}}

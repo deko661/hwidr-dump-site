@@ -1,0 +1,1 @@
+{"name":"UFlexLegendLeverShotgunLayerAnimInstance","parent":"UFortPlayerAnimInstanceProxy","size":"0x11c0","members":{"pad_11a2":{"type":"uint8_t","offset":"0x11a2"},"bPlayUpperBodyTargetingCustomOrIsTargetingCustom":{"type":"bool","offset":"0x11b0"},"pad_11b1":{"type":"uint8_t","offset":"0x11b1"}},"functions":{}}

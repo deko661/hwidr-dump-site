@@ -1,0 +1,1 @@
+{"name":"F_PlayerHistory","parent":"","size":"0x30","members":{"Subject":{"type":"FString","offset":"0x0"},"BeginIndex":{"type":"std::int32_t","offset":"0x10"},"EndIndex":{"type":"std::int32_t","offset":"0x14"},"Total":{"type":"std::int32_t","offset":"0x18"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"History":{"type":"TArray<void>","offset":"0x20"}},"functions":{}}

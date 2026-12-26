@@ -1,0 +1,1 @@
+{"name":"UFortGameFeatureAction_AddMutators","parent":"UGameFeatureAction","size":"0x68","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"MutatorsToAdd":{"type":"struct TArray<struct FAddMutatorData>","offset":"0x28"},"MutatorInstances":{"type":"struct TArray<struct FMutatorInstanceData>","offset":"0x38"},"pad_48":{"type":"uint8_t","offset":"0x48"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UChainsawAttributeSet","parent":"UFortAttributeSet","size":"0x70","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Overheat":{"type":"struct FFortGameplayAttributeData","offset":"0x48"}},"functions":{}}

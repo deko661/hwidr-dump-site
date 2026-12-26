@@ -1,0 +1,1 @@
+{"name":"ERigParticleSimulationMovementType","values":{"Kinematic":"0","ERigParticleSimulationMovementType_MAX":"1","None":"2"},"content":"// Enum /Script/ControlRigDynamics.ERigParticleSimulationMovementType\nenum class ERigParticleSimulationMovementType : uint8_t\n{\n\tKinematic = 0,\n\tERigParticleSimulationMovementType_MAX = 1,\n\tNone = 2,\n};"}

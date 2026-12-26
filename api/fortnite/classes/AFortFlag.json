@@ -1,0 +1,1 @@
+{"name":"AFortFlag","parent":"AFortCarriedObject","size":"0x460","members":{"pad_448":{"type":"uint8_t","offset":"0x448"},"FlagMeshComp":{"type":"class UStaticMeshComponent*","offset":"0x450"},"CollisionComp":{"type":"class UCapsuleComponent*","offset":"0x458"}},"functions":{}}

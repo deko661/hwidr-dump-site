@@ -1,0 +1,1 @@
+{"name":"EItemWrapMaterialType","values":{"WeaponWrap":"0","VehicleWrap_Masked":"1","EItemWrapMaterialType_MAX":"2","None":"4"},"content":"// Enum /Script/FortniteGame.EItemWrapMaterialType\nenum class EItemWrapMaterialType : uint8_t\n{\n\tWeaponWrap = 0,\n\tVehicleWrap_Masked = 1,\n\tEItemWrapMaterialType_MAX = 2,\n\tNone = 4,\n};"}

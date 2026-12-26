@@ -1,0 +1,1 @@
+{"name":"ETechAudioToolsFloatUnit","values":{"None":"0","Decibels":"1","Semitones":"2","TimeMilliseconds":"3","Pan":"4","Tempo":"5"},"content":"// Enum /Script/TechAudioTools.ETechAudioToolsFloatUnit\nenum class ETechAudioToolsFloatUnit : uint8_t\n{\n\tNone = 0,\n\tDecibels = 1,\n\tSemitones = 2,\n\tTimeMilliseconds = 3,\n\tPan = 4,\n\tTempo = 5,\n};"}

@@ -1,0 +1,1 @@
+{"name":"F_RiotCommerceV1StoreListingBp","parent":"","size":"0x58","members":{"Platform":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Products":{"type":"std::uint8_t","offset":"0x8"}},"functions":{}}

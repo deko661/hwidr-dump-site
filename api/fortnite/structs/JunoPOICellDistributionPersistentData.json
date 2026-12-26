@@ -1,0 +1,1 @@
+{"name":"JunoPOICellDistributionPersistentData","parent":"","size":"0x20","members":{"POICount":{"type":"uint8_t>","offset":"0x0"},"PinnedSlots":{"type":"struct TArray<struct FJunoRarePOIPinnedSlot>","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ENDISpline_SourceMode","values":{"Default":"0","ParameterBindingOnly":"1","None":"2","OrientToAxis":"3"},"content":"// Enum /Script/Niagara.ENDISpline_SourceMode\nenum class ENDISpline_SourceMode : uint8_t\n{\n\tDefault = 0,\n\tParameterBindingOnly = 1,\n\tNone = 2,\n\tOrientToAxis = 3,\n};"}

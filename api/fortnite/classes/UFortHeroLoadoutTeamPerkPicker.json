@@ -1,0 +1,1 @@
+{"name":"UFortHeroLoadoutTeamPerkPicker","parent":"UFortItemPickerBase","size":"0x488","members":{"pad_438":{"type":"uint8_t","offset":"0x438"},"TargetLoadoutItem":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x47c"},"pad_484":{"type":"uint8_t","offset":"0x484"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EDatasmithActorAttachmentRule","values":{"KeepRelativeTransform":"0","EDatasmithActorAttachmentRule_MAX":"1","RemoveChildren":"2"},"content":"// Enum /Script/DatasmithCore.EDatasmithActorAttachmentRule\nenum class EDatasmithActorAttachmentRule : uint8_t\n{\n\tKeepRelativeTransform = 0,\n\tEDatasmithActorAttachmentRule_MAX = 1,\n\tRemoveChildren = 2,\n};"}

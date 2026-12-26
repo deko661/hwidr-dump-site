@@ -1,0 +1,1 @@
+{"name":"OratorDialogueLine","parent":"","size":"0x18","members":{"Dialogue":{"type":"class FString","offset":"0x0"},"Emotion":{"type":"enum class EOratorUtteranceEmotion","offset":"0x10"},"Gesture":{"type":"enum class EOratorUtteranceGesture","offset":"0x11"},"pad_12":{"type":"uint8_t","offset":"0x12"}},"functions":{}}

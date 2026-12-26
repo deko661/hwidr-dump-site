@@ -1,0 +1,1 @@
+{"name":"UFortMovementMode_GroundRushLandingRuntimeData","parent":"UFortMovementMode_DamageLandingRuntimeData","size":"0xb0","members":{"pad_4d":{"type":"uint8_t","offset":"0x4d"},"NetAnimationMontage":{"type":"class UAnimMontage*","offset":"0x90"},"pad_98":{"type":"uint8_t","offset":"0x98"}},"functions":{}}

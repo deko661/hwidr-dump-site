@@ -1,0 +1,1 @@
+{"name":"E_EDataValidationResult","values":{"Invalid":"0","Valid":"1","NotValidated":"2","EDataValidationResult_MAX":"3"},"content":"// Object index 9316\n    enum class E_EDataValidationResult : std::uint8_t\n    {\n        Invalid = 0,\n        Valid = 1,\n        NotValidated = 2,\n        EDataValidationResult_MAX = 3,\n    };\n}\n\n#pragma pack(pop)"}

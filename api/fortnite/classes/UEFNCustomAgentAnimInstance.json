@@ -1,0 +1,1 @@
+{"name":"UEFNCustomAgentAnimInstance","parent":"UBaseUEFNAnimInstance","size":"0x300","members":{"pad_2d8":{"type":"uint8_t","offset":"0x2d8"},"FocusLocation":{"type":"struct FVector","offset":"0x2e0"},"pad_2f8":{"type":"uint8_t","offset":"0x2f8"}},"functions":{}}

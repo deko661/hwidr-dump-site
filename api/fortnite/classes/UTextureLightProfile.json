@@ -1,0 +1,1 @@
+{"name":"UTextureLightProfile","parent":"UTexture2D","size":"0x140","members":{"pad_130":{"type":"uint8_t","offset":"0x130"},"Brightness":{"type":"float","offset":"0x138"},"TextureMultiplier":{"type":"float","offset":"0x13c"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortMassCharacterDeathActionTrait","parent":"UMassEntityTraitBase","size":"0x48","members":{"pad_29":{"type":"uint8_t","offset":"0x29"},"DeathAnimation":{"type":"struct FAnimSequenceTrackAutoPlayData","offset":"0x30"},"SlotPriority":{"type":"uint8_t","offset":"0x44"},"pad_45":{"type":"uint8_t","offset":"0x45"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UCreativeGravityComponent","parent":"UActorComponent","size":"0xc0","members":{"GravityPresets":{"type":"class UFortSharedGravityMovementData*","offset":"0xb8"}},"functions":{}}

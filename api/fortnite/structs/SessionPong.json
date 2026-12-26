@@ -1,0 +1,1 @@
+{"name":"SessionPong","parent":"","size":"0x38","members":{"InstanceID":{"type":"struct FGuid","offset":"0x0"},"SessionID":{"type":"struct FGuid","offset":"0x10"},"SessionName":{"type":"class FString","offset":"0x20"},"BuildTargetType":{"type":"uint8_t","offset":"0x30"},"pad_31":{"type":"uint8_t","offset":"0x31"}},"functions":{}}

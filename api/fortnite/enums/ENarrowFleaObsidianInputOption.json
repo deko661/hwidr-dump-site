@@ -1,0 +1,1 @@
+{"name":"ENarrowFleaObsidianInputOption","values":{"Primary":"0","ENarrowFleaObsidianInputOption_MAX":"1","UpVector":"2"},"content":"// Enum /Script/NarrowFleaObsidianRuntime.ENarrowFleaObsidianInputOption\nenum class ENarrowFleaObsidianInputOption : uint8_t\n{\n\tPrimary = 0,\n\tENarrowFleaObsidianInputOption_MAX = 1,\n\tUpVector = 2,\n};"}

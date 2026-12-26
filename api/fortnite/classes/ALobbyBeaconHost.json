@@ -1,0 +1,1 @@
+{"name":"ALobbyBeaconHost","parent":"AOnlineBeaconHostObject","size":"0x2d8","members":{"pad_2a4":{"type":"uint8_t","offset":"0x2a4"},"LobbyStateClass":{"type":"uint8_t","offset":"0x2b0"},"LobbyState":{"type":"class ALobbyBeaconState*","offset":"0x2d0"}},"functions":{}}

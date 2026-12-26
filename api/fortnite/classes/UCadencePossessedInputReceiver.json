@@ -1,0 +1,1 @@
+{"name":"UCadencePossessedInputReceiver","parent":"UEnhancedInputComponent","size":"0x190","members":{"pad_138":{"type":"uint8_t","offset":"0x138"},"BoundActions":{"type":"struct TSet<uint8_t>","offset":"0x180"}},"functions":{}}

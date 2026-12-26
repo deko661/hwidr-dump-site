@@ -1,0 +1,1 @@
+{"name":"FortSavedWeaponModSlot","parent":"","size":"0x18","members":{"WeaponModTemplateID":{"type":"class FString","offset":"0x0"},"bIsDynamic":{"type":"bool","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"}},"functions":{}}

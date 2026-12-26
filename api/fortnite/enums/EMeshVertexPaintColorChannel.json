@@ -1,0 +1,1 @@
+{"name":"EMeshVertexPaintColorChannel","values":{"Red":"0","Blue":"1","EMeshVertexPaintColorChannel_MAX":"2","Brush":"4"},"content":"// Enum /Script/MeshModelingTools.EMeshVertexPaintColorChannel\nenum class EMeshVertexPaintColorChannel : uint8_t\n{\n\tRed = 0,\n\tBlue = 1,\n\tEMeshVertexPaintColorChannel_MAX = 2,\n\tBrush = 4,\n};"}

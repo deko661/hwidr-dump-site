@@ -1,0 +1,1 @@
+{"name":"UValkyrieEpicInternalIgnoreList","parent":"UObject","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"EpicInternalIgnoreList":{"type":"struct TArray<struct FName>","offset":"0x28"}},"functions":{}}

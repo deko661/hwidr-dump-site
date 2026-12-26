@@ -1,0 +1,1 @@
+{"name":"EBuildingMode","values":{"None":"0","TrapsOnly":"1","EBuildingMode_MAX":"2","UnwalkableAll":"4"},"content":"// Enum /Script/FortniteGame.EBuildingMode\nenum class EBuildingMode : uint8_t\n{\n\tNone = 0,\n\tTrapsOnly = 1,\n\tEBuildingMode_MAX = 2,\n\tUnwalkableAll = 4,\n};"}

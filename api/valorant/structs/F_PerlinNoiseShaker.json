@@ -1,0 +1,1 @@
+{"name":"F_PerlinNoiseShaker","parent":"","size":"0x8","members":{"Amplitude":{"type":"float","offset":"0x0"},"Frequency":{"type":"float","offset":"0x4"}},"functions":{}}

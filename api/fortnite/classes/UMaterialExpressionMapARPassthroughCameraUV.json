@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionMapARPassthroughCameraUV","parent":"UMaterialExpression","size":"0xd8","members":{"Coordinates":{"type":"struct FExpressionInput","offset":"0xb0"}},"functions":{}}

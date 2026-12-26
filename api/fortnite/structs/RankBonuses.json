@@ -1,0 +1,1 @@
+{"name":"RankBonuses","parent":"","size":"0x20","members":{"KillBonuses":{"type":"struct TArray<struct FKillRankBonuses>","offset":"0x0"},"PlacementBonuses":{"type":"struct TArray<struct FPlacementRankBonuses>","offset":"0x10"}},"functions":{}}

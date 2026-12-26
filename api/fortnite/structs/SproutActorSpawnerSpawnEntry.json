@@ -1,0 +1,1 @@
+{"name":"SproutActorSpawnerSpawnEntry","parent":"","size":"0x30","members":{"RegistryID":{"type":"struct FDataRegistryId","offset":"0x0"},"SoftClassPtr":{"type":"uint8_t","offset":"0x8"},"TargetSpawner":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x28"}},"functions":{}}

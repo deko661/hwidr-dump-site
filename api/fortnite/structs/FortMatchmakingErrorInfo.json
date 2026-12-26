@@ -1,0 +1,1 @@
+{"name":"FortMatchmakingErrorInfo","parent":"","size":"0x138","members":{"Error":{"type":"enum class EMatchmakingErrorV2","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"ErrorCode":{"type":"class FString","offset":"0x8"},"ResponseStr":{"type":"class FString","offset":"0x18"},"ContentBeaconError":{"type":"uint8_t","offset":"0x28"}},"functions":{}}

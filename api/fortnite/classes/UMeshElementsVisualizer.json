@@ -1,0 +1,1 @@
+{"name":"UMeshElementsVisualizer","parent":"UPreviewGeometry","size":"0x88","members":{"Settings":{"type":"class UMeshElementsVisualizerProperties*","offset":"0x60"},"WireframeComponent":{"type":"class UMeshWireframeComponent*","offset":"0x68"},"pad_70":{"type":"uint8_t","offset":"0x70"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EIndexNavigationResult","values":{"Succeeded":"0","Clamped":"1","NoMove":"2","Default":"4","Never":"5"},"content":"// Enum /Script/FortniteGame.EIndexNavigationResult\nenum class EIndexNavigationResult : uint8_t\n{\n\tSucceeded = 0,\n\tClamped = 1,\n\tNoMove = 2,\n\tDefault = 4,\n\tNever = 5,\n};"}

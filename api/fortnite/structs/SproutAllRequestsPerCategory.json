@@ -1,0 +1,1 @@
+{"name":"SproutAllRequestsPerCategory","parent":"","size":"0x18","members":{"CategoryTag":{"type":"struct FGameplayTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"AllRequests":{"type":"struct TArray<struct FSproutRequestTableRow>","offset":"0x8"}},"functions":{}}

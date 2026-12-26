@@ -1,0 +1,1 @@
+{"name":"ECurieHandlerBehavior","values":{"Handler_Add":"0","Handler_MAX":"1","Reset":"2"},"content":"// Enum /Script/Curie.ECurieHandlerBehavior\nenum class ECurieHandlerBehavior : uint8_t\n{\n\tHandler_Add = 0,\n\tHandler_MAX = 1,\n\tReset = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EDataflowBindSkeletonMethod","values":{"DirectDistance":"0","EDataflowBindSkeletonMethod_MAX":"1","EdgeLength":"2"},"content":"// Enum /Script/GeometryCollectionNodes.EDataflowBindSkeletonMethod\nenum class EDataflowBindSkeletonMethod : uint8_t\n{\n\tDirectDistance = 0,\n\tEDataflowBindSkeletonMethod_MAX = 1,\n\tEdgeLength = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UFortChaosCharacterWaterCheck","parent":"UChaosCharacterWaterCheck","size":"0x60","members":{"pad_5c":{"type":"uint8_t","offset":"0x5c"}},"functions":{}}

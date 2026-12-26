@@ -1,0 +1,1 @@
+{"name":"UFortAthenaAISpawnerDataComponent_AIBotPerception","parent":"UFortAthenaAISpawnerDataComponent_PerceptionBase","size":"0x90","members":{"pad_8e":{"type":"uint8_t","offset":"0x8e"}},"functions":{}}

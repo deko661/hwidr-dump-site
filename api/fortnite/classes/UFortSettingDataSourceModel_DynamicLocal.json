@@ -1,0 +1,1 @@
+{"name":"UFortSettingDataSourceModel_DynamicLocal","parent":"UFortSettingDataSourceModel_DynamicBase","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"LocalSettingFunction":{"type":"class FString","offset":"0x28"}},"functions":{}}

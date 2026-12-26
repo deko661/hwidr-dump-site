@@ -1,0 +1,1 @@
+{"name":"AnimationActiveTransitionEntry","parent":"","size":"0xc8","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"BlendProfile":{"type":"class UBlendProfile*","offset":"0xb8"},"pad_c0":{"type":"uint8_t","offset":"0xc0"}},"functions":{}}

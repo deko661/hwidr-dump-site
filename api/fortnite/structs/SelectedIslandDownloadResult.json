@@ -1,0 +1,1 @@
+{"name":"SelectedIslandDownloadResult","parent":"","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SourceTitle":{"type":"class FString","offset":"0x18"},"Result":{"type":"enum class ESelectedIslandDownloadResult","offset":"0x28"},"pad_29":{"type":"uint8_t","offset":"0x29"}},"functions":{}}

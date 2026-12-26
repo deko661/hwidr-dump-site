@@ -1,0 +1,1 @@
+{"name":"EGameplayModOp","values":{"AddBase":"0","DivideAdditive":"1","AddFinal":"2","Additive":"4","Division":"5","EGameplayModOp_MAX":"6"},"content":"// Enum /Script/GameplayAbilities.EGameplayModOp\nenum class EGameplayModOp : uint8_t\n{\n\tAddBase = 0,\n\tDivideAdditive = 1,\n\tAddFinal = 2,\n\tAdditive = 4,\n\tDivision = 5,\n\tEGameplayModOp_MAX = 6,\n};"}

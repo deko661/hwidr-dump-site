@@ -1,0 +1,1 @@
+{"name":"EFortAreaFlag","values":{"Default":"0","Smashable":"1","Interactable":"2","Ramp":"4","Fade":"5"},"content":"// Enum /Script/FortniteAI.EFortAreaFlag\nenum class EFortAreaFlag : uint8_t\n{\n\tDefault = 0,\n\tSmashable = 1,\n\tInteractable = 2,\n\tRamp = 4,\n\tFade = 5,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EInterchangeSceneHierarchyType","values":{"CreateLevelActors":"0","CreatePackedActor":"1","IVCIO_Replace":"2","IVCIO_Override":"3"},"content":"// Enum /Script/InterchangePipelines.EInterchangeSceneHierarchyType\nenum class EInterchangeSceneHierarchyType : uint8_t\n{\n\tCreateLevelActors = 0,\n\tCreatePackedActor = 1,\n\tIVCIO_Replace = 2,\n\tIVCIO_Override = 3,\n};"}

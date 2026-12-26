@@ -1,0 +1,1 @@
+{"name":"UPlayerControllerComponent_FrontendQuestPersistence","parent":"UControllerComponent","size":"0x108","members":{"Session":{"type":"class UQuestBackendSession*","offset":"0xb8"},"pad_c0":{"type":"uint8_t","offset":"0xc0"}},"functions":{}}

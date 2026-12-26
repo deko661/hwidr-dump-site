@@ -1,0 +1,1 @@
+{"name":"EMatchmakingFlags","values":{"None":"0","NoReservation":"1","UseWorldDataOwner":"2","Match":"8","Squad":"9"},"content":"// Enum /Script/FortniteGame.EMatchmakingFlags\nenum class EMatchmakingFlags : uint8_t\n{\n\tNone = 0,\n\tNoReservation = 1,\n\tUseWorldDataOwner = 2,\n\tMatch = 8,\n\tSquad = 9,\n};"}

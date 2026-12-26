@@ -1,0 +1,1 @@
+{"name":"UFortEmporiumHomeTabPanel","parent":"UFortCreativeContentBrowserTabPanelBase","size":"0x558","members":{"pad_4d8":{"type":"uint8_t","offset":"0x4d8"},"FeaturedItemTag":{"type":"struct FName","offset":"0x548"},"pad_54c":{"type":"uint8_t","offset":"0x54c"},"FortEmporiumHomeListView_Options":{"type":"class UFortEmporiumHomeListView*","offset":"0x550"}},"functions":{}}

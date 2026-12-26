@@ -1,0 +1,1 @@
+{"name":"F_DestructibleAdvancedParameters","parent":"","size":"0x10","members":{"DamageCap":{"type":"float","offset":"0x0"},"ImpactVelocityThreshold":{"type":"float","offset":"0x4"},"MaxChunkSpeed":{"type":"float","offset":"0x8"},"FractureImpulseScale":{"type":"float","offset":"0xC"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UChaosClothAssetSKMClothingInteractor","parent":"UChaosClothAssetInteractor","size":"0x68","members":{"pad_40":{"type":"uint8_t","offset":"0x40"},"ClothingAsset":{"type":"class UChaosClothAssetSKMClothingAsset*","offset":"0x60"}},"functions":{}}

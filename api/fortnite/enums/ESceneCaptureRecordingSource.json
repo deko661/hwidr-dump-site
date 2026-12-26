@@ -1,0 +1,1 @@
+{"name":"ESceneCaptureRecordingSource","values":{"GameViewport":"0","ESceneCaptureRecordingSource_MAX":"1","PlayerCamera":"2"},"content":"// Enum /Script/SceneCaptureToolset.ESceneCaptureRecordingSource\nenum class ESceneCaptureRecordingSource : uint8_t\n{\n\tGameViewport = 0,\n\tESceneCaptureRecordingSource_MAX = 1,\n\tPlayerCamera = 2,\n};"}

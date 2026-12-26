@@ -1,0 +1,1 @@
+{"name":"F_HapticFeedbackDetails_Curve","parent":"","size":"0x110","members":{"Frequency":{"type":"std::uint8_t","offset":"0x0"},"Amplitude":{"type":"std::uint8_t","offset":"0x88"}},"functions":{}}

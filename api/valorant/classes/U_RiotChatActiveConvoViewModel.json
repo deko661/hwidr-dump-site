@@ -1,0 +1,1 @@
+{"name":"U_RiotChatActiveConvoViewModel","parent":"","size":"0x80","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Cid":{"type":"FString","offset":"0x70"}},"functions":{"GetCid":{"offset":"","flags":""},"SetCid":{"offset":"","flags":""},"UpdateViewModel":{"offset":"","flags":""}}}

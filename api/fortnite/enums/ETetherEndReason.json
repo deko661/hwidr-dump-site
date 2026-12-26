@@ -1,0 +1,1 @@
+{"name":"ETetherEndReason","values":{"None":"0","Cancelled":"1","ETetherEndReason_MAX":"2"},"content":"// Enum /Script/TowHookWeaponRuntime.ETetherEndReason\nenum class ETetherEndReason : uint8_t\n{\n\tNone = 0,\n\tCancelled = 1,\n\tETetherEndReason_MAX = 2,\n};"}

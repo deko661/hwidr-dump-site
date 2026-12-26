@@ -1,0 +1,1 @@
+{"name":"E_EMeleeCategory","values":{"New":"0","ActionsetMod":"1","Repeat":"2","NonMelee":"3","Count":"4","EMeleeCategory_MAX":"5"},"content":"// Object index 18036\n    enum class E_EMeleeCategory : std::uint8_t\n    {\n        New = 0,\n        ActionsetMod = 1,\n        Repeat = 2,\n        NonMelee = 3,\n        Count = 4,\n        EMeleeCategory_MAX = 5,\n    };"}

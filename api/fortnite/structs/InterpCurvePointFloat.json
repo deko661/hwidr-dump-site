@@ -1,0 +1,1 @@
+{"name":"InterpCurvePointFloat","parent":"","size":"0x14","members":{"InVal":{"type":"float","offset":"0x0"},"OutVal":{"type":"float","offset":"0x4"},"ArriveTangent":{"type":"float","offset":"0x8"},"LeaveTangent":{"type":"float","offset":"0xc"},"InterpMode":{"type":"uint8_t","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"}},"functions":{}}

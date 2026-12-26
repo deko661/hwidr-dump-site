@@ -1,0 +1,1 @@
+{"name":"ULoadGuardSlot","parent":"UPanelSlot","size":"0x60","members":{"Padding":{"type":"struct FMargin","offset":"0x38"},"HorizontalAlignment":{"type":"uint8_t","offset":"0x48"},"VerticalAlignment":{"type":"uint8_t","offset":"0x49"},"pad_4a":{"type":"uint8_t","offset":"0x4a"}},"functions":{}}

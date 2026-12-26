@@ -1,0 +1,1 @@
+{"name":"EJunoAwesomePlacementConfigType","values":{"ItemDefinition":"0","EJunoAwesomePlacementConfigType_MAX":"1","CraftingRowName":"2"},"content":"// Enum /Script/JunoGameNative.EJunoAwesomePlacementConfigType\nenum class EJunoAwesomePlacementConfigType : uint8_t\n{\n\tItemDefinition = 0,\n\tEJunoAwesomePlacementConfigType_MAX = 1,\n\tCraftingRowName = 2,\n};"}

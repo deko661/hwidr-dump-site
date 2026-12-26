@@ -1,0 +1,1 @@
+{"name":"ETextOverflowPolicy","values":{"Clip":"0","MultilineEllipsis":"1","ETextOverflowPolicy_MAX":"2"},"content":"// Enum /Script/SlateCore.ETextOverflowPolicy\nenum class ETextOverflowPolicy : uint8_t\n{\n\tClip = 0,\n\tMultilineEllipsis = 1,\n\tETextOverflowPolicy_MAX = 2,\n};"}

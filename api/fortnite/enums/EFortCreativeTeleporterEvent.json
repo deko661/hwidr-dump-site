@@ -1,0 +1,1 @@
+{"name":"EFortCreativeTeleporterEvent","values":{"Entered":"0","Enabled":"1","None":"2","Gamepad":"4","Touch":"5"},"content":"// Enum /Script/FortniteGame.EFortCreativeTeleporterEvent\nenum class EFortCreativeTeleporterEvent : uint8_t\n{\n\tEntered = 0,\n\tEnabled = 1,\n\tNone = 2,\n\tGamepad = 4,\n\tTouch = 5,\n};"}

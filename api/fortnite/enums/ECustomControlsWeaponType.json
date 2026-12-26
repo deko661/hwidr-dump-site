@@ -1,0 +1,1 @@
+{"name":"ECustomControlsWeaponType","values":{"None":"0","Melee":"1","ECustomControlsWeaponType_MAX":"2","Ranged":"4"},"content":"// Enum /Script/CustomControlsRuntime.ECustomControlsWeaponType\nenum class ECustomControlsWeaponType : uint8_t\n{\n\tNone = 0,\n\tMelee = 1,\n\tECustomControlsWeaponType_MAX = 2,\n\tRanged = 4,\n};"}

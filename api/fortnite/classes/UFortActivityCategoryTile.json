@@ -1,0 +1,1 @@
+{"name":"UFortActivityCategoryTile","parent":"UFortActivityTileViewTileBase","size":"0x1670","members":{"pad_15d0":{"type":"uint8_t","offset":"0x15d0"},"Text_CategoryTitle":{"type":"class UCommonTextBlock*","offset":"0x1660"},"pad_1668":{"type":"uint8_t","offset":"0x1668"}},"functions":{}}

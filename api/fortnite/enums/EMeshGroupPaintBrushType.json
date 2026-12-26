@@ -1,0 +1,1 @@
+{"name":"EMeshGroupPaintBrushType","values":{"Paint":"0","LastValue":"1","None":"2","Unoccluded":"3"},"content":"// Enum /Script/MeshModelingTools.EMeshGroupPaintBrushType\nenum class EMeshGroupPaintBrushType : uint8_t\n{\n\tPaint = 0,\n\tLastValue = 1,\n\tNone = 2,\n\tUnoccluded = 3,\n};"}

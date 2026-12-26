@@ -1,0 +1,1 @@
+{"name":"UFortMovementComp_CharacterSubsystem","parent":"UGameInstanceSubsystem","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"MovementControlsMap":{"type":"uint8_t>","offset":"0x30"},"FortMovementMode_Registry":{"type":"class UFortMovementMode_ExtRegistry*","offset":"0x40"}},"functions":{}}

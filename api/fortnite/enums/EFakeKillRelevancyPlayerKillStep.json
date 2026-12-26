@@ -1,0 +1,1 @@
+{"name":"EFakeKillRelevancyPlayerKillStep","values":{"Initiated":"0","VisualsPerformed":"1","None":"2","KillAndRespawn":"3"},"content":"// Enum /Script/SpecialEventGameplayRuntime.EFakeKillRelevancyPlayerKillStep\nenum class EFakeKillRelevancyPlayerKillStep : uint8_t\n{\n\tInitiated = 0,\n\tVisualsPerformed = 1,\n\tNone = 2,\n\tKillAndRespawn = 3,\n};"}

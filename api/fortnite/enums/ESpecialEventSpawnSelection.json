@@ -1,0 +1,1 @@
+{"name":"ESpecialEventSpawnSelection","values":{"FirstAvailable":"0","Random":"1","SquadCluster":"2","None":"4","SnapToClosest":"5"},"content":"// Enum /Script/SpecialEventGameplayRuntime.ESpecialEventSpawnSelection\nenum class ESpecialEventSpawnSelection : uint8_t\n{\n\tFirstAvailable = 0,\n\tRandom = 1,\n\tSquadCluster = 2,\n\tNone = 4,\n\tSnapToClosest = 5,\n};"}

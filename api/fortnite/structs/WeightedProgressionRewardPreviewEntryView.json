@@ -1,0 +1,1 @@
+{"name":"WeightedProgressionRewardPreviewEntryView","parent":"","size":"0x18","members":{"Weight":{"type":"double","offset":"0x0"},"Preview":{"type":"struct FInstancedStruct","offset":"0x8"}},"functions":{}}

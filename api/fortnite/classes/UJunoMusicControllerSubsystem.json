@@ -1,0 +1,1 @@
+{"name":"UJunoMusicControllerSubsystem","parent":"UWorldSubsystem","size":"0x70","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"MusicCueController":{"type":"class UJunoMusicElementController*","offset":"0x60"},"JunoMusicDataAggregator":{"type":"class UJunoMusicDataAggregator*","offset":"0x68"}},"functions":{}}

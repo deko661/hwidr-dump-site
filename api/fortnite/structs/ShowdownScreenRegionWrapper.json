@@ -1,0 +1,1 @@
+{"name":"ShowdownScreenRegionWrapper","parent":"","size":"0x20","members":{"DisplayName":{"type":"class FString","offset":"0x0"},"RegionId":{"type":"class FString","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UItemAbilityConfigurationAsset","parent":"UPrimaryDataAsset","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"GameplayAbilityClass":{"type":"class UGameplayAbility*","offset":"0x28"},"GameplayTags":{"type":"struct FGameplayTagContainer","offset":"0x30"}},"functions":{}}

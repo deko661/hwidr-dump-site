@@ -1,0 +1,1 @@
+{"name":"EFollicleMaskChannel","values":{"R":"0","B":"1","EFollicleMaskChannel_MAX":"2"},"content":"// Enum /Script/HairStrandsCore.EFollicleMaskChannel\nenum class EFollicleMaskChannel : uint8_t\n{\n\tR = 0,\n\tB = 1,\n\tEFollicleMaskChannel_MAX = 2,\n};"}

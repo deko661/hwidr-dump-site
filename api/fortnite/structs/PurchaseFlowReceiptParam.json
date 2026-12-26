@@ -1,0 +1,1 @@
+{"name":"PurchaseFlowReceiptParam","parent":"","size":"0x30","members":{"TransactionId":{"type":"class FString","offset":"0x0"},"TransactionState":{"type":"class FString","offset":"0x10"},"Offers":{"type":"struct TArray<struct FPurchaseFlowOffer>","offset":"0x20"}},"functions":{}}

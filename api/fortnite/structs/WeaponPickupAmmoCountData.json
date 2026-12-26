@@ -1,0 +1,1 @@
+{"name":"WeaponPickupAmmoCountData","parent":"","size":"0x30","members":{"AmmoItemDefinitionTag":{"type":"struct FGameplayTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"SpawnCount":{"type":"struct FScalableFloat","offset":"0x8"}},"functions":{}}

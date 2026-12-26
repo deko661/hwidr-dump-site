@@ -1,0 +1,1 @@
+{"name":"JunoWeightedSlotSortOperator","parent":"","size":"0x18","members":{"Weight":{"type":"float","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Operator":{"type":"struct FInstancedStruct","offset":"0x8"}},"functions":{}}

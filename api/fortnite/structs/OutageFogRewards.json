@@ -1,0 +1,1 @@
+{"name":"OutageFogRewards","parent":"","size":"0x20","members":{"RewardTag":{"type":"struct FGameplayTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"SourceTable":{"type":"class UDataTable*","offset":"0x8"},"Items":{"type":"struct TArray<struct FOutageFogRewardItem>","offset":"0x10"}},"functions":{}}

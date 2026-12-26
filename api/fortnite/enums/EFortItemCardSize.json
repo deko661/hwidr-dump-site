@@ -1,0 +1,1 @@
+{"name":"EFortItemCardSize","values":{"XXS":"0","Wide_S":"1","M":"2","Wide_L":"3","XXL":"4"},"content":"// Enum /Script/FortniteUI.EFortItemCardSize\nenum class EFortItemCardSize : uint8_t\n{\n\tXXS = 0,\n\tWide_S = 1,\n\tM = 2,\n\tWide_L = 3,\n\tXXL = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EHairCardsGuideType","values":{"Generated":"0","EHairCardsGuideType_MAX":"1","Procedural":"2"},"content":"// Enum /Script/HairStrandsCore.EHairCardsGuideType\nenum class EHairCardsGuideType : uint8_t\n{\n\tGenerated = 0,\n\tEHairCardsGuideType_MAX = 1,\n\tProcedural = 2,\n};"}

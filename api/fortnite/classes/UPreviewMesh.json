@@ -1,0 +1,1 @@
+{"name":"UPreviewMesh","parent":"UObject","size":"0x130","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"bBuildSpatialDataStructure":{"type":"bool","offset":"0x40"},"pad_41":{"type":"uint8_t","offset":"0x41"},"DynamicMeshComponent":{"type":"class UDynamicMeshComponent*","offset":"0x50"},"pad_58":{"type":"uint8_t","offset":"0x58"}},"functions":{}}

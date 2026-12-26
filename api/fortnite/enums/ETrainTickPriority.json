@@ -1,0 +1,1 @@
+{"name":"ETrainTickPriority","values":{"Immediate":"0","ETrainTickPriority_MAX":"1","Source":"2"},"content":"// Enum /Script/TrainCoreRuntime.ETrainTickPriority\nenum class ETrainTickPriority : uint8_t\n{\n\tImmediate = 0,\n\tETrainTickPriority_MAX = 1,\n\tSource = 2,\n};"}

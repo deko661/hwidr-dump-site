@@ -1,0 +1,1 @@
+{"name":"ESubGameAccessReason","values":{"NoAccess":"0","TokenItemAccess":"1","XboxServiceOutageAccess":"2","ESubGameAccessReason_MAX":"3"},"content":"// Enum /Script/FortniteGame.ESubGameAccessReason\nenum class ESubGameAccessReason : uint8_t\n{\n\tNoAccess = 0,\n\tTokenItemAccess = 1,\n\tXboxServiceOutageAccess = 2,\n\tESubGameAccessReason_MAX = 3,\n};"}

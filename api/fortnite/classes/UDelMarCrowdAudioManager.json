@@ -1,0 +1,1 @@
+{"name":"UDelMarCrowdAudioManager","parent":"UPlayspaceComponent","size":"0xc8","members":{"CachedStateComponent":{"type":"class UDelMarAudioStatePlayspaceComponent*","offset":"0xb8"},"RaceModeTag":{"type":"struct FGameplayTag","offset":"0xc0"},"pad_c4":{"type":"uint8_t","offset":"0xc4"}},"functions":{}}

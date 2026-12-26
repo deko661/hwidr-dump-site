@@ -1,0 +1,1 @@
+{"name":"UFortDiscoverHomespace","parent":"UScrollableActivatableWidget","size":"0x4d0","members":{"pad_49c":{"type":"uint8_t","offset":"0x49c"},"HomebarWidget":{"type":"class UWidget*","offset":"0x4c0"},"pad_4c8":{"type":"uint8_t","offset":"0x4c8"}},"functions":{}}

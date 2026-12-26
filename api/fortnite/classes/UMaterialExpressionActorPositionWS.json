@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionActorPositionWS","parent":"UMaterialExpression","size":"0xb8","members":{"OriginType":{"type":"enum class EPositionOrigin","offset":"0xb0"},"pad_b1":{"type":"uint8_t","offset":"0xb1"}},"functions":{}}

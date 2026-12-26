@@ -1,0 +1,1 @@
+{"name":"RankRequirementLineDisplay","parent":"","size":"0x50","members":{"GameModeDisplayName":{"type":"class FText","offset":"0x0"},"RankKey":{"type":"struct FFortCompeteUIHabaneroTierOverrideKey","offset":"0x10"},"bIsMinRank":{"type":"bool","offset":"0x38"},"pad_39":{"type":"uint8_t","offset":"0x39"},"SeasonName":{"type":"class FText","offset":"0x40"}},"functions":{}}

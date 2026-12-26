@@ -1,0 +1,1 @@
+{"name":"EFortHandSpacingPreservationHand","values":{"LeftHand":"0","EFortHandSpacingPreservationHand_MAX":"1","Top":"2"},"content":"// Enum /Script/FortniteGame.EFortHandSpacingPreservationHand\nenum class EFortHandSpacingPreservationHand : uint8_t\n{\n\tLeftHand = 0,\n\tEFortHandSpacingPreservationHand_MAX = 1,\n\tTop = 2,\n};"}

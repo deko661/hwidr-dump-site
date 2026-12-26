@@ -1,0 +1,1 @@
+{"name":"UPCGSetLevelInstanceLevelSettings","parent":"UPCGSettings","size":"0xb0","members":{"pad_a4":{"type":"uint8_t","offset":"0xa4"},"AttributeNameForResolvedPOIPath":{"type":"struct FName","offset":"0xa8"},"AttributeNameForSpawnedActorPtr":{"type":"struct FName","offset":"0xac"}},"functions":{}}

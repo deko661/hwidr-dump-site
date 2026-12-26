@@ -1,0 +1,1 @@
+{"name":"UFortMcpProfileAthena","parent":"UFortMcpProfileSubgame","size":"0x500","members":{"pad_1f0":{"type":"uint8_t","offset":"0x1f0"},"ClientQuestLoginTimerNoise":{"type":"float","offset":"0x3a0"},"pad_3a4":{"type":"uint8_t","offset":"0x3a4"}},"functions":{}}

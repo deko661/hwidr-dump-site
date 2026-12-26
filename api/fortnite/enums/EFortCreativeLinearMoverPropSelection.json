@@ -1,0 +1,1 @@
+{"name":"EFortCreativeLinearMoverPropSelection","values":{"EFCLMPS_Overlap":"0","EFCLMPS_MAX":"1","RadiusAroundLocation":"2"},"content":"// Enum /Script/FortniteGame.EFortCreativeLinearMoverPropSelection\nenum class EFortCreativeLinearMoverPropSelection : uint8_t\n{\n\tEFCLMPS_Overlap = 0,\n\tEFCLMPS_MAX = 1,\n\tRadiusAroundLocation = 2,\n};"}

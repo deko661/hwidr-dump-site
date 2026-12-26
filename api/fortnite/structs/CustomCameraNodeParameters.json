@@ -1,0 +1,1 @@
+{"name":"CustomCameraNodeParameters","parent":"","size":"0x20","members":{"BlendableParameters":{"type":"struct TArray<struct FCustomCameraNodeBlendableParameter>","offset":"0x0"},"DataParameters":{"type":"struct TArray<struct FCustomCameraNodeDataParameter>","offset":"0x10"}},"functions":{}}

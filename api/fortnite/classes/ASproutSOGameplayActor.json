@@ -1,0 +1,1 @@
+{"name":"ASproutSOGameplayActor","parent":"ASproutGameplayActor","size":"0x370","members":{"bEnableAnimationTickOnDemand":{"type":"bool","offset":"0x360"},"pad_361":{"type":"uint8_t","offset":"0x361"}},"functions":{}}

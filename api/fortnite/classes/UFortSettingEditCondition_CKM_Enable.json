@@ -1,0 +1,1 @@
+{"name":"UFortSettingEditCondition_CKM_Enable","parent":"UFortSettingEditCondition","size":"0x78","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"DataTable":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x40"},"LoadedDataTable":{"type":"class UDataTable*","offset":"0x60"},"pad_68":{"type":"uint8_t","offset":"0x68"}},"functions":{}}

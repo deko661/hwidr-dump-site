@@ -1,0 +1,1 @@
+{"name":"FJunoCraftingIngredientShopUIData","parent":"FCraftingIngredientUIData","size":"0x68","members":{"DisplayName":{"type":"class FText","offset":"0x50"},"Rarity":{"type":"enum class EFortRarity","offset":"0x60"},"pad_61":{"type":"uint8_t","offset":"0x61"}},"functions":{}}

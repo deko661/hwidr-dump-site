@@ -1,0 +1,1 @@
+{"name":"UFortWeaponComponent_Subweapon","parent":"UFortWeaponComponent","size":"0xd0","members":{"SubweaponData":{"type":"struct FFortSubweaponReplicationData","offset":"0xb8"},"pad_c8":{"type":"uint8_t","offset":"0xc8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ESubdivisionLOD","values":{"Low":"0","High":"1","ESubdivisionLOD_MAX":"2","Error":"4"},"content":"// Enum /Script/NavigationSystem.ESubdivisionLOD\nenum class ESubdivisionLOD : uint8_t\n{\n\tLow = 0,\n\tHigh = 1,\n\tESubdivisionLOD_MAX = 2,\n\tError = 4,\n};"}

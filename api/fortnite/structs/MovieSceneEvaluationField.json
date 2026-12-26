@@ -1,0 +1,1 @@
+{"name":"MovieSceneEvaluationField","parent":"","size":"0x30","members":{"Ranges":{"type":"struct TArray<struct FMovieSceneFrameRange>","offset":"0x0"},"Groups":{"type":"struct TArray<struct FMovieSceneEvaluationGroup>","offset":"0x10"},"MetaData":{"type":"struct TArray<struct FMovieSceneEvaluationMetaData>","offset":"0x20"}},"functions":{}}

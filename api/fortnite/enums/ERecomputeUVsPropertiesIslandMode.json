@@ -1,0 +1,1 @@
+{"name":"ERecomputeUVsPropertiesIslandMode","values":{"PolyGroups":"0","ERecomputeUVsPropertiesIslandMode_MAX":"1","None":"2"},"content":"// Enum /Script/ModelingOperators.ERecomputeUVsPropertiesIslandMode\nenum class ERecomputeUVsPropertiesIslandMode : uint8_t\n{\n\tPolyGroups = 0,\n\tERecomputeUVsPropertiesIslandMode_MAX = 1,\n\tNone = 2,\n};"}

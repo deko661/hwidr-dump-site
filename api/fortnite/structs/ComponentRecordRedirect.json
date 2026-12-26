@@ -1,0 +1,1 @@
+{"name":"ComponentRecordRedirect","parent":"","size":"0x50","members":{"ClassName":{"type":"class FString","offset":"0x0"},"OldComponentClass":{"type":"class FString","offset":"0x10"},"OldComponentName":{"type":"class FString","offset":"0x20"},"NewComponentClass":{"type":"class FString","offset":"0x30"},"NewComponentName":{"type":"class FString","offset":"0x40"}},"functions":{}}

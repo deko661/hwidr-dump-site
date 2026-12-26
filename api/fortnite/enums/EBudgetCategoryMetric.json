@@ -1,0 +1,1 @@
+{"name":"EBudgetCategoryMetric","values":{"Count":"0","EBudgetCategoryMetric_MAX":"1","None":"2"},"content":"// Enum /Script/CosmeticsFrameworkBudgeting.EBudgetCategoryMetric\nenum class EBudgetCategoryMetric : uint8_t\n{\n\tCount = 0,\n\tEBudgetCategoryMetric_MAX = 1,\n\tNone = 2,\n};"}

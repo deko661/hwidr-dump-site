@@ -1,0 +1,1 @@
+{"name":"EJunoTileMutationOutcome","values":{"NoChange":"0","EJunoTileMutationOutcome_MAX":"1","Invalid":"2"},"content":"// Enum /Script/JunoProceduralWorld.EJunoTileMutationOutcome\nenum class EJunoTileMutationOutcome : uint8_t\n{\n\tNoChange = 0,\n\tEJunoTileMutationOutcome_MAX = 1,\n\tInvalid = 2,\n};"}

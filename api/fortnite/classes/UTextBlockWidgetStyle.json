@@ -1,0 +1,1 @@
+{"name":"UTextBlockWidgetStyle","parent":"USlateWidgetStyleContainerBase","size":"0x310","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TextBlockStyle":{"type":"struct FTextBlockStyle","offset":"0x30"}},"functions":{}}

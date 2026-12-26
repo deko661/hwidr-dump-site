@@ -1,0 +1,1 @@
+{"name":"FAnimNode_MakeDynamicAdditive","parent":"FAnimNode_Base","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"base":{"type":"struct FPoseLink","offset":"0x10"},"Additive":{"type":"struct FPoseLink","offset":"0x20"},"bMeshSpaceAdditive":{"type":"bool","offset":"0x30"},"pad_31":{"type":"uint8_t","offset":"0x31"}},"functions":{}}

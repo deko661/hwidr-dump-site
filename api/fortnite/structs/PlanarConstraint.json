@@ -1,0 +1,1 @@
+{"name":"PlanarConstraint","parent":"","size":"0x38","members":{"bConstrainToPlane":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"PlaneConstraintNormal":{"type":"struct FVector","offset":"0x8"},"PlaneConstraintOrigin":{"type":"struct FVector","offset":"0x20"}},"functions":{}}

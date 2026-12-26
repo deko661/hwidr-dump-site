@@ -1,0 +1,1 @@
+{"name":"ThreatCloudValues","parent":"","size":"0xa0","members":{"CloudActivated":{"type":"struct FCloudColorState","offset":"0x0"},"CloudDeactivated":{"type":"struct FCloudColorState","offset":"0x50"}},"functions":{}}

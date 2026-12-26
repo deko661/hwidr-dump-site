@@ -1,0 +1,1 @@
+{"name":"InventoryStartingItem","parent":"","size":"0x48","members":{"ItemDefinition":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"EntityClass":{"type":"uint8_t","offset":"0x20"},"Amount":{"type":"int64_t","offset":"0x40"}},"functions":{}}

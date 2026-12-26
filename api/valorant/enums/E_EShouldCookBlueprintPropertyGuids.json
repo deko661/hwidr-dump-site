@@ -1,0 +1,1 @@
+{"name":"E_EShouldCookBlueprintPropertyGuids","values":{"No":"0","Yes":"1","Inherit":"2","EShouldCookBlueprintPropertyGuids_MAX":"3"},"content":"// Object index 10932\n    enum class E_EShouldCookBlueprintPropertyGuids : std::uint8_t\n    {\n        No = 0,\n        Yes = 1,\n        Inherit = 2,\n        EShouldCookBlueprintPropertyGuids_MAX = 3,\n    };"}

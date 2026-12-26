@@ -1,0 +1,1 @@
+{"name":"EWaterBrushFalloffMode","values":{"Angle":"0","EWaterBrushFalloffMode_MAX":"1","AddWaterBodiesListToExclusion":"2"},"content":"// Enum /Script/Water.EWaterBrushFalloffMode\nenum class EWaterBrushFalloffMode : uint8_t\n{\n\tAngle = 0,\n\tEWaterBrushFalloffMode_MAX = 1,\n\tAddWaterBodiesListToExclusion = 2,\n};"}

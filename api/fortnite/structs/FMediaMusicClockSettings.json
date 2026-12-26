@@ -1,0 +1,1 @@
+{"name":"FMediaMusicClockSettings","parent":"FMusicClockSettingsBase","size":"0x28","members":{"pad_15":{"type":"uint8_t","offset":"0x15"},"TempoMap":{"type":"class UMidiFile*","offset":"0x18"},"MediaSoundComponent":{"type":"class UMediaSoundComponent*","offset":"0x20"}},"functions":{}}

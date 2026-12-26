@@ -1,0 +1,1 @@
+{"name":"USoundAttenuationEditorSettings","parent":"UObject","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"bEnableReverbSend":{"type":"bool","offset":"0x28"},"bEnableSendToAudioLink":{"type":"bool","offset":"0x29"},"pad_2a":{"type":"uint8_t","offset":"0x2a"}},"functions":{}}

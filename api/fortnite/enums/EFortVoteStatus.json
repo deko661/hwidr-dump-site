@@ -1,0 +1,1 @@
+{"name":"EFortVoteStatus","values":{"Begin":"0","End":"1","EndLockout":"2"},"content":"// Enum /Script/FortniteGame.EFortVoteStatus\nenum class EFortVoteStatus : uint8_t\n{\n\tBegin = 0,\n\tEnd = 1,\n\tEndLockout = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EFortSTWMatchmakingPrivacyType","values":{"Public":"0","Private":"1","LowPower":"2","EFortScalabilityMode_MAX":"3"},"content":"// Enum /Script/FortniteGame.EFortSTWMatchmakingPrivacyType\nenum class EFortSTWMatchmakingPrivacyType : uint8_t\n{\n\tPublic = 0,\n\tPrivate = 1,\n\tLowPower = 2,\n\tEFortScalabilityMode_MAX = 3,\n};"}

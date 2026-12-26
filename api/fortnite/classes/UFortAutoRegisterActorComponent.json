@@ -1,0 +1,1 @@
+{"name":"UFortAutoRegisterActorComponent","parent":"UActorComponent","size":"0xd8","members":{"ActorRegistrationTags":{"type":"struct FGameplayTagContainer","offset":"0xb8"}},"functions":{}}

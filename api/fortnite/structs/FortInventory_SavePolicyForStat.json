@@ -1,0 +1,1 @@
+{"name":"FortInventory_SavePolicyForStat","parent":"","size":"0x10","members":{"Stat":{"type":"class UFortMinigameStatFilter*","offset":"0x0"},"Policy":{"type":"uint8_t","offset":"0x8"},"StatToSave":{"type":"enum class EMinigameStatToSave","offset":"0x9"},"pad_a":{"type":"uint8_t","offset":"0xa"},"Count":{"type":"int32_t","offset":"0xc"}},"functions":{}}

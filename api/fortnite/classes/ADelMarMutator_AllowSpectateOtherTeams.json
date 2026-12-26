@@ -1,0 +1,1 @@
+{"name":"ADelMarMutator_AllowSpectateOtherTeams","parent":"AFortAthenaMutator_AllowSpectateOtherTeams","size":"0x2f8","members":{"pad_2f1":{"type":"uint8_t","offset":"0x2f1"}},"functions":{}}

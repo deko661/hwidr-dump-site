@@ -1,0 +1,1 @@
+{"name":"EGroundPlaneSpace","values":{"ComponentSpace":"0","EGroundPlaneSpace_MAX":"1","CopySourceScale":"2"},"content":"// Enum /Script/RelativeIKOp.EGroundPlaneSpace\nenum class EGroundPlaneSpace : uint8_t\n{\n\tComponentSpace = 0,\n\tEGroundPlaneSpace_MAX = 1,\n\tCopySourceScale = 2,\n};"}

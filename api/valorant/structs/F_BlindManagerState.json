@@ -1,0 +1,1 @@
+{"name":"F_BlindManagerState","parent":"","size":"0x18","members":{"ActiveBlinds":{"type":"TArray<void>","offset":"0x0"},"LongestActiveBlindDuration":{"type":"float","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

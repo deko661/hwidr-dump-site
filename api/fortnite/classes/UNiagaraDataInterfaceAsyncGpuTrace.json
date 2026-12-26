@@ -1,0 +1,1 @@
+{"name":"UNiagaraDataInterfaceAsyncGpuTrace","parent":"UNiagaraDataInterface","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"MaxTracesPerParticle":{"type":"int32_t","offset":"0x38"},"MaxRetraces":{"type":"int32_t","offset":"0x3c"},"TraceProvider":{"type":"uint8_t","offset":"0x40"},"pad_41":{"type":"uint8_t","offset":"0x41"}},"functions":{}}

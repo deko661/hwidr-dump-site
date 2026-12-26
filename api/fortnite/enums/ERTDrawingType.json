@@ -1,0 +1,1 @@
+{"name":"ERTDrawingType","values":{"RTAtlas":"0","RTNonAtlasToAtlas":"1","RTMips":"2","Red":"4","Blue":"5"},"content":"// Enum /Script/Landscape.ERTDrawingType\nenum class ERTDrawingType : uint8_t\n{\n\tRTAtlas = 0,\n\tRTNonAtlasToAtlas = 1,\n\tRTMips = 2,\n\tRed = 4,\n\tBlue = 5,\n};"}

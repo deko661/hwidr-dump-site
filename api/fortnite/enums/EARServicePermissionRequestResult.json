@@ -1,0 +1,1 @@
+{"name":"EARServicePermissionRequestResult","values":{"Granted":"0","EARServicePermissionRequestResult_MAX":"1","NotApplicable":"2"},"content":"// Enum /Script/AugmentedReality.EARServicePermissionRequestResult\nenum class EARServicePermissionRequestResult : uint8_t\n{\n\tGranted = 0,\n\tEARServicePermissionRequestResult_MAX = 1,\n\tNotApplicable = 2,\n};"}

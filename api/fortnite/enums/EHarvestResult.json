@@ -1,0 +1,1 @@
+{"name":"EHarvestResult","values":{"None":"0","Success":"1","EHarvestResult_MAX":"2"},"content":"// Enum /Script/FortniteAI.EHarvestResult\nenum class EHarvestResult : uint8_t\n{\n\tNone = 0,\n\tSuccess = 1,\n\tEHarvestResult_MAX = 2,\n};"}

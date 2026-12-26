@@ -1,0 +1,1 @@
+{"name":"U_FalloffMultiplierDamageQuery","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetFalloffMultiplier":{"offset":"","flags":""}}}

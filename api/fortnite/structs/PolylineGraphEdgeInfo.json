@@ -1,0 +1,1 @@
+{"name":"PolylineGraphEdgeInfo","parent":"","size":"0x28","members":{"Tags":{"type":"struct FGameplayTagContainer","offset":"0x0"},"Owner":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"DelMarTrackPaletteEntry","parent":"","size":"0x48","members":{"TrackTypeTag":{"type":"struct FGameplayTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"TrackSegmentClass":{"type":"uint8_t","offset":"0x8"},"MeshCustomizations":{"type":"struct TArray<class FString>","offset":"0x28"},"Title":{"type":"class FString","offset":"0x38"}},"functions":{}}

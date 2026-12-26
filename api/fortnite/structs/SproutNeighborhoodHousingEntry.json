@@ -1,0 +1,1 @@
+{"name":"SproutNeighborhoodHousingEntry","parent":"","size":"0xa0","members":{"HousingEntry":{"type":"struct FSproutSingleHousingEntry","offset":"0x0"},"LotActorName":{"type":"class FString","offset":"0x60"},"OwnerID":{"type":"struct FUniqueNetIdRepl","offset":"0x70"}},"functions":{}}

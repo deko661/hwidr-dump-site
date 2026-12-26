@@ -1,0 +1,1 @@
+{"name":"UFortMobileActionButtonBehavior_PushToTalk","parent":"UFortMobileActionButtonBehavior","size":"0x318","members":{"VoiceActiveTexture":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x2e8"},"VoiceActiveSprite":{"type":"class UPaperSprite*","offset":"0x308"},"VoiceChannelManagementVM":{"type":"class UVoiceChannelManagementVM*","offset":"0x310"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortControllerRequirement_HasVariant","parent":"UFortControllerRequirement","size":"0x40","members":{"pad_29":{"type":"uint8_t","offset":"0x29"},"AllowedVariants":{"type":"struct TArray<struct FVariantUid>","offset":"0x30"}},"functions":{}}

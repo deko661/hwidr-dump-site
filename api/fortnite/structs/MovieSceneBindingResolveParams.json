@@ -1,0 +1,1 @@
+{"name":"MovieSceneBindingResolveParams","parent":"","size":"0x28","members":{"Sequence":{"type":"class UMovieSceneSequence*","offset":"0x0"},"ObjectBindingID":{"type":"struct FGuid","offset":"0x8"},"SequenceID":{"type":"struct FMovieSceneSequenceID","offset":"0x18"},"pad_1c":{"type":"uint8_t","offset":"0x1c"},"Context":{"type":"class UObject*","offset":"0x20"}},"functions":{}}

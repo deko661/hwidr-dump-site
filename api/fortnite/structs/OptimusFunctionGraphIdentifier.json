@@ -1,0 +1,1 @@
+{"name":"OptimusFunctionGraphIdentifier","parent":"","size":"0x18","members":{"Asset":{"type":"class UOptimusDeformer*","offset":"0x0"},"Guid":{"type":"struct FGuid","offset":"0x8"}},"functions":{}}

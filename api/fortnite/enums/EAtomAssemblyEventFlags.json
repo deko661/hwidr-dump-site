@@ -1,0 +1,1 @@
+{"name":"EAtomAssemblyEventFlags","values":{"None":"0","OnBeginDisassemble":"1","OnFullyDisassembled":"2","OnResumeDisassemble":"4","All":"8"},"content":"// Enum /Script/CRD_LimeAssembleRuntime.EAtomAssemblyEventFlags\nenum class EAtomAssemblyEventFlags : uint8_t\n{\n\tNone = 0,\n\tOnBeginDisassemble = 1,\n\tOnFullyDisassembled = 2,\n\tOnResumeDisassemble = 4,\n\tAll = 8,\n};"}

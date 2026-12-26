@@ -1,0 +1,1 @@
+{"name":"EDelMarTimerDirection","values":{"CountUp":"0","EDelMarTimerDirection_MAX":"1","Volume":"2"},"content":"// Enum /Script/DelMarCore.EDelMarTimerDirection\nenum class EDelMarTimerDirection : uint8_t\n{\n\tCountUp = 0,\n\tEDelMarTimerDirection_MAX = 1,\n\tVolume = 2,\n};"}

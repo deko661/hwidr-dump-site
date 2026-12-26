@@ -1,0 +1,1 @@
+{"name":"UChaosSimpleWalkingMode","parent":"UChaosWalkingMode","size":"0xa0","members":{"pad_94":{"type":"uint8_t","offset":"0x94"}},"functions":{}}

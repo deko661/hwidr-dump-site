@@ -1,0 +1,1 @@
+{"name":"TempestLightningBoltEffectContainer","parent":"","size":"0x50","members":{"TargetFilter":{"type":"struct FGameplayTagQuery","offset":"0x0"},"GameplayEffect":{"type":"class UGameplayEffect*","offset":"0x48"}},"functions":{}}

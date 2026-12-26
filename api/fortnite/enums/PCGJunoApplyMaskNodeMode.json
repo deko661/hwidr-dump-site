@@ -1,0 +1,1 @@
+{"name":"PCGJunoApplyMaskNodeMode","values":{"Subtract":"0","SubtractSmaller":"1","PCGJunoApplyMaskNodeMode_MAX":"2","Ignore":"4"},"content":"// Enum /Script/JunoProceduralWorld.PCGJunoApplyMaskNodeMode\nenum class PCGJunoApplyMaskNodeMode : uint8_t\n{\n\tSubtract = 0,\n\tSubtractSmaller = 1,\n\tPCGJunoApplyMaskNodeMode_MAX = 2,\n\tIgnore = 4,\n};"}

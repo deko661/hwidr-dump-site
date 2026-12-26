@@ -1,0 +1,1 @@
+{"name":"FRigUnit_SetControlVector2D","parent":"FRigUnitMutable","size":"0x40","members":{"Control":{"type":"struct FName","offset":"0x10"},"Weight":{"type":"float","offset":"0x14"},"Vector":{"type":"struct FVector2D","offset":"0x18"},"CachedControlIndex":{"type":"struct FCachedRigElement","offset":"0x28"}},"functions":{}}

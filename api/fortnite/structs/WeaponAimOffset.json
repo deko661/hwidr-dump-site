@@ -1,0 +1,1 @@
+{"name":"WeaponAimOffset","parent":"","size":"0xc0","members":{"TagQuery":{"type":"struct FGameplayTagQuery","offset":"0x0"},"AimOffsetX":{"type":"struct FScalableFloat","offset":"0x48"},"AimOffsetY":{"type":"struct FScalableFloat","offset":"0x70"},"AimOffsetZ":{"type":"struct FScalableFloat","offset":"0x98"}},"functions":{}}

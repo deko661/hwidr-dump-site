@@ -1,0 +1,1 @@
+{"name":"EContextualAnimPointType","values":{"FirstFrame":"0","LastFrame":"1","Primary":"2","Music":"3"},"content":"// Enum /Script/ContextualAnimation.EContextualAnimPointType\nenum class EContextualAnimPointType : uint8_t\n{\n\tFirstFrame = 0,\n\tLastFrame = 1,\n\tPrimary = 2,\n\tMusic = 3,\n};"}

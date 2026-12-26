@@ -1,0 +1,1 @@
+{"name":"PilgrimGemDensityData","parent":"","size":"0x10","members":{"SectionIndex":{"type":"int32_t","offset":"0x0"},"NumGems":{"type":"int32_t","offset":"0x4"},"SustainDurationTotal":{"type":"struct FTimespan","offset":"0x8"}},"functions":{}}

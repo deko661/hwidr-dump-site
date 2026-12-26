@@ -1,0 +1,1 @@
+{"name":"UAFSpawnModifierNotifyHandler","parent":"UAFNotifyHandler","size":"0x5c0","members":{"pad_5bb":{"type":"uint8_t","offset":"0x5bb"}},"functions":{}}

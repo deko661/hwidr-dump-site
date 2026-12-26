@@ -1,0 +1,1 @@
+{"name":"AnimNodeFunctionRef","parent":"","size":"0x18","members":{"ClassName":{"type":"struct FName","offset":"0x0"},"FunctionName":{"type":"struct FName","offset":"0x4"},"Class":{"type":"class UObject*","offset":"0x8"},"Function":{"type":"class UFunction*","offset":"0x10"}},"functions":{}}

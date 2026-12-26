@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_ShootersFTUE","parent":"AFortAthenaMutator_GameModeBase","size":"0x428","members":{"pad_3d0":{"type":"uint8_t","offset":"0x3d0"},"TriggerBoxTag":{"type":"struct FName","offset":"0x410"},"pad_414":{"type":"uint8_t","offset":"0x414"},"BoundTriggerBoxes":{"type":"struct TArray<struct TWeakObjectPtr<class UObject>>","offset":"0x418"}},"functions":{}}

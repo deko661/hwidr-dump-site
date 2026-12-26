@@ -1,0 +1,1 @@
+{"name":"ERecoilShapeSelection","values":{"Cycle":"0","Random":"1","ERecoilShapeSelection_MAX":"2"},"content":"// Enum /Script/FortniteGame.ERecoilShapeSelection\nenum class ERecoilShapeSelection : uint8_t\n{\n\tCycle = 0,\n\tRandom = 1,\n\tERecoilShapeSelection_MAX = 2,\n};"}

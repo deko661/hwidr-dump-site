@@ -1,0 +1,1 @@
+{"name":"USproutContactsAppViewModel","parent":"USproutAppViewModel","size":"0x178","members":{"Players":{"type":"struct TArray<class USproutPlayerInfoViewModel*>","offset":"0x168"}},"functions":{}}

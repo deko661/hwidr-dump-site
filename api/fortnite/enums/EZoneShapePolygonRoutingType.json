@@ -1,0 +1,1 @@
+{"name":"EZoneShapePolygonRoutingType","values":{"Bezier":"0","EZoneShapePolygonRoutingType_MAX":"1","Spline":"2"},"content":"// Enum /script/ZoneGraph.EZoneShapePolygonRoutingType\nenum class EZoneShapePolygonRoutingType : uint8_t\n{\n\tBezier = 0,\n\tEZoneShapePolygonRoutingType_MAX = 1,\n\tSpline = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UFortPhysicsCollisionDamageResponse","parent":"UFortPhysicsCollisionResponse","size":"0x48","members":{"pad_30":{"type":"uint8_t","offset":"0x30"},"CollisionDamageFilters":{"type":"struct TArray<class UFortPhysicsCollisionDamageFilter*>","offset":"0x38"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortDownloadPinUntil","values":{"None":"0","ProductChange":"1","Preset":"2","EFortDownloadPrioritySpecificationPolicy_MAX":"3"},"content":"// Enum /Script/FortniteGame.EFortDownloadPinUntil\nenum class EFortDownloadPinUntil : uint8_t\n{\n\tNone = 0,\n\tProductChange = 1,\n\tPreset = 2,\n\tEFortDownloadPrioritySpecificationPolicy_MAX = 3,\n};"}

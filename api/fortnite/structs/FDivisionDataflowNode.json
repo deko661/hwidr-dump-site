@@ -1,0 +1,1 @@
+{"name":"FDivisionDataflowNode","parent":"FDataflowNode","size":"0xf8","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"Dividend":{"type":"float","offset":"0xe8"},"Divisor":{"type":"float","offset":"0xec"},"Remainder":{"type":"float","offset":"0xf0"},"ReturnValue":{"type":"int32_t","offset":"0xf4"}},"functions":{}}

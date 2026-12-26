@@ -1,0 +1,1 @@
+{"name":"ENiagaraEditorPreviewActorShapeType","values":{"Circle":"0","Triangle":"1","Blueprint":"2","Active":"4","InactiveClear":"5"},"content":"// Enum /Script/Niagara.ENiagaraEditorPreviewActorShapeType\nenum class ENiagaraEditorPreviewActorShapeType : uint8_t\n{\n\tCircle = 0,\n\tTriangle = 1,\n\tBlueprint = 2,\n\tActive = 4,\n\tInactiveClear = 5,\n};"}

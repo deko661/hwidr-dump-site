@@ -1,0 +1,1 @@
+{"name":"UConsoleVariablesAsset","parent":"UObject","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"VariableCollectionDescription":{"type":"class FString","offset":"0x30"},"SavedCommands":{"type":"struct TArray<struct FConsoleVariablesEditorAssetSaveData>","offset":"0x40"}},"functions":{}}

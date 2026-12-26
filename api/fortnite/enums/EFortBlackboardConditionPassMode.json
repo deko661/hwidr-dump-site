@@ -1,0 +1,1 @@
+{"name":"EFortBlackboardConditionPassMode","values":{"AllPass":"0","EFortBlackboardConditionPassMode_MAX":"1","Global":"2"},"content":"// Enum /Script/FortniteAIServer.EFortBlackboardConditionPassMode\nenum class EFortBlackboardConditionPassMode : uint8_t\n{\n\tAllPass = 0,\n\tEFortBlackboardConditionPassMode_MAX = 1,\n\tGlobal = 2,\n};"}

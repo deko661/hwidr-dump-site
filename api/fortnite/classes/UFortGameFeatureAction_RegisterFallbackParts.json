@@ -1,0 +1,1 @@
+{"name":"UFortGameFeatureAction_RegisterFallbackParts","parent":"UFortGameFeatureAction_InterfaceWithGameInstanceSubsystem","size":"0x60","members":{"pad_31":{"type":"uint8_t","offset":"0x31"},"FallbackPartEntries":{"type":"struct TArray<struct FFallbackCharacterPartsMapper>","offset":"0x50"}},"functions":{}}

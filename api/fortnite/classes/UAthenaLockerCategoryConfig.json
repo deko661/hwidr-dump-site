@@ -1,0 +1,1 @@
+{"name":"UAthenaLockerCategoryConfig","parent":"UFortLockerCategoryConfig","size":"0x2d0","members":{"pad_2ce":{"type":"uint8_t","offset":"0x2ce"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortMatchmakingPool","values":{"Any":"0","PS4":"1","Mobile":"2","Switch":"3","All":"4"},"content":"// Enum /Script/FortniteGame.EFortMatchmakingPool\nenum class EFortMatchmakingPool : uint8_t\n{\n\tAny = 0,\n\tPS4 = 1,\n\tMobile = 2,\n\tSwitch = 3,\n\tAll = 4,\n};"}

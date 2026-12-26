@@ -1,0 +1,1 @@
+{"name":"OutageFogFactionTable","parent":"","size":"0x10","members":{"Table":{"type":"class UDataTable*","offset":"0x0"},"FactionsDisabledOwnSideRowName":{"type":"struct FName","offset":"0x8"},"FactionsDisabledOpposingSideRowName":{"type":"struct FName","offset":"0xc"}},"functions":{}}

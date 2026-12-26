@@ -1,0 +1,1 @@
+{"name":"ENavigationSupport","values":{"Unknown":"0","NavigationDisabled":"1","PatchNotes":"2","MoreInformation":"3"},"content":"// Enum /Script/FortniteGame.ENavigationSupport\nenum class ENavigationSupport : uint8_t\n{\n\tUnknown = 0,\n\tNavigationDisabled = 1,\n\tPatchNotes = 2,\n\tMoreInformation = 3,\n};"}

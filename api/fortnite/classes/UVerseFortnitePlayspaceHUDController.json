@@ -1,0 +1,1 @@
+{"name":"UVerseFortnitePlayspaceHUDController","parent":"UVerseFortnitePlayspaceExtensionBase","size":"0x180","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ClientVisibilityOverrides":{"type":"uint8_t>","offset":"0x38"},"VisibilityData":{"type":"struct FHUDElementVisibilityRepData","offset":"0x48"}},"functions":{}}

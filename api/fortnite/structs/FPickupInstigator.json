@@ -1,0 +1,1 @@
+{"name":"FPickupInstigator","parent":"FFastArraySerializerItem","size":"0x50","members":{"TrackedIndex":{"type":"int32_t","offset":"0xc"},"InstigatorData":{"type":"struct FPickupInstigatorData","offset":"0x10"},"pad_28":{"type":"uint8_t","offset":"0x28"}},"functions":{}}

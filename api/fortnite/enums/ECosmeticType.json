@@ -1,0 +1,1 @@
+{"name":"ECosmeticType","values":{"Image":"0","ECosmeticType_MAX":"1","BR":"2"},"content":"// Enum /Script/FortniteGame.ECosmeticType\nenum class ECosmeticType : uint8_t\n{\n\tImage = 0,\n\tECosmeticType_MAX = 1,\n\tBR = 2,\n};"}

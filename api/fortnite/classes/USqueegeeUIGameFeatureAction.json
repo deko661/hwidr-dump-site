@@ -1,0 +1,1 @@
+{"name":"USqueegeeUIGameFeatureAction","parent":"UFortUIGameFeatureAction","size":"0x58","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SqueegeTexts":{"type":"struct TArray<struct FSqueegeeTextData>","offset":"0x28"},"SqueegeeIntroModalClass":{"type":"uint8_t","offset":"0x38"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"BeanCharCosmeticConfig","parent":"","size":"0x10","members":{"DefaultEmotes":{"type":"struct TArray<class UAthenaDanceItemDefinition*>","offset":"0x0"}},"functions":{}}

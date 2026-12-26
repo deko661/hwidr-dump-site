@@ -1,0 +1,1 @@
+{"name":"VehicleHudData","parent":"","size":"0x28","members":{"InputAction":{"type":"class UInputAction*","offset":"0x0"},"DisabledTags":{"type":"struct FGameplayTagContainer","offset":"0x8"}},"functions":{}}

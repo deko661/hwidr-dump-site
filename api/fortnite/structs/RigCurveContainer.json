@@ -1,0 +1,1 @@
+{"name":"RigCurveContainer","parent":"","size":"0x10","members":{"Curves":{"type":"struct TArray<struct FRigCurve>","offset":"0x0"}},"functions":{}}

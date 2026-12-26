@@ -1,0 +1,1 @@
+{"name":"ECatalogOfferRefundType","values":{"Nonrefundable":"0","UserRefundable":"1","StaticPrice":"2","ECatalogOfferType_MAX":"3"},"content":"// Enum /Script/GameSubCatalog.ECatalogOfferRefundType\nenum class ECatalogOfferRefundType : uint8_t\n{\n\tNonrefundable = 0,\n\tUserRefundable = 1,\n\tStaticPrice = 2,\n\tECatalogOfferType_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EFortPerModeInputType","values":{"KeyboardMouse":"0","EFortPerModeInputType_MAX":"1","Invalid":"2"},"content":"// Enum /Script/FortniteGame.EFortPerModeInputType\nenum class EFortPerModeInputType : uint8_t\n{\n\tKeyboardMouse = 0,\n\tEFortPerModeInputType_MAX = 1,\n\tInvalid = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"AsyncTaskResult","parent":"","size":"0x28","members":{"bSucceeded":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"ErrorCode":{"type":"class FString","offset":"0x8"},"ErrorMessage":{"type":"class FText","offset":"0x18"}},"functions":{}}

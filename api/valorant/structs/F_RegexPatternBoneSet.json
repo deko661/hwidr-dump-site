@@ -1,0 +1,1 @@
+{"name":"F_RegexPatternBoneSet","parent":"","size":"0x20","members":{"RegexPatternBone1":{"type":"FString","offset":"0x0"},"RegexPatternBone2":{"type":"FString","offset":"0x10"}},"functions":{}}

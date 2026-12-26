@@ -1,0 +1,1 @@
+{"name":"EPlayspaceCreationType","values":{"ChildOfRoot":"0","RootInserted":"1","EPlayspaceCreationType_MAX":"2","None":"4"},"content":"// Enum /Script/PlayspaceSystem.EPlayspaceCreationType\nenum class EPlayspaceCreationType : uint8_t\n{\n\tChildOfRoot = 0,\n\tRootInserted = 1,\n\tEPlayspaceCreationType_MAX = 2,\n\tNone = 4,\n};"}

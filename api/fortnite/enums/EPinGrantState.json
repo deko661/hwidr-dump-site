@@ -1,0 +1,1 @@
+{"name":"EPinGrantState","values":{"Initial":"0","Downloading":"1","EPinGrantState_MAX":"2","Start":"4"},"content":"// Enum /Script/FortniteUI.EPinGrantState\nenum class EPinGrantState : uint8_t\n{\n\tInitial = 0,\n\tDownloading = 1,\n\tEPinGrantState_MAX = 2,\n\tStart = 4,\n};"}

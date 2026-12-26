@@ -1,0 +1,1 @@
+{"name":"MusicClockCatchUpData","parent":"","size":"0x18","members":{"StartData":{"type":"struct FMusicClockCatchUpStarted","offset":"0x0"},"StartTime":{"type":"float","offset":"0x10"},"MaxDesyncMs":{"type":"float","offset":"0x14"}},"functions":{}}

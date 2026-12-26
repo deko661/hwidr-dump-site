@@ -1,0 +1,1 @@
+{"name":"UJunoPlayerPersistenceBinaryContainerGeneric","parent":"UJunoPlayerPersistenceContainerGeneric","size":"0x210","members":{"pad_208":{"type":"uint8_t","offset":"0x208"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortCosmeticItemSwapData","parent":"UFortCosmeticItemAdditionalData","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SwapPresets":{"type":"struct TArray<struct FFortCosmeticPresetSwapData>","offset":"0x28"}},"functions":{}}

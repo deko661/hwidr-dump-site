@@ -1,0 +1,1 @@
+{"name":"EFortAthenaAIEvaluatorClearanceType","values":{"Physic":"0","EFortAthenaAIEvaluatorClearanceType_MAX":"1","None":"2"},"content":"// Enum /Script/FortniteAIServer.EFortAthenaAIEvaluatorClearanceType\nenum class EFortAthenaAIEvaluatorClearanceType : uint8_t\n{\n\tPhysic = 0,\n\tEFortAthenaAIEvaluatorClearanceType_MAX = 1,\n\tNone = 2,\n};"}

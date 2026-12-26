@@ -1,0 +1,1 @@
+{"name":"EJunoNpcHealthState","values":{"HealthOnly":"0","HealthAndOverpowered":"1","None":"2","Update":"3"},"content":"// Enum /Script/JunoGameUI.EJunoNpcHealthState\nenum class EJunoNpcHealthState : uint8_t\n{\n\tHealthOnly = 0,\n\tHealthAndOverpowered = 1,\n\tNone = 2,\n\tUpdate = 3,\n};"}

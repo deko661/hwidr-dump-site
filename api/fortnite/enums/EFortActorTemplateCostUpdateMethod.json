@@ -1,0 +1,1 @@
+{"name":"EFortActorTemplateCostUpdateMethod","values":{"Latest":"0","OnlyNew":"1","EFortActorTemplateCostUpdateMethod_MAX":"2","Off":"4"},"content":"// Enum /Script/FortniteGame.EFortActorTemplateCostUpdateMethod\nenum class EFortActorTemplateCostUpdateMethod : uint8_t\n{\n\tLatest = 0,\n\tOnlyNew = 1,\n\tEFortActorTemplateCostUpdateMethod_MAX = 2,\n\tOff = 4,\n};"}

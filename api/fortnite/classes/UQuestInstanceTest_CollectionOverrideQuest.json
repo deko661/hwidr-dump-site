@@ -1,0 +1,1 @@
+{"name":"UQuestInstanceTest_CollectionOverrideQuest","parent":"UQuestInstance","size":"0x1a8","members":{"pad_190":{"type":"uint8_t","offset":"0x190"},"TestOwningCollection":{"type":"struct TScriptInterface<class UObject>","offset":"0x198"}},"functions":{}}

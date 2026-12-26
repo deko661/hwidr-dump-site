@@ -1,0 +1,1 @@
+{"name":"FunctionExpressionInput","parent":"","size":"0x40","members":{"ExpressionInput":{"type":"class UMaterialExpressionFunctionInput*","offset":"0x0"},"ExpressionInputId":{"type":"struct FGuid","offset":"0x8"},"Input":{"type":"struct FExpressionInput","offset":"0x18"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"PCGAttributeToTagsConditionSet","parent":"","size":"0x18","members":{"bOverridePreviousTags":{"type":"bool","offset":"0x0"},"bExclusiveConditionalTags":{"type":"bool","offset":"0x1"},"pad_2":{"type":"uint8_t","offset":"0x2"},"ConditionalTags":{"type":"struct TArray<struct FPCGAttributeToTags>","offset":"0x8"}},"functions":{}}

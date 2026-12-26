@@ -1,0 +1,1 @@
+{"name":"VkTeamInvitationResources","parent":"","size":"0x20","members":{"Members":{"type":"struct FVkTeamInvitationResource","offset":"0x0"},"Playtesters":{"type":"struct FVkTeamInvitationResource","offset":"0x8"},"Playtest_Groups":{"type":"struct FVkTeamInvitationResource","offset":"0x10"},"Join_Codes":{"type":"struct FVkTeamInvitationResource","offset":"0x18"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FortItemInstanceQuantityPair","parent":"","size":"0x10","members":{"Item":{"type":"class UFortItem*","offset":"0x0"},"InventoryType":{"type":"uint8_t","offset":"0x8"},"pad_9":{"type":"uint8_t","offset":"0x9"},"Quantity":{"type":"int32_t","offset":"0xc"}},"functions":{}}

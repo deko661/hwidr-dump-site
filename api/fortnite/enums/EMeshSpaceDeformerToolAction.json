@@ -1,0 +1,1 @@
+{"name":"EMeshSpaceDeformerToolAction","values":{"NoAction":"0","EMeshSpaceDeformerToolAction_MAX":"1","Connected":"2"},"content":"// Enum /Script/MeshModelingTools.EMeshSpaceDeformerToolAction\nenum class EMeshSpaceDeformerToolAction : uint8_t\n{\n\tNoAction = 0,\n\tEMeshSpaceDeformerToolAction_MAX = 1,\n\tConnected = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EAngularDriveLimitViolationResponse","values":{"None":"0","ClampExact":"1","EAngularDriveLimitViolationResponse_MAX":"2"},"content":"// Enum /Script/Engine.EAngularDriveLimitViolationResponse\nenum class EAngularDriveLimitViolationResponse : uint8_t\n{\n\tNone = 0,\n\tClampExact = 1,\n\tEAngularDriveLimitViolationResponse_MAX = 2,\n};"}

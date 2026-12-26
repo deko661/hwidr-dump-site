@@ -1,0 +1,1 @@
+{"name":"EGameplayDebugState","values":{"Unset":"0","Hide":"1","Playspace":"2","EGameplayEventRouterScope_MAX":"3"},"content":"// Enum /Script/FortniteGame.EGameplayDebugState\nenum class EGameplayDebugState : uint8_t\n{\n\tUnset = 0,\n\tHide = 1,\n\tPlayspace = 2,\n\tEGameplayEventRouterScope_MAX = 3,\n};"}

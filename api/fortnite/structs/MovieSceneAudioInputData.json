@@ -1,0 +1,1 @@
+{"name":"MovieSceneAudioInputData","parent":"","size":"0x30","members":{"FloatInputs":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"StringInput":{"type":"struct FName","offset":"0x24"},"BoolInput":{"type":"struct FName","offset":"0x28"},"IntInput":{"type":"struct FName","offset":"0x2c"}},"functions":{}}

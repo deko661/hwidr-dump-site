@@ -1,0 +1,1 @@
+{"name":"UExtractableReleaseCalendarPartViewModel","parent":"UMVVMViewModelBase","size":"0x98","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ComingSprites":{"type":"struct TArray<class UExtractableItemViewModel*>","offset":"0x78"},"LeavingSprites":{"type":"struct TArray<class UExtractableItemViewModel*>","offset":"0x88"}},"functions":{}}

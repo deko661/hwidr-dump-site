@@ -1,0 +1,1 @@
+{"name":"EAcquireIncrementType","values":{"Single":"0","TotalMatchingItemCounts":"1","TotalItemCount":"2","EAcquireIncrementType_MAX":"3"},"content":"// Enum /Script/FortniteGame.EAcquireIncrementType\nenum class EAcquireIncrementType : uint8_t\n{\n\tSingle = 0,\n\tTotalMatchingItemCounts = 1,\n\tTotalItemCount = 2,\n\tEAcquireIncrementType_MAX = 3,\n};"}

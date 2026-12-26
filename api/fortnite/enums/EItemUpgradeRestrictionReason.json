@@ -1,0 +1,1 @@
+{"name":"EItemUpgradeRestrictionReason","values":{"NoAdditionalLevels":"0","VaultOverflow":"1","Off":"2","Default":"3"},"content":"// Enum /Script/FortniteGame.EItemUpgradeRestrictionReason\nenum class EItemUpgradeRestrictionReason : uint8_t\n{\n\tNoAdditionalLevels = 0,\n\tVaultOverflow = 1,\n\tOff = 2,\n\tDefault = 3,\n};"}

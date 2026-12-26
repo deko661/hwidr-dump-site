@@ -1,0 +1,1 @@
+{"name":"FFortSpectatorZoneArray","parent":"FFastArraySerializer","size":"0x60","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"SpectatorArray":{"type":"struct TArray<struct FFortSpectatorZoneItem>","offset":"0x48"},"OwningState":{"type":"class AFortPlayerStateZone*","offset":"0x58"}},"functions":{}}

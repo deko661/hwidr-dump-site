@@ -1,0 +1,1 @@
+{"name":"ReplicatedLocalizedDocument","parent":"","size":"0x30","members":{"ID":{"type":"class FString","offset":"0x0"},"SourceLang":{"type":"class FString","offset":"0x10"},"Strings":{"type":"struct TArray<struct FReplicatedTranslatedStrings>","offset":"0x20"}},"functions":{}}

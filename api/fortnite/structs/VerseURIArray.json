@@ -1,0 +1,1 @@
+{"name":"VerseURIArray","parent":"","size":"0x10","members":{"VerseURIs":{"type":"struct TArray<class FString>","offset":"0x0"}},"functions":{}}

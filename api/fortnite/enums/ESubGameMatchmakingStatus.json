@@ -1,0 +1,1 @@
+{"name":"ESubGameMatchmakingStatus","values":{"Disabled":"0","ESubGameMatchmakingStatus_MAX":"1","Random":"2"},"content":"// Enum /Script/FortniteGame.ESubGameMatchmakingStatus\nenum class ESubGameMatchmakingStatus : uint8_t\n{\n\tDisabled = 0,\n\tESubGameMatchmakingStatus_MAX = 1,\n\tRandom = 2,\n};"}

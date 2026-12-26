@@ -1,0 +1,1 @@
+{"name":"U_RiotLocalizationApiBp","parent":"","size":"0x50","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetV1Locale":{"offset":"","flags":""},"PutV1Locale":{"offset":"","flags":""},"SubscribeToV1Locale":{"offset":"","flags":""}}}

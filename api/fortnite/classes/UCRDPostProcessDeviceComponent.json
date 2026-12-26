@@ -1,0 +1,1 @@
+{"name":"UCRDPostProcessDeviceComponent","parent":"UActorComponent","size":"0x110","members":{"PostProcessComponent":{"type":"class UPostProcessComponent*","offset":"0xb8"},"BlendInstigator":{"type":"class APlayerController*","offset":"0xc0"},"pad_c8":{"type":"uint8_t","offset":"0xc8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FVarRow_Faction","parent":"FVarRow","size":"0x10","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Value":{"type":"class UEncounterFactionData*","offset":"0x8"}},"functions":{}}

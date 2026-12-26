@@ -1,0 +1,1 @@
+{"name":"MovieSceneBindingResolveContext","parent":"","size":"0x20","members":{"WorldContext":{"type":"class UObject*","offset":"0x0"},"Binding":{"type":"struct FMovieSceneBindingProxy","offset":"0x8"}},"functions":{}}

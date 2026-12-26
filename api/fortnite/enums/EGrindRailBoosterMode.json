@@ -1,0 +1,1 @@
+{"name":"EGrindRailBoosterMode","values":{"SpeedUp":"0","NoEffect":"1","MeshFootprint":"2","EGridSampleGrassExclusionShape_MAX":"3"},"content":"// Enum /Script/GrindingCode.EGrindRailBoosterMode\nenum class EGrindRailBoosterMode : uint8_t\n{\n\tSpeedUp = 0,\n\tNoEffect = 1,\n\tMeshFootprint = 2,\n\tEGridSampleGrassExclusionShape_MAX = 3,\n};"}

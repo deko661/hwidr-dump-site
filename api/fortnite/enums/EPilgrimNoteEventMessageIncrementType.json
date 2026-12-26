@@ -1,0 +1,1 @@
+{"name":"EPilgrimNoteEventMessageIncrementType","values":{"ByValue":"2","EPilgrimNoteEventMessageIncrementType_MAX":"1"},"content":"// Enum /Script/SparksPermanentQuestsRuntime.EPilgrimNoteEventMessageIncrementType\nenum class EPilgrimNoteEventMessageIncrementType : uint8_t\n{\n\tByValue = 0,\n\tEPilgrimNoteEventMessageIncrementType_MAX = 1,\n\tByValue = 2,\n};"}

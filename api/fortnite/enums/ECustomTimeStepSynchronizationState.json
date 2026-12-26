@@ -1,0 +1,1 @@
+{"name":"ECustomTimeStepSynchronizationState","values":{"Closed":"0","Synchronized":"1","ECustomTimeStepSynchronizationState_MAX":"2"},"content":"// Enum /Script/Engine.ECustomTimeStepSynchronizationState\nenum class ECustomTimeStepSynchronizationState : uint8_t\n{\n\tClosed = 0,\n\tSynchronized = 1,\n\tECustomTimeStepSynchronizationState_MAX = 2,\n};"}

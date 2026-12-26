@@ -1,0 +1,1 @@
+{"name":"UTouchButtonViewModel","parent":"UMVVMViewModelBase","size":"0x88","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"IconTexture":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x68"}},"functions":{}}

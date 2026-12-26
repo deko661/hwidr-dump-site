@@ -1,0 +1,1 @@
+{"name":"FortWeaponSoundLibraryEventState","parent":"","size":"0x20","members":{"AudioOverrides":{"type":"struct FFortWeaponAudioParameterOverride","offset":"0x0"},"Voices":{"type":"struct TArray<struct FFortWeaponSoundLibraryVoiceState>","offset":"0x10"}},"functions":{}}

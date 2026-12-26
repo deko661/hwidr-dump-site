@@ -1,0 +1,1 @@
+{"name":"QuestGrantParameters","parent":"","size":"0x28","members":{"QuestType":{"type":"class UObject*","offset":"0x0"},"QuestDefinition":{"type":"struct TScriptInterface<class UObject>","offset":"0x8"},"QuestUID":{"type":"struct FQuestUID","offset":"0x18"}},"functions":{}}

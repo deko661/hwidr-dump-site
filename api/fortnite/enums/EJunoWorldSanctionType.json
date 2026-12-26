@@ -1,0 +1,1 @@
+{"name":"EJunoWorldSanctionType","values":{"MultiplayerBan":"0","None":"1","PickDestination":"2","BusRouteInProgress":"3"},"content":"// Enum /Script/LegoCoreUI.EJunoWorldSanctionType\nenum class EJunoWorldSanctionType : uint8_t\n{\n\tMultiplayerBan = 0,\n\tNone = 1,\n\tPickDestination = 2,\n\tBusRouteInProgress = 3,\n};"}

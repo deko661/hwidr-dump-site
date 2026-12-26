@@ -1,0 +1,1 @@
+{"name":"F_ActorInstanceHandle","parent":"","size":"0x18","members":{"Actor":{"type":"std::uint8_t","offset":"0x0"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

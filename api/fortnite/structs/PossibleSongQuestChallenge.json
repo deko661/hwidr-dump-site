@@ -1,0 +1,1 @@
+{"name":"PossibleSongQuestChallenge","parent":"","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"QuestView":{"type":"struct FCachedQuestViewHandle","offset":"0x20"},"pad_30":{"type":"uint8_t","offset":"0x30"}},"functions":{}}

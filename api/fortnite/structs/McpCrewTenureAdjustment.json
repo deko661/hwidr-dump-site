@@ -1,0 +1,1 @@
+{"name":"McpCrewTenureAdjustment","parent":"","size":"0x28","members":{"Tenure":{"type":"int32_t","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"StartDate":{"type":"struct FDateTime","offset":"0x8"},"ExpiresAt":{"type":"struct FDateTime","offset":"0x10"},"SubscriptionId":{"type":"class FString","offset":"0x18"}},"functions":{}}

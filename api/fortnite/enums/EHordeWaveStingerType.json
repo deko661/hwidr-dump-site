@@ -1,0 +1,1 @@
+{"name":"EHordeWaveStingerType","values":{"WaveSuccess":"0","WaveIncoming":"1","EHordeWaveStingerType_MAX":"2","FullyVisible":"4"},"content":"// Enum /Script/FortniteGame.EHordeWaveStingerType\nenum class EHordeWaveStingerType : uint8_t\n{\n\tWaveSuccess = 0,\n\tWaveIncoming = 1,\n\tEHordeWaveStingerType_MAX = 2,\n\tFullyVisible = 4,\n};"}

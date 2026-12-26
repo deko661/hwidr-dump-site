@@ -1,0 +1,1 @@
+{"name":"UBlendStackCameraNode","parent":"UCameraNode","size":"0x40","members":{"pad_31":{"type":"uint8_t","offset":"0x31"},"BlendStackType":{"type":"enum class ECameraBlendStackType","offset":"0x38"},"Layer":{"type":"enum class ECameraRigLayer","offset":"0x3c"},"pad_3d":{"type":"uint8_t","offset":"0x3d"}},"functions":{}}

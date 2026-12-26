@@ -1,0 +1,1 @@
+{"name":"FPlayspace_PlayerStateComponentInfo","parent":"FPlayspace_ComponentInfo_Base","size":"0x18","members":{"pad_a":{"type":"uint8_t","offset":"0xa"},"ComponentClass":{"type":"class UPlayerStateComponent*","offset":"0x10"}},"functions":{}}

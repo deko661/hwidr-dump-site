@@ -1,0 +1,1 @@
+{"name":"UFortCollectionBookProgressionRewardWidget","parent":"UFortCollectionBookGenericRewardWidget","size":"0x358","members":{"pad_341":{"type":"uint8_t","offset":"0x341"},"LevelTextWidget":{"type":"class UCommonNumericTextBlock*","offset":"0x348"},"DisplayNameWidget":{"type":"class UCommonTextBlock*","offset":"0x350"}},"functions":{}}

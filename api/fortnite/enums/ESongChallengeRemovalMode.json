@@ -1,0 +1,1 @@
+{"name":"ESongChallengeRemovalMode","values":{"Expired":"0","Both":"1","Portrait":"2","EMobileGameplayOrientationMode_MAX":"3"},"content":"// Enum /Script/PilgrimCoreRuntime.ESongChallengeRemovalMode\nenum class ESongChallengeRemovalMode : uint8_t\n{\n\tExpired = 0,\n\tBoth = 1,\n\tPortrait = 2,\n\tEMobileGameplayOrientationMode_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"AFortPrjAthenaDemonFireMask","parent":"AFortProjectileAthena","size":"0xba0","members":{"pad_b70":{"type":"uint8_t","offset":"0xb70"},"FortPlayerPawn":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0xb88"},"pad_b90":{"type":"uint8_t","offset":"0xb90"}},"functions":{}}

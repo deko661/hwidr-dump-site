@@ -1,0 +1,1 @@
+{"name":"UReplayColorPickerComponent","parent":"UCommonUserWidget","size":"0x360","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"Text_ComponentName":{"type":"class UCommonTextBlock*","offset":"0x330"},"ColorSlider_Component":{"type":"class UReplayColorPickerSlider*","offset":"0x338"},"pad_340":{"type":"uint8_t","offset":"0x340"}},"functions":{}}

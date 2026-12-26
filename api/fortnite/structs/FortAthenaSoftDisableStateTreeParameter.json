@@ -1,0 +1,1 @@
+{"name":"FortAthenaSoftDisableStateTreeParameter","parent":"","size":"0x10","members":{"ActorsToTeleportOnExit":{"type":"struct TArray<class AActor*>","offset":"0x0"}},"functions":{}}

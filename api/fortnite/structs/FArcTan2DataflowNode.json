@@ -1,0 +1,1 @@
+{"name":"FArcTan2DataflowNode","parent":"FDataflowNode","size":"0xf8","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"Y":{"type":"float","offset":"0xe8"},"X":{"type":"float","offset":"0xec"},"ReturnValue":{"type":"float","offset":"0xf0"},"pad_f4":{"type":"uint8_t","offset":"0xf4"}},"functions":{}}

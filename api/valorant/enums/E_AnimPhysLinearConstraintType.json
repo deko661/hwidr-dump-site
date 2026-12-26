@@ -1,0 +1,1 @@
+{"name":"E_AnimPhysLinearConstraintType","values":{"Free":"0","Limited":"1","AnimPhysLinearConstraintType_MAX":"2"},"content":"// Object index 10457\n    enum class E_AnimPhysLinearConstraintType : std::uint8_t\n    {\n        Free = 0,\n        Limited = 1,\n        AnimPhysLinearConstraintType_MAX = 2,\n    };"}

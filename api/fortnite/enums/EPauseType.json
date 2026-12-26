@@ -1,0 +1,1 @@
+{"name":"EPauseType","values":{"NoPause":"0","New":"1","EPauseType_MAX":"2","Invalid":"4"},"content":"// Enum /Script/FortniteUI.EPauseType\nenum class EPauseType : uint8_t\n{\n\tNoPause = 0,\n\tNew = 1,\n\tEPauseType_MAX = 2,\n\tInvalid = 4,\n};"}

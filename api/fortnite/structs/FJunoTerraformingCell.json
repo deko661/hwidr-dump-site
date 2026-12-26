@@ -1,0 +1,1 @@
+{"name":"FJunoTerraformingCell","parent":"FJunoTerraformingTile","size":"0x50","members":{"pad_2c":{"type":"uint8_t","offset":"0x2c"},"CellName":{"type":"struct FName","offset":"0x30"},"Coordinates":{"type":"struct FIntPoint","offset":"0x34"},"TileGuid":{"type":"struct FGuid","offset":"0x3c"},"pad_4c":{"type":"uint8_t","offset":"0x4c"}},"functions":{}}

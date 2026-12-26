@@ -1,0 +1,1 @@
+{"name":"FSproutEvent_NotificationPlayer","parent":"FSproutEvent_NotificationBase","size":"0x10","members":{"RoutingPlayerState":{"type":"class APlayerState*","offset":"0x8"}},"functions":{}}

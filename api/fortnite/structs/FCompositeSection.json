@@ -1,0 +1,1 @@
+{"name":"FCompositeSection","parent":"FAnimLinkableElement","size":"0x48","members":{"SectionName":{"type":"struct FName","offset":"0x30"},"NextSectionName":{"type":"struct FName","offset":"0x34"},"MetaData":{"type":"struct TArray<class UAnimMetaData*>","offset":"0x38"}},"functions":{}}

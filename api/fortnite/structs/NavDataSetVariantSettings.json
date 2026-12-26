@@ -1,0 +1,1 @@
+{"name":"NavDataSetVariantSettings","parent":"","size":"0x28","members":{"Level":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"OceanFloodLevel":{"type":"uint32_t","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"}},"functions":{}}

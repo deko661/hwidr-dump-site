@@ -1,0 +1,1 @@
+{"name":"UFortPickupInteractOverrideComponent_WeaponMods","parent":"UFortPickupInteractOverrideComponent","size":"0xd8","members":{"pad_d2":{"type":"uint8_t","offset":"0xd2"}},"functions":{}}

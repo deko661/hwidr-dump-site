@@ -1,0 +1,1 @@
+{"name":"EPCGTrapezoidLocalOrientation","values":{"WorldAxes":"0","EPCGTrapezoidLocalOrientation_MAX":"1","Maximum":"2"},"content":"// Enum /Script/PCG.EPCGTrapezoidLocalOrientation\nenum class EPCGTrapezoidLocalOrientation : uint8_t\n{\n\tWorldAxes = 0,\n\tEPCGTrapezoidLocalOrientation_MAX = 1,\n\tMaximum = 2,\n};"}

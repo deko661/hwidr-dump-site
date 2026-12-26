@@ -1,0 +1,1 @@
+{"name":"FortSpecialEventOverrideParts","parent":"","size":"0x20","members":{"OverrideParts":{"type":"struct TArray<class UCustomCharacterPart*>","offset":"0x0"},"GameplayEffectToApplyOnSwap":{"type":"struct FFortSpecialEventGEData","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ScalarParameterAtlasInstanceData","parent":"","size":"0x48","members":{"bIsUsedAsAtlasPosition":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"Curve":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x8"},"Atlas":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x28"}},"functions":{}}

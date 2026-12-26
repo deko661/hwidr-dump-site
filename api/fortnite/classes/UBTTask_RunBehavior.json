@@ -1,0 +1,1 @@
+{"name":"UBTTask_RunBehavior","parent":"UBTTaskNode","size":"0x78","members":{"pad_69":{"type":"uint8_t","offset":"0x69"},"BehaviorAsset":{"type":"class UBehaviorTree*","offset":"0x70"}},"functions":{}}

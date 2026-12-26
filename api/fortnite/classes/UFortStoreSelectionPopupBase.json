@@ -1,0 +1,1 @@
+{"name":"UFortStoreSelectionPopupBase","parent":"UCommonActivatableWidget","size":"0x4e8","members":{"pad_49c":{"type":"uint8_t","offset":"0x49c"},"PlatformStoresInfo":{"type":"uint8_t>","offset":"0x4c8"},"StoreSelectionPopupVM":{"type":"class UFortStoreSelectionPopupVM*","offset":"0x4d8"},"pad_4e0":{"type":"uint8_t","offset":"0x4e0"}},"functions":{}}

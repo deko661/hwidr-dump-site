@@ -1,0 +1,1 @@
+{"name":"FReactionProgressionRewardGrantView","parent":"FProgressionRewardGrantView","size":"0x88","members":{"pad_71":{"type":"uint8_t","offset":"0x71"},"ReactionClassNames":{"type":"struct TArray<struct FName>","offset":"0x78"}},"functions":{}}

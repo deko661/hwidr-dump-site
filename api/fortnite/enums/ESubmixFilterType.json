@@ -1,0 +1,1 @@
+{"name":"ESubmixFilterType","values":{"LowPass":"0","BandPass":"1","Count":"2"},"content":"// Enum /Script/Synthesis.ESubmixFilterType\nenum class ESubmixFilterType : uint8_t\n{\n\tLowPass = 0,\n\tBandPass = 1,\n\tCount = 2,\n};"}

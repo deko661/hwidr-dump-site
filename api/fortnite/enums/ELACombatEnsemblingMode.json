@@ -1,0 +1,1 @@
+{"name":"ELACombatEnsemblingMode","values":{"SimpleAverage":"0","ELACombatEnsemblingMode_MAX":"1","HoldLastAction":"2"},"content":"// Enum /Script/LACombatInferenceRuntime.ELACombatEnsemblingMode\nenum class ELACombatEnsemblingMode : uint8_t\n{\n\tSimpleAverage = 0,\n\tELACombatEnsemblingMode_MAX = 1,\n\tHoldLastAction = 2,\n};"}

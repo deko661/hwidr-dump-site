@@ -1,0 +1,1 @@
+{"name":"SoundGroup","parent":"","size":"0x20","members":{"SoundGroup":{"type":"uint8_t","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"DisplayName":{"type":"class FString","offset":"0x8"},"pad_19":{"type":"uint8_t","offset":"0x19"},"DecompressedDuration":{"type":"float","offset":"0x1c"},"bAlwaysDecompressOnLoad":{"type":"bool","offset":"0x18"}},"functions":{}}

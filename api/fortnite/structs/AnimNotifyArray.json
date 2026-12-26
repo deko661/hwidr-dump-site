@@ -1,0 +1,1 @@
+{"name":"AnimNotifyArray","parent":"","size":"0x10","members":{"Notifies":{"type":"struct TArray<struct FAnimNotifyEventReference>","offset":"0x0"}},"functions":{}}

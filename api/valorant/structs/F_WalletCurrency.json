@@ -1,0 +1,1 @@
+{"name":"F_WalletCurrency","parent":"","size":"0x58","members":{"Amount":{"type":"std::int32_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"SubCurrencies":{"type":"std::uint8_t","offset":"0x8"}},"functions":{}}

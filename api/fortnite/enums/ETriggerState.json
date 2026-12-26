@@ -1,0 +1,1 @@
+{"name":"ETriggerState","values":{"None":"0","Triggered":"1","Explicit":"2","Blocker":"3"},"content":"// Enum /Script/EnhancedInput.ETriggerState\nenum class ETriggerState : uint8_t\n{\n\tNone = 0,\n\tTriggered = 1,\n\tExplicit = 2,\n\tBlocker = 3,\n};"}

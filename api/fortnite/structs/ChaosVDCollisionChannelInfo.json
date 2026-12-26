@@ -1,0 +1,1 @@
+{"name":"ChaosVDCollisionChannelInfo","parent":"","size":"0x18","members":{"DisplayName":{"type":"class FString","offset":"0x0"},"CollisionChannel":{"type":"int32_t","offset":"0x10"},"bIsTraceType":{"type":"bool","offset":"0x14"},"pad_15":{"type":"uint8_t","offset":"0x15"}},"functions":{}}

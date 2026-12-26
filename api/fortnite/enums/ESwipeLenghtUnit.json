@@ -1,0 +1,1 @@
+{"name":"ESwipeLenghtUnit","values":{"Pixels":"0","ESwipeLenghtUnit_MAX":"1","Invalid":"2"},"content":"// Enum /Script/FortniteUI.ESwipeLenghtUnit\nenum class ESwipeLenghtUnit : uint8_t\n{\n\tPixels = 0,\n\tESwipeLenghtUnit_MAX = 1,\n\tInvalid = 2,\n};"}

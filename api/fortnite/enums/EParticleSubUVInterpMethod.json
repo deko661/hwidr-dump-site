@@ -1,0 +1,1 @@
+{"name":"EParticleSubUVInterpMethod","values":{"PSUVIM_None":"0","PSUVIM_Linear_Blend":"1","PSUVIM_Random_Blend":"2","Auto":"4","DisableTick":"5"},"content":"// Enum /Script/CascadeRuntime.EParticleSubUVInterpMethod\nenum class EParticleSubUVInterpMethod : uint8_t\n{\n\tPSUVIM_None = 0,\n\tPSUVIM_Linear_Blend = 1,\n\tPSUVIM_Random_Blend = 2,\n\tAuto = 4,\n\tDisableTick = 5,\n};"}

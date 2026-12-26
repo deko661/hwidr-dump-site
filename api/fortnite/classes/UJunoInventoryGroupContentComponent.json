@@ -1,0 +1,1 @@
+{"name":"UJunoInventoryGroupContentComponent","parent":"UFortMobileHudWidgetContentComponent","size":"0xb0","members":{"ContentWidgetClass":{"type":"uint8_t","offset":"0x78"},"ContentWidget":{"type":"class UUserWidget*","offset":"0x98"},"InventoryGroupTag":{"type":"struct FGameplayTag","offset":"0xa0"},"pad_a4":{"type":"uint8_t","offset":"0xa4"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FortStorefrontTileGroup","parent":"","size":"0xe8","members":{"Tiles":{"type":"struct TArray<struct FFortStorefrontTileItem>","offset":"0x0"},"ID":{"type":"class FString","offset":"0x10"},"BillboardData":{"type":"struct FFortStorefrontBillboardData","offset":"0x20"},"DisplayType":{"type":"class FString","offset":"0xd8"}},"functions":{}}

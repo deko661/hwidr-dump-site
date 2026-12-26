@@ -1,0 +1,1 @@
+{"name":"AGVConditionProxy","parent":"UAudioGameplayVolumeProxy","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ObjectPtr":{"type":"class UObject*","offset":"0x48"}},"functions":{}}

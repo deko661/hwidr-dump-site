@@ -1,0 +1,1 @@
+{"name":"SelectorTextureDimensions","parent":"","size":"0x10","members":{"MinWidth":{"type":"uint8_t","offset":"0x0"},"MaxWidth":{"type":"uint8_t","offset":"0x8"}},"functions":{}}

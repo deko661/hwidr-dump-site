@@ -1,0 +1,1 @@
+{"name":"AppleImageUtilsImageConversionResult","parent":"","size":"0x20","members":{"Error":{"type":"class FString","offset":"0x0"},"ImageData":{"type":"struct TArray<uint8_t>","offset":"0x10"}},"functions":{}}

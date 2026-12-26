@@ -1,0 +1,1 @@
+{"name":"ENiagaraDebugHudFont","values":{"Small":"0","ENiagaraDebugHudFont_MAX":"1","Set":"2"},"content":"// Enum /Script/Niagara.ENiagaraDebugHudFont\nenum class ENiagaraDebugHudFont : uint8_t\n{\n\tSmall = 0,\n\tENiagaraDebugHudFont_MAX = 1,\n\tSet = 2,\n};"}

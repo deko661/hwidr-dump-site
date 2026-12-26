@@ -1,0 +1,1 @@
+{"name":"PhysicalMaterialChannel","parent":"","size":"0x18","members":{"ChannelName":{"type":"struct FChannelName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Material":{"type":"class UPhysicalMaterial*","offset":"0x8"},"MinimumCollisionRelevanceWeight":{"type":"float","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"E_EAresGunRequestState","values":{"Empty":"0","Open":"1","EAresGunRequestState_MAX":"2"},"content":"// Object index 15574\n    enum class E_EAresGunRequestState : std::uint8_t\n    {\n        Empty = 0,\n        Open = 1,\n        EAresGunRequestState_MAX = 2,\n    };"}

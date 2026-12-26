@@ -1,0 +1,1 @@
+{"name":"PhysicsConstraintProfileHandle","parent":"","size":"0x168","members":{"ProfileProperties":{"type":"struct FConstraintProfileProperties","offset":"0x0"},"ProfileName":{"type":"struct FName","offset":"0x160"},"pad_164":{"type":"uint8_t","offset":"0x164"}},"functions":{}}

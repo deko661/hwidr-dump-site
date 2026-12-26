@@ -1,0 +1,1 @@
+{"name":"EUAFNotifyFilterMode","values":{"FireAll":"0","MostRecentlyActive":"1","DebounceMostRecentlyActive":"2","Input":"4","Local":"5"},"content":"// Enum /Script/UAF.EUAFNotifyFilterMode\nenum class EUAFNotifyFilterMode : uint8_t\n{\n\tFireAll = 0,\n\tMostRecentlyActive = 1,\n\tDebounceMostRecentlyActive = 2,\n\tInput = 4,\n\tLocal = 5,\n};"}

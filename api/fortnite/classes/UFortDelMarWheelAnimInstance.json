@@ -1,0 +1,1 @@
+{"name":"UFortDelMarWheelAnimInstance","parent":"UFortBaseAnimInstance","size":"0x390","members":{"pad_334":{"type":"uint8_t","offset":"0x334"},"SpinDegrees":{"type":"float","offset":"0x37c"},"ParentAnimInstance":{"type":"class UFortDelMarVehicleAnimInstance*","offset":"0x380"},"pad_388":{"type":"uint8_t","offset":"0x388"}},"functions":{}}

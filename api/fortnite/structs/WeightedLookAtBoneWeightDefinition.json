@@ -1,0 +1,1 @@
+{"name":"WeightedLookAtBoneWeightDefinition","parent":"","size":"0x80","members":{"Weight":{"type":"float","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"}},"functions":{}}

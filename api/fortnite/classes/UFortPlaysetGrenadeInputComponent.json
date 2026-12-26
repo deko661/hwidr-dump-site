@@ -1,0 +1,1 @@
+{"name":"UFortPlaysetGrenadeInputComponent","parent":"UActorComponent","size":"0xd0","members":{"OnPlaysetGrenadeTarget":{"type":"struct FMulticastScriptDelegate","offset":"0xb8"},"PlaysetGrenadeInputComponent":{"type":"class UInputComponent*","offset":"0xc8"}},"functions":{}}

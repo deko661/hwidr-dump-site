@@ -1,0 +1,1 @@
+{"name":"ECurieEntityType","values":{"Invalid":"0","Element":"1","Handler_Add":"2","Handler_MAX":"3"},"content":"// Enum /Script/Curie.ECurieEntityType\nenum class ECurieEntityType : uint8_t\n{\n\tInvalid = 0,\n\tElement = 1,\n\tHandler_Add = 2,\n\tHandler_MAX = 3,\n};"}

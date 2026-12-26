@@ -1,0 +1,1 @@
+{"name":"USynthComponentMoto","parent":"USynthComponent","size":"0x7c0","members":{"pad_5f8":{"type":"uint8_t","offset":"0x5f8"},"MotoSynthPreset":{"type":"class UMotoSynthPreset*","offset":"0x620"},"RPM":{"type":"float","offset":"0x628"},"pad_62c":{"type":"uint8_t","offset":"0x62c"}},"functions":{}}

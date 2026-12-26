@@ -1,0 +1,1 @@
+{"name":"FabricMetaSoundPatchWrapperPeakTamer","parent":"","size":"0x24","members":{"bUseGameplaySmoothing":{"type":"bool","offset":"0x0"},"bSortSignals":{"type":"bool","offset":"0x1"},"pad_2":{"type":"uint8_t","offset":"0x2"},"MaxSignalsToTame":{"type":"int32_t","offset":"0x4"},"pad_8":{"type":"uint8_t","offset":"0x8"}},"functions":{}}

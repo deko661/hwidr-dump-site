@@ -1,0 +1,1 @@
+{"name":"QuickBuildLoadedMaterialSet","parent":"","size":"0x18","members":{"PreviewMaterial":{"type":"class UMaterialInterface*","offset":"0x0"},"PreviewMaterial_Underside":{"type":"class UMaterialInterface*","offset":"0x8"},"PreviewMaterial_CP":{"type":"class UMaterialInterface*","offset":"0x10"}},"functions":{}}

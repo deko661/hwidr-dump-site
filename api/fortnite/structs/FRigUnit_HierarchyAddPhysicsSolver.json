@@ -1,0 +1,1 @@
+{"name":"FRigUnit_HierarchyAddPhysicsSolver","parent":"FRigUnit_DynamicHierarchyBaseMutable","size":"0x28","members":{"Name":{"type":"struct FName","offset":"0x10"},"Solver":{"type":"struct FRigPhysicsSolverID","offset":"0x14"},"pad_24":{"type":"uint8_t","offset":"0x24"}},"functions":{}}

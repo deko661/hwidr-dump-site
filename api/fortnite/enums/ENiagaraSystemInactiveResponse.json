@@ -1,0 +1,1 @@
+{"name":"ENiagaraSystemInactiveResponse","values":{"Complete":"0","ENiagaraSystemInactiveResponse_MAX":"1","DelayRendering":"2"},"content":"// Enum /Script/Niagara.ENiagaraSystemInactiveResponse\nenum class ENiagaraSystemInactiveResponse : uint8_t\n{\n\tComplete = 0,\n\tENiagaraSystemInactiveResponse_MAX = 1,\n\tDelayRendering = 2,\n};"}

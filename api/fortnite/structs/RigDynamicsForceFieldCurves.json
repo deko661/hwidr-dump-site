@@ -1,0 +1,1 @@
+{"name":"RigDynamicsForceFieldCurves","parent":"","size":"0xd8","members":{"RadialMultiplier":{"type":"struct FRuntimeFloatCurve","offset":"0x0"},"LinearMultiplier":{"type":"struct FRuntimeFloatCurve","offset":"0x48"},"RotationalMultiplier":{"type":"struct FRuntimeFloatCurve","offset":"0x90"}},"functions":{}}

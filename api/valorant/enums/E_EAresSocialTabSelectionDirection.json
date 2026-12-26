@@ -1,0 +1,1 @@
+{"name":"E_EAresSocialTabSelectionDirection","values":{"Forwards":"0","Backwards":"1","EAresSocialTabSelectionDirection_MAX":"2"},"content":"// Object index 17607\n    enum class E_EAresSocialTabSelectionDirection : std::uint8_t\n    {\n        Forwards = 0,\n        Backwards = 1,\n        EAresSocialTabSelectionDirection_MAX = 2,\n    };"}

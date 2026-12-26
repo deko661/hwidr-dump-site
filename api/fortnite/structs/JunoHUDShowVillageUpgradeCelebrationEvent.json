@@ -1,0 +1,1 @@
+{"name":"JunoHUDShowVillageUpgradeCelebrationEvent","parent":"","size":"0x18","members":{"VillageName":{"type":"class FText","offset":"0x0"},"Biome":{"type":"enum class EJunoBiome","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"},"NewLevel":{"type":"int32_t","offset":"0x14"}},"functions":{}}

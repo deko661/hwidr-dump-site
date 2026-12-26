@@ -1,0 +1,1 @@
+{"name":"FRigVMFunction_DebugBaseMutable","parent":"FRigVMStructMutable","size":"0x18","members":{"DebugDrawSettings":{"type":"struct FRigVMDebugDrawSettings","offset":"0x10"}},"functions":{}}

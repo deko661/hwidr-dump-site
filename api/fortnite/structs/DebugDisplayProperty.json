@@ -1,0 +1,1 @@
+{"name":"DebugDisplayProperty","parent":"","size":"0x18","members":{"Obj":{"type":"class UObject*","offset":"0x0"},"WithinClass":{"type":"class UObject*","offset":"0x8"},"pad_10":{"type":"uint8_t","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ClientContentRequestId","parent":"","size":"0x40","members":{"ClientName":{"type":"struct FUniqueNetIdRepl","offset":"0x0"},"ContentRequestId":{"type":"struct FContentRequestId","offset":"0x30"}},"functions":{}}

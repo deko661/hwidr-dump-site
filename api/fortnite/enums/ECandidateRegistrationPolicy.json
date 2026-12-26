@@ -1,0 +1,1 @@
+{"name":"ECandidateRegistrationPolicy","values":{"ReplaceExistingRequests":"0","ECandidateRegistrationPolicy_MAX":"1","All":"2"},"content":"// Enum /Script/CosmeticsFrameworkBudgeting.ECandidateRegistrationPolicy\nenum class ECandidateRegistrationPolicy : uint8_t\n{\n\tReplaceExistingRequests = 0,\n\tECandidateRegistrationPolicy_MAX = 1,\n\tAll = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EElevenLabsMusicModel","values":{"MusicV1":"0","EElevenLabsMusicModel_MAX":"1","ScribeV1":"2"},"content":"// Enum /Script/ElevenLabs.EElevenLabsMusicModel\nenum class EElevenLabsMusicModel : uint8_t\n{\n\tMusicV1 = 0,\n\tEElevenLabsMusicModel_MAX = 1,\n\tScribeV1 = 2,\n};"}

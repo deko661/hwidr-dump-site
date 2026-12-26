@@ -1,0 +1,1 @@
+{"name":"UContextDataWidgetExtension","parent":"UUserWidgetExtension","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ContextData":{"type":"struct TArray<class UObject*>","offset":"0x28"},"ContextWidget":{"type":"class UUserWidget*","offset":"0x38"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ESetParamResult","values":{"Succeeded":"0","ESetParamResult_MAX":"1","None":"2"},"content":"// Enum /Script/MetasoundFrontend.ESetParamResult\nenum class ESetParamResult : uint8_t\n{\n\tSucceeded = 0,\n\tESetParamResult_MAX = 1,\n\tNone = 2,\n};"}

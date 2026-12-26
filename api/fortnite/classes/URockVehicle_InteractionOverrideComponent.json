@@ -1,0 +1,1 @@
+{"name":"URockVehicle_InteractionOverrideComponent","parent":"UFortVehicleInteractionOverrideComponent","size":"0xc8","members":{"pad_c1":{"type":"uint8_t","offset":"0xc1"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortConversationRequirement_SlottedQuestNotCompletedThisMatch","parent":"UConversationRequirementNode","size":"0x60","members":{"QuestSlot":{"type":"int32_t","offset":"0x58"},"pad_5c":{"type":"uint8_t","offset":"0x5c"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FPCGWorldVolumetricQueryParams","parent":"FPCGWorldCommonQueryParams","size":"0x80","members":{"bSearchForOverlap":{"type":"bool","offset":"0x78"},"pad_79":{"type":"uint8_t","offset":"0x79"}},"functions":{}}

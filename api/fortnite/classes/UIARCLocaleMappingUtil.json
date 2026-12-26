@@ -1,0 +1,1 @@
+{"name":"UIARCLocaleMappingUtil","parent":"UObject","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"LocaleMappings":{"type":"struct TArray<struct FOnlineIARCLocaleMapping>","offset":"0x28"},"DefaultLocale":{"type":"class FString","offset":"0x38"}},"functions":{}}

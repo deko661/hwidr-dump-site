@@ -1,0 +1,1 @@
+{"name":"EToolsetEditCondMode","values":{"Off":"0","EToolsetEditCondMode_MAX":"1","Red":"2"},"content":"// Enum /Script/ToolsetRegistry.EToolsetEditCondMode\nenum class EToolsetEditCondMode : uint8_t\n{\n\tOff = 0,\n\tEToolsetEditCondMode_MAX = 1,\n\tRed = 2,\n};"}

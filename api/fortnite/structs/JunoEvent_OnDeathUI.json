@@ -1,0 +1,1 @@
+{"name":"JunoEvent_OnDeathUI","parent":"","size":"0x28","members":{"DeathType":{"type":"enum class EJunoUIDeathType","offset":"0x0"},"bCanDeathBePermanent":{"type":"bool","offset":"0x1"},"pad_2":{"type":"uint8_t","offset":"0x2"},"GameplayTags":{"type":"struct FGameplayTagContainer","offset":"0x8"}},"functions":{}}

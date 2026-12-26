@@ -1,0 +1,1 @@
+{"name":"FortChallengeBundleScheduleEntry","parent":"","size":"0x28","members":{"ChallengeBundle":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"UnlockType":{"type":"enum class EChallengeScheduleUnlockType","offset":"0x20"},"pad_21":{"type":"uint8_t","offset":"0x21"},"UnlockValue":{"type":"int32_t","offset":"0x24"}},"functions":{}}

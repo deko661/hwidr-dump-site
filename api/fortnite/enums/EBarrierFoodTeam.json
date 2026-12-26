@@ -1,0 +1,1 @@
+{"name":"EBarrierFoodTeam","values":{"Burger":"0","MAX":"1","BarrierUp":"2"},"content":"// Enum /Script/FortniteGame.EBarrierFoodTeam\nenum class EBarrierFoodTeam : uint8_t\n{\n\tBurger = 0,\n\tMAX = 1,\n\tBarrierUp = 2,\n};"}

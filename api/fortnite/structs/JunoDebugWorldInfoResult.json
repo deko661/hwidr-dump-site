@@ -1,0 +1,1 @@
+{"name":"JunoDebugWorldInfoResult","parent":"","size":"0x40","members":{"AdventureSeed":{"type":"class FText","offset":"0x0"},"TileSet":{"type":"class FText","offset":"0x10"},"TileName":{"type":"class FText","offset":"0x20"},"BiomeName":{"type":"class FText","offset":"0x30"}},"functions":{}}

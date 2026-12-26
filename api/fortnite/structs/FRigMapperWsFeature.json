@@ -1,0 +1,1 @@
+{"name":"FRigMapperWsFeature","parent":"FRigMapperFeature","size":"0x48","members":{"Inputs":{"type":"uint8_t>","offset":"0x18"},"Range":{"type":"struct FRigMapperFeatureRange","offset":"0x28"}},"functions":{}}

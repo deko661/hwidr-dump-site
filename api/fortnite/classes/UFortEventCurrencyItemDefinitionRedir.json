@@ -1,0 +1,1 @@
+{"name":"UFortEventCurrencyItemDefinitionRedir","parent":"UFortPersistentResourceItemDefinition","size":"0x1d8","members":{"CurrentCurrencyItem":{"type":"class UFortItemDefinition*","offset":"0x1d0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortSettingValueDiscreteDynamic_MIDIInputDevice","parent":"UFortSettingValueDiscreteDynamic","size":"0x288","members":{"pad_178":{"type":"uint8_t","offset":"0x178"}},"functions":{}}

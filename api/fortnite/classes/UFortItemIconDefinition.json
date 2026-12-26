@@ -1,0 +1,1 @@
+{"name":"UFortItemIconDefinition","parent":"UPrimaryDataAsset","size":"0x68","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SmallImage":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x28"},"LargeImage":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x48"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EPatrollingMode","values":{"BackAndForth":"0","StopAtEnd":"1","Reserved":"2","All":"3"},"content":"// Enum /Script/FortniteAI.EPatrollingMode\nenum class EPatrollingMode : uint8_t\n{\n\tBackAndForth = 0,\n\tStopAtEnd = 1,\n\tReserved = 2,\n\tAll = 3,\n};"}

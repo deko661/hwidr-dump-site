@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionSparseVolumeTextureBase","parent":"UMaterialExpression","size":"0xb8","members":{"SparseVolumeTexture":{"type":"class USparseVolumeTexture*","offset":"0xb0"}},"functions":{}}

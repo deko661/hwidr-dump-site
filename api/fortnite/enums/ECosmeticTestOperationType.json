@@ -1,0 +1,1 @@
+{"name":"ECosmeticTestOperationType","values":{"Multiply":"0","None":"1","Image":"2","ECosmeticType_MAX":"3"},"content":"// Enum /Script/FortniteGame.ECosmeticTestOperationType\nenum class ECosmeticTestOperationType : uint8_t\n{\n\tMultiply = 0,\n\tNone = 1,\n\tImage = 2,\n\tECosmeticType_MAX = 3,\n};"}

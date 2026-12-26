@@ -1,0 +1,1 @@
+{"name":"UChaosCharacterMoverComponent","parent":"UCharacterMoverComponent","size":"0xb00","members":{"OnLandedDelegate":{"type":"struct FMulticastScriptDelegate","offset":"0x710"},"OnJumped":{"type":"struct FMulticastScriptDelegate","offset":"0x720"},"pad_730":{"type":"uint8_t","offset":"0x730"}},"functions":{}}

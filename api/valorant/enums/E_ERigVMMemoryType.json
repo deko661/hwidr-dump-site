@@ -1,0 +1,1 @@
+{"name":"E_ERigVMMemoryType","values":{"Work":"0","Literal":"1","External":"2","Debug":"3","Invalid":"4","ERigVMMemoryType_MAX":"5"},"content":"// Object index 18577\n    enum class E_ERigVMMemoryType : std::uint8_t\n    {\n        Work = 0,\n        Literal = 1,\n        External = 2,\n        Debug = 3,\n        Invalid = 4,\n        ERigVMMemoryType_MAX = 5,\n    };"}

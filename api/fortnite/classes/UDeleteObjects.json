@@ -1,0 +1,1 @@
+{"name":"UDeleteObjects","parent":"UObjectInteractionBehavior","size":"0x148","members":{"pad_139":{"type":"uint8_t","offset":"0x139"},"DelayForDeleteTime":{"type":"float","offset":"0x140"},"pad_144":{"type":"uint8_t","offset":"0x144"}},"functions":{}}

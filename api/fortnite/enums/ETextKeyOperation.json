@@ -1,0 +1,1 @@
+{"name":"ETextKeyOperation","values":{"Equal":"0","Contain":"1","ETextKeyOperation_MAX":"2"},"content":"// Enum /Script/AIModule.ETextKeyOperation\nenum class ETextKeyOperation : uint8_t\n{\n\tEqual = 0,\n\tContain = 1,\n\tETextKeyOperation_MAX = 2,\n};"}

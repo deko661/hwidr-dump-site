@@ -1,0 +1,1 @@
+{"name":"QuestCustomEntryMapPresentation","parent":"","size":"0x48","members":{"Icon":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"SecondaryIcon":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x20"},"bIsKnown":{"type":"bool","offset":"0x40"},"pad_41":{"type":"uint8_t","offset":"0x41"}},"functions":{}}

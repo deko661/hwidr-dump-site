@@ -1,0 +1,1 @@
+{"name":"FNiagaraDistributionVector3","parent":"FNiagaraDistributionBase","size":"0x40","members":{"Values":{"type":"struct TArray<struct FVector3f>","offset":"0x28"},"ValuesTimeRange":{"type":"struct FVector2f","offset":"0x38"}},"functions":{}}

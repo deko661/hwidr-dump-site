@@ -1,0 +1,1 @@
+{"name":"ProfanityData","parent":"","size":"0x38","members":{"CountryCode":{"type":"class FString","offset":"0x0"},"ProfanityList":{"type":"class FString","offset":"0x10"},"Whitelist":{"type":"class FString","offset":"0x20"},"bAutoAdd":{"type":"bool","offset":"0x30"},"pad_31":{"type":"uint8_t","offset":"0x31"}},"functions":{}}

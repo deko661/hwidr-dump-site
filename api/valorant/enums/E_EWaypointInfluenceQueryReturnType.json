@@ -1,0 +1,1 @@
+{"name":"E_EWaypointInfluenceQueryReturnType","values":{"Sum":"0","Average":"1","Count":"2","EWaypointInfluenceQueryReturnType_MAX":"3"},"content":"// Object index 14704\n    enum class E_EWaypointInfluenceQueryReturnType : std::uint8_t\n    {\n        Sum = 0,\n        Average = 1,\n        Count = 2,\n        EWaypointInfluenceQueryReturnType_MAX = 3,\n    };"}

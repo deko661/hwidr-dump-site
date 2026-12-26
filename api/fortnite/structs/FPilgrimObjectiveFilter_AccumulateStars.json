@@ -1,0 +1,1 @@
+{"name":"FPilgrimObjectiveFilter_AccumulateStars","parent":"FPilgrimObjectiveFilterBase","size":"0x1c8","members":{"pad_1b9":{"type":"uint8_t","offset":"0x1b9"},"VerbType":{"type":"enum class EPilgrimAccumulateStarsMessageType","offset":"0x1c0"},"StarType":{"type":"uint8_t","offset":"0x1c1"},"pad_1c2":{"type":"uint8_t","offset":"0x1c2"}},"functions":{}}

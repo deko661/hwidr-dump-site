@@ -1,0 +1,1 @@
+{"name":"FRigUnit_Clamp_Float","parent":"FRigUnit","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Value":{"type":"float","offset":"0x8"},"min":{"type":"float","offset":"0xc"},"max":{"type":"float","offset":"0x10"},"Result":{"type":"float","offset":"0x14"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"USpriteBoonGameplayAbility_HealShieldIncrease","parent":"UFortGameplayAbility","size":"0xb48","members":{"pad_b40":{"type":"uint8_t","offset":"0xb40"}},"functions":{}}

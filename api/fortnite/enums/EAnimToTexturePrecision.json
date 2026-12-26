@@ -1,0 +1,1 @@
+{"name":"EAnimToTexturePrecision","values":{"EightBits":"0","EAnimToTexturePrecision_MAX":"1","ExactLocation":"2"},"content":"// Enum /Script/AnimToTexture.EAnimToTexturePrecision\nenum class EAnimToTexturePrecision : uint8_t\n{\n\tEightBits = 0,\n\tEAnimToTexturePrecision_MAX = 1,\n\tExactLocation = 2,\n};"}

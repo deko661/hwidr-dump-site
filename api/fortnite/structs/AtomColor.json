@@ -1,0 +1,1 @@
+{"name":"AtomColor","parent":"","size":"0x18","members":{"ID":{"type":"int32_t","offset":"0x0"},"Effects":{"type":"enum class EColorEffects","offset":"0x4"},"pad_5":{"type":"uint8_t","offset":"0x5"},"Color":{"type":"struct FLinearColor","offset":"0x8"}},"functions":{}}

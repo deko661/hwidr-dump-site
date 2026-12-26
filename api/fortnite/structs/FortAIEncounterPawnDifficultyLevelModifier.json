@@ -1,0 +1,1 @@
+{"name":"FortAIEncounterPawnDifficultyLevelModifier","parent":"","size":"0x58","members":{"EncounterTagRequirementsQuery":{"type":"struct FGameplayTagQuery","offset":"0x0"},"DifficultyLevelModifierCurve":{"type":"struct FCurveTableRowHandle","offset":"0x48"}},"functions":{}}

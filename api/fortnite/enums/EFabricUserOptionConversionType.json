@@ -1,0 +1,1 @@
+{"name":"EFabricUserOptionConversionType","values":{"Linear":"0","Lookup":"1","FFT":"2","Count":"3"},"content":"// Enum /Script/FabricMetasoundDataTypes.EFabricUserOptionConversionType\nenum class EFabricUserOptionConversionType : uint8_t\n{\n\tLinear = 0,\n\tLookup = 1,\n\tFFT = 2,\n\tCount = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"GiftBoxInfo","parent":"","size":"0x50","members":{"GiftedOn":{"type":"struct FDateTime","offset":"0x0"},"FromAccountId":{"type":"class FString","offset":"0x8"},"LootList":{"type":"struct TArray<struct FMcpLootEntry>","offset":"0x18"},"Params":{"type":"struct FJsonObjectWrapper","offset":"0x28"},"grant_on_date":{"type":"struct FDateTime","offset":"0x48"}},"functions":{}}

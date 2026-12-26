@@ -1,0 +1,1 @@
+{"name":"ETransformMeshesSnapDragSource","values":{"ClickPoint":"0","LastValue":"1","Union":"2","EVoxelBlendOperation_MAX":"3"},"content":"// Enum /Script/MeshModelingToolsExp.ETransformMeshesSnapDragSource\nenum class ETransformMeshesSnapDragSource : uint8_t\n{\n\tClickPoint = 0,\n\tLastValue = 1,\n\tUnion = 2,\n\tEVoxelBlendOperation_MAX = 3,\n};"}

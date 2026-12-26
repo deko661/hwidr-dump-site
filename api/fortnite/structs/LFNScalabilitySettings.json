@@ -1,0 +1,1 @@
+{"name":"LFNScalabilitySettings","parent":"","size":"0x128","members":{"StaticMeshSettings":{"type":"struct FLFNStaticMeshScalability","offset":"0x0"},"LightingSettings":{"type":"struct FLFNLightingScalability","offset":"0xa8"}},"functions":{}}

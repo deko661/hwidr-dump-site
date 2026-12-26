@@ -1,0 +1,1 @@
+{"name":"UVerseTimelineBase","parent":"UObject","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Elements":{"type":"struct TSet<uint8_t>","offset":"0x28"},"pad_38":{"type":"uint8_t","offset":"0x38"},"NumSpans":{"type":"int32_t","offset":"0x48"},"NumPoints":{"type":"int32_t","offset":"0x4c"}},"functions":{}}

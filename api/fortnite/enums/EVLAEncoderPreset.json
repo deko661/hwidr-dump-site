@@ -1,0 +1,1 @@
+{"name":"EVLAEncoderPreset","values":{"Default":"0","HighQuality":"1","Baseline":"2","High":"3"},"content":"// Enum /Script/VLACaptureRuntime.EVLAEncoderPreset\nenum class EVLAEncoderPreset : uint8_t\n{\n\tDefault = 0,\n\tHighQuality = 1,\n\tBaseline = 2,\n\tHigh = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UGameplayTask_WaitDelay","parent":"UGameplayTask","size":"0x80","members":{"OnFinish":{"type":"struct FMulticastScriptDelegate","offset":"0x60"},"pad_70":{"type":"uint8_t","offset":"0x70"}},"functions":{}}

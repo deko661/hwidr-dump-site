@@ -1,0 +1,1 @@
+{"name":"EProceduralRiverAnchorType","values":{"Source":"0","Coastline":"1","EProceduralRiverAnchorType_MAX":"2","NotReady":"4"},"content":"// Enum /Script/JunoProceduralWorld.EProceduralRiverAnchorType\nenum class EProceduralRiverAnchorType : uint8_t\n{\n\tSource = 0,\n\tCoastline = 1,\n\tEProceduralRiverAnchorType_MAX = 2,\n\tNotReady = 4,\n};"}

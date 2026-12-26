@@ -1,0 +1,1 @@
+{"name":"GfeSDKHighlightGroupView","parent":"","size":"0x18","members":{"GroupID":{"type":"class FString","offset":"0x0"},"TagsFilter":{"type":"enum class EGfeSDKHighlightType","offset":"0x10"},"SignificanceFilter":{"type":"enum class EGfeSDKHighlightSignificance","offset":"0x11"},"pad_12":{"type":"uint8_t","offset":"0x12"}},"functions":{}}

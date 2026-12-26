@@ -1,0 +1,1 @@
+{"name":"GateGameplayTagBehaviorPair","parent":"","size":"0x10","members":{"GameplayTag":{"type":"struct FGameplayTag","offset":"0x0"},"TagBehavior":{"type":"enum class EGameplayTagGateBehavior","offset":"0x4"},"pad_5":{"type":"uint8_t","offset":"0x5"}},"functions":{}}

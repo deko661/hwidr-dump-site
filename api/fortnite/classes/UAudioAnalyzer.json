@@ -1,0 +1,1 @@
+{"name":"UAudioAnalyzer","parent":"UObject","size":"0xa0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"AudioBus":{"type":"class UAudioBus*","offset":"0x28"},"pad_30":{"type":"uint8_t","offset":"0x30"},"AudioAnalyzerSubsystem":{"type":"class UAudioAnalyzerSubsystem*","offset":"0x38"},"pad_40":{"type":"uint8_t","offset":"0x40"}},"functions":{}}

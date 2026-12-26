@@ -1,0 +1,1 @@
+{"name":"SpecialEventScriptMeshActor_VideoPlaybackConfigChanged","parent":"","size":"0x18","members":{"bExitButtonDisabled":{"type":"bool","offset":"0x0"},"bPlaybackButtonDisabled":{"type":"bool","offset":"0x1"},"pad_2":{"type":"uint8_t","offset":"0x2"},"PlaybackVuid":{"type":"class FString","offset":"0x8"}},"functions":{}}

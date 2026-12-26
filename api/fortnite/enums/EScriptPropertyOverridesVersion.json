@@ -1,0 +1,1 @@
+{"name":"EScriptPropertyOverridesVersion","values":{"Initial":"0","ObjectClassSerialization":"1","Latest":"2"},"content":"// Enum /Script/VerseDevices.EScriptPropertyOverridesVersion\nenum class EScriptPropertyOverridesVersion : uint8_t\n{\n\tInitial = 0,\n\tObjectClassSerialization = 1,\n\tLatest = 2,\n};"}

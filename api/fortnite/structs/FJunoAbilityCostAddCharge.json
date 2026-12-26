@@ -1,0 +1,1 @@
+{"name":"FJunoAbilityCostAddCharge","parent":"FFortAbilityCost","size":"0x50","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"ChargeTag":{"type":"struct FGameplayTag","offset":"0x48"},"pad_4c":{"type":"uint8_t","offset":"0x4c"}},"functions":{}}

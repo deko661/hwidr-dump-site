@@ -1,0 +1,1 @@
+{"name":"UJunoPlayspacePersistenceComponent","parent":"UFortPlayspaceComponent","size":"0x120","members":{"pad_109":{"type":"uint8_t","offset":"0x109"},"JunoPersistentPlayspaceSaveHandler":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x114"},"pad_11c":{"type":"uint8_t","offset":"0x11c"}},"functions":{}}

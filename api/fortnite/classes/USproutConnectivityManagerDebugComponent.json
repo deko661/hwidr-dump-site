@@ -1,0 +1,1 @@
+{"name":"USproutConnectivityManagerDebugComponent","parent":"UActorComponent","size":"0xf8","members":{"ManagerComponent":{"type":"class USproutConnectivityManagerComponent*","offset":"0xb8"},"DebugDrawData":{"type":"struct FJunoConnectivityDebugData","offset":"0xc0"}},"functions":{}}

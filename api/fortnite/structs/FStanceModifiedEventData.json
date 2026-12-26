@@ -1,0 +1,1 @@
+{"name":"FStanceModifiedEventData","parent":"FMoverSimulationEventData","size":"0x68","members":{"pad_59":{"type":"uint8_t","offset":"0x59"},"OldStance":{"type":"enum class EStanceMode","offset":"0x60"},"NewStance":{"type":"enum class EStanceMode","offset":"0x61"},"pad_62":{"type":"uint8_t","offset":"0x62"}},"functions":{}}

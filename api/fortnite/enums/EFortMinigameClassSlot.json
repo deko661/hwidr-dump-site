@@ -1,0 +1,1 @@
+{"name":"EFortMinigameClassSlot","values":{"ZeroIndex":"0","EFortMinigameClassSlot_MAX":"255","Yes":"256"},"content":"// Enum /Script/FortniteGame.EFortMinigameClassSlot\nenum class EFortMinigameClassSlot : uint16_t\n{\n\tZeroIndex = 0,\n\tEFortMinigameClassSlot_MAX = 255,\n\tYes = 256,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EFortReplayInteractEvent","values":{"None":"0","HoldStarted":"1","HoldCanceled":"2","VehicleExit":"3","EFortReplayInteractEvent_MAX":"4"},"content":"// Enum /Script/FortniteGame.EFortReplayInteractEvent\nenum class EFortReplayInteractEvent : uint8_t\n{\n\tNone = 0,\n\tHoldStarted = 1,\n\tHoldCanceled = 2,\n\tVehicleExit = 3,\n\tEFortReplayInteractEvent_MAX = 4,\n};"}

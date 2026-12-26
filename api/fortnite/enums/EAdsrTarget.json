@@ -1,0 +1,1 @@
+{"name":"EAdsrTarget","values":{"Volume":"0","Num":"1","EAdsrTarget_MAX":"2","LowPass":"4"},"content":"// Enum /Script/HarmonixDsp.EAdsrTarget\nenum class EAdsrTarget : uint8_t\n{\n\tVolume = 0,\n\tNum = 1,\n\tEAdsrTarget_MAX = 2,\n\tLowPass = 4,\n};"}

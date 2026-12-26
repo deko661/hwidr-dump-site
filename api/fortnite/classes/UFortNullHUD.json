@@ -1,0 +1,1 @@
+{"name":"UFortNullHUD","parent":"UFortUIStateWidgetBase","size":"0x578","members":{"pad_520":{"type":"uint8_t","offset":"0x520"},"AthenaHudMenu":{"type":"class UCommonUserWidget*","offset":"0x568"},"ActionBar_BottomBar":{"type":"class UCommonUserWidget*","offset":"0x570"}},"functions":{}}

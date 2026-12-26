@@ -1,0 +1,1 @@
+{"name":"F_QuartzTimeSignature","parent":"","size":"0x18","members":{"NumBeats":{"type":"std::int32_t","offset":"0x0"},"BeatType":{"type":"std::uint8_t","offset":"0x4"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"OptionalPulseOverride":{"type":"TArray<void>","offset":"0x8"}},"functions":{}}

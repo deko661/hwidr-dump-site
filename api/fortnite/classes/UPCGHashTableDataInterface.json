@@ -1,0 +1,1 @@
+{"name":"UPCGHashTableDataInterface","parent":"UPCGRawBufferDataInterface","size":"0x90","members":{"pad_89":{"type":"uint8_t","offset":"0x89"}},"functions":{}}

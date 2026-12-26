@@ -1,0 +1,1 @@
+{"name":"NodeChain","parent":"","size":"0x10","members":{"Nodes":{"type":"struct TArray<struct FName>","offset":"0x0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FMassFindSmartObjectTask","parent":"FMassStateTreeTaskBase","size":"0xa0","members":{"pad_23":{"type":"uint8_t","offset":"0x23"},"ActivityRequirements":{"type":"struct FGameplayTagQuery","offset":"0x50"},"SearchInterval":{"type":"float","offset":"0x98"},"bFindFromLaneLocation":{"type":"bool","offset":"0x9c"},"pad_9d":{"type":"uint8_t","offset":"0x9d"}},"functions":{}}

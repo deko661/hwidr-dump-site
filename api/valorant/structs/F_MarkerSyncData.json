@@ -1,0 +1,1 @@
+{"name":"F_MarkerSyncData","parent":"","size":"0x20","members":{"AuthoredSyncMarkers":{"type":"TArray<void>","offset":"0x0"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

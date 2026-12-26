@@ -1,0 +1,1 @@
+{"name":"EDistanceTravelDirection","values":{"Any":"0","Horizontal":"1","EDistanceTravelDirection_MAX":"2"},"content":"// Enum /Script/FortniteGame.EDistanceTravelDirection\nenum class EDistanceTravelDirection : uint8_t\n{\n\tAny = 0,\n\tHorizontal = 1,\n\tEDistanceTravelDirection_MAX = 2,\n};"}

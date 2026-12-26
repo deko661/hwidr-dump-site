@@ -1,0 +1,1 @@
+{"name":"ItemPreviewCameraRenderTransformData","parent":"","size":"0x18","members":{"LocationOffset":{"type":"struct FVector2D","offset":"0x0"},"FOVScale":{"type":"float","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"F_AimToolingFrameOfReferenceWeaponTuningCurves","parent":"","size":"0x18","members":{"FrameOfReferenceWorldDistFromTargetCurve":{"type":"void*","offset":"0x0"},"FrameOfReferenceStickDeflectionCurve":{"type":"void*","offset":"0x8"},"FrameOfReferenceOverTargetPctCurve":{"type":"void*","offset":"0x10"}},"functions":{}}

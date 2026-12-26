@@ -1,0 +1,1 @@
+{"name":"ToolsetImage","parent":"","size":"0x78","members":{"mimetype":{"type":"class FString","offset":"0x0"},"Data":{"type":"class FString","offset":"0x10"},"CameraPosition":{"type":"uint8_t","offset":"0x20"},"CameraRotation":{"type":"uint8_t","offset":"0x40"},"FOVDegrees":{"type":"uint8_t","offset":"0x60"},"Label":{"type":"uint8_t","offset":"0x68"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FortUIExtensionTabInfoChangedData","parent":"","size":"0x20","members":{"AddedTabs":{"type":"struct TArray<struct FFortUIExtensionTabInfo>","offset":"0x0"},"RemovedTabs":{"type":"struct TArray<struct FFortUIExtensionTabInfo>","offset":"0x10"}},"functions":{}}

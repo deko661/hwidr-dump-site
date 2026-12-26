@@ -1,0 +1,1 @@
+{"name":"UJunoBuildingScreenV2","parent":"UJunoActivatableWidget","size":"0x568","members":{"pad_4a1":{"type":"uint8_t","offset":"0x4a1"},"CloseScreenAction":{"type":"struct FDataTableRowHandle","offset":"0x4a8"},"PreviewWaitTime":{"type":"float","offset":"0x4b8"},"pad_4bc":{"type":"uint8_t","offset":"0x4bc"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EGameplayEventRouterScope","values":{"Playspace":"1","EGameplayEventRouterScope_MAX":"2","Opened":"3"},"content":"// Enum /Script/FortniteGame.EGameplayEventRouterScope\nenum class EGameplayEventRouterScope : uint8_t\n{\n\tPlayspace = 1,\n\tEGameplayEventRouterScope_MAX = 2,\n\tOpened = 3,\n};"}

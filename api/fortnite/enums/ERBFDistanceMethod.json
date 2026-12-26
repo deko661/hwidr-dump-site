@@ -1,0 +1,1 @@
+{"name":"ERBFDistanceMethod","values":{"Euclidean":"0","SwingAngle":"1","DefaultMethod":"2","Gaussian":"4","Linear":"5"},"content":"// Enum /Script/AnimGraphRuntime.ERBFDistanceMethod\nenum class ERBFDistanceMethod : uint8_t\n{\n\tEuclidean = 0,\n\tSwingAngle = 1,\n\tDefaultMethod = 2,\n\tGaussian = 4,\n\tLinear = 5,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EVkModulePublishStatus","values":{"Unreleased":"0","PublishedStaged":"1","Unknown":"2","UEFN":"3"},"content":"// Enum /Script/VkEngineTypes.EVkModulePublishStatus\nenum class EVkModulePublishStatus : uint8_t\n{\n\tUnreleased = 0,\n\tPublishedStaged = 1,\n\tUnknown = 2,\n\tUEFN = 3,\n};"}

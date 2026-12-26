@@ -1,0 +1,1 @@
+{"name":"UFortRewardCollectionBookData","parent":"UFortRewardNotificationData","size":"0x98","members":{"pad_29":{"type":"uint8_t","offset":"0x29"},"CollectionBookRewards":{"type":"struct FFortCollectionBookRewards","offset":"0x30"}},"functions":{}}

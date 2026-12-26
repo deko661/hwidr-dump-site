@@ -1,0 +1,1 @@
+{"name":"HeightFogAltitudeWeatherData","parent":"","size":"0x18","members":{"pad_1":{"type":"uint8_t","offset":"0x1"},"HeightFogZOffset":{"type":"struct FFortTimeOfDayCurve_Float","offset":"0x8"},"bOverride_HeightFogZOffset":{"type":"bool","offset":"0x0"}},"functions":{}}

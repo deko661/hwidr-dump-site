@@ -1,0 +1,1 @@
+{"name":"UFortItemTransactionBrief","parent":"UFortConversationOptionBrief","size":"0x348","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"TransactionStrip_Main":{"type":"class UFortTransactionStrip*","offset":"0x338"},"DisplayItem":{"type":"class UFortItem*","offset":"0x340"}},"functions":{}}

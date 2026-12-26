@@ -1,0 +1,1 @@
+{"name":"FJunoItemComponentData_OverrideComponentCraftingCosmetics","parent":"FFortItemComponentData","size":"0x10","members":{"Data":{"type":"struct TArray<struct FJunoComponentCraftingOverrideCosmeticEntry>","offset":"0x0"}},"functions":{}}

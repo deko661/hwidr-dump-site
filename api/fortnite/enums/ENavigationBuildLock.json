@@ -1,0 +1,1 @@
+{"name":"ENavigationBuildLock","values":{"NoUpdateInEditor":"2","InitialLock":"4","AsyncLoadLock":"8","Static":"32","Dynamic":"33"},"content":"// Enum /Script/NavigationSystem.ENavigationBuildLock\nenum class ENavigationBuildLock : uint8_t\n{\n\tNoUpdateInEditor = 2,\n\tInitialLock = 4,\n\tAsyncLoadLock = 8,\n\tStatic = 32,\n\tDynamic = 33,\n};"}

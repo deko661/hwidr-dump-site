@@ -1,0 +1,1 @@
+{"name":"UFortLevelSequencerControlScreenBase","parent":"UCommonActivatableWidget","size":"0x4b0","members":{"pad_49c":{"type":"uint8_t","offset":"0x49c"},"DefaultLevelSequencerTag":{"type":"struct FName","offset":"0x4a0"},"pad_4a4":{"type":"uint8_t","offset":"0x4a4"},"AssociatedLevelSequenceActor":{"type":"class ALevelSequenceActor*","offset":"0x4a8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ERollLandingTrackingState","values":{"None":"0","CanBeTriggered":"1","InAir":"2","ERocketDrillMovementState_MAX":"3"},"content":"// Enum /Script/RollLandingCodeRuntime.ERollLandingTrackingState\nenum class ERollLandingTrackingState : uint8_t\n{\n\tNone = 0,\n\tCanBeTriggered = 1,\n\tInAir = 2,\n\tERocketDrillMovementState_MAX = 3,\n};"}

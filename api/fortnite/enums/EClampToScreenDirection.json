@@ -1,0 +1,1 @@
+{"name":"EClampToScreenDirection","values":{"Left":"0","Right":"1","None":"2"},"content":"// Enum /Script/FortniteGame.EClampToScreenDirection\nenum class EClampToScreenDirection : uint8_t\n{\n\tLeft = 0,\n\tRight = 1,\n\tNone = 2,\n};"}

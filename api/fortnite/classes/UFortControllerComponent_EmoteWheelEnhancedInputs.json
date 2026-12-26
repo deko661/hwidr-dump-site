@@ -1,0 +1,1 @@
+{"name":"UFortControllerComponent_EmoteWheelEnhancedInputs","parent":"UFortControllerComponent_EnhancedInputsBase","size":"0x128","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"EmoteWheelInputData":{"type":"struct FFortPlayerControllerEnhancedInputEmoteWheel","offset":"0xc0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"SerializedEdgeData","parent":"","size":"0x50","members":{"Node1":{"type":"struct FGraphVertexHandle","offset":"0x0"},"Node2":{"type":"struct FGraphVertexHandle","offset":"0x28"}},"functions":{}}

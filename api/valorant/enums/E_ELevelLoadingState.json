@@ -1,0 +1,1 @@
+{"name":"E_ELevelLoadingState","values":{"UNLOADED":"0","LOADED":"1","LOADING":"2","UNLOADING":"3","ELevelLoadingState_MAX":"4"},"content":"// Object index 18124\n    enum class E_ELevelLoadingState : std::uint8_t\n    {\n        UNLOADED = 0,\n        LOADED = 1,\n        LOADING = 2,\n        UNLOADING = 3,\n        ELevelLoadingState_MAX = 4,\n    };"}

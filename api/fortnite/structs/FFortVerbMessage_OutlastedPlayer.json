@@ -1,0 +1,1 @@
+{"name":"FFortVerbMessage_OutlastedPlayer","parent":"FVerbMessage","size":"0x90","members":{"pad_60":{"type":"uint8_t","offset":"0x60"},"AlivePlayers":{"type":"struct TArray<struct TWeakObjectPtr<class UObject>>","offset":"0x80"}},"functions":{}}

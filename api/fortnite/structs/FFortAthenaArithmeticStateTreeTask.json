@@ -1,0 +1,1 @@
+{"name":"FFortAthenaArithmeticStateTreeTask","parent":"FStateTreeTaskCommonBase","size":"0x30","members":{"pad_23":{"type":"uint8_t","offset":"0x23"},"OperationTrigger":{"type":"enum class EGameplayInteractionTaskTrigger","offset":"0x28"},"Operation":{"type":"enum class EFortAthenaArithmeticOperation","offset":"0x29"},"pad_2a":{"type":"uint8_t","offset":"0x2a"}},"functions":{}}

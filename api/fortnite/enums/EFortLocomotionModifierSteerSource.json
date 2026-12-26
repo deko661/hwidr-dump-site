@@ -1,0 +1,1 @@
+{"name":"EFortLocomotionModifierSteerSource","values":{"ControlRotation":"0","EFortLocomotionModifierSteerSource_MAX":"1","Connected":"2"},"content":"// Enum /Script/LocomotionModifierCode.EFortLocomotionModifierSteerSource\nenum class EFortLocomotionModifierSteerSource : uint8_t\n{\n\tControlRotation = 0,\n\tEFortLocomotionModifierSteerSource_MAX = 1,\n\tConnected = 2,\n};"}

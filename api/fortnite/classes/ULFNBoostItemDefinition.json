@@ -1,0 +1,1 @@
+{"name":"ULFNBoostItemDefinition","parent":"UFortAlterationItemDefinition","size":"0x7b0","members":{"AlterationMaterial":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x788"},"AlterationNiagaraColorIndex":{"type":"int32_t","offset":"0x7a8"},"pad_7ac":{"type":"uint8_t","offset":"0x7ac"}},"functions":{}}

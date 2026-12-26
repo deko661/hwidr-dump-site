@@ -1,0 +1,1 @@
+{"name":"EFortBuildingType","values":{"Wall":"0","Corner":"1","Prop":"2","Roof":"3","SpawnedItem":"4","Trap":"5","StructuralCorner":"6","None":"7"},"content":"// Enum /Script/FortniteGame.EFortBuildingType\nenum class EFortBuildingType : uint8_t\n{\n\tWall = 0,\n\tCorner = 1,\n\tProp = 2,\n\tRoof = 3,\n\tSpawnedItem = 4,\n\tTrap = 5,\n\tStructuralCorner = 6,\n\tNone = 7,\n};"}

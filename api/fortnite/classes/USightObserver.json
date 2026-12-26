@@ -1,0 +1,1 @@
+{"name":"USightObserver","parent":"UObject","size":"0x98","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SenseConfig":{"type":"class USightDetectorConfig*","offset":"0x38"},"pad_40":{"type":"uint8_t","offset":"0x40"}},"functions":{}}

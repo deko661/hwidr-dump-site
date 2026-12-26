@@ -1,0 +1,1 @@
+{"name":"UCosmeticActionDefinition","parent":"UObject","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"duration":{"type":"float","offset":"0x28"},"ReactivationPolicy":{"type":"enum class EActionReactivationPolicy","offset":"0x2c"},"pad_2d":{"type":"uint8_t","offset":"0x2d"}},"functions":{}}

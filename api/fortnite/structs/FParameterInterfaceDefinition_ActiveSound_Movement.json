@@ -1,0 +1,1 @@
+{"name":"FParameterInterfaceDefinition_ActiveSound_Movement","parent":"FParameterInterfaceDefinition","size":"0x28","members":{"pad_24":{"type":"uint8_t","offset":"0x24"}},"functions":{}}

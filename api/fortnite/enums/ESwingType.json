@@ -1,0 +1,1 @@
+{"name":"ESwingType","values":{"Swing1":"0","Swing3":"1","UniqueSwingCount":"2","Unknown":"4","Gamepad":"5"},"content":"// Enum /Script/FortniteGame.ESwingType\nenum class ESwingType : uint8_t\n{\n\tSwing1 = 0,\n\tSwing3 = 1,\n\tUniqueSwingCount = 2,\n\tUnknown = 4,\n\tGamepad = 5,\n};"}

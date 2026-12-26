@@ -1,0 +1,1 @@
+{"name":"UUsdMeshAssetUserData","parent":"UUsdAssetUserData","size":"0x78","members":{"MaterialSlotToPrimPaths":{"type":"uint8_t>","offset":"0x58"},"PrimvarToUVIndex":{"type":"uint8_t>","offset":"0x68"}},"functions":{}}

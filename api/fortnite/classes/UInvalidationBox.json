@@ -1,0 +1,1 @@
+{"name":"UInvalidationBox","parent":"UContentWidget","size":"0x1d0","members":{"pad_180":{"type":"uint8_t","offset":"0x180"},"bCanCache":{"type":"bool","offset":"0x1b8"},"pad_1b9":{"type":"uint8_t","offset":"0x1b9"}},"functions":{}}

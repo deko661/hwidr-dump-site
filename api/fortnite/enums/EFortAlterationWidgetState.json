@@ -1,0 +1,1 @@
+{"name":"EFortAlterationWidgetState","values":{"Normal":"3","Evolution":"1","Instant":"2"},"content":"// Enum /Script/FortniteUI.EFortAlterationWidgetState\nenum class EFortAlterationWidgetState : uint8_t\n{\n\tNormal = 0,\n\tEvolution = 1,\n\tInstant = 2,\n\tNormal = 3,\n};"}

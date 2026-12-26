@@ -1,0 +1,1 @@
+{"name":"EObstacleType","values":{"IncomingSmashable":"0","BlockingDetectedTrap":"1","Count":"2","Melee":"3","AbortMoveAsFailed":"4"},"content":"// Enum /Script/FortniteAI.EObstacleType\nenum class EObstacleType : uint8_t\n{\n\tIncomingSmashable = 0,\n\tBlockingDetectedTrap = 1,\n\tCount = 2,\n\tMelee = 3,\n\tAbortMoveAsFailed = 4,\n};"}

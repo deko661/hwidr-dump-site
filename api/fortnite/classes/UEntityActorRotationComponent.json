@@ -1,0 +1,1 @@
+{"name":"UEntityActorRotationComponent","parent":"UEntityRotationComponent","size":"0x88","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ShadowVar_Rotation":{"type":"struct FRotator","offset":"0x60"},"pad_78":{"type":"uint8_t","offset":"0x78"}},"functions":{}}

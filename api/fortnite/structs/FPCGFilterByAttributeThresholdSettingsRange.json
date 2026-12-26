@@ -1,0 +1,1 @@
+{"name":"FPCGFilterByAttributeThresholdSettingsRange","parent":"FPCGFilterByAttributeThresholdSettings","size":"0x1b0","members":{"bInclusive":{"type":"bool","offset":"0x1a0"},"pad_1a1":{"type":"uint8_t","offset":"0x1a1"}},"functions":{}}

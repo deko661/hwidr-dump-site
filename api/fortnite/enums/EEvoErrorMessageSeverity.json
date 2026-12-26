@@ -1,0 +1,1 @@
+{"name":"EEvoErrorMessageSeverity","values":{"Default":"0","Error":"1","FlagPresent":"2","EFlagStatus_MAX":"3"},"content":"// Enum /Script/FortniteUI.EEvoErrorMessageSeverity\nenum class EEvoErrorMessageSeverity : uint8_t\n{\n\tDefault = 0,\n\tError = 1,\n\tFlagPresent = 2,\n\tEFlagStatus_MAX = 3,\n};"}

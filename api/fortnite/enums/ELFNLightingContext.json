@@ -1,0 +1,1 @@
+{"name":"ELFNLightingContext","values":{"Exterior":"0","Gameplay":"1","ELFNLightingContext_MAX":"2","Other":"4"},"content":"// Enum /Script/LFNBase.ELFNLightingContext\nenum class ELFNLightingContext : uint8_t\n{\n\tExterior = 0,\n\tGameplay = 1,\n\tELFNLightingContext_MAX = 2,\n\tOther = 4,\n};"}

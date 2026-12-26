@@ -1,0 +1,1 @@
+{"name":"F_RecruitmentProgress","parent":"","size":"0x30","members":{"AgentID":{"type":"std::uint8_t","offset":"0x0"},"Version":{"type":"std::int64_t","offset":"0x10"},"CounterID":{"type":"std::uint8_t","offset":"0x18"},"ProgressionEarned":{"type":"std::uint64_t","offset":"0x28"}},"functions":{}}

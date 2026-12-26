@@ -1,0 +1,1 @@
+{"name":"FRigUnit_ToRigSpace_Rotation","parent":"FRigUnit","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Value":{"type":"struct FQuat","offset":"0x10"},"Global":{"type":"struct FQuat","offset":"0x30"}},"functions":{}}

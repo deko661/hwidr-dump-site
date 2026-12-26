@@ -1,0 +1,1 @@
+{"name":"EKeyzoneSelectMode","values":{"Layers":"0","RandomWithRepetition":"1","Num":"2","EKeyzoneSelectMode_MAX":"3"},"content":"// Enum /Script/HarmonixDsp.EKeyzoneSelectMode\nenum class EKeyzoneSelectMode : uint8_t\n{\n\tLayers = 0,\n\tRandomWithRepetition = 1,\n\tNum = 2,\n\tEKeyzoneSelectMode_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"SpatialMetricsQuantityMetricDescriptor","parent":"","size":"0x70","members":{"MetricClass":{"type":"struct FSoftClassPath","offset":"0x0"},"MetricProperties":{"type":"struct FSpatialMetricsMetricProperties","offset":"0x18"},"QuantityProperties":{"type":"struct FSpatialMetricsQuantityProperties","offset":"0x60"}},"functions":{}}

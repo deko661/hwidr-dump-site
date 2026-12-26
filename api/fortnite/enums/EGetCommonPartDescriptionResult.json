@@ -1,0 +1,1 @@
+{"name":"EGetCommonPartDescriptionResult","values":{"Valid":"0","EGetCommonPartDescriptionResult_MAX":"1","None":"2"},"content":"// Enum /Script/AtomRuntime.EGetCommonPartDescriptionResult\nenum class EGetCommonPartDescriptionResult : uint8_t\n{\n\tValid = 0,\n\tEGetCommonPartDescriptionResult_MAX = 1,\n\tNone = 2,\n};"}

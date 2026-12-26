@@ -1,0 +1,1 @@
+{"name":"CrucibleCourseData","parent":"","size":"0x10","members":{"SegmentsData":{"type":"struct TArray<struct FCrucibleSegmentData>","offset":"0x0"}},"functions":{}}

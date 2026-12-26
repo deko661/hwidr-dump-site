@@ -1,0 +1,1 @@
+{"name":"FortMapDiscoverabilityVariant","parent":"","size":"0x38","members":{"CalendarEvent":{"type":"class FString","offset":"0x0"},"DiscoverabilityTexture":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x10"},"LoadedDiscoverabilityTexture":{"type":"class UTexture2D*","offset":"0x30"}},"functions":{}}

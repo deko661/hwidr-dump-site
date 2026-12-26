@@ -1,0 +1,1 @@
+{"name":"EBlueprintableSideEffectTriggerType","values":{"TriggeredAsTarget":"0","EBlueprintableSideEffectTriggerType_MAX":"1","AND":"2"},"content":"// Enum /Script/FortniteGame.EBlueprintableSideEffectTriggerType\nenum class EBlueprintableSideEffectTriggerType : uint8_t\n{\n\tTriggeredAsTarget = 0,\n\tEBlueprintableSideEffectTriggerType_MAX = 1,\n\tAND = 2,\n};"}

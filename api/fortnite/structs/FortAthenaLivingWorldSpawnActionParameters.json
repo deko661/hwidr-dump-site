@@ -1,0 +1,1 @@
+{"name":"FortAthenaLivingWorldSpawnActionParameters","parent":"","size":"0x18","members":{"Class":{"type":"class UFortAthenaLivingWorldSpawnAction*","offset":"0x0"},"Parameters":{"type":"struct FInstancedPropertyBag","offset":"0x8"}},"functions":{}}

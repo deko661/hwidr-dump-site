@@ -1,0 +1,1 @@
+{"name":"EPendingCharacterPartState","values":{"DownloadPending":"0","Applied":"1","Small":"2","EPermutationIconResolutionType_MAX":"3"},"content":"// Enum /Script/FortniteGame.EPendingCharacterPartState\nenum class EPendingCharacterPartState : uint8_t\n{\n\tDownloadPending = 0,\n\tApplied = 1,\n\tSmall = 2,\n\tEPermutationIconResolutionType_MAX = 3,\n};"}

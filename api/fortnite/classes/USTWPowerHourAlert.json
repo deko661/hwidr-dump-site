@@ -1,0 +1,1 @@
+{"name":"USTWPowerHourAlert","parent":"UCommonUserWidget","size":"0x350","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"Title":{"type":"class FText","offset":"0x330"},"Body":{"type":"class FText","offset":"0x340"}},"functions":{}}

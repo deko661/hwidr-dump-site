@@ -1,0 +1,1 @@
+{"name":"F_AkMidiPitchBend","parent":"","size":"0x8","members":{"Type":{"type":"std::uint8_t","offset":"0x0"},"Chan":{"type":"std::uint8_t","offset":"0x1"},"ValueLsb":{"type":"std::uint8_t","offset":"0x2"},"ValueMsb":{"type":"std::uint8_t","offset":"0x3"},"FullValue":{"type":"std::int32_t","offset":"0x4"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EConversationRequirementResult","values":{"Passed":"0","FailedAndHidden":"1","World":"2","Body":"3"},"content":"// Enum /Script/CommonConversationRuntime.EConversationRequirementResult\nenum class EConversationRequirementResult : uint8_t\n{\n\tPassed = 0,\n\tFailedAndHidden = 1,\n\tWorld = 2,\n\tBody = 3,\n};"}

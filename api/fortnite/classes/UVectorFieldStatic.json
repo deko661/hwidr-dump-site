@@ -1,0 +1,1 @@
+{"name":"UVectorFieldStatic","parent":"UVectorField","size":"0xb8","members":{"pad_64":{"type":"uint8_t","offset":"0x64"},"SizeX":{"type":"int32_t","offset":"0x68"},"SizeY":{"type":"int32_t","offset":"0x6c"},"SizeZ":{"type":"int32_t","offset":"0x70"},"bAllowCPUAccess":{"type":"bool","offset":"0x74"},"pad_75":{"type":"uint8_t","offset":"0x75"}},"functions":{}}

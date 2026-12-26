@@ -1,0 +1,1 @@
+{"name":"EQuickHealingRequirementFlags","values":{"Nothing":"0","NeedsShields":"1","Invalid":"2"},"content":"// Enum /Script/FortniteGame.EQuickHealingRequirementFlags\nenum class EQuickHealingRequirementFlags : uint8_t\n{\n\tNothing = 0,\n\tNeedsShields = 1,\n\tInvalid = 2,\n};"}

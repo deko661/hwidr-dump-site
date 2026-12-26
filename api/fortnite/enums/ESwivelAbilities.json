@@ -1,0 +1,1 @@
+{"name":"ESwivelAbilities","values":{"Clockwise":"0","ESwivelAbilities_MAX":"1","ItemSelection":"2"},"content":"// Enum /Script/JunoSwivelPlateRuntime.ESwivelAbilities\nenum class ESwivelAbilities : uint8_t\n{\n\tClockwise = 0,\n\tESwivelAbilities_MAX = 1,\n\tItemSelection = 2,\n};"}

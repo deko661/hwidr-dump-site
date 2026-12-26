@@ -1,0 +1,1 @@
+{"name":"ESequenceTimeUnit","values":{"DisplayRate":"0","ESequenceTimeUnit_MAX":"1","DirectImpact":"2"},"content":"// Enum /Script/SequencerScripting.ESequenceTimeUnit\nenum class ESequenceTimeUnit : uint8_t\n{\n\tDisplayRate = 0,\n\tESequenceTimeUnit_MAX = 1,\n\tDirectImpact = 2,\n};"}

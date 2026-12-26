@@ -1,0 +1,1 @@
+{"name":"EGroomBindingAssetBuildResult","values":{"Succeeded":"0","EGroomBindingAssetBuildResult_MAX":"1","SkeletalMesh":"2"},"content":"// Enum /Script/HairStrandsCore.EGroomBindingAssetBuildResult\nenum class EGroomBindingAssetBuildResult : uint8_t\n{\n\tSucceeded = 0,\n\tEGroomBindingAssetBuildResult_MAX = 1,\n\tSkeletalMesh = 2,\n};"}

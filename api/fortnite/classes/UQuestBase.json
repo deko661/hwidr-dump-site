@@ -1,0 +1,1 @@
+{"name":"UQuestBase","parent":"UObjectiveBase","size":"0x140","members":{"pad_98":{"type":"uint8_t","offset":"0x98"},"OwningManager":{"type":"struct TScriptInterface<class UObject>","offset":"0x110"},"OwningCollection":{"type":"struct TScriptInterface<class UObject>","offset":"0x120"},"pad_130":{"type":"uint8_t","offset":"0x130"}},"functions":{}}

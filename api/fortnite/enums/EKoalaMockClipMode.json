@@ -1,0 +1,1 @@
+{"name":"EKoalaMockClipMode","values":{"None":"0","ShortFailure":"1","LongFailure":"2","EKoalaMockClipMode_MAX":"3"},"content":"// Enum /Script/KoalaUI.EKoalaMockClipMode\nenum class EKoalaMockClipMode : uint8_t\n{\n\tNone = 0,\n\tShortFailure = 1,\n\tLongFailure = 2,\n\tEKoalaMockClipMode_MAX = 3,\n};"}

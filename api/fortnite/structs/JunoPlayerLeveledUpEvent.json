@@ -1,0 +1,1 @@
+{"name":"JunoPlayerLeveledUpEvent","parent":"","size":"0x18","members":{"player":{"type":"class AFortPlayerState*","offset":"0x0"},"RoleTag":{"type":"struct FGameplayTag","offset":"0x8"},"GainedLevels":{"type":"int32_t","offset":"0xc"},"OldLevel":{"type":"int32_t","offset":"0x10"},"NewLevel":{"type":"int32_t","offset":"0x14"}},"functions":{}}

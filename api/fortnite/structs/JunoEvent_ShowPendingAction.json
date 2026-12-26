@@ -1,0 +1,1 @@
+{"name":"JunoEvent_ShowPendingAction","parent":"","size":"0x20","members":{"ActionID":{"type":"class FString","offset":"0x0"},"ActionKind":{"type":"class FString","offset":"0x10"}},"functions":{}}

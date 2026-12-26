@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_Hover","parent":"AFortAthenaMutator","size":"0x340","members":{"pad_2e6":{"type":"uint8_t","offset":"0x2e6"},"GameMsg_Intro":{"type":"struct FAthenaGameMessageData","offset":"0x2f0"},"pad_338":{"type":"uint8_t","offset":"0x338"}},"functions":{}}

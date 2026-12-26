@@ -1,0 +1,1 @@
+{"name":"ServerMigrationAlertData","parent":"","size":"0x18","members":{"SecondsRemainingStart":{"type":"int32_t","offset":"0x0"},"SecondsRemainingEnd":{"type":"int32_t","offset":"0x4"},"TimerHandle":{"type":"struct FTimerHandle","offset":"0x8"}},"functions":{}}

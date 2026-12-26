@@ -1,0 +1,1 @@
+{"name":"CalendarDownload","parent":"","size":"0x20","members":{"CurrentTime":{"type":"struct FDateTime","offset":"0x0"},"CacheIntervalMins":{"type":"double","offset":"0x8"},"Channels":{"type":"uint8_t>","offset":"0x10"}},"functions":{}}

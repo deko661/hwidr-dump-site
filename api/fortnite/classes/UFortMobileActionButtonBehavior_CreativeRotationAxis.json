@@ -1,0 +1,1 @@
+{"name":"UFortMobileActionButtonBehavior_CreativeRotationAxis","parent":"UFortMobileActionButtonBehavior","size":"0x300","members":{"RotateXAxisSprite":{"type":"class UPaperSprite*","offset":"0x2e8"},"RotateYAxisSprite":{"type":"class UPaperSprite*","offset":"0x2f0"},"RotateZAxisSprite":{"type":"class UPaperSprite*","offset":"0x2f8"}},"functions":{}}

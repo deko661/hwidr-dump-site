@@ -1,0 +1,1 @@
+{"name":"UFortGiftingWrapOptionListEntry","parent":"UCommonButtonLegacy","size":"0x1640","members":{"pad_1620":{"type":"uint8_t","offset":"0x1620"},"GiftBoxDefinition":{"type":"class UFortGiftBoxItemDefinition*","offset":"0x1628"},"Image_Gift":{"type":"class UCommonLazyImage*","offset":"0x1630"},"pad_1638":{"type":"uint8_t","offset":"0x1638"}},"functions":{}}

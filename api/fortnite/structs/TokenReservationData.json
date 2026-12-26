@@ -1,0 +1,1 @@
+{"name":"TokenReservationData","parent":"","size":"0x18","members":{"TokenState":{"type":"enum class ETokenState","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"TokenHandle":{"type":"struct FTokenHandle","offset":"0x4"},"pad_c":{"type":"uint8_t","offset":"0xc"},"TokenConsumer":{"type":"class UFortAICombatTokenConsumerComponent*","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"E_ETournamentRosterSlotType","values":{"Team":"0","Bye":"1","ETournamentRosterSlotType_MAX":"2"},"content":"// Object index 18111\n    enum class E_ETournamentRosterSlotType : std::uint8_t\n    {\n        Team = 0,\n        Bye = 1,\n        ETournamentRosterSlotType_MAX = 2,\n    };"}

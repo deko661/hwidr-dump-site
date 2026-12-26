@@ -1,0 +1,1 @@
+{"name":"UFortGameFeatureAction_ReplicationNodeClassMapping","parent":"UGameFeatureAction","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CustomRepNodeClassMappings":{"type":"struct TArray<struct FFortCustomRepNodeClassMapping>","offset":"0x28"}},"functions":{}}

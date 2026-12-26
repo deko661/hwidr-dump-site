@@ -1,0 +1,1 @@
+{"name":"EPilgrimQuickplayState","values":{"Invalid":"0","Pregame":"1","Intro":"2","Outro":"3","EPilgrimQuickplayState_MAX":"4"},"content":"// Enum /Script/PilgrimQPSharedRuntime.EPilgrimQuickplayState\nenum class EPilgrimQuickplayState : uint8_t\n{\n\tInvalid = 0,\n\tPregame = 1,\n\tIntro = 2,\n\tOutro = 3,\n\tEPilgrimQuickplayState_MAX = 4,\n};"}

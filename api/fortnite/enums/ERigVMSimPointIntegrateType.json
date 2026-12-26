@@ -1,0 +1,1 @@
+{"name":"ERigVMSimPointIntegrateType","values":{"Verlet":"0","ERigVMSimPointIntegrateType_MAX":"1","LocalSpace":"2"},"content":"// Enum /Script/RigVM.ERigVMSimPointIntegrateType\nenum class ERigVMSimPointIntegrateType : uint8_t\n{\n\tVerlet = 0,\n\tERigVMSimPointIntegrateType_MAX = 1,\n\tLocalSpace = 2,\n};"}

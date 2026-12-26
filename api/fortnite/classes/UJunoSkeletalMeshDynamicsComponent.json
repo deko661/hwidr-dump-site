@@ -1,0 +1,1 @@
+{"name":"UJunoSkeletalMeshDynamicsComponent","parent":"UGameFrameworkComponent","size":"0x190","members":{"SkeletalMeshReference":{"type":"struct FComponentReference","offset":"0xb8"},"pad_e0":{"type":"uint8_t","offset":"0xe0"}},"functions":{}}

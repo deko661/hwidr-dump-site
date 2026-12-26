@@ -1,0 +1,1 @@
+{"name":"FEntityEasingModifierEaseRequestType","values":{"None":"0","EaseOut":"1","Client":"2","Num":"3"},"content":"// Enum /Script/EntityModifiers.FEntityEasingModifierEaseRequestType\nenum class FEntityEasingModifierEaseRequestType : uint8_t\n{\n\tNone = 0,\n\tEaseOut = 1,\n\tClient = 2,\n\tNum = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FortRangedWeaponSpread","parent":"","size":"0x10","members":{"BulletNum":{"type":"float","offset":"0x0"},"Spread":{"type":"float","offset":"0x4"},"RecoveryTime":{"type":"float","offset":"0x8"},"SpreadExponent":{"type":"float","offset":"0xc"}},"functions":{}}

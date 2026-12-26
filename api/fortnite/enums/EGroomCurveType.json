@@ -1,0 +1,1 @@
+{"name":"EGroomCurveType","values":{"Cubic":"0","VariableOrder":"1","Strands":"2","Meshes":"3"},"content":"// Enum /Script/HairStrandsCore.EGroomCurveType\nenum class EGroomCurveType : uint8_t\n{\n\tCubic = 0,\n\tVariableOrder = 1,\n\tStrands = 2,\n\tMeshes = 3,\n};"}

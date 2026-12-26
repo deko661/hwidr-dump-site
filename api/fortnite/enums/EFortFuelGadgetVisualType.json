@@ -1,0 +1,1 @@
+{"name":"EFortFuelGadgetVisualType","values":{"FuelMeter":"0","Invalid":"1","None":"2","Editor":"3"},"content":"// Enum /Script/FortniteGame.EFortFuelGadgetVisualType\nenum class EFortFuelGadgetVisualType : uint8_t\n{\n\tFuelMeter = 0,\n\tInvalid = 1,\n\tNone = 2,\n\tEditor = 3,\n};"}

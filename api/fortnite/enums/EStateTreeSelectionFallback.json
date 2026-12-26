@@ -1,0 +1,1 @@
+{"name":"EStateTreeSelectionFallback","values":{"None":"2","EStateTreeSelectionFallback_MAX":"1"},"content":"// Enum /Script/StateTreeModule.EStateTreeSelectionFallback\nenum class EStateTreeSelectionFallback : uint8_t\n{\n\tNone = 0,\n\tEStateTreeSelectionFallback_MAX = 1,\n\tNone = 2,\n};"}

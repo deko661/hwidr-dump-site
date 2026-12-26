@@ -1,0 +1,1 @@
+{"name":"EGeometryScriptBooleanOutputSpace","values":{"TargetTransformSpace":"0","SharedTransformSpace":"1","Fixed":"2","Free":"3"},"content":"// Enum /Script/GeometryScriptingCore.EGeometryScriptBooleanOutputSpace\nenum class EGeometryScriptBooleanOutputSpace : uint8_t\n{\n\tTargetTransformSpace = 0,\n\tSharedTransformSpace = 1,\n\tFixed = 2,\n\tFree = 3,\n};"}

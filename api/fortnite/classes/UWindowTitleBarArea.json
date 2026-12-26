@@ -1,0 +1,1 @@
+{"name":"UWindowTitleBarArea","parent":"UContentWidget","size":"0x1d8","members":{"pad_180":{"type":"uint8_t","offset":"0x180"},"bWindowButtonsEnabled":{"type":"bool","offset":"0x1b8"},"bDoubleClickTogglesFullscreen":{"type":"bool","offset":"0x1b9"},"pad_1ba":{"type":"uint8_t","offset":"0x1ba"}},"functions":{}}

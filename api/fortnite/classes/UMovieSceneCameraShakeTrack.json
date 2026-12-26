@@ -1,0 +1,1 @@
+{"name":"UMovieSceneCameraShakeTrack","parent":"UMovieSceneNameableTrack","size":"0x108","members":{"CameraShakeSections":{"type":"struct TArray<class UMovieSceneSection*>","offset":"0xf8"}},"functions":{}}

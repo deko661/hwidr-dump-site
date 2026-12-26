@@ -1,0 +1,1 @@
+{"name":"FJunoAwesomeBiomeTableRow","parent":"FTableRowBase","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"BiomeTag":{"type":"struct FGameplayTag","offset":"0x8"},"Priority":{"type":"int32_t","offset":"0xc"},"WorldCondition":{"type":"struct FWorldConditionQueryDefinition","offset":"0x10"}},"functions":{}}

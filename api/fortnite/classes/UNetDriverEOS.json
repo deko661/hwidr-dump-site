@@ -1,0 +1,1 @@
+{"name":"UNetDriverEOS","parent":"UIpNetDriver","size":"0x780","members":{"pad_6a0":{"type":"uint8_t","offset":"0x6a0"},"bIsPassthrough":{"type":"bool","offset":"0x770"},"bIsUsingP2PSockets":{"type":"bool","offset":"0x771"},"pad_772":{"type":"uint8_t","offset":"0x772"}},"functions":{}}

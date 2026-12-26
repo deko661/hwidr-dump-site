@@ -1,0 +1,1 @@
+{"name":"UFortActorComponent_ToggleState","parent":"UGameFrameworkComponent","size":"0xf0","members":{"OnToggleStateChanged":{"type":"struct FMulticastScriptDelegate","offset":"0xb8"},"bIsToggledOn":{"type":"bool","offset":"0xc8"},"pad_c9":{"type":"uint8_t","offset":"0xc9"},"Tags":{"type":"struct FGameplayTagContainer","offset":"0xd0"}},"functions":{}}

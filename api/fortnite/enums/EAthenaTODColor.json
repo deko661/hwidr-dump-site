@@ -1,0 +1,1 @@
+{"name":"EAthenaTODColor","values":{"NoOverride":"0","White":"1","Green":"2","Yellow":"3","Cyan":"4"},"content":"// Enum /Script/FortniteGame.EAthenaTODColor\nenum class EAthenaTODColor : uint8_t\n{\n\tNoOverride = 0,\n\tWhite = 1,\n\tGreen = 2,\n\tYellow = 3,\n\tCyan = 4,\n};"}

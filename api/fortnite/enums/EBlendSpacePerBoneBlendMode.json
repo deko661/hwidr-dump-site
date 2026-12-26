@@ -1,0 +1,1 @@
+{"name":"EBlendSpacePerBoneBlendMode","values":{"ManualPerBoneOverride":"0","EBlendSpacePerBoneBlendMode_MAX":"1","BM_SOG":"2"},"content":"// Enum /Script/Engine.EBlendSpacePerBoneBlendMode\nenum class EBlendSpacePerBoneBlendMode : uint8_t\n{\n\tManualPerBoneOverride = 0,\n\tEBlendSpacePerBoneBlendMode_MAX = 1,\n\tBM_SOG = 2,\n};"}

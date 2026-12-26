@@ -1,0 +1,1 @@
+{"name":"VehicleExitData","parent":"","size":"0x28","members":{"ExitForceBehavior":{"type":"enum class ETryExitVehicleBehavior","offset":"0x0"},"bDestroyVehicleWhenForced":{"type":"bool","offset":"0x1"},"pad_2":{"type":"uint8_t","offset":"0x2"},"ExitSelectionData":{"type":"struct FVehicleExitLocationSelectionData","offset":"0x8"}},"functions":{}}

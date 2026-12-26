@@ -1,0 +1,1 @@
+{"name":"UPCGMetadataBreakTransformSettings","parent":"UPCGMetadataSettingsBase","size":"0x138","members":{"InputSource":{"type":"struct FPCGAttributePropertyInputSelector","offset":"0x108"}},"functions":{}}

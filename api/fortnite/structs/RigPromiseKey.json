@@ -1,0 +1,1 @@
+{"name":"RigPromiseKey","parent":"","size":"0x14","members":{"ModuleName":{"type":"struct FName","offset":"0x0"},"ID":{"type":"struct FGuid","offset":"0x4"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UDollyFramingCameraNode","parent":"UBaseFramingCameraNode","size":"0x1a0","members":{"CanMoveLaterally":{"type":"struct FBooleanCameraParameter","offset":"0x180"},"CanMoveVertically":{"type":"struct FBooleanCameraParameter","offset":"0x190"}},"functions":{}}

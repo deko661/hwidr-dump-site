@@ -1,0 +1,1 @@
+{"name":"ETriState","values":{"DefaultState":"0","FalseState":"1","AuthorLocation":"2","NamedSubjectLocation":"3"},"content":"// Enum /Script/FortniteGame.ETriState\nenum class ETriState : uint8_t\n{\n\tDefaultState = 0,\n\tFalseState = 1,\n\tAuthorLocation = 2,\n\tNamedSubjectLocation = 3,\n};"}

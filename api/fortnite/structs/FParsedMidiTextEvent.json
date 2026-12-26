@@ -1,0 +1,1 @@
+{"name":"FParsedMidiTextEvent","parent":"FParsedMidiEventBase","size":"0x28","members":{"EventString":{"type":"class FString","offset":"0x8"},"EventPayload":{"type":"struct TArray<class FString>","offset":"0x18"}},"functions":{}}

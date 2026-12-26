@@ -1,0 +1,1 @@
+{"name":"JunoReplicatedPlayerMetadata","parent":"","size":"0x28","members":{"AccountID":{"type":"class FString","offset":"0x0"},"LastPlayed":{"type":"struct FDateTime","offset":"0x10"},"TotalSecondsPlayed":{"type":"uint32_t","offset":"0x18"},"Lives":{"type":"int32_t","offset":"0x1c"},"WorldOwnerGuestReservationExpiration":{"type":"double","offset":"0x20"}},"functions":{}}

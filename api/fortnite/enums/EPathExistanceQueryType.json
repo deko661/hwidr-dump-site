@@ -1,0 +1,1 @@
+{"name":"EPathExistanceQueryType","values":{"NavmeshRaycast2D":"0","RegularPathFinding":"1","Failed":"2","RequestSuccessful":"3"},"content":"// Enum /Script/AIModule.EPathExistanceQueryType\nenum class EPathExistanceQueryType : uint8_t\n{\n\tNavmeshRaycast2D = 0,\n\tRegularPathFinding = 1,\n\tFailed = 2,\n\tRequestSuccessful = 3,\n};"}

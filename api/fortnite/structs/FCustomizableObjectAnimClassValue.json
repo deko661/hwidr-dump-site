@@ -1,0 +1,1 @@
+{"name":"FCustomizableObjectAnimClassValue","parent":"FCustomizableObjectValueBase","size":"0x18","members":{"Value":{"type":"class UAnimInstance*","offset":"0x10"}},"functions":{}}

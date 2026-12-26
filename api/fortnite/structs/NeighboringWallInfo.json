@@ -1,0 +1,1 @@
+{"name":"NeighboringWallInfo","parent":"","size":"0x18","members":{"NeighboringActor":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x0"},"NeighboringCellIdx":{"type":"struct FBuildingSupportCellIndex","offset":"0x8"},"WallPosition":{"type":"enum class EStructuralWallPosition","offset":"0x14"},"pad_15":{"type":"uint8_t","offset":"0x15"}},"functions":{}}

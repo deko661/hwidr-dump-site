@@ -1,0 +1,1 @@
+{"name":"ESupervisedSettingsValueType","values":{"Boolean":"0","Option":"1","ESupervisedSettingsValueType_MAX":"2","RowUpdate":"4"},"content":"// Enum /Script/OnlineSubsystemMcp.ESupervisedSettingsValueType\nenum class ESupervisedSettingsValueType : uint8_t\n{\n\tBoolean = 0,\n\tOption = 1,\n\tESupervisedSettingsValueType_MAX = 2,\n\tRowUpdate = 4,\n};"}

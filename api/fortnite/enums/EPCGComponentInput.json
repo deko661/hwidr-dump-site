@@ -1,0 +1,1 @@
+{"name":"EPCGComponentInput","values":{"Actor":"0","Other":"1","ByTag":"2","Unknown":"3"},"content":"// Enum /Script/PCG.EPCGComponentInput\nenum class EPCGComponentInput : uint8_t\n{\n\tActor = 0,\n\tOther = 1,\n\tByTag = 2,\n\tUnknown = 3,\n};"}

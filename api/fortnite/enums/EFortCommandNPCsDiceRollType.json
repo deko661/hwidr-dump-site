@@ -1,0 +1,1 @@
+{"name":"EFortCommandNPCsDiceRollType","values":{"Global":"0","EFortCommandNPCsDiceRollType_MAX":"1","InsideLeash":"2"},"content":"// Enum /Script/FortniteAIServer.EFortCommandNPCsDiceRollType\nenum class EFortCommandNPCsDiceRollType : uint8_t\n{\n\tGlobal = 0,\n\tEFortCommandNPCsDiceRollType_MAX = 1,\n\tInsideLeash = 2,\n};"}

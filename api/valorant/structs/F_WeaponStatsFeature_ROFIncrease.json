@@ -1,0 +1,1 @@
+{"name":"F_WeaponStatsFeature_ROFIncrease","parent":"","size":"0x8","members":{"MaxFireRate":{"type":"float","offset":"0x0"},"RampUpTime":{"type":"float","offset":"0x4"}},"functions":{}}

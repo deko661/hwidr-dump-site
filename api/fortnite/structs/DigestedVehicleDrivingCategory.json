@@ -1,0 +1,1 @@
+{"name":"DigestedVehicleDrivingCategory","parent":"","size":"0x128","members":{"Tags":{"type":"struct FGameplayTagContainer","offset":"0x0"},"VehicleDriving":{"type":"struct FDigestedVehicleDriving","offset":"0x20"}},"functions":{}}

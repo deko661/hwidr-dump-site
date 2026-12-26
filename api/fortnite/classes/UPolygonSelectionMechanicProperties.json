@@ -1,0 +1,1 @@
+{"name":"UPolygonSelectionMechanicProperties","parent":"UMeshTopologySelectionMechanicProperties","size":"0x80","members":{"pad_73":{"type":"uint8_t","offset":"0x73"}},"functions":{}}

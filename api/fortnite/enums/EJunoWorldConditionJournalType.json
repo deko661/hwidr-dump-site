@@ -1,0 +1,1 @@
+{"name":"EJunoWorldConditionJournalType","values":{"Player":"0","EJunoWorldConditionJournalType_MAX":"1","Dynamic":"2"},"content":"// Enum /Script/JunoJournal.EJunoWorldConditionJournalType\nenum class EJunoWorldConditionJournalType : uint8_t\n{\n\tPlayer = 0,\n\tEJunoWorldConditionJournalType_MAX = 1,\n\tDynamic = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ETrackedQuestsStatus","values":{"WaitingForQuests":"0","Clean":"1","ETrackedQuestsStatus_MAX":"2"},"content":"// Enum /Script/FortniteGame.ETrackedQuestsStatus\nenum class ETrackedQuestsStatus : uint8_t\n{\n\tWaitingForQuests = 0,\n\tClean = 1,\n\tETrackedQuestsStatus_MAX = 2,\n};"}

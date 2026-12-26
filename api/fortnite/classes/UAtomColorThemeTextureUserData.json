@@ -1,0 +1,1 @@
+{"name":"UAtomColorThemeTextureUserData","parent":"UAssetUserData","size":"0x58","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ThemeNames":{"type":"struct TArray<struct FName>","offset":"0x28"},"SourceColorThemeLibrary":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x38"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EPoseBuilderDriverMode","values":{"SPR":"0","EPoseBuilderDriverMode_MAX":"1","Groups":"2"},"content":"// Enum /Script/PoseBuilder.EPoseBuilderDriverMode\nenum class EPoseBuilderDriverMode : uint8_t\n{\n\tSPR = 0,\n\tEPoseBuilderDriverMode_MAX = 1,\n\tGroups = 2,\n};"}

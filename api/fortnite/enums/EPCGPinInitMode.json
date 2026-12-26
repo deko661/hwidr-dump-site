@@ -1,0 +1,1 @@
+{"name":"EPCGPinInitMode","values":{"FromInputPins":"0","EPCGPinInitMode_MAX":"1","None":"2"},"content":"// Enum /Script/PCG.EPCGPinInitMode\nenum class EPCGPinInitMode : uint8_t\n{\n\tFromInputPins = 0,\n\tEPCGPinInitMode_MAX = 1,\n\tNone = 2,\n};"}

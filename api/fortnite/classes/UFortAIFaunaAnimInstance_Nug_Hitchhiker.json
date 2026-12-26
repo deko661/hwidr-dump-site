@@ -1,0 +1,1 @@
+{"name":"UFortAIFaunaAnimInstance_Nug_Hitchhiker","parent":"UFortAIFaunaAnimInstance_Nug","size":"0x700","members":{"bIsSwimming":{"type":"bool","offset":"0x6f0"},"bIsHitchhiked":{"type":"bool","offset":"0x6f1"},"pad_6f2":{"type":"uint8_t","offset":"0x6f2"}},"functions":{}}

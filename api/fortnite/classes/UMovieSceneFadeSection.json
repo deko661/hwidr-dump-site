@@ -1,0 +1,1 @@
+{"name":"UMovieSceneFadeSection","parent":"UMovieSceneSection","size":"0x230","members":{"pad_123":{"type":"uint8_t","offset":"0x123"},"FloatCurve":{"type":"struct FMovieSceneFloatChannel","offset":"0x148"},"FadeColor":{"type":"struct FLinearColor","offset":"0x218"},"pad_229":{"type":"uint8_t","offset":"0x229"},"bFadeAudio":{"type":"bool","offset":"0x228"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FRigUnit_HierarchyGetDynamicsParticleCollideWithColliders","parent":"FRigUnit_DynamicsBase","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"DynamicsParticleComponentKey":{"type":"struct FRigComponentKey","offset":"0x8"},"bCollideWithColliders":{"type":"bool","offset":"0x14"},"pad_15":{"type":"uint8_t","offset":"0x15"}},"functions":{}}

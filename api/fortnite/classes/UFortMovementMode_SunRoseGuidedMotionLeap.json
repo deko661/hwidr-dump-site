@@ -1,0 +1,1 @@
+{"name":"UFortMovementMode_SunRoseGuidedMotionLeap","parent":"UFortMovementMode_ExtGuidedMotion","size":"0x638","members":{"pad_62a":{"type":"uint8_t","offset":"0x62a"}},"functions":{}}

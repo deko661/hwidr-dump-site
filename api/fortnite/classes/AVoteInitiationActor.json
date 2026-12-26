@@ -1,0 +1,1 @@
+{"name":"AVoteInitiationActor","parent":"AInfo","size":"0x288","members":{"pad_278":{"type":"uint8_t","offset":"0x278"},"VoteBroadcasterComponent":{"type":"class UVoteBroadcasterComponent*","offset":"0x280"}},"functions":{}}

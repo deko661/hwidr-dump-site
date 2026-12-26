@@ -1,0 +1,1 @@
+{"name":"ECreativePersistenceErrorTypes","values":{"None":"4","LocalOnly":"1","ECreativePersistenceErrorTypes_MAX":"2"},"content":"// Enum /Script/FortniteGame.ECreativePersistenceErrorTypes\nenum class ECreativePersistenceErrorTypes : uint8_t\n{\n\tNone = 0,\n\tLocalOnly = 1,\n\tECreativePersistenceErrorTypes_MAX = 2,\n\tNone = 4,\n};"}

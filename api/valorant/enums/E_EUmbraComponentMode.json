@@ -1,0 +1,1 @@
+{"name":"E_EUmbraComponentMode","values":{"UCM_Auto":"0","UCM_NonOccluder":"1","UCM_Occluder":"2","UCM_MAX":"3"},"content":"// Object index 10375\n    enum class E_EUmbraComponentMode : std::uint8_t\n    {\n        UCM_Auto = 0,\n        UCM_NonOccluder = 1,\n        UCM_Occluder = 2,\n        UCM_MAX = 3,\n    };"}

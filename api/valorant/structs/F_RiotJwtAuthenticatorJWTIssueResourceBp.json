@@ -1,0 +1,1 @@
+{"name":"F_RiotJwtAuthenticatorJWTIssueResourceBp","parent":"","size":"0x20","members":{"Endpoint":{"type":"FString","offset":"0x0"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

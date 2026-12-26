@@ -1,0 +1,1 @@
+{"name":"VideoWidgetPerfControl","values":{"None":"0","ShaderCache":"1","GarbageCollection":"2","CanBeLeader":"8","AlwaysLeader":"9"},"content":"// Enum /Script/EpicMediaVideoWidgetBase.VideoWidgetPerfControl\nenum class VideoWidgetPerfControl : uint8_t\n{\n\tNone = 0,\n\tShaderCache = 1,\n\tGarbageCollection = 2,\n\tCanBeLeader = 8,\n\tAlwaysLeader = 9,\n};"}

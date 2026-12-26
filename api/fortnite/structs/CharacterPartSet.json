@@ -1,0 +1,1 @@
+{"name":"CharacterPartSet","parent":"","size":"0x58","members":{"OwnerTagQuery":{"type":"struct FGameplayTagQuery","offset":"0x0"},"CharacterParts":{"type":"struct TArray<class UCustomCharacterPart*>","offset":"0x48"}},"functions":{}}

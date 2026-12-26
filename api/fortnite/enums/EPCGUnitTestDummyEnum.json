@@ -1,0 +1,1 @@
+{"name":"EPCGUnitTestDummyEnum","values":{"One":"0","Three":"1","Current":"2","Root":"3"},"content":"// Enum /Script/PCG.EPCGUnitTestDummyEnum\nenum class EPCGUnitTestDummyEnum : uint8_t\n{\n\tOne = 0,\n\tThree = 1,\n\tCurrent = 2,\n\tRoot = 3,\n};"}

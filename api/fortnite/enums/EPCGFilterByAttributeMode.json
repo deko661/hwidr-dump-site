@@ -1,0 +1,1 @@
+{"name":"EPCGFilterByAttributeMode","values":{"FilterByExistence":"0","FilterByValueRange":"1","AnyOf":"2","EPCGFilterByAttributeValueMode_MAX":"3"},"content":"// Enum /Script/PCG.EPCGFilterByAttributeMode\nenum class EPCGFilterByAttributeMode : uint8_t\n{\n\tFilterByExistence = 0,\n\tFilterByValueRange = 1,\n\tAnyOf = 2,\n\tEPCGFilterByAttributeValueMode_MAX = 3,\n};"}

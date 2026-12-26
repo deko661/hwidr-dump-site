@@ -1,0 +1,1 @@
+{"name":"UFortPhysicsObjectImpactDamageData","parent":"UDataAsset","size":"0x60","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ImpactDataProperties":{"type":"struct FInstancedStruct","offset":"0x28"},"DelayBeforeNextImpactDamageEvent":{"type":"struct FScalableFloat","offset":"0x38"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ConstraintDescriptionEx","parent":"","size":"0x10","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"AxesFilterOption":{"type":"struct FFilterOptionPerAxis","offset":"0x8"},"pad_b":{"type":"uint8_t","offset":"0xb"}},"functions":{}}

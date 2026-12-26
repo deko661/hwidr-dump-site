@@ -1,0 +1,1 @@
+{"name":"F_SpriteInstanceData","parent":"","size":"0x90","members":{"Transform":{"type":"std::uint8_t","offset":"0x0"},"SourceSprite":{"type":"void*","offset":"0x80"},"VertexColor":{"type":"std::uint8_t","offset":"0x88"},"MaterialIndex":{"type":"std::int32_t","offset":"0x8C"}},"functions":{}}

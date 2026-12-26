@@ -1,0 +1,1 @@
+{"name":"DynamicMeshChangeInfo","parent":"","size":"0x20","members":{"Type":{"type":"enum class EDynamicMeshChangeType","offset":"0x0"},"Flags":{"type":"enum class EDynamicMeshAttributeChangeFlags","offset":"0x1"},"bIsRevertChange":{"type":"bool","offset":"0x2"},"pad_3":{"type":"uint8_t","offset":"0x3"}},"functions":{}}

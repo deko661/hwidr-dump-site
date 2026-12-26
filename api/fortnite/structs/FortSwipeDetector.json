@@ -1,0 +1,1 @@
+{"name":"FortSwipeDetector","parent":"","size":"0xa8","members":{"SwipeThreshold":{"type":"struct FVector2D","offset":"0x0"},"HorizontalSwipeDriftTolerance":{"type":"float","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

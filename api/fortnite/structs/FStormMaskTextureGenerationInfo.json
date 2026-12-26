@@ -1,0 +1,1 @@
+{"name":"FStormMaskTextureGenerationInfo","parent":"FTableRowBase","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CurrentStormTextureSize":{"type":"int32_t","offset":"0x8"},"FutureStormTextureSize":{"type":"int32_t","offset":"0xc"},"BlurRadius":{"type":"int32_t","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortOwnedLlamasBase","parent":"UCommonActivatableWidget","size":"0x4e8","members":{"pad_49c":{"type":"uint8_t","offset":"0x49c"},"OfferEntryBox":{"type":"class UDynamicEntryBox*","offset":"0x4a8"},"pad_4b0":{"type":"uint8_t","offset":"0x4b0"}},"functions":{}}

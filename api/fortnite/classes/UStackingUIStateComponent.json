@@ -1,0 +1,1 @@
+{"name":"UStackingUIStateComponent","parent":"UIStateComponent","size":"0x50","members":{"StackScope":{"type":"enum class EStateChartResourceScope","offset":"0x48"},"bAlwaysRemoveStackingBehavior":{"type":"bool","offset":"0x4c"},"bIsOnStack":{"type":"bool","offset":"0x4d"},"pad_4e":{"type":"uint8_t","offset":"0x4e"}},"functions":{}}

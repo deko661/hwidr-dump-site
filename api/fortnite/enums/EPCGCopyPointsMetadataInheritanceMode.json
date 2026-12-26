@@ -1,0 +1,1 @@
+{"name":"EPCGCopyPointsMetadataInheritanceMode","values":{"SourceFirst":"0","SourceOnly":"1","None":"4","ByIndex":"5"},"content":"// Enum /Script/PCG.EPCGCopyPointsMetadataInheritanceMode\nenum class EPCGCopyPointsMetadataInheritanceMode : uint8_t\n{\n\tSourceFirst = 0,\n\tSourceOnly = 1,\n\tNone = 2,\n\tNone = 4,\n\tByIndex = 5,\n};"}

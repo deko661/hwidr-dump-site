@@ -1,0 +1,1 @@
+{"name":"UFortMenuFlowStep_TryShowSettingsChangeAcknowledgementScreen","parent":"UFortMenuFlowStep_StartupWidget","size":"0x50","members":{"SettingsUpdatedClass":{"type":"class UFortReviewYourSettingsModal*","offset":"0x48"}},"functions":{}}

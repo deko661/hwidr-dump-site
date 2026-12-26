@@ -1,0 +1,1 @@
+{"name":"EChaosPatternAxisMaskFlags","values":{"None":"0","Y":"1","All":"2","Forever":"7","ThroughNextFrame":"8"},"content":"// Enum /Script/ChaosMover.EChaosPatternAxisMaskFlags\nenum class EChaosPatternAxisMaskFlags : uint8_t\n{\n\tNone = 0,\n\tY = 1,\n\tAll = 2,\n\tForever = 7,\n\tThroughNextFrame = 8,\n};"}

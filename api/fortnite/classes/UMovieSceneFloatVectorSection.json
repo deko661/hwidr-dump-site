@@ -1,0 +1,1 @@
+{"name":"UMovieSceneFloatVectorSection","parent":"UMovieSceneSection","size":"0x490","members":{"pad_123":{"type":"uint8_t","offset":"0x123"},"Curves":{"type":"struct FMovieSceneFloatChannel","offset":"0x148"},"pad_218":{"type":"uint8_t","offset":"0x218"},"ChannelsUsed":{"type":"int32_t","offset":"0x488"},"pad_48c":{"type":"uint8_t","offset":"0x48c"}},"functions":{}}

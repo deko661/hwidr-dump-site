@@ -1,0 +1,1 @@
+{"name":"UFortDeathCauseSubsystem","parent":"UWorldSubsystem","size":"0x78","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CompositeDeathCauseData":{"type":"class UFortDeathCauseData*","offset":"0x38"},"CompositeDeathCauseTags":{"type":"struct FGameplayTagContainer","offset":"0x40"},"pad_60":{"type":"uint8_t","offset":"0x60"}},"functions":{}}

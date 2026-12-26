@@ -1,0 +1,1 @@
+{"name":"UMassEntityEQSSpawnPointsGenerator","parent":"UMassEntitySpawnDataGeneratorBase","size":"0x78","members":{"pad_2d":{"type":"uint8_t","offset":"0x2d"},"EQSRequest":{"type":"struct FEQSParametrizedQueryExecutionRequest","offset":"0x30"}},"functions":{}}

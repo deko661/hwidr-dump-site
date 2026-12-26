@@ -1,0 +1,1 @@
+{"name":"PingCommandType","values":{"GoTo":"0","BackToDefault":"1","Revive":"2","Item":"3","Invalid":"4"},"content":"// Enum /Script/FortniteAI.PingCommandType\nenum class PingCommandType : uint8_t\n{\n\tGoTo = 0,\n\tBackToDefault = 1,\n\tRevive = 2,\n\tItem = 3,\n\tInvalid = 4,\n};"}

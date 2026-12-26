@@ -1,0 +1,1 @@
+{"name":"UFortGameStateComponent_MapRegionData","parent":"UFortGameStateComponent_DataBase","size":"0x100","members":{"pad_ca":{"type":"uint8_t","offset":"0xca"},"MapRegionDataRegistryType":{"type":"struct FDataRegistryType","offset":"0xe0"},"pad_e4":{"type":"uint8_t","offset":"0xe4"}},"functions":{}}

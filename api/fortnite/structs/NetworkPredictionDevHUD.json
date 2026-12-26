@@ -1,0 +1,1 @@
+{"name":"NetworkPredictionDevHUD","parent":"","size":"0x28","members":{"HUDName":{"type":"class FString","offset":"0x0"},"Items":{"type":"struct TArray<struct FNetworkPredictionDevHUDItem>","offset":"0x10"},"bRequirePIE":{"type":"bool","offset":"0x20"},"bRequireNotPIE":{"type":"bool","offset":"0x21"},"pad_22":{"type":"uint8_t","offset":"0x22"}},"functions":{}}

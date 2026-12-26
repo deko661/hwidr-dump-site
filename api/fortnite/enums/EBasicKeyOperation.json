@@ -1,0 +1,1 @@
+{"name":"EBasicKeyOperation","values":{"Set":"0","EBasicKeyOperation_MAX":"1","Equal":"2"},"content":"// Enum /Script/AIModule.EBasicKeyOperation\nenum class EBasicKeyOperation : uint8_t\n{\n\tSet = 0,\n\tEBasicKeyOperation_MAX = 1,\n\tEqual = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UJunoQuickbarSlot","parent":"UCommonUserWidget","size":"0x358","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"InventorySlot_Item":{"type":"class UJunoInventorySlot*","offset":"0x340"},"Keybind_Keyboard":{"type":"class UFortKeyBindWidget*","offset":"0x348"},"pad_350":{"type":"uint8_t","offset":"0x350"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortLookStickV2","parent":"UFortMobileActionButton","size":"0x668","members":{"Image_Thumbstick":{"type":"class UImage*","offset":"0x658"},"bUseStickDeltaForLook":{"type":"bool","offset":"0x660"},"pad_661":{"type":"uint8_t","offset":"0x661"},"StickRangeOverride":{"type":"float","offset":"0x664"}},"functions":{}}

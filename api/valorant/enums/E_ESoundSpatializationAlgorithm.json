@@ -1,0 +1,1 @@
+{"name":"E_ESoundSpatializationAlgorithm","values":{"SPATIALIZATION_Default":"0","SPATIALIZATION_HRTF":"1","SPATIALIZATION_MAX":"2"},"content":"// Object index 11146\n    enum class E_ESoundSpatializationAlgorithm : std::uint8_t\n    {\n        SPATIALIZATION_Default = 0,\n        SPATIALIZATION_HRTF = 1,\n        SPATIALIZATION_MAX = 2,\n    };"}

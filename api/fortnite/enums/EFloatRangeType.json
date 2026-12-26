@@ -1,0 +1,1 @@
+{"name":"EFloatRangeType","values":{"Linear":"0","EFloatRangeType_MAX":"1","Disabled":"2"},"content":"// Enum /Script/FortniteGame.EFloatRangeType\nenum class EFloatRangeType : uint8_t\n{\n\tLinear = 0,\n\tEFloatRangeType_MAX = 1,\n\tDisabled = 2,\n};"}

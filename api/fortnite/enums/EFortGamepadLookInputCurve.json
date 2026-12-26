@@ -1,0 +1,1 @@
+{"name":"EFortGamepadLookInputCurve","values":{"Linear":"0","EFortGamepadLookInputCurve_MAX":"1","Passive":"2"},"content":"// Enum /Script/FortniteGame.EFortGamepadLookInputCurve\nenum class EFortGamepadLookInputCurve : uint8_t\n{\n\tLinear = 0,\n\tEFortGamepadLookInputCurve_MAX = 1,\n\tPassive = 2,\n};"}

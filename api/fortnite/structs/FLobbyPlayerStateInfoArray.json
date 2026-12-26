@@ -1,0 +1,1 @@
+{"name":"FLobbyPlayerStateInfoArray","parent":"FFastArraySerializer","size":"0x60","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"Players":{"type":"struct TArray<struct FLobbyPlayerStateActorInfo>","offset":"0x48"},"ParentState":{"type":"class ALobbyBeaconState*","offset":"0x58"}},"functions":{}}

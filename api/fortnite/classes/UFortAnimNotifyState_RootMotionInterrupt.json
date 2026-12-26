@@ -1,0 +1,1 @@
+{"name":"UFortAnimNotifyState_RootMotionInterrupt","parent":"UAnimNotifyState","size":"0x38","members":{"pad_2a":{"type":"uint8_t","offset":"0x2a"},"MontageInterrupt":{"type":"uint8_t","offset":"0x30"},"pad_31":{"type":"uint8_t","offset":"0x31"},"pad_35":{"type":"uint8_t","offset":"0x35"},"bAllowMoveInput":{"type":"bool","offset":"0x34"}},"functions":{}}

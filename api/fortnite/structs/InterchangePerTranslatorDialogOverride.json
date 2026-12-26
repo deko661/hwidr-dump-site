@@ -1,0 +1,1 @@
+{"name":"InterchangePerTranslatorDialogOverride","parent":"","size":"0x28","members":{"Translator":{"type":"uint8_t","offset":"0x0"},"bShowImportDialog":{"type":"bool","offset":"0x20"},"bShowReimportDialog":{"type":"bool","offset":"0x21"},"pad_22":{"type":"uint8_t","offset":"0x22"}},"functions":{}}

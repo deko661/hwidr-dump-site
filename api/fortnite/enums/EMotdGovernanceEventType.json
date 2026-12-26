@@ -1,0 +1,1 @@
+{"name":"EMotdGovernanceEventType","values":{"impression":"0","EMotdGovernanceEventType_MAX":"1","Confirmed":"2"},"content":"// Enum /Script/FortniteUI.EMotdGovernanceEventType\nenum class EMotdGovernanceEventType : uint8_t\n{\n\timpression = 0,\n\tEMotdGovernanceEventType_MAX = 1,\n\tConfirmed = 2,\n};"}

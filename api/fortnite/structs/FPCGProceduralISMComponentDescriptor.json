@@ -1,0 +1,1 @@
+{"name":"FPCGProceduralISMComponentDescriptor","parent":"FProceduralISMComponentDescriptor","size":"0xe0","members":{"pad_c9":{"type":"uint8_t","offset":"0xc9"},"ComponentTags":{"type":"struct TArray<struct FName>","offset":"0xd0"}},"functions":{}}

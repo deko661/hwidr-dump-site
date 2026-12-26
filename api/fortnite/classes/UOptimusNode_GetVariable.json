@@ -1,0 +1,1 @@
+{"name":"UOptimusNode_GetVariable","parent":"UOptimusNode","size":"0xe8","members":{"pad_71":{"type":"uint8_t","offset":"0x71"},"VariableDesc":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0xa0"},"DuplicationInfo":{"type":"struct FOptimusNode_GetVariable_DuplicationInfo","offset":"0xa8"}},"functions":{}}

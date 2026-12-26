@@ -1,0 +1,1 @@
+{"name":"UFortProgressArrowButton_Legacy","parent":"UCommonButtonLegacy","size":"0x1660","members":{"ArrowColor":{"type":"struct FSlateColor","offset":"0x1620"},"HoverColor":{"type":"struct FSlateColor","offset":"0x1634"},"ShadowColor":{"type":"struct FSlateColor","offset":"0x1648"},"pad_165c":{"type":"uint8_t","offset":"0x165c"}},"functions":{}}

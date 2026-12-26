@@ -1,0 +1,1 @@
+{"name":"MusicSequenceSource","parent":"","size":"0x10","members":{"SoundWave":{"type":"class USoundWave*","offset":"0x0"},"RegionStart":{"type":"float","offset":"0x8"},"RegionDuration":{"type":"float","offset":"0xc"}},"functions":{}}

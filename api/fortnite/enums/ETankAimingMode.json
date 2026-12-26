@@ -1,0 +1,1 @@
+{"name":"ETankAimingMode","values":{"CameraRotationNoTrace":"0","CameraTraceFromDistanceScalar":"1","Possessable":"2","ProjectDefault":"3"},"content":"// Enum /Script/TankRuntime.ETankAimingMode\nenum class ETankAimingMode : uint8_t\n{\n\tCameraRotationNoTrace = 0,\n\tCameraTraceFromDistanceScalar = 1,\n\tPossessable = 2,\n\tProjectDefault = 3,\n};"}

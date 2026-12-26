@@ -1,0 +1,1 @@
+{"name":"EMassMovementAction","values":{"Stand":"0","Animate":"1","VertexNormals":"2","ConstantWidth":"3"},"content":"// Enum /Script/MassNavigation.EMassMovementAction\nenum class EMassMovementAction : uint8_t\n{\n\tStand = 0,\n\tAnimate = 1,\n\tVertexNormals = 2,\n\tConstantWidth = 3,\n};"}

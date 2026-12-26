@@ -1,0 +1,1 @@
+{"name":"FortExtractableSpriteCosmeticData","parent":"","size":"0x28","members":{"SpriteName_2_EBAB5167456146669C22A283D486BE0E":{"type":"class FText","offset":"0x0"},"SpriteDescription_4_09064BE043AD1C135097778ADE3305CB":{"type":"class FText","offset":"0x10"},"SpriteIcon_8_03EDE9B44582CFA5975B3589B5C4AB3F":{"type":"class UTexture*","offset":"0x20"}},"functions":{}}

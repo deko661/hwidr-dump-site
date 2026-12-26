@@ -1,0 +1,1 @@
+{"name":"FortLightweightProjectileSpawnModifiers","parent":"","size":"0x10","members":{"Speed":{"type":"float","offset":"0x0"},"GravityScale":{"type":"float","offset":"0x4"},"HitscanDistance":{"type":"float","offset":"0x8"},"Lifetime":{"type":"float","offset":"0xc"}},"functions":{}}

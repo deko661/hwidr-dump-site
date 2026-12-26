@@ -1,0 +1,1 @@
+{"name":"F_AresHeightDifference","parent":"","size":"0x30","members":{"HeightIcon":{"type":"std::uint8_t","offset":"0x0"},"OffsetFromParentIcon":{"type":"std::uint8_t","offset":"0x18"},"HeightDifference":{"type":"float","offset":"0x28"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

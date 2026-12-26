@@ -1,0 +1,1 @@
+{"name":"UJunoConnectivityGraphPFWPersistenceFeatureData","parent":"UJunoBasePFWPersistenceFeatureData","size":"0xb0","members":{"pad_52":{"type":"uint8_t","offset":"0x52"},"SavedConnectivityData":{"type":"struct FSerializableConnectivityGraph_v2","offset":"0x68"}},"functions":{}}

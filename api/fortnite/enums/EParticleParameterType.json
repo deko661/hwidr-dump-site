@@ -1,0 +1,1 @@
+{"name":"EParticleParameterType","values":{"ParticleBool":"0","ParticleVec":"1","ParticleColor":"2","Disabled":"4","PartyVoice":"5"},"content":"// Enum /Script/FortniteGame.EParticleParameterType\nenum class EParticleParameterType : uint8_t\n{\n\tParticleBool = 0,\n\tParticleVec = 1,\n\tParticleColor = 2,\n\tDisabled = 4,\n\tPartyVoice = 5,\n};"}

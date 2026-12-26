@@ -1,0 +1,1 @@
+{"name":"EMinigameTeamListType","values":{"Blocklist":"0","EMinigameTeamListType_MAX":"1","MostRoundWins":"2"},"content":"// Enum /Script/FortniteGame.EMinigameTeamListType\nenum class EMinigameTeamListType : uint8_t\n{\n\tBlocklist = 0,\n\tEMinigameTeamListType_MAX = 1,\n\tMostRoundWins = 2,\n};"}

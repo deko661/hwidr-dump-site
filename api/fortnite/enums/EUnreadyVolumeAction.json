@@ -1,0 +1,1 @@
+{"name":"EUnreadyVolumeAction","values":{"Added":"0","EUnreadyVolumeAction_MAX":"1","On":"2"},"content":"// Enum /Script/SpatialReadiness.EUnreadyVolumeAction\nenum class EUnreadyVolumeAction : uint8_t\n{\n\tAdded = 0,\n\tEUnreadyVolumeAction_MAX = 1,\n\tOn = 2,\n};"}

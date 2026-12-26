@@ -1,0 +1,1 @@
+{"name":"EJunoGetCaveShellInstanceDataResult","values":{"Success":"2","EJunoGetCaveShellInstanceDataResult_MAX":"1"},"content":"// Enum /Script/JunoProceduralWorld.EJunoGetCaveShellInstanceDataResult\nenum class EJunoGetCaveShellInstanceDataResult : uint8_t\n{\n\tSuccess = 0,\n\tEJunoGetCaveShellInstanceDataResult_MAX = 1,\n\tSuccess = 2,\n};"}

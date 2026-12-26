@@ -1,0 +1,1 @@
+{"name":"EFortScriptedActionEnvironment","values":{"FrontEnd":"0","GameClient":"1","EFortScriptedActionEnvironment_MAX":"2","Quest":"4"},"content":"// Enum /Script/FortniteGame.EFortScriptedActionEnvironment\nenum class EFortScriptedActionEnvironment : uint8_t\n{\n\tFrontEnd = 0,\n\tGameClient = 1,\n\tEFortScriptedActionEnvironment_MAX = 2,\n\tQuest = 4,\n};"}

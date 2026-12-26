@@ -1,0 +1,1 @@
+{"name":"UFortSettingMarkup","parent":"UFortSettingMarkupBase","size":"0x88","members":{"pad_64":{"type":"uint8_t","offset":"0x64"},"Description":{"type":"class FText","offset":"0x68"},"EditDependencies":{"type":"struct TArray<class FString>","offset":"0x78"}},"functions":{}}

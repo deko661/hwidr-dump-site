@@ -1,0 +1,1 @@
+{"name":"URockVehicleAbility_DoubleJump","parent":"URockVehicleAbility_Physics","size":"0x170","members":{"pad_110":{"type":"uint8_t","offset":"0x110"},"JumpVelocity":{"type":"struct FRockScalableFloat","offset":"0x138"},"JumpAbility":{"type":"class URockVehicleAbility_Jump*","offset":"0x168"}},"functions":{}}

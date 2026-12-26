@@ -1,0 +1,1 @@
+{"name":"EBeanCharStateLayerMask","values":{"None":"4","Upper":"1","EBeanCharStateLayerMask_MAX":"2"},"content":"// Enum /Script/BeanstalkRuntime.EBeanCharStateLayerMask\nenum class EBeanCharStateLayerMask : uint8_t\n{\n\tNone = 0,\n\tUpper = 1,\n\tEBeanCharStateLayerMask_MAX = 2,\n\tNone = 4,\n};"}

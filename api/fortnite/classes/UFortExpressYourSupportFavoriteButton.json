@@ -1,0 +1,1 @@
+{"name":"UFortExpressYourSupportFavoriteButton","parent":"UFortExpressYourSupportToggleButton","size":"0x1640","members":{"pad_1608":{"type":"uint8_t","offset":"0x1608"},"Activity":{"type":"class UFortGameActivity*","offset":"0x1610"},"pad_1618":{"type":"uint8_t","offset":"0x1618"}},"functions":{}}

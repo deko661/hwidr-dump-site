@@ -1,0 +1,1 @@
+{"name":"UJunoGlobalKnowledgeComponent","parent":"UFortGameStateComponent","size":"0x1e0","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"CurrentWorldKnowledge":{"type":"struct FJunoKnowledgeSaveRecord","offset":"0x160"},"pad_1d8":{"type":"uint8_t","offset":"0x1d8"}},"functions":{}}

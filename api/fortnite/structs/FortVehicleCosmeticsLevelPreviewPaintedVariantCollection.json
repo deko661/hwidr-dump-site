@@ -1,0 +1,1 @@
+{"name":"FortVehicleCosmeticsLevelPreviewPaintedVariantCollection","parent":"","size":"0x18","members":{"PaintedVariants":{"type":"struct TArray<struct FFortVehicleCosmeticsLevelPreviewPaintedVariant>","offset":"0x0"},"PreviewSlotTag":{"type":"struct FGameplayTag","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

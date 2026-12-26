@@ -1,0 +1,1 @@
+{"name":"FortPieSliceSpawnData","parent":"","size":"0xa0","members":{"SpawnDirection":{"type":"struct FScalableFloat","offset":"0x0"},"SpawnDirectionDeviation":{"type":"struct FScalableFloat","offset":"0x28"},"MinSpawnDistanceFromCenter":{"type":"struct FScalableFloat","offset":"0x50"},"MaxSpawnDistanceFromCenter":{"type":"struct FScalableFloat","offset":"0x78"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FMeshNetworkEventStateDataArray","parent":"FFastArraySerializer","size":"0x60","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"OwningLoader":{"type":"class AFortMeshNetworkEventsLoader*","offset":"0x48"},"StateData":{"type":"struct TArray<struct FMeshNetworkEventStateData>","offset":"0x50"}},"functions":{}}

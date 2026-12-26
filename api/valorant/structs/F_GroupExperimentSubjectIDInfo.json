@@ -1,0 +1,1 @@
+{"name":"F_GroupExperimentSubjectIDInfo","parent":"","size":"0x28","members":{"IDType":{"type":"FString","offset":"0x0"},"IDValue":{"type":"FString","offset":"0x10"},"IsHashInput":{"type":"std::uint8_t","offset":"0x20"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

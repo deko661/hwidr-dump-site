@@ -1,0 +1,1 @@
+{"name":"EFortCurveSnapshotEndBehavior","values":{"Hold":"0","SnapToZero":"1","UnDamaged":"2","DamagedAndStatic":"3"},"content":"// Enum /Script/FortniteGame.EFortCurveSnapshotEndBehavior\nenum class EFortCurveSnapshotEndBehavior : uint8_t\n{\n\tHold = 0,\n\tSnapToZero = 1,\n\tUnDamaged = 2,\n\tDamagedAndStatic = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EStateTreeTraceAnalysisStatus","values":{"Started":"0","Cleared":"1","ForceChanged":"2","Default":"3"},"content":"// Enum /Script/StateTreeModule.EStateTreeTraceAnalysisStatus\nenum class EStateTreeTraceAnalysisStatus : uint8_t\n{\n\tStarted = 0,\n\tCleared = 1,\n\tForceChanged = 2,\n\tDefault = 3,\n};"}

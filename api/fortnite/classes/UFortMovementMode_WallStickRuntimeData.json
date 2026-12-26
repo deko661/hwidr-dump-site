@@ -1,0 +1,1 @@
+{"name":"UFortMovementMode_WallStickRuntimeData","parent":"UFortMovementMode_BaseExtRuntimeData","size":"0x220","members":{"pad_4d":{"type":"uint8_t","offset":"0x4d"},"NetSynchedActionWarpPointInfo":{"type":"struct FSynchedActionWarpPointInfo_Replicated","offset":"0x50"},"pad_f0":{"type":"uint8_t","offset":"0xf0"}},"functions":{}}

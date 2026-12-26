@@ -1,0 +1,1 @@
+{"name":"EArcadeWeaponLeaderboardMode","values":{"None":"0","ZeroBuild":"1","Invalid":"2","Slide":"3"},"content":"// Enum /Script/ArcadeWeaponGameplayRuntime.EArcadeWeaponLeaderboardMode\nenum class EArcadeWeaponLeaderboardMode : uint8_t\n{\n\tNone = 0,\n\tZeroBuild = 1,\n\tInvalid = 2,\n\tSlide = 3,\n};"}

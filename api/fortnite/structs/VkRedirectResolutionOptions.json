@@ -1,0 +1,1 @@
+{"name":"VkRedirectResolutionOptions","parent":"","size":"0x18","members":{"bCollapse":{"type":"bool","offset":"0x0"},"bInclusiveMinVersion":{"type":"bool","offset":"0x1"},"bExclusiveMaxVersion":{"type":"bool","offset":"0x2"},"pad_3":{"type":"uint8_t","offset":"0x3"},"SourceObjectPathFilter":{"type":"struct TArray<class FString>","offset":"0x8"}},"functions":{}}

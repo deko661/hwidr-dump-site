@@ -1,0 +1,1 @@
+{"name":"UFortTournamentRewardItemVM","parent":"UMVVMViewModelBase","size":"0x78","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ItemVM":{"type":"class UFortItemVM*","offset":"0x68"},"bIsGreyedOut":{"type":"bool","offset":"0x70"},"pad_71":{"type":"uint8_t","offset":"0x71"}},"functions":{}}

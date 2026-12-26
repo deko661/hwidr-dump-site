@@ -1,0 +1,1 @@
+{"name":"UBTTask_SetKeyValueRotator","parent":"UBTTask_BlackboardBase","size":"0xc0","members":{"Value":{"type":"struct FValueOrBBKey_Rotator","offset":"0x98"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ExtractablePickupCreationParams","parent":"","size":"0xa0","members":{"ItemEntry":{"type":"struct FFortItemEntry","offset":"0x0"},"Instigator":{"type":"class AActor*","offset":"0x98"}},"functions":{}}

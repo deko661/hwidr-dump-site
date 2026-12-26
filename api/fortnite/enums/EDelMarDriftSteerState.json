@@ -1,0 +1,1 @@
+{"name":"EDelMarDriftSteerState","values":{"None":"0","DriftBoost":"1","EDelMarDriftSteerState_MAX":"2","FIRST_PRESSED":"4"},"content":"// Enum /Script/DelMarUI.EDelMarDriftSteerState\nenum class EDelMarDriftSteerState : uint8_t\n{\n\tNone = 0,\n\tDriftBoost = 1,\n\tEDelMarDriftSteerState_MAX = 2,\n\tFIRST_PRESSED = 4,\n};"}

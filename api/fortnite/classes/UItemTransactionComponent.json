@@ -1,0 +1,1 @@
+{"name":"UItemTransactionComponent","parent":"UActorComponent","size":"0xf8","members":{"OnTransactionComplete":{"type":"struct FMulticastScriptDelegate","offset":"0xb8"},"TransactionData":{"type":"struct FSoftDataRegistryOrTable","offset":"0xc8"}},"functions":{}}

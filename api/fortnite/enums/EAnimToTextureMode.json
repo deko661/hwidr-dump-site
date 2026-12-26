@@ -1,0 +1,1 @@
+{"name":"EAnimToTextureMode","values":{"Vertex":"0","EAnimToTextureMode_MAX":"1","One":"2"},"content":"// Enum /Script/AnimToTexture.EAnimToTextureMode\nenum class EAnimToTextureMode : uint8_t\n{\n\tVertex = 0,\n\tEAnimToTextureMode_MAX = 1,\n\tOne = 2,\n};"}

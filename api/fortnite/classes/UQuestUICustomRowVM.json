@@ -1,0 +1,1 @@
+{"name":"UQuestUICustomRowVM","parent":"UQuestUIBaseContentVM","size":"0xe8","members":{"pad_a9":{"type":"uint8_t","offset":"0xa9"},"OrderedContentVMs":{"type":"struct TArray<class UQuestUIBaseContentVM*>","offset":"0xb0"},"CustomEntryWidgetOverride":{"type":"class UUserWidget*","offset":"0xc0"},"SelectionWidgetOverride":{"type":"uint8_t","offset":"0xc8"}},"functions":{}}

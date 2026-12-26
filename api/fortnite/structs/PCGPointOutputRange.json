@@ -1,0 +1,1 @@
+{"name":"PCGPointOutputRange","parent":"","size":"0x10","members":{"PointData":{"type":"class UPCGBasePointData*","offset":"0x0"},"RangeStartIndex":{"type":"int32_t","offset":"0x8"},"RangeSize":{"type":"int32_t","offset":"0xc"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FortMissionAlertRecord","parent":"","size":"0x30","members":{"ClaimData":{"type":"struct TArray<struct FFortMissionAlertClaimData>","offset":"0x0"},"PendingMissionAlertRewards":{"type":"struct FMcpLootResult","offset":"0x10"}},"functions":{}}

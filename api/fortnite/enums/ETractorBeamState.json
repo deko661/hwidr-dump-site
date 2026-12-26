@@ -1,0 +1,1 @@
+{"name":"ETractorBeamState","values":{"TBS_Inactive":"0","TBS_Active":"1","None":"2","Spline":"3"},"content":"// Enum /Script/NevadaRuntime.ETractorBeamState\nenum class ETractorBeamState : uint8_t\n{\n\tTBS_Inactive = 0,\n\tTBS_Active = 1,\n\tNone = 2,\n\tSpline = 3,\n};"}

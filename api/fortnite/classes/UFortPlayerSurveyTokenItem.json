@@ -1,0 +1,1 @@
+{"name":"UFortPlayerSurveyTokenItem","parent":"UFortAccountItem","size":"0x120","members":{"pad_106":{"type":"uint8_t","offset":"0x106"},"survey_id":{"type":"class FString","offset":"0x108"},"token_type":{"type":"int32_t","offset":"0x118"},"pad_11c":{"type":"uint8_t","offset":"0x11c"}},"functions":{}}

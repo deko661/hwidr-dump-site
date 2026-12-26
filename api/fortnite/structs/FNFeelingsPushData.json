@@ -1,0 +1,1 @@
+{"name":"FNFeelingsPushData","parent":"","size":"0x30","members":{"FeelingTag":{"type":"struct FGameplayTag","offset":"0x0"},"Value":{"type":"float","offset":"0x4"},"ReasonTags":{"type":"struct FGameplayTagContainer","offset":"0x8"},"Instigator":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x28"}},"functions":{}}

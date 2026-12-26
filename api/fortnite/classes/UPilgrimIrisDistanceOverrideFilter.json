@@ -1,0 +1,1 @@
+{"name":"UPilgrimIrisDistanceOverrideFilter","parent":"UNetObjectFilter","size":"0x78","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Config":{"type":"class UPilgrimIrisDistanceOverrideFilterConfig*","offset":"0x70"}},"functions":{}}

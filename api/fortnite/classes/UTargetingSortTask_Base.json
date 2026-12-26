@@ -1,0 +1,1 @@
+{"name":"UTargetingSortTask_Base","parent":"UTargetingTask","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"pad_29":{"type":"uint8_t","offset":"0x29"},"bAscending":{"type":"bool","offset":"0x28"},"bStableSort":{"type":"bool","offset":"0x28"}},"functions":{}}

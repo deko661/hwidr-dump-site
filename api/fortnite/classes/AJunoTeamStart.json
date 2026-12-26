@@ -1,0 +1,1 @@
+{"name":"AJunoTeamStart","parent":"APlayerStart","size":"0x2d0","members":{"pad_2a4":{"type":"uint8_t","offset":"0x2a4"},"IdentifierTag":{"type":"struct FGameplayTagContainer","offset":"0x2a8"},"CapsuleRadius":{"type":"float","offset":"0x2c8"},"CapsuleHeight":{"type":"float","offset":"0x2cc"}},"functions":{}}

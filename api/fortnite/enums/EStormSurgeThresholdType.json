@@ -1,0 +1,1 @@
+{"name":"EStormSurgeThresholdType","values":{"None":"4","Below":"1","EStormSurgeThresholdType_MAX":"2"},"content":"// Enum /Script/FortniteUI.EStormSurgeThresholdType\nenum class EStormSurgeThresholdType : uint8_t\n{\n\tNone = 0,\n\tBelow = 1,\n\tEStormSurgeThresholdType_MAX = 2,\n\tNone = 4,\n};"}

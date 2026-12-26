@@ -1,0 +1,1 @@
+{"name":"SproutNeighborhoodManagerSaveData","parent":"","size":"0x40","members":{"NeighborhoodId":{"type":"struct FGuid","offset":"0x0"},"MemberList":{"type":"struct TArray<struct FUniqueNetIdRepl>","offset":"0x10"},"Description":{"type":"struct FSproutNeighborhoodDescription","offset":"0x20"}},"functions":{}}

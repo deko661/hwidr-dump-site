@@ -1,0 +1,1 @@
+{"name":"ELevelSaveSpawnContext","values":{"None":"0","ELevelSaveSpawnContext_MAX":"1","Single":"2"},"content":"// Enum /Script/FortniteGame.ELevelSaveSpawnContext\nenum class ELevelSaveSpawnContext : uint8_t\n{\n\tNone = 0,\n\tELevelSaveSpawnContext_MAX = 1,\n\tSingle = 2,\n};"}

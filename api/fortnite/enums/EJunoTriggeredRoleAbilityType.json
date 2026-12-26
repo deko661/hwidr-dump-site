@@ -1,0 +1,1 @@
+{"name":"EJunoTriggeredRoleAbilityType","values":{"Primary":"0","Ultimate":"1","EJunoTriggeredRoleAbilityType_MAX":"2","Single":"4"},"content":"// Enum /Script/JunoPlayerRoles.EJunoTriggeredRoleAbilityType\nenum class EJunoTriggeredRoleAbilityType : uint8_t\n{\n\tPrimary = 0,\n\tUltimate = 1,\n\tEJunoTriggeredRoleAbilityType_MAX = 2,\n\tSingle = 4,\n};"}

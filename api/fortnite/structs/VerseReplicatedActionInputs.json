@@ -1,0 +1,1 @@
+{"name":"VerseReplicatedActionInputs","parent":"","size":"0x18","members":{"InputAction":{"type":"class UInputAction*","offset":"0x0"},"Inputs":{"type":"struct TArray<struct FVerseReplicatedInputEntry>","offset":"0x8"}},"functions":{}}

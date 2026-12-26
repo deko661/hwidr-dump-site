@@ -1,0 +1,1 @@
+{"name":"EJunoPOIEncounterState","values":{"Invalid":"0","PersistentDataReady":"1","Ready":"2","EJunoPOIEncounterState_MAX":"3"},"content":"// Enum /Script/JunoEncountersPOIRuntime.EJunoPOIEncounterState\nenum class EJunoPOIEncounterState : uint8_t\n{\n\tInvalid = 0,\n\tPersistentDataReady = 1,\n\tReady = 2,\n\tEJunoPOIEncounterState_MAX = 3,\n};"}

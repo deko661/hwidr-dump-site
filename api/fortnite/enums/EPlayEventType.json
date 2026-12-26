@@ -1,0 +1,1 @@
+{"name":"EPlayEventType","values":{"None":"0","Zone":"1","PlayerMoves":"2","ActorsPosition":"3","Timecode":"4","EPlayEventType_MAX":"5"},"content":"// Enum /Script/FortniteGame.EPlayEventType\nenum class EPlayEventType : uint8_t\n{\n\tNone = 0,\n\tZone = 1,\n\tPlayerMoves = 2,\n\tActorsPosition = 3,\n\tTimecode = 4,\n\tEPlayEventType_MAX = 5,\n};"}

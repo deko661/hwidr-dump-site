@@ -1,0 +1,1 @@
+{"name":"EMeshVertexPaintVisibilityType","values":{"None":"2","Unoccluded":"1","PolyGroup":"3"},"content":"// Enum /Script/MeshModelingTools.EMeshVertexPaintVisibilityType\nenum class EMeshVertexPaintVisibilityType : uint8_t\n{\n\tNone = 0,\n\tUnoccluded = 1,\n\tNone = 2,\n\tPolyGroup = 3,\n};"}

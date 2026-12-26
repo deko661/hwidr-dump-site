@@ -1,0 +1,1 @@
+{"name":"U_RiotVoiceChatStateResourceViewModel","parent":"","size":"0x78","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"bConnected":{"type":"std::uint8_t","offset":"0x70"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetConnected":{"offset":"","flags":""},"SetConnected":{"offset":"","flags":""},"UpdateViewModel":{"offset":"","flags":""}}}

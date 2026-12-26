@@ -1,0 +1,1 @@
+{"name":"UDualWieldableChooserData","parent":"UFortItemChooserData","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"bPlaySecondaryTargeting":{"type":"bool","offset":"0x28"},"bPlayPrimaryTargeting":{"type":"bool","offset":"0x29"},"bIsRelaxedLevel1":{"type":"bool","offset":"0x2a"},"pad_2b":{"type":"uint8_t","offset":"0x2b"}},"functions":{}}

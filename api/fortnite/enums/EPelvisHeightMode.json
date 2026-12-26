@@ -1,0 +1,1 @@
+{"name":"EPelvisHeightMode","values":{"AllLegs":"0","FrontPlantedFeetUphill_FrontFeetDownhill":"1","Exact":"2","Clear":"3"},"content":"// Enum /Script/AnimationWarpingRuntime.EPelvisHeightMode\nenum class EPelvisHeightMode : uint8_t\n{\n\tAllLegs = 0,\n\tFrontPlantedFeetUphill_FrontFeetDownhill = 1,\n\tExact = 2,\n\tClear = 3,\n};"}

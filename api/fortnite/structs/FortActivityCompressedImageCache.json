@@ -1,0 +1,1 @@
+{"name":"FortActivityCompressedImageCache","parent":"","size":"0x18","members":{"CompressedImage":{"type":"struct TArray<uint8_t>","offset":"0x0"},"pad_10":{"type":"uint8_t","offset":"0x10"}},"functions":{}}

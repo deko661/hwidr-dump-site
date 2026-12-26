@@ -1,0 +1,1 @@
+{"name":"PerkAvailabilityContainer","parent":"","size":"0x18","members":{"AvailablePerks":{"type":"struct TArray<struct FWeightedAIPerk>","offset":"0x0"},"DesiredPerkCount":{"type":"int32_t","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

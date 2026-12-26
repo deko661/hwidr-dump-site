@@ -1,0 +1,1 @@
+{"name":"ACLVisualFidelityChangeResult","values":{"Dispatched":"0","Failed":"1","Ability":"2","EAbilityTagType_MAX":"3"},"content":"// Enum /Script/ACLPlugin.ACLVisualFidelityChangeResult\nenum class ACLVisualFidelityChangeResult : uint8_t\n{\n\tDispatched = 0,\n\tFailed = 1,\n\tAbility = 2,\n\tEAbilityTagType_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EResetToCachedTargetBehavior","values":{"ResetImmediately":"0","EResetToCachedTargetBehavior_MAX":"1","AuthoredSkeleton":"2"},"content":"// Enum /Script/PhysicsControl.EResetToCachedTargetBehavior\nenum class EResetToCachedTargetBehavior : uint8_t\n{\n\tResetImmediately = 0,\n\tEResetToCachedTargetBehavior_MAX = 1,\n\tAuthoredSkeleton = 2,\n};"}

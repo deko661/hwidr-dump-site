@@ -1,0 +1,1 @@
+{"name":"AFortCurieBGA","parent":"ABuildingGameplayActor","size":"0x948","members":{"CurieComponent":{"type":"class UFortCurieComponent*","offset":"0x940"}},"functions":{}}

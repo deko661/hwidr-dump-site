@@ -1,0 +1,1 @@
+{"name":"E_EIKRigGoalSpace","values":{"Component":"0","Additive":"1","World":"2","EIKRigGoalSpace_MAX":"3"},"content":"// Object index 18718\n    enum class E_EIKRigGoalSpace : std::uint8_t\n    {\n        Component = 0,\n        Additive = 1,\n        World = 2,\n        EIKRigGoalSpace_MAX = 3,\n    };"}

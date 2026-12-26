@@ -1,0 +1,1 @@
+{"name":"UPlaylistUserOptionDAD","parent":"UPlaylistUserOptionEnum","size":"0x1d8","members":{"pad_1c4":{"type":"uint8_t","offset":"0x1c4"},"CreativeUserOptionsListName":{"type":"struct FName","offset":"0x1c8"},"pad_1cc":{"type":"uint8_t","offset":"0x1cc"}},"functions":{}}

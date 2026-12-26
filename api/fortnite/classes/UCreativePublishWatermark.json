@@ -1,0 +1,1 @@
+{"name":"UCreativePublishWatermark","parent":"UFortHUDElementWidget","size":"0x3a0","members":{"Text_CreatorName":{"type":"class UCommonTextBlock*","offset":"0x370"},"Text_Mnemonic":{"type":"class UCommonTextBlock*","offset":"0x378"},"MnemonicVersionFormat":{"type":"class FText","offset":"0x380"},"pad_390":{"type":"uint8_t","offset":"0x390"}},"functions":{}}

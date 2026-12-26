@@ -1,0 +1,1 @@
+{"name":"UMovieSceneLevelVisibilitySection","parent":"UMovieSceneSection","size":"0x160","members":{"pad_123":{"type":"uint8_t","offset":"0x123"},"Visibility":{"type":"enum class ELevelVisibility","offset":"0x148"},"pad_149":{"type":"uint8_t","offset":"0x149"},"LevelNames":{"type":"struct TArray<struct FName>","offset":"0x150"}},"functions":{}}

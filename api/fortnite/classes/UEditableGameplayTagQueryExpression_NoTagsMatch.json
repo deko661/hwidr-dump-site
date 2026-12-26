@@ -1,0 +1,1 @@
+{"name":"UEditableGameplayTagQueryExpression_NoTagsMatch","parent":"UEditableGameplayTagQueryExpression","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Tags":{"type":"struct FGameplayTagContainer","offset":"0x28"}},"functions":{}}

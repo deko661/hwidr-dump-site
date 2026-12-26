@@ -1,0 +1,1 @@
+{"name":"AAtomModelActor","parent":"AActor","size":"0x290","members":{"AtomModel":{"type":"class UAtomModel*","offset":"0x278"},"PrimitiveStyleName":{"type":"class FString","offset":"0x280"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FKMLLevelSetElem","parent":"FKShapeElem","size":"0x48","members":{"pad_16":{"type":"uint8_t","offset":"0x16"},"NNESignedDistanceModelData":{"type":"class UNNEModelData*","offset":"0x38"},"NNEIncorrectZoneModelData":{"type":"class UNNEModelData*","offset":"0x40"}},"functions":{}}

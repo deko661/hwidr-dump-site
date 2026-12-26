@@ -1,0 +1,1 @@
+{"name":"EFortPlayspaceMatchmakingRules","values":{"AllPlaylists":"0","EFortPlayspaceMatchmakingRules_MAX":"1","CustomLogic":"2"},"content":"// Enum /Script/FortniteGame.EFortPlayspaceMatchmakingRules\nenum class EFortPlayspaceMatchmakingRules : uint8_t\n{\n\tAllPlaylists = 0,\n\tEFortPlayspaceMatchmakingRules_MAX = 1,\n\tCustomLogic = 2,\n};"}

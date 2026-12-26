@@ -1,0 +1,1 @@
+{"name":"EJunoVillageChestState","values":{"MissingVillage":"0","Enabled":"1","NoBang":"2","RequestsUrgentQuestNotification":"3"},"content":"// Enum /Script/JunoGameUI.EJunoVillageChestState\nenum class EJunoVillageChestState : uint8_t\n{\n\tMissingVillage = 0,\n\tEnabled = 1,\n\tNoBang = 2,\n\tRequestsUrgentQuestNotification = 3,\n};"}

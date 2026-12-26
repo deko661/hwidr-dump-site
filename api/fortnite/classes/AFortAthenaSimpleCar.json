@@ -1,0 +1,1 @@
+{"name":"AFortAthenaSimpleCar","parent":"AFortAthenaVehicle","size":"0x2060","members":{"pad_2038":{"type":"uint8_t","offset":"0x2038"},"MeshComponent":{"type":"class USkeletalMeshComponent*","offset":"0x2040"},"pad_2048":{"type":"uint8_t","offset":"0x2048"}},"functions":{}}

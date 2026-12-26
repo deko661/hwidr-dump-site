@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_CreativeBlockBuilding","parent":"AFortAthenaMutator_BlockBuilding","size":"0x318","members":{"pad_2f1":{"type":"uint8_t","offset":"0x2f1"},"NoBuildingHUDVisibilityTag":{"type":"struct FGameplayTagContainer","offset":"0x2f8"}},"functions":{}}

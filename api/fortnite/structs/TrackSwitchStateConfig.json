@@ -1,0 +1,1 @@
+{"name":"TrackSwitchStateConfig","parent":"","size":"0x40","members":{"TrackPiece":{"type":"struct FTrackPieceConfig","offset":"0x0"},"SplineConfig1":{"type":"struct FTrackSplineConfig","offset":"0x38"},"SplineConfig2":{"type":"struct FTrackSplineConfig","offset":"0x3b"},"pad_3e":{"type":"uint8_t","offset":"0x3e"}},"functions":{}}

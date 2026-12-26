@@ -1,0 +1,1 @@
+{"name":"JunoWorldTileSaveData_v0","parent":"","size":"0x28","members":{"POISlotMetaDatas":{"type":"uint8_t>","offset":"0x0"},"CaveSurfaceData":{"type":"struct TArray<struct FJunoCaveSurfaceData>","offset":"0x10"},"bIsCaveSurfaceDataValid":{"type":"bool","offset":"0x20"},"pad_21":{"type":"uint8_t","offset":"0x21"}},"functions":{}}

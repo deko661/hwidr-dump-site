@@ -1,0 +1,1 @@
+{"name":"FortInjectedBehaviorEntry","parent":"","size":"0x40","members":{"InjectionTags":{"type":"struct FGameplayTagContainer","offset":"0x0"},"InjectedBehavior":{"type":"uint8_t","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EProjectModifierChannelSourceMode","values":{"VertexColor":"0","EProjectModifierChannelSourceMode_MAX":"1","Linear":"2"},"content":"// Enum /Script/MeshPartition.EProjectModifierChannelSourceMode\nenum class EProjectModifierChannelSourceMode : uint8_t\n{\n\tVertexColor = 0,\n\tEProjectModifierChannelSourceMode_MAX = 1,\n\tLinear = 2,\n};"}

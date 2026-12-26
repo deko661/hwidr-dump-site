@@ -1,0 +1,1 @@
+{"name":"EAnimationStartTimeType","values":{"TimeInSeconds":"0","EAnimationStartTimeType_MAX":"1","Succeeded":"2"},"content":"// Enum /Script/UAFAnimGraph.EAnimationStartTimeType\nenum class EAnimationStartTimeType : uint8_t\n{\n\tTimeInSeconds = 0,\n\tEAnimationStartTimeType_MAX = 1,\n\tSucceeded = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"LocomotionInitiativeRecordedInputEntry","parent":"","size":"0x38","members":{"InputVector":{"type":"struct FVector","offset":"0x0"},"ControlRotation":{"type":"struct FRotator","offset":"0x18"},"Timestamp":{"type":"float","offset":"0x30"},"pad_34":{"type":"uint8_t","offset":"0x34"}},"functions":{}}

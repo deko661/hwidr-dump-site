@@ -1,0 +1,1 @@
+{"name":"RankedSplashModalParams","parent":"","size":"0x30","members":{"ContextPC":{"type":"class APlayerController*","offset":"0x0"},"MessageType":{"type":"enum class EHabaneroAnimatedMessage","offset":"0x8"},"pad_9":{"type":"uint8_t","offset":"0x9"},"CurrentActivityName":{"type":"class FText","offset":"0x10"},"pad_20":{"type":"uint8_t","offset":"0x20"}},"functions":{}}

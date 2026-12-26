@@ -1,0 +1,1 @@
+{"name":"QuartzClockSettings","parent":"","size":"0x20","members":{"TimeSignature":{"type":"struct FQuartzTimeSignature","offset":"0x0"},"bIgnoreLevelChange":{"type":"bool","offset":"0x18"},"pad_19":{"type":"uint8_t","offset":"0x19"}},"functions":{}}

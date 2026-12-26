@@ -1,0 +1,1 @@
+{"name":"EConnectionFieldType","values":{"Planar":"0","Axle":"1","Cardan":"2","Rail":"3","Gear":"4","EConnectionFieldType_MAX":"5"},"content":"// Enum /Script/AtomRuntime.EConnectionFieldType\nenum class EConnectionFieldType : uint8_t\n{\n\tPlanar = 0,\n\tAxle = 1,\n\tCardan = 2,\n\tRail = 3,\n\tGear = 4,\n\tEConnectionFieldType_MAX = 5,\n};"}

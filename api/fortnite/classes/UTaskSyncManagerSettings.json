@@ -1,0 +1,1 @@
+{"name":"UTaskSyncManagerSettings","parent":"UDeveloperSettings","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"RegisteredSyncPoints":{"type":"struct TArray<struct FSyncPointDescription>","offset":"0x30"}},"functions":{}}

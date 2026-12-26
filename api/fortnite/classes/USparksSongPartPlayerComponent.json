@@ -1,0 +1,1 @@
+{"name":"USparksSongPartPlayerComponent","parent":"UControllerComponent","size":"0xd8","members":{"Extenders":{"type":"struct TArray<struct TScriptInterface<class UObject>>","offset":"0xb8"},"pad_c8":{"type":"uint8_t","offset":"0xc8"}},"functions":{}}

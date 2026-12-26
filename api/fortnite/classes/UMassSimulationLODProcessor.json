@@ -1,0 +1,1 @@
+{"name":"UMassSimulationLODProcessor","parent":"UMassProcessor","size":"0x2030","members":{"pad_5e":{"type":"uint8_t","offset":"0x5e"},"bDoAdjustmentFromCount":{"type":"bool","offset":"0x2020"},"pad_2021":{"type":"uint8_t","offset":"0x2021"}},"functions":{}}

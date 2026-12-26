@@ -1,0 +1,1 @@
+{"name":"JunoAIFTUETagQueryPickingConfiguration","parent":"","size":"0x70","members":{"RequiredConditions":{"type":"struct FWorldConditionQueryDefinition","offset":"0x0"},"PossibleFTUEDescriptorTagQuery":{"type":"struct FGameplayTagQuery","offset":"0x28"}},"functions":{}}

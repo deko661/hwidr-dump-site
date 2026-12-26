@@ -1,0 +1,1 @@
+{"name":"ClothingSimulationInstance","parent":"","size":"0x28","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ClothingSimulationInteractor":{"type":"class UClothingSimulationInteractor*","offset":"0x10"},"ClothingSimulationFactory":{"type":"class UClothingSimulationFactory*","offset":"0x18"},"pad_20":{"type":"uint8_t","offset":"0x20"}},"functions":{}}

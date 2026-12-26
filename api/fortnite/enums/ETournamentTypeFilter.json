@@ -1,0 +1,1 @@
+{"name":"ETournamentTypeFilter","values":{"All":"0","FNCS":"1","VictoryCup":"2","ShopCup":"3","ETournamentTypeFilter_MAX":"4"},"content":"// Enum /Script/CompeteUI.ETournamentTypeFilter\nenum class ETournamentTypeFilter : uint8_t\n{\n\tAll = 0,\n\tFNCS = 1,\n\tVictoryCup = 2,\n\tShopCup = 3,\n\tETournamentTypeFilter_MAX = 4,\n};"}

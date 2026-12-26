@@ -1,0 +1,1 @@
+{"name":"JunoInventoryConfig","parent":"","size":"0x18","members":{"InventoryGroupConfigs":{"type":"struct TArray<struct FJunoInventoryGroupConfig>","offset":"0x0"},"GameplayTag":{"type":"struct FGameplayTag","offset":"0x10"},"bIsPersistent":{"type":"bool","offset":"0x14"},"pad_15":{"type":"uint8_t","offset":"0x15"}},"functions":{}}

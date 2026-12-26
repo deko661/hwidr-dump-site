@@ -1,0 +1,1 @@
+{"name":"EChannelSpeakerStyle","values":{"InGame":"0","OutOfClient":"1","EChannelSpeakerStyle_MAX":"2","Pending":"4"},"content":"// Enum /Script/FortniteUI.EChannelSpeakerStyle\nenum class EChannelSpeakerStyle : uint8_t\n{\n\tInGame = 0,\n\tOutOfClient = 1,\n\tEChannelSpeakerStyle_MAX = 2,\n\tPending = 4,\n};"}

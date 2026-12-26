@@ -1,0 +1,1 @@
+{"name":"McpCustomOfferPlayerState","parent":"","size":"0x10","members":{"PlayerOffers":{"type":"struct TArray<struct FMcpCustomOfferPlayerOffer>","offset":"0x0"}},"functions":{}}

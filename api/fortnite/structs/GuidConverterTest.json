@@ -1,0 +1,1 @@
+{"name":"GuidConverterTest","parent":"","size":"0x44","members":{"TestGuid":{"type":"struct FGuid","offset":"0x0"},"TestDocumentedGuid":{"type":"struct FGuid","offset":"0x10"},"TestTypedId":{"type":"struct FGuidConverterTestTypedId","offset":"0x20"},"TestExtendedGuid":{"type":"struct FGuidConverterTestExtendedGuid","offset":"0x30"}},"functions":{}}

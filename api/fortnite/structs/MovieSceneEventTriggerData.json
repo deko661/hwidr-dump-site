@@ -1,0 +1,1 @@
+{"name":"MovieSceneEventTriggerData","parent":"","size":"0x48","members":{"Ptrs":{"type":"struct FMovieSceneEventPtrs","offset":"0x0"},"ObjectBindingID":{"type":"struct FGuid","offset":"0x28"},"pad_38":{"type":"uint8_t","offset":"0x38"}},"functions":{}}

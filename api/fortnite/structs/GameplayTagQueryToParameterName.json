@@ -1,0 +1,1 @@
+{"name":"GameplayTagQueryToParameterName","parent":"","size":"0x58","members":{"TagQuery":{"type":"struct FGameplayTagQuery","offset":"0x0"},"ParameterName":{"type":"class FString","offset":"0x48"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"SproutCanvasElement","parent":"","size":"0x70","members":{"PaletteMeshIndex":{"type":"int32_t","offset":"0x0"},"Color":{"type":"uint32_t","offset":"0x4"},"pad_8":{"type":"uint8_t","offset":"0x8"},"Offset":{"type":"struct FTransform","offset":"0x10"}},"functions":{}}

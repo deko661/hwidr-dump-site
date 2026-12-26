@@ -1,0 +1,1 @@
+{"name":"EJunoPersistenceContainerState","values":{"Uninitialized":"0","RestoreSuccess":"1","CrashServer":"2","Ignore":"3"},"content":"// Enum /Script/JunoPersistence.EJunoPersistenceContainerState\nenum class EJunoPersistenceContainerState : uint8_t\n{\n\tUninitialized = 0,\n\tRestoreSuccess = 1,\n\tCrashServer = 2,\n\tIgnore = 3,\n};"}

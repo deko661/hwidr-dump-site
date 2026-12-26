@@ -1,0 +1,1 @@
+{"name":"AFieldSystemActor","parent":"AActor","size":"0x280","members":{"FieldSystemComponent":{"type":"class UFieldSystemComponent*","offset":"0x278"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"AIPredictionEvent","parent":"","size":"0x18","members":{"Requestor":{"type":"class AActor*","offset":"0x0"},"PredictedActor":{"type":"class AActor*","offset":"0x8"},"pad_10":{"type":"uint8_t","offset":"0x10"}},"functions":{}}

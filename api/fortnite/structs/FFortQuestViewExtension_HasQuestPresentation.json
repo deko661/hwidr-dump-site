@@ -1,0 +1,1 @@
+{"name":"FFortQuestViewExtension_HasQuestPresentation","parent":"FQuestViewExtension_HasQuestPresentation","size":"0x20","members":{"pad_1a":{"type":"uint8_t","offset":"0x1a"}},"functions":{}}

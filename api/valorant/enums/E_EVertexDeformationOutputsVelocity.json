@@ -1,0 +1,1 @@
+{"name":"E_EVertexDeformationOutputsVelocity","values":{"Off":"0","On":"1","Auto":"2","EVertexDeformationOutputsVelocity_MAX":"3"},"content":"// Object index 11346\n    enum class E_EVertexDeformationOutputsVelocity : std::uint8_t\n    {\n        Off = 0,\n        On = 1,\n        Auto = 2,\n        EVertexDeformationOutputsVelocity_MAX = 3,\n    };"}

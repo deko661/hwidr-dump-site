@@ -1,0 +1,1 @@
+{"name":"CurrencyDataWithGiftBox","parent":"","size":"0x10","members":{"GiftBoxCurrencyData":{"type":"struct TArray<struct FCurrencyData>","offset":"0x0"}},"functions":{}}

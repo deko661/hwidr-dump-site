@@ -1,0 +1,1 @@
+{"name":"MediaIOMode","parent":"","size":"0x18","members":{"FrameRate":{"type":"struct FFrameRate","offset":"0x0"},"Resolution":{"type":"struct FIntPoint","offset":"0x8"},"standard":{"type":"enum class EMediaIOStandardType","offset":"0x10"},"DeviceModeIdentifier":{"type":"int32_t","offset":"0x14"}},"functions":{}}

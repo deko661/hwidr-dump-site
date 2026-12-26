@@ -1,0 +1,1 @@
+{"name":"UEnvQueryGenerator_CurrentLocation","parent":"UEnvQueryGenerator_ProjectedPoints","size":"0x98","members":{"QueryContext":{"type":"class UEnvQueryContext*","offset":"0x90"}},"functions":{}}

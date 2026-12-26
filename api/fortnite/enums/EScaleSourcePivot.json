@@ -1,0 +1,1 @@
+{"name":"EScaleSourcePivot","values":{"ComponentOrigin":"0","EScaleSourcePivot_MAX":"1","Spring":"2"},"content":"// Enum /Script/IKRig.EScaleSourcePivot\nenum class EScaleSourcePivot : uint8_t\n{\n\tComponentOrigin = 0,\n\tEScaleSourcePivot_MAX = 1,\n\tSpring = 2,\n};"}

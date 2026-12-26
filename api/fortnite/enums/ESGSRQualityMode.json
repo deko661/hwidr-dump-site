@@ -1,0 +1,1 @@
+{"name":"ESGSRQualityMode","values":{"Unused":"0","Balanced":"1","UltraQuality":"2"},"content":"// Enum /Script/SGSRTUModule.ESGSRQualityMode\nenum class ESGSRQualityMode : uint8_t\n{\n\tUnused = 0,\n\tBalanced = 1,\n\tUltraQuality = 2,\n};"}

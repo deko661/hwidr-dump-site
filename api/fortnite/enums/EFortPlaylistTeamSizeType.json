@@ -1,0 +1,1 @@
+{"name":"EFortPlaylistTeamSizeType","values":{"Solo":"0","Trio":"1","LargeTeam":"2","Default":"4","Creative":"5"},"content":"// Enum /Script/FortniteGame.EFortPlaylistTeamSizeType\nenum class EFortPlaylistTeamSizeType : uint8_t\n{\n\tSolo = 0,\n\tTrio = 1,\n\tLargeTeam = 2,\n\tDefault = 4,\n\tCreative = 5,\n};"}

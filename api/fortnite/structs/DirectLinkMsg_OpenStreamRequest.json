@@ -1,0 +1,1 @@
+{"name":"DirectLinkMsg_OpenStreamRequest","parent":"","size":"0x28","members":{"bRequestFromSource":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"RequestFromStreamPort":{"type":"int32_t","offset":"0x4"},"SourceGuid":{"type":"struct FGuid","offset":"0x8"},"DestinationGuid":{"type":"struct FGuid","offset":"0x18"}},"functions":{}}

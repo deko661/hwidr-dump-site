@@ -1,0 +1,1 @@
+{"name":"U_UIAutomationHelpers","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetFirstWidgetByTag":{"offset":"","flags":""},"GetFirstWidgetByType":{"offset":"","flags":""},"WaitForWidgetByTag":{"offset":"","flags":""},"WaitForWidgetByType":{"offset":"","flags":""}}}

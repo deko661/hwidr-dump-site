@@ -1,0 +1,1 @@
+{"name":"EDistanceMode","values":{"DistItemToContext":"0","DistItemToItemGoalActor":"1","Guard":"2","Count":"3"},"content":"// Enum /Script/FortniteAIServer.EDistanceMode\nenum class EDistanceMode : uint8_t\n{\n\tDistItemToContext = 0,\n\tDistItemToItemGoalActor = 1,\n\tGuard = 2,\n\tCount = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"McpAddItemRequest","parent":"","size":"0x48","members":{"ItemID":{"type":"class FString","offset":"0x0"},"TemplateId":{"type":"class FString","offset":"0x10"},"Quantity":{"type":"int32_t","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"},"Attributes":{"type":"struct FJsonObjectWrapper","offset":"0x28"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ELevelUpIncrementType","values":{"Single":"0","ELevelUpIncrementType_MAX":"1","NoChangeTracking":"2"},"content":"// Enum /Script/FortniteGame.ELevelUpIncrementType\nenum class ELevelUpIncrementType : uint8_t\n{\n\tSingle = 0,\n\tELevelUpIncrementType_MAX = 1,\n\tNoChangeTracking = 2,\n};"}

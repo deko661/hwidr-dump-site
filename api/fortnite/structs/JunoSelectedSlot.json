@@ -1,0 +1,1 @@
+{"name":"JunoSelectedSlot","parent":"","size":"0x40","members":{"Slot":{"type":"struct FJunoSlotIndex","offset":"0x0"},"ForcedRecipe":{"type":"struct FName","offset":"0x8"},"ForcedBuildSaveId":{"type":"struct FGuid","offset":"0xc"},"pad_1c":{"type":"uint8_t","offset":"0x1c"},"Tags":{"type":"struct FGameplayTagContainer","offset":"0x20"}},"functions":{}}

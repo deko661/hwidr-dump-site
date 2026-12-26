@@ -1,0 +1,1 @@
+{"name":"ESharedQuestType","values":{"Solo":"0","SharedFromOther":"1","None":"2","ESeasonPassCategoryLinkType_MAX":"3"},"content":"// Enum /Script/QuestUI.ESharedQuestType\nenum class ESharedQuestType : uint8_t\n{\n\tSolo = 0,\n\tSharedFromOther = 1,\n\tNone = 2,\n\tESeasonPassCategoryLinkType_MAX = 3,\n};"}

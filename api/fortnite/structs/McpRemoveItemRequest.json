@@ -1,0 +1,1 @@
+{"name":"McpRemoveItemRequest","parent":"","size":"0x10","members":{"ItemID":{"type":"class FString","offset":"0x0"}},"functions":{}}

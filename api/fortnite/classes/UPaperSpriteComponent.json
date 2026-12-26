@@ -1,0 +1,1 @@
+{"name":"UPaperSpriteComponent","parent":"UMeshComponent","size":"0x5f0","members":{"pad_5a1":{"type":"uint8_t","offset":"0x5a1"},"SourceSprite":{"type":"class UPaperSprite*","offset":"0x5d0"},"MaterialOverride":{"type":"class UMaterialInterface*","offset":"0x5d8"},"SpriteColor":{"type":"struct FLinearColor","offset":"0x5e0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortEncounterState","values":{"Uninitialized":"0","InitializingRiftManager":"1","Active":"2","Max_None":"6","Low":"4","High":"5"},"content":"// Enum /Script/FortniteAI.EFortEncounterState\nenum class EFortEncounterState : uint8_t\n{\n\tUninitialized = 0,\n\tInitializingRiftManager = 1,\n\tActive = 2,\n\tMax_None = 3,\n\tLow = 4,\n\tHigh = 5,\n\tMax_None = 6,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UAthenaBuiltInEmoteItemVM","parent":"UAthenaItemVM","size":"0xf8","members":{"pad_e8":{"type":"uint8_t","offset":"0xe8"},"OverrideParentItem":{"type":"class UFortItemVM*","offset":"0xf0"}},"functions":{}}

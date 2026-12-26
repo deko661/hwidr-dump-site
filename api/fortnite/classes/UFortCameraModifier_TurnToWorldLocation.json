@@ -1,0 +1,1 @@
+{"name":"UFortCameraModifier_TurnToWorldLocation","parent":"UFortCameraModifier_Custom","size":"0xc0","members":{"pad_4a":{"type":"uint8_t","offset":"0x4a"},"TurnDuration":{"type":"float","offset":"0x80"},"CancelInputThreshold":{"type":"float","offset":"0x84"},"CancelInputGraceTime":{"type":"float","offset":"0x88"},"pad_8c":{"type":"uint8_t","offset":"0x8c"}},"functions":{}}

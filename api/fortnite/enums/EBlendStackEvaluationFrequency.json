@@ -1,0 +1,1 @@
+{"name":"EBlendStackEvaluationFrequency","values":{"OnCreate":"0","EBlendStackEvaluationFrequency_MAX":"1","Local":"2"},"content":"// Enum /Script/UAFAnimNode.EBlendStackEvaluationFrequency\nenum class EBlendStackEvaluationFrequency : uint8_t\n{\n\tOnCreate = 0,\n\tEBlendStackEvaluationFrequency_MAX = 1,\n\tLocal = 2,\n};"}

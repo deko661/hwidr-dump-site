@@ -1,0 +1,1 @@
+{"name":"UJunoCreatureAnimInstance_Rocky","parent":"UJunoCreatureAnimInstance","size":"0x850","members":{"pad_750":{"type":"uint8_t","offset":"0x750"},"PRA_Moving":{"type":"class UProxyAsset*","offset":"0x840"},"PRT_AnimSet":{"type":"class UProxyTable*","offset":"0x848"}},"functions":{}}

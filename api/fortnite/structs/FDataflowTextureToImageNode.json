@@ -1,0 +1,1 @@
+{"name":"FDataflowTextureToImageNode","parent":"FDataflowNode","size":"0x118","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"TextureAsset":{"type":"class UTexture2D*","offset":"0xe8"},"Image":{"type":"struct FDataflowImage","offset":"0xf0"}},"functions":{}}

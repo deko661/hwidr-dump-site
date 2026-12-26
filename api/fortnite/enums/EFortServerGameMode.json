@@ -1,0 +1,1 @@
+{"name":"EFortServerGameMode","values":{"Idle":"0","LobbyPvP":"1","ZonePvE":"2","UseDefault":"4","Thirty":"5"},"content":"// Enum /Script/FortniteGame.EFortServerGameMode\nenum class EFortServerGameMode : uint8_t\n{\n\tIdle = 0,\n\tLobbyPvP = 1,\n\tZonePvE = 2,\n\tUseDefault = 4,\n\tThirty = 5,\n};"}

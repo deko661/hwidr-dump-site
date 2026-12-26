@@ -1,0 +1,1 @@
+{"name":"USocialUserListHeaderEntry","parent":"USocialListEntryBase","size":"0x1650","members":{"pad_1620":{"type":"uint8_t","offset":"0x1620"},"Text_ListName":{"type":"class UTextBlock*","offset":"0x1640"},"Text_NumEntries":{"type":"class UTextBlock*","offset":"0x1648"}},"functions":{}}

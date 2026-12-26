@@ -1,0 +1,1 @@
+{"name":"FFortLimitedAvailabilityBotCosmeticItemSetDataTableRow","parent":"FFortBotCosmeticItemSetDataTableRow","size":"0x50","members":{"StartDate":{"type":"struct FDateTime","offset":"0x40"},"EndDate":{"type":"struct FDateTime","offset":"0x48"}},"functions":{}}

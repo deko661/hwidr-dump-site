@@ -1,0 +1,1 @@
+{"name":"FortSwapItemAndVariantDataSoftRep","parent":"","size":"0x38","members":{"Item":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"CachedItemType":{"type":"enum class EFortItemType","offset":"0x20"},"pad_21":{"type":"uint8_t","offset":"0x21"},"ChannelInfoList":{"type":"struct TArray<struct FMcpVariantChannelInfoSoftRep>","offset":"0x28"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EJunoCaveTheme_DEPRECATED","values":{"Grassland":"0","Tropical":"1","Desert":"2","NotReady":"4","IsACave":"5"},"content":"// Enum /Script/JunoProceduralWorld.EJunoCaveTheme_DEPRECATED\nenum class EJunoCaveTheme_DEPRECATED : uint8_t\n{\n\tGrassland = 0,\n\tTropical = 1,\n\tDesert = 2,\n\tNotReady = 4,\n\tIsACave = 5,\n};"}

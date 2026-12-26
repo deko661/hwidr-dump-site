@@ -1,0 +1,1 @@
+{"name":"FBasicDeviceTrackingInfosPage","parent":"FDeviceTrackingPageBase","size":"0x18","members":{"pad_4":{"type":"uint8_t","offset":"0x4"},"BasicDeviceTrackingInfosPage":{"type":"struct TArray<struct FBasicDeviceTrackingInfo>","offset":"0x8"}},"functions":{}}

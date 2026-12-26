@@ -1,0 +1,1 @@
+{"name":"GeometryScriptUVTriangle","parent":"","size":"0x30","members":{"UV0":{"type":"struct FVector2D","offset":"0x0"},"UV1":{"type":"struct FVector2D","offset":"0x10"},"UV2":{"type":"struct FVector2D","offset":"0x20"}},"functions":{}}

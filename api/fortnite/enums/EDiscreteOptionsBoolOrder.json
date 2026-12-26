@@ -1,0 +1,1 @@
+{"name":"EDiscreteOptionsBoolOrder","values":{"FalseFirst":"0","EDiscreteOptionsBoolOrder_MAX":"1","Landscape":"2"},"content":"// Enum /Script/FortniteUI.EDiscreteOptionsBoolOrder\nenum class EDiscreteOptionsBoolOrder : uint8_t\n{\n\tFalseFirst = 0,\n\tEDiscreteOptionsBoolOrder_MAX = 1,\n\tLandscape = 2,\n};"}

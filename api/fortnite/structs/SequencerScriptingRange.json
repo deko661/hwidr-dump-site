@@ -1,0 +1,1 @@
+{"name":"SequencerScriptingRange","parent":"","size":"0x14","members":{"pad_1":{"type":"uint8_t","offset":"0x1"},"InclusiveStart":{"type":"int32_t","offset":"0x4"},"ExclusiveEnd":{"type":"int32_t","offset":"0x8"},"InternalRate":{"type":"struct FFrameRate","offset":"0xc"},"bHasStart":{"type":"bool","offset":"0x0"},"bHasEnd":{"type":"bool","offset":"0x0"}},"functions":{}}

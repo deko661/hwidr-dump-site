@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionSetMaterialAttributes","parent":"UMaterialExpression","size":"0xd0","members":{"Inputs":{"type":"struct TArray<struct FExpressionInput>","offset":"0xb0"},"AttributeSetTypes":{"type":"struct TArray<struct FGuid>","offset":"0xc0"}},"functions":{}}

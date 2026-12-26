@@ -1,0 +1,1 @@
+{"name":"AFortArenaCamera","parent":"ACineCameraActor","size":"0xae0","members":{"pad_ac0":{"type":"uint8_t","offset":"0xac0"},"pad_ad1":{"type":"uint8_t","offset":"0xad1"},"CameraZone":{"type":"struct FGameplayTag","offset":"0xad4"},"CameraComponentType":{"type":"class UFortSpectatorCameraComponent*","offset":"0xad8"},"bEnabled":{"type":"bool","offset":"0xad0"}},"functions":{}}

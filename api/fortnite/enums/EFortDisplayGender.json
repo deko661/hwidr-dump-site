@@ -1,0 +1,1 @@
+{"name":"EFortDisplayGender","values":{"Unknown":"0","Female":"1","EFortDisplayGender_MAX":"2","None":"4"},"content":"// Enum /Script/FortniteGame.EFortDisplayGender\nenum class EFortDisplayGender : uint8_t\n{\n\tUnknown = 0,\n\tFemale = 1,\n\tEFortDisplayGender_MAX = 2,\n\tNone = 4,\n};"}

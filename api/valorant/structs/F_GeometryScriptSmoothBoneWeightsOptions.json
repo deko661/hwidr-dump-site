@@ -1,0 +1,1 @@
+{"name":"F_GeometryScriptSmoothBoneWeightsOptions","parent":"","size":"0x10","members":{"DistanceWeighingType":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Stiffness":{"type":"float","offset":"0x4"},"MaxInfluences":{"type":"std::int32_t","offset":"0x8"},"VoxelResolution":{"type":"std::int32_t","offset":"0xC"}},"functions":{}}

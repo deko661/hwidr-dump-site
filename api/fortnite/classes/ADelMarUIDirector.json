@@ -1,0 +1,1 @@
+{"name":"ADelMarUIDirector","parent":"ADynamicUIDirectorBase","size":"0x2c0","members":{"DialogHelperClass":{"type":"class UDelMarDialogHelper*","offset":"0x2a8"},"pad_2b0":{"type":"uint8_t","offset":"0x2b0"},"DialogHelper":{"type":"class UDelMarDialogHelper*","offset":"0x2b8"}},"functions":{}}

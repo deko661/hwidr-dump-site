@@ -1,0 +1,1 @@
+{"name":"ERigVMStepMode","values":{"None":"0","Forward":"1","Out":"2","ERigVMStepMode_MAX":"3","Invalid":"4","PinContext":"5","NodeContextButton":"6"},"content":"// Enum /Script/RigVM.ERigVMStepMode\nenum class ERigVMStepMode : uint8_t\n{\n\tNone = 0,\n\tForward = 1,\n\tOut = 2,\n\tERigVMStepMode_MAX = 3,\n\tInvalid = 4,\n\tPinContext = 5,\n\tNodeContextButton = 6,\n};"}

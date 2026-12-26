@@ -1,0 +1,1 @@
+{"name":"UFortCreativeIslandLinkScreenServerBrowser","parent":"UFortCreativeIslandLinkScreen","size":"0x718","members":{"pad_6d0":{"type":"uint8_t","offset":"0x6d0"},"LastSelectedIsland":{"type":"class UFortCreativeIslandLink*","offset":"0x710"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"PCGPointDataCache","parent":"","size":"0x28","members":{"CachedPointData":{"type":"class UPCGBasePointData*","offset":"0x0"},"CachedBoundedPointDataBoxes":{"type":"struct TArray<struct FBox>","offset":"0x8"},"CachedBoundedPointData":{"type":"struct TArray<class UPCGBasePointData*>","offset":"0x18"}},"functions":{}}

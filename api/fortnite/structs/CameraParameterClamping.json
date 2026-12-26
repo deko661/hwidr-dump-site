@@ -1,0 +1,1 @@
+{"name":"CameraParameterClamping","parent":"","size":"0x18","members":{"MinValue":{"type":"double","offset":"0x0"},"MaxValue":{"type":"double","offset":"0x8"},"bClampMin":{"type":"bool","offset":"0x10"},"bClampMax":{"type":"bool","offset":"0x11"},"pad_12":{"type":"uint8_t","offset":"0x12"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EMusicHanldeClockValidity","values":{"ClockValid":"0","EMusicHanldeClockValidity_MAX":"1","No":"2"},"content":"// Enum /Script/MusicEnvironment.EMusicHanldeClockValidity\nenum class EMusicHanldeClockValidity : uint8_t\n{\n\tClockValid = 0,\n\tEMusicHanldeClockValidity_MAX = 1,\n\tNo = 2,\n};"}

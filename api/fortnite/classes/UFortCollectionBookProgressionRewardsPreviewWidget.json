@@ -1,0 +1,1 @@
+{"name":"UFortCollectionBookProgressionRewardsPreviewWidget","parent":"UCommonUserWidget","size":"0x340","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"NextRewardWidget":{"type":"class UFortCollectionBookProgressionRewardWidget*","offset":"0x330"},"NextMajorRewardWidget":{"type":"class UFortCollectionBookProgressionRewardWidget*","offset":"0x338"}},"functions":{}}

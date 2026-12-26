@@ -1,0 +1,1 @@
+{"name":"UFortProgressWidget","parent":"UCommonUserWidget","size":"0x348","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"Text_Title":{"type":"class UCommonTextBlock*","offset":"0x330"},"Text_Description":{"type":"class UCommonTextBlock*","offset":"0x338"},"Image_MainIcon":{"type":"class UImage*","offset":"0x340"}},"functions":{}}

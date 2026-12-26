@@ -1,0 +1,1 @@
+{"name":"FBrightCalmWorldModifierItemUIRow","parent":"FTableRowBase","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ModifierTag":{"type":"struct FGameplayTag","offset":"0x8"},"ItemDefinitionId":{"type":"struct FPrimaryAssetId","offset":"0xc"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

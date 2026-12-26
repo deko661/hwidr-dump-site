@@ -1,0 +1,1 @@
+{"name":"EFortHelpItemType","values":{"Header":"0","Max":"1","Commander":"2","EFortHeroLoadoutPerkType_MAX":"3"},"content":"// Enum /Script/FortniteGame.EFortHelpItemType\nenum class EFortHelpItemType : uint8_t\n{\n\tHeader = 0,\n\tMax = 1,\n\tCommander = 2,\n\tEFortHeroLoadoutPerkType_MAX = 3,\n};"}

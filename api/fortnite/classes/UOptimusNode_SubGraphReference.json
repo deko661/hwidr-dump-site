@@ -1,0 +1,1 @@
+{"name":"UOptimusNode_SubGraphReference","parent":"UOptimusNode","size":"0xb8","members":{"pad_71":{"type":"uint8_t","offset":"0x71"},"SubGraphName":{"type":"struct FName","offset":"0xa0"},"DefaultComponentPin":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0xa4"},"pad_ac":{"type":"uint8_t","offset":"0xac"}},"functions":{}}

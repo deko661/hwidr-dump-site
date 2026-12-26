@@ -1,0 +1,1 @@
+{"name":"UMovieSceneFloatVectorTrack","parent":"UMovieScenePropertyTrack","size":"0x128","members":{"NumChannelsUsed":{"type":"int32_t","offset":"0x120"},"pad_124":{"type":"uint8_t","offset":"0x124"}},"functions":{}}

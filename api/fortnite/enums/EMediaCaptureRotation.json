@@ -1,0 +1,1 @@
+{"name":"EMediaCaptureRotation","values":{"None":"0","CCW90":"1","EMediaCaptureRotation_MAX":"2","RENDER_TARGET":"4"},"content":"// Enum /Script/MediaIOCore.EMediaCaptureRotation\nenum class EMediaCaptureRotation : uint8_t\n{\n\tNone = 0,\n\tCCW90 = 1,\n\tEMediaCaptureRotation_MAX = 2,\n\tRENDER_TARGET = 4,\n};"}

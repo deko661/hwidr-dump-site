@@ -1,0 +1,1 @@
+{"name":"UOptimusGraphDataProvider","parent":"UComputeDataProvider","size":"0x60","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Variables":{"type":"struct TArray<struct FOptimusGraphVariableDescription>","offset":"0x30"},"pad_40":{"type":"uint8_t","offset":"0x40"}},"functions":{}}

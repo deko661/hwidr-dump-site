@@ -1,0 +1,1 @@
+{"name":"UPilgrimSongCatalogItemFilterAvailableOnlyVM","parent":"UPilgrimSongCatalogItemFilterVM","size":"0xb0","members":{"pad_80":{"type":"uint8_t","offset":"0x80"}},"functions":{}}

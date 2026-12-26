@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionSubstrateMetalnessToDiffuseAlbedoF0","parent":"UMaterialExpressionSubstrateUtilityBase","size":"0x128","members":{"BaseColor":{"type":"struct FExpressionInput","offset":"0xb0"},"Metallic":{"type":"struct FExpressionInput","offset":"0xd8"},"Specular":{"type":"struct FExpressionInput","offset":"0x100"}},"functions":{}}

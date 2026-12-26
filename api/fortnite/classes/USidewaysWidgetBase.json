@@ -1,0 +1,1 @@
+{"name":"USidewaysWidgetBase","parent":"UFortHUDElementWidget","size":"0x380","members":{"ReplicatedState":{"type":"class AFortPlayspaceReplicatedState*","offset":"0x370"},"CurrentSidewaysState":{"type":"enum class ESidewaysState","offset":"0x378"},"pad_379":{"type":"uint8_t","offset":"0x379"}},"functions":{}}

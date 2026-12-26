@@ -1,0 +1,1 @@
+{"name":"EGainParamMode","values":{"Linear":"0","EGainParamMode_MAX":"1","Singular":"2"},"content":"// Enum /Script/Engine.EGainParamMode\nenum class EGainParamMode : uint8_t\n{\n\tLinear = 0,\n\tEGainParamMode_MAX = 1,\n\tSingular = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FUAFSystemFactoryAsset_ControlRig","parent":"FUAFSystemFactoryAsset_AnimNode","size":"0x30","members":{"pad_1c":{"type":"uint8_t","offset":"0x1c"},"ControlRigReference":{"type":"struct FControlRigAssetStrongReference","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortActivitySelectAction","values":{"ViewDetails":"0","Count":"1","Normal":"2","Evolution":"3"},"content":"// Enum /Script/FortniteUI.EFortActivitySelectAction\nenum class EFortActivitySelectAction : uint8_t\n{\n\tViewDetails = 0,\n\tCount = 1,\n\tNormal = 2,\n\tEvolution = 3,\n};"}

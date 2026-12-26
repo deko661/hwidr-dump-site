@@ -1,0 +1,1 @@
+{"name":"UJunoBuildingSubCategoryViewModel","parent":"UJunoBuildingCategoryBaseViewModel","size":"0xb8","members":{"CategoryTag":{"type":"struct FGameplayTag","offset":"0xb0"},"pad_b4":{"type":"uint8_t","offset":"0xb4"}},"functions":{}}

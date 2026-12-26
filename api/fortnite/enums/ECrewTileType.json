@@ -1,0 +1,1 @@
+{"name":"ECrewTileType","values":{"None":"0","BattlePass":"1","ProgressiveCosmetic":"2"},"content":"// Enum /Script/FortniteUI.ECrewTileType\nenum class ECrewTileType : uint8_t\n{\n\tNone = 0,\n\tBattlePass = 1,\n\tProgressiveCosmetic = 2,\n};"}

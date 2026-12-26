@@ -1,0 +1,1 @@
+{"name":"UFortMetaDataRegistrySource_MutatorList","parent":"UMetaDataRegistrySource","size":"0xd8","members":{"pad_a0":{"type":"uint8_t","offset":"0xa0"},"TableRules":{"type":"struct FDataRegistrySource_DataTableRules","offset":"0xc8"},"CreatedSourceClass":{"type":"class UFortDataRegistrySource_ScopedCurveTable*","offset":"0xd0"}},"functions":{}}

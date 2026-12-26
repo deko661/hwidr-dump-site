@@ -1,0 +1,1 @@
+{"name":"UEditableCreativeTagQueryExpression_AllExprMatch","parent":"UEditableCreativeTagQueryExpression","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Expressions":{"type":"struct TArray<class UEditableCreativeTagQueryExpression*>","offset":"0x28"}},"functions":{}}

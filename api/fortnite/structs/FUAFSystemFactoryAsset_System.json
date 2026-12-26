@@ -1,0 +1,1 @@
+{"name":"FUAFSystemFactoryAsset_System","parent":"FUAFSystemFactoryAsset","size":"0x10","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"System":{"type":"class UAFSystem*","offset":"0x8"}},"functions":{}}

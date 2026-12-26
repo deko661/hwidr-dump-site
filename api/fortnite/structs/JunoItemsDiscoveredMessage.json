@@ -1,0 +1,1 @@
+{"name":"JunoItemsDiscoveredMessage","parent":"","size":"0x18","members":{"NewItemDefinitions":{"type":"struct TArray<class UItemDefinitionBase*>","offset":"0x0"},"InstigatorPlayerState":{"type":"class AFortPlayerState*","offset":"0x10"}},"functions":{}}

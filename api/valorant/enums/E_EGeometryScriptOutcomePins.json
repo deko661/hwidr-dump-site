@@ -1,0 +1,1 @@
+{"name":"E_EGeometryScriptOutcomePins","values":{"Failure":"0","Success":"1","EGeometryScriptOutcomePins_MAX":"2"},"content":"// Object index 14630\n    enum class E_EGeometryScriptOutcomePins : std::uint8_t\n    {\n        Failure = 0,\n        Success = 1,\n        EGeometryScriptOutcomePins_MAX = 2,\n    };"}

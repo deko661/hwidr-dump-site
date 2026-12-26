@@ -1,0 +1,1 @@
+{"name":"ReloadMontageOverrideEntry","parent":"","size":"0x18","members":{"PlayerReloadMontage":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x0"},"WeaponReloadMontage":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x8"},"BaseReloadDuration":{"type":"uint8_t","offset":"0x10"}},"functions":{}}

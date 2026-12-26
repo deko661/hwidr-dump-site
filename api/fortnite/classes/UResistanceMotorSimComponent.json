@@ -1,0 +1,1 @@
+{"name":"UResistanceMotorSimComponent","parent":"UAudioMotorSimComponent","size":"0x118","members":{"pad_c1":{"type":"uint8_t","offset":"0xc1"},"UpSpeedMaxFriction":{"type":"float","offset":"0xc8"},"MinSpeed":{"type":"float","offset":"0xcc"},"SideSpeedFrictionCurve":{"type":"struct FRuntimeFloatCurve","offset":"0xd0"}},"functions":{}}

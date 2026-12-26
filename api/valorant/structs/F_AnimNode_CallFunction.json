@@ -1,0 +1,1 @@
+{"name":"F_AnimNode_CallFunction","parent":"","size":"0x38","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Source":{"type":"std::uint8_t","offset":"0x10"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"CallSite":{"type":"std::uint8_t","offset":"0x34"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ESparksStreamerStatus","values":{"Idle":"0","Preparing":"1","Ready":"2","Errored":"3"},"content":"// Enum /Script/SparksSongPlayerRuntime.ESparksStreamerStatus\nenum class ESparksStreamerStatus : uint8_t\n{\n\tIdle = 0,\n\tPreparing = 1,\n\tReady = 2,\n\tErrored = 3,\n};"}

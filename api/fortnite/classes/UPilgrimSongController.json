@@ -1,0 +1,1 @@
+{"name":"UPilgrimSongController","parent":"UPlayspaceComponent","size":"0xf0","members":{"MetasoundMixer":{"type":"class UAudioComponent*","offset":"0xb8"},"pad_c0":{"type":"uint8_t","offset":"0xc0"},"PilgrimGameConfig":{"type":"class UPilgrimGameConfig*","offset":"0xe8"}},"functions":{}}

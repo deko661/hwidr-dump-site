@@ -1,0 +1,1 @@
+{"name":"EDeadZoneType","values":{"Axial":"0","UnscaledRadial":"1","Standard":"2","EFOVScalingType_MAX":"3"},"content":"// Enum /Script/EnhancedInput.EDeadZoneType\nenum class EDeadZoneType : uint8_t\n{\n\tAxial = 0,\n\tUnscaledRadial = 1,\n\tStandard = 2,\n\tEFOVScalingType_MAX = 3,\n};"}

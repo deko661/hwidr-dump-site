@@ -1,0 +1,1 @@
+{"name":"FCollectionFaceSelectionInvertDataflowNode","parent":"FDataflowNode","size":"0x110","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"FaceSelection":{"type":"struct FDataflowFaceSelection","offset":"0xe8"}},"functions":{}}

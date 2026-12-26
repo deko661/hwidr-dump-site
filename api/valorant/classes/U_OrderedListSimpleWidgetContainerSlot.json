@@ -1,0 +1,1 @@
+{"name":"U_OrderedListSimpleWidgetContainerSlot","parent":"","size":"0x40","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"OwnerWidget":{"type":"void*","offset":"0x30"},"content":{"type":"void*","offset":"0x38"}},"functions":{}}

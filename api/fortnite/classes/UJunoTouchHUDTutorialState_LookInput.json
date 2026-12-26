@@ -1,0 +1,1 @@
+{"name":"UJunoTouchHUDTutorialState_LookInput","parent":"UJunoTouchHUDTutorialState","size":"0x98","members":{"pad_81":{"type":"uint8_t","offset":"0x81"},"RequiredLookDistance":{"type":"float","offset":"0x90"},"pad_94":{"type":"uint8_t","offset":"0x94"}},"functions":{}}

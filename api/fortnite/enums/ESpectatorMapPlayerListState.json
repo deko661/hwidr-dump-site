@@ -1,0 +1,1 @@
+{"name":"ESpectatorMapPlayerListState","values":{"Default":"0","Eliminated":"1","GameActivity":"2","ESqueegeeDataTypes_MAX":"3"},"content":"// Enum /Script/FortniteUI.ESpectatorMapPlayerListState\nenum class ESpectatorMapPlayerListState : uint8_t\n{\n\tDefault = 0,\n\tEliminated = 1,\n\tGameActivity = 2,\n\tESqueegeeDataTypes_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"F_RiotGraphqlClientGraphQLErrorBp","parent":"","size":"0x38","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Message":{"type":"FString","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

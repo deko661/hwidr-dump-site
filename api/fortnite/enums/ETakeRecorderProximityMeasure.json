@@ -1,0 +1,1 @@
+{"name":"ETakeRecorderProximityMeasure","values":{"TransformToTransform":"0","ETakeRecorderProximityMeasure_MAX":"1","None":"2"},"content":"// Enum /Script/TakesCore.ETakeRecorderProximityMeasure\nenum class ETakeRecorderProximityMeasure : uint8_t\n{\n\tTransformToTransform = 0,\n\tETakeRecorderProximityMeasure_MAX = 1,\n\tNone = 2,\n};"}

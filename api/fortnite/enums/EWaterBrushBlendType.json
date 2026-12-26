@@ -1,0 +1,1 @@
+{"name":"EWaterBrushBlendType","values":{"AlphaBlend":"0","Max":"1","EWaterBrushBlendType_MAX":"2"},"content":"// Enum /Script/Water.EWaterBrushBlendType\nenum class EWaterBrushBlendType : uint8_t\n{\n\tAlphaBlend = 0,\n\tMax = 1,\n\tEWaterBrushBlendType_MAX = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EGameplayGateResult","values":{"Opened":"0","EGameplayGateResult_MAX":"1","ContinueProcessing":"2"},"content":"// Enum /Script/FortniteGame.EGameplayGateResult\nenum class EGameplayGateResult : uint8_t\n{\n\tOpened = 0,\n\tEGameplayGateResult_MAX = 1,\n\tContinueProcessing = 2,\n};"}

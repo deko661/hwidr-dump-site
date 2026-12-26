@@ -1,0 +1,1 @@
+{"name":"UFortScoutDroneCooldownMagnitudeCalculation","parent":"UFortGameplayModMagnitudeCalculation","size":"0x68","members":{"pad_39":{"type":"uint8_t","offset":"0x39"},"MinDroneCooldown":{"type":"struct FScalableFloat","offset":"0x40"}},"functions":{}}

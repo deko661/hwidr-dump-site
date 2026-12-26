@@ -1,0 +1,1 @@
+{"name":"EJobInitialTaskCheck","values":{"Ignore":"2","InitialTaskPending":"1","NoGatingTaskPending":"3"},"content":"// Enum /Script/SproutNativeRuntime.EJobInitialTaskCheck\nenum class EJobInitialTaskCheck : uint8_t\n{\n\tIgnore = 0,\n\tInitialTaskPending = 1,\n\tIgnore = 2,\n\tNoGatingTaskPending = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UPCGCustomKernelDataInterface","parent":"UPCGComputeDataInterface","size":"0xb0","members":{"pad_78":{"type":"uint8_t","offset":"0x78"},"Kernel":{"type":"class UPCGComputeKernel*","offset":"0x80"},"Settings":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x88"},"pad_a8":{"type":"uint8_t","offset":"0xa8"}},"functions":{}}

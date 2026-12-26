@@ -1,0 +1,1 @@
+{"name":"CacheEventTrack","parent":"","size":"0x38","members":{"Name":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Struct":{"type":"class UScriptStruct*","offset":"0x8"},"Timestamps":{"type":"struct TArray<float>","offset":"0x10"},"pad_20":{"type":"uint8_t","offset":"0x20"}},"functions":{}}

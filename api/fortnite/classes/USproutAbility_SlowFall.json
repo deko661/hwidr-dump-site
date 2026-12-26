@@ -1,0 +1,1 @@
+{"name":"USproutAbility_SlowFall","parent":"UFortGameplayAbility","size":"0xb50","members":{"SlowFallMMEClass":{"type":"class USproutMovementMode_SlowFall*","offset":"0xb40"},"pad_b48":{"type":"uint8_t","offset":"0xb48"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UParticleModuleVelocity","parent":"UParticleModuleVelocityBase","size":"0xc8","members":{"pad_31":{"type":"uint8_t","offset":"0x31"},"StartVelocity":{"type":"struct FRawDistributionVector","offset":"0x38"},"StartVelocityRadial":{"type":"struct FRawDistributionFloat","offset":"0x98"}},"functions":{}}

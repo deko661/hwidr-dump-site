@@ -1,0 +1,1 @@
+{"name":"ELiveLinkSourceMode","values":{"Latest":"0","Timecode":"1","Default":"2","Off":"3"},"content":"// Enum /Script/LiveLinkInterface.ELiveLinkSourceMode\nenum class ELiveLinkSourceMode : uint8_t\n{\n\tLatest = 0,\n\tTimecode = 1,\n\tDefault = 2,\n\tOff = 3,\n};"}

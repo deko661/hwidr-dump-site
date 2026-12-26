@@ -1,0 +1,1 @@
+{"name":"EFabricMetasoundMusicEventPriority","values":{"AboveEmotes":"0","EFabricMetasoundMusicEventPriority_MAX":"1","Normal":"2"},"content":"// Enum /Script/FabricRuntime.EFabricMetasoundMusicEventPriority\nenum class EFabricMetasoundMusicEventPriority : uint8_t\n{\n\tAboveEmotes = 0,\n\tEFabricMetasoundMusicEventPriority_MAX = 1,\n\tNormal = 2,\n};"}

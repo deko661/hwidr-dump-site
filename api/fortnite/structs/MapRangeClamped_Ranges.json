@@ -1,0 +1,1 @@
+{"name":"MapRangeClamped_Ranges","parent":"","size":"0x10","members":{"InRangeA":{"type":"float","offset":"0x0"},"InRangeB":{"type":"float","offset":"0x4"},"OutRangeA":{"type":"float","offset":"0x8"},"OutRangeB":{"type":"float","offset":"0xc"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UMovementComp_Tracer","parent":"UMovementComponent","size":"0x128","members":{"pad_11c":{"type":"uint8_t","offset":"0x11c"},"Speed":{"type":"float","offset":"0x120"},"pad_124":{"type":"uint8_t","offset":"0x124"}},"functions":{}}

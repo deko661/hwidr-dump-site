@@ -1,0 +1,1 @@
+{"name":"GameplayEffectAttributeCaptureDefinition","parent":"","size":"0x40","members":{"AttributeToCapture":{"type":"struct FGameplayAttribute","offset":"0x0"},"AttributeSource":{"type":"enum class EGameplayEffectAttributeCaptureSource","offset":"0x38"},"bSnapshot":{"type":"bool","offset":"0x39"},"pad_3a":{"type":"uint8_t","offset":"0x3a"}},"functions":{}}

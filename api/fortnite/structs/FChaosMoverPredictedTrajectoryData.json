@@ -1,0 +1,1 @@
+{"name":"FChaosMoverPredictedTrajectoryData","parent":"FMoverDataStructBase","size":"0x80","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"BaseTransform":{"type":"struct FTransform","offset":"0x10"},"Deltas":{"type":"struct TArray<struct FTrajectorySampleInfo>","offset":"0x70"}},"functions":{}}

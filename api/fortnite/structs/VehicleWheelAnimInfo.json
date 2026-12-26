@@ -1,0 +1,1 @@
+{"name":"VehicleWheelAnimInfo","parent":"","size":"0x18","members":{"WheelRotation":{"type":"struct FRotator","offset":"0x0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"JunoCustomMapElement","parent":"","size":"0x110","members":{"SlateBrush":{"type":"struct FSlateBrush","offset":"0x0"},"WorldLocation":{"type":"struct FVector","offset":"0xb0"},"VisibilityQuery":{"type":"struct FGameplayTagQuery","offset":"0xc8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EAttributeInitLevelSource","values":{"WorldDifficulty":"0","AthenaPlaylist":"1","Scalar":"2","Count":"3"},"content":"// Enum /Script/FortniteGame.EAttributeInitLevelSource\nenum class EAttributeInitLevelSource : uint8_t\n{\n\tWorldDifficulty = 0,\n\tAthenaPlaylist = 1,\n\tScalar = 2,\n\tCount = 3,\n};"}

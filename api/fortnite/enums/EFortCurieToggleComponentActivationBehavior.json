@@ -1,0 +1,1 @@
+{"name":"EFortCurieToggleComponentActivationBehavior","values":{"OnValidAttachment":"0"},"content":"// Enum /Script/FortniteGame.EFortCurieToggleComponentActivationBehavior\nenum class EFortCurieToggleComponentActivationBehavior : uint8_t\n{\n\tOnValidAttachment = 0,\n};"}

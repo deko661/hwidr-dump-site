@@ -1,0 +1,1 @@
+{"name":"EPCGPinStatus","values":{"Normal":"0","Advanced":"1","EPCGPinStatus_MAX":"2"},"content":"// Enum /Script/PCG.EPCGPinStatus\nenum class EPCGPinStatus : uint8_t\n{\n\tNormal = 0,\n\tAdvanced = 1,\n\tEPCGPinStatus_MAX = 2,\n};"}

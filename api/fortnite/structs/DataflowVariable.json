@@ -1,0 +1,1 @@
+{"name":"DataflowVariable","parent":"","size":"0x18","members":{"VariableName":{"type":"struct FName","offset":"0x0"},"Type":{"type":"enum class EPropertyBagPropertyType","offset":"0x4"},"ContainerType":{"type":"enum class EPropertyBagContainerType","offset":"0x5"},"pad_6":{"type":"uint8_t","offset":"0x6"},"Value":{"type":"class FString","offset":"0x8"}},"functions":{}}

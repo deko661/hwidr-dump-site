@@ -1,0 +1,1 @@
+{"name":"OverrideAIBehaviorStateTreeTaskInstanceData","parent":"","size":"0x18","members":{"TargetActor":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x0"},"BehaviorControl":{"type":"int32_t","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"},"UserActor":{"type":"class AActor*","offset":"0x10"}},"functions":{}}

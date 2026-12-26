@@ -1,0 +1,1 @@
+{"name":"ADelMarCreativeUIDirector","parent":"ADynamicUIDirectorBase","size":"0x2c0","members":{"CachedDelMarVehicle":{"type":"class ADelMarVehicle*","offset":"0x2a8"},"CreativeDelMarUI":{"type":"class UDynamicUIScene*","offset":"0x2b0"},"VehicleInAirTag":{"type":"struct FGameplayTag","offset":"0x2b8"},"pad_2bc":{"type":"uint8_t","offset":"0x2bc"}},"functions":{}}

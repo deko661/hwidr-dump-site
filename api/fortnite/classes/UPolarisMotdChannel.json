@@ -1,0 +1,1 @@
+{"name":"UPolarisMotdChannel","parent":"UPolarisChannel","size":"0x178","members":{"pad_50":{"type":"uint8_t","offset":"0x50"},"SelectionVM":{"type":"class UPolarisMotdSelectionVM*","offset":"0x160"},"pad_168":{"type":"uint8_t","offset":"0x168"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ERBFKernelType","values":{"Gaussian":"0","Linear":"1","Quintic":"2","Euclidean":"4","SwingAngle":"5"},"content":"// Enum /Script/RigVM.ERBFKernelType\nenum class ERBFKernelType : uint8_t\n{\n\tGaussian = 0,\n\tLinear = 1,\n\tQuintic = 2,\n\tEuclidean = 4,\n\tSwingAngle = 5,\n};"}

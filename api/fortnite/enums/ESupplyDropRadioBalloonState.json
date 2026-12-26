@@ -1,0 +1,1 @@
+{"name":"ESupplyDropRadioBalloonState","values":{"Invalid":"0","Opened":"1","ESupplyDropRadioBalloonState_MAX":"2"},"content":"// Enum /Script/SupplyDropRadioRuntime.ESupplyDropRadioBalloonState\nenum class ESupplyDropRadioBalloonState : uint8_t\n{\n\tInvalid = 0,\n\tOpened = 1,\n\tESupplyDropRadioBalloonState_MAX = 2,\n};"}

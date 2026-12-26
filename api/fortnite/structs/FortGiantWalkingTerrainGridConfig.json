@@ -1,0 +1,1 @@
+{"name":"FortGiantWalkingTerrainGridConfig","parent":"","size":"0x20","members":{"GridSize":{"type":"float","offset":"0x0"},"GroundTraceHalfHeight":{"type":"float","offset":"0x4"},"AboveLandscapeDiscardHeight":{"type":"float","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"}},"functions":{}}

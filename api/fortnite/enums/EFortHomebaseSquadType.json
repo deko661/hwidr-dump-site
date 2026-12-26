@@ -1,0 +1,1 @@
+{"name":"EFortHomebaseSquadType","values":{"AttributeSquad":"0","DefenderSquad":"1","Max_None":"2","None":"4","LaserTargeted":"5"},"content":"// Enum /Script/FortniteGame.EFortHomebaseSquadType\nenum class EFortHomebaseSquadType : uint8_t\n{\n\tAttributeSquad = 0,\n\tDefenderSquad = 1,\n\tMax_None = 2,\n\tNone = 4,\n\tLaserTargeted = 5,\n};"}

@@ -1,0 +1,1 @@
+{"name":"APCGVolume","parent":"AVolume","size":"0x2c0","members":{"PCGComponent":{"type":"class UPCGComponent*","offset":"0x2b0"},"PCGComponentBase":{"type":"class UPCGComponentBase*","offset":"0x2b8"}},"functions":{}}

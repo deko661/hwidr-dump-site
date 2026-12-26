@@ -1,0 +1,1 @@
+{"name":"ContextualAnimWarpPointCustomParams","parent":"","size":"0x10","members":{"origin":{"type":"struct FName","offset":"0x0"},"bAlongClosestDistance":{"type":"bool","offset":"0x4"},"pad_5":{"type":"uint8_t","offset":"0x5"},"OtherRole":{"type":"struct FName","offset":"0x8"},"Weight":{"type":"float","offset":"0xc"}},"functions":{}}

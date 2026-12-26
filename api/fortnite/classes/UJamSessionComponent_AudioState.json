@@ -1,0 +1,1 @@
+{"name":"UJamSessionComponent_AudioState","parent":"UActorComponent","size":"0xc0","members":{"CurrentKey":{"type":"enum class EMusicKey","offset":"0xb8"},"CurrentMode":{"type":"enum class EMusicKeyMode","offset":"0xb9"},"pad_ba":{"type":"uint8_t","offset":"0xba"},"CurrentTempo":{"type":"int32_t","offset":"0xbc"}},"functions":{}}

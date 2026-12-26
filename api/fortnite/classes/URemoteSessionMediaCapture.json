@@ -1,0 +1,1 @@
+{"name":"URemoteSessionMediaCapture","parent":"UMediaCapture","size":"0x2d0","members":{"pad_68":{"type":"uint8_t","offset":"0x68"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortControllerComponent_NPCMapMarkers","parent":"UFortControllerComponent","size":"0x148","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"Markers":{"type":"struct FFortNPCMapMarkerArray","offset":"0xd8"},"pad_138":{"type":"uint8_t","offset":"0x138"}},"functions":{}}

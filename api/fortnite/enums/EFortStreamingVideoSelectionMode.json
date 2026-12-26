@@ -1,0 +1,1 @@
+{"name":"EFortStreamingVideoSelectionMode","values":{"Priority":"0","Mirror":"1","Point":"2","EPointLightDeviceLightType_MAX":"3"},"content":"// Enum /Script/FortCreativeStreamingComponent.EFortStreamingVideoSelectionMode\nenum class EFortStreamingVideoSelectionMode : uint8_t\n{\n\tPriority = 0,\n\tMirror = 1,\n\tPoint = 2,\n\tEPointLightDeviceLightType_MAX = 3,\n};"}

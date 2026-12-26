@@ -1,0 +1,1 @@
+{"name":"EDelMarRaceSpawnMode","values":{"SpawnAtMostRecentSplinePoint":"0","SpawnAtRaceStart":"1","EDelMarRaceSpawnMode_MAX":"2","None":"4"},"content":"// Enum /Script/DelMarCore.EDelMarRaceSpawnMode\nenum class EDelMarRaceSpawnMode : uint8_t\n{\n\tSpawnAtMostRecentSplinePoint = 0,\n\tSpawnAtRaceStart = 1,\n\tEDelMarRaceSpawnMode_MAX = 2,\n\tNone = 4,\n};"}

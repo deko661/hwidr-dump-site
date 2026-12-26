@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionPerInstanceCustomData3Vector","parent":"UMaterialExpressionExternalCodeBase","size":"0x100","members":{"DefaultValue":{"type":"struct FExpressionInput","offset":"0xc0"},"ConstDefaultValue":{"type":"struct FLinearColor","offset":"0xe8"},"DataIndex":{"type":"uint32_t","offset":"0xf8"},"pad_fc":{"type":"uint8_t","offset":"0xfc"}},"functions":{}}

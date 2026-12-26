@@ -1,0 +1,1 @@
+{"name":"ENiagaraCullProxyMode","values":{"None":"0","ENiagaraCullProxyMode_MAX":"1","Static":"2"},"content":"// Enum /Script/Niagara.ENiagaraCullProxyMode\nenum class ENiagaraCullProxyMode : uint8_t\n{\n\tNone = 0,\n\tENiagaraCullProxyMode_MAX = 1,\n\tStatic = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UFortPayoutInfoEntry","parent":"UCommonUserWidget","size":"0x340","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"Text_Points":{"type":"class UCommonTextBlock*","offset":"0x330"},"Text_PointsLabel":{"type":"class UCommonTextBlock*","offset":"0x338"}},"functions":{}}

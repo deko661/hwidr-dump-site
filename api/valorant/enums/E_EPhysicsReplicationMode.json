@@ -1,0 +1,1 @@
+{"name":"E_EPhysicsReplicationMode","values":{"Default":"0","PredictiveInterpolation":"1","Resimulation":"2","EPhysicsReplicationMode_MAX":"3"},"content":"// Object index 11004\n    enum class E_EPhysicsReplicationMode : std::uint8_t\n    {\n        Default = 0,\n        PredictiveInterpolation = 1,\n        Resimulation = 2,\n        EPhysicsReplicationMode_MAX = 3,\n    };"}

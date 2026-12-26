@@ -1,0 +1,1 @@
+{"name":"ECompositeCoreHoldoutManagement","values":{"None":"0","ECompositeCoreHoldoutManagement_MAX":"1","MovementDirection":"2"},"content":"// Enum /Script/CompositeCore.ECompositeCoreHoldoutManagement\nenum class ECompositeCoreHoldoutManagement : uint8_t\n{\n\tNone = 0,\n\tECompositeCoreHoldoutManagement_MAX = 1,\n\tMovementDirection = 2,\n};"}

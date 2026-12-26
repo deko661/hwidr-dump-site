@@ -1,0 +1,1 @@
+{"name":"EWarEffortFundingStationType","values":{"Final":"0","Choice":"1","World":"2","SpaceBone":"3"},"content":"// Enum /Script/CorruptionGameplayCodeRuntime.EWarEffortFundingStationType\nenum class EWarEffortFundingStationType : uint8_t\n{\n\tFinal = 0,\n\tChoice = 1,\n\tWorld = 2,\n\tSpaceBone = 3,\n};"}

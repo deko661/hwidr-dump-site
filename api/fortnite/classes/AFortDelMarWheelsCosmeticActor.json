@@ -1,0 +1,1 @@
+{"name":"AFortDelMarWheelsCosmeticActor","parent":"AFortDelMarCosmeticActor","size":"0x2b8","members":{"WheelIndex":{"type":"enum class EFortDelMarVehicleWheelIndex","offset":"0x2b0"},"pad_2b1":{"type":"uint8_t","offset":"0x2b1"}},"functions":{}}

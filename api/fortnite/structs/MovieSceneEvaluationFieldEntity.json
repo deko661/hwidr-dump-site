@@ -1,0 +1,1 @@
+{"name":"MovieSceneEvaluationFieldEntity","parent":"","size":"0x10","members":{"Key":{"type":"struct FMovieSceneEvaluationFieldEntityKey","offset":"0x0"},"SharedMetaDataIndex":{"type":"int32_t","offset":"0xc"}},"functions":{}}

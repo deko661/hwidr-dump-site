@@ -1,0 +1,1 @@
+{"name":"FJunoRecyclePartOverrideRow","parent":"FTableRowBase","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"MainFormulaName":{"type":"struct FName","offset":"0x8"},"PartTag":{"type":"struct FGameplayTag","offset":"0xc"},"Ingredient":{"type":"struct FSoftItemAndCount","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ESceneTransitionType","values":{"NoTransition":"0","CounterClockwise":"1","OnStateTransitionPaused":"2","Count":"3"},"content":"// Enum /Script/ItemPreview.ESceneTransitionType\nenum class ESceneTransitionType : uint8_t\n{\n\tNoTransition = 0,\n\tCounterClockwise = 1,\n\tOnStateTransitionPaused = 2,\n\tCount = 3,\n};"}

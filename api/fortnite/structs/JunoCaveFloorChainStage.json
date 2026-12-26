@@ -1,0 +1,1 @@
+{"name":"JunoCaveFloorChainStage","parent":"","size":"0x10","members":{"FloorChains":{"type":"struct TArray<struct FJunoCaveFloorChain>","offset":"0x0"}},"functions":{}}

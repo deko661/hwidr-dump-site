@@ -1,0 +1,1 @@
+{"name":"CrewBenefitLine","parent":"","size":"0x10","members":{"Benefits":{"type":"struct TArray<class UCrewBenefitVM*>","offset":"0x0"}},"functions":{}}

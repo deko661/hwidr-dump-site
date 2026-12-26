@@ -1,0 +1,1 @@
+{"name":"AGameplayCueNotifyLoop_SwivelPlate","parent":"AFortGameplayCueNotify_Loop","size":"0xe10","members":{"pad_e01":{"type":"uint8_t","offset":"0xe01"},"SwivelPlate":{"type":"class AJunoSwivelPlate*","offset":"0xe08"}},"functions":{}}

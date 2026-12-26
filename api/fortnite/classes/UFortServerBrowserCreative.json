@@ -1,0 +1,1 @@
+{"name":"UFortServerBrowserCreative","parent":"UFortServerBrowser","size":"0x5b8","members":{"pad_538":{"type":"uint8_t","offset":"0x538"},"DefaultActionIfDiscoveryDisabled":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x550"},"pad_570":{"type":"uint8_t","offset":"0x570"}},"functions":{}}

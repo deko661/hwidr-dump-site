@@ -1,0 +1,1 @@
+{"name":"UItemSkeletalMeshAttachmentDefinition","parent":"UItemMeshAttachmentDefinition","size":"0xc0","members":{"Mesh":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x80"},"Animation":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0xa0"}},"functions":{}}

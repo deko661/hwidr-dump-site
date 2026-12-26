@@ -1,0 +1,1 @@
+{"name":"FWarEffortMutatorMetadata","parent":"FMeshMetaDataStruct","size":"0x20","members":{"ActiveFundedItems":{"type":"struct TArray<struct FGameplayTag>","offset":"0x0"},"ActiveTryBeforeYouBuyItems":{"type":"struct TArray<struct FGameplayTag>","offset":"0x10"}},"functions":{}}

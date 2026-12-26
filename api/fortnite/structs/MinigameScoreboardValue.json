@@ -1,0 +1,1 @@
+{"name":"MinigameScoreboardValue","parent":"","size":"0x10","members":{"StatFilter":{"type":"class UFortMinigameStatFilter*","offset":"0x0"},"Value":{"type":"int32_t","offset":"0x8"},"bHighlight":{"type":"bool","offset":"0xc"},"pad_d":{"type":"uint8_t","offset":"0xd"}},"functions":{}}

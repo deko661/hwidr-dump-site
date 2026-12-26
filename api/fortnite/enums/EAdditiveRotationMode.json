@@ -1,0 +1,1 @@
+{"name":"EAdditiveRotationMode","values":{"Transient":"0","EAdditiveRotationMode_MAX":"1","None":"2"},"content":"// Enum /Script/FortniteGame.EAdditiveRotationMode\nenum class EAdditiveRotationMode : uint8_t\n{\n\tTransient = 0,\n\tEAdditiveRotationMode_MAX = 1,\n\tNone = 2,\n};"}

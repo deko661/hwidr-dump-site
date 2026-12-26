@@ -1,0 +1,1 @@
+{"name":"E_EAIAimPlayerCharacterOffset","values":{"Body":"0","Head":"1","Leg":"2","Count":"3","EAIAimPlayerCharacterOffset_MAX":"4"},"content":"// Object index 17788\n    enum class E_EAIAimPlayerCharacterOffset : std::uint8_t\n    {\n        Body = 0,\n        Head = 1,\n        Leg = 2,\n        Count = 3,\n        EAIAimPlayerCharacterOffset_MAX = 4,\n    };"}

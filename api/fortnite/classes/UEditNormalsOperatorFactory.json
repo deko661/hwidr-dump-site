@@ -1,0 +1,1 @@
+{"name":"UEditNormalsOperatorFactory","parent":"UObject","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Tool":{"type":"class UEditNormalsTool*","offset":"0x30"},"pad_38":{"type":"uint8_t","offset":"0x38"}},"functions":{}}

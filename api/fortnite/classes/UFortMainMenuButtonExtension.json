@@ -1,0 +1,1 @@
+{"name":"UFortMainMenuButtonExtension","parent":"UFortMainMenuButton","size":"0x1740","members":{"pad_1728":{"type":"uint8_t","offset":"0x1728"},"SidebarPanelToActivate":{"type":"class UCommonActivatableWidget*","offset":"0x1730"},"pad_1738":{"type":"uint8_t","offset":"0x1738"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortPlayerBountyGameplayAbility","parent":"UFortTransientQuestGameplayAbility","size":"0xca0","members":{"PoachedBountyQuestPtr":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0xb48"},"BountyQuestSettings":{"type":"struct FBountyQuestSettings","offset":"0xb68"},"TargetFilter":{"type":"struct FGameplayTagQuery","offset":"0xc58"}},"functions":{}}

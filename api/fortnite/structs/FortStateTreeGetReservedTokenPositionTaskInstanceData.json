@@ -1,0 +1,1 @@
+{"name":"FortStateTreeGetReservedTokenPositionTaskInstanceData","parent":"","size":"0x28","members":{"Pawn":{"type":"class APawn*","offset":"0x0"},"Target":{"type":"class AActor*","offset":"0x8"},"ReservedLocation":{"type":"struct FVector","offset":"0x10"}},"functions":{}}

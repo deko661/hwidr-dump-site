@@ -1,0 +1,1 @@
+{"name":"FortLevelInjectionRuntimeData","parent":"","size":"0x70","members":{"LevelGUID":{"type":"struct FGuid","offset":"0x0"},"LevelTransform":{"type":"struct FTransform","offset":"0x10"}},"functions":{}}

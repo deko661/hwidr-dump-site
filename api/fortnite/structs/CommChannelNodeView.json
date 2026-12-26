@@ -1,0 +1,1 @@
+{"name":"CommChannelNodeView","parent":"","size":"0x18","members":{"OwningObject":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x0"},"SubscribedChannels":{"type":"struct TArray<int32_t>","offset":"0x8"}},"functions":{}}

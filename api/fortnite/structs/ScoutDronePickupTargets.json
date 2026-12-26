@@ -1,0 +1,1 @@
+{"name":"ScoutDronePickupTargets","parent":"","size":"0x18","members":{"Items":{"type":"struct TArray<class AActor*>","offset":"0x0"},"DBNOPawn":{"type":"class AFortPawn*","offset":"0x10"}},"functions":{}}

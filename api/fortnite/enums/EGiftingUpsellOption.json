@@ -1,0 +1,1 @@
+{"name":"EGiftingUpsellOption","values":{"Original":"0","EGiftingUpsellOption_MAX":"1","Dataflow_Transfer_Vertex":"2"},"content":"// Enum /Script/GiftingUI.EGiftingUpsellOption\nenum class EGiftingUpsellOption : uint8_t\n{\n\tOriginal = 0,\n\tEGiftingUpsellOption_MAX = 1,\n\tDataflow_Transfer_Vertex = 2,\n};"}

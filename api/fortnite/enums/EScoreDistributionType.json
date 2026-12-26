@@ -1,0 +1,1 @@
+{"name":"EScoreDistributionType","values":{"Default":"0","DivideEvenly":"1","EScoreDistributionType_MAX":"2","Invalid":"4"},"content":"// Enum /Script/FortniteGame.EScoreDistributionType\nenum class EScoreDistributionType : uint8_t\n{\n\tDefault = 0,\n\tDivideEvenly = 1,\n\tEScoreDistributionType_MAX = 2,\n\tInvalid = 4,\n};"}

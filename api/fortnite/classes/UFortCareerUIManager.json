@@ -1,0 +1,1 @@
+{"name":"UFortCareerUIManager","parent":"UEngineSubsystem","size":"0x88","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ChangeFlagModalVM":{"type":"class UFortCareerChangeFlagModalVM*","offset":"0x80"}},"functions":{}}

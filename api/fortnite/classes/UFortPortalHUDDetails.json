@@ -1,0 +1,1 @@
+{"name":"UFortPortalHUDDetails","parent":"UFortActorIndicatorWidget","size":"0x510","members":{"pad_4b8":{"type":"uint8_t","offset":"0x4b8"},"MarkerPointer":{"type":"class UAthenaMarkerPointer*","offset":"0x4d8"},"pad_4e0":{"type":"uint8_t","offset":"0x4e0"},"MobileInfo_Matchmaking_Switcher":{"type":"class UCommonActivatableWidgetSwitcher*","offset":"0x508"}},"functions":{}}

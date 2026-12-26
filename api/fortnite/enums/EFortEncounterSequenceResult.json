@@ -1,0 +1,1 @@
+{"name":"EFortEncounterSequenceResult","values":{"Success":"0","Failed":"1","None":"2","Shooting":"3"},"content":"// Enum /Script/FortniteAI.EFortEncounterSequenceResult\nenum class EFortEncounterSequenceResult : uint8_t\n{\n\tSuccess = 0,\n\tFailed = 1,\n\tNone = 2,\n\tShooting = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ABuildingTrapFloor_Launch","parent":"ABuildingTrapFloor","size":"0xe78","members":{"pad_df8":{"type":"uint8_t","offset":"0xdf8"},"ForceFeedbackClass":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0xe00"},"ForceFeedbackName":{"type":"struct FName","offset":"0xe20"},"pad_e24":{"type":"uint8_t","offset":"0xe24"}},"functions":{}}

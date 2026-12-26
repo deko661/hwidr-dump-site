@@ -1,0 +1,1 @@
+{"name":"AJunoNoBuildVolume","parent":"AVolume","size":"0x2d8","members":{"bBlocksBuilding":{"type":"bool","offset":"0x2b0"},"pad_2b1":{"type":"uint8_t","offset":"0x2b1"},"AllowedClasses":{"type":"struct FBuilderToolActorClassSet","offset":"0x2b8"}},"functions":{}}

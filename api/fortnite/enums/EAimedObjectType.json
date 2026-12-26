@@ -1,0 +1,1 @@
+{"name":"EAimedObjectType","values":{"HasSightOrScope":"0","EAimedObjectType_MAX":"1","Anyone":"2"},"content":"// Enum /Script/FortniteGame.EAimedObjectType\nenum class EAimedObjectType : uint8_t\n{\n\tHasSightOrScope = 0,\n\tEAimedObjectType_MAX = 1,\n\tAnyone = 2,\n};"}

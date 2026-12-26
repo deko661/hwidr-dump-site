@@ -1,0 +1,1 @@
+{"name":"UTrapWheelCategoryConfig_STW","parent":"UEmoteWheelCategoryConfig","size":"0xb8","members":{"pad_a4":{"type":"uint8_t","offset":"0xa4"},"TrapSubTabs":{"type":"struct TArray<struct FTrapWheelSubTab_STW>","offset":"0xa8"}},"functions":{}}

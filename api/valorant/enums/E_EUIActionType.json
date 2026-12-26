@@ -1,0 +1,1 @@
+{"name":"E_EUIActionType","values":{"Click":"0","Hover":"1","KeyPress":"2","Scroll":"3","Invalid":"4","EUIActionType_MAX":"5"},"content":"// Object index 18467\n    enum class E_EUIActionType : std::uint8_t\n    {\n        Click = 0,\n        Hover = 1,\n        KeyPress = 2,\n        Scroll = 3,\n        Invalid = 4,\n        EUIActionType_MAX = 5,\n    };"}

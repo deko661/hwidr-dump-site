@@ -1,0 +1,1 @@
+{"name":"UDistributionFloatConstantCurve","parent":"UDistributionFloat","size":"0x50","members":{"pad_31":{"type":"uint8_t","offset":"0x31"},"ConstantCurve":{"type":"struct FInterpCurveFloat","offset":"0x38"}},"functions":{}}

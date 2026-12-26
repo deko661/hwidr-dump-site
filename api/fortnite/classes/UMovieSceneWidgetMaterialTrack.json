@@ -1,0 +1,1 @@
+{"name":"UMovieSceneWidgetMaterialTrack","parent":"UMovieSceneMaterialTrack","size":"0x138","members":{"pad_110":{"type":"uint8_t","offset":"0x110"},"BrushPropertyNamePath":{"type":"struct TArray<struct FName>","offset":"0x120"},"TrackName":{"type":"struct FName","offset":"0x130"},"pad_134":{"type":"uint8_t","offset":"0x134"}},"functions":{}}

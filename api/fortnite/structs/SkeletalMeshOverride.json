@@ -1,0 +1,1 @@
+{"name":"SkeletalMeshOverride","parent":"","size":"0x48","members":{"ProductTag":{"type":"struct FGameplayTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"SkeletalMeshToOverride":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x8"},"NewSkeletalMesh":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x28"}},"functions":{}}

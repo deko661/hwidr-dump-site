@@ -1,0 +1,1 @@
+{"name":"PrefabInstanceSnapshot","parent":"","size":"0x20","members":{"InstanceID":{"type":"struct FGuid","offset":"0x0"},"Root":{"type":"class AActor*","offset":"0x10"},"PrefabType":{"type":"struct FName","offset":"0x18"},"PrefabSubType":{"type":"struct FName","offset":"0x1c"}},"functions":{}}

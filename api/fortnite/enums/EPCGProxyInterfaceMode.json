@@ -1,0 +1,1 @@
+{"name":"EPCGProxyInterfaceMode","values":{"ByNativeElement":"0","BySettings":"1","Reverse":"2","ForceCounterClockwise":"3"},"content":"// Enum /Script/PCG.EPCGProxyInterfaceMode\nenum class EPCGProxyInterfaceMode : uint8_t\n{\n\tByNativeElement = 0,\n\tBySettings = 1,\n\tReverse = 2,\n\tForceCounterClockwise = 3,\n};"}

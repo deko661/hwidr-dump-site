@@ -1,0 +1,1 @@
+{"name":"AGeometryCollectionActor","parent":"AActor","size":"0x288","members":{"GeometryCollectionComponent":{"type":"class UGeometryCollectionComponent*","offset":"0x278"},"GeometryCollectionDebugDrawComponent":{"type":"class UGeometryCollectionDebugDrawComponent*","offset":"0x280"}},"functions":{}}

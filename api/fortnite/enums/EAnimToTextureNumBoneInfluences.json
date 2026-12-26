@@ -1,0 +1,1 @@
+{"name":"EAnimToTextureNumBoneInfluences","values":{"One":"0","Four":"1","EightBits":"2","EAnimToTexturePrecision_MAX":"3"},"content":"// Enum /Script/AnimToTexture.EAnimToTextureNumBoneInfluences\nenum class EAnimToTextureNumBoneInfluences : uint8_t\n{\n\tOne = 0,\n\tFour = 1,\n\tEightBits = 2,\n\tEAnimToTexturePrecision_MAX = 3,\n};"}

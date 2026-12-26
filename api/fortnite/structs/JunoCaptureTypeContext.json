@@ -1,0 +1,1 @@
+{"name":"JunoCaptureTypeContext","parent":"","size":"0x10","members":{"Actors":{"type":"struct TArray<class AActor*>","offset":"0x0"}},"functions":{}}

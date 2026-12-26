@@ -1,0 +1,1 @@
+{"name":"UFortLootGroupWeightedRollingData","parent":"UDataAsset","size":"0x88","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"MinGroupsToPick":{"type":"struct FScalableFloat","offset":"0x28"},"MaxGroupsToPick":{"type":"struct FScalableFloat","offset":"0x50"},"LootGroupWeightData":{"type":"struct TArray<struct FFortLootGroupWeightData>","offset":"0x78"}},"functions":{}}

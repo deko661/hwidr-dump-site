@@ -1,0 +1,1 @@
+{"name":"EMusicClockDriveMethod","values":{"WallClock":"0","Custom":"1","Stopped":"2","Running":"3"},"content":"// Enum /Script/HarmonixMetasound.EMusicClockDriveMethod\nenum class EMusicClockDriveMethod : uint8_t\n{\n\tWallClock = 0,\n\tCustom = 1,\n\tStopped = 2,\n\tRunning = 3,\n};"}

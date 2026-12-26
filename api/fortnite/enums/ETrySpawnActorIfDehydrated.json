@@ -1,0 +1,1 @@
+{"name":"ETrySpawnActorIfDehydrated","values":{"No":"0","ETrySpawnActorIfDehydrated_MAX":"1","First":"2"},"content":"// Enum /Script/SmartObjectsModule.ETrySpawnActorIfDehydrated\nenum class ETrySpawnActorIfDehydrated : uint8_t\n{\n\tNo = 0,\n\tETrySpawnActorIfDehydrated_MAX = 1,\n\tFirst = 2,\n};"}

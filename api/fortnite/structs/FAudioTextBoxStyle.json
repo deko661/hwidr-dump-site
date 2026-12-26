@@ -1,0 +1,1 @@
+{"name":"FAudioTextBoxStyle","parent":"FSlateWidgetStyle","size":"0xe0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"BackgroundImage":{"type":"struct FSlateBrush","offset":"0x10"},"BackgroundColor":{"type":"struct FSlateColor","offset":"0xc0"},"pad_d4":{"type":"uint8_t","offset":"0xd4"}},"functions":{}}

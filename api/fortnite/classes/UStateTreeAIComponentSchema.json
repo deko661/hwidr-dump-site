@@ -1,0 +1,1 @@
+{"name":"UStateTreeAIComponentSchema","parent":"UStateTreeComponentSchema","size":"0x50","members":{"AIControllerClass":{"type":"class AIController*","offset":"0x48"}},"functions":{}}

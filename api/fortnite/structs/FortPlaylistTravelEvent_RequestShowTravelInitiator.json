@@ -1,0 +1,1 @@
+{"name":"FortPlaylistTravelEvent_RequestShowTravelInitiator","parent":"","size":"0x18","members":{"InitiatorOptions":{"type":"struct FFortTravelInitiatorOptions","offset":"0x0"}},"functions":{}}

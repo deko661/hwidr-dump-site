@@ -1,0 +1,1 @@
+{"name":"EInterchangeMeshPayLoadType","values":{"NONE":"0","SKELETAL":"1","ANIMATED":"2","NotSkinned":"4","SkinnedRiggedOnly":"5"},"content":"// Enum /Script/InterchangeNodes.EInterchangeMeshPayLoadType\nenum class EInterchangeMeshPayLoadType : uint8_t\n{\n\tNONE = 0,\n\tSKELETAL = 1,\n\tANIMATED = 2,\n\tNotSkinned = 4,\n\tSkinnedRiggedOnly = 5,\n};"}

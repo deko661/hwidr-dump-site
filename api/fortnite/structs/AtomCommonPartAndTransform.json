@@ -1,0 +1,1 @@
+{"name":"AtomCommonPartAndTransform","parent":"","size":"0x80","members":{"Type":{"type":"enum class EAtomCommonPartType","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"Transform":{"type":"struct FTransform","offset":"0x10"},"GeometryStyles":{"type":"struct TArray<struct FName>","offset":"0x70"}},"functions":{}}

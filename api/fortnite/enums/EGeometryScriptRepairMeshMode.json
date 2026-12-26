@@ -1,0 +1,1 @@
+{"name":"EGeometryScriptRepairMeshMode","values":{"DeleteOnly":"0","RepairOrSkip":"1","UniformDistance":"2","ErrorTolerance":"3"},"content":"// Enum /Script/GeometryScriptingCore.EGeometryScriptRepairMeshMode\nenum class EGeometryScriptRepairMeshMode : uint8_t\n{\n\tDeleteOnly = 0,\n\tRepairOrSkip = 1,\n\tUniformDistance = 2,\n\tErrorTolerance = 3,\n};"}

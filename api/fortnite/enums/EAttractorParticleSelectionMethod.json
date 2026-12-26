@@ -1,0 +1,1 @@
+{"name":"EAttractorParticleSelectionMethod","values":{"EAPSM_Random":"0","EAPSM_MAX":"1","PEB2M_Distance":"2"},"content":"// Enum /Script/CascadeRuntime.EAttractorParticleSelectionMethod\nenum class EAttractorParticleSelectionMethod : uint8_t\n{\n\tEAPSM_Random = 0,\n\tEAPSM_MAX = 1,\n\tPEB2M_Distance = 2,\n};"}

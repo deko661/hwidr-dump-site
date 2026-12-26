@@ -1,0 +1,1 @@
+{"name":"F_LandscapeTexture2DMipMap","parent":"","size":"0x38","members":{"SizeX":{"type":"std::int32_t","offset":"0x0"},"SizeY":{"type":"std::int32_t","offset":"0x4"},"bCompressed":{"type":"std::uint8_t","offset":"0x8"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

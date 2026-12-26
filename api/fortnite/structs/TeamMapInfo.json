@@ -1,0 +1,1 @@
+{"name":"TeamMapInfo","parent":"","size":"0x48","members":{"ReplicatedSeedPack":{"type":"struct TArray<uint8_t>","offset":"0x0"},"pad_10":{"type":"uint8_t","offset":"0x10"},"TeamId":{"type":"uint8_t","offset":"0x44"},"pad_45":{"type":"uint8_t","offset":"0x45"}},"functions":{}}

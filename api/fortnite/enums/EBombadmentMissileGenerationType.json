@@ -1,0 +1,1 @@
+{"name":"EBombadmentMissileGenerationType","values":{"Center":"0","RandomInCircle":"1","EBombadmentMissileGenerationType_MAX":"2"},"content":"// Enum /Script/OrbitalBombardmentRuntime.EBombadmentMissileGenerationType\nenum class EBombadmentMissileGenerationType : uint8_t\n{\n\tCenter = 0,\n\tRandomInCircle = 1,\n\tEBombadmentMissileGenerationType_MAX = 2,\n};"}

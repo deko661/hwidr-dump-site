@@ -1,0 +1,1 @@
+{"name":"WaterBrushEffectCurlNoise","parent":"","size":"0x10","members":{"Curl1Amount":{"type":"float","offset":"0x0"},"Curl2Amount":{"type":"float","offset":"0x4"},"Curl1Tiling":{"type":"float","offset":"0x8"},"Curl2Tiling":{"type":"float","offset":"0xc"}},"functions":{}}

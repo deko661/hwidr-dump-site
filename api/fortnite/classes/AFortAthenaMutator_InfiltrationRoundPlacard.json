@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_InfiltrationRoundPlacard","parent":"AFortAthenaMutator_ShowPlacard","size":"0x360","members":{"pad_324":{"type":"uint8_t","offset":"0x324"},"RoundInfoInterfaceRedirectReplicationObject":{"type":"class UObject*","offset":"0x358"}},"functions":{}}

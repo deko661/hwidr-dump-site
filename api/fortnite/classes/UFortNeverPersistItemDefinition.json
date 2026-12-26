@@ -1,0 +1,1 @@
+{"name":"UFortNeverPersistItemDefinition","parent":"UFortWorldItemDefinition","size":"0xb0","members":{"pad_9b":{"type":"uint8_t","offset":"0x9b"},"pad_a9":{"type":"uint8_t","offset":"0xa9"},"bAccumulateOnPlayerState":{"type":"bool","offset":"0xa8"}},"functions":{}}

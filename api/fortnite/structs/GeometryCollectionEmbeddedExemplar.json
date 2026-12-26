@@ -1,0 +1,1 @@
+{"name":"GeometryCollectionEmbeddedExemplar","parent":"","size":"0x28","members":{"StaticMeshExemplar":{"type":"struct FSoftObjectPath","offset":"0x0"},"StartCullDistance":{"type":"float","offset":"0x18"},"EndCullDistance":{"type":"float","offset":"0x1c"},"InstanceCount":{"type":"int32_t","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"}},"functions":{}}

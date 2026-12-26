@@ -1,0 +1,1 @@
+{"name":"EEnvironmentDamageFilter","values":{"Off":"0","All":"1","None":"2","Scoreboard":"3"},"content":"// Enum /Script/FortniteGame.EEnvironmentDamageFilter\nenum class EEnvironmentDamageFilter : uint8_t\n{\n\tOff = 0,\n\tAll = 1,\n\tNone = 2,\n\tScoreboard = 3,\n};"}

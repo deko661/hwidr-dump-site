@@ -1,0 +1,1 @@
+{"name":"EQueryPOIStateResult","values":{"NotReady":"0","Cached":"1","EQueryPOIStateResult_MAX":"2","WorldLocationInfo":"4"},"content":"// Enum /Script/JunoProceduralWorld.EQueryPOIStateResult\nenum class EQueryPOIStateResult : uint8_t\n{\n\tNotReady = 0,\n\tCached = 1,\n\tEQueryPOIStateResult_MAX = 2,\n\tWorldLocationInfo = 4,\n};"}

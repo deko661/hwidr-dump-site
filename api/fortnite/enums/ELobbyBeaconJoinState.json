@@ -1,0 +1,1 @@
+{"name":"ELobbyBeaconJoinState","values":{"None":"2","JoinRequestAcknowledged":"1","Reverse":"3"},"content":"// Enum /Script/Lobby.ELobbyBeaconJoinState\nenum class ELobbyBeaconJoinState : uint8_t\n{\n\tNone = 0,\n\tJoinRequestAcknowledged = 1,\n\tNone = 2,\n\tReverse = 3,\n};"}

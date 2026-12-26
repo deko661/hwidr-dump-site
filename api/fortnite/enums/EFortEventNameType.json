@@ -1,0 +1,1 @@
+{"name":"EFortEventNameType","values":{"Mission":"0","EFortEventNameType_MAX":"1","AnyPlayer":"2"},"content":"// Enum /Script/FortniteGame.EFortEventNameType\nenum class EFortEventNameType : uint8_t\n{\n\tMission = 0,\n\tEFortEventNameType_MAX = 1,\n\tAnyPlayer = 2,\n};"}

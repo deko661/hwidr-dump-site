@@ -1,0 +1,1 @@
+{"name":"ESproutCollectionUpdateType","values":{"NewItem":"0","Unchanged":"1"},"content":"// Enum /Script/SproutNativeRuntime.ESproutCollectionUpdateType\nenum class ESproutCollectionUpdateType : uint8_t\n{\n\tNewItem = 0,\n\tUnchanged = 1,\n};"}

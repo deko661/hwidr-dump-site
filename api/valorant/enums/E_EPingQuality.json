@@ -1,0 +1,1 @@
+{"name":"E_EPingQuality","values":{"None":"0","Low":"1","Med":"2","High":"3","Max":"4","EPingQuality_MAX":"5"},"content":"// Object index 18468\n    enum class E_EPingQuality : std::uint8_t\n    {\n        None = 0,\n        Low = 1,\n        Med = 2,\n        High = 3,\n        Max = 4,\n        EPingQuality_MAX = 5,\n    };"}

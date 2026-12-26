@@ -1,0 +1,1 @@
+{"name":"E_ERCMask","values":{"NoMask":"0","MaskA":"1","MaskB":"2","MaskC":"4","MaskD":"8","ERCMask_MAX":"9"},"content":"// Object index 18519\n    enum class E_ERCMask : std::uint8_t\n    {\n        NoMask = 0,\n        MaskA = 1,\n        MaskB = 2,\n        MaskC = 4,\n        MaskD = 8,\n        ERCMask_MAX = 9,\n    };\n}\n\n#pragma pack(pop)"}

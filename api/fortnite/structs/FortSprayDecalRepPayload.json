@@ -1,0 +1,1 @@
+{"name":"FortSprayDecalRepPayload","parent":"","size":"0x30","members":{"SprayAsset":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"BannerName":{"type":"struct FName","offset":"0x20"},"BannerColor":{"type":"struct FName","offset":"0x24"},"SavedStatValue":{"type":"int32_t","offset":"0x28"},"SortOrder":{"type":"int32_t","offset":"0x2c"}},"functions":{}}

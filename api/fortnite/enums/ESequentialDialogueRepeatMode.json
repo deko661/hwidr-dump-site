@@ -1,0 +1,1 @@
+{"name":"ESequentialDialogueRepeatMode","values":{"Once":"0","Always":"1","Active":"2","EUpdateAnimationTimer_MAX":"3"},"content":"// Enum /Script/JunoGameNative.ESequentialDialogueRepeatMode\nenum class ESequentialDialogueRepeatMode : uint8_t\n{\n\tOnce = 0,\n\tAlways = 1,\n\tActive = 2,\n\tEUpdateAnimationTimer_MAX = 3,\n};"}

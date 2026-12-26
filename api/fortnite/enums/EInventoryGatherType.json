@@ -1,0 +1,1 @@
+{"name":"EInventoryGatherType","values":{"BrandNew":"0","PreviouslyGathered":"1","Unrestricted":"2","Private":"3"},"content":"// Enum /Script/FortniteGame.EInventoryGatherType\nenum class EInventoryGatherType : uint8_t\n{\n\tBrandNew = 0,\n\tPreviouslyGathered = 1,\n\tUnrestricted = 2,\n\tPrivate = 3,\n};"}

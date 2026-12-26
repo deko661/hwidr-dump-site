@@ -1,0 +1,1 @@
+{"name":"EFortSoundIndicatorTypes","values":{"Generic":"0","Gunshot":"1","Glider":"2","Infected":"3","COUNT":"4"},"content":"// Enum /Script/FortniteGame.EFortSoundIndicatorTypes\nenum class EFortSoundIndicatorTypes : uint8_t\n{\n\tGeneric = 0,\n\tGunshot = 1,\n\tGlider = 2,\n\tInfected = 3,\n\tCOUNT = 4,\n};"}

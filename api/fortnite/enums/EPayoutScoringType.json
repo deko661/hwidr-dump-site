@@ -1,0 +1,1 @@
+{"name":"EPayoutScoringType","values":{"Invalid":"0","Ranking":"1","Persistent":"2","None":"4","NotReady":"5"},"content":"// Enum /Script/FortniteUI.EPayoutScoringType\nenum class EPayoutScoringType : uint8_t\n{\n\tInvalid = 0,\n\tRanking = 1,\n\tPersistent = 2,\n\tNone = 4,\n\tNotReady = 5,\n};"}

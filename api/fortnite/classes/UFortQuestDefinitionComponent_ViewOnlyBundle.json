@@ -1,0 +1,1 @@
+{"name":"UFortQuestDefinitionComponent_ViewOnlyBundle","parent":"UFortQuestDefinitionComponent","size":"0x58","members":{"Settings":{"type":"struct FViewOnlyBundleSettings","offset":"0x40"},"pad_54":{"type":"uint8_t","offset":"0x54"}},"functions":{}}

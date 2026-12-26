@@ -1,0 +1,1 @@
+{"name":"AFortBotStructureBuilder","parent":"AActor","size":"0x2b8","members":{"BuildingInstructions":{"type":"class UFortBuildingInstructions*","offset":"0x278"},"BuiltActors":{"type":"struct TArray<class ABuildingActor*>","offset":"0x280"},"CachedGoal":{"type":"class AActor*","offset":"0x290"},"pad_298":{"type":"uint8_t","offset":"0x298"}},"functions":{}}

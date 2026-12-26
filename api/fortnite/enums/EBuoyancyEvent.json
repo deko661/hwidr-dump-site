@@ -1,0 +1,1 @@
+{"name":"EBuoyancyEvent","values":{"EnteredWaterBody":"0","EBuoyancyEvent_MAX":"1","UnknownError":"2"},"content":"// Enum /Script/Water.EBuoyancyEvent\nenum class EBuoyancyEvent : uint8_t\n{\n\tEnteredWaterBody = 0,\n\tEBuoyancyEvent_MAX = 1,\n\tUnknownError = 2,\n};"}

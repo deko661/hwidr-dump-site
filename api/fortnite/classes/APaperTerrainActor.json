@@ -1,0 +1,1 @@
+{"name":"APaperTerrainActor","parent":"AActor","size":"0x290","members":{"DummyRoot":{"type":"class USceneComponent*","offset":"0x278"},"SplineComponent":{"type":"class UPaperTerrainSplineComponent*","offset":"0x280"},"RenderComponent":{"type":"class UPaperTerrainComponent*","offset":"0x288"}},"functions":{}}

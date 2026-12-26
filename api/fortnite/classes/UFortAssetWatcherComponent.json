@@ -1,0 +1,1 @@
+{"name":"UFortAssetWatcherComponent","parent":"UActorComponent","size":"0xc8","members":{"ClassPropertyToWatchName":{"type":"struct FName","offset":"0xb8"},"pad_bc":{"type":"uint8_t","offset":"0xbc"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EHarmonixAudioAnalysisType","values":{"FFT":"0","Count":"1","Empty":"2","Populated":"3"},"content":"// Enum /Script/HarmonixAudioReactivity.EHarmonixAudioAnalysisType\nenum class EHarmonixAudioAnalysisType : uint8_t\n{\n\tFFT = 0,\n\tCount = 1,\n\tEmpty = 2,\n\tPopulated = 3,\n};"}

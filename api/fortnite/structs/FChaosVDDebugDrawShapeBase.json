@@ -1,0 +1,1 @@
+{"name":"FChaosVDDebugDrawShapeBase","parent":"FChaosVDWrapperDataBase","size":"0x20","members":{"pad_9":{"type":"uint8_t","offset":"0x9"},"SolverID":{"type":"int32_t","offset":"0x10"},"Tag":{"type":"struct FName","offset":"0x14"},"Color":{"type":"struct FColor","offset":"0x18"},"ThreadContext":{"type":"enum class EChaosVDParticleContext","offset":"0x1c"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionTextureBase","parent":"UMaterialExpression","size":"0xc0","members":{"Texture":{"type":"class UTexture*","offset":"0xb0"},"SamplerType":{"type":"uint8_t","offset":"0xb8"},"pad_ba":{"type":"uint8_t","offset":"0xba"},"IsDefaultMeshpaintTexture":{"type":"bool","offset":"0xb9"}},"functions":{}}

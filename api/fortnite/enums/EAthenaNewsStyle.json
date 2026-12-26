@@ -1,0 +1,1 @@
+{"name":"EAthenaNewsStyle","values":{"None":"0","SpecialEvent2":"1","Near":"2","FurtherThanMaxDistance":"3"},"content":"// Enum /Script/FortniteUI.EAthenaNewsStyle\nenum class EAthenaNewsStyle : uint8_t\n{\n\tNone = 0,\n\tSpecialEvent2 = 1,\n\tNear = 2,\n\tFurtherThanMaxDistance = 3,\n};"}

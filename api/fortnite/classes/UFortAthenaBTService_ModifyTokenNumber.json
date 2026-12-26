@@ -1,0 +1,1 @@
+{"name":"UFortAthenaBTService_ModifyTokenNumber","parent":"UBTService","size":"0xe0","members":{"pad_69":{"type":"uint8_t","offset":"0x69"},"TokenTagQuery":{"type":"struct FGameplayTagQuery","offset":"0x70"},"NewTokenAmount":{"type":"struct FScalableFloat","offset":"0xb8"}},"functions":{}}

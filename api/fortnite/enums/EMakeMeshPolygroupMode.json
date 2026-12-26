@@ -1,0 +1,1 @@
+{"name":"EMakeMeshPolygroupMode","values":{"PerShape":"0","PerQuad":"1","Shaded":"2","ExistingMaterial":"3"},"content":"// Enum /Script/MeshModelingTools.EMakeMeshPolygroupMode\nenum class EMakeMeshPolygroupMode : uint8_t\n{\n\tPerShape = 0,\n\tPerQuad = 1,\n\tShaded = 2,\n\tExistingMaterial = 3,\n};"}

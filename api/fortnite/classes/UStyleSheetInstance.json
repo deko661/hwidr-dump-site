@@ -1,0 +1,1 @@
+{"name":"UStyleSheetInstance","parent":"UStyleSheet","size":"0xc0","members":{"pad_68":{"type":"uint8_t","offset":"0x68"},"Parent":{"type":"class UStyleSheet*","offset":"0x88"},"RuleOverrides":{"type":"uint8_t>","offset":"0x90"},"CachedMergedRules":{"type":"struct TArray<class UStyleRule*>","offset":"0xa0"},"pad_b0":{"type":"uint8_t","offset":"0xb0"}},"functions":{}}

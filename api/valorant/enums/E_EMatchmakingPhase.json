@@ -1,0 +1,1 @@
+{"name":"E_EMatchmakingPhase","values":{"RoundRobin":"0","Swiss":"1","Count":"2","EMatchmakingPhase_MAX":"3"},"content":"// Object index 18110\n    enum class E_EMatchmakingPhase : std::uint8_t\n    {\n        RoundRobin = 0,\n        Swiss = 1,\n        Count = 2,\n        EMatchmakingPhase_MAX = 3,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"FGetMaterialInterfaceArraySizeDataflowNode","parent":"FDataflowNode","size":"0x100","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"MaterialArray":{"type":"struct TArray<class UMaterialInterface*>","offset":"0xe8"},"Size":{"type":"int32_t","offset":"0xf8"},"pad_fc":{"type":"uint8_t","offset":"0xfc"}},"functions":{}}

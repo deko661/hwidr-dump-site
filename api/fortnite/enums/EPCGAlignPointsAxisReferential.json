@@ -1,0 +1,1 @@
+{"name":"EPCGAlignPointsAxisReferential","values":{"Min":"0","Center":"1","Folder":"2","EPCGAssetListSource_MAX":"3"},"content":"// Enum /Script/PCG.EPCGAlignPointsAxisReferential\nenum class EPCGAlignPointsAxisReferential : uint8_t\n{\n\tMin = 0,\n\tCenter = 1,\n\tFolder = 2,\n\tEPCGAssetListSource_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EFortQuestMapNodeLabelPosition","values":{"Top":"0","EFortQuestMapNodeLabelPosition_MAX":"1","MandatoryQuest":"2"},"content":"// Enum /Script/FortniteGame.EFortQuestMapNodeLabelPosition\nenum class EFortQuestMapNodeLabelPosition : uint8_t\n{\n\tTop = 0,\n\tEFortQuestMapNodeLabelPosition_MAX = 1,\n\tMandatoryQuest = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FFortRewardEntry_HiddenResource","parent":"FFortRewardEntry_Resource","size":"0x68","members":{"pad_64":{"type":"uint8_t","offset":"0x64"}},"functions":{}}

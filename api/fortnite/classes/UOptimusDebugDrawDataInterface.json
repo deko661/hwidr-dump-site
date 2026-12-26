@@ -1,0 +1,1 @@
+{"name":"UOptimusDebugDrawDataInterface","parent":"UOptimusComputeDataInterface","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"bIsSupported":{"type":"bool","offset":"0x28"},"pad_29":{"type":"uint8_t","offset":"0x29"},"DebugDrawParameters":{"type":"struct FOptimusDebugDrawParameters","offset":"0x2c"}},"functions":{}}

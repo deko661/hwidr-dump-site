@@ -1,0 +1,1 @@
+{"name":"QuickEditDelay","parent":"","size":"0xa0","members":{"EditDelay":{"type":"struct FScalableFloat","offset":"0x0"},"ShouldDelayEdit":{"type":"struct FScalableFloat","offset":"0x28"},"ShouldDelayReset":{"type":"struct FScalableFloat","offset":"0x50"},"ShouldDelayFlip":{"type":"struct FScalableFloat","offset":"0x78"}},"functions":{}}

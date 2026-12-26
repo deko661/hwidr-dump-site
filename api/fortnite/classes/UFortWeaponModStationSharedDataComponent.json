@@ -1,0 +1,1 @@
+{"name":"UFortWeaponModStationSharedDataComponent","parent":"UFortGameStateComponent","size":"0xf0","members":{"ModCostData":{"type":"class UDataTable*","offset":"0xb8"},"ModSlotPurchaseLists":{"type":"uint8_t>","offset":"0xc0"},"ModCostMap":{"type":"uint8_t>","offset":"0xd0"},"pad_e0":{"type":"uint8_t","offset":"0xe0"}},"functions":{}}

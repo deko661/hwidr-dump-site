@@ -1,0 +1,1 @@
+{"name":"ContextualItemDataGroup","parent":"","size":"0x58","members":{"ContextQuery":{"type":"struct FGameplayTagQuery","offset":"0x0"},"Entries":{"type":"struct TArray<struct FInstancedStruct>","offset":"0x48"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"CraftingIngredientQueryState","parent":"","size":"0x30","members":{"Requirement":{"type":"struct FCraftingIngredientRequirement","offset":"0x0"},"Owned":{"type":"int32_t","offset":"0x28"},"Missing":{"type":"int32_t","offset":"0x2c"}},"functions":{}}

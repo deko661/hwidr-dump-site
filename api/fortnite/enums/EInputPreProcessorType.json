@@ -1,0 +1,1 @@
+{"name":"EInputPreProcessorType","values":{"Overlay":"0","Engine":"1","Editor":"2","Game":"3","EInputPreProcessorType_MAX":"4"},"content":"// Enum /Script/Slate.EInputPreProcessorType\nenum class EInputPreProcessorType : uint8_t\n{\n\tOverlay = 0,\n\tEngine = 1,\n\tEditor = 2,\n\tGame = 3,\n\tEInputPreProcessorType_MAX = 4,\n};"}

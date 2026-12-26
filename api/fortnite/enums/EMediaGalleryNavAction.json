@@ -1,0 +1,1 @@
+{"name":"EMediaGalleryNavAction","values":{"Next":"0","Direct":"1","PageLoad":"2","None":"4","NoDamageOnly":"5"},"content":"// Enum /Script/ThemedTemplatesCore.EMediaGalleryNavAction\nenum class EMediaGalleryNavAction : uint8_t\n{\n\tNext = 0,\n\tDirect = 1,\n\tPageLoad = 2,\n\tNone = 4,\n\tNoDamageOnly = 5,\n};"}

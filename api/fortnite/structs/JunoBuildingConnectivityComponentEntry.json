@@ -1,0 +1,1 @@
+{"name":"JunoBuildingConnectivityComponentEntry","parent":"","size":"0x18","members":{"Component":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x0"},"IDs":{"type":"struct TSet<uint8_t>","offset":"0x8"}},"functions":{}}

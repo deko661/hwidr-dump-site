@@ -1,0 +1,1 @@
+{"name":"UFortGameFeatureAction_SetCompanionOptions","parent":"UGameFeatureAction","size":"0x78","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PlayerCompanionClass":{"type":"uint8_t","offset":"0x28"},"VisibilityOverride":{"type":"uint8_t","offset":"0x50"},"pad_52":{"type":"uint8_t","offset":"0x52"}},"functions":{}}

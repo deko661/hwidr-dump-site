@@ -1,0 +1,1 @@
+{"name":"F_RewardSchedule","parent":"","size":"0x30","members":{"ID":{"type":"std::uint8_t","offset":"0x0"},"Prerequisites":{"type":"std::uint8_t","offset":"0x10"},"RewardsPerLevel":{"type":"TArray<void>","offset":"0x20"}},"functions":{}}

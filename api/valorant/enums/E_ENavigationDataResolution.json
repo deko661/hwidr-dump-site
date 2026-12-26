@@ -1,0 +1,1 @@
+{"name":"E_ENavigationDataResolution","values":{"Low":"0","Default":"1","High":"2","Invalid":"3","MAX":"3"},"content":"// Object index 11063\n    enum class E_ENavigationDataResolution : std::uint8_t\n    {\n        Low = 0,\n        Default = 1,\n        High = 2,\n        Invalid = 3,\n        MAX = 3,\n    };"}

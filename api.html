@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HWIDR API</title>
+<meta name="description" content="Static JSON API for HWIDR SDK dumps: offsets, classes, structs, enums, decrypts and globals for Fortnite, Apex Legends and Valorant.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#0a0a0a;--bg2:#111;--bg3:#1a1a1a;--fg:#e0e0e0;--fg2:#999;--accent:#fff;--border:#2a2a2a;--border2:#333}
+body{background:var(--bg);color:var(--fg);font-family:Consolas,Monaco,'Courier New',monospace;font-size:13px;padding:20px}
+h1{font-size:18px;letter-spacing:1px;text-transform:uppercase;margin-bottom:6px}
+.sub{color:var(--fg2);font-size:12px;margin-bottom:20px}
+h2{font-size:13px;color:var(--accent);text-transform:uppercase;letter-spacing:1px;margin:22px 0 8px}
+p{color:var(--fg2);line-height:1.6;margin-bottom:8px}
+code{background:var(--bg3);border:1px solid var(--border);border-radius:3px;padding:1px 5px;font-size:12px;color:var(--accent)}
+pre{background:var(--bg2);border:1px solid var(--border);border-radius:6px;padding:14px;overflow-x:auto;font-size:12px;line-height:1.6;margin:8px 0 14px;white-space:pre}
+a{color:var(--accent)}
+.ep{background:var(--bg2);border:1px solid var(--border);border-radius:6px;padding:12px 14px;margin-bottom:10px}
+.ep .path{color:var(--accent);font-weight:700}
+.ep .desc{color:var(--fg2);margin-top:4px;line-height:1.5}
+.try{margin-top:8px;background:var(--bg3);color:var(--fg);border:1px solid var(--border2);border-radius:4px;padding:5px 12px;font-family:inherit;font-size:11px;cursor:pointer}
+.try:hover{background:#222}
+#out{white-space:pre-wrap;word-break:break-all}
+.back{display:inline-block;margin-bottom:16px;color:var(--fg2);text-decoration:none}
+</style>
+</head>
+<body>
+<a class="back" href="index.html">&lt; Back to viewer</a>
+<h1>HWIDR API</h1>
+<div class="sub">Plain HTTPS GET, no key needed. JSON by default. Static files, no server code — every file stays under GitHub's 25 MB limit.</div>
+
+<h2>Base URL</h2>
+<p><code>https://deko661.github.io/hwidr-dump-site/api/manifest.json</code> — start here. It lists the 3 games (<code>fortnite</code>, <code>apex</code>, <code>valorant</code>), their versions/counts and every endpoint pattern. Each game also has <code>api/&lt;game&gt;/index.json</code> with concrete examples.</p>
+
+<h2>Endpoints (per game)</h2>
+
+<div class="ep"><span class="path">GET /version.json</span><div class="desc">Game, embedded version label, entry counts and generation timestamp.</div><button class="try" onclick="tryEp('version.json')">Try</button></div>
+<div class="ep"><span class="path">GET /status.json</span><div class="desc"><code>state</code> = <code>current</code> | <code>outdated</code> | <code>unknown</code> — embedded version vs live build at generation time.</div><button class="try" onclick="tryEp('status.json')">Try</button></div>
+<div class="ep"><span class="path">GET /offsets.json</span><div class="desc">All named offsets grouped by namespace: <code>{Namespace: {Name: "0x..."}}</code>.</div><button class="try" onclick="tryEp('offsets.json')">Try</button></div>
+<div class="ep"><span class="path">GET /globals.json</span><div class="desc">Decrypt constants (Fortnite/Valorant) or global pointers &amp; buttons (Apex).</div><button class="try" onclick="tryEp('globals.json')">Try</button></div>
+<div class="ep"><span class="path">GET /decrypt/index.json</span> <span class="path">GET /decrypt/&lt;Name&gt;.json</span><div class="desc">Decrypt routine names, then one routine's full code per file.</div><button class="try" onclick="tryEp('decrypt/index.json')">Try</button></div>
+<div class="ep"><span class="path">GET /classes/&lt;ClassName&gt;.json</span> <span class="path">GET /structs/&lt;StructName&gt;.json</span><div class="desc">One class/struct per file: <code>parent</code>, <code>size</code>, <code>members</code> (name → type+offset), <code>functions</code> (name → offset+flags). Try a real name.</div><button class="try" onclick="tryEp('classes/UObjectRedirector.json')">Try</button></div>
+<div class="ep"><span class="path">GET /enums/&lt;EnumName&gt;.json</span><div class="desc">One enum per file: parsed <code>values</code> plus full enum content.</div><button class="try" onclick="tryEp('enums/EWinterfestViewState.json')">Try</button></div>
+<div class="ep"><span class="path">GET /recvtable/&lt;Table&gt;.json</span> (Apex)<div class="desc">One RecvTable per file with its fields ({name, offset}).</div><button class="try" onclick="tryEp('recvtable/index.json','apex')">Try</button></div>
+
+<h2>Example</h2>
+<pre>curl https://deko661.github.io/hwidr-dump-site/api/fortnite/classes/UObjectRedirector.json
+curl https://deko661.github.io/hwidr-dump-site/api/fortnite/enums/EWinterfestViewState.json
+curl https://deko661.github.io/hwidr-dump-site/api/fortnite/offsets.json</pre>
+
+<h2>Response</h2>
+<pre id="out">Press Try on an endpoint above.</pre>
+
+<script>
+var GAME='fortnite';
+function tryEp(path,game){
+  var out=document.getElementById('out');
+  out.textContent='Loading '+path+' ...';
+  fetch('api/'+(game||GAME)+'/'+path).then(function(r){return r.text()}).then(function(t){
+    out.textContent=t.slice(0,4000)+(t.length>4000?'\n... ('+t.length+' bytes total)':'');
+  }).catch(function(e){out.textContent='Error: '+e.message+' (API files are generated with the site build)';});
+}
+</script>
+</body>
+</html>

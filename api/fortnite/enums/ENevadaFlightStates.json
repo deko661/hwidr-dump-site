@@ -1,0 +1,1 @@
+{"name":"ENevadaFlightStates","values":{"FLIGHT":"0","CRASHED":"1","LANDING":"2","IDLE":"3","ENevadaFlightStates_MAX":"4"},"content":"// Enum /Script/NevadaRuntime.ENevadaFlightStates\nenum class ENevadaFlightStates : uint8_t\n{\n\tFLIGHT = 0,\n\tCRASHED = 1,\n\tLANDING = 2,\n\tIDLE = 3,\n\tENevadaFlightStates_MAX = 4,\n};"}

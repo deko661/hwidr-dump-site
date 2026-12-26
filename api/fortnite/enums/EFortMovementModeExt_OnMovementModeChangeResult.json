@@ -1,0 +1,1 @@
+{"name":"EFortMovementModeExt_OnMovementModeChangeResult","values":{"Deactivate":"0","EFortMovementModeExt_MAX":"1","Continue":"2"},"content":"// Enum /Script/FortniteGame.EFortMovementModeExt_OnMovementModeChangeResult\nenum class EFortMovementModeExt_OnMovementModeChangeResult : uint8_t\n{\n\tDeactivate = 0,\n\tEFortMovementModeExt_MAX = 1,\n\tContinue = 2,\n};"}

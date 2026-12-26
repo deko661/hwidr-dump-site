@@ -1,0 +1,1 @@
+{"name":"UCannonInputStateComponent","parent":"UActorComponent","size":"0xd0","members":{"OnCannonPitchInputSignal":{"type":"struct FMulticastScriptDelegate","offset":"0xb8"},"CannonPitchInputValue":{"type":"float","offset":"0xc8"},"pad_cc":{"type":"uint8_t","offset":"0xcc"}},"functions":{}}

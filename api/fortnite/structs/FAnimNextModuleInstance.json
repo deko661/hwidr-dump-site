@@ -1,0 +1,1 @@
+{"name":"FAnimNextModuleInstance","parent":"FUAFAssetInstance","size":"0x330","members":{"pad_90":{"type":"uint8_t","offset":"0x90"},"Object":{"type":"class UObject*","offset":"0xa0"},"pad_a8":{"type":"uint8_t","offset":"0xa8"}},"functions":{}}

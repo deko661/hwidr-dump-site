@@ -1,0 +1,1 @@
+{"name":"F_VoiceSettings","parent":"","size":"0x18","members":{"ComponentToAttachTo":{"type":"void*","offset":"0x0"},"AttenuationSettings":{"type":"void*","offset":"0x8"},"SourceEffectChain":{"type":"void*","offset":"0x10"}},"functions":{}}

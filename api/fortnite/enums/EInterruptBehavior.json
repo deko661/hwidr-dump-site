@@ -1,0 +1,1 @@
+{"name":"EInterruptBehavior","values":{"IgnoreUntilFinished":"0","InterruptOnResponseStart":"1","Passed":"2","EFNRedwoodModeration_MAX":"3"},"content":"// Enum /Script/AIPrompt.EInterruptBehavior\nenum class EInterruptBehavior : uint8_t\n{\n\tIgnoreUntilFinished = 0,\n\tInterruptOnResponseStart = 1,\n\tPassed = 2,\n\tEFNRedwoodModeration_MAX = 3,\n};"}

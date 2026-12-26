@@ -1,0 +1,1 @@
+{"name":"BuildingNavObstacle","parent":"","size":"0x40","members":{"LocalBounds":{"type":"struct FBox","offset":"0x0"},"ObstacleType":{"type":"enum class EBuildingNavObstacleType","offset":"0x38"},"pad_39":{"type":"uint8_t","offset":"0x39"}},"functions":{}}

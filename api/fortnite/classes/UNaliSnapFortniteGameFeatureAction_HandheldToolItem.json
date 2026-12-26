@@ -1,0 +1,1 @@
+{"name":"UNaliSnapFortniteGameFeatureAction_HandheldToolItem","parent":"UGameFeatureAction_DataRegistrySource","size":"0x60","members":{"pad_39":{"type":"uint8_t","offset":"0x39"},"TablesToPreload":{"type":"struct TArray<struct TSoftObjectPtr<class UObject>>","offset":"0x40"},"pad_50":{"type":"uint8_t","offset":"0x50"}},"functions":{}}

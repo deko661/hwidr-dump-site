@@ -1,0 +1,1 @@
+{"name":"ERagdollStage","values":{"Inactive":"0","Ragdoll":"1","Outro":"2","ERagdollStage_MAX":"3"},"content":"// Enum /Script/RagdollCode.ERagdollStage\nenum class ERagdollStage : uint8_t\n{\n\tInactive = 0,\n\tRagdoll = 1,\n\tOutro = 2,\n\tERagdollStage_MAX = 3,\n};"}

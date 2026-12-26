@@ -1,0 +1,1 @@
+{"name":"FortDownloadPriorityValue","parent":"","size":"0x30","members":{"Policy":{"type":"enum class EFortDownloadPrioritySpecificationPolicy","offset":"0x0"},"DownloadPriorityPreset":{"type":"enum class EFortDownloadPriorityPreset","offset":"0x1"},"pad_2":{"type":"uint8_t","offset":"0x2"},"DownloadPriority":{"type":"struct FScalableFloat","offset":"0x8"}},"functions":{}}

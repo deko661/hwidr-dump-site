@@ -1,0 +1,1 @@
+{"name":"UFortQueryTest_DecoyDistance","parent":"UEnvQueryTest","size":"0x200","members":{"pad_1f1":{"type":"uint8_t","offset":"0x1f1"},"DistanceTo":{"type":"class UEnvQueryContext*","offset":"0x1f8"}},"functions":{}}

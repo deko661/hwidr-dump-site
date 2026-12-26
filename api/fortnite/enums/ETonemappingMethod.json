@@ -1,0 +1,1 @@
+{"name":"ETonemappingMethod","values":{"Default":"2","StandardACES":"0","World":"1","EToonProfileSpecularIndirectReflectionCubemapTextureMode_MAX":"3"},"content":"// Enum /Script/Engine.ETonemappingMethod\nenum class ETonemappingMethod : uint8_t\n{\n\tDefault = 2,\n\tStandardACES = 0,\n\tWorld = 1,\n\tEToonProfileSpecularIndirectReflectionCubemapTextureMode_MAX = 3,\n};"}

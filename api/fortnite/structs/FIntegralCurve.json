@@ -1,0 +1,1 @@
+{"name":"FIntegralCurve","parent":"FIndexedCurve","size":"0x40","members":{"Keys":{"type":"struct TArray<struct FIntegralKey>","offset":"0x28"},"DefaultValue":{"type":"int32_t","offset":"0x38"},"bUseDefaultValueBeforeFirstKey":{"type":"bool","offset":"0x3c"},"pad_3d":{"type":"uint8_t","offset":"0x3d"}},"functions":{}}

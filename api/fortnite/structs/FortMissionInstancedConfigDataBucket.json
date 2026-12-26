@@ -1,0 +1,1 @@
+{"name":"FortMissionInstancedConfigDataBucket","parent":"","size":"0x50","members":{"Query":{"type":"struct FGameplayTagQuery","offset":"0x0"},"ConfigData":{"type":"class UFortMissionConfigData*","offset":"0x48"}},"functions":{}}

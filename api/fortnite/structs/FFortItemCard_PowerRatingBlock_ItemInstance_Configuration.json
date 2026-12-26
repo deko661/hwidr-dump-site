@@ -1,0 +1,1 @@
+{"name":"FFortItemCard_PowerRatingBlock_ItemInstance_Configuration","parent":"FFortItemCard_PowerRatingBlock_Configuration","size":"0x200","members":{"PowerRatingIconBrush":{"type":"struct FSlateBrush","offset":"0x130"},"PowerRatingTextStyle":{"type":"uint8_t","offset":"0x1e0"}},"functions":{}}

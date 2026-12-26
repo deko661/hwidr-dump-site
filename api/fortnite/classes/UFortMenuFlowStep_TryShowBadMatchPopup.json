@@ -1,0 +1,1 @@
+{"name":"UFortMenuFlowStep_TryShowBadMatchPopup","parent":"UFortMenuFlowStep_StartupWidget","size":"0x68","members":{"BadMatchPopupTitle":{"type":"class FText","offset":"0x48"},"BadMatchPopupDescription":{"type":"class FText","offset":"0x58"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EDelMarVehicleForwardState","values":{"None":"0","Braking":"1","EDelMarVehicleForwardState_MAX":"2","FrontLeft":"4"},"content":"// Enum /Script/DelMarCore.EDelMarVehicleForwardState\nenum class EDelMarVehicleForwardState : uint8_t\n{\n\tNone = 0,\n\tBraking = 1,\n\tEDelMarVehicleForwardState_MAX = 2,\n\tFrontLeft = 4,\n};"}

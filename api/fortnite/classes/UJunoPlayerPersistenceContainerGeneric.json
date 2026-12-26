@@ -1,0 +1,1 @@
+{"name":"UJunoPlayerPersistenceContainerGeneric","parent":"UJunoBasePersistenceContainerGeneric","size":"0x208","members":{"pad_158":{"type":"uint8_t","offset":"0x158"},"PlayerInfo":{"type":"struct FPersistenceFrameworkPlayerInfo","offset":"0x170"},"PlayerNetId":{"type":"struct FUniqueNetIdRepl","offset":"0x1d8"}},"functions":{}}

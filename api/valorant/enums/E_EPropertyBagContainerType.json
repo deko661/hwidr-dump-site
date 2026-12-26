@@ -1,0 +1,1 @@
+{"name":"E_EPropertyBagContainerType","values":{"None":"0","Array":"1","Count":"2","EPropertyBagContainerType_MAX":"3"},"content":"// Object index 11786\n    enum class E_EPropertyBagContainerType : std::uint8_t\n    {\n        None = 0,\n        Array = 1,\n        Count = 2,\n        EPropertyBagContainerType_MAX = 3,\n    };"}

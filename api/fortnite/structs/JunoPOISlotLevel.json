@@ -1,0 +1,1 @@
+{"name":"JunoPOISlotLevel","parent":"","size":"0x90","members":{"InstanceGuid":{"type":"struct FGuid","offset":"0x0"},"WorldAsset":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x10"},"Transform":{"type":"struct FTransform","offset":"0x30"}},"functions":{}}

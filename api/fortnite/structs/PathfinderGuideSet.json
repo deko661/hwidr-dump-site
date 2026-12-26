@@ -1,0 +1,1 @@
+{"name":"PathfinderGuideSet","parent":"","size":"0x10","members":{"Guides":{"type":"struct TArray<struct FSplineGuide>","offset":"0x0"}},"functions":{}}

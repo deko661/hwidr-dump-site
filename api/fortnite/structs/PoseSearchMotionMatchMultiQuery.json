@@ -1,0 +1,1 @@
+{"name":"PoseSearchMotionMatchMultiQuery","parent":"","size":"0x18","members":{"Database":{"type":"class UPoseSearchDatabase*","offset":"0x0"},"AnimContextsRoles":{"type":"struct TArray<struct FPoseSearchAnimContextRoles>","offset":"0x8"}},"functions":{}}

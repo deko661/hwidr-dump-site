@@ -1,0 +1,1 @@
+{"name":"FNDCAccessContextLegacy","parent":"FNDCAccessContextBase","size":"0x30","members":{"pad_9":{"type":"uint8_t","offset":"0x9"},"Location":{"type":"struct FVector","offset":"0x10"},"pad_29":{"type":"uint8_t","offset":"0x29"},"bOverrideLocation":{"type":"bool","offset":"0x28"}},"functions":{}}

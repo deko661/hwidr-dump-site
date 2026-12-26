@@ -1,0 +1,1 @@
+{"name":"ESubGameAccessStatus","values":{"Disabled":"2","OpenAccess":"1","ESubGameMatchmakingStatus_MAX":"3"},"content":"// Enum /Script/FortniteGame.ESubGameAccessStatus\nenum class ESubGameAccessStatus : uint8_t\n{\n\tDisabled = 0,\n\tOpenAccess = 1,\n\tDisabled = 2,\n\tESubGameMatchmakingStatus_MAX = 3,\n};"}

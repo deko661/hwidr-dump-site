@@ -1,0 +1,1 @@
+{"name":"EDynamicVolumeLoadState","values":{"Unloaded":"0","Loaded":"1","MovingToTarget":"2","LeapingBack":"3"},"content":"// Enum /Script/DynamicVolume.EDynamicVolumeLoadState\nenum class EDynamicVolumeLoadState : uint8_t\n{\n\tUnloaded = 0,\n\tLoaded = 1,\n\tMovingToTarget = 2,\n\tLeapingBack = 3,\n};"}

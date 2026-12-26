@@ -1,0 +1,1 @@
+{"name":"ABootstrapGameMode","parent":"AFortGameModeMinimal","size":"0x490","members":{"pad_2fd":{"type":"uint8_t","offset":"0x2fd"},"HoldingTank":{"type":"class UFortPostLoginHoldingTank*","offset":"0x418"},"BootstrapWidget":{"type":"class UUserWidget*","offset":"0x420"},"pad_428":{"type":"uint8_t","offset":"0x428"}},"functions":{}}

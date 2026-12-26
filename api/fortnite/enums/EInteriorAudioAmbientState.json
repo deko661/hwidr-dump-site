@@ -1,0 +1,1 @@
+{"name":"EInteriorAudioAmbientState","values":{"Indoors":"0","PartialOutdoors":"1","EInteriorAudioAmbientState_MAX":"2","PositiveY":"4"},"content":"// Enum /Script/FortniteGame.EInteriorAudioAmbientState\nenum class EInteriorAudioAmbientState : uint8_t\n{\n\tIndoors = 0,\n\tPartialOutdoors = 1,\n\tEInteriorAudioAmbientState_MAX = 2,\n\tPositiveY = 4,\n};"}

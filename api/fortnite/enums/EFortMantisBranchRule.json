@@ -1,0 +1,1 @@
+{"name":"EFortMantisBranchRule","values":{"Off":"0","Starter":"1","Snap":"2","FixedRate":"3"},"content":"// Enum /Script/MantisRuntime.EFortMantisBranchRule\nenum class EFortMantisBranchRule : uint8_t\n{\n\tOff = 0,\n\tStarter = 1,\n\tSnap = 2,\n\tFixedRate = 3,\n};"}

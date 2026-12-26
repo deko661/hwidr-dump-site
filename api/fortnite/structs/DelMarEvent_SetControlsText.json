@@ -1,0 +1,1 @@
+{"name":"DelMarEvent_SetControlsText","parent":"","size":"0x20","members":{"KBMText":{"type":"class FText","offset":"0x0"},"GamepadText":{"type":"class FText","offset":"0x10"}},"functions":{}}

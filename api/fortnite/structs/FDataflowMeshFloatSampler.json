@@ -1,0 +1,1 @@
+{"name":"FDataflowMeshFloatSampler","parent":"FDataflowFloatSamplerBase","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Mesh":{"type":"class UDataflowMesh*","offset":"0x8"},"OutputType":{"type":"enum class EDataflowMeshFloatSamplerOutputType","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"}},"functions":{}}

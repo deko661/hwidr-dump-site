@@ -1,0 +1,1 @@
+{"name":"UMoveBuildingsOnGrid","parent":"UObjectInteractionBehavior","size":"0x1b0","members":{"pad_139":{"type":"uint8_t","offset":"0x139"},"OwningActorInteractionMode":{"type":"class APhoneToolActorTargetMode*","offset":"0x1a0"},"pad_1a8":{"type":"uint8_t","offset":"0x1a8"}},"functions":{}}

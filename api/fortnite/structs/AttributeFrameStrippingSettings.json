@@ -1,0 +1,1 @@
+{"name":"AttributeFrameStrippingSettings","parent":"","size":"0x38","members":{"UseVariableFrameStripping":{"type":"struct FPerPlatformBool","offset":"0x0"},"FrameStrippingRate":{"type":"struct FPerPlatformInt","offset":"0x18"},"bAllowSteppedAttributes":{"type":"bool","offset":"0x30"},"pad_31":{"type":"uint8_t","offset":"0x31"}},"functions":{}}

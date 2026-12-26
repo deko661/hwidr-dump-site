@@ -1,0 +1,1 @@
+{"name":"UHUDWidgetBehaviorCondition_InteractionTextMatch","parent":"UHUDWidgetBehaviorConditionBase","size":"0x60","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"InteractionType":{"type":"uint8_t","offset":"0x48"},"pad_49":{"type":"uint8_t","offset":"0x49"},"InteractionText":{"type":"class FString","offset":"0x50"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FAnimNode_CurveSource","parent":"FAnimNode_Base","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SourcePose":{"type":"struct FPoseLink","offset":"0x10"},"SourceBinding":{"type":"struct FName","offset":"0x20"},"Alpha":{"type":"float","offset":"0x24"},"CurveSource":{"type":"struct TScriptInterface<class UObject>","offset":"0x28"}},"functions":{}}

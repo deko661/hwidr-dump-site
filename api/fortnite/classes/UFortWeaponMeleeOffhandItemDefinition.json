@@ -1,0 +1,1 @@
+{"name":"UFortWeaponMeleeOffhandItemDefinition","parent":"UFortWeaponMeleeItemDefinition","size":"0x660","members":{"PrimaryOffhandFireAbility":{"type":"uint8_t","offset":"0x620"},"SecondaryOffhandFireAbility":{"type":"uint8_t","offset":"0x640"}},"functions":{}}

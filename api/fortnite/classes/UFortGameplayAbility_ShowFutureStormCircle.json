@@ -1,0 +1,1 @@
+{"name":"UFortGameplayAbility_ShowFutureStormCircle","parent":"UFortGameplayAbility","size":"0xbb8","members":{"NumCirclesToShowBeforeEnding":{"type":"struct FScalableFloat","offset":"0xb40"},"TrackShownCirclesDelay":{"type":"struct FScalableFloat","offset":"0xb68"},"MaximumDuration":{"type":"struct FScalableFloat","offset":"0xb90"}},"functions":{}}

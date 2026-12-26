@@ -1,0 +1,1 @@
+{"name":"UXpEverywhereAccoladesWidget","parent":"UFortHUDElementWidget","size":"0x3f0","members":{"pad_370":{"type":"uint8_t","offset":"0x370"},"PrioritizationData":{"type":"struct FFortPrioritizedWidgetData","offset":"0x3e0"},"pad_3e2":{"type":"uint8_t","offset":"0x3e2"}},"functions":{}}

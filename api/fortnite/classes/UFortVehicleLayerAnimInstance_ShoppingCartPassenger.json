@@ -1,0 +1,1 @@
+{"name":"UFortVehicleLayerAnimInstance_ShoppingCartPassenger","parent":"UFortVehicleLayerAnimInstance","size":"0x500","members":{"pad_491":{"type":"uint8_t","offset":"0x491"},"ShoppingCartInput":{"type":"struct FFortAnimInput_ShoppingCart","offset":"0x4a0"},"pad_4fc":{"type":"uint8_t","offset":"0x4fc"}},"functions":{}}

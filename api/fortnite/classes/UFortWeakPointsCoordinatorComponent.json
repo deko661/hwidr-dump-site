@@ -1,0 +1,1 @@
+{"name":"UFortWeakPointsCoordinatorComponent","parent":"UGameFrameworkComponent","size":"0xd8","members":{"OnWeakPointStateChangedDelegate":{"type":"struct FMulticastScriptDelegate","offset":"0xb8"},"WeakPointTypes":{"type":"struct TArray<struct FFortWeakPointTypeData>","offset":"0xc8"}},"functions":{}}

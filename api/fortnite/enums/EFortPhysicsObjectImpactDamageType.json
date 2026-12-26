@@ -1,0 +1,1 @@
+{"name":"EFortPhysicsObjectImpactDamageType","values":{"Environment":"0","Vehicle":"1","EFortPhysicsObjectImpactDamageType_MAX":"2","None":"4"},"content":"// Enum /Script/FortniteGame.EFortPhysicsObjectImpactDamageType\nenum class EFortPhysicsObjectImpactDamageType : uint8_t\n{\n\tEnvironment = 0,\n\tVehicle = 1,\n\tEFortPhysicsObjectImpactDamageType_MAX = 2,\n\tNone = 4,\n};"}

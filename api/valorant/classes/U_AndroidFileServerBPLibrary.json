@@ -1,0 +1,1 @@
+{"name":"U_AndroidFileServerBPLibrary","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"IsFileServerRunning":{"offset":"","flags":""},"StartFileServer":{"offset":"","flags":""},"StopFileServer":{"offset":"","flags":""}}}

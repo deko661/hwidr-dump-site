@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_RemoveGameFeatures","parent":"AFortAthenaMutator","size":"0x2f8","members":{"pad_2e6":{"type":"uint8_t","offset":"0x2e6"},"AllowedGameFeatures":{"type":"struct TArray<class FString>","offset":"0x2e8"}},"functions":{}}

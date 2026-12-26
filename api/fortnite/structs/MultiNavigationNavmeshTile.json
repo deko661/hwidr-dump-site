@@ -1,0 +1,1 @@
+{"name":"MultiNavigationNavmeshTile","parent":"","size":"0x28","members":{"Coord":{"type":"struct FIntPoint","offset":"0x0"},"Transitions":{"type":"struct TArray<struct FMultiNavigationNavmeshTransition>","offset":"0x8"},"pad_18":{"type":"uint8_t","offset":"0x18"}},"functions":{}}

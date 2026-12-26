@@ -1,0 +1,1 @@
+{"name":"UJunoMapElementProvider_Pings","parent":"UJunoMapElementProviderBase","size":"0x180","members":{"pad_80":{"type":"uint8_t","offset":"0x80"},"PingLayerName":{"type":"class FString","offset":"0xb0"},"PingBrush":{"type":"struct FSlateBrush","offset":"0xc0"},"PingDrawSize":{"type":"float","offset":"0x170"},"pad_174":{"type":"uint8_t","offset":"0x174"}},"functions":{}}

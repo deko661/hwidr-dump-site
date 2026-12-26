@@ -1,0 +1,1 @@
+{"name":"EJoinServerState","values":{"Inactive":"0","Tutorial":"1","HestiaBeauty":"2","Idle":"4","Hovering":"5"},"content":"// Enum /Script/FortniteGame.EJoinServerState\nenum class EJoinServerState : uint8_t\n{\n\tInactive = 0,\n\tTutorial = 1,\n\tHestiaBeauty = 2,\n\tIdle = 4,\n\tHovering = 5,\n};"}

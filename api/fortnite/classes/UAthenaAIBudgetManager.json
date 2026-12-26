@@ -1,0 +1,1 @@
+{"name":"UAthenaAIBudgetManager","parent":"UWorldSubsystem","size":"0x108","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"StaticallyRegisteredPawns":{"type":"uint8_t>","offset":"0x68"},"pad_78":{"type":"uint8_t","offset":"0x78"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"E_ELightmapType","values":{"Default":"0","ForceSurface":"1","ForceVolumetric":"2","ELightmapType_MAX":"3"},"content":"// Object index 10371\n    enum class E_ELightmapType : std::uint8_t\n    {\n        Default = 0,\n        ForceSurface = 1,\n        ForceVolumetric = 2,\n        ELightmapType_MAX = 3,\n    };"}

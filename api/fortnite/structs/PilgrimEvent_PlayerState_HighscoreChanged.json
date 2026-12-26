@@ -1,0 +1,1 @@
+{"name":"PilgrimEvent_PlayerState_HighscoreChanged","parent":"","size":"0x208","members":{"ForPlayer":{"type":"class AFortPlayerPawn*","offset":"0x0"},"NewHighScore":{"type":"struct FPilgrimPersonalBestResultRpl","offset":"0x8"},"PrevHighscore":{"type":"struct FPilgrimPersonalBestResultRpl","offset":"0x108"}},"functions":{}}

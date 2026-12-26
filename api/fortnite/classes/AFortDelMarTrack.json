@@ -1,0 +1,1 @@
+{"name":"AFortDelMarTrack","parent":"AFortDelMarTrackBase","size":"0xbb8","members":{"pad_bac":{"type":"uint8_t","offset":"0xbac"},"TrackType":{"type":"enum class EFortDelMarTrackType","offset":"0xbb0"},"pad_bb1":{"type":"uint8_t","offset":"0xbb1"}},"functions":{}}

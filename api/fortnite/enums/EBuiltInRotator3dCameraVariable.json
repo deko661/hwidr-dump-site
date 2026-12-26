@@ -1,0 +1,1 @@
+{"name":"EBuiltInRotator3dCameraVariable","values":{"None":"2","EBuiltInRotator3dCameraVariable_MAX":"1"},"content":"// Enum /Script/GameplayCameras.EBuiltInRotator3dCameraVariable\nenum class EBuiltInRotator3dCameraVariable : uint8_t\n{\n\tNone = 0,\n\tEBuiltInRotator3dCameraVariable_MAX = 1,\n\tNone = 2,\n};"}

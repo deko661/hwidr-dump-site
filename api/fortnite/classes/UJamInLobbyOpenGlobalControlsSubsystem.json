@@ -1,0 +1,1 @@
+{"name":"UJamInLobbyOpenGlobalControlsSubsystem","parent":"UFortLocalPlayerSubsystem","size":"0xd0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"InputAction":{"type":"struct FDataTableRowHandle","offset":"0x30"},"LocalPlayerJamSession":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x40"},"pad_48":{"type":"uint8_t","offset":"0x48"}},"functions":{}}

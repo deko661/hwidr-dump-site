@@ -1,0 +1,1 @@
+{"name":"UControlRigOverrideAsset","parent":"UObject","size":"0x98","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Overrides":{"type":"struct FControlRigOverrideContainer","offset":"0x28"},"pad_80":{"type":"uint8_t","offset":"0x80"}},"functions":{}}

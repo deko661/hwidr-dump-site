@@ -1,0 +1,1 @@
+{"name":"FFortWorldConditionAbilityBehaviorDistanceCheck","parent":"FFortWorldConditionDistanceCheck","size":"0xa0","members":{"pad_4a":{"type":"uint8_t","offset":"0x4a"},"GameplayAbilityDistanceValueModule":{"type":"struct FGameplayAbilityDistanceValueModule","offset":"0x50"}},"functions":{}}

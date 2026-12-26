@@ -1,0 +1,1 @@
+{"name":"ERemeshType","values":{"Standard":"0","NormalFlow":"1","ApplyToIslands":"2","Normalize":"3"},"content":"// Enum /Script/ModelingOperators.ERemeshType\nenum class ERemeshType : uint8_t\n{\n\tStandard = 0,\n\tNormalFlow = 1,\n\tApplyToIslands = 2,\n\tNormalize = 3,\n};"}

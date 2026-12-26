@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionConstant","parent":"UMaterialExpression","size":"0xb8","members":{"R":{"type":"float","offset":"0xb0"},"pad_b4":{"type":"uint8_t","offset":"0xb4"}},"functions":{}}

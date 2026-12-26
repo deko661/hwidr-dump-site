@@ -1,0 +1,1 @@
+{"name":"UStemmedWavesAsset","parent":"UStemmedMusicAsset","size":"0x68","members":{"pad_40":{"type":"uint8_t","offset":"0x40"},"WavesStems":{"type":"struct TArray<struct FWavesAssetStem>","offset":"0x48"},"pad_58":{"type":"uint8_t","offset":"0x58"}},"functions":{}}

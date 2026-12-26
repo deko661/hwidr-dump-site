@@ -1,0 +1,1 @@
+{"name":"LACombatLethalityWeaponCategory","parent":"","size":"0x250","members":{"Tags":{"type":"struct FGameplayTagContainer","offset":"0x0"},"Defaults":{"type":"struct FLACombatLethalityProfile","offset":"0x20"},"Specializations":{"type":"struct TArray<struct FLACombatLethalityWeaponSpecialization>","offset":"0x240"}},"functions":{}}

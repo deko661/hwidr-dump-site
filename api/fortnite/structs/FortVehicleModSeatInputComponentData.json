@@ -1,0 +1,1 @@
+{"name":"FortVehicleModSeatInputComponentData","parent":"","size":"0x20","members":{"InputComponent":{"type":"class UInputComponent*","offset":"0x0"},"PlayerController":{"type":"class AFortPlayerController*","offset":"0x8"},"SeatInputMappingContexts":{"type":"struct TArray<struct FSeatInputMappingContextData>","offset":"0x10"}},"functions":{}}

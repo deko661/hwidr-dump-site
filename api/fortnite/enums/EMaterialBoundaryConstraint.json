@@ -1,0 +1,1 @@
+{"name":"EMaterialBoundaryConstraint","values":{"Fixed":"15","Free":"5","EMaterialBoundaryConstraint_MAX":"1","Brush":"16"},"content":"// Enum /Script/MeshModelingTools.EMaterialBoundaryConstraint\nenum class EMaterialBoundaryConstraint : uint8_t\n{\n\tFixed = 15,\n\tFree = 5,\n\tEMaterialBoundaryConstraint_MAX = 1,\n\tBrush = 16,\n};"}

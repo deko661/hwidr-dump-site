@@ -1,0 +1,1 @@
+{"name":"CosmeticsContentLoadingMapping","parent":"","size":"0x20","members":{"ItemTypes":{"type":"struct TArray<struct FPrimaryAssetType>","offset":"0x0"},"PluginName":{"type":"class FString","offset":"0x10"}},"functions":{}}

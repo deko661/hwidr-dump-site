@@ -1,0 +1,1 @@
+{"name":"EGeometryScriptCombineAttributesMode","values":{"EnableAllMatching":"0","UseSource":"1","Add":"2","Intersection":"3"},"content":"// Enum /Script/GeometryScriptingCore.EGeometryScriptCombineAttributesMode\nenum class EGeometryScriptCombineAttributesMode : uint8_t\n{\n\tEnableAllMatching = 0,\n\tUseSource = 1,\n\tAdd = 2,\n\tIntersection = 3,\n};"}

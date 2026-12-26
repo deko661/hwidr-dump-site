@@ -1,0 +1,1 @@
+{"name":"UFortQueryTest_GoalPickupFilter","parent":"UFortQueryTest_GoalBase","size":"0x270","members":{"MaxLifetime":{"type":"float","offset":"0x268"},"RequiredPickupSpawnSource":{"type":"enum class EFortPickupSpawnSource","offset":"0x26c"},"pad_26d":{"type":"uint8_t","offset":"0x26d"}},"functions":{}}

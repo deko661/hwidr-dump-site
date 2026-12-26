@@ -1,0 +1,1 @@
+{"name":"ESourceEffectDynamicsPeakMode","values":{"MeanSquared":"0","Peak":"1","ESourceEffectDynamicsPeakMode_MAX":"2","Compressor":"4"},"content":"// Enum /Script/Synthesis.ESourceEffectDynamicsPeakMode\nenum class ESourceEffectDynamicsPeakMode : uint8_t\n{\n\tMeanSquared = 0,\n\tPeak = 1,\n\tESourceEffectDynamicsPeakMode_MAX = 2,\n\tCompressor = 4,\n};"}

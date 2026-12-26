@@ -1,0 +1,1 @@
+{"name":"UCustomCharacterPartAnimInstance_MechanicalEngBackpack","parent":"UCustomCharacterPartAnimInstance","size":"0x6f0","members":{"pad_658":{"type":"uint8_t","offset":"0x658"},"SkydivingState":{"type":"struct FFortAnimInput_Skydiving","offset":"0x660"}},"functions":{}}

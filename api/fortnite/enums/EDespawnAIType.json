@@ -1,0 +1,1 @@
+{"name":"EDespawnAIType","values":{"Relevancy":"0","EDespawnAIType_MAX":"1","Increment":"2"},"content":"// Enum /Script/FortniteAI.EDespawnAIType\nenum class EDespawnAIType : uint8_t\n{\n\tRelevancy = 0,\n\tEDespawnAIType_MAX = 1,\n\tIncrement = 2,\n};"}

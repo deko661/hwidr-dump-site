@@ -1,0 +1,1 @@
+{"name":"EStateTreeExternalDataRequirement","values":{"Required":"0","EStateTreeExternalDataRequirement_MAX":"1","Failed":"2"},"content":"// Enum /Script/StateTreeModule.EStateTreeExternalDataRequirement\nenum class EStateTreeExternalDataRequirement : uint8_t\n{\n\tRequired = 0,\n\tEStateTreeExternalDataRequirement_MAX = 1,\n\tFailed = 2,\n};"}

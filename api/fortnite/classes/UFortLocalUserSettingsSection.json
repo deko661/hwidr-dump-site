@@ -1,0 +1,1 @@
+{"name":"UFortLocalUserSettingsSection","parent":"UUserWidget","size":"0x348","members":{"pad_2f0":{"type":"uint8_t","offset":"0x2f0"},"TitleButton":{"type":"class UFortLocalUserSettingTitleButton*","offset":"0x338"},"EntryBox_Options":{"type":"class UDynamicEntryBox*","offset":"0x340"}},"functions":{}}

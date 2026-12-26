@@ -1,0 +1,1 @@
+{"name":"EJunoPOILocationDistanceWeighting","values":{"Random":"0","Further":"1","Unused":"2","EJunoPOIRemovalSlotState_MAX":"3"},"content":"// Enum /Script/JunoProceduralWorld.EJunoPOILocationDistanceWeighting\nenum class EJunoPOILocationDistanceWeighting : uint8_t\n{\n\tRandom = 0,\n\tFurther = 1,\n\tUnused = 2,\n\tEJunoPOIRemovalSlotState_MAX = 3,\n};"}

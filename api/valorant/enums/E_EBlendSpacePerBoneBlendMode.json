@@ -1,0 +1,1 @@
+{"name":"E_EBlendSpacePerBoneBlendMode","values":{"ManualPerBoneOverride":"0","BlendProfile":"1","EBlendSpacePerBoneBlendMode_MAX":"2"},"content":"// Object index 10926\n    enum class E_EBlendSpacePerBoneBlendMode : std::uint8_t\n    {\n        ManualPerBoneOverride = 0,\n        BlendProfile = 1,\n        EBlendSpacePerBoneBlendMode_MAX = 2,\n    };"}

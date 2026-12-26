@@ -1,0 +1,1 @@
+{"name":"UAthenaSpectatorQuickbarBase","parent":"UFortHUDElementWidget","size":"0x380","members":{"ItemSlots":{"type":"struct TArray<class UAthenaSpectatorInventorySlotBase*>","offset":"0x370"}},"functions":{}}

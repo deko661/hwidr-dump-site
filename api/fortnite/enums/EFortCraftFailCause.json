@@ -1,0 +1,1 @@
+{"name":"EFortCraftFailCause","values":{"Unknown":"0","InventoryFull":"1","CraftingQueueFull":"2","OverflowSchematic":"3"},"content":"// Enum /Script/FortniteGame.EFortCraftFailCause\nenum class EFortCraftFailCause : uint8_t\n{\n\tUnknown = 0,\n\tInventoryFull = 1,\n\tCraftingQueueFull = 2,\n\tOverflowSchematic = 3,\n};"}

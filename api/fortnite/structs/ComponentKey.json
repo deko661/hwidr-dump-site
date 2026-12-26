@@ -1,0 +1,1 @@
+{"name":"ComponentKey","parent":"","size":"0x20","members":{"OwnerClass":{"type":"class UObject*","offset":"0x0"},"SCSVariableName":{"type":"struct FName","offset":"0x8"},"AssociatedGuid":{"type":"struct FGuid","offset":"0xc"},"pad_1c":{"type":"uint8_t","offset":"0x1c"}},"functions":{}}

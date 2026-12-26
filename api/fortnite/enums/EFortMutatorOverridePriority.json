@@ -1,0 +1,1 @@
+{"name":"EFortMutatorOverridePriority","values":{"None":"4","Medium":"1","EFortMutatorOverridePriority_MAX":"2"},"content":"// Enum /Script/FortniteGame.EFortMutatorOverridePriority\nenum class EFortMutatorOverridePriority : uint8_t\n{\n\tNone = 0,\n\tMedium = 1,\n\tEFortMutatorOverridePriority_MAX = 2,\n\tNone = 4,\n};"}

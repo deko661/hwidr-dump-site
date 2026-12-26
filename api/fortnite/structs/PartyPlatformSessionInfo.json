@@ -1,0 +1,1 @@
+{"name":"PartyPlatformSessionInfo","parent":"","size":"0x50","members":{"SessionType":{"type":"class FString","offset":"0x0"},"SessionID":{"type":"class FString","offset":"0x10"},"OwnerPrimaryId":{"type":"struct FUniqueNetIdRepl","offset":"0x20"}},"functions":{}}

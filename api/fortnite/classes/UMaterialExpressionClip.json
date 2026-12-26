@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionClip","parent":"UMaterialExpression","size":"0x108","members":{"Value":{"type":"struct FExpressionInput","offset":"0xb0"},"Threshold":{"type":"struct FExpressionInput","offset":"0xd8"},"ConstThreshold":{"type":"float","offset":"0x100"},"pad_104":{"type":"uint8_t","offset":"0x104"}},"functions":{}}

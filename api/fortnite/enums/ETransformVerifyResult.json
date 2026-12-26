@@ -1,0 +1,1 @@
+{"name":"ETransformVerifyResult","values":{"Unverified":"0","EntityNotResolved":"1","ETransformVerifyResult_MAX":"2","None":"4"},"content":"// Enum /Script/VerseTestingUtilities.ETransformVerifyResult\nenum class ETransformVerifyResult : uint8_t\n{\n\tUnverified = 0,\n\tEntityNotResolved = 1,\n\tETransformVerifyResult_MAX = 2,\n\tNone = 4,\n};"}

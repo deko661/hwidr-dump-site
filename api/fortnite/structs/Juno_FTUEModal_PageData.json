@@ -1,0 +1,1 @@
+{"name":"Juno_FTUEModal_PageData","parent":"","size":"0x48","members":{"HeaderText":{"type":"class FText","offset":"0x0"},"BodyText":{"type":"class FText","offset":"0x10"},"BodyTextFontSizeScale":{"type":"float","offset":"0x20"},"BodyTextFontSizeScaleMobile":{"type":"float","offset":"0x24"},"KeyArt":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x28"}},"functions":{}}

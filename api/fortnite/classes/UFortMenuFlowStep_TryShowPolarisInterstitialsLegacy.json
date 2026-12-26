@@ -1,0 +1,1 @@
+{"name":"UFortMenuFlowStep_TryShowPolarisInterstitialsLegacy","parent":"UFortMenuFlowStep","size":"0xd8","members":{"ChannelConfigData":{"type":"struct FPolarisChannelConfigData","offset":"0x48"},"InterstitialChannel":{"type":"class UPolarisInterstitialsChannel*","offset":"0xa8"},"pad_b0":{"type":"uint8_t","offset":"0xb0"}},"functions":{}}

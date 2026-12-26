@@ -1,0 +1,1 @@
+{"name":"FRiderSlotStateChangedEvent","parent":"FRidingEventBase","size":"0x20","members":{"pad_14":{"type":"uint8_t","offset":"0x14"},"PreviousState":{"type":"enum class ERiderSlotState","offset":"0x18"},"NewState":{"type":"enum class ERiderSlotState","offset":"0x19"},"pad_1a":{"type":"uint8_t","offset":"0x1a"}},"functions":{}}

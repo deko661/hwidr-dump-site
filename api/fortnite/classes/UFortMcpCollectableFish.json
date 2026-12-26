@@ -1,0 +1,1 @@
+{"name":"UFortMcpCollectableFish","parent":"UFortMcpCollectionBase","size":"0xb8","members":{"pad_60":{"type":"uint8_t","offset":"0x60"},"SpeciesToItemDefMap":{"type":"uint8_t>","offset":"0xa8"}},"functions":{}}

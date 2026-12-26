@@ -1,0 +1,1 @@
+{"name":"EJunoSwappingMethod","values":{"DragAndDrop":"0","EJunoSwappingMethod_MAX":"1","MissingVillage":"2"},"content":"// Enum /Script/JunoGameUI.EJunoSwappingMethod\nenum class EJunoSwappingMethod : uint8_t\n{\n\tDragAndDrop = 0,\n\tEJunoSwappingMethod_MAX = 1,\n\tMissingVillage = 2,\n};"}

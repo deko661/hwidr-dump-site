@@ -1,0 +1,1 @@
+{"name":"SafeZoneOccupancyInfo","parent":"","size":"0x28","members":{"Players":{"type":"struct TArray<struct TWeakObjectPtr<class UObject>>","offset":"0x0"},"Teams":{"type":"struct TArray<uint8_t>","offset":"0x10"},"PlayerCount":{"type":"int32_t","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"}},"functions":{}}

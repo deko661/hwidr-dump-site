@@ -1,0 +1,1 @@
+{"name":"EAutoRenewState","values":{"None":"0","AutoRenewDisabled":"1","MAX":"2","RequireFulfillment":"4"},"content":"// Enum /Script/GameSubCatalog.EAutoRenewState\nenum class EAutoRenewState : uint8_t\n{\n\tNone = 0,\n\tAutoRenewDisabled = 1,\n\tMAX = 2,\n\tRequireFulfillment = 4,\n};"}

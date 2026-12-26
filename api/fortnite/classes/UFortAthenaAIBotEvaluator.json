@@ -1,0 +1,1 @@
+{"name":"UFortAthenaAIBotEvaluator","parent":"UFortAthenaAIEvaluator","size":"0xa8","members":{"pad_80":{"type":"uint8_t","offset":"0x80"},"CachedBotController":{"type":"class AFortAthenaAIBotController*","offset":"0xa0"}},"functions":{}}

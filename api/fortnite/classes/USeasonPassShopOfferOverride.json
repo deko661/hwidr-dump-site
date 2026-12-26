@@ -1,0 +1,1 @@
+{"name":"USeasonPassShopOfferOverride","parent":"UFortItemShopOfferInspectionScreenWidgetOverrideBase","size":"0x68","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PurchasePassWidget":{"type":"uint8_t","offset":"0x28"},"PurchaseBundleWidget":{"type":"uint8_t","offset":"0x48"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FSmartObjectWorldConditionSlotTagQuery","parent":"FSmartObjectWorldConditionBase","size":"0x68","members":{"pad_e":{"type":"uint8_t","offset":"0xe"},"TagQuery":{"type":"struct FGameplayTagQuery","offset":"0x20"}},"functions":{}}

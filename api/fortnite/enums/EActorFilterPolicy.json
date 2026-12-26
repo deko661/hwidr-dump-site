@@ -1,0 +1,1 @@
+{"name":"EActorFilterPolicy","values":{"POL_FilterActorsWithoutVolumeReference":"0","POL_MAX":"1","Transient":"2"},"content":"// Enum /Script/FortniteGame.EActorFilterPolicy\nenum class EActorFilterPolicy : uint8_t\n{\n\tPOL_FilterActorsWithoutVolumeReference = 0,\n\tPOL_MAX = 1,\n\tTransient = 2,\n};"}

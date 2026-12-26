@@ -1,0 +1,1 @@
+{"name":"MutableTransformParameterValues","parent":"","size":"0x70","members":{"Value":{"type":"struct FTransform","offset":"0x0"},"ID":{"type":"struct FGuid","offset":"0x60"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UAssetTagsGameplayEffectComponent","parent":"UGameplayEffectComponent","size":"0x88","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"InheritableAssetTags":{"type":"struct FInheritedTagContainer","offset":"0x28"}},"functions":{}}

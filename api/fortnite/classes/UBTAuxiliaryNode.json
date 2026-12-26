@@ -1,0 +1,1 @@
+{"name":"UBTAuxiliaryNode","parent":"UBTNode","size":"0x60","members":{"pad_56":{"type":"uint8_t","offset":"0x56"}},"functions":{}}

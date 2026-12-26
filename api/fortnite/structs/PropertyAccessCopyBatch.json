@@ -1,0 +1,1 @@
+{"name":"PropertyAccessCopyBatch","parent":"","size":"0x10","members":{"Copies":{"type":"struct TArray<struct FPropertyAccessCopy>","offset":"0x0"}},"functions":{}}

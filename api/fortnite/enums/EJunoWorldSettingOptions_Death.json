@@ -1,0 +1,1 @@
+{"name":"EJunoWorldSettingOptions_Death","values":{"On":"0","Permanent":"1","Normal":"2","Easy":"3"},"content":"// Enum /Script/JunoWorldManagement.EJunoWorldSettingOptions_Death\nenum class EJunoWorldSettingOptions_Death : uint8_t\n{\n\tOn = 0,\n\tPermanent = 1,\n\tNormal = 2,\n\tEasy = 3,\n};"}

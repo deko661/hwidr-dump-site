@@ -1,0 +1,1 @@
+{"name":"HLODProxyMesh","parent":"","size":"0x48","members":{"LODActorRef":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"LODActor":{"type":"uint8_t","offset":"0x20"},"StaticMesh":{"type":"class UStaticMesh*","offset":"0x38"},"Key":{"type":"struct FName","offset":"0x40"},"pad_44":{"type":"uint8_t","offset":"0x44"}},"functions":{}}

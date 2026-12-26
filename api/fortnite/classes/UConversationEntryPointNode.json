@@ -1,0 +1,1 @@
+{"name":"UConversationEntryPointNode","parent":"UConversationNodeWithLinks","size":"0x70","members":{"EntryTag":{"type":"struct FGameplayTag","offset":"0x68"},"pad_6c":{"type":"uint8_t","offset":"0x6c"}},"functions":{}}

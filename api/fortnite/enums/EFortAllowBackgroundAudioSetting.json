@@ -1,0 +1,1 @@
+{"name":"EFortAllowBackgroundAudioSetting","values":{"Off":"0","AllSounds":"1","EFortAllowBackgroundAudioSetting_MAX":"2","Pistol":"4"},"content":"// Enum /Script/FortniteGame.EFortAllowBackgroundAudioSetting\nenum class EFortAllowBackgroundAudioSetting : uint8_t\n{\n\tOff = 0,\n\tAllSounds = 1,\n\tEFortAllowBackgroundAudioSetting_MAX = 2,\n\tPistol = 4,\n};"}

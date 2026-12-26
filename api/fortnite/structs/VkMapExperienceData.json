@@ -1,0 +1,1 @@
+{"name":"VkMapExperienceData","parent":"","size":"0x30","members":{"Map":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"BaseMaps":{"type":"struct TArray<struct TSoftObjectPtr<class UObject>>","offset":"0x20"}},"functions":{}}

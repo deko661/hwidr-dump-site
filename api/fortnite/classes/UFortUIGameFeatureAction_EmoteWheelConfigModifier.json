@@ -1,0 +1,1 @@
+{"name":"UFortUIGameFeatureAction_EmoteWheelConfigModifier","parent":"UFortUIGameFeatureAction","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CategoryConfigs":{"type":"struct TArray<struct TSoftObjectPtr<class UObject>>","offset":"0x28"},"DefaultCategories":{"type":"uint8_t>","offset":"0x38"}},"functions":{}}

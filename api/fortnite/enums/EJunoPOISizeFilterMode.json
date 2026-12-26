@@ -1,0 +1,1 @@
+{"name":"EJunoPOISizeFilterMode","values":{"Ignore":"0","Min":"1","EJunoPOISizeFilterMode_MAX":"2","Normal":"4"},"content":"// Enum /Script/JunoProceduralWorld.EJunoPOISizeFilterMode\nenum class EJunoPOISizeFilterMode : uint8_t\n{\n\tIgnore = 0,\n\tMin = 1,\n\tEJunoPOISizeFilterMode_MAX = 2,\n\tNormal = 4,\n};"}

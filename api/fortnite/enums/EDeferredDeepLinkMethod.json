@@ -1,0 +1,1 @@
+{"name":"EDeferredDeepLinkMethod","values":{"Unknown":"0","EgsClipboard":"1","Constructing":"2","Finished":"3"},"content":"// Enum /Script/FortniteGame.EDeferredDeepLinkMethod\nenum class EDeferredDeepLinkMethod : uint8_t\n{\n\tUnknown = 0,\n\tEgsClipboard = 1,\n\tConstructing = 2,\n\tFinished = 3,\n};"}

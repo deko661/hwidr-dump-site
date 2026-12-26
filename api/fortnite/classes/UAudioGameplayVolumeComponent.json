@@ -1,0 +1,1 @@
+{"name":"UAudioGameplayVolumeComponent","parent":"UAudioGameplayComponent","size":"0xe8","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"OnProxyEnter":{"type":"struct FMulticastScriptDelegate","offset":"0xc0"},"OnProxyExit":{"type":"struct FMulticastScriptDelegate","offset":"0xd0"},"Proxy":{"type":"class UAudioGameplayVolumeProxy*","offset":"0xe0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UNiagaraPreviewAxis_InterpParamLinearColor","parent":"UNiagaraPreviewAxis_InterpParamBase","size":"0x50","members":{"min":{"type":"struct FLinearColor","offset":"0x30"},"max":{"type":"struct FLinearColor","offset":"0x40"}},"functions":{}}

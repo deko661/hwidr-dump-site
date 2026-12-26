@@ -1,0 +1,1 @@
+{"name":"UMilestoneRewardsVM","parent":"UMVVMViewModelBase","size":"0x98","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"FakeData":{"type":"uint8_t","offset":"0x68"},"ProgressMilestoneVMs":{"type":"struct TArray<class UMilestoneRewardVM*>","offset":"0x88"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortMusicSectionType","values":{"Intro":"0","Outro":"1","EFortMusicSectionType_MAX":"2","None":"4"},"content":"// Enum /Script/FortniteGame.EFortMusicSectionType\nenum class EFortMusicSectionType : uint8_t\n{\n\tIntro = 0,\n\tOutro = 1,\n\tEFortMusicSectionType_MAX = 2,\n\tNone = 4,\n};"}

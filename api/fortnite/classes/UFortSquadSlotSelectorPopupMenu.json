@@ -1,0 +1,1 @@
+{"name":"UFortSquadSlotSelectorPopupMenu","parent":"UFortPopupMenu_Legacy","size":"0x588","members":{"pad_574":{"type":"uint8_t","offset":"0x574"},"bReadOnlyModeWIFE":{"type":"bool","offset":"0x580"},"pad_581":{"type":"uint8_t","offset":"0x581"}},"functions":{}}

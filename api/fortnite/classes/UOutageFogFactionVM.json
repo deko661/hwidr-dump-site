@@ -1,0 +1,1 @@
+{"name":"UOutageFogFactionVM","parent":"UOutageFogFactionInfoVM","size":"0xa8","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Rewards":{"type":"struct TArray<class UOutageFogFactionRewardVM*>","offset":"0x88"},"LoadedRewards":{"type":"struct TArray<struct FOutageFogRewards>","offset":"0x98"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UJunoPlayspaceAccountantFeatureData","parent":"UJunoBasePFWPersistenceFeatureData","size":"0x68","members":{"pad_52":{"type":"uint8_t","offset":"0x52"},"JunoPlayspaceAccountantSaveData":{"type":"struct FJunoPlayspaceAccountantSaveData","offset":"0x58"}},"functions":{}}

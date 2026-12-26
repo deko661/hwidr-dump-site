@@ -1,0 +1,1 @@
+{"name":"FJunoResearchItemsRequirement","parent":"FJunoResearchRequirement","size":"0x10","members":{"RequiredIngredients":{"type":"struct TArray<struct FJunoResearchIngredient>","offset":"0x0"}},"functions":{}}

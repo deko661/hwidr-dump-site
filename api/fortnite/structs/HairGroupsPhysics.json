@@ -1,0 +1,1 @@
+{"name":"HairGroupsPhysics","parent":"","size":"0x1e0","members":{"SolverSettings":{"type":"struct FHairSolverSettings","offset":"0x0"},"ExternalForces":{"type":"struct FHairExternalForces","offset":"0x38"},"MaterialConstraints":{"type":"struct FHairMaterialConstraints","offset":"0x70"},"StrandsParameters":{"type":"struct FHairStrandsParameters","offset":"0x188"}},"functions":{}}

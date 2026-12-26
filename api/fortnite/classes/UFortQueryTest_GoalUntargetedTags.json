@@ -1,0 +1,1 @@
+{"name":"UFortQueryTest_GoalUntargetedTags","parent":"UFortQueryTest_GoalGameplayTags","size":"0x318","members":{"pad_309":{"type":"uint8_t","offset":"0x309"},"TargetRadius":{"type":"double","offset":"0x310"}},"functions":{}}

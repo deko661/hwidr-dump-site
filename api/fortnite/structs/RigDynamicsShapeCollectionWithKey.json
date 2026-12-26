@@ -1,0 +1,1 @@
+{"name":"RigDynamicsShapeCollectionWithKey","parent":"","size":"0x48","members":{"Owner":{"type":"struct FRigElementKey","offset":"0x0"},"Shapes":{"type":"struct FRigDynamicsShapeCollection","offset":"0x8"}},"functions":{}}

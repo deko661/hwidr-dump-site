@@ -1,0 +1,1 @@
+{"name":"UFortSZAwareImage","parent":"UImage","size":"0x2a0","members":{"pad_258":{"type":"uint8_t","offset":"0x258"},"AnchorLeft":{"type":"bool","offset":"0x290"},"AnchorRight":{"type":"bool","offset":"0x291"},"AnchorTop":{"type":"bool","offset":"0x292"},"AnchorBottom":{"type":"bool","offset":"0x293"},"pad_294":{"type":"uint8_t","offset":"0x294"}},"functions":{}}

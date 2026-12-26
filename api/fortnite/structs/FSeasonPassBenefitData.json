@@ -1,0 +1,1 @@
+{"name":"FSeasonPassBenefitData","parent":"FNexusUpsellBenefits","size":"0x78","members":{"UpsellType":{"type":"enum class ENexusUpsellEntryType","offset":"0x70"},"pad_71":{"type":"uint8_t","offset":"0x71"}},"functions":{}}

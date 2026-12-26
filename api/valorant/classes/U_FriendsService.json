@@ -1,0 +1,1 @@
+{"name":"U_FriendsService","parent":"","size":"0x40","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"RiotGamesApiClient":{"type":"void*","offset":"0x30"},"ConfigManager":{"type":"void*","offset":"0x38"}},"functions":{}}

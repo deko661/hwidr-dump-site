@@ -1,0 +1,1 @@
+{"name":"F_MetasoundFrontendVertexLiteral","parent":"","size":"0x68","members":{"VertexID":{"type":"std::uint8_t","offset":"0x0"},"Value":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"USparksCuratedSetlistCollection","parent":"UFortGameFeatureActionMultipleAsset","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CommonPrefix":{"type":"class FString","offset":"0x28"},"StringTable":{"type":"class UStringTable*","offset":"0x38"},"Setlists":{"type":"struct TArray<struct FSparksCuratedSetlistInfo>","offset":"0x40"}},"functions":{}}

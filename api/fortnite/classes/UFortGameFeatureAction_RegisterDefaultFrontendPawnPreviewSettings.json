@@ -1,0 +1,1 @@
+{"name":"UFortGameFeatureAction_RegisterDefaultFrontendPawnPreviewSettings","parent":"UFortGameFeatureAction_InterfaceWithGameInstanceSubsystem","size":"0xe8","members":{"pad_31":{"type":"uint8_t","offset":"0x31"},"PawnClass":{"type":"uint8_t","offset":"0x50"},"PreviewSettings":{"type":"struct FFortCosmeticFrontendPawnPreviewSettings","offset":"0x70"}},"functions":{}}

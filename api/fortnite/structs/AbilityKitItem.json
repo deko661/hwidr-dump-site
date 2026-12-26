@@ -1,0 +1,1 @@
+{"name":"AbilityKitItem","parent":"","size":"0x10","members":{"Item":{"type":"class UFortItemDefinition*","offset":"0x0"},"Quantity":{"type":"int32_t","offset":"0x8"},"Replenishment":{"type":"uint8_t","offset":"0xc"},"pad_d":{"type":"uint8_t","offset":"0xd"}},"functions":{}}

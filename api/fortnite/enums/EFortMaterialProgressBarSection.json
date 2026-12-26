@@ -1,0 +1,1 @@
+{"name":"EFortMaterialProgressBarSection","values":{"Primary":"0","Tertiary":"1","MAX_PROGRESS_BAR_SECTIONS":"2","None":"4","Preloaded":"5"},"content":"// Enum /Script/FortniteUI.EFortMaterialProgressBarSection\nenum class EFortMaterialProgressBarSection : uint8_t\n{\n\tPrimary = 0,\n\tTertiary = 1,\n\tMAX_PROGRESS_BAR_SECTIONS = 2,\n\tNone = 4,\n\tPreloaded = 5,\n};"}

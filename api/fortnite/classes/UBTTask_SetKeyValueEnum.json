@@ -1,0 +1,1 @@
+{"name":"UBTTask_SetKeyValueEnum","parent":"UBTTask_BlackboardBase","size":"0xd0","members":{"EnumType":{"type":"class UEnum*","offset":"0x98"},"Value":{"type":"struct FValueOrBBKey_Enum","offset":"0xa0"}},"functions":{}}

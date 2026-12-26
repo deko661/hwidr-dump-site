@@ -1,0 +1,1 @@
+{"name":"EMediaGalleryHiddenReason","values":{"OwningView":"0","TabsScreenDeactivated":"1","None":"2","Daily":"3"},"content":"// Enum /Script/ThemedTemplatesCore.EMediaGalleryHiddenReason\nenum class EMediaGalleryHiddenReason : uint8_t\n{\n\tOwningView = 0,\n\tTabsScreenDeactivated = 1,\n\tNone = 2,\n\tDaily = 3,\n};"}

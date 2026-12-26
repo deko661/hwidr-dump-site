@@ -1,0 +1,1 @@
+{"name":"EJunoAwesomeThresholdTestMode","values":{"LessOrEqual":"0","GreaterOrEqual":"1","Range":"2","BuiltObjects":"4","WorldReaction":"5"},"content":"// Enum /Script/JunoGameNative.EJunoAwesomeThresholdTestMode\nenum class EJunoAwesomeThresholdTestMode : uint8_t\n{\n\tLessOrEqual = 0,\n\tGreaterOrEqual = 1,\n\tRange = 2,\n\tBuiltObjects = 4,\n\tWorldReaction = 5,\n};"}

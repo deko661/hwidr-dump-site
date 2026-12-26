@@ -1,0 +1,1 @@
+{"name":"UVerseFortniteSceneGraphUIPlayerComponent","parent":"UVerseUISceneGraphPlayerComponent","size":"0x108","members":{"FortViewportRoot":{"type":"struct FVerseFortniteUIViewportWidgetRootData","offset":"0xe8"},"FortPlatformViewportRoot":{"type":"struct FVerseFortniteUIViewportWidgetRootData","offset":"0xf8"}},"functions":{}}

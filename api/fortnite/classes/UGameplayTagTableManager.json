@@ -1,0 +1,1 @@
+{"name":"UGameplayTagTableManager","parent":"UDataAsset","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Tables":{"type":"struct TArray<struct FManagedGameplayTagDataTableItem>","offset":"0x28"},"pad_38":{"type":"uint8_t","offset":"0x38"}},"functions":{}}

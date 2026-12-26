@@ -1,0 +1,1 @@
+{"name":"F_PremierPlayerSeasonV3","parent":"","size":"0x18","members":{"SeasonID":{"type":"FString","offset":"0x0"},"HasEarnedPrestigeAura":{"type":"std::uint8_t","offset":"0x10"},"HasEarnedParticipation":{"type":"std::uint8_t","offset":"0x11"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

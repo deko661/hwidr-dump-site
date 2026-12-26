@@ -1,0 +1,1 @@
+{"name":"EMediaSourceEncoding","values":{"MSE_None":"0","MSE_sRGB":"1","MSE_SLog3":"2","MSE_MAX":"3","None":"12","Software":"17","Webcam":"18"},"content":"// Enum /Script/MediaAssets.EMediaSourceEncoding\nenum class EMediaSourceEncoding : uint8_t\n{\n\tMSE_None = 0,\n\tMSE_sRGB = 1,\n\tMSE_SLog3 = 2,\n\tMSE_MAX = 3,\n\tNone = 12,\n\tSoftware = 17,\n\tWebcam = 18,\n};"}

@@ -1,0 +1,1 @@
+{"name":"CustomizableObjectStateVariant","parent":"","size":"0x10","members":{"States":{"type":"struct TArray<struct FCustomizableObjectStateValue>","offset":"0x0"}},"functions":{}}

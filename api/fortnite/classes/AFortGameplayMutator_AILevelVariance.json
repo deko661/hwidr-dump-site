@@ -1,0 +1,1 @@
+{"name":"AFortGameplayMutator_AILevelVariance","parent":"AFortGameplayMutator","size":"0x2c0","members":{"pad_2b4":{"type":"uint8_t","offset":"0x2b4"},"MinVariance":{"type":"float","offset":"0x2b8"},"MaxVariance":{"type":"float","offset":"0x2bc"}},"functions":{}}

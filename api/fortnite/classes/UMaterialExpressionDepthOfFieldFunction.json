@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionDepthOfFieldFunction","parent":"UMaterialExpressionExternalCodeBase","size":"0xf0","members":{"FunctionValue":{"type":"uint8_t","offset":"0xc0"},"pad_c1":{"type":"uint8_t","offset":"0xc1"},"Depth":{"type":"struct FExpressionInput","offset":"0xc8"}},"functions":{}}

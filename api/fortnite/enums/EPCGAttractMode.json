@@ -1,0 +1,1 @@
+{"name":"EPCGAttractMode","values":{"Closest":"0","MaxAttribute":"1","EPCGAttractMode_MAX":"2","StrictType":"4"},"content":"// Enum /Script/PCG.EPCGAttractMode\nenum class EPCGAttractMode : uint8_t\n{\n\tClosest = 0,\n\tMaxAttribute = 1,\n\tEPCGAttractMode_MAX = 2,\n\tStrictType = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FAuroraEntitlementOffer","parent":"FAuroraOffer","size":"0x1c0","members":{"EntitlementType":{"type":"struct FAuroraEntitlement","offset":"0xf0"}},"functions":{}}

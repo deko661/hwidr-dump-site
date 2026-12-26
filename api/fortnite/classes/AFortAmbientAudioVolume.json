@@ -1,0 +1,1 @@
+{"name":"AFortAmbientAudioVolume","parent":"AAudioGameplayVolume","size":"0x2e8","members":{"AmbientComponent":{"type":"class UAmbientAudioComponent*","offset":"0x2e0"}},"functions":{}}

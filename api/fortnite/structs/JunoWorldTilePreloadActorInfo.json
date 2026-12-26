@@ -1,0 +1,1 @@
+{"name":"JunoWorldTilePreloadActorInfo","parent":"","size":"0x40","members":{"ActorClass":{"type":"uint8_t","offset":"0x0"},"bSpawnServer":{"type":"bool","offset":"0x20"},"bSpawnClient":{"type":"bool","offset":"0x21"},"pad_22":{"type":"uint8_t","offset":"0x22"},"SpawnOffset":{"type":"struct FVector","offset":"0x28"}},"functions":{}}

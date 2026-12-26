@@ -1,0 +1,1 @@
+{"name":"UFortCosmeticAdditivePoseVariant","parent":"UFortCosmeticVariantBackedByArray","size":"0xb0","members":{"pad_79":{"type":"uint8_t","offset":"0x79"},"AdditivePoseOptions":{"type":"struct TArray<struct FAdditivePoseVariantDef>","offset":"0x80"},"PostProcessAnimBlueprintToApplyTo":{"type":"uint8_t","offset":"0x90"}},"functions":{}}

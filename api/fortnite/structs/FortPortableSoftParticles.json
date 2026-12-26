@@ -1,0 +1,1 @@
+{"name":"FortPortableSoftParticles","parent":"","size":"0x48","members":{"FxType":{"type":"enum class EFXType","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"NiagaraVersion":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x8"},"CascadeVersion":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x28"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FCompositeSubFont","parent":"FCompositeFallbackFont","size":"0x38","members":{"pad_14":{"type":"uint8_t","offset":"0x14"},"CharacterRanges":{"type":"struct TArray<struct FInt32Range>","offset":"0x18"},"Cultures":{"type":"class FString","offset":"0x28"}},"functions":{}}

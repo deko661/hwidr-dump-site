@@ -1,0 +1,1 @@
+{"name":"FChaosMoverTrajectoryPredictionInputs","parent":"FMoverDataStructBase","size":"0x10","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"NumPredictionSteps":{"type":"int32_t","offset":"0x8"},"SecondsPerStep":{"type":"float","offset":"0xc"}},"functions":{}}

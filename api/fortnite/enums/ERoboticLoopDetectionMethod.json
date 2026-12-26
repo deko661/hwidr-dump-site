@@ -1,0 +1,1 @@
+{"name":"ERoboticLoopDetectionMethod","values":{"Disabled":"0","Cluster":"1","Default":"2","ERoundVictoryAnimation_MAX":"3"},"content":"// Enum /Script/FortniteGame.ERoboticLoopDetectionMethod\nenum class ERoboticLoopDetectionMethod : uint8_t\n{\n\tDisabled = 0,\n\tCluster = 1,\n\tDefault = 2,\n\tERoundVictoryAnimation_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UFortUserWidget","parent":"UUserWidget","size":"0x318","members":{"pad_2f0":{"type":"uint8_t","offset":"0x2f0"},"bConsumePointerInput":{"type":"bool","offset":"0x310"},"pad_311":{"type":"uint8_t","offset":"0x311"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortMantisNotifyRotationWarpRateRule","values":{"Snap":"0","FixedRate":"1","None":"2","HoldPosition":"3"},"content":"// Enum /Script/MantisRuntime.EFortMantisNotifyRotationWarpRateRule\nenum class EFortMantisNotifyRotationWarpRateRule : uint8_t\n{\n\tSnap = 0,\n\tFixedRate = 1,\n\tNone = 2,\n\tHoldPosition = 3,\n};"}

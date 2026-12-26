@@ -1,0 +1,1 @@
+{"name":"FStateTreeBlueprintPropertyRef","parent":"FStateTreePropertyRef","size":"0x10","members":{"RefType":{"type":"enum class EStateTreePropertyRefType","offset":"0x2"},"pad_4":{"type":"uint8_t","offset":"0x4"},"TypeObject":{"type":"class UObject*","offset":"0x8"},"bIsRefToArray":{"type":"bool","offset":"0x3"},"bIsOptional":{"type":"bool","offset":"0x3"}},"functions":{}}

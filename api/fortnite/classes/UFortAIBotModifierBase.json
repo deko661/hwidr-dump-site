@@ -1,0 +1,1 @@
+{"name":"UFortAIBotModifierBase","parent":"UFortAIModifier","size":"0x38","members":{"BotController":{"type":"class AFortAthenaAIBotController*","offset":"0x30"}},"functions":{}}

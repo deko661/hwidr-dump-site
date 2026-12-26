@@ -1,0 +1,1 @@
+{"name":"EMorphologyOperation","values":{"Dilate":"0","Close":"1","EMorphologyOperation_MAX":"2","None":"4"},"content":"// Enum /Script/ModelingOperators.EMorphologyOperation\nenum class EMorphologyOperation : uint8_t\n{\n\tDilate = 0,\n\tClose = 1,\n\tEMorphologyOperation_MAX = 2,\n\tNone = 4,\n};"}

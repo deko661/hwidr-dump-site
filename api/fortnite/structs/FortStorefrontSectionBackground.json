@@ -1,0 +1,1 @@
+{"name":"FortStorefrontSectionBackground","parent":"","size":"0x20","members":{"BackgroundImage":{"type":"class FString","offset":"0x0"},"CookedAssetKey":{"type":"class FString","offset":"0x10"}},"functions":{}}

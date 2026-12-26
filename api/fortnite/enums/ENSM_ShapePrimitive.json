@@ -1,0 +1,1 @@
+{"name":"ENSM_ShapePrimitive","values":{"Box":"0","Plane":"1","Sphere":"2","ENSM_MAX":"3","Half":"4","Int32":"5","Max":"6"},"content":"// Enum /Script/Niagara.ENSM_ShapePrimitive\nenum class ENSM_ShapePrimitive : uint8_t\n{\n\tBox = 0,\n\tPlane = 1,\n\tSphere = 2,\n\tENSM_MAX = 3,\n\tHalf = 4,\n\tInt32 = 5,\n\tMax = 6,\n};"}

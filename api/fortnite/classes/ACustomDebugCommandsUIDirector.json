@@ -1,0 +1,1 @@
+{"name":"ACustomDebugCommandsUIDirector","parent":"ADynamicUIDirectorBase","size":"0x318","members":{"pad_2a8":{"type":"uint8_t","offset":"0x2a8"},"DebugCommandsRegistryName":{"type":"class FString","offset":"0x2f0"},"CustomDebugCommandControlsScene":{"type":"class UDataAsset*","offset":"0x300"},"DebugCommandUIScenes":{"type":"uint8_t>","offset":"0x308"}},"functions":{}}

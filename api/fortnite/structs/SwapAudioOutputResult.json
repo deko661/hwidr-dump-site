@@ -1,0 +1,1 @@
+{"name":"SwapAudioOutputResult","parent":"","size":"0x28","members":{"CurrentDeviceId":{"type":"class FString","offset":"0x0"},"RequestedDeviceId":{"type":"class FString","offset":"0x10"},"Result":{"type":"enum class ESwapAudioOutputDeviceResultState","offset":"0x20"},"pad_21":{"type":"uint8_t","offset":"0x21"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FMutableFortTrackedData_GUID","parent":"FMutableFortTrackedDataType","size":"0x60","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"GUIDString":{"type":"class FString","offset":"0x8"},"BlockingQuery":{"type":"struct FGameplayTagQuery","offset":"0x18"}},"functions":{}}

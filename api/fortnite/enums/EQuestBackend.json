@@ -1,0 +1,1 @@
+{"name":"EQuestBackend","values":{"QuestService":"0","None":"1","Unlock":"2","UnlockAt":"3"},"content":"// Enum /Script/QuestPersistence.EQuestBackend\nenum class EQuestBackend : uint8_t\n{\n\tQuestService = 0,\n\tNone = 1,\n\tUnlock = 2,\n\tUnlockAt = 3,\n};"}

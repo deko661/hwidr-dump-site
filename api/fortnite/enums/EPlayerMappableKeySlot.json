@@ -1,0 +1,1 @@
+{"name":"EPlayerMappableKeySlot","values":{"First":"0","Third":"1","Fifth":"2","Seventh":"3","Max":"4"},"content":"// Enum /Script/EnhancedInput.EPlayerMappableKeySlot\nenum class EPlayerMappableKeySlot : uint8_t\n{\n\tFirst = 0,\n\tThird = 1,\n\tFifth = 2,\n\tSeventh = 3,\n\tMax = 4,\n};"}

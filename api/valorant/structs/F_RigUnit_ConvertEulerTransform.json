@@ -1,0 +1,1 @@
+{"name":"F_RigUnit_ConvertEulerTransform","parent":"","size":"0xB0","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Input":{"type":"std::uint8_t","offset":"0x8"},"Result":{"type":"std::uint8_t","offset":"0x50"}},"functions":{}}

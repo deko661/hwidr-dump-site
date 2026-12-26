@@ -1,0 +1,1 @@
+{"name":"ENiagaraFunctionDebugState","values":{"NoDebug":"0","ENiagaraFunctionDebugState_MAX":"1","Input":"2"},"content":"// Enum /Script/Niagara.ENiagaraFunctionDebugState\nenum class ENiagaraFunctionDebugState : uint8_t\n{\n\tNoDebug = 0,\n\tENiagaraFunctionDebugState_MAX = 1,\n\tInput = 2,\n};"}

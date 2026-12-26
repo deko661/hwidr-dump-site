@@ -1,0 +1,1 @@
+{"name":"JunoEvent_WorldLoadedOrCreated","parent":"","size":"0x70","members":{"WorldMetadata":{"type":"struct FJunoWorldMetadata","offset":"0x0"}},"functions":{}}

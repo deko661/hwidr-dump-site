@@ -1,0 +1,1 @@
+{"name":"UPCGGenerateGrassMapsSettings","parent":"UPCGGenerateLandscapeTexturesSettings","size":"0x100","members":{"pad_fa":{"type":"uint8_t","offset":"0xfa"}},"functions":{}}

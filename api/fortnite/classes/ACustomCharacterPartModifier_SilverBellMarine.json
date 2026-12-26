@@ -1,0 +1,1 @@
+{"name":"ACustomCharacterPartModifier_SilverBellMarine","parent":"ACustomCharacterPartModifier","size":"0x378","members":{"pad_360":{"type":"uint8_t","offset":"0x360"},"MeshMIDs":{"type":"struct TArray<class UMaterialInstanceDynamic*>","offset":"0x368"}},"functions":{}}

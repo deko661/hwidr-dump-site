@@ -1,0 +1,1 @@
+{"name":"F_VisualizeRestoreComponent","parent":"","size":"0x18","members":{"bHidden":{"type":"std::uint8_t","offset":"0x0"},"bComponentHiddenInGame":{"type":"std::uint8_t","offset":"0x1"},"bActorHiddenInGame":{"type":"std::uint8_t","offset":"0x2"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"SavedMaterials":{"type":"TArray<void*>","offset":"0x8"}},"functions":{}}

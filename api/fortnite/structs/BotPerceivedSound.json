@@ -1,0 +1,1 @@
+{"name":"BotPerceivedSound","parent":"","size":"0x28","members":{"SourceActor":{"type":"class AActor*","offset":"0x0"},"pad_8":{"type":"uint8_t","offset":"0x8"}},"functions":{}}

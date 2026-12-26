@@ -1,0 +1,1 @@
+{"name":"E_EToastState","values":{"Success":"0","Error":"1","Other":"2","EToastState_MAX":"3"},"content":"// Object index 14450\n    enum class E_EToastState : std::uint8_t\n    {\n        Success = 0,\n        Error = 1,\n        Other = 2,\n        EToastState_MAX = 3,\n    };"}

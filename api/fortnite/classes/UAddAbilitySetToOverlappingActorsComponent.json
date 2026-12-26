@@ -1,0 +1,1 @@
+{"name":"UAddAbilitySetToOverlappingActorsComponent","parent":"UActorComponent","size":"0x100","members":{"AbilitySetsToAdd":{"type":"struct TArray<struct TSoftObjectPtr<class UObject>>","offset":"0xb8"},"pad_c8":{"type":"uint8_t","offset":"0xc8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ELegendGroup","values":{"AlwaysVisible":"0","Spire":"1","Proximity":"2","PlayerVariable":"3"},"content":"// Enum /Script/FortniteUI.ELegendGroup\nenum class ELegendGroup : uint8_t\n{\n\tAlwaysVisible = 0,\n\tSpire = 1,\n\tProximity = 2,\n\tPlayerVariable = 3,\n};"}

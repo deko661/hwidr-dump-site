@@ -1,0 +1,1 @@
+{"name":"UJunoConversationTaskNode_TurnInQuest","parent":"UFortConversationTaskNode","size":"0x190","members":{"QuestToTurnIn":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x170"}},"functions":{}}

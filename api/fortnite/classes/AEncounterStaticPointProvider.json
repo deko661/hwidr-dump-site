@@ -1,0 +1,1 @@
+{"name":"AEncounterStaticPointProvider","parent":"AFortAthenaLivingWorldStaticPointProvider","size":"0x400","members":{"pad_398":{"type":"uint8_t","offset":"0x398"},"MarkupRadius":{"type":"struct FScalableFloat","offset":"0x3d0"},"SphereCollision":{"type":"class USphereComponent*","offset":"0x3f8"}},"functions":{}}

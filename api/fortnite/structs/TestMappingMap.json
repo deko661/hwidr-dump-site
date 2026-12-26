@@ -1,0 +1,1 @@
+{"name":"TestMappingMap","parent":"","size":"0x20","members":{"TestMap":{"type":"uint8_t>","offset":"0x0"},"TestContainerMap":{"type":"uint8_t>","offset":"0x10"}},"functions":{}}

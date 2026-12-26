@@ -1,0 +1,1 @@
+{"name":"FRigVMFunction_MathBoxExpand","parent":"FRigVMFunction_MathBoxBase","size":"0x90","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Box":{"type":"struct FBox","offset":"0x8"},"Amount":{"type":"struct FVector","offset":"0x40"},"Result":{"type":"struct FBox","offset":"0x58"}},"functions":{}}

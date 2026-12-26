@@ -1,0 +1,1 @@
+{"name":"FortAIPawnMaterialDefinition","parent":"","size":"0x28","members":{"Material":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"bRequireDynamicInstance":{"type":"bool","offset":"0x20"},"pad_21":{"type":"uint8_t","offset":"0x21"}},"functions":{}}

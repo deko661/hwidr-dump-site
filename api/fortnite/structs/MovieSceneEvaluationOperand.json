@@ -1,0 +1,1 @@
+{"name":"MovieSceneEvaluationOperand","parent":"","size":"0x14","members":{"ObjectBindingID":{"type":"struct FGuid","offset":"0x0"},"SequenceID":{"type":"struct FMovieSceneSequenceID","offset":"0x10"}},"functions":{}}

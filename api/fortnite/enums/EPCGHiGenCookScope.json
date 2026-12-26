@@ -1,0 +1,1 @@
+{"name":"EPCGHiGenCookScope","values":{"All":"0","NonHiGenOnly":"1","Multiply":"2","EPCGIntersectionDensityFunction_MAX":"3"},"content":"// Enum /Script/PCG.EPCGHiGenCookScope\nenum class EPCGHiGenCookScope : uint8_t\n{\n\tAll = 0,\n\tNonHiGenOnly = 1,\n\tMultiply = 2,\n\tEPCGIntersectionDensityFunction_MAX = 3,\n};"}

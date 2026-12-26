@@ -1,0 +1,1 @@
+{"name":"UFortMobileActionButtonBehavior_Zoom","parent":"UFortMobileActionButtonBehavior","size":"0x318","members":{"PawnSpriteOverrides":{"type":"struct TArray<struct FIconPicker>","offset":"0x2e8"},"WeaponGameplayTagsToDisplay":{"type":"struct FGameplayTagContainer","offset":"0x2f8"}},"functions":{}}

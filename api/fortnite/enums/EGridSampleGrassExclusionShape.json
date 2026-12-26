@@ -1,0 +1,1 @@
+{"name":"EGridSampleGrassExclusionShape","values":{"MeshFootprint":"0","EGridSampleGrassExclusionShape_MAX":"1","Clump":"2"},"content":"// Enum /Script/GridSampleGrass.EGridSampleGrassExclusionShape\nenum class EGridSampleGrassExclusionShape : uint8_t\n{\n\tMeshFootprint = 0,\n\tEGridSampleGrassExclusionShape_MAX = 1,\n\tClump = 2,\n};"}

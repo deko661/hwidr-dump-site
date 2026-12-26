@@ -1,0 +1,1 @@
+{"name":"EOodleNetworkEnableMode","values":{"AlwaysEnabled":"0","EOodleNetworkEnableMode_MAX":"1","Disabled":"2"},"content":"// Enum /Script/OodleNetworkHandlerComponent.EOodleNetworkEnableMode\nenum class EOodleNetworkEnableMode : uint8_t\n{\n\tAlwaysEnabled = 0,\n\tEOodleNetworkEnableMode_MAX = 1,\n\tDisabled = 2,\n};"}

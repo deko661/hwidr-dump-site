@@ -1,0 +1,1 @@
+{"name":"ENiagaraDistributionAddressMode","values":{"Clamp":"0","ENiagaraDistributionAddressMode_MAX":"1","Random":"2"},"content":"// Enum /Script/Niagara.ENiagaraDistributionAddressMode\nenum class ENiagaraDistributionAddressMode : uint8_t\n{\n\tClamp = 0,\n\tENiagaraDistributionAddressMode_MAX = 1,\n\tRandom = 2,\n};"}

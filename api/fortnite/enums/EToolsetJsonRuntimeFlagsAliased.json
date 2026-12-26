@@ -1,0 +1,1 @@
+{"name":"EToolsetJsonRuntimeFlagsAliased","values":{"None":"0","VisibleTwinOfHidden":"1","VisibleLast":"1","Node":"2"},"content":"// Enum /Script/ToolsetRegistry.EToolsetJsonRuntimeFlagsAliased\nenum class EToolsetJsonRuntimeFlagsAliased : uint8_t\n{\n\tNone = 0,\n\tVisibleTwinOfHidden = 1,\n\tVisibleLast = 1,\n\tNode = 2,\n};"}

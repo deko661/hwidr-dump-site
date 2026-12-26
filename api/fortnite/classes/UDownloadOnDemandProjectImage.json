@@ -1,0 +1,1 @@
+{"name":"UDownloadOnDemandProjectImage","parent":"UObject","size":"0x60","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PreviewTexture":{"type":"class UTexture2DDynamic*","offset":"0x58"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EStreamingRadioSourceState","values":{"None":"0","LoadedPlayer":"1","EStreamingRadioSourceState_MAX":"2","Linear":"4"},"content":"// Enum /Script/SrirachaRanch.EStreamingRadioSourceState\nenum class EStreamingRadioSourceState : uint8_t\n{\n\tNone = 0,\n\tLoadedPlayer = 1,\n\tEStreamingRadioSourceState_MAX = 2,\n\tLinear = 4,\n};"}

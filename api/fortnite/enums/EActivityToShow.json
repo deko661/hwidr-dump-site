@@ -1,0 +1,1 @@
+{"name":"EActivityToShow","values":{"None":"4","ActivityPlay":"1","UserSelection":"2","WindowsOnly":"5"},"content":"// Enum /Script/CilantroUI.EActivityToShow\nenum class EActivityToShow : uint8_t\n{\n\tNone = 0,\n\tActivityPlay = 1,\n\tUserSelection = 2,\n\tNone = 4,\n\tWindowsOnly = 5,\n};"}

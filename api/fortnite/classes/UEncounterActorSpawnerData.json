@@ -1,0 +1,1 @@
+{"name":"UEncounterActorSpawnerData","parent":"UFortAthenaActorSpawnerData","size":"0xd8","members":{"EncounterEntry":{"type":"struct FEncounterPrefabEntry","offset":"0x78"}},"functions":{}}

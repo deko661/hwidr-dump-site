@@ -1,0 +1,1 @@
+{"name":"EPCGTexturePatchAlphaMode","values":{"AlwaysOne":"0","ThisAlphaChannel":"1","Height":"2","EPCGTexturePatchChannelType_MAX":"3"},"content":"// Enum /Script/PCGMeshPartitionInterop.EPCGTexturePatchAlphaMode\nenum class EPCGTexturePatchAlphaMode : uint8_t\n{\n\tAlwaysOne = 0,\n\tThisAlphaChannel = 1,\n\tHeight = 2,\n\tEPCGTexturePatchChannelType_MAX = 3,\n};"}

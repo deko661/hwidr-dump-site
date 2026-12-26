@@ -1,0 +1,1 @@
+{"name":"EStormRidingStreamingState","values":{"ShouldStart":"0","ShouldKeepUpdating":"1","EStormRidingStreamingState_MAX":"2","NotStarted":"4"},"content":"// Enum /Script/YokeHopKeeperRuntime.EStormRidingStreamingState\nenum class EStormRidingStreamingState : uint8_t\n{\n\tShouldStart = 0,\n\tShouldKeepUpdating = 1,\n\tEStormRidingStreamingState_MAX = 2,\n\tNotStarted = 4,\n};"}

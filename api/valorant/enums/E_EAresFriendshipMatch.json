@@ -1,0 +1,1 @@
+{"name":"E_EAresFriendshipMatch","values":{"NoMatch":"0","PartialMatch":"1","ExactMatch":"2","EAresFriendshipMatch_MAX":"3"},"content":"// Object index 18397\n    enum class E_EAresFriendshipMatch : std::uint8_t\n    {\n        NoMatch = 0,\n        PartialMatch = 1,\n        ExactMatch = 2,\n        EAresFriendshipMatch_MAX = 3,\n    };"}

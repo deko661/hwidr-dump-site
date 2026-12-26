@@ -1,0 +1,1 @@
+{"name":"RelativeBodyFrameData","parent":"","size":"0x10","members":{"LocalPairPts":{"type":"struct TArray<struct FVector3f>","offset":"0x0"}},"functions":{}}

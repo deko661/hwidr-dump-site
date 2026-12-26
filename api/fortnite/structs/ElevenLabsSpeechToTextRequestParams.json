@@ -1,0 +1,1 @@
+{"name":"ElevenLabsSpeechToTextRequestParams","parent":"","size":"0x14","members":{"RequestID":{"type":"struct FGuid","offset":"0x0"},"Model":{"type":"enum class EElevenLabsSpeechToTextModel","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"F_QosPingServerInfo","parent":"","size":"0x18","members":{"Address":{"type":"FString","offset":"0x0"},"Port":{"type":"std::int32_t","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

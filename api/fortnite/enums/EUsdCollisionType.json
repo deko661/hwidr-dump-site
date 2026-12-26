@@ -1,0 +1,1 @@
+{"name":"EUsdCollisionType","values":{"None":"0","ConvexHull":"1","Cube":"2","Capsule":"3","EUsdCollisionType_MAX":"4"},"content":"// Enum /Script/UnrealUSDWrapper.EUsdCollisionType\nenum class EUsdCollisionType : uint8_t\n{\n\tNone = 0,\n\tConvexHull = 1,\n\tCube = 2,\n\tCapsule = 3,\n\tEUsdCollisionType_MAX = 4,\n};"}

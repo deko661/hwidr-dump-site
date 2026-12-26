@@ -1,0 +1,1 @@
+{"name":"ProximityIKOneEuroSettings","parent":"","size":"0x18","members":{"Responsiveness":{"type":"double","offset":"0x0"},"CutoffFrequency":{"type":"double","offset":"0x8"},"VelocityCutoffFrequency":{"type":"double","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"DelMarVehicleBooster","parent":"","size":"0x18","members":{"BoosterSystem":{"type":"class UNiagaraSystem*","offset":"0x0"},"NiagaraComponent":{"type":"class UNiagaraComponent*","offset":"0x8"},"BoosterSocket":{"type":"struct FName","offset":"0x10"},"BitFlags":{"type":"uint8_t","offset":"0x14"},"pad_15":{"type":"uint8_t","offset":"0x15"}},"functions":{}}

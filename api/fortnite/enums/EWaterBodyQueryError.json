@@ -1,0 +1,1 @@
+{"name":"EWaterBodyQueryError","values":{"UnknownError":"0","NullWaterSplineMetadata":"1","Angle":"2","EWaterBrushFalloffMode_MAX":"3"},"content":"// Enum /Script/Water.EWaterBodyQueryError\nenum class EWaterBodyQueryError : uint8_t\n{\n\tUnknownError = 0,\n\tNullWaterSplineMetadata = 1,\n\tAngle = 2,\n\tEWaterBrushFalloffMode_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"AFortRespawnDroneManager","parent":"AActor","size":"0x290","members":{"pad_278":{"type":"uint8_t","offset":"0x278"},"PostFinishLifeSpan":{"type":"float","offset":"0x288"},"pad_28c":{"type":"uint8_t","offset":"0x28c"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FAnimNode_RockVehicleController","parent":"FAnimNode_SkeletalControlBase","size":"0xe0","members":{"pad_b4":{"type":"uint8_t","offset":"0xb4"},"ChassisBone":{"type":"struct FBoneReference","offset":"0xc8"},"BouncyChassis":{"type":"struct FBouncyChassisState","offset":"0xd4"}},"functions":{}}

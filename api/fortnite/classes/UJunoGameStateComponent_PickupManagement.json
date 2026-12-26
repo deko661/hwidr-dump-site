@@ -1,0 +1,1 @@
+{"name":"UJunoGameStateComponent_PickupManagement","parent":"UFortGameStateComponent_PickupManagement","size":"0x158","members":{"pad_d4":{"type":"uint8_t","offset":"0xd4"},"SettingsRow":{"type":"struct FDataTableRowHandle","offset":"0x148"}},"functions":{}}

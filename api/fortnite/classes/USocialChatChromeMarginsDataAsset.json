@@ -1,0 +1,1 @@
+{"name":"USocialChatChromeMarginsDataAsset","parent":"UDataAsset","size":"0x90","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Style":{"type":"struct FChatChromeMargins","offset":"0x28"},"pad_8c":{"type":"uint8_t","offset":"0x8c"}},"functions":{}}

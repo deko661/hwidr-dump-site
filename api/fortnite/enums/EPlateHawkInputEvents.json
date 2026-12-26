@@ -1,0 +1,1 @@
+{"name":"EPlateHawkInputEvents","values":{"PrimaryFire":"0","Sprint":"1","EPlateHawkInputEvents_MAX":"2"},"content":"// Enum /Script/FortniteGame.EPlateHawkInputEvents\nenum class EPlateHawkInputEvents : uint8_t\n{\n\tPrimaryFire = 0,\n\tSprint = 1,\n\tEPlateHawkInputEvents_MAX = 2,\n};"}

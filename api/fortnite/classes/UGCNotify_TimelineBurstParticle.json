@@ -1,0 +1,1 @@
+{"name":"UGCNotify_TimelineBurstParticle","parent":"UGameplayCueNotify_Static","size":"0x38","members":{"pad_31":{"type":"uint8_t","offset":"0x31"}},"functions":{}}

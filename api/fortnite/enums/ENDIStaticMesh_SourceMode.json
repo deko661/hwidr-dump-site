@@ -1,0 +1,1 @@
+{"name":"ENDIStaticMesh_SourceMode","values":{"Default":"0","AttachParent":"1","MeshParameterBinding":"2","DirectSet":"4","Linear":"5"},"content":"// Enum /Script/Niagara.ENDIStaticMesh_SourceMode\nenum class ENDIStaticMesh_SourceMode : uint8_t\n{\n\tDefault = 0,\n\tAttachParent = 1,\n\tMeshParameterBinding = 2,\n\tDirectSet = 4,\n\tLinear = 5,\n};"}

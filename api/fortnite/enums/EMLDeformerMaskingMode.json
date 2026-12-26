@@ -1,0 +1,1 @@
+{"name":"EMLDeformerMaskingMode","values":{"Generated":"0","EMLDeformerMaskingMode_MAX":"1","Linear":"2"},"content":"// Enum /Script/MLDeformerFramework.EMLDeformerMaskingMode\nenum class EMLDeformerMaskingMode : uint8_t\n{\n\tGenerated = 0,\n\tEMLDeformerMaskingMode_MAX = 1,\n\tLinear = 2,\n};"}

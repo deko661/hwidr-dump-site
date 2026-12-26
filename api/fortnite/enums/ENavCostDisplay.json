@@ -1,0 +1,1 @@
+{"name":"ENavCostDisplay","values":{"TotalCost":"0","RealCostOnly":"1","CreateCenterPointLink":"2","ENavLinkBuilderFlags_MAX":"3"},"content":"// Enum /Script/NavigationSystem.ENavCostDisplay\nenum class ENavCostDisplay : uint8_t\n{\n\tTotalCost = 0,\n\tRealCostOnly = 1,\n\tCreateCenterPointLink = 2,\n\tENavLinkBuilderFlags_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EJunoBattleBusStopType","values":{"Discovered":"0","PlayerPlaced":"1","Success":"2","EGeneratePOIResult_MAX":"3"},"content":"// Enum /Script/JunoBattleBusRuntime.EJunoBattleBusStopType\nenum class EJunoBattleBusStopType : uint8_t\n{\n\tDiscovered = 0,\n\tPlayerPlaced = 1,\n\tSuccess = 2,\n\tEGeneratePOIResult_MAX = 3,\n};"}

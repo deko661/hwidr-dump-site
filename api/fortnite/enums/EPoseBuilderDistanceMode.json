@@ -1,0 +1,1 @@
+{"name":"EPoseBuilderDistanceMode","values":{"RelativeToRestPose":"0","EPoseBuilderDistanceMode_MAX":"1","Default":"2"},"content":"// Enum /Script/PoseBuilder.EPoseBuilderDistanceMode\nenum class EPoseBuilderDistanceMode : uint8_t\n{\n\tRelativeToRestPose = 0,\n\tEPoseBuilderDistanceMode_MAX = 1,\n\tDefault = 2,\n};"}

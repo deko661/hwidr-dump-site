@@ -1,0 +1,1 @@
+{"name":"PlatformSettingsInstances","parent":"","size":"0x18","members":{"PlatformInstance":{"type":"class UPlatformSettings*","offset":"0x0"},"OtherPlatforms":{"type":"uint8_t>","offset":"0x8"}},"functions":{}}

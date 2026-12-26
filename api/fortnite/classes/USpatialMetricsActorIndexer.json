@@ -1,0 +1,1 @@
+{"name":"USpatialMetricsActorIndexer","parent":"UWorldMetricsExtension","size":"0x168","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"IndexCacheSize":{"type":"int32_t","offset":"0x160"},"pad_164":{"type":"uint8_t","offset":"0x164"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FortItemShopLoadedPresentation","parent":"","size":"0x10","members":{"Texture":{"type":"class UTexture2D*","offset":"0x0"},"Material":{"type":"class UMaterialInterface*","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"TViewTarget","parent":"","size":"0x930","members":{"Target":{"type":"class AActor*","offset":"0x0"},"pad_8":{"type":"uint8_t","offset":"0x8"},"POV":{"type":"struct FMinimalViewInfo","offset":"0x10"},"PlayerState":{"type":"class APlayerState*","offset":"0x920"},"pad_928":{"type":"uint8_t","offset":"0x928"}},"functions":{}}

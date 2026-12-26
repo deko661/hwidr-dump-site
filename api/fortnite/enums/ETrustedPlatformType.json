@@ -1,0 +1,1 @@
+{"name":"ETrustedPlatformType","values":{"Unknown":"0","PS4":"1","XboxOne":"2","ETrustedPlatformType_MAX":"3"},"content":"// Enum /Script/FortniteGame.ETrustedPlatformType\nenum class ETrustedPlatformType : uint8_t\n{\n\tUnknown = 0,\n\tPS4 = 1,\n\tXboxOne = 2,\n\tETrustedPlatformType_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FlowAnalyticsImpressionSectionContent","parent":"","size":"0x30","members":{"ContentID":{"type":"class FText","offset":"0x0"},"OfferId":{"type":"class FText","offset":"0x10"},"Row":{"type":"int32_t","offset":"0x20"},"Column":{"type":"int32_t","offset":"0x24"},"Index":{"type":"int32_t","offset":"0x28"},"pad_2c":{"type":"uint8_t","offset":"0x2c"}},"functions":{}}

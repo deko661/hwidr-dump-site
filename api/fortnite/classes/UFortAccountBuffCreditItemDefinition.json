@@ -1,0 +1,1 @@
+{"name":"UFortAccountBuffCreditItemDefinition","parent":"UFortConsumableAccountItemDefinition","size":"0x158","members":{"pad_12c":{"type":"uint8_t","offset":"0x12c"},"BuffToGrant":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x130"},"MinutesOfBuffTimeToGrant":{"type":"int32_t","offset":"0x150"},"pad_154":{"type":"uint8_t","offset":"0x154"}},"functions":{}}

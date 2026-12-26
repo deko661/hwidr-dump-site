@@ -1,0 +1,1 @@
+{"name":"EFortGameplayCueAttachType","values":{"AttachToTarget":"0","EFortGameplayCueAttachType_MAX":"1","AnySource":"2"},"content":"// Enum /Script/FortniteGame.EFortGameplayCueAttachType\nenum class EFortGameplayCueAttachType : uint8_t\n{\n\tAttachToTarget = 0,\n\tEFortGameplayCueAttachType_MAX = 1,\n\tAnySource = 2,\n};"}

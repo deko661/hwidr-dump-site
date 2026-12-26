@@ -1,0 +1,1 @@
+{"name":"FSavedGlobalAIData_SequentialDialogue","parent":"FSavedAIData_BaseType","size":"0x10","members":{"DataPerPlayer":{"type":"struct TArray<struct FSavedGlobalAIData_SequentialDialoguePerPlayer>","offset":"0x0"}},"functions":{}}

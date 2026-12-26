@@ -1,0 +1,1 @@
+{"name":"E_EBTFlowAbortMode","values":{"None":"0","LowerPriority":"1","Self":"2","Both":"3","EBTFlowAbortMode_MAX":"4"},"content":"// Object index 11737\n    enum class E_EBTFlowAbortMode : std::uint8_t\n    {\n        None = 0,\n        LowerPriority = 1,\n        Self = 2,\n        Both = 3,\n        EBTFlowAbortMode_MAX = 4,\n    };"}

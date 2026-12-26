@@ -1,0 +1,1 @@
+{"name":"UGiftBoxTestData","parent":"UFortGameFeatureActionSingletonAsset","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TestGiftBoxGroups":{"type":"struct TArray<struct FTestGiftBoxGroup>","offset":"0x28"},"TestPurchases":{"type":"struct TArray<struct FTestPurchases>","offset":"0x38"}},"functions":{}}

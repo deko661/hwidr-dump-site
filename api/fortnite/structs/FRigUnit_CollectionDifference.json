@@ -1,0 +1,1 @@
+{"name":"FRigUnit_CollectionDifference","parent":"FRigUnit_CollectionBase","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"A":{"type":"struct FRigElementKeyCollection","offset":"0x8"},"B":{"type":"struct FRigElementKeyCollection","offset":"0x18"},"Collection":{"type":"struct FRigElementKeyCollection","offset":"0x28"}},"functions":{}}

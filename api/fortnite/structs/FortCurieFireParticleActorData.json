@@ -1,0 +1,1 @@
+{"name":"FortCurieFireParticleActorData","parent":"","size":"0x50","members":{"AssociatedComponent":{"type":"class UFortCurieComponent*","offset":"0x0"},"pad_8":{"type":"uint8_t","offset":"0x8"}},"functions":{}}

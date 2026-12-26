@@ -1,0 +1,1 @@
+{"name":"EGroomBindingMeshType","values":{"SkeletalMesh":"0","EGroomBindingMeshType_MAX":"1","NoneBinding":"2"},"content":"// Enum /Script/HairStrandsCore.EGroomBindingMeshType\nenum class EGroomBindingMeshType : uint8_t\n{\n\tSkeletalMesh = 0,\n\tEGroomBindingMeshType_MAX = 1,\n\tNoneBinding = 2,\n};"}

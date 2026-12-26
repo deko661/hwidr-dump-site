@@ -1,0 +1,1 @@
+{"name":"CharacterPartMidArrayStruct","parent":"","size":"0x18","members":{"PartType_5_EBDFFF5740627902CC51DD966B8EE419":{"type":"uint8_t","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"MID_7_A0D19AC74319389A5DF2019166F976F0":{"type":"struct TArray<class UMaterialInstanceDynamic*>","offset":"0x8"}},"functions":{}}

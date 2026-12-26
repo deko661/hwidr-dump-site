@@ -1,0 +1,1 @@
+{"name":"UNiagaraDataInterfacePlatformSet","parent":"UNiagaraDataInterface","size":"0x68","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Platforms":{"type":"struct FNiagaraPlatformSet","offset":"0x38"}},"functions":{}}

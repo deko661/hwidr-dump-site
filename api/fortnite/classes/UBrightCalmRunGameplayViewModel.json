@@ -1,0 +1,1 @@
+{"name":"UBrightCalmRunGameplayViewModel","parent":"UBrightCalmRunBaseViewModel","size":"0xf0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"InvasionLevelModifiers":{"type":"class UBrightCalmGameplayWorldLevelModifiersViewModel*","offset":"0xe8"}},"functions":{}}

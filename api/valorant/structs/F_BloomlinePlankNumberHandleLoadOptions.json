@@ -1,0 +1,1 @@
+{"name":"F_BloomlinePlankNumberHandleLoadOptions","parent":"","size":"0x9","members":{"bLoadInventoryModel":{"type":"std::uint8_t","offset":"0x0"},"bLoadBonsai":{"type":"std::uint8_t","offset":"0x1"},"BonsaiLoadOptions":{"type":"std::uint8_t","offset":"0x2"}},"functions":{}}

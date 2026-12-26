@@ -1,0 +1,1 @@
+{"name":"FStateTreeBindableStructDesc","parent":"FPropertyBindingBindableStructDescriptor","size":"0x20","members":{"pad_14":{"type":"uint8_t","offset":"0x14"},"DataHandle":{"type":"struct FStateTreeDataHandle","offset":"0x18"},"DataSource":{"type":"enum class EStateTreeBindableStructSource","offset":"0x1e"},"pad_1f":{"type":"uint8_t","offset":"0x1f"}},"functions":{}}

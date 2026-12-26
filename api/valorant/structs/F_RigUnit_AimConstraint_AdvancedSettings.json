@@ -1,0 +1,1 @@
+{"name":"F_RigUnit_AimConstraint_AdvancedSettings","parent":"","size":"0x80","members":{"DebugSettings":{"type":"std::uint8_t","offset":"0x0"},"RotationOrderForFilter":{"type":"std::uint8_t","offset":"0x70"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

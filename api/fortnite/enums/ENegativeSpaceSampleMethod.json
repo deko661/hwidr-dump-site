@@ -1,0 +1,1 @@
+{"name":"ENegativeSpaceSampleMethod","values":{"Uniform":"0","NavigableVoxelSearch":"1","SourceBones":"2","EOutputTargetMeshBones_MAX":"3"},"content":"// Enum /Script/GeometryScriptingCore.ENegativeSpaceSampleMethod\nenum class ENegativeSpaceSampleMethod : uint8_t\n{\n\tUniform = 0,\n\tNavigableVoxelSearch = 1,\n\tSourceBones = 2,\n\tEOutputTargetMeshBones_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FortUserInputSettingsPerInputType","parent":"","size":"0x30","members":{"LayoutPresetName":{"type":"class FString","offset":"0x0"},"TemplateLayoutPresetNameForCustom":{"type":"class FString","offset":"0x10"},"ActionMappings":{"type":"struct TArray<struct FFortActionKeyMapping>","offset":"0x20"}},"functions":{}}

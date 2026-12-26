@@ -1,0 +1,1 @@
+{"name":"USingleClickOrDragInputBehavior","parent":"UAnyButtonInputBehavior","size":"0x140","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"bBeginDragIfClickTargetNotHit":{"type":"bool","offset":"0xe0"},"pad_e1":{"type":"uint8_t","offset":"0xe1"},"ClickDistanceThreshold":{"type":"float","offset":"0xe4"},"pad_e8":{"type":"uint8_t","offset":"0xe8"}},"functions":{}}

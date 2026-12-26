@@ -1,0 +1,1 @@
+{"name":"PilgrimEvent_PilgrimTrack_SecondaryElementsPhaseChanged","parent":"","size":"0x10","members":{"Track":{"type":"class APilgrimTrack*","offset":"0x0"},"SecondaryElementsPhase":{"type":"float","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"}},"functions":{}}

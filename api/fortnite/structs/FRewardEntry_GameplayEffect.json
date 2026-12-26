@@ -1,0 +1,1 @@
+{"name":"FRewardEntry_GameplayEffect","parent":"FFortRewardEntry","size":"0x38","members":{"pad_9":{"type":"uint8_t","offset":"0x9"},"GameplayEffectToGrant":{"type":"uint8_t","offset":"0x10"},"EffectLevel":{"type":"int32_t","offset":"0x30"},"pad_34":{"type":"uint8_t","offset":"0x34"}},"functions":{}}

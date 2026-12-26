@@ -1,0 +1,1 @@
+{"name":"EPlayStopPauseExecutionContext","values":{"ServerOnly":"0","EPlayStopPauseExecutionContext_MAX":"1","Minimum":"2"},"content":"// Enum /Script/FortniteGame.EPlayStopPauseExecutionContext\nenum class EPlayStopPauseExecutionContext : uint8_t\n{\n\tServerOnly = 0,\n\tEPlayStopPauseExecutionContext_MAX = 1,\n\tMinimum = 2,\n};"}

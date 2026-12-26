@@ -1,0 +1,1 @@
+{"name":"AFortNavGraphGoal","parent":"AActor","size":"0x288","members":{"pad_278":{"type":"uint8_t","offset":"0x278"},"GraphRadius":{"type":"float","offset":"0x280"},"pad_284":{"type":"uint8_t","offset":"0x284"}},"functions":{}}

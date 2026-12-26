@@ -1,0 +1,1 @@
+{"name":"UMassSmartObjectCandidatesFinderProcessor","parent":"UMassProcessor","size":"0xd90","members":{"pad_5e":{"type":"uint8_t","offset":"0x5e"},"SearchExtents":{"type":"float","offset":"0x128"},"pad_12c":{"type":"uint8_t","offset":"0x12c"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortVehicleCosmeticsLevelPreviewActorVersion","values":{"Initial":"0","Latest":"1","Idle":"1","Stopping":"2"},"content":"// Enum /Script/VehicleCosmeticsPreviewRuntime.EFortVehicleCosmeticsLevelPreviewActorVersion\nenum class EFortVehicleCosmeticsLevelPreviewActorVersion : uint8_t\n{\n\tInitial = 0,\n\tLatest = 1,\n\tIdle = 1,\n\tStopping = 2,\n};"}

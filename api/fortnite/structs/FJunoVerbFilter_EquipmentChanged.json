@@ -1,0 +1,1 @@
+{"name":"FJunoVerbFilter_EquipmentChanged","parent":"FObjectiveFilter","size":"0x138","members":{"Item":{"type":"struct FObjectiveSubjectTags","offset":"0xa0"},"EquipSlot":{"type":"struct FObjectiveSubjectTags","offset":"0xe8"},"EquipFilter":{"type":"enum class EJunoEquipmentChangedFilterState","offset":"0x130"},"pad_131":{"type":"uint8_t","offset":"0x131"}},"functions":{}}

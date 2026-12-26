@@ -1,0 +1,1 @@
+{"name":"FPlaylistOptionDataRegistryValue","parent":"FPlaylistOptionValue","size":"0xa8","members":{"DataRegistryId":{"type":"struct FDataRegistryId","offset":"0x90"},"ExportedValue":{"type":"class FString","offset":"0x98"}},"functions":{}}

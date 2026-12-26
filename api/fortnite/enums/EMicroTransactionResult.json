@@ -1,0 +1,1 @@
+{"name":"EMicroTransactionResult","values":{"MTR_Succeeded":"0","MTR_Canceled":"1","MTR_MAX":"2","Bone":"4"},"content":"// Enum /Script/Engine.EMicroTransactionResult\nenum class EMicroTransactionResult : uint8_t\n{\n\tMTR_Succeeded = 0,\n\tMTR_Canceled = 1,\n\tMTR_MAX = 2,\n\tBone = 4,\n};"}

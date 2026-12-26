@@ -1,0 +1,1 @@
+{"name":"UFortPlayerAugmentCollectionScreen","parent":"UAthenaCollectionScreenBase","size":"0x720","members":{"AugmentsEnabledViaHotfix":{"type":"struct FScalableFloat","offset":"0x6e0"},"TagToImageMap":{"type":"uint8_t>","offset":"0x708"},"Text_CategoryTitle":{"type":"class UCommonTextBlock*","offset":"0x718"}},"functions":{}}

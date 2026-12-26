@@ -1,0 +1,1 @@
+{"name":"UFortAthenaQuestGA_CheckInventoryRarity","parent":"UFortAthenaQuestGA_QuickBarInfo","size":"0xbf0","members":{"pad_bd9":{"type":"uint8_t","offset":"0xbd9"}},"functions":{}}

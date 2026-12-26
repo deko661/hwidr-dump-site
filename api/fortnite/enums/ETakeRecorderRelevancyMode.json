@@ -1,0 +1,1 @@
+{"name":"ETakeRecorderRelevancyMode","values":{"FirstChange":"0","ETakeRecorderRelevancyMode_MAX":"1","ProjectDefault":"2"},"content":"// Enum /Script/TakesCore.ETakeRecorderRelevancyMode\nenum class ETakeRecorderRelevancyMode : uint8_t\n{\n\tFirstChange = 0,\n\tETakeRecorderRelevancyMode_MAX = 1,\n\tProjectDefault = 2,\n};"}

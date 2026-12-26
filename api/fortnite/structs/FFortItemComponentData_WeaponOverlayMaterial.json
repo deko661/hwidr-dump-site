@@ -1,0 +1,1 @@
+{"name":"FFortItemComponentData_WeaponOverlayMaterial","parent":"FFortItemComponentData","size":"0x40","members":{"OverlayMaterialData":{"type":"struct FFortCosmeticOverlayMaterialData","offset":"0x0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"F_RCObjectDescription","parent":"","size":"0x30","members":{"Name":{"type":"FString","offset":"0x0"},"Class":{"type":"FString","offset":"0x10"},"Path":{"type":"FString","offset":"0x20"}},"functions":{}}

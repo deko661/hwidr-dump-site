@@ -1,0 +1,1 @@
+{"name":"EFortCrowdMannequinLOD","values":{"FullMesh":"0","Culled":"1","Hidden":"2","Visible":"3"},"content":"// Enum /Script/FortCrowdMannequins.EFortCrowdMannequinLOD\nenum class EFortCrowdMannequinLOD : uint8_t\n{\n\tFullMesh = 0,\n\tCulled = 1,\n\tHidden = 2,\n\tVisible = 3,\n};"}

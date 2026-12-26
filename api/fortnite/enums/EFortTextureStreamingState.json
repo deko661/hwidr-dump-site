@@ -1,0 +1,1 @@
+{"name":"EFortTextureStreamingState","values":{"NotApplicable":"0","WillStream":"1","EFortTextureStreamingState_MAX":"2","Normal":"4"},"content":"// Enum /Script/FortniteGame.EFortTextureStreamingState\nenum class EFortTextureStreamingState : uint8_t\n{\n\tNotApplicable = 0,\n\tWillStream = 1,\n\tEFortTextureStreamingState_MAX = 2,\n\tNormal = 4,\n};"}

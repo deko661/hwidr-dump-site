@@ -1,0 +1,1 @@
+{"name":"AMaterialInstanceActor","parent":"AActor","size":"0x288","members":{"TargetActors":{"type":"struct TArray<class AActor*>","offset":"0x278"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"E_ERigVMSimPointIntegrateType","values":{"Verlet":"0","SemiExplicitEuler":"1","ERigVMSimPointIntegrateType_MAX":"2"},"content":"// Object index 18587\n    enum class E_ERigVMSimPointIntegrateType : std::uint8_t\n    {\n        Verlet = 0,\n        SemiExplicitEuler = 1,\n        ERigVMSimPointIntegrateType_MAX = 2,\n    };\n}\n\n#pragma pack(pop)"}

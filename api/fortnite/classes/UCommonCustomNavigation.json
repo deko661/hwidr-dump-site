@@ -1,0 +1,1 @@
+{"name":"UCommonCustomNavigation","parent":"UBorder","size":"0x330","members":{"pad_30c":{"type":"uint8_t","offset":"0x30c"},"OnNavigationEvent":{"type":"struct FScriptDelegate","offset":"0x320"},"pad_32c":{"type":"uint8_t","offset":"0x32c"}},"functions":{}}

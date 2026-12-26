@@ -1,0 +1,1 @@
+{"name":"UAdjustAimedObjectUpdateFunction","parent":"UFirstPersonUpdateFunction","size":"0x88","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Rotation":{"type":"struct FRotator","offset":"0x28"},"Translation":{"type":"struct FVector","offset":"0x40"},"pad_58":{"type":"uint8_t","offset":"0x58"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"AMultiNavigationDensityVolume","parent":"AVolume","size":"0x2b8","members":{"TransitionSpacingUU":{"type":"float","offset":"0x2b0"},"bBlockTransitions":{"type":"bool","offset":"0x2b4"},"pad_2b5":{"type":"uint8_t","offset":"0x2b5"}},"functions":{}}

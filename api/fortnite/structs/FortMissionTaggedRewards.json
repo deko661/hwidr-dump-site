@@ -1,0 +1,1 @@
+{"name":"FortMissionTaggedRewards","parent":"","size":"0x18","members":{"Tag":{"type":"struct FGameplayTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"WorldItemDefinitions":{"type":"struct TArray<struct TSoftObjectPtr<class UObject>>","offset":"0x8"}},"functions":{}}

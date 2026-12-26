@@ -1,0 +1,1 @@
+{"name":"EMovieSceneCaptureProtocolState","values":{"Idle":"0","Capturing":"1","EMovieSceneCaptureProtocolState_MAX":"2","None":"4"},"content":"// Enum /Script/MovieSceneCapture.EMovieSceneCaptureProtocolState\nenum class EMovieSceneCaptureProtocolState : uint8_t\n{\n\tIdle = 0,\n\tCapturing = 1,\n\tEMovieSceneCaptureProtocolState_MAX = 2,\n\tNone = 4,\n};"}

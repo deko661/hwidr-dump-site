@@ -1,0 +1,1 @@
+{"name":"UFortProximityChatBusPoolSubsystemData","parent":"UPrimaryDataAsset","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"VoiceChatSoundClass_Reverb":{"type":"class USoundClass*","offset":"0x28"},"VoiceChatSoundClass_NoReverb":{"type":"class USoundClass*","offset":"0x30"},"VoiceChatSubmix":{"type":"class USoundSubmix*","offset":"0x38"}},"functions":{}}

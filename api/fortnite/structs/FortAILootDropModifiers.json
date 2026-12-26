@@ -1,0 +1,1 @@
+{"name":"FortAILootDropModifiers","parent":"","size":"0x60","members":{"Requirements":{"type":"struct FFortAIEncounterRequirements","offset":"0x0"},"LootDropModifierRows":{"type":"struct TArray<struct FDataTableRowHandle>","offset":"0x50"}},"functions":{}}

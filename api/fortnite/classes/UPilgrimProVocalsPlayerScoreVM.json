@@ -1,0 +1,1 @@
+{"name":"UPilgrimProVocalsPlayerScoreVM","parent":"UPilgrimEventDrivenVM","size":"0xa0","members":{"bHasFullCombo":{"type":"bool","offset":"0x90"},"bHasPerfectCombo":{"type":"bool","offset":"0x91"},"pad_92":{"type":"uint8_t","offset":"0x92"},"CachedEvaluator":{"type":"class UPilgrimProVocalEvaluator*","offset":"0x98"}},"functions":{}}

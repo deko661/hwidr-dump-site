@@ -1,0 +1,1 @@
+{"name":"UFortLockerBatchSubsystem","parent":"ULocalPlayerSubsystem","size":"0x68","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TriggerVM":{"type":"class UFortLockerBatchTriggerVM*","offset":"0x48"},"pad_50":{"type":"uint8_t","offset":"0x50"}},"functions":{}}

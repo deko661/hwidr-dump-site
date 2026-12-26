@@ -1,0 +1,1 @@
+{"name":"LandscapeProxyMaterialOverride","parent":"","size":"0x20","members":{"LODIndex":{"type":"struct FPerPlatformInt","offset":"0x0"},"Material":{"type":"class UMaterialInterface*","offset":"0x18"}},"functions":{}}

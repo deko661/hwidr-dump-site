@@ -1,0 +1,1 @@
+{"name":"MarkerLargeIndicatorType","parent":"","size":"0x18","members":{"MarkerMaterial":{"type":"class UMaterialInterface*","offset":"0x0"},"ImageSize":{"type":"struct FVector2D","offset":"0x8"}},"functions":{}}

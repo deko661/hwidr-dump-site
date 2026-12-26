@@ -1,0 +1,1 @@
+{"name":"EOratorRelevancyOverride","values":{"None":"0","ForceRelevant":"1","Mono":"2","ESoundGeneratorPlayerChannelCount_MAX":"3"},"content":"// Enum /Script/OratorRuntime.EOratorRelevancyOverride\nenum class EOratorRelevancyOverride : uint8_t\n{\n\tNone = 0,\n\tForceRelevant = 1,\n\tMono = 2,\n\tESoundGeneratorPlayerChannelCount_MAX = 3,\n};"}

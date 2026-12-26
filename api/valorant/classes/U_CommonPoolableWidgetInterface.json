@@ -1,0 +1,1 @@
+{"name":"U_CommonPoolableWidgetInterface","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"OnAcquireFromPool":{"offset":"","flags":""},"OnReleaseToPool":{"offset":"","flags":""}}}

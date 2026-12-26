@@ -1,0 +1,1 @@
+{"name":"USoundNodeBranch","parent":"USoundNode","size":"0x50","members":{"pad_38":{"type":"uint8_t","offset":"0x38"},"BoolParameterName":{"type":"struct FName","offset":"0x48"},"pad_4c":{"type":"uint8_t","offset":"0x4c"}},"functions":{}}

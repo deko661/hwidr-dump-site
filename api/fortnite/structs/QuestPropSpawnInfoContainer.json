@@ -1,0 +1,1 @@
+{"name":"QuestPropSpawnInfoContainer","parent":"","size":"0x10","members":{"QuestPropSpawnInfos":{"type":"struct TArray<struct FQuestPropSpawnInfo>","offset":"0x0"}},"functions":{}}

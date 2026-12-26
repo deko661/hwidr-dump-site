@@ -1,0 +1,1 @@
+{"name":"ELearningAgentsOptionalAction","values":{"Null":"2","ELearningAgentsOptionalAction_MAX":"1"},"content":"// Enum /Script/LearningAgents.ELearningAgentsOptionalAction\nenum class ELearningAgentsOptionalAction : uint8_t\n{\n\tNull = 0,\n\tELearningAgentsOptionalAction_MAX = 1,\n\tNull = 2,\n};"}

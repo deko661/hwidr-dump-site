@@ -1,0 +1,1 @@
+{"name":"RetargetChainMapping","parent":"","size":"0x20","members":{"ChainMap":{"type":"struct TArray<struct FRetargetChainPair>","offset":"0x0"},"SourceIKRig":{"type":"class UIKRigDefinition*","offset":"0x10"},"TargetIKRig":{"type":"class UIKRigDefinition*","offset":"0x18"}},"functions":{}}

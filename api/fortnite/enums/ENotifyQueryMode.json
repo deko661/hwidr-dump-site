@@ -1,0 +1,1 @@
+{"name":"ENotifyQueryMode","values":{"Predicted":"0","ENotifyQueryMode_MAX":"1","Variable":"2"},"content":"// Enum /Script/UAF.ENotifyQueryMode\nenum class ENotifyQueryMode : uint8_t\n{\n\tPredicted = 0,\n\tENotifyQueryMode_MAX = 1,\n\tVariable = 2,\n};"}

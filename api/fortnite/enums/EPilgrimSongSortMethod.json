@@ -1,0 +1,1 @@
+{"name":"EPilgrimSongSortMethod","values":{"Artist":"0","Year":"1","Unknown":"2","ServerPreloadTimeout":"3"},"content":"// Enum /Script/PilgrimCoreRuntime.EPilgrimSongSortMethod\nenum class EPilgrimSongSortMethod : uint8_t\n{\n\tArtist = 0,\n\tYear = 1,\n\tUnknown = 2,\n\tServerPreloadTimeout = 3,\n};"}

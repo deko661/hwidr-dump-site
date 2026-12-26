@@ -1,0 +1,1 @@
+{"name":"PlacementOperation","parent":"","size":"0x590","members":{"ActorsToMove":{"type":"struct TArray<class AActor*>","offset":"0x0"},"pad_10":{"type":"uint8_t","offset":"0x10"},"PlacementResult":{"type":"uint8_t","offset":"0x20"},"pad_440":{"type":"uint8_t","offset":"0x440"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FortToastDisplayInfo","parent":"","size":"0x48","members":{"Header":{"type":"class FText","offset":"0x0"},"Body":{"type":"class FText","offset":"0x10"},"Image":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x20"},"Type":{"type":"enum class EFortToastType","offset":"0x40"},"pad_41":{"type":"uint8_t","offset":"0x41"}},"functions":{}}

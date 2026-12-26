@@ -1,0 +1,1 @@
+{"name":"AIActionMoveData","parent":"AIActionData","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"duration":{"type":"float","offset":"0x28"},"pad_2c":{"type":"uint8_t","offset":"0x2c"},"Direction":{"type":"struct FVector","offset":"0x30"},"bAutoSprintEnabled":{"type":"bool","offset":"0x48"},"pad_49":{"type":"uint8_t","offset":"0x49"}},"functions":{}}

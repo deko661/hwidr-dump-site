@@ -1,0 +1,1 @@
+{"name":"UJunoWaitForPlayerPersistence","parent":"UObject","size":"0xa8","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PlayerState":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0xa0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EEditorOptionsType","values":{"QuestObjectives":"0"},"content":"// Enum /Script/FortniteGame.EEditorOptionsType\nenum class EEditorOptionsType : uint8_t\n{\n\tQuestObjectives = 0,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EUsdInitialLoadSet","values":{"LoadAll":"0","EUsdInitialLoadSet_MAX":"1","Held":"2"},"content":"// Enum /Script/UnrealUSDWrapper.EUsdInitialLoadSet\nenum class EUsdInitialLoadSet : uint8_t\n{\n\tLoadAll = 0,\n\tEUsdInitialLoadSet_MAX = 1,\n\tHeld = 2,\n};"}

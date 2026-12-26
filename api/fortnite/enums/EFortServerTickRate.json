@@ -1,0 +1,1 @@
+{"name":"EFortServerTickRate","values":{"UseDefault":"0","Thirty":"1","EFortServerTickRate_MAX":"2","Single":"4"},"content":"// Enum /Script/FortniteGame.EFortServerTickRate\nenum class EFortServerTickRate : uint8_t\n{\n\tUseDefault = 0,\n\tThirty = 1,\n\tEFortServerTickRate_MAX = 2,\n\tSingle = 4,\n};"}

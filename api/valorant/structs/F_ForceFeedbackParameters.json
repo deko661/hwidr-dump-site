@@ -1,0 +1,1 @@
+{"name":"F_ForceFeedbackParameters","parent":"","size":"0x10","members":{"Tag":{"type":"FName","offset":"0x0"},"bLooping":{"type":"std::uint8_t","offset":"0xC"},"bIgnoreTimeDilation":{"type":"std::uint8_t","offset":"0xD"},"bPlayWhilePaused":{"type":"std::uint8_t","offset":"0xE"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

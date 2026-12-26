@@ -1,0 +1,1 @@
+{"name":"E_EPrestigeStatus","values":{"None":"0","New":"1","Repeat":"2","EPrestigeStatus_MAX":"3"},"content":"// Object index 17341\n    enum class E_EPrestigeStatus : std::uint8_t\n    {\n        None = 0,\n        New = 1,\n        Repeat = 2,\n        EPrestigeStatus_MAX = 3,\n    };"}

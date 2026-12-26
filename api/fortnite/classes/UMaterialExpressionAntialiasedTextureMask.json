@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionAntialiasedTextureMask","parent":"UMaterialExpressionTextureSampleParameter2D","size":"0x228","members":{"pad_21c":{"type":"uint8_t","offset":"0x21c"},"Threshold":{"type":"float","offset":"0x220"},"Channel":{"type":"uint8_t","offset":"0x224"},"pad_225":{"type":"uint8_t","offset":"0x225"}},"functions":{}}

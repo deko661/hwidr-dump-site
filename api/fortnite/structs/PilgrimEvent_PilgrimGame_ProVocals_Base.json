@@ -1,0 +1,1 @@
+{"name":"PilgrimEvent_PilgrimGame_ProVocals_Base","parent":"","size":"0x10","members":{"ProVocalEvaluator":{"type":"class UPilgrimProVocalEvaluator*","offset":"0x0"},"OwningPlayerState":{"type":"class APlayerState*","offset":"0x8"}},"functions":{}}

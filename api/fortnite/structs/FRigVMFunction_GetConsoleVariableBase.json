@@ -1,0 +1,1 @@
+{"name":"FRigVMFunction_GetConsoleVariableBase","parent":"FRigVMStruct","size":"0x20","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Name":{"type":"struct FName","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"},"WorkData":{"type":"struct FRigVMFunction_GetConsoleVariableWorkData","offset":"0x10"}},"functions":{}}

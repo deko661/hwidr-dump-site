@@ -1,0 +1,1 @@
+{"name":"F_PickemSectionPicksForSectionIDDTO","parent":"","size":"0x88","members":{"EldsSectionID":{"type":"FString","offset":"0x0"},"Lineup":{"type":"std::uint8_t","offset":"0x10"},"PickType":{"type":"FString","offset":"0x20"},"Result":{"type":"std::uint8_t","offset":"0x30"},"ScoringConfig":{"type":"std::uint8_t","offset":"0x60"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EPolyEditExtrudeEdgeDistanceMode","values":{"Fixed":"0","EPolyEditExtrudeEdgeDistanceMode_MAX":"1","SingleDirection":"2"},"content":"// Enum /Script/MeshModelingTools.EPolyEditExtrudeEdgeDistanceMode\nenum class EPolyEditExtrudeEdgeDistanceMode : uint8_t\n{\n\tFixed = 0,\n\tEPolyEditExtrudeEdgeDistanceMode_MAX = 1,\n\tSingleDirection = 2,\n};"}

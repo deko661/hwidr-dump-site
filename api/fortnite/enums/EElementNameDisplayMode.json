@@ -1,0 +1,1 @@
+{"name":"EElementNameDisplayMode","values":{"AssetDefault":"0","ForceShort":"1","EElementNameDisplayMode_MAX":"2","ShowPrimaryConnectors":"4"},"content":"// Enum /Script/ControlRig.EElementNameDisplayMode\nenum class EElementNameDisplayMode : uint8_t\n{\n\tAssetDefault = 0,\n\tForceShort = 1,\n\tEElementNameDisplayMode_MAX = 2,\n\tShowPrimaryConnectors = 4,\n};"}

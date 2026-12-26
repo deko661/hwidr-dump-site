@@ -1,0 +1,1 @@
+{"name":"UFortMovementMode_ExtSynchronizedMontageMotion","parent":"UFortMovementMode_ExtMontageMotion","size":"0x678","members":{"pad_64a":{"type":"uint8_t","offset":"0x64a"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UImagePlateFileSequence","parent":"UObject","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SequencePath":{"type":"struct FDirectoryPath","offset":"0x28"},"FileWildcard":{"type":"class FString","offset":"0x38"},"FrameRate":{"type":"float","offset":"0x48"},"pad_4c":{"type":"uint8_t","offset":"0x4c"}},"functions":{}}

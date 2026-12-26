@@ -1,0 +1,1 @@
+{"name":"PilgrimEvent_Scoring_MaxStreakStateChanged","parent":"","size":"0x10","members":{"PlayerState":{"type":"class APlayerState*","offset":"0x0"},"PlayerIndex":{"type":"int32_t","offset":"0x8"},"bIsAtMaxStreak":{"type":"bool","offset":"0xc"},"pad_d":{"type":"uint8_t","offset":"0xd"}},"functions":{}}

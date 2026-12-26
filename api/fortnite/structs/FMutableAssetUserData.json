@@ -1,0 +1,1 @@
+{"name":"FMutableAssetUserData","parent":"FCustomizableObjectExternalAssetCollector","size":"0x20","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"AssetUserData":{"type":"class UAssetUserData*","offset":"0x18"}},"functions":{}}

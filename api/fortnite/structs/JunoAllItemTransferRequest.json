@@ -1,0 +1,1 @@
+{"name":"JunoAllItemTransferRequest","parent":"","size":"0x30","members":{"SourceOwningActor":{"type":"class AActor*","offset":"0x0"},"DestinationOwningActor":{"type":"class AActor*","offset":"0x8"},"SourceGroupTags":{"type":"struct TArray<struct FGameplayTag>","offset":"0x10"},"DestinationGroupTags":{"type":"struct TArray<struct FGameplayTag>","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FIKRetargetScaleGoalsOpSettings","parent":"FIKRetargetOpSettingsBase","size":"0x40","members":{"pad_19":{"type":"uint8_t","offset":"0x19"},"Chains":{"type":"struct TArray<struct FIKRetargetScaleGoalsChainSettings>","offset":"0x28"},"Alpha":{"type":"double","offset":"0x38"}},"functions":{}}

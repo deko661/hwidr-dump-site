@@ -1,0 +1,1 @@
+{"name":"EUsdDrawMode","values":{"Origin":"0","Cards":"1","Inherited":"2","None":"4","YPos":"5"},"content":"// Enum /Script/USDClasses.EUsdDrawMode\nenum class EUsdDrawMode : uint8_t\n{\n\tOrigin = 0,\n\tCards = 1,\n\tInherited = 2,\n\tNone = 4,\n\tYPos = 5,\n};"}

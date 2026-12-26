@@ -1,0 +1,1 @@
+{"name":"UTextureEncodingUserSettings","parent":"UDeveloperSettings","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ForceEncodeSpeed":{"type":"enum class ETextureEncodeSpeedOverride","offset":"0x30"},"pad_31":{"type":"uint8_t","offset":"0x31"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FNamedWeightTableRow","parent":"FTableRowBase","size":"0x10","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"QueryName":{"type":"struct FQueryName","offset":"0x8"},"Weight":{"type":"float","offset":"0xc"}},"functions":{}}

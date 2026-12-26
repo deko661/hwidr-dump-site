@@ -1,0 +1,1 @@
+{"name":"EFortUrlType","values":{"NormalWebLink":"0","HelpLink":"1","EFortUrlType_MAX":"2","Normal":"4"},"content":"// Enum /Script/FortniteUI.EFortUrlType\nenum class EFortUrlType : uint8_t\n{\n\tNormalWebLink = 0,\n\tHelpLink = 1,\n\tEFortUrlType_MAX = 2,\n\tNormal = 4,\n};"}

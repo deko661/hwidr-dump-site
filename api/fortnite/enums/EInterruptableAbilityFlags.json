@@ -1,0 +1,1 @@
+{"name":"EInterruptableAbilityFlags","values":{"None":"0","SecondaryAbility":"1","EInterruptableAbilityFlags_MAX":"2","Initializing":"5"},"content":"// Enum /Script/FortniteGame.EInterruptableAbilityFlags\nenum class EInterruptableAbilityFlags : uint8_t\n{\n\tNone = 0,\n\tSecondaryAbility = 1,\n\tEInterruptableAbilityFlags_MAX = 2,\n\tInitializing = 5,\n};"}

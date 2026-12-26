@@ -1,0 +1,1 @@
+{"name":"ARPose2D","parent":"","size":"0x48","members":{"SkeletonDefinition":{"type":"struct FARSkeletonDefinition","offset":"0x0"},"JointLocations":{"type":"struct TArray<struct FVector2D>","offset":"0x28"},"IsJointTracked":{"type":"struct TArray<bool>","offset":"0x38"}},"functions":{}}

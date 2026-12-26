@@ -1,0 +1,1 @@
+{"name":"UJunoPlayerInventoryComponent","parent":"UJunoInventoryComponent","size":"0x398","members":{"pad_2fc":{"type":"uint8_t","offset":"0x2fc"},"OnItemReplacedEvent":{"type":"struct FMulticastScriptDelegate","offset":"0x300"},"AutoReplacementDelay":{"type":"struct FScalableFloat","offset":"0x310"},"pad_338":{"type":"uint8_t","offset":"0x338"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FChaosVDAABBTreePayloadBoundsElement","parent":"FChaosVDWrapperDataBase","size":"0x88","members":{"pad_9":{"type":"uint8_t","offset":"0x9"},"ParticleIndex":{"type":"int32_t","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"},"Bounds":{"type":"struct FBox","offset":"0x18"},"pad_50":{"type":"uint8_t","offset":"0x50"}},"functions":{}}

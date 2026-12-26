@@ -1,0 +1,1 @@
+{"name":"ECatDiscreteOrderPolicy","values":{"ChannelEnum":"0","ECatDiscreteOrderPolicy_MAX":"1","GroupMovement":"2"},"content":"// Enum /Script/MetasoundFrontend.ECatDiscreteOrderPolicy\nenum class ECatDiscreteOrderPolicy : uint8_t\n{\n\tChannelEnum = 0,\n\tECatDiscreteOrderPolicy_MAX = 1,\n\tGroupMovement = 2,\n};"}

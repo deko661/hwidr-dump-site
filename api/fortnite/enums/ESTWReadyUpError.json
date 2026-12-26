@@ -1,0 +1,1 @@
+{"name":"ESTWReadyUpError","values":{"None":"0","Settings":"1","QuestGiven":"2","ESavePlayerQuestUpdate_MAX":"3"},"content":"// Enum /Script/FortniteGame.ESTWReadyUpError\nenum class ESTWReadyUpError : uint8_t\n{\n\tNone = 0,\n\tSettings = 1,\n\tQuestGiven = 2,\n\tESavePlayerQuestUpdate_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EOffsetOpenCurvesMethod","values":{"TreatAsClosed":"0","EOffsetOpenCurvesMethod_MAX":"1","Square":"2"},"content":"// Enum /Script/ModelingOperators.EOffsetOpenCurvesMethod\nenum class EOffsetOpenCurvesMethod : uint8_t\n{\n\tTreatAsClosed = 0,\n\tEOffsetOpenCurvesMethod_MAX = 1,\n\tSquare = 2,\n};"}

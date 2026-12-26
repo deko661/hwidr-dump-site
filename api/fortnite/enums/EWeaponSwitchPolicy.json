@@ -1,0 +1,1 @@
+{"name":"EWeaponSwitchPolicy","values":{"Default":"2","SoftExit":"1","Enabled":"3"},"content":"// Enum /Script/FortniteGame.EWeaponSwitchPolicy\nenum class EWeaponSwitchPolicy : uint8_t\n{\n\tDefault = 0,\n\tSoftExit = 1,\n\tDefault = 2,\n\tEnabled = 3,\n};"}

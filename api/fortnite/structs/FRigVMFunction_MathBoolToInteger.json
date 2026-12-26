@@ -1,0 +1,1 @@
+{"name":"FRigVMFunction_MathBoolToInteger","parent":"FRigVMFunction_MathBoolBase","size":"0x10","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Value":{"type":"bool","offset":"0x8"},"pad_9":{"type":"uint8_t","offset":"0x9"},"Result":{"type":"int32_t","offset":"0xc"}},"functions":{}}

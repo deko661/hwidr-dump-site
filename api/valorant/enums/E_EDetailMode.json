@@ -1,0 +1,1 @@
+{"name":"E_EDetailMode","values":{"DM_Low":"0","DM_Medium":"1","DM_High":"2","DM_Epic":"3","DM_MAX":"4"},"content":"// Object index 10195\n    enum class E_EDetailMode : std::uint8_t\n    {\n        DM_Low = 0,\n        DM_Medium = 1,\n        DM_High = 2,\n        DM_Epic = 3,\n        DM_MAX = 4,\n    };"}

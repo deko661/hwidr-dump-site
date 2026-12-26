@@ -1,0 +1,1 @@
+{"name":"CameraPair","parent":"","size":"0x10","members":{"Type":{"type":"enum class EFrontEndCamera","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"Camera":{"type":"class AFortCameraBase*","offset":"0x8"}},"functions":{}}

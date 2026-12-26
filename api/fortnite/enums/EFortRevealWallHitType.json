@@ -1,0 +1,1 @@
+{"name":"EFortRevealWallHitType","values":{"DirectImpact":"0","AreaImpact":"1","RecordNewSequence":"2","ETakeRecorderMode_MAX":"3"},"content":"// Enum /Script/SecretObjectRuntime.EFortRevealWallHitType\nenum class EFortRevealWallHitType : uint8_t\n{\n\tDirectImpact = 0,\n\tAreaImpact = 1,\n\tRecordNewSequence = 2,\n\tETakeRecorderMode_MAX = 3,\n};"}

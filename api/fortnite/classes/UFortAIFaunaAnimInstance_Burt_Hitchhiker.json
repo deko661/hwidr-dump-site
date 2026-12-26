@@ -1,0 +1,1 @@
+{"name":"UFortAIFaunaAnimInstance_Burt_Hitchhiker","parent":"UFortAIFaunaAnimInstance_Burt","size":"0x720","members":{"pad_704":{"type":"uint8_t","offset":"0x704"},"IsFloating":{"type":"bool","offset":"0x710"},"IsInTractorBeam":{"type":"bool","offset":"0x711"},"IsHitchhiked":{"type":"bool","offset":"0x712"},"pad_713":{"type":"uint8_t","offset":"0x713"}},"functions":{}}

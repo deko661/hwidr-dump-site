@@ -1,0 +1,1 @@
+{"name":"EHurdleInputActivationType","values":{"None":"0","JumpPressed":"1","SimWithoutCache":"2","ENiagaraSimCacheSectionPlayMode_MAX":"3"},"content":"// Enum /Script/VaultingCodeRuntime.EHurdleInputActivationType\nenum class EHurdleInputActivationType : uint8_t\n{\n\tNone = 0,\n\tJumpPressed = 1,\n\tSimWithoutCache = 2,\n\tENiagaraSimCacheSectionPlayMode_MAX = 3,\n};"}

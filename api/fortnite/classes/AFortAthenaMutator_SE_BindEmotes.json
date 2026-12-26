@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_SE_BindEmotes","parent":"AFortAthenaMutator_SpecialEventBase","size":"0x318","members":{"pad_2e9":{"type":"uint8_t","offset":"0x2e9"},"EmoteDataArray":{"type":"struct TArray<struct FFortSpecialEventEmoteData>","offset":"0x2f8"},"pad_308":{"type":"uint8_t","offset":"0x308"}},"functions":{}}

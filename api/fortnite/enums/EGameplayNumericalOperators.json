@@ -1,0 +1,1 @@
+{"name":"EGameplayNumericalOperators","values":{"Plus":"0","Times":"1","EGameplayNumericalOperators_MAX":"2","OpenOnAdded":"4"},"content":"// Enum /Script/FortniteGame.EGameplayNumericalOperators\nenum class EGameplayNumericalOperators : uint8_t\n{\n\tPlus = 0,\n\tTimes = 1,\n\tEGameplayNumericalOperators_MAX = 2,\n\tOpenOnAdded = 4,\n};"}

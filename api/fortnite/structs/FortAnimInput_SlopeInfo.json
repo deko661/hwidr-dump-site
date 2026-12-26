@@ -1,0 +1,1 @@
+{"name":"FortAnimInput_SlopeInfo","parent":"","size":"0x60","members":{"RootSlopeTranslation":{"type":"struct FVector","offset":"0x0"},"LeftFootSlopeTranslation":{"type":"struct FVector","offset":"0x18"},"RightFootSlopeTranslation":{"type":"struct FVector","offset":"0x30"},"SlopeRotation":{"type":"struct FRotator","offset":"0x48"}},"functions":{}}

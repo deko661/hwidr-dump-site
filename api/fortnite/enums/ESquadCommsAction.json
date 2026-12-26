@@ -1,0 +1,1 @@
+{"name":"ESquadCommsAction","values":{"None":"0","ESquadCommsAction_MAX":"1","UnloadContent":"2"},"content":"// Enum /Script/EmoteWheelRuntime.ESquadCommsAction\nenum class ESquadCommsAction : uint8_t\n{\n\tNone = 0,\n\tESquadCommsAction_MAX = 1,\n\tUnloadContent = 2,\n};"}

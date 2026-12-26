@@ -1,0 +1,1 @@
+{"name":"SelectorBulkData","parent":"","size":"0x14","members":{"Form":{"type":"enum class EBulkDataForm","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"MinIndex":{"type":"uint8_t","offset":"0x4"},"MaxIndex":{"type":"uint8_t","offset":"0xc"}},"functions":{}}

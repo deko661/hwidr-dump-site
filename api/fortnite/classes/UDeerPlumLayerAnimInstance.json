@@ -1,0 +1,1 @@
+{"name":"UDeerPlumLayerAnimInstance","parent":"UChainsawLayerAnimInstance","size":"0x12d0","members":{"pad_1220":{"type":"uint8_t","offset":"0x1220"},"ScooterPelvisOffset":{"type":"float","offset":"0x12c0"},"MeleeTwist":{"type":"float","offset":"0x12c4"},"pad_12c8":{"type":"uint8_t","offset":"0x12c8"}},"functions":{}}

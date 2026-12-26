@@ -1,0 +1,1 @@
+{"name":"EClipMessageSettings","values":{"DontShow":"0","DeduceUnicornAnnotation":"1","EClipMessageSettings_MAX":"2"},"content":"// Enum /Script/FortniteGame.EClipMessageSettings\nenum class EClipMessageSettings : uint8_t\n{\n\tDontShow = 0,\n\tDeduceUnicornAnnotation = 1,\n\tEClipMessageSettings_MAX = 2,\n};"}

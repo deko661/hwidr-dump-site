@@ -1,0 +1,1 @@
+{"name":"UFortMovementMode_ExtMantis","parent":"UFortMovementMode_ExtGuidedMotion","size":"0x638","members":{"pad_62a":{"type":"uint8_t","offset":"0x62a"},"bHoldPosition":{"type":"bool","offset":"0x630"},"pad_631":{"type":"uint8_t","offset":"0x631"},"ServerMaxWarpTranslationBeforeValidatedWarpInfo":{"type":"float","offset":"0x634"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FDAD_MediaItemUserOption","parent":"FDAD_BaseCreativeUserOption","size":"0x50","members":{"OptionValueName":{"type":"class FString","offset":"0x20"},"GrantedContextTags":{"type":"struct FGameplayTagContainer","offset":"0x30"}},"functions":{}}

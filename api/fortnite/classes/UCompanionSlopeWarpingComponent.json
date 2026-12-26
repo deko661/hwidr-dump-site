@@ -1,0 +1,1 @@
+{"name":"UCompanionSlopeWarpingComponent","parent":"UFortSlopeWarpingComponent","size":"0x250","members":{"pad_200":{"type":"uint8_t","offset":"0x200"},"CollisionFrequency":{"type":"float","offset":"0x210"},"StationarySpeedTolerance":{"type":"float","offset":"0x214"},"pad_218":{"type":"uint8_t","offset":"0x218"}},"functions":{}}

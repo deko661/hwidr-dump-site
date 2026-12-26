@@ -1,0 +1,1 @@
+{"name":"EJunoTeleportResult","values":{"Failed":"0","EndPlay":"1","QuestGiver":"2","EJunoTokenReceiverType_MAX":"3"},"content":"// Enum /Script/JunoGameNative.EJunoTeleportResult\nenum class EJunoTeleportResult : uint8_t\n{\n\tFailed = 0,\n\tEndPlay = 1,\n\tQuestGiver = 2,\n\tEJunoTokenReceiverType_MAX = 3,\n};"}

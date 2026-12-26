@@ -1,0 +1,1 @@
+{"name":"EAxisDirectionTypeFlags","values":{"None":"0","NegativeX":"1","NegativeY":"2","NegativeZ":"4","EAxisDirectionTypeFlags_MAX":"8"},"content":"// Enum /Script/FortniteGame.EAxisDirectionTypeFlags\nenum class EAxisDirectionTypeFlags : uint8_t\n{\n\tNone = 0,\n\tNegativeX = 1,\n\tNegativeY = 2,\n\tNegativeZ = 4,\n\tEAxisDirectionTypeFlags_MAX = 8,\n};"}

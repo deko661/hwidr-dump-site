@@ -1,0 +1,1 @@
+{"name":"EMassEntityTagsTestMode","values":{"Any":"0","None":"2","Glance":"3"},"content":"// Enum /Script/MassEQS.EMassEntityTagsTestMode\nenum class EMassEntityTagsTestMode : uint8_t\n{\n\tAny = 0,\n\tNone = 1,\n\tNone = 2,\n\tGlance = 3,\n};"}

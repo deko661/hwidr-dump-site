@@ -1,0 +1,1 @@
+{"name":"ToolMenuProfile","parent":"","size":"0x98","members":{"Name":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Entries":{"type":"uint8_t>","offset":"0x8"},"Sections":{"type":"uint8_t>","offset":"0x18"},"SuppressExtenders":{"type":"struct TArray<struct FName>","offset":"0x28"},"pad_38":{"type":"uint8_t","offset":"0x38"}},"functions":{}}

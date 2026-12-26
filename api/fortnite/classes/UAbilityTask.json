@@ -1,0 +1,1 @@
+{"name":"UAbilityTask","parent":"UGameplayTask","size":"0x78","members":{"ability":{"type":"class UGameplayAbility*","offset":"0x60"},"AbilitySystemComponent":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x68"},"pad_70":{"type":"uint8_t","offset":"0x70"}},"functions":{}}

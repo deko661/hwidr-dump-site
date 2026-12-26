@@ -1,0 +1,1 @@
+{"name":"EDefaultCharacterSelection","values":{"Random":"0","EDefaultCharacterSelection_MAX":"1","Unknown":"2"},"content":"// Enum /Script/FortniteGame.EDefaultCharacterSelection\nenum class EDefaultCharacterSelection : uint8_t\n{\n\tRandom = 0,\n\tEDefaultCharacterSelection_MAX = 1,\n\tUnknown = 2,\n};"}

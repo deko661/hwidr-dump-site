@@ -1,0 +1,1 @@
+{"name":"TestMappingSet","parent":"","size":"0x20","members":{"TestSet":{"type":"struct TSet<uint8_t>","offset":"0x0"},"TestContainerSet":{"type":"struct TSet<uint8_t>","offset":"0x10"}},"functions":{}}

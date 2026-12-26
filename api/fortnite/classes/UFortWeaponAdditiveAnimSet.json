@@ -1,0 +1,1 @@
+{"name":"UFortWeaponAdditiveAnimSet","parent":"UDataAsset","size":"0x98","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"MaleBodyType_AnimAsset":{"type":"struct FFortAnimInput_WeaponAdditiveAnimAsset","offset":"0x28"},"FemaleBodyType_AnimAsset":{"type":"struct FFortAnimInput_WeaponAdditiveAnimAsset","offset":"0x60"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EPoseBuilderPoseState","values":{"Active":"0","Inactive":"1","None":"2","PoseFull":"3"},"content":"// Enum /Script/PoseBuilder.EPoseBuilderPoseState\nenum class EPoseBuilderPoseState : uint8_t\n{\n\tActive = 0,\n\tInactive = 1,\n\tNone = 2,\n\tPoseFull = 3,\n};"}

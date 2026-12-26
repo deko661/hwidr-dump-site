@@ -1,0 +1,1 @@
+{"name":"FVerbGameplayConditionalDefinition","parent":"FGameplayConditionalDefinition","size":"0x38","members":{"VerbFilters":{"type":"struct TArray<struct FInstancedStruct>","offset":"0x18"},"VerbMessageTypes":{"type":"struct TArray<class UScriptStruct*>","offset":"0x28"}},"functions":{}}

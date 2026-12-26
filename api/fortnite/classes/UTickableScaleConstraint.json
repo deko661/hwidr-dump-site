@@ -1,0 +1,1 @@
+{"name":"UTickableScaleConstraint","parent":"UTickableTransformConstraint","size":"0xe8","members":{"pad_bb":{"type":"uint8_t","offset":"0xbb"},"OffsetScale":{"type":"struct FVector","offset":"0xc8"},"AxisFilter":{"type":"struct FFilterOptionPerAxis","offset":"0xe0"},"pad_e3":{"type":"uint8_t","offset":"0xe3"}},"functions":{}}

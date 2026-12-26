@@ -1,0 +1,1 @@
+{"name":"UControllerComponent_StateDrivenReplication","parent":"UControllerComponent","size":"0xc8","members":{"LatestRecordedStateTreeTransitionResults":{"type":"struct TArray<struct FLatestObjectRecordedStateTreeTransitionResult>","offset":"0xb8"}},"functions":{}}

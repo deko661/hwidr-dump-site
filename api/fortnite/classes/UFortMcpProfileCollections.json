@@ -1,0 +1,1 @@
+{"name":"UFortMcpProfileCollections","parent":"UMcpProfile","size":"0x1d0","members":{"pad_110":{"type":"uint8_t","offset":"0x110"},"TaskManager":{"type":"class UFortCollectionsTaskManager*","offset":"0x1b0"},"pad_1b8":{"type":"uint8_t","offset":"0x1b8"}},"functions":{}}

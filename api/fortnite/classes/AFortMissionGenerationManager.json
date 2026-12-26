@@ -1,0 +1,1 @@
+{"name":"AFortMissionGenerationManager","parent":"AActor","size":"0x280","members":{"CheatMissionGenType":{"type":"enum class EFortCheatMissionGenType","offset":"0x278"},"pad_279":{"type":"uint8_t","offset":"0x279"}},"functions":{}}

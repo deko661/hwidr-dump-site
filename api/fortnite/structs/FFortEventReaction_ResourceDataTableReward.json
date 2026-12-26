@@ -1,0 +1,1 @@
+{"name":"FFortEventReaction_ResourceDataTableReward","parent":"FFortEventReaction_Reward","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ResourceDataTableRewards":{"type":"struct TArray<struct FFortRewardEntry_ResourceDataTable>","offset":"0x8"}},"functions":{}}

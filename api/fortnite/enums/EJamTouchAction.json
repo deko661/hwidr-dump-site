@@ -1,0 +1,1 @@
+{"name":"EJamTouchAction","values":{"Refresh":"0","EJamTouchAction_MAX":"1","Major":"2"},"content":"// Enum /Script/FMCoreRuntime.EJamTouchAction\nenum class EJamTouchAction : uint8_t\n{\n\tRefresh = 0,\n\tEJamTouchAction_MAX = 1,\n\tMajor = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UFortChallengeBundleItemDefinitionComponent_GiftCard","parent":"UFortChallengeBundleItemDefinitionComponent","size":"0xc0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"DisplayData":{"type":"struct FChallengeBundleGiftCardDisplayData","offset":"0x28"}},"functions":{}}

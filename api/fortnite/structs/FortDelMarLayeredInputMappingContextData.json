@@ -1,0 +1,1 @@
+{"name":"FortDelMarLayeredInputMappingContextData","parent":"","size":"0x18","members":{"Priority":{"type":"int32_t","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"MappingContextArray":{"type":"struct TArray<class UFortInputMappingContext*>","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EJunoGrantedTomeRewardType","values":{"None":"0","FallbackReward":"1","Failed":"2","EJunoTeleportPreparationResult_MAX":"3"},"content":"// Enum /Script/JunoTomeRuntime.EJunoGrantedTomeRewardType\nenum class EJunoGrantedTomeRewardType : uint8_t\n{\n\tNone = 0,\n\tFallbackReward = 1,\n\tFailed = 2,\n\tEJunoTeleportPreparationResult_MAX = 3,\n};"}

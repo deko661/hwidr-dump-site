@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionPhysicalMaterialOutput","parent":"UMaterialExpressionCustomOutput","size":"0xc0","members":{"Inputs":{"type":"struct TArray<struct FPhysicalMaterialTraceInput>","offset":"0xb0"}},"functions":{}}

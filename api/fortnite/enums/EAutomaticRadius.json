@@ -1,0 +1,1 @@
+{"name":"EAutomaticRadius","values":{"On":"0","EAutomaticRadius_MAX":"1","Preserve":"2"},"content":"// Enum /Script/RigLogicModule.EAutomaticRadius\nenum class EAutomaticRadius : uint8_t\n{\n\tOn = 0,\n\tEAutomaticRadius_MAX = 1,\n\tPreserve = 2,\n};"}

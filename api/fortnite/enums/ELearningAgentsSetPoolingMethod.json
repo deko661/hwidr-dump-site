@@ -1,0 +1,1 @@
+{"name":"ELearningAgentsSetPoolingMethod","values":{"Max":"0","Sum":"1","LogSumExp":"2"},"content":"// Enum /Script/LearningAgents.ELearningAgentsSetPoolingMethod\nenum class ELearningAgentsSetPoolingMethod : uint8_t\n{\n\tMax = 0,\n\tSum = 1,\n\tLogSumExp = 2,\n};"}

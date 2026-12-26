@@ -1,0 +1,1 @@
+{"name":"FortAbilitySetDeliveryInfo","parent":"","size":"0x138","members":{"DeliveryRequirements":{"type":"struct FFortDeliveryInfoRequirementsFilter","offset":"0x0"},"AbilitySets":{"type":"struct TArray<struct TSoftObjectPtr<class UObject>>","offset":"0x128"}},"functions":{}}

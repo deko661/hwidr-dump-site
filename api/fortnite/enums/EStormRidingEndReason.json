@@ -1,0 +1,1 @@
+{"name":"EStormRidingEndReason","values":{"None":"0","ManualEject":"1","EStormRidingEndReason_MAX":"2","Created":"4"},"content":"// Enum /Script/YokeHopKeeperRuntime.EStormRidingEndReason\nenum class EStormRidingEndReason : uint8_t\n{\n\tNone = 0,\n\tManualEject = 1,\n\tEStormRidingEndReason_MAX = 2,\n\tCreated = 4,\n};"}

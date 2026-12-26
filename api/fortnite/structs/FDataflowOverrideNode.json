@@ -1,0 +1,1 @@
+{"name":"FDataflowOverrideNode","parent":"FDataflowNode","size":"0x108","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"Key":{"type":"struct FName","offset":"0xe8"},"pad_ec":{"type":"uint8_t","offset":"0xec"},"Default":{"type":"class FString","offset":"0xf0"},"IsOverriden":{"type":"bool","offset":"0x100"},"pad_101":{"type":"uint8_t","offset":"0x101"}},"functions":{}}

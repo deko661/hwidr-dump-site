@@ -1,0 +1,1 @@
+{"name":"FortDynamicUIData","parent":"","size":"0x18","members":{"Scene":{"type":"class UDynamicUIScene*","offset":"0x0"},"Instance":{"type":"class UWidget*","offset":"0x8"},"pad_10":{"type":"uint8_t","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EAntiCheatReadyUpErrors","values":{"SystemConfigSanctionNotMet":"0","EAntiCheatReadyUpErrors_MAX":"1","NotSpawned":"2"},"content":"// Enum /Script/FortniteGame.EAntiCheatReadyUpErrors\nenum class EAntiCheatReadyUpErrors : uint8_t\n{\n\tSystemConfigSanctionNotMet = 0,\n\tEAntiCheatReadyUpErrors_MAX = 1,\n\tNotSpawned = 2,\n};"}

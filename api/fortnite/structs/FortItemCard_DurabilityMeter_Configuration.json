@@ -1,0 +1,1 @@
+{"name":"FortItemCard_DurabilityMeter_Configuration","parent":"","size":"0x14","members":{"MeterThickness":{"type":"float","offset":"0x0"},"MeterPadding":{"type":"struct FMargin","offset":"0x4"}},"functions":{}}

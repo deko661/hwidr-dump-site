@@ -1,0 +1,1 @@
+{"name":"EAtomModelInstanceType","values":{"Components":"0","HISM":"1","RenderStylesComponents":"2","Original":"4","Center":"5"},"content":"// Enum /Script/AtomRuntime.EAtomModelInstanceType\nenum class EAtomModelInstanceType : uint8_t\n{\n\tComponents = 0,\n\tHISM = 1,\n\tRenderStylesComponents = 2,\n\tOriginal = 4,\n\tCenter = 5,\n};"}

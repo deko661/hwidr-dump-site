@@ -1,0 +1,1 @@
+{"name":"DelMarStateMachineConfig","parent":"","size":"0x10","members":{"StateOverrides":{"type":"struct TArray<struct FDelMarStateOverride>","offset":"0x0"}},"functions":{}}

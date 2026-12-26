@@ -1,0 +1,1 @@
+{"name":"EGameplayTagListenBehavior","values":{"Added":"0","NativeActionStarted":"1","EGameplayTagListenBehavior_MAX":"2"},"content":"// Enum /Script/FortniteGame.EGameplayTagListenBehavior\nenum class EGameplayTagListenBehavior : uint8_t\n{\n\tAdded = 0,\n\tNativeActionStarted = 1,\n\tEGameplayTagListenBehavior_MAX = 2,\n};"}

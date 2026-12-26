@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionMaterialXLuminance","parent":"UMaterialExpression","size":"0xf0","members":{"Input":{"type":"struct FExpressionInput","offset":"0xb0"},"LuminanceFactors":{"type":"struct FLinearColor","offset":"0xd8"},"LuminanceMode":{"type":"enum class EMaterialXLuminanceMode","offset":"0xe8"},"pad_e9":{"type":"uint8_t","offset":"0xe9"}},"functions":{}}

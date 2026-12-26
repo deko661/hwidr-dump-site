@@ -1,0 +1,1 @@
+{"name":"UJunoNpcArmorViewModel","parent":"UFortPerUserViewModel","size":"0xc8","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ScalingFactor":{"type":"float","offset":"0x80"},"ArmorPercentage":{"type":"float","offset":"0x84"},"TrackedArmorActor":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x88"},"pad_90":{"type":"uint8_t","offset":"0x90"}},"functions":{}}

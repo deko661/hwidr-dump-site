@@ -1,0 +1,1 @@
+{"name":"EPlaneDirection","values":{"Center":"0","Left":"1","Down":"2","PrimaryFire":"4","Sprint":"5"},"content":"// Enum /Script/FortniteGame.EPlaneDirection\nenum class EPlaneDirection : uint8_t\n{\n\tCenter = 0,\n\tLeft = 1,\n\tDown = 2,\n\tPrimaryFire = 4,\n\tSprint = 5,\n};"}

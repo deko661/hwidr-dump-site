@@ -1,0 +1,1 @@
+{"name":"ECoordinateSystemTransformPolicy","values":{"Preserve":"0","ECoordinateSystemTransformPolicy_MAX":"1","Copy":"2"},"content":"// Enum /Script/RigLogicModule.ECoordinateSystemTransformPolicy\nenum class ECoordinateSystemTransformPolicy : uint8_t\n{\n\tPreserve = 0,\n\tECoordinateSystemTransformPolicy_MAX = 1,\n\tCopy = 2,\n};"}

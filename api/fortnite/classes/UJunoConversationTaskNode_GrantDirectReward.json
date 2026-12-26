@@ -1,0 +1,1 @@
+{"name":"UJunoConversationTaskNode_GrantDirectReward","parent":"UJunoConversationTaskNode_GrantDirectRewardBase","size":"0x1c0","members":{"RewardsToGive":{"type":"struct TArray<struct FDataTableRowHandle>","offset":"0x1b0"}},"functions":{}}

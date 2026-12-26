@@ -1,0 +1,1 @@
+{"name":"EEditAutoConfirmation","values":{"None":"0","Reset":"1","EEditAutoConfirmation_MAX":"2","LastManStanding":"4"},"content":"// Enum /Script/FortniteGame.EEditAutoConfirmation\nenum class EEditAutoConfirmation : uint8_t\n{\n\tNone = 0,\n\tReset = 1,\n\tEEditAutoConfirmation_MAX = 2,\n\tLastManStanding = 4,\n};"}

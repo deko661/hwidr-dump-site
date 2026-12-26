@@ -1,0 +1,1 @@
+{"name":"EDataAssetDirectoryTestEnum","values":{"A":"0","C":"1","EDataAssetDirectoryTestEnum_MAX":"2","None":"4"},"content":"// Enum /Script/DataAssetDirectory.EDataAssetDirectoryTestEnum\nenum class EDataAssetDirectoryTestEnum : uint8_t\n{\n\tA = 0,\n\tC = 1,\n\tEDataAssetDirectoryTestEnum_MAX = 2,\n\tNone = 4,\n};"}

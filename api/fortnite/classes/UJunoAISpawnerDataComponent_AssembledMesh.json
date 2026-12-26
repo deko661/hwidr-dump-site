@@ -1,0 +1,1 @@
+{"name":"UJunoAISpawnerDataComponent_AssembledMesh","parent":"UFortAthenaAISpawnerDataComponent_AssembledMesh","size":"0xa8","members":{"bUseDisplayNameFromAssembledMeshCID":{"type":"bool","offset":"0xa0"},"pad_a1":{"type":"uint8_t","offset":"0xa1"}},"functions":{}}

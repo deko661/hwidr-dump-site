@@ -1,0 +1,1 @@
+{"name":"FIKRetargetRelativeIKOp","parent":"FIKRetargetOpBase","size":"0x6b0","members":{"pad_11":{"type":"uint8_t","offset":"0x11"},"Settings":{"type":"struct FIKRetargetRelativeIKOpSettings","offset":"0x20"},"pad_2c0":{"type":"uint8_t","offset":"0x2c0"}},"functions":{}}

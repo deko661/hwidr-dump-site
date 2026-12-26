@@ -1,0 +1,1 @@
+{"name":"EPCGComponentGenerationTrigger","values":{"GenerateOnLoad":"0","GenerateAtRuntime":"1","Actor":"2","Other":"3"},"content":"// Enum /Script/PCG.EPCGComponentGenerationTrigger\nenum class EPCGComponentGenerationTrigger : uint8_t\n{\n\tGenerateOnLoad = 0,\n\tGenerateAtRuntime = 1,\n\tActor = 2,\n\tOther = 3,\n};"}

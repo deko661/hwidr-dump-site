@@ -1,0 +1,1 @@
+{"name":"USequentialObjectiveDefinition","parent":"UObjectiveDefinitionBase","size":"0xa8","members":{"ObjectiveDefinitions":{"type":"struct TArray<class UObject*>","offset":"0x98"}},"functions":{}}

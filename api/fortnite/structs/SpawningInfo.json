@@ -1,0 +1,1 @@
+{"name":"SpawningInfo","parent":"","size":"0x10","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ItemSpawnData":{"type":"class UFortAthenaMutator_SpawningPolicyData*","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FScrollBorderStyle","parent":"FSlateWidgetStyle","size":"0x170","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TopShadowBrush":{"type":"struct FSlateBrush","offset":"0x10"},"BottomShadowBrush":{"type":"struct FSlateBrush","offset":"0xc0"}},"functions":{}}

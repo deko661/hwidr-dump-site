@@ -1,0 +1,1 @@
+{"name":"UFriendChestInstancedDetail_FreshDripCounter","parent":"UFriendChestInstancedDetail","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"FreshTag":{"type":"struct FGameplayTag","offset":"0x28"},"DripTag":{"type":"struct FGameplayTag","offset":"0x2c"}},"functions":{}}

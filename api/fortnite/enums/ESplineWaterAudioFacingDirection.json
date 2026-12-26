@@ -1,0 +1,1 @@
+{"name":"ESplineWaterAudioFacingDirection","values":{"None":"0","Outwards":"1","Clockwise":"2","ESplineWaterAudioWindingOrder_MAX":"3"},"content":"// Enum /Script/FortniteGame.ESplineWaterAudioFacingDirection\nenum class ESplineWaterAudioFacingDirection : uint8_t\n{\n\tNone = 0,\n\tOutwards = 1,\n\tClockwise = 2,\n\tESplineWaterAudioWindingOrder_MAX = 3,\n};"}

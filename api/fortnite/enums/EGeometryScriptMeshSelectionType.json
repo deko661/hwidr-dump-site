@@ -1,0 +1,1 @@
+{"name":"EGeometryScriptMeshSelectionType","values":{"Vertices":"0","Triangles":"3","EGeometryScriptMeshSelectionType_MAX":"1","Dilate":"4"},"content":"// Enum /Script/GeometryScriptingCore.EGeometryScriptMeshSelectionType\nenum class EGeometryScriptMeshSelectionType : uint8_t\n{\n\tVertices = 0,\n\tTriangles = 3,\n\tEGeometryScriptMeshSelectionType_MAX = 1,\n\tDilate = 4,\n};"}

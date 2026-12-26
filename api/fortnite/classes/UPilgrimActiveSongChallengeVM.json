@@ -1,0 +1,1 @@
+{"name":"UPilgrimActiveSongChallengeVM","parent":"UPilgrimSongChallengeBaseVM","size":"0xa0","members":{"pad_8d":{"type":"uint8_t","offset":"0x8d"}},"functions":{}}

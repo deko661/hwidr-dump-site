@@ -1,0 +1,1 @@
+{"name":"ELevelSaveRollback","values":{"Cleanup":"0","ELevelSaveRollback_MAX":"1","None":"2"},"content":"// Enum /Script/FortniteGame.ELevelSaveRollback\nenum class ELevelSaveRollback : uint8_t\n{\n\tCleanup = 0,\n\tELevelSaveRollback_MAX = 1,\n\tNone = 2,\n};"}

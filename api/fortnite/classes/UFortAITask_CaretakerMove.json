@@ -1,0 +1,1 @@
+{"name":"UFortAITask_CaretakerMove","parent":"UFortAbilityTask_MoveAI","size":"0x1c8","members":{"pad_1c0":{"type":"uint8_t","offset":"0x1c0"}},"functions":{}}

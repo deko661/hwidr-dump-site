@@ -1,0 +1,1 @@
+{"name":"UAthenaGiftingPurchaseButton","parent":"UFortHoldableButton","size":"0x1680","members":{"pad_15f0":{"type":"uint8_t","offset":"0x15f0"},"Widget_Price":{"type":"class UAthenaGiftingPriceWidget*","offset":"0x1670"},"Text_Title":{"type":"class UCommonTextBlock*","offset":"0x1678"}},"functions":{}}

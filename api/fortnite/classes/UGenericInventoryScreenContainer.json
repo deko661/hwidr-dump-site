@@ -1,0 +1,1 @@
+{"name":"UGenericInventoryScreenContainer","parent":"UFortInventoryScreenContainer","size":"0x510","members":{"pad_4d8":{"type":"uint8_t","offset":"0x4d8"},"Content_InventoryScreen":{"type":"class UContentWidget*","offset":"0x508"}},"functions":{}}

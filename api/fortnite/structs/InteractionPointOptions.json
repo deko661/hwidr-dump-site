@@ -1,0 +1,1 @@
+{"name":"InteractionPointOptions","parent":"","size":"0x10","members":{"InteractionOrigin":{"type":"enum class EInteractionOrigin","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"InteractDistance":{"type":"float","offset":"0x4"},"InteractHighlightDistance":{"type":"float","offset":"0x8"},"InteractExtentRadius":{"type":"float","offset":"0xc"}},"functions":{}}

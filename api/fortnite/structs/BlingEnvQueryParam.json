@@ -1,0 +1,1 @@
+{"name":"BlingEnvQueryParam","parent":"","size":"0x38","members":{"Name":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Value":{"type":"struct FScalableFloat","offset":"0x8"},"Type":{"type":"enum class EAIParamType","offset":"0x30"},"pad_31":{"type":"uint8_t","offset":"0x31"}},"functions":{}}

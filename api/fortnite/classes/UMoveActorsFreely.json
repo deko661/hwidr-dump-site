@@ -1,0 +1,1 @@
+{"name":"UMoveActorsFreely","parent":"UMoveObjectsFreely","size":"0x148","members":{"pad_139":{"type":"uint8_t","offset":"0x139"},"OwningActorInteractionMode":{"type":"class APhoneToolActorTargetMode*","offset":"0x140"}},"functions":{}}

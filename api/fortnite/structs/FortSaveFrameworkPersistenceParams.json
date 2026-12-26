@@ -1,0 +1,1 @@
+{"name":"FortSaveFrameworkPersistenceParams","parent":"","size":"0x28","members":{"SaveInventoryShortName":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"SaveInventoryName":{"type":"class FString","offset":"0x8"},"SaveDataResourceId":{"type":"class FString","offset":"0x18"}},"functions":{}}

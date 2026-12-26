@@ -1,0 +1,1 @@
+{"name":"ConnectionAlwaysRelevantNodePair","parent":"","size":"0x10","members":{"NetConnection":{"type":"class UNetConnection*","offset":"0x0"},"Node":{"type":"class UReplicationGraphNode_AlwaysRelevant_ForConnection*","offset":"0x8"}},"functions":{}}

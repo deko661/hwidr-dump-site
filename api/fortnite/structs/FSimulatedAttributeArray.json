@@ -1,0 +1,1 @@
+{"name":"FSimulatedAttributeArray","parent":"FFastArraySerializer","size":"0x68","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"TrackedAttributes":{"type":"struct TArray<struct FSimulatedAttributeEntry>","offset":"0x48"},"Owner":{"type":"struct TScriptInterface<class UObject>","offset":"0x58"}},"functions":{}}

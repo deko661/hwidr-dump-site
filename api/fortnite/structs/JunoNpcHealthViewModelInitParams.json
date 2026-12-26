@@ -1,0 +1,1 @@
+{"name":"JunoNpcHealthViewModelInitParams","parent":"","size":"0x18","members":{"NPCActor":{"type":"class AActor*","offset":"0x0"},"InMinCollisionRadius":{"type":"float","offset":"0x8"},"InMaxCollisionRadius":{"type":"float","offset":"0xc"},"InMinScalingDistance":{"type":"float","offset":"0x10"},"InMaxScalingDistance":{"type":"float","offset":"0x14"}},"functions":{}}

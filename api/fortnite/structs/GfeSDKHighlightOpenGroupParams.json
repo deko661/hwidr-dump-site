@@ -1,0 +1,1 @@
+{"name":"GfeSDKHighlightOpenGroupParams","parent":"","size":"0x20","members":{"GroupID":{"type":"class FString","offset":"0x0"},"GroupDescriptionTranslationTable":{"type":"uint8_t>","offset":"0x10"}},"functions":{}}

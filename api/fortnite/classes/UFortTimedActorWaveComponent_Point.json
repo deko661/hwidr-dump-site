@@ -1,0 +1,1 @@
+{"name":"UFortTimedActorWaveComponent_Point","parent":"UPrimitiveComponent","size":"0x580","members":{"pad_560":{"type":"uint8_t","offset":"0x560"},"WaveTier":{"type":"int32_t","offset":"0x578"},"VisualizerRadius":{"type":"float","offset":"0x57c"}},"functions":{}}

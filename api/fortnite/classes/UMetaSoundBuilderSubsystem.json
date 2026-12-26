@@ -1,0 +1,1 @@
+{"name":"UMetaSoundBuilderSubsystem","parent":"UEngineSubsystem","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"NamedBuilders":{"type":"uint8_t>","offset":"0x30"},"ParameterOverrides":{"type":"class UMetaSoundParameterOverrides*","offset":"0x40"}},"functions":{}}

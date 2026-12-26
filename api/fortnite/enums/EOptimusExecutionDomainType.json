@@ -1,0 +1,1 @@
+{"name":"EOptimusExecutionDomainType","values":{"DomainName":"0","EOptimusExecutionDomainType_MAX":"1","Unknown":"2"},"content":"// Enum /Script/OptimusCore.EOptimusExecutionDomainType\nenum class EOptimusExecutionDomainType : uint8_t\n{\n\tDomainName = 0,\n\tEOptimusExecutionDomainType_MAX = 1,\n\tUnknown = 2,\n};"}

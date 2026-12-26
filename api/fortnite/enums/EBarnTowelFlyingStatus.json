@@ -1,0 +1,1 @@
+{"name":"EBarnTowelFlyingStatus","values":{"Default":"0","Flying":"1","Hovering":"2","Thrusting":"4","DodgingRight":"8"},"content":"// Enum /Script/JetPackRuntime.EBarnTowelFlyingStatus\nenum class EBarnTowelFlyingStatus : uint8_t\n{\n\tDefault = 0,\n\tFlying = 1,\n\tHovering = 2,\n\tThrusting = 4,\n\tDodgingRight = 8,\n};"}

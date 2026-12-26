@@ -1,0 +1,1 @@
+{"name":"ETargetSettingsShadingMode","values":{"UseProjectSetting":"0","Forward":"1"},"content":"// Enum /Script/CoreUObject.ETargetSettingsShadingMode\nenum class ETargetSettingsShadingMode : uint8_t\n{\n\tUseProjectSetting = 0,\n\tForward = 1,\n};"}

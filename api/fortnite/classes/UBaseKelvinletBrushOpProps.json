@@ -1,0 +1,1 @@
+{"name":"UBaseKelvinletBrushOpProps","parent":"UMeshSculptBrushOpProps","size":"0x80","members":{"pad_69":{"type":"uint8_t","offset":"0x69"},"Stiffness":{"type":"float","offset":"0x70"},"Incompressiblity":{"type":"float","offset":"0x74"},"BrushSteps":{"type":"int32_t","offset":"0x78"},"pad_7c":{"type":"uint8_t","offset":"0x7c"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"MountedCannonLaunchPlayerMode","values":{"Off":"0","SecondaryFire":"1","MountedCannonLaunchPlayerMode_MAX":"2"},"content":"// Enum /Script/FortniteGame.MountedCannonLaunchPlayerMode\nenum class MountedCannonLaunchPlayerMode : uint8_t\n{\n\tOff = 0,\n\tSecondaryFire = 1,\n\tMountedCannonLaunchPlayerMode_MAX = 2,\n};"}

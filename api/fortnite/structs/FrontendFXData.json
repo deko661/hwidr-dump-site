@@ -1,0 +1,1 @@
+{"name":"FrontendFXData","parent":"","size":"0x80","members":{"Location_9_AA325C52426E915ABCD8DCA54BBB349F":{"type":"struct FTransform","offset":"0x0"},"NiagaraFX_8_127474054B0E4855A2B61394B5701C74":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x60"}},"functions":{}}

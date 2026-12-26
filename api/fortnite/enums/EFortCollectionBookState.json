@@ -1,0 +1,1 @@
+{"name":"EFortCollectionBookState","values":{"Active":"0","Claimed":"1","None":"2","Any":"3"},"content":"// Enum /Script/FortniteGame.EFortCollectionBookState\nenum class EFortCollectionBookState : uint8_t\n{\n\tActive = 0,\n\tClaimed = 1,\n\tNone = 2,\n\tAny = 3,\n};"}

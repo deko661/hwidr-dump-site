@@ -1,0 +1,1 @@
+{"name":"AnimInstanceProxy","parent":"","size":"0x460","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SlotGroupInertializationRequestDataMap":{"type":"uint8_t>","offset":"0x3e0"},"pad_3f0":{"type":"uint8_t","offset":"0x3f0"}},"functions":{}}

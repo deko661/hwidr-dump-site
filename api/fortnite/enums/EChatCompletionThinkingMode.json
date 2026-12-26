@@ -1,0 +1,1 @@
+{"name":"EChatCompletionThinkingMode","values":{"Off":"0","On":"1","Apply":"2","ManualCVARUpdate":"3"},"content":"// Enum /Script/ChatCompletion.EChatCompletionThinkingMode\nenum class EChatCompletionThinkingMode : uint8_t\n{\n\tOff = 0,\n\tOn = 1,\n\tApply = 2,\n\tManualCVARUpdate = 3,\n};"}

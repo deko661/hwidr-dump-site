@@ -1,0 +1,1 @@
+{"name":"UFortDelMarInputModifierClamp","parent":"UInputModifier","size":"0x58","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Minimum":{"type":"struct FVector","offset":"0x28"},"Maximum":{"type":"struct FVector","offset":"0x40"}},"functions":{}}

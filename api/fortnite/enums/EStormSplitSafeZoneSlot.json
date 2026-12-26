@@ -1,0 +1,1 @@
+{"name":"EStormSplitSafeZoneSlot","values":{"Current":"0","EStormSplitSafeZoneSlot_MAX":"1","Passive":"2"},"content":"// Enum /Script/YokeHopTrumpetRuntime.EStormSplitSafeZoneSlot\nenum class EStormSplitSafeZoneSlot : uint8_t\n{\n\tCurrent = 0,\n\tEStormSplitSafeZoneSlot_MAX = 1,\n\tPassive = 2,\n};"}

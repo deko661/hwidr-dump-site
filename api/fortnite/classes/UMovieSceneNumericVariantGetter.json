@@ -1,0 +1,1 @@
+{"name":"UMovieSceneNumericVariantGetter","parent":"UMovieSceneSignedObject","size":"0x60","members":{"pad_3c":{"type":"uint8_t","offset":"0x3c"},"ReferenceToSelf":{"type":"class UMovieSceneNumericVariantGetter*","offset":"0x58"}},"functions":{}}

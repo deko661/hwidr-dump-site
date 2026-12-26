@@ -1,0 +1,1 @@
+{"name":"FRiderSlotDataArray","parent":"FFastArraySerializer","size":"0x60","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"Array":{"type":"struct TArray<struct FRiderSlotData>","offset":"0x48"},"CachedRidableComponent":{"type":"class URidableComponent*","offset":"0x58"}},"functions":{}}

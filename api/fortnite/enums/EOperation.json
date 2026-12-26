@@ -1,0 +1,1 @@
+{"name":"EOperation","values":{"Intro":"0","Push":"1","Invalid":"2","None":"4","Y":"5"},"content":"// Enum /Script/CommonUILegacy.EOperation\nenum class EOperation : uint8_t\n{\n\tIntro = 0,\n\tPush = 1,\n\tInvalid = 2,\n\tNone = 4,\n\tY = 5,\n};"}

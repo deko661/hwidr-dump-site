@@ -1,0 +1,1 @@
+{"name":"UVehicleSoundSurfaceData","parent":"UPrimaryDataAsset","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SurfaceData":{"type":"class UDataTable*","offset":"0x28"},"DefaultSound":{"type":"class USoundBase*","offset":"0x30"},"InAirSound":{"type":"class USoundBase*","offset":"0x38"}},"functions":{}}

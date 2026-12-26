@@ -1,0 +1,1 @@
+{"name":"ARObjectUpdatePayload","parent":"","size":"0x60","members":{"WorldTransform":{"type":"struct FTransform","offset":"0x0"}},"functions":{}}

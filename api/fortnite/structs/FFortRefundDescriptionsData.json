@@ -1,0 +1,1 @@
+{"name":"FFortRefundDescriptionsData","parent":"FTableRowBase","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SearchString":{"type":"class FString","offset":"0x8"},"TargetReleaseVersion":{"type":"class FString","offset":"0x18"},"RefundDescriptionText":{"type":"class FText","offset":"0x28"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"AuxiliaryEditTileMeshData","parent":"","size":"0x28","members":{"TileMesh":{"type":"class UStaticMesh*","offset":"0x0"},"TileTexture":{"type":"class UTexture2D*","offset":"0x8"},"RelativeRot":{"type":"struct FRotator","offset":"0x10"}},"functions":{}}

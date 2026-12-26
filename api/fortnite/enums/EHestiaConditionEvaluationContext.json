@@ -1,0 +1,1 @@
+{"name":"EHestiaConditionEvaluationContext","values":{"None":"0","ClientOnly":"1","Previous":"2","ECalloutNavigationDirection_MAX":"3"},"content":"// Enum /Script/STW_HestiaBeautyRuntime.EHestiaConditionEvaluationContext\nenum class EHestiaConditionEvaluationContext : uint8_t\n{\n\tNone = 0,\n\tClientOnly = 1,\n\tPrevious = 2,\n\tECalloutNavigationDirection_MAX = 3,\n};"}

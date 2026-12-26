@@ -1,0 +1,1 @@
+{"name":"TokenAttributePair","parent":"","size":"0x40","members":{"Token":{"type":"struct FGameplayTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Attribute":{"type":"struct FGameplayAttribute","offset":"0x8"}},"functions":{}}

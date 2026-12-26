@@ -1,0 +1,1 @@
+{"name":"E_ESubUVBoundingVertexCount","values":{"BVC_FourVertices":"0","BVC_EightVertices":"1","BVC_MAX":"2"},"content":"// Object index 11162\n    enum class E_ESubUVBoundingVertexCount : std::uint8_t\n    {\n        BVC_FourVertices = 0,\n        BVC_EightVertices = 1,\n        BVC_MAX = 2,\n    };"}

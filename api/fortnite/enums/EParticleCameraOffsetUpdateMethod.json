@@ -1,0 +1,1 @@
+{"name":"EParticleCameraOffsetUpdateMethod","values":{"EPCOUM_DirectSet":"0","EPCOUM_Scalar":"1","Bounce":"2","Kill":"3"},"content":"// Enum /Script/CascadeRuntime.EParticleCameraOffsetUpdateMethod\nenum class EParticleCameraOffsetUpdateMethod : uint8_t\n{\n\tEPCOUM_DirectSet = 0,\n\tEPCOUM_Scalar = 1,\n\tBounce = 2,\n\tKill = 3,\n};"}

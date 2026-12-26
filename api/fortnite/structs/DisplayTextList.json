@@ -1,0 +1,1 @@
+{"name":"DisplayTextList","parent":"","size":"0x10","members":{"DisplayTexts":{"type":"struct TArray<class FText>","offset":"0x0"}},"functions":{}}

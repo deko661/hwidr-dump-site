@@ -1,0 +1,1 @@
+{"name":"AGameplayAbilityTargetActor_Radius","parent":"AGameplayAbilityTargetActor","size":"0x3c0","members":{"Radius":{"type":"float","offset":"0x3b0"},"pad_3b4":{"type":"uint8_t","offset":"0x3b4"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EChatCompletionFunctionCallArgUpdateReason","values":{"ValueSet":"0","ArrayRemove":"1","StringAppendAndClose":"2"},"content":"// Enum /Script/ChatCompletion.EChatCompletionFunctionCallArgUpdateReason\nenum class EChatCompletionFunctionCallArgUpdateReason : uint8_t\n{\n\tValueSet = 0,\n\tArrayRemove = 1,\n\tStringAppendAndClose = 2,\n};"}

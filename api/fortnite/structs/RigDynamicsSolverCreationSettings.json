@@ -1,0 +1,1 @@
+{"name":"RigDynamicsSolverCreationSettings","parent":"","size":"0x160","members":{"SolverSettings":{"type":"struct FRigDynamicsSolverSettings","offset":"0x0"},"SpaceMotion":{"type":"struct FRigDynamicsSimulationSpaceMotion","offset":"0x50"},"TeleportDetection":{"type":"struct FRigDynamicsTeleportDetectionSettings","offset":"0x140"}},"functions":{}}

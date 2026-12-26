@@ -1,0 +1,1 @@
+{"name":"EMoverTickPhase","values":{"Invalid":"0","SimulateMovement":"1","EMoverTickPhase_MAX":"2","SwitchToWalking":"4"},"content":"// Enum /Script/Mover.EMoverTickPhase\nenum class EMoverTickPhase : uint8_t\n{\n\tInvalid = 0,\n\tSimulateMovement = 1,\n\tEMoverTickPhase_MAX = 2,\n\tSwitchToWalking = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FGameInstanceSpawnSound2DTaskInstanceData","parent":"FGameInstanceSound2DTaskInstanceData","size":"0x38","members":{"FadeOutTime":{"type":"float","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"},"AudioComponent":{"type":"class UAudioComponent*","offset":"0x28"},"pad_30":{"type":"uint8_t","offset":"0x30"}},"functions":{}}

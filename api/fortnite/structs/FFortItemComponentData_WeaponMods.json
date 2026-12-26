@@ -1,0 +1,1 @@
+{"name":"FFortItemComponentData_WeaponMods","parent":"FFortItemComponentData","size":"0x20","members":{"WeaponModSlots":{"type":"struct TArray<struct FFortWeaponModSlot>","offset":"0x0"},"SavedWeaponModSlots":{"type":"struct TArray<struct FFortSavedWeaponModSlot>","offset":"0x10"}},"functions":{}}

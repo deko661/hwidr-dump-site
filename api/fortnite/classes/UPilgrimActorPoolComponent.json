@@ -1,0 +1,1 @@
+{"name":"UPilgrimActorPoolComponent","parent":"UActorComponent","size":"0xe8","members":{"ActorPoolMap":{"type":"uint8_t>","offset":"0xb8"},"DeferredDestroyActors":{"type":"struct TArray<class AActor*>","offset":"0xc8"},"DeferredWorkPools":{"type":"struct TSet<uint8_t>","offset":"0xd8"}},"functions":{}}

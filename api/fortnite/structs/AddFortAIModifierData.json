@@ -1,0 +1,1 @@
+{"name":"AddFortAIModifierData","parent":"","size":"0xb0","members":{"modifier":{"type":"uint8_t","offset":"0x0"},"TagQuery":{"type":"struct FGameplayTagQuery","offset":"0x20"},"PlaylistTagQuery":{"type":"struct FGameplayTagQuery","offset":"0x68"}},"functions":{}}

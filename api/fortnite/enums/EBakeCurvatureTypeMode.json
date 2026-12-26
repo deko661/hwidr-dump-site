@@ -1,0 +1,1 @@
+{"name":"EBakeCurvatureTypeMode","values":{"MeanAverage":"0","Min":"1","EBakeCurvatureTypeMode_MAX":"2","None":"4"},"content":"// Enum /Script/MeshModelingToolsExp.EBakeCurvatureTypeMode\nenum class EBakeCurvatureTypeMode : uint8_t\n{\n\tMeanAverage = 0,\n\tMin = 1,\n\tEBakeCurvatureTypeMode_MAX = 2,\n\tNone = 4,\n};"}

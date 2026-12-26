@@ -1,0 +1,1 @@
+{"name":"FLayeredMove_JumpImpulseOverDuration","parent":"FLayeredMoveBase","size":"0x40","members":{"UpwardsSpeed":{"type":"float","offset":"0x38"},"pad_3c":{"type":"uint8_t","offset":"0x3c"}},"functions":{}}

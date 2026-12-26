@@ -1,0 +1,1 @@
+{"name":"ECapturePointState","values":{"Idle":"0","Contested":"1","Captured":"2","ECapturePointState_MAX":"3"},"content":"// Enum /Script/FortniteGame.ECapturePointState\nenum class ECapturePointState : uint8_t\n{\n\tIdle = 0,\n\tContested = 1,\n\tCaptured = 2,\n\tECapturePointState_MAX = 3,\n};"}

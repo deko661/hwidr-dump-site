@@ -1,0 +1,1 @@
+{"name":"USoundNodeWavePlayer","parent":"USoundNodeAssetReferencer","size":"0x78","members":{"pad_38":{"type":"uint8_t","offset":"0x38"},"SoundWaveAssetPtr":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x48"},"SoundWave":{"type":"class USoundWave*","offset":"0x68"},"pad_71":{"type":"uint8_t","offset":"0x71"},"bLooping":{"type":"bool","offset":"0x70"}},"functions":{}}

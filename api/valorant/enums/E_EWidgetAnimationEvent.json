@@ -1,0 +1,1 @@
+{"name":"E_EWidgetAnimationEvent","values":{"Started":"0","Finished":"1","EWidgetAnimationEvent_MAX":"2"},"content":"// Object index 10849\n    enum class E_EWidgetAnimationEvent : std::uint8_t\n    {\n        Started = 0,\n        Finished = 1,\n        EWidgetAnimationEvent_MAX = 2,\n    };"}

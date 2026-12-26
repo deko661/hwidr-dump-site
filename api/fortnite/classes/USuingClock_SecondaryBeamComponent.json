@@ -1,0 +1,1 @@
+{"name":"USuingClock_SecondaryBeamComponent","parent":"UFortActorComponent_TargetedBeam","size":"0x7b0","members":{"pad_610":{"type":"uint8_t","offset":"0x610"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EEpicMediaRequestType","values":{"BLURL":"0","LOCAL":"1","Integer":"2","EEpicLeaderboardDataType_MAX":"3"},"content":"// Enum /Script/EpicMediaUtilities.EEpicMediaRequestType\nenum class EEpicMediaRequestType : uint8_t\n{\n\tBLURL = 0,\n\tLOCAL = 1,\n\tInteger = 2,\n\tEEpicLeaderboardDataType_MAX = 3,\n};"}

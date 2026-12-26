@@ -1,0 +1,1 @@
+{"name":"EPathFollowingRequestResult","values":{"Failed":"0","RequestSuccessful":"1","UsePathfinding":"2","EPawnActionMoveMode_MAX":"3"},"content":"// Enum /Script/AIModule.EPathFollowingRequestResult\nenum class EPathFollowingRequestResult : uint8_t\n{\n\tFailed = 0,\n\tRequestSuccessful = 1,\n\tUsePathfinding = 2,\n\tEPawnActionMoveMode_MAX = 3,\n};"}

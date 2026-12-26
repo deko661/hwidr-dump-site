@@ -1,0 +1,1 @@
+{"name":"FNRedwoodManagerDirectUtteranceRequestHandle","parent":"","size":"0x90","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"RequestData":{"type":"struct FNRedwoodManagerDirectUtteranceRequestData","offset":"0x8"},"Delegates":{"type":"struct FNRedwoodManagerDirectUtteranceRequestDelegates","offset":"0x58"},"pad_78":{"type":"uint8_t","offset":"0x78"}},"functions":{}}

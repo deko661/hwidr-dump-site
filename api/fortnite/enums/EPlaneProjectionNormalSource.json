@@ -1,0 +1,1 @@
+{"name":"EPlaneProjectionNormalSource","values":{"AverageNormal":"0","EPlaneProjectionNormalSource_MAX":"1","Max":"2"},"content":"// Enum /Script/MeshPartition.EPlaneProjectionNormalSource\nenum class EPlaneProjectionNormalSource : uint8_t\n{\n\tAverageNormal = 0,\n\tEPlaneProjectionNormalSource_MAX = 1,\n\tMax = 2,\n};"}

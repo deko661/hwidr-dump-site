@@ -1,0 +1,1 @@
+{"name":"EPCGFilterByTagOperation","values":{"KeepTagged":"0","EPCGFilterByTagOperation_MAX":"1","RandomStream":"2"},"content":"// Enum /Script/PCG.EPCGFilterByTagOperation\nenum class EPCGFilterByTagOperation : uint8_t\n{\n\tKeepTagged = 0,\n\tEPCGFilterByTagOperation_MAX = 1,\n\tRandomStream = 2,\n};"}

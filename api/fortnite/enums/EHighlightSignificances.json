@@ -1,0 +1,1 @@
+{"name":"EHighlightSignificances","values":{"NotSignificant":"0","Significant":"1","Critical":"21","Invalid":"41","HitOnly":"42"},"content":"// Enum /Script/FortniteGame.EHighlightSignificances\nenum class EHighlightSignificances : uint8_t\n{\n\tNotSignificant = 0,\n\tSignificant = 1,\n\tCritical = 21,\n\tInvalid = 41,\n\tHitOnly = 42,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FRigInt32Metadata","parent":"FRigBaseMetadata","size":"0x20","members":{"pad_d":{"type":"uint8_t","offset":"0xd"},"Value":{"type":"int32_t","offset":"0x18"},"pad_1c":{"type":"uint8_t","offset":"0x1c"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FHomebaseBannerColorData","parent":"FTableRowBase","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ColorKeyName":{"type":"struct FName","offset":"0x8"},"CategoryRowName":{"type":"struct FName","offset":"0xc"},"SubCategoryGroup":{"type":"int32_t","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

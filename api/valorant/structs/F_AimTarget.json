@@ -1,0 +1,1 @@
+{"name":"F_AimTarget","parent":"","size":"0x90","members":{"Weight":{"type":"float","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Transform":{"type":"std::uint8_t","offset":"0x10"},"AlignVector":{"type":"std::uint8_t","offset":"0x70"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

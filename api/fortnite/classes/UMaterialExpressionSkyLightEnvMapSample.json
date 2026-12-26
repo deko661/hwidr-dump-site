@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionSkyLightEnvMapSample","parent":"UMaterialExpressionExternalCodeBase","size":"0x110","members":{"Direction":{"type":"struct FExpressionInput","offset":"0xc0"},"Roughness":{"type":"struct FExpressionInput","offset":"0xe8"}},"functions":{}}

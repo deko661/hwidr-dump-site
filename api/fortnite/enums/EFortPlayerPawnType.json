@@ -1,0 +1,1 @@
+{"name":"EFortPlayerPawnType","values":{"Fortnite":"0","EFortPlayerPawnType_MAX":"1","AllPlaylists":"2"},"content":"// Enum /Script/FortniteGame.EFortPlayerPawnType\nenum class EFortPlayerPawnType : uint8_t\n{\n\tFortnite = 0,\n\tEFortPlayerPawnType_MAX = 1,\n\tAllPlaylists = 2,\n};"}

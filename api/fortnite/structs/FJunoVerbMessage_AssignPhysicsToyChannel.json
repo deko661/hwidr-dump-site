@@ -1,0 +1,1 @@
+{"name":"FJunoVerbMessage_AssignPhysicsToyChannel","parent":"FVerbMessage","size":"0x100","members":{"pad_60":{"type":"uint8_t","offset":"0x60"},"ParentActor":{"type":"struct FSubjectTagsPair","offset":"0x80"},"AssignedChannel":{"type":"struct FSubjectTagsPair","offset":"0xb8"},"AssignedParts":{"type":"struct TArray<struct FSubjectTagsPair>","offset":"0xf0"}},"functions":{}}

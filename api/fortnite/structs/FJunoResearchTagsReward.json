@@ -1,0 +1,1 @@
+{"name":"FJunoResearchTagsReward","parent":"FJunoResearchReward","size":"0x20","members":{"PlayerTags":{"type":"struct FGameplayTagContainer","offset":"0x0"}},"functions":{}}

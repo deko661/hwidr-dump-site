@@ -1,0 +1,1 @@
+{"name":"UFortLocalizableMessageComponent","parent":"UActorComponent","size":"0xd8","members":{"MessageProperties":{"type":"struct TArray<struct FLocalizableProperty>","offset":"0xb8"},"OnMessageLocalized":{"type":"struct FMulticastScriptDelegate","offset":"0xc8"}},"functions":{}}

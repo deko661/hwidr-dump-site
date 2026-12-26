@@ -1,0 +1,1 @@
+{"name":"UFortVolumePersistenceOptions","parent":"UActorComponent","size":"0xd0","members":{"pad_b9":{"type":"uint8_t","offset":"0xb9"},"FortCreativePersistenceOptionsMap":{"type":"uint8_t>","offset":"0xc0"},"bAllowPlayerToClearData":{"type":"bool","offset":"0xb8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FMovieScenePropertySectionTemplate","parent":"FMovieSceneEvalTemplate","size":"0x38","members":{"pad_1c":{"type":"uint8_t","offset":"0x1c"},"PropertyData":{"type":"struct FMovieScenePropertySectionData","offset":"0x20"}},"functions":{}}

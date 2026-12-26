@@ -1,0 +1,1 @@
+{"name":"EThrowingToyItemRemovedReason","values":{"None":"0","DeviceForcedDropped":"1","EThrowingToyItemRemovedReason_MAX":"2","Waiting":"4"},"content":"// Enum /Script/ThrowingToyRuntime.EThrowingToyItemRemovedReason\nenum class EThrowingToyItemRemovedReason : uint8_t\n{\n\tNone = 0,\n\tDeviceForcedDropped = 1,\n\tEThrowingToyItemRemovedReason_MAX = 2,\n\tWaiting = 4,\n};"}

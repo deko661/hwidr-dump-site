@@ -1,0 +1,1 @@
+{"name":"FEditingVerseScopeStack","parent":"FEditorDataStorageColumn","size":"0x10","members":{"Stack":{"type":"struct TArray<struct FEditingVerseScopeEntry>","offset":"0x0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EPCGTrapezoidProjectionAxis","values":{"Auto":"0","Y":"1","EPCGTrapezoidProjectionAxis_MAX":"2","NoConversionRequired":"4"},"content":"// Enum /Script/PCG.EPCGTrapezoidProjectionAxis\nenum class EPCGTrapezoidProjectionAxis : uint8_t\n{\n\tAuto = 0,\n\tY = 1,\n\tEPCGTrapezoidProjectionAxis_MAX = 2,\n\tNoConversionRequired = 4,\n};"}

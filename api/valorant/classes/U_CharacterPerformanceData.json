@@ -1,0 +1,1 @@
+{"name":"U_CharacterPerformanceData","parent":"","size":"0x50","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Mesh1P":{"type":"void*","offset":"0x30"},"AnimationClass1P":{"type":"void*","offset":"0x38"},"Mesh3P":{"type":"void*","offset":"0x40"},"AnimationClass3P":{"type":"void*","offset":"0x48"}},"functions":{}}

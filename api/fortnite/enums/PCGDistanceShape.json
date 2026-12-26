@@ -1,0 +1,1 @@
+{"name":"PCGDistanceShape","values":{"SphereBounds":"0","Center":"1","Perlin":"2","FractionalBrownian":"3"},"content":"// Enum /Script/PCG.PCGDistanceShape\nenum class PCGDistanceShape : uint8_t\n{\n\tSphereBounds = 0,\n\tCenter = 1,\n\tPerlin = 2,\n\tFractionalBrownian = 3,\n};"}

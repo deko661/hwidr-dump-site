@@ -1,0 +1,1 @@
+{"name":"EToolsetJsonFlagsVisibleLast","values":{"None":"64","MAX":"2"},"content":"// Enum /Script/ToolsetRegistry.EToolsetJsonFlagsVisibleLast\nenum class EToolsetJsonFlagsVisibleLast : uint8_t\n{\n\tNone = 0,\n\tMAX = 1,\n\tNone = 64,\n\tMAX = 2,\n};"}

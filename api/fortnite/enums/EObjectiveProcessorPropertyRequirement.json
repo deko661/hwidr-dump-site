@@ -1,0 +1,1 @@
+{"name":"EObjectiveProcessorPropertyRequirement","values":{"Ignored":"0","Prohibited":"1","DestructionObjective":"2","EObjectiveType_MAX":"3"},"content":"// Enum /Script/FortniteGame.EObjectiveProcessorPropertyRequirement\nenum class EObjectiveProcessorPropertyRequirement : uint8_t\n{\n\tIgnored = 0,\n\tProhibited = 1,\n\tDestructionObjective = 2,\n\tEObjectiveType_MAX = 3,\n};"}

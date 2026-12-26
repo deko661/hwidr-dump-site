@@ -1,0 +1,1 @@
+{"name":"F_DynamicMaterialStruct","parent":"","size":"0x40","members":{"MaterialInstance":{"type":"std::uint8_t","offset":"0x0"},"SlotName":{"type":"FName","offset":"0x30"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

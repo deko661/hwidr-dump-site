@@ -1,0 +1,1 @@
+{"name":"UFortCameraPOIFramingZoomToFit","parent":"UFortCameraPOIFraming","size":"0x130","members":{"pad_f9":{"type":"uint8_t","offset":"0xf9"},"MaxZoomOffset":{"type":"float","offset":"0x100"},"pad_104":{"type":"uint8_t","offset":"0x104"}},"functions":{}}

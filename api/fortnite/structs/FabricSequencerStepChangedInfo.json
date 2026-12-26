@@ -1,0 +1,1 @@
+{"name":"FabricSequencerStepChangedInfo","parent":"","size":"0x10","members":{"Page":{"type":"int32_t","offset":"0x0"},"Row":{"type":"int32_t","offset":"0x4"},"Step":{"type":"int32_t","offset":"0x8"},"Cell":{"type":"struct FStepSequenceCell","offset":"0xc"},"pad_e":{"type":"uint8_t","offset":"0xe"}},"functions":{}}

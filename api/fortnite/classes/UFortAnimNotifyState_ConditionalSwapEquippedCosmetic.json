@@ -1,0 +1,1 @@
+{"name":"UFortAnimNotifyState_ConditionalSwapEquippedCosmetic","parent":"UAnimNotifyState","size":"0x48","members":{"pad_2a":{"type":"uint8_t","offset":"0x2a"},"bCheckBaseLoadout":{"type":"bool","offset":"0x30"},"pad_31":{"type":"uint8_t","offset":"0x31"},"Swaps":{"type":"struct TArray<struct FFortCosmeticDependentSwapData>","offset":"0x38"}},"functions":{}}

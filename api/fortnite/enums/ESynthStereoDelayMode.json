@@ -1,0 +1,1 @@
+{"name":"ESynthStereoDelayMode","values":{"Normal":"0","PingPong":"1","ESynthStereoDelayMode_MAX":"2"},"content":"// Enum /Script/Synthesis.ESynthStereoDelayMode\nenum class ESynthStereoDelayMode : uint8_t\n{\n\tNormal = 0,\n\tPingPong = 1,\n\tESynthStereoDelayMode_MAX = 2,\n};"}

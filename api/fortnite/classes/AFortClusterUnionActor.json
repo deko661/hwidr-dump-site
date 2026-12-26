@@ -1,0 +1,1 @@
+{"name":"AFortClusterUnionActor","parent":"AClusterUnionActor","size":"0x2b8","members":{"pad_280":{"type":"uint8_t","offset":"0x280"},"GameplayTags":{"type":"struct FGameplayTagContainer","offset":"0x290"},"PhysicsObjectComponent":{"type":"class UFortPhysicsObjectComponent*","offset":"0x2b0"}},"functions":{}}

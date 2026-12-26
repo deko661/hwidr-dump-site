@@ -1,0 +1,1 @@
+{"name":"FJunoNPCSpeechResults","parent":"FJunoContextualMessageQueryResult","size":"0x70","members":{"pad_49":{"type":"uint8_t","offset":"0x49"},"NPCSpeechTypeTag":{"type":"struct FGameplayTag","offset":"0x50"},"pad_54":{"type":"uint8_t","offset":"0x54"},"InstigatorActor":{"type":"class AActor*","offset":"0x58"},"pad_60":{"type":"uint8_t","offset":"0x60"}},"functions":{}}

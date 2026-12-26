@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_BlastBerry","parent":"AFortAthenaMutator_GameModeBase","size":"0x450","members":{"pad_3d0":{"type":"uint8_t","offset":"0x3d0"},"DBNOReviveTime":{"type":"struct FScalableFloat","offset":"0x420"},"pad_448":{"type":"uint8_t","offset":"0x448"}},"functions":{}}

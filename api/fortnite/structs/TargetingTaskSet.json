@@ -1,0 +1,1 @@
+{"name":"TargetingTaskSet","parent":"","size":"0x10","members":{"Tasks":{"type":"struct TArray<class UTargetingTask*>","offset":"0x0"}},"functions":{}}

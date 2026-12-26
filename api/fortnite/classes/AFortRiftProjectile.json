@@ -1,0 +1,1 @@
+{"name":"AFortRiftProjectile","parent":"AFortProjectileBase","size":"0xb00","members":{"pad_af8":{"type":"uint8_t","offset":"0xaf8"}},"functions":{}}

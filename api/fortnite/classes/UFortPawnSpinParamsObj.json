@@ -1,0 +1,1 @@
+{"name":"UFortPawnSpinParamsObj","parent":"UObject","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"pad_29":{"type":"uint8_t","offset":"0x29"},"SpinParams":{"type":"struct FFortPawnSpinParams","offset":"0x2c"},"pad_34":{"type":"uint8_t","offset":"0x34"},"bReplicatedFlag":{"type":"bool","offset":"0x28"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"BotEquipWeaponInfo","parent":"","size":"0x98","members":{"TagQuery":{"type":"struct FGameplayTagQuery","offset":"0x0"},"DistanceEffectivenessWithThreat":{"type":"struct FScalableFloat","offset":"0x48"},"DistanceEffectivenessNoThreat":{"type":"struct FScalableFloat","offset":"0x70"}},"functions":{}}

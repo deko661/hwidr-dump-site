@@ -1,0 +1,1 @@
+{"name":"FortStorefrontTileBackground","parent":"","size":"0x50","members":{"Gradient":{"type":"struct FFortStorefrontGradient","offset":"0x0"},"TileMaterial":{"type":"class FString","offset":"0x30"},"TextColor":{"type":"class FString","offset":"0x40"}},"functions":{}}

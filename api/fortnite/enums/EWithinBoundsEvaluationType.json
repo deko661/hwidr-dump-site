@@ -1,0 +1,1 @@
+{"name":"EWithinBoundsEvaluationType","values":{"UseOverlaps":"0","UseSphereBounds":"1","Open":"2","Start":"3"},"content":"// Enum /Script/PlayspaceSystem.EWithinBoundsEvaluationType\nenum class EWithinBoundsEvaluationType : uint8_t\n{\n\tUseOverlaps = 0,\n\tUseSphereBounds = 1,\n\tOpen = 2,\n\tStart = 3,\n};"}

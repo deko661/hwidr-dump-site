@@ -1,0 +1,1 @@
+{"name":"FortWallJumpConfiguration","parent":"","size":"0x58","members":{"JumpZVelocity":{"type":"struct FScalableFloat","offset":"0x0"},"JumpAddedVelocityMultiplier":{"type":"struct FScalableFloat","offset":"0x28"},"HolsterId":{"type":"struct FName","offset":"0x50"},"pad_54":{"type":"uint8_t","offset":"0x54"}},"functions":{}}

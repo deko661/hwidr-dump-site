@@ -1,0 +1,1 @@
+{"name":"E_ESubmixSendStage","values":{"PostDistanceAttenuation":"0","PreDistanceAttenuation":"1","ESubmixSendStage_MAX":"2"},"content":"// Object index 11377\n    enum class E_ESubmixSendStage : std::uint8_t\n    {\n        PostDistanceAttenuation = 0,\n        PreDistanceAttenuation = 1,\n        ESubmixSendStage_MAX = 2,\n    };"}

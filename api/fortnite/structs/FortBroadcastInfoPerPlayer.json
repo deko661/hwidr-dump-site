@@ -1,0 +1,1 @@
+{"name":"FortBroadcastInfoPerPlayer","parent":"","size":"0x20","members":{"PlayerState":{"type":"class AFortPlayerStateAthena*","offset":"0x0"},"PlayerInventory":{"type":"struct TScriptInterface<class UObject>","offset":"0x8"},"PlayerClientInfo":{"type":"class AFortBroadcastRemoteClientInfo*","offset":"0x18"}},"functions":{}}

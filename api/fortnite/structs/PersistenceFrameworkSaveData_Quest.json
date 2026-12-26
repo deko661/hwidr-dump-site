@@ -1,0 +1,1 @@
+{"name":"PersistenceFrameworkSaveData_Quest","parent":"","size":"0x20","members":{"QuestID":{"type":"struct FName","offset":"0x0"},"PrimaryAssetId":{"type":"struct FPrimaryAssetId","offset":"0x4"},"pad_c":{"type":"uint8_t","offset":"0xc"},"Objectives":{"type":"struct TArray<struct FPersistenceFrameworkSaveData_QuestObjective>","offset":"0x10"}},"functions":{}}

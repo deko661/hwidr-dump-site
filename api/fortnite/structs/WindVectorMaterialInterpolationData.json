@@ -1,0 +1,1 @@
+{"name":"WindVectorMaterialInterpolationData","parent":"","size":"0x28","members":{"MaterialParameterName":{"type":"struct FName","offset":"0x0"},"MaterialParameterIndex":{"type":"int32_t","offset":"0x4"},"LerpFromValue":{"type":"struct FLinearColor","offset":"0x8"},"LerpToValue":{"type":"struct FLinearColor","offset":"0x18"}},"functions":{}}

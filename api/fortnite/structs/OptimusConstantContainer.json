@@ -1,0 +1,1 @@
+{"name":"OptimusConstantContainer","parent":"","size":"0x10","members":{"KernelContainers":{"type":"struct TArray<struct FOptimusKernelConstantContainer>","offset":"0x0"}},"functions":{}}

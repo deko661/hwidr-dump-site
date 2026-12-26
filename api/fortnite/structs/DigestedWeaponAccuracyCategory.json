@@ -1,0 +1,1 @@
+{"name":"DigestedWeaponAccuracyCategory","parent":"","size":"0x3a0","members":{"Tags":{"type":"struct FGameplayTagContainer","offset":"0x0"},"WeaponAccuracy":{"type":"struct FDigestedWeaponAccuracy","offset":"0x20"},"Specializations":{"type":"struct TArray<struct FDigestedWeaponAccuracyCategorySpecialization>","offset":"0x390"}},"functions":{}}

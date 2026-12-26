@@ -1,0 +1,1 @@
+{"name":"EDefenderSpawnFailureReason","values":{"None":"4","DefendersNotUnlocked":"1","NotOutpostOwner":"2","ClipboardInvalid":"5"},"content":"// Enum /Script/FortniteGame.EDefenderSpawnFailureReason\nenum class EDefenderSpawnFailureReason : uint8_t\n{\n\tNone = 0,\n\tDefendersNotUnlocked = 1,\n\tNotOutpostOwner = 2,\n\tNone = 4,\n\tClipboardInvalid = 5,\n};"}

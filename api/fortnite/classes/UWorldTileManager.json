@@ -1,0 +1,1 @@
+{"name":"UWorldTileManager","parent":"UObject","size":"0x80","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"WorldManager":{"type":"class AFortWorldManager*","offset":"0x28"},"pad_30":{"type":"uint8_t","offset":"0x30"}},"functions":{}}

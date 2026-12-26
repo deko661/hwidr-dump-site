@@ -1,0 +1,1 @@
+{"name":"EUraniumCartMovementRuleOnNewRound","values":{"NoChange":"0","MoveToStartOfNewSpline":"1","MoveToNextCheckPointOfNewSpline":"2"},"content":"// Enum /Script/FortniteGame.EUraniumCartMovementRuleOnNewRound\nenum class EUraniumCartMovementRuleOnNewRound : uint8_t\n{\n\tNoChange = 0,\n\tMoveToStartOfNewSpline = 1,\n\tMoveToNextCheckPointOfNewSpline = 2,\n};"}

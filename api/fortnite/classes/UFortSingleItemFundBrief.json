@@ -1,0 +1,1 @@
+{"name":"UFortSingleItemFundBrief","parent":"UFortConversationOptionBrief","size":"0x358","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"Item_Entry":{"type":"class UFortItemFundBrief*","offset":"0x338"},"NPCTextDisplay":{"type":"class UFortNPCTextDisplay*","offset":"0x340"},"ServiceConfigs":{"type":"uint8_t>","offset":"0x348"}},"functions":{}}

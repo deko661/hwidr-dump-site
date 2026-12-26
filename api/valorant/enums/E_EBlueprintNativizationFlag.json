@@ -1,0 +1,1 @@
+{"name":"E_EBlueprintNativizationFlag","values":{"Disabled":"0","Dependency":"1","ExplicitlyEnabled":"2","EBlueprintNativizationFlag_MAX":"3"},"content":"// Object index 10931\n    enum class E_EBlueprintNativizationFlag : std::uint8_t\n    {\n        Disabled = 0,\n        Dependency = 1,\n        ExplicitlyEnabled = 2,\n        EBlueprintNativizationFlag_MAX = 3,\n    };"}

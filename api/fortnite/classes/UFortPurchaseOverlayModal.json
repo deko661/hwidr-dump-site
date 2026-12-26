@@ -1,0 +1,1 @@
+{"name":"UFortPurchaseOverlayModal","parent":"UFortStoreFrontOfferDetailsWidgetBase","size":"0x870","members":{"pad_804":{"type":"uint8_t","offset":"0x804"},"HBox_SuccessfullyPurchased":{"type":"class UHorizontalBox*","offset":"0x860"},"HBox_SuccessfullyRefunded":{"type":"class UHorizontalBox*","offset":"0x868"}},"functions":{}}

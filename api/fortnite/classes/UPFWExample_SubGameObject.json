@@ -1,0 +1,1 @@
+{"name":"UPFWExample_SubGameObject","parent":"UObject","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PersistentName":{"type":"struct FName","offset":"0x28"},"IntValue":{"type":"int32_t","offset":"0x2c"},"IntValueNonPersistent":{"type":"struct TArray<int32_t>","offset":"0x30"}},"functions":{}}

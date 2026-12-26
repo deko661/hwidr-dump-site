@@ -1,0 +1,1 @@
+{"name":"UResonanceChatCompleter","parent":"UChatCompleter","size":"0xd8","members":{"pad_81":{"type":"uint8_t","offset":"0x81"},"ResonanceConfigurationId":{"type":"class FString","offset":"0x88"},"pad_98":{"type":"uint8_t","offset":"0x98"},"StartSessionTimeoutSeconds":{"type":"float","offset":"0xd4"}},"functions":{}}

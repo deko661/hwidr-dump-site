@@ -1,0 +1,1 @@
+{"name":"UTimeSynchronizationSource","parent":"UObject","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"bUseForSynchronization":{"type":"bool","offset":"0x28"},"pad_29":{"type":"uint8_t","offset":"0x29"},"FrameOffset":{"type":"int32_t","offset":"0x2c"}},"functions":{}}

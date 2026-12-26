@@ -1,0 +1,1 @@
+{"name":"EFortMinigameClassResetType","values":{"Never":"0","GameEnd":"1","EFortMinigameClassResetType_MAX":"2","Teardown":"4"},"content":"// Enum /Script/FortniteGame.EFortMinigameClassResetType\nenum class EFortMinigameClassResetType : uint8_t\n{\n\tNever = 0,\n\tGameEnd = 1,\n\tEFortMinigameClassResetType_MAX = 2,\n\tTeardown = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"MorphBonePlacement","parent":"","size":"0x20","members":{"BoneName":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"BonePosition":{"type":"struct FVector","offset":"0x8"}},"functions":{}}

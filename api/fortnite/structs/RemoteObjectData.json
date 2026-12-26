@@ -1,0 +1,1 @@
+{"name":"RemoteObjectData","parent":"","size":"0x58","members":{"MigrationId":{"type":"struct FRemoteObjectId","offset":"0x0"},"Tables":{"type":"struct FRemoteObjectTables","offset":"0x8"},"SerializedObjectHeaders":{"type":"struct TArray<struct FPackedRemoteObjectHeader>","offset":"0x38"},"Bytes":{"type":"struct TArray<struct FRemoteObjectBytes>","offset":"0x48"}},"functions":{}}

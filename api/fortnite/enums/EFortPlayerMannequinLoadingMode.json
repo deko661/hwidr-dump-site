@@ -1,0 +1,1 @@
+{"name":"EFortPlayerMannequinLoadingMode","values":{"Asynchronous":"0","EFortPlayerMannequinLoadingMode_MAX":"1","Off":"2"},"content":"// Enum /Script/FortniteGame.EFortPlayerMannequinLoadingMode\nenum class EFortPlayerMannequinLoadingMode : uint8_t\n{\n\tAsynchronous = 0,\n\tEFortPlayerMannequinLoadingMode_MAX = 1,\n\tOff = 2,\n};"}

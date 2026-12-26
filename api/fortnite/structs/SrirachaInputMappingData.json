@@ -1,0 +1,1 @@
+{"name":"SrirachaInputMappingData","parent":"","size":"0x20","members":{"MainActionName":{"type":"struct FName","offset":"0x0"},"GamepadActionName":{"type":"struct FName","offset":"0x4"},"EnhancedInputAction":{"type":"class UInputAction*","offset":"0x8"},"DisplayName":{"type":"class FText","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ESetResolutionMethod","values":{"Independent":"0","CellSize":"1","NumThreads":"2","NumGroups":"3"},"content":"// Enum /Script/Niagara.ESetResolutionMethod\nenum class ESetResolutionMethod : uint8_t\n{\n\tIndependent = 0,\n\tCellSize = 1,\n\tNumThreads = 2,\n\tNumGroups = 3,\n};"}

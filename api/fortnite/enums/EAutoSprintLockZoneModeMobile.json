@@ -1,0 +1,1 @@
+{"name":"EAutoSprintLockZoneModeMobile","values":{"Disabled":"0","EnabledWithoutSprintButton":"1","FollowAccountDefaults":"2","Hide":"3"},"content":"// Enum /Script/FortniteGame.EAutoSprintLockZoneModeMobile\nenum class EAutoSprintLockZoneModeMobile : uint8_t\n{\n\tDisabled = 0,\n\tEnabledWithoutSprintButton = 1,\n\tFollowAccountDefaults = 2,\n\tHide = 3,\n};"}

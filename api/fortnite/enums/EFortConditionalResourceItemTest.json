@@ -1,0 +1,1 @@
+{"name":"EFortConditionalResourceItemTest","values":{"CanEarnMtx":"0","OnValidAttachment":"1"},"content":"// Enum /Script/FortniteGame.EFortConditionalResourceItemTest\nenum class EFortConditionalResourceItemTest : uint8_t\n{\n\tCanEarnMtx = 0,\n\tOnValidAttachment = 1,\n};"}

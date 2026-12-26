@@ -1,0 +1,1 @@
+{"name":"ESavedAccountType","values":{"None":"0","Google":"1","Device":"2","Refresh":"3"},"content":"// Enum /Script/FortniteGame.ESavedAccountType\nenum class ESavedAccountType : uint8_t\n{\n\tNone = 0,\n\tGoogle = 1,\n\tDevice = 2,\n\tRefresh = 3,\n};"}

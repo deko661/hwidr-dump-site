@@ -1,0 +1,1 @@
+{"name":"UHUDWidgetBehaviorCondition_BoundActions","parent":"UHUDWidgetBehaviorConditionBase","size":"0x58","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"ActionList":{"type":"class UFortMobileButtonActionList*","offset":"0x48"},"Match":{"type":"enum class EFortButtonBoundActionsMatch","offset":"0x50"},"pad_51":{"type":"uint8_t","offset":"0x51"}},"functions":{}}

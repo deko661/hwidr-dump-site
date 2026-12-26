@@ -1,0 +1,1 @@
+{"name":"EBeanCharActivateStateResult","values":{"Undefined":"0","AlreadyActive":"1","Failed":"2","Disabled":"4","Enabled":"5"},"content":"// Enum /Script/BeanstalkRuntime.EBeanCharActivateStateResult\nenum class EBeanCharActivateStateResult : uint8_t\n{\n\tUndefined = 0,\n\tAlreadyActive = 1,\n\tFailed = 2,\n\tDisabled = 4,\n\tEnabled = 5,\n};"}

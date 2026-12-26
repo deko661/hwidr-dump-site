@@ -1,0 +1,1 @@
+{"name":"FortMissionPlacementActorPreferredTagInfo","parent":"","size":"0x38","members":{"DifficultyInfo":{"type":"struct FDataTableRowHandle","offset":"0x0"},"PlacementActorPreferredTags":{"type":"struct FGameplayTagContainer","offset":"0x10"},"Difficulty":{"type":"float","offset":"0x30"},"pad_34":{"type":"uint8_t","offset":"0x34"}},"functions":{}}

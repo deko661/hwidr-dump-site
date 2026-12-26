@@ -1,0 +1,1 @@
+{"name":"FDelMarObjectiveFilter_Kickflipped","parent":"FDelMarObjectiveFilterBase","size":"0x198","members":{"RequiredKickflipDirection":{"type":"enum class EDelMarKickflipDirection","offset":"0x190"},"pad_191":{"type":"uint8_t","offset":"0x191"}},"functions":{}}

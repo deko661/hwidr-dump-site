@@ -1,0 +1,1 @@
+{"name":"EFriendLinkShareButtonType","values":{"IOS":"0","Generic":"1","Resolved":"2","EHUDContentViewModelType_MAX":"3"},"content":"// Enum /Script/FortniteUI.EFriendLinkShareButtonType\nenum class EFriendLinkShareButtonType : uint8_t\n{\n\tIOS = 0,\n\tGeneric = 1,\n\tResolved = 2,\n\tEHUDContentViewModelType_MAX = 3,\n};"}

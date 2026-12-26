@@ -1,0 +1,1 @@
+{"name":"UJunoTouchHUDTutorialState_Sprint","parent":"UJunoTouchHUDTutorialState","size":"0xa8","members":{"pad_81":{"type":"uint8_t","offset":"0x81"},"RequiredSprintTime":{"type":"float","offset":"0x90"},"pad_94":{"type":"uint8_t","offset":"0x94"}},"functions":{}}

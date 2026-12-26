@@ -1,0 +1,1 @@
+{"name":"UFortAudioTODEventSchedule","parent":"UPrimaryDataAsset","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"FortAudioTODEventData":{"type":"struct TArray<struct FFortAudioTODEventData>","offset":"0x28"}},"functions":{}}

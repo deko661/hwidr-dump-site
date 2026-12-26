@@ -1,0 +1,1 @@
+{"name":"FFortItemComponentData_Durability","parent":"FFortItemComponentData","size":"0x10","members":{"Durability":{"type":"float","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"DurabilityCooldownStartTime":{"type":"struct FDateTime","offset":"0x8"}},"functions":{}}

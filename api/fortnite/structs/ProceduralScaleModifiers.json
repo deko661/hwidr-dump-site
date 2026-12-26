@@ -1,0 +1,1 @@
+{"name":"ProceduralScaleModifiers","parent":"","size":"0x20","members":{"bRandomScaleEnabled":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"RandomScale":{"type":"struct FFloatInterval","offset":"0x4"},"pad_c":{"type":"uint8_t","offset":"0xc"},"Modifiers":{"type":"struct TArray<class UProceduralScaleModifier*>","offset":"0x10"}},"functions":{}}

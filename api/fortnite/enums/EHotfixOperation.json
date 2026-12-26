@@ -1,0 +1,1 @@
+{"name":"EHotfixOperation","values":{"RowUpdate":"0","TableUpdate":"1","EHotfixOperation_MAX":"2"},"content":"// Enum /Script/Hotfix.EHotfixOperation\nenum class EHotfixOperation : uint8_t\n{\n\tRowUpdate = 0,\n\tTableUpdate = 1,\n\tEHotfixOperation_MAX = 2,\n};"}

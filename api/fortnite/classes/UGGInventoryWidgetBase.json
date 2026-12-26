@@ -1,0 +1,1 @@
+{"name":"UGGInventoryWidgetBase","parent":"UGGWidgetBase","size":"0x420","members":{"NextItemToDisplay":{"type":"class UFortWeaponItemDefinition*","offset":"0x3f0"},"pad_3f8":{"type":"uint8_t","offset":"0x3f8"}},"functions":{}}

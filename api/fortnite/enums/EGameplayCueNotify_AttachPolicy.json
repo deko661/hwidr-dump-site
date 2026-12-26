@@ -1,0 +1,1 @@
+{"name":"EGameplayCueNotify_AttachPolicy","values":{"DoNotAttach":"0","EGameplayCueNotify_MAX":"1","WorldSpace":"2"},"content":"// Enum /Script/GameplayAbilities.EGameplayCueNotify_AttachPolicy\nenum class EGameplayCueNotify_AttachPolicy : uint8_t\n{\n\tDoNotAttach = 0,\n\tEGameplayCueNotify_MAX = 1,\n\tWorldSpace = 2,\n};"}

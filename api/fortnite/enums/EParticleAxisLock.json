@@ -1,0 +1,1 @@
+{"name":"EParticleAxisLock","values":{"EPAL_NONE":"0","EPAL_Y":"1","EPAL_NEGATIVE_X":"2","EPAL_NEGATIVE_Z":"3","EPAL_ROTATE_Y":"4","EPAL_MAX":"5"},"content":"// Enum /Script/CascadeRuntime.EParticleAxisLock\nenum class EParticleAxisLock : uint8_t\n{\n\tEPAL_NONE = 0,\n\tEPAL_Y = 1,\n\tEPAL_NEGATIVE_X = 2,\n\tEPAL_NEGATIVE_Z = 3,\n\tEPAL_ROTATE_Y = 4,\n\tEPAL_MAX = 5,\n};"}

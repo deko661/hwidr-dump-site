@@ -1,0 +1,1 @@
+{"name":"SceneCaptureOptions","parent":"","size":"0x20","members":{"Width":{"type":"int32_t","offset":"0x0"},"Height":{"type":"int32_t","offset":"0x4"},"ScreenPercentage":{"type":"float","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"},"VisualizationSubMode":{"type":"class FString","offset":"0x10"}},"functions":{}}

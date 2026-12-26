@@ -1,0 +1,1 @@
+{"name":"FItemComponentData_JunoCharge","parent":"FItemComponentData","size":"0x10","members":{"Charges":{"type":"struct TArray<struct FJunoItemCharge>","offset":"0x0"}},"functions":{}}

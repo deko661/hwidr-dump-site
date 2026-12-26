@@ -1,0 +1,1 @@
+{"name":"UFortMissionVoteUINotification","parent":"UFortUINotification","size":"0x108","members":{"pad_e4":{"type":"uint8_t","offset":"0xe4"},"VoteType":{"type":"enum class EFortVoteType","offset":"0x100"},"bHasVoteEnded":{"type":"bool","offset":"0x101"},"pad_102":{"type":"uint8_t","offset":"0x102"},"VoteResult":{"type":"int32_t","offset":"0x104"}},"functions":{}}

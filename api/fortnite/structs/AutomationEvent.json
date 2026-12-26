@@ -1,0 +1,1 @@
+{"name":"AutomationEvent","parent":"","size":"0x38","members":{"Type":{"type":"enum class EAutomationEventType","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"Message":{"type":"class FString","offset":"0x8"},"Context":{"type":"class FString","offset":"0x18"},"Artifact":{"type":"struct FGuid","offset":"0x28"}},"functions":{}}

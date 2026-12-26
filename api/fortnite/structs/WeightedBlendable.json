@@ -1,0 +1,1 @@
+{"name":"WeightedBlendable","parent":"","size":"0x10","members":{"Weight":{"type":"float","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Object":{"type":"class UObject*","offset":"0x8"}},"functions":{}}

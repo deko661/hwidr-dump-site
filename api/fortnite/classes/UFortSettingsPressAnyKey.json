@@ -1,0 +1,1 @@
+{"name":"UFortSettingsPressAnyKey","parent":"UFortActivatablePanel","size":"0x5d8","members":{"pad_571":{"type":"uint8_t","offset":"0x571"},"Switcher_Title":{"type":"class UCommonVisibilitySwitcher*","offset":"0x5c8"},"Switcher_Cancel":{"type":"class UCommonVisibilitySwitcher*","offset":"0x5d0"}},"functions":{}}

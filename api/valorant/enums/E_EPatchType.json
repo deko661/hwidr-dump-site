@@ -1,0 +1,1 @@
+{"name":"E_EPatchType","values":{"Cells":"0","Nodes":"1","Volumes":"2","ForceVolumes":"3","Count":"4","EPatchType_MAX":"5"},"content":"// Object index 17947\n    enum class E_EPatchType : std::uint8_t\n    {\n        Cells = 0,\n        Nodes = 1,\n        Volumes = 2,\n        ForceVolumes = 3,\n        Count = 4,\n        EPatchType_MAX = 5,\n    };"}

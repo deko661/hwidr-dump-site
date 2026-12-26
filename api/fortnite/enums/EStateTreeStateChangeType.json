@@ -1,0 +1,1 @@
+{"name":"EStateTreeStateChangeType","values":{"None":"0","Sustained":"1","All":"2","EStateTreeTaskCompletionType_MAX":"3"},"content":"// Enum /Script/StateTreeModule.EStateTreeStateChangeType\nenum class EStateTreeStateChangeType : uint8_t\n{\n\tNone = 0,\n\tSustained = 1,\n\tAll = 2,\n\tEStateTreeTaskCompletionType_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EFortCardinalDirection","values":{"North":"0","South":"1","EFortCardinalDirection_MAX":"2","Unlocked":"4"},"content":"// Enum /Script/FortniteGame.EFortCardinalDirection\nenum class EFortCardinalDirection : uint8_t\n{\n\tNorth = 0,\n\tSouth = 1,\n\tEFortCardinalDirection_MAX = 2,\n\tUnlocked = 4,\n};"}

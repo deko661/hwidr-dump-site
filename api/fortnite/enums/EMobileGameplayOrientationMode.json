@@ -1,0 +1,1 @@
+{"name":"EMobileGameplayOrientationMode","values":{"Portrait":"0","EMobileGameplayOrientationMode_MAX":"1","LowAngle":"2"},"content":"// Enum /Script/PilgrimSettingsRuntime.EMobileGameplayOrientationMode\nenum class EMobileGameplayOrientationMode : uint8_t\n{\n\tPortrait = 0,\n\tEMobileGameplayOrientationMode_MAX = 1,\n\tLowAngle = 2,\n};"}

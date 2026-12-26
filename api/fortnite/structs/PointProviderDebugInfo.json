@@ -1,0 +1,1 @@
+{"name":"PointProviderDebugInfo","parent":"","size":"0x10","members":{"DebugColors":{"type":"struct TArray<struct FPointProviderTagDebugColor>","offset":"0x0"}},"functions":{}}

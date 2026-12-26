@@ -1,0 +1,1 @@
+{"name":"UWeaponOverheatWidget","parent":"UFortHUDElementWidget","size":"0x388","members":{"OverheatProgressImage":{"type":"class UImage*","offset":"0x370"},"pad_378":{"type":"uint8_t","offset":"0x378"}},"functions":{}}

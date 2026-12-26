@@ -1,0 +1,1 @@
+{"name":"ProceduralRoadGenRules","parent":"","size":"0x138","members":{"PathfinderRules":{"type":"struct FLandmassPathfinderRules","offset":"0x0"},"ControlPointParams":{"type":"struct FControlPointParameters","offset":"0xa8"},"SegmentParams":{"type":"struct FSegmentParameters","offset":"0x108"}},"functions":{}}

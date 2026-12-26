@@ -1,0 +1,1 @@
+{"name":"FortContentEncryptionPlugin","parent":"","size":"0x20","members":{"Plugin":{"type":"struct FName","offset":"0x0"},"ChunkId":{"type":"int32_t","offset":"0x4"},"DependentProduct":{"type":"class FString","offset":"0x8"},"Mode":{"type":"enum class EFortContentEncryptionMode","offset":"0x18"},"pad_1c":{"type":"uint8_t","offset":"0x1c"}},"functions":{}}

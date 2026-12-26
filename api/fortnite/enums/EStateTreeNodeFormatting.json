@@ -1,0 +1,1 @@
+{"name":"EStateTreeNodeFormatting","values":{"RichText":"0","EStateTreeNodeFormatting_MAX":"1","GlobalParameterData":"2"},"content":"// Enum /Script/StateTreeModule.EStateTreeNodeFormatting\nenum class EStateTreeNodeFormatting : uint8_t\n{\n\tRichText = 0,\n\tEStateTreeNodeFormatting_MAX = 1,\n\tGlobalParameterData = 2,\n};"}

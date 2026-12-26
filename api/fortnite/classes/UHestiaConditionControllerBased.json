@@ -1,0 +1,1 @@
+{"name":"UHestiaConditionControllerBased","parent":"UHestiaVariationCondition","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ControllerProviderClass":{"type":"class UHestiaControllerProvider*","offset":"0x40"},"ControllerProvider":{"type":"class UHestiaControllerProvider*","offset":"0x48"}},"functions":{}}

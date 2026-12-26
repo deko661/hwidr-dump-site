@@ -1,0 +1,1 @@
+{"name":"FortDamageNumberColorInfo","parent":"","size":"0x50","members":{"DisplayText":{"type":"class FString","offset":"0x0"},"Color":{"type":"struct FLinearColor","offset":"0x10"},"CriticalColor":{"type":"struct FLinearColor","offset":"0x20"},"Tags":{"type":"struct FGameplayTagContainer","offset":"0x30"}},"functions":{}}

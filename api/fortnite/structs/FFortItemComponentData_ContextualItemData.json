@@ -1,0 +1,1 @@
+{"name":"FFortItemComponentData_ContextualItemData","parent":"FFortItemComponentData","size":"0x10","members":{"Groups":{"type":"struct TArray<struct FContextualItemDataGroup>","offset":"0x0"}},"functions":{}}

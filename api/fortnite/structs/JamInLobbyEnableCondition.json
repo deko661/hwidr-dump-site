@@ -1,0 +1,1 @@
+{"name":"JamInLobbyEnableCondition","parent":"","size":"0x60","members":{"TagQuery":{"type":"struct FGameplayTagQuery","offset":"0x0"},"RequiredCVar":{"type":"class FString","offset":"0x48"},"bAlwaysDisableJamInLobby":{"type":"bool","offset":"0x58"},"pad_59":{"type":"uint8_t","offset":"0x59"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FParallaxEffectData","parent":"FBasicEffectData","size":"0x18","members":{"pad_c":{"type":"uint8_t","offset":"0xc"},"PitchOffsetMultiplier":{"type":"float","offset":"0x10"},"YawOffsetMultiplier":{"type":"float","offset":"0x14"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"JunoSavedInventoryUIData","parent":"","size":"0x30","members":{"InventoryHandleNewGuid":{"type":"struct FGuid","offset":"0x0"},"AllSlotData":{"type":"struct TArray<struct FJunoItemSlot>","offset":"0x10"},"SelectedItemGroupSlot":{"type":"struct TArray<struct FJunoSelectedSlotData>","offset":"0x20"}},"functions":{}}

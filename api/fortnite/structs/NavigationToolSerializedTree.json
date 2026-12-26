@@ -1,0 +1,1 @@
+{"name":"NavigationToolSerializedTree","parent":"","size":"0x48","members":{"RootNode":{"type":"struct FNavigationToolSerializedTreeNode","offset":"0x0"},"SceneItems":{"type":"struct TArray<struct FNavigationToolSerializedItem>","offset":"0x28"},"ItemTreeMap":{"type":"uint8_t>","offset":"0x38"}},"functions":{}}

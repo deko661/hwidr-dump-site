@@ -1,0 +1,1 @@
+{"name":"JunoItemChangedMessage","parent":"","size":"0x68","members":{"OwningInventoryComponent":{"type":"class UJunoInventoryComponent*","offset":"0x0"},"ChangedSlot":{"type":"struct FJunoItemSlot","offset":"0x8"},"ItemChangeType":{"type":"enum class EJunoItemChangeType","offset":"0x60"},"pad_61":{"type":"uint8_t","offset":"0x61"}},"functions":{}}

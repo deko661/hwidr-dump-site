@@ -1,0 +1,1 @@
+{"name":"ECraftingIngredientReqError","values":{"None":"0","NotEnough":"1","Normal":"2","Overheated":"3"},"content":"// Enum /Script/CraftingRuntime.ECraftingIngredientReqError\nenum class ECraftingIngredientReqError : uint8_t\n{\n\tNone = 0,\n\tNotEnough = 1,\n\tNormal = 2,\n\tOverheated = 3,\n};"}

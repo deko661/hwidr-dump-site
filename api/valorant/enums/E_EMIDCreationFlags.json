@@ -1,0 +1,1 @@
+{"name":"E_EMIDCreationFlags","values":{"None":"0","Transient":"1","EMIDCreationFlags_MAX":"2"},"content":"// Object index 11305\n    enum class E_EMIDCreationFlags : std::uint8_t\n    {\n        None = 0,\n        Transient = 1,\n        EMIDCreationFlags_MAX = 2,\n    };"}

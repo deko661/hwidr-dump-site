@@ -1,0 +1,1 @@
+{"name":"CachedReactionGrantItemDetail","parent":"","size":"0x28","members":{"ItemID":{"type":"class FString","offset":"0x0"},"SourceId":{"type":"class FString","offset":"0x10"},"Quantity":{"type":"uint32_t","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"}},"functions":{}}

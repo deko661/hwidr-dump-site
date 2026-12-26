@@ -1,0 +1,1 @@
+{"name":"UFortMovementMode_ClamberingRuntimeData","parent":"UFortMovementMode_TraversalBaseRuntimeData","size":"0x140","members":{"pad_100":{"type":"uint8_t","offset":"0x100"}},"functions":{}}

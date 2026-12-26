@@ -1,0 +1,1 @@
+{"name":"FMovementModeChangedEventData","parent":"FMoverSimulationEventData","size":"0x68","members":{"pad_59":{"type":"uint8_t","offset":"0x59"},"PreviousModeName":{"type":"struct FName","offset":"0x60"},"NewModeName":{"type":"struct FName","offset":"0x64"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortGameFeatureAction_ReplaceControllerData","parent":"UGameFeatureAction","size":"0xb0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PlatformTraitsQuery":{"type":"struct FGameplayTagQuery","offset":"0x28"},"ControllerDataToRemove":{"type":"uint8_t","offset":"0x70"},"ControllerDataToAdd":{"type":"uint8_t","offset":"0x90"}},"functions":{}}

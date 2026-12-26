@@ -1,0 +1,1 @@
+{"name":"ULaserCapsuleComponent","parent":"UCapsuleComponent","size":"0x5c0","members":{"pad_598":{"type":"uint8_t","offset":"0x598"},"CollisionWhenEnabled":{"type":"uint8_t","offset":"0x5b0"},"CollisionWhenDisabled":{"type":"uint8_t","offset":"0x5b1"},"pad_5b2":{"type":"uint8_t","offset":"0x5b2"}},"functions":{}}

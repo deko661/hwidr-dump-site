@@ -1,0 +1,1 @@
+{"name":"ELandscapeLayerBlendLegacyBehavior","values":{"Unset":"0","UseNew":"1","LB_WeightBlend":"2","LB_HeightBlend":"3"},"content":"// Enum /Script/Landscape.ELandscapeLayerBlendLegacyBehavior\nenum class ELandscapeLayerBlendLegacyBehavior : uint8_t\n{\n\tUnset = 0,\n\tUseNew = 1,\n\tLB_WeightBlend = 2,\n\tLB_HeightBlend = 3,\n};"}

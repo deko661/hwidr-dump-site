@@ -1,0 +1,1 @@
+{"name":"EFortCosmeticUsageCopiedLoadout","values":{"PawnLoadout":"0","PawnLoadoutComponent":"1","Single":"2","ItemCount":"3"},"content":"// Enum /Script/FortniteGame.EFortCosmeticUsageCopiedLoadout\nenum class EFortCosmeticUsageCopiedLoadout : uint8_t\n{\n\tPawnLoadout = 0,\n\tPawnLoadoutComponent = 1,\n\tSingle = 2,\n\tItemCount = 3,\n};"}

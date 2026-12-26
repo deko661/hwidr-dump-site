@@ -1,0 +1,1 @@
+{"name":"AppStoreInfo","parent":"","size":"0xc0","members":{"Logo":{"type":"struct FSlateBrush","offset":"0x0"},"DisplayName":{"type":"class FText","offset":"0xb0"}},"functions":{}}

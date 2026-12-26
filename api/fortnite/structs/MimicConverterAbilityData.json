@@ -1,0 +1,1 @@
+{"name":"MimicConverterAbilityData","parent":"","size":"0x78","members":{"RequiredConverterAbilityTags":{"type":"struct FGameplayTagQuery","offset":"0x0"},"AbilitiesToApply":{"type":"struct FGameplayTagContainer","offset":"0x48"},"GEsToApply":{"type":"struct TArray<class UGameplayEffect*>","offset":"0x68"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EOpacitySourceMode","values":{"OSM_Alpha":"0","OSM_RedChannel":"1","OSM_BlueChannel":"2"},"content":"// Enum /Script/Engine.EOpacitySourceMode\nenum class EOpacitySourceMode : uint8_t\n{\n\tOSM_Alpha = 0,\n\tOSM_RedChannel = 1,\n\tOSM_BlueChannel = 2,\n};"}

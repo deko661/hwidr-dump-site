@@ -1,0 +1,1 @@
+{"name":"AFortWeatherAugment","parent":"AFortCarriedObject","size":"0x470","members":{"pad_448":{"type":"uint8_t","offset":"0x448"},"WeatherTags":{"type":"struct FGameplayTagContainer","offset":"0x450"}},"functions":{}}

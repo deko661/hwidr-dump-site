@@ -1,0 +1,1 @@
+{"name":"UTeamLimitedLivesCounterWidget","parent":"ULimitedLivesCounterWidget","size":"0x408","members":{"pad_3f0":{"type":"uint8_t","offset":"0x3f0"}},"functions":{}}

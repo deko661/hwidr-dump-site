@@ -1,0 +1,1 @@
+{"name":"EChaosClothTetherMode","values":{"FastTetherFastLength":"0","AccurateTetherAccurateLength":"1","EChaosClothTetherMode_MAX":"2","None":"4"},"content":"// Enum /Script/ChaosCloth.EChaosClothTetherMode\nenum class EChaosClothTetherMode : uint8_t\n{\n\tFastTetherFastLength = 0,\n\tAccurateTetherAccurateLength = 1,\n\tEChaosClothTetherMode_MAX = 2,\n\tNone = 4,\n};"}

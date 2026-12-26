@@ -1,0 +1,1 @@
+{"name":"EMassLOD","values":{"High":"0","Low":"1","Max":"2"},"content":"// Enum /Script/MassLOD.EMassLOD\nenum class EMassLOD : uint8_t\n{\n\tHigh = 0,\n\tLow = 1,\n\tMax = 2,\n};"}

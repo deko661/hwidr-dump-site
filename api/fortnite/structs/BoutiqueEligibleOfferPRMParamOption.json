@@ -1,0 +1,1 @@
+{"name":"BoutiqueEligibleOfferPRMParamOption","parent":"","size":"0x20","members":{"OfferId":{"type":"class FString","offset":"0x0"},"ValueId":{"type":"class FString","offset":"0x10"}},"functions":{}}

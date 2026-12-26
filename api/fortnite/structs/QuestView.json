@@ -1,0 +1,1 @@
+{"name":"QuestView","parent":"","size":"0x20","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"QuestID":{"type":"struct FQuestUID","offset":"0x8"},"QuestState":{"type":"enum class EQuestState","offset":"0x18"},"pad_19":{"type":"uint8_t","offset":"0x19"}},"functions":{}}

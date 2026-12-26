@@ -1,0 +1,1 @@
+{"name":"UDataLayerInstancePrivate","parent":"UDataLayerInstance","size":"0x60","members":{"ShortName":{"type":"class FString","offset":"0x48"},"DataLayerAsset":{"type":"class UDataLayerAsset*","offset":"0x58"}},"functions":{}}

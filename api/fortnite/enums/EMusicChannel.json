@@ -1,0 +1,1 @@
+{"name":"EMusicChannel","values":{"VoiceA":"0","Max_None":"3","CrossFade":"2"},"content":"// Enum /Script/FortniteGame.EMusicChannel\nenum class EMusicChannel : uint8_t\n{\n\tVoiceA = 0,\n\tMax_None = 1,\n\tCrossFade = 2,\n\tMax_None = 3,\n};"}

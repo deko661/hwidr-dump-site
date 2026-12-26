@@ -1,0 +1,1 @@
+{"name":"FUAFOverlayModifierAnimNodeDesc","parent":"FUAFOverlayModifierWeightDesc","size":"0xc0","members":{"DisabledMode":{"type":"enum class EUAFOverlayDisabledMode","offset":"0xb8"},"pad_b9":{"type":"uint8_t","offset":"0xb9"}},"functions":{}}

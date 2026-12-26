@@ -1,0 +1,1 @@
+{"name":"UJunoQuickBuildingHudStateWidget","parent":"UCommonUserWidget","size":"0x358","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"CurrentQuickBuildActor":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x330"},"pad_338":{"type":"uint8_t","offset":"0x338"}},"functions":{}}

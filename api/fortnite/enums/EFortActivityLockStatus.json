@@ -1,0 +1,1 @@
+{"name":"EFortActivityLockStatus","values":{"Locked":"0","EFortActivityLockStatus_MAX":"1","Top":"2"},"content":"// Enum /Script/FortniteGame.EFortActivityLockStatus\nenum class EFortActivityLockStatus : uint8_t\n{\n\tLocked = 0,\n\tEFortActivityLockStatus_MAX = 1,\n\tTop = 2,\n};"}

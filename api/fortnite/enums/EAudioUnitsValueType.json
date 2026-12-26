@@ -1,0 +1,1 @@
+{"name":"EAudioUnitsValueType","values":{"Linear":"0","Volume":"1","Samples":"2","EXAxisLabelsUnit_MAX":"3"},"content":"// Enum /Script/AudioWidgets.EAudioUnitsValueType\nenum class EAudioUnitsValueType : uint8_t\n{\n\tLinear = 0,\n\tVolume = 1,\n\tSamples = 2,\n\tEXAxisLabelsUnit_MAX = 3,\n};"}

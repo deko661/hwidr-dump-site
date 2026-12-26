@@ -1,0 +1,1 @@
+{"name":"EBakeNormalSpace","values":{"Tangent":"0","EBakeNormalSpace_MAX":"1","BakeFullScale":"2"},"content":"// Enum /Script/MeshModelingToolsExp.EBakeNormalSpace\nenum class EBakeNormalSpace : uint8_t\n{\n\tTangent = 0,\n\tEBakeNormalSpace_MAX = 1,\n\tBakeFullScale = 2,\n};"}

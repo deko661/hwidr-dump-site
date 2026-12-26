@@ -1,0 +1,1 @@
+{"name":"UAthenaGenericKeyBindsFeedback","parent":"UAthenaHUDSituationalFeedback","size":"0x3d0","members":{"pad_379":{"type":"uint8_t","offset":"0x379"},"GenericActions":{"type":"struct TArray<struct FGenericAction>","offset":"0x380"},"DimmedOpacity":{"type":"float","offset":"0x390"},"pad_394":{"type":"uint8_t","offset":"0x394"}},"functions":{}}

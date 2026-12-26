@@ -1,0 +1,1 @@
+{"name":"USparksSongCatalog","parent":"UGameInstanceSubsystem","size":"0xd0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CatalogByUid":{"type":"uint8_t>","offset":"0x70"},"CatalogByShortName":{"type":"uint8_t>","offset":"0x80"},"CatalogByTemplateId":{"type":"uint8_t>","offset":"0x90"},"pad_a0":{"type":"uint8_t","offset":"0xa0"}},"functions":{}}

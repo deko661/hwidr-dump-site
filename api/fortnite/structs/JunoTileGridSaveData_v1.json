@@ -1,0 +1,1 @@
+{"name":"JunoTileGridSaveData_v1","parent":"","size":"0x38","members":{"ReservedAreas":{"type":"uint8_t>","offset":"0x0"},"PerCellRarePOICounts":{"type":"uint8_t>","offset":"0x10"},"PerCellAdditionalPOIs":{"type":"uint8_t>","offset":"0x20"},"bHasAssignedNewGamePOIs":{"type":"bool","offset":"0x30"},"pad_31":{"type":"uint8_t","offset":"0x31"}},"functions":{}}

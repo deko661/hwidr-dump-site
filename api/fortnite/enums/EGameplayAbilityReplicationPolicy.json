@@ -1,0 +1,1 @@
+{"name":"EGameplayAbilityReplicationPolicy","values":{"ReplicateNo":"0","EGameplayAbilityReplicationPolicy_MAX":"1","LiteralTransform":"2"},"content":"// Enum /Script/GameplayAbilities.EGameplayAbilityReplicationPolicy\nenum class EGameplayAbilityReplicationPolicy : uint8_t\n{\n\tReplicateNo = 0,\n\tEGameplayAbilityReplicationPolicy_MAX = 1,\n\tLiteralTransform = 2,\n};"}

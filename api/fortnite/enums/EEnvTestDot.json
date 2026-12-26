@@ -1,0 +1,1 @@
+{"name":"EEnvTestDot","values":{"Dot3D":"0","EEnvTestDot_MAX":"1","AllPass":"2"},"content":"// Enum /Script/AIModule.EEnvTestDot\nenum class EEnvTestDot : uint8_t\n{\n\tDot3D = 0,\n\tEEnvTestDot_MAX = 1,\n\tAllPass = 2,\n};"}

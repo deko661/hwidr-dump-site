@@ -1,0 +1,1 @@
+{"name":"EFeralCorgiTeamRole","values":{"AttackingTeam":"0","InvalidTeamRole":"1","PropFK":"2","EFortniteGliderAnchor_MAX":"3"},"content":"// Enum /Script/FeralCorgiGameplayRuntime.EFeralCorgiTeamRole\nenum class EFeralCorgiTeamRole : uint8_t\n{\n\tAttackingTeam = 0,\n\tInvalidTeamRole = 1,\n\tPropFK = 2,\n\tEFortniteGliderAnchor_MAX = 3,\n};"}

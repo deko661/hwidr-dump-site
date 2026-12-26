@@ -1,0 +1,1 @@
+{"name":"FRigPhysicsCollisionConvex","parent":"FRigPhysicsCollisionShape","size":"0x80","members":{"pad_9":{"type":"uint8_t","offset":"0x9"},"TM":{"type":"struct FTransform","offset":"0x10"},"VertexData":{"type":"struct TArray<struct FVector>","offset":"0x70"}},"functions":{}}

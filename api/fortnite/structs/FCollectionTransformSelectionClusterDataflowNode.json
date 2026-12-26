@@ -1,0 +1,1 @@
+{"name":"FCollectionTransformSelectionClusterDataflowNode","parent":"FDataflowNode","size":"0x140","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"Collection":{"type":"struct FManagedArrayCollection","offset":"0xe8"},"TransformSelection":{"type":"struct FDataflowTransformSelection","offset":"0x118"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ENiagaraScriptLibraryVisibility","values":{"Invalid":"0","Library":"1","ENiagaraScriptLibraryVisibility_MAX":"2","None":"4"},"content":"// Enum /Script/Niagara.ENiagaraScriptLibraryVisibility\nenum class ENiagaraScriptLibraryVisibility : uint8_t\n{\n\tInvalid = 0,\n\tLibrary = 1,\n\tENiagaraScriptLibraryVisibility_MAX = 2,\n\tNone = 4,\n};"}

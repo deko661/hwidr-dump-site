@@ -1,0 +1,1 @@
+{"name":"AItemPreviewSingleAngleActor","parent":"AFortItemPreviewActor","size":"0x4c8","members":{"pad_410":{"type":"uint8_t","offset":"0x410"},"ZoomedOutCameraComponent":{"type":"class UCameraComponent*","offset":"0x4b8"},"ZoomedInCameraComponent":{"type":"class UCameraComponent*","offset":"0x4c0"}},"functions":{}}

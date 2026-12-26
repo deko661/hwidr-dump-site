@@ -1,0 +1,1 @@
+{"name":"F_ActivateDevicePropertyParams","parent":"","size":"0xC","members":{"UserId":{"type":"std::uint8_t","offset":"0x0"},"DeviceID":{"type":"std::uint8_t","offset":"0x4"},"bLooping":{"type":"std::uint8_t","offset":"0x8"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

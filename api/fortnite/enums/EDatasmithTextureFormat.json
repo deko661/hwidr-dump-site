@@ -1,0 +1,1 @@
+{"name":"EDatasmithTextureFormat","values":{"PNG":"0","EDatasmithTextureFormat_MAX":"1","NoPreviousEvents":"2"},"content":"// Enum /Script/DatasmithCore.EDatasmithTextureFormat\nenum class EDatasmithTextureFormat : uint8_t\n{\n\tPNG = 0,\n\tEDatasmithTextureFormat_MAX = 1,\n\tNoPreviousEvents = 2,\n};"}

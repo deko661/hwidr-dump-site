@@ -1,0 +1,1 @@
+{"name":"UFortWeaponModMagnitudeCalculation","parent":"UFortGameplayModMagnitudeCalculation","size":"0x88","members":{"pad_39":{"type":"uint8_t","offset":"0x39"},"ModMagnitudeCalculationData":{"type":"struct FWeaponModMagnitudeCalculationData","offset":"0x40"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortActivityContextFeedbackReason","values":{"None":"0","EFortActivityContextFeedbackReason_MAX":"1","Locked":"2"},"content":"// Enum /Script/FortniteGame.EFortActivityContextFeedbackReason\nenum class EFortActivityContextFeedbackReason : uint8_t\n{\n\tNone = 0,\n\tEFortActivityContextFeedbackReason_MAX = 1,\n\tLocked = 2,\n};"}

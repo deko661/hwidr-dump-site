@@ -1,0 +1,1 @@
+{"name":"PilgrimEvent_Scoring_StarChanged","parent":"","size":"0x18","members":{"PlayerState":{"type":"class APlayerState*","offset":"0x0"},"CurrentStar":{"type":"int32_t","offset":"0x8"},"PreviousStar":{"type":"int32_t","offset":"0xc"},"MaxStar":{"type":"int32_t","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

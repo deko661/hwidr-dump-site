@@ -1,0 +1,1 @@
+{"name":"UFortAthenaAIBotEvaluator_Ground","parent":"UFortAthenaAIBotEvaluator","size":"0x138","members":{"SurfaceTypeRaycastDir":{"type":"struct FVector","offset":"0xa8"},"pad_c0":{"type":"uint8_t","offset":"0xc0"},"CachedBehaviorRuntimeParameters":{"type":"class UFortAthenaAIRuntimeParameters_Behavior*","offset":"0x130"}},"functions":{}}

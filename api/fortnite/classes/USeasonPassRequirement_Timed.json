@@ -1,0 +1,1 @@
+{"name":"USeasonPassRequirement_Timed","parent":"USeasonPassRequirementBase","size":"0x98","members":{"EventFlagName":{"type":"class FString","offset":"0x48"},"LockingChallengeScheduleSoftObjPtr":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x58"},"LockingChallengeBundleSoftObjPtr":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x78"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"PlayerStartInfo","parent":"","size":"0x38","members":{"TeamNum":{"type":"uint8_t","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"RequiredTags":{"type":"struct FGameplayTagContainer","offset":"0x8"},"PlayerStartActors":{"type":"struct TArray<class AFortPlayerStart*>","offset":"0x28"}},"functions":{}}

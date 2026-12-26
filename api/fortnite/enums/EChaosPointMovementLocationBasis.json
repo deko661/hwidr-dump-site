@@ -1,0 +1,1 @@
+{"name":"EChaosPointMovementLocationBasis","values":{"PreviousPoint":"0","World":"1","DoNotOverride":"2","OverrideToZeroWhenMoving":"3"},"content":"// Enum /Script/ChaosMover.EChaosPointMovementLocationBasis\nenum class EChaosPointMovementLocationBasis : uint8_t\n{\n\tPreviousPoint = 0,\n\tWorld = 1,\n\tDoNotOverride = 2,\n\tOverrideToZeroWhenMoving = 3,\n};"}

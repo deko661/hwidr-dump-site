@@ -1,0 +1,1 @@
+{"name":"UFortStyleGuideTokens","parent":"UFieldNotifyDataAsset","size":"0x60","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SharedViewModelClass":{"type":"class UFortPerUserViewModel*","offset":"0x48"},"OnTokensChanged":{"type":"struct FMulticastScriptDelegate","offset":"0x50"}},"functions":{}}

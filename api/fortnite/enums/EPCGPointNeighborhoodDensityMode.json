@@ -1,0 +1,1 @@
+{"name":"EPCGPointNeighborhoodDensityMode","values":{"None":"0","SetAverageDensity":"1","CellCenter":"2","EPCGPointPosition_MAX":"3"},"content":"// Enum /Script/PCG.EPCGPointNeighborhoodDensityMode\nenum class EPCGPointNeighborhoodDensityMode : uint8_t\n{\n\tNone = 0,\n\tSetAverageDensity = 1,\n\tCellCenter = 2,\n\tEPCGPointPosition_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FRigVMFunction_Sequence","parent":"FRigVMStruct","size":"0x310","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ExecuteContext":{"type":"struct FRigVMExecuteContext","offset":"0x10"},"A":{"type":"struct FRigVMExecuteContext","offset":"0x110"},"B":{"type":"struct FRigVMExecuteContext","offset":"0x210"}},"functions":{}}

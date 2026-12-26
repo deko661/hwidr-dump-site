@@ -1,0 +1,1 @@
+{"name":"JunoBuildingOverlapResult","parent":"","size":"0x38","members":{"OverlappedActor":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x0"},"OverlappedComponent":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x8"},"Intersections":{"type":"struct TArray<struct FBox>","offset":"0x10"},"MTD":{"type":"struct FVector","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UUserDefinedCaptureProtocol","parent":"UMovieSceneImageCaptureProtocolBase","size":"0x98","members":{"pad_51":{"type":"uint8_t","offset":"0x51"},"World":{"type":"class UWorld*","offset":"0x58"},"pad_60":{"type":"uint8_t","offset":"0x60"}},"functions":{}}

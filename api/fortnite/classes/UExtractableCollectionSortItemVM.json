@@ -1,0 +1,1 @@
+{"name":"UExtractableCollectionSortItemVM","parent":"UFortSortItemVM","size":"0x88","members":{"SortingMethod":{"type":"enum class EExtractableSortingMethods","offset":"0x80"},"pad_81":{"type":"uint8_t","offset":"0x81"}},"functions":{}}

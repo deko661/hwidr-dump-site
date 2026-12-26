@@ -1,0 +1,1 @@
+{"name":"EBAssetMetaData","parent":"","size":"0x58","members":{"PreviewAsset":{"type":"struct FSoftObjectPath","offset":"0x0"},"SpawnAsset":{"type":"struct FSoftObjectPath","offset":"0x18"},"DisplayName":{"type":"class FText","offset":"0x30"},"Thumbnail":{"type":"struct FSoftObjectPath","offset":"0x40"}},"functions":{}}

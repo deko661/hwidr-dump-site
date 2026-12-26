@@ -1,0 +1,1 @@
+{"name":"UFortDelMarCosmeticActorSpawnLogic_AttachToEach","parent":"UFortDelMarCosmeticActorSpawnLogic","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"AttachSockets":{"type":"struct TArray<struct FName>","offset":"0x28"}},"functions":{}}

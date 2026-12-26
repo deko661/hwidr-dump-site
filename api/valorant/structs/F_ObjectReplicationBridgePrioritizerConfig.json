@@ -1,0 +1,1 @@
+{"name":"F_ObjectReplicationBridgePrioritizerConfig","parent":"","size":"0x1C","members":{"ClassName":{"type":"FName","offset":"0x0"},"PrioritizerName":{"type":"FName","offset":"0xC"},"bForceEnableOnAllInstances":{"type":"std::uint8_t","offset":"0x18"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ENiagaraExecutionStateSource","values":{"Scalability":"0","Owner":"1","ENiagaraExecutionStateSource_MAX":"2","Float":"4"},"content":"// Enum /Script/Niagara.ENiagaraExecutionStateSource\nenum class ENiagaraExecutionStateSource : uint8_t\n{\n\tScalability = 0,\n\tOwner = 1,\n\tENiagaraExecutionStateSource_MAX = 2,\n\tFloat = 4,\n};"}

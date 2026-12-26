@@ -1,0 +1,1 @@
+{"name":"EFortDelMarWheelAttachPoint","values":{"Spin":"0","Contact":"1","Scale":"2","None":"3"},"content":"// Enum /Script/FortDelMarCosmetics.EFortDelMarWheelAttachPoint\nenum class EFortDelMarWheelAttachPoint : uint8_t\n{\n\tSpin = 0,\n\tContact = 1,\n\tScale = 2,\n\tNone = 3,\n};"}

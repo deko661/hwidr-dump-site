@@ -1,0 +1,1 @@
+{"name":"ARockVehicleManager","parent":"AActor","size":"0x298","members":{"pad_278":{"type":"uint8_t","offset":"0x278"},"RockVehicles":{"type":"struct TArray<class ARockVehicle*>","offset":"0x288"}},"functions":{}}

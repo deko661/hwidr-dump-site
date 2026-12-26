@@ -1,0 +1,1 @@
+{"name":"EAmbientAudioTagActionType","values":{"Added":"0","Count":"1","H264":"2","ESimpleVideoCodec_MAX":"3"},"content":"// Enum /Script/AmbientAudio.EAmbientAudioTagActionType\nenum class EAmbientAudioTagActionType : uint8_t\n{\n\tAdded = 0,\n\tCount = 1,\n\tH264 = 2,\n\tESimpleVideoCodec_MAX = 3,\n};"}

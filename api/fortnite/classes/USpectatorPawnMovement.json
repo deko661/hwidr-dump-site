@@ -1,0 +1,1 @@
+{"name":"USpectatorPawnMovement","parent":"UFloatingPawnMovement","size":"0x1a0","members":{"pad_191":{"type":"uint8_t","offset":"0x191"},"pad_199":{"type":"uint8_t","offset":"0x199"},"bIgnoreTimeDilation":{"type":"bool","offset":"0x198"}},"functions":{}}

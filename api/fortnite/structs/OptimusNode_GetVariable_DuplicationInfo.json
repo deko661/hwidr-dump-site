@@ -1,0 +1,1 @@
+{"name":"OptimusNode_GetVariable_DuplicationInfo","parent":"","size":"0x40","members":{"VariableName":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"DataType":{"type":"struct FOptimusDataTypeRef","offset":"0x8"},"DefaultValue":{"type":"class FString","offset":"0x30"}},"functions":{}}

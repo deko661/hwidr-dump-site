@@ -1,0 +1,1 @@
+{"name":"TakeRecorderTrackSettings","parent":"","size":"0x38","members":{"MatchingActorClass":{"type":"struct FSoftClassPath","offset":"0x0"},"DefaultPropertyTracks":{"type":"struct TArray<struct FTakeRecorderPropertyTrackSettings>","offset":"0x18"},"ExcludePropertyTracks":{"type":"struct TArray<struct FTakeRecorderPropertyTrackSettings>","offset":"0x28"}},"functions":{}}

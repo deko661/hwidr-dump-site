@@ -1,0 +1,1 @@
+{"name":"EProgressiveSetProgress","values":{"NoProgress":"0","Completed":"1","EProgressiveSetProgress_MAX":"2","CounterClockwise":"4"},"content":"// Enum /Script/FortniteUI.EProgressiveSetProgress\nenum class EProgressiveSetProgress : uint8_t\n{\n\tNoProgress = 0,\n\tCompleted = 1,\n\tEProgressiveSetProgress_MAX = 2,\n\tCounterClockwise = 4,\n};"}

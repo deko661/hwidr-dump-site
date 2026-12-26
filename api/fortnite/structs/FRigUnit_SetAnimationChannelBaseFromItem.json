@@ -1,0 +1,1 @@
+{"name":"FRigUnit_SetAnimationChannelBaseFromItem","parent":"FRigUnit_GetAnimationChannelFromItemBase","size":"0x20","members":{"pad_11":{"type":"uint8_t","offset":"0x11"},"ExecutePin":{"type":"struct FRigVMExecutePin","offset":"0x18"}},"functions":{}}

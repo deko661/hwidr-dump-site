@@ -1,0 +1,1 @@
+{"name":"EFreeFallingMode","values":{"Idle":"0","TowardNearestAlly":"1","EFreeFallingMode_MAX":"2","Invalid":"4"},"content":"// Enum /Script/FortniteAIServer.EFreeFallingMode\nenum class EFreeFallingMode : uint8_t\n{\n\tIdle = 0,\n\tTowardNearestAlly = 1,\n\tEFreeFallingMode_MAX = 2,\n\tInvalid = 4,\n};"}

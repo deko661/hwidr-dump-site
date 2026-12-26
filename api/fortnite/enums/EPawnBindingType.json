@@ -1,0 +1,1 @@
+{"name":"EPawnBindingType","values":{"None":"0","NPCCharacterDefinitionReplaceable":"1","WeaponStats":"2","EPawnKnockbackMagnitudeSource_MAX":"3"},"content":"// Enum /Script/FortniteGame.EPawnBindingType\nenum class EPawnBindingType : uint8_t\n{\n\tNone = 0,\n\tNPCCharacterDefinitionReplaceable = 1,\n\tWeaponStats = 2,\n\tEPawnKnockbackMagnitudeSource_MAX = 3,\n};"}

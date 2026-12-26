@@ -1,0 +1,1 @@
+{"name":"UBaseVoxelTool","parent":"UBaseCreateFromSelectedTool","size":"0x138","members":{"VoxProperties":{"type":"class UVoxelProperties*","offset":"0x120"},"pad_128":{"type":"uint8_t","offset":"0x128"}},"functions":{}}

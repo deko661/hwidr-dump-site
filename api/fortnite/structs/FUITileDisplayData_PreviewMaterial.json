@@ -1,0 +1,1 @@
+{"name":"FUITileDisplayData_PreviewMaterial","parent":"FBaseUITileDisplayData","size":"0x50","members":{"PreviewMaterial":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"PreviewMaterialParams":{"type":"struct FCustomMaterialParamSet","offset":"0x20"}},"functions":{}}

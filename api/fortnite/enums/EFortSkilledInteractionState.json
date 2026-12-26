@@ -1,0 +1,1 @@
+{"name":"EFortSkilledInteractionState","values":{"Waiting":"0","Success":"1","EFortSkilledInteractionState_MAX":"2","None":"4"},"content":"// Enum /Script/CRD_SkilledInteractionDevice.EFortSkilledInteractionState\nenum class EFortSkilledInteractionState : uint8_t\n{\n\tWaiting = 0,\n\tSuccess = 1,\n\tEFortSkilledInteractionState_MAX = 2,\n\tNone = 4,\n};"}

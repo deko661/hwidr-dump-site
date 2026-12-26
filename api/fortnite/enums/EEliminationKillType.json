@@ -1,0 +1,1 @@
+{"name":"EEliminationKillType","values":{"Player":"0","Wildlife":"1","Owned":"2","EEmoteOwnershipResult_MAX":"3"},"content":"// Enum /Script/FortniteGame.EEliminationKillType\nenum class EEliminationKillType : uint8_t\n{\n\tPlayer = 0,\n\tWildlife = 1,\n\tOwned = 2,\n\tEEmoteOwnershipResult_MAX = 3,\n};"}

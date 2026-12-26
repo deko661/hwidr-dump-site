@@ -1,0 +1,1 @@
+{"name":"ELandscapeGizmoType","values":{"LGT_None":"0","LGT_Weight":"1","AutomaticLOD":"2","LowestDetailLOD":"3"},"content":"// Enum /Script/Landscape.ELandscapeGizmoType\nenum class ELandscapeGizmoType : uint8_t\n{\n\tLGT_None = 0,\n\tLGT_Weight = 1,\n\tAutomaticLOD = 2,\n\tLowestDetailLOD = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ContextualPreviewVariantOverrides","parent":"","size":"0x40","members":{"WhenViewingVariant":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"OverrideCharacterWithVariant":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x20"}},"functions":{}}

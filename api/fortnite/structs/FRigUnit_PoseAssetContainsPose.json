@@ -1,0 +1,1 @@
+{"name":"FRigUnit_PoseAssetContainsPose","parent":"FRigUnit_PoseAssetGetter","size":"0x98","members":{"Result":{"type":"bool","offset":"0x90"},"pad_91":{"type":"uint8_t","offset":"0x91"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortCosmeticVariantApplyWrap","parent":"UFortCosmeticVariantBackedByArray","size":"0x1f8","members":{"pad_79":{"type":"uint8_t","offset":"0x79"},"WrapVariant":{"type":"struct FApplyWrapVariantDef","offset":"0x80"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"MistRavenPendingTargetValidation","parent":"","size":"0x110","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TargetHitActor":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0xc"},"pad_14":{"type":"uint8_t","offset":"0x14"},"HitResultCopy":{"type":"struct FHitResult","offset":"0x18"}},"functions":{}}

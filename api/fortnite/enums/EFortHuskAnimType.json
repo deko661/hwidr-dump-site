@@ -1,0 +1,1 @@
+{"name":"EFortHuskAnimType","values":{"Basic":"0","BlasterBig":"1","TinyHead":"2","Husky":"3","Zapper":"4"},"content":"// Enum /Script/FortniteGame.EFortHuskAnimType\nenum class EFortHuskAnimType : uint8_t\n{\n\tBasic = 0,\n\tBlasterBig = 1,\n\tTinyHead = 2,\n\tHusky = 3,\n\tZapper = 4,\n};"}

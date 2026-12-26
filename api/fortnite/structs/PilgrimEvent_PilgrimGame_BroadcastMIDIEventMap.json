@@ -1,0 +1,1 @@
+{"name":"PilgrimEvent_PilgrimGame_BroadcastMIDIEventMap","parent":"","size":"0x10","members":{"EventMap":{"type":"class UStageShowMIDIEventMap*","offset":"0x0"},"ColorPalettes":{"type":"class UStageManagerMIDIColorPalettes*","offset":"0x8"}},"functions":{}}

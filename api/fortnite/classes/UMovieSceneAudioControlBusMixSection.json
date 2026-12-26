@@ -1,0 +1,1 @@
+{"name":"UMovieSceneAudioControlBusMixSection","parent":"UMovieSceneSection","size":"0x218","members":{"pad_123":{"type":"uint8_t","offset":"0x123"},"BusValue":{"type":"struct FMovieSceneBoolChannel","offset":"0x148"},"MixBus":{"type":"class USoundControlBusMix*","offset":"0x210"}},"functions":{}}

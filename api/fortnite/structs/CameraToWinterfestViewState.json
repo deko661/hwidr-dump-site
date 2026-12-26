@@ -1,0 +1,1 @@
+{"name":"CameraToWinterfestViewState","parent":"","size":"0x28","members":{"UIViewState":{"type":"enum class EWinterfestViewState","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"CameraTagsToSetFrom":{"type":"struct FGameplayTagContainer","offset":"0x8"}},"functions":{}}

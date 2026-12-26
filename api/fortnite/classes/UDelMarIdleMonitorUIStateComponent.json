@@ -1,0 +1,1 @@
+{"name":"UDelMarIdleMonitorUIStateComponent","parent":"UIStateComponent","size":"0x70","members":{"Configuration":{"type":"class UDelMarIdleMonitorUIStateComponentConfiguration*","offset":"0x48"},"CachedRequestComponent":{"type":"class UDelMarRequestComponent*","offset":"0x50"},"pad_58":{"type":"uint8_t","offset":"0x58"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ESkydiveFeedbackPhase","values":{"Initial":"0","InVortex":"1","ESkydiveFeedbackPhase_MAX":"2","Center":"4"},"content":"// Enum /Script/FortniteGame.ESkydiveFeedbackPhase\nenum class ESkydiveFeedbackPhase : uint8_t\n{\n\tInitial = 0,\n\tInVortex = 1,\n\tESkydiveFeedbackPhase_MAX = 2,\n\tCenter = 4,\n};"}

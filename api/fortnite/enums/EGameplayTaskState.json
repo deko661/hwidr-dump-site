@@ -1,0 +1,1 @@
+{"name":"EGameplayTaskState","values":{"Uninitialized":"0","Paused":"1","Finished":"2","StartOnTop":"4","RequestCancelAndStartOnTop":"5"},"content":"// Enum /Script/GameplayTasks.EGameplayTaskState\nenum class EGameplayTaskState : uint8_t\n{\n\tUninitialized = 0,\n\tPaused = 1,\n\tFinished = 2,\n\tStartOnTop = 4,\n\tRequestCancelAndStartOnTop = 5,\n};"}

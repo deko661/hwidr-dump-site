@@ -1,0 +1,1 @@
+{"name":"FMassNetSchemaFragment","parent":"FMassConstSharedFragment","size":"0x20","members":{"TemplateConfigGuid":{"type":"struct FGuid","offset":"0x0"},"TemplateFlavorHash":{"type":"uint32_t","offset":"0x10"},"ReplicationConfig":{"type":"struct FMassNetReplicationConfig","offset":"0x14"}},"functions":{}}

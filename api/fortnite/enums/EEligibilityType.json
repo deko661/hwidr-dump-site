@@ -1,0 +1,1 @@
+{"name":"EEligibilityType","values":{"None":"0","Ineligible":"1","EEligibilityType_MAX":"2","Default":"4"},"content":"// Enum /Script/CompeteUI.EEligibilityType\nenum class EEligibilityType : uint8_t\n{\n\tNone = 0,\n\tIneligible = 1,\n\tEEligibilityType_MAX = 2,\n\tDefault = 4,\n};"}

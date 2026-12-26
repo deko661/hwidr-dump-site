@@ -1,0 +1,1 @@
+{"name":"EGameplayEffectDurationType","values":{"Instant":"0","HasDuration":"1","CancelAbilityImmediately":"2","DoNothing":"3"},"content":"// Enum /Script/GameplayAbilities.EGameplayEffectDurationType\nenum class EGameplayEffectDurationType : uint8_t\n{\n\tInstant = 0,\n\tHasDuration = 1,\n\tCancelAbilityImmediately = 2,\n\tDoNothing = 3,\n};"}

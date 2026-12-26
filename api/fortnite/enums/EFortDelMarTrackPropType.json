@@ -1,0 +1,1 @@
+{"name":"EFortDelMarTrackPropType","values":{"None":"0","StaticMesh":"1","EFortDelMarTrackPropType_MAX":"2","Neither":"4"},"content":"// Enum /Script/FortDelMarTrackRuntime.EFortDelMarTrackPropType\nenum class EFortDelMarTrackPropType : uint8_t\n{\n\tNone = 0,\n\tStaticMesh = 1,\n\tEFortDelMarTrackPropType_MAX = 2,\n\tNeither = 4,\n};"}

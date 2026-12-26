@@ -1,0 +1,1 @@
+{"name":"EGateOpenState","values":{"Open":"0","EGateOpenState_MAX":"1","PlayerRatingForCurrentProduct":"2"},"content":"// Enum /Script/FortniteGame.EGateOpenState\nenum class EGateOpenState : uint8_t\n{\n\tOpen = 0,\n\tEGateOpenState_MAX = 1,\n\tPlayerRatingForCurrentProduct = 2,\n};"}

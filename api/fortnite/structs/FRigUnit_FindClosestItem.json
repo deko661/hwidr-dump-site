@@ -1,0 +1,1 @@
+{"name":"FRigUnit_FindClosestItem","parent":"FRigUnitMutable","size":"0x50","members":{"Items":{"type":"struct TArray<struct FRigElementKey>","offset":"0x10"},"Point":{"type":"struct FVector","offset":"0x20"},"Item":{"type":"struct FRigElementKey","offset":"0x38"},"CachedItems":{"type":"struct TArray<struct FCachedRigElement>","offset":"0x40"}},"functions":{}}

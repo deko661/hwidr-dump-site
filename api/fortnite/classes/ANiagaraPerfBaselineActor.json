@@ -1,0 +1,1 @@
+{"name":"ANiagaraPerfBaselineActor","parent":"AActor","size":"0x288","members":{"Controller":{"type":"class UNiagaraBaselineController*","offset":"0x278"},"Label":{"type":"class UTextRenderComponent*","offset":"0x280"}},"functions":{}}

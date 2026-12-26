@@ -1,0 +1,1 @@
+{"name":"FMutableParamUIMetadata","parent":"FMutableUIMetadata","size":"0x90","members":{"MinimumValue":{"type":"float","offset":"0x68"},"MaximumValue":{"type":"float","offset":"0x6c"},"GameplayTags":{"type":"struct FGameplayTagContainer","offset":"0x70"}},"functions":{}}

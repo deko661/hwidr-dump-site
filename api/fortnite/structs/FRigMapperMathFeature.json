@@ -1,0 +1,1 @@
+{"name":"FRigMapperMathFeature","parent":"FRigMapperFeature","size":"0x30","members":{"Operation":{"type":"enum class ERigMapperMathOperation","offset":"0x18"},"pad_19":{"type":"uint8_t","offset":"0x19"},"Inputs":{"type":"struct TArray<struct FRigMapperMathInput>","offset":"0x20"}},"functions":{}}

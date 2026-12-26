@@ -1,0 +1,1 @@
+{"name":"F_MovieSceneEventTriggerData","parent":"","size":"0x48","members":{"Ptrs":{"type":"std::uint8_t","offset":"0x0"},"ObjectBindingID":{"type":"std::uint8_t","offset":"0x28"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

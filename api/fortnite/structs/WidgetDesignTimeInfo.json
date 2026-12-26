@@ -1,0 +1,1 @@
+{"name":"WidgetDesignTimeInfo","parent":"","size":"0x18","members":{"PreviewSize":{"type":"struct FVector2D","offset":"0x0"},"bIsPortrait":{"type":"bool","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"}},"functions":{}}

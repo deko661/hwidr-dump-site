@@ -1,0 +1,1 @@
+{"name":"UTemplateSequenceSection","parent":"UMovieSceneSubSection","size":"0x6b8","members":{"PropertyScales":{"type":"struct TArray<struct FTemplateSectionPropertyScale>","offset":"0x6a8"}},"functions":{}}

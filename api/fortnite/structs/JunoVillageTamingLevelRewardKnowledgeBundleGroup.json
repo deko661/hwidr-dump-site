@@ -1,0 +1,1 @@
+{"name":"JunoVillageTamingLevelRewardKnowledgeBundleGroup","parent":"","size":"0x10","members":{"KnowledgeBundles":{"type":"struct TArray<class UJunoKnowledgeBundle*>","offset":"0x0"}},"functions":{}}

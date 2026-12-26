@@ -1,0 +1,1 @@
+{"name":"FConfigurableSoftPtr","parent":"FConfigurablePtrBase","size":"0x48","members":{"SoftConfigInstance":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x8"},"RequiredPlugins":{"type":"struct TArray<class FString>","offset":"0x28"},"pad_38":{"type":"uint8_t","offset":"0x38"}},"functions":{}}

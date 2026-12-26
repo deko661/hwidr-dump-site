@@ -1,0 +1,1 @@
+{"name":"SproutActionBarStateChangeData","parent":"","size":"0x50","members":{"PreviousRow":{"type":"struct FSproutActionBarRow","offset":"0x0"},"PreviousOption":{"type":"struct FSproutActionBarOption","offset":"0x18"},"NewRow":{"type":"struct FSproutActionBarRow","offset":"0x28"},"NewOption":{"type":"struct FSproutActionBarOption","offset":"0x40"}},"functions":{}}

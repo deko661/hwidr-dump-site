@@ -1,0 +1,1 @@
+{"name":"E_EAttachmentVisibility","values":{"Hidden":"0","Shown":"1","Count":"2","EAttachmentVisibility_MAX":"3"},"content":"// Object index 17916\n    enum class E_EAttachmentVisibility : std::uint8_t\n    {\n        Hidden = 0,\n        Shown = 1,\n        Count = 2,\n        EAttachmentVisibility_MAX = 3,\n    };"}

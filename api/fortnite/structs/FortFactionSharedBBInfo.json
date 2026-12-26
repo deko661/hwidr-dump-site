@@ -1,0 +1,1 @@
+{"name":"FortFactionSharedBBInfo","parent":"","size":"0x20","members":{"Members":{"type":"struct TArray<class UFortActorComponent_Affiliation*>","offset":"0x0"},"BlackboardTag":{"type":"struct FGameplayTag","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"},"BlackboardComp":{"type":"class UBlackboardComponent*","offset":"0x18"}},"functions":{}}

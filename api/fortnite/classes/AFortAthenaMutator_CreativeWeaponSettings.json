@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_CreativeWeaponSettings","parent":"AFortAthenaMutator_WeaponSettings","size":"0x368","members":{"pad_308":{"type":"uint8_t","offset":"0x308"},"EmptyHandsWeaponAssetId":{"type":"struct FPrimaryAssetId","offset":"0x318"},"pad_320":{"type":"uint8_t","offset":"0x320"}},"functions":{}}

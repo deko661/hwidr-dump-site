@@ -1,0 +1,1 @@
+{"name":"EModularRigResolveState","values":{"Success":"0","Max":"1","Parent":"2","ControlRig":"3"},"content":"// Enum /Script/ControlRig.EModularRigResolveState\nenum class EModularRigResolveState : uint8_t\n{\n\tSuccess = 0,\n\tMax = 1,\n\tParent = 2,\n\tControlRig = 3,\n};"}

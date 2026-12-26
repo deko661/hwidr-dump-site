@@ -1,0 +1,1 @@
+{"name":"UAudioGameplayVolumeSubsystem","parent":"UAudioEngineSubsystem","size":"0xd0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TransientProxyList":{"type":"struct TArray<class UAudioGameplayVolumeProxy*>","offset":"0x38"},"AGVComponents":{"type":"uint8_t>","offset":"0x48"},"pad_58":{"type":"uint8_t","offset":"0x58"}},"functions":{}}

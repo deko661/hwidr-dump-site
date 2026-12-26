@@ -1,0 +1,1 @@
+{"name":"MetaSoundClassSearchInfo","parent":"","size":"0x40","members":{"ClassDisplayName":{"type":"class FText","offset":"0x0"},"ClassDescription":{"type":"class FText","offset":"0x10"},"Hierarchy":{"type":"struct TArray<class FText>","offset":"0x20"},"Keywords":{"type":"struct TArray<class FText>","offset":"0x30"}},"functions":{}}

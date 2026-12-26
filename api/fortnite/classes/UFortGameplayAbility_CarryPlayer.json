@@ -1,0 +1,1 @@
+{"name":"UFortGameplayAbility_CarryPlayer","parent":"UFortGameplayAbility_Action","size":"0xb90","members":{"pad_b89":{"type":"uint8_t","offset":"0xb89"}},"functions":{}}

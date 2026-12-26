@@ -1,0 +1,1 @@
+{"name":"UPCGJunoMaskData","parent":"UPCGData","size":"0xa0","members":{"pad_40":{"type":"uint8_t","offset":"0x40"}},"functions":{}}

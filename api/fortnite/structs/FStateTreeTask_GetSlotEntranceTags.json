@@ -1,0 +1,1 @@
+{"name":"FStateTreeTask_GetSlotEntranceTags","parent":"FGameplayInteractionStateTreeTask","size":"0x30","members":{"pad_23":{"type":"uint8_t","offset":"0x23"}},"functions":{}}

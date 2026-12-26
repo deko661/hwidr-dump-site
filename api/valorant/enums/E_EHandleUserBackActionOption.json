@@ -1,0 +1,1 @@
+{"name":"E_EHandleUserBackActionOption","values":{"Enable":"0","Inherit":"1","Disable":"2","EHandleUserBackActionOption_MAX":"3"},"content":"// Object index 17907\n    enum class E_EHandleUserBackActionOption : std::uint8_t\n    {\n        Enable = 0,\n        Inherit = 1,\n        Disable = 2,\n        EHandleUserBackActionOption_MAX = 3,\n    };"}

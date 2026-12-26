@@ -1,0 +1,1 @@
+{"name":"EDelMarPhysicsRate","values":{"ThirtyHz":"0","OneHundredTwentyHz":"1","Any":"2","Ranked":"3"},"content":"// Enum /Script/DelMarCore.EDelMarPhysicsRate\nenum class EDelMarPhysicsRate : uint8_t\n{\n\tThirtyHz = 0,\n\tOneHundredTwentyHz = 1,\n\tAny = 2,\n\tRanked = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EGameplayTagSelectionType","values":{"None":"0","RestrictedOnly":"1","EGameplayTagSelectionType_MAX":"2","Native":"4"},"content":"// Enum /Script/GameplayTags.EGameplayTagSelectionType\nenum class EGameplayTagSelectionType : uint8_t\n{\n\tNone = 0,\n\tRestrictedOnly = 1,\n\tEGameplayTagSelectionType_MAX = 2,\n\tNative = 4,\n};"}

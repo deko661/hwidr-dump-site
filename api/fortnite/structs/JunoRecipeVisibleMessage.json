@@ -1,0 +1,1 @@
+{"name":"JunoRecipeVisibleMessage","parent":"","size":"0x10","members":{"VisibleRecipes":{"type":"struct TArray<struct FJunoRecipeMessageData>","offset":"0x0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UGridPathFollowingComponent","parent":"UPathFollowingComponent","size":"0x358","members":{"pad_154":{"type":"uint8_t","offset":"0x154"},"GridManager":{"type":"class UNavLocalGridManager*","offset":"0x328"},"pad_330":{"type":"uint8_t","offset":"0x330"}},"functions":{}}

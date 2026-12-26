@@ -1,0 +1,1 @@
+{"name":"EFortSupportBonusType","values":{"Normal":"0","Max_None":"1","LowerToMatch":"2","Midpoint":"3"},"content":"// Enum /Script/FortniteGame.EFortSupportBonusType\nenum class EFortSupportBonusType : uint8_t\n{\n\tNormal = 0,\n\tMax_None = 1,\n\tLowerToMatch = 2,\n\tMidpoint = 3,\n};"}

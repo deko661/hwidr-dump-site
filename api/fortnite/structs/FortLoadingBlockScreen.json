@@ -1,0 +1,1 @@
+{"name":"FortLoadingBlockScreen","parent":"","size":"0x530","members":{"LoadingProgressBar":{"type":"struct FProgressBarStyle","offset":"0x0"},"LoadingProgressBarPadding":{"type":"struct FMargin","offset":"0x230"},"LoadingTextStyle":{"type":"struct FTextBlockStyle","offset":"0x240"},"LoadingTextPadding":{"type":"struct FMargin","offset":"0x520"}},"functions":{}}

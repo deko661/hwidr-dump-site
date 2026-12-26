@@ -1,0 +1,1 @@
+{"name":"UFortConditionalTransitionComponent","parent":"UConditionalTransitionComponent","size":"0x198","members":{"pad_15c":{"type":"uint8_t","offset":"0x15c"},"bBypassZonePhaseCheck":{"type":"bool","offset":"0x160"},"pad_161":{"type":"uint8_t","offset":"0x161"}},"functions":{}}

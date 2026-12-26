@@ -1,0 +1,1 @@
+{"name":"FortExtractionSpriteExtractedSpriteEvent","parent":"","size":"0x88","members":{"SpriteLevel_25_EA80291D49EA5B7D01B26191571D7643":{"type":"int32_t","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"SpriteData_27_9C28D1944E1D7D85A849E48BFD28032F":{"type":"struct FFortExtractableSpriteData","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"TargetWeightModifier","parent":"","size":"0x70","members":{"TargetTagQuery":{"type":"struct FGameplayTagQuery","offset":"0x0"},"Value":{"type":"struct FScalableFloat","offset":"0x48"}},"functions":{}}

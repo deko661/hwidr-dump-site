@@ -1,0 +1,1 @@
+{"name":"UFortGameplayAbilityAthena_PeriodicItemGrant","parent":"UFortGameplayAbility","size":"0xb68","members":{"ItemsToGrant":{"type":"uint8_t>","offset":"0xb40"},"ActiveTimers":{"type":"struct TArray<struct FTimerHandle>","offset":"0xb50"},"OwnerControllerCachedValue":{"type":"class AFortPlayerController*","offset":"0xb60"}},"functions":{}}

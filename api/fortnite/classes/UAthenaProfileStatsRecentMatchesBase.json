@@ -1,0 +1,1 @@
+{"name":"UAthenaProfileStatsRecentMatchesBase","parent":"UCommonActivatablePanelLegacy","size":"0x5a0","members":{"pad_4cb":{"type":"uint8_t","offset":"0x4cb"},"RecentMatches":{"type":"struct TArray<class UAthenaMatchStatView*>","offset":"0x560"},"pad_570":{"type":"uint8_t","offset":"0x570"}},"functions":{}}

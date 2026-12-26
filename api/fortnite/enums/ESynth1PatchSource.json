@@ -1,0 +1,1 @@
+{"name":"ESynth1PatchSource","values":{"LFO1":"0","Envelope":"1","Count":"2","OnePole":"4","Ladder":"5"},"content":"// Enum /Script/Synthesis.ESynth1PatchSource\nenum class ESynth1PatchSource : uint8_t\n{\n\tLFO1 = 0,\n\tEnvelope = 1,\n\tCount = 2,\n\tOnePole = 4,\n\tLadder = 5,\n};"}

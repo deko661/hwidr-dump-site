@@ -1,0 +1,1 @@
+{"name":"F_AnimInstanceStateMachines","parent":"","size":"0x18","members":{"AnimInstanceNameHash":{"type":"std::int32_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"StateMachines":{"type":"TArray<void>","offset":"0x8"}},"functions":{}}

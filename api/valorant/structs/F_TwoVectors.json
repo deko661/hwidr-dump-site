@@ -1,0 +1,1 @@
+{"name":"F_TwoVectors","parent":"","size":"0x30","members":{"v1":{"type":"std::uint8_t","offset":"0x0"},"v2":{"type":"std::uint8_t","offset":"0x18"}},"functions":{}}

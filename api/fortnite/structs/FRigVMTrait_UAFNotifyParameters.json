@@ -1,0 +1,1 @@
+{"name":"FRigVMTrait_UAFNotifyParameters","parent":"FRigVMTrait","size":"0x48","members":{"NotifyClass":{"type":"uint8_t","offset":"0x18"},"Parameters":{"type":"struct TArray<struct FUAFNotifyParameterInfo>","offset":"0x38"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EAthenaAITelemetryEventType","values":{"Spawn":"0","EAthenaAITelemetryEventType_MAX":"1","Occluder":"2"},"content":"// Enum /Script/FortniteAI.EAthenaAITelemetryEventType\nenum class EAthenaAITelemetryEventType : uint8_t\n{\n\tSpawn = 0,\n\tEAthenaAITelemetryEventType_MAX = 1,\n\tOccluder = 2,\n};"}

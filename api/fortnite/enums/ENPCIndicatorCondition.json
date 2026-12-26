@@ -1,0 +1,1 @@
+{"name":"ENPCIndicatorCondition","values":{"Never":"0","Hostiles":"1","ENPCIndicatorCondition_MAX":"2"},"content":"// Enum /Script/VerseFortniteAI.ENPCIndicatorCondition\nenum class ENPCIndicatorCondition : uint8_t\n{\n\tNever = 0,\n\tHostiles = 1,\n\tENPCIndicatorCondition_MAX = 2,\n};"}

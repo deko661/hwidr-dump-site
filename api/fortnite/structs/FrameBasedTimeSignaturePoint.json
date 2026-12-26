@@ -1,0 +1,1 @@
+{"name":"FrameBasedTimeSignaturePoint","parent":"","size":"0x18","members":{"TimeSignature":{"type":"struct FFrameBasedTimeSignature","offset":"0x0"},"OnBar":{"type":"int32_t","offset":"0x4"},"OnTick":{"type":"int32_t","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"},"OnFrame":{"type":"double","offset":"0x10"}},"functions":{}}

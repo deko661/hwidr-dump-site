@@ -1,0 +1,1 @@
+{"name":"FDelMarVerbMessage_LapComplete","parent":"FDelMarVerbMessageBase","size":"0x150","members":{"LapCompleteTime":{"type":"double","offset":"0x140"},"LapCount":{"type":"uint8_t","offset":"0x148"},"LapPlacement":{"type":"uint8_t","offset":"0x149"},"pad_14a":{"type":"uint8_t","offset":"0x14a"}},"functions":{}}

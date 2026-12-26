@@ -1,0 +1,1 @@
+{"name":"FSproutItemToConsumeConfiguration","parent":"FSproutItemBaseConfiguration","size":"0x70","members":{"MinCount":{"type":"int32_t","offset":"0x18"},"pad_1c":{"type":"uint8_t","offset":"0x1c"},"ItemTagsQuery":{"type":"struct FGameplayTagQuery","offset":"0x20"},"bMustBeHandheldItem":{"type":"bool","offset":"0x68"},"pad_69":{"type":"uint8_t","offset":"0x69"}},"functions":{}}

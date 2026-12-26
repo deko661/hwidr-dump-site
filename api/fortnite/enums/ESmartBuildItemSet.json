@@ -1,0 +1,1 @@
+{"name":"ESmartBuildItemSet","values":{"SecondaryWall":"0","BoxBridge":"1","Immediate":"2","ESmartBuildPlacementTiming_MAX":"3"},"content":"// Enum /Script/FortniteGame.ESmartBuildItemSet\nenum class ESmartBuildItemSet : uint8_t\n{\n\tSecondaryWall = 0,\n\tBoxBridge = 1,\n\tImmediate = 2,\n\tESmartBuildPlacementTiming_MAX = 3,\n};"}

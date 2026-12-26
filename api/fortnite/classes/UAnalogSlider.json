@@ -1,0 +1,1 @@
+{"name":"UAnalogSlider","parent":"USlider","size":"0x670","members":{"pad_640":{"type":"uint8_t","offset":"0x640"},"OnAnalogCapture":{"type":"struct FMulticastScriptDelegate","offset":"0x650"},"pad_660":{"type":"uint8_t","offset":"0x660"}},"functions":{}}

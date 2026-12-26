@@ -1,0 +1,1 @@
+{"name":"AnimSetMeshLinkup","parent":"","size":"0x10","members":{"BoneToTrackTable":{"type":"struct TArray<int32_t>","offset":"0x0"}},"functions":{}}

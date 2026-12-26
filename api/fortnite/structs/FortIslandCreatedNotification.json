@@ -1,0 +1,1 @@
+{"name":"FortIslandCreatedNotification","parent":"","size":"0x20","members":{"PlotID":{"type":"class FString","offset":"0x0"},"PurgedIslands":{"type":"struct TArray<struct FFortIslandCreatedNotification_PurgedIsland>","offset":"0x10"}},"functions":{}}

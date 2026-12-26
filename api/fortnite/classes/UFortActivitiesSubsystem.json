@@ -1,0 +1,1 @@
+{"name":"UFortActivitiesSubsystem","parent":"UGameInstanceSubsystem","size":"0x80","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"OnGameActivityRequested":{"type":"struct FMulticastScriptDelegate","offset":"0x48"},"PlaylistToActivityMap":{"type":"struct TArray<struct FPlaylistToActivityMapping>","offset":"0x58"},"pad_68":{"type":"uint8_t","offset":"0x68"}},"functions":{}}

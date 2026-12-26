@@ -1,0 +1,1 @@
+{"name":"UFortMenuLocationConfigBase","parent":"UObject","size":"0x78","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Title":{"type":"class FText","offset":"0x28"},"Icon":{"type":"uint8_t","offset":"0x38"},"Color":{"type":"uint8_t","offset":"0x60"},"Tag":{"type":"struct FName","offset":"0x74"}},"functions":{}}

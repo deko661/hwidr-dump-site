@@ -1,0 +1,1 @@
+{"name":"FContentDownloadReplayResolvedContentInfo","parent":"FContentDownloadReplayBaseInfo","size":"0x40","members":{"pad_2":{"type":"uint8_t","offset":"0x2"},"ResolvedContent":{"type":"struct FVkResolvedContent","offset":"0x8"}},"functions":{}}

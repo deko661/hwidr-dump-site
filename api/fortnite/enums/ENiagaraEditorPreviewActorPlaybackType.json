@@ -1,0 +1,1 @@
+{"name":"ENiagaraEditorPreviewActorPlaybackType","values":{"Once":"0","PingPong":"1","None":"2","Blueprint":"3"},"content":"// Enum /Script/Niagara.ENiagaraEditorPreviewActorPlaybackType\nenum class ENiagaraEditorPreviewActorPlaybackType : uint8_t\n{\n\tOnce = 0,\n\tPingPong = 1,\n\tNone = 2,\n\tBlueprint = 3,\n};"}

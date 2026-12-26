@@ -1,0 +1,1 @@
+{"name":"FPlayerDancePartySample","parent":"FBaseSample","size":"0x50","members":{"DancePartyInfo":{"type":"struct FUnicornDancePartyInfo","offset":"0x28"}},"functions":{}}

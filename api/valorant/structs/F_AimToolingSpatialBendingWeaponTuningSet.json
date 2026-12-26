@@ -1,0 +1,1 @@
+{"name":"F_AimToolingSpatialBendingWeaponTuningSet","parent":"","size":"0x8","members":{"SpatialBendingExponent":{"type":"float","offset":"0x0"},"SpatialBendingMovePenaltyScale":{"type":"float","offset":"0x4"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FFortReplicatedDataState","parent":"FFastArraySerializerItem","size":"0x28","members":{"pad_c":{"type":"uint8_t","offset":"0xc"},"Data":{"type":"struct FInstancedStruct","offset":"0x10"},"Context":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x20"}},"functions":{}}

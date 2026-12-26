@@ -1,0 +1,1 @@
+{"name":"UBlackboardKeyType_Vector","parent":"UBlackboardKeyType","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"DefaultValue":{"type":"struct FVector","offset":"0x30"},"bUseDefaultValue":{"type":"bool","offset":"0x48"},"pad_49":{"type":"uint8_t","offset":"0x49"}},"functions":{}}

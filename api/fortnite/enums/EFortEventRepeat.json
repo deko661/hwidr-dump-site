@@ -1,0 +1,1 @@
+{"name":"EFortEventRepeat","values":{"EFER_Inactive":"0","EFER_OncePerPlayer":"1","EFER_OncePerMap":"2","PublicAlias":"4","Deprecated":"5"},"content":"// Enum /Script/FortniteGame.EFortEventRepeat\nenum class EFortEventRepeat : uint8_t\n{\n\tEFER_Inactive = 0,\n\tEFER_OncePerPlayer = 1,\n\tEFER_OncePerMap = 2,\n\tPublicAlias = 4,\n\tDeprecated = 5,\n};"}

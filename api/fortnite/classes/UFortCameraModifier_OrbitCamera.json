@@ -1,0 +1,1 @@
+{"name":"UFortCameraModifier_OrbitCamera","parent":"UFortCameraModifier_Base","size":"0xc0","members":{"pad_44":{"type":"uint8_t","offset":"0x44"},"ReturnInterpSpeed":{"type":"struct FScalableFloat","offset":"0x48"},"CollisionProbeRadius":{"type":"struct FScalableFloat","offset":"0x70"},"pad_98":{"type":"uint8_t","offset":"0x98"}},"functions":{}}

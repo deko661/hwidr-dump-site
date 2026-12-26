@@ -1,0 +1,1 @@
+{"name":"MLDeformerMaskInfo","parent":"","size":"0x18","members":{"BoneNames":{"type":"struct TArray<struct FName>","offset":"0x0"},"MaskMode":{"type":"enum class EMLDeformerMaskingMode","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"},"VertexAttributeName":{"type":"struct FName","offset":"0x14"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EValkyrieProjectReferenceDescriptorFileVersion","values":{"Invalid":"0","AddLinkCode":"1","Latest":"2"},"content":"// Enum /Script/VkEngineTypes.EValkyrieProjectReferenceDescriptorFileVersion\nenum class EValkyrieProjectReferenceDescriptorFileVersion : uint8_t\n{\n\tInvalid = 0,\n\tAddLinkCode = 1,\n\tLatest = 2,\n};"}

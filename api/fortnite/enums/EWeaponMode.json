@@ -1,0 +1,1 @@
+{"name":"EWeaponMode","values":{"None":"0","SingleHanded":"1","Glider":"2","AttachBone":"4","MainHand":"5"},"content":"// Enum /Script/ProximityIKOp.EWeaponMode\nenum class EWeaponMode : uint8_t\n{\n\tNone = 0,\n\tSingleHanded = 1,\n\tGlider = 2,\n\tAttachBone = 4,\n\tMainHand = 5,\n};"}

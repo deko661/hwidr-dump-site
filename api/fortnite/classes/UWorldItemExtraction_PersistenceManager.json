@@ -1,0 +1,1 @@
+{"name":"UWorldItemExtraction_PersistenceManager","parent":"UExtractionCorePersistenceManager","size":"0x90","members":{"pad_40":{"type":"uint8_t","offset":"0x40"},"MagpieModuleProviderClass":{"type":"class UObject*","offset":"0x70"},"EntitlementContextTag":{"type":"struct FGameplayTag","offset":"0x78"},"pad_7c":{"type":"uint8_t","offset":"0x7c"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortUIDownloadType","values":{"NoDownload":"0","PreparingDownload":"1","EFortUIDownloadType_MAX":"2"},"content":"// Enum /Script/FortniteUI.EFortUIDownloadType\nenum class EFortUIDownloadType : uint8_t\n{\n\tNoDownload = 0,\n\tPreparingDownload = 1,\n\tEFortUIDownloadType_MAX = 2,\n};"}

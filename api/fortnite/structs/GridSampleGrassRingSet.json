@@ -1,0 +1,1 @@
+{"name":"GridSampleGrassRingSet","parent":"","size":"0x70","members":{"Rings":{"type":"struct TArray<struct FGridSampleGrassRing>","offset":"0x0"},"QualitySettings":{"type":"struct FGridSampleGrassQualitySettings","offset":"0x10"}},"functions":{}}

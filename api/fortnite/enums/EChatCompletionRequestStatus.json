@@ -1,0 +1,1 @@
+{"name":"EChatCompletionRequestStatus","values":{"Success":"0","Failed":"1","Text":"2","EChatCompletionResponseFormat_MAX":"3"},"content":"// Enum /Script/ChatCompletion.EChatCompletionRequestStatus\nenum class EChatCompletionRequestStatus : uint8_t\n{\n\tSuccess = 0,\n\tFailed = 1,\n\tText = 2,\n\tEChatCompletionResponseFormat_MAX = 3,\n};"}

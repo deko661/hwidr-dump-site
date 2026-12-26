@@ -1,0 +1,1 @@
+{"name":"LockedQuestOverrideData","parent":"","size":"0x40","members":{"DisplayText":{"type":"class FText","offset":"0x0"},"CategoryName":{"type":"class FText","offset":"0x10"},"DisplayIcon":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x20"}},"functions":{}}

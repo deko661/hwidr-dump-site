@@ -1,0 +1,1 @@
+{"name":"UFortOptionalBundlesInstallWidget","parent":"UUserWidget","size":"0x320","members":{"pad_2f0":{"type":"uint8_t","offset":"0x2f0"},"ProgressRefreshRate":{"type":"float","offset":"0x308"},"pad_30c":{"type":"uint8_t","offset":"0x30c"}},"functions":{}}

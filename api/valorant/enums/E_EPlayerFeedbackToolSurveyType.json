@@ -1,0 +1,1 @@
+{"name":"E_EPlayerFeedbackToolSurveyType","values":{"FIRST_PARTY":"0","THIRD_PARTY":"1","EPlayerFeedbackToolSurveyType_MAX":"2"},"content":"// Object index 14556\n    enum class E_EPlayerFeedbackToolSurveyType : std::uint8_t\n    {\n        FIRST_PARTY = 0,\n        THIRD_PARTY = 1,\n        EPlayerFeedbackToolSurveyType_MAX = 2,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"FortDownloadContextSettings","parent":"","size":"0x40","members":{"PriorityConfig":{"type":"struct FFortDownloadPriorityConfiguration","offset":"0x0"},"PinCompletedDownloadsUntil":{"type":"enum class EFortDownloadPinUntil","offset":"0x38"},"pad_39":{"type":"uint8_t","offset":"0x39"}},"functions":{}}

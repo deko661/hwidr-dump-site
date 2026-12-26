@@ -1,0 +1,1 @@
+{"name":"LACombatLethalityWeaponSpecialization","parent":"","size":"0x240","members":{"Tags":{"type":"struct FGameplayTagContainer","offset":"0x0"},"Override":{"type":"struct FLACombatLethalityProfile","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FAdvancePhysicsSolversDataflowNode","parent":"FDataflowSimulationNode","size":"0x108","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"SimulationTime":{"type":"struct FDataflowSimulationTime","offset":"0xe8"},"pad_f4":{"type":"uint8_t","offset":"0xf4"},"PhysicsSolvers":{"type":"struct TArray<struct FDataflowSimulationProperty>","offset":"0xf8"}},"functions":{}}

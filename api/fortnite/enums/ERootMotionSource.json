@@ -1,0 +1,1 @@
+{"name":"ERootMotionSource","values":{"CopyFromSourceRoot":"0","ERootMotionSource_MAX":"1","ComponentOrigin":"2"},"content":"// Enum /Script/IKRig.ERootMotionSource\nenum class ERootMotionSource : uint8_t\n{\n\tCopyFromSourceRoot = 0,\n\tERootMotionSource_MAX = 1,\n\tComponentOrigin = 2,\n};"}

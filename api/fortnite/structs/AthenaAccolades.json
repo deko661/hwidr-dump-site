@@ -1,0 +1,1 @@
+{"name":"AthenaAccolades","parent":"","size":"0x20","members":{"AccoladeDef":{"type":"class UFortAccoladeItemDefinition*","offset":"0x0"},"TemplateId":{"type":"class FString","offset":"0x8"},"Count":{"type":"int32_t","offset":"0x18"},"pad_1c":{"type":"uint8_t","offset":"0x1c"}},"functions":{}}

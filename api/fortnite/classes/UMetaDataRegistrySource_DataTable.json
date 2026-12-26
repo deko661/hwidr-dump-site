@@ -1,0 +1,1 @@
+{"name":"UMetaDataRegistrySource_DataTable","parent":"UMetaDataRegistrySource","size":"0xd8","members":{"pad_a0":{"type":"uint8_t","offset":"0xa0"},"CreatedSource":{"type":"class UDataRegistrySource_DataTable*","offset":"0xc8"},"TableRules":{"type":"struct FDataRegistrySource_DataTableRules","offset":"0xd0"}},"functions":{}}

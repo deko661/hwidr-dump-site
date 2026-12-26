@@ -1,0 +1,1 @@
+{"name":"EVectorNoiseFunction","values":{"VNF_CellnoiseALU":"0","VNF_GradientALU":"1","VNF_VoronoiALU":"2","EVRTA_TextTop":"4","EVRTA_TextBottom":"5"},"content":"// Enum /Script/Engine.EVectorNoiseFunction\nenum class EVectorNoiseFunction : uint8_t\n{\n\tVNF_CellnoiseALU = 0,\n\tVNF_GradientALU = 1,\n\tVNF_VoronoiALU = 2,\n\tEVRTA_TextTop = 4,\n\tEVRTA_TextBottom = 5,\n};"}

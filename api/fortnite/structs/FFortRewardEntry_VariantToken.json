@@ -1,0 +1,1 @@
+{"name":"FFortRewardEntry_VariantToken","parent":"FFortRewardEntry","size":"0x30","members":{"pad_9":{"type":"uint8_t","offset":"0x9"},"VariantTokenDefinition":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x10"}},"functions":{}}

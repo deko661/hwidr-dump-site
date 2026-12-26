@@ -1,0 +1,1 @@
+{"name":"ERevolvePropertiesQuadSplit","values":{"Uniform":"0","ERevolvePropertiesQuadSplit_MAX":"1","Original":"2"},"content":"// Enum /Script/MeshModelingTools.ERevolvePropertiesQuadSplit\nenum class ERevolvePropertiesQuadSplit : uint8_t\n{\n\tUniform = 0,\n\tERevolvePropertiesQuadSplit_MAX = 1,\n\tOriginal = 2,\n};"}

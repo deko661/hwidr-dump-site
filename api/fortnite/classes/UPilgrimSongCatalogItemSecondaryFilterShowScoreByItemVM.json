@@ -1,0 +1,1 @@
+{"name":"UPilgrimSongCatalogItemSecondaryFilterShowScoreByItemVM","parent":"UPilgrimSongCatalogItemSecondaryFilterVM","size":"0xd0","members":{"pad_80":{"type":"uint8_t","offset":"0x80"},"pad_c1":{"type":"uint8_t","offset":"0xc1"},"IsAllTimeHighscore":{"type":"bool","offset":"0xc0"}},"functions":{}}

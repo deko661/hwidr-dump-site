@@ -1,0 +1,1 @@
+{"name":"BudgetCategoryFilterDetails","parent":"","size":"0x18","members":{"Filter":{"type":"class UBudgetCategoryRequestFilter*","offset":"0x0"},"OptionalRestrictToCategoryIds":{"type":"struct TSet<uint8_t>","offset":"0x8"}},"functions":{}}

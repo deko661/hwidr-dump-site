@@ -1,0 +1,1 @@
+{"name":"FortKatanaPrimaryAttackVariationInfo","parent":"","size":"0x98","members":{"Range":{"type":"struct FScalableFloat","offset":"0x0"},"OffsetFromTarget":{"type":"struct FScalableFloat","offset":"0x28"},"TargetSelectionList":{"type":"struct FFortAbilityTargetSelectionList","offset":"0x50"}},"functions":{}}

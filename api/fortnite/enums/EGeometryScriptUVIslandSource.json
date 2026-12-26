@@ -1,0 +1,1 @@
+{"name":"EGeometryScriptUVIslandSource","values":{"PolyGroups":"0","EGeometryScriptUVIslandSource_MAX":"1","Split":"2"},"content":"// Enum /Script/GeometryScriptingCore.EGeometryScriptUVIslandSource\nenum class EGeometryScriptUVIslandSource : uint8_t\n{\n\tPolyGroups = 0,\n\tEGeometryScriptUVIslandSource_MAX = 1,\n\tSplit = 2,\n};"}

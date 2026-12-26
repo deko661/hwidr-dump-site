@@ -1,0 +1,1 @@
+{"name":"UXpEverywhereReticleWidget","parent":"UFortHUDElementWidget","size":"0x398","members":{"QueuedEvents":{"type":"struct TArray<struct FQueuedReticleXPEvent>","offset":"0x370"},"pad_380":{"type":"uint8_t","offset":"0x380"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EAnimSequenceBoundsQuality","values":{"Conservative":"0","PerPose":"1","RefPose":"2","EAnimSequenceRootMotionMode_MAX":"3"},"content":"// Enum /Script/Engine.EAnimSequenceBoundsQuality\nenum class EAnimSequenceBoundsQuality : uint8_t\n{\n\tConservative = 0,\n\tPerPose = 1,\n\tRefPose = 2,\n\tEAnimSequenceRootMotionMode_MAX = 3,\n};"}

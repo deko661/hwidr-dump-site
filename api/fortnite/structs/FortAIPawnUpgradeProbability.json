@@ -1,0 +1,1 @@
+{"name":"FortAIPawnUpgradeProbability","parent":"","size":"0x58","members":{"TagQuery":{"type":"struct FGameplayTagQuery","offset":"0x0"},"UpgradeProbability":{"type":"struct FCurveTableRowHandle","offset":"0x48"}},"functions":{}}

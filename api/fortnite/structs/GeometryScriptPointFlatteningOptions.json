@@ -1,0 +1,1 @@
+{"name":"GeometryScriptPointFlatteningOptions","parent":"","size":"0x70","members":{"Frame":{"type":"struct FTransform","offset":"0x0"},"DropAxis":{"type":"enum class EGeometryScriptAxis","offset":"0x60"},"pad_61":{"type":"uint8_t","offset":"0x61"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FRigVMFunction_MathVectorClampLength","parent":"FRigVMFunction_MathVectorBase","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Value":{"type":"struct FVector","offset":"0x8"},"MinimumLength":{"type":"float","offset":"0x20"},"MaximumLength":{"type":"float","offset":"0x24"},"Result":{"type":"struct FVector","offset":"0x28"}},"functions":{}}

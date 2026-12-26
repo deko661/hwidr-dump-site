@@ -1,0 +1,1 @@
+{"name":"ESpatialMetricsQuantityValuePreference","values":{"LowerBetter":"0","ESpatialMetricsQuantityValuePreference_MAX":"1","Created":"2"},"content":"// Enum /Script/SpatialMetricsCore.ESpatialMetricsQuantityValuePreference\nenum class ESpatialMetricsQuantityValuePreference : uint8_t\n{\n\tLowerBetter = 0,\n\tESpatialMetricsQuantityValuePreference_MAX = 1,\n\tCreated = 2,\n};"}

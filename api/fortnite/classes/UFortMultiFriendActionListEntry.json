@@ -1,0 +1,1 @@
+{"name":"UFortMultiFriendActionListEntry","parent":"USocialListInteractableEntryBase","size":"0x1660","members":{"Action":{"type":"enum class EMultiFriendAction","offset":"0x1650"},"pad_1651":{"type":"uint8_t","offset":"0x1651"}},"functions":{}}

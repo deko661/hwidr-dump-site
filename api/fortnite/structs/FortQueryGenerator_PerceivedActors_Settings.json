@@ -1,0 +1,1 @@
+{"name":"FortQueryGenerator_PerceivedActors_Settings","parent":"","size":"0x40","members":{"bIgnoreDBNOPawns":{"type":"bool","offset":"0x0"},"bIgnoreSleepingAIs":{"type":"bool","offset":"0x1"},"pad_2":{"type":"uint8_t","offset":"0x2"},"MaxTimeSincePerceived":{"type":"struct FAIDataProviderFloatValue","offset":"0x8"}},"functions":{}}

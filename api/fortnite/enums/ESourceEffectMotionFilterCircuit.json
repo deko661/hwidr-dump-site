@@ -1,0 +1,1 @@
+{"name":"ESourceEffectMotionFilterCircuit","values":{"OnePole":"0","Ladder":"1","ESourceEffectMotionFilterCircuit_MAX":"2","WaitingForQuests":"4"},"content":"// Enum /Script/Synthesis.ESourceEffectMotionFilterCircuit\nenum class ESourceEffectMotionFilterCircuit : uint8_t\n{\n\tOnePole = 0,\n\tLadder = 1,\n\tESourceEffectMotionFilterCircuit_MAX = 2,\n\tWaitingForQuests = 4,\n};"}

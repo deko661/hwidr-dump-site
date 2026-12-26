@@ -1,0 +1,1 @@
+{"name":"FFortItemComponentData_ContextualCharacterFrontendPreview","parent":"FFortItemComponentData","size":"0x10","members":{"ContextualOverrides":{"type":"struct TArray<struct FContextualOnCharacterPreviewOverrides>","offset":"0x0"}},"functions":{}}

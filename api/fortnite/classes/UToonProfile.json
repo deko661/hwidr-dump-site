@@ -1,0 +1,1 @@
+{"name":"UToonProfile","parent":"UObject","size":"0x510","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Settings":{"type":"struct FToonProfileStruct","offset":"0x28"},"Guid":{"type":"struct FGuid","offset":"0x500"}},"functions":{}}

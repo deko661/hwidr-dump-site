@@ -1,0 +1,1 @@
+{"name":"FortMechanicStatPreset","parent":"","size":"0x28","members":{"OverrideData":{"type":"class UFortMovementOverrideData*","offset":"0x0"},"pad_8":{"type":"uint8_t","offset":"0x8"},"BaseHandle":{"type":"struct FDataTableRowHandle","offset":"0x10"},"pad_20":{"type":"uint8_t","offset":"0x20"}},"functions":{}}

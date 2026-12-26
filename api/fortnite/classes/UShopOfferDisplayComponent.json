@@ -1,0 +1,1 @@
+{"name":"UShopOfferDisplayComponent","parent":"UActorComponent","size":"0x110","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"RequiredTimeForActorUnderReticleInSeconds":{"type":"float","offset":"0xbc"},"MaxUIDisplayDistance":{"type":"float","offset":"0xc0"},"pad_c4":{"type":"uint8_t","offset":"0xc4"}},"functions":{}}

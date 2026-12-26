@@ -1,0 +1,1 @@
+{"name":"OptimusLoopTerminalInfo","parent":"","size":"0x18","members":{"Count":{"type":"int32_t","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Bindings":{"type":"struct FOptimusParameterBindingArray","offset":"0x8"}},"functions":{}}

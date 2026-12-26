@@ -1,0 +1,1 @@
+{"name":"UCompanionsQuestHeaderSharedData","parent":"UDataAsset","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"NamedCompanionTextFormat":{"type":"class FText","offset":"0x28"},"NamedCompanionPluralTextFormat":{"type":"class FText","offset":"0x38"}},"functions":{}}

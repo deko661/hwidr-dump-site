@@ -1,0 +1,1 @@
+{"name":"EFortAbilityTargetDataPolicy","values":{"ReplicateToServer":"0","EFortAbilityTargetDataPolicy_MAX":"1","BothTargetingAndCanHit":"2"},"content":"// Enum /Script/FortniteGame.EFortAbilityTargetDataPolicy\nenum class EFortAbilityTargetDataPolicy : uint8_t\n{\n\tReplicateToServer = 0,\n\tEFortAbilityTargetDataPolicy_MAX = 1,\n\tBothTargetingAndCanHit = 2,\n};"}

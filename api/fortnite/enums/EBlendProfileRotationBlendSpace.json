@@ -1,0 +1,1 @@
+{"name":"EBlendProfileRotationBlendSpace","values":{"LocalSpace":"0","RootSpace":"1","WeightFactor":"2","BlendMask":"3"},"content":"// Enum /Script/HierarchyTableAnimationRuntime.EBlendProfileRotationBlendSpace\nenum class EBlendProfileRotationBlendSpace : uint8_t\n{\n\tLocalSpace = 0,\n\tRootSpace = 1,\n\tWeightFactor = 2,\n\tBlendMask = 3,\n};"}

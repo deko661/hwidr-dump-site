@@ -1,0 +1,1 @@
+{"name":"UWaterSplineComponent","parent":"USplineComponent","size":"0x6f0","members":{"pad_6c1":{"type":"uint8_t","offset":"0x6c1"},"WaterSplineDefaults":{"type":"struct FWaterSplineCurveDefaults","offset":"0x6d0"},"PreviousWaterSplineDefaults":{"type":"struct FWaterSplineCurveDefaults","offset":"0x6e0"}},"functions":{}}

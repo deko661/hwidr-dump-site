@@ -1,0 +1,1 @@
+{"name":"PCGGridCellDescriptor","parent":"","size":"0x20","members":{"Descriptor":{"type":"struct FPCGGridDescriptor","offset":"0x0"},"GridCoords":{"type":"struct FIntVector","offset":"0x14"}},"functions":{}}

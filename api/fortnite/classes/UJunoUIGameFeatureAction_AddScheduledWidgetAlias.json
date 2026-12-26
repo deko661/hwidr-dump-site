@@ -1,0 +1,1 @@
+{"name":"UJunoUIGameFeatureAction_AddScheduledWidgetAlias","parent":"UFortUIGameFeatureAction_AddWidgetAlias","size":"0x48","members":{"pad_39":{"type":"uint8_t","offset":"0x39"},"EnabledFeatureRange":{"type":"struct FFortReleaseVersionRange","offset":"0x40"}},"functions":{}}

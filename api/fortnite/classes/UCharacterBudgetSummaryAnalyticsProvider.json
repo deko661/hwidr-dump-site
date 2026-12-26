@@ -1,0 +1,1 @@
+{"name":"UCharacterBudgetSummaryAnalyticsProvider","parent":"UBudgetCategoryAnalyticsProvider","size":"0x80","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"UpdateRenderTimeStatsInterval":{"type":"struct FDynamicallySourcedValue","offset":"0x38"},"pad_68":{"type":"uint8_t","offset":"0x68"}},"functions":{}}

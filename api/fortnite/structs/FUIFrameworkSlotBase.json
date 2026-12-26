@@ -1,0 +1,1 @@
+{"name":"FUIFrameworkSlotBase","parent":"FFastArraySerializerItem","size":"0x28","members":{"pad_c":{"type":"uint8_t","offset":"0xc"},"Widget":{"type":"class UIFrameworkWidget*","offset":"0x10"},"WidgetId":{"type":"struct FUIFrameworkWidgetId","offset":"0x18"},"LocalPreviousWidgetId":{"type":"struct FUIFrameworkWidgetId","offset":"0x20"}},"functions":{}}

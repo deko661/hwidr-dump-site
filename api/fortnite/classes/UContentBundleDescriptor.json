@@ -1,0 +1,1 @@
+{"name":"UContentBundleDescriptor","parent":"UObject","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"DisplayName":{"type":"class FString","offset":"0x28"},"DebugColor":{"type":"struct FColor","offset":"0x38"},"Guid":{"type":"struct FGuid","offset":"0x3c"},"pad_4c":{"type":"uint8_t","offset":"0x4c"}},"functions":{}}

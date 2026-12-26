@@ -1,0 +1,1 @@
+{"name":"DroppingAgentData","parent":"","size":"0x18","members":{"AIController":{"type":"class AAthenaAIController*","offset":"0x0"},"MovementBase":{"type":"class ABuildingActor*","offset":"0x8"},"pad_10":{"type":"uint8_t","offset":"0x10"}},"functions":{}}

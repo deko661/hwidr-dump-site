@@ -1,0 +1,1 @@
+{"name":"UFortSeasonalEventManager","parent":"UObject","size":"0x1a0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"OnActiveEventFlagsChanged":{"type":"struct FMulticastScriptDelegate","offset":"0xb8"},"pad_c8":{"type":"uint8_t","offset":"0xc8"}},"functions":{}}

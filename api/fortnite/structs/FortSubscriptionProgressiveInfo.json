@@ -1,0 +1,1 @@
+{"name":"FortSubscriptionProgressiveInfo","parent":"","size":"0x30","members":{"AcquiredDate":{"type":"struct FDateTime","offset":"0x0"},"Stage":{"type":"int32_t","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"},"NextStageRewardDate":{"type":"struct FDateTime","offset":"0x10"},"pad_18":{"type":"uint8_t","offset":"0x18"}},"functions":{}}

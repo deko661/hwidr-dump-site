@@ -1,0 +1,1 @@
+{"name":"FJunoVerbMessage_GuidedBuildCompleted","parent":"FVerbMessage","size":"0xc8","members":{"pad_60":{"type":"uint8_t","offset":"0x60"},"GuidedBuilding":{"type":"struct FSubjectTagsPair","offset":"0x80"},"BuildContributors":{"type":"struct TArray<struct FSubjectTagsPair>","offset":"0xb8"}},"functions":{}}

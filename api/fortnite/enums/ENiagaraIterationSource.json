@@ -1,0 +1,1 @@
+{"name":"ENiagaraIterationSource","values":{"Particles":"0","DirectSet":"1","Private":"2","ENiagaraParameterAccessLevel_MAX":"3"},"content":"// Enum /Script/NiagaraCore.ENiagaraIterationSource\nenum class ENiagaraIterationSource : uint8_t\n{\n\tParticles = 0,\n\tDirectSet = 1,\n\tPrivate = 2,\n\tENiagaraParameterAccessLevel_MAX = 3,\n};"}

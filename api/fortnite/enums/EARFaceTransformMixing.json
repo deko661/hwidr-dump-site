@@ -1,0 +1,1 @@
+{"name":"EARFaceTransformMixing","values":{"ComponentOnly":"0","ComponentWithTracked":"1","EARFaceTransformMixing_MAX":"2","Undetermined":"4"},"content":"// Enum /Script/AugmentedReality.EARFaceTransformMixing\nenum class EARFaceTransformMixing : uint8_t\n{\n\tComponentOnly = 0,\n\tComponentWithTracked = 1,\n\tEARFaceTransformMixing_MAX = 2,\n\tUndetermined = 4,\n};"}

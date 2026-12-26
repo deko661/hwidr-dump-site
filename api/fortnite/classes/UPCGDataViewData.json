@@ -1,0 +1,1 @@
+{"name":"UPCGDataViewData","parent":"UPCGData","size":"0x78","members":{"pad_40":{"type":"uint8_t","offset":"0x40"},"DataView":{"type":"struct FPCGDataView","offset":"0x48"}},"functions":{}}

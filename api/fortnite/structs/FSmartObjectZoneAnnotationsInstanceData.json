@@ -1,0 +1,1 @@
+{"name":"FSmartObjectZoneAnnotationsInstanceData","parent":"FActorComponentInstanceData","size":"0x78","members":{"SmartObjectAnnotations":{"type":"struct TArray<struct FSmartObjectAnnotationData>","offset":"0x68"}},"functions":{}}

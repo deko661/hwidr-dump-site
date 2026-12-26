@@ -1,0 +1,1 @@
+{"name":"EPoleVectorOption","values":{"Direction":"0","EPoleVectorOption_MAX":"1","MeshQSlim":"2"},"content":"// Enum /Script/FullBodyIK.EPoleVectorOption\nenum class EPoleVectorOption : uint8_t\n{\n\tDirection = 0,\n\tEPoleVectorOption_MAX = 1,\n\tMeshQSlim = 2,\n};"}

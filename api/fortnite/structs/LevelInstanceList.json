@@ -1,0 +1,1 @@
+{"name":"LevelInstanceList","parent":"","size":"0x10","members":{"ElementList":{"type":"struct TArray<struct FLevelInstanceListElement>","offset":"0x0"}},"functions":{}}

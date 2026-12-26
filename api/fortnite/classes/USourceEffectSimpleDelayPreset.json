@@ -1,0 +1,1 @@
+{"name":"USourceEffectSimpleDelayPreset","parent":"USoundEffectSourcePreset","size":"0xc0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Settings":{"type":"struct FSourceEffectSimpleDelaySettings","offset":"0xa8"}},"functions":{}}

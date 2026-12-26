@@ -1,0 +1,1 @@
+{"name":"FDataflowStepFloatSampler","parent":"FDataflowFloatSamplerBase","size":"0x28","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Step":{"type":"float","offset":"0x8"},"ValueA":{"type":"float","offset":"0xc"},"ValueB":{"type":"float","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

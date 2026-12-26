@@ -1,0 +1,1 @@
+{"name":"E_EShapeConstraintBuildType","values":{"UseAsConstraint":"0","BuildConstraint":"1","EShapeConstraintBuildType_MAX":"2"},"content":"// Object index 14539\n    enum class E_EShapeConstraintBuildType : std::uint8_t\n    {\n        UseAsConstraint = 0,\n        BuildConstraint = 1,\n        EShapeConstraintBuildType_MAX = 2,\n    };"}

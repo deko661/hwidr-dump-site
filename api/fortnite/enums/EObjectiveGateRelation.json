@@ -1,0 +1,1 @@
+{"name":"EObjectiveGateRelation","values":{"RequiredOpen":"0","RequiredSame":"1","Substitution":"2"},"content":"// Enum /Script/FortniteGame.EObjectiveGateRelation\nenum class EObjectiveGateRelation : uint8_t\n{\n\tRequiredOpen = 0,\n\tRequiredSame = 1,\n\tSubstitution = 2,\n};"}

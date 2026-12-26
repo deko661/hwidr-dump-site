@@ -1,0 +1,1 @@
+{"name":"FJunoRewardInfo","parent":"FJunoRewardItem","size":"0x68","members":{"Name":{"type":"class FText","offset":"0x28"},"Icon":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x38"},"pad_58":{"type":"uint8_t","offset":"0x58"}},"functions":{}}

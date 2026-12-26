@@ -1,0 +1,1 @@
+{"name":"SproutDollHouseWordKitConfiguration","parent":"","size":"0x28","members":{"Identifier":{"type":"struct FGameplayTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"BasePrompt":{"type":"class FText","offset":"0x8"},"OptionsBlocks":{"type":"struct TArray<struct FSproutDollHouseWordKitOptionsBlock>","offset":"0x18"}},"functions":{}}

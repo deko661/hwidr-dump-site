@@ -1,0 +1,1 @@
+{"name":"EFortProjectileDetachReason","values":{"HostDied":"0","Ejected":"1","Never":"2","OnlyInThirdPerson":"3"},"content":"// Enum /Script/FortniteGame.EFortProjectileDetachReason\nenum class EFortProjectileDetachReason : uint8_t\n{\n\tHostDied = 0,\n\tEjected = 1,\n\tNever = 2,\n\tOnlyInThirdPerson = 3,\n};"}

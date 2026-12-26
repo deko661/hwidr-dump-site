@@ -1,0 +1,1 @@
+{"name":"GrappleWeaponLedgeConfig","parent":"","size":"0x78","members":{"VerticalSurfaceThreshold":{"type":"struct FScalableFloat","offset":"0x0"},"LedgeHeightCapsuleMultiplier":{"type":"struct FScalableFloat","offset":"0x28"},"ShouldTreatWalkableSurfaceAsLedge":{"type":"struct FScalableFloat","offset":"0x50"}},"functions":{}}

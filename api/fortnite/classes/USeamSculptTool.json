@@ -1,0 +1,1 @@
+{"name":"USeamSculptTool","parent":"UDynamicMeshBrushTool","size":"0x4b0","members":{"pad_2c0":{"type":"uint8_t","offset":"0x2c0"},"Settings":{"type":"class USeamSculptToolProperties*","offset":"0x3b0"},"PreviewGeom":{"type":"class UPreviewGeometry*","offset":"0x3b8"},"pad_3c0":{"type":"uint8_t","offset":"0x3c0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortMantisTechniqueRootMotionType","values":{"None":"2","HoldPosition":"1","StaticRotation":"3"},"content":"// Enum /Script/MantisRuntime.EFortMantisTechniqueRootMotionType\nenum class EFortMantisTechniqueRootMotionType : uint8_t\n{\n\tNone = 0,\n\tHoldPosition = 1,\n\tNone = 2,\n\tStaticRotation = 3,\n};"}

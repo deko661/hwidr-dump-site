@@ -1,0 +1,1 @@
+{"name":"PawnGoalSelectionTableEntry","parent":"","size":"0x70","members":{"RequiredGameplayTags":{"type":"struct FGameplayTagContainer","offset":"0x0"},"PawnGoalSelectionCriteria":{"type":"struct FPawnGoalSelectionCriteria","offset":"0x20"}},"functions":{}}

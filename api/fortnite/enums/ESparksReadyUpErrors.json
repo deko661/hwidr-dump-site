@@ -1,0 +1,1 @@
+{"name":"ESparksReadyUpErrors","values":{"YouMustSelectGameModeFirst":"0","ESparksReadyUpErrors_MAX":"1","InNormalWorld":"2"},"content":"// Enum /Script/SparksReadyUpErrors.ESparksReadyUpErrors\nenum class ESparksReadyUpErrors : uint8_t\n{\n\tYouMustSelectGameModeFirst = 0,\n\tESparksReadyUpErrors_MAX = 1,\n\tInNormalWorld = 2,\n};"}

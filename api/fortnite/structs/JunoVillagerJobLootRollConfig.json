@@ -1,0 +1,1 @@
+{"name":"JunoVillagerJobLootRollConfig","parent":"","size":"0x50","members":{"Condition":{"type":"struct FWorldConditionQueryDefinition","offset":"0x0"},"NumRolls":{"type":"int32_t","offset":"0x28"},"pad_2c":{"type":"uint8_t","offset":"0x2c"},"LootTable":{"type":"struct FDataRegistryOrTableRow","offset":"0x30"}},"functions":{}}

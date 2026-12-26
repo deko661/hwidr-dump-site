@@ -1,0 +1,1 @@
+{"name":"UPFWExtension_SaveFramework_ServiceDataRootArea","parent":"UPersistenceFrameworkServiceDataRootArea","size":"0x90","members":{"pad_61":{"type":"uint8_t","offset":"0x61"}},"functions":{}}

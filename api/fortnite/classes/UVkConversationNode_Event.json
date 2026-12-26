@@ -1,0 +1,1 @@
+{"name":"UVkConversationNode_Event","parent":"UFortConversationTaskNode","size":"0x178","members":{"EventNumber":{"type":"int32_t","offset":"0x170"},"pad_174":{"type":"uint8_t","offset":"0x174"}},"functions":{}}

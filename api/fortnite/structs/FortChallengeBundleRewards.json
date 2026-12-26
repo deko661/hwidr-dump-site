@@ -1,0 +1,1 @@
+{"name":"FortChallengeBundleRewards","parent":"","size":"0x18","members":{"CompletionCount":{"type":"int32_t","offset":"0x0"},"bBundlePrestige":{"type":"bool","offset":"0x4"},"pad_5":{"type":"uint8_t","offset":"0x5"},"Rewards":{"type":"struct TArray<struct FAthenaRewardItemReference>","offset":"0x8"}},"functions":{}}

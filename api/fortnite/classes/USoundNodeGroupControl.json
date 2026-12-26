@@ -1,0 +1,1 @@
+{"name":"USoundNodeGroupControl","parent":"USoundNode","size":"0x58","members":{"pad_38":{"type":"uint8_t","offset":"0x38"},"GroupSizes":{"type":"struct TArray<int32_t>","offset":"0x48"}},"functions":{}}

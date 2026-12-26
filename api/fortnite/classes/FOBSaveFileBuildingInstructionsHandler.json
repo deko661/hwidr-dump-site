@@ -1,0 +1,1 @@
+{"name":"FOBSaveFileBuildingInstructionsHandler","parent":"AFortSaveFileBuildingInstructionsHandler","size":"0x428","members":{"pad_398":{"type":"uint8_t","offset":"0x398"},"BuildingPieceConstructionTime":{"type":"float","offset":"0x420"},"pad_424":{"type":"uint8_t","offset":"0x424"}},"functions":{}}

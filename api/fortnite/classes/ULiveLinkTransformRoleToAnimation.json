@@ -1,0 +1,1 @@
+{"name":"ULiveLinkTransformRoleToAnimation","parent":"ULiveLinkFrameTranslator","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"OutputBoneName":{"type":"struct FName","offset":"0x28"},"pad_2c":{"type":"uint8_t","offset":"0x2c"}},"functions":{}}

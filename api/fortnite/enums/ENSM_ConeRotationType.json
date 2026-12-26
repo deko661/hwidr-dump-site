@@ -1,0 +1,1 @@
+{"name":"ENSM_ConeRotationType","values":{"Rotation":"0","ENSM_MAX":"1","Inner":"2"},"content":"// Enum /Script/Niagara.ENSM_ConeRotationType\nenum class ENSM_ConeRotationType : uint8_t\n{\n\tRotation = 0,\n\tENSM_MAX = 1,\n\tInner = 2,\n};"}

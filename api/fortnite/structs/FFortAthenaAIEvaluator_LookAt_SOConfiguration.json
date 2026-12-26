@@ -1,0 +1,1 @@
+{"name":"FFortAthenaAIEvaluator_LookAt_SOConfiguration","parent":"FFortAthenaAIEvaluator_LookAt_AbstractConfiguration","size":"0x48","members":{"Max2DDistance":{"type":"float","offset":"0x40"},"MaxZDistance":{"type":"float","offset":"0x44"}},"functions":{}}

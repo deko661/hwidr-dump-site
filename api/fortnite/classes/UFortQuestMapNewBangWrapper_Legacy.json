@@ -1,0 +1,1 @@
+{"name":"UFortQuestMapNewBangWrapper_Legacy","parent":"UFortBangWrapper_NUI","size":"0x358","members":{"Switcher_Bangs":{"type":"class UCommonWidgetSwitcherLegacy*","offset":"0x348"},"pad_350":{"type":"uint8_t","offset":"0x350"}},"functions":{}}

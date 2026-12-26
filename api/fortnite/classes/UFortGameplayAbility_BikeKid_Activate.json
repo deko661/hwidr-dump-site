@@ -1,0 +1,1 @@
+{"name":"UFortGameplayAbility_BikeKid_Activate","parent":"UFortGameplayAbility","size":"0xb68","members":{"RCActorClass":{"type":"class AFortBikeKid*","offset":"0xb40"},"SpawnOffset":{"type":"struct FVector","offset":"0xb48"},"ForwardObstructionCheckDistance":{"type":"float","offset":"0xb60"},"pad_b64":{"type":"uint8_t","offset":"0xb64"}},"functions":{}}

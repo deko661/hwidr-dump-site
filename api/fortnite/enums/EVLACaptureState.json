@@ -1,0 +1,1 @@
+{"name":"EVLACaptureState","values":{"Idle":"0","Stopping":"1","Default":"2","HighQuality":"3"},"content":"// Enum /Script/VLACaptureRuntime.EVLACaptureState\nenum class EVLACaptureState : uint8_t\n{\n\tIdle = 0,\n\tStopping = 1,\n\tDefault = 2,\n\tHighQuality = 3,\n};"}

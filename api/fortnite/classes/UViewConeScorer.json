@@ -1,0 +1,1 @@
+{"name":"UViewConeScorer","parent":"UBudgetCategoryScorer","size":"0x70","members":{"pad_2c":{"type":"uint8_t","offset":"0x2c"},"ConeFullAngleDegrees":{"type":"struct FDynamicallySourcedValue","offset":"0x30"},"pad_60":{"type":"uint8_t","offset":"0x60"}},"functions":{}}

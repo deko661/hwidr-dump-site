@@ -1,0 +1,1 @@
+{"name":"BlendSpaceData","parent":"","size":"0x20","members":{"Segments":{"type":"struct TArray<struct FBlendSpaceSegment>","offset":"0x0"},"Triangles":{"type":"struct TArray<struct FBlendSpaceTriangle>","offset":"0x10"}},"functions":{}}

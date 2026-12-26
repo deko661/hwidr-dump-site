@@ -1,0 +1,1 @@
+{"name":"UInputDeviceTriggerResistanceProperty","parent":"UInputDeviceTriggerEffect","size":"0x78","members":{"pad_32":{"type":"uint8_t","offset":"0x32"},"TriggerData":{"type":"struct FDeviceTriggerTriggerResistanceData","offset":"0x40"},"DeviceOverrideData":{"type":"uint8_t>","offset":"0x50"},"pad_60":{"type":"uint8_t","offset":"0x60"}},"functions":{}}

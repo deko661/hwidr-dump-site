@@ -1,0 +1,1 @@
+{"name":"UFortIntelBrief","parent":"UFortItemTransactionBrief","size":"0x360","members":{"TextTemplate":{"type":"class FText","offset":"0x348"},"Text_Objective":{"type":"class UCommonRichTextBlock*","offset":"0x358"}},"functions":{}}

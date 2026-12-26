@@ -1,0 +1,1 @@
+{"name":"UJamDeckIndicatorBase","parent":"UFortActorIndicatorWidget","size":"0x4d8","members":{"pad_4b8":{"type":"uint8_t","offset":"0x4b8"}},"functions":{}}

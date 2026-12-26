@@ -1,0 +1,1 @@
+{"name":"EMeshBoundaryConstraint","values":{"Fixed":"15","Free":"5","Connected":"1","EMeshGroupPaintBrushAreaType_MAX":"16"},"content":"// Enum /Script/MeshModelingTools.EMeshBoundaryConstraint\nenum class EMeshBoundaryConstraint : uint8_t\n{\n\tFixed = 15,\n\tFree = 5,\n\tConnected = 1,\n\tEMeshGroupPaintBrushAreaType_MAX = 16,\n};"}

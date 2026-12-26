@@ -1,0 +1,1 @@
+{"name":"AnimatedBoneAttribute","parent":"","size":"0x98","members":{"Identifier":{"type":"struct FAnimationAttributeIdentifier","offset":"0x0"},"Curve":{"type":"struct FAttributeCurve","offset":"0x30"}},"functions":{}}

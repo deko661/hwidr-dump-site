@@ -1,0 +1,1 @@
+{"name":"FInputAliasInhibitor_OwnerGameplayTagQuery","parent":"FInputAliasInhibitor","size":"0x68","members":{"pad_19":{"type":"uint8_t","offset":"0x19"},"TagQuery":{"type":"struct FGameplayTagQuery","offset":"0x20"}},"functions":{}}

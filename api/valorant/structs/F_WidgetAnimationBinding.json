@@ -1,0 +1,1 @@
+{"name":"F_WidgetAnimationBinding","parent":"","size":"0x2C","members":{"WidgetName":{"type":"FName","offset":"0x0"},"SlotWidgetName":{"type":"FName","offset":"0xC"},"AnimationGuid":{"type":"std::uint8_t","offset":"0x18"},"bIsRootWidget":{"type":"std::uint8_t","offset":"0x28"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

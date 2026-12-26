@@ -1,0 +1,1 @@
+{"name":"UFortCosmeticsSubsystem","parent":"UFortMemoryManagingGameInstanceSubsystem","size":"0xa8","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ItemWrapMappingDataActionCache":{"type":"struct TArray<class UFortGameFeatureAction_ItemWrapMappingData*>","offset":"0x68"},"pad_78":{"type":"uint8_t","offset":"0x78"}},"functions":{}}

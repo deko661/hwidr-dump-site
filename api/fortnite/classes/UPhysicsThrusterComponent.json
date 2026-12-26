@@ -1,0 +1,1 @@
+{"name":"UPhysicsThrusterComponent","parent":"USceneComponent","size":"0x250","members":{"pad_19e":{"type":"uint8_t","offset":"0x19e"},"ThrustStrength":{"type":"float","offset":"0x240"},"pad_244":{"type":"uint8_t","offset":"0x244"}},"functions":{}}

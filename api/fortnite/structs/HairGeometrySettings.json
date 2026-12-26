@@ -1,0 +1,1 @@
+{"name":"HairGeometrySettings","parent":"","size":"0x10","members":{"HairWidth":{"type":"float","offset":"0x0"},"HairWidth_Override":{"type":"bool","offset":"0x4"},"pad_5":{"type":"uint8_t","offset":"0x5"},"HairRootScale":{"type":"float","offset":"0x8"},"HairTipScale":{"type":"float","offset":"0xc"}},"functions":{}}

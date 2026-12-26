@@ -1,0 +1,1 @@
+{"name":"TestGiftBoxGroup","parent":"","size":"0x28","members":{"Show":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"Description":{"type":"class FString","offset":"0x8"},"GiftBoxes":{"type":"struct TArray<struct FTestGiftBox>","offset":"0x18"}},"functions":{}}

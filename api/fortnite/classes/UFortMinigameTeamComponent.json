@@ -1,0 +1,1 @@
+{"name":"UFortMinigameTeamComponent","parent":"UFortMinigameComponent","size":"0xe0","members":{"TeamArray":{"type":"struct TArray<struct FMinigameTeam>","offset":"0xb8"},"bTeamMinigame":{"type":"bool","offset":"0xc8"},"pad_c9":{"type":"uint8_t","offset":"0xc9"},"NumTeams":{"type":"int32_t","offset":"0xcc"},"pad_d0":{"type":"uint8_t","offset":"0xd0"}},"functions":{}}

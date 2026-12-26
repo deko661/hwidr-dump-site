@@ -1,0 +1,1 @@
+{"name":"EUseInputWithPartyResult","values":{"Success":"0","LocalPlayerRestricted":"1","UnknownFailure":"2","Invalid":"4","Finished":"5"},"content":"// Enum /Script/FortniteGame.EUseInputWithPartyResult\nenum class EUseInputWithPartyResult : uint8_t\n{\n\tSuccess = 0,\n\tLocalPlayerRestricted = 1,\n\tUnknownFailure = 2,\n\tInvalid = 4,\n\tFinished = 5,\n};"}

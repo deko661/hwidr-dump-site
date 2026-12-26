@@ -1,0 +1,1 @@
+{"name":"GameplayEventDefinition","parent":"","size":"0x10","members":{"EventType":{"type":"class UScriptStruct*","offset":"0x0"},"bIsStateful":{"type":"bool","offset":"0x8"},"NetPolicy":{"type":"enum class EGameplayEventNetPolicy","offset":"0x9"},"pad_a":{"type":"uint8_t","offset":"0xa"}},"functions":{}}

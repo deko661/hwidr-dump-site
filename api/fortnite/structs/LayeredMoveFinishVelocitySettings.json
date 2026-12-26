@@ -1,0 +1,1 @@
+{"name":"LayeredMoveFinishVelocitySettings","parent":"","size":"0x20","members":{"SetVelocity":{"type":"struct FVector","offset":"0x0"},"ClampVelocity":{"type":"float","offset":"0x18"},"FinishVelocityMode":{"type":"enum class ELayeredMoveFinishVelocityMode","offset":"0x1c"},"pad_1d":{"type":"uint8_t","offset":"0x1d"}},"functions":{}}

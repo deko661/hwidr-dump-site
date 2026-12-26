@@ -1,0 +1,1 @@
+{"name":"UJunoBuildingSetAccountItemDefinition","parent":"UJunoBuildingAccountItemDefBase","size":"0x438","members":{"FoundationPiecesHeightToShow":{"type":"float","offset":"0x410"},"pad_414":{"type":"uint8_t","offset":"0x414"},"BuildingActorClassToPreview":{"type":"uint8_t","offset":"0x418"}},"functions":{}}

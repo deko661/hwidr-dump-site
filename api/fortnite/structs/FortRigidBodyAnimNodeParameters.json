@@ -1,0 +1,1 @@
+{"name":"FortRigidBodyAnimNodeParameters","parent":"","size":"0x98","members":{"ComponentLinearAccScale":{"type":"struct FVector","offset":"0x0"},"ComponentLinearVelScale":{"type":"struct FVector","offset":"0x18"},"SimSpaceSettings":{"type":"struct FSimSpaceSettings","offset":"0x30"}},"functions":{}}

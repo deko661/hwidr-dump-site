@@ -1,0 +1,1 @@
+{"name":"EItemState","values":{"NotInInventory":"0","Equipped":"1","EItemState_MAX":"2"},"content":"// Enum /Script/ItemizationCoreRuntime.EItemState\nenum class EItemState : uint8_t\n{\n\tNotInInventory = 0,\n\tEquipped = 1,\n\tEItemState_MAX = 2,\n};"}

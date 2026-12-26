@@ -1,0 +1,1 @@
+{"name":"ESimTreeProcessingOrder","values":{"ManualOverride":"0","RootFirst":"1","ESimTreeProcessingOrder_MAX":"2","All":"4"},"content":"// Enum /Script/ChaosVehiclesCore.ESimTreeProcessingOrder\nenum class ESimTreeProcessingOrder : uint8_t\n{\n\tManualOverride = 0,\n\tRootFirst = 1,\n\tESimTreeProcessingOrder_MAX = 2,\n\tAll = 4,\n};"}

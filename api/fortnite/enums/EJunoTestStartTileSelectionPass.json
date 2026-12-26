@@ -1,0 +1,1 @@
+{"name":"EJunoTestStartTileSelectionPass","values":{"None":"0","BiomeRequirements":"1","Unknown":"2","EJunoTileGenerationType_MAX":"3"},"content":"// Enum /Script/JunoProceduralWorld.EJunoTestStartTileSelectionPass\nenum class EJunoTestStartTileSelectionPass : uint8_t\n{\n\tNone = 0,\n\tBiomeRequirements = 1,\n\tUnknown = 2,\n\tEJunoTileGenerationType_MAX = 3,\n};"}

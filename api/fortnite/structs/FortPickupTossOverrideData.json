@@ -1,0 +1,1 @@
+{"name":"FortPickupTossOverrideData","parent":"","size":"0x10","members":{"bIsValid":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"MinTossDist":{"type":"float","offset":"0x4"},"MaxTossDist":{"type":"float","offset":"0x8"},"SpawnDirectionConeHalfAngle":{"type":"float","offset":"0xc"}},"functions":{}}

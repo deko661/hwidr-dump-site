@@ -1,0 +1,1 @@
+{"name":"FortMusicPlayer_HandlerInstanceInfo","parent":"","size":"0x18","members":{"ItemTypeClass":{"type":"class UObject*","offset":"0x0"},"MusicHandler":{"type":"struct TScriptInterface<class UObject>","offset":"0x8"}},"functions":{}}

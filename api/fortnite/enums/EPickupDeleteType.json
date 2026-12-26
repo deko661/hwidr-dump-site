@@ -1,0 +1,1 @@
+{"name":"EPickupDeleteType","values":{"DeleteAllTrackedPickups":"0","EPickupDeleteType_MAX":"1","IsIdentity":"2"},"content":"// Enum /Script/FortniteGame.EPickupDeleteType\nenum class EPickupDeleteType : uint8_t\n{\n\tDeleteAllTrackedPickups = 0,\n\tEPickupDeleteType_MAX = 1,\n\tIsIdentity = 2,\n};"}

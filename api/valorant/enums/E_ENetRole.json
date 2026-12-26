@@ -1,0 +1,1 @@
+{"name":"E_ENetRole","values":{"ROLE_None":"0","ROLE_SimulatedProxy":"1","ROLE_AutonomousProxy":"2","ROLE_Authority":"3","ROLE_MAX":"4"},"content":"// Object index 9575\n    enum class E_ENetRole : std::uint8_t\n    {\n        ROLE_None = 0,\n        ROLE_SimulatedProxy = 1,\n        ROLE_AutonomousProxy = 2,\n        ROLE_Authority = 3,\n        ROLE_MAX = 4,\n    };"}

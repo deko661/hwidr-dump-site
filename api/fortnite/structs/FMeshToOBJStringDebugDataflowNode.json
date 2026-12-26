@@ -1,0 +1,1 @@
+{"name":"FMeshToOBJStringDebugDataflowNode","parent":"FDataflowNode","size":"0x108","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"Mesh":{"type":"class UDynamicMesh*","offset":"0xe8"},"bInvertFaces":{"type":"bool","offset":"0xf0"},"pad_f1":{"type":"uint8_t","offset":"0xf1"},"StringOBJ":{"type":"class FString","offset":"0xf8"}},"functions":{}}

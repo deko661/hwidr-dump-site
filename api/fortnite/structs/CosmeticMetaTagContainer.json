@@ -1,0 +1,1 @@
+{"name":"CosmeticMetaTagContainer","parent":"","size":"0x40","members":{"MetaTagsToApply":{"type":"struct FGameplayTagContainer","offset":"0x0"},"MetaTagsToRemove":{"type":"struct FGameplayTagContainer","offset":"0x20"}},"functions":{}}

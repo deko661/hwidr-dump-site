@@ -1,0 +1,1 @@
+{"name":"UFortMenuFlowStep","parent":"UFlowStep","size":"0x48","members":{"pad_3a":{"type":"uint8_t","offset":"0x3a"},"BoundFlowProcessorSubsystem":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x40"}},"functions":{}}

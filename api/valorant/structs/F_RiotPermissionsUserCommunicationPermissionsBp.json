@@ -1,0 +1,1 @@
+{"name":"F_RiotPermissionsUserCommunicationPermissionsBp","parent":"","size":"0x20","members":{"Permissions":{"type":"TArray<void>","offset":"0x0"},"Puuid":{"type":"FString","offset":"0x10"}},"functions":{}}

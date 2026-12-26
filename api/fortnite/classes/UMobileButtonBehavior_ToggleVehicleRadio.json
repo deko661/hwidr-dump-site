@@ -1,0 +1,1 @@
+{"name":"UMobileButtonBehavior_ToggleVehicleRadio","parent":"UFortMobileActionButtonBehavior","size":"0x2f8","members":{"ToggleRadioOffSprite":{"type":"class UPaperSprite*","offset":"0x2e8"},"pad_2f0":{"type":"uint8_t","offset":"0x2f0"}},"functions":{}}

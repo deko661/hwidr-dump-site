@@ -1,0 +1,1 @@
+{"name":"UFortNavSystemConfig","parent":"UNavigationSystemModuleConfig","size":"0x60","members":{"pad_51":{"type":"uint8_t","offset":"0x51"},"pad_59":{"type":"uint8_t","offset":"0x59"},"bAllowAutoRebuild":{"type":"bool","offset":"0x58"},"bRebuildOnInitialUnlock":{"type":"bool","offset":"0x58"},"bUsesStreamedInNavLevel":{"type":"bool","offset":"0x58"}},"functions":{}}

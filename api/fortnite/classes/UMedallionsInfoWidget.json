@@ -1,0 +1,1 @@
+{"name":"UMedallionsInfoWidget","parent":"UFortHUDElementWidget","size":"0x3a0","members":{"pad_370":{"type":"uint8_t","offset":"0x370"},"MedallionTag":{"type":"struct FGameplayTag","offset":"0x378"},"pad_37c":{"type":"uint8_t","offset":"0x37c"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UNeuralMorphNetworkInstance","parent":"UObject","size":"0x80","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Network":{"type":"class UNeuralMorphNetwork*","offset":"0x78"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FRigUnit_BinaryTransformOp","parent":"FRigUnit","size":"0x130","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Argument0":{"type":"struct FTransform","offset":"0x10"},"Argument1":{"type":"struct FTransform","offset":"0x70"},"Result":{"type":"struct FTransform","offset":"0xd0"}},"functions":{}}

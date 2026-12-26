@@ -1,0 +1,1 @@
+{"name":"UAthenaSmallOfferPreviewBase","parent":"UFortItemBaseWidget","size":"0x378","members":{"pad_350":{"type":"uint8_t","offset":"0x350"},"OfferData":{"type":"class UFortStoreFrontOfferInfo*","offset":"0x370"}},"functions":{}}

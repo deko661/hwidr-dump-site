@@ -1,0 +1,1 @@
+{"name":"E_EWeaponStatsFeature","values":{"None":"0","Silenced":"1","ROFIncrease":"2","DualZoom":"3","EWeaponStatsFeature_MAX":"4"},"content":"// Object index 18026\n    enum class E_EWeaponStatsFeature : std::uint8_t\n    {\n        None = 0,\n        Silenced = 1,\n        ROFIncrease = 2,\n        DualZoom = 3,\n        EWeaponStatsFeature_MAX = 4,\n    };"}

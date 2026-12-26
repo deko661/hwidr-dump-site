@@ -1,0 +1,1 @@
+{"name":"FReplayServerHighlights","parent":"FBaseReplayEventInfo","size":"0x28","members":{"pad_14":{"type":"uint8_t","offset":"0x14"},"Shots":{"type":"struct TArray<struct FMinimalHighlightShot>","offset":"0x18"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UQuestUIDailyPunchCardVM","parent":"UQuestUIPunchCardVM","size":"0x208","members":{"pad_201":{"type":"uint8_t","offset":"0x201"}},"functions":{}}

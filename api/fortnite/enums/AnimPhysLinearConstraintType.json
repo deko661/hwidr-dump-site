@@ -1,0 +1,1 @@
+{"name":"AnimPhysLinearConstraintType","values":{"Free":"0","AnimPhysLinearConstraintType_MAX":"1","Accumulate":"2"},"content":"// Enum /Script/AnimGraphRuntime.AnimPhysLinearConstraintType\nenum class AnimPhysLinearConstraintType : uint8_t\n{\n\tFree = 0,\n\tAnimPhysLinearConstraintType_MAX = 1,\n\tAccumulate = 2,\n};"}

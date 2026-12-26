@@ -1,0 +1,1 @@
+{"name":"USplitScreenUIStateComponentBase","parent":"UIStateComponent","size":"0x70","members":{"BaseConfiguration":{"type":"class USplitScreenUIStateComponentBaseConfiguration*","offset":"0x48"},"ChildStateCharts":{"type":"uint8_t>","offset":"0x50"},"DeactivatingStateCharts":{"type":"struct TArray<int32_t>","offset":"0x60"}},"functions":{}}

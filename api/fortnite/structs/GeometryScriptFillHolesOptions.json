@@ -1,0 +1,1 @@
+{"name":"GeometryScriptFillHolesOptions","parent":"","size":"0x38","members":{"FillMethod":{"type":"enum class EGeometryScriptFillHolesMethod","offset":"0x0"},"bDeleteIsolatedTriangles":{"type":"bool","offset":"0x1"},"pad_2":{"type":"uint8_t","offset":"0x2"},"SmoothFillOptions":{"type":"struct FGeometryScriptSmoothFillOptions","offset":"0x8"}},"functions":{}}

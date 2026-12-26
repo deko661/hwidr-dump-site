@@ -1,0 +1,1 @@
+{"name":"ECatalogSaleType","values":{"NotOnSale":"0","AmountOff":"1","PercentOn":"2","MAX":"3"},"content":"// Enum /Script/GameSubCatalog.ECatalogSaleType\nenum class ECatalogSaleType : uint8_t\n{\n\tNotOnSale = 0,\n\tAmountOff = 1,\n\tPercentOn = 2,\n\tMAX = 3,\n};"}

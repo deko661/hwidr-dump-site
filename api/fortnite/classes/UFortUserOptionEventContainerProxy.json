@@ -1,0 +1,1 @@
+{"name":"UFortUserOptionEventContainerProxy","parent":"UFortUserOptionProxy","size":"0x160","members":{"pad_60":{"type":"uint8_t","offset":"0x60"},"DeviceGuidToBasicDeviceInfo":{"type":"uint8_t>","offset":"0xc0"},"pad_d0":{"type":"uint8_t","offset":"0xd0"}},"functions":{}}

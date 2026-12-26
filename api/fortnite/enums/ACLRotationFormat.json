@@ -1,0 +1,1 @@
+{"name":"ACLRotationFormat","values":{"ACLRF_Quat_128":"0","ACLRF_QuatDropW_Variable":"1","ACLVF_Vector3_96":"2","ACLVF_Vector3_MAX":"3"},"content":"// Enum /Script/ACLPlugin.ACLRotationFormat\nenum class ACLRotationFormat : uint8_t\n{\n\tACLRF_Quat_128 = 0,\n\tACLRF_QuatDropW_Variable = 1,\n\tACLVF_Vector3_96 = 2,\n\tACLVF_Vector3_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ECheckBoxState","values":{"Unchecked":"0","Undetermined":"1","WhenScrollingPossible":"2","Never":"3"},"content":"// Enum /Script/SlateCore.ECheckBoxState\nenum class ECheckBoxState : uint8_t\n{\n\tUnchecked = 0,\n\tUndetermined = 1,\n\tWhenScrollingPossible = 2,\n\tNever = 3,\n};"}

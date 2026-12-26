@@ -1,0 +1,1 @@
+{"name":"FCollectionInfoDataflowNode","parent":"FDataflowNode","size":"0x120","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"Collection":{"type":"struct FManagedArrayCollection","offset":"0xe8"},"MaxLevel":{"type":"int32_t","offset":"0x118"},"pad_11c":{"type":"uint8_t","offset":"0x11c"}},"functions":{}}

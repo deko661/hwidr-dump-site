@@ -1,0 +1,1 @@
+{"name":"UPolarisMotdCommunityVM","parent":"UPolarisMotdVM","size":"0x170","members":{"pad_d8":{"type":"uint8_t","offset":"0xd8"}},"functions":{}}

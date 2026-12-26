@@ -1,0 +1,1 @@
+{"name":"UFortTournamentLiveNotificationsSubsystem","parent":"ULocalPlayerSubsystem","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"UpcomingTournaments":{"type":"struct TArray<struct FFortUpcomingTournamentData>","offset":"0x30"},"pad_40":{"type":"uint8_t","offset":"0x40"}},"functions":{}}

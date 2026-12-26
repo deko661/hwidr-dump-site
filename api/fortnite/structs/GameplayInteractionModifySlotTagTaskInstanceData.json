@@ -1,0 +1,1 @@
+{"name":"GameplayInteractionModifySlotTagTaskInstanceData","parent":"","size":"0x18","members":{"TargetSlot":{"type":"struct FSmartObjectSlotHandle","offset":"0x0"},"bTagRemoved":{"type":"bool","offset":"0x14"},"pad_15":{"type":"uint8_t","offset":"0x15"}},"functions":{}}

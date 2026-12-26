@@ -1,0 +1,1 @@
+{"name":"JunoWorldTileSaveData_POI_PersistentInfo","parent":"","size":"0x30","members":{"Guid":{"type":"struct FGuid","offset":"0x0"},"GameplayVolume":{"type":"struct FPersistenceFrameworkLevelSaveSpawnablePtr","offset":"0x10"}},"functions":{}}

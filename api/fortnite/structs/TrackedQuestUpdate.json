@@ -1,0 +1,1 @@
+{"name":"TrackedQuestUpdate","parent":"","size":"0x18","members":{"QuestID":{"type":"struct FQuestUID","offset":"0x0"},"IdIndex":{"type":"int32_t","offset":"0x10"},"OperationType":{"type":"enum class ETrackQuestOperationType","offset":"0x14"},"pad_15":{"type":"uint8_t","offset":"0x15"}},"functions":{}}

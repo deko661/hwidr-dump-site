@@ -1,0 +1,1 @@
+{"name":"ELeaderboardDisplayType","values":{"Default":"0","ELeaderboardDisplayType_MAX":"1","PrimaryOnly":"2"},"content":"// Enum /Script/FortniteUI.ELeaderboardDisplayType\nenum class ELeaderboardDisplayType : uint8_t\n{\n\tDefault = 0,\n\tELeaderboardDisplayType_MAX = 1,\n\tPrimaryOnly = 2,\n};"}

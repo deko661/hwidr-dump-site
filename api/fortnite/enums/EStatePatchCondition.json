@@ -1,0 +1,1 @@
+{"name":"EStatePatchCondition","values":{"Always":"0","SandboxMode":"1","EStatePatchCondition_MAX":"2"},"content":"// Enum /Script/JunoGameNative.EStatePatchCondition\nenum class EStatePatchCondition : uint8_t\n{\n\tAlways = 0,\n\tSandboxMode = 1,\n\tEStatePatchCondition_MAX = 2,\n};"}

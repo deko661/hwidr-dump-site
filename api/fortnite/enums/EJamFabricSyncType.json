@@ -1,0 +1,1 @@
+{"name":"EJamFabricSyncType","values":{"Disconnected":"0","Bidirectional":"1","MultiTrack":"2","ESequencerType_MAX":"3"},"content":"// Enum /Script/FabricRuntime.EJamFabricSyncType\nenum class EJamFabricSyncType : uint8_t\n{\n\tDisconnected = 0,\n\tBidirectional = 1,\n\tMultiTrack = 2,\n\tESequencerType_MAX = 3,\n};"}

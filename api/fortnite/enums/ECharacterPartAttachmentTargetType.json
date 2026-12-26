@@ -1,0 +1,1 @@
+{"name":"ECharacterPartAttachmentTargetType","values":{"RootComponent":"0","ECharacterPartAttachmentTargetType_MAX":"1","None":"2"},"content":"// Enum /Script/FortniteGame.ECharacterPartAttachmentTargetType\nenum class ECharacterPartAttachmentTargetType : uint8_t\n{\n\tRootComponent = 0,\n\tECharacterPartAttachmentTargetType_MAX = 1,\n\tNone = 2,\n};"}

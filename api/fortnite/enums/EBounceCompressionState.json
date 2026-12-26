@@ -1,0 +1,1 @@
+{"name":"EBounceCompressionState","values":{"None":"0","Crouched":"1","Recoiling":"2"},"content":"// Enum /Script/FortniteGame.EBounceCompressionState\nenum class EBounceCompressionState : uint8_t\n{\n\tNone = 0,\n\tCrouched = 1,\n\tRecoiling = 2,\n};"}

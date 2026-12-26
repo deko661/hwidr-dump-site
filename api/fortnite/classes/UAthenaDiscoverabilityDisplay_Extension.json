@@ -1,0 +1,1 @@
+{"name":"UAthenaDiscoverabilityDisplay_Extension","parent":"UAthenaCommonPrioritizedWidget","size":"0x3c0","members":{"pad_3b3":{"type":"uint8_t","offset":"0x3b3"},"bShouldHandleLastPOITag":{"type":"bool","offset":"0x3b8"},"pad_3b9":{"type":"uint8_t","offset":"0x3b9"}},"functions":{}}

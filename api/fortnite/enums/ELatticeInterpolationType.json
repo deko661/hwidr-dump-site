@@ -1,0 +1,1 @@
+{"name":"ELatticeInterpolationType","values":{"Linear":"0","ELatticeInterpolationType_MAX":"1","OnDrag":"2"},"content":"// Enum /Script/ModelingComponents.ELatticeInterpolationType\nenum class ELatticeInterpolationType : uint8_t\n{\n\tLinear = 0,\n\tELatticeInterpolationType_MAX = 1,\n\tOnDrag = 2,\n};"}

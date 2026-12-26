@@ -1,0 +1,1 @@
+{"name":"EDeterminismLevel","values":{"None":"0","Basic":"0","OrderConsistent":"1","Deterministic":"2"},"content":"// Enum /Script/PCG.EDeterminismLevel\nenum class EDeterminismLevel : uint8_t\n{\n\tNone = 0,\n\tBasic = 0,\n\tOrderConsistent = 1,\n\tDeterministic = 2,\n};"}

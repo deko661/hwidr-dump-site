@@ -1,0 +1,1 @@
+{"name":"MetaSoundClassVertexCollectionInfo","parent":"","size":"0x10","members":{"ClassVertexInfo":{"type":"struct TArray<struct FMetaSoundClassVertexInfo>","offset":"0x0"}},"functions":{}}

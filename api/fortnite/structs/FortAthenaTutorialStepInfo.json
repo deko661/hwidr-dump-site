@@ -1,0 +1,1 @@
+{"name":"FortAthenaTutorialStepInfo","parent":"","size":"0x18","members":{"TutorialStep":{"type":"enum class EFortAthenaTutorialStep","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"StepScreenInfo":{"type":"struct TArray<struct FFortAthenaTutorialScreenInfo>","offset":"0x8"}},"functions":{}}

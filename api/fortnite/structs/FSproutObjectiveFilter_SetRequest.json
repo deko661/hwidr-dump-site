@@ -1,0 +1,1 @@
+{"name":"FSproutObjectiveFilter_SetRequest","parent":"FObjectiveFilter","size":"0xe8","members":{"RequestTagQuery":{"type":"struct FGameplayTagQuery","offset":"0xa0"}},"functions":{}}

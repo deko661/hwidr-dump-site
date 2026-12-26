@@ -1,0 +1,1 @@
+{"name":"EListItemAlignment","values":{"EvenlyDistributed":"0","EvenlyWide":"1","RightAligned":"2","Fill":"3"},"content":"// Enum /Script/Slate.EListItemAlignment\nenum class EListItemAlignment : uint8_t\n{\n\tEvenlyDistributed = 0,\n\tEvenlyWide = 1,\n\tRightAligned = 2,\n\tFill = 3,\n};"}

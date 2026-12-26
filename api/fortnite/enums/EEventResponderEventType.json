@@ -1,0 +1,1 @@
+{"name":"EEventResponderEventType","values":{"OneShotEvent":"0","PersistentEventStart":"1","PersistentEventEnd":"2"},"content":"// Enum /Script/FortniteGame.EEventResponderEventType\nenum class EEventResponderEventType : uint8_t\n{\n\tOneShotEvent = 0,\n\tPersistentEventStart = 1,\n\tPersistentEventEnd = 2,\n};"}

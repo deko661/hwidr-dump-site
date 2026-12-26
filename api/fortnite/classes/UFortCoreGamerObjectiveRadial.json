@@ -1,0 +1,1 @@
+{"name":"UFortCoreGamerObjectiveRadial","parent":"UUserWidget","size":"0x358","members":{"pad_2f0":{"type":"uint8_t","offset":"0x2f0"},"TrackedIndex":{"type":"int32_t","offset":"0x308"},"pad_30c":{"type":"uint8_t","offset":"0x30c"}},"functions":{}}

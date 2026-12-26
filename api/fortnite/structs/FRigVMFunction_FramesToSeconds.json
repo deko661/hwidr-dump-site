@@ -1,0 +1,1 @@
+{"name":"FRigVMFunction_FramesToSeconds","parent":"FRigVMFunction_AnimBase","size":"0x10","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Frames":{"type":"float","offset":"0x8"},"Seconds":{"type":"float","offset":"0xc"}},"functions":{}}

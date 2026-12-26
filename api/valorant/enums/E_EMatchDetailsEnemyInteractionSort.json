@@ -1,0 +1,1 @@
+{"name":"E_EMatchDetailsEnemyInteractionSort","values":{"Invalid":"0","Rank":"1","Kills":"2","EMatchDetailsEnemyInteractionSort_MAX":"3"},"content":"// Object index 18137\n    enum class E_EMatchDetailsEnemyInteractionSort : std::uint8_t\n    {\n        Invalid = 0,\n        Rank = 1,\n        Kills = 2,\n        EMatchDetailsEnemyInteractionSort_MAX = 3,\n    };"}

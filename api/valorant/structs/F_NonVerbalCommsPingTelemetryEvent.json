@@ -1,0 +1,1 @@
+{"name":"F_NonVerbalCommsPingTelemetryEvent","parent":"","size":"0x38","members":{"MatchId":{"type":"FString","offset":"0x0"},"Subject":{"type":"FString","offset":"0x10"},"RoundNumber":{"type":"std::int32_t","offset":"0x20"},"TextChatCount":{"type":"std::int32_t","offset":"0x24"},"PingEvents":{"type":"TArray<void>","offset":"0x28"}},"functions":{}}

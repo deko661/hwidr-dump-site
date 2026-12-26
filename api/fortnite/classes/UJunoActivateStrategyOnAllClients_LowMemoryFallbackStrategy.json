@@ -1,0 +1,1 @@
+{"name":"UJunoActivateStrategyOnAllClients_LowMemoryFallbackStrategy","parent":"ULowMemoryFallbackStrategy","size":"0x40","members":{"StrategyToActivate":{"type":"class ULowMemoryFallbackStrategy*","offset":"0x38"}},"functions":{}}

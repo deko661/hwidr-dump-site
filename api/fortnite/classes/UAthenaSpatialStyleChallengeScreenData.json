@@ -1,0 +1,1 @@
+{"name":"UAthenaSpatialStyleChallengeScreenData","parent":"UDataAsset","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CharacterStyleChallenges":{"type":"struct TArray<struct FAthenaSpatialStyleCharacterData>","offset":"0x28"},"CharacterStyleChallengesSchedule":{"type":"class UFortChallengeBundleScheduleDefinition*","offset":"0x38"}},"functions":{}}

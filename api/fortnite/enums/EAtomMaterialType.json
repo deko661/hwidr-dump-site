@@ -1,0 +1,1 @@
+{"name":"EAtomMaterialType","values":{"None":"4","Transparent":"1","Opalescent":"2","MAX":"3","RemoveKnobs":"5","RemovePins":"6"},"content":"// Enum /Script/AtomRuntime.EAtomMaterialType\nenum class EAtomMaterialType : uint8_t\n{\n\tNone = 0,\n\tTransparent = 1,\n\tOpalescent = 2,\n\tMAX = 3,\n\tNone = 4,\n\tRemoveKnobs = 5,\n\tRemovePins = 6,\n};"}

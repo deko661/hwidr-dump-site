@@ -1,0 +1,1 @@
+{"name":"FortModSlotPurchaseList","parent":"","size":"0x10","members":{"Mods":{"type":"struct TArray<struct FFortModStationDataRow>","offset":"0x0"}},"functions":{}}

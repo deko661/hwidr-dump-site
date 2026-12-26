@@ -1,0 +1,1 @@
+{"name":"FortDelMarVehicleConfig_Jump","parent":"","size":"0x18","members":{"MinJumpTime":{"type":"float","offset":"0x0"},"MaxJumpTime":{"type":"float","offset":"0x4"},"JumpVelocity":{"type":"float","offset":"0x8"},"ForwardVelocity":{"type":"float","offset":"0xc"},"PitchTorque":{"type":"float","offset":"0x10"},"EndThrustForce":{"type":"float","offset":"0x14"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EMotdInteractionType","values":{"SeenTeaser":"0","ButtonPressed":"1","EMotdInteractionType_MAX":"2","Free":"4"},"content":"// Enum /Script/FortniteUI.EMotdInteractionType\nenum class EMotdInteractionType : uint8_t\n{\n\tSeenTeaser = 0,\n\tButtonPressed = 1,\n\tEMotdInteractionType_MAX = 2,\n\tFree = 4,\n};"}

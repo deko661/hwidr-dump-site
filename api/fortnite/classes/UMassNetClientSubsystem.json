@@ -1,0 +1,1 @@
+{"name":"UMassNetClientSubsystem","parent":"UWorldSubsystem","size":"0xb8","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ClientProxies":{"type":"struct TArray<class UMassNetGenericProxy*>","offset":"0x90"},"pad_a0":{"type":"uint8_t","offset":"0xa0"}},"functions":{}}

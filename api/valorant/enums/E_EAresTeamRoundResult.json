@@ -1,0 +1,1 @@
+{"name":"E_EAresTeamRoundResult","values":{"Win":"0","Loss":"1","Tie":"2","EAresTeamRoundResult_MAX":"3"},"content":"// Object index 18359\n    enum class E_EAresTeamRoundResult : std::uint8_t\n    {\n        Win = 0,\n        Loss = 1,\n        Tie = 2,\n        EAresTeamRoundResult_MAX = 3,\n    };"}

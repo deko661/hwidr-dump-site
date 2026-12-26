@@ -1,0 +1,1 @@
+{"name":"UCameraShakeCameraNode","parent":"UCameraNode","size":"0x88","members":{"pad_31":{"type":"uint8_t","offset":"0x31"},"CameraShakeReference":{"type":"struct FCameraShakeAssetReference","offset":"0x40"},"EvaluationMode":{"type":"enum class ECameraShakeEvaluationMode","offset":"0x80"},"pad_81":{"type":"uint8_t","offset":"0x81"}},"functions":{}}

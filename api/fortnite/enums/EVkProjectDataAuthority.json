@@ -1,0 +1,1 @@
+{"name":"EVkProjectDataAuthority","values":{"Unknown":"0","UEFN":"1","Pending":"2","EVkTeamMembershipStatus_MAX":"3"},"content":"// Enum /Script/VkEngineTypes.EVkProjectDataAuthority\nenum class EVkProjectDataAuthority : uint8_t\n{\n\tUnknown = 0,\n\tUEFN = 1,\n\tPending = 2,\n\tEVkTeamMembershipStatus_MAX = 3,\n};"}

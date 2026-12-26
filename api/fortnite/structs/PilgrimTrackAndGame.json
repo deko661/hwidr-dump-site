@@ -1,0 +1,1 @@
+{"name":"PilgrimTrackAndGame","parent":"","size":"0x10","members":{"PilgrimTrack":{"type":"class APilgrimTrack*","offset":"0x0"},"PilgrimGame":{"type":"class UPilgrimGame*","offset":"0x8"}},"functions":{}}

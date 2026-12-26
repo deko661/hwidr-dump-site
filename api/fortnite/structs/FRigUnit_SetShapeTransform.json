@@ -1,0 +1,1 @@
+{"name":"FRigUnit_SetShapeTransform","parent":"FRigUnitMutable","size":"0xa0","members":{"Control":{"type":"struct FName","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"},"Transform":{"type":"struct FTransform","offset":"0x20"},"CachedControlIndex":{"type":"struct FCachedRigElement","offset":"0x80"},"pad_98":{"type":"uint8_t","offset":"0x98"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ABuildingCustomizableSpawnContainer","parent":"ABuildingContainer","size":"0xde0","members":{"SpawnItems":{"type":"struct TArray<struct FFortItemQuantityPair>","offset":"0xdc8"},"ItemListComponent":{"type":"class UFortMinigameItemListComponent*","offset":"0xdd8"}},"functions":{}}

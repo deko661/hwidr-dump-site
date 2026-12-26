@@ -1,0 +1,1 @@
+{"name":"UNPCCharacterType_Randomize","parent":"UNPCCharacterType","size":"0x60","members":{"CharacterDefinitions":{"type":"struct TArray<struct FCharacterDefinitionEntry>","offset":"0x30"},"CharacterDefinitionThumbnail":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x40"}},"functions":{}}

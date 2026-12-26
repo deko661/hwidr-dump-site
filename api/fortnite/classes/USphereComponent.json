@@ -1,0 +1,1 @@
+{"name":"USphereComponent","parent":"UShapeComponent","size":"0x5a0","members":{"pad_58c":{"type":"uint8_t","offset":"0x58c"},"SphereRadius":{"type":"float","offset":"0x590"},"pad_594":{"type":"uint8_t","offset":"0x594"}},"functions":{}}

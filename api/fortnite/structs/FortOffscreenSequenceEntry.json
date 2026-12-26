@@ -1,0 +1,1 @@
+{"name":"FortOffscreenSequenceEntry","parent":"","size":"0x18","members":{"MovingSequence":{"type":"class UAnimSequence*","offset":"0x0"},"IdleSequence":{"type":"class UAnimSequence*","offset":"0x8"},"ReferenceSpeed":{"type":"float","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortNavArea_StarlightObstacle","parent":"UFortNavArea_Obstacle","size":"0x50","members":{"pad_49":{"type":"uint8_t","offset":"0x49"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortInventoryFilterConfig","parent":"UNetObjectConnectionFilterConfig","size":"0x30","members":{"pad_2a":{"type":"uint8_t","offset":"0x2a"}},"functions":{}}

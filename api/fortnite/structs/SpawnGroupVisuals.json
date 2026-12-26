@@ -1,0 +1,1 @@
+{"name":"SpawnGroupVisuals","parent":"","size":"0x60","members":{"SpawnGroup":{"type":"uint8_t","offset":"0x0"},"AIPawn":{"type":"uint8_t","offset":"0x20"},"PhysicsAsset":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x40"}},"functions":{}}

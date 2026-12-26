@@ -1,0 +1,1 @@
+{"name":"FortAIComponent_AnimationEvaluationContextOutput","parent":"","size":"0x68","members":{"AnimMontage":{"type":"class UAnimMontage*","offset":"0x0"},"AnimEvaluationContext":{"type":"struct FFortAIComponent_AnimationEvaluationContext","offset":"0x8"}},"functions":{}}

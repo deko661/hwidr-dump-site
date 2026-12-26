@@ -1,0 +1,1 @@
+{"name":"USparksAccountItemDefinition","parent":"UAthenaCosmeticItemDefinition","size":"0x400","members":{"pad_3f0":{"type":"uint8_t","offset":"0x3f0"},"SubType":{"type":"enum class ESparksAccountItemSubtype","offset":"0x3f8"},"pad_3f9":{"type":"uint8_t","offset":"0x3f9"},"Slot":{"type":"struct FGameplayTag","offset":"0x3fc"}},"functions":{}}

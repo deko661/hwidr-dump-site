@@ -1,0 +1,1 @@
+{"name":"UMassCharacterVisualizationInstanceRemover","parent":"UMassObserverProcessor","size":"0x780","members":{"pad_141":{"type":"uint8_t","offset":"0x141"}},"functions":{}}

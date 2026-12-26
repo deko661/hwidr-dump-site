@@ -1,0 +1,1 @@
+{"name":"UFortCameraPOIFramingLookAtOffset","parent":"UFortCameraPOIFraming","size":"0x170","members":{"pad_f9":{"type":"uint8_t","offset":"0xf9"},"InterpThreshold":{"type":"float","offset":"0x168"},"pad_16c":{"type":"uint8_t","offset":"0x16c"}},"functions":{}}

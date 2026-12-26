@@ -1,0 +1,1 @@
+{"name":"EMonthDisplayStyle","values":{"Numeric":"0","Short":"1","Narrow":"2","Unknown":"4","NullPrm":"5"},"content":"// Enum /Script/FortniteUI.EMonthDisplayStyle\nenum class EMonthDisplayStyle : uint8_t\n{\n\tNumeric = 0,\n\tShort = 1,\n\tNarrow = 2,\n\tUnknown = 4,\n\tNullPrm = 5,\n};"}

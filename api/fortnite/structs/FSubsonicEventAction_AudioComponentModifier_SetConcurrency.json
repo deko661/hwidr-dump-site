@@ -1,0 +1,1 @@
+{"name":"FSubsonicEventAction_AudioComponentModifier_SetConcurrency","parent":"FSubsonicEventAction_AudioComponentModifierBase","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Concurrency":{"type":"struct TSet<uint8_t>","offset":"0x8"}},"functions":{}}

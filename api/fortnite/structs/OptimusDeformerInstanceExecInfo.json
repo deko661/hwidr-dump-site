@@ -1,0 +1,1 @@
+{"name":"OptimusDeformerInstanceExecInfo","parent":"","size":"0x28","members":{"GraphName":{"type":"struct FName","offset":"0x0"},"GraphType":{"type":"enum class EOptimusNodeGraphType","offset":"0x4"},"ComputeGraph":{"type":"class UComputeGraph*","offset":"0x8"},"ComputeGraphInstance":{"type":"struct FComputeGraphInstance","offset":"0x10"}},"functions":{}}

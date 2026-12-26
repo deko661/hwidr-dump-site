@@ -1,0 +1,1 @@
+{"name":"RelativeBodyVolumeData","parent":"","size":"0xd0","members":{"SourceVolume":{"type":"struct FRelativeBodyVolumeShape","offset":"0x0"},"TargetVolume":{"type":"struct FRelativeBodyVolumeShape","offset":"0x60"},"pad_c0":{"type":"uint8_t","offset":"0xc0"}},"functions":{}}

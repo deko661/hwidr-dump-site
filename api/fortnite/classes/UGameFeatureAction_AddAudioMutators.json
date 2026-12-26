@@ -1,0 +1,1 @@
+{"name":"UGameFeatureAction_AddAudioMutators","parent":"UGameFeatureAction_AudioActionBase","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Mutators":{"type":"struct TArray<class UAudioMutatorBase*>","offset":"0x38"}},"functions":{}}

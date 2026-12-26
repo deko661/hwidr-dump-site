@@ -1,0 +1,1 @@
+{"name":"EFortPhysicsObjectType","values":{"Invalid":"0","PhysicsObject":"1","Pawn":"2","Player":"3","UseDefault":"4","Thirty":"5","OneTwenty":"6"},"content":"// Enum /Script/FortniteGame.EFortPhysicsObjectType\nenum class EFortPhysicsObjectType : uint8_t\n{\n\tInvalid = 0,\n\tPhysicsObject = 1,\n\tPawn = 2,\n\tPlayer = 3,\n\tUseDefault = 4,\n\tThirty = 5,\n\tOneTwenty = 6,\n};"}

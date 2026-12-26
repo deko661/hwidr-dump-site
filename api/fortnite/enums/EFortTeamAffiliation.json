@@ -1,0 +1,1 @@
+{"name":"EFortTeamAffiliation","values":{"Friendly":"0","Hostile":"1","Normal":"2","Private":"3"},"content":"// Enum /Script/FortniteGame.EFortTeamAffiliation\nenum class EFortTeamAffiliation : uint8_t\n{\n\tFriendly = 0,\n\tHostile = 1,\n\tNormal = 2,\n\tPrivate = 3,\n};"}

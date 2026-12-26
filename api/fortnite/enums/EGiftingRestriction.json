@@ -1,0 +1,1 @@
+{"name":"EGiftingRestriction","values":{"Unknown":"0","Allowed":"1","Downgrade":"2","MAX":"3"},"content":"// Enum /Script/GameSubCatalog.EGiftingRestriction\nenum class EGiftingRestriction : uint8_t\n{\n\tUnknown = 0,\n\tAllowed = 1,\n\tDowngrade = 2,\n\tMAX = 3,\n};"}

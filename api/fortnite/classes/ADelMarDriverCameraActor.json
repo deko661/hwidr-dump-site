@@ -1,0 +1,1 @@
+{"name":"ADelMarDriverCameraActor","parent":"ACineCameraActor","size":"0xae0","members":{"pad_ac0":{"type":"uint8_t","offset":"0xac0"},"CaptureComponent":{"type":"class USceneCaptureComponent2D*","offset":"0xad0"},"pad_ad8":{"type":"uint8_t","offset":"0xad8"}},"functions":{}}

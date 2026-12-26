@@ -1,0 +1,1 @@
+{"name":"UFortAlterationOption","parent":"UCommonButtonLegacy","size":"0x1660","members":{"pad_1620":{"type":"uint8_t","offset":"0x1620"},"AlterationOption":{"type":"struct FAlterationOption","offset":"0x1628"},"pad_1658":{"type":"uint8_t","offset":"0x1658"}},"functions":{}}

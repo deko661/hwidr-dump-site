@@ -1,0 +1,1 @@
+{"name":"UFortMassWeaponHandler","parent":"UFortWeaponHandlerBase","size":"0x98","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"InitializedWorld":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x40"},"pad_48":{"type":"uint8_t","offset":"0x48"}},"functions":{}}

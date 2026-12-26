@@ -1,0 +1,1 @@
+{"name":"EPilgrimGameMode","values":{"MainStage":"0","Setlist1":"1","Setlist3":"2","EPilgrimGameMode_MAX":"3"},"content":"// Enum /Script/SparksCoreRuntime.EPilgrimGameMode\nenum class EPilgrimGameMode : uint8_t\n{\n\tMainStage = 0,\n\tSetlist1 = 1,\n\tSetlist3 = 2,\n\tEPilgrimGameMode_MAX = 3,\n};"}

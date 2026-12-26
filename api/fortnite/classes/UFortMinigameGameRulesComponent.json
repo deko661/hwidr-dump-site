@@ -1,0 +1,1 @@
+{"name":"UFortMinigameGameRulesComponent","parent":"UFortMinigameComponent","size":"0xc0","members":{"bAllowFriendlyFire":{"type":"bool","offset":"0xb8"},"bVehiclesDamageObjectsMinigame":{"type":"bool","offset":"0xb9"},"bVehiclesDamageVehiclesMinigame":{"type":"bool","offset":"0xba"},"pad_bb":{"type":"uint8_t","offset":"0xbb"}},"functions":{}}

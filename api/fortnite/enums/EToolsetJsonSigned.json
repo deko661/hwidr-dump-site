@@ -1,0 +1,1 @@
+{"name":"EToolsetJsonSigned","values":{"Invalid":"-1","One":"0","None":"1","TopBit":"2"},"content":"// Enum /Script/ToolsetRegistry.EToolsetJsonSigned\nenum class EToolsetJsonSigned : int8_t\n{\n\tInvalid = -1,\n\tOne = 0,\n\tNone = 1,\n\tTopBit = 2,\n};"}

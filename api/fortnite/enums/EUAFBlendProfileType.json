@@ -1,0 +1,1 @@
+{"name":"EUAFBlendProfileType","values":{"WeightFactor":"0","EUAFBlendProfileType_MAX":"1","Continue":"2"},"content":"// Enum /Script/UAF.EUAFBlendProfileType\nenum class EUAFBlendProfileType : uint8_t\n{\n\tWeightFactor = 0,\n\tEUAFBlendProfileType_MAX = 1,\n\tContinue = 2,\n};"}

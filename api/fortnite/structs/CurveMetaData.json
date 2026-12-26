@@ -1,0 +1,1 @@
+{"name":"CurveMetaData","parent":"","size":"0x18","members":{"LinkedBones":{"type":"struct TArray<struct FBoneReference>","offset":"0x0"},"MaxLOD":{"type":"uint8_t","offset":"0x10"},"Type":{"type":"struct FAnimCurveType","offset":"0x11"},"pad_13":{"type":"uint8_t","offset":"0x13"}},"functions":{}}

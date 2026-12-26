@@ -1,0 +1,1 @@
+{"name":"PilgrimEvent_Scoring_Modulated","parent":"","size":"0x10","members":{"ForPlayer":{"type":"class AFortPlayerState*","offset":"0x0"},"CurrentModulation":{"type":"float","offset":"0x8"},"LastModulation":{"type":"float","offset":"0xc"}},"functions":{}}

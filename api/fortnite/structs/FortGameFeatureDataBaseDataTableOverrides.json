@@ -1,0 +1,1 @@
+{"name":"FortGameFeatureDataBaseDataTableOverrides","parent":"","size":"0x30","members":{"BaseTable":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"PlaylistToOverrideTableMap":{"type":"uint8_t>","offset":"0x20"}},"functions":{}}

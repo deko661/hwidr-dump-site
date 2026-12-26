@@ -1,0 +1,1 @@
+{"name":"UShallowWaterSimulationData","parent":"UShallowWaterSimulationDataBase","size":"0x80","members":{"ArrayValues":{"type":"struct TArray<struct FVector4>","offset":"0x70"}},"functions":{}}

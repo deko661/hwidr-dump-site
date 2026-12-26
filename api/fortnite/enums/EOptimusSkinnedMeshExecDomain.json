@@ -1,0 +1,1 @@
+{"name":"EOptimusSkinnedMeshExecDomain","values":{"None":"0","Triangle":"1","Unknown":"2","Return":"3"},"content":"// Enum /Script/OptimusCore.EOptimusSkinnedMeshExecDomain\nenum class EOptimusSkinnedMeshExecDomain : uint8_t\n{\n\tNone = 0,\n\tTriangle = 1,\n\tUnknown = 2,\n\tReturn = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"LoudnessMeterDisplayOptions","parent":"","size":"0x14","members":{"bShowValue":{"type":"bool","offset":"0x0"},"bShowMeter":{"type":"bool","offset":"0x1"},"bHoldMaxForValue":{"type":"bool","offset":"0x2"},"bHoldMaxForMeter":{"type":"bool","offset":"0x3"},"Color":{"type":"struct FLinearColor","offset":"0x4"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UAbilityTask_WaitOverlap","parent":"UAbilityTask","size":"0x88","members":{"pad_70":{"type":"uint8_t","offset":"0x70"},"OnOverlap":{"type":"struct FMulticastScriptDelegate","offset":"0x78"}},"functions":{}}

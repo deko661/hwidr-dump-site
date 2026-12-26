@@ -1,0 +1,1 @@
+{"name":"F_GeometryScriptBlurMeshVertexColorsOptions","parent":"","size":"0x4","members":{"Red":{"type":"std::uint8_t","offset":"0x0"},"Green":{"type":"std::uint8_t","offset":"0x1"},"Blue":{"type":"std::uint8_t","offset":"0x2"},"Alpha":{"type":"std::uint8_t","offset":"0x3"}},"functions":{}}

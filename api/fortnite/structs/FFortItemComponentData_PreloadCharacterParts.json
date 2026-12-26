@@ -1,0 +1,1 @@
+{"name":"FFortItemComponentData_PreloadCharacterParts","parent":"FFortItemComponentData","size":"0x10","members":{"PreloadCharacterParts":{"type":"struct TArray<class UCustomCharacterPart*>","offset":"0x0"}},"functions":{}}

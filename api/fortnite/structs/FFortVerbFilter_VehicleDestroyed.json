@@ -1,0 +1,1 @@
+{"name":"FFortVerbFilter_VehicleDestroyed","parent":"FFortObjectiveFilter_VehicleBase","size":"0x200","members":{"pad_1b4":{"type":"uint8_t","offset":"0x1b4"},"DamageSource":{"type":"struct FObjectiveSubjectTags","offset":"0x1b8"}},"functions":{}}

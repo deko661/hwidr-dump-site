@@ -1,0 +1,1 @@
+{"name":"FDataflowSignSamplerNode","parent":"FDataflowNode","size":"0x108","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"Sampler":{"type":"struct FDataflowSamplerTypes","offset":"0xe8"}},"functions":{}}

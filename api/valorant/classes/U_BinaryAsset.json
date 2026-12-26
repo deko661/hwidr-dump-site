@@ -1,0 +1,1 @@
+{"name":"U_BinaryAsset","parent":"","size":"0x40","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Asset":{"type":"TArray<std::uint8_t>","offset":"0x30"}},"functions":{}}

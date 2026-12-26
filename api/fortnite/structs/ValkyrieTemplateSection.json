@@ -1,0 +1,1 @@
+{"name":"ValkyrieTemplateSection","parent":"","size":"0x38","members":{"SectionId":{"type":"class FString","offset":"0x0"},"SectionName":{"type":"class FText","offset":"0x10"},"Priority":{"type":"float","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"},"InclusionPaths":{"type":"struct TArray<class FString>","offset":"0x28"}},"functions":{}}

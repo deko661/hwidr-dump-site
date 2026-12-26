@@ -1,0 +1,1 @@
+{"name":"ACLCompressionLevel","values":{"ACLCL_Lowest":"0","ACLCL_Medium":"1","ACLCL_Highest":"2","ACLCL_MAX":"3"},"content":"// Enum /Script/ACLPlugin.ACLCompressionLevel\nenum class ACLCompressionLevel : uint8_t\n{\n\tACLCL_Lowest = 0,\n\tACLCL_Medium = 1,\n\tACLCL_Highest = 2,\n\tACLCL_MAX = 3,\n};"}

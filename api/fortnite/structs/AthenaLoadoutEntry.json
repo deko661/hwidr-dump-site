@@ -1,0 +1,1 @@
+{"name":"AthenaLoadoutEntry","parent":"","size":"0x38","members":{"ItemToGrant":{"type":"class UFortWorldItemDefinition*","offset":"0x0"},"NumberOfItemsToGrant":{"type":"struct FScalableFloat","offset":"0x8"},"DesiredSlot":{"type":"int32_t","offset":"0x30"},"pad_34":{"type":"uint8_t","offset":"0x34"}},"functions":{}}

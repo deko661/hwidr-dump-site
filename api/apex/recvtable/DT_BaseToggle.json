@@ -1,0 +1,1 @@
+{"name":"DT_BaseToggle","fields":[{"name":"DT_BaseToggle","offset":"0x0"},{"name":"m_flMoveTargetTime","offset":"0x964"},{"name":"m_movementType","offset":"0x960"},{"name":"m_vecFinalDest","offset":"0x954"}]}

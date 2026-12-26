@@ -1,0 +1,1 @@
+{"name":"EFortNotificationEntryCompletionStatus","values":{"New":"0","Completed":"1","Normal":"2","Evolution":"3"},"content":"// Enum /Script/FortniteUI.EFortNotificationEntryCompletionStatus\nenum class EFortNotificationEntryCompletionStatus : uint8_t\n{\n\tNew = 0,\n\tCompleted = 1,\n\tNormal = 2,\n\tEvolution = 3,\n};"}

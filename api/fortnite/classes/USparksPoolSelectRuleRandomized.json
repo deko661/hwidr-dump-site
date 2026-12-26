@@ -1,0 +1,1 @@
+{"name":"USparksPoolSelectRuleRandomized","parent":"USparksCameraPoolSelectRuleBase","size":"0x110","members":{"pad_10c":{"type":"uint8_t","offset":"0x10c"}},"functions":{}}

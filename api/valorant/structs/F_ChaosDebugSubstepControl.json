@@ -1,0 +1,1 @@
+{"name":"F_ChaosDebugSubstepControl","parent":"","size":"0x3","members":{"bPause":{"type":"std::uint8_t","offset":"0x0"},"bSubstep":{"type":"std::uint8_t","offset":"0x1"},"bStep":{"type":"std::uint8_t","offset":"0x2"}},"functions":{}}

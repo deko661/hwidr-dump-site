@@ -1,0 +1,1 @@
+{"name":"USourceEffectChorusPreset","parent":"USoundEffectSourcePreset","size":"0x1e0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Settings":{"type":"struct FSourceEffectChorusSettings","offset":"0x138"}},"functions":{}}

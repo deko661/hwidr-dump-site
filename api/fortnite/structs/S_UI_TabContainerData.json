@@ -1,0 +1,1 @@
+{"name":"S_UI_TabContainerData","parent":"","size":"0x20","members":{"Tab_6_1C1E32754E235AD5DDC5EBB6C1CCB9CC":{"type":"struct FUIKitTabData","offset":"0x0"},"InnerTabs_7_80595BFD459B00A700F6ACAB5B15D171":{"type":"struct TArray<struct FUIKitTabData>","offset":"0x10"}},"functions":{}}

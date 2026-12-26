@@ -1,0 +1,1 @@
+{"name":"EInitialOscillatorOffset","values":{"EOO_OffsetRandom":"0","EOO_MAX":"1","Random":"2"},"content":"// Enum /Script/EngineCameras.EInitialOscillatorOffset\nenum class EInitialOscillatorOffset : uint8_t\n{\n\tEOO_OffsetRandom = 0,\n\tEOO_MAX = 1,\n\tRandom = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UFortActivityDetailsModalV2","parent":"UFortActivityDetailsModalBase","size":"0x648","members":{"pad_49c":{"type":"uint8_t","offset":"0x49c"},"bAtLeastOneToggleAvailable":{"type":"bool","offset":"0x630"},"pad_631":{"type":"uint8_t","offset":"0x631"},"PlayHandler":{"type":"class UObject*","offset":"0x638"},"pad_640":{"type":"uint8_t","offset":"0x640"}},"functions":{}}

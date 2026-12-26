@@ -1,0 +1,1 @@
+{"name":"EVolumeGridElementType","values":{"Unknown":"0","Float":"1","EVolumeGridElementType_MAX":"2","None":"4"},"content":"// Enum /Script/InterchangeNodes.EVolumeGridElementType\nenum class EVolumeGridElementType : uint8_t\n{\n\tUnknown = 0,\n\tFloat = 1,\n\tEVolumeGridElementType_MAX = 2,\n\tNone = 4,\n};"}

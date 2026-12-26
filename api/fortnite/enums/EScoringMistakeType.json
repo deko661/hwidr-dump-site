@@ -1,0 +1,1 @@
+{"name":"EScoringMistakeType","values":{"Miss":"0","EScoringMistakeType_MAX":"1","Expired":"2"},"content":"// Enum /Script/PilgrimCoreRuntime.EScoringMistakeType\nenum class EScoringMistakeType : uint8_t\n{\n\tMiss = 0,\n\tEScoringMistakeType_MAX = 1,\n\tExpired = 2,\n};"}

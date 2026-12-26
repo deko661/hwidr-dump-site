@@ -1,0 +1,1 @@
+{"name":"EEditModeManipulationMode","values":{"PivotCompose":"0","EEditModeManipulationMode_MAX":"1","Unchanged":"2"},"content":"// Enum /Script/NaliSnap.EEditModeManipulationMode\nenum class EEditModeManipulationMode : uint8_t\n{\n\tPivotCompose = 0,\n\tEEditModeManipulationMode_MAX = 1,\n\tUnchanged = 2,\n};"}

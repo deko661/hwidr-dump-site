@@ -1,0 +1,1 @@
+{"name":"EFortKeyframedMovementNetCommand","values":{"EFKMNC_PlayFrom":"0","EFKMNC_MAX":"1","NONE":"2"},"content":"// Enum /Script/FortniteGame.EFortKeyframedMovementNetCommand\nenum class EFortKeyframedMovementNetCommand : uint8_t\n{\n\tEFKMNC_PlayFrom = 0,\n\tEFKMNC_MAX = 1,\n\tNONE = 2,\n};"}

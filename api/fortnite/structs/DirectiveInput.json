@@ -1,0 +1,1 @@
+{"name":"DirectiveInput","parent":"","size":"0x28","members":{"Input":{"type":"enum class ECommonInputType","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"Text":{"type":"class FText","offset":"0x8"},"ABTestingTexts":{"type":"struct TArray<class FText>","offset":"0x18"}},"functions":{}}

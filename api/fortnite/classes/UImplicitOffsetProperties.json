@@ -1,0 +1,1 @@
+{"name":"UImplicitOffsetProperties","parent":"UInteractiveToolPropertySet","size":"0x70","members":{"pad_49":{"type":"uint8_t","offset":"0x49"},"Smoothness":{"type":"float","offset":"0x68"},"bPreserveUVs":{"type":"bool","offset":"0x6c"},"pad_6d":{"type":"uint8_t","offset":"0x6d"}},"functions":{}}

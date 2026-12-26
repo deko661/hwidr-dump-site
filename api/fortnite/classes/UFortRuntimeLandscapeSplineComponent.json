@@ -1,0 +1,1 @@
+{"name":"UFortRuntimeLandscapeSplineComponent","parent":"USplineComponent","size":"0x6e0","members":{"pad_6c1":{"type":"uint8_t","offset":"0x6c1"},"SplineMetadata":{"type":"class UFortRuntimeLandscapeSplineMetadata*","offset":"0x6d0"},"pad_6d8":{"type":"uint8_t","offset":"0x6d8"}},"functions":{}}

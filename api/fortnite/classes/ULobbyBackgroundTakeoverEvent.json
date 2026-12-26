@@ -1,0 +1,1 @@
+{"name":"ULobbyBackgroundTakeoverEvent","parent":"UFortEventItemDefinitionBase","size":"0x1c0","members":{"StwLobbyBackgroundLevelName":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x180"},"AthenaLobbyBackgroundLevelName":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x1a0"}},"functions":{}}

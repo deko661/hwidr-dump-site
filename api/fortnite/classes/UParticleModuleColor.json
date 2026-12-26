@@ -1,0 +1,1 @@
+{"name":"UParticleModuleColor","parent":"UParticleModuleColorBase","size":"0xc8","members":{"pad_2b":{"type":"uint8_t","offset":"0x2b"},"StartColor":{"type":"struct FRawDistributionVector","offset":"0x30"},"StartAlpha":{"type":"struct FRawDistributionFloat","offset":"0x90"},"pad_c1":{"type":"uint8_t","offset":"0xc1"},"bClampAlpha":{"type":"bool","offset":"0xc0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UDollyFramingSceneGraphEntityCameraNode","parent":"UDollyFramingCameraNode","size":"0x1b8","members":{"EntityTargetInfos":{"type":"struct TArray<struct FCameraEntityTargetInfo>","offset":"0x1a0"},"EntityTargetInfosDataID":{"type":"struct FCameraContextDataID","offset":"0x1b0"},"pad_1b4":{"type":"uint8_t","offset":"0x1b4"}},"functions":{}}

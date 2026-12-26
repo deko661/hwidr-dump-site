@@ -1,0 +1,1 @@
+{"name":"EFortMusicPlayerVMState","values":{"None":"0","Pause":"1","NaturalFinish":"2","Deinitialize":"3"},"content":"// Enum /Script/MusicPlaylistRuntime.EFortMusicPlayerVMState\nenum class EFortMusicPlayerVMState : uint8_t\n{\n\tNone = 0,\n\tPause = 1,\n\tNaturalFinish = 2,\n\tDeinitialize = 3,\n};"}

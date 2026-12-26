@@ -1,0 +1,1 @@
+{"name":"UFortCustomFeedMessageWith3DAudio","parent":"UFortCustomFeedMessageWith2DAudio","size":"0x60","members":{"AdditionalAudioOffset":{"type":"struct FVector","offset":"0x48"}},"functions":{}}

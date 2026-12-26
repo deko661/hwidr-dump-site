@@ -1,0 +1,1 @@
+{"name":"FortniteGliderGoal","parent":"","size":"0x18","members":{"GoalName":{"type":"struct FName","offset":"0x0"},"SourceBoneOverride":{"type":"struct FName","offset":"0x4"},"Alpha":{"type":"double","offset":"0x8"},"AnchorWeight":{"type":"double","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"NodeHierarchyData","parent":"","size":"0x30","members":{"Nodes":{"type":"struct TArray<struct FNodeObject>","offset":"0x0"},"Transforms":{"type":"struct TArray<struct FTransform>","offset":"0x10"},"NodeNameToIndexMapping":{"type":"uint8_t>","offset":"0x20"}},"functions":{}}

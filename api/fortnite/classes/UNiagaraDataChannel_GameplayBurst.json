@@ -1,0 +1,1 @@
+{"name":"UNiagaraDataChannel_GameplayBurst","parent":"UNiagaraDataChannel_MapBase","size":"0xd8","members":{"CellSize":{"type":"struct FVector","offset":"0x70"},"SystemBoundsPadding":{"type":"struct FVector","offset":"0x88"},"AttachmentSettings":{"type":"struct FNDCGameplayBurstAttachmentSettings","offset":"0xa0"}},"functions":{}}

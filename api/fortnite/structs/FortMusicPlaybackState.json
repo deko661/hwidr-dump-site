@@ -1,0 +1,1 @@
+{"name":"FortMusicPlaybackState","parent":"","size":"0xa8","members":{"CurrentItem":{"type":"struct TScriptInterface<class UObject>","offset":"0x0"},"PlayParams":{"type":"struct FFortMusicPlayerParams","offset":"0x10"},"pad_a0":{"type":"uint8_t","offset":"0xa0"}},"functions":{}}

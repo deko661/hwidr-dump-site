@@ -1,0 +1,1 @@
+{"name":"UFortGameFeatureAction_PhysicsObjectSetupData","parent":"UGameFeatureAction","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SetupAsset":{"type":"class UFortPluginPhysicsObjectAssetSetupData*","offset":"0x28"},"bUseLegacyBuoyancySystem":{"type":"bool","offset":"0x30"},"pad_31":{"type":"uint8_t","offset":"0x31"}},"functions":{}}

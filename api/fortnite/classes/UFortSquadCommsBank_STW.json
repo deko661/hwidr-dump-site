@@ -1,0 +1,1 @@
+{"name":"UFortSquadCommsBank_STW","parent":"UAthenaQuickChatBank","size":"0x48","members":{"SquadCommsEntries":{"type":"struct TArray<struct FFortSquadCommEntry_STW>","offset":"0x38"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"AIActionRotation","parent":"AIActionBase","size":"0x58","members":{"pad_38":{"type":"uint8_t","offset":"0x38"},"CachedRotationSpeed":{"type":"struct FRotator","offset":"0x40"}},"functions":{}}

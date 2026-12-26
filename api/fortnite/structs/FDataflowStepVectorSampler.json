@@ -1,0 +1,1 @@
+{"name":"FDataflowStepVectorSampler","parent":"FDataflowVectorSamplerBase","size":"0x60","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Step":{"type":"struct FVector","offset":"0x8"},"ValueA":{"type":"struct FVector","offset":"0x20"},"ValueB":{"type":"struct FVector","offset":"0x38"},"pad_50":{"type":"uint8_t","offset":"0x50"}},"functions":{}}

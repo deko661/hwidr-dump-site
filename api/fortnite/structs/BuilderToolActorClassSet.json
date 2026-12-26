@@ -1,0 +1,1 @@
+{"name":"BuilderToolActorClassSet","parent":"","size":"0x20","members":{"Classes":{"type":"struct TSet<uint8_t>","offset":"0x0"},"ExcludedSubclasses":{"type":"struct TSet<uint8_t>","offset":"0x10"}},"functions":{}}

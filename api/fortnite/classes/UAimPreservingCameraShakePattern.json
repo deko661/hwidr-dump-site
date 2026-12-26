@@ -1,0 +1,1 @@
+{"name":"UAimPreservingCameraShakePattern","parent":"UCameraShakePattern","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ChildPattern":{"type":"class UCameraShakePattern*","offset":"0x28"}},"functions":{}}

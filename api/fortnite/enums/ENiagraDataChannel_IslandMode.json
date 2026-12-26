@@ -1,0 +1,1 @@
+{"name":"ENiagraDataChannel_IslandMode","values":{"AlignedStatic":"0","ENiagraDataChannel_MAX":"1","AutomaticEstimate":"2"},"content":"// Enum /Script/Niagara.ENiagraDataChannel_IslandMode\nenum class ENiagraDataChannel_IslandMode : uint8_t\n{\n\tAlignedStatic = 0,\n\tENiagraDataChannel_MAX = 1,\n\tAutomaticEstimate = 2,\n};"}

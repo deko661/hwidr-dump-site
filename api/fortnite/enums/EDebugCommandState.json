@@ -1,0 +1,1 @@
+{"name":"EDebugCommandState","values":{"Invalid":"0","Activated":"1","Enabled":"2","Initial":"4","Downloading":"5"},"content":"// Enum /Script/CustomDebugCommandsRuntime.EDebugCommandState\nenum class EDebugCommandState : uint8_t\n{\n\tInvalid = 0,\n\tActivated = 1,\n\tEnabled = 2,\n\tInitial = 4,\n\tDownloading = 5,\n};"}

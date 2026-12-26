@@ -1,0 +1,1 @@
+{"name":"EFabricSongSyncPlayState","values":{"NotPlaying":"0","WaitingForTimestamp":"1","EFabricSongSyncPlayState_MAX":"2","None":"4"},"content":"// Enum /Script/FabricLevelSequencer.EFabricSongSyncPlayState\nenum class EFabricSongSyncPlayState : uint8_t\n{\n\tNotPlaying = 0,\n\tWaitingForTimestamp = 1,\n\tEFabricSongSyncPlayState_MAX = 2,\n\tNone = 4,\n};"}

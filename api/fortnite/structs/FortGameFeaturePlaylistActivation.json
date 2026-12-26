@@ -1,0 +1,1 @@
+{"name":"FortGameFeaturePlaylistActivation","parent":"","size":"0x58","members":{"VersionRange":{"type":"struct FFortReleaseVersionRange","offset":"0x0"},"PlaylistQuery":{"type":"struct FGameplayTagQuery","offset":"0x8"},"bMigratedFromOldData":{"type":"bool","offset":"0x50"},"pad_51":{"type":"uint8_t","offset":"0x51"}},"functions":{}}

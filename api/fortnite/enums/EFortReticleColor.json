@@ -1,0 +1,1 @@
+{"name":"EFortReticleColor","values":{"Red":"0","Yellow":"1","Cyan":"2","Purple":"3","EFortReticleColor_MAX":"4"},"content":"// Enum /Script/FortniteGame.EFortReticleColor\nenum class EFortReticleColor : uint8_t\n{\n\tRed = 0,\n\tYellow = 1,\n\tCyan = 2,\n\tPurple = 3,\n\tEFortReticleColor_MAX = 4,\n};"}

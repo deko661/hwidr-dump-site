@@ -1,0 +1,1 @@
+{"name":"UPhotoStoragePlayerStateComponent","parent":"UPlayerStateComponent","size":"0xe0","members":{"OnPhotoDatabaseUpdated":{"type":"struct FMulticastScriptDelegate","offset":"0xb8"},"Photos":{"type":"uint8_t>","offset":"0xc8"},"MaxNumPhotos":{"type":"int32_t","offset":"0xd8"},"pad_dc":{"type":"uint8_t","offset":"0xdc"}},"functions":{}}

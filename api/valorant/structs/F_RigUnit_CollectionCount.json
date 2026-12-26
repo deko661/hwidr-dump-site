@@ -1,0 +1,1 @@
+{"name":"F_RigUnit_CollectionCount","parent":"","size":"0x20","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Collection":{"type":"std::uint8_t","offset":"0x8"},"Count":{"type":"std::int32_t","offset":"0x18"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

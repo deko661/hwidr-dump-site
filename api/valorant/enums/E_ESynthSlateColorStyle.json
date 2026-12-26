@@ -1,0 +1,1 @@
+{"name":"E_ESynthSlateColorStyle","values":{"Light":"0","Dark":"1","Count":"2","ESynthSlateColorStyle_MAX":"3"},"content":"// Object index 18903\n    enum class E_ESynthSlateColorStyle : std::uint8_t\n    {\n        Light = 0,\n        Dark = 1,\n        Count = 2,\n        ESynthSlateColorStyle_MAX = 3,\n    };\n}\n\n#pragma pack(pop)"}

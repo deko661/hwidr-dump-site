@@ -1,0 +1,1 @@
+{"name":"DelMarBoxSpring","parent":"","size":"0xb0","members":{"Setup":{"type":"struct FDelMarBoxSpringSetup","offset":"0x0"},"pad_50":{"type":"uint8_t","offset":"0x50"}},"functions":{}}

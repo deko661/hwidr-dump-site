@@ -1,0 +1,1 @@
+{"name":"UFortPlayerFeedbackModalSubscreen_QRScreen","parent":"UFortPlayerFeedbackModalSubscreenBase","size":"0x4e0","members":{"pad_49c":{"type":"uint8_t","offset":"0x49c"},"Text_Description":{"type":"class UFortRichTextBlockLegacy*","offset":"0x4c8"},"pad_4d0":{"type":"uint8_t","offset":"0x4d0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortControllerComponent_LocalizationService","parent":"UActorComponent","size":"0x110","members":{"LocalizationDocument":{"type":"struct FReplicatedLocalizedDocument","offset":"0xb8"},"pad_e8":{"type":"uint8_t","offset":"0xe8"}},"functions":{}}

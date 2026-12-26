@@ -1,0 +1,1 @@
+{"name":"UBootToFrontend_LowMemoryFallbackStrategy","parent":"ULowMemoryFallbackStrategy","size":"0x48","members":{"Message":{"type":"class FText","offset":"0x38"}},"functions":{}}

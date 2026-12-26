@@ -1,0 +1,1 @@
+{"name":"ESynthKnobSize","values":{"Medium":"0","Count":"3","Light":"2"},"content":"// Enum /Script/Synthesis.ESynthKnobSize\nenum class ESynthKnobSize : uint8_t\n{\n\tMedium = 0,\n\tCount = 1,\n\tLight = 2,\n\tCount = 3,\n};"}

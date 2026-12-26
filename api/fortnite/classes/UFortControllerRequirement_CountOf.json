@@ -1,0 +1,1 @@
+{"name":"UFortControllerRequirement_CountOf","parent":"UFortControllerRequirement","size":"0x70","members":{"pad_29":{"type":"uint8_t","offset":"0x29"},"Requirements":{"type":"struct TArray<class UFortControllerRequirement*>","offset":"0x30"},"RequiredQuantityThresholdConfig":{"type":"struct FThresholdTestConfig","offset":"0x40"}},"functions":{}}

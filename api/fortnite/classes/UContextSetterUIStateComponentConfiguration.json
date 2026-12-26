@@ -1,0 +1,1 @@
+{"name":"UContextSetterUIStateComponentConfiguration","parent":"UIStateComponentConfiguration","size":"0x68","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ActivationChanges":{"type":"struct FContextSetterChanges","offset":"0x28"},"DeactivationChanges":{"type":"struct FContextSetterChanges","offset":"0x48"}},"functions":{}}

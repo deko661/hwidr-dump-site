@@ -1,0 +1,1 @@
+{"name":"NiagaraScriptDataKey","parent":"","size":"0x24","members":{"EmitterHandleId":{"type":"struct FGuid","offset":"0x0"},"ScriptUsage":{"type":"enum class ENiagaraScriptUsage","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"},"ScriptUsageId":{"type":"struct FGuid","offset":"0x14"}},"functions":{}}

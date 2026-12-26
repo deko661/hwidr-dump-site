@@ -1,0 +1,1 @@
+{"name":"ESparksCameraConfigType","values":{"Main":"0","Perf":"1","ESparksCameraConfigType_MAX":"2","ShotGenerator":"4"},"content":"// Enum /Script/SparksCameraDirectorRuntime.ESparksCameraConfigType\nenum class ESparksCameraConfigType : uint8_t\n{\n\tMain = 0,\n\tPerf = 1,\n\tESparksCameraConfigType_MAX = 2,\n\tShotGenerator = 4,\n};"}

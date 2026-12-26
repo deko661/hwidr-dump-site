@@ -1,0 +1,1 @@
+{"name":"F_RiotNintendoAccountAuthorizationParametersBp","parent":"","size":"0x18","members":{"Scopes":{"type":"FString","offset":"0x0"},"bShowUserSelector":{"type":"std::uint8_t","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

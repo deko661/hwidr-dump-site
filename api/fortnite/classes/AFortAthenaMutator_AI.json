@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_AI","parent":"AFortAthenaMutator","size":"0x310","members":{"pad_2e6":{"type":"uint8_t","offset":"0x2e6"},"DeimosMoveComponents":{"type":"struct TArray<class UFortMovementComp_AIChar*>","offset":"0x2e8"},"pad_2f8":{"type":"uint8_t","offset":"0x2f8"}},"functions":{}}

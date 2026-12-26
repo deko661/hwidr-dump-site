@@ -1,0 +1,1 @@
+{"name":"UJunoKlomboCreatureViewModel","parent":"UMVVMViewModelBase","size":"0xa0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CurrentHealth":{"type":"float","offset":"0x90"},"CurrentEnergy":{"type":"float","offset":"0x94"},"RefreshTime":{"type":"float","offset":"0x98"},"pad_9c":{"type":"uint8_t","offset":"0x9c"}},"functions":{}}

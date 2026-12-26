@@ -1,0 +1,1 @@
+{"name":"ESwitchOffConditionDistanceAxesType","values":{"AllAxes":"0","OnlyZAxis":"1","LessThan":"2","ESwitchOffConditionDistanceOp_MAX":"3"},"content":"// Enum /Script/MotionWarping.ESwitchOffConditionDistanceAxesType\nenum class ESwitchOffConditionDistanceAxesType : uint8_t\n{\n\tAllAxes = 0,\n\tOnlyZAxis = 1,\n\tLessThan = 2,\n\tESwitchOffConditionDistanceOp_MAX = 3,\n};"}

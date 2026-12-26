@@ -1,0 +1,1 @@
+{"name":"EGeometryScriptConvexHullSimplifyMethod","values":{"MeshQSlim":"0","EGeometryScriptConvexHullSimplifyMethod_MAX":"1","Local":"2"},"content":"// Enum /Script/GeometryScriptingCore.EGeometryScriptConvexHullSimplifyMethod\nenum class EGeometryScriptConvexHullSimplifyMethod : uint8_t\n{\n\tMeshQSlim = 0,\n\tEGeometryScriptConvexHullSimplifyMethod_MAX = 1,\n\tLocal = 2,\n};"}

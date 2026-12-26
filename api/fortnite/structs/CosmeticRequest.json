@@ -1,0 +1,1 @@
+{"name":"CosmeticRequest","parent":"","size":"0x20","members":{"AssetItemNames":{"type":"struct TArray<class FString>","offset":"0x0"},"VariantsString":{"type":"class FString","offset":"0x10"}},"functions":{}}

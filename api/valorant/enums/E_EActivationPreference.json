@@ -1,0 +1,1 @@
+{"name":"E_EActivationPreference","values":{"ACTIVE":"0","INACTIVE":"1","NONE":"2","EActivationPreference_MAX":"3"},"content":"// Object index 15644\n    enum class E_EActivationPreference : std::uint8_t\n    {\n        ACTIVE = 0,\n        INACTIVE = 1,\n        NONE = 2,\n        EActivationPreference_MAX = 3,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"UCharacterTrajectoryToMovementProcessor","parent":"UMassProcessor","size":"0x760","members":{"pad_5e":{"type":"uint8_t","offset":"0x5e"}},"functions":{}}

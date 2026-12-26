@@ -1,0 +1,1 @@
+{"name":"UCustomDebugCommandKeybindListItem","parent":"UObject","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CommandName":{"type":"class FString","offset":"0x28"},"CommandDisplayName":{"type":"class FText","offset":"0x38"}},"functions":{}}

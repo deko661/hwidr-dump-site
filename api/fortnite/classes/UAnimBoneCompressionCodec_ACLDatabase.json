@@ -1,0 +1,1 @@
+{"name":"UAnimBoneCompressionCodec_ACLDatabase","parent":"UAnimBoneCompressionCodec_ACLBase","size":"0x40","members":{"DatabaseAsset":{"type":"class UAnimationCompressionLibraryDatabase*","offset":"0x38"}},"functions":{}}

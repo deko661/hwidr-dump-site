@@ -1,0 +1,1 @@
+{"name":"EFrontendVisibilityMode","values":{"Normal":"0","HideTopTabsOnlyWithoutBottomBar":"1","OnlyTop":"2","Empty":"3"},"content":"// Enum /Script/FortniteUI.EFrontendVisibilityMode\nenum class EFrontendVisibilityMode : uint8_t\n{\n\tNormal = 0,\n\tHideTopTabsOnlyWithoutBottomBar = 1,\n\tOnlyTop = 2,\n\tEmpty = 3,\n};"}

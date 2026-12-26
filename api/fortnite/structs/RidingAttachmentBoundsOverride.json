@@ -1,0 +1,1 @@
+{"name":"RidingAttachmentBoundsOverride","parent":"","size":"0x38","members":{"bUseOverride":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"AttachSoftBounds":{"type":"struct FVector","offset":"0x8"},"AttachHardBounds":{"type":"struct FVector","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionPathTracingQualitySwitch","parent":"UMaterialExpression","size":"0x100","members":{"Normal":{"type":"struct FExpressionInput","offset":"0xb0"},"PathTraced":{"type":"struct FExpressionInput","offset":"0xd8"}},"functions":{}}

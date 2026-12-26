@@ -1,0 +1,1 @@
+{"name":"ECrewTierState","values":{"Past":"0","Future":"1","Normal":"2","EFortProgressiveContentInterfaceCloseReason_MAX":"3"},"content":"// Enum /Script/CrewUI.ECrewTierState\nenum class ECrewTierState : uint8_t\n{\n\tPast = 0,\n\tFuture = 1,\n\tNormal = 2,\n\tEFortProgressiveContentInterfaceCloseReason_MAX = 3,\n};"}

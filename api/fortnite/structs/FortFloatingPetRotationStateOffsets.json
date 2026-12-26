@@ -1,0 +1,1 @@
+{"name":"FortFloatingPetRotationStateOffsets","parent":"","size":"0x10","members":{"YawDefaultIdle":{"type":"float","offset":"0x0"},"YawDefaultSkydive":{"type":"float","offset":"0x4"},"YawEmotePlaying":{"type":"float","offset":"0x8"},"YawDBNO":{"type":"float","offset":"0xc"}},"functions":{}}

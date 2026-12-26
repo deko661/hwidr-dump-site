@@ -1,0 +1,1 @@
+{"name":"MashAIPawnLootDropOverride","parent":"","size":"0x18","members":{"Tag":{"type":"struct FGameplayTag","offset":"0x0"},"LootDropData":{"type":"struct FFortAIPawnLootDropData","offset":"0x4"}},"functions":{}}

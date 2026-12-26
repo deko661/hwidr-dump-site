@@ -1,0 +1,1 @@
+{"name":"S_ItemPreviewFramingData_Values","parent":"","size":"0x40","members":{"LandingData_16_D80A0C9F4469A74E0802ACB6E1DE2780":{"type":"struct FS_ItemPreviewFramingData","offset":"0x0"},"ViewRewardData_18_8CAF227A46BC9680F57C1B957D677A7E":{"type":"struct FS_ItemPreviewFramingData","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EAthenaNavDetectorDataSelectionMode","values":{"FromName":"0","EAthenaNavDetectorDataSelectionMode_MAX":"1","None":"2"},"content":"// Enum /Script/FortniteAI.EAthenaNavDetectorDataSelectionMode\nenum class EAthenaNavDetectorDataSelectionMode : uint8_t\n{\n\tFromName = 0,\n\tEAthenaNavDetectorDataSelectionMode_MAX = 1,\n\tNone = 2,\n};"}

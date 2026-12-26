@@ -1,0 +1,1 @@
+{"name":"EFortFriendRequestStatus","values":{"None":"0","PendingReceived":"1","EFortFriendRequestStatus_MAX":"2","NONE":"4"},"content":"// Enum /Script/FortniteGame.EFortFriendRequestStatus\nenum class EFortFriendRequestStatus : uint8_t\n{\n\tNone = 0,\n\tPendingReceived = 1,\n\tEFortFriendRequestStatus_MAX = 2,\n\tNONE = 4,\n};"}

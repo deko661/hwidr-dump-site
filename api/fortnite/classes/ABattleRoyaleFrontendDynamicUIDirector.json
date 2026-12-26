@@ -1,0 +1,1 @@
+{"name":"ABattleRoyaleFrontendDynamicUIDirector","parent":"AFortDynamicUIDirector","size":"0x300","members":{"pad_2b4":{"type":"uint8_t","offset":"0x2b4"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EToolContextCoordinateSystem","values":{"World":"0","Screen":"1","Completed":"2","Cancel":"3"},"content":"// Enum /Script/InteractiveToolsFramework.EToolContextCoordinateSystem\nenum class EToolContextCoordinateSystem : uint8_t\n{\n\tWorld = 0,\n\tScreen = 1,\n\tCompleted = 2,\n\tCancel = 3,\n};"}

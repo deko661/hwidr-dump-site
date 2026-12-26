@@ -1,0 +1,1 @@
+{"name":"EFieldOutputType","values":{"Field_Output_Vector":"0","Field_Output_Integer":"1","Field_Output_Max":"2","Field_RadialIntMask":"4"},"content":"// Enum /Script/Chaos.EFieldOutputType\nenum class EFieldOutputType : uint8_t\n{\n\tField_Output_Vector = 0,\n\tField_Output_Integer = 1,\n\tField_Output_Max = 2,\n\tField_RadialIntMask = 4,\n};"}

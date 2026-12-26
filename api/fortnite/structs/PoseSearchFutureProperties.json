@@ -1,0 +1,1 @@
+{"name":"PoseSearchFutureProperties","parent":"","size":"0x10","members":{"Animation":{"type":"class UObject*","offset":"0x0"},"AnimationTime":{"type":"float","offset":"0x8"},"IntervalTime":{"type":"float","offset":"0xc"}},"functions":{}}

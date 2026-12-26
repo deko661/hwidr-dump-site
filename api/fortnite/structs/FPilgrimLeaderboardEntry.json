@@ -1,0 +1,1 @@
+{"name":"FPilgrimLeaderboardEntry","parent":"FPilgrimLeaderboardEntryRpl","size":"0x58","members":{"pad_3c":{"type":"uint8_t","offset":"0x3c"},"bHasLocalPlayer":{"type":"bool","offset":"0x40"},"pad_41":{"type":"uint8_t","offset":"0x41"},"PlayerAccountIdToDisplayNameMap":{"type":"uint8_t>","offset":"0x48"}},"functions":{}}

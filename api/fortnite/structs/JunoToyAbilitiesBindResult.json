@@ -1,0 +1,1 @@
+{"name":"JunoToyAbilitiesBindResult","parent":"","size":"0x10","members":{"ControlChannel":{"type":"struct FGameplayTag","offset":"0x0"},"AbilityId":{"type":"struct FName","offset":"0x4"},"AbilityValue":{"type":"int32_t","offset":"0x8"},"GroupIndex":{"type":"int32_t","offset":"0xc"}},"functions":{}}

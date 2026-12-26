@@ -1,0 +1,1 @@
+{"name":"UFortGameplayAbilityTooltip","parent":"UFortTooltip","size":"0x140","members":{"pad_38":{"type":"uint8_t","offset":"0x38"},"CachedSpec":{"type":"struct FGameplayAbilitySpec","offset":"0x48"},"CachedAbilityInstance":{"type":"class UGameplayAbility*","offset":"0x130"},"CachedContext":{"type":"class UFortTooltipContext*","offset":"0x138"}},"functions":{}}

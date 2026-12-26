@@ -1,0 +1,1 @@
+{"name":"MetaSoundDocumentInfo","parent":"","size":"0x20","members":{"DocumentVersion":{"type":"struct FMetasoundFrontendVersionNumber","offset":"0x0"},"ReferencedAssetKeys":{"type":"struct TArray<struct FMetaSoundAssetKey>","offset":"0x8"},"pad_19":{"type":"uint8_t","offset":"0x19"},"bIsPreset":{"type":"bool","offset":"0x18"}},"functions":{}}

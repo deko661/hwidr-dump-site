@@ -1,0 +1,1 @@
+{"name":"UFortTacticalStateAnimAsset","parent":"UDataAsset","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Parent":{"type":"class UFortTacticalStateAnimAsset*","offset":"0x28"},"MasculineSet":{"type":"class UFortTacticalStateAnimSetData*","offset":"0x30"},"FeminineSet":{"type":"class UFortTacticalStateAnimSetData*","offset":"0x38"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortHUDCenterPopupMessageWidget","parent":"UFortHUDElementWidget","size":"0x3a0","members":{"CenterPopupModalWidgetClass":{"type":"uint8_t","offset":"0x370"},"pad_390":{"type":"uint8_t","offset":"0x390"},"CenterPopupModalWidget":{"type":"class UCommonActivatablePanelLegacy*","offset":"0x398"}},"functions":{}}

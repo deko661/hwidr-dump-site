@@ -1,0 +1,1 @@
+{"name":"EQosResponseType","values":{"NoResponse":"0","Failure":"1","UseAnimationBlueprint":"2","UseCustomMode":"3"},"content":"// Enum /Script/Qos.EQosResponseType\nenum class EQosResponseType : uint8_t\n{\n\tNoResponse = 0,\n\tFailure = 1,\n\tUseAnimationBlueprint = 2,\n\tUseCustomMode = 3,\n};"}

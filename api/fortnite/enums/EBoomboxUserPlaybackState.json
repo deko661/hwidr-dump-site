@@ -1,0 +1,1 @@
+{"name":"EBoomboxUserPlaybackState","values":{"UserWantsPlayback":"0","EBoomboxUserPlaybackState_MAX":"1","NotFocused":"2"},"content":"// Enum /Script/FMBaseBoomboxRuntime.EBoomboxUserPlaybackState\nenum class EBoomboxUserPlaybackState : uint8_t\n{\n\tUserWantsPlayback = 0,\n\tEBoomboxUserPlaybackState_MAX = 1,\n\tNotFocused = 2,\n};"}

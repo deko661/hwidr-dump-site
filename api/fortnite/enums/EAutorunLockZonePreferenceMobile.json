@@ -1,0 +1,1 @@
+{"name":"EAutorunLockZonePreferenceMobile","values":{"Off":"0","Dynamic":"1","Disabled":"2","Inverted":"3"},"content":"// Enum /Script/FortniteGame.EAutorunLockZonePreferenceMobile\nenum class EAutorunLockZonePreferenceMobile : uint8_t\n{\n\tOff = 0,\n\tDynamic = 1,\n\tDisabled = 2,\n\tInverted = 3,\n};"}

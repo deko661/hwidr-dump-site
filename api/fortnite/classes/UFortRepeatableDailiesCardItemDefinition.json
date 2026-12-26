@@ -1,0 +1,1 @@
+{"name":"UFortRepeatableDailiesCardItemDefinition","parent":"UFortAccountItemDefinition","size":"0x138","members":{"pad_110":{"type":"uint8_t","offset":"0x110"},"DailyQuestInfo":{"type":"struct TArray<struct FFortDailyQuestData>","offset":"0x128"}},"functions":{}}

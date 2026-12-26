@@ -1,0 +1,1 @@
+{"name":"EPlayerBountyThreatLevel","values":{"Low":"0","High":"1","None":"2","FromTop":"3"},"content":"// Enum /Script/FortniteGame.EPlayerBountyThreatLevel\nenum class EPlayerBountyThreatLevel : uint8_t\n{\n\tLow = 0,\n\tHigh = 1,\n\tNone = 2,\n\tFromTop = 3,\n};"}

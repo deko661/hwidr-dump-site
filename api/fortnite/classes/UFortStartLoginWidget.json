@@ -1,0 +1,1 @@
+{"name":"UFortStartLoginWidget","parent":"UCommonActivatableWidget","size":"0x4c0","members":{"pad_49c":{"type":"uint8_t","offset":"0x49c"},"Button_Login":{"type":"class UCommonButtonBase*","offset":"0x4b0"},"BackgroundBlur_PendingSpinner":{"type":"class UBackgroundBlur*","offset":"0x4b8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortSettingValueDiscrete_ProfileLanguage","parent":"UFortSettingValueDiscrete_ProfilePrivacy","size":"0x208","members":{"pad_178":{"type":"uint8_t","offset":"0x178"}},"functions":{}}

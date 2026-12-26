@@ -1,0 +1,1 @@
+{"name":"UActorComponent_MidiEventDataManager","parent":"UActorComponent","size":"0x108","members":{"OnMidiEventDriverChanged":{"type":"struct FMulticastScriptDelegate","offset":"0xb8"},"pad_c8":{"type":"uint8_t","offset":"0xc8"},"OnMidiEventDataParsed":{"type":"struct FMulticastScriptDelegate","offset":"0xe0"},"pad_f0":{"type":"uint8_t","offset":"0xf0"}},"functions":{}}

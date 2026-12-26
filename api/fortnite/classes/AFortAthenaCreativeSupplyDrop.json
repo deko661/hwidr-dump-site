@@ -1,0 +1,1 @@
+{"name":"AFortAthenaCreativeSupplyDrop","parent":"AFortAthenaSupplyDrop","size":"0xaf8","members":{"pad_add":{"type":"uint8_t","offset":"0xadd"},"SpawnItems":{"type":"struct TArray<struct FFortItemQuantityPair>","offset":"0xae0"},"ItemListComponent":{"type":"class UFortMinigameItemListComponent*","offset":"0xaf0"}},"functions":{}}

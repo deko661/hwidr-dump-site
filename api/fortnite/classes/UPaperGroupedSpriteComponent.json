@@ -1,0 +1,1 @@
+{"name":"UPaperGroupedSpriteComponent","parent":"UMeshComponent","size":"0x600","members":{"pad_5a1":{"type":"uint8_t","offset":"0x5a1"},"InstanceMaterials":{"type":"struct TArray<class UMaterialInterface*>","offset":"0x5d0"},"PerInstanceSpriteData":{"type":"struct TArray<struct FSpriteInstanceData>","offset":"0x5e0"},"pad_5f0":{"type":"uint8_t","offset":"0x5f0"}},"functions":{}}

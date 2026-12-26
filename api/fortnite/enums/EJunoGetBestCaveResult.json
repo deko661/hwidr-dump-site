@@ -1,0 +1,1 @@
+{"name":"EJunoGetBestCaveResult","values":{"Success":"2","EJunoGetBestCaveResult_MAX":"1"},"content":"// Enum /Script/JunoProceduralWorld.EJunoGetBestCaveResult\nenum class EJunoGetBestCaveResult : uint8_t\n{\n\tSuccess = 0,\n\tEJunoGetBestCaveResult_MAX = 1,\n\tSuccess = 2,\n};"}

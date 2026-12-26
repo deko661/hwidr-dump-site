@@ -1,0 +1,1 @@
+{"name":"UJunoMarsSpireMapMarkerComponent","parent":"UActorComponent","size":"0x1c8","members":{"Marker":{"type":"struct FJunoMarker","offset":"0xb8"}},"functions":{}}

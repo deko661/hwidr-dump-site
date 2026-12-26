@@ -1,0 +1,1 @@
+{"name":"EHabaneroAnimatedMessage","values":{"None":"0","ReadyUp":"1","Swing":"2","EHarvestSwingPhase_MAX":"3"},"content":"// Enum /Script/FortniteGame.EHabaneroAnimatedMessage\nenum class EHabaneroAnimatedMessage : uint8_t\n{\n\tNone = 0,\n\tReadyUp = 1,\n\tSwing = 2,\n\tEHarvestSwingPhase_MAX = 3,\n};"}

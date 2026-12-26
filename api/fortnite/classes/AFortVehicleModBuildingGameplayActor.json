@@ -1,0 +1,1 @@
+{"name":"AFortVehicleModBuildingGameplayActor","parent":"ABuildingGameplayActor","size":"0x950","members":{"pad_940":{"type":"uint8_t","offset":"0x940"},"ModConfig":{"type":"class UFortVehicleModConfig*","offset":"0x948"}},"functions":{}}

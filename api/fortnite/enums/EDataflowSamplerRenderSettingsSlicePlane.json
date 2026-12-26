@@ -1,0 +1,1 @@
+{"name":"EDataflowSamplerRenderSettingsSlicePlane","values":{"XYPlane":"2","ZXPlane":"3"},"content":"// Enum /Script/DataflowNodes.EDataflowSamplerRenderSettingsSlicePlane\nenum class EDataflowSamplerRenderSettingsSlicePlane : uint8_t\n{\n\tXYPlane = 0,\n\tZXPlane = 1,\n\tXYPlane = 2,\n\tZXPlane = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"BoundsCacheElement","parent":"","size":"0x40","members":{"bIsValid":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"Hash":{"type":"uint32_t","offset":"0x4"},"Value":{"type":"struct FBoxSphereBounds","offset":"0x8"}},"functions":{}}

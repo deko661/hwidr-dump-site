@@ -1,0 +1,1 @@
+{"name":"ENiagaraRibbonFacingMode","values":{"Screen":"0","CustomSideVector":"1","Automatic":"2","Disabled":"3"},"content":"// Enum /Script/Niagara.ENiagaraRibbonFacingMode\nenum class ENiagaraRibbonFacingMode : uint8_t\n{\n\tScreen = 0,\n\tCustomSideVector = 1,\n\tAutomatic = 2,\n\tDisabled = 3,\n};"}

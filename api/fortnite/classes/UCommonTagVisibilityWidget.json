@@ -1,0 +1,1 @@
+{"name":"UCommonTagVisibilityWidget","parent":"UContentWidget","size":"0x200","members":{"pad_180":{"type":"uint8_t","offset":"0x180"},"HUDElementTag":{"type":"struct FGameplayTagContainer","offset":"0x1b8"},"pad_1d8":{"type":"uint8_t","offset":"0x1d8"}},"functions":{}}

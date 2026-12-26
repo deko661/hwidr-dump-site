@@ -1,0 +1,1 @@
+{"name":"FAudioComponentParam","parent":"FAudioParameter","size":"0x98","members":{"pad_80":{"type":"uint8_t","offset":"0x80"},"SoundWaveParam":{"type":"class USoundWave*","offset":"0x90"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ECurrencySpentFilterEventBehavior","values":{"OnlySpecific":"0","ECurrencySpentFilterEventBehavior_MAX":"1","Open":"2"},"content":"// Enum /Script/FortniteGame.ECurrencySpentFilterEventBehavior\nenum class ECurrencySpentFilterEventBehavior : uint8_t\n{\n\tOnlySpecific = 0,\n\tECurrencySpentFilterEventBehavior_MAX = 1,\n\tOpen = 2,\n};"}

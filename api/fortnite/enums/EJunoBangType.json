@@ -1,0 +1,1 @@
+{"name":"EJunoBangType","values":{"Basic":"0","Minimal":"1","EJunoBangType_MAX":"2","None":"4"},"content":"// Enum /Script/JunoGameUI.EJunoBangType\nenum class EJunoBangType : uint8_t\n{\n\tBasic = 0,\n\tMinimal = 1,\n\tEJunoBangType_MAX = 2,\n\tNone = 4,\n};"}

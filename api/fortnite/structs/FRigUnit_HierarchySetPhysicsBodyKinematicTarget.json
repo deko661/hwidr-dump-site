@@ -1,0 +1,1 @@
+{"name":"FRigUnit_HierarchySetPhysicsBodyKinematicTarget","parent":"FRigUnit_PhysicsBaseMutable","size":"0x80","members":{"PhysicsBodyComponentKey":{"type":"struct FRigComponentKey","offset":"0x10"},"pad_1c":{"type":"uint8_t","offset":"0x1c"},"KinematicTarget":{"type":"struct FTransform","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"WeaponModAnimData","parent":"","size":"0x20","members":{"LeftHandPoseOffsets":{"type":"struct FWeaponModLeftHandPoseOffsets","offset":"0x0"},"PlayerReloadAnimMontage":{"type":"class UAnimMontage*","offset":"0x10"},"WeaponReloadAnimMontage":{"type":"class UAnimMontage*","offset":"0x18"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FortCreativeClassInstanceTracker","parent":"","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ChildClassesAtLimit":{"type":"struct TArray<class UObject*>","offset":"0x30"},"ParentClassesAtLimit":{"type":"struct TArray<class UObject*>","offset":"0x40"}},"functions":{}}

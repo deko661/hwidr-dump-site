@@ -1,0 +1,1 @@
+{"name":"UGameFeatureData","parent":"UPrimaryDataAsset","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Actions":{"type":"struct TArray<class UGameFeatureAction*>","offset":"0x28"},"PrimaryAssetTypesToScan":{"type":"struct TArray<struct FPrimaryAssetTypeInfo>","offset":"0x38"}},"functions":{}}

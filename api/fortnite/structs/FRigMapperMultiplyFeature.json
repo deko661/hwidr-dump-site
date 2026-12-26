@@ -1,0 +1,1 @@
+{"name":"FRigMapperMultiplyFeature","parent":"FRigMapperFeature","size":"0x28","members":{"Inputs":{"type":"struct TArray<class FString>","offset":"0x18"}},"functions":{}}

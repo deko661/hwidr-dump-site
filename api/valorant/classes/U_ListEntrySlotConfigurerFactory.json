@@ -1,0 +1,1 @@
+{"name":"U_ListEntrySlotConfigurerFactory","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"CreatePerSlotConfigurer":{"offset":"","flags":""},"DestroyPerSlotConfigurer":{"offset":"","flags":""},"GetConfigurer":{"offset":"","flags":""}}}

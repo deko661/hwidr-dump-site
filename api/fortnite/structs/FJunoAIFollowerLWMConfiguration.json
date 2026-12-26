@@ -1,0 +1,1 @@
+{"name":"FJunoAIFollowerLWMConfiguration","parent":"FJunoAIGlobalLWMConfiguration","size":"0x3e0","members":{"PointProviderClasses":{"type":"struct TArray<class AFortAthenaPointAroundPlayerProvider*>","offset":"0x3d0"}},"functions":{}}

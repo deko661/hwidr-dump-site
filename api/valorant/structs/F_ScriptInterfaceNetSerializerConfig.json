@@ -1,0 +1,1 @@
+{"name":"F_ScriptInterfaceNetSerializerConfig","parent":"","size":"0x18","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"InterfaceClass":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

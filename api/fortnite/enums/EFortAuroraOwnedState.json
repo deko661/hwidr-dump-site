@@ -1,0 +1,1 @@
+{"name":"EFortAuroraOwnedState","values":{"Unowned":"0","PurchaseWillExceedInventoryLimit":"1","EFortAuroraOwnedState_MAX":"2","NoTilt":"4"},"content":"// Enum /Script/AuroraFortniteUI.EFortAuroraOwnedState\nenum class EFortAuroraOwnedState : uint8_t\n{\n\tUnowned = 0,\n\tPurchaseWillExceedInventoryLimit = 1,\n\tEFortAuroraOwnedState_MAX = 2,\n\tNoTilt = 4,\n};"}

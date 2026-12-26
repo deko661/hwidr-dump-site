@@ -1,0 +1,1 @@
+{"name":"ECardPackPurchaseError","values":{"PendingServerConfirmation":"0","NoneLeft":"1","NoConnection":"2"},"content":"// Enum /Script/FortniteUI.ECardPackPurchaseError\nenum class ECardPackPurchaseError : uint8_t\n{\n\tPendingServerConfirmation = 0,\n\tNoneLeft = 1,\n\tNoConnection = 2,\n};"}

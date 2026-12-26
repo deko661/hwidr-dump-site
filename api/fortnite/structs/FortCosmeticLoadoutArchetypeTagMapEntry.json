@@ -1,0 +1,1 @@
+{"name":"FortCosmeticLoadoutArchetypeTagMapEntry","parent":"","size":"0x10","members":{"LoadoutArchetype":{"type":"class UCosmeticLoadoutArchetype*","offset":"0x0"},"LoadoutSchema":{"type":"class UCosmeticLoadoutSchema*","offset":"0x8"}},"functions":{}}

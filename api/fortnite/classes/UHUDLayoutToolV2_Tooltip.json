@@ -1,0 +1,1 @@
+{"name":"UHUDLayoutToolV2_Tooltip","parent":"UCommonUserWidget","size":"0x338","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"TextBlock_Description":{"type":"class UCommonTextBlock*","offset":"0x330"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"SpatialMetricsMetricSet","parent":"","size":"0x28","members":{"LocationMetric":{"type":"struct FSoftClassPath","offset":"0x0"},"QuantityMetrics":{"type":"struct TArray<struct FSoftClassPath>","offset":"0x18"}},"functions":{}}

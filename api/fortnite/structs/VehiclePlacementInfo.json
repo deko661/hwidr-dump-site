@@ -1,0 +1,1 @@
+{"name":"VehiclePlacementInfo","parent":"","size":"0x1c","members":{"PlacementActor":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x0"},"AppliedGameplayEffectHandle":{"type":"struct FActiveGameplayEffectHandle","offset":"0x8"}},"functions":{}}

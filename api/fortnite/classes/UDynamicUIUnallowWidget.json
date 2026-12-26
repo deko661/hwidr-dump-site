@@ -1,0 +1,1 @@
+{"name":"UDynamicUIUnallowWidget","parent":"UDynamicUIUnallowBase","size":"0xc8","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"Widget":{"type":"struct FDynamicUIWidgetTarget","offset":"0x48"},"pad_c1":{"type":"uint8_t","offset":"0xc1"},"bTargetAll":{"type":"bool","offset":"0xc0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EWindowVisibility","values":{"Visible":"0","EWindowVisibility_MAX":"1","NotConnected":"2"},"content":"// Enum /Script/UMG.EWindowVisibility\nenum class EWindowVisibility : uint8_t\n{\n\tVisible = 0,\n\tEWindowVisibility_MAX = 1,\n\tNotConnected = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UExternalDataLayerAsset","parent":"UDataLayerAsset","size":"0x40","members":{"pad_31":{"type":"uint8_t","offset":"0x31"},"UID":{"type":"struct FExternalDataLayerUID","offset":"0x38"},"pad_3c":{"type":"uint8_t","offset":"0x3c"}},"functions":{}}

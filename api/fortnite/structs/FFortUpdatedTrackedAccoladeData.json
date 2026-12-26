@@ -1,0 +1,1 @@
+{"name":"FFortUpdatedTrackedAccoladeData","parent":"FFastArraySerializerItem","size":"0x14","members":{"AccoladeRowName":{"type":"struct FName","offset":"0xc"},"Count":{"type":"uint32_t","offset":"0x10"}},"functions":{}}

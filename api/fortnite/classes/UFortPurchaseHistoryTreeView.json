@@ -1,0 +1,1 @@
+{"name":"UFortPurchaseHistoryTreeView","parent":"UFortPurchaseHistoryListView","size":"0x520","members":{"pad_268":{"type":"uint8_t","offset":"0x268"},"HeaderEntryWidgetClass":{"type":"class UFortPurchaseHistoryBundleEntry*","offset":"0x4f8"},"pad_500":{"type":"uint8_t","offset":"0x500"}},"functions":{}}

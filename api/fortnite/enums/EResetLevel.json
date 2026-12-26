@@ -1,0 +1,1 @@
+{"name":"EResetLevel","values":{"Objective":"0","EResetLevel_MAX":"1","ShowUI":"2"},"content":"// Enum /Script/FortniteGame.EResetLevel\nenum class EResetLevel : uint8_t\n{\n\tObjective = 0,\n\tEResetLevel_MAX = 1,\n\tShowUI = 2,\n};"}

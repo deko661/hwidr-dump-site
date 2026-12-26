@@ -1,0 +1,1 @@
+{"name":"EUninjectionResult","values":{"Succeeded":"0","EUninjectionResult_MAX":"1","None":"2"},"content":"// Enum /Script/UAFAnimGraph.EUninjectionResult\nenum class EUninjectionResult : uint8_t\n{\n\tSucceeded = 0,\n\tEUninjectionResult_MAX = 1,\n\tNone = 2,\n};"}

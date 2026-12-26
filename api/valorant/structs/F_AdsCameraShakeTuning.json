@@ -1,0 +1,1 @@
+{"name":"F_AdsCameraShakeTuning","parent":"","size":"0x8","members":{"RotationCameraShakePercent":{"type":"float","offset":"0x0"},"TranslationCameraShakePercent":{"type":"float","offset":"0x4"}},"functions":{}}

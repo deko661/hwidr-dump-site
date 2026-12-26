@@ -1,0 +1,1 @@
+{"name":"DagwoodActionDefForUI","parent":"","size":"0x10","members":{"ActionDefForUI":{"type":"struct TArray<struct FActionDefForUI>","offset":"0x0"}},"functions":{}}

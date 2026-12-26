@@ -1,0 +1,1 @@
+{"name":"EUIStateAutomationType","values":{"Initial":"0","EUIStateAutomationType_MAX":"1","Normal":"2"},"content":"// Enum /Script/UIChart.EUIStateAutomationType\nenum class EUIStateAutomationType : uint8_t\n{\n\tInitial = 0,\n\tEUIStateAutomationType_MAX = 1,\n\tNormal = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EJunoPersistenceAssetFilterRuleAction","values":{"Include":"0","Ignore":"1","EJunoPersistenceAssetFilterRuleAction_MAX":"2"},"content":"// Enum /Script/JunoGameNative.EJunoPersistenceAssetFilterRuleAction\nenum class EJunoPersistenceAssetFilterRuleAction : uint8_t\n{\n\tInclude = 0,\n\tIgnore = 1,\n\tEJunoPersistenceAssetFilterRuleAction_MAX = 2,\n};"}

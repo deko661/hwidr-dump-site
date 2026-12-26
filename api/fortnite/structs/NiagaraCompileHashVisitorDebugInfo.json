@@ -1,0 +1,1 @@
+{"name":"NiagaraCompileHashVisitorDebugInfo","parent":"","size":"0x30","members":{"Object":{"type":"class FString","offset":"0x0"},"PropertyKeys":{"type":"struct TArray<class FString>","offset":"0x10"},"PropertyValues":{"type":"struct TArray<class FString>","offset":"0x20"}},"functions":{}}

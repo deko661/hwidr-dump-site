@@ -1,0 +1,1 @@
+{"name":"UBrightCalmSubsystemPersistenceTelemetryTestManager","parent":"UBrightCalm_SubsystemPersistenceManager","size":"0x178","members":{"pad_14c":{"type":"uint8_t","offset":"0x14c"}},"functions":{}}

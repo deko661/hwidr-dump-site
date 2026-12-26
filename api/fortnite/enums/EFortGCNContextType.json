@@ -1,0 +1,1 @@
+{"name":"EFortGCNContextType","values":{"NONE":"0","HitImpact":"1","EFortGCNContextType_MAX":"2"},"content":"// Enum /Script/FortniteGame.EFortGCNContextType\nenum class EFortGCNContextType : uint8_t\n{\n\tNONE = 0,\n\tHitImpact = 1,\n\tEFortGCNContextType_MAX = 2,\n};"}

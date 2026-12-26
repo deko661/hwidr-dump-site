@@ -1,0 +1,1 @@
+{"name":"JunoCaveShellGameplayVolumeTeleporterLink","parent":"","size":"0x10","members":{"SurfaceTeleporter":{"type":"class AJunoTeleporter*","offset":"0x0"},"CaveTeleporter":{"type":"class AJunoTeleporter*","offset":"0x8"}},"functions":{}}

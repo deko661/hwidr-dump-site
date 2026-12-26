@@ -1,0 +1,1 @@
+{"name":"EGatingAgeRatingMode","values":{"PlayerRatingForCurrentProduct":"0","PlayerRatingFromLinkEntry":"1","InvalidPin":"2","UnknownError":"3"},"content":"// Enum /Script/FortniteGame.EGatingAgeRatingMode\nenum class EGatingAgeRatingMode : uint8_t\n{\n\tPlayerRatingForCurrentProduct = 0,\n\tPlayerRatingFromLinkEntry = 1,\n\tInvalidPin = 2,\n\tUnknownError = 3,\n};"}

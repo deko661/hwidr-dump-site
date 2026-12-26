@@ -1,0 +1,1 @@
+{"name":"EAugmentExecResult","values":{"Success":"0","EAugmentExecResult_MAX":"1","Pressed":"2"},"content":"// Enum /Script/PlayerAugmentsCodeRuntime.EAugmentExecResult\nenum class EAugmentExecResult : uint8_t\n{\n\tSuccess = 0,\n\tEAugmentExecResult_MAX = 1,\n\tPressed = 2,\n};"}

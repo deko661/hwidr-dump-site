@@ -1,0 +1,1 @@
+{"name":"UFortAthenaRuntimeWaterBodyPointProviderComponent","parent":"UFortAthenaLivingWorldRuntimePointProviderComponent","size":"0xd0","members":{"PointProviderClass":{"type":"class UFortAthenaWaterBodyPointProvider*","offset":"0xc8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EStrandsTexturesMeshType","values":{"Static":"0","EStrandsTexturesMeshType_MAX":"1","TraceInside":"2"},"content":"// Enum /Script/HairStrandsCore.EStrandsTexturesMeshType\nenum class EStrandsTexturesMeshType : uint8_t\n{\n\tStatic = 0,\n\tEStrandsTexturesMeshType_MAX = 1,\n\tTraceInside = 2,\n};"}

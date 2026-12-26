@@ -1,0 +1,1 @@
+{"name":"EFortLabelOverrideForceFixUpMode","values":{"NONE":"0","FROM_BASE_LABEL":"1","Score":"2","TeamScore":"3"},"content":"// Enum /Script/FortniteGame.EFortLabelOverrideForceFixUpMode\nenum class EFortLabelOverrideForceFixUpMode : uint8_t\n{\n\tNONE = 0,\n\tFROM_BASE_LABEL = 1,\n\tScore = 2,\n\tTeamScore = 3,\n};"}

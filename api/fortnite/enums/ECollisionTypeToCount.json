@@ -1,0 +1,1 @@
+{"name":"ECollisionTypeToCount","values":{"None":"4","Complex":"1","ECollisionTypeToCount_MAX":"2"},"content":"// Enum /Script/SpatialMetrics.ECollisionTypeToCount\nenum class ECollisionTypeToCount : uint8_t\n{\n\tNone = 0,\n\tComplex = 1,\n\tECollisionTypeToCount_MAX = 2,\n\tNone = 4,\n};"}

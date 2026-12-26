@@ -1,0 +1,1 @@
+{"name":"UMeshNetDriver","parent":"UIpNetDriver","size":"0x790","members":{"pad_6a0":{"type":"uint8_t","offset":"0x6a0"},"ClientDormantDynamicActors":{"type":"struct TArray<class AActor*>","offset":"0x778"},"pad_788":{"type":"uint8_t","offset":"0x788"}},"functions":{}}

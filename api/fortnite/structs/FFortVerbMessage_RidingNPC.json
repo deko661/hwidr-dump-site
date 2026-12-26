@@ -1,0 +1,1 @@
+{"name":"FFortVerbMessage_RidingNPC","parent":"FVerbMessage","size":"0xc0","members":{"pad_60":{"type":"uint8_t","offset":"0x60"},"RiddenNPC":{"type":"struct FSubjectTagsPair","offset":"0x80"},"bStartedRidingNPC":{"type":"bool","offset":"0xb8"},"pad_b9":{"type":"uint8_t","offset":"0xb9"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EInterchangeLightUnits","values":{"Unitless":"0","Lumens":"1","Nits":"2","NONE":"4","SKELETAL":"5"},"content":"// Enum /Script/InterchangeNodes.EInterchangeLightUnits\nenum class EInterchangeLightUnits : uint8_t\n{\n\tUnitless = 0,\n\tLumens = 1,\n\tNits = 2,\n\tNONE = 4,\n\tSKELETAL = 5,\n};"}

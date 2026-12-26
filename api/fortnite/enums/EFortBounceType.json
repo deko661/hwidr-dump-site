@@ -1,0 +1,1 @@
+{"name":"EFortBounceType","values":{"Hit":"0","EditPlaced":"1","Live":"2","Max":"3"},"content":"// Enum /Script/FortniteGame.EFortBounceType\nenum class EFortBounceType : uint8_t\n{\n\tHit = 0,\n\tEditPlaced = 1,\n\tLive = 2,\n\tMax = 3,\n};"}

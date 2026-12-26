@@ -1,0 +1,1 @@
+{"name":"F_ExposureSettings","parent":"","size":"0x8","members":{"FixedEV100":{"type":"float","offset":"0x0"},"bFixed":{"type":"std::uint8_t","offset":"0x4"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

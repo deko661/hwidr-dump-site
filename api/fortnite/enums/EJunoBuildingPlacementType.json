@@ -1,0 +1,1 @@
+{"name":"EJunoBuildingPlacementType","values":{"GuidedSnapping":"0","SnapPlacement":"1","MAX":"2","None":"4"},"content":"// Enum /Script/JunoGameNative.EJunoBuildingPlacementType\nenum class EJunoBuildingPlacementType : uint8_t\n{\n\tGuidedSnapping = 0,\n\tSnapPlacement = 1,\n\tMAX = 2,\n\tNone = 4,\n};"}

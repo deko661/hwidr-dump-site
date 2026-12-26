@@ -1,0 +1,1 @@
+{"name":"E_EPluginStorefrontType","values":{"NONE":"0","ESPORTS_STOREFRONT":"1","COUNT":"2","EPluginStorefrontType_MAX":"3"},"content":"// Object index 18434\n    enum class E_EPluginStorefrontType : std::uint8_t\n    {\n        NONE = 0,\n        ESPORTS_STOREFRONT = 1,\n        COUNT = 2,\n        EPluginStorefrontType_MAX = 3,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"StateTreeCompareStringConditionInstanceData","parent":"","size":"0x20","members":{"Left":{"type":"class FString","offset":"0x0"},"Right":{"type":"class FString","offset":"0x10"}},"functions":{}}

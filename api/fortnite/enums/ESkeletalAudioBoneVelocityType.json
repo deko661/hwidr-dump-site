@@ -1,0 +1,1 @@
+{"name":"ESkeletalAudioBoneVelocityType","values":{"Linear":"0","Custom":"1","Hidden":"2","ESkyCapState_MAX":"3"},"content":"// Enum /Script/FortniteGame.ESkeletalAudioBoneVelocityType\nenum class ESkeletalAudioBoneVelocityType : uint8_t\n{\n\tLinear = 0,\n\tCustom = 1,\n\tHidden = 2,\n\tESkyCapState_MAX = 3,\n};"}

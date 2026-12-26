@@ -1,0 +1,1 @@
+{"name":"HotfixableInventoryOverrideItem","parent":"","size":"0x30","members":{"Count":{"type":"struct FScalableFloat","offset":"0x0"},"Item":{"type":"class UItemDefinitionBase*","offset":"0x28"}},"functions":{}}

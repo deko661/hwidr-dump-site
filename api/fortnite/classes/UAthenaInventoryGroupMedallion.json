@@ -1,0 +1,1 @@
+{"name":"UAthenaInventoryGroupMedallion","parent":"UAthenaInventoryGroupBase","size":"0x3c0","members":{"pad_368":{"type":"uint8_t","offset":"0x368"},"MedallionGameplayTag":{"type":"struct FGameplayTag","offset":"0x3b0"},"ExclusionTag":{"type":"struct FGameplayTag","offset":"0x3b4"},"pad_3b8":{"type":"uint8_t","offset":"0x3b8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ConditionalBenefitsConfig","parent":"","size":"0x20","members":{"LevelBasedConditionalBenefits":{"type":"struct TArray<struct FConditionalBenefitLevel>","offset":"0x0"},"GeneralConditionalBenefits":{"type":"struct TArray<struct FConditionalBenefitLevel>","offset":"0x10"}},"functions":{}}

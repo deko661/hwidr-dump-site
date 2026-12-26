@@ -1,0 +1,1 @@
+{"name":"UFortAbilityTask_SetNextMontageSectionAndWait","parent":"UAbilityTask","size":"0xa8","members":{"pad_70":{"type":"uint8_t","offset":"0x70"},"OnComplete":{"type":"struct FMulticastScriptDelegate","offset":"0x78"},"OnInterrupted":{"type":"struct FMulticastScriptDelegate","offset":"0x88"},"pad_98":{"type":"uint8_t","offset":"0x98"}},"functions":{}}

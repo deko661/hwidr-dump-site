@@ -1,0 +1,1 @@
+{"name":"ENiagaraDefaultSortPrecision","values":{"Low":"0","ENiagaraDefaultSortPrecision_MAX":"1","CVar":"2"},"content":"// Enum /Script/Niagara.ENiagaraDefaultSortPrecision\nenum class ENiagaraDefaultSortPrecision : uint8_t\n{\n\tLow = 0,\n\tENiagaraDefaultSortPrecision_MAX = 1,\n\tCVar = 2,\n};"}

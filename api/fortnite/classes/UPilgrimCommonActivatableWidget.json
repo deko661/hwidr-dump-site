@@ -1,0 +1,1 @@
+{"name":"UPilgrimCommonActivatableWidget","parent":"UCommonActivatableWidget","size":"0x4a8","members":{"pad_49c":{"type":"uint8_t","offset":"0x49c"},"bIgnoreInputRegistration":{"type":"bool","offset":"0x4a0"},"bSidebarOpensOnlyWithGamepad":{"type":"bool","offset":"0x4a1"},"pad_4a2":{"type":"uint8_t","offset":"0x4a2"}},"functions":{}}

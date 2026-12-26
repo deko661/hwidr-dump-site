@@ -1,0 +1,1 @@
+{"name":"EFortPawnVisibilityStatus","values":{"Visible":"0","Unresolved":"1","KeyboardMouse":"2","EFortPerModeInputType_MAX":"3"},"content":"// Enum /Script/FortniteGame.EFortPawnVisibilityStatus\nenum class EFortPawnVisibilityStatus : uint8_t\n{\n\tVisible = 0,\n\tUnresolved = 1,\n\tKeyboardMouse = 2,\n\tEFortPerModeInputType_MAX = 3,\n};"}

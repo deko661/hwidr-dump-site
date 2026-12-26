@@ -1,0 +1,1 @@
+{"name":"EGfeSDKScope","values":{"Highlights":"0","HighlightsRecordScreenshot":"1","FullyConstrained":"2","Free":"3"},"content":"// Enum /Script/NVIDIAGfeSDK.EGfeSDKScope\nenum class EGfeSDKScope : uint8_t\n{\n\tHighlights = 0,\n\tHighlightsRecordScreenshot = 1,\n\tFullyConstrained = 2,\n\tFree = 3,\n};"}

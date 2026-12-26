@@ -1,0 +1,1 @@
+{"name":"PilgrimEvent_QuickplayScoring_MatchRecorded","parent":"","size":"0x10","members":{"ForPlayer":{"type":"class AFortPlayerPawn*","offset":"0x0"},"SetlistIndex":{"type":"int32_t","offset":"0x8"},"bIsSoloMatch":{"type":"bool","offset":"0xc"},"pad_d":{"type":"uint8_t","offset":"0xd"}},"functions":{}}

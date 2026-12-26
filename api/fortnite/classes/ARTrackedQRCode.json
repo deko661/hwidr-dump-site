@@ -1,0 +1,1 @@
+{"name":"ARTrackedQRCode","parent":"ARTrackedImage","size":"0x1a0","members":{"pad_178":{"type":"uint8_t","offset":"0x178"},"QRCode":{"type":"class FString","offset":"0x180"},"Version":{"type":"int32_t","offset":"0x190"},"pad_194":{"type":"uint8_t","offset":"0x194"}},"functions":{}}

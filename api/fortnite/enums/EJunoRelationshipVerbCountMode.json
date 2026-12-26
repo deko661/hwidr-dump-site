@@ -1,0 +1,1 @@
+{"name":"EJunoRelationshipVerbCountMode","values":{"Single":"0","EJunoRelationshipVerbCountMode_MAX":"1","None":"2"},"content":"// Enum /Script/JunoGameNative.EJunoRelationshipVerbCountMode\nenum class EJunoRelationshipVerbCountMode : uint8_t\n{\n\tSingle = 0,\n\tEJunoRelationshipVerbCountMode_MAX = 1,\n\tNone = 2,\n};"}

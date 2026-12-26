@@ -1,0 +1,1 @@
+{"name":"USpireEventPlayerComponent","parent":"UFortPlayerStateComponent","size":"0xd8","members":{"OnStartedParticipatingInSpireEvent":{"type":"struct FMulticastScriptDelegate","offset":"0xb8"},"OnStoppedParticipatingInSpireEvent":{"type":"struct FMulticastScriptDelegate","offset":"0xc8"}},"functions":{}}

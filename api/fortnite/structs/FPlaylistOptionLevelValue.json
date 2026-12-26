@@ -1,0 +1,1 @@
+{"name":"FPlaylistOptionLevelValue","parent":"FPlaylistOptionValue","size":"0xb8","members":{"LevelInstanceGuid":{"type":"struct FGuid","offset":"0x90"},"LevelName":{"type":"class FString","offset":"0xa0"},"bNewLevel":{"type":"bool","offset":"0xb0"},"pad_b1":{"type":"uint8_t","offset":"0xb1"}},"functions":{}}

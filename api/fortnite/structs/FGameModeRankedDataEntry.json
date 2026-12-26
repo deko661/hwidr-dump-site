@@ -1,0 +1,1 @@
+{"name":"FGameModeRankedDataEntry","parent":"FTableRowBase","size":"0x78","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"GameModeRankedData":{"type":"struct FGameModeRankedData","offset":"0x8"}},"functions":{}}

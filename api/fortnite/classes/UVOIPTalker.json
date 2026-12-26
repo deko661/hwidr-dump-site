@@ -1,0 +1,1 @@
+{"name":"UVOIPTalker","parent":"UActorComponent","size":"0xf8","members":{"Settings":{"type":"struct FVoiceSettings","offset":"0xb8"},"pad_d0":{"type":"uint8_t","offset":"0xd0"}},"functions":{}}

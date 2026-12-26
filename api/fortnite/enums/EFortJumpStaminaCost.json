@@ -1,0 +1,1 @@
+{"name":"EFortJumpStaminaCost","values":{"None":"0","SprintTrigger":"1","EFortJumpStaminaCost_MAX":"2"},"content":"// Enum /Script/FortniteGame.EFortJumpStaminaCost\nenum class EFortJumpStaminaCost : uint8_t\n{\n\tNone = 0,\n\tSprintTrigger = 1,\n\tEFortJumpStaminaCost_MAX = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"U_GeometrySelectionManager","parent":"","size":"0x290","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"SelectionArguments":{"type":"void*","offset":"0x58"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"ToolsContext":{"type":"void*","offset":"0x68"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ENiagaraGpuBufferFormat","values":{"Float":"0","UnsignedNormalizedByte":"1","ENiagaraGpuBufferFormat_MAX":"2","PreInitViews":"4"},"content":"// Enum /Script/Niagara.ENiagaraGpuBufferFormat\nenum class ENiagaraGpuBufferFormat : uint8_t\n{\n\tFloat = 0,\n\tUnsignedNormalizedByte = 1,\n\tENiagaraGpuBufferFormat_MAX = 2,\n\tPreInitViews = 4,\n};"}

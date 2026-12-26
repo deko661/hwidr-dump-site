@@ -1,0 +1,1 @@
+{"name":"EBuiltInDoubleCameraVariable","values":{"None":"0","Pitch":"1","Zoom":"2","Facing":"4","MovementOrFacing":"5"},"content":"// Enum /Script/GameplayCameras.EBuiltInDoubleCameraVariable\nenum class EBuiltInDoubleCameraVariable : uint8_t\n{\n\tNone = 0,\n\tPitch = 1,\n\tZoom = 2,\n\tFacing = 4,\n\tMovementOrFacing = 5,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UBeanCharState_Getup","parent":"UBeanCharStateBase","size":"0x230","members":{"pad_198":{"type":"uint8_t","offset":"0x198"},"ActiveAnim":{"type":"class UAnimMontage*","offset":"0x1e8"},"pad_1f0":{"type":"uint8_t","offset":"0x1f0"}},"functions":{}}

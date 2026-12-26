@@ -1,0 +1,1 @@
+{"name":"EMakeMeshTypeEnum","values":{"Sphere":"0","Cylinder":"1","All":"2","EProxySourceType_MAX":"3"},"content":"// Enum /Script/DataflowNodes.EMakeMeshTypeEnum\nenum class EMakeMeshTypeEnum : uint8_t\n{\n\tSphere = 0,\n\tCylinder = 1,\n\tAll = 2,\n\tEProxySourceType_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"AItemizedPropSpawnerWallChunk","parent":"ABuildingProp","size":"0xb68","members":{"pad_b49":{"type":"uint8_t","offset":"0xb49"},"ParentChunk":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0xb50"},"WallActorClassDenyList":{"type":"struct TArray<uint8_t>","offset":"0xb58"}},"functions":{}}

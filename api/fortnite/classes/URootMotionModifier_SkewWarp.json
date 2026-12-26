@@ -1,0 +1,1 @@
+{"name":"URootMotionModifier_SkewWarp","parent":"URootMotionModifier_Warp","size":"0x3f0","members":{"pad_340":{"type":"uint8_t","offset":"0x340"},"MaxSpeedClampRatio":{"type":"float","offset":"0x3e0"},"pad_3e4":{"type":"uint8_t","offset":"0x3e4"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EGeometryScriptContainmentOutcomePins","values":{"Inside":"0","EGeometryScriptContainmentOutcomePins_MAX":"1","MeshQSlim":"2"},"content":"// Enum /Script/GeometryScriptingCore.EGeometryScriptContainmentOutcomePins\nenum class EGeometryScriptContainmentOutcomePins : uint8_t\n{\n\tInside = 0,\n\tEGeometryScriptContainmentOutcomePins_MAX = 1,\n\tMeshQSlim = 2,\n};"}

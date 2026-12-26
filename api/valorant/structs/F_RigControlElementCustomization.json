@@ -1,0 +1,1 @@
+{"name":"F_RigControlElementCustomization","parent":"","size":"0x20","members":{"AvailableSpaces":{"type":"TArray<void>","offset":"0x0"},"RemovedSpaces":{"type":"TArray<void>","offset":"0x10"}},"functions":{}}

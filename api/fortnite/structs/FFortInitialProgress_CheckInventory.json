@@ -1,0 +1,1 @@
+{"name":"FFortInitialProgress_CheckInventory","parent":"FFortInitialProgressBase","size":"0x10","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CheckInventoryType":{"type":"enum class EFortInitialProgress_CheckInventoryType","offset":"0x8"},"pad_9":{"type":"uint8_t","offset":"0x9"}},"functions":{}}

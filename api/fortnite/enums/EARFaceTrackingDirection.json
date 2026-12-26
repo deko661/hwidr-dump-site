@@ -1,0 +1,1 @@
+{"name":"EARFaceTrackingDirection","values":{"FaceRelative":"0","EARFaceTrackingDirection_MAX":"1","CurvesAndGeo":"2"},"content":"// Enum /Script/AugmentedReality.EARFaceTrackingDirection\nenum class EARFaceTrackingDirection : uint8_t\n{\n\tFaceRelative = 0,\n\tEARFaceTrackingDirection_MAX = 1,\n\tCurvesAndGeo = 2,\n};"}

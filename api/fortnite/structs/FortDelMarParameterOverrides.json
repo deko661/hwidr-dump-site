@@ -1,0 +1,1 @@
+{"name":"FortDelMarParameterOverrides","parent":"","size":"0x20","members":{"MaterialOverrides":{"type":"struct TArray<struct FFortDelMarMaterialOverrides>","offset":"0x0"},"NiagaraOverrides":{"type":"struct TArray<struct FFortDelMarNiagaraOverrides>","offset":"0x10"}},"functions":{}}

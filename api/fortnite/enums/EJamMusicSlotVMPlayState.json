@@ -1,0 +1,1 @@
+{"name":"EJamMusicSlotVMPlayState","values":{"SlotIdle":"0","EJamMusicSlotVMPlayState_MAX":"1","UserIsHuman":"2"},"content":"// Enum /Script/FMJamUI.EJamMusicSlotVMPlayState\nenum class EJamMusicSlotVMPlayState : uint8_t\n{\n\tSlotIdle = 0,\n\tEJamMusicSlotVMPlayState_MAX = 1,\n\tUserIsHuman = 2,\n};"}

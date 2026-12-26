@@ -1,0 +1,1 @@
+{"name":"EVehicleSeats","values":{"Driver":"0","Passenger2":"1","Passenger4":"2","Passenger6":"3","EVehicleSeats_MAX":"4"},"content":"// Enum /Script/FortniteGame.EVehicleSeats\nenum class EVehicleSeats : uint8_t\n{\n\tDriver = 0,\n\tPassenger2 = 1,\n\tPassenger4 = 2,\n\tPassenger6 = 3,\n\tEVehicleSeats_MAX = 4,\n};"}

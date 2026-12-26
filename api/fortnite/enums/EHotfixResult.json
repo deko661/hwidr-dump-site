@@ -1,0 +1,1 @@
+{"name":"EHotfixResult","values":{"Failed":"0","SuccessNoChange":"1","SuccessNeedsRelaunch":"2"},"content":"// Enum /Script/Hotfix.EHotfixResult\nenum class EHotfixResult : uint8_t\n{\n\tFailed = 0,\n\tSuccessNoChange = 1,\n\tSuccessNeedsRelaunch = 2,\n};"}

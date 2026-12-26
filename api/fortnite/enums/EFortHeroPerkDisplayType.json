@@ -1,0 +1,1 @@
+{"name":"EFortHeroPerkDisplayType","values":{"CommanderPerk":"0","ClassPerk":"1","Max_None":"2","Default":"4","IncreaseDifficulty":"5"},"content":"// Enum /Script/SaveTheWorldUI.EFortHeroPerkDisplayType\nenum class EFortHeroPerkDisplayType : uint8_t\n{\n\tCommanderPerk = 0,\n\tClassPerk = 1,\n\tMax_None = 2,\n\tDefault = 4,\n\tIncreaseDifficulty = 5,\n};"}

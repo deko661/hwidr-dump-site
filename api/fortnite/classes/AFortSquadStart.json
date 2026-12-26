@@ -1,0 +1,1 @@
+{"name":"AFortSquadStart","parent":"AActor","size":"0x2a8","members":{"PlayerStarts":{"type":"struct TArray<class USceneComponent*>","offset":"0x278"},"GameplayTags":{"type":"struct FGameplayTagContainer","offset":"0x288"}},"functions":{}}

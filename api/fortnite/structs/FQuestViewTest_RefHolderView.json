@@ -1,0 +1,1 @@
+{"name":"FQuestViewTest_RefHolderView","parent":"FQuestView","size":"0x28","members":{"pad_19":{"type":"uint8_t","offset":"0x19"},"HeldRef":{"type":"class UObject*","offset":"0x20"}},"functions":{}}

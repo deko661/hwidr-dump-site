@@ -1,0 +1,1 @@
+{"name":"EFortPowerRatingComparison","values":{"InRange":"0","UnderLevel":"1","EFortPowerRatingComparison_MAX":"2","ApplyOnProximityPulse":"4"},"content":"// Enum /Script/FortniteGame.EFortPowerRatingComparison\nenum class EFortPowerRatingComparison : uint8_t\n{\n\tInRange = 0,\n\tUnderLevel = 1,\n\tEFortPowerRatingComparison_MAX = 2,\n\tApplyOnProximityPulse = 4,\n};"}

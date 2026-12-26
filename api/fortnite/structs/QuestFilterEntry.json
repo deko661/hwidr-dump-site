@@ -1,0 +1,1 @@
+{"name":"QuestFilterEntry","parent":"","size":"0x28","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"FilterObject":{"type":"class AQuestReplicationFilterObject*","offset":"0x10"},"pad_18":{"type":"uint8_t","offset":"0x18"}},"functions":{}}

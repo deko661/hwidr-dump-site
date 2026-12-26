@@ -1,0 +1,1 @@
+{"name":"FMovieSceneParticleSectionTemplate","parent":"FMovieSceneEvalTemplate","size":"0xf0","members":{"pad_1c":{"type":"uint8_t","offset":"0x1c"},"ParticleKeys":{"type":"struct FMovieSceneParticleChannel","offset":"0x20"}},"functions":{}}

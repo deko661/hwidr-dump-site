@@ -1,0 +1,1 @@
+{"name":"ENiagaraRendererSourceDataMode","values":{"Particles":"0","ENiagaraRendererSourceDataMode_MAX":"1","Scale":"2"},"content":"// Enum /Script/Niagara.ENiagaraRendererSourceDataMode\nenum class ENiagaraRendererSourceDataMode : uint8_t\n{\n\tParticles = 0,\n\tENiagaraRendererSourceDataMode_MAX = 1,\n\tScale = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UFortPlayerAugmentInventoryExtensionRow","parent":"UAthenaInventoryGroupBase","size":"0x400","members":{"pad_368":{"type":"uint8_t","offset":"0x368"},"AugmentsEnabledViaHotfix":{"type":"struct FScalableFloat","offset":"0x3b0"},"BlockedGameplayTags":{"type":"struct FGameplayTagContainer","offset":"0x3d8"},"pad_3f8":{"type":"uint8_t","offset":"0x3f8"}},"functions":{}}

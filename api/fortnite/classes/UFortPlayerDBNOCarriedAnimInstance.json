@@ -1,0 +1,1 @@
+{"name":"UFortPlayerDBNOCarriedAnimInstance","parent":"UFortPlayerAnimInstanceProxy","size":"0x12b0","members":{"pad_11a2":{"type":"uint8_t","offset":"0x11a2"},"DBNOCarriedInput":{"type":"struct FFortAnimInput_DBNOCarried","offset":"0x11b0"},"MotionMatchingAdditivePoseAlpha":{"type":"float","offset":"0x12a8"},"pad_12ac":{"type":"uint8_t","offset":"0x12ac"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortAnnouncerTeamVocalChords","values":{"Team1":"0","Max_None":"1","None":"2","Inactive":"3"},"content":"// Enum /Script/FortniteGame.EFortAnnouncerTeamVocalChords\nenum class EFortAnnouncerTeamVocalChords : uint8_t\n{\n\tTeam1 = 0,\n\tMax_None = 1,\n\tNone = 2,\n\tInactive = 3,\n};"}

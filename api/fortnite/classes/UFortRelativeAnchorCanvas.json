@@ -1,0 +1,1 @@
+{"name":"UFortRelativeAnchorCanvas","parent":"UPanelWidget","size":"0x1d0","members":{"pad_180":{"type":"uint8_t","offset":"0x180"},"ZLayerOffset":{"type":"int32_t","offset":"0x1b8"},"pad_1bc":{"type":"uint8_t","offset":"0x1bc"}},"functions":{}}

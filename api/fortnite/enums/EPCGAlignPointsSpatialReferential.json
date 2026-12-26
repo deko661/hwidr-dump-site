@@ -1,0 +1,1 @@
+{"name":"EPCGAlignPointsSpatialReferential","values":{"Target":"0","Source":"1","EPCGAlignPointsSpatialReferential_MAX":"2","Always":"4"},"content":"// Enum /Script/PCG.EPCGAlignPointsSpatialReferential\nenum class EPCGAlignPointsSpatialReferential : uint8_t\n{\n\tTarget = 0,\n\tSource = 1,\n\tEPCGAlignPointsSpatialReferential_MAX = 2,\n\tAlways = 4,\n};"}

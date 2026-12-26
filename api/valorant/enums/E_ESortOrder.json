@@ -1,0 +1,1 @@
+{"name":"E_ESortOrder","values":{"A":"0","B":"1","Same":"2","ESortOrder_MAX":"3"},"content":"// Object index 18126\n    enum class E_ESortOrder : std::uint8_t\n    {\n        A = 0,\n        B = 1,\n        Same = 2,\n        ESortOrder_MAX = 3,\n    };"}

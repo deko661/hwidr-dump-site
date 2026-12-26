@@ -1,0 +1,1 @@
+{"name":"UFortCameraModifier_Custom","parent":"UFortCameraModifier_Base","size":"0x80","members":{"pad_44":{"type":"uint8_t","offset":"0x44"},"bUseCameraModeAlpha":{"type":"bool","offset":"0x48"},"bOnlyModifyCameraMode":{"type":"bool","offset":"0x49"},"pad_4a":{"type":"uint8_t","offset":"0x4a"}},"functions":{}}

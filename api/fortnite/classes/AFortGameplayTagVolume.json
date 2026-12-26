@@ -1,0 +1,1 @@
+{"name":"AFortGameplayTagVolume","parent":"AVolume","size":"0x2d8","members":{"pad_2b0":{"type":"uint8_t","offset":"0x2b0"},"TagsToApplyOnSave":{"type":"struct FGameplayTagContainer","offset":"0x2b8"}},"functions":{}}

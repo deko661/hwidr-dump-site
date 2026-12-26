@@ -1,0 +1,1 @@
+{"name":"ENiagaraDebugHudHAlign","values":{"Left":"0","Right":"1","Top":"2","Bottom":"3"},"content":"// Enum /Script/Niagara.ENiagaraDebugHudHAlign\nenum class ENiagaraDebugHudHAlign : uint8_t\n{\n\tLeft = 0,\n\tRight = 1,\n\tTop = 2,\n\tBottom = 3,\n};"}

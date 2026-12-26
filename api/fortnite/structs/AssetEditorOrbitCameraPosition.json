@@ -1,0 +1,1 @@
+{"name":"AssetEditorOrbitCameraPosition","parent":"","size":"0x50","members":{"bIsSet":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"CamOrbitPoint":{"type":"struct FVector","offset":"0x8"},"CamOrbitZoom":{"type":"struct FVector","offset":"0x20"},"CamOrbitRotation":{"type":"struct FRotator","offset":"0x38"}},"functions":{}}

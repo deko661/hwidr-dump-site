@@ -1,0 +1,1 @@
+{"name":"EStateTreeLoopEvents","values":{"Next":"0","Consume":"1","RichText":"2","EStateTreeNodeFormatting_MAX":"3"},"content":"// Enum /Script/StateTreeModule.EStateTreeLoopEvents\nenum class EStateTreeLoopEvents : uint8_t\n{\n\tNext = 0,\n\tConsume = 1,\n\tRichText = 2,\n\tEStateTreeNodeFormatting_MAX = 3,\n};"}

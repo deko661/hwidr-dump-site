@@ -1,0 +1,1 @@
+{"name":"FNetworkMetricsMutatorMax","parent":"FNetworkMetricsMutator","size":"0x28","members":{"pad_c":{"type":"uint8_t","offset":"0xc"},"MetricName":{"type":"struct FName","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"}},"functions":{}}

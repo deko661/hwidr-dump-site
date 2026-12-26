@@ -1,0 +1,1 @@
+{"name":"WeaponModMagnitudeCalculationData","parent":"","size":"0x48","members":{"WeaponModDataTable":{"type":"class UDataTable*","offset":"0x0"},"RowLookupTag":{"type":"struct FGameplayTag","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"},"Attribute":{"type":"struct FGameplayAttribute","offset":"0x10"}},"functions":{}}

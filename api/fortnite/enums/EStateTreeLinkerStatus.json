@@ -1,0 +1,1 @@
+{"name":"EStateTreeLinkerStatus","values":{"Succeeded":"0","EStateTreeLinkerStatus_MAX":"1","Next":"2"},"content":"// Enum /Script/StateTreeModule.EStateTreeLinkerStatus\nenum class EStateTreeLinkerStatus : uint8_t\n{\n\tSucceeded = 0,\n\tEStateTreeLinkerStatus_MAX = 1,\n\tNext = 2,\n};"}

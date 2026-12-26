@@ -1,0 +1,1 @@
+{"name":"QuartzTimeSignature","parent":"","size":"0x18","members":{"NumBeats":{"type":"int32_t","offset":"0x0"},"BeatType":{"type":"enum class EQuartzTimeSignatureQuantization","offset":"0x4"},"pad_5":{"type":"uint8_t","offset":"0x5"},"OptionalPulseOverride":{"type":"struct TArray<struct FQuartzPulseOverrideStep>","offset":"0x8"}},"functions":{}}

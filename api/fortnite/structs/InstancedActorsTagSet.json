@@ -1,0 +1,1 @@
+{"name":"InstancedActorsTagSet","parent":"","size":"0x28","members":{"Tags":{"type":"struct FGameplayTagContainer","offset":"0x0"},"Hash":{"type":"uint8_t","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFillerGruntPistolLayerAnimInstance","parent":"UFortPlayerAnimInstanceProxy","size":"0x11d0","members":{"pad_11a2":{"type":"uint8_t","offset":"0x11a2"},"PlayerAnimAssetsOverride":{"type":"struct FFortPlayerAnimAssets","offset":"0x11b0"},"bInFriendshipBubble":{"type":"bool","offset":"0x11c0"},"pad_11c1":{"type":"uint8_t","offset":"0x11c1"}},"functions":{}}

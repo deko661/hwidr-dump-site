@@ -1,0 +1,1 @@
+{"name":"U_GeometryCollectionCache","parent":"","size":"0x58","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"RecordedData":{"type":"std::uint8_t","offset":"0x30"},"SupportedCollection":{"type":"void*","offset":"0x40"},"CompatibleCollectionState":{"type":"std::uint8_t","offset":"0x48"}},"functions":{}}

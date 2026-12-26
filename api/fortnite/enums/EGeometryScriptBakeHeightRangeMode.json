@@ -1,0 +1,1 @@
+{"name":"EGeometryScriptBakeHeightRangeMode","values":{"Absolute":"0","EGeometryScriptBakeHeightRangeMode_MAX":"1","Tangent":"2"},"content":"// Enum /Script/GeometryScriptingCore.EGeometryScriptBakeHeightRangeMode\nenum class EGeometryScriptBakeHeightRangeMode : uint8_t\n{\n\tAbsolute = 0,\n\tEGeometryScriptBakeHeightRangeMode_MAX = 1,\n\tTangent = 2,\n};"}

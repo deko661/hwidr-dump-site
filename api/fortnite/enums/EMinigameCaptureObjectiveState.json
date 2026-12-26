@@ -1,0 +1,1 @@
+{"name":"EMinigameCaptureObjectiveState","values":{"NotCaptured":"0","EMinigameCaptureObjectiveState_MAX":"1","Center":"2"},"content":"// Enum /Script/FortniteGame.EMinigameCaptureObjectiveState\nenum class EMinigameCaptureObjectiveState : uint8_t\n{\n\tNotCaptured = 0,\n\tEMinigameCaptureObjectiveState_MAX = 1,\n\tCenter = 2,\n};"}

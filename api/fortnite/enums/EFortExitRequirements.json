@@ -1,0 +1,1 @@
+{"name":"EFortExitRequirements","values":{"AnyPlayer":"0","EFortExitRequirements_MAX":"1","None":"2"},"content":"// Enum /Script/FortniteGame.EFortExitRequirements\nenum class EFortExitRequirements : uint8_t\n{\n\tAnyPlayer = 0,\n\tEFortExitRequirements_MAX = 1,\n\tNone = 2,\n};"}

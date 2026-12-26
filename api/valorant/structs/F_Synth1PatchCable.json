@@ -1,0 +1,1 @@
+{"name":"F_Synth1PatchCable","parent":"","size":"0x8","members":{"Depth":{"type":"float","offset":"0x0"},"Destination":{"type":"std::uint8_t","offset":"0x4"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

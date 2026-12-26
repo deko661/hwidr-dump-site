@@ -1,0 +1,1 @@
+{"name":"MontageLookupData","parent":"","size":"0x40","members":{"GameplayTags":{"type":"struct FGameplayTagContainer","offset":"0x0"},"AnimMontage":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x20"}},"functions":{}}

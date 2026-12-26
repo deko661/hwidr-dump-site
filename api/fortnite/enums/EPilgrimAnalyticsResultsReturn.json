@@ -1,0 +1,1 @@
+{"name":"EPilgrimAnalyticsResultsReturn","values":{"None":"4","LeaveStage":"1","EPilgrimAnalyticsResultsReturn_MAX":"2"},"content":"// Enum /Script/PilgrimCoreRuntime.EPilgrimAnalyticsResultsReturn\nenum class EPilgrimAnalyticsResultsReturn : uint8_t\n{\n\tNone = 0,\n\tLeaveStage = 1,\n\tEPilgrimAnalyticsResultsReturn_MAX = 2,\n\tNone = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"LevelViewportInfo","parent":"","size":"0x38","members":{"CamPosition":{"type":"struct FVector","offset":"0x0"},"CamRotation":{"type":"struct FRotator","offset":"0x18"},"CamOrthoZoom":{"type":"float","offset":"0x30"},"CamUpdated":{"type":"bool","offset":"0x34"},"pad_35":{"type":"uint8_t","offset":"0x35"}},"functions":{}}

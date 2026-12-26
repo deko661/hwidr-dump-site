@@ -1,0 +1,1 @@
+{"name":"EFortMatchmakingViolatorStyle","values":{"None":"0","HighStakes":"1","FirstTimeUser":"2"},"content":"// Enum /Script/FortniteGame.EFortMatchmakingViolatorStyle\nenum class EFortMatchmakingViolatorStyle : uint8_t\n{\n\tNone = 0,\n\tHighStakes = 1,\n\tFirstTimeUser = 2,\n};"}

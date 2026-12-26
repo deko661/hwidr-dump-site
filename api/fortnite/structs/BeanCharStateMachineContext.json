@@ -1,0 +1,1 @@
+{"name":"BeanCharStateMachineContext","parent":"","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CurrentState":{"type":"class UBeanCharStateBase*","offset":"0x8"},"pad_10":{"type":"uint8_t","offset":"0x10"},"NewState":{"type":"class UBeanCharStateBase*","offset":"0x20"},"pad_28":{"type":"uint8_t","offset":"0x28"}},"functions":{}}

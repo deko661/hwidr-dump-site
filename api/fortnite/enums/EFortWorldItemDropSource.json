@@ -1,0 +1,1 @@
+{"name":"EFortWorldItemDropSource","values":{"Unknown":"0","ManualRequest":"1","Or":"2","Not":"3"},"content":"// Enum /Script/FortniteGame.EFortWorldItemDropSource\nenum class EFortWorldItemDropSource : uint8_t\n{\n\tUnknown = 0,\n\tManualRequest = 1,\n\tOr = 2,\n\tNot = 3,\n};"}

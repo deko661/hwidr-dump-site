@@ -1,0 +1,1 @@
+{"name":"EImportPresetType","values":{"AssetImport":"1","BothTypes":"2","Absorption":"3","MaxVDFCount":"4"},"content":"// Enum /Script/InterchangeEngine.EImportPresetType\nenum class EImportPresetType : uint8_t\n{\n\tAssetImport = 1,\n\tBothTypes = 2,\n\tAbsorption = 3,\n\tMaxVDFCount = 4,\n};"}

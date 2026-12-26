@@ -1,0 +1,1 @@
+{"name":"UPilgrimProVocalsNowBarConfig","parent":"UFortGameFeatureActionSingletonAsset","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"AspectEntries":{"type":"struct TArray<struct FPilgrimNowBarAspectEntry>","offset":"0x28"}},"functions":{}}

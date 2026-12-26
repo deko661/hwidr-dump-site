@@ -1,0 +1,1 @@
+{"name":"EFortRewardItemTypeSTW","values":{"RewardedBadges":"0","RewardedItems":"1","EFortRewardItemTypeSTW_MAX":"2","Multi":"4"},"content":"// Enum /Script/SaveTheWorldUI.EFortRewardItemTypeSTW\nenum class EFortRewardItemTypeSTW : uint8_t\n{\n\tRewardedBadges = 0,\n\tRewardedItems = 1,\n\tEFortRewardItemTypeSTW_MAX = 2,\n\tMulti = 4,\n};"}

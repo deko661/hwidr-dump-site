@@ -1,0 +1,1 @@
+{"name":"U_SourceEffectMotionFilterPreset","parent":"","size":"0x188","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Settings":{"type":"std::uint8_t","offset":"0x110"}},"functions":{"SetSettings":{"offset":"","flags":""}}}

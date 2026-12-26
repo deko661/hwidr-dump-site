@@ -1,0 +1,1 @@
+{"name":"OnFortBikeKidMarkedEnemies","parent":"","size":"0x18","members":{"Source":{"type":"struct FGameplayTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"MarkedActors":{"type":"struct TArray<class AActor*>","offset":"0x8"}},"functions":{}}

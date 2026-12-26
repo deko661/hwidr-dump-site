@@ -1,0 +1,1 @@
+{"name":"FRigUnit_SetFloatAnimationChannelFromItem","parent":"FRigUnit_SetAnimationChannelBaseFromItem","size":"0x28","members":{"Value":{"type":"float","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"}},"functions":{}}

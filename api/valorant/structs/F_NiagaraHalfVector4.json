@@ -1,0 +1,1 @@
+{"name":"F_NiagaraHalfVector4","parent":"","size":"0x8","members":{"X":{"type":"std::uint16_t","offset":"0x0"},"Y":{"type":"std::uint16_t","offset":"0x2"},"Z":{"type":"std::uint16_t","offset":"0x4"},"W":{"type":"std::uint16_t","offset":"0x6"}},"functions":{}}

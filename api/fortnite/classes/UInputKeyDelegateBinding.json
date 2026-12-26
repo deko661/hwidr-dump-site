@@ -1,0 +1,1 @@
+{"name":"UInputKeyDelegateBinding","parent":"UInputDelegateBinding","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"InputKeyDelegateBindings":{"type":"struct TArray<struct FBlueprintInputKeyDelegateBinding>","offset":"0x28"}},"functions":{}}

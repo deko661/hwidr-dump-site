@@ -1,0 +1,1 @@
+{"name":"NetworkPredictionProxy","parent":"","size":"0xb0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"WorldManager":{"type":"class UNetworkPredictionWorldManager*","offset":"0xa0"},"pad_a8":{"type":"uint8_t","offset":"0xa8"}},"functions":{}}

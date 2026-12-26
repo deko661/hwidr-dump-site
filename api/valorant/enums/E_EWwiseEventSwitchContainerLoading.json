@@ -1,0 +1,1 @@
+{"name":"E_EWwiseEventSwitchContainerLoading","values":{"AlwaysLoad":"0","LoadOnReference":"1","EWwiseEventSwitchContainerLoading_MAX":"2"},"content":"// Object index 14378\n    enum class E_EWwiseEventSwitchContainerLoading : std::uint8_t\n    {\n        AlwaysLoad = 0,\n        LoadOnReference = 1,\n        EWwiseEventSwitchContainerLoading_MAX = 2,\n    };"}

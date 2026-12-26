@@ -1,0 +1,1 @@
+{"name":"UHazelnutSpreadDuelVM","parent":"UFortPerUserViewModel","size":"0xf8","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CurrencyDelta":{"type":"int32_t","offset":"0x78"},"pad_7c":{"type":"uint8_t","offset":"0x7c"},"LocalPlayerState":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0xec"},"pad_f4":{"type":"uint8_t","offset":"0xf4"}},"functions":{}}

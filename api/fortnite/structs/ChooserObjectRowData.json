@@ -1,0 +1,1 @@
+{"name":"ChooserObjectRowData","parent":"","size":"0x28","members":{"Comparison":{"type":"enum class EObjectColumnCellValueComparison","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Value":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x8"}},"functions":{}}

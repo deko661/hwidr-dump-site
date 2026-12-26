@@ -1,0 +1,1 @@
+{"name":"RotationLimit","parent":"","size":"0x30","members":{"LimitMin":{"type":"struct FVector","offset":"0x0"},"LimitMax":{"type":"struct FVector","offset":"0x18"}},"functions":{}}

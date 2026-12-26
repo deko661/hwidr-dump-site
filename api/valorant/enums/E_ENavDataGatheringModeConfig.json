@@ -1,0 +1,1 @@
+{"name":"E_ENavDataGatheringModeConfig","values":{"Invalid":"0","Instant":"1","Lazy":"2","ENavDataGatheringModeConfig_MAX":"3"},"content":"// Object index 11207\n    enum class E_ENavDataGatheringModeConfig : std::uint8_t\n    {\n        Invalid = 0,\n        Instant = 1,\n        Lazy = 2,\n        ENavDataGatheringModeConfig_MAX = 3,\n    };"}

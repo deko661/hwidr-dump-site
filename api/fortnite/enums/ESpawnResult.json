@@ -1,0 +1,1 @@
+{"name":"ESpawnResult","values":{"Success":"0","Failure_NoActorClass":"1","ESpawnResult_MAX":"2","NormalRelevancy":"4"},"content":"// Enum /Script/FortniteGame.ESpawnResult\nenum class ESpawnResult : uint8_t\n{\n\tSuccess = 0,\n\tFailure_NoActorClass = 1,\n\tESpawnResult_MAX = 2,\n\tNormalRelevancy = 4,\n};"}

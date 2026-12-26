@@ -1,0 +1,1 @@
+{"name":"UFortDeepLinks","parent":"UGameInstanceSubsystem","size":"0xb8","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TimeoutInSeconds":{"type":"int32_t","offset":"0x38"},"pad_3c":{"type":"uint8_t","offset":"0x3c"}},"functions":{}}

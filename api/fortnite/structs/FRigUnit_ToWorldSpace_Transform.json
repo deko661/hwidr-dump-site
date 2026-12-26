@@ -1,0 +1,1 @@
+{"name":"FRigUnit_ToWorldSpace_Transform","parent":"FRigUnit","size":"0xd0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Value":{"type":"struct FTransform","offset":"0x10"},"World":{"type":"struct FTransform","offset":"0x70"}},"functions":{}}

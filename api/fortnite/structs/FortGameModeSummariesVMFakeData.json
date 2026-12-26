@@ -1,0 +1,1 @@
+{"name":"FortGameModeSummariesVMFakeData","parent":"","size":"0x10","members":{"GameModeSummaries":{"type":"struct TArray<class UFortGameModeSummaryVM*>","offset":"0x0"}},"functions":{}}

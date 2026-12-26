@@ -1,0 +1,1 @@
+{"name":"EVehicleSurfaceType","values":{"None":"0","InWater":"1","OnGrass":"2","OnIce":"3","OnSnow":"4"},"content":"// Enum /Script/FortniteGame.EVehicleSurfaceType\nenum class EVehicleSurfaceType : uint8_t\n{\n\tNone = 0,\n\tInWater = 1,\n\tOnGrass = 2,\n\tOnIce = 3,\n\tOnSnow = 4,\n};"}

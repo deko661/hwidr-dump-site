@@ -1,0 +1,1 @@
+{"name":"UFortSidebarCollectionListGroupEntry","parent":"UAthenaCollectionListGroupEntry","size":"0x3c0","members":{"pad_340":{"type":"uint8_t","offset":"0x340"},"MaxNumberOfElements":{"type":"int32_t","offset":"0x3b8"},"MaxNumberOfElements_Mobile":{"type":"int32_t","offset":"0x3bc"}},"functions":{}}

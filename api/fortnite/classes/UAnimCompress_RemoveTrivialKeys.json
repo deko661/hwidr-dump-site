@@ -1,0 +1,1 @@
+{"name":"UAnimCompress_RemoveTrivialKeys","parent":"UAnimCompress","size":"0x50","members":{"pad_3f":{"type":"uint8_t","offset":"0x3f"},"MaxPosDiff":{"type":"float","offset":"0x40"},"MaxAngleDiff":{"type":"float","offset":"0x44"},"MaxScaleDiff":{"type":"float","offset":"0x48"},"pad_4c":{"type":"uint8_t","offset":"0x4c"}},"functions":{}}

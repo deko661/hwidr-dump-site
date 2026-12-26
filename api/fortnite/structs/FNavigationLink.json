@@ -1,0 +1,1 @@
+{"name":"FNavigationLink","parent":"FNavigationLinkBase","size":"0x70","members":{"pad_38":{"type":"uint8_t","offset":"0x38"},"Left":{"type":"struct FVector","offset":"0x40"},"Right":{"type":"struct FVector","offset":"0x58"}},"functions":{}}

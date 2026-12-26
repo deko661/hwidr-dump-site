@@ -1,0 +1,1 @@
+{"name":"EFortAnimNode_NoBlendCurveSlot_Mode","values":{"FullFromSourceWhileActive":"0","Blended":"1","Default_HUD":"2","QuestJournal":"3"},"content":"// Enum /Script/FortniteGame.EFortAnimNode_NoBlendCurveSlot_Mode\nenum class EFortAnimNode_NoBlendCurveSlot_Mode : uint8_t\n{\n\tFullFromSourceWhileActive = 0,\n\tBlended = 1,\n\tDefault_HUD = 2,\n\tQuestJournal = 3,\n};"}

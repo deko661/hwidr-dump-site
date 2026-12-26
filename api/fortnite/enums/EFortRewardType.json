@@ -1,0 +1,1 @@
+{"name":"EFortRewardType","values":{"Default":"0","Max_None":"3","Reserved":"2"},"content":"// Enum /Script/FortniteGame.EFortRewardType\nenum class EFortRewardType : uint8_t\n{\n\tDefault = 0,\n\tMax_None = 1,\n\tReserved = 2,\n\tMax_None = 3,\n};"}

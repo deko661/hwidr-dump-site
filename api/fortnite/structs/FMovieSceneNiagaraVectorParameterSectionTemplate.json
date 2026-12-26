@@ -1,0 +1,1 @@
+{"name":"FMovieSceneNiagaraVectorParameterSectionTemplate","parent":"FMovieSceneNiagaraParameterSectionTemplate","size":"0x380","members":{"VectorChannels":{"type":"struct FMovieSceneFloatChannel","offset":"0x38"},"pad_108":{"type":"uint8_t","offset":"0x108"},"ChannelsUsed":{"type":"int32_t","offset":"0x378"},"pad_37c":{"type":"uint8_t","offset":"0x37c"}},"functions":{}}

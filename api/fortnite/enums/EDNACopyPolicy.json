@@ -1,0 +1,1 @@
+{"name":"EDNACopyPolicy","values":{"Copy":"0","EDNACopyPolicy_MAX":"1","CCW":"2"},"content":"// Enum /Script/RigLogicModule.EDNACopyPolicy\nenum class EDNACopyPolicy : uint8_t\n{\n\tCopy = 0,\n\tEDNACopyPolicy_MAX = 1,\n\tCCW = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"WarEffortFundingChoiceData","parent":"","size":"0x28","members":{"Option1":{"type":"struct FWarEffortFundingOptionData","offset":"0x0"},"Option2":{"type":"struct FWarEffortFundingOptionData","offset":"0x10"},"TargetFundingAmount":{"type":"int64_t","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ULiveLinkVirtualSubjectSourceSettings","parent":"ULiveLinkSourceSettings","size":"0xc0","members":{"pad_b4":{"type":"uint8_t","offset":"0xb4"},"SourceName":{"type":"struct FName","offset":"0xb8"},"pad_bc":{"type":"uint8_t","offset":"0xbc"}},"functions":{}}

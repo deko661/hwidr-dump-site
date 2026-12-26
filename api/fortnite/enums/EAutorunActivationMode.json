@@ -1,0 +1,1 @@
+{"name":"EAutorunActivationMode","values":{"None":"0","LockZoneButton":"1","LockZoneSprintOn":"2","AIS_GuidingArrow":"4","AIS_Inactive":"5"},"content":"// Enum /Script/FortniteGame.EAutorunActivationMode\nenum class EAutorunActivationMode : uint8_t\n{\n\tNone = 0,\n\tLockZoneButton = 1,\n\tLockZoneSprintOn = 2,\n\tAIS_GuidingArrow = 4,\n\tAIS_Inactive = 5,\n};"}

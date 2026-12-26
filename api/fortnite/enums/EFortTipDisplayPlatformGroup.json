@@ -1,0 +1,1 @@
+{"name":"EFortTipDisplayPlatformGroup","values":{"None":"0","Console":"1","Mobile":"2","Environment":"8","Vehicle":"9"},"content":"// Enum /Script/FortniteGame.EFortTipDisplayPlatformGroup\nenum class EFortTipDisplayPlatformGroup : uint8_t\n{\n\tNone = 0,\n\tConsole = 1,\n\tMobile = 2,\n\tEnvironment = 8,\n\tVehicle = 9,\n};"}

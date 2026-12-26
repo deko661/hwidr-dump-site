@@ -1,0 +1,1 @@
+{"name":"E_EFactorType","values":{"None":"0","Bucket_A":"1","Bucket_B":"2","Bucket_C":"3","Bucket_D":"4","EFactorType_MAX":"5"},"content":"// Object index 18231\n    enum class E_EFactorType : std::uint8_t\n    {\n        None = 0,\n        Bucket_A = 1,\n        Bucket_B = 2,\n        Bucket_C = 3,\n        Bucket_D = 4,\n        EFactorType_MAX = 5,\n    };"}

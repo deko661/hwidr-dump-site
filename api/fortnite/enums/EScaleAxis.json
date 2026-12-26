@@ -1,0 +1,1 @@
+{"name":"EScaleAxis","values":{"All":"0","Y":"1","EScaleAxis_MAX":"2","Sphere":"4"},"content":"// Enum /Script/FortniteGame.EScaleAxis\nenum class EScaleAxis : uint8_t\n{\n\tAll = 0,\n\tY = 1,\n\tEScaleAxis_MAX = 2,\n\tSphere = 4,\n};"}

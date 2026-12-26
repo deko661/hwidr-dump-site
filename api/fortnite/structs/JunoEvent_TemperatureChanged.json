@@ -1,0 +1,1 @@
+{"name":"JunoEvent_TemperatureChanged","parent":"","size":"0x70","members":{"Location":{"type":"struct FJunoWeatherLocation","offset":"0x0"},"NewTemperature":{"type":"struct FGameplayTag","offset":"0x68"},"NewFloatTemperature":{"type":"float","offset":"0x6c"}},"functions":{}}

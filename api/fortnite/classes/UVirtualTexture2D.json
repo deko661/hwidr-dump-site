@@ -1,0 +1,1 @@
+{"name":"UVirtualTexture2D","parent":"UTexture2D","size":"0x148","members":{"pad_130":{"type":"uint8_t","offset":"0x130"},"Settings":{"type":"struct FVirtualTextureBuildSettings","offset":"0x138"},"bContinuousUpdate":{"type":"bool","offset":"0x140"},"bSinglePhysicalSpace":{"type":"bool","offset":"0x141"},"pad_142":{"type":"uint8_t","offset":"0x142"}},"functions":{}}

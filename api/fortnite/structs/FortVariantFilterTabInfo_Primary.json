@@ -1,0 +1,1 @@
+{"name":"FortVariantFilterTabInfo_Primary","parent":"","size":"0x88","members":{"PrimaryTab":{"type":"struct FFortVariantFilterTabInfo","offset":"0x0"},"SubTabs":{"type":"struct TArray<struct FFortVariantFilterTabInfo>","offset":"0x78"}},"functions":{}}

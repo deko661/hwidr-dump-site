@@ -1,0 +1,1 @@
+{"name":"VoiceSettings","parent":"","size":"0x18","members":{"ComponentToAttachTo":{"type":"class USceneComponent*","offset":"0x0"},"AttenuationSettings":{"type":"class USoundAttenuation*","offset":"0x8"},"SourceEffectChain":{"type":"class USoundEffectSourcePresetChain*","offset":"0x10"}},"functions":{}}

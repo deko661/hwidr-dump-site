@@ -1,0 +1,1 @@
+{"name":"AScoutDroneUIDirector","parent":"ADynamicUIDirectorBase","size":"0x2c8","members":{"HUDTagsToHide":{"type":"struct FGameplayTagContainer","offset":"0x2a8"}},"functions":{}}

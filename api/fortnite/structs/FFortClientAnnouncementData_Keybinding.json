@@ -1,0 +1,1 @@
+{"name":"FFortClientAnnouncementData_Keybinding","parent":"FFortClientAnnouncementData_Basic","size":"0x110","members":{"pad_f8":{"type":"uint8_t","offset":"0xf8"},"GamapadActionTextList":{"type":"struct TArray<struct FActionTextPair>","offset":"0x100"}},"functions":{}}

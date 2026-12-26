@@ -1,0 +1,1 @@
+{"name":"OptimusShaderText","parent":"","size":"0x20","members":{"Declarations":{"type":"class FString","offset":"0x0"},"ShaderText":{"type":"class FString","offset":"0x10"}},"functions":{}}

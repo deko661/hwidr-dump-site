@@ -1,0 +1,1 @@
+{"name":"PilgrimEvent_InputOffsetCalculated","parent":"","size":"0x58","members":{"Lane":{"type":"enum class EPilgrimTrackLane","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"Offset":{"type":"float","offset":"0x4"},"TrackerGemIndex":{"type":"int32_t","offset":"0x8"},"GemInfo":{"type":"struct FTrackItemInfo","offset":"0xc"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EOmahaTeam","values":{"Home":"0","MAX":"1","PlayersOnly":"2"},"content":"// Enum /Script/FortniteGame.EOmahaTeam\nenum class EOmahaTeam : uint8_t\n{\n\tHome = 0,\n\tMAX = 1,\n\tPlayersOnly = 2,\n};"}

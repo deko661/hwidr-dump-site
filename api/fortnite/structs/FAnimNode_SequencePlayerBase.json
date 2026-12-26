@@ -1,0 +1,1 @@
+{"name":"FAnimNode_SequencePlayerBase","parent":"FAnimNode_AssetPlayerBase","size":"0x48","members":{"pad_30":{"type":"uint8_t","offset":"0x30"},"PlayRateScaleBiasClampState":{"type":"struct FInputScaleBiasClampState","offset":"0x40"}},"functions":{}}

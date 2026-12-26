@@ -1,0 +1,1 @@
+{"name":"EPCGBlurElementMode","values":{"Constant":"0","Gaussian":"1","Intersection":"2","EPCGClipPathOperation_MAX":"3"},"content":"// Enum /Script/PCG.EPCGBlurElementMode\nenum class EPCGBlurElementMode : uint8_t\n{\n\tConstant = 0,\n\tGaussian = 1,\n\tIntersection = 2,\n\tEPCGClipPathOperation_MAX = 3,\n};"}

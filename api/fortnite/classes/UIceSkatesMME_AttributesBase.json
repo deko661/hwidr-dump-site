@@ -1,0 +1,1 @@
+{"name":"UIceSkatesMME_AttributesBase","parent":"UFortMovementMode_ExtMovementAttribute","size":"0x4d0","members":{"pad_448":{"type":"uint8_t","offset":"0x448"},"MaxSpeedMultiplier_TacSprinting":{"type":"uint8_t","offset":"0x460"},"MaxSpeedMultiplier_NotTacSprinting":{"type":"uint8_t","offset":"0x498"}},"functions":{}}

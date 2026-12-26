@@ -1,0 +1,1 @@
+{"name":"EFortHotSpotSlot","values":{"Melee":"0","Ranged":"1","EFortHotSpotSlot_MAX":"2","Sequence":"4"},"content":"// Enum /Script/FortniteAI.EFortHotSpotSlot\nenum class EFortHotSpotSlot : uint8_t\n{\n\tMelee = 0,\n\tRanged = 1,\n\tEFortHotSpotSlot_MAX = 2,\n\tSequence = 4,\n};"}

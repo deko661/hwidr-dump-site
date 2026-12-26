@@ -1,0 +1,1 @@
+{"name":"CaveShellSpawnLimitData","parent":"","size":"0x78","members":{"MaxNumberOfSpawn":{"type":"struct FScalableFloat","offset":"0x0"},"EventMemoryResetDurationsHours":{"type":"struct FScalableFloat","offset":"0x28"},"MinDistanceToTeleporter":{"type":"struct FScalableFloat","offset":"0x50"}},"functions":{}}

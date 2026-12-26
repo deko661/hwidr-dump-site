@@ -1,0 +1,1 @@
+{"name":"NiagaraRibbonShapePoint","parent":"","size":"0x14","members":{"Position":{"type":"struct FVector2f","offset":"0x0"},"Normal":{"type":"struct FVector2f","offset":"0x8"},"TextureV":{"type":"float","offset":"0x10"}},"functions":{}}

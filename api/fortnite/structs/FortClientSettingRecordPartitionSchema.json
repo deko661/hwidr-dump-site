@@ -1,0 +1,1 @@
+{"name":"FortClientSettingRecordPartitionSchema","parent":"","size":"0x20","members":{"PartitionVersion":{"type":"int32_t","offset":"0x0"},"ResolvingPartitionName":{"type":"struct FName","offset":"0x4"},"PartitionContents":{"type":"struct TArray<uint8_t>","offset":"0x8"},"ResolvedPartition":{"type":"class UFortClientSettingRecordPartition*","offset":"0x18"}},"functions":{}}

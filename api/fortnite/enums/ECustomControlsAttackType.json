@@ -1,0 +1,1 @@
+{"name":"ECustomControlsAttackType","values":{"None":"0","Melee":"1","ECustomControlsAttackType_MAX":"2","Never":"4"},"content":"// Enum /Script/CustomControlsRuntime.ECustomControlsAttackType\nenum class ECustomControlsAttackType : uint8_t\n{\n\tNone = 0,\n\tMelee = 1,\n\tECustomControlsAttackType_MAX = 2,\n\tNever = 4,\n};"}

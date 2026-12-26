@@ -1,0 +1,1 @@
+{"name":"UDoubleCameraVariable","parent":"UCameraVariableAsset","size":"0x48","members":{"pad_3c":{"type":"uint8_t","offset":"0x3c"},"DefaultValue":{"type":"double","offset":"0x40"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EJunoCellLoadingMode","values":{"UseWPStreamingSources":"0","EJunoCellLoadingMode_MAX":"1","NoMatch":"2"},"content":"// Enum /Script/JunoProceduralWorld.EJunoCellLoadingMode\nenum class EJunoCellLoadingMode : uint8_t\n{\n\tUseWPStreamingSources = 0,\n\tEJunoCellLoadingMode_MAX = 1,\n\tNoMatch = 2,\n};"}

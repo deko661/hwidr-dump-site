@@ -1,0 +1,1 @@
+{"name":"EFortNavigationEdgesType","values":{"Disabled":"0","Window":"1","Weapon":"2","Controller":"3"},"content":"// Enum /Script/FortniteGame.EFortNavigationEdgesType\nenum class EFortNavigationEdgesType : uint8_t\n{\n\tDisabled = 0,\n\tWindow = 1,\n\tWeapon = 2,\n\tController = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EGameModePauseWarmupMaskId","values":{"None":"0","Mutator":"1","PlayerBotsSpawning":"2","Minigame":"4"},"content":"// Enum /Script/FortniteGame.EGameModePauseWarmupMaskId\nenum class EGameModePauseWarmupMaskId : uint8_t\n{\n\tNone = 0,\n\tMutator = 1,\n\tPlayerBotsSpawning = 2,\n\tMinigame = 4,\n};"}

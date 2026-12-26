@@ -1,0 +1,1 @@
+{"name":"EFortCreativeItemDropAmount","values":{"All":"0","Percentage":"1","EFCLMM_Translation":"2","EFCLMM_MAX":"3"},"content":"// Enum /Script/FortniteGame.EFortCreativeItemDropAmount\nenum class EFortCreativeItemDropAmount : uint8_t\n{\n\tAll = 0,\n\tPercentage = 1,\n\tEFCLMM_Translation = 2,\n\tEFCLMM_MAX = 3,\n};"}

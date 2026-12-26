@@ -1,0 +1,1 @@
+{"name":"EDiscoveryLinkTreatmentType","values":{"Default":"0","EDiscoveryLinkTreatmentType_MAX":"1","Unset":"2"},"content":"// Enum /Script/FortniteGame.EDiscoveryLinkTreatmentType\nenum class EDiscoveryLinkTreatmentType : uint8_t\n{\n\tDefault = 0,\n\tEDiscoveryLinkTreatmentType_MAX = 1,\n\tUnset = 2,\n};"}

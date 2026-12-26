@@ -1,0 +1,1 @@
+{"name":"EBeatAlignment","values":{"OneBeat":"0","FourBeat":"1","SixteenBeat":"2","SixtyFourBeat":"3","AtTheBeat":"4"},"content":"// Enum /Script/BeatSyncedAnimMetaData.EBeatAlignment\nenum class EBeatAlignment : uint8_t\n{\n\tOneBeat = 0,\n\tFourBeat = 1,\n\tSixteenBeat = 2,\n\tSixtyFourBeat = 3,\n\tAtTheBeat = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ELfoTarget","values":{"Pan":"0","FilterFreq":"1","None":"2","StartPoint":"4","Num":"5"},"content":"// Enum /Script/HarmonixDsp.ELfoTarget\nenum class ELfoTarget : uint8_t\n{\n\tPan = 0,\n\tFilterFreq = 1,\n\tNone = 2,\n\tStartPoint = 4,\n\tNum = 5,\n};"}

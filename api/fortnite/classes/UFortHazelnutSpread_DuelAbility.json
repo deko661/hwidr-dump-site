@@ -1,0 +1,1 @@
+{"name":"UFortHazelnutSpread_DuelAbility","parent":"UFortGameplayAbility","size":"0xb70","members":{"pad_b40":{"type":"uint8_t","offset":"0xb40"}},"functions":{}}

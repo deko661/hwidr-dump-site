@@ -1,0 +1,1 @@
+{"name":"BuilderToolItemDisplayData","parent":"","size":"0x38","members":{"ItemType":{"type":"enum class EFortItemType","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"DisplayName":{"type":"class FText","offset":"0x8"},"ShortDescription":{"type":"class FText","offset":"0x18"},"Description":{"type":"class FText","offset":"0x28"}},"functions":{}}

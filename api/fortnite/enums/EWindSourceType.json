@@ -1,0 +1,1 @@
+{"name":"EWindSourceType","values":{"Directional":"0","EWindSourceType_MAX":"1","Fullscreen":"2"},"content":"// Enum /Script/Engine.EWindSourceType\nenum class EWindSourceType : uint8_t\n{\n\tDirectional = 0,\n\tEWindSourceType_MAX = 1,\n\tFullscreen = 2,\n};"}

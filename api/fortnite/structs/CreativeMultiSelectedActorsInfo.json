@@ -1,0 +1,1 @@
+{"name":"CreativeMultiSelectedActorsInfo","parent":"","size":"0x18","members":{"Actor":{"type":"class AActor*","offset":"0x0"},"InstigatorPlayers":{"type":"struct TArray<struct TWeakObjectPtr<class UObject>>","offset":"0x8"}},"functions":{}}

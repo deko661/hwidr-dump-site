@@ -1,0 +1,1 @@
+{"name":"ECollabIPGatingStatus","values":{"Pending":"0","ICP":"2","ICP_and_IP":"4","ECollabIPGatingStatus_MAX":"8"},"content":"// Enum /Script/FortniteUI.ECollabIPGatingStatus\nenum class ECollabIPGatingStatus : uint8_t\n{\n\tPending = 0,\n\tICP = 2,\n\tICP_and_IP = 4,\n\tECollabIPGatingStatus_MAX = 8,\n};"}

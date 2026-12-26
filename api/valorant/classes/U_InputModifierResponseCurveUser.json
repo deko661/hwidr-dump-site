@@ -1,0 +1,1 @@
+{"name":"U_InputModifierResponseCurveUser","parent":"","size":"0x48","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"ResponseX":{"type":"void*","offset":"0x30"},"ResponseY":{"type":"void*","offset":"0x38"},"ResponseZ":{"type":"void*","offset":"0x40"}},"functions":{}}

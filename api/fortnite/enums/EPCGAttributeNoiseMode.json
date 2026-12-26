@@ -1,0 +1,1 @@
+{"name":"EPCGAttributeNoiseMode","values":{"Set":"0","Maximum":"1","Multiply":"2","Attribute":"4","ExtraProperty":"5"},"content":"// Enum /Script/PCG.EPCGAttributeNoiseMode\nenum class EPCGAttributeNoiseMode : uint8_t\n{\n\tSet = 0,\n\tMaximum = 1,\n\tMultiply = 2,\n\tAttribute = 4,\n\tExtraProperty = 5,\n};"}

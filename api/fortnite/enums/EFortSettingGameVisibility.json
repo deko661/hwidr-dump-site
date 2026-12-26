@@ -1,0 +1,1 @@
+{"name":"EFortSettingGameVisibility","values":{"None":"0","Athena":"1","OfferTile":"2","EFortShopClickElement_MAX":"3"},"content":"// Enum /Script/FortniteUI.EFortSettingGameVisibility\nenum class EFortSettingGameVisibility : uint8_t\n{\n\tNone = 0,\n\tAthena = 1,\n\tOfferTile = 2,\n\tEFortShopClickElement_MAX = 3,\n};"}

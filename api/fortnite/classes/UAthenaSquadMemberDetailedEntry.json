@@ -1,0 +1,1 @@
+{"name":"UAthenaSquadMemberDetailedEntry","parent":"UFortBasicTeamMemberEntry","size":"0x16a0","members":{"pad_1678":{"type":"uint8_t","offset":"0x1678"},"AvatarIcon_MemberAvatar":{"type":"class UFortSocialAvatarIcon*","offset":"0x1688"},"Text_ParticipationStatus":{"type":"class UCommonTextBlock*","offset":"0x1690"},"pad_1698":{"type":"uint8_t","offset":"0x1698"}},"functions":{}}

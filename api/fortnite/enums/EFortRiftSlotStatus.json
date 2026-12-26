@@ -1,0 +1,1 @@
+{"name":"EFortRiftSlotStatus","values":{"Reserved":"0","Max_None":"1","Random":"2","EFortRiftSpawnSlotSelectionMode_MAX":"3"},"content":"// Enum /Script/FortniteGame.EFortRiftSlotStatus\nenum class EFortRiftSlotStatus : uint8_t\n{\n\tReserved = 0,\n\tMax_None = 1,\n\tRandom = 2,\n\tEFortRiftSpawnSlotSelectionMode_MAX = 3,\n};"}

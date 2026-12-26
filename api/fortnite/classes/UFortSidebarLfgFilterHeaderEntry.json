@@ -1,0 +1,1 @@
+{"name":"UFortSidebarLfgFilterHeaderEntry","parent":"USocialUserListHeaderEntry","size":"0x1660","members":{"FocusedInputActionWidget":{"type":"class UCommonActionWidget*","offset":"0x1650"},"UnfocusedInputActionWidget":{"type":"class UCommonActionWidget*","offset":"0x1658"}},"functions":{}}

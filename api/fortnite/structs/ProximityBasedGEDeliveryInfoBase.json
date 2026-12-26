@@ -1,0 +1,1 @@
+{"name":"ProximityBasedGEDeliveryInfoBase","parent":"","size":"0x138","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"DeliveryRequirements":{"type":"struct FFortDeliveryInfoRequirementsFilter","offset":"0x8"},"ProximityApplicationType":{"type":"enum class EFortProximityBasedGEApplicationType","offset":"0x130"},"pad_131":{"type":"uint8_t","offset":"0x131"}},"functions":{}}

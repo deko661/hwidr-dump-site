@@ -1,0 +1,1 @@
+{"name":"U_GLTFPipelineSettings","parent":"","size":"0xA0","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"MaterialParents":{"type":"std::uint8_t","offset":"0x48"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

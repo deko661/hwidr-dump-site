@@ -1,0 +1,1 @@
+{"name":"FRigVectorMetadata","parent":"FRigBaseMetadata","size":"0x30","members":{"pad_d":{"type":"uint8_t","offset":"0xd"},"Value":{"type":"struct FVector","offset":"0x18"}},"functions":{}}

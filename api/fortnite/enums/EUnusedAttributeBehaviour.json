@@ -1,0 +1,1 @@
+{"name":"EUnusedAttributeBehaviour","values":{"Copy":"0","None":"1","PassThrough":"2","OneD":"4","ThreeD":"5"},"content":"// Enum /Script/Niagara.EUnusedAttributeBehaviour\nenum class EUnusedAttributeBehaviour : uint8_t\n{\n\tCopy = 0,\n\tNone = 1,\n\tPassThrough = 2,\n\tOneD = 4,\n\tThreeD = 5,\n};"}

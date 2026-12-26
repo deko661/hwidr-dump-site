@@ -1,0 +1,1 @@
+{"name":"FDataflowSmoothStepFloatSampler","parent":"FDataflowFloatSamplerBase","size":"0x28","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"MinValue":{"type":"float","offset":"0x8"},"MaxValue":{"type":"float","offset":"0xc"},"ValueA":{"type":"float","offset":"0x10"},"ValueB":{"type":"float","offset":"0x14"},"pad_18":{"type":"uint8_t","offset":"0x18"}},"functions":{}}

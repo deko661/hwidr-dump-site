@@ -1,0 +1,1 @@
+{"name":"UCharacterDynamicsControlGameFeatureData","parent":"UFortGameFeatureData","size":"0x438","members":{"DefaultStateLogic":{"type":"class UFortCharacterDynamicsStateLogic*","offset":"0x428"},"DefaultParameters":{"type":"class UFortCharacterDynamicsParameters*","offset":"0x430"}},"functions":{}}

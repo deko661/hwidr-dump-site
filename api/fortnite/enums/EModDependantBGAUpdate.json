@@ -1,0 +1,1 @@
+{"name":"EModDependantBGAUpdate","values":{"None":"0","Remove":"1","Valid":"2","EModExecResult_MAX":"3"},"content":"// Enum /Script/FortniteGame.EModDependantBGAUpdate\nenum class EModDependantBGAUpdate : uint8_t\n{\n\tNone = 0,\n\tRemove = 1,\n\tValid = 2,\n\tEModExecResult_MAX = 3,\n};"}

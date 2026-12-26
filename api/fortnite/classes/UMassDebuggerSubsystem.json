@@ -1,0 +1,1 @@
+{"name":"UMassDebuggerSubsystem","parent":"UMassSubsystemBase","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"VisualizationComponent":{"type":"class UMassDebugVisualizationComponent*","offset":"0x40"},"DebugVisualizer":{"type":"class AMassDebugVisualizer*","offset":"0x48"}},"functions":{}}

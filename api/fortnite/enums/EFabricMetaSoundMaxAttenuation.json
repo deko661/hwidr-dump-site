@@ -1,0 +1,1 @@
+{"name":"EFabricMetaSoundMaxAttenuation","values":{"FullIsland":"0","Large":"1","Small":"2","Playing":"4","Paused":"5"},"content":"// Enum /Script/FabricRuntime.EFabricMetaSoundMaxAttenuation\nenum class EFabricMetaSoundMaxAttenuation : uint8_t\n{\n\tFullIsland = 0,\n\tLarge = 1,\n\tSmall = 2,\n\tPlaying = 4,\n\tPaused = 5,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UVoiceRepTooltipBase","parent":"UFortSidebarOnboardTooltipWidget","size":"0x520","members":{"pad_4f8":{"type":"uint8_t","offset":"0x4f8"},"AutoDismissTimerInterval":{"type":"int32_t","offset":"0x518"},"pad_51c":{"type":"uint8_t","offset":"0x51c"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UAthenaMapChallengeListEntry","parent":"UCommonUserWidget","size":"0x350","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"IconWidget":{"type":"class UAthenaMapNavigableIconSingleChallenge*","offset":"0x338"},"pad_340":{"type":"uint8_t","offset":"0x340"}},"functions":{}}

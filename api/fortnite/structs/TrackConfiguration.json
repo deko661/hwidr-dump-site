@@ -1,0 +1,1 @@
+{"name":"TrackConfiguration","parent":"","size":"0x50","members":{"NeighborsByDirection":{"type":"struct TArray<bool>","offset":"0x0"},"SwitchStates":{"type":"struct TArray<struct FTrackSwitchStateConfig>","offset":"0x10"},"SwitchRotation":{"type":"struct FRotator","offset":"0x20"},"SwitchOffset":{"type":"struct FVector","offset":"0x38"}},"functions":{}}

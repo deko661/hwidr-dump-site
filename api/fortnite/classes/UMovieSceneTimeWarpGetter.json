@@ -1,0 +1,1 @@
+{"name":"UMovieSceneTimeWarpGetter","parent":"UMovieSceneNumericVariantGetter","size":"0x70","members":{"pad_60":{"type":"uint8_t","offset":"0x60"},"pad_69":{"type":"uint8_t","offset":"0x69"},"bMuted":{"type":"bool","offset":"0x68"}},"functions":{}}

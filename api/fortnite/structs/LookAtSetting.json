@@ -1,0 +1,1 @@
+{"name":"LookAtSetting","parent":"","size":"0xa0","members":{"LookAtDuration":{"type":"struct FScalableFloat","offset":"0x0"},"LookAtDurationDeviation":{"type":"struct FScalableFloat","offset":"0x28"},"LookAtDelay":{"type":"struct FScalableFloat","offset":"0x50"},"LookAtDelayDeviation":{"type":"struct FScalableFloat","offset":"0x78"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EGlobalWeatherState","values":{"Inactive":"0","BlendingIn":"1","EGlobalWeatherState_MAX":"2","Vertical":"4"},"content":"// Enum /Script/FortniteGame.EGlobalWeatherState\nenum class EGlobalWeatherState : uint8_t\n{\n\tInactive = 0,\n\tBlendingIn = 1,\n\tEGlobalWeatherState_MAX = 2,\n\tVertical = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ENavEffectorSource","values":{"PerceivedActors_Hostile":"0","DynamicNavEffectorComponents":"1","Predicted":"2","Finished":"3"},"content":"// Enum /Script/FortniteAI.ENavEffectorSource\nenum class ENavEffectorSource : uint8_t\n{\n\tPerceivedActors_Hostile = 0,\n\tDynamicNavEffectorComponents = 1,\n\tPredicted = 2,\n\tFinished = 3,\n};"}

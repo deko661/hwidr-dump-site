@@ -1,0 +1,1 @@
+{"name":"FTargetedReactionType_SelectedActor","parent":"FTargetedReactions_Base","size":"0x28","members":{"TargetActors":{"type":"struct TArray<struct TSoftObjectPtr<class UObject>>","offset":"0x18"}},"functions":{}}

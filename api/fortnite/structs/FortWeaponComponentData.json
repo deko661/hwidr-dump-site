@@ -1,0 +1,1 @@
+{"name":"FortWeaponComponentData","parent":"","size":"0x20","members":{"WeakWeapon":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x0"},"WeakRootInventory":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x8"},"ItemID":{"type":"struct FGuid","offset":"0x10"}},"functions":{}}

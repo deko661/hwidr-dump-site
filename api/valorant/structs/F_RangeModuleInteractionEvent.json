@@ -1,0 +1,1 @@
+{"name":"F_RangeModuleInteractionEvent","parent":"","size":"0xC8","members":{"MatchInfo":{"type":"std::uint8_t","offset":"0x0"},"Subject":{"type":"FString","offset":"0x68"},"ModuleInteraction":{"type":"std::uint8_t","offset":"0x78"},"clientPlatformDetails":{"type":"std::uint8_t","offset":"0xA8"}},"functions":{}}

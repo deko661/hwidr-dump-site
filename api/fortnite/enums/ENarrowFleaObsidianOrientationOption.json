@@ -1,0 +1,1 @@
+{"name":"ENarrowFleaObsidianOrientationOption","values":{"UpVector":"0","VelocityVector":"1","Low":"2","Full":"3"},"content":"// Enum /Script/NarrowFleaObsidianRuntime.ENarrowFleaObsidianOrientationOption\nenum class ENarrowFleaObsidianOrientationOption : uint8_t\n{\n\tUpVector = 0,\n\tVelocityVector = 1,\n\tLow = 2,\n\tFull = 3,\n};"}

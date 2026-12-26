@@ -1,0 +1,1 @@
+{"name":"UFortUIStateComponent_CreateGlobalViewModelConfiguration","parent":"UIStateComponentConfiguration","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ViewModelsToCreate":{"type":"struct TArray<class UObject*>","offset":"0x28"},"ContextConditions":{"type":"struct TArray<struct FUIStateChartContextCondition>","offset":"0x38"}},"functions":{}}

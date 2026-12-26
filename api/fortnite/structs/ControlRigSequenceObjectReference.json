@@ -1,0 +1,1 @@
+{"name":"ControlRigSequenceObjectReference","parent":"","size":"0x18","members":{"ControlRigClass":{"type":"class UControlRig*","offset":"0x0"},"ControlRigAssetReference":{"type":"struct FControlRigAssetStrongReference","offset":"0x8"}},"functions":{}}

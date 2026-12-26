@@ -1,0 +1,1 @@
+{"name":"UEntityStreamingAssetUserData","parent":"UAssetUserData","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"StreamingCells":{"type":"struct TArray<struct FEntityStreamingCell>","offset":"0x30"},"pad_40":{"type":"uint8_t","offset":"0x40"}},"functions":{}}

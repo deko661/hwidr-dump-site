@@ -1,0 +1,1 @@
+{"name":"JamDecksStateTreeEventDesc","parent":"","size":"0x10","members":{"Tag":{"type":"struct FGameplayTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"PayloadStruct":{"type":"class UScriptStruct*","offset":"0x8"}},"functions":{}}

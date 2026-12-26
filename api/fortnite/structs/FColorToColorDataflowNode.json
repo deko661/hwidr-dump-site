@@ -1,0 +1,1 @@
+{"name":"FColorToColorDataflowNode","parent":"FDataflowNode","size":"0x100","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"Color":{"type":"struct FColor","offset":"0xe8"},"LinearColor":{"type":"struct FLinearColor","offset":"0xec"},"pad_fc":{"type":"uint8_t","offset":"0xfc"}},"functions":{}}

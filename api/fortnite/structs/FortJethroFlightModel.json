@@ -1,0 +1,1 @@
+{"name":"FortJethroFlightModel","parent":"","size":"0x190","members":{"Configs":{"type":"class UFortJethroVehicleConfigs*","offset":"0x0"},"pad_8":{"type":"uint8_t","offset":"0x8"}},"functions":{}}

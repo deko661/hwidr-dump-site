@@ -1,0 +1,1 @@
+{"name":"EOcclusionCalculationUIMode","values":{"GeneralizedWindingNumber":"0","EOcclusionCalculationUIMode_MAX":"1","Vertices":"2"},"content":"// Enum /Script/MeshModelingTools.EOcclusionCalculationUIMode\nenum class EOcclusionCalculationUIMode : uint8_t\n{\n\tGeneralizedWindingNumber = 0,\n\tEOcclusionCalculationUIMode_MAX = 1,\n\tVertices = 2,\n};"}

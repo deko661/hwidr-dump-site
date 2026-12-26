@@ -1,0 +1,1 @@
+{"name":"UFortGameFeatureAction_InterfaceWithGameInstanceSubsystem","parent":"UGameFeatureAction","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"InterfaceStage":{"type":"enum class EInterfaceWithGameInstanceSubsystemStage","offset":"0x30"},"pad_31":{"type":"uint8_t","offset":"0x31"}},"functions":{}}

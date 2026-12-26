@@ -1,0 +1,1 @@
+{"name":"UFortHLODStreamingData","parent":"UObject","size":"0x68","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"WorldData":{"type":"uint8_t>","offset":"0x28"},"GlobalData":{"type":"struct FWorldHLODStreamingData","offset":"0x38"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"AItemPreviewSwapper","parent":"AItemPreviewSceneChanger","size":"0x468","members":{"pad_380":{"type":"uint8_t","offset":"0x380"},"CameraTransitionCurve":{"type":"class UCurveFloat*","offset":"0x458"},"CameraTransitionLerpDuration":{"type":"float","offset":"0x460"},"pad_464":{"type":"uint8_t","offset":"0x464"}},"functions":{}}

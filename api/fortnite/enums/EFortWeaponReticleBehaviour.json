@@ -1,0 +1,1 @@
+{"name":"EFortWeaponReticleBehaviour","values":{"Center":"0","Never":"1","Character":"2","EFortWeaponReticleSourceDistanceLocation_MAX":"3"},"content":"// Enum /Script/FortniteGame.EFortWeaponReticleBehaviour\nenum class EFortWeaponReticleBehaviour : uint8_t\n{\n\tCenter = 0,\n\tNever = 1,\n\tCharacter = 2,\n\tEFortWeaponReticleSourceDistanceLocation_MAX = 3,\n};"}

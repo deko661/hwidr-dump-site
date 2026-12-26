@@ -1,0 +1,1 @@
+{"name":"JunoMarkersSaveData","parent":"","size":"0x20","members":{"MarkersData":{"type":"struct TArray<struct FJunoMarker>","offset":"0x0"},"MarkersIds":{"type":"struct TArray<struct FGuid>","offset":"0x10"}},"functions":{}}

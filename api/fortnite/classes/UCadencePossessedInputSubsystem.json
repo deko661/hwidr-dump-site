@@ -1,0 +1,1 @@
+{"name":"UCadencePossessedInputSubsystem","parent":"UTickableWorldSubsystem","size":"0x58","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Hosts":{"type":"struct TArray<struct FCadencePossessedInputHost>","offset":"0x48"}},"functions":{}}

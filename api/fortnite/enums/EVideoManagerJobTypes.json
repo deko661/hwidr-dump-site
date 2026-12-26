@@ -1,0 +1,1 @@
+{"name":"EVideoManagerJobTypes","values":{"EliminationExtraction":"0","EVideoManagerJobTypes_MAX":"1","Hide":"2"},"content":"// Enum /Script/FortniteGame.EVideoManagerJobTypes\nenum class EVideoManagerJobTypes : uint8_t\n{\n\tEliminationExtraction = 0,\n\tEVideoManagerJobTypes_MAX = 1,\n\tHide = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EReducedDataUsage","values":{"Off":"0","AlwaysOn":"1","EReducedDataUsage_MAX":"2","Registered":"4"},"content":"// Enum /Script/FortniteGame.EReducedDataUsage\nenum class EReducedDataUsage : uint8_t\n{\n\tOff = 0,\n\tAlwaysOn = 1,\n\tEReducedDataUsage_MAX = 2,\n\tRegistered = 4,\n};"}

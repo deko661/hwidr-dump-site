@@ -1,0 +1,1 @@
+{"name":"EKeepDefenseState","values":{"Inactive":"0","Defense":"1","Max":"2","PrePostGamePhase":"4","TimedOut":"5"},"content":"// Enum /Script/FortniteGame.EKeepDefenseState\nenum class EKeepDefenseState : uint8_t\n{\n\tInactive = 0,\n\tDefense = 1,\n\tMax = 2,\n\tPrePostGamePhase = 4,\n\tTimedOut = 5,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UJunoCampPersistenceFeatureData","parent":"UJunoBasePFWPersistenceFeatureData","size":"0x70","members":{"pad_52":{"type":"uint8_t","offset":"0x52"},"SavedAllCamps":{"type":"struct FJunoAllCampsSaveData","offset":"0x60"}},"functions":{}}

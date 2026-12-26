@@ -1,0 +1,1 @@
+{"name":"CoreGamerRankingInfo","parent":"","size":"0x20","members":{"Score":{"type":"int32_t","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Name":{"type":"class FText","offset":"0x8"},"pad_18":{"type":"uint8_t","offset":"0x18"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FRigUnit_GetPhysicsSolverSpaceMotion","parent":"FRigUnit_PhysicsBase","size":"0x128","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PhysicsSolverComponentKey":{"type":"struct FRigComponentKey","offset":"0x8"},"pad_14":{"type":"uint8_t","offset":"0x14"},"SpaceMotion":{"type":"struct FRigPhysicsSimulationSpaceMotion","offset":"0x18"}},"functions":{}}

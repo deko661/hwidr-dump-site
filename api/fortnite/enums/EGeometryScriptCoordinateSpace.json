@@ -1,0 +1,1 @@
+{"name":"EGeometryScriptCoordinateSpace","values":{"Local":"0","EGeometryScriptCoordinateSpace_MAX":"1","ErrorMessage":"2"},"content":"// Enum /Script/GeometryScriptingCore.EGeometryScriptCoordinateSpace\nenum class EGeometryScriptCoordinateSpace : uint8_t\n{\n\tLocal = 0,\n\tEGeometryScriptCoordinateSpace_MAX = 1,\n\tErrorMessage = 2,\n};"}

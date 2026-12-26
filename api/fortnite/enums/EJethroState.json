@@ -1,0 +1,1 @@
+{"name":"EJethroState","values":{"UNINITIALIZED":"0","STARTUP_LIFT":"1","FLIGHT":"2","CONSTANT_SPEED_LANDING":"3","CRASHING":"4","REBOOTING":"5"},"content":"// Enum /Script/JethroVRuntime.EJethroState\nenum class EJethroState : uint8_t\n{\n\tUNINITIALIZED = 0,\n\tSTARTUP_LIFT = 1,\n\tFLIGHT = 2,\n\tCONSTANT_SPEED_LANDING = 3,\n\tCRASHING = 4,\n\tREBOOTING = 5,\n};"}

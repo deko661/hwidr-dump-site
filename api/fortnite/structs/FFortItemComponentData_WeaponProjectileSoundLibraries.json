@@ -1,0 +1,1 @@
+{"name":"FFortItemComponentData_WeaponProjectileSoundLibraries","parent":"FFortItemComponentData","size":"0x10","members":{"ProjectileSoundLibraries":{"type":"struct TArray<class USoundLibrary*>","offset":"0x0"}},"functions":{}}

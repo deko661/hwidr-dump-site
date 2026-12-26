@@ -1,0 +1,1 @@
+{"name":"EColorPickerType","values":{"Swatches":"0","Both":"1","CancelChanges":"2","MarkupWarning":"3"},"content":"// Enum /Script/FortniteUI.EColorPickerType\nenum class EColorPickerType : uint8_t\n{\n\tSwatches = 0,\n\tBoth = 1,\n\tCancelChanges = 2,\n\tMarkupWarning = 3,\n};"}

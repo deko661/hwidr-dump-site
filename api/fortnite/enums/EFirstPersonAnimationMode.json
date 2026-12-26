@@ -1,0 +1,1 @@
+{"name":"EFirstPersonAnimationMode","values":{"WeaponRelativeToCamera":"0","EFirstPersonAnimationMode_MAX":"1","Enabled":"2"},"content":"// Enum /Script/FortniteGame.EFirstPersonAnimationMode\nenum class EFirstPersonAnimationMode : uint8_t\n{\n\tWeaponRelativeToCamera = 0,\n\tEFirstPersonAnimationMode_MAX = 1,\n\tEnabled = 2,\n};"}

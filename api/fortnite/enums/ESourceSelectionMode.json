@@ -1,0 +1,1 @@
+{"name":"ESourceSelectionMode","values":{"MaxDifference":"0","BeginBoostCooldown":"1"},"content":"// Enum /Script/FortniteGame.ESourceSelectionMode\nenum class ESourceSelectionMode : uint8_t\n{\n\tMaxDifference = 0,\n\tBeginBoostCooldown = 1,\n};"}

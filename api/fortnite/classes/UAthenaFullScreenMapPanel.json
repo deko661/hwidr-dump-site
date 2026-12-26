@@ -1,0 +1,1 @@
+{"name":"UAthenaFullScreenMapPanel","parent":"UAthenaFullScreenMapBase","size":"0x678","members":{"pad_5d1":{"type":"uint8_t","offset":"0x5d1"},"MapTabInfo":{"type":"struct FAthenaMapScreenContainerTabInfo","offset":"0x610"},"SoftGameInfoClass":{"type":"uint8_t","offset":"0x650"},"MapLegend":{"type":"class UAthenaMapLegendWidget*","offset":"0x670"}},"functions":{}}

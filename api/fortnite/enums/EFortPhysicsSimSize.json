@@ -1,0 +1,1 @@
+{"name":"EFortPhysicsSimSize","values":{"Small":"0","Medium":"1","Huge":"2","Enormous":"3","EFortPhysicsSimSize_MAX":"4"},"content":"// Enum /Script/FortniteGame.EFortPhysicsSimSize\nenum class EFortPhysicsSimSize : uint8_t\n{\n\tSmall = 0,\n\tMedium = 1,\n\tHuge = 2,\n\tEnormous = 3,\n\tEFortPhysicsSimSize_MAX = 4,\n};"}

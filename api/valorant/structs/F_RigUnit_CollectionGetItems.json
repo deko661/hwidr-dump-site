@@ -1,0 +1,1 @@
+{"name":"F_RigUnit_CollectionGetItems","parent":"","size":"0x28","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Collection":{"type":"std::uint8_t","offset":"0x8"},"Items":{"type":"TArray<void>","offset":"0x18"}},"functions":{}}

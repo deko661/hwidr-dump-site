@@ -1,0 +1,1 @@
+{"name":"UMetaSoundBuilderDocument","parent":"UObject","size":"0x138","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Document":{"type":"struct FMetasoundFrontendDocument","offset":"0x30"},"MetaSoundUClass":{"type":"class UObject*","offset":"0x128"},"BuilderUClass":{"type":"class UObject*","offset":"0x130"}},"functions":{}}

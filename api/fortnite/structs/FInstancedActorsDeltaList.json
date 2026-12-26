@@ -1,0 +1,1 @@
+{"name":"FInstancedActorsDeltaList","parent":"FFastArraySerializer","size":"0x78","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"InstanceDeltas":{"type":"struct TArray<struct FInstancedActorsDelta>","offset":"0x60"},"pad_70":{"type":"uint8_t","offset":"0x70"}},"functions":{}}

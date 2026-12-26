@@ -1,0 +1,1 @@
+{"name":"ERigVMMemoryType","values":{"Work":"0","External":"1","Invalid":"2","ERigVMMemoryType_MAX":"3"},"content":"// Enum /Script/RigVM.ERigVMMemoryType\nenum class ERigVMMemoryType : uint8_t\n{\n\tWork = 0,\n\tExternal = 1,\n\tInvalid = 2,\n\tERigVMMemoryType_MAX = 3,\n};"}

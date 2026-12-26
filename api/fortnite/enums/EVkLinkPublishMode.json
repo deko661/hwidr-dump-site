@@ -1,0 +1,1 @@
+{"name":"EVkLinkPublishMode","values":{"Live":"0","EVkLinkPublishMode_MAX":"1","Private":"2"},"content":"// Enum /Script/VkEngineTypes.EVkLinkPublishMode\nenum class EVkLinkPublishMode : uint8_t\n{\n\tLive = 0,\n\tEVkLinkPublishMode_MAX = 1,\n\tPrivate = 2,\n};"}

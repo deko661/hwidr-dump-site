@@ -1,0 +1,1 @@
+{"name":"NiagaraShaderScriptParametersMetadata","parent":"","size":"0x40","members":{"DataInterfaceParamInfo":{"type":"struct TArray<struct FNiagaraDataInterfaceGPUParamInfo>","offset":"0x0"},"LooseMetadataNames":{"type":"struct TArray<class FString>","offset":"0x10"},"pad_20":{"type":"uint8_t","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UNiagaraDataChannel_MapBase","parent":"UNiagaraDataChannel","size":"0x70","members":{"pad_3b":{"type":"uint8_t","offset":"0x3b"},"DefaultSystemToSpawn":{"type":"class UObject*","offset":"0x68"}},"functions":{}}

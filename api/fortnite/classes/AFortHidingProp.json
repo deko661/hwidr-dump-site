@@ -1,0 +1,1 @@
+{"name":"AFortHidingProp","parent":"ABuildingProp","size":"0xb68","members":{"pad_b49":{"type":"uint8_t","offset":"0xb49"},"InteractToExit":{"type":"bool","offset":"0xb50"},"pad_b51":{"type":"uint8_t","offset":"0xb51"}},"functions":{}}

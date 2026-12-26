@@ -1,0 +1,1 @@
+{"name":"ECapturePointUnlockRules","values":{"Reset":"0","ResetDeactivate":"1","Hidden":"2","Available":"3"},"content":"// Enum /Script/FortniteGame.ECapturePointUnlockRules\nenum class ECapturePointUnlockRules : uint8_t\n{\n\tReset = 0,\n\tResetDeactivate = 1,\n\tHidden = 2,\n\tAvailable = 3,\n};"}

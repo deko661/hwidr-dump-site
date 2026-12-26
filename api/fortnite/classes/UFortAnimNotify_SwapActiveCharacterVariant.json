@@ -1,0 +1,1 @@
+{"name":"UFortAnimNotify_SwapActiveCharacterVariant","parent":"UAnimNotify","size":"0x98","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"VariantToSwapTo":{"type":"struct FMcpVariantChannelInfo","offset":"0x38"}},"functions":{}}

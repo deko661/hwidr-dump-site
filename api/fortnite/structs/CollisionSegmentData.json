@@ -1,0 +1,1 @@
+{"name":"CollisionSegmentData","parent":"","size":"0x40","members":{"Radius":{"type":"float","offset":"0x0"},"HalfHeight":{"type":"float","offset":"0x4"},"RelativeLocation":{"type":"struct FVector","offset":"0x8"},"RelativeRotation":{"type":"struct FRotator","offset":"0x20"},"bEnabled":{"type":"bool","offset":"0x38"},"pad_39":{"type":"uint8_t","offset":"0x39"}},"functions":{}}

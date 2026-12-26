@@ -1,0 +1,1 @@
+{"name":"ECherrySmokeHeroRankScoreSource","values":{"Self":"0","ECherrySmokeHeroRankScoreSource_MAX":"1","Sphere":"2"},"content":"// Enum /Script/CherrySmokeHeroRankingSystemRuntime.ECherrySmokeHeroRankScoreSource\nenum class ECherrySmokeHeroRankScoreSource : uint8_t\n{\n\tSelf = 0,\n\tECherrySmokeHeroRankScoreSource_MAX = 1,\n\tSphere = 2,\n};"}

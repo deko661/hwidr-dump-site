@@ -1,0 +1,1 @@
+{"name":"EAIDebuggerVisualization","values":{"INVALID":"0","NPCBounds":"1","ACLRF_Quat_128":"2","ACLRF_QuatDropW_Variable":"3"},"content":"// Enum /Script/AIDebuggerRuntime.EAIDebuggerVisualization\nenum class EAIDebuggerVisualization : uint8_t\n{\n\tINVALID = 0,\n\tNPCBounds = 1,\n\tACLRF_Quat_128 = 2,\n\tACLRF_QuatDropW_Variable = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"F_SectionEvaluationData","parent":"","size":"0xC","members":{"ImplIndex":{"type":"std::int32_t","offset":"0x0"},"ForcedTime":{"type":"std::uint8_t","offset":"0x4"},"Flags":{"type":"std::uint8_t","offset":"0x8"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

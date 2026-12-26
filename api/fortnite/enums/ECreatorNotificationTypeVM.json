@@ -1,0 +1,1 @@
+{"name":"ECreatorNotificationTypeVM","values":{"Invalid":"0","RecentlyPublished":"1","MAX_NUM":"2"},"content":"// Enum /Script/FortniteUI.ECreatorNotificationTypeVM\nenum class ECreatorNotificationTypeVM : uint8_t\n{\n\tInvalid = 0,\n\tRecentlyPublished = 1,\n\tMAX_NUM = 2,\n};"}

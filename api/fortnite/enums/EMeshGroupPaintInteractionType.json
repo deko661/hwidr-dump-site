@@ -1,0 +1,1 @@
+{"name":"EMeshGroupPaintInteractionType","values":{"Brush":"0","GroupFill":"1","LastValue":"2","Spacing":"4","Dots":"5"},"content":"// Enum /Script/MeshModelingTools.EMeshGroupPaintInteractionType\nenum class EMeshGroupPaintInteractionType : uint8_t\n{\n\tBrush = 0,\n\tGroupFill = 1,\n\tLastValue = 2,\n\tSpacing = 4,\n\tDots = 5,\n};"}

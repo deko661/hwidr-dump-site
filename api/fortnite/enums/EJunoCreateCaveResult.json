@@ -1,0 +1,1 @@
+{"name":"EJunoCreateCaveResult","values":{"Success":"0","Disabled":"1","SimpleAverage":"2","ELACombatEnsemblingMode_MAX":"3"},"content":"// Enum /Script/JunoProceduralWorld.EJunoCreateCaveResult\nenum class EJunoCreateCaveResult : uint8_t\n{\n\tSuccess = 0,\n\tDisabled = 1,\n\tSimpleAverage = 2,\n\tELACombatEnsemblingMode_MAX = 3,\n};"}

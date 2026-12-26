@@ -144,6 +144,8 @@ html,body{height:100%;background:var(--bg);color:var(--fg);font-family:Consolas,
 .status-dot.pending{background:#ff9800;box-shadow:0 0 6px #ff9800}
 .info-btn{position:fixed;top:10px;right:10px;z-index:10001;width:28px;height:28px;border-radius:50%;background:var(--bg2);border:1px solid var(--border2);color:var(--fg);font-size:14px;font-weight:700;font-style:italic;font-family:Georgia,serif;cursor:pointer;line-height:1}
 .info-btn:hover{background:var(--hover)}
+.api-btn{position:fixed;top:10px;right:46px;z-index:10001;height:28px;padding:0 10px;border-radius:14px;background:var(--bg2);border:1px solid var(--border2);color:var(--fg);font-size:11px;font-weight:700;font-family:inherit;cursor:pointer;letter-spacing:.5px;line-height:28px;text-align:center;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.api-btn:hover{background:var(--hover)}
 .info-pop{position:fixed;top:46px;right:10px;z-index:10001;width:270px;max-width:calc(100vw - 20px);background:var(--bg2);border:1px solid var(--border2);border-radius:6px;padding:14px 16px;display:none;box-shadow:0 8px 24px rgba(0,0,0,.6)}
 .info-pop.show{display:block}
 .info-pop h3{font-size:12px;color:var(--accent);margin-bottom:10px;letter-spacing:.5px}
@@ -257,6 +259,7 @@ mark{background:var(--accent);color:#000;padding:0 1px;border-radius:2px}
 <body>
 <button class="mobile-toggle" id="mobile-toggle" onclick="toggleSidebar()" aria-label="Toggle navigation" aria-expanded="false"><span class="mt-bar"></span><span class="mt-bar"></span><span class="mt-bar"></span></button>
 <div class="sidebar-backdrop" id="sidebar-backdrop" onclick="toggleSidebar(false)"></div>
+<a class="api-btn" id="api-btn" href="api.html" aria-label="Open API">API</a>
 <button class="info-btn" id="info-btn" onclick="toggleInfo()" aria-label="About status indicators">i</button>
 <div class="info-pop" id="info-pop">
     <h3>STATUS INDICATORS</h3>

@@ -1,0 +1,1 @@
+{"name":"CommonDialogueBankParticipant","parent":"","size":"0x28","members":{"FallbackName":{"type":"class FText","offset":"0x0"},"ParticipantName":{"type":"struct FGameplayTag","offset":"0x10"},"NodeTint":{"type":"struct FLinearColor","offset":"0x14"},"pad_24":{"type":"uint8_t","offset":"0x24"}},"functions":{}}

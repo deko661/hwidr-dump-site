@@ -1,0 +1,1 @@
+{"name":"NiagaraGraphViewSettings","parent":"","size":"0x10","members":{"Location":{"type":"struct FDeprecateSlateVector2D","offset":"0x0"},"Zoom":{"type":"float","offset":"0x8"},"bIsValid":{"type":"bool","offset":"0xc"},"pad_d":{"type":"uint8_t","offset":"0xd"}},"functions":{}}

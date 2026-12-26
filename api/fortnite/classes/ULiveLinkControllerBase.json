@@ -1,0 +1,1 @@
+{"name":"ULiveLinkControllerBase","parent":"UObject","size":"0x60","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ComponentPicker":{"type":"struct FComponentReference","offset":"0x28"},"pad_50":{"type":"uint8_t","offset":"0x50"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FortRankedProgressVMFakeData","parent":"","size":"0x10","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"MilestoneRewardsVM":{"type":"class UMilestoneRewardsVM*","offset":"0x8"}},"functions":{}}

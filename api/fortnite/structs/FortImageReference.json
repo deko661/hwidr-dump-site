@@ -1,0 +1,1 @@
+{"name":"FortImageReference","parent":"","size":"0x38","members":{"Image":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"ImageUrl":{"type":"class FString","offset":"0x20"},"MaterialTextureParamName":{"type":"struct FName","offset":"0x30"},"pad_34":{"type":"uint8_t","offset":"0x34"}},"functions":{}}

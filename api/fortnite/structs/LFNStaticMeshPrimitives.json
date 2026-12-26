@@ -1,0 +1,1 @@
+{"name":"LFNStaticMeshPrimitives","parent":"","size":"0x14","members":{"SphereElements":{"type":"int32_t","offset":"0x0"},"BoxElements":{"type":"int32_t","offset":"0x4"},"CapsuleElements":{"type":"int32_t","offset":"0x8"},"ConvexElements":{"type":"int32_t","offset":"0xc"},"TotalElements":{"type":"int32_t","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"GunGameGunEntries","parent":"","size":"0x10","members":{"Entries":{"type":"struct TArray<struct FGunGameGunEntry>","offset":"0x0"}},"functions":{}}

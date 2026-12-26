@@ -1,0 +1,1 @@
+{"name":"ADelMarWheelSKCosmeticActor","parent":"ADelMarWheelsCosmeticActor","size":"0x2c0","members":{"pad_2b1":{"type":"uint8_t","offset":"0x2b1"},"SkeletalMeshComponent":{"type":"class USkeletalMeshComponent*","offset":"0x2b8"}},"functions":{}}

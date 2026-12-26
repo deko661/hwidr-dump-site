@@ -1,0 +1,1 @@
+{"name":"RepGraphMutatorSpatializationZoneArray","parent":"","size":"0x10","members":{"Zones":{"type":"struct TArray<struct FRepGraphMutatorSpatializationZone>","offset":"0x0"}},"functions":{}}

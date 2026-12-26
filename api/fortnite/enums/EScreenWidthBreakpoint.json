@@ -1,0 +1,1 @@
+{"name":"EScreenWidthBreakpoint","values":{"Small":"0","Expanded":"1","EScreenWidthBreakpoint_MAX":"2"},"content":"// Enum /Script/FortniteUI.EScreenWidthBreakpoint\nenum class EScreenWidthBreakpoint : uint8_t\n{\n\tSmall = 0,\n\tExpanded = 1,\n\tEScreenWidthBreakpoint_MAX = 2,\n};"}

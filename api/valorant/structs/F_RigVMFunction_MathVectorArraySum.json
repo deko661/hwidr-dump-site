@@ -1,0 +1,1 @@
+{"name":"F_RigVMFunction_MathVectorArraySum","parent":"","size":"0x30","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Array":{"type":"TArray<void>","offset":"0x8"},"Sum":{"type":"std::uint8_t","offset":"0x18"}},"functions":{}}

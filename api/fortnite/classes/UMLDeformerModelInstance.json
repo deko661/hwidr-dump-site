@@ -1,0 +1,1 @@
+{"name":"UMLDeformerModelInstance","parent":"UObject","size":"0x88","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Model":{"type":"class UMLDeformerModel*","offset":"0x30"},"SkeletalMeshComponent":{"type":"class USkeletalMeshComponent*","offset":"0x38"},"pad_40":{"type":"uint8_t","offset":"0x40"}},"functions":{}}

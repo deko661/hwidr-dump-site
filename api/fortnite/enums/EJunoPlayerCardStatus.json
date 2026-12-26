@@ -1,0 +1,1 @@
+{"name":"EJunoPlayerCardStatus","values":{"InWorld":"0","Banned":"1","EJunoPlayerCardStatus_MAX":"2","NotEnoughWorldSpotsForParty":"4"},"content":"// Enum /Script/LegoCoreUI.EJunoPlayerCardStatus\nenum class EJunoPlayerCardStatus : uint8_t\n{\n\tInWorld = 0,\n\tBanned = 1,\n\tEJunoPlayerCardStatus_MAX = 2,\n\tNotEnoughWorldSpotsForParty = 4,\n};"}

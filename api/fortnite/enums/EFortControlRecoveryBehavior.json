@@ -1,0 +1,1 @@
+{"name":"EFortControlRecoveryBehavior","values":{"DefaultControl":"0","ChainControl":"1","SingleDate":"2","FromDate":"3"},"content":"// Enum /Script/FortniteGame.EFortControlRecoveryBehavior\nenum class EFortControlRecoveryBehavior : uint8_t\n{\n\tDefaultControl = 0,\n\tChainControl = 1,\n\tSingleDate = 2,\n\tFromDate = 3,\n};"}

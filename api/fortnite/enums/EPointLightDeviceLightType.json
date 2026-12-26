@@ -1,0 +1,1 @@
+{"name":"EPointLightDeviceLightType","values":{"Point":"0","EPointLightDeviceLightType_MAX":"1","None":"2"},"content":"// Enum /Script/PointLight.EPointLightDeviceLightType\nenum class EPointLightDeviceLightType : uint8_t\n{\n\tPoint = 0,\n\tEPointLightDeviceLightType_MAX = 1,\n\tNone = 2,\n};"}

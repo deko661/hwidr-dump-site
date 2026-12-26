@@ -1,0 +1,1 @@
+{"name":"EAudioOscilloscopeTriggerMode","values":{"None":"0","Falling":"1","Basic":"2","EAudioPanelLayoutType_MAX":"3"},"content":"// Enum /Script/AudioWidgets.EAudioOscilloscopeTriggerMode\nenum class EAudioOscilloscopeTriggerMode : uint8_t\n{\n\tNone = 0,\n\tFalling = 1,\n\tBasic = 2,\n\tEAudioPanelLayoutType_MAX = 3,\n};"}

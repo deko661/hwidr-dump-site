@@ -1,0 +1,1 @@
+{"name":"FoliageVertexColorMask","values":{"FOLIAGEVERTEXCOLORMASK_Disabled":"0","FOLIAGEVERTEXCOLORMASK_Green":"1","FOLIAGEVERTEXCOLORMASK_Alpha":"2"},"content":"// Enum /Script/Foliage.FoliageVertexColorMask\nenum class FoliageVertexColorMask : uint8_t\n{\n\tFOLIAGEVERTEXCOLORMASK_Disabled = 0,\n\tFOLIAGEVERTEXCOLORMASK_Green = 1,\n\tFOLIAGEVERTEXCOLORMASK_Alpha = 2,\n};"}

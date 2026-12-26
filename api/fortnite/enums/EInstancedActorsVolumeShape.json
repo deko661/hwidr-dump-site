@@ -1,0 +1,1 @@
+{"name":"EInstancedActorsVolumeShape","values":{"Box":"0","EInstancedActorsVolumeShape_MAX":"1","Add":"2"},"content":"// Enum /Script/InstancedActors.EInstancedActorsVolumeShape\nenum class EInstancedActorsVolumeShape : uint8_t\n{\n\tBox = 0,\n\tEInstancedActorsVolumeShape_MAX = 1,\n\tAdd = 2,\n};"}

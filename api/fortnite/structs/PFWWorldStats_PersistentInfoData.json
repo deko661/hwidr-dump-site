@@ -1,0 +1,1 @@
+{"name":"PFWWorldStats_PersistentInfoData","parent":"","size":"0x10","members":{"WorldStatName":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"AchievedCount":{"type":"uint64_t","offset":"0x8"}},"functions":{}}

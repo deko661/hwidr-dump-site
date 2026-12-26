@@ -1,0 +1,1 @@
+{"name":"EQuestAnalyticStage","values":{"Granted":"0","Completed":"1","Dismissed":"2"},"content":"// Enum /Script/FortniteGame.EQuestAnalyticStage\nenum class EQuestAnalyticStage : uint8_t\n{\n\tGranted = 0,\n\tCompleted = 1,\n\tDismissed = 2,\n};"}

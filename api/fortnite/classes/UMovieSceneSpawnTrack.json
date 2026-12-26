@@ -1,0 +1,1 @@
+{"name":"UMovieSceneSpawnTrack","parent":"UMovieSceneTrack","size":"0x118","members":{"Sections":{"type":"struct TArray<class UMovieSceneSection*>","offset":"0xf8"},"ObjectGuid":{"type":"struct FGuid","offset":"0x108"}},"functions":{}}

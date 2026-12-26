@@ -1,0 +1,1 @@
+{"name":"EChaosRemovalSortMethod","values":{"SortNone":"4","SortByNearestFirst":"1","EChaosRemovalSortMethod_MAX":"2"},"content":"// Enum /Script/GeometryCollectionEngine.EChaosRemovalSortMethod\nenum class EChaosRemovalSortMethod : uint8_t\n{\n\tSortNone = 0,\n\tSortByNearestFirst = 1,\n\tEChaosRemovalSortMethod_MAX = 2,\n\tSortNone = 4,\n};"}

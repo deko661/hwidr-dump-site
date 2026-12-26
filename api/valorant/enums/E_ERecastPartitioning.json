@@ -1,0 +1,1 @@
+{"name":"E_ERecastPartitioning","values":{"Monotone":"0","Watershed":"1","ChunkyMonotone":"2","ERecastPartitioning_MAX":"3"},"content":"// Object index 11672\n    enum class E_ERecastPartitioning : std::uint8_t\n    {\n        Monotone = 0,\n        Watershed = 1,\n        ChunkyMonotone = 2,\n        ERecastPartitioning_MAX = 3,\n    };"}

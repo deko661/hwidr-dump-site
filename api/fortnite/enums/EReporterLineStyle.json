@@ -1,0 +1,1 @@
+{"name":"EReporterLineStyle","values":{"Line":"0","EReporterLineStyle_MAX":"1","Linear":"2"},"content":"// Enum /Script/Engine.EReporterLineStyle\nenum class EReporterLineStyle : uint8_t\n{\n\tLine = 0,\n\tEReporterLineStyle_MAX = 1,\n\tLinear = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EInterchangeSkeletalMeshContentType","values":{"All":"0","SkinningWeights":"1","AssetImport":"2","BothTypes":"3"},"content":"// Enum /Script/InterchangeFactoryNodes.EInterchangeSkeletalMeshContentType\nenum class EInterchangeSkeletalMeshContentType : uint8_t\n{\n\tAll = 0,\n\tSkinningWeights = 1,\n\tAssetImport = 2,\n\tBothTypes = 3,\n};"}

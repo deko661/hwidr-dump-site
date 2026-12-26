@@ -1,0 +1,1 @@
+{"name":"UGeometryCollectionCache","parent":"UObject","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"RecordedData":{"type":"struct FRecordedTransformTrack","offset":"0x28"},"SupportedCollection":{"type":"class UGeometryCollection*","offset":"0x38"},"CompatibleCollectionState":{"type":"struct FGuid","offset":"0x40"}},"functions":{}}

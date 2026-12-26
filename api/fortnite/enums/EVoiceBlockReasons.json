@@ -1,0 +1,1 @@
+{"name":"EVoiceBlockReasons","values":{"None":"0","Gameplay":"1","BlockedBy":"2","WalkableSlope_Default":"8","WalkableSlope_Decrease":"9"},"content":"// Enum /Script/Engine.EVoiceBlockReasons\nenum class EVoiceBlockReasons : uint8_t\n{\n\tNone = 0,\n\tGameplay = 1,\n\tBlockedBy = 2,\n\tWalkableSlope_Default = 8,\n\tWalkableSlope_Decrease = 9,\n};"}

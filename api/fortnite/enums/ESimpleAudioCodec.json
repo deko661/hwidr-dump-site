@@ -1,0 +1,1 @@
+{"name":"ESimpleAudioCodec","values":{"AAC":"0","Reason_NotAvailable":"1"},"content":"// Enum /Script/AVCodecsCoreRHI.ESimpleAudioCodec\nenum class ESimpleAudioCodec : uint8_t\n{\n\tAAC = 0,\n\tReason_NotAvailable = 1,\n};"}

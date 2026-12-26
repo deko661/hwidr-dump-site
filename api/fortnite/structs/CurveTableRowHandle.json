@@ -1,0 +1,1 @@
+{"name":"CurveTableRowHandle","parent":"","size":"0x10","members":{"CurveTable":{"type":"class UCurveTable*","offset":"0x0"},"RowName":{"type":"struct FName","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"}},"functions":{}}

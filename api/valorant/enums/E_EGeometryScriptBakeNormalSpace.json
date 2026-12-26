@@ -1,0 +1,1 @@
+{"name":"E_EGeometryScriptBakeNormalSpace","values":{"Tangent":"0","Object":"1","EGeometryScriptBakeNormalSpace_MAX":"2"},"content":"// Object index 14650\n    enum class E_EGeometryScriptBakeNormalSpace : std::uint8_t\n    {\n        Tangent = 0,\n        Object = 1,\n        EGeometryScriptBakeNormalSpace_MAX = 2,\n    };"}

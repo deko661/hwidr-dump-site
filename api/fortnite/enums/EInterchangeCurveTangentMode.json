@@ -1,0 +1,1 @@
+{"name":"EInterchangeCurveTangentMode","values":{"Auto":"0","Break":"1","EInterchangeCurveTangentMode_MAX":"2","WeightedNone":"4"},"content":"// Enum /Script/InterchangeCommonParser.EInterchangeCurveTangentMode\nenum class EInterchangeCurveTangentMode : uint8_t\n{\n\tAuto = 0,\n\tBreak = 1,\n\tEInterchangeCurveTangentMode_MAX = 2,\n\tWeightedNone = 4,\n};"}

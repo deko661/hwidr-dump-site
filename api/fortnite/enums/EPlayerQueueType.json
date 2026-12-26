@@ -1,0 +1,1 @@
+{"name":"EPlayerQueueType","values":{"Player":"0","EPlayerQueueType_MAX":"1","None":"2"},"content":"// Enum /Script/FortniteGame.EPlayerQueueType\nenum class EPlayerQueueType : uint8_t\n{\n\tPlayer = 0,\n\tEPlayerQueueType_MAX = 1,\n\tNone = 2,\n};"}

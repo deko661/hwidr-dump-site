@@ -1,0 +1,1 @@
+{"name":"Integer32CameraParameter","parent":"","size":"0x10","members":{"Value":{"type":"int32_t","offset":"0x0"},"VariableID":{"type":"struct FCameraVariableID","offset":"0x4"},"Variable":{"type":"class UInteger32CameraVariable*","offset":"0x8"}},"functions":{}}

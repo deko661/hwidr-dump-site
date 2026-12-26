@@ -1,0 +1,1 @@
+{"name":"FortAlterationSlotStatus","parent":"","size":"0x10","members":{"Alteration":{"type":"class UFortAlterationItemDefinition*","offset":"0x0"},"MinRequiredLevel":{"type":"int32_t","offset":"0x8"},"MinHostItemRarity":{"type":"enum class EFortRarity","offset":"0xc"},"pad_d":{"type":"uint8_t","offset":"0xd"}},"functions":{}}

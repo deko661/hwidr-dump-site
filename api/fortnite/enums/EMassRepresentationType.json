@@ -1,0 +1,1 @@
+{"name":"EMassRepresentationType","values":{"HighResSpawnedActor":"0","SkinnedMeshInstance":"1","None":"2","Unset":"4","BehaviorCompleted":"5"},"content":"// Enum /Script/MassRepresentation.EMassRepresentationType\nenum class EMassRepresentationType : uint8_t\n{\n\tHighResSpawnedActor = 0,\n\tSkinnedMeshInstance = 1,\n\tNone = 2,\n\tUnset = 4,\n\tBehaviorCompleted = 5,\n};"}

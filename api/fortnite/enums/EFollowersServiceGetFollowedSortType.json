@@ -1,0 +1,1 @@
+{"name":"EFollowersServiceGetFollowedSortType","values":{"Slug":"0","MAX":"1","FriendsOnly":"2"},"content":"// Enum /Script/OnlineSubsystemMcp.EFollowersServiceGetFollowedSortType\nenum class EFollowersServiceGetFollowedSortType : uint8_t\n{\n\tSlug = 0,\n\tMAX = 1,\n\tFriendsOnly = 2,\n};"}

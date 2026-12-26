@@ -1,0 +1,1 @@
+{"name":"EPlayerBanReasons","values":{"Teaming":"0","Harassment":"1","Exploiting":"2","Creative":"3","StreamSniping":"4","TermsOfService":"5"},"content":"// Enum /Script/FortniteGame.EPlayerBanReasons\nenum class EPlayerBanReasons : uint8_t\n{\n\tTeaming = 0,\n\tHarassment = 1,\n\tExploiting = 2,\n\tCreative = 3,\n\tStreamSniping = 4,\n\tTermsOfService = 5,\n};"}

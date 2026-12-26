@@ -1,0 +1,1 @@
+{"name":"ETweenSplineAlignmentOption","values":{"NoAlignment":"0","AlignWithTween":"1","Main":"2","None":"3"},"content":"// Enum /Script/Tweening.ETweenSplineAlignmentOption\nenum class ETweenSplineAlignmentOption : uint8_t\n{\n\tNoAlignment = 0,\n\tAlignWithTween = 1,\n\tMain = 2,\n\tNone = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"AnimSequenceTrackContainer","parent":"","size":"0x20","members":{"AnimationTracks":{"type":"struct TArray<struct FRawAnimSequenceTrack>","offset":"0x0"},"TrackNames":{"type":"struct TArray<struct FName>","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FCharacterCustomizableObjectParameterOverrideEntry","parent":"FCharacterScalabilityEntry","size":"0xd0","members":{"pad_9":{"type":"uint8_t","offset":"0x9"},"Parameters":{"type":"struct FCustomizableObjectParams","offset":"0x10"}},"functions":{}}

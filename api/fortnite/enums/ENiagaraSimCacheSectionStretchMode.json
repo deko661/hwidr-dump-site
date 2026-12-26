@@ -1,0 +1,1 @@
+{"name":"ENiagaraSimCacheSectionStretchMode","values":{"Repeat":"0","ENiagaraSimCacheSectionStretchMode_MAX":"1","TBS_Inactive":"2"},"content":"// Enum /Script/NiagaraSimCaching.ENiagaraSimCacheSectionStretchMode\nenum class ENiagaraSimCacheSectionStretchMode : uint8_t\n{\n\tRepeat = 0,\n\tENiagaraSimCacheSectionStretchMode_MAX = 1,\n\tTBS_Inactive = 2,\n};"}

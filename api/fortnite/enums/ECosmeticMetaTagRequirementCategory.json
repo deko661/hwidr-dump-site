@@ -1,0 +1,1 @@
+{"name":"ECosmeticMetaTagRequirementCategory","values":{"None":"0","Pickaxe":"1","Character":"2","MAX":"3"},"content":"// Enum /Script/FortniteGame.ECosmeticMetaTagRequirementCategory\nenum class ECosmeticMetaTagRequirementCategory : uint8_t\n{\n\tNone = 0,\n\tPickaxe = 1,\n\tCharacter = 2,\n\tMAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FabricTextureProviderTexture","parent":"","size":"0x18","members":{"Texture":{"type":"class UTexture*","offset":"0x0"},"Tint":{"type":"struct FLinearColor","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ABuildingFoundationMayday","parent":"ABuildingFoundation","size":"0xf70","members":{"pad_f5c":{"type":"uint8_t","offset":"0xf5c"},"StrangeLandsBuildingGroup":{"type":"class UBuildingGroup*","offset":"0xf60"},"ForceStrangeLandsBuildingGroup":{"type":"class UBuildingGroup*","offset":"0xf68"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FChaosVDDebugDrawBoxDataWrapper","parent":"FChaosVDDebugDrawShapeBase","size":"0x58","members":{"Box":{"type":"struct FBox","offset":"0x20"}},"functions":{}}

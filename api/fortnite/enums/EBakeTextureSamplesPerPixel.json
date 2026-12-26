@@ -1,0 +1,1 @@
+{"name":"EBakeTextureSamplesPerPixel","values":{"Sample1":"1","Sample16":"4","Sample256":"16","Undefined":"256","Volume":"257"},"content":"// Enum /Script/ModelingComponents.EBakeTextureSamplesPerPixel\nenum class EBakeTextureSamplesPerPixel : uint16_t\n{\n\tSample1 = 1,\n\tSample16 = 4,\n\tSample256 = 16,\n\tUndefined = 256,\n\tVolume = 257,\n};"}

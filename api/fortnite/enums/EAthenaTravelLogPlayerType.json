@@ -1,0 +1,1 @@
+{"name":"EAthenaTravelLogPlayerType","values":{"Self":"0","Enemy":"1","EAthenaTravelLogPlayerType_MAX":"2","HealthAmount":"4"},"content":"// Enum /Script/FortniteGame.EAthenaTravelLogPlayerType\nenum class EAthenaTravelLogPlayerType : uint8_t\n{\n\tSelf = 0,\n\tEnemy = 1,\n\tEAthenaTravelLogPlayerType_MAX = 2,\n\tHealthAmount = 4,\n};"}

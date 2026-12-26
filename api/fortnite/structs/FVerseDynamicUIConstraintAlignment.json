@@ -1,0 +1,1 @@
+{"name":"FVerseDynamicUIConstraintAlignment","parent":"FVerseDynamicUIConstraintBase","size":"0x18","members":{"HorizontalAlignment":{"type":"uint8_t","offset":"0x10"},"VerticalAlignment":{"type":"uint8_t","offset":"0x11"},"pad_12":{"type":"uint8_t","offset":"0x12"},"Anchor":{"type":"enum class EDynamicUIAnchor","offset":"0x14"}},"functions":{}}

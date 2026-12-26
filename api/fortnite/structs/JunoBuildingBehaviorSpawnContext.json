@@ -1,0 +1,1 @@
+{"name":"JunoBuildingBehaviorSpawnContext","parent":"","size":"0x30","members":{"SupportCandidates":{"type":"struct TArray<struct FBuilderToolSupportCandidate>","offset":"0x0"},"GameplayTags":{"type":"struct FGameplayTagContainer","offset":"0x10"}},"functions":{}}

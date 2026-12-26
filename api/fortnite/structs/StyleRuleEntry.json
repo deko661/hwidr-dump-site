@@ -1,0 +1,1 @@
+{"name":"StyleRuleEntry","parent":"","size":"0x18","members":{"SelectorItems":{"type":"struct TArray<struct FStyleSelectorItem>","offset":"0x0"},"StyleRule":{"type":"class UStyleRule*","offset":"0x10"}},"functions":{}}

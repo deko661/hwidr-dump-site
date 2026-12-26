@@ -1,0 +1,1 @@
+{"name":"FRigVMFunction_MathDoubleIsNearlyZero","parent":"FRigVMFunction_MathDoubleBase","size":"0x20","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Value":{"type":"double","offset":"0x8"},"Tolerance":{"type":"double","offset":"0x10"},"Result":{"type":"bool","offset":"0x18"},"pad_19":{"type":"uint8_t","offset":"0x19"}},"functions":{}}

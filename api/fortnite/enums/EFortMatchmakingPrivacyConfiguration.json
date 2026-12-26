@@ -1,0 +1,1 @@
+{"name":"EFortMatchmakingPrivacyConfiguration","values":{"UserPartyConfigured":"0","ForcePublic":"1","Primary":"2","BackgroundAudio":"3"},"content":"// Enum /Script/FortniteGame.EFortMatchmakingPrivacyConfiguration\nenum class EFortMatchmakingPrivacyConfiguration : uint8_t\n{\n\tUserPartyConfigured = 0,\n\tForcePublic = 1,\n\tPrimary = 2,\n\tBackgroundAudio = 3,\n};"}

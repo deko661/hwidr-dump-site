@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_DBNOSetting","parent":"AFortAthenaMutator","size":"0x2f8","members":{"pad_2e6":{"type":"uint8_t","offset":"0x2e6"},"SettingsByActor":{"type":"struct TArray<struct FDBNOSettingsByActor>","offset":"0x2e8"}},"functions":{}}

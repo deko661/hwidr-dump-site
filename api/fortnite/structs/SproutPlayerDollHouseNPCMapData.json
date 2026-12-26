@@ -1,0 +1,1 @@
+{"name":"SproutPlayerDollHouseNPCMapData","parent":"","size":"0x38","members":{"PlayerNetId":{"type":"struct FUniqueNetIdRepl","offset":"0x0"},"UniqueNPCTag":{"type":"struct FGameplayTag","offset":"0x30"},"pad_34":{"type":"uint8_t","offset":"0x34"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FortCrewTemporaryItemsState","parent":"","size":"0x28","members":{"AvailableItems":{"type":"struct TArray<class FString>","offset":"0x0"},"AvailableItemsEnd":{"type":"struct FDateTime","offset":"0x10"},"NextAvailableItems":{"type":"struct TArray<class FString>","offset":"0x18"}},"functions":{}}

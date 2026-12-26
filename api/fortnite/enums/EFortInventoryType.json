@@ -1,0 +1,1 @@
+{"name":"EFortInventoryType","values":{"World":"0","Outpost":"1","Uninitialized":"2","Final":"3"},"content":"// Enum /Script/FortniteGame.EFortInventoryType\nenum class EFortInventoryType : uint8_t\n{\n\tWorld = 0,\n\tOutpost = 1,\n\tUninitialized = 2,\n\tFinal = 3,\n};"}

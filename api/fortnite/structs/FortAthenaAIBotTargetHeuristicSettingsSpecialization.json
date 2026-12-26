@@ -1,0 +1,1 @@
+{"name":"FortAthenaAIBotTargetHeuristicSettingsSpecialization","parent":"","size":"0x3c8","members":{"TargetTagQuery":{"type":"struct FGameplayTagQuery","offset":"0x0"},"Settings":{"type":"struct FFortAthenaAIBotTargetHeuristicSettings","offset":"0x48"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"VkTeamPublicProperties","parent":"","size":"0x30","members":{"Name":{"type":"class FString","offset":"0x0"},"Description":{"type":"class FString","offset":"0x10"},"EmailDomains":{"type":"struct TArray<struct FVkTeamAuthorizedEmailDomain>","offset":"0x20"}},"functions":{}}

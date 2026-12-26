@@ -1,0 +1,1 @@
+{"name":"FZoneShapePointType","values":{"Sharp":"0","AutoBezier":"1","FZoneShapePointType_MAX":"2"},"content":"// Enum /script/ZoneGraph.FZoneShapePointType\nenum class FZoneShapePointType : uint8_t\n{\n\tSharp = 0,\n\tAutoBezier = 1,\n\tFZoneShapePointType_MAX = 2,\n};"}

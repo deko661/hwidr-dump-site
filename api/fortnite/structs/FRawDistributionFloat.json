@@ -1,0 +1,1 @@
+{"name":"FRawDistributionFloat","parent":"FRawDistribution","size":"0x30","members":{"MinValue":{"type":"float","offset":"0x20"},"MaxValue":{"type":"float","offset":"0x24"},"Distribution":{"type":"class UDistributionFloat*","offset":"0x28"}},"functions":{}}

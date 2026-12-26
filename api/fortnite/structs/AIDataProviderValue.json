@@ -1,0 +1,1 @@
+{"name":"AIDataProviderValue","parent":"","size":"0x20","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"DataBinding":{"type":"class AIDataProvider*","offset":"0x10"},"DataField":{"type":"struct FName","offset":"0x18"},"pad_1c":{"type":"uint8_t","offset":"0x1c"}},"functions":{}}

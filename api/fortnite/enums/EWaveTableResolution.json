@@ -1,0 +1,1 @@
+{"name":"EWaveTableResolution","values":{"None":"0","Res_16":"3","Res_64":"4","Res_256":"5","Res_1024":"6","Res_4096":"7","Maximum":"8"},"content":"// Enum /Script/WaveTable.EWaveTableResolution\nenum class EWaveTableResolution : uint8_t\n{\n\tNone = 0,\n\tRes_16 = 3,\n\tRes_64 = 4,\n\tRes_256 = 5,\n\tRes_1024 = 6,\n\tRes_4096 = 7,\n\tMaximum = 8,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EMetaSoundLiteralChangeType","values":{"Invalid":"0","Remove":"1","EMetaSoundLiteralChangeType_MAX":"2","None":"4"},"content":"// Enum /Script/MetasoundFrontend.EMetaSoundLiteralChangeType\nenum class EMetaSoundLiteralChangeType : uint8_t\n{\n\tInvalid = 0,\n\tRemove = 1,\n\tEMetaSoundLiteralChangeType_MAX = 2,\n\tNone = 4,\n};"}

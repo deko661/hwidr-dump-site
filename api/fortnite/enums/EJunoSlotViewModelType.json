@@ -1,0 +1,1 @@
+{"name":"EJunoSlotViewModelType","values":{"RealSlot":"0","EJunoSlotViewModelType_MAX":"1","DragAndDrop":"2"},"content":"// Enum /Script/JunoGameUI.EJunoSlotViewModelType\nenum class EJunoSlotViewModelType : uint8_t\n{\n\tRealSlot = 0,\n\tEJunoSlotViewModelType_MAX = 1,\n\tDragAndDrop = 2,\n};"}

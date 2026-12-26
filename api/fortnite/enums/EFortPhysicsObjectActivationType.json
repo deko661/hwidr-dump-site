@@ -1,0 +1,1 @@
+{"name":"EFortPhysicsObjectActivationType","values":{"Unset":"0","Lazy":"1","EFortPhysicsObjectActivationType_MAX":"2","Invalid":"4"},"content":"// Enum /Script/FortniteGame.EFortPhysicsObjectActivationType\nenum class EFortPhysicsObjectActivationType : uint8_t\n{\n\tUnset = 0,\n\tLazy = 1,\n\tEFortPhysicsObjectActivationType_MAX = 2,\n\tInvalid = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"E_EReflexLowLatencyMode","values":{"Off":"0","Enabled":"1","Boost":"3","EReflexLowLatencyMode_MAX":"4"},"content":"// Object index 18350\n    enum class E_EReflexLowLatencyMode : std::uint8_t\n    {\n        Off = 0,\n        Enabled = 1,\n        Boost = 3,\n        EReflexLowLatencyMode_MAX = 4,\n    };"}

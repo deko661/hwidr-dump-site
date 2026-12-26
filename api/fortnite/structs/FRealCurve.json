@@ -1,0 +1,1 @@
+{"name":"FRealCurve","parent":"FIndexedCurve","size":"0x30","members":{"DefaultValue":{"type":"float","offset":"0x28"},"PreInfinityExtrap":{"type":"uint8_t","offset":"0x2c"},"PostInfinityExtrap":{"type":"uint8_t","offset":"0x2d"},"pad_2e":{"type":"uint8_t","offset":"0x2e"}},"functions":{}}

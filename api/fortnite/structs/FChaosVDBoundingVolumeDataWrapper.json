@@ -1,0 +1,1 @@
+{"name":"FChaosVDBoundingVolumeDataWrapper","parent":"FChaosVDAccelerationStructureBase","size":"0x40","members":{"pad_18":{"type":"uint8_t","offset":"0x18"},"MaxPayloadBounds":{"type":"double","offset":"0x38"}},"functions":{}}

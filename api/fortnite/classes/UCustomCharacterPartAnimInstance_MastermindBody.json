@@ -1,0 +1,1 @@
+{"name":"UCustomCharacterPartAnimInstance_MastermindBody","parent":"UCustomCharacterPartAnimInstance","size":"0x680","members":{"pad_658":{"type":"uint8_t","offset":"0x658"},"GravityOverride":{"type":"struct FVector","offset":"0x660"},"ThighUpLeft":{"type":"float","offset":"0x678"},"ThighUpRight":{"type":"float","offset":"0x67c"}},"functions":{}}

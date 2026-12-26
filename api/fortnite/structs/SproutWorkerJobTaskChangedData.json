@@ -1,0 +1,1 @@
+{"name":"SproutWorkerJobTaskChangedData","parent":"","size":"0xe0","members":{"OldJobTask":{"type":"struct FSproutJobTask","offset":"0x0"},"NewJobTask":{"type":"struct FSproutJobTask","offset":"0x70"}},"functions":{}}

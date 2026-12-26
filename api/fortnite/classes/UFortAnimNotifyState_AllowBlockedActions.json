@@ -1,0 +1,1 @@
+{"name":"UFortAnimNotifyState_AllowBlockedActions","parent":"UFortAnimNotifyState_PredictableServerAbility","size":"0x40","members":{"pad_2a":{"type":"uint8_t","offset":"0x2a"}},"functions":{}}

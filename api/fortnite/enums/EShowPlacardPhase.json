@@ -1,0 +1,1 @@
+{"name":"EShowPlacardPhase","values":{"None":"0","WaitBeforeInitialFadeOut":"1","Show":"2","PostShowFadeIn":"3","MAX":"4"},"content":"// Enum /Script/FortniteGame.EShowPlacardPhase\nenum class EShowPlacardPhase : uint8_t\n{\n\tNone = 0,\n\tWaitBeforeInitialFadeOut = 1,\n\tShow = 2,\n\tPostShowFadeIn = 3,\n\tMAX = 4,\n};"}

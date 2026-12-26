@@ -1,0 +1,1 @@
+{"name":"UViewport","parent":"UContentWidget","size":"0x220","members":{"pad_180":{"type":"uint8_t","offset":"0x180"},"BackgroundColor":{"type":"struct FLinearColor","offset":"0x1b8"},"bIsEditorPreview":{"type":"bool","offset":"0x1c8"},"pad_1c9":{"type":"uint8_t","offset":"0x1c9"}},"functions":{}}

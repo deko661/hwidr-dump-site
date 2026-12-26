@@ -1,0 +1,1 @@
+{"name":"BeanRagdollDebugComponentHistory","parent":"","size":"0x20","members":{"CapsuleHistory":{"type":"struct TArray<struct FBeanRagdollDebugComponentSnapshot>","offset":"0x0"},"MeshHistory":{"type":"struct TArray<struct FBeanRagdollDebugComponentSnapshot>","offset":"0x10"}},"functions":{}}

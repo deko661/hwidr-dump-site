@@ -1,0 +1,1 @@
+{"name":"ENiagaraGpuDispatchType","values":{"OneD":"0","ThreeD":"1","ENiagaraGpuDispatchType_MAX":"2","Unfiltered":"4"},"content":"// Enum /Script/NiagaraShader.ENiagaraGpuDispatchType\nenum class ENiagaraGpuDispatchType : uint8_t\n{\n\tOneD = 0,\n\tThreeD = 1,\n\tENiagaraGpuDispatchType_MAX = 2,\n\tUnfiltered = 4,\n};"}

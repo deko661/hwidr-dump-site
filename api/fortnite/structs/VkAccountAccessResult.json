@@ -1,0 +1,1 @@
+{"name":"VkAccountAccessResult","parent":"","size":"0x20","members":{"AccountID":{"type":"class FString","offset":"0x0"},"ResourceAccess":{"type":"struct FVkResourceAccessPair","offset":"0x10"},"pad_1c":{"type":"uint8_t","offset":"0x1c"}},"functions":{}}

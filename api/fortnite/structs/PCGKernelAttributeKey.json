@@ -1,0 +1,1 @@
+{"name":"PCGKernelAttributeKey","parent":"","size":"0x48","members":{"Identifier":{"type":"struct FPCGAttributeIdentifier","offset":"0x0"},"Type":{"type":"enum class EPCGKernelAttributeType","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"},"Name":{"type":"struct FPCGAttributePropertyOutputNoSourceSelector","offset":"0x18"}},"functions":{}}

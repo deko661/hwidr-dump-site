@@ -1,0 +1,1 @@
+{"name":"RigPhysicsLinearLimit","parent":"","size":"0x1c","members":{"LinearConstraint":{"type":"struct FLinearConstraint","offset":"0x0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortSocialItemInviteKind","values":{"None":"4","GroupInvite":"1","EFortSocialItemInviteKind_MAX":"2"},"content":"// Enum /Script/SidebarUI.EFortSocialItemInviteKind\nenum class EFortSocialItemInviteKind : uint8_t\n{\n\tNone = 0,\n\tGroupInvite = 1,\n\tEFortSocialItemInviteKind_MAX = 2,\n\tNone = 4,\n};"}

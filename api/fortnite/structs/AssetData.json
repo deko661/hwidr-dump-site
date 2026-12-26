@@ -1,0 +1,1 @@
+{"name":"AssetData","parent":"","size":"0x38","members":{"PackageName":{"type":"struct FName","offset":"0x0"},"PackagePath":{"type":"struct FName","offset":"0x4"},"AssetName":{"type":"struct FName","offset":"0x8"},"AssetClassPath":{"type":"struct FTopLevelAssetPath","offset":"0xc"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"MovieSceneObjectBindingID","parent":"","size":"0x18","members":{"Guid":{"type":"struct FGuid","offset":"0x0"},"SequenceID":{"type":"int32_t","offset":"0x10"},"ResolveParentIndex":{"type":"int32_t","offset":"0x14"}},"functions":{}}

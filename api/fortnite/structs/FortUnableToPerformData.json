@@ -1,0 +1,1 @@
+{"name":"FortUnableToPerformData","parent":"","size":"0x38","members":{"FailureTags":{"type":"struct FGameplayTagContainer","offset":"0x0"},"Message":{"type":"class FText","offset":"0x20"},"MatchType":{"type":"enum class EGameplayContainerMatchType","offset":"0x30"},"pad_31":{"type":"uint8_t","offset":"0x31"}},"functions":{}}

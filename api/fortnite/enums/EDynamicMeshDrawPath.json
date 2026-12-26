@@ -1,0 +1,1 @@
+{"name":"EDynamicMeshDrawPath","values":{"DynamicDraw":"0","EDynamicMeshDrawPath_MAX":"1","NoTransform":"2"},"content":"// Enum /Script/GeometryFramework.EDynamicMeshDrawPath\nenum class EDynamicMeshDrawPath : uint8_t\n{\n\tDynamicDraw = 0,\n\tEDynamicMeshDrawPath_MAX = 1,\n\tNoTransform = 2,\n};"}

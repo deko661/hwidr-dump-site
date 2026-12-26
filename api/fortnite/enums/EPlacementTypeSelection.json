@@ -1,0 +1,1 @@
+{"name":"EPlacementTypeSelection","values":{"UseTeamPlacement":"0","EPlacementTypeSelection_MAX":"1","ServerOnly":"2"},"content":"// Enum /Script/FortniteGame.EPlacementTypeSelection\nenum class EPlacementTypeSelection : uint8_t\n{\n\tUseTeamPlacement = 0,\n\tEPlacementTypeSelection_MAX = 1,\n\tServerOnly = 2,\n};"}

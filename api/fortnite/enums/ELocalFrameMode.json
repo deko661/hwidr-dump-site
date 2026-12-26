@@ -1,0 +1,1 @@
+{"name":"ELocalFrameMode","values":{"FromObject":"0","ELocalFrameMode_MAX":"1","Base":"2"},"content":"// Enum /Script/MeshModelingTools.ELocalFrameMode\nenum class ELocalFrameMode : uint8_t\n{\n\tFromObject = 0,\n\tELocalFrameMode_MAX = 1,\n\tBase = 2,\n};"}

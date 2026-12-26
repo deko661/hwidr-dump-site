@@ -1,0 +1,1 @@
+{"name":"FDataflowGetAssetPathNode","parent":"FDataflowNode","size":"0x100","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"Asset":{"type":"struct FDataflowUObjectConvertibleTypes","offset":"0xe8"},"Path":{"type":"class FString","offset":"0xf0"}},"functions":{}}

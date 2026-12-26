@@ -1,0 +1,1 @@
+{"name":"EOutageFogMatchupResult","values":{"Won":"0","Cancelled":"1","Initiator":"2","EOutageFogMatchupRole_MAX":"3"},"content":"// Enum /Script/OutageFogRuntime.EOutageFogMatchupResult\nenum class EOutageFogMatchupResult : uint8_t\n{\n\tWon = 0,\n\tCancelled = 1,\n\tInitiator = 2,\n\tEOutageFogMatchupRole_MAX = 3,\n};"}

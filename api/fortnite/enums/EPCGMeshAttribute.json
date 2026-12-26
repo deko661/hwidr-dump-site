@@ -1,0 +1,1 @@
+{"name":"EPCGMeshAttribute","values":{"LocalPosition":"0","EPCGMeshAttribute_MAX":"1","NoOverride":"2"},"content":"// Enum /Script/PCG.EPCGMeshAttribute\nenum class EPCGMeshAttribute : uint8_t\n{\n\tLocalPosition = 0,\n\tEPCGMeshAttribute_MAX = 1,\n\tNoOverride = 2,\n};"}

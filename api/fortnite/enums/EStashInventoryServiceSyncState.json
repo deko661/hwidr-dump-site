@@ -1,0 +1,1 @@
+{"name":"EStashInventoryServiceSyncState","values":{"Uninitialized":"0","Ready":"1","Delta":"2","Maximum":"3"},"content":"// Enum /Script/FortniteGame.EStashInventoryServiceSyncState\nenum class EStashInventoryServiceSyncState : uint8_t\n{\n\tUninitialized = 0,\n\tReady = 1,\n\tDelta = 2,\n\tMaximum = 3,\n};"}

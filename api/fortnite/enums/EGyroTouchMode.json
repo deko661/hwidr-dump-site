@@ -1,0 +1,1 @@
+{"name":"EGyroTouchMode","values":{"None":"2","Enables":"1","Dark":"3"},"content":"// Enum /Script/FortniteGame.EGyroTouchMode\nenum class EGyroTouchMode : uint8_t\n{\n\tNone = 0,\n\tEnables = 1,\n\tNone = 2,\n\tDark = 3,\n};"}

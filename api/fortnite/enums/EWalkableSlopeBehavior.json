@@ -1,0 +1,1 @@
+{"name":"EWalkableSlopeBehavior","values":{"WalkableSlope_Default":"0","WalkableSlope_Decrease":"1","WalkableSlope_Max":"2"},"content":"// Enum /Script/Engine.EWalkableSlopeBehavior\nenum class EWalkableSlopeBehavior : uint8_t\n{\n\tWalkableSlope_Default = 0,\n\tWalkableSlope_Decrease = 1,\n\tWalkableSlope_Max = 2,\n};"}

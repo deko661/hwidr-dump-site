@@ -1,0 +1,1 @@
+{"name":"EItemShopCmsExperimentBucketType","values":{"CmsPageA":"0","CmsPageC":"1","NoAdditionalLevels":"2","VaultOverflow":"3"},"content":"// Enum /Script/FortniteGame.EItemShopCmsExperimentBucketType\nenum class EItemShopCmsExperimentBucketType : uint8_t\n{\n\tCmsPageA = 0,\n\tCmsPageC = 1,\n\tNoAdditionalLevels = 2,\n\tVaultOverflow = 3,\n};"}

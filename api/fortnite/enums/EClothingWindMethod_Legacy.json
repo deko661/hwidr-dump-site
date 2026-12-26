@@ -1,0 +1,1 @@
+{"name":"EClothingWindMethod_Legacy","values":{"Legacy":"0","EClothingWindMethod_MAX":"1","Default":"2"},"content":"// Enum /Script/ClothingSystemRuntimeCommon.EClothingWindMethod_Legacy\nenum class EClothingWindMethod_Legacy : uint8_t\n{\n\tLegacy = 0,\n\tEClothingWindMethod_MAX = 1,\n\tDefault = 2,\n};"}

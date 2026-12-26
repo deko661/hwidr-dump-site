@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionSubstrateUnlitBSDF","parent":"UMaterialExpressionSubstrateBSDF","size":"0x128","members":{"EmissiveColor":{"type":"struct FExpressionInput","offset":"0xb0"},"TransmittanceColor":{"type":"struct FExpressionInput","offset":"0xd8"},"Normal":{"type":"struct FExpressionInput","offset":"0x100"}},"functions":{}}

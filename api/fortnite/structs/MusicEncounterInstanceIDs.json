@@ -1,0 +1,1 @@
+{"name":"MusicEncounterInstanceIDs","parent":"","size":"0x10","members":{"InstanceIDs_3_003962C34A306B75D5FA708070703322":{"type":"struct TArray<struct FGuid>","offset":"0x0"}},"functions":{}}

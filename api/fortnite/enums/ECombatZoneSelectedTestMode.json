@@ -1,0 +1,1 @@
+{"name":"ECombatZoneSelectedTestMode","values":{"Binary":"0","ECombatZoneSelectedTestMode_MAX":"1","Human":"2"},"content":"// Enum /Script/CombatZonesRuntime.ECombatZoneSelectedTestMode\nenum class ECombatZoneSelectedTestMode : uint8_t\n{\n\tBinary = 0,\n\tECombatZoneSelectedTestMode_MAX = 1,\n\tHuman = 2,\n};"}

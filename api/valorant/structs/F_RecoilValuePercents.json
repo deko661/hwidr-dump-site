@@ -1,0 +1,1 @@
+{"name":"F_RecoilValuePercents","parent":"","size":"0x8","members":{"PitchPercent":{"type":"float","offset":"0x0"},"YawPercent":{"type":"float","offset":"0x4"}},"functions":{}}

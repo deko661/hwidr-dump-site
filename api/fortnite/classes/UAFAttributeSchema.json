@@ -1,0 +1,1 @@
+{"name":"UAFAttributeSchema","parent":"UObject","size":"0xd0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ReferencedAttributeTypes":{"type":"struct TArray<class UScriptStruct*>","offset":"0xa0"},"pad_b0":{"type":"uint8_t","offset":"0xb0"}},"functions":{}}

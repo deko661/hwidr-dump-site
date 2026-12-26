@@ -1,0 +1,1 @@
+{"name":"ECosmeticStepOrdinality","values":{"PreStep":"0","PostStep":"1","ECosmeticStepOrdinality_MAX":"2","None":"4"},"content":"// Enum /Script/CosmeticsFrameworkFlowgraph.ECosmeticStepOrdinality\nenum class ECosmeticStepOrdinality : uint8_t\n{\n\tPreStep = 0,\n\tPostStep = 1,\n\tECosmeticStepOrdinality_MAX = 2,\n\tNone = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UAtomPrimitiveCollisionGeometryWrapper","parent":"UObject","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"BoxElems":{"type":"struct TArray<struct FAtomPrimitiveCollisionGeometryBox>","offset":"0x28"},"ConvexElems":{"type":"struct TArray<struct FAtomPrimitiveCollisionGeometryConvex>","offset":"0x38"}},"functions":{}}

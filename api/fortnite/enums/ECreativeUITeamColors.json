@@ -1,0 +1,1 @@
+{"name":"ECreativeUITeamColors","values":{"Relationship":"0","ECreativeUITeamColors_MAX":"1","OlderVersion":"2"},"content":"// Enum /Script/FortniteGame.ECreativeUITeamColors\nenum class ECreativeUITeamColors : uint8_t\n{\n\tRelationship = 0,\n\tECreativeUITeamColors_MAX = 1,\n\tOlderVersion = 2,\n};"}

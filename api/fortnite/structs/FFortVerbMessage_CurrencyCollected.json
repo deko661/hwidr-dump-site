@@ -1,0 +1,1 @@
+{"name":"FFortVerbMessage_CurrencyCollected","parent":"FVerbMessage","size":"0xc0","members":{"pad_60":{"type":"uint8_t","offset":"0x60"},"CollectedAmount":{"type":"int32_t","offset":"0x80"},"pad_84":{"type":"uint8_t","offset":"0x84"},"CollectedItemSpawnSource":{"type":"struct FSubjectTagsPair","offset":"0x88"}},"functions":{}}

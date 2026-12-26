@@ -1,0 +1,1 @@
+{"name":"EQuestStateCheckType","values":{"ObjectiveActive":"0","QuestActive":"1","EQuestStateCheckType_MAX":"2","ObjectiveCompleted":"4"},"content":"// Enum /Script/FortniteGame.EQuestStateCheckType\nenum class EQuestStateCheckType : uint8_t\n{\n\tObjectiveActive = 0,\n\tQuestActive = 1,\n\tEQuestStateCheckType_MAX = 2,\n\tObjectiveCompleted = 4,\n};"}

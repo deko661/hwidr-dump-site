@@ -1,0 +1,1 @@
+{"name":"EFortBanHammerNotificationAction","values":{"BanAndKick":"0","EFortBanHammerNotificationAction_MAX":"1","Combat":"2"},"content":"// Enum /Script/FortniteGame.EFortBanHammerNotificationAction\nenum class EFortBanHammerNotificationAction : uint8_t\n{\n\tBanAndKick = 0,\n\tEFortBanHammerNotificationAction_MAX = 1,\n\tCombat = 2,\n};"}

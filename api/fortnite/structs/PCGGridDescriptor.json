@@ -1,0 +1,1 @@
+{"name":"PCGGridDescriptor","parent":"","size":"0x14","members":{"GridSize":{"type":"uint32_t","offset":"0x0"},"bIs2DGrid":{"type":"bool","offset":"0x4"},"bIsRuntime":{"type":"bool","offset":"0x5"},"pad_6":{"type":"uint8_t","offset":"0x6"},"RuntimeHash":{"type":"uint32_t","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"}},"functions":{}}

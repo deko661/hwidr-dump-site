@@ -1,0 +1,1 @@
+{"name":"ENiagaraMeshFacingMode","values":{"Default":"0","CameraPosition":"1","ENiagaraMeshFacingMode_MAX":"2","LODLevel":"4"},"content":"// Enum /Script/Niagara.ENiagaraMeshFacingMode\nenum class ENiagaraMeshFacingMode : uint8_t\n{\n\tDefault = 0,\n\tCameraPosition = 1,\n\tENiagaraMeshFacingMode_MAX = 2,\n\tLODLevel = 4,\n};"}

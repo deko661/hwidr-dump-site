@@ -1,0 +1,1 @@
+{"name":"CreativeRichTextData","parent":"","size":"0x18","members":{"RichTextStyleSet":{"type":"class UDataTable*","offset":"0x0"},"DisplayName":{"type":"class FText","offset":"0x8"}},"functions":{}}

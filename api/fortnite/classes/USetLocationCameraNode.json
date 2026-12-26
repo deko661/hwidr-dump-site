@@ -1,0 +1,1 @@
+{"name":"USetLocationCameraNode","parent":"UCameraNode","size":"0x68","members":{"pad_31":{"type":"uint8_t","offset":"0x31"},"Location":{"type":"struct FVector3dCameraParameter","offset":"0x38"},"OffsetSpace":{"type":"enum class ECameraNodeSpace","offset":"0x60"},"pad_61":{"type":"uint8_t","offset":"0x61"}},"functions":{}}

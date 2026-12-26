@@ -1,0 +1,1 @@
+{"name":"EMassLookAtGazeMode","values":{"None":"0","Glance":"1","LookForward":"2","LookAtEntity":"3"},"content":"// Enum /Script/MassAIBehavior.EMassLookAtGazeMode\nenum class EMassLookAtGazeMode : uint8_t\n{\n\tNone = 0,\n\tGlance = 1,\n\tLookForward = 2,\n\tLookAtEntity = 3,\n};"}

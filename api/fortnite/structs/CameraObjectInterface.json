@@ -1,0 +1,1 @@
+{"name":"CameraObjectInterface","parent":"","size":"0x30","members":{"BlendableParameters":{"type":"struct TArray<class UCameraObjectInterfaceBlendableParameter*>","offset":"0x0"},"DataParameters":{"type":"struct TArray<class UCameraObjectInterfaceDataParameter*>","offset":"0x10"},"DisplayName":{"type":"class FString","offset":"0x20"}},"functions":{}}

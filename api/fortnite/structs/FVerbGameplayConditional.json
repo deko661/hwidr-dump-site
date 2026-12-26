@@ -1,0 +1,1 @@
+{"name":"FVerbGameplayConditional","parent":"FGameplayConditional","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"RegisteredHandles":{"type":"struct TArray<class UVerbListenerHandle*>","offset":"0x38"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"JunoWidgetPool","parent":"","size":"0x30","members":{"ActiveWidgets":{"type":"struct TArray<class UUserWidget*>","offset":"0x0"},"InactiveWidgetsMap":{"type":"uint8_t>","offset":"0x10"},"pad_20":{"type":"uint8_t","offset":"0x20"}},"functions":{}}

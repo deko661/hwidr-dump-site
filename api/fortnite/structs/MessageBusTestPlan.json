@@ -1,0 +1,1 @@
+{"name":"MessageBusTestPlan","parent":"","size":"0x10","members":{"TestPlanItems":{"type":"struct TArray<struct FTestPlanItem>","offset":"0x0"}},"functions":{}}

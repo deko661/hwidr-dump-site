@@ -1,0 +1,1 @@
+{"name":"EPCGCreatePolygonInputType","values":{"Automatic":"0","ForceClosed":"1","CreateDataOnly":"2","EPCGCreateSplineMode_MAX":"3"},"content":"// Enum /Script/PCG.EPCGCreatePolygonInputType\nenum class EPCGCreatePolygonInputType : uint8_t\n{\n\tAutomatic = 0,\n\tForceClosed = 1,\n\tCreateDataOnly = 2,\n\tEPCGCreateSplineMode_MAX = 3,\n};"}

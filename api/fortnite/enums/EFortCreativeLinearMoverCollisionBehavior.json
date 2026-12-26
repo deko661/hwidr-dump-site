@@ -1,0 +1,1 @@
+{"name":"EFortCreativeLinearMoverCollisionBehavior","values":{"EFCLMCB_None":"0","EFCLMCB_Reverse":"1","EFCLMCB_MAX":"2","EFCLMMS_None":"4"},"content":"// Enum /Script/FortniteGame.EFortCreativeLinearMoverCollisionBehavior\nenum class EFortCreativeLinearMoverCollisionBehavior : uint8_t\n{\n\tEFCLMCB_None = 0,\n\tEFCLMCB_Reverse = 1,\n\tEFCLMCB_MAX = 2,\n\tEFCLMMS_None = 4,\n};"}

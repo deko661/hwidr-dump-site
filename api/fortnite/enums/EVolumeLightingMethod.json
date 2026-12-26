@@ -1,0 +1,1 @@
+{"name":"EVolumeLightingMethod","values":{"VLM_VolumetricLightmap":"0","VLM_MAX":"1","DistanceFromCloudLayerEntryPoint":"2"},"content":"// Enum /Script/Engine.EVolumeLightingMethod\nenum class EVolumeLightingMethod : uint8_t\n{\n\tVLM_VolumetricLightmap = 0,\n\tVLM_MAX = 1,\n\tDistanceFromCloudLayerEntryPoint = 2,\n};"}

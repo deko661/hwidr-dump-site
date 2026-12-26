@@ -1,0 +1,1 @@
+{"name":"VaultWeakPointDamageInfo","parent":"","size":"0x18","members":{"Damages":{"type":"struct TArray<struct FVaultWeakPointRuntime>","offset":"0x0"},"DamageCauser":{"type":"class AActor*","offset":"0x10"}},"functions":{}}

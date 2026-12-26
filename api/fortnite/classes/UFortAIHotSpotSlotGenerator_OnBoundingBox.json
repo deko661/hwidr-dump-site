@@ -1,0 +1,1 @@
+{"name":"UFortAIHotSpotSlotGenerator_OnBoundingBox","parent":"AIHotSpotSlotGenerator_OnBoundingBox","size":"0xa0","members":{"pad_59":{"type":"uint8_t","offset":"0x59"},"DistanceForRangedSlots":{"type":"float","offset":"0x98"},"DistanceForHugeSlots":{"type":"float","offset":"0x9c"}},"functions":{}}

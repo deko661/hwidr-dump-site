@@ -1,0 +1,1 @@
+{"name":"MimosaSharkQuestProgress","parent":"","size":"0x18","members":{"AchievedCount":{"type":"int32_t","offset":"0x0"},"RequiredCount":{"type":"int32_t","offset":"0x4"},"CategoryTimeRemaining":{"type":"struct FTimespan","offset":"0x8"},"CategoryExpirationDate":{"type":"struct FDateTime","offset":"0x10"}},"functions":{}}

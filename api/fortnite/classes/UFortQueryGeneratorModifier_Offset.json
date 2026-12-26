@@ -1,0 +1,1 @@
+{"name":"UFortQueryGeneratorModifier_Offset","parent":"UFortQueryGeneratorModifier","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PointOffset":{"type":"struct FVector","offset":"0x28"}},"functions":{}}

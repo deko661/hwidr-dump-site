@@ -1,0 +1,1 @@
+{"name":"E_EParticleCollisionMode","values":{"SceneDepth":"0","DistanceField":"1","EParticleCollisionMode_MAX":"2"},"content":"// Object index 10982\n    enum class E_EParticleCollisionMode : std::uint8_t\n    {\n        SceneDepth = 0,\n        DistanceField = 1,\n        EParticleCollisionMode_MAX = 2,\n    };"}

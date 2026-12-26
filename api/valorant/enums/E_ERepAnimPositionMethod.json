@@ -1,0 +1,1 @@
+{"name":"E_ERepAnimPositionMethod","values":{"Position":"0","CurrentSectionId":"1","ERepAnimPositionMethod_MAX":"2"},"content":"// Object index 11643\n    enum class E_ERepAnimPositionMethod : std::uint8_t\n    {\n        Position = 0,\n        CurrentSectionId = 1,\n        ERepAnimPositionMethod_MAX = 2,\n    };"}

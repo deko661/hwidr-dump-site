@@ -1,0 +1,1 @@
+{"name":"UStarsoapProximityChatViewModel","parent":"UFortPerUserViewModel","size":"0x90","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"InAreaTag":{"type":"struct FGameplayTag","offset":"0x78"},"pad_7c":{"type":"uint8_t","offset":"0x7c"}},"functions":{}}

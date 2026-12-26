@@ -1,0 +1,1 @@
+{"name":"FortDailyLoginRewardStat","parent":"","size":"0x20","members":{"NextDefaultReward":{"type":"int32_t","offset":"0x0"},"TotalDaysLoggedIn":{"type":"int32_t","offset":"0x4"},"LastClaimDate":{"type":"struct FDateTime","offset":"0x8"},"AdditionalSchedules":{"type":"uint8_t>","offset":"0x10"}},"functions":{}}

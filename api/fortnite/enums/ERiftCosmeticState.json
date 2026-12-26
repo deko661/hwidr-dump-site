@@ -1,0 +1,1 @@
+{"name":"ERiftCosmeticState","values":{"None":"0","Idle":"1","ShouldDie":"2","UseDefaultGameBehavior":"4","StartsWithAirCraft":"5"},"content":"// Enum /Script/FortniteGame.ERiftCosmeticState\nenum class ERiftCosmeticState : uint8_t\n{\n\tNone = 0,\n\tIdle = 1,\n\tShouldDie = 2,\n\tUseDefaultGameBehavior = 4,\n\tStartsWithAirCraft = 5,\n};"}

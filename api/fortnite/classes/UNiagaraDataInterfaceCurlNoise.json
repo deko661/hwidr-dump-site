@@ -1,0 +1,1 @@
+{"name":"UNiagaraDataInterfaceCurlNoise","parent":"UNiagaraDataInterface","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Seed":{"type":"uint32_t","offset":"0x38"},"pad_3c":{"type":"uint8_t","offset":"0x3c"}},"functions":{}}

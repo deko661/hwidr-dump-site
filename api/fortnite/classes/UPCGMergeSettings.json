@@ -1,0 +1,1 @@
+{"name":"UPCGMergeSettings","parent":"UPCGSettingsWithDynamicInputs","size":"0xc0","members":{"bMergeMetadata":{"type":"bool","offset":"0xb8"},"MergeTagsMode":{"type":"enum class EPCGMergeTagsMode","offset":"0xb9"},"pad_ba":{"type":"uint8_t","offset":"0xba"}},"functions":{}}

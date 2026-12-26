@@ -1,0 +1,1 @@
+{"name":"UFortUpgradeTileBase","parent":"UCommonButtonLegacy","size":"0x1630","members":{"pad_1620":{"type":"uint8_t","offset":"0x1620"},"UpgradeInfo":{"type":"class UFortUpgradeInfo*","offset":"0x1628"}},"functions":{}}

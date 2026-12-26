@@ -1,0 +1,1 @@
+{"name":"UFortQuestDefinitionComponent_Juno","parent":"UFortQuestDefinitionComponent","size":"0x68","members":{"JunoQuestData":{"type":"struct FJunoQuestData","offset":"0x40"}},"functions":{}}

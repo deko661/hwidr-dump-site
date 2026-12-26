@@ -1,0 +1,1 @@
+{"name":"EJunoTokenReceiverType","values":{"QuestGiver":"0","EJunoTokenReceiverType_MAX":"1","Standard":"2"},"content":"// Enum /Script/JunoGameNative.EJunoTokenReceiverType\nenum class EJunoTokenReceiverType : uint8_t\n{\n\tQuestGiver = 0,\n\tEJunoTokenReceiverType_MAX = 1,\n\tStandard = 2,\n};"}

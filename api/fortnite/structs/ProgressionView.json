@@ -1,0 +1,1 @@
+{"name":"ProgressionView","parent":"","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"UID":{"type":"struct FProgressionUID","offset":"0x8"},"ProgressionId":{"type":"struct FName","offset":"0x18"},"pad_1c":{"type":"uint8_t","offset":"0x1c"},"Owner":{"type":"struct FProgressionViewOwner","offset":"0x20"}},"functions":{}}

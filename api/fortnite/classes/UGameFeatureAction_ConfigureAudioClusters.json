@@ -1,0 +1,1 @@
+{"name":"UGameFeatureAction_ConfigureAudioClusters","parent":"UGameFeatureAction","size":"0x70","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Configurations":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x28"},"LoadedConfigurations":{"type":"class UAudioClusterConfigurations*","offset":"0x48"},"pad_50":{"type":"uint8_t","offset":"0x50"}},"functions":{}}

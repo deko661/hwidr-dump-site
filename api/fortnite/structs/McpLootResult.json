@@ -1,0 +1,1 @@
+{"name":"McpLootResult","parent":"","size":"0x20","members":{"TierGroupName":{"type":"class FString","offset":"0x0"},"Items":{"type":"struct TArray<struct FMcpLootEntry>","offset":"0x10"}},"functions":{}}

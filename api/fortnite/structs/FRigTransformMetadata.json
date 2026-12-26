@@ -1,0 +1,1 @@
+{"name":"FRigTransformMetadata","parent":"FRigBaseMetadata","size":"0x80","members":{"pad_d":{"type":"uint8_t","offset":"0xd"},"Value":{"type":"struct FTransform","offset":"0x20"}},"functions":{}}

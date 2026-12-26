@@ -1,0 +1,1 @@
+{"name":"AttachOverrideInfo","parent":"","size":"0x70","members":{"AttachmentRule":{"type":"enum class EAttachmentRule","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"AttachOverride":{"type":"struct FTransform","offset":"0x10"}},"functions":{}}

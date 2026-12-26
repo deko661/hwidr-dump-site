@@ -1,0 +1,1 @@
+{"name":"BlackboardEntry","parent":"","size":"0x18","members":{"EntryName":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"KeyType":{"type":"class UBlackboardKeyType*","offset":"0x8"},"pad_11":{"type":"uint8_t","offset":"0x11"},"bInstanceSynced":{"type":"bool","offset":"0x10"}},"functions":{}}

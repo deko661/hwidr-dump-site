@@ -1,0 +1,1 @@
+{"name":"NiagaraEmitterScalabilitySettingsArray","parent":"","size":"0x10","members":{"Settings":{"type":"struct TArray<struct FNiagaraEmitterScalabilitySettings>","offset":"0x0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ENavigationLedgeSlopeFilterMode","values":{"Recast":"0","UseStepHeightFromAgentMaxSlope":"1","Monotone":"2","ChunkyMonotone":"3"},"content":"// Enum /Script/NavigationSystem.ENavigationLedgeSlopeFilterMode\nenum class ENavigationLedgeSlopeFilterMode : uint8_t\n{\n\tRecast = 0,\n\tUseStepHeightFromAgentMaxSlope = 1,\n\tMonotone = 2,\n\tChunkyMonotone = 3,\n};"}

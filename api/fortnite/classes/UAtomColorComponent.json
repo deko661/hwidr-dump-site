@@ -1,0 +1,1 @@
+{"name":"UAtomColorComponent","parent":"UActorComponent","size":"0xc8","members":{"ColorLUTAtlas":{"type":"class UAtomColorLUTAtlas*","offset":"0xb8"},"ColorLUTTexture":{"type":"class UTexture2D*","offset":"0xc0"}},"functions":{}}

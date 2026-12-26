@@ -1,0 +1,1 @@
+{"name":"FortAIInjectedDecisionServiceData","parent":"","size":"0x28","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"InjectedService":{"type":"class UBTService*","offset":"0x8"},"pad_10":{"type":"uint8_t","offset":"0x10"}},"functions":{}}

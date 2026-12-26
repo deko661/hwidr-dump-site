@@ -1,0 +1,1 @@
+{"name":"FRigVMFunction_MathQuaternionFromAxisAndAngle","parent":"FRigVMFunction_MathQuaternionBase","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Axis":{"type":"struct FVector","offset":"0x8"},"Angle":{"type":"float","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"},"Result":{"type":"struct FQuat","offset":"0x30"}},"functions":{}}

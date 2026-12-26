@@ -1,0 +1,1 @@
+{"name":"ETransformMeshesTransformMode","values":{"SharedGizmo":"0","PerObjectGizmo":"1","ETransformMeshesTransformMode_MAX":"2","Paint":"4"},"content":"// Enum /Script/MeshModelingToolsExp.ETransformMeshesTransformMode\nenum class ETransformMeshesTransformMode : uint8_t\n{\n\tSharedGizmo = 0,\n\tPerObjectGizmo = 1,\n\tETransformMeshesTransformMode_MAX = 2,\n\tPaint = 4,\n};"}

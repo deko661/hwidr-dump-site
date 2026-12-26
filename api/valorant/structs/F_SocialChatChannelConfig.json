@@ -1,0 +1,1 @@
+{"name":"F_SocialChatChannelConfig","parent":"","size":"0x40","members":{"SocialUser":{"type":"void*","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"ListenChannels":{"type":"TArray<void*>","offset":"0x18"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

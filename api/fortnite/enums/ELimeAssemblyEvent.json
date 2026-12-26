@@ -1,0 +1,1 @@
+{"name":"ELimeAssemblyEvent","values":{"Unknown":"0","BeginDisassemble":"1","FullyDisassembled":"2","NotPlaying":"4","WaitingForTimestamp":"5"},"content":"// Enum /Script/CRD_LimeAssembleRuntime.ELimeAssemblyEvent\nenum class ELimeAssemblyEvent : uint8_t\n{\n\tUnknown = 0,\n\tBeginDisassemble = 1,\n\tFullyDisassembled = 2,\n\tNotPlaying = 4,\n\tWaitingForTimestamp = 5,\n};"}

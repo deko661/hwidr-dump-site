@@ -1,0 +1,1 @@
+{"name":"F_AnimParentNodeAssetOverride","parent":"","size":"0x18","members":{"NewAsset":{"type":"void*","offset":"0x0"},"ParentNodeGuid":{"type":"std::uint8_t","offset":"0x8"}},"functions":{}}

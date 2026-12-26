@@ -1,0 +1,1 @@
+{"name":"ENiagaraDataSetType","values":{"ParticleData":"0","Event":"1","GameThread":"2","GPU":"3"},"content":"// Enum /Script/Niagara.ENiagaraDataSetType\nenum class ENiagaraDataSetType : uint8_t\n{\n\tParticleData = 0,\n\tEvent = 1,\n\tGameThread = 2,\n\tGPU = 3,\n};"}

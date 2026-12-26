@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_MilitiaExpire","parent":"AFortAthenaMutator_GameModeBase","size":"0x458","members":{"pad_3d0":{"type":"uint8_t","offset":"0x3d0"},"HF_ShouldBotUseDBNO":{"type":"struct FScalableFloat","offset":"0x410"},"AnyReviverTags":{"type":"struct FGameplayTagContainer","offset":"0x438"}},"functions":{}}

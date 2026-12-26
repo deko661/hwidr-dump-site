@@ -1,0 +1,1 @@
+{"name":"FortGenericMapLegendEntry","parent":"","size":"0xd0","members":{"ID":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"DisplayName":{"type":"class FText","offset":"0x8"},"pad_18":{"type":"uint8_t","offset":"0x18"},"Brush":{"type":"struct FSlateBrush","offset":"0x20"}},"functions":{}}

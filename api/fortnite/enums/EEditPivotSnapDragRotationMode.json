@@ -1,0 +1,1 @@
+{"name":"EEditPivotSnapDragRotationMode","values":{"Align":"1","LastValue":"2","Simple":"3","EExtractCollisionOutputType_MAX":"4"},"content":"// Enum /Script/MeshModelingToolsExp.EEditPivotSnapDragRotationMode\nenum class EEditPivotSnapDragRotationMode : uint8_t\n{\n\tAlign = 1,\n\tLastValue = 2,\n\tSimple = 3,\n\tEExtractCollisionOutputType_MAX = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EFortCrucibleLeaderboardId","values":{"GlobalGamepad":"0","GlobalTouch":"1","FriendsGamepad":"2","FriendsTouch":"3","Count":"4"},"content":"// Enum /Script/FortniteGame.EFortCrucibleLeaderboardId\nenum class EFortCrucibleLeaderboardId : uint8_t\n{\n\tGlobalGamepad = 0,\n\tGlobalTouch = 1,\n\tFriendsGamepad = 2,\n\tFriendsTouch = 3,\n\tCount = 4,\n};"}

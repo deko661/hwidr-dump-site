@@ -1,0 +1,1 @@
+{"name":"E_EFrictionCombineMode","values":{"Average":"0","Min":"1","Multiply":"2","Max":"3","EFrictionCombineMode_MAX":"4"},"content":"// Object index 9435\n    enum class E_EFrictionCombineMode : std::uint8_t\n    {\n        Average = 0,\n        Min = 1,\n        Multiply = 2,\n        Max = 3,\n        EFrictionCombineMode_MAX = 4,\n    };\n}\n\n#pragma pack(pop)"}

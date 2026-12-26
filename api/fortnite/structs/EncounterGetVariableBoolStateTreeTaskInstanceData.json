@@ -1,0 +1,1 @@
+{"name":"EncounterGetVariableBoolStateTreeTaskInstanceData","parent":"","size":"0x10","members":{"VariableIdentifier":{"type":"struct FGameplayTag","offset":"0x0"},"bValue":{"type":"bool","offset":"0x4"},"pad_5":{"type":"uint8_t","offset":"0x5"},"UserActor":{"type":"class AActor*","offset":"0x8"}},"functions":{}}

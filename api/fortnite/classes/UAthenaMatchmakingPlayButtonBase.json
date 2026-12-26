@@ -1,0 +1,1 @@
+{"name":"UAthenaMatchmakingPlayButtonBase","parent":"UCommonButtonLegacy","size":"0x1640","members":{"Mobile_FTUE_In":{"type":"class UWidgetAnimation*","offset":"0x1620"},"Mobile_FTUE_Idle":{"type":"class UWidgetAnimation*","offset":"0x1628"},"Mobile_FTUE_Anim":{"type":"class UImage*","offset":"0x1630"},"pad_1638":{"type":"uint8_t","offset":"0x1638"}},"functions":{}}

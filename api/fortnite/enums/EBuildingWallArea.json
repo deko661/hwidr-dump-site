@@ -1,0 +1,1 @@
+{"name":"EBuildingWallArea","values":{"Regular":"0","Special":"1","Minimum":"2","EClampType_MAX":"3"},"content":"// Enum /Script/FortniteAI.EBuildingWallArea\nenum class EBuildingWallArea : uint8_t\n{\n\tRegular = 0,\n\tSpecial = 1,\n\tMinimum = 2,\n\tEClampType_MAX = 3,\n};"}

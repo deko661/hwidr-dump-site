@@ -1,0 +1,1 @@
+{"name":"EFortMatchmakingMemberState","values":{"Initial":"0","Playing":"1","UserPartyConfigured":"2","ForcePublic":"3"},"content":"// Enum /Script/FortniteGame.EFortMatchmakingMemberState\nenum class EFortMatchmakingMemberState : uint8_t\n{\n\tInitial = 0,\n\tPlaying = 1,\n\tUserPartyConfigured = 2,\n\tForcePublic = 3,\n};"}

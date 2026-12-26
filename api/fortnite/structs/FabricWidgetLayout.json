@@ -1,0 +1,1 @@
+{"name":"FabricWidgetLayout","parent":"","size":"0x18","members":{"GridPosition":{"type":"struct FVector2D","offset":"0x0"},"FabricWidgetClass":{"type":"class UFabricWidget*","offset":"0x10"}},"functions":{}}

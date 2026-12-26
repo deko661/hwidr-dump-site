@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_BeanBRCosmeticsOverride","parent":"AFortAthenaMutator_CosmeticLoadoutOverride","size":"0x320","members":{"CosmeticsData":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x2f8"},"CosmeticsDataCache":{"type":"class UBeanCosmeticsData*","offset":"0x318"}},"functions":{}}

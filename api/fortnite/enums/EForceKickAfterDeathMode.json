@@ -1,0 +1,1 @@
+{"name":"EForceKickAfterDeathMode","values":{"Disabled":"0","KickPrivate":"1","RESETLEANSTATE":"2","HASTRIEDTOFIRE":"3"},"content":"// Enum /Script/FortniteGame.EForceKickAfterDeathMode\nenum class EForceKickAfterDeathMode : uint8_t\n{\n\tDisabled = 0,\n\tKickPrivate = 1,\n\tRESETLEANSTATE = 2,\n\tHASTRIEDTOFIRE = 3,\n};"}

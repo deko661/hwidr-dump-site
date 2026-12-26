@@ -1,0 +1,1 @@
+{"name":"EPlaytimeRequestState","values":{"None":"4","Success":"1","EPlaytimeRequestState_MAX":"2"},"content":"// Enum /Script/CilantroUI.EPlaytimeRequestState\nenum class EPlaytimeRequestState : uint8_t\n{\n\tNone = 0,\n\tSuccess = 1,\n\tEPlaytimeRequestState_MAX = 2,\n\tNone = 4,\n};"}

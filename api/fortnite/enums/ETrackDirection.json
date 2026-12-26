@@ -1,0 +1,1 @@
+{"name":"ETrackDirection","values":{"YNegative":"0","YPositive":"1","Max_None":"2"},"content":"// Enum /Script/FortniteGame.ETrackDirection\nenum class ETrackDirection : uint8_t\n{\n\tYNegative = 0,\n\tYPositive = 1,\n\tMax_None = 2,\n};"}

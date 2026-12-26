@@ -1,0 +1,1 @@
+{"name":"UCreativeClassEntry","parent":"UCreativeClassSelectorButton","size":"0x1620","members":{"pad_1601":{"type":"uint8_t","offset":"0x1601"},"ItemInfo":{"type":"class UCreativeClassItemInfo*","offset":"0x1618"}},"functions":{}}

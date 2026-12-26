@@ -1,0 +1,1 @@
+{"name":"FRigUnit_SetMultiControlBool","parent":"FRigUnitMutable","size":"0x30","members":{"Entries":{"type":"struct TArray<struct FRigUnit_SetMultiControlBool_Entry>","offset":"0x10"},"CachedControlIndices":{"type":"struct TArray<struct FCachedRigElement>","offset":"0x20"}},"functions":{}}

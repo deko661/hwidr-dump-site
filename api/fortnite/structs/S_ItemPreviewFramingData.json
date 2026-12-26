@@ -1,0 +1,1 @@
+{"name":"S_ItemPreviewFramingData","parent":"","size":"0x19","members":{"Offset_16_D80A0C9F4469A74E0802ACB6E1DE2780":{"type":"struct FVector2D","offset":"0x0"},"ZoomLevel_15_95D86C97478A30C4BA7411B279B48307":{"type":"double","offset":"0x10"},"CameraMode_19_EA09A7754A7EFD4B64B471B26D81C72F":{"type":"enum class EPreviewCameraPositionMode","offset":"0x18"}},"functions":{}}

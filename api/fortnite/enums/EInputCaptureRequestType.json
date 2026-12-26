@@ -1,0 +1,1 @@
+{"name":"EInputCaptureRequestType","values":{"Begin":"1","EInputCaptureRequestType_MAX":"2","ExcludeAttributes":"3"},"content":"// Enum /Script/InteractiveToolsFramework.EInputCaptureRequestType\nenum class EInputCaptureRequestType : uint8_t\n{\n\tBegin = 1,\n\tEInputCaptureRequestType_MAX = 2,\n\tExcludeAttributes = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ETextureImportPNGInfill","values":{"Default":"0","OnlyOnBinaryTransparency":"1","ETextureImportPNGInfill_MAX":"2","WaitingToLand":"4"},"content":"// Enum /Script/TextureUtilitiesCommon.ETextureImportPNGInfill\nenum class ETextureImportPNGInfill : uint8_t\n{\n\tDefault = 0,\n\tOnlyOnBinaryTransparency = 1,\n\tETextureImportPNGInfill_MAX = 2,\n\tWaitingToLand = 4,\n};"}

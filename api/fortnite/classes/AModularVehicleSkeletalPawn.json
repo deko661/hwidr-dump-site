@@ -1,0 +1,1 @@
+{"name":"AModularVehicleSkeletalPawn","parent":"APawn","size":"0x308","members":{"SkeletalMeshComponent":{"type":"class USkeletalMeshComponent*","offset":"0x2f8"},"VehicleSimComponent":{"type":"class UModularVehicleBaseComponent*","offset":"0x300"}},"functions":{}}

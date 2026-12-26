@@ -1,0 +1,1 @@
+{"name":"UMassObstacleAvoidanceTrait","parent":"UMassEntityTraitBase","size":"0xb8","members":{"pad_29":{"type":"uint8_t","offset":"0x29"},"MovingParameters":{"type":"struct FMassMovingAvoidanceParameters","offset":"0x30"},"StandingParameters":{"type":"struct FMassStandingAvoidanceParameters","offset":"0x80"},"pad_b4":{"type":"uint8_t","offset":"0xb4"}},"functions":{}}

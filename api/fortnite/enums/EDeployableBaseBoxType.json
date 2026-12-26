@@ -1,0 +1,1 @@
+{"name":"EDeployableBaseBoxType","values":{"BuildSpace":"0","PlotSpace":"1","EDeployableBaseBoxType_MAX":"2","None":"4"},"content":"// Enum /Script/FortniteGame.EDeployableBaseBoxType\nenum class EDeployableBaseBoxType : uint8_t\n{\n\tBuildSpace = 0,\n\tPlotSpace = 1,\n\tEDeployableBaseBoxType_MAX = 2,\n\tNone = 4,\n};"}

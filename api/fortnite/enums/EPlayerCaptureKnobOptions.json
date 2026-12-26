@@ -1,0 +1,1 @@
+{"name":"EPlayerCaptureKnobOptions","values":{"Off":"0","OnePlayerPerTeam":"1","EPlayerCaptureKnobOptions_MAX":"2","NextTeammate":"4"},"content":"// Enum /Script/FortniteGame.EPlayerCaptureKnobOptions\nenum class EPlayerCaptureKnobOptions : uint8_t\n{\n\tOff = 0,\n\tOnePlayerPerTeam = 1,\n\tEPlayerCaptureKnobOptions_MAX = 2,\n\tNextTeammate = 4,\n};"}

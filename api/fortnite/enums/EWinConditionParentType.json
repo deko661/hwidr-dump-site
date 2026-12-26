@@ -1,0 +1,1 @@
+{"name":"EWinConditionParentType","values":{"None":"0","Mobile":"1","Finished":"2","UFortActivatableVideoEvents_MAX":"3"},"content":"// Enum /Script/FortniteUI.EWinConditionParentType\nenum class EWinConditionParentType : uint8_t\n{\n\tNone = 0,\n\tMobile = 1,\n\tFinished = 2,\n\tUFortActivatableVideoEvents_MAX = 3,\n};"}

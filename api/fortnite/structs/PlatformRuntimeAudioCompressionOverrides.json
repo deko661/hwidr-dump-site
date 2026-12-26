@@ -1,0 +1,1 @@
+{"name":"PlatformRuntimeAudioCompressionOverrides","parent":"","size":"0x10","members":{"bOverrideCompressionTimes":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"DurationThreshold":{"type":"float","offset":"0x4"},"MaxNumRandomBranches":{"type":"int32_t","offset":"0x8"},"SoundCueQualityIndex":{"type":"int32_t","offset":"0xc"}},"functions":{}}

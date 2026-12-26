@@ -1,0 +1,1 @@
+{"name":"ActorLocatorFragmentResolveParameter","parent":"","size":"0x20","members":{"StreamingWorld":{"type":"class UWorld*","offset":"0x0"},"ContainerID":{"type":"struct FActorContainerID","offset":"0x8"},"SourceAssetPath":{"type":"struct FTopLevelAssetPath","offset":"0x18"}},"functions":{}}

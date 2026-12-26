@@ -1,0 +1,1 @@
+{"name":"UFortQueryTest_HotspotSlotOrientation","parent":"UEnvQueryTest","size":"0x238","members":{"pad_1f1":{"type":"uint8_t","offset":"0x1f1"},"FaceToward":{"type":"class UEnvQueryContext*","offset":"0x1f8"},"DotThreshold":{"type":"struct FAIDataProviderFloatValue","offset":"0x200"}},"functions":{}}

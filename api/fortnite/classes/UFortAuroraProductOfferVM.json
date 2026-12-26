@@ -1,0 +1,1 @@
+{"name":"UFortAuroraProductOfferVM","parent":"UFortAuroraOfferVM","size":"0xf8","members":{"pad_ca":{"type":"uint8_t","offset":"0xca"},"Product":{"type":"class UFortAuroraProductVM*","offset":"0xf0"}},"functions":{}}

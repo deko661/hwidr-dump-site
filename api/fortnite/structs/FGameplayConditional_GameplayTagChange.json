@@ -1,0 +1,1 @@
+{"name":"FGameplayConditional_GameplayTagChange","parent":"FGameplayConditionalBase","size":"0x20","members":{"ListenTag":{"type":"struct FGameplayTag","offset":"0x18"},"ListenBehavior":{"type":"enum class EGameplayConditionalTagListenBehavior","offset":"0x1c"},"pad_1d":{"type":"uint8_t","offset":"0x1d"}},"functions":{}}

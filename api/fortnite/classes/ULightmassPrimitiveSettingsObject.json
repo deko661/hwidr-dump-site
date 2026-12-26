@@ -1,0 +1,1 @@
+{"name":"ULightmassPrimitiveSettingsObject","parent":"UObject","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"LightmassSettings":{"type":"struct FLightmassPrimitiveSettings","offset":"0x28"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"RigVMGraphFunctionIdentifier","parent":"","size":"0x50","members":{"LibraryNode":{"type":"struct FSoftObjectPath","offset":"0x0"},"Guid":{"type":"struct FGuid","offset":"0x18"},"LibraryNodePath":{"type":"class FString","offset":"0x28"},"HostObject":{"type":"struct FSoftObjectPath","offset":"0x38"}},"functions":{}}

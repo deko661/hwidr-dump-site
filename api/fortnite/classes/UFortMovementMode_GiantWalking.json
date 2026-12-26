@@ -1,0 +1,1 @@
+{"name":"UFortMovementMode_GiantWalking","parent":"UFortMovementMode_BaseExtLogic","size":"0x288","members":{"pad_20c":{"type":"uint8_t","offset":"0x20c"},"MaxMoveIterations":{"type":"struct FFortCachedScalableFloat","offset":"0x248"},"pad_278":{"type":"uint8_t","offset":"0x278"}},"functions":{}}

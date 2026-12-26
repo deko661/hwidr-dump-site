@@ -1,0 +1,1 @@
+{"name":"FFortLootLevelData","parent":"FTableRowBase","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Category":{"type":"struct FName","offset":"0x8"},"LootLevel":{"type":"int32_t","offset":"0xc"},"MinItemLevel":{"type":"int32_t","offset":"0x10"},"MaxItemLevel":{"type":"int32_t","offset":"0x14"}},"functions":{}}

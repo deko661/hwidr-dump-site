@@ -1,0 +1,1 @@
+{"name":"AAutoFrameDronePawn","parent":"AHoverDronePawn","size":"0x510","members":{"pad_4b0":{"type":"uint8_t","offset":"0x4b0"},"ActorsToTrack":{"type":"struct TArray<class AActor*>","offset":"0x4e8"},"TrackedActorTimes":{"type":"uint8_t>","offset":"0x4f8"},"pad_508":{"type":"uint8_t","offset":"0x508"}},"functions":{}}

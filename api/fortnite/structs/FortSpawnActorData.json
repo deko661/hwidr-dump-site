@@ -1,0 +1,1 @@
+{"name":"FortSpawnActorData","parent":"","size":"0x20","members":{"SpawnActorInfo":{"type":"class UFortSpawnActorInfo*","offset":"0x0"},"NumSpawnsRemaining":{"type":"int32_t","offset":"0x8"},"TimeUntilNextSpawn":{"type":"float","offset":"0xc"},"SpawnedFortSpawnActors":{"type":"struct TArray<class AActor*>","offset":"0x10"}},"functions":{}}

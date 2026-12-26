@@ -1,0 +1,1 @@
+{"name":"ELetoDisplayMode","values":{"PrimaryOnly":"0","Simultaneous":"1","StorageItemId":"2","CurrentDownload":"3"},"content":"// Enum /Script/FortniteUI.ELetoDisplayMode\nenum class ELetoDisplayMode : uint8_t\n{\n\tPrimaryOnly = 0,\n\tSimultaneous = 1,\n\tStorageItemId = 2,\n\tCurrentDownload = 3,\n};"}

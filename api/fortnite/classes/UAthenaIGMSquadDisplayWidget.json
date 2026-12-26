@@ -1,0 +1,1 @@
+{"name":"UAthenaIGMSquadDisplayWidget","parent":"UCommonUserWidget","size":"0x348","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"LocalPlayerSquadMemberWidget":{"type":"class UAthenaIGMSquadMemberWidget*","offset":"0x330"},"EntryBox_SquadMemberWidgets":{"type":"class UDynamicEntryBox*","offset":"0x338"},"pad_340":{"type":"uint8_t","offset":"0x340"}},"functions":{}}

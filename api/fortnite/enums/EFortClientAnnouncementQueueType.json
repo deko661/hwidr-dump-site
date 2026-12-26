@@ -1,0 +1,1 @@
+{"name":"EFortClientAnnouncementQueueType","values":{"Toasts":"0","Max":"1","Client":"2","EFortClientUpdateType_MAX":"3"},"content":"// Enum /Script/FortniteGame.EFortClientAnnouncementQueueType\nenum class EFortClientAnnouncementQueueType : uint8_t\n{\n\tToasts = 0,\n\tMax = 1,\n\tClient = 2,\n\tEFortClientUpdateType_MAX = 3,\n};"}

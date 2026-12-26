@@ -1,0 +1,1 @@
+{"name":"EAnimNextInjectionType","values":{"InjectObject":"0","EAnimNextInjectionType_MAX":"1","MeshLocalSpace":"2"},"content":"// Enum /Script/UAFAnimGraph.EAnimNextInjectionType\nenum class EAnimNextInjectionType : uint8_t\n{\n\tInjectObject = 0,\n\tEAnimNextInjectionType_MAX = 1,\n\tMeshLocalSpace = 2,\n};"}

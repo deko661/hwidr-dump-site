@@ -1,0 +1,1 @@
+{"name":"F_AresDropdownItemList","parent":"","size":"0x28","members":{"Items":{"type":"TArray<void>","offset":"0x0"},"Handles":{"type":"TArray<FString>","offset":"0x10"},"NextHandle":{"type":"std::int32_t","offset":"0x20"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

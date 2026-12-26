@@ -1,0 +1,1 @@
+{"name":"DriveHazardInfo","parent":"","size":"0xd0","members":{"Actor":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x0"},"HazardTrackSplineComponent":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x8"},"pad_10":{"type":"uint8_t","offset":"0x10"}},"functions":{}}

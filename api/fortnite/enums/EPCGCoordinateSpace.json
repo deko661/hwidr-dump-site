@@ -1,0 +1,1 @@
+{"name":"EPCGCoordinateSpace","values":{"World":"0","LocalComponent":"1","CopyEachSourceToEachTargetRespectively":"2","CopyEachSourceOnEveryTarget":"3"},"content":"// Enum /Script/PCG.EPCGCoordinateSpace\nenum class EPCGCoordinateSpace : uint8_t\n{\n\tWorld = 0,\n\tLocalComponent = 1,\n\tCopyEachSourceToEachTargetRespectively = 2,\n\tCopyEachSourceOnEveryTarget = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EJunoResolveWorldSoftObjectPathResult","values":{"Success":"2","InvalidPath":"1","EJunoSetSlotPOIMetaDataResult_MAX":"3"},"content":"// Enum /Script/JunoProceduralWorld.EJunoResolveWorldSoftObjectPathResult\nenum class EJunoResolveWorldSoftObjectPathResult : uint8_t\n{\n\tSuccess = 0,\n\tInvalidPath = 1,\n\tSuccess = 2,\n\tEJunoSetSlotPOIMetaDataResult_MAX = 3,\n};"}

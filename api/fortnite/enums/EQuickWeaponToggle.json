@@ -1,0 +1,1 @@
+{"name":"EQuickWeaponToggle","values":{"None":"0","PreviouslyEquipped":"1","Global":"2","Squad":"3"},"content":"// Enum /Script/FortniteGame.EQuickWeaponToggle\nenum class EQuickWeaponToggle : uint8_t\n{\n\tNone = 0,\n\tPreviouslyEquipped = 1,\n\tGlobal = 2,\n\tSquad = 3,\n};"}

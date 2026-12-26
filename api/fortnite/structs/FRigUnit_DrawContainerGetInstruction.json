@@ -1,0 +1,1 @@
+{"name":"FRigUnit_DrawContainerGetInstruction","parent":"FRigUnit","size":"0x80","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"InstructionName":{"type":"struct FName","offset":"0x8"},"Color":{"type":"struct FLinearColor","offset":"0xc"},"pad_1c":{"type":"uint8_t","offset":"0x1c"},"Transform":{"type":"struct FTransform","offset":"0x20"}},"functions":{}}

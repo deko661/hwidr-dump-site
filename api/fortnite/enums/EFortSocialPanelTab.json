@@ -1,0 +1,1 @@
+{"name":"EFortSocialPanelTab","values":{"PartyInvitations":"0","RecentPlayers":"1","EFortSocialPanelTab_MAX":"2","ItemIsInInventoryOverflow":"4"},"content":"// Enum /Script/FortniteUI.EFortSocialPanelTab\nenum class EFortSocialPanelTab : uint8_t\n{\n\tPartyInvitations = 0,\n\tRecentPlayers = 1,\n\tEFortSocialPanelTab_MAX = 2,\n\tItemIsInInventoryOverflow = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EPCGPinDirection","values":{"Input":"0","EPCGPinDirection_MAX":"1","FromInputPins":"2"},"content":"// Enum /Script/PCG.EPCGPinDirection\nenum class EPCGPinDirection : uint8_t\n{\n\tInput = 0,\n\tEPCGPinDirection_MAX = 1,\n\tFromInputPins = 2,\n};"}

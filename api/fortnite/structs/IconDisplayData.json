@@ -1,0 +1,1 @@
+{"name":"IconDisplayData","parent":"","size":"0x180","members":{"MiniMap_Brush":{"type":"struct FSlateBrush","offset":"0x0"},"Compass_Brush":{"type":"struct FSlateBrush","offset":"0xb0"},"MapSize":{"type":"struct FVector2D","offset":"0x160"},"CompassSize":{"type":"struct FVector2D","offset":"0x170"}},"functions":{}}

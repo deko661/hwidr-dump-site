@@ -1,0 +1,1 @@
+{"name":"EFortWeaponRuntimeFireMode","values":{"None":"0","Burst":"1","EFortWeaponRuntimeFireMode_MAX":"2","NormalA":"4"},"content":"// Enum /Script/FortniteGame.EFortWeaponRuntimeFireMode\nenum class EFortWeaponRuntimeFireMode : uint8_t\n{\n\tNone = 0,\n\tBurst = 1,\n\tEFortWeaponRuntimeFireMode_MAX = 2,\n\tNormalA = 4,\n};"}

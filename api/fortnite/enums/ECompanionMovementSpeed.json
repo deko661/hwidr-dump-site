@@ -1,0 +1,1 @@
+{"name":"ECompanionMovementSpeed","values":{"Normal":"0","ECompanionMovementSpeed_MAX":"1","None":"2"},"content":"// Enum /Script/PlayerCompanionRuntime.ECompanionMovementSpeed\nenum class ECompanionMovementSpeed : uint8_t\n{\n\tNormal = 0,\n\tECompanionMovementSpeed_MAX = 1,\n\tNone = 2,\n};"}

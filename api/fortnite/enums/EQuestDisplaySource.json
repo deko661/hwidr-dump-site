@@ -1,0 +1,1 @@
+{"name":"EQuestDisplaySource","values":{"Default":"0","EQuestDisplaySource_MAX":"1","NoAction":"2"},"content":"// Enum /Script/FortniteGame.EQuestDisplaySource\nenum class EQuestDisplaySource : uint8_t\n{\n\tDefault = 0,\n\tEQuestDisplaySource_MAX = 1,\n\tNoAction = 2,\n};"}

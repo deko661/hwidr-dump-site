@@ -1,0 +1,1 @@
+{"name":"EFortDualWieldSwingState","values":{"None":"0","OffHand":"1","EFortDualWieldSwingState_MAX":"2","AI":"4"},"content":"// Enum /Script/FortniteGame.EFortDualWieldSwingState\nenum class EFortDualWieldSwingState : uint8_t\n{\n\tNone = 0,\n\tOffHand = 1,\n\tEFortDualWieldSwingState_MAX = 2,\n\tAI = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UJunoStreamingDistance_LowMemoryFallbackStrategy","parent":"ULowMemoryFallbackStrategy","size":"0x40","members":{"ScaleMultiplier":{"type":"float","offset":"0x38"},"pad_3c":{"type":"uint8_t","offset":"0x3c"}},"functions":{}}

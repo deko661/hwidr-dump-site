@@ -1,0 +1,1 @@
+{"name":"FortRankedProgressesVMFakeData","parent":"","size":"0x10","members":{"RankedProgresses":{"type":"struct TArray<class UFortRankedProgressVM*>","offset":"0x0"}},"functions":{}}

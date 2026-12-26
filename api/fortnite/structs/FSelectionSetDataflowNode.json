@@ -1,0 +1,1 @@
+{"name":"FSelectionSetDataflowNode","parent":"FDataflowNode","size":"0x108","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"Indices":{"type":"class FString","offset":"0xe8"},"IndicesOut":{"type":"struct TArray<int32_t>","offset":"0xf8"}},"functions":{}}

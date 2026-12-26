@@ -1,0 +1,1 @@
+{"name":"EStaticFloorCheckPolicy","values":{"Always":"0","EStaticFloorCheckPolicy_MAX":"1","Simulation":"2"},"content":"// Enum /Script/Mover.EStaticFloorCheckPolicy\nenum class EStaticFloorCheckPolicy : uint8_t\n{\n\tAlways = 0,\n\tEStaticFloorCheckPolicy_MAX = 1,\n\tSimulation = 2,\n};"}

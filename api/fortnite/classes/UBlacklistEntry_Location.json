@@ -1,0 +1,1 @@
+{"name":"UBlacklistEntry_Location","parent":"UBlacklistEntryBase","size":"0xb8","members":{"CheckLocation":{"type":"struct FVector","offset":"0x78"},"CheckRadius":{"type":"struct FScalableFloat","offset":"0x90"}},"functions":{}}

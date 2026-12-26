@@ -1,0 +1,1 @@
+{"name":"EFortStatDisplayType","values":{"Category":"0","Debuff":"1","DoNotDisplay":"2"},"content":"// Enum /Script/FortniteGame.EFortStatDisplayType\nenum class EFortStatDisplayType : uint8_t\n{\n\tCategory = 0,\n\tDebuff = 1,\n\tDoNotDisplay = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UFabricWidget","parent":"UCommonUserWidget","size":"0x340","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"GridStyle":{"type":"class UFabricGridStyle*","offset":"0x330"},"ViewModelClass":{"type":"class UFabricInteractableViewModel*","offset":"0x338"}},"functions":{}}

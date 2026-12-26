@@ -1,0 +1,1 @@
+{"name":"MutatorPlayerSettingsData","parent":"","size":"0x18","members":{"ScopeSettings":{"type":"class UFortPlayerSettingsComponentBase*","offset":"0x0"},"pad_8":{"type":"uint8_t","offset":"0x8"}},"functions":{}}

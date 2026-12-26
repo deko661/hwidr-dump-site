@@ -1,0 +1,1 @@
+{"name":"FRigUnit_AddOptimusDeformer","parent":"FRigUnitMutable","size":"0x20","members":{"DeformerInstanceGuid":{"type":"struct FGuid","offset":"0x10"}},"functions":{}}

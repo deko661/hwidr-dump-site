@@ -1,0 +1,1 @@
+{"name":"UFortQueryData_CurvesAroundLine","parent":"UDataAsset","size":"0x88","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PointsOnSideA":{"type":"struct FFortPointsOnCurve","offset":"0x28"},"PointsOnSideB":{"type":"struct FFortPointsOnCurve","offset":"0x58"}},"functions":{}}

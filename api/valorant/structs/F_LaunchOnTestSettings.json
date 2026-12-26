@@ -1,0 +1,1 @@
+{"name":"F_LaunchOnTestSettings","parent":"","size":"0x20","members":{"LaunchOnTestmap":{"type":"std::uint8_t","offset":"0x0"},"DeviceID":{"type":"FString","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UStandaloneQuestMapPanel_V2","parent":"UCommonActivatableWidget","size":"0x4d0","members":{"pad_49c":{"type":"uint8_t","offset":"0x49c"},"BackInputAction":{"type":"struct FDataTableRowHandle","offset":"0x4c0"}},"functions":{}}

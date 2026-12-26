@@ -1,0 +1,1 @@
+{"name":"Transform3dCameraParameter","parent":"","size":"0x70","members":{"Value":{"type":"struct FTransform","offset":"0x0"},"VariableID":{"type":"struct FCameraVariableID","offset":"0x60"},"pad_64":{"type":"uint8_t","offset":"0x64"},"Variable":{"type":"class UTransform3dCameraVariable*","offset":"0x68"}},"functions":{}}

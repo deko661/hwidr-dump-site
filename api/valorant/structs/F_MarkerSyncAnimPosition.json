@@ -1,0 +1,1 @@
+{"name":"F_MarkerSyncAnimPosition","parent":"","size":"0x1C","members":{"PreviousMarkerName":{"type":"FName","offset":"0x0"},"NextMarkerName":{"type":"FName","offset":"0xC"},"PositionBetweenMarkers":{"type":"float","offset":"0x18"}},"functions":{}}

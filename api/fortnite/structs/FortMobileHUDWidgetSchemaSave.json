@@ -1,0 +1,1 @@
+{"name":"FortMobileHUDWidgetSchemaSave","parent":"","size":"0x68","members":{"HUDWidgetClassTag":{"type":"struct FGameplayTag","offset":"0x0"},"BehaviorClassTag":{"type":"struct FGameplayTag","offset":"0x4"},"Guid":{"type":"struct FGuid","offset":"0x8"},"HUDWidgetLayout":{"type":"struct FFortMobileHUDWidgetLayoutSave","offset":"0x18"}},"functions":{}}

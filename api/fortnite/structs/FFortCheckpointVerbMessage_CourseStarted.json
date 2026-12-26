@@ -1,0 +1,1 @@
+{"name":"FFortCheckpointVerbMessage_CourseStarted","parent":"FFortCheckpointVerbMessageBase","size":"0xd0","members":{"pad_c9":{"type":"uint8_t","offset":"0xc9"}},"functions":{}}

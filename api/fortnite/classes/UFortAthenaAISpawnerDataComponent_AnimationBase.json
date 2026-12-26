@@ -1,0 +1,1 @@
+{"name":"UFortAthenaAISpawnerDataComponent_AnimationBase","parent":"UFortAthenaAISpawnerDataComponent","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ProxyTable":{"type":"class UProxyTable*","offset":"0x30"}},"functions":{}}

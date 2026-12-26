@@ -1,0 +1,1 @@
+{"name":"FActiveTieredCollectionLayoutArray","parent":"FFastArraySerializer","size":"0x60","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"LayoutArray":{"type":"struct TArray<struct FActiveTieredCollectionLayout>","offset":"0x48"},"bTiersForced":{"type":"bool","offset":"0x58"},"pad_59":{"type":"uint8_t","offset":"0x59"}},"functions":{}}

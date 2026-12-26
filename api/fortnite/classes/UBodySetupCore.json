@@ -1,0 +1,1 @@
+{"name":"UBodySetupCore","parent":"UObject","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"BoneName":{"type":"struct FName","offset":"0x28"},"PhysicsType":{"type":"uint8_t","offset":"0x2c"},"CollisionTraceFlag":{"type":"uint8_t","offset":"0x2d"},"CollisionReponse":{"type":"uint8_t","offset":"0x2e"},"pad_2f":{"type":"uint8_t","offset":"0x2f"}},"functions":{}}

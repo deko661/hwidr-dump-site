@@ -1,0 +1,1 @@
+{"name":"FortAthenaIntArithmeticStateTreeTaskInstanceData","parent":"","size":"0x18","members":{"FirstOperand":{"type":"int32_t","offset":"0x0"},"SecondOperand":{"type":"int32_t","offset":"0x4"},"ReferencedResult":{"type":"struct FStateTreeStructRef","offset":"0x8"}},"functions":{}}

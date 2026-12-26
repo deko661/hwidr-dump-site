@@ -1,0 +1,1 @@
+{"name":"UPCGPatchInstanceSpawnerSettings","parent":"UPCGSettings","size":"0xc8","members":{"pad_a4":{"type":"uint8_t","offset":"0xa4"},"SpawnerParams":{"type":"struct FPCGPatchInstanceModifierSpawnerParams","offset":"0xa8"}},"functions":{}}

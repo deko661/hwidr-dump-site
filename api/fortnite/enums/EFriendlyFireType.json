@@ -1,0 +1,1 @@
+{"name":"EFriendlyFireType","values":{"Off":"0","EFriendlyFireType_MAX":"1","None":"2"},"content":"// Enum /Script/FortniteGame.EFriendlyFireType\nenum class EFriendlyFireType : uint8_t\n{\n\tOff = 0,\n\tEFriendlyFireType_MAX = 1,\n\tNone = 2,\n};"}

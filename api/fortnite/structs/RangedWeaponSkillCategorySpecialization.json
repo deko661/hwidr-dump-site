@@ -1,0 +1,1 @@
+{"name":"RangedWeaponSkillCategorySpecialization","parent":"","size":"0x1a8","members":{"Tags":{"type":"struct FGameplayTagContainer","offset":"0x0"},"WeaponSkill":{"type":"struct FRangedWeaponSkill","offset":"0x20"}},"functions":{}}

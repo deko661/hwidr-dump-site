@@ -1,0 +1,1 @@
+{"name":"UGizmoConstantFrameAxisSource","parent":"UObject","size":"0x90","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"origin":{"type":"struct FVector","offset":"0x30"},"Direction":{"type":"struct FVector","offset":"0x48"},"TangentX":{"type":"struct FVector","offset":"0x60"},"TangentY":{"type":"struct FVector","offset":"0x78"}},"functions":{}}

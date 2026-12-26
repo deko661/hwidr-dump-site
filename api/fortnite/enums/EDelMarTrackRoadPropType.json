@@ -1,0 +1,1 @@
+{"name":"EDelMarTrackRoadPropType","values":{"StartLine":"0","EDelMarTrackRoadPropType_MAX":"1","SetTransform":"2"},"content":"// Enum /Script/DelMarTrackRuntime.EDelMarTrackRoadPropType\nenum class EDelMarTrackRoadPropType : uint8_t\n{\n\tStartLine = 0,\n\tEDelMarTrackRoadPropType_MAX = 1,\n\tSetTransform = 2,\n};"}

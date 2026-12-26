@@ -1,0 +1,1 @@
+{"name":"EFortZoneType","values":{"PVE":"0","Keep":"1","Max_None":"2","FN_Legacy":"4","MHFDS_Version_1":"5"},"content":"// Enum /Script/FortniteGame.EFortZoneType\nenum class EFortZoneType : uint8_t\n{\n\tPVE = 0,\n\tKeep = 1,\n\tMax_None = 2,\n\tFN_Legacy = 4,\n\tMHFDS_Version_1 = 5,\n};"}

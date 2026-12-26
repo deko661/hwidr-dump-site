@@ -1,0 +1,1 @@
+{"name":"UOptimusNode_GraphTerminal","parent":"UOptimusNode","size":"0xc0","members":{"pad_71":{"type":"uint8_t","offset":"0x71"},"TerminalType":{"type":"enum class EOptimusTerminalType","offset":"0xa8"},"DefaultComponentPin":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0xac"},"pad_b4":{"type":"uint8_t","offset":"0xb4"}},"functions":{}}

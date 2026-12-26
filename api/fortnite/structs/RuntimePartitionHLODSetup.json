@@ -1,0 +1,1 @@
+{"name":"RuntimePartitionHLODSetup","parent":"","size":"0x18","members":{"Name":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"PartitionLayer":{"type":"class URuntimePartition*","offset":"0x8"},"bIsSpatiallyLoaded":{"type":"bool","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"}},"functions":{}}

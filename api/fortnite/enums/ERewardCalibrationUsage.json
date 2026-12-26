@@ -1,0 +1,1 @@
+{"name":"ERewardCalibrationUsage","values":{"NoCalibration":"0","GrantCalibratedReward":"1","ERewardCalibrationUsage_MAX":"2","Weak":"4"},"content":"// Enum /Script/FortniteDynamicXpTypes.ERewardCalibrationUsage\nenum class ERewardCalibrationUsage : uint8_t\n{\n\tNoCalibration = 0,\n\tGrantCalibratedReward = 1,\n\tERewardCalibrationUsage_MAX = 2,\n\tWeak = 4,\n};"}

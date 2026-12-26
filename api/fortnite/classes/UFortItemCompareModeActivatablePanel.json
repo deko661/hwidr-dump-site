@@ -1,0 +1,1 @@
+{"name":"UFortItemCompareModeActivatablePanel","parent":"UFortItemDetailsActivatablePanel","size":"0x5b8","members":{"ComparisonModeLeftItemDetailsPanel":{"type":"class UFortItemManagementItemDetailsPanel*","offset":"0x5a8"},"ComparisonModeRightItemDetailsPanel":{"type":"class UFortItemManagementItemDetailsPanel*","offset":"0x5b0"}},"functions":{}}

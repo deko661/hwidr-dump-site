@@ -1,0 +1,1 @@
+{"name":"F_GameplayEffectAttributeCaptureSpecContainer","parent":"","size":"0x28","members":{"SourceAttributes":{"type":"TArray<void>","offset":"0x0"},"TargetAttributes":{"type":"TArray<void>","offset":"0x10"},"bHasNonSnapshottedAttributes":{"type":"std::uint8_t","offset":"0x20"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

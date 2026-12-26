@@ -1,0 +1,1 @@
+{"name":"ECancelMarkerReason","values":{"Ping":"0","ConfirmingMarker":"1","Reset":"2","ResetDeactivate":"3"},"content":"// Enum /Script/FortniteGame.ECancelMarkerReason\nenum class ECancelMarkerReason : uint8_t\n{\n\tPing = 0,\n\tConfirmingMarker = 1,\n\tReset = 2,\n\tResetDeactivate = 3,\n};"}

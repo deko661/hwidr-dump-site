@@ -1,0 +1,1 @@
+{"name":"FDagwoodOutPersistent","parent":"FFortVehicleOutPersistent","size":"0x30","members":{"bHasTraction":{"type":"bool","offset":"0x28"},"bStartHandBrakeCatchupForce":{"type":"bool","offset":"0x29"},"pad_2a":{"type":"uint8_t","offset":"0x2a"}},"functions":{}}

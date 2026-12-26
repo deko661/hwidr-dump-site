@@ -1,0 +1,1 @@
+{"name":"UFortBTContext_MoveUrgency","parent":"UFortBTService_ContextOverride","size":"0xc0","members":{"MoveUrgencyValue":{"type":"struct FValueOrBBKey_Enum","offset":"0x88"},"MoveUrgency":{"type":"uint8_t","offset":"0xb8"},"pad_b9":{"type":"uint8_t","offset":"0xb9"}},"functions":{}}

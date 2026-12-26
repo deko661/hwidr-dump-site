@@ -1,0 +1,1 @@
+{"name":"AIWeatherData","parent":"","size":"0x78","members":{"SightRadiusClamp":{"type":"struct FScalableFloat","offset":"0x0"},"LoseSightRadiusClamp":{"type":"struct FScalableFloat","offset":"0x28"},"RequiredBlendPercentageThreshold":{"type":"struct FScalableFloat","offset":"0x50"}},"functions":{}}

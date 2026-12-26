@@ -1,0 +1,1 @@
+{"name":"JunoToyParameterValueDefinition","parent":"","size":"0x18","members":{"ValueInToy":{"type":"int32_t","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"ValueShowOnUI":{"type":"class FText","offset":"0x8"}},"functions":{}}

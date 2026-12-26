@@ -1,0 +1,1 @@
+{"name":"E_EInterchangeTranslatorType","values":{"Invalid":"0","Assets":"2","Actors":"4","Scenes":"6","EInterchangeTranslatorType_MAX":"7"},"content":"// Object index 18765\n    enum class E_EInterchangeTranslatorType : std::uint8_t\n    {\n        Invalid = 0,\n        Assets = 2,\n        Actors = 4,\n        Scenes = 6,\n        EInterchangeTranslatorType_MAX = 7,\n    };"}

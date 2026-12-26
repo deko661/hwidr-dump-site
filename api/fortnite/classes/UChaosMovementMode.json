@@ -1,0 +1,1 @@
+{"name":"UChaosMovementMode","parent":"UBaseMovementMode","size":"0x80","members":{"pad_69":{"type":"uint8_t","offset":"0x69"},"IgnoredCollisionMode":{"type":"enum class EChaosMoverIgnoredCollisionMode","offset":"0x70"},"pad_71":{"type":"uint8_t","offset":"0x71"}},"functions":{}}

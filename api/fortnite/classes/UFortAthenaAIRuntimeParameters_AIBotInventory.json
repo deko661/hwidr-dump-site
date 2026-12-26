@@ -1,0 +1,1 @@
+{"name":"UFortAthenaAIRuntimeParameters_AIBotInventory","parent":"UFortAthenaAIRuntimeParameters_Inventory","size":"0x68","members":{"pad_61":{"type":"uint8_t","offset":"0x61"},"bGrantPickAxe":{"type":"bool","offset":"0x60"}},"functions":{}}

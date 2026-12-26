@@ -1,0 +1,1 @@
+{"name":"FSproutHousingStreamingLevelFastArray","parent":"FFastArraySerializer","size":"0x60","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"Entries":{"type":"struct TArray<struct FSproutHousingLevelEntry>","offset":"0x48"},"SproutHousing":{"type":"class UFortGameStateComponent_SproutHousing*","offset":"0x58"}},"functions":{}}

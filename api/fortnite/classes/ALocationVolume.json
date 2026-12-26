@@ -1,0 +1,1 @@
+{"name":"ALocationVolume","parent":"AVolume","size":"0x2c0","members":{"pad_2b0":{"type":"uint8_t","offset":"0x2b0"},"DebugColor":{"type":"struct FColor","offset":"0x2b8"},"pad_2bc":{"type":"uint8_t","offset":"0x2bc"}},"functions":{}}

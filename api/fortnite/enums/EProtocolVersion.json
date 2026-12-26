@@ -1,0 +1,1 @@
+{"name":"EProtocolVersion","values":{"Version2024_11_05":"0","Version2025_11_25":"1","EProtocolVersion_MAX":"2","Error":"4"},"content":"// Enum /Script/ModelContextProtocol.EProtocolVersion\nenum class EProtocolVersion : uint8_t\n{\n\tVersion2024_11_05 = 0,\n\tVersion2025_11_25 = 1,\n\tEProtocolVersion_MAX = 2,\n\tError = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"MediaPlayerProbeResult","parent":"","size":"0x28","members":{"Url":{"type":"class FString","offset":"0x0"},"Plugins":{"type":"struct TArray<struct FMediaPlayerPluginPlayability>","offset":"0x10"},"DesiredPlayerName":{"type":"struct FName","offset":"0x20"},"SelectedPlayerName":{"type":"struct FName","offset":"0x24"}},"functions":{}}

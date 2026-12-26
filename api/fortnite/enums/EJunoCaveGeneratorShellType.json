@@ -1,0 +1,1 @@
+{"name":"EJunoCaveGeneratorShellType","values":{"Room":"0","Entrance":"1","FeatureRoom":"2","Disabled":"4","UpOneFloor":"5"},"content":"// Enum /Script/JunoProceduralWorld.EJunoCaveGeneratorShellType\nenum class EJunoCaveGeneratorShellType : uint8_t\n{\n\tRoom = 0,\n\tEntrance = 1,\n\tFeatureRoom = 2,\n\tDisabled = 4,\n\tUpOneFloor = 5,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UPolyEditInsertEdgeActivity","parent":"UInteractiveToolActivity","size":"0x4d0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Settings":{"type":"class UGroupEdgeInsertionProperties*","offset":"0x48"},"ActivityContext":{"type":"class UPolyEditActivityContext*","offset":"0x50"},"pad_58":{"type":"uint8_t","offset":"0x58"}},"functions":{}}

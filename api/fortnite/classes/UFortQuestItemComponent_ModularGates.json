@@ -1,0 +1,1 @@
+{"name":"UFortQuestItemComponent_ModularGates","parent":"UFortQuestItemComponent","size":"0x68","members":{"pad_38":{"type":"uint8_t","offset":"0x38"},"GateBlueprints":{"type":"struct TArray<class UFortModularGateBlueprintObject_Base*>","offset":"0x58"}},"functions":{}}

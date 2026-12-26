@@ -1,0 +1,1 @@
+{"name":"ETestPlayersSetting","values":{"None":"0","Custom":"1","Unrestricted":"2","PlatformPermission":"3"},"content":"// Enum /Script/FortniteGame.ETestPlayersSetting\nenum class ETestPlayersSetting : uint8_t\n{\n\tNone = 0,\n\tCustom = 1,\n\tUnrestricted = 2,\n\tPlatformPermission = 3,\n};"}

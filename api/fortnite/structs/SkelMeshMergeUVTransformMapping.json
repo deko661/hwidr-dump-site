@@ -1,0 +1,1 @@
+{"name":"SkelMeshMergeUVTransformMapping","parent":"","size":"0x10","members":{"UVTransformsPerMesh":{"type":"struct TArray<struct FSkelMeshMergeMeshUVTransforms>","offset":"0x0"}},"functions":{}}

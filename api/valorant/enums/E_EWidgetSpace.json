@@ -1,0 +1,1 @@
+{"name":"E_EWidgetSpace","values":{"World":"0","Screen":"1","EWidgetSpace_MAX":"2"},"content":"// Object index 10840\n    enum class E_EWidgetSpace : std::uint8_t\n    {\n        World = 0,\n        Screen = 1,\n        EWidgetSpace_MAX = 2,\n    };"}

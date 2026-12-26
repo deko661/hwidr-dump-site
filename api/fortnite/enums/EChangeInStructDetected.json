@@ -1,0 +1,1 @@
+{"name":"EChangeInStructDetected","values":{"Dirty":"0","EChangeInStructDetected_MAX":"1","ECharacterColorSwatchType_Skin":"2"},"content":"// Enum /Script/FortniteGame.EChangeInStructDetected\nenum class EChangeInStructDetected : uint8_t\n{\n\tDirty = 0,\n\tEChangeInStructDetected_MAX = 1,\n\tECharacterColorSwatchType_Skin = 2,\n};"}

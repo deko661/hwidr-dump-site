@@ -1,0 +1,1 @@
+{"name":"ESubsonicExecutionScope","values":{"Global":"0","ESubsonicExecutionScope_MAX":"1","Private":"2"},"content":"// Enum /Script/SubsonicCore.ESubsonicExecutionScope\nenum class ESubsonicExecutionScope : uint8_t\n{\n\tGlobal = 0,\n\tESubsonicExecutionScope_MAX = 1,\n\tPrivate = 2,\n};"}

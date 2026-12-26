@@ -1,0 +1,1 @@
+{"name":"FIKRetargetAlignPoleVectorOp","parent":"FIKRetargetOpBase","size":"0x90","members":{"pad_11":{"type":"uint8_t","offset":"0x11"},"Settings":{"type":"struct FIKRetargetAlignPoleVectorOpSettings","offset":"0x18"},"ChainMapping":{"type":"struct FRetargetChainMapping","offset":"0x60"},"pad_80":{"type":"uint8_t","offset":"0x80"}},"functions":{}}

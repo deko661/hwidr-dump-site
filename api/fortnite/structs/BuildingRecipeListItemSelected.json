@@ -1,0 +1,1 @@
+{"name":"BuildingRecipeListItemSelected","parent":"","size":"0x18","members":{"RecipeName":{"type":"struct FName","offset":"0x0"},"BuildSaveId":{"type":"struct FGuid","offset":"0x4"},"bCanCraft":{"type":"bool","offset":"0x14"},"pad_15":{"type":"uint8_t","offset":"0x15"}},"functions":{}}

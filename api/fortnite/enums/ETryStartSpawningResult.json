@@ -1,0 +1,1 @@
+{"name":"ETryStartSpawningResult","values":{"Failure":"0","DelayedUntilPlaylistDataIsReady":"1","None":"2","Others":"3"},"content":"// Enum /Script/FortniteAI.ETryStartSpawningResult\nenum class ETryStartSpawningResult : uint8_t\n{\n\tFailure = 0,\n\tDelayedUntilPlaylistDataIsReady = 1,\n\tNone = 2,\n\tOthers = 3,\n};"}

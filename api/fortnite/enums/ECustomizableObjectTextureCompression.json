@@ -1,0 +1,1 @@
+{"name":"ECustomizableObjectTextureCompression","values":{"None":"0","HighQuality":"1","AllVerticesCulled":"2","EFaceCullStrategy_MAX":"3"},"content":"// Enum /Script/CustomizableObject.ECustomizableObjectTextureCompression\nenum class ECustomizableObjectTextureCompression : uint8_t\n{\n\tNone = 0,\n\tHighQuality = 1,\n\tAllVerticesCulled = 2,\n\tEFaceCullStrategy_MAX = 3,\n};"}

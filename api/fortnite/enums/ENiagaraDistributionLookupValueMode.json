@@ -1,0 +1,1 @@
+{"name":"ENiagaraDistributionLookupValueMode","values":{"Random":"255","ENiagaraDistributionLookupValueMode_MAX":"0","Direct":"256"},"content":"// Enum /Script/Niagara.ENiagaraDistributionLookupValueMode\nenum class ENiagaraDistributionLookupValueMode : uint16_t\n{\n\tRandom = 255,\n\tENiagaraDistributionLookupValueMode_MAX = 0,\n\tDirect = 256,\n};"}

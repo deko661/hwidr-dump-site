@@ -1,0 +1,1 @@
+{"name":"UFortUIGameFeatureAction_RegisterFrontendExperienceFlow","parent":"UFortUIGameFeatureAction","size":"0x68","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"FlowParameters":{"type":"struct FFrontendExperienceFlowParams","offset":"0x28"},"pad_60":{"type":"uint8_t","offset":"0x60"}},"functions":{}}

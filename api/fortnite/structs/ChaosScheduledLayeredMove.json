@@ -1,0 +1,1 @@
+{"name":"ChaosScheduledLayeredMove","parent":"","size":"0x40","members":{"bShouldRollBack":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"ScheduledLayeredMove":{"type":"struct FScheduledLayeredMove","offset":"0x8"}},"functions":{}}

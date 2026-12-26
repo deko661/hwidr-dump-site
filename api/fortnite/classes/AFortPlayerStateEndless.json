@@ -1,0 +1,1 @@
+{"name":"AFortPlayerStateEndless","parent":"AFortPlayerStatePvE","size":"0xf48","members":{"BluGloActivityScore":{"type":"int32_t","offset":"0xf40"},"pad_f44":{"type":"uint8_t","offset":"0xf44"}},"functions":{}}

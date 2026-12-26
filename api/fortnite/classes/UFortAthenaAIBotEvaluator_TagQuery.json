@@ -1,0 +1,1 @@
+{"name":"UFortAthenaAIBotEvaluator_TagQuery","parent":"UFortAthenaAIBotEvaluator","size":"0xf8","members":{"TagQuery":{"type":"struct FGameplayTagQuery","offset":"0xa8"},"CachedAbilitySystemComponent":{"type":"class UAbilitySystemComponent*","offset":"0xf0"}},"functions":{}}

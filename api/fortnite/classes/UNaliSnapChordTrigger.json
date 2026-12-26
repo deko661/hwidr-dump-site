@@ -1,0 +1,1 @@
+{"name":"UNaliSnapChordTrigger","parent":"UInputTriggerChordAction","size":"0x60","members":{"pad_58":{"type":"uint8_t","offset":"0x58"}},"functions":{}}

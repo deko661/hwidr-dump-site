@@ -1,0 +1,1 @@
+{"name":"UAFSet","parent":"","size":"0x24","members":{"Guid":{"type":"struct FUAFSetGuid","offset":"0x0"},"ParentGuid":{"type":"struct FUAFSetGuid","offset":"0x10"},"SetName":{"type":"struct FName","offset":"0x20"}},"functions":{}}

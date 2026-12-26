@@ -1,0 +1,1 @@
+{"name":"UBlueCheeseWidgetBase","parent":"ULTMWidgetBase","size":"0x3e8","members":{"pad_3c3":{"type":"uint8_t","offset":"0x3c3"},"CachedBlueCheeseMutator":{"type":"class AFortAthenaMutator_BlueCheese*","offset":"0x3e0"}},"functions":{}}

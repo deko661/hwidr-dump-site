@@ -1,0 +1,1 @@
+{"name":"FRigVMFunction_MathBoolUnaryOp","parent":"FRigVMFunction_MathBoolBase","size":"0x10","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Value":{"type":"bool","offset":"0x8"},"Result":{"type":"bool","offset":"0x9"},"pad_a":{"type":"uint8_t","offset":"0xa"}},"functions":{}}

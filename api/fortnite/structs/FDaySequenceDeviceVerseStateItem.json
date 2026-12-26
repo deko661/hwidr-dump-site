@@ -1,0 +1,1 @@
+{"name":"FDaySequenceDeviceVerseStateItem","parent":"FFastArraySerializerItem","size":"0x188","members":{"Device":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0xc"},"pad_14":{"type":"uint8_t","offset":"0x14"},"State":{"type":"struct FDaySequenceDeviceVerseState","offset":"0x18"}},"functions":{}}

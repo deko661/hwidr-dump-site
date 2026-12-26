@@ -1,0 +1,1 @@
+{"name":"ElevenLabsDialogueVoiceSegment","parent":"","size":"0x50","members":{"Voice":{"type":"struct FElevenLabsVoice","offset":"0x0"},"StartTime":{"type":"double","offset":"0x38"},"EndTime":{"type":"double","offset":"0x40"},"DialogueInputIndex":{"type":"int32_t","offset":"0x48"},"pad_4c":{"type":"uint8_t","offset":"0x4c"}},"functions":{}}

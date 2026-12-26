@@ -1,0 +1,1 @@
+{"name":"ENiagaraScriptGroup","values":{"Particle":"0","System":"1","ENiagaraScriptGroup_MAX":"2","Invalid":"4"},"content":"// Enum /Script/Niagara.ENiagaraScriptGroup\nenum class ENiagaraScriptGroup : uint8_t\n{\n\tParticle = 0,\n\tSystem = 1,\n\tENiagaraScriptGroup_MAX = 2,\n\tInvalid = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UFortGamepadInputOptions","parent":"UFortInputOptions","size":"0x520","members":{"pad_500":{"type":"uint8_t","offset":"0x500"}},"functions":{}}

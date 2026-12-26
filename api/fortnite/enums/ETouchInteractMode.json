@@ -1,0 +1,1 @@
+{"name":"ETouchInteractMode","values":{"Off":"0","Buttons":"1","Default":"2","ETournamentDisplayType_MAX":"3"},"content":"// Enum /Script/FortniteGame.ETouchInteractMode\nenum class ETouchInteractMode : uint8_t\n{\n\tOff = 0,\n\tButtons = 1,\n\tDefault = 2,\n\tETournamentDisplayType_MAX = 3,\n};"}

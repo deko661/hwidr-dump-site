@@ -1,0 +1,1 @@
+{"name":"UEmoteWheelPickerScreen","parent":"UCommonActivatableWidget","size":"0x4d8","members":{"pad_49c":{"type":"uint8_t","offset":"0x49c"},"GameplayTags":{"type":"struct FGameplayTagContainer","offset":"0x4b0"},"pad_4d0":{"type":"uint8_t","offset":"0x4d0"}},"functions":{}}

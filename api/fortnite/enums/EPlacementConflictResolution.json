@@ -1,0 +1,1 @@
+{"name":"EPlacementConflictResolution","values":{"Cancel":"0","EPlacementConflictResolution_MAX":"1","Free":"2"},"content":"// Enum /Script/FortniteGame.EPlacementConflictResolution\nenum class EPlacementConflictResolution : uint8_t\n{\n\tCancel = 0,\n\tEPlacementConflictResolution_MAX = 1,\n\tFree = 2,\n};"}

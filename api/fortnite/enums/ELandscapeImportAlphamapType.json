@@ -1,0 +1,1 @@
+{"name":"ELandscapeImportAlphamapType","values":{"Additive":"0","ELandscapeImportAlphamapType_MAX":"1","Linear":"2"},"content":"// Enum /Script/Landscape.ELandscapeImportAlphamapType\nenum class ELandscapeImportAlphamapType : uint8_t\n{\n\tAdditive = 0,\n\tELandscapeImportAlphamapType_MAX = 1,\n\tLinear = 2,\n};"}

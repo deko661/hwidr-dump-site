@@ -1,0 +1,1 @@
+{"name":"UFortAthenaTrackableAIObjectComponent","parent":"UActorComponent","size":"0xf8","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"GameplayTags":{"type":"struct FGameplayTagContainer","offset":"0xc8"},"pad_e8":{"type":"uint8_t","offset":"0xe8"},"CustomRegistrationClass":{"type":"class UObject*","offset":"0xf0"}},"functions":{}}

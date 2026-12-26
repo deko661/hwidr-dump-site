@@ -1,0 +1,1 @@
+{"name":"EChatCompletionHarmCategory","values":{"Harassment":"0","SexuallyExplicit":"1","CivicIntegrity":"2","None":"4","Low":"5"},"content":"// Enum /Script/ChatCompletion.EChatCompletionHarmCategory\nenum class EChatCompletionHarmCategory : uint8_t\n{\n\tHarassment = 0,\n\tSexuallyExplicit = 1,\n\tCivicIntegrity = 2,\n\tNone = 4,\n\tLow = 5,\n};"}

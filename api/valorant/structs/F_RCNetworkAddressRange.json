@@ -1,0 +1,1 @@
+{"name":"F_RCNetworkAddressRange","parent":"","size":"0x8","members":{"LowerBound":{"type":"std::uint8_t","offset":"0x0"},"UpperBound":{"type":"std::uint8_t","offset":"0x4"}},"functions":{}}

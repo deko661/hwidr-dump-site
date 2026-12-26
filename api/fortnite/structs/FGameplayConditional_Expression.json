@@ -1,0 +1,1 @@
+{"name":"FGameplayConditional_Expression","parent":"FGameplayConditionalBase","size":"0x30","members":{"ExpressionType":{"type":"enum class EConditionalExpressionType","offset":"0x18"},"pad_19":{"type":"uint8_t","offset":"0x19"},"Conditionals":{"type":"struct TArray<struct FInstancedStruct>","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EBrightCalmEndMatchResult","values":{"Unknown":"0","Loss":"1","Other":"2","Empty":"3"},"content":"// Enum /Script/BrightCalmRuntime.EBrightCalmEndMatchResult\nenum class EBrightCalmEndMatchResult : uint8_t\n{\n\tUnknown = 0,\n\tLoss = 1,\n\tOther = 2,\n\tEmpty = 3,\n};"}

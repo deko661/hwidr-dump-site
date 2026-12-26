@@ -1,0 +1,1 @@
+{"name":"F_SprayLevelHandleLoadOptions","parent":"","size":"0x2","members":{"bLoadInventoryModel":{"type":"std::uint8_t","offset":"0x0"},"bLoadSprayActor":{"type":"std::uint8_t","offset":"0x1"}},"functions":{}}

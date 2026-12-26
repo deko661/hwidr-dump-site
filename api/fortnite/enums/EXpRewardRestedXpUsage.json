@@ -1,0 +1,1 @@
+{"name":"EXpRewardRestedXpUsage","values":{"NoRestedXp":"0","FixedRestedXp":"1","Hide":"2","ShowAll":"3"},"content":"// Enum /Script/FortniteDynamicXpTypes.EXpRewardRestedXpUsage\nenum class EXpRewardRestedXpUsage : uint8_t\n{\n\tNoRestedXp = 0,\n\tFixedRestedXp = 1,\n\tHide = 2,\n\tShowAll = 3,\n};"}

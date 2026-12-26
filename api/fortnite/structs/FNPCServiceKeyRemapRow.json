@@ -1,0 +1,1 @@
+{"name":"FNPCServiceKeyRemapRow","parent":"FTableRowBase","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"NPC":{"type":"struct FGameplayTag","offset":"0x8"},"KeyNameOriginal":{"type":"struct FName","offset":"0xc"},"KeyNameRemapped":{"type":"struct FName","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

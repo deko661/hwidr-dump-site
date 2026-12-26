@@ -1,0 +1,1 @@
+{"name":"TraceControlChannelsDesc","parent":"","size":"0x40","members":{"Channels":{"type":"struct TArray<class FString>","offset":"0x0"},"IDs":{"type":"struct TArray<uint32_t>","offset":"0x10"},"Descriptions":{"type":"struct TArray<class FString>","offset":"0x20"},"ReadOnlyIds":{"type":"struct TArray<uint32_t>","offset":"0x30"}},"functions":{}}

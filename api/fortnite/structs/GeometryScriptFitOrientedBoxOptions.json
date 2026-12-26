@@ -1,0 +1,1 @@
+{"name":"GeometryScriptFitOrientedBoxOptions","parent":"","size":"0x10","members":{"MinBoxDimension":{"type":"double","offset":"0x0"},"FitMethod":{"type":"enum class FGeometryScriptFitOrientedBoxMethod","offset":"0x8"},"pad_9":{"type":"uint8_t","offset":"0x9"}},"functions":{}}

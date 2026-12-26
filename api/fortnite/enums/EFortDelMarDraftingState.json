@@ -1,0 +1,1 @@
+{"name":"EFortDelMarDraftingState","values":{"NotActive":"0","GainingSpeed":"1","LosingSpeed":"2","None":"4","Failed":"5"},"content":"// Enum /Script/FortDelMarVehicle.EFortDelMarDraftingState\nenum class EFortDelMarDraftingState : uint8_t\n{\n\tNotActive = 0,\n\tGainingSpeed = 1,\n\tLosingSpeed = 2,\n\tNone = 4,\n\tFailed = 5,\n};"}

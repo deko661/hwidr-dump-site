@@ -1,0 +1,1 @@
+{"name":"FRigUnit_HierarchyGetJointDriveData","parent":"FRigUnit_PhysicsBase","size":"0xf0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PhysicsJointComponentKey":{"type":"struct FRigComponentKey","offset":"0x8"},"pad_14":{"type":"uint8_t","offset":"0x14"},"DriveData":{"type":"struct FRigPhysicsDriveData","offset":"0x18"}},"functions":{}}

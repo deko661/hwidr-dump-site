@@ -1,0 +1,1 @@
+{"name":"UFortPartyMember","parent":"UPartyMember","size":"0x19e8","members":{"pad_92":{"type":"uint8_t","offset":"0x92"},"MemberRepData":{"type":"struct FFortPartyMemberRepData","offset":"0x130"},"pad_19d0":{"type":"uint8_t","offset":"0x19d0"}},"functions":{}}

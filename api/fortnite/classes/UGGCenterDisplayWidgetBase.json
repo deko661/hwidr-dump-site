@@ -1,0 +1,1 @@
+{"name":"UGGCenterDisplayWidgetBase","parent":"UGGWidgetBase","size":"0x418","members":{"NumberOfSlotsFlankingLocalPlayer":{"type":"int32_t","offset":"0x3f0"},"pad_3f4":{"type":"uint8_t","offset":"0x3f4"},"CenterDisplayEntries":{"type":"struct TArray<struct FGGCenterDisplayEntry>","offset":"0x3f8"},"pad_408":{"type":"uint8_t","offset":"0x408"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FFortSettingDiscreteOptions_Enum","parent":"FFortSettingDiscreteOptions","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"EnumClass":{"type":"class UEnum*","offset":"0x20"},"DefaultValue":{"type":"uint8_t","offset":"0x28"},"DiscreteOptions":{"type":"uint8_t>","offset":"0x38"}},"functions":{}}

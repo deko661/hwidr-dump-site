@@ -1,0 +1,1 @@
+{"name":"IKRetargetBlendToSourceBodyChainSettings","parent":"","size":"0x18","members":{"TargetChainName":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"BlendToSource":{"type":"double","offset":"0x8"},"RotationAlpha":{"type":"double","offset":"0x10"}},"functions":{}}

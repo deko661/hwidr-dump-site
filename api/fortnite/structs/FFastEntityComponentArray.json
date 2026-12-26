@@ -1,0 +1,1 @@
+{"name":"FFastEntityComponentArray","parent":"FFastArraySerializer","size":"0x58","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"Components":{"type":"struct TArray<struct FFastEntityComponentArrayItem>","offset":"0x48"}},"functions":{}}

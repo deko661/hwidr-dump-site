@@ -1,0 +1,1 @@
+{"name":"AthenaWinnerInfo","parent":"","size":"0x20","members":{"BigNameWinnerName":{"type":"class FString","offset":"0x0"},"WinnerNames":{"type":"struct TArray<class FString>","offset":"0x10"}},"functions":{}}

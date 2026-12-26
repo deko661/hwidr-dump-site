@@ -1,0 +1,1 @@
+{"name":"FJunoWorldConditionCheckPersistentValue","parent":"FWorldConditionCommonBase","size":"0x20","members":{"pad_e":{"type":"uint8_t","offset":"0xe"},"PersistentValueName":{"type":"struct FName","offset":"0x10"},"CheckValue":{"type":"int32_t","offset":"0x14"},"CheckOperator":{"type":"uint8_t","offset":"0x18"},"pad_19":{"type":"uint8_t","offset":"0x19"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FortQuestScheduleDisplayDataBundleEntry","parent":"","size":"0x10","members":{"Bundle":{"type":"struct FPrimaryAssetId","offset":"0x0"},"UnlockType":{"type":"enum class EChallengeScheduleUnlockType","offset":"0x8"},"pad_9":{"type":"uint8_t","offset":"0x9"},"UnlockValue":{"type":"int32_t","offset":"0xc"}},"functions":{}}

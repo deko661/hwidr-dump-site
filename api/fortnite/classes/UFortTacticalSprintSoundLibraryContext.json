@@ -1,0 +1,1 @@
+{"name":"UFortTacticalSprintSoundLibraryContext","parent":"UFortSoundLibraryContext","size":"0xc8","members":{"pad_b9":{"type":"uint8_t","offset":"0xb9"},"StartEnergyPercentage":{"type":"float","offset":"0xc0"},"EnergyFireThreshold":{"type":"float","offset":"0xc4"}},"functions":{}}

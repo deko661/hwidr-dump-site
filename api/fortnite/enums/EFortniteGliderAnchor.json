@@ -1,0 +1,1 @@
+{"name":"EFortniteGliderAnchor","values":{"PropFK":"0","EFortniteGliderAnchor_MAX":"1","Text":"2"},"content":"// Enum /Script/FNRetargetOps.EFortniteGliderAnchor\nenum class EFortniteGliderAnchor : uint8_t\n{\n\tPropFK = 0,\n\tEFortniteGliderAnchor_MAX = 1,\n\tText = 2,\n};"}

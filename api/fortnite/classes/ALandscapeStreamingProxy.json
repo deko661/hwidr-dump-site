@@ -1,0 +1,1 @@
+{"name":"ALandscapeStreamingProxy","parent":"ALandscapeProxy","size":"0x6c0","members":{"pad_688":{"type":"uint8_t","offset":"0x688"},"LandscapeActorRef":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x690"},"OverriddenSharedProperties":{"type":"struct TSet<uint8_t>","offset":"0x6b0"}},"functions":{}}

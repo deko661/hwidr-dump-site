@@ -1,0 +1,1 @@
+{"name":"UBeanCharState_Jostle","parent":"UBeanCharStateBase","size":"0x1f8","members":{"SeparationForce":{"type":"struct FVector","offset":"0x198"},"pad_1b0":{"type":"uint8_t","offset":"0x1b0"}},"functions":{}}

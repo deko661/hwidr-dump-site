@@ -1,0 +1,1 @@
+{"name":"AFortFrontendLevelScriptActor","parent":"AFortLevelScriptActor","size":"0x2d0","members":{"pad_289":{"type":"uint8_t","offset":"0x289"},"CommanderPreviewPedestalActor":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x290"},"HeroLoadoutPreviewPedestalActor":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x2b0"}},"functions":{}}

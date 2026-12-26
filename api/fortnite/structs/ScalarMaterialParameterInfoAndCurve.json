@@ -1,0 +1,1 @@
+{"name":"ScalarMaterialParameterInfoAndCurve","parent":"","size":"0xe0","members":{"ParameterInfo":{"type":"struct FMaterialParameterInfo","offset":"0x0"},"pad_c":{"type":"uint8_t","offset":"0xc"},"ParameterCurve":{"type":"struct FMovieSceneFloatChannel","offset":"0x10"}},"functions":{}}

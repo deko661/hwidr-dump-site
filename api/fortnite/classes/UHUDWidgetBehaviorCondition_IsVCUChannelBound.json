@@ -1,0 +1,1 @@
+{"name":"UHUDWidgetBehaviorCondition_IsVCUChannelBound","parent":"UHUDWidgetBehaviorConditionBase","size":"0x88","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"ChannelTag":{"type":"struct FGameplayTagContainer","offset":"0x68"}},"functions":{}}

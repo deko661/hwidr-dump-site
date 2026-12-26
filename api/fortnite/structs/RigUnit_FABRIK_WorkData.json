@@ -1,0 +1,1 @@
+{"name":"RigUnit_FABRIK_WorkData","parent":"","size":"0x38","members":{"Chain":{"type":"struct TArray<struct FABRIKChainLink>","offset":"0x0"},"CachedItems":{"type":"struct TArray<struct FCachedRigElement>","offset":"0x10"},"CachedEffector":{"type":"struct FCachedRigElement","offset":"0x20"}},"functions":{}}

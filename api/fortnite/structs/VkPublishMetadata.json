@@ -1,0 +1,1 @@
+{"name":"VkPublishMetadata","parent":"","size":"0x48","members":{"PublisherAccountId":{"type":"class FString","offset":"0x0"},"PublisherName":{"type":"class FString","offset":"0x10"},"AddedTime":{"type":"struct FDateTime","offset":"0x20"},"SystemComment":{"type":"class FString","offset":"0x28"},"UserComment":{"type":"class FString","offset":"0x38"}},"functions":{}}

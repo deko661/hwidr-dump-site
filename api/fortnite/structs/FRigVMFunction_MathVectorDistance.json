@@ -1,0 +1,1 @@
+{"name":"FRigVMFunction_MathVectorDistance","parent":"FRigVMFunction_MathVectorBase","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"A":{"type":"struct FVector","offset":"0x8"},"B":{"type":"struct FVector","offset":"0x20"},"Result":{"type":"float","offset":"0x38"},"pad_3c":{"type":"uint8_t","offset":"0x3c"}},"functions":{}}

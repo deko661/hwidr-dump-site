@@ -1,0 +1,1 @@
+{"name":"EBrightCalmRunLockState","values":{"Idle":"0","SwappingToKeepLockedRun":"1","EBrightCalmRunLockState_MAX":"2","OnGround":"4"},"content":"// Enum /Script/BrightCalmPersistenceFrontend.EBrightCalmRunLockState\nenum class EBrightCalmRunLockState : uint8_t\n{\n\tIdle = 0,\n\tSwappingToKeepLockedRun = 1,\n\tEBrightCalmRunLockState_MAX = 2,\n\tOnGround = 4,\n};"}

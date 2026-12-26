@@ -1,0 +1,1 @@
+{"name":"StatManagerPeriodRecord","parent":"","size":"0x10","members":{"StatRecords":{"type":"struct TArray<struct FStatRecord>","offset":"0x0"}},"functions":{}}

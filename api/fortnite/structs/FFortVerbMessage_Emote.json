@@ -1,0 +1,1 @@
+{"name":"FFortVerbMessage_Emote","parent":"FVerbMessage","size":"0xf0","members":{"pad_60":{"type":"uint8_t","offset":"0x60"},"Emote":{"type":"struct FSubjectTagsPair","offset":"0x80"},"Target":{"type":"struct FSubjectTagsPair","offset":"0xb8"}},"functions":{}}

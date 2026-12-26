@@ -1,0 +1,1 @@
+{"name":"E_ESplineCoordinateSpace","values":{"Local":"0","World":"1","ESplineCoordinateSpace_MAX":"2"},"content":"// Object index 11281\n    enum class E_ESplineCoordinateSpace : std::uint8_t\n    {\n        Local = 0,\n        World = 1,\n        ESplineCoordinateSpace_MAX = 2,\n    };"}

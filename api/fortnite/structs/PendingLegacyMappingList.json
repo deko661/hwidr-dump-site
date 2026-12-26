@@ -1,0 +1,1 @@
+{"name":"PendingLegacyMappingList","parent":"","size":"0x10","members":{"PendingMappings":{"type":"struct TArray<struct FFortPendingLegacyMapping>","offset":"0x0"}},"functions":{}}

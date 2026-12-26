@@ -1,0 +1,1 @@
+{"name":"EInterchangeNodeUserInterfaceContext","values":{"None":"0","EInterchangeNodeUserInterfaceContext_MAX":"1","Success":"2"},"content":"// Enum /Script/InterchangeCore.EInterchangeNodeUserInterfaceContext\nenum class EInterchangeNodeUserInterfaceContext : uint8_t\n{\n\tNone = 0,\n\tEInterchangeNodeUserInterfaceContext_MAX = 1,\n\tSuccess = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"NavWidgetSettingContainer","parent":"","size":"0x48","members":{"CameraTags":{"type":"struct FGameplayTagContainer","offset":"0x0"},"WidgetSettings":{"type":"struct FNavWidgetSettings","offset":"0x20"}},"functions":{}}

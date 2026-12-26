@@ -1,0 +1,1 @@
+{"name":"EMusicTimeDiscontinuityType","values":{"Loop":"0","EMusicTimeDiscontinuityType_MAX":"1","BarBeat":"2"},"content":"// Enum /Script/HarmonixMetasound.EMusicTimeDiscontinuityType\nenum class EMusicTimeDiscontinuityType : uint8_t\n{\n\tLoop = 0,\n\tEMusicTimeDiscontinuityType_MAX = 1,\n\tBarBeat = 2,\n};"}

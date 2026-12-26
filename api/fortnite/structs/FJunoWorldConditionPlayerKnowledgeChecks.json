@@ -1,0 +1,1 @@
+{"name":"FJunoWorldConditionPlayerKnowledgeChecks","parent":"FWorldConditionCommonBase","size":"0x28","members":{"pad_e":{"type":"uint8_t","offset":"0xe"},"PlayerControllerRef":{"type":"struct FWorldConditionContextDataRef","offset":"0x10"},"RecipeUnlockTypes":{"type":"struct TArray<struct FInstancedStruct>","offset":"0x18"}},"functions":{}}

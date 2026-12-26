@@ -1,0 +1,1 @@
+{"name":"MusicLoopConfiguration","parent":"","size":"0x14","members":{"Enabled":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"RegionStart":{"type":"struct FMusicTimestamp","offset":"0x4"},"RegionEnd":{"type":"struct FMusicTimestamp","offset":"0xc"}},"functions":{}}

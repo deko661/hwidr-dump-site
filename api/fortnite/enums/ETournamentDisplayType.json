@@ -1,0 +1,1 @@
+{"name":"ETournamentDisplayType","values":{"Default":"0","ETournamentDisplayType_MAX":"1","Insert":"2"},"content":"// Enum /Script/FortniteGame.ETournamentDisplayType\nenum class ETournamentDisplayType : uint8_t\n{\n\tDefault = 0,\n\tETournamentDisplayType_MAX = 1,\n\tInsert = 2,\n};"}

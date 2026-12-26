@@ -1,0 +1,1 @@
+{"name":"EJunoMissionUpdateFilterType","values":{"Started":"2","Any":"1","EJunoMissionUpdateState_MAX":"3"},"content":"// Enum /Script/JunoMissionBaseRuntime.EJunoMissionUpdateFilterType\nenum class EJunoMissionUpdateFilterType : uint8_t\n{\n\tStarted = 0,\n\tAny = 1,\n\tStarted = 2,\n\tEJunoMissionUpdateState_MAX = 3,\n};"}

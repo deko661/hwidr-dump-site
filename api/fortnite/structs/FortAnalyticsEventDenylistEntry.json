@@ -1,0 +1,1 @@
+{"name":"FortAnalyticsEventDenylistEntry","parent":"","size":"0x20","members":{"Type":{"type":"enum class EFortAnalyticsEventDenylistPlaylistKey","offset":"0x0"},"PlaylistKey":{"type":"struct FName","offset":"0x4"},"EventName":{"type":"class FString","offset":"0x8"},"Probability":{"type":"double","offset":"0x18"}},"functions":{}}

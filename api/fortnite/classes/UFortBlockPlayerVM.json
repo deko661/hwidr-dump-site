@@ -1,0 +1,1 @@
+{"name":"UFortBlockPlayerVM","parent":"UMVVMViewModelBase","size":"0xb8","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"DisplayName":{"type":"class FString","offset":"0x98"},"User":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0xa8"},"bIsMarkedForBlock":{"type":"bool","offset":"0xb0"},"pad_b1":{"type":"uint8_t","offset":"0xb1"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UDelMarDebugTrackEntry","parent":"UUserWidget","size":"0x320","members":{"pad_2f0":{"type":"uint8_t","offset":"0x2f0"},"TrackNameText":{"type":"class UCommonTextBlock*","offset":"0x310"},"LevelDataAsset":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x318"}},"functions":{}}

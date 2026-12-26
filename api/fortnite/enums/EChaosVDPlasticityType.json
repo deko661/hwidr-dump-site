@@ -1,0 +1,1 @@
+{"name":"EChaosVDPlasticityType","values":{"Free":"0","Grow":"1","Invalid":"2","NarrowPhase":"3"},"content":"// Enum /Script/ChaosVDRuntime.EChaosVDPlasticityType\nenum class EChaosVDPlasticityType : uint8_t\n{\n\tFree = 0,\n\tGrow = 1,\n\tInvalid = 2,\n\tNarrowPhase = 3,\n};"}

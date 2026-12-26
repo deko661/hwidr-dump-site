@@ -1,0 +1,1 @@
+{"name":"AthenaHUDGamePhaseChangingVM_RankedData","parent":"","size":"0x20","members":{"RankedProgressKey":{"type":"class FString","offset":"0x0"},"RankedTier":{"type":"int32_t","offset":"0x10"},"RankedPosition":{"type":"int32_t","offset":"0x14"},"RankedPercent":{"type":"float","offset":"0x18"},"pad_1c":{"type":"uint8_t","offset":"0x1c"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"OctArmsNoClimbGroupsByMapEntry","parent":"","size":"0x28","members":{"Map":{"type":"class FString","offset":"0x0"},"Playlist":{"type":"struct FName","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"},"Groups":{"type":"struct TArray<struct FName>","offset":"0x18"}},"functions":{}}

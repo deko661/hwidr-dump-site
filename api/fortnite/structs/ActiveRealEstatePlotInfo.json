@@ -1,0 +1,1 @@
+{"name":"ActiveRealEstatePlotInfo","parent":"","size":"0x20","members":{"Plot":{"type":"class UFortCreativeRealEstatePlotItemDefinition*","offset":"0x0"},"Position":{"type":"struct FVector","offset":"0x8"}},"functions":{}}

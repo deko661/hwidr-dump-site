@@ -1,0 +1,1 @@
+{"name":"FortVehicleModScriptData","parent":"","size":"0x38","members":{"DataKey":{"type":"struct FGameplayTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"FloatData":{"type":"struct FScalableFloat","offset":"0x8"},"TagData":{"type":"struct FGameplayTag","offset":"0x30"},"NameData":{"type":"struct FName","offset":"0x34"}},"functions":{}}

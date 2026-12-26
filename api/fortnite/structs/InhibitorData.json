@@ -1,0 +1,1 @@
+{"name":"InhibitorData","parent":"","size":"0x30","members":{"Inhibitor":{"type":"class AActor*","offset":"0x0"},"LastModifiedDate":{"type":"struct FDateTime","offset":"0x8"},"VolumeScaledExtent":{"type":"struct FVector","offset":"0x10"},"bIsVolumeInhibitor":{"type":"bool","offset":"0x28"},"pad_29":{"type":"uint8_t","offset":"0x29"}},"functions":{}}

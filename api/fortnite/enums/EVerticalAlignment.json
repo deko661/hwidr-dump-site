@@ -1,0 +1,1 @@
+{"name":"EVerticalAlignment","values":{"VAlign_Fill":"0","VAlign_Center":"1","VAlign_MAX":"2"},"content":"// Enum /Script/SlateCore.EVerticalAlignment\nenum class EVerticalAlignment : uint8_t\n{\n\tVAlign_Fill = 0,\n\tVAlign_Center = 1,\n\tVAlign_MAX = 2,\n};"}

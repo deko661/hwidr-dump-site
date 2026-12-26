@@ -1,0 +1,1 @@
+{"name":"FAnimNode_SaveCachedPose","parent":"FAnimNode_Base","size":"0x70","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Pose":{"type":"struct FPoseLink","offset":"0x10"},"CachePoseName":{"type":"struct FName","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"}},"functions":{}}

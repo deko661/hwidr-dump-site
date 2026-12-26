@@ -1,0 +1,1 @@
+{"name":"EFMPeripheralInputMode","values":{"None":"3","Drums":"1","Everyone":"2"},"content":"// Enum /Script/FMCoreRuntime.EFMPeripheralInputMode\nenum class EFMPeripheralInputMode : uint8_t\n{\n\tNone = 0,\n\tDrums = 1,\n\tEveryone = 2,\n\tNone = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ECubeSurfingState","values":{"Grounded":"0","Boosting":"1","None":"2","Invalid":"4","Premium":"5"},"content":"// Enum /Script/CubeSurfingRuntime.ECubeSurfingState\nenum class ECubeSurfingState : uint8_t\n{\n\tGrounded = 0,\n\tBoosting = 1,\n\tNone = 2,\n\tInvalid = 4,\n\tPremium = 5,\n};"}

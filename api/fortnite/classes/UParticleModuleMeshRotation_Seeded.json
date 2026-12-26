@@ -1,0 +1,1 @@
+{"name":"UParticleModuleMeshRotation_Seeded","parent":"UParticleModuleMeshRotation","size":"0xb0","members":{"pad_91":{"type":"uint8_t","offset":"0x91"},"RandomSeedInfo":{"type":"struct FParticleRandomSeedInfo","offset":"0x98"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"CreateComponentParams","parent":"","size":"0x28","members":{"HostActor":{"type":"class AActor*","offset":"0x0"},"ComponentClass":{"type":"class UObject*","offset":"0x8"},"BaseName":{"type":"class FString","offset":"0x10"},"bSetAsRoot":{"type":"bool","offset":"0x20"},"bTransact":{"type":"bool","offset":"0x21"},"pad_22":{"type":"uint8_t","offset":"0x22"}},"functions":{}}

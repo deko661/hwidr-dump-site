@@ -1,0 +1,1 @@
+{"name":"EJunoWorldCondition_AIWorldSettingsExpectedValue","values":{"Any":"0","Off":"1","LootTier":"2","ENPCRewardType_MAX":"3"},"content":"// Enum /Script/JunoGameNative.EJunoWorldCondition_AIWorldSettingsExpectedValue\nenum class EJunoWorldCondition_AIWorldSettingsExpectedValue : uint8_t\n{\n\tAny = 0,\n\tOff = 1,\n\tLootTier = 2,\n\tENPCRewardType_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"NCPool","parent":"","size":"0x10","members":{"FreeElements":{"type":"struct TArray<struct FNCPoolElement>","offset":"0x0"}},"functions":{}}

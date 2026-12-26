@@ -1,0 +1,1 @@
+{"name":"ECustomizedToolMenuVisibility","values":{"None":"0","Hidden":"1","DoNotPaint":"2","EFontFacesLoadingPaintPolicy_MAX":"3"},"content":"// Enum /Script/Slate.ECustomizedToolMenuVisibility\nenum class ECustomizedToolMenuVisibility : uint8_t\n{\n\tNone = 0,\n\tHidden = 1,\n\tDoNotPaint = 2,\n\tEFontFacesLoadingPaintPolicy_MAX = 3,\n};"}

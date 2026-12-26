@@ -1,0 +1,1 @@
+{"name":"UJunoPlayspacePersistenceFeatureHelper","parent":"UObject","size":"0x60","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PersistenceFeatureDataClass":{"type":"class UObject*","offset":"0x28"},"PersistenceFeatureData":{"type":"struct TScriptInterface<class UObject>","offset":"0x30"},"pad_40":{"type":"uint8_t","offset":"0x40"}},"functions":{}}

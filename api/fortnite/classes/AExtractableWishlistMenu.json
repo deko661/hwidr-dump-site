@@ -1,0 +1,1 @@
+{"name":"AExtractableWishlistMenu","parent":"AImGuiDebugMenuBase","size":"0x470","members":{"pad_2a0":{"type":"uint8_t","offset":"0x2a0"},"FakeProvider":{"type":"class UFakeExtractableWishlistProvider*","offset":"0x440"},"pad_448":{"type":"uint8_t","offset":"0x448"}},"functions":{}}

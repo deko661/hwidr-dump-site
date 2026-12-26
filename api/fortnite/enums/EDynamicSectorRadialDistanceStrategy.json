@@ -1,0 +1,1 @@
+{"name":"EDynamicSectorRadialDistanceStrategy","values":{"Center":"0","ClosestActor":"1","Translucent":"2","Dithering":"3"},"content":"// Enum /Script/AudioClustersRuntime.EDynamicSectorRadialDistanceStrategy\nenum class EDynamicSectorRadialDistanceStrategy : uint8_t\n{\n\tCenter = 0,\n\tClosestActor = 1,\n\tTranslucent = 2,\n\tDithering = 3,\n};"}

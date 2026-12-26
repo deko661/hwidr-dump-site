@@ -1,0 +1,1 @@
+{"name":"RetargetStretchChainSettings","parent":"","size":"0x18","members":{"TargetChainName":{"type":"struct FName","offset":"0x0"},"bEnabled":{"type":"bool","offset":"0x4"},"pad_5":{"type":"uint8_t","offset":"0x5"},"MatchSourceLength":{"type":"double","offset":"0x8"},"ScaleChainLength":{"type":"double","offset":"0x10"}},"functions":{}}

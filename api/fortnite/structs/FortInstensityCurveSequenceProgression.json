@@ -1,0 +1,1 @@
+{"name":"FortInstensityCurveSequenceProgression","parent":"","size":"0x18","members":{"CurveSequence":{"type":"class UFortIntensityCurveSequence*","offset":"0x0"},"SelectionWeight":{"type":"struct FCurveTableRowHandle","offset":"0x8"}},"functions":{}}

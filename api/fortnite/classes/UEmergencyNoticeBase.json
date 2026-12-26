@@ -1,0 +1,1 @@
+{"name":"UEmergencyNoticeBase","parent":"UCommonUserWidget","size":"0x358","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"Border_TestBG":{"type":"class UBorder*","offset":"0x330"},"bFilterByPlaylists":{"type":"bool","offset":"0x338"},"pad_339":{"type":"uint8_t","offset":"0x339"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FortCompetitiveInfoVMFakeData","parent":"","size":"0x18","members":{"RankedProgresses":{"type":"class UFortRankedProgressesVM*","offset":"0x0"},"GameModeSummaries":{"type":"class UFortGameModeSummariesVM*","offset":"0x8"},"PlayerCareer":{"type":"class UFortPlayerCareerSummaryVM*","offset":"0x10"}},"functions":{}}

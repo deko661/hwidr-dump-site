@@ -1,0 +1,1 @@
+{"name":"CosmeticVariantClass","parent":"","size":"0x30","members":{"Variant":{"type":"class UFortCosmeticVariant*","offset":"0x0"},"ChannelVM":{"type":"class UFortVariantChannelVM*","offset":"0x8"},"Widget":{"type":"uint8_t","offset":"0x10"}},"functions":{}}

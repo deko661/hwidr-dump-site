@@ -1,0 +1,1 @@
+{"name":"USeasonPassTrackVM","parent":"USeasonPassElementBaseVM","size":"0x158","members":{"Rewards":{"type":"struct TArray<class USeasonPassRewardVM*>","offset":"0x140"},"RewardsNeededForUnlock":{"type":"int32_t","offset":"0x150"},"pad_154":{"type":"uint8_t","offset":"0x154"}},"functions":{}}

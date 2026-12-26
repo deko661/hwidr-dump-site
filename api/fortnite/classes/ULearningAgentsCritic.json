@@ -1,0 +1,1 @@
+{"name":"ULearningAgentsCritic","parent":"ULearningAgentsManagerListener","size":"0x238","members":{"Interactor":{"type":"class ULearningAgentsInteractor*","offset":"0x48"},"Policy":{"type":"class ULearningAgentsPolicy*","offset":"0x50"},"CriticNetwork":{"type":"class ULearningAgentsNeuralNetwork*","offset":"0x58"},"pad_60":{"type":"uint8_t","offset":"0x60"}},"functions":{}}

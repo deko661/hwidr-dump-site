@@ -1,0 +1,1 @@
+{"name":"JunoLivingWorldModifierAreaData","parent":"","size":"0x48","members":{"Tags":{"type":"struct FGameplayTagContainer","offset":"0x0"},"InflationRadius":{"type":"struct FScalableFloat","offset":"0x20"}},"functions":{}}

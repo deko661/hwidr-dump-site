@@ -1,0 +1,1 @@
+{"name":"EJamDeckControlType","values":{"Edit":"0","Join":"1","EJamDeckControlType_MAX":"2","PlayerCanStartJamDeck":"4"},"content":"// Enum /Script/FMJamDecksRuntime.EJamDeckControlType\nenum class EJamDeckControlType : uint8_t\n{\n\tEdit = 0,\n\tJoin = 1,\n\tEJamDeckControlType_MAX = 2,\n\tPlayerCanStartJamDeck = 4,\n};"}

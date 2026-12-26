@@ -1,0 +1,1 @@
+{"name":"EAVLatencyMode","values":{"UltraLowLatency":"0","Default":"1","NewestWins":"2","ClosestWins":"3"},"content":"// Enum /Script/AVCodecsCore.EAVLatencyMode\nenum class EAVLatencyMode : uint8_t\n{\n\tUltraLowLatency = 0,\n\tDefault = 1,\n\tNewestWins = 2,\n\tClosestWins = 3,\n};"}

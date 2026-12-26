@@ -1,0 +1,1 @@
+{"name":"EAspectRatioComparison","values":{"LessThan":"0","LessThanOrEqualTo":"1","EAspectRatioComparison_MAX":"2","None":"4"},"content":"// Enum /Script/FortniteGame.EAspectRatioComparison\nenum class EAspectRatioComparison : uint8_t\n{\n\tLessThan = 0,\n\tLessThanOrEqualTo = 1,\n\tEAspectRatioComparison_MAX = 2,\n\tNone = 4,\n};"}

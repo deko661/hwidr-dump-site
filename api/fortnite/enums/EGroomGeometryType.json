@@ -1,0 +1,1 @@
+{"name":"EGroomGeometryType","values":{"Strands":"0","Meshes":"1","Imported":"2","Rigged":"3"},"content":"// Enum /Script/HairStrandsCore.EGroomGeometryType\nenum class EGroomGeometryType : uint8_t\n{\n\tStrands = 0,\n\tMeshes = 1,\n\tImported = 2,\n\tRigged = 3,\n};"}

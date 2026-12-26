@@ -1,0 +1,1 @@
+{"name":"EFixTinyGeoMergeType","values":{"MergeGeometry":"0","EFixTinyGeoMergeType_MAX":"1","LargestNeighbor":"2"},"content":"// Enum /Script/FractureEngine.EFixTinyGeoMergeType\nenum class EFixTinyGeoMergeType : uint8_t\n{\n\tMergeGeometry = 0,\n\tEFixTinyGeoMergeType_MAX = 1,\n\tLargestNeighbor = 2,\n};"}

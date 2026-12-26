@@ -1,0 +1,1 @@
+{"name":"FortDisplayModifier","parent":"","size":"0x28","members":{"Label":{"type":"class FText","offset":"0x0"},"Value":{"type":"class FText","offset":"0x10"},"DisplayType":{"type":"enum class EFortStatValueDisplayType","offset":"0x20"},"BuffState":{"type":"enum class EFortBuffState","offset":"0x21"},"pad_22":{"type":"uint8_t","offset":"0x22"}},"functions":{}}

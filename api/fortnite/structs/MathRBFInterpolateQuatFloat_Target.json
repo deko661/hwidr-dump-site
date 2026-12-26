@@ -1,0 +1,1 @@
+{"name":"MathRBFInterpolateQuatFloat_Target","parent":"","size":"0x30","members":{"Target":{"type":"struct FQuat","offset":"0x0"},"Value":{"type":"float","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"}},"functions":{}}

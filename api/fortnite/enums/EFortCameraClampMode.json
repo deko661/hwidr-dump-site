@@ -1,0 +1,1 @@
+{"name":"EFortCameraClampMode","values":{"PlayerRelative":"0","WorldRelative":"1","Off":"2","Anything":"3"},"content":"// Enum /Script/FortniteGame.EFortCameraClampMode\nenum class EFortCameraClampMode : uint8_t\n{\n\tPlayerRelative = 0,\n\tWorldRelative = 1,\n\tOff = 2,\n\tAnything = 3,\n};"}

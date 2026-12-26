@@ -1,0 +1,1 @@
+{"name":"EWidgetGeometryMode","values":{"Plane":"0","EWidgetGeometryMode_MAX":"1","World":"2"},"content":"// Enum /Script/UMG.EWidgetGeometryMode\nenum class EWidgetGeometryMode : uint8_t\n{\n\tPlane = 0,\n\tEWidgetGeometryMode_MAX = 1,\n\tWorld = 2,\n};"}

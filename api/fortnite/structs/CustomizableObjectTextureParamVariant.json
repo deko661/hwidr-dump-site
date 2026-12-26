@@ -1,0 +1,1 @@
+{"name":"CustomizableObjectTextureParamVariant","parent":"","size":"0x10","members":{"Parameters":{"type":"struct TArray<struct FCustomizableObjectTextureValue>","offset":"0x0"}},"functions":{}}

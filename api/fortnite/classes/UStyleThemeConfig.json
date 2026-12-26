@@ -1,0 +1,1 @@
+{"name":"UStyleThemeConfig","parent":"UDataAsset","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Entries":{"type":"struct TArray<struct FStyleThemeConfigEntry>","offset":"0x28"}},"functions":{}}

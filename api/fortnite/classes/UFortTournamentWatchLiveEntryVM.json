@@ -1,0 +1,1 @@
+{"name":"UFortTournamentWatchLiveEntryVM","parent":"UFortTournamentBaseEntryVM","size":"0xd8","members":{"TimeSinceGameStart":{"type":"class FText","offset":"0xc0"},"pad_d0":{"type":"uint8_t","offset":"0xd0"}},"functions":{}}

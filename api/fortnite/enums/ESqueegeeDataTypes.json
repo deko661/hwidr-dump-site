@@ -1,0 +1,1 @@
+{"name":"ESqueegeeDataTypes","values":{"GameActivity":"0","ESqueegeeDataTypes_MAX":"1","SubscriptionManagementScreen":"2"},"content":"// Enum /Script/FortniteUI.ESqueegeeDataTypes\nenum class ESqueegeeDataTypes : uint8_t\n{\n\tGameActivity = 0,\n\tESqueegeeDataTypes_MAX = 1,\n\tSubscriptionManagementScreen = 2,\n};"}

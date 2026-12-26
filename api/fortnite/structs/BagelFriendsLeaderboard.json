@@ -1,0 +1,1 @@
+{"name":"BagelFriendsLeaderboard","parent":"","size":"0x20","members":{"Name":{"type":"class FString","offset":"0x0"},"LeaderBoard":{"type":"struct TArray<struct FBagelLeaderboardEntry>","offset":"0x10"}},"functions":{}}

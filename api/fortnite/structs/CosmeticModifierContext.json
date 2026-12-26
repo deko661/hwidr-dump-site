@@ -1,0 +1,1 @@
+{"name":"CosmeticModifierContext","parent":"","size":"0x18","members":{"CosmeticTargetActor":{"type":"class AActor*","offset":"0x0"},"TriggerTargetActor":{"type":"class AActor*","offset":"0x8"},"ModifierProvider":{"type":"class UObject*","offset":"0x10"}},"functions":{}}

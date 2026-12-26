@@ -1,0 +1,1 @@
+{"name":"FRigVMFunction_MathQuaternionScale","parent":"FRigVMFunction_MathQuaternionBase","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Value":{"type":"struct FQuat","offset":"0x10"},"Scale":{"type":"float","offset":"0x30"},"pad_34":{"type":"uint8_t","offset":"0x34"}},"functions":{}}

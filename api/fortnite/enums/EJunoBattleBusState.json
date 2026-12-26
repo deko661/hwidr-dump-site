@@ -1,0 +1,1 @@
+{"name":"EJunoBattleBusState","values":{"PickDestination":"0","BusRouteInProgress":"1","Discovered":"2","PlayerPlaced":"3"},"content":"// Enum /Script/JunoBattleBusRuntime.EJunoBattleBusState\nenum class EJunoBattleBusState : uint8_t\n{\n\tPickDestination = 0,\n\tBusRouteInProgress = 1,\n\tDiscovered = 2,\n\tPlayerPlaced = 3,\n};"}

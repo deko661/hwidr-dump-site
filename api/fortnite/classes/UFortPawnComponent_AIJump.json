@@ -1,0 +1,1 @@
+{"name":"UFortPawnComponent_AIJump","parent":"UFortPawnComponent","size":"0x118","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"UpAction":{"type":"enum class EGeneratedJumpVerticalLinkAction","offset":"0x112"},"DownAction":{"type":"enum class EGeneratedJumpVerticalLinkAction","offset":"0x113"},"pad_114":{"type":"uint8_t","offset":"0x114"}},"functions":{}}

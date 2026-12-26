@@ -1,0 +1,1 @@
+{"name":"EYieldReason","values":{"PlayerLoggedIn":"0","PlayerCanceledLogin":"1","ControllerDisconnect":"2","Number":"4","MinusInf":"5"},"content":"// Enum /Script/FortniteUI.EYieldReason\nenum class EYieldReason : uint8_t\n{\n\tPlayerLoggedIn = 0,\n\tPlayerCanceledLogin = 1,\n\tControllerDisconnect = 2,\n\tNumber = 4,\n\tMinusInf = 5,\n};"}

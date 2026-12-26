@@ -1,0 +1,1 @@
+{"name":"FortEvent_RegisterDamageNumbersWidgetClass","parent":"","size":"0x10","members":{"WidgetClass":{"type":"class UCommonUserWidget_DamageNumbers*","offset":"0x0"},"PoolSize":{"type":"uint8_t","offset":"0x8"},"pad_9":{"type":"uint8_t","offset":"0x9"}},"functions":{}}

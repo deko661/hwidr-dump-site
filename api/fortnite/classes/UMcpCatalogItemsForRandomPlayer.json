@@ -1,0 +1,1 @@
+{"name":"UMcpCatalogItemsForRandomPlayer","parent":"UObject","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Percentage":{"type":"uint32_t","offset":"0x28"},"pad_2c":{"type":"uint8_t","offset":"0x2c"},"Salt":{"type":"class FString","offset":"0x30"},"CatalogItems":{"type":"struct TArray<class FString>","offset":"0x40"}},"functions":{}}

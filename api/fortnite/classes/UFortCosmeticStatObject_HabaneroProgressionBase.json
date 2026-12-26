@@ -1,0 +1,1 @@
+{"name":"UFortCosmeticStatObject_HabaneroProgressionBase","parent":"UFortCosmeticStatObject","size":"0x78","members":{"bForceHighestRank":{"type":"bool","offset":"0x48"},"pad_49":{"type":"uint8_t","offset":"0x49"}},"functions":{}}

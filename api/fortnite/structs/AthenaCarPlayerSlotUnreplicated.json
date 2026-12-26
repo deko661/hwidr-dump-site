@@ -1,0 +1,1 @@
+{"name":"AthenaCarPlayerSlotUnreplicated","parent":"","size":"0x10","members":{"Input":{"type":"class UInputComponent*","offset":"0x0"},"InputContextPriority":{"type":"int32_t","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"}},"functions":{}}

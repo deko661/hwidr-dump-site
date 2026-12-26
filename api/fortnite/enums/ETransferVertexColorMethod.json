@@ -1,0 +1,1 @@
+{"name":"ETransferVertexColorMethod","values":{"ClosestPointOnSurface":"0","ETransferVertexColorMethod_MAX":"1","FastIterative":"2"},"content":"// Enum /Script/GeometryScriptingCore.ETransferVertexColorMethod\nenum class ETransferVertexColorMethod : uint8_t\n{\n\tClosestPointOnSurface = 0,\n\tETransferVertexColorMethod_MAX = 1,\n\tFastIterative = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ECustomGameVoiceChannel","values":{"Squad":"0","WholeServer":"1","Default":"2","ECustomLootSelection_MAX":"3"},"content":"// Enum /Script/FortniteGame.ECustomGameVoiceChannel\nenum class ECustomGameVoiceChannel : uint8_t\n{\n\tSquad = 0,\n\tWholeServer = 1,\n\tDefault = 2,\n\tECustomLootSelection_MAX = 3,\n};"}

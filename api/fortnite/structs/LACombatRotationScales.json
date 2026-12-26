@@ -1,0 +1,1 @@
+{"name":"LACombatRotationScales","parent":"","size":"0x10","members":{"PitchActionScale":{"type":"float","offset":"0x0"},"PitchActionBias":{"type":"float","offset":"0x4"},"YawActionScale":{"type":"float","offset":"0x8"},"YawActionBias":{"type":"float","offset":"0xc"}},"functions":{}}

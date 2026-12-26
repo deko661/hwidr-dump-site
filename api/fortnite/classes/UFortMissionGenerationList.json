@@ -1,0 +1,1 @@
+{"name":"UFortMissionGenerationList","parent":"UPrimaryDataAsset","size":"0x80","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"GameplayContextRequirements":{"type":"struct FGameplayTagQuery","offset":"0x28"},"PerDifficultyMissionGenerationInfos":{"type":"struct TArray<struct FPerDifficultyMissionGenerationInfo>","offset":"0x70"}},"functions":{}}

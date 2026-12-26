@@ -1,0 +1,1 @@
+{"name":"UFastLandingOtherModesPanelViewModel","parent":"UMVVMViewModelBase","size":"0xb0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Providers":{"type":"struct TArray<class UFortDiscoverProviderViewModel*>","offset":"0x98"},"OtherModesProvider":{"type":"class UFortDiscoverProviderViewModel*","offset":"0xa8"}},"functions":{}}

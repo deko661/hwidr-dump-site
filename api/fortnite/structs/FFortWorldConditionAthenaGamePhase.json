@@ -1,0 +1,1 @@
+{"name":"FFortWorldConditionAthenaGamePhase","parent":"FWorldConditionCommonBase","size":"0x18","members":{"pad_e":{"type":"uint8_t","offset":"0xe"},"PhaseStep":{"type":"enum class EAthenaGamePhaseStep","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"},"SafeZonePhase":{"type":"int32_t","offset":"0x14"}},"functions":{}}

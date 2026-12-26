@@ -1,0 +1,1 @@
+{"name":"UJunoLandscapeVisualModifierComponent","parent":"USceneComponent","size":"0x270","members":{"pad_19e":{"type":"uint8_t","offset":"0x19e"},"DirtPlane":{"type":"class UStaticMeshComponent*","offset":"0x258"},"VisualModifierType":{"type":"enum class EJunoLandscapeVisualModifierType","offset":"0x260"},"pad_261":{"type":"uint8_t","offset":"0x261"}},"functions":{}}

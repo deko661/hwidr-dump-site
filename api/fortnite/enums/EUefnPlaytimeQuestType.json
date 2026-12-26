@@ -1,0 +1,1 @@
+{"name":"EUefnPlaytimeQuestType","values":{"Other":"0","LevelUp":"1","None":"2","EUnableToUnloadReason_MAX":"3"},"content":"// Enum /Script/FortniteGame.EUefnPlaytimeQuestType\nenum class EUefnPlaytimeQuestType : uint8_t\n{\n\tOther = 0,\n\tLevelUp = 1,\n\tNone = 2,\n\tEUnableToUnloadReason_MAX = 3,\n};"}

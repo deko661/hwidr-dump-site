@@ -1,0 +1,1 @@
+{"name":"JunoFogOfWarSaveData","parent":"","size":"0x20","members":{"TileDatas":{"type":"struct TArray<struct FJunoFogOfWar>","offset":"0x0"},"TileDataMap":{"type":"uint8_t>","offset":"0x10"}},"functions":{}}

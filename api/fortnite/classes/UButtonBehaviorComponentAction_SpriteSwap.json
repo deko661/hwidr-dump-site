@@ -1,0 +1,1 @@
+{"name":"UButtonBehaviorComponentAction_SpriteSwap","parent":"UButtonBehaviorComponentActionBase","size":"0x48","members":{"pad_39":{"type":"uint8_t","offset":"0x39"},"Sprite":{"type":"class UPaperSprite*","offset":"0x40"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EBridgedEntityCategory","values":{"Unknown":"0","ReplicatedBridge":"1","EBridgedEntityCategory_MAX":"2","AxisAligned":"4"},"content":"// Enum /Script/NaliSnap.EBridgedEntityCategory\nenum class EBridgedEntityCategory : uint8_t\n{\n\tUnknown = 0,\n\tReplicatedBridge = 1,\n\tEBridgedEntityCategory_MAX = 2,\n\tAxisAligned = 4,\n};"}

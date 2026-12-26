@@ -1,0 +1,1 @@
+{"name":"ENiagaraEmitterImportance","values":{"Critical":"0","Low":"1","Complete":"2","ENiagaraEmitterInactiveResponse_MAX":"3"},"content":"// Enum /Script/Niagara.ENiagaraEmitterImportance\nenum class ENiagaraEmitterImportance : uint8_t\n{\n\tCritical = 0,\n\tLow = 1,\n\tComplete = 2,\n\tENiagaraEmitterInactiveResponse_MAX = 3,\n};"}

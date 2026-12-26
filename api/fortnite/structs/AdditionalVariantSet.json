@@ -1,0 +1,1 @@
+{"name":"AdditionalVariantSet","parent":"","size":"0x10","members":{"VariantsToApply":{"type":"struct TArray<struct FCosmeticVariantInfo>","offset":"0x0"}},"functions":{}}

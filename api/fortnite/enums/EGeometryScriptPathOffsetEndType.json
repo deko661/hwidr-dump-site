@@ -1,0 +1,1 @@
+{"name":"EGeometryScriptPathOffsetEndType","values":{"Butt":"0","Round":"1","Computed":"2","EGeometryScriptPerVertexNormalSource_MAX":"3"},"content":"// Enum /Script/GeometryScriptingCore.EGeometryScriptPathOffsetEndType\nenum class EGeometryScriptPathOffsetEndType : uint8_t\n{\n\tButt = 0,\n\tRound = 1,\n\tComputed = 2,\n\tEGeometryScriptPerVertexNormalSource_MAX = 3,\n};"}

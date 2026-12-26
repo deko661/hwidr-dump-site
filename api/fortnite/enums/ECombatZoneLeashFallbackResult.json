@@ -1,0 +1,1 @@
+{"name":"ECombatZoneLeashFallbackResult","values":{"Pass":"0","ECombatZoneLeashFallbackResult_MAX":"1","Binary":"2"},"content":"// Enum /Script/CombatZonesRuntime.ECombatZoneLeashFallbackResult\nenum class ECombatZoneLeashFallbackResult : uint8_t\n{\n\tPass = 0,\n\tECombatZoneLeashFallbackResult_MAX = 1,\n\tBinary = 2,\n};"}

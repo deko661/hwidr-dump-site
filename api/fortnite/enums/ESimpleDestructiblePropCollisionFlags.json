@@ -1,0 +1,1 @@
+{"name":"ESimpleDestructiblePropCollisionFlags","values":{"Disabled":"0","ServerEnabled":"1","ESimpleDestructiblePropCollisionFlags_MAX":"2"},"content":"// Enum /Script/FortniteGame.ESimpleDestructiblePropCollisionFlags\nenum class ESimpleDestructiblePropCollisionFlags : uint8_t\n{\n\tDisabled = 0,\n\tServerEnabled = 1,\n\tESimpleDestructiblePropCollisionFlags_MAX = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"E_EAresGameObjectSearchType","values":{"DontFindGameObjects":"0","FindGameObjects":"1","EAresGameObjectSearchType_MAX":"2"},"content":"// Object index 18305\n    enum class E_EAresGameObjectSearchType : std::uint8_t\n    {\n        DontFindGameObjects = 0,\n        FindGameObjects = 1,\n        EAresGameObjectSearchType_MAX = 2,\n    };"}

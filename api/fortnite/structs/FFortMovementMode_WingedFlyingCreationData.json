@@ -1,0 +1,1 @@
+{"name":"FFortMovementMode_WingedFlyingCreationData","parent":"FFortMovementMode_FlyingCreationData","size":"0x38","members":{"FlyingEnergy":{"type":"float","offset":"0x30"},"bConsumeExtraLeapEnergy":{"type":"bool","offset":"0x34"},"pad_35":{"type":"uint8_t","offset":"0x35"}},"functions":{}}

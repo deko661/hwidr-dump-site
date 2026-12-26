@@ -1,0 +1,1 @@
+{"name":"EFNRedwoodOratorFeeling","values":{"Neutral":"0","Happy":"1","Scared":"2","Ok":"4","InitError":"5"},"content":"// Enum /Script/FNRedwoodRuntime.EFNRedwoodOratorFeeling\nenum class EFNRedwoodOratorFeeling : uint8_t\n{\n\tNeutral = 0,\n\tHappy = 1,\n\tScared = 2,\n\tOk = 4,\n\tInitError = 5,\n};"}

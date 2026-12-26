@@ -1,0 +1,1 @@
+{"name":"UFortMinigameEventParams","parent":"UFortMissionEventParams","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Minigame":{"type":"class AFortMinigame*","offset":"0x28"},"PlayerState":{"type":"class APlayerState*","offset":"0x30"}},"functions":{}}

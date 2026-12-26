@@ -1,0 +1,1 @@
+{"name":"LastLocationGatherInfo","parent":"","size":"0x38","members":{"Connection":{"type":"class UNetConnection*","offset":"0x0"},"LastLocation":{"type":"struct FVector","offset":"0x8"},"LastOutOfRangeLocationCheck":{"type":"struct FVector","offset":"0x20"}},"functions":{}}

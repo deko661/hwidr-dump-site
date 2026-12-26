@@ -1,0 +1,1 @@
+{"name":"ERoleProgressIncrementType","values":{"Single":"0","GainedXP":"1","ERoleProgressIncrementType_MAX":"2","PickDestination":"4"},"content":"// Enum /Script/JunoPlayerRoles.ERoleProgressIncrementType\nenum class ERoleProgressIncrementType : uint8_t\n{\n\tSingle = 0,\n\tGainedXP = 1,\n\tERoleProgressIncrementType_MAX = 2,\n\tPickDestination = 4,\n};"}

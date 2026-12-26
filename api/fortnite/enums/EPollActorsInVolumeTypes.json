@@ -1,0 +1,1 @@
+{"name":"EPollActorsInVolumeTypes","values":{"DesignerPlacedOnly":"0","All":"1","NeverLocked":"2","AlwaysLocked":"3"},"content":"// Enum /Script/FortniteGame.EPollActorsInVolumeTypes\nenum class EPollActorsInVolumeTypes : uint8_t\n{\n\tDesignerPlacedOnly = 0,\n\tAll = 1,\n\tNeverLocked = 2,\n\tAlwaysLocked = 3,\n};"}

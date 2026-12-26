@@ -1,0 +1,1 @@
+{"name":"E_EGoldStarCategory","values":{"Category0":"0","Category1":"1","EGoldStarCategory_MAX":"2"},"content":"// Object index 18098\n    enum class E_EGoldStarCategory : std::uint8_t\n    {\n        Category0 = 0,\n        Category1 = 1,\n        EGoldStarCategory_MAX = 2,\n    };"}

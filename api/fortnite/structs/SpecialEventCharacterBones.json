@@ -1,0 +1,1 @@
+{"name":"SpecialEventCharacterBones","parent":"","size":"0x10","members":{"BonesToScale":{"type":"struct TArray<struct FSpecialEventBoneInfo>","offset":"0x0"}},"functions":{}}

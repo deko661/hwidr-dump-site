@@ -1,0 +1,1 @@
+{"name":"UFortUIGameFeatureAction_AddProductWidgetAlias","parent":"UFortUIGameFeatureAction","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ProductWidgetAliases":{"type":"uint8_t>","offset":"0x28"},"bIsMobileOnly":{"type":"bool","offset":"0x38"},"pad_39":{"type":"uint8_t","offset":"0x39"}},"functions":{}}

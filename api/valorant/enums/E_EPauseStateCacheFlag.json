@@ -1,0 +1,1 @@
+{"name":"E_EPauseStateCacheFlag","values":{"NotSet":"0","Cleared":"1","RestorePlay":"2","RestorePause":"3","EPauseStateCacheFlag_MAX":"4"},"content":"// Object index 18254\n    enum class E_EPauseStateCacheFlag : std::uint8_t\n    {\n        NotSet = 0,\n        Cleared = 1,\n        RestorePlay = 2,\n        RestorePause = 3,\n        EPauseStateCacheFlag_MAX = 4,\n    };"}

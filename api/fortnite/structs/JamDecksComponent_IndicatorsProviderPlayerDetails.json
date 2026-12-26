@@ -1,0 +1,1 @@
+{"name":"JamDecksComponent_IndicatorsProviderPlayerDetails","parent":"","size":"0x28","members":{"player":{"type":"class APlayerController*","offset":"0x0"},"IndicatorsInUse":{"type":"struct TArray<class UJamDeckIndicatorBase*>","offset":"0x8"},"pad_18":{"type":"uint8_t","offset":"0x18"}},"functions":{}}

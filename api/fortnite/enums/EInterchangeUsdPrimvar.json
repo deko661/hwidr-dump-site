@@ -1,0 +1,1 @@
+{"name":"EInterchangeUsdPrimvar","values":{"Standard":"0","All":"1","None":"2","MAX":"3"},"content":"// Enum /Script/InterchangeCommon.EInterchangeUsdPrimvar\nenum class EInterchangeUsdPrimvar : uint8_t\n{\n\tStandard = 0,\n\tAll = 1,\n\tNone = 2,\n\tMAX = 3,\n};"}

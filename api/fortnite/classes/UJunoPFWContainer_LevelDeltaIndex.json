@@ -1,0 +1,1 @@
+{"name":"UJunoPFWContainer_LevelDeltaIndex","parent":"UJunoBasePFWContainer","size":"0x168","members":{"pad_100":{"type":"uint8_t","offset":"0x100"}},"functions":{}}

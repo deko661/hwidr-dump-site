@@ -1,0 +1,1 @@
+{"name":"UAthenaPostMatchPanel_MatchRecap","parent":"UAthenaPostMatchPanel","size":"0x600","members":{"pad_5eb":{"type":"uint8_t","offset":"0x5eb"},"XPRecap":{"type":"class UFortMatchXPRecap*","offset":"0x5f8"}},"functions":{}}

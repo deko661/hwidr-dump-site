@@ -1,0 +1,1 @@
+{"name":"UFortTutorialQuestVisibilityWrapper","parent":"UFortBangWrapper_NUI","size":"0x368","members":{"QuestItemDefinition":{"type":"class UFortQuestItemDefinition*","offset":"0x348"},"QuestObjectiveStat":{"type":"struct FDataTableRowHandle","offset":"0x350"},"pad_360":{"type":"uint8_t","offset":"0x360"}},"functions":{}}

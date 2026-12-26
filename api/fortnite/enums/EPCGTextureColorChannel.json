@@ -1,0 +1,1 @@
+{"name":"EPCGTextureColorChannel","values":{"Red":"0","Blue":"1","EPCGTextureColorChannel_MAX":"2","NotAttached":"4"},"content":"// Enum /Script/PCG.EPCGTextureColorChannel\nenum class EPCGTextureColorChannel : uint8_t\n{\n\tRed = 0,\n\tBlue = 1,\n\tEPCGTextureColorChannel_MAX = 2,\n\tNotAttached = 4,\n};"}

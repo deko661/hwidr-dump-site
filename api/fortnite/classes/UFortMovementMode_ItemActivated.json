@@ -1,0 +1,1 @@
+{"name":"UFortMovementMode_ItemActivated","parent":"UFortMovementMode_BaseExtLogic","size":"0x270","members":{"pad_20c":{"type":"uint8_t","offset":"0x20c"},"HF_DurabilityCostPerSecond":{"type":"struct FScalableFloat","offset":"0x248"}},"functions":{}}

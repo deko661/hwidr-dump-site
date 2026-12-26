@@ -1,0 +1,1 @@
+{"name":"EStructuralFloorPosition","values":{"Top":"0","EStructuralFloorPosition_MAX":"1","Stable":"2"},"content":"// Enum /Script/FortniteGame.EStructuralFloorPosition\nenum class EStructuralFloorPosition : uint8_t\n{\n\tTop = 0,\n\tEStructuralFloorPosition_MAX = 1,\n\tStable = 2,\n};"}

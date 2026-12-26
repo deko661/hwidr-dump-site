@@ -1,0 +1,1 @@
+{"name":"UFortCosmeticMaterialVariant","parent":"UFortCosmeticVariantBackedByArray","size":"0xa0","members":{"pad_79":{"type":"uint8_t","offset":"0x79"},"MaterialOptions":{"type":"struct TArray<struct FMaterialVariantDef>","offset":"0x80"},"MaterialsToAlterForAllVariantMaterialParams":{"type":"struct TArray<struct TSoftObjectPtr<class UObject>>","offset":"0x90"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EBacchusHUDStateType","values":{"DoNothing":"0","Show":"1","EBacchusHUDStateType_MAX":"2"},"content":"// Enum /Script/FortniteGame.EBacchusHUDStateType\nenum class EBacchusHUDStateType : uint8_t\n{\n\tDoNothing = 0,\n\tShow = 1,\n\tEBacchusHUDStateType_MAX = 2,\n};"}

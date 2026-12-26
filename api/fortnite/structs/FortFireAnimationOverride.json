@@ -1,0 +1,1 @@
+{"name":"FortFireAnimationOverride","parent":"","size":"0x10","members":{"CharacterFireMontage":{"type":"class UAnimMontage*","offset":"0x0"},"WeaponFireMontage":{"type":"class UAnimMontage*","offset":"0x8"}},"functions":{}}

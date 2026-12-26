@@ -1,0 +1,1 @@
+{"name":"DelMarFinalRacePositionEntry","parent":"","size":"0x10","members":{"PlayerState":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x0"},"RunTime":{"type":"double","offset":"0x8"}},"functions":{}}

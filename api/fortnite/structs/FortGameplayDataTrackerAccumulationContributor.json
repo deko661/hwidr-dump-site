@@ -1,0 +1,1 @@
+{"name":"FortGameplayDataTrackerAccumulationContributor","parent":"","size":"0x38","members":{"EventTag":{"type":"struct FGameplayTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"EventValueMultiplier":{"type":"struct FScalableFloat","offset":"0x8"},"CurrentValue":{"type":"float","offset":"0x30"},"pad_34":{"type":"uint8_t","offset":"0x34"}},"functions":{}}

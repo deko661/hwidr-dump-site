@@ -1,0 +1,1 @@
+{"name":"EDirection","values":{"Left":"0","Up":"1","Front":"2","EDirection_MAX":"3","LOD0Only":"4","LOD1AndHigher":"5","ELodUpdateOption_MAX":"6"},"content":"// Enum /Script/RigLogicModule.EDirection\nenum class EDirection : uint8_t\n{\n\tLeft = 0,\n\tUp = 1,\n\tFront = 2,\n\tEDirection_MAX = 3,\n\tLOD0Only = 4,\n\tLOD1AndHigher = 5,\n\tELodUpdateOption_MAX = 6,\n};"}

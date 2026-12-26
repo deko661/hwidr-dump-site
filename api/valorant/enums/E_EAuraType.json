@@ -1,0 +1,1 @@
+{"name":"E_EAuraType","values":{"None":"0","SoupAura":"1","PremierAura":"2","ShineyAura":"3","EAuraType_MAX":"4"},"content":"// Object index 17921\n    enum class E_EAuraType : std::uint8_t\n    {\n        None = 0,\n        SoupAura = 1,\n        PremierAura = 2,\n        ShineyAura = 3,\n        EAuraType_MAX = 4,\n    };"}

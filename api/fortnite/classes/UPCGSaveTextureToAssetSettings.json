@@ -1,0 +1,1 @@
+{"name":"UPCGSaveTextureToAssetSettings","parent":"UPCGSettings","size":"0xd8","members":{"pad_a4":{"type":"uint8_t","offset":"0xa4"},"ExporterParams":{"type":"struct FPCGAssetExporterParameters","offset":"0xa8"}},"functions":{}}

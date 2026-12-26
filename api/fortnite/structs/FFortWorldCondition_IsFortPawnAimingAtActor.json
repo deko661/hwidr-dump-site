@@ -1,0 +1,1 @@
+{"name":"FFortWorldCondition_IsFortPawnAimingAtActor","parent":"FWorldConditionFortPawnBase","size":"0x48","members":{"AimedAtActorRef":{"type":"struct FWorldConditionContextDataRef","offset":"0x18"},"MinimumDuration":{"type":"struct FScalableFloat","offset":"0x20"}},"functions":{}}

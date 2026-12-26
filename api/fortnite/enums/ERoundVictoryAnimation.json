@@ -1,0 +1,1 @@
+{"name":"ERoundVictoryAnimation","values":{"Default":"0","ERoundVictoryAnimation_MAX":"1","None":"2"},"content":"// Enum /Script/FortniteGame.ERoundVictoryAnimation\nenum class ERoundVictoryAnimation : uint8_t\n{\n\tDefault = 0,\n\tERoundVictoryAnimation_MAX = 1,\n\tNone = 2,\n};"}

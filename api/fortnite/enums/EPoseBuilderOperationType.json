@@ -1,0 +1,1 @@
+{"name":"EPoseBuilderOperationType","values":{"Distance":"0","Reference":"1","EPoseBuilderOperationType_MAX":"2","XYZ":"4"},"content":"// Enum /Script/PoseBuilder.EPoseBuilderOperationType\nenum class EPoseBuilderOperationType : uint8_t\n{\n\tDistance = 0,\n\tReference = 1,\n\tEPoseBuilderOperationType_MAX = 2,\n\tXYZ = 4,\n};"}

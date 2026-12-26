@@ -1,0 +1,1 @@
+{"name":"EEditModeDuplicatePlacement","values":{"BesideSource":"0","EEditModeDuplicatePlacement_MAX":"1","Contextual3D":"2"},"content":"// Enum /Script/NaliSnap.EEditModeDuplicatePlacement\nenum class EEditModeDuplicatePlacement : uint8_t\n{\n\tBesideSource = 0,\n\tEEditModeDuplicatePlacement_MAX = 1,\n\tContextual3D = 2,\n};"}

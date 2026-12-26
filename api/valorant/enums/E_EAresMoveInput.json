@@ -1,0 +1,1 @@
+{"name":"E_EAresMoveInput","values":{"AlternateMovement":"0","Crouch":"1","Count":"2","Invalid":"254","EAresMoveInput_MAX":"255"},"content":"// Object index 17835\n    enum class E_EAresMoveInput : std::uint8_t\n    {\n        AlternateMovement = 0,\n        Crouch = 1,\n        Count = 2,\n        Invalid = 254,\n        EAresMoveInput_MAX = 255,\n    };"}

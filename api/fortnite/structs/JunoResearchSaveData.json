@@ -1,0 +1,1 @@
+{"name":"JunoResearchSaveData","parent":"","size":"0x18","members":{"SavedResearchTag":{"type":"struct FGameplayTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"SavedResearchChunks":{"type":"struct TArray<struct FInstancedStruct>","offset":"0x8"}},"functions":{}}

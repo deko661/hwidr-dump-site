@@ -1,0 +1,1 @@
+{"name":"SceneCaptureModeDetails","parent":"","size":"0x68","members":{"Mode":{"type":"struct FSceneCaptureMode","offset":"0x0"},"Description":{"type":"class FString","offset":"0x38"},"SubModes":{"type":"struct TArray<struct FSceneCaptureSubMode>","offset":"0x48"},"DefaultSubMode":{"type":"class FString","offset":"0x58"}},"functions":{}}

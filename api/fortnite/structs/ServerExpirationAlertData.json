@@ -1,0 +1,1 @@
+{"name":"ServerExpirationAlertData","parent":"","size":"0x28","members":{"SecondsRemainingStart":{"type":"int32_t","offset":"0x0"},"SecondsVisible":{"type":"int32_t","offset":"0x4"},"ShowCountdown":{"type":"bool","offset":"0x8"},"pad_9":{"type":"uint8_t","offset":"0x9"},"Notification":{"type":"class UFortUINotification*","offset":"0x20"}},"functions":{}}

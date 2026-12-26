@@ -1,0 +1,1 @@
+{"name":"FortBotDigestedHealingItemsSpec","parent":"","size":"0x58","members":{"TagQuery":{"type":"struct FGameplayTagQuery","offset":"0x0"},"HealthItemsList":{"type":"struct FFortBotDigestedHealingItemsList","offset":"0x48"}},"functions":{}}

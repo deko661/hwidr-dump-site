@@ -1,0 +1,1 @@
+{"name":"EVisibilityGraphEdgeFlags","values":{"None":"0","Visible":"1","EVisibilityGraphEdgeFlags_MAX":"2","Lull":"5"},"content":"// Enum /Script/VisibilityGraphRuntime.EVisibilityGraphEdgeFlags\nenum class EVisibilityGraphEdgeFlags : uint8_t\n{\n\tNone = 0,\n\tVisible = 1,\n\tEVisibilityGraphEdgeFlags_MAX = 2,\n\tLull = 5,\n};"}

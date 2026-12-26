@@ -1,0 +1,1 @@
+{"name":"VehicleCosmeticsCustomizableObjectTextureInfo","parent":"","size":"0x28","members":{"ParameterName":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"ParameterValue":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x8"}},"functions":{}}

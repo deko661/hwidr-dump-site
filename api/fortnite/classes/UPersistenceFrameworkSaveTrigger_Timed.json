@@ -1,0 +1,1 @@
+{"name":"UPersistenceFrameworkSaveTrigger_Timed","parent":"UPersistenceFrameworkSaveTrigger","size":"0xb0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SecondsBetweenTicks":{"type":"float","offset":"0xa0"},"RemainingSeconds":{"type":"float","offset":"0xa4"},"pad_a8":{"type":"uint8_t","offset":"0xa8"}},"functions":{}}

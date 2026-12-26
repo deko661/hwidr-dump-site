@@ -1,0 +1,1 @@
+{"name":"UControlRigShapeLibraryLink","parent":"UNameSpacedUserData","size":"0xb8","members":{"pad_38":{"type":"uint8_t","offset":"0x38"},"ShapeLibrary":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x80"},"ShapeNames":{"type":"struct TArray<struct FName>","offset":"0xa0"},"ShapeLibraryCached":{"type":"class UControlRigShapeLibrary*","offset":"0xb0"}},"functions":{}}

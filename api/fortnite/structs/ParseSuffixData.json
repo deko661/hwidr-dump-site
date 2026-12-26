@@ -1,0 +1,1 @@
+{"name":"ParseSuffixData","parent":"","size":"0x20","members":{"RankStr":{"type":"class FString","offset":"0x0"},"InfixStrs":{"type":"struct TArray<struct FPlaylistStringData>","offset":"0x10"}},"functions":{}}

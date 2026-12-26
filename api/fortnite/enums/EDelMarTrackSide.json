@@ -1,0 +1,1 @@
+{"name":"EDelMarTrackSide","values":{"Neither":"0","Right":"1","EDelMarTrackSide_MAX":"2","Success":"4"},"content":"// Enum /Script/DelMarTrackRuntime.EDelMarTrackSide\nenum class EDelMarTrackSide : uint8_t\n{\n\tNeither = 0,\n\tRight = 1,\n\tEDelMarTrackSide_MAX = 2,\n\tSuccess = 4,\n};"}

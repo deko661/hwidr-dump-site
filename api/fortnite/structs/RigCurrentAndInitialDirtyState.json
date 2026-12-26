@@ -1,0 +1,1 @@
+{"name":"RigCurrentAndInitialDirtyState","parent":"","size":"0x10","members":{"Current":{"type":"struct FRigLocalAndGlobalDirtyState","offset":"0x0"},"Initial":{"type":"struct FRigLocalAndGlobalDirtyState","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortContentRating","values":{"IARC_Everyone":"0","IARC_Teen":"1","Any":"2","Mobile":"3"},"content":"// Enum /Script/FortniteGame.EFortContentRating\nenum class EFortContentRating : uint8_t\n{\n\tIARC_Everyone = 0,\n\tIARC_Teen = 1,\n\tAny = 2,\n\tMobile = 3,\n};"}

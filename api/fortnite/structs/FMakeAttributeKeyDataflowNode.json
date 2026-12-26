@@ -1,0 +1,1 @@
+{"name":"FMakeAttributeKeyDataflowNode","parent":"FDataflowNode","size":"0x128","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"GroupIn":{"type":"class FString","offset":"0xe8"},"AttributeIn":{"type":"class FString","offset":"0xf8"},"AttributeKeyOut":{"type":"struct FCollectionAttributeKey","offset":"0x108"}},"functions":{}}

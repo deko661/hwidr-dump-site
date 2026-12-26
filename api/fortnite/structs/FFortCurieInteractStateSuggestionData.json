@@ -1,0 +1,1 @@
+{"name":"FFortCurieInteractStateSuggestionData","parent":"FFortCurieStateSuggestionData","size":"0x60","members":{"pad_52":{"type":"uint8_t","offset":"0x52"},"bAlwaysSuggest":{"type":"bool","offset":"0x58"},"pad_59":{"type":"uint8_t","offset":"0x59"}},"functions":{}}

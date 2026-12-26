@@ -1,0 +1,1 @@
+{"name":"F_PropertyAccessCopy","parent":"","size":"0x10","members":{"AccessIndex":{"type":"std::int32_t","offset":"0x0"},"DestAccessStartIndex":{"type":"std::int32_t","offset":"0x4"},"DestAccessEndIndex":{"type":"std::int32_t","offset":"0x8"},"Type":{"type":"std::uint8_t","offset":"0xC"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortContextualTutorialDefinition_SwimItemInventory","parent":"UFortContextualTutorialDefinition","size":"0x130","members":{"LiquidTag":{"type":"struct FGameplayTagContainer","offset":"0xf0"},"ItemTags":{"type":"struct FGameplayTagContainer","offset":"0x110"}},"functions":{}}

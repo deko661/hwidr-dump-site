@@ -1,0 +1,1 @@
+{"name":"PlayerSessionXpDetails","parent":"","size":"0x28","members":{"TotalXpAccumulated":{"type":"int32_t","offset":"0x0"},"BaseXpAccumulated":{"type":"int32_t","offset":"0x4"},"GainedXpDetails":{"type":"struct TArray<struct FXpDetails>","offset":"0x8"},"pad_18":{"type":"uint8_t","offset":"0x18"}},"functions":{}}

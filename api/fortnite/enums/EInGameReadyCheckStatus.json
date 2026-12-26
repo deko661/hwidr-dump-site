@@ -1,0 +1,1 @@
+{"name":"EInGameReadyCheckStatus","values":{"None":"0","Finished":"1","InGatedPreviewArea":"2","EInPreviewArea_MAX":"3"},"content":"// Enum /Script/FortniteGame.EInGameReadyCheckStatus\nenum class EInGameReadyCheckStatus : uint8_t\n{\n\tNone = 0,\n\tFinished = 1,\n\tInGatedPreviewArea = 2,\n\tEInPreviewArea_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EPlayerControllerFollow","values":{"NextTeammate":"0","NextPlayer":"1","SpecialActor":"2","DontOverride":"4","Enemies":"5"},"content":"// Enum /Script/FortniteGame.EPlayerControllerFollow\nenum class EPlayerControllerFollow : uint8_t\n{\n\tNextTeammate = 0,\n\tNextPlayer = 1,\n\tSpecialActor = 2,\n\tDontOverride = 4,\n\tEnemies = 5,\n};"}

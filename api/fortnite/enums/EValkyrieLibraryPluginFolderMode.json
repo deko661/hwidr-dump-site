@@ -1,0 +1,1 @@
+{"name":"EValkyrieLibraryPluginFolderMode","values":{"Absent":"0","CustomPath":"1","DEFAULT":"2","Invalid":"0","AddLinkCode":"4"},"content":"// Enum /Script/VkEngineTypes.EValkyrieLibraryPluginFolderMode\nenum class EValkyrieLibraryPluginFolderMode : uint8_t\n{\n\tAbsent = 0,\n\tCustomPath = 1,\n\tDEFAULT = 2,\n\tInvalid = 0,\n\tAddLinkCode = 4,\n};"}

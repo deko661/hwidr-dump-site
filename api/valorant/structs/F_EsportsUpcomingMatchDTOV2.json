@@ -1,0 +1,1 @@
+{"name":"F_EsportsUpcomingMatchDTOV2","parent":"","size":"0x60","members":{"MatchId":{"type":"FString","offset":"0x0"},"TournamentID":{"type":"FString","offset":"0x10"},"TeamOne":{"type":"std::uint8_t","offset":"0x20"},"TeamTwo":{"type":"std::uint8_t","offset":"0x40"}},"functions":{}}

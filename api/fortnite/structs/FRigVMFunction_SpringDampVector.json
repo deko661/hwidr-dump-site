@@ -1,0 +1,1 @@
+{"name":"FRigVMFunction_SpringDampVector","parent":"FRigVMFunction_MathMutableBase","size":"0x60","members":{"Value":{"type":"struct FVector","offset":"0x10"},"ValueVelocity":{"type":"struct FVector","offset":"0x28"},"Target":{"type":"struct FVector","offset":"0x40"},"SmoothingTime":{"type":"float","offset":"0x58"},"pad_5c":{"type":"uint8_t","offset":"0x5c"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UAtomCommonPartModelAssetUserData","parent":"UAssetUserData","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"AssetDescription":{"type":"struct FAtomCommonPartAssetDescription","offset":"0x28"},"pad_34":{"type":"uint8_t","offset":"0x34"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"AFortAthenaTutorialShootingTarget","parent":"ABuildingProp","size":"0xb68","members":{"pad_b49":{"type":"uint8_t","offset":"0xb49"},"bIsAimAssistingTarget":{"type":"bool","offset":"0xb60"},"pad_b61":{"type":"uint8_t","offset":"0xb61"}},"functions":{}}

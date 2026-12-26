@@ -1,0 +1,1 @@
+{"name":"MashBossHealthShieldData","parent":"","size":"0x10","members":{"TotalHealth":{"type":"float","offset":"0x0"},"CurrentHealth":{"type":"float","offset":"0x4"},"TotalShield":{"type":"float","offset":"0x8"},"CurrentShield":{"type":"float","offset":"0xc"}},"functions":{}}

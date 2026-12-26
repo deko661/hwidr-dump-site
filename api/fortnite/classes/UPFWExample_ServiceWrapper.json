@@ -1,0 +1,1 @@
+{"name":"UPFWExample_ServiceWrapper","parent":"UPersistenceFrameworkServiceWrapper","size":"0xb8","members":{"Setting":{"type":"struct FPFWExample_ServiceWrapper_Settings","offset":"0x98"},"Directory":{"type":"class FString","offset":"0xa8"}},"functions":{}}

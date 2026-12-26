@@ -1,0 +1,1 @@
+{"name":"UAthenaWeaponModsWorkbenchModTypeButton","parent":"UCommonButtonBase","size":"0x15e0","members":{"ModTypeTag":{"type":"struct FGameplayTag","offset":"0x15d0"},"pad_15d4":{"type":"uint8_t","offset":"0x15d4"},"DefaultModItemDef":{"type":"class UFortWeaponModItemDefinition*","offset":"0x15d8"}},"functions":{}}

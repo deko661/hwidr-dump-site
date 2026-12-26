@@ -1,0 +1,1 @@
+{"name":"UPilgrimCoreCVarsVM","parent":"UFortPerUserViewModel","size":"0x80","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"bHideHUDForScreenCapture":{"type":"bool","offset":"0x78"},"bAreSongChallengesEnabled":{"type":"bool","offset":"0x79"},"pad_7a":{"type":"uint8_t","offset":"0x7a"}},"functions":{}}

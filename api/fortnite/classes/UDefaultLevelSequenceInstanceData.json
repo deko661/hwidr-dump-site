@@ -1,0 +1,1 @@
+{"name":"UDefaultLevelSequenceInstanceData","parent":"UObject","size":"0xa0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TransformOriginActor":{"type":"class AActor*","offset":"0x30"},"pad_38":{"type":"uint8_t","offset":"0x38"},"TransformOrigin":{"type":"struct FTransform","offset":"0x40"}},"functions":{}}

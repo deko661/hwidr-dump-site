@@ -1,0 +1,1 @@
+{"name":"ESimulationTiming","values":{"Default":"0","Deferred":"1","NamedSnapshot":"2","ESnapshotSourceMode_MAX":"3"},"content":"// Enum /Script/AnimGraphRuntime.ESimulationTiming\nenum class ESimulationTiming : uint8_t\n{\n\tDefault = 0,\n\tDeferred = 1,\n\tNamedSnapshot = 2,\n\tESnapshotSourceMode_MAX = 3,\n};"}

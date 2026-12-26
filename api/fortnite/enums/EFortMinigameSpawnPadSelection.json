@@ -1,0 +1,1 @@
+{"name":"EFortMinigameSpawnPadSelection","values":{"Random":"0","EFortMinigameSpawnPadSelection_MAX":"1","Group":"2"},"content":"// Enum /Script/FortniteGame.EFortMinigameSpawnPadSelection\nenum class EFortMinigameSpawnPadSelection : uint8_t\n{\n\tRandom = 0,\n\tEFortMinigameSpawnPadSelection_MAX = 1,\n\tGroup = 2,\n};"}

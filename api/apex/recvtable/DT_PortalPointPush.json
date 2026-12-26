@@ -1,0 +1,1 @@
+{"name":"DT_PortalPointPush","fields":[{"name":"DT_PortalPointPush","offset":"0x0"},{"name":"m_bEnabled","offset":"0x940"},{"name":"m_flConeOfInfluence","offset":"0x950"},{"name":"m_flInnerRadius","offset":"0x94c"},{"name":"m_flMagnitude","offset":"0x944"},{"name":"m_flRadius","offset":"0x948"}]}

@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_GameDifficulty","parent":"AFortAthenaMutator","size":"0x310","members":{"pad_2e6":{"type":"uint8_t","offset":"0x2e6"},"GameDifficultyOverride":{"type":"struct FScalableFloat","offset":"0x2e8"}},"functions":{}}

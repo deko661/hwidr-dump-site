@@ -1,0 +1,1 @@
+{"name":"EExperimentBucket","values":{"Baseline":"0","NotInExperiment":"1","StopAtEnd":"2","WrapAround":"3"},"content":"// Enum /Script/FortniteGame.EExperimentBucket\nenum class EExperimentBucket : uint8_t\n{\n\tBaseline = 0,\n\tNotInExperiment = 1,\n\tStopAtEnd = 2,\n\tWrapAround = 3,\n};"}

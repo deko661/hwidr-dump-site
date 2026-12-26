@@ -1,0 +1,1 @@
+{"name":"FortCompanionEffect","parent":"","size":"0x28","members":{"EffectNiagara":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"CharacterPartType":{"type":"uint8_t","offset":"0x20"},"pad_21":{"type":"uint8_t","offset":"0x21"}},"functions":{}}

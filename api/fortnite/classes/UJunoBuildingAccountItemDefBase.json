@@ -1,0 +1,1 @@
+{"name":"UJunoBuildingAccountItemDefBase","parent":"UAthenaCosmeticItemDefinition","size":"0x410","members":{"pad_3f0":{"type":"uint8_t","offset":"0x3f0"},"JunoBuildingFrontendPreviewScale":{"type":"float","offset":"0x3f8"},"pad_3fc":{"type":"uint8_t","offset":"0x3fc"},"JunoBuildingFrontendFramingCenterOffsetRatio":{"type":"struct FVector2D","offset":"0x400"}},"functions":{}}

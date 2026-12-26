@@ -1,0 +1,1 @@
+{"name":"FGameplayConditionalInstanceData_ModularInteract","parent":"FGameplayConditionalInstanceData","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Helper":{"type":"class UGameplayConditionalInstanceDataHelper_ModularInteract*","offset":"0x48"}},"functions":{}}

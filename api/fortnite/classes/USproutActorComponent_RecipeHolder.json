@@ -1,0 +1,1 @@
+{"name":"USproutActorComponent_RecipeHolder","parent":"UGameFrameworkComponent","size":"0xd0","members":{"HeldRecipes":{"type":"struct TArray<struct FDataRegistryId>","offset":"0xb8"},"RecipeRegistryType":{"type":"struct FDataRegistryType","offset":"0xc8"},"CookTopParentTag":{"type":"struct FGameplayTag","offset":"0xcc"}},"functions":{}}

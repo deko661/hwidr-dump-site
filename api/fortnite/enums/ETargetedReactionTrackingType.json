@@ -1,0 +1,1 @@
+{"name":"ETargetedReactionTrackingType","values":{"Pawn":"0","ETargetedReactionTrackingType_MAX":"1","VariableReplication":"2"},"content":"// Enum /Script/FortniteGame.ETargetedReactionTrackingType\nenum class ETargetedReactionTrackingType : uint8_t\n{\n\tPawn = 0,\n\tETargetedReactionTrackingType_MAX = 1,\n\tVariableReplication = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EStreamlineSettingOverride","values":{"Enabled":"0","UseProjectSettings":"1","Option1":"2","ETwoOptionExperimentBucketType_MAX":"3"},"content":"// Enum /Script/StreamlineRHI.EStreamlineSettingOverride\nenum class EStreamlineSettingOverride : uint8_t\n{\n\tEnabled = 0,\n\tUseProjectSettings = 1,\n\tOption1 = 2,\n\tETwoOptionExperimentBucketType_MAX = 3,\n};"}

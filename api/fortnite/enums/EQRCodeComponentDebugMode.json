@@ -1,0 +1,1 @@
+{"name":"EQRCodeComponentDebugMode","values":{"None":"0","EQRCodeComponentDebugMode_MAX":"1","All":"2"},"content":"// Enum /Script/AugmentedReality.EQRCodeComponentDebugMode\nenum class EQRCodeComponentDebugMode : uint8_t\n{\n\tNone = 0,\n\tEQRCodeComponentDebugMode_MAX = 1,\n\tAll = 2,\n};"}

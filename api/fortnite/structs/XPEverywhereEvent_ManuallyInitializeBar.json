@@ -1,0 +1,1 @@
+{"name":"XPEverywhereEvent_ManuallyInitializeBar","parent":"","size":"0x24","members":{"InitializeData":{"type":"struct FFortXPEventEntry","offset":"0x0"},"RundownLineItemDuration":{"type":"float","offset":"0x20"}},"functions":{}}

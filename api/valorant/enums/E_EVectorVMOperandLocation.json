@@ -1,0 +1,1 @@
+{"name":"E_EVectorVMOperandLocation","values":{"Register":"0","Constant":"1","Num":"2","EVectorVMOperandLocation_MAX":"3"},"content":"// Object index 14712\n    enum class E_EVectorVMOperandLocation : std::uint8_t\n    {\n        Register = 0,\n        Constant = 1,\n        Num = 2,\n        EVectorVMOperandLocation_MAX = 3,\n    };\n}\n\n#pragma pack(pop)"}

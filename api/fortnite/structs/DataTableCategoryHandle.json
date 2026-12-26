@@ -1,0 +1,1 @@
+{"name":"DataTableCategoryHandle","parent":"","size":"0x10","members":{"DataTable":{"type":"class UDataTable*","offset":"0x0"},"ColumnName":{"type":"struct FName","offset":"0x8"},"RowContents":{"type":"struct FName","offset":"0xc"}},"functions":{}}

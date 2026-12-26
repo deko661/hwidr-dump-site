@@ -1,0 +1,1 @@
+{"name":"UFortAthenaBTTask_BrightCalmSkydive","parent":"UFortAthenaBTTask_Dive","size":"0xa8","members":{"pad_78":{"type":"uint8_t","offset":"0x78"},"DestinationRadius":{"type":"struct FScalableFloat","offset":"0x80"}},"functions":{}}

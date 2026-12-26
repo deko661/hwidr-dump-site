@@ -1,0 +1,1 @@
+{"name":"UAFInlineSubGraphInputBinding","parent":"","size":"0x38","members":{"Input":{"type":"struct FAnimNextTraitHandle","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Variable":{"type":"struct FAnimNextVariableReference","offset":"0x8"}},"functions":{}}

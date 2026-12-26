@@ -1,0 +1,1 @@
+{"name":"FFortCosmeticLoadoutTableRow","parent":"FTableRowBase","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CosmeticLoadout":{"type":"struct FCosmeticLoadout","offset":"0x8"}},"functions":{}}

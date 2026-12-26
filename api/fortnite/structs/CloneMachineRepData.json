@@ -1,0 +1,1 @@
+{"name":"CloneMachineRepData","parent":"","size":"0x20","members":{"CloneMachine":{"type":"class ABuildingGameplayActorCloneMachine*","offset":"0x0"},"Location":{"type":"struct FVector","offset":"0x8"}},"functions":{}}

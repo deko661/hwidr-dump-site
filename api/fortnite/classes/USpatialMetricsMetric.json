@@ -1,0 +1,1 @@
+{"name":"USpatialMetricsMetric","parent":"UWorldMetricInterface","size":"0x78","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Properties":{"type":"struct FSpatialMetricsMetricProperties","offset":"0x28"},"SamplingFrequencyInSeconds":{"type":"float","offset":"0x70"},"pad_74":{"type":"uint8_t","offset":"0x74"}},"functions":{}}

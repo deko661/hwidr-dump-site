@@ -1,0 +1,1 @@
+{"name":"EFortGenericMapElementOutlinePattern","values":{"Solid":"0","EFortGenericMapElementOutlinePattern_MAX":"1","Minimap":"2"},"content":"// Enum /Script/FortGenericMapUI.EFortGenericMapElementOutlinePattern\nenum class EFortGenericMapElementOutlinePattern : uint8_t\n{\n\tSolid = 0,\n\tEFortGenericMapElementOutlinePattern_MAX = 1,\n\tMinimap = 2,\n};"}

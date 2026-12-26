@@ -1,0 +1,1 @@
+{"name":"FUAFCallFunctionNodeDesc","parent":"FUAFModifierAnimNodeDesc","size":"0x48","members":{"FunctionCall":{"type":"struct FUAFFunctionCall","offset":"0x18"},"CallSite":{"type":"enum class EUAFCallFunctionSite","offset":"0x40"},"pad_41":{"type":"uint8_t","offset":"0x41"}},"functions":{}}

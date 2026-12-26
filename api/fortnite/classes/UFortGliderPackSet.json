@@ -1,0 +1,1 @@
+{"name":"UFortGliderPackSet","parent":"UFortAttributeSet","size":"0xa0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"MaxCharges":{"type":"struct FFortGameplayAttributeData","offset":"0x50"},"CurrentCharges":{"type":"struct FFortGameplayAttributeData","offset":"0x78"}},"functions":{}}

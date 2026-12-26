@@ -1,0 +1,1 @@
+{"name":"GameplayInteractionGetSlotActorTaskInstanceData","parent":"","size":"0x20","members":{"TargetSlot":{"type":"struct FSmartObjectSlotHandle","offset":"0x0"},"pad_14":{"type":"uint8_t","offset":"0x14"},"ResultActor":{"type":"class AActor*","offset":"0x18"}},"functions":{}}

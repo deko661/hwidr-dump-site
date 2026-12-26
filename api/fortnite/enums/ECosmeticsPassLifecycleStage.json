@@ -1,0 +1,1 @@
+{"name":"ECosmeticsPassLifecycleStage","values":{"Pending":"0","TornDown":"1","ToPrimary":"2","EContextualAnimCriterionConeMode_MAX":"3"},"content":"// Enum /Script/CosmeticsFrameworkFlowgraph.ECosmeticsPassLifecycleStage\nenum class ECosmeticsPassLifecycleStage : uint8_t\n{\n\tPending = 0,\n\tTornDown = 1,\n\tToPrimary = 2,\n\tEContextualAnimCriterionConeMode_MAX = 3,\n};"}

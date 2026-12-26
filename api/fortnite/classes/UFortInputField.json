@@ -1,0 +1,1 @@
+{"name":"UFortInputField","parent":"UCommonUserWidget","size":"0x338","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"EditableTextWidget":{"type":"class UEditableText*","offset":"0x330"}},"functions":{}}

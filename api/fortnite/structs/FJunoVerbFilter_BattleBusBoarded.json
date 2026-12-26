@@ -1,0 +1,1 @@
+{"name":"FJunoVerbFilter_BattleBusBoarded","parent":"FObjectiveFilter","size":"0x130","members":{"OriginBusStop":{"type":"struct FObjectiveSubjectTags","offset":"0xa0"},"TargetBusStop":{"type":"struct FObjectiveSubjectTags","offset":"0xe8"}},"functions":{}}

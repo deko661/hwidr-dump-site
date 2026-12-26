@@ -1,0 +1,1 @@
+{"name":"EFortWeaponTouchUseMode","values":{"ForceOff":"0","ForcePrimary":"1","ForceReload":"2","OnPress":"4","OnRelease":"5"},"content":"// Enum /Script/FortniteGame.EFortWeaponTouchUseMode\nenum class EFortWeaponTouchUseMode : uint8_t\n{\n\tForceOff = 0,\n\tForcePrimary = 1,\n\tForceReload = 2,\n\tOnPress = 4,\n\tOnRelease = 5,\n};"}

@@ -1,0 +1,1 @@
+{"name":"F_ShotsByEquippable","parent":"","size":"0x18","members":{"EquippableClass":{"type":"void*","offset":"0x0"},"TotalShots":{"type":"std::int32_t","offset":"0x8"},"TotalDamage":{"type":"std::int32_t","offset":"0xC"},"Hits":{"type":"std::int32_t","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

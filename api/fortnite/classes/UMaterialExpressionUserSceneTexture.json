@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionUserSceneTexture","parent":"UMaterialExpression","size":"0xe0","members":{"Coordinates":{"type":"struct FExpressionInput","offset":"0xb0"},"UserSceneTexture":{"type":"struct FName","offset":"0xd8"},"bFiltered":{"type":"bool","offset":"0xdc"},"bClamped":{"type":"bool","offset":"0xdd"},"pad_de":{"type":"uint8_t","offset":"0xde"}},"functions":{}}

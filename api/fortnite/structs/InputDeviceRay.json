@@ -1,0 +1,1 @@
+{"name":"InputDeviceRay","parent":"","size":"0x48","members":{"WorldRay":{"type":"struct FRay","offset":"0x0"},"bHas2D":{"type":"bool","offset":"0x30"},"pad_31":{"type":"uint8_t","offset":"0x31"},"ScreenPosition":{"type":"struct FVector2D","offset":"0x38"}},"functions":{}}

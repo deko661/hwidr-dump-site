@@ -1,0 +1,1 @@
+{"name":"UAsyncPhysicsData","parent":"UObject","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ServerFrame":{"type":"int32_t","offset":"0x28"},"ReplicationRedundancy":{"type":"int32_t","offset":"0x2c"}},"functions":{}}

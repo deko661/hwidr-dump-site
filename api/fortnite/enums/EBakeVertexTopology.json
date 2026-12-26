@@ -1,0 +1,1 @@
+{"name":"EBakeVertexTopology","values":{"CreateNew":"0","EBakeVertexTopology_MAX":"1","NavigationDriven":"2"},"content":"// Enum /Script/MeshModelingToolsExp.EBakeVertexTopology\nenum class EBakeVertexTopology : uint8_t\n{\n\tCreateNew = 0,\n\tEBakeVertexTopology_MAX = 1,\n\tNavigationDriven = 2,\n};"}

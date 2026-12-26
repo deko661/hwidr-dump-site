@@ -1,0 +1,1 @@
+{"name":"FortProgressiveUIStage","parent":"","size":"0x80","members":{"Rewards":{"type":"struct TArray<struct FFortProgressiveReward>","offset":"0x0"},"bUseOverrideDisplayData":{"type":"bool","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"},"OverrideDisplayData":{"type":"struct FFortProgressiveStageOverrideDisplayData","offset":"0x18"}},"functions":{}}

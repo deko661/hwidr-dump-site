@@ -1,0 +1,1 @@
+{"name":"USkeletalBodySetup","parent":"UBodySetup","size":"0x360","members":{"pad_328":{"type":"uint8_t","offset":"0x328"},"bSkipScaleFromAnimation":{"type":"bool","offset":"0x348"},"pad_349":{"type":"uint8_t","offset":"0x349"},"PhysicalAnimationData":{"type":"struct TArray<struct FPhysicalAnimationProfile>","offset":"0x350"}},"functions":{}}

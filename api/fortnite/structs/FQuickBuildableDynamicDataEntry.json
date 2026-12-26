@@ -1,0 +1,1 @@
+{"name":"FQuickBuildableDynamicDataEntry","parent":"FFastArraySerializerItem","size":"0x90","members":{"pad_c":{"type":"uint8_t","offset":"0xc"},"DynamicData":{"type":"struct FQuickBuildableDynamicData","offset":"0x10"}},"functions":{}}

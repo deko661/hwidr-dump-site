@@ -1,0 +1,1 @@
+{"name":"F_FiringLineTuning","parent":"","size":"0xC","members":{"LineStartHeight":{"type":"float","offset":"0x0"},"LineEndHeight":{"type":"float","offset":"0x4"},"LineThickness":{"type":"float","offset":"0x8"}},"functions":{}}

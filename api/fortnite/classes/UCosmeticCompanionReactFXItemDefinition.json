@@ -1,0 +1,1 @@
+{"name":"UCosmeticCompanionReactFXItemDefinition","parent":"UAthenaCosmeticItemDefinition","size":"0x420","members":{"pad_3f0":{"type":"uint8_t","offset":"0x3f0"},"ReactFX":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x400"}},"functions":{}}

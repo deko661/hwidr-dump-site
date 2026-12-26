@@ -1,0 +1,1 @@
+{"name":"FFortItemComponentData_OverrideItemData","parent":"FFortItemComponentData","size":"0x20","members":{"ClassOverrides":{"type":"struct TArray<struct FFortItemDataClassOverride>","offset":"0x0"},"DataAssetOverrides":{"type":"struct TArray<struct FFortItemData_DataAssetOverride>","offset":"0x10"}},"functions":{}}

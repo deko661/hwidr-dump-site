@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionConstant3Vector","parent":"UMaterialExpression","size":"0xc0","members":{"Constant":{"type":"struct FLinearColor","offset":"0xb0"}},"functions":{}}

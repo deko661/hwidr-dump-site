@@ -1,0 +1,1 @@
+{"name":"FAudioClusterAlgorithm_Cone","parent":"FAudioClusterAlgorithmTemplate","size":"0x20","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SectorWidth":{"type":"double","offset":"0x8"},"SectorMinRadius":{"type":"double","offset":"0x10"},"SectorMaxRadius":{"type":"double","offset":"0x18"}},"functions":{}}

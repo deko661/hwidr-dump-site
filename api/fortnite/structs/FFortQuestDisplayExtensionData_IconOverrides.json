@@ -1,0 +1,1 @@
+{"name":"FFortQuestDisplayExtensionData_IconOverrides","parent":"FFortQuestDisplayExtensionData","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"QuestGiverWidgetIcon":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x8"},"NotificationIconOverride":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x28"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EncounterGetVariableDynamicEncounterConfigStateTreeTaskInstanceData","parent":"","size":"0x20","members":{"VariableIdentifier":{"type":"struct FGameplayTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Value":{"type":"struct TArray<struct FDynamicEncounterEntry>","offset":"0x8"},"UserActor":{"type":"class AActor*","offset":"0x18"}},"functions":{}}

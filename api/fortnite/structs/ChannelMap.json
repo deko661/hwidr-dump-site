@@ -1,0 +1,1 @@
+{"name":"ChannelMap","parent":"","size":"0x10","members":{"ChannelDescs":{"type":"struct TArray<struct FChannelDesc>","offset":"0x0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EStretchLimbRotationMode","values":{"None":"2","EStretchLimbRotationMode_MAX":"1"},"content":"// Enum /Script/IKRig.EStretchLimbRotationMode\nenum class EStretchLimbRotationMode : uint8_t\n{\n\tNone = 0,\n\tEStretchLimbRotationMode_MAX = 1,\n\tNone = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"PawnBountyInteractionInfo","parent":"","size":"0x10","members":{"PawnInInteractRange":{"type":"class AFortPlayerPawn*","offset":"0x0"},"bBountyAvailable":{"type":"bool","offset":"0x8"},"bBountyInProgress":{"type":"bool","offset":"0x9"},"pad_a":{"type":"uint8_t","offset":"0xa"}},"functions":{}}

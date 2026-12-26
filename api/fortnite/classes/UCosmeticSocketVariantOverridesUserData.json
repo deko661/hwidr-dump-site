@@ -1,0 +1,1 @@
+{"name":"UCosmeticSocketVariantOverridesUserData","parent":"UAssetUserData","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SourceSocketNames":{"type":"struct TSet<uint8_t>","offset":"0x28"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortPlayerStateComponent_EventGameplayAbilityManager","parent":"UFortPlayerStateComponent","size":"0xf8","members":{"AbilityEventKeyArrayMap":{"type":"uint8_t>","offset":"0xb8"},"pad_c8":{"type":"uint8_t","offset":"0xc8"}},"functions":{}}

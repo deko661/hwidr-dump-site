@@ -1,0 +1,1 @@
+{"name":"UCustomizableObjectInstanceUserData","parent":"UAssetUserData","size":"0x60","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"AnimationGameplayTag":{"type":"struct FGameplayTagContainer","offset":"0x30"},"AnimationSlots":{"type":"struct TArray<struct FCustomizableObjectAnimationSlot>","offset":"0x50"}},"functions":{}}

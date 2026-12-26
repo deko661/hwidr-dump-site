@@ -1,0 +1,1 @@
+{"name":"UPCGCreateAttributeSetSettings","parent":"UPCGSettings","size":"0x240","members":{"pad_a4":{"type":"uint8_t","offset":"0xa4"},"AttributeTypes":{"type":"struct FPCGMetadataTypesConstantStruct","offset":"0xb0"},"OutputTarget":{"type":"struct FPCGAttributePropertyOutputNoSourceSelector","offset":"0x210"}},"functions":{}}

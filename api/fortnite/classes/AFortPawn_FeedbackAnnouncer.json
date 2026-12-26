@@ -1,0 +1,1 @@
+{"name":"AFortPawn_FeedbackAnnouncer","parent":"AFortPawn","size":"0x20e0","members":{"pad_2060":{"type":"uint8_t","offset":"0x2060"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FUAFScalePlayRateNodeDesc","parent":"FUAFModifierAnimNodeDesc","size":"0x30","members":{"PlayRateMultiplier":{"type":"struct FBindableFloat","offset":"0x18"}},"functions":{}}

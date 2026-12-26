@@ -1,0 +1,1 @@
+{"name":"FTesterStopTestMessage","parent":"FTesterBaseMessage","size":"0x24","members":{"bEngineShouldExit":{"type":"bool","offset":"0x20"},"pad_21":{"type":"uint8_t","offset":"0x21"}},"functions":{}}

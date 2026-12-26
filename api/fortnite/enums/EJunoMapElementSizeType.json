@@ -1,0 +1,1 @@
+{"name":"EJunoMapElementSizeType","values":{"World":"0","EJunoMapElementSizeType_MAX":"1","Icon":"2"},"content":"// Enum /Script/JunoGameUI.EJunoMapElementSizeType\nenum class EJunoMapElementSizeType : uint8_t\n{\n\tWorld = 0,\n\tEJunoMapElementSizeType_MAX = 1,\n\tIcon = 2,\n};"}

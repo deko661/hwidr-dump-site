@@ -1,0 +1,1 @@
+{"name":"USimpleSpringWalkingMode","parent":"USimpleWalkingMode","size":"0xa0","members":{"pad_8c":{"type":"uint8_t","offset":"0x8c"},"VelocitySmoothingTime":{"type":"float","offset":"0x90"},"FacingSmoothingTime":{"type":"float","offset":"0x94"},"VelocityDeadzoneThreshold":{"type":"float","offset":"0x98"},"pad_9c":{"type":"uint8_t","offset":"0x9c"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UVkPerformanceViewModel","parent":"UMVVMViewModelBase","size":"0x70","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ThermometerListViewModel":{"type":"class UVkPerformanceThermometerListViewModel*","offset":"0x68"}},"functions":{}}

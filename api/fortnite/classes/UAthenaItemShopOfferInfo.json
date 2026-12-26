@@ -1,0 +1,1 @@
+{"name":"UAthenaItemShopOfferInfo","parent":"UFortStoreFrontOfferInfo","size":"0xa0","members":{"pad_50":{"type":"uint8_t","offset":"0x50"},"ItemShopDisplayAsset":{"type":"class UAthenaItemShopOfferDisplayData*","offset":"0x78"},"pad_80":{"type":"uint8_t","offset":"0x80"}},"functions":{}}

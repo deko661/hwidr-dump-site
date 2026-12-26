@@ -1,0 +1,1 @@
+{"name":"FSocketVariantDef","parent":"FBaseVariantDef","size":"0xb0","members":{"SocketTransforms":{"type":"struct TArray<struct FSocketTransformVariant>","offset":"0xa0"}},"functions":{}}

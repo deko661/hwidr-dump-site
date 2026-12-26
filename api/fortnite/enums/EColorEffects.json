@@ -1,0 +1,1 @@
+{"name":"EColorEffects","values":{"None":"0","Glitter":"1","EColorEffects_MAX":"2"},"content":"// Enum /Script/AtomRuntime.EColorEffects\nenum class EColorEffects : uint8_t\n{\n\tNone = 0,\n\tGlitter = 1,\n\tEColorEffects_MAX = 2,\n};"}

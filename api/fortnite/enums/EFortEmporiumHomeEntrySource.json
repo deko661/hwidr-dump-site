@@ -1,0 +1,1 @@
+{"name":"EFortEmporiumHomeEntrySource","values":{"Featured":"0","EFortEmporiumHomeEntrySource_MAX":"1","Price":"2"},"content":"// Enum /Script/CreativeEmporiumUI.EFortEmporiumHomeEntrySource\nenum class EFortEmporiumHomeEntrySource : uint8_t\n{\n\tFeatured = 0,\n\tEFortEmporiumHomeEntrySource_MAX = 1,\n\tPrice = 2,\n};"}

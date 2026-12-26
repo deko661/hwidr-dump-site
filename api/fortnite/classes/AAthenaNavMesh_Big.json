@@ -1,0 +1,1 @@
+{"name":"AAthenaNavMesh_Big","parent":"AAthenaNavMesh","size":"0x700","members":{"pad_660":{"type":"uint8_t","offset":"0x660"},"MaximumDistanceToWaterForShallow":{"type":"float","offset":"0x6f8"},"pad_6fc":{"type":"uint8_t","offset":"0x6fc"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"U_BTEProgressEOGViewModel","parent":"","size":"0x38","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"ActiveMilestoneBefore":{"type":"std::int32_t","offset":"0x30"},"ActiveMilestoneAfter":{"type":"std::int32_t","offset":"0x34"}},"functions":{"GetActiveMilestoneAfter":{"offset":"","flags":""},"GetActiveMilestoneBefore":{"offset":"","flags":""}}}

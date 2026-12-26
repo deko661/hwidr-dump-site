@@ -1,0 +1,1 @@
+{"name":"EFortMantisNotifyEvent","values":{"Invalid":"0","EndTechnique":"1","EFortMantisNotifyEvent_MAX":"2","None":"4"},"content":"// Enum /Script/MantisRuntime.EFortMantisNotifyEvent\nenum class EFortMantisNotifyEvent : uint8_t\n{\n\tInvalid = 0,\n\tEndTechnique = 1,\n\tEFortMantisNotifyEvent_MAX = 2,\n\tNone = 4,\n};"}

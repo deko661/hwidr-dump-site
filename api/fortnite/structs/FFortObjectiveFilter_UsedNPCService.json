@@ -1,0 +1,1 @@
+{"name":"FFortObjectiveFilter_UsedNPCService","parent":"FObjectiveFilter","size":"0x138","members":{"NPC":{"type":"struct FObjectiveSubjectTags_Progressible","offset":"0xa0"},"ServiceType":{"type":"struct FObjectiveSubjectTags","offset":"0xf0"}},"functions":{}}

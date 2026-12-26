@@ -1,0 +1,1 @@
+{"name":"ElevenLabsMusicCompositionPlanV2","parent":"","size":"0x10","members":{"Chunks":{"type":"struct TArray<struct FElevenLabsMusicCompositionChunk>","offset":"0x0"}},"functions":{}}

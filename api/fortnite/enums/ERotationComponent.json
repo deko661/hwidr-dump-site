@@ -1,0 +1,1 @@
+{"name":"ERotationComponent","values":{"EulerX":"0","EulerZ":"1","SwingAngle":"2","ERotationComponent_MAX":"3"},"content":"// Enum /Script/AnimGraphRuntime.ERotationComponent\nenum class ERotationComponent : uint8_t\n{\n\tEulerX = 0,\n\tEulerZ = 1,\n\tSwingAngle = 2,\n\tERotationComponent_MAX = 3,\n};"}

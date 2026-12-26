@@ -1,0 +1,1 @@
+{"name":"FReactionCondition_GameplayTagQuery","parent":"FReactionCondition","size":"0x58","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TargetQuery":{"type":"struct FGameplayTagQuery","offset":"0x8"},"Subject":{"type":"struct FName","offset":"0x50"},"pad_54":{"type":"uint8_t","offset":"0x54"}},"functions":{}}

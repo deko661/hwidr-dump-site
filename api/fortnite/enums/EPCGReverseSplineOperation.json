@@ -1,0 +1,1 @@
+{"name":"EPCGReverseSplineOperation","values":{"Reverse":"0","ForceCounterClockwise":"1","FromExecutionSource":"2","Explicit":"3"},"content":"// Enum /Script/PCG.EPCGReverseSplineOperation\nenum class EPCGReverseSplineOperation : uint8_t\n{\n\tReverse = 0,\n\tForceCounterClockwise = 1,\n\tFromExecutionSource = 2,\n\tExplicit = 3,\n};"}

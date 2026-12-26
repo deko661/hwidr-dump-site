@@ -1,0 +1,1 @@
+{"name":"EAISenseNotifyType","values":{"OnEveryPerception":"0","EAISenseNotifyType_MAX":"1","ValueChange":"2"},"content":"// Enum /Script/AIModule.EAISenseNotifyType\nenum class EAISenseNotifyType : uint8_t\n{\n\tOnEveryPerception = 0,\n\tEAISenseNotifyType_MAX = 1,\n\tValueChange = 2,\n};"}

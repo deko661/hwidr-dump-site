@@ -1,0 +1,1 @@
+{"name":"FVector4fCameraRigParameterOverride","parent":"FCameraRigParameterOverrideBase","size":"0x60","members":{"pad_31":{"type":"uint8_t","offset":"0x31"},"Value":{"type":"struct FVector4fCameraParameter","offset":"0x40"}},"functions":{}}

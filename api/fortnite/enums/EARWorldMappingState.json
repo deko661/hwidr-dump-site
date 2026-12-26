@@ -1,0 +1,1 @@
+{"name":"EARWorldMappingState","values":{"NotAvailable":"0","StillMappingRelocalizable":"1","EARWorldMappingState_MAX":"2"},"content":"// Enum /Script/AugmentedReality.EARWorldMappingState\nenum class EARWorldMappingState : uint8_t\n{\n\tNotAvailable = 0,\n\tStillMappingRelocalizable = 1,\n\tEARWorldMappingState_MAX = 2,\n};"}

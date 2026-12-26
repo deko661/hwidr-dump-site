@@ -1,0 +1,1 @@
+{"name":"UFortGameFeatureActionAsset_ContextualItemData","parent":"UFortGameFeatureActionMultipleAsset","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Groups":{"type":"struct TArray<struct FContextualItemDataGroup>","offset":"0x28"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EGizmoElementArrowHeadType","values":{"None":"4","Cube":"1","EGizmoElementArrowHeadType_MAX":"2"},"content":"// Enum /Script/InteractiveToolsFramework.EGizmoElementArrowHeadType\nenum class EGizmoElementArrowHeadType : uint8_t\n{\n\tNone = 0,\n\tCube = 1,\n\tEGizmoElementArrowHeadType_MAX = 2,\n\tNone = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EDiscoverSearchMode","values":{"Island":"0","Unset":"1","FalseFirst":"2","EDiscreteOptionsBoolOrder_MAX":"3"},"content":"// Enum /Script/FortniteUI.EDiscoverSearchMode\nenum class EDiscoverSearchMode : uint8_t\n{\n\tIsland = 0,\n\tUnset = 1,\n\tFalseFirst = 2,\n\tEDiscreteOptionsBoolOrder_MAX = 3,\n};"}

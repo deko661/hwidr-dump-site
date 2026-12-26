@@ -1,0 +1,1 @@
+{"name":"UFortSplatterSourceComponent","parent":"UActorComponent","size":"0xd0","members":{"PreviousSources":{"type":"struct TArray<struct TWeakObjectPtr<class UObject>>","offset":"0xb8"},"FortSplineGroundPath":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0xc8"}},"functions":{}}

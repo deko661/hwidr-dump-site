@@ -1,0 +1,1 @@
+{"name":"ELibrarySubviewState","values":{"Favorites":"0","Storage":"1","ELibrarySubviewState_MAX":"2","AddToAll":"4"},"content":"// Enum /Script/FortniteUI.ELibrarySubviewState\nenum class ELibrarySubviewState : uint8_t\n{\n\tFavorites = 0,\n\tStorage = 1,\n\tELibrarySubviewState_MAX = 2,\n\tAddToAll = 4,\n};"}

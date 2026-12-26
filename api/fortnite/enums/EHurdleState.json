@@ -1,0 +1,1 @@
+{"name":"EHurdleState","values":{"Inactive":"0","HurdleOver":"1","EHurdleState_MAX":"2"},"content":"// Enum /Script/VaultingCodeRuntime.EHurdleState\nenum class EHurdleState : uint8_t\n{\n\tInactive = 0,\n\tHurdleOver = 1,\n\tEHurdleState_MAX = 2,\n};"}

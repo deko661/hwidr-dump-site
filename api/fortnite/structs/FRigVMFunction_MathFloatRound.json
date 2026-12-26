@@ -1,0 +1,1 @@
+{"name":"FRigVMFunction_MathFloatRound","parent":"FRigVMFunction_MathFloatBase","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Value":{"type":"float","offset":"0x8"},"Result":{"type":"float","offset":"0xc"},"Int":{"type":"int32_t","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionFortRuntimeLandscapeCustomMaterialSampleParentMIP","parent":"UMaterialExpression","size":"0xe0","members":{"UV":{"type":"struct FExpressionInput","offset":"0xb0"},"CustomExpression":{"type":"class UMaterialExpressionCustom*","offset":"0xd8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortPostGameScreenContainer","parent":"UWidget","size":"0x1e0","members":{"pad_148":{"type":"uint8_t","offset":"0x148"},"ScreenPreviewIndex":{"type":"int32_t","offset":"0x178"},"pad_17c":{"type":"uint8_t","offset":"0x17c"},"AllScreens":{"type":"struct TArray<class UFortPostGameScreen*>","offset":"0x190"},"pad_1a0":{"type":"uint8_t","offset":"0x1a0"}},"functions":{}}

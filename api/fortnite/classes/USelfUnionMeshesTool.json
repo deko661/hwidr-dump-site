@@ -1,0 +1,1 @@
+{"name":"USelfUnionMeshesTool","parent":"UBaseCreateFromSelectedTool","size":"0x168","members":{"Properties":{"type":"class USelfUnionMeshesToolProperties*","offset":"0x120"},"DrawnLineSet":{"type":"class ULineSetComponent*","offset":"0x128"},"pad_130":{"type":"uint8_t","offset":"0x130"}},"functions":{}}

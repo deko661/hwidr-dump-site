@@ -1,0 +1,1 @@
+{"name":"UFortSocialUserNameViewModel","parent":"UFortSocialUserViewModel","size":"0xb0","members":{"pad_70":{"type":"uint8_t","offset":"0x70"},"SocialUserNames":{"type":"struct FFortSocialUserNamePackage","offset":"0x78"},"PlatformTagDisplayRule":{"type":"enum class EFortSocialPlatformTagDisplayRule","offset":"0xa8"},"pad_a9":{"type":"uint8_t","offset":"0xa9"}},"functions":{}}

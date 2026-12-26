@@ -1,0 +1,1 @@
+{"name":"UFortAthenaLivingWorldEventGenerator","parent":"UObject","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"LivingWorldManagerPtr":{"type":"class UFortAthenaLivingWorldManager*","offset":"0x28"},"pad_30":{"type":"uint8_t","offset":"0x30"}},"functions":{}}

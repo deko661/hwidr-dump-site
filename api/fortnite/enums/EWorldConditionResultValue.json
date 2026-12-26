@@ -1,0 +1,1 @@
+{"name":"EWorldConditionResultValue","values":{"IsFalse":"0","Invalid":"1","Instantiate":"2","DontInstantiate":"3"},"content":"// Enum /Script/WorldConditions.EWorldConditionResultValue\nenum class EWorldConditionResultValue : uint8_t\n{\n\tIsFalse = 0,\n\tInvalid = 1,\n\tInstantiate = 2,\n\tDontInstantiate = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ProfileUpdateNotification","parent":"","size":"0x28","members":{"Changes":{"type":"struct TArray<struct FJsonObjectWrapper>","offset":"0x0"},"LockExpiration":{"type":"struct FDateTime","offset":"0x10"},"CommandRevision":{"type":"int32_t","offset":"0x18"},"pad_1c":{"type":"uint8_t","offset":"0x1c"},"Revision":{"type":"int64_t","offset":"0x20"}},"functions":{}}

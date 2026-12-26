@@ -1,0 +1,1 @@
+{"name":"EFortEncounterUtilityDesire","values":{"Low":"0","High":"1","Max_None":"2","PositiveX":"4","PositiveY":"5"},"content":"// Enum /Script/FortniteAI.EFortEncounterUtilityDesire\nenum class EFortEncounterUtilityDesire : uint8_t\n{\n\tLow = 0,\n\tHigh = 1,\n\tMax_None = 2,\n\tPositiveX = 4,\n\tPositiveY = 5,\n};"}

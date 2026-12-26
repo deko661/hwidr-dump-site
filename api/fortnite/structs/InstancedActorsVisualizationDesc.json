@@ -1,0 +1,1 @@
+{"name":"InstancedActorsVisualizationDesc","parent":"","size":"0x20","members":{"ISMComponentDescriptors":{"type":"struct TArray<struct FISMComponentDescriptor>","offset":"0x0"},"CustomDataFloats":{"type":"struct TArray<float>","offset":"0x10"}},"functions":{}}

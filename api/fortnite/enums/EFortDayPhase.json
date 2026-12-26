@@ -1,0 +1,1 @@
+{"name":"EFortDayPhase","values":{"Morning":"0","Evening":"1","NumPhases":"2","Info":"4","Negative":"5"},"content":"// Enum /Script/FortniteGame.EFortDayPhase\nenum class EFortDayPhase : uint8_t\n{\n\tMorning = 0,\n\tEvening = 1,\n\tNumPhases = 2,\n\tInfo = 4,\n\tNegative = 5,\n};"}

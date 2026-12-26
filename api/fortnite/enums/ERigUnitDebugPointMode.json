@@ -1,0 +1,1 @@
+{"name":"ERigUnitDebugPointMode","values":{"Point":"2","Max":"3"},"content":"// Enum /Script/RigVM.ERigUnitDebugPointMode\nenum class ERigUnitDebugPointMode : uint8_t\n{\n\tPoint = 0,\n\tMax = 1,\n\tPoint = 2,\n\tMax = 3,\n};"}

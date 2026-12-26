@@ -1,0 +1,1 @@
+{"name":"LACombatFightLoadout","parent":"","size":"0x20","members":{"LoadoutName":{"type":"class FString","offset":"0x0"},"WeaponTemplateIds":{"type":"struct TArray<class FString>","offset":"0x10"}},"functions":{}}

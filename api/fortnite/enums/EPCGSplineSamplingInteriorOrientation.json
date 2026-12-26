@@ -1,0 +1,1 @@
+{"name":"EPCGSplineSamplingInteriorOrientation","values":{"Uniform":"0","EPCGSplineSamplingInteriorOrientation_MAX":"1","Subdivision":"2"},"content":"// Enum /Script/PCG.EPCGSplineSamplingInteriorOrientation\nenum class EPCGSplineSamplingInteriorOrientation : uint8_t\n{\n\tUniform = 0,\n\tEPCGSplineSamplingInteriorOrientation_MAX = 1,\n\tSubdivision = 2,\n};"}

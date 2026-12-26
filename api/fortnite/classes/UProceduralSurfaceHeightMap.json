@@ -1,0 +1,1 @@
+{"name":"UProceduralSurfaceHeightMap","parent":"UProceduralFloatDataMap","size":"0x88","members":{"bNormalizedHeight":{"type":"bool","offset":"0x78"},"pad_79":{"type":"uint8_t","offset":"0x79"},"HeightRange":{"type":"struct FFloatInterval","offset":"0x7c"},"pad_84":{"type":"uint8_t","offset":"0x84"}},"functions":{}}

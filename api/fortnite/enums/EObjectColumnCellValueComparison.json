@@ -1,0 +1,1 @@
+{"name":"EObjectColumnCellValueComparison","values":{"MatchEqual":"0","MatchAny":"1","EObjectColumnCellValueComparison_MAX":"2","Unlocked":"4"},"content":"// Enum /Script/Chooser.EObjectColumnCellValueComparison\nenum class EObjectColumnCellValueComparison : uint8_t\n{\n\tMatchEqual = 0,\n\tMatchAny = 1,\n\tEObjectColumnCellValueComparison_MAX = 2,\n\tUnlocked = 4,\n};"}

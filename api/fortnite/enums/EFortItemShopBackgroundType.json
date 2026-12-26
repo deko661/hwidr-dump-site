@@ -1,0 +1,1 @@
+{"name":"EFortItemShopBackgroundType","values":{"Light":"0","EFortItemShopBackgroundType_MAX":"1","OfferInspect":"2"},"content":"// Enum /Script/FortniteUI.EFortItemShopBackgroundType\nenum class EFortItemShopBackgroundType : uint8_t\n{\n\tLight = 0,\n\tEFortItemShopBackgroundType_MAX = 1,\n\tOfferInspect = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ECreativePortalManagerValidityResult","values":{"Valid":"0","ECreativePortalManagerValidityResult_MAX":"1","Off":"2"},"content":"// Enum /Script/FortniteGame.ECreativePortalManagerValidityResult\nenum class ECreativePortalManagerValidityResult : uint8_t\n{\n\tValid = 0,\n\tECreativePortalManagerValidityResult_MAX = 1,\n\tOff = 2,\n};"}

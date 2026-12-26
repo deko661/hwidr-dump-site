@@ -1,0 +1,1 @@
+{"name":"EContextObjectDirection","values":{"Read":"0","ReadWrite":"1","RowValueInInput":"2","EGameplayTagMatchDirection_MAX":"3"},"content":"// Enum /Script/Chooser.EContextObjectDirection\nenum class EContextObjectDirection : uint8_t\n{\n\tRead = 0,\n\tReadWrite = 1,\n\tRowValueInInput = 2,\n\tEGameplayTagMatchDirection_MAX = 3,\n};"}

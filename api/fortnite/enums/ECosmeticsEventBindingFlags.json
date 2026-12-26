@@ -1,0 +1,1 @@
+{"name":"ECosmeticsEventBindingFlags","values":{"None":"0","ExecuteOnce":"2","Count":"4","EBudgetCategoryMetric_MAX":"5"},"content":"// Enum /Script/CosmeticsFrameworkEvents.ECosmeticsEventBindingFlags\nenum class ECosmeticsEventBindingFlags : uint8_t\n{\n\tNone = 0,\n\tExecuteOnce = 2,\n\tCount = 4,\n\tEBudgetCategoryMetric_MAX = 5,\n};"}

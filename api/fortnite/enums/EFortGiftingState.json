@@ -1,0 +1,1 @@
+{"name":"EFortGiftingState","values":{"Eligible":"0","NotFriends":"1","OwnsItemFromBundle":"2","NotAcceptingGifts":"3","EFortGiftingState_MAX":"4"},"content":"// Enum /Script/GiftingUI.EFortGiftingState\nenum class EFortGiftingState : uint8_t\n{\n\tEligible = 0,\n\tNotFriends = 1,\n\tOwnsItemFromBundle = 2,\n\tNotAcceptingGifts = 3,\n\tEFortGiftingState_MAX = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UPilgrimSettingsDataAsset","parent":"UFortGameFeatureActionSingletonAsset","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"InstrumentNamesTable":{"type":"class UStringTable*","offset":"0x28"},"InstrumentNames":{"type":"uint8_t>","offset":"0x30"}},"functions":{}}

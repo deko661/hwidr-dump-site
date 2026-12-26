@@ -1,0 +1,1 @@
+{"name":"UPCGDataLabelResolverDataInterface","parent":"UPCGComputeDataInterface","size":"0x90","members":{"pad_78":{"type":"uint8_t","offset":"0x78"},"PinLabel":{"type":"struct FName","offset":"0x80"},"bIsInput":{"type":"bool","offset":"0x84"},"pad_85":{"type":"uint8_t","offset":"0x85"},"Kernel":{"type":"class UPCGComputeKernel*","offset":"0x88"}},"functions":{}}

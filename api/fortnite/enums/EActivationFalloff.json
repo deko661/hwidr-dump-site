@@ -1,0 +1,1 @@
+{"name":"EActivationFalloff","values":{"Linear":"0","SmoothStep":"1","Tactile":"2","Structural":"3"},"content":"// Enum /Script/ProximityIKOp.EActivationFalloff\nenum class EActivationFalloff : uint8_t\n{\n\tLinear = 0,\n\tSmoothStep = 1,\n\tTactile = 2,\n\tStructural = 3,\n};"}

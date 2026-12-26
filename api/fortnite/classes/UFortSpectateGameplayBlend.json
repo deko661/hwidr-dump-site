@@ -1,0 +1,1 @@
+{"name":"UFortSpectateGameplayBlend","parent":"UFortSpectateBlend","size":"0x130","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CameraManager":{"type":"class AFortPlayerCameraSpectator*","offset":"0x128"}},"functions":{}}

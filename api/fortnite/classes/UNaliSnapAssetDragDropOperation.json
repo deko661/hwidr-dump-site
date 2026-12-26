@@ -1,0 +1,1 @@
+{"name":"UNaliSnapAssetDragDropOperation","parent":"UDragDropOperation","size":"0xb8","members":{"SpawnAsset":{"type":"struct FSoftObjectPath","offset":"0x90"},"DisplayName":{"type":"class FText","offset":"0xa8"}},"functions":{}}

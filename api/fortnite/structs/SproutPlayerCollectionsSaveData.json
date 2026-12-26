@@ -1,0 +1,1 @@
+{"name":"SproutPlayerCollectionsSaveData","parent":"","size":"0x10","members":{"AllItems":{"type":"struct TArray<struct FSproutCollectionItem>","offset":"0x0"}},"functions":{}}

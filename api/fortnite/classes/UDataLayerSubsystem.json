@@ -1,0 +1,1 @@
+{"name":"UDataLayerSubsystem","parent":"UWorldSubsystem","size":"0x68","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"OnDataLayerRuntimeStateChanged":{"type":"struct FMulticastScriptDelegate","offset":"0x38"},"DataLayerLoadingPolicyClass":{"type":"uint8_t","offset":"0x48"}},"functions":{}}

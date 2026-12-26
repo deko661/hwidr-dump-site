@@ -1,0 +1,1 @@
+{"name":"FJunoVerbMessage_EquipmentChanged","parent":"FVerbMessage","size":"0xf8","members":{"pad_60":{"type":"uint8_t","offset":"0x60"},"Item":{"type":"struct FSubjectTagsPair","offset":"0x80"},"EquipSlot":{"type":"struct FSubjectTagsPair","offset":"0xb8"},"bEquipped":{"type":"bool","offset":"0xf0"},"pad_f1":{"type":"uint8_t","offset":"0xf1"}},"functions":{}}

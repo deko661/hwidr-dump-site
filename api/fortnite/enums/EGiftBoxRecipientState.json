@@ -1,0 +1,1 @@
+{"name":"EGiftBoxRecipientState","values":{"Uninitialized":"0","GiftPrice":"1","Unavailable":"2","ConfirmPurchase":"4","GiftingProcess":"5"},"content":"// Enum /Script/GiftBox.EGiftBoxRecipientState\nenum class EGiftBoxRecipientState : uint8_t\n{\n\tUninitialized = 0,\n\tGiftPrice = 1,\n\tUnavailable = 2,\n\tConfirmPurchase = 4,\n\tGiftingProcess = 5,\n};"}

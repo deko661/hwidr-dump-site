@@ -1,0 +1,1 @@
+{"name":"EDelMarJellyHazardProcessorInfo","values":{"None":"0","WithJellyHazardHit":"1","DMSP_Allow":"2","DMSP_ClearOthers":"3"},"content":"// Enum /Script/DelMarCore.EDelMarJellyHazardProcessorInfo\nenum class EDelMarJellyHazardProcessorInfo : uint8_t\n{\n\tNone = 0,\n\tWithJellyHazardHit = 1,\n\tDMSP_Allow = 2,\n\tDMSP_ClearOthers = 3,\n};"}

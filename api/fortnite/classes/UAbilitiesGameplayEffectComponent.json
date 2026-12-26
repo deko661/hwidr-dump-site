@@ -1,0 +1,1 @@
+{"name":"UAbilitiesGameplayEffectComponent","parent":"UGameplayEffectComponent","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"GrantAbilityConfigs":{"type":"struct TArray<struct FGameplayAbilitySpecConfig>","offset":"0x28"}},"functions":{}}

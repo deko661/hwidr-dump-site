@@ -1,0 +1,1 @@
+{"name":"FMDeviceCableArtifact","parent":"","size":"0x20","members":{"MeshTreeNode":{"type":"class UFabricMeshTreeNode*","offset":"0x0"},"MetaSoundTreeNode":{"type":"class UFabricMetaSoundTreeNode*","offset":"0x8"},"TextureTreeNode":{"type":"class UFabricTextureTreeNode*","offset":"0x10"},"ModulationNode":{"type":"class UFabricModulationNode*","offset":"0x18"}},"functions":{}}

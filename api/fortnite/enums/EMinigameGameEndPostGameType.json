@@ -1,0 +1,1 @@
+{"name":"EMinigameGameEndPostGameType","values":{"Classic":"0","Custom":"1","Fortnite":"2","EMinigamePlayerPawnType_MAX":"3"},"content":"// Enum /Script/FortniteGame.EMinigameGameEndPostGameType\nenum class EMinigameGameEndPostGameType : uint8_t\n{\n\tClassic = 0,\n\tCustom = 1,\n\tFortnite = 2,\n\tEMinigamePlayerPawnType_MAX = 3,\n};"}

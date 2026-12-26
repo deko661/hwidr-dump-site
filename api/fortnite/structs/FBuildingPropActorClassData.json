@@ -1,0 +1,1 @@
+{"name":"FBuildingPropActorClassData","parent":"FBuildingTimeOfDayLightsActorClassData","size":"0x250","members":{"AnalyticsTags":{"type":"struct FGameplayTagContainer","offset":"0x230"}},"functions":{}}

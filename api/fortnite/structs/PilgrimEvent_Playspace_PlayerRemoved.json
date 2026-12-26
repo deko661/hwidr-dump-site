@@ -1,0 +1,1 @@
+{"name":"PilgrimEvent_Playspace_PlayerRemoved","parent":"","size":"0x14","members":{"PlayerInfo":{"type":"struct FPilgrimPlayerInfo","offset":"0x0"}},"functions":{}}

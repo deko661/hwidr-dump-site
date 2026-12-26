@@ -1,0 +1,1 @@
+{"name":"EFortClothStateWeightAxis","values":{"None":"0","Y":"1","XYPlane":"2","Vertical":"4","SpineDown":"5"},"content":"// Enum /Script/CharacterDynamicsControlCore.EFortClothStateWeightAxis\nenum class EFortClothStateWeightAxis : uint8_t\n{\n\tNone = 0,\n\tY = 1,\n\tXYPlane = 2,\n\tVertical = 4,\n\tSpineDown = 5,\n};"}

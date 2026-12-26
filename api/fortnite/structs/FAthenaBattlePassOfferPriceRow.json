@@ -1,0 +1,1 @@
+{"name":"FAthenaBattlePassOfferPriceRow","parent":"FTableRowBase","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Cost":{"type":"int32_t","offset":"0x8"},"CurrencyItemTemplate":{"type":"struct FPrimaryAssetId","offset":"0xc"},"pad_14":{"type":"uint8_t","offset":"0x14"},"CurrencyItem_IconPath":{"type":"struct FSoftObjectPath","offset":"0x18"}},"functions":{}}

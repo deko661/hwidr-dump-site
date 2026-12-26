@@ -1,0 +1,1 @@
+{"name":"CreatedCustomizedWidget","parent":"","size":"0xd0","members":{"WidgetId":{"type":"struct FCustomizableWidgetId","offset":"0x0"},"pad_70":{"type":"uint8_t","offset":"0x70"},"CreatedWidget":{"type":"class UProxyWrapperWidget*","offset":"0xc8"}},"functions":{}}

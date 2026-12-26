@@ -1,0 +1,1 @@
+{"name":"FUIAllowedWidgetList","parent":"FFastArraySerializer","size":"0x60","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"Slots":{"type":"struct TArray<struct FUIFrameworkDynamicUIPanelSlot>","offset":"0x48"},"Owner":{"type":"class UVerseDynamicUIPanel*","offset":"0x58"}},"functions":{}}

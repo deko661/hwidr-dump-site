@@ -1,0 +1,1 @@
+{"name":"FBindableVector","parent":"FBindableValueBase","size":"0x28","members":{"ConstantValue":{"type":"struct FVector","offset":"0x10"}},"functions":{}}

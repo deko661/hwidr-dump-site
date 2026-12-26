@@ -1,0 +1,1 @@
+{"name":"UFortMiniMapPingIndicator","parent":"UFortMiniMapIndicator","size":"0x1c0","members":{"pad_50":{"type":"uint8_t","offset":"0x50"}},"functions":{}}

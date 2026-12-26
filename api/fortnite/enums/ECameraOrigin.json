@@ -1,0 +1,1 @@
+{"name":"ECameraOrigin","values":{"ViewTargetTransform":"0","CharacterRightEdge":"1","Pitch":"2","Both":"3"},"content":"// Enum /Script/FortniteGame.ECameraOrigin\nenum class ECameraOrigin : uint8_t\n{\n\tViewTargetTransform = 0,\n\tCharacterRightEdge = 1,\n\tPitch = 2,\n\tBoth = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"BPInterfaceDescription","parent":"","size":"0x18","members":{"Interface":{"type":"class UInterface*","offset":"0x0"},"Graphs":{"type":"struct TArray<class UEdGraph*>","offset":"0x8"}},"functions":{}}

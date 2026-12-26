@@ -1,0 +1,1 @@
+{"name":"EFortLobbyType","values":{"Default":"0","Creative":"1","EFortLobbyType_MAX":"2","Unset":"4"},"content":"// Enum /Script/FortniteGame.EFortLobbyType\nenum class EFortLobbyType : uint8_t\n{\n\tDefault = 0,\n\tCreative = 1,\n\tEFortLobbyType_MAX = 2,\n\tUnset = 4,\n};"}

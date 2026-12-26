@@ -1,0 +1,1 @@
+{"name":"ELiveLinkClientStatus","values":{"Connected":"0","Recording":"1","Disabled":"2","LocalOnly":"3"},"content":"// Enum /Script/LiveLinkHubMessaging.ELiveLinkClientStatus\nenum class ELiveLinkClientStatus : uint8_t\n{\n\tConnected = 0,\n\tRecording = 1,\n\tDisabled = 2,\n\tLocalOnly = 3,\n};"}

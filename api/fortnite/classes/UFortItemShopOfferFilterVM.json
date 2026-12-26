@@ -1,0 +1,1 @@
+{"name":"UFortItemShopOfferFilterVM","parent":"UFortOptionItemVM","size":"0xc0","members":{"pad_80":{"type":"uint8_t","offset":"0x80"},"Config":{"type":"class UFortItemShopOfferFilterConfig*","offset":"0xb0"},"pad_b8":{"type":"uint8_t","offset":"0xb8"}},"functions":{}}

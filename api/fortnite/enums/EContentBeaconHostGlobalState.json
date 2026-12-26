@@ -1,0 +1,1 @@
+{"name":"EContentBeaconHostGlobalState","values":{"Initializing":"0","WaitingForUnload":"1","Shutdown":"2","NotInstalled":"4","Installed":"5"},"content":"// Enum /Script/FortniteGame.EContentBeaconHostGlobalState\nenum class EContentBeaconHostGlobalState : uint8_t\n{\n\tInitializing = 0,\n\tWaitingForUnload = 1,\n\tShutdown = 2,\n\tNotInstalled = 4,\n\tInstalled = 5,\n};"}

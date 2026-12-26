@@ -1,0 +1,1 @@
+{"name":"FStateDrivenEvent_InsertItem","parent":"FStateDrivenEvent_InteractionBase","size":"0x60","members":{"pad_44":{"type":"uint8_t","offset":"0x44"},"EquippedItemTagQuery":{"type":"struct FStateDrivenTagQuery","offset":"0x48"}},"functions":{}}

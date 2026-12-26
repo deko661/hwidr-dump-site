@@ -1,0 +1,1 @@
+{"name":"FFortVehicleIncrementTrick","parent":"FFortVehicleTrick","size":"0x28","members":{"pad_14":{"type":"uint8_t","offset":"0x14"},"HalfSpinsNeeded":{"type":"int32_t","offset":"0x18"},"Repeats":{"type":"int32_t","offset":"0x1c"},"RepeatsHalfSpinsPerTrick":{"type":"int32_t","offset":"0x20"},"MultiplierIncrement":{"type":"int32_t","offset":"0x24"}},"functions":{}}

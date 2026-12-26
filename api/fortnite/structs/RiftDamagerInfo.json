@@ -1,0 +1,1 @@
+{"name":"RiftDamagerInfo","parent":"","size":"0x18","members":{"Rift":{"type":"class ABuildingRift*","offset":"0x0"},"Damagers":{"type":"struct TArray<class AController*>","offset":"0x8"}},"functions":{}}

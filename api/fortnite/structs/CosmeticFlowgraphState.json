@@ -1,0 +1,1 @@
+{"name":"CosmeticFlowgraphState","parent":"","size":"0x18","members":{"Builder":{"type":"class UCosmeticStepDependencyBuilder*","offset":"0x0"},"Steps":{"type":"struct TArray<uint8_t>","offset":"0x8"}},"functions":{}}

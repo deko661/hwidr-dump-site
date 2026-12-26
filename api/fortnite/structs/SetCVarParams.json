@@ -1,0 +1,1 @@
+{"name":"SetCVarParams","parent":"","size":"0x20","members":{"CVarName":{"type":"struct FName","offset":"0x0"},"Type":{"type":"enum class ESetCVarType","offset":"0x4"},"pad_5":{"type":"uint8_t","offset":"0x5"},"NumberValue":{"type":"float","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"},"StringValue":{"type":"class FString","offset":"0x10"}},"functions":{}}

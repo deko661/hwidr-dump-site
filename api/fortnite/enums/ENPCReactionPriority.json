@@ -1,0 +1,1 @@
+{"name":"ENPCReactionPriority","values":{"Low":"0","Normal":"1","High":"2","MAX":"3","INVALID":"4","SUCCESS":"0","ENavPathRendererStatus_MAX":"4"},"content":"// Enum /Script/FortniteAI.ENPCReactionPriority\nenum class ENPCReactionPriority : uint8_t\n{\n\tLow = 0,\n\tNormal = 1,\n\tHigh = 2,\n\tMAX = 3,\n\tINVALID = 4,\n\tSUCCESS = 0,\n\tENavPathRendererStatus_MAX = 4,\n};"}

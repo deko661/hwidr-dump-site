@@ -1,0 +1,1 @@
+{"name":"FChaosVDParticleBounds","parent":"FChaosVDWrapperDataBase","size":"0x40","members":{"pad_9":{"type":"uint8_t","offset":"0x9"},"MMin":{"type":"struct FVector","offset":"0x10"},"MMax":{"type":"struct FVector","offset":"0x28"}},"functions":{}}

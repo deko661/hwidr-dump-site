@@ -1,0 +1,1 @@
+{"name":"USpecialEventMeshLeaderboardNetworkComponent","parent":"UMeshNetworkComponent","size":"0x118","members":{"pad_e0":{"type":"uint8_t","offset":"0xe0"},"RequestRate":{"type":"float","offset":"0x104"},"LocalLeaderboardRequests":{"type":"struct TArray<struct FFortMeshLeaderboardPlayerData>","offset":"0x108"}},"functions":{}}

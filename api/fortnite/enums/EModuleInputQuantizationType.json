@@ -1,0 +1,1 @@
+{"name":"EModuleInputQuantizationType","values":{"Default_16Bits":"0","EModuleInputQuantizationType_MAX":"1","Unavailable":"2"},"content":"// Enum /Script/ChaosVehiclesCore.EModuleInputQuantizationType\nenum class EModuleInputQuantizationType : uint8_t\n{\n\tDefault_16Bits = 0,\n\tEModuleInputQuantizationType_MAX = 1,\n\tUnavailable = 2,\n};"}

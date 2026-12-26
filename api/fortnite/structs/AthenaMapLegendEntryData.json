@@ -1,0 +1,1 @@
+{"name":"AthenaMapLegendEntryData","parent":"","size":"0x28","members":{"MapLegendTag":{"type":"struct FGameplayTag","offset":"0x0"},"ContextuallyChangingIcon":{"type":"bool","offset":"0x4"},"pad_5":{"type":"uint8_t","offset":"0x5"},"LegendEntryText":{"type":"class FText","offset":"0x8"},"LegendEntryTextures":{"type":"struct TSet<uint8_t>","offset":"0x18"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortNotificationQueueType","values":{"Toasts":"0","Messages":"1","EFortNotificationQueueType_MAX":"2","PlayOnce":"4"},"content":"// Enum /Script/FortniteGame.EFortNotificationQueueType\nenum class EFortNotificationQueueType : uint8_t\n{\n\tToasts = 0,\n\tMessages = 1,\n\tEFortNotificationQueueType_MAX = 2,\n\tPlayOnce = 4,\n};"}

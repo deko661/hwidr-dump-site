@@ -1,0 +1,1 @@
+{"name":"ERigMapperMathOperation","values":{"Min":"0","Abs":"1","Floor":"2","Round":"3","Multiply":"4","Clamp":"5","Average":"6"},"content":"// Enum /Script/RigMapper.ERigMapperMathOperation\nenum class ERigMapperMathOperation : uint8_t\n{\n\tMin = 0,\n\tAbs = 1,\n\tFloor = 2,\n\tRound = 3,\n\tMultiply = 4,\n\tClamp = 5,\n\tAverage = 6,\n};"}

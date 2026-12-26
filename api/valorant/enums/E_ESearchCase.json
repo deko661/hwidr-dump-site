@@ -1,0 +1,1 @@
+{"name":"E_ESearchCase","values":{"CaseSensitive":"0","IgnoreCase":"1","ESearchCase_MAX":"2"},"content":"// Object index 9303\n    enum class E_ESearchCase : std::uint8_t\n    {\n        CaseSensitive = 0,\n        IgnoreCase = 1,\n        ESearchCase_MAX = 2,\n    };"}

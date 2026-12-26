@@ -1,0 +1,1 @@
+{"name":"EVideoManagerStates","values":{"INVALID":"0","ScrubbingReplay":"1","WatchingShot":"2","PostExportedShot":"3"},"content":"// Enum /Script/FortniteGame.EVideoManagerStates\nenum class EVideoManagerStates : uint8_t\n{\n\tINVALID = 0,\n\tScrubbingReplay = 1,\n\tWatchingShot = 2,\n\tPostExportedShot = 3,\n};"}

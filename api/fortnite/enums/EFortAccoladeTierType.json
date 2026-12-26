@@ -1,0 +1,1 @@
+{"name":"EFortAccoladeTierType","values":{"None":"0","Tier2":"1","Tier4":"2","EFortAccoladeTierType_MAX":"3"},"content":"// Enum /Script/AccoladesRuntime.EFortAccoladeTierType\nenum class EFortAccoladeTierType : uint8_t\n{\n\tNone = 0,\n\tTier2 = 1,\n\tTier4 = 2,\n\tEFortAccoladeTierType_MAX = 3,\n};"}

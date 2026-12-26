@@ -1,0 +1,1 @@
+{"name":"VkStagedFileEntry","parent":"","size":"0x18","members":{"Path":{"type":"class FString","offset":"0x0"},"Size":{"type":"int64_t","offset":"0x10"}},"functions":{}}

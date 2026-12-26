@@ -1,0 +1,1 @@
+{"name":"VkCookedContentUpdate","parent":"","size":"0x50","members":{"PendingCookRequests":{"type":"int32_t","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Resolved":{"type":"struct FVkResolvedContent","offset":"0x8"},"Modules":{"type":"struct TArray<struct FVkCookedModuleUpdate>","offset":"0x40"}},"functions":{}}

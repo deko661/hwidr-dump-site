@@ -1,0 +1,1 @@
+{"name":"USproutAMUManager","parent":"UTickableWorldSubsystem","size":"0xa0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PlayerCollection":{"type":"struct FManagedAMUCollection","offset":"0x48"},"NPCCollection":{"type":"struct FManagedAMUCollection","offset":"0x70"},"pad_98":{"type":"uint8_t","offset":"0x98"}},"functions":{}}

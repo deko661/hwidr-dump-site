@@ -1,0 +1,1 @@
+{"name":"DeviceBindingOptions","parent":"","size":"0x20","members":{"SourceEvents":{"type":"struct TArray<class FString>","offset":"0x0"},"TargetFunctions":{"type":"struct TArray<class FString>","offset":"0x10"}},"functions":{}}

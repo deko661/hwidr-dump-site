@@ -1,0 +1,1 @@
+{"name":"FNativeVerbMessageTypeListener","parent":"FNativeVerbListenerBase","size":"0x60","members":{"pad_18":{"type":"uint8_t","offset":"0x18"},"VerbMessageClass":{"type":"class UScriptStruct*","offset":"0x50"},"pad_58":{"type":"uint8_t","offset":"0x58"}},"functions":{}}

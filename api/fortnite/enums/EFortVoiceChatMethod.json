@@ -1,0 +1,1 @@
+{"name":"EFortVoiceChatMethod","values":{"OpenMic":"0","Mute":"1","EOSDefault":"2","UEAudioBus":"3"},"content":"// Enum /Script/FortniteGame.EFortVoiceChatMethod\nenum class EFortVoiceChatMethod : uint8_t\n{\n\tOpenMic = 0,\n\tMute = 1,\n\tEOSDefault = 2,\n\tUEAudioBus = 3,\n};"}

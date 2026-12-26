@@ -1,0 +1,1 @@
+{"name":"CreativeContentBrowserAddItemDefinitionMessage","parent":"","size":"0x10","members":{"ItemDefinitionsToAdd":{"type":"struct TArray<class UFortItemDefinition*>","offset":"0x0"}},"functions":{}}

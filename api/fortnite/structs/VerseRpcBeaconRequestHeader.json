@@ -1,0 +1,1 @@
+{"name":"VerseRpcBeaconRequestHeader","parent":"","size":"0x40","members":{"Service":{"type":"class FString","offset":"0x0"},"Method":{"type":"class FString","offset":"0x10"},"ID":{"type":"struct FGuid","offset":"0x20"},"Culture":{"type":"class FString","offset":"0x30"}},"functions":{}}

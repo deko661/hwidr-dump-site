@@ -1,0 +1,1 @@
+{"name":"EHarvesterSwingTagType","values":{"Hit":"0","EHarvesterSwingTagType_MAX":"1","Any":"2"},"content":"// Enum /Script/FortniteGame.EHarvesterSwingTagType\nenum class EHarvesterSwingTagType : uint8_t\n{\n\tHit = 0,\n\tEHarvesterSwingTagType_MAX = 1,\n\tAny = 2,\n};"}

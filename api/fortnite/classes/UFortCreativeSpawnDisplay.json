@@ -1,0 +1,1 @@
+{"name":"UFortCreativeSpawnDisplay","parent":"UFortActivatablePanel","size":"0x5a0","members":{"pad_571":{"type":"uint8_t","offset":"0x571"},"ItemArray":{"type":"struct TArray<struct FRarityArray>","offset":"0x580"},"AllItems":{"type":"struct TArray<class UFortItemDefinition*>","offset":"0x590"}},"functions":{}}

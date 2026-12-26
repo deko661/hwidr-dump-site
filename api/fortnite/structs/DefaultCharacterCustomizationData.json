@@ -1,0 +1,1 @@
+{"name":"DefaultCharacterCustomizationData","parent":"","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CharacterParts":{"type":"struct TArray<struct TSoftObjectPtr<class UObject>>","offset":"0x40"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FGameplayQuery_IsCalendarEventActive","parent":"FGameplayQuery","size":"0x20","members":{"pad_9":{"type":"uint8_t","offset":"0x9"},"CalendarEventFlag":{"type":"class FString","offset":"0x10"}},"functions":{}}

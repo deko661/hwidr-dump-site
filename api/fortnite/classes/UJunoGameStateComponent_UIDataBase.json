@@ -1,0 +1,1 @@
+{"name":"UJunoGameStateComponent_UIDataBase","parent":"UJunoGameStateComponent_DataBase","size":"0xe8","members":{"pad_ca":{"type":"uint8_t","offset":"0xca"},"ParticipantStateRegistryType":{"type":"struct FDataRegistryType","offset":"0xd0"},"pad_d4":{"type":"uint8_t","offset":"0xd4"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"E_ENiagraDataChannel_IslandMode","values":{"AlignedStatic":"0","Dynamic":"1","ENiagraDataChannel_MAX":"2"},"content":"// Object index 14756\n    enum class E_ENiagraDataChannel_IslandMode : std::uint8_t\n    {\n        AlignedStatic = 0,\n        Dynamic = 1,\n        ENiagraDataChannel_MAX = 2,\n    };"}

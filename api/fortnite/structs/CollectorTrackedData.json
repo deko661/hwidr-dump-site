@@ -1,0 +1,1 @@
+{"name":"CollectorTrackedData","parent":"","size":"0x20","members":{"Team":{"type":"uint8_t","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"player":{"type":"class AFortPlayerState*","offset":"0x8"},"TrackedItemValues":{"type":"struct TArray<struct FCollectedItemValue>","offset":"0x10"}},"functions":{}}

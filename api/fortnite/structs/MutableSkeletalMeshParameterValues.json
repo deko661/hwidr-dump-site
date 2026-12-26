@@ -1,0 +1,1 @@
+{"name":"MutableSkeletalMeshParameterValues","parent":"","size":"0x18","members":{"Value":{"type":"class USkeletalMesh*","offset":"0x0"},"ID":{"type":"struct FGuid","offset":"0x8"}},"functions":{}}

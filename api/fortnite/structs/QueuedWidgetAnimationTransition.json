@@ -1,0 +1,1 @@
+{"name":"QueuedWidgetAnimationTransition","parent":"","size":"0x38","members":{"WidgetAnimation":{"type":"class UWidgetAnimation*","offset":"0x0"},"pad_8":{"type":"uint8_t","offset":"0x8"}},"functions":{}}

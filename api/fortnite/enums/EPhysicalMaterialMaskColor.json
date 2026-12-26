@@ -1,0 +1,1 @@
+{"name":"EPhysicalMaterialMaskColor","values":{"Red":"0","Blue":"1","Magenta":"2","White":"3","MAX":"4"},"content":"// Enum /Script/Engine.EPhysicalMaterialMaskColor\nenum class EPhysicalMaterialMaskColor : uint8_t\n{\n\tRed = 0,\n\tBlue = 1,\n\tMagenta = 2,\n\tWhite = 3,\n\tMAX = 4,\n};"}

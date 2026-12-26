@@ -1,0 +1,1 @@
+{"name":"UReferencedObjectiveDefinition","parent":"UObjectiveDefinitionBase","size":"0xc0","members":{"ObjectiveDefinitionAsset":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x98"},"pad_b8":{"type":"uint8_t","offset":"0xb8"}},"functions":{}}

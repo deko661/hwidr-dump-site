@@ -1,0 +1,1 @@
+{"name":"EPCGSplitSplineMode","values":{"ByKey":"0","ByAlpha":"1","EPCGSplitSplineMode_MAX":"2","Red":"4"},"content":"// Enum /Script/PCG.EPCGSplitSplineMode\nenum class EPCGSplitSplineMode : uint8_t\n{\n\tByKey = 0,\n\tByAlpha = 1,\n\tEPCGSplitSplineMode_MAX = 2,\n\tRed = 4,\n};"}

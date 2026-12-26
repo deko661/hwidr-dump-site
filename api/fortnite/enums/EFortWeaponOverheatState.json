@@ -1,0 +1,1 @@
+{"name":"EFortWeaponOverheatState","values":{"None":"0","Cooling":"1","EFortWeaponOverheatState_MAX":"2","ReloadWholeClip":"4"},"content":"// Enum /Script/FortniteGame.EFortWeaponOverheatState\nenum class EFortWeaponOverheatState : uint8_t\n{\n\tNone = 0,\n\tCooling = 1,\n\tEFortWeaponOverheatState_MAX = 2,\n\tReloadWholeClip = 4,\n};"}

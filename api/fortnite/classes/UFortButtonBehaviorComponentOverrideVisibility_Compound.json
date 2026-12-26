@@ -1,0 +1,1 @@
+{"name":"UFortButtonBehaviorComponentOverrideVisibility_Compound","parent":"UFortButtonBehaviorComponentOverride","size":"0x128","members":{"HUDWeaponTagQuery":{"type":"struct FGameplayTagQuery","offset":"0x98"},"HUDAbilityTagQuery":{"type":"struct FGameplayTagQuery","offset":"0xe0"}},"functions":{}}

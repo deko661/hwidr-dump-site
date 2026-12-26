@@ -1,0 +1,1 @@
+{"name":"EZoneGraphTags","values":{"MaxTags":"32","EZoneGraphTags_MAX":"31","None":"33"},"content":"// Enum /script/ZoneGraph.EZoneGraphTags\nenum class EZoneGraphTags : uint8_t\n{\n\tMaxTags = 32,\n\tEZoneGraphTags_MAX = 31,\n\tNone = 33,\n};"}

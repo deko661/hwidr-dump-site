@@ -1,0 +1,1 @@
+{"name":"EFortOptionalEnable","values":{"Unset":"0","Disabled":"1","Proportional":"2","Max_None":"3"},"content":"// Enum /Script/FortniteGame.EFortOptionalEnable\nenum class EFortOptionalEnable : uint8_t\n{\n\tUnset = 0,\n\tDisabled = 1,\n\tProportional = 2,\n\tMax_None = 3,\n};"}

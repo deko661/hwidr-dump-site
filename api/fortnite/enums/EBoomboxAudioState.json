@@ -1,0 +1,1 @@
+{"name":"EBoomboxAudioState","values":{"None":"0","HighestPriorityEvent":"1","AudioPlaybackStarted":"2","ShouldPlay":"4","NotPlayingAudio":"8"},"content":"// Enum /Script/FMBaseBoomboxRuntime.EBoomboxAudioState\nenum class EBoomboxAudioState : uint8_t\n{\n\tNone = 0,\n\tHighestPriorityEvent = 1,\n\tAudioPlaybackStarted = 2,\n\tShouldPlay = 4,\n\tNotPlayingAudio = 8,\n};"}

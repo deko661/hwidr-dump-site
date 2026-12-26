@@ -1,0 +1,1 @@
+{"name":"FSwingingAudioParamDataMapRange","parent":"FSwingingAudioParamData","size":"0x28","members":{"pad_4":{"type":"uint8_t","offset":"0x4"},"InRange":{"type":"struct FVector2D","offset":"0x8"},"OutRange":{"type":"struct FVector2D","offset":"0x18"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortItemShopOfferDisplayType","values":{"TileGrid":"0","Billboard":"1","EFortItemShopOfferDisplayType_MAX":"2","None":"4"},"content":"// Enum /Script/FortniteUI.EFortItemShopOfferDisplayType\nenum class EFortItemShopOfferDisplayType : uint8_t\n{\n\tTileGrid = 0,\n\tBillboard = 1,\n\tEFortItemShopOfferDisplayType_MAX = 2,\n\tNone = 4,\n};"}

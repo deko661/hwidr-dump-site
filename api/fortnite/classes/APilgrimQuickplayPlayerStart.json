@@ -1,0 +1,1 @@
+{"name":"APilgrimQuickplayPlayerStart","parent":"AFortPlayerStart","size":"0x300","members":{"pad_2e0":{"type":"uint8_t","offset":"0x2e0"},"Team":{"type":"uint8_t","offset":"0x2f8"},"PlayerStartIndex":{"type":"enum class FortTeamActorInterface","offset":"0x2f9"},"pad_2fa":{"type":"uint8_t","offset":"0x2fa"}},"functions":{}}

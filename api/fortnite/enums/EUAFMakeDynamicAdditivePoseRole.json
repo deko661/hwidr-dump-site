@@ -1,0 +1,1 @@
+{"name":"EUAFMakeDynamicAdditivePoseRole","values":{"Source":"0","EUAFMakeDynamicAdditivePoseRole_MAX":"1","Add":"2"},"content":"// Enum /Script/UAFAnimNode.EUAFMakeDynamicAdditivePoseRole\nenum class EUAFMakeDynamicAdditivePoseRole : uint8_t\n{\n\tSource = 0,\n\tEUAFMakeDynamicAdditivePoseRole_MAX = 1,\n\tAdd = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UDelMarVehicleNetworkPhysicsComponent","parent":"UActorComponent","size":"0x600","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"ReplicatedState":{"type":"struct FDelMarVehicleReplicatedState","offset":"0xd0"},"pad_360":{"type":"uint8_t","offset":"0x360"}},"functions":{}}

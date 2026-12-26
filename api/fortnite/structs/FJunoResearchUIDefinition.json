@@ -1,0 +1,1 @@
+{"name":"FJunoResearchUIDefinition","parent":"FJunoResearchMiscDefinition","size":"0x28","members":{"Category":{"type":"struct FGameplayTag","offset":"0x0"},"Theme":{"type":"struct FGameplayTag","offset":"0x4"},"OwnedGameplayTags":{"type":"struct FGameplayTagContainer","offset":"0x8"}},"functions":{}}

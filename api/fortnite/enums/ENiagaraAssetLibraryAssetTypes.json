@@ -1,0 +1,1 @@
+{"name":"ENiagaraAssetLibraryAssetTypes","values":{"Emitters":"1","Scripts":"2","Primary":"4","Internal":"5"},"content":"// Enum /Script/Niagara.ENiagaraAssetLibraryAssetTypes\nenum class ENiagaraAssetLibraryAssetTypes : uint8_t\n{\n\tEmitters = 1,\n\tScripts = 2,\n\tPrimary = 4,\n\tInternal = 5,\n};"}

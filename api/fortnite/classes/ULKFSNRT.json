@@ -1,0 +1,1 @@
+{"name":"ULKFSNRT","parent":"UAudioSynesthesiaNRT","size":"0x80","members":{"pad_34":{"type":"uint8_t","offset":"0x34"},"Settings":{"type":"class ULKFSNRTSettings*","offset":"0x78"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortCreativeCreatureManagerComponent","parent":"UFortMinigameComponent","size":"0xf8","members":{"CreatureManagerInfos":{"type":"struct TArray<class UFortCreativeCreatureManagerInfoComponent*>","offset":"0xb8"},"EnabledCreatureManagerInfos":{"type":"uint8_t>","offset":"0xc8"},"pad_d8":{"type":"uint8_t","offset":"0xd8"}},"functions":{}}

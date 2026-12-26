@@ -1,0 +1,1 @@
+{"name":"UFortAthenaBTService_SetInTacticalAction","parent":"UBTService","size":"0xa8","members":{"pad_69":{"type":"uint8_t","offset":"0x69"},"ShouldSetInTacticalAction":{"type":"struct FValueOrBBKey_Bool","offset":"0x70"},"TacticalActionIdentifierTag":{"type":"struct FValueOrBBKey_Struct","offset":"0x88"}},"functions":{}}

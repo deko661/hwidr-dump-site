@@ -1,0 +1,1 @@
+{"name":"FMassZoneGraphPathRequestFragment","parent":"FMassFragment","size":"0x48","members":{"PathRequest":{"type":"struct FZoneGraphShortPathRequest","offset":"0x0"}},"functions":{}}

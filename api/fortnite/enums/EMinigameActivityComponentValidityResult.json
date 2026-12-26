@@ -1,0 +1,1 @@
+{"name":"EMinigameActivityComponentValidityResult","values":{"Valid":"0","EMinigameActivityComponentValidityResult_MAX":"1","NotCaptured":"2"},"content":"// Enum /Script/FortniteGame.EMinigameActivityComponentValidityResult\nenum class EMinigameActivityComponentValidityResult : uint8_t\n{\n\tValid = 0,\n\tEMinigameActivityComponentValidityResult_MAX = 1,\n\tNotCaptured = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EWeaponScalePivot","values":{"AttachBone":"0","MainHand":"1","EWeaponScalePivot_MAX":"2","Box":"4"},"content":"// Enum /Script/ProximityIKOp.EWeaponScalePivot\nenum class EWeaponScalePivot : uint8_t\n{\n\tAttachBone = 0,\n\tMainHand = 1,\n\tEWeaponScalePivot_MAX = 2,\n\tBox = 4,\n};"}

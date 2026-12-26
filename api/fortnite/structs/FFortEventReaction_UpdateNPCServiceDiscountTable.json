@@ -1,0 +1,1 @@
+{"name":"FFortEventReaction_UpdateNPCServiceDiscountTable","parent":"FEventReaction_WithTargetQuery","size":"0x70","members":{"UpdatedDiscountTable":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x50"}},"functions":{}}

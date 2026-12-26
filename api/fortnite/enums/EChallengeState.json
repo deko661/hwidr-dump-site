@@ -1,0 +1,1 @@
+{"name":"EChallengeState","values":{"None":"4","Active":"1","EChallengeState_MAX":"2"},"content":"// Enum /Script/AIProgressBarRuntime.EChallengeState\nenum class EChallengeState : uint8_t\n{\n\tNone = 0,\n\tActive = 1,\n\tEChallengeState_MAX = 2,\n\tNone = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EventChannelState","parent":"","size":"0x38","members":{"ValidFrom":{"type":"struct FDateTime","offset":"0x0"},"ActiveEvents":{"type":"struct TArray<struct FEventRecord>","offset":"0x8"},"State":{"type":"struct FJsonObjectWrapper","offset":"0x18"}},"functions":{}}

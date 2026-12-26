@@ -1,0 +1,1 @@
+{"name":"FGetFloatOverrideFromAssetDataflowNode","parent":"FDataflowOverrideNode","size":"0x110","members":{"pad_101":{"type":"uint8_t","offset":"0x101"},"float":{"type":"float","offset":"0x108"},"FloatDefault":{"type":"float","offset":"0x10c"}},"functions":{}}

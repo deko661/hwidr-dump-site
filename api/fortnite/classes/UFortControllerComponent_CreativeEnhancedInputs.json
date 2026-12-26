@@ -1,0 +1,1 @@
+{"name":"UFortControllerComponent_CreativeEnhancedInputs","parent":"UFortControllerComponent_EnhancedInputsBase","size":"0x128","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"CreativeMoveObjectsFreelyInputData":{"type":"struct FFortPlayerControllerEnhancedInputCreativeMoveObjectsFreely","offset":"0xc0"}},"functions":{}}

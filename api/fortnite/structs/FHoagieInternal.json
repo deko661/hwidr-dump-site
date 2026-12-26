@@ -1,0 +1,1 @@
+{"name":"FHoagieInternal","parent":"FFortVehicleInternalPersistent","size":"0x2c8","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"FlightModel":{"type":"struct FFortHeliFlightModel","offset":"0xe0"},"pad_2c0":{"type":"uint8_t","offset":"0x2c0"}},"functions":{}}

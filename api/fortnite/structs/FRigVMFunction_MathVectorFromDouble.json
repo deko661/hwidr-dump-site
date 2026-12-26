@@ -1,0 +1,1 @@
+{"name":"FRigVMFunction_MathVectorFromDouble","parent":"FRigVMFunction_MathVectorBase","size":"0x28","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Value":{"type":"double","offset":"0x8"},"Result":{"type":"struct FVector","offset":"0x10"}},"functions":{}}

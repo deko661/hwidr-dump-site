@@ -1,0 +1,1 @@
+{"name":"OptimusSecondaryInputBindingsGroup","parent":"","size":"0x18","members":{"GroupName":{"type":"struct FOptimusValidatedName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"BindingArray":{"type":"struct FOptimusParameterBindingArray","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortCosmeticPresetVariant","parent":"UFortCosmeticVariantBackedByArray","size":"0x90","members":{"pad_79":{"type":"uint8_t","offset":"0x79"},"Presets":{"type":"struct TArray<struct FPresetVariantDef>","offset":"0x80"}},"functions":{}}

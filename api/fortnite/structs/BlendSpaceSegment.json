@@ -1,0 +1,1 @@
+{"name":"BlendSpaceSegment","parent":"","size":"0x10","members":{"SampleIndices":{"type":"int32_t","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Vertices":{"type":"float","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"}},"functions":{}}

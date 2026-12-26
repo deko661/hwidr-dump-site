@@ -1,0 +1,1 @@
+{"name":"ESeasonTitleDisplayType","values":{"ChapterAndSeason":"0","OnlyChapter":"1","OnlyChapterNoFormat":"2","TwoClosest":"4","ClosestToAim":"5"},"content":"// Enum /Script/FortniteGame.ESeasonTitleDisplayType\nenum class ESeasonTitleDisplayType : uint8_t\n{\n\tChapterAndSeason = 0,\n\tOnlyChapter = 1,\n\tOnlyChapterNoFormat = 2,\n\tTwoClosest = 4,\n\tClosestToAim = 5,\n};"}

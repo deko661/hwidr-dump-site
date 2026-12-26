@@ -1,0 +1,1 @@
+{"name":"EInputActionValueType","values":{"Boolean":"0","Axis2D":"1","EInputActionValueType_MAX":"2","YXZ":"4"},"content":"// Enum /Script/EnhancedInput.EInputActionValueType\nenum class EInputActionValueType : uint8_t\n{\n\tBoolean = 0,\n\tAxis2D = 1,\n\tEInputActionValueType_MAX = 2,\n\tYXZ = 4,\n};"}

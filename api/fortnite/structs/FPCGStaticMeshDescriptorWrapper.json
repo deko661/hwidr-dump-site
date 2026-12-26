@@ -1,0 +1,1 @@
+{"name":"FPCGStaticMeshDescriptorWrapper","parent":"FPCGMeshDescriptorWrapperBase","size":"0x298","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Descriptor":{"type":"struct FPCGSoftISMComponentDescriptor","offset":"0x8"}},"functions":{}}

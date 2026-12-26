@@ -1,0 +1,1 @@
+{"name":"ENiagaraAgeUpdateMode","values":{"TickDeltaTime":"0","DesiredAgeNoSeek":"1","Emitters":"2","Scripts":"3"},"content":"// Enum /Script/Niagara.ENiagaraAgeUpdateMode\nenum class ENiagaraAgeUpdateMode : uint8_t\n{\n\tTickDeltaTime = 0,\n\tDesiredAgeNoSeek = 1,\n\tEmitters = 2,\n\tScripts = 3,\n};"}

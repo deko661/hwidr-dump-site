@@ -1,0 +1,1 @@
+{"name":"UDelMarDebugCountdown","parent":"UDelMarScreenBase","size":"0x568","members":{"CountdownText":{"type":"class UCommonRichTextBlock*","offset":"0x520"},"pad_528":{"type":"uint8_t","offset":"0x528"}},"functions":{}}

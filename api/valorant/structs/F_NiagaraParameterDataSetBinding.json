@@ -1,0 +1,1 @@
+{"name":"F_NiagaraParameterDataSetBinding","parent":"","size":"0x8","members":{"ParameterOffset":{"type":"std::int32_t","offset":"0x0"},"DataSetComponentOffset":{"type":"std::int32_t","offset":"0x4"}},"functions":{}}

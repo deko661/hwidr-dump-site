@@ -1,0 +1,1 @@
+{"name":"E_ENiagaraDefaultSortPrecision","values":{"Low":"0","High":"1","ENiagaraDefaultSortPrecision_MAX":"2"},"content":"// Object index 14764\n    enum class E_ENiagaraDefaultSortPrecision : std::uint8_t\n    {\n        Low = 0,\n        High = 1,\n        ENiagaraDefaultSortPrecision_MAX = 2,\n    };"}

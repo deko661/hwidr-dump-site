@@ -1,0 +1,1 @@
+{"name":"F_CanvasIcon","parent":"","size":"0x18","members":{"Texture":{"type":"void*","offset":"0x0"},"U":{"type":"float","offset":"0x8"},"V":{"type":"float","offset":"0xC"},"UL":{"type":"float","offset":"0x10"},"VL":{"type":"float","offset":"0x14"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ABuildingTrapCeiling_Falling","parent":"ABuildingTrapCeiling","size":"0xe10","members":{"VisibleMeshComponent":{"type":"class UStaticMeshComponent*","offset":"0xdf8"},"SpawnPoints":{"type":"struct TArray<struct FTransform>","offset":"0xe00"}},"functions":{}}

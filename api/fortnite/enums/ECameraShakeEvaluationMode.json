@@ -1,0 +1,1 @@
+{"name":"ECameraShakeEvaluationMode","values":{"Inline":"0","ECameraShakeEvaluationMode_MAX":"1","Point":"2"},"content":"// Enum /Script/GameplayCameras.ECameraShakeEvaluationMode\nenum class ECameraShakeEvaluationMode : uint8_t\n{\n\tInline = 0,\n\tECameraShakeEvaluationMode_MAX = 1,\n\tPoint = 2,\n};"}

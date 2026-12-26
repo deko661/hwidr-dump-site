@@ -1,0 +1,1 @@
+{"name":"UMeshCosmeticsLayoutSchema","parent":"UFortApparelLayoutItemDefinition","size":"0xc0","members":{"pad_9b":{"type":"uint8_t","offset":"0x9b"},"SlotDataConfig":{"type":"uint8_t>","offset":"0xa0"},"SlottedCustomizableObjects":{"type":"uint8_t>","offset":"0xb0"}},"functions":{}}

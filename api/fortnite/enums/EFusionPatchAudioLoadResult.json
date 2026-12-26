@@ -1,0 +1,1 @@
+{"name":"EFusionPatchAudioLoadResult","values":{"Success":"0","Cancelled":"1","Nearest":"2","Down":"3"},"content":"// Enum /Script/HarmonixDsp.EFusionPatchAudioLoadResult\nenum class EFusionPatchAudioLoadResult : uint8_t\n{\n\tSuccess = 0,\n\tCancelled = 1,\n\tNearest = 2,\n\tDown = 3,\n};"}

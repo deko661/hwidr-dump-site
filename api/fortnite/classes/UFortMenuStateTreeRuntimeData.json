@@ -1,0 +1,1 @@
+{"name":"UFortMenuStateTreeRuntimeData","parent":"UObject","size":"0x60","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TaskContextData":{"type":"struct FUIStateTreeSceneTaskExternalContextData","offset":"0x30"},"StateTreeHandle":{"type":"struct FUIStateTreeHandle","offset":"0x58"},"pad_5c":{"type":"uint8_t","offset":"0x5c"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"VehicleCosmeticsForceAppliedPayload","parent":"","size":"0x6c","members":{"ForcedCosmetics":{"type":"struct FSpawnerInfoForcedCosmetics","offset":"0x0"}},"functions":{}}

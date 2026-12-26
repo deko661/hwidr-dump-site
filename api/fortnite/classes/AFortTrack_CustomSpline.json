@@ -1,0 +1,1 @@
+{"name":"AFortTrack_CustomSpline","parent":"AFortTrack","size":"0xcc0","members":{"pad_c98":{"type":"uint8_t","offset":"0xc98"},"CustomSplineComp":{"type":"class USplineComponent*","offset":"0xcb8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"F_RigUnit_PointSimulation_WorkData","parent":"","size":"0x88","members":{"Simulation":{"type":"std::uint8_t","offset":"0x0"},"BoneIndices":{"type":"TArray<void>","offset":"0x78"}},"functions":{}}

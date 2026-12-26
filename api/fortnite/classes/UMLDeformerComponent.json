@@ -1,0 +1,1 @@
+{"name":"UMLDeformerComponent","parent":"UActorComponent","size":"0xf0","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"DeformerAsset":{"type":"class UMLDeformerAsset*","offset":"0xd8"},"Weight":{"type":"float","offset":"0xe0"},"QualityLevel":{"type":"int32_t","offset":"0xe4"},"ModelInstance":{"type":"class UMLDeformerModelInstance*","offset":"0xe8"}},"functions":{}}

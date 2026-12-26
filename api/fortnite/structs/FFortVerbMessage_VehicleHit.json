@@ -1,0 +1,1 @@
+{"name":"FFortVerbMessage_VehicleHit","parent":"FVerbMessage","size":"0x128","members":{"pad_60":{"type":"uint8_t","offset":"0x60"},"VehicleDriverActor":{"type":"struct FSubjectTagsPair","offset":"0x80"},"HitActor":{"type":"struct FSubjectTagsPair","offset":"0xb8"},"VehicleActor":{"type":"struct FSubjectTagsPair","offset":"0xf0"}},"functions":{}}

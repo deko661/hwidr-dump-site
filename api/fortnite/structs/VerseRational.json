@@ -1,0 +1,1 @@
+{"name":"VerseRational","parent":"","size":"0x10","members":{"Numerator":{"type":"int64_t","offset":"0x0"},"Denominator":{"type":"int64_t","offset":"0x8"}},"functions":{}}

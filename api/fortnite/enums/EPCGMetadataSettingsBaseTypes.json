@@ -1,0 +1,1 @@
+{"name":"EPCGMetadataSettingsBaseTypes","values":{"AutoUpcastTypes":"0","EPCGMetadataSettingsBaseTypes_MAX":"1","WholeString":"2"},"content":"// Enum /Script/PCG.EPCGMetadataSettingsBaseTypes\nenum class EPCGMetadataSettingsBaseTypes : uint8_t\n{\n\tAutoUpcastTypes = 0,\n\tEPCGMetadataSettingsBaseTypes_MAX = 1,\n\tWholeString = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"BarMap","parent":"","size":"0x18","members":{"StartBar":{"type":"int32_t","offset":"0x0"},"TicksPerQuarterNote":{"type":"int32_t","offset":"0x4"},"Points":{"type":"struct TArray<struct FTimeSignaturePoint>","offset":"0x8"}},"functions":{}}

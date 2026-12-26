@@ -1,0 +1,1 @@
+{"name":"EPCGIsolatedActorIncludeFlag","values":{"Ignore":"0","Only":"1","Verbose":"2","Error":"3"},"content":"// Enum /Script/PCG.EPCGIsolatedActorIncludeFlag\nenum class EPCGIsolatedActorIncludeFlag : uint8_t\n{\n\tIgnore = 0,\n\tOnly = 1,\n\tVerbose = 2,\n\tError = 3,\n};"}

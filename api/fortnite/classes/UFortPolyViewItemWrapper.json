@@ -1,0 +1,1 @@
+{"name":"UFortPolyViewItemWrapper","parent":"UObject","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"WrappedItem":{"type":"class UObject*","offset":"0x28"},"SourceIndex":{"type":"int32_t","offset":"0x30"},"pad_34":{"type":"uint8_t","offset":"0x34"},"SourceContext":{"type":"class UObject*","offset":"0x38"}},"functions":{}}

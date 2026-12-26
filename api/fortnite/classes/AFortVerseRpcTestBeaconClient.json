@@ -1,0 +1,1 @@
+{"name":"AFortVerseRpcTestBeaconClient","parent":"AFortVerseRpcBeaconClient","size":"0x370","members":{"pad_2d1":{"type":"uint8_t","offset":"0x2d1"}},"functions":{}}

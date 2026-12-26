@@ -1,0 +1,1 @@
+{"name":"UFortAIDirectorDataTrackingSettings","parent":"UDataAsset","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PlayerDataManager":{"type":"class AFortAIDirectorDataManager*","offset":"0x28"},"EncounterDataManager":{"type":"class AFortAIDirectorDataManager*","offset":"0x30"}},"functions":{}}

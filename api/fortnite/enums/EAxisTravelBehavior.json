@@ -1,0 +1,1 @@
+{"name":"EAxisTravelBehavior","values":{"RequireAny":"0","RequireNone":"1","None":"2","HighIntensity":"3"},"content":"// Enum /Script/FortniteGame.EAxisTravelBehavior\nenum class EAxisTravelBehavior : uint8_t\n{\n\tRequireAny = 0,\n\tRequireNone = 1,\n\tNone = 2,\n\tHighIntensity = 3,\n};"}

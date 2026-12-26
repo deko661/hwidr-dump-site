@@ -1,0 +1,1 @@
+{"name":"FMinigameSoloScoreData","parent":"FMinigameScoreData","size":"0x10","members":{"pad_4":{"type":"uint8_t","offset":"0x4"},"PlayerState":{"type":"class AFortPlayerState*","offset":"0x8"}},"functions":{}}

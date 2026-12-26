@@ -1,0 +1,1 @@
+{"name":"ETimespanUnitDisplayFormat","values":{"Full":"0","ETimespanUnitDisplayFormat_MAX":"1","NamedEvent":"2"},"content":"// Enum /Script/FortniteGame.ETimespanUnitDisplayFormat\nenum class ETimespanUnitDisplayFormat : uint8_t\n{\n\tFull = 0,\n\tETimespanUnitDisplayFormat_MAX = 1,\n\tNamedEvent = 2,\n};"}

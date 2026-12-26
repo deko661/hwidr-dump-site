@@ -1,0 +1,1 @@
+{"name":"FortPeopleXPDistributionResult","parent":"","size":"0x18","members":{"AccountItem":{"type":"class UFortAccountItem*","offset":"0x0"},"PeopleXPConsumed":{"type":"int32_t","offset":"0x8"},"LevelsGained":{"type":"int32_t","offset":"0xc"},"LevelBefore":{"type":"int32_t","offset":"0x10"},"LevelAfter":{"type":"int32_t","offset":"0x14"}},"functions":{}}

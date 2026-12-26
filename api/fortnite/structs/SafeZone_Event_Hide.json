@@ -1,0 +1,1 @@
+{"name":"SafeZone_Event_Hide","parent":"","size":"0x10","members":{"bSafeZoneHidden_11_D95F757D4D3C77140E36D781AFD39654":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"TransitionTime_15_386FCD724C4F878643BFB6A8D2AA4043":{"type":"double","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UPCGPointExtentsModifierSettings","parent":"UPCGSettings","size":"0xc8","members":{"pad_a4":{"type":"uint8_t","offset":"0xa4"},"Extents":{"type":"struct FVector","offset":"0xa8"},"Mode":{"type":"enum class EPCGPointExtentsModifierMode","offset":"0xc0"},"pad_c1":{"type":"uint8_t","offset":"0xc1"}},"functions":{}}

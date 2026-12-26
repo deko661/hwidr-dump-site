@@ -1,0 +1,1 @@
+{"name":"F_ZoomLevelInfo","parent":"","size":"0xC","members":{"Multiplier":{"type":"float","offset":"0x0"},"bUseDefaultFov1P":{"type":"std::uint8_t","offset":"0x4"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Fov1P":{"type":"float","offset":"0x8"}},"functions":{}}

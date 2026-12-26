@@ -1,0 +1,1 @@
+{"name":"EQuestUIUrgentQuestResult","values":{"None":"0","Failed":"1","Solo":"2","SharedFromOther":"3"},"content":"// Enum /Script/QuestUI.EQuestUIUrgentQuestResult\nenum class EQuestUIUrgentQuestResult : uint8_t\n{\n\tNone = 0,\n\tFailed = 1,\n\tSolo = 2,\n\tSharedFromOther = 3,\n};"}

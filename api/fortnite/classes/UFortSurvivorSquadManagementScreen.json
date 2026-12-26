@@ -1,0 +1,1 @@
+{"name":"UFortSurvivorSquadManagementScreen","parent":"UFortSquadManagementScreenBase","size":"0x700","members":{"StatMatchesWidget":{"type":"class UFortSurvivorSquadStatMatchesBase*","offset":"0x6a0"},"pad_6a8":{"type":"uint8_t","offset":"0x6a8"}},"functions":{}}

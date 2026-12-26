@@ -1,0 +1,1 @@
+{"name":"UFortMediaInfo","parent":"UObject","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"MediaPlayer":{"type":"class UMediaPlayer*","offset":"0x28"},"MediaSource":{"type":"class UMediaSource*","offset":"0x30"},"bVideoStreamed":{"type":"bool","offset":"0x38"},"pad_39":{"type":"uint8_t","offset":"0x39"}},"functions":{}}

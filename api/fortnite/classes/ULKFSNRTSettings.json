@@ -1,0 +1,1 @@
+{"name":"ULKFSNRTSettings","parent":"UAudioSynesthesiaNRTSettings","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"AnalysisPeriod":{"type":"float","offset":"0x28"},"AnalysisWindowDuration":{"type":"float","offset":"0x2c"},"ShortTermLoudnessDuration":{"type":"float","offset":"0x30"},"pad_34":{"type":"uint8_t","offset":"0x34"}},"functions":{}}

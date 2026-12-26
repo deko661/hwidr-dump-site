@@ -1,0 +1,1 @@
+{"name":"E_EMaterialPriority","values":{"Normal":"0","High":"1","EMaterialPriority_MAX":"2"},"content":"// Object index 18144\n    enum class E_EMaterialPriority : std::uint8_t\n    {\n        Normal = 0,\n        High = 1,\n        EMaterialPriority_MAX = 2,\n    };"}

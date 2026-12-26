@@ -1,0 +1,1 @@
+{"name":"USeasonPassNextRewardVM","parent":"UMVVMViewModelBase","size":"0x90","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SeasonPass":{"type":"class USeasonPassVM*","offset":"0x68"},"pad_70":{"type":"uint8_t","offset":"0x70"}},"functions":{}}

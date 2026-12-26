@@ -1,0 +1,1 @@
+{"name":"UJunoPlayerControllerComponent_FishingAnalytics","parent":"UControllerComponent","size":"0x108","members":{"PlayerFishingTelemetryData":{"type":"struct FJunoPlayerFishingTelemetryData","offset":"0xb8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UParticleModuleSubUV","parent":"UParticleModuleSubUVBase","size":"0x70","members":{"pad_2b":{"type":"uint8_t","offset":"0x2b"},"Animation":{"type":"class USubUVAnimation*","offset":"0x30"},"SubImageIndex":{"type":"struct FRawDistributionFloat","offset":"0x38"},"pad_69":{"type":"uint8_t","offset":"0x69"},"bUseRealTime":{"type":"bool","offset":"0x68"}},"functions":{}}

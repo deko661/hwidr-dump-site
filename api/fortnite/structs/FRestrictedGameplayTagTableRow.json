@@ -1,0 +1,1 @@
+{"name":"FRestrictedGameplayTagTableRow","parent":"FGameplayTagTableRow","size":"0x28","members":{"bAllowNonRestrictedChildren":{"type":"bool","offset":"0x20"},"pad_21":{"type":"uint8_t","offset":"0x21"}},"functions":{}}

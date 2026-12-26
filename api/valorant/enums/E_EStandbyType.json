@@ -1,0 +1,1 @@
+{"name":"E_EStandbyType","values":{"STDBY_Rx":"0","STDBY_Tx":"1","STDBY_BadPing":"2","STDBY_MAX":"3"},"content":"// Object index 11013\n    enum class E_EStandbyType : std::uint8_t\n    {\n        STDBY_Rx = 0,\n        STDBY_Tx = 1,\n        STDBY_BadPing = 2,\n        STDBY_MAX = 3,\n    };"}

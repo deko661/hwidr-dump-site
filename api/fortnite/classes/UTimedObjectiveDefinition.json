@@ -1,0 +1,1 @@
+{"name":"UTimedObjectiveDefinition","parent":"UObjectiveDefinitionBase","size":"0xa8","members":{"TimeLimit":{"type":"float","offset":"0x98"},"pad_9c":{"type":"uint8_t","offset":"0x9c"},"ObjectiveDefinition":{"type":"class UObject*","offset":"0xa0"}},"functions":{}}

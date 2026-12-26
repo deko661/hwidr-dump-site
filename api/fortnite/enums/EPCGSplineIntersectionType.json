@@ -1,0 +1,1 @@
+{"name":"EPCGSplineIntersectionType","values":{"Self":"0","EPCGSplineIntersectionType_MAX":"1","ByElement":"2"},"content":"// Enum /Script/PCG.EPCGSplineIntersectionType\nenum class EPCGSplineIntersectionType : uint8_t\n{\n\tSelf = 0,\n\tEPCGSplineIntersectionType_MAX = 1,\n\tByElement = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"AModularVehicleClusterActor","parent":"AActor","size":"0x288","members":{"ClusterUnionVehicleComponent":{"type":"class UClusterUnionVehicleComponent*","offset":"0x278"},"VehicleSimComponent":{"type":"class UModularVehicleBaseComponent*","offset":"0x280"}},"functions":{}}

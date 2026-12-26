@@ -1,0 +1,1 @@
+{"name":"UFortActorComponent_FortDeathExtension","parent":"UGameFrameworkComponent","size":"0x1a0","members":{"DeferredDbnoData":{"type":"struct FDBNOData","offset":"0xb8"},"pad_199":{"type":"uint8_t","offset":"0x199"},"bShouldDeferDeath":{"type":"bool","offset":"0x198"},"bDeferringDeath":{"type":"bool","offset":"0x198"}},"functions":{}}

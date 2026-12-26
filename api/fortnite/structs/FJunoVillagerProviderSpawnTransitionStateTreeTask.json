@@ -1,0 +1,1 @@
+{"name":"FJunoVillagerProviderSpawnTransitionStateTreeTask","parent":"FFortStateTreeEncounterTaskBase","size":"0x30","members":{"pad_23":{"type":"uint8_t","offset":"0x23"},"TransitionTo":{"type":"struct FStateTreeStateLink","offset":"0x28"},"TimeoutTransitionTo":{"type":"struct FStateTreeStateLink","offset":"0x2c"}},"functions":{}}

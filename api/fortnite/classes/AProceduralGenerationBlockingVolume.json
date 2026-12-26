@@ -1,0 +1,1 @@
+{"name":"AProceduralGenerationBlockingVolume","parent":"AVolume","size":"0x2c0","members":{"BlockedVolumes":{"type":"struct TArray<class AProceduralGenerationVolume*>","offset":"0x2b0"}},"functions":{}}

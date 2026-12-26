@@ -1,0 +1,1 @@
+{"name":"UIStateComponentInstanceStack","parent":"","size":"0x10","members":{"InstanceStack":{"type":"struct TArray<class UStackingUIStateComponent*>","offset":"0x0"}},"functions":{}}

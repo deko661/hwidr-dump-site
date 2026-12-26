@@ -1,0 +1,1 @@
+{"name":"UJamDecksControllerComponent_IndicatorsManager","parent":"UControllerComponent","size":"0xc8","members":{"DynamicUISceneToAdd":{"type":"class UDynamicUIScene*","offset":"0xb8"},"pad_c0":{"type":"uint8_t","offset":"0xc0"}},"functions":{}}

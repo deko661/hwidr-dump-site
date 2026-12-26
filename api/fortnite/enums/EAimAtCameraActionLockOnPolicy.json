@@ -1,0 +1,1 @@
+{"name":"EAimAtCameraActionLockOnPolicy","values":{"Disengage":"0","EAimAtCameraActionLockOnPolicy_MAX":"1","None":"2"},"content":"// Enum /Script/GameplayCameras.EAimAtCameraActionLockOnPolicy\nenum class EAimAtCameraActionLockOnPolicy : uint8_t\n{\n\tDisengage = 0,\n\tEAimAtCameraActionLockOnPolicy_MAX = 1,\n\tNone = 2,\n};"}

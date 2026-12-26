@@ -1,0 +1,1 @@
+{"name":"ENiagaraDistributionInterpolationMode","values":{"Linear":"0","ENiagaraDistributionInterpolationMode_MAX":"1","Random":"2"},"content":"// Enum /Script/Niagara.ENiagaraDistributionInterpolationMode\nenum class ENiagaraDistributionInterpolationMode : uint8_t\n{\n\tLinear = 0,\n\tENiagaraDistributionInterpolationMode_MAX = 1,\n\tRandom = 2,\n};"}

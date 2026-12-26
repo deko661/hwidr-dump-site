@@ -1,0 +1,1 @@
+{"name":"FRigVMFunction_GetNameNumericSuffix","parent":"FRigVMFunction_NameBase","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Name":{"type":"struct FName","offset":"0x8"},"Suffix":{"type":"int32_t","offset":"0xc"},"Success":{"type":"bool","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"}},"functions":{}}

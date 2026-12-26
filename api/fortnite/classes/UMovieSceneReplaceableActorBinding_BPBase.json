@@ -1,0 +1,1 @@
+{"name":"UMovieSceneReplaceableActorBinding_BPBase","parent":"UMovieSceneReplaceableBindingBase","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CustomBindingPriority":{"type":"int32_t","offset":"0x28"},"pad_2c":{"type":"uint8_t","offset":"0x2c"},"PreviewSpawnableType":{"type":"class UMovieSceneSpawnableBindingBase*","offset":"0x30"}},"functions":{}}

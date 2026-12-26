@@ -1,0 +1,1 @@
+{"name":"UFortMobileHudWidgetContentComponent_Highlight","parent":"UFortMobileHudWidgetContentComponent","size":"0xa8","members":{"HighlightTag":{"type":"struct FGameplayTag","offset":"0x78"},"pad_7c":{"type":"uint8_t","offset":"0x7c"},"HighlightWidgetSoftClass":{"type":"uint8_t","offset":"0x80"},"CurrentHighlight":{"type":"class UUserWidget*","offset":"0xa0"}},"functions":{}}

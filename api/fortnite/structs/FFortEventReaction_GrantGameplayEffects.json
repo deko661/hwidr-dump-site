@@ -1,0 +1,1 @@
+{"name":"FFortEventReaction_GrantGameplayEffects","parent":"FEventReactionBase","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"GameplayEffectsToGrant":{"type":"struct TArray<struct FGameplayEffectReactionGrant>","offset":"0x8"}},"functions":{}}

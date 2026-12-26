@@ -1,0 +1,1 @@
+{"name":"EGemReleaseHandlingBehavior","values":{"DefaultProcessing":"0","EGemReleaseHandlingBehavior_MAX":"1","SongFinished":"2"},"content":"// Enum /Script/PilgrimCoreRuntime.EGemReleaseHandlingBehavior\nenum class EGemReleaseHandlingBehavior : uint8_t\n{\n\tDefaultProcessing = 0,\n\tEGemReleaseHandlingBehavior_MAX = 1,\n\tSongFinished = 2,\n};"}

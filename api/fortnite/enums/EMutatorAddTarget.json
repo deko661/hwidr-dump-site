@@ -1,0 +1,1 @@
+{"name":"EMutatorAddTarget","values":{"FortGameStateAthena":"0","FortGameModeAthena":"1","Default":"2","Disabled":"3"},"content":"// Enum /Script/FortniteGame.EMutatorAddTarget\nenum class EMutatorAddTarget : uint8_t\n{\n\tFortGameStateAthena = 0,\n\tFortGameModeAthena = 1,\n\tDefault = 2,\n\tDisabled = 3,\n};"}

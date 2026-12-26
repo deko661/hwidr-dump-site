@@ -1,0 +1,1 @@
+{"name":"EBoolColumnCellValue","values":{"MatchFalse":"0","MatchAny":"1","Read":"2","ReadWrite":"3"},"content":"// Enum /Script/Chooser.EBoolColumnCellValue\nenum class EBoolColumnCellValue : uint8_t\n{\n\tMatchFalse = 0,\n\tMatchAny = 1,\n\tRead = 2,\n\tReadWrite = 3,\n};"}

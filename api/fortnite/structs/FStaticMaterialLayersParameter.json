@@ -1,0 +1,1 @@
+{"name":"FStaticMaterialLayersParameter","parent":"FStaticParameterBase","size":"0x130","members":{"Value":{"type":"struct FMaterialLayersFunctions","offset":"0x20"}},"functions":{}}

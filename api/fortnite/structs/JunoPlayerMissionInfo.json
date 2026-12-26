@@ -1,0 +1,1 @@
+{"name":"JunoPlayerMissionInfo","parent":"","size":"0x38","members":{"PlayerID":{"type":"struct FUniqueNetIdRepl","offset":"0x0"},"DeathCount":{"type":"int32_t","offset":"0x30"},"pad_34":{"type":"uint8_t","offset":"0x34"}},"functions":{}}

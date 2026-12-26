@@ -1,0 +1,1 @@
+{"name":"FMoverGameplayTagChangeEventData","parent":"FMoverSimulationEventData","size":"0x68","members":{"pad_59":{"type":"uint8_t","offset":"0x59"},"Tag":{"type":"struct FGameplayTag","offset":"0x60"},"bWasAdded":{"type":"bool","offset":"0x64"},"bIsExternalTag":{"type":"bool","offset":"0x65"},"pad_66":{"type":"uint8_t","offset":"0x66"}},"functions":{}}

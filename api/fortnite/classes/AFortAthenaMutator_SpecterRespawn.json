@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_SpecterRespawn","parent":"AFortAthenaMutator_GameModeBase","size":"0x450","members":{"pad_3d0":{"type":"uint8_t","offset":"0x3d0"},"SpecterPawnClass":{"type":"class ASpecterPawn*","offset":"0x410"},"SpecterRespawnText":{"type":"class FText","offset":"0x418"},"pad_428":{"type":"uint8_t","offset":"0x428"}},"functions":{}}

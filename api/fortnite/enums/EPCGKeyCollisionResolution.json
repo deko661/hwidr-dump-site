@@ -1,0 +1,1 @@
+{"name":"EPCGKeyCollisionResolution","values":{"NoOp":"0","Fail":"1","SerializeOnlyPositionsAndNormals":"2","SerializeAll":"3"},"content":"// Enum /Script/PCG.EPCGKeyCollisionResolution\nenum class EPCGKeyCollisionResolution : uint8_t\n{\n\tNoOp = 0,\n\tFail = 1,\n\tSerializeOnlyPositionsAndNormals = 2,\n\tSerializeAll = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"JunoSavedBuildActorConnectivity","parent":"","size":"0x18","members":{"ConnectedIndices":{"type":"struct TArray<int32_t>","offset":"0x0"},"bIsIndependentlySupported":{"type":"bool","offset":"0x10"},"bCanBeConnectedTo":{"type":"bool","offset":"0x11"},"pad_12":{"type":"uint8_t","offset":"0x12"}},"functions":{}}

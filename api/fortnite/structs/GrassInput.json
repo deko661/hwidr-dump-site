@@ -1,0 +1,1 @@
+{"name":"GrassInput","parent":"","size":"0x38","members":{"Name":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"GrassType":{"type":"class ULandscapeGrassType*","offset":"0x8"},"Input":{"type":"struct FExpressionInput","offset":"0x10"}},"functions":{}}

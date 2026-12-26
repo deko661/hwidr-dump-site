@@ -1,0 +1,1 @@
+{"name":"UCustomCharacterPartAnimInstance_WegameSkeletonBackpack","parent":"UCustomCharacterPartAnimInstance","size":"0x690","members":{"pad_658":{"type":"uint8_t","offset":"0x658"},"BackpackRotation":{"type":"struct FRotator","offset":"0x660"},"BackpackYawOutputRange":{"type":"struct FVector2D","offset":"0x678"},"pad_688":{"type":"uint8_t","offset":"0x688"}},"functions":{}}

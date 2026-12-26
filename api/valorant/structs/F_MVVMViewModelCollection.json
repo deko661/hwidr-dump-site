@@ -1,0 +1,1 @@
+{"name":"F_MVVMViewModelCollection","parent":"","size":"0x28","members":{"ViewModelInstances":{"type":"TArray<void>","offset":"0x0"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

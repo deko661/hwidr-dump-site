@@ -1,0 +1,1 @@
+{"name":"FortShopTestOptions","parent":"","size":"0x18","members":{"Mode":{"type":"enum class EShopTestMode","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"StorefrontNames":{"type":"struct TArray<class FString>","offset":"0x8"}},"functions":{}}

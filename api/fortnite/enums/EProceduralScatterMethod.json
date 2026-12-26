@@ -1,0 +1,1 @@
+{"name":"EProceduralScatterMethod","values":{"Density":"0","Grid":"1","FromStaticMesh":"2","EProceduralScatterStaticMeshMode_MAX":"3"},"content":"// Enum /Script/Procedural.EProceduralScatterMethod\nenum class EProceduralScatterMethod : uint8_t\n{\n\tDensity = 0,\n\tGrid = 1,\n\tFromStaticMesh = 2,\n\tEProceduralScatterStaticMeshMode_MAX = 3,\n};"}

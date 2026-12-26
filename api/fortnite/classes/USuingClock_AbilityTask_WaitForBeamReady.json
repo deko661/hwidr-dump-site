@@ -1,0 +1,1 @@
+{"name":"USuingClock_AbilityTask_WaitForBeamReady","parent":"UAbilityTask","size":"0xd0","members":{"pad_70":{"type":"uint8_t","offset":"0x70"},"OnReady":{"type":"struct FMulticastScriptDelegate","offset":"0x78"},"OnReleased":{"type":"struct FMulticastScriptDelegate","offset":"0x88"},"pad_98":{"type":"uint8_t","offset":"0x98"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortMenuFlowStep_TryShowMobileInGameAppRating","parent":"UFortMenuFlowStep_StartupWidget","size":"0x50","members":{"ConfirmationWindowClass":{"type":"class UAthenaConfirmationWindow*","offset":"0x48"}},"functions":{}}

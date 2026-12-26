@@ -1,0 +1,1 @@
+{"name":"F_AkGeometryData","parent":"","size":"0x50","members":{"Vertices":{"type":"TArray<void>","offset":"0x0"},"Surfaces":{"type":"TArray<void>","offset":"0x10"},"Triangles":{"type":"TArray<void>","offset":"0x20"},"ToOverrideAcousticTexture":{"type":"TArray<void*>","offset":"0x30"},"ToOverrideOcclusion":{"type":"TArray<void*>","offset":"0x40"}},"functions":{}}

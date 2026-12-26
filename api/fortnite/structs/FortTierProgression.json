@@ -1,0 +1,1 @@
+{"name":"FortTierProgression","parent":"","size":"0x10","members":{"ProgressionInfo":{"type":"struct TArray<struct FFortTierProgressionInfo>","offset":"0x0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EVehicleEnteredCosmeticReaction","values":{"Driver":"0","Both":"1","Uninitialized":"2","NotUsingVehicleFuel":"3"},"content":"// Enum /Script/FortniteGame.EVehicleEnteredCosmeticReaction\nenum class EVehicleEnteredCosmeticReaction : uint8_t\n{\n\tDriver = 0,\n\tBoth = 1,\n\tUninitialized = 2,\n\tNotUsingVehicleFuel = 3,\n};"}

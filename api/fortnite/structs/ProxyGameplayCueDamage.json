@@ -1,0 +1,1 @@
+{"name":"ProxyGameplayCueDamage","parent":"","size":"0x20","members":{"EffectContext":{"type":"struct FGameplayEffectContextHandle","offset":"0x0"},"ProxyGameplayCueDamageMagnitude":{"type":"uint32_t","offset":"0x18"},"pad_1c":{"type":"uint8_t","offset":"0x1c"}},"functions":{}}

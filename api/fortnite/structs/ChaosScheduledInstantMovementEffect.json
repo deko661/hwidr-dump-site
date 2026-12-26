@@ -1,0 +1,1 @@
+{"name":"ChaosScheduledInstantMovementEffect","parent":"","size":"0x40","members":{"bShouldRollBack":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"ScheduledEffect":{"type":"struct FScheduledInstantMovementEffect","offset":"0x8"}},"functions":{}}

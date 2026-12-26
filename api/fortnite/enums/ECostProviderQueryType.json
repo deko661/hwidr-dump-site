@@ -1,0 +1,1 @@
+{"name":"ECostProviderQueryType","values":{"CandidateAddition":"0","CandidateAbsolute":"1","Completed":"2","AlreadyInProgress":"3"},"content":"// Enum /Script/CosmeticsFrameworkBudgeting.ECostProviderQueryType\nenum class ECostProviderQueryType : uint8_t\n{\n\tCandidateAddition = 0,\n\tCandidateAbsolute = 1,\n\tCompleted = 2,\n\tAlreadyInProgress = 3,\n};"}

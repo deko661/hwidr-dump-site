@@ -1,0 +1,1 @@
+{"name":"UConvertMeshesToolProperties","parent":"UInteractiveToolPropertySet","size":"0x70","members":{"pad_49":{"type":"uint8_t","offset":"0x49"},"bTransferMaterials":{"type":"bool","offset":"0x68"},"bShowTransferMaterials":{"type":"bool","offset":"0x69"},"bTransferCollision":{"type":"bool","offset":"0x6a"},"pad_6b":{"type":"uint8_t","offset":"0x6b"}},"functions":{}}

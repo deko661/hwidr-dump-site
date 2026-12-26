@@ -1,0 +1,1 @@
+{"name":"EFixTinyGeoUseBoneSelection","values":{"NoEffect":"0","OnlyMergeSelected":"1","SingleCut":"2","Grid":"3"},"content":"// Enum /Script/FractureEngine.EFixTinyGeoUseBoneSelection\nenum class EFixTinyGeoUseBoneSelection : uint8_t\n{\n\tNoEffect = 0,\n\tOnlyMergeSelected = 1,\n\tSingleCut = 2,\n\tGrid = 3,\n};"}

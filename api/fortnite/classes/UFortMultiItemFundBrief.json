@@ -1,0 +1,1 @@
+{"name":"UFortMultiItemFundBrief","parent":"UFortSingleItemFundBrief","size":"0x368","members":{"Item_EntrySecondary":{"type":"class UFortItemFundBrief*","offset":"0x358"},"Item_EntryTertiary":{"type":"class UFortItemFundBrief*","offset":"0x360"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"BuilderToolSpawnedSelection","parent":"","size":"0x28","members":{"SpawnID":{"type":"int32_t","offset":"0x0"},"Guid":{"type":"struct FGuid","offset":"0x4"},"pad_14":{"type":"uint8_t","offset":"0x14"},"Actors":{"type":"struct TArray<struct FBuilderToolSpawnedActor>","offset":"0x18"}},"functions":{}}

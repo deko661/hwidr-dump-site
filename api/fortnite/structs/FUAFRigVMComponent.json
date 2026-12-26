@@ -1,0 +1,1 @@
+{"name":"FUAFRigVMComponent","parent":"FUAFScriptComponent","size":"0x2c0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"InstanceAssetEntry":{"type":"struct FUAFRigVMEntry","offset":"0x20"},"pad_2a0":{"type":"uint8_t","offset":"0x2a0"},"ReferencedAssetEntryIndexByAsset":{"type":"uint8_t>","offset":"0x2b0"}},"functions":{}}

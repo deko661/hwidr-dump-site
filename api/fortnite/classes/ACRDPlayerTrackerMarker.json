@@ -1,0 +1,1 @@
+{"name":"ACRDPlayerTrackerMarker","parent":"AActor","size":"0x288","members":{"WidgetClass":{"type":"class UUserWidget*","offset":"0x278"},"PlayerTrackerUIActorComponent":{"type":"class UActorComponent*","offset":"0x280"}},"functions":{}}

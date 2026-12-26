@@ -1,0 +1,1 @@
+{"name":"EHitNumbersMode","values":{"Invalid":"0","List":"1","Num":"2"},"content":"// Enum /Script/FortniteGame.EHitNumbersMode\nenum class EHitNumbersMode : uint8_t\n{\n\tInvalid = 0,\n\tList = 1,\n\tNum = 2,\n};"}

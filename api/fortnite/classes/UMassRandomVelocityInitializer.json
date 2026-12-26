@@ -1,0 +1,1 @@
+{"name":"UMassRandomVelocityInitializer","parent":"UMassObserverProcessor","size":"0x7a0","members":{"pad_141":{"type":"uint8_t","offset":"0x141"},"MinSpeed":{"type":"float","offset":"0x780"},"MaxSpeed":{"type":"float","offset":"0x784"},"bSetZComponent":{"type":"bool","offset":"0x788"},"pad_789":{"type":"uint8_t","offset":"0x789"}},"functions":{}}

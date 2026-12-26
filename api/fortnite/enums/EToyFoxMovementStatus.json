@@ -1,0 +1,1 @@
+{"name":"EToyFoxMovementStatus","values":{"Walking":"0","Ascending":"1","Falling":"2","None":"4","Cancelled":"5"},"content":"// Enum /Script/ToyFoxGameplayRuntime.EToyFoxMovementStatus\nenum class EToyFoxMovementStatus : uint8_t\n{\n\tWalking = 0,\n\tAscending = 1,\n\tFalling = 2,\n\tNone = 4,\n\tCancelled = 5,\n};"}

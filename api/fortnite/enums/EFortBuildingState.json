@@ -1,0 +1,1 @@
+{"name":"EFortBuildingState","values":{"Placement":"0","None":"1","PlayerRelative":"2","WorldRelative":"3"},"content":"// Enum /Script/FortniteGame.EFortBuildingState\nenum class EFortBuildingState : uint8_t\n{\n\tPlacement = 0,\n\tNone = 1,\n\tPlayerRelative = 2,\n\tWorldRelative = 3,\n};"}

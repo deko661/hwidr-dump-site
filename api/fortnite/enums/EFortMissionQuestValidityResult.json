@@ -1,0 +1,1 @@
+{"name":"EFortMissionQuestValidityResult","values":{"Invalid":"0","ValidLinked":"1","ValidFallback":"2","VeryHigh":"4","Default":"5"},"content":"// Enum /Script/FortniteGame.EFortMissionQuestValidityResult\nenum class EFortMissionQuestValidityResult : uint8_t\n{\n\tInvalid = 0,\n\tValidLinked = 1,\n\tValidFallback = 2,\n\tVeryHigh = 4,\n\tDefault = 5,\n};"}

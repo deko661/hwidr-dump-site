@@ -1,0 +1,1 @@
+{"name":"JunoActiveCraftingRuneSlot","parent":"","size":"0x10","members":{"bIsUnlocked":{"type":"bool","offset":"0x0"},"bIsPreviewed":{"type":"bool","offset":"0x1"},"pad_2":{"type":"uint8_t","offset":"0x2"},"CurrentRune":{"type":"class UFortAlterationItemDefinition*","offset":"0x8"}},"functions":{}}

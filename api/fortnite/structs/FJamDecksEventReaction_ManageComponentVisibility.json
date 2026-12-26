@@ -1,0 +1,1 @@
+{"name":"FJamDecksEventReaction_ManageComponentVisibility","parent":"FJamDecksEventReactionBase","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Settings":{"type":"struct TArray<struct FJamEventReactionComponentVisibilitySetting>","offset":"0x8"}},"functions":{}}

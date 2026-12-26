@@ -1,0 +1,1 @@
+{"name":"USproutCityMapViewModel","parent":"UJunoMapViewModel","size":"0x170","members":{"pad_130":{"type":"uint8_t","offset":"0x130"},"MapTexture":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x150"}},"functions":{}}

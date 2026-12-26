@@ -1,0 +1,1 @@
+{"name":"FVariableSelections_LWMEncounter","parent":"FVariableSelections","size":"0x90","members":{"pad_59":{"type":"uint8_t","offset":"0x59"},"ValueChoiceTable":{"type":"struct FSoftDataRegistryOrTable","offset":"0x60"}},"functions":{}}

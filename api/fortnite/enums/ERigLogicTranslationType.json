@@ -1,0 +1,1 @@
+{"name":"ERigLogicTranslationType","values":{"None":"4","ERigLogicTranslationType_MAX":"3"},"content":"// Enum /Script/RigLogicModule.ERigLogicTranslationType\nenum class ERigLogicTranslationType : uint8_t\n{\n\tNone = 0,\n\tERigLogicTranslationType_MAX = 3,\n\tNone = 4,\n};"}

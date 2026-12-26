@@ -1,0 +1,1 @@
+{"name":"EConstraintPlasticityType","values":{"CCPT_Free":"0","CCPT_Grow":"1","LCM_Free":"2","LCM_Locked":"3"},"content":"// Enum /Script/PhysicsCore.EConstraintPlasticityType\nenum class EConstraintPlasticityType : uint8_t\n{\n\tCCPT_Free = 0,\n\tCCPT_Grow = 1,\n\tLCM_Free = 2,\n\tLCM_Locked = 3,\n};"}

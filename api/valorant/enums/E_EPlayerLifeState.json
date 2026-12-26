@@ -1,0 +1,1 @@
+{"name":"E_EPlayerLifeState","values":{"Alive":"0","Downed":"1","Dead":"2","EPlayerLifeState_MAX":"3"},"content":"// Object index 18310\n    enum class E_EPlayerLifeState : std::uint8_t\n    {\n        Alive = 0,\n        Downed = 1,\n        Dead = 2,\n        EPlayerLifeState_MAX = 3,\n    };"}

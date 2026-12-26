@@ -1,0 +1,1 @@
+{"name":"GfeSDKHighlightSummaryParams","parent":"","size":"0x10","members":{"GroupViews":{"type":"struct TArray<struct FGfeSDKHighlightGroupView>","offset":"0x0"}},"functions":{}}

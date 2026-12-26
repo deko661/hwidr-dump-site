@@ -1,0 +1,1 @@
+{"name":"FFortDelMarVehicleReplicatedState_AutoUpright","parent":"FFortDelMarVehicleReplicatedState_Ability","size":"0x20","members":{"TargetVehicleUp":{"type":"struct FVector_NetQuantizeNormal","offset":"0x8"}},"functions":{}}

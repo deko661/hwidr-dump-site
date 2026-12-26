@@ -1,0 +1,1 @@
+{"name":"EScaleRepresentation","values":{"Vector":"0","Epic":"1"},"content":"// Enum /Script/RigLogicModule.EScaleRepresentation\nenum class EScaleRepresentation : uint8_t\n{\n\tVector = 0,\n\tEpic = 1,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EFortReactionSource","values":{"Self":"0","EFortReactionSource_MAX":"1","WithTime":"2"},"content":"// Enum /Script/FortniteGame.EFortReactionSource\nenum class EFortReactionSource : uint8_t\n{\n\tSelf = 0,\n\tEFortReactionSource_MAX = 1,\n\tWithTime = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"USparksJamEmoteItemDefinition","parent":"UAthenaDanceItemDefinition","size":"0x640","members":{"SongItemDef":{"type":"class USparksSongItemDefinition*","offset":"0x630"},"LoopType":{"type":"enum class EFMJamLoopType","offset":"0x638"},"pad_639":{"type":"uint8_t","offset":"0x639"}},"functions":{}}

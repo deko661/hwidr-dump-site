@@ -1,0 +1,1 @@
+{"name":"FJunoTileSpecificSpawnPointConfig","parent":"FTableRowBase","size":"0x20","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PossibleSpawnTransformsAsTileOffsets":{"type":"struct TArray<struct FTransform>","offset":"0x8"},"OwningTileTag":{"type":"struct FGameplayTag","offset":"0x18"},"pad_1c":{"type":"uint8_t","offset":"0x1c"}},"functions":{}}

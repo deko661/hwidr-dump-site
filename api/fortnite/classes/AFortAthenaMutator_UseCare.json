@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_UseCare","parent":"AFortAthenaMutator_GameModeBase","size":"0x410","members":{"pad_3d0":{"type":"uint8_t","offset":"0x3d0"}},"functions":{}}

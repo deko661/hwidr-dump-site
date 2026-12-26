@@ -1,0 +1,1 @@
+{"name":"UPilgrimQuickplayPlayspaceComponent_LoadingScreen","parent":"UPlayspaceComponent_LoadingScreen","size":"0xc0","members":{"bAllowHoldingLoadingScreen":{"type":"bool","offset":"0xb8"},"pad_b9":{"type":"uint8_t","offset":"0xb9"}},"functions":{}}

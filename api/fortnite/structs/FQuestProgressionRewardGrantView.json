@@ -1,0 +1,1 @@
+{"name":"FQuestProgressionRewardGrantView","parent":"FProgressionRewardGrantView","size":"0x90","members":{"pad_71":{"type":"uint8_t","offset":"0x71"},"QuestClassName":{"type":"struct FName","offset":"0x78"},"QuestUID":{"type":"struct FQuestUID","offset":"0x7c"},"pad_8c":{"type":"uint8_t","offset":"0x8c"}},"functions":{}}

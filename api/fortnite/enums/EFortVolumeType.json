@@ -1,0 +1,1 @@
+{"name":"EFortVolumeType","values":{"None":"0","Published":"1","Hub":"2"},"content":"// Enum /Script/FortniteGame.EFortVolumeType\nenum class EFortVolumeType : uint8_t\n{\n\tNone = 0,\n\tPublished = 1,\n\tHub = 2,\n};"}

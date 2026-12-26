@@ -1,0 +1,1 @@
+{"name":"USproutControllerComponent_UGCUsers","parent":"UFortControllerComponent","size":"0xf0","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"UGCUsersList":{"type":"struct TArray<struct FUniqueNetIdRepl>","offset":"0xd8"},"pad_e8":{"type":"uint8_t","offset":"0xe8"}},"functions":{}}

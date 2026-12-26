@@ -1,0 +1,1 @@
+{"name":"EFortViewModelsDestructionType","values":{"AfterLastUsage":"0","EFortViewModelsDestructionType_MAX":"1","Poster":"2"},"content":"// Enum /Script/FortniteUI.EFortViewModelsDestructionType\nenum class EFortViewModelsDestructionType : uint8_t\n{\n\tAfterLastUsage = 0,\n\tEFortViewModelsDestructionType_MAX = 1,\n\tPoster = 2,\n};"}

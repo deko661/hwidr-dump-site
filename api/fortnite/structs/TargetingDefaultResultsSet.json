@@ -1,0 +1,1 @@
+{"name":"TargetingDefaultResultsSet","parent":"","size":"0x10","members":{"TargetResults":{"type":"struct TArray<struct FTargetingDefaultResultData>","offset":"0x0"}},"functions":{}}

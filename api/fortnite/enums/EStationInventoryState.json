@@ -1,0 +1,1 @@
+{"name":"EStationInventoryState","values":{"CanCraft":"0","InputAndProcessingEmpty":"1","OutputFull":"2","Unset":"4","Low":"5"},"content":"// Enum /Script/JunoGameUI.EStationInventoryState\nenum class EStationInventoryState : uint8_t\n{\n\tCanCraft = 0,\n\tInputAndProcessingEmpty = 1,\n\tOutputFull = 2,\n\tUnset = 4,\n\tLow = 5,\n};"}

@@ -1,0 +1,1 @@
+{"name":"AuroraDescription","parent":"","size":"0x90","members":{"Name":{"type":"struct FLocalizableMessage","offset":"0x0"},"ShortDescription":{"type":"struct FLocalizableMessage","offset":"0x30"},"Description":{"type":"struct FLocalizableMessage","offset":"0x60"}},"functions":{}}

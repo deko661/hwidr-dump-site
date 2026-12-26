@@ -1,0 +1,1 @@
+{"name":"FAutoInteractTuningRow","parent":"FTableRowBase","size":"0x20","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Delay":{"type":"float","offset":"0x8"},"UseFrustumCheck":{"type":"bool","offset":"0xc"},"pad_d":{"type":"uint8_t","offset":"0xd"},"FrustumRangeCheck":{"type":"struct FAutoInteractFrustumRangeCheckSettings","offset":"0x10"}},"functions":{}}

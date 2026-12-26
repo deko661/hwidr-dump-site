@@ -1,0 +1,1 @@
+{"name":"EWaterExclusionMode","values":{"AddWaterBodiesListToExclusion":"0","EWaterExclusionMode_MAX":"1","Phillips":"2"},"content":"// Enum /Script/Water.EWaterExclusionMode\nenum class EWaterExclusionMode : uint8_t\n{\n\tAddWaterBodiesListToExclusion = 0,\n\tEWaterExclusionMode_MAX = 1,\n\tPhillips = 2,\n};"}

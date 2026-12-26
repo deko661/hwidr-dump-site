@@ -1,0 +1,1 @@
+{"name":"StateTreeAnyEnum","parent":"","size":"0x10","members":{"Value":{"type":"uint32_t","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Enum":{"type":"class UEnum*","offset":"0x8"}},"functions":{}}

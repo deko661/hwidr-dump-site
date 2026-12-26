@@ -1,0 +1,1 @@
+{"name":"EFortSplinePointInsertionMethod","values":{"None":"0","MoveAndCut":"1","Invalid":"2","EScribbleNodeType_MAX":"3"},"content":"// Enum /Script/ScubaBondOakGameplayRuntime.EFortSplinePointInsertionMethod\nenum class EFortSplinePointInsertionMethod : uint8_t\n{\n\tNone = 0,\n\tMoveAndCut = 1,\n\tInvalid = 2,\n\tEScribbleNodeType_MAX = 3,\n};"}

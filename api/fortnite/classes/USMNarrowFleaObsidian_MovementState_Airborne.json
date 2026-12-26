@@ -1,0 +1,1 @@
+{"name":"USMNarrowFleaObsidian_MovementState_Airborne","parent":"USM_MovementState","size":"0x338","members":{"pad_2d0":{"type":"uint8_t","offset":"0x2d0"},"DesiredMoveBias":{"type":"struct FScalableFloat","offset":"0x2f0"},"ImpactAbilityClass":{"type":"class UGameplayAbility*","offset":"0x318"},"pad_320":{"type":"uint8_t","offset":"0x320"}},"functions":{}}

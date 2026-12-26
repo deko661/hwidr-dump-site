@@ -1,0 +1,1 @@
+{"name":"ESwitchOffConditionDistanceOp","values":{"LessThan":"0","ESwitchOffConditionDistanceOp_MAX":"1","None":"2"},"content":"// Enum /Script/MotionWarping.ESwitchOffConditionDistanceOp\nenum class ESwitchOffConditionDistanceOp : uint8_t\n{\n\tLessThan = 0,\n\tESwitchOffConditionDistanceOp_MAX = 1,\n\tNone = 2,\n};"}

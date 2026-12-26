@@ -1,0 +1,1 @@
+{"name":"F_RiotAesAESProviderConfigBp","parent":"","size":"0x30","members":{"ClientId":{"type":"FString","offset":"0x0"},"ProductMetadata":{"type":"TArray<void>","offset":"0x10"},"Scopes":{"type":"TArray<FString>","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EMinigameScoreType","values":{"Time":"0","EMinigameScoreType_MAX":"1","Blocklist":"2"},"content":"// Enum /Script/FortniteGame.EMinigameScoreType\nenum class EMinigameScoreType : uint8_t\n{\n\tTime = 0,\n\tEMinigameScoreType_MAX = 1,\n\tBlocklist = 2,\n};"}

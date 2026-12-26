@@ -1,0 +1,1 @@
+{"name":"FortIslandCreatedNotification_PurgedIsland","parent":"","size":"0x20","members":{"PlotID":{"type":"class FString","offset":"0x0"},"VkProjectId":{"type":"class FString","offset":"0x10"}},"functions":{}}

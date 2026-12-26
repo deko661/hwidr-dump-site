@@ -1,0 +1,1 @@
+{"name":"EPCGDensityMergeOperation","values":{"Set":"0","Minimum":"1","Add":"2","Multiply":"3","EPCGDensityMergeOperation_MAX":"4"},"content":"// Enum /Script/PCG.EPCGDensityMergeOperation\nenum class EPCGDensityMergeOperation : uint8_t\n{\n\tSet = 0,\n\tMinimum = 1,\n\tAdd = 2,\n\tMultiply = 3,\n\tEPCGDensityMergeOperation_MAX = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EDadBroState","values":{"NotYet":"0","Active":"1","Player":"2","EDataDrivenEffectRecipient_MAX":"3"},"content":"// Enum /Script/FortniteGame.EDadBroState\nenum class EDadBroState : uint8_t\n{\n\tNotYet = 0,\n\tActive = 1,\n\tPlayer = 2,\n\tEDataDrivenEffectRecipient_MAX = 3,\n};"}

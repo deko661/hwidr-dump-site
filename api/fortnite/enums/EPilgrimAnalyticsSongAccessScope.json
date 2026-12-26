@@ -1,0 +1,1 @@
+{"name":"EPilgrimAnalyticsSongAccessScope","values":{"None":"0","Party":"1","EPilgrimAnalyticsSongAccessScope_MAX":"2","Hit":"4"},"content":"// Enum /Script/PilgrimCoreRuntime.EPilgrimAnalyticsSongAccessScope\nenum class EPilgrimAnalyticsSongAccessScope : uint8_t\n{\n\tNone = 0,\n\tParty = 1,\n\tEPilgrimAnalyticsSongAccessScope_MAX = 2,\n\tHit = 4,\n};"}

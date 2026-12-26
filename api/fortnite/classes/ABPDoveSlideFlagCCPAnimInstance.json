@@ -1,0 +1,1 @@
+{"name":"ABPDoveSlideFlagCCPAnimInstance","parent":"UCustomCharacterPartAnimInstance","size":"0x670","members":{"pad_658":{"type":"uint8_t","offset":"0x658"},"bDisablePhysics":{"type":"bool","offset":"0x660"},"pad_661":{"type":"uint8_t","offset":"0x661"}},"functions":{}}

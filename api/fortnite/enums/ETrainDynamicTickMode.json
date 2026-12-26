@@ -1,0 +1,1 @@
+{"name":"ETrainDynamicTickMode","values":{"Near":"0","Far":"1","ETrainDynamicTickMode_MAX":"2","Moving":"4"},"content":"// Enum /Script/TrainCoreRuntime.ETrainDynamicTickMode\nenum class ETrainDynamicTickMode : uint8_t\n{\n\tNear = 0,\n\tFar = 1,\n\tETrainDynamicTickMode_MAX = 2,\n\tMoving = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FortQuestRewardData","parent":"","size":"0x30","members":{"QuestID":{"type":"class FString","offset":"0x0"},"Loot":{"type":"struct FMcpLootResult","offset":"0x10"}},"functions":{}}

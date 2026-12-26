@@ -1,0 +1,1 @@
+{"name":"BoxSphereBounds3d","parent":"","size":"0x38","members":{"origin":{"type":"struct FVector3d","offset":"0x0"},"BoxExtent":{"type":"struct FVector3d","offset":"0x18"},"SphereRadius":{"type":"double","offset":"0x30"}},"functions":{}}

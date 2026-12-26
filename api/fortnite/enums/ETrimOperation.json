@@ -1,0 +1,1 @@
+{"name":"ETrimOperation","values":{"TrimA":"0","ETrimOperation_MAX":"1","RemoveInside":"2"},"content":"// Enum /Script/ModelingOperators.ETrimOperation\nenum class ETrimOperation : uint8_t\n{\n\tTrimA = 0,\n\tETrimOperation_MAX = 1,\n\tRemoveInside = 2,\n};"}

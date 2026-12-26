@@ -1,0 +1,1 @@
+{"name":"FractureEffect","parent":"","size":"0x10","members":{"ParticleSystem":{"type":"class FXSystemAsset*","offset":"0x0"},"Sound":{"type":"class USoundBase*","offset":"0x8"}},"functions":{}}

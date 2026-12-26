@@ -1,0 +1,1 @@
+{"name":"AdvancedQuestDefinitionFilter","parent":"","size":"0x10","members":{"AdvancedQuestFilters":{"type":"struct TArray<struct FInstancedStruct>","offset":"0x0"}},"functions":{}}

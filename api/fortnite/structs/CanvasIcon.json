@@ -1,0 +1,1 @@
+{"name":"CanvasIcon","parent":"","size":"0x18","members":{"Texture":{"type":"class UTexture*","offset":"0x0"},"U":{"type":"float","offset":"0x8"},"V":{"type":"float","offset":"0xc"},"UL":{"type":"float","offset":"0x10"},"VL":{"type":"float","offset":"0x14"}},"functions":{}}

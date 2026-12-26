@@ -1,0 +1,1 @@
+{"name":"JamDecksStateTreeTask_PerformReactionsInstanceData","parent":"","size":"0x20","members":{"ReactionInfo":{"type":"struct FJamDecksStateTreeTask_PerformReactionsInfo","offset":"0x0"},"SourceObject":{"type":"class UObject*","offset":"0x10"},"ResultStatus":{"type":"enum class EStateTreeRunStatus","offset":"0x18"},"pad_19":{"type":"uint8_t","offset":"0x19"}},"functions":{}}

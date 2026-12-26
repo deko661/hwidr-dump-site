@@ -1,0 +1,1 @@
+{"name":"UNiagaraDataInterfaceVectorField","parent":"UNiagaraDataInterface","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Field":{"type":"class UVectorField*","offset":"0x38"},"bTileX":{"type":"bool","offset":"0x40"},"bTileY":{"type":"bool","offset":"0x41"},"bTileZ":{"type":"bool","offset":"0x42"},"pad_43":{"type":"uint8_t","offset":"0x43"}},"functions":{}}

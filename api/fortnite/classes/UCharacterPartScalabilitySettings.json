@@ -1,0 +1,1 @@
+{"name":"UCharacterPartScalabilitySettings","parent":"UDeveloperSettings","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Scenarios":{"type":"struct TArray<struct FCharacterPartScalabilityScenario>","offset":"0x30"},"DefaultScenario":{"type":"struct FName","offset":"0x40"},"pad_44":{"type":"uint8_t","offset":"0x44"}},"functions":{}}

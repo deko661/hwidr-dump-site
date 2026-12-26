@@ -1,0 +1,1 @@
+{"name":"UFortStoreSkinDetailsPopup","parent":"UCommonActivatableWidget","size":"0x4b0","members":{"pad_49c":{"type":"uint8_t","offset":"0x49c"},"OfferTagTable":{"type":"class UDataTable*","offset":"0x4a0"},"RichText_ItemPrompt":{"type":"class UCommonRichTextBlock*","offset":"0x4a8"}},"functions":{}}

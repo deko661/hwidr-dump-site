@@ -1,0 +1,1 @@
+{"name":"UFortQueryGenerator_PointsOutsideVolume","parent":"UEnvQueryGenerator_ProjectedPoints","size":"0x108","members":{"SpaceBetween":{"type":"struct FAIDataProviderFloatValue","offset":"0x90"},"NumberOfRingsAroundVolume":{"type":"struct FAIDataProviderFloatValue","offset":"0xc8"},"GenerateInVolume":{"type":"class UEnvQueryContext*","offset":"0x100"}},"functions":{}}

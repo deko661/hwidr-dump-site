@@ -1,0 +1,1 @@
+{"name":"FortSafeZoneVolumeDefinition","parent":"","size":"0x30","members":{"Volume":{"type":"class AVolume*","offset":"0x0"},"RejectionChance":{"type":"struct FScalableFloat","offset":"0x8"}},"functions":{}}

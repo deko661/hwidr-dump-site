@@ -1,0 +1,1 @@
+{"name":"ARPoseUpdatePayload","parent":"","size":"0x70","members":{"WorldTransform":{"type":"struct FTransform","offset":"0x0"},"JointTransforms":{"type":"struct TArray<struct FTransform>","offset":"0x60"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortCurieElementInteractWithMaterialHandlerFire","parent":"UFortCurieElementInteractWithMaterialHandler","size":"0x90","members":{"FireMagnitudeToWaterContentDecreaseCurve":{"type":"struct FCurveTableRowHandle","offset":"0x80"}},"functions":{}}

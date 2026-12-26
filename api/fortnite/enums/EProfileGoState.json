@@ -1,0 +1,1 @@
+{"name":"EProfileGoState","values":{"None":"0","WaitingForScenarios":"1","SettlingLocation":"2","CompletedScenario":"3","Completed":"4"},"content":"// Enum /Script/FortniteGame.EProfileGoState\nenum class EProfileGoState : uint8_t\n{\n\tNone = 0,\n\tWaitingForScenarios = 1,\n\tSettlingLocation = 2,\n\tCompletedScenario = 3,\n\tCompleted = 4,\n};"}

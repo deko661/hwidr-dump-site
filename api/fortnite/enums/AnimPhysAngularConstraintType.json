@@ -1,0 +1,1 @@
+{"name":"AnimPhysAngularConstraintType","values":{"Angular":"0","AnimPhysAngularConstraintType_MAX":"1","Free":"2"},"content":"// Enum /Script/AnimGraphRuntime.AnimPhysAngularConstraintType\nenum class AnimPhysAngularConstraintType : uint8_t\n{\n\tAngular = 0,\n\tAnimPhysAngularConstraintType_MAX = 1,\n\tFree = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"AMonologueTestPawn","parent":"ACharacter","size":"0x650","members":{"FactName":{"type":"struct FName","offset":"0x640"},"SubjectName":{"type":"struct FName","offset":"0x644"},"MonologueComponent":{"type":"class UMonologueComponent*","offset":"0x648"}},"functions":{}}

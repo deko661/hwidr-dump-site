@@ -1,0 +1,1 @@
+{"name":"FDelMarVehicleReplicatedState_Turbo","parent":"FDelMarVehicleReplicatedState_BonusSpeedAbility","size":"0x18","members":{"LastBonusZoneInteractionIndex":{"type":"int32_t","offset":"0xc"},"bSuccessfulBonusZone":{"type":"bool","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"},"AdditionalActiveSeconds":{"type":"float","offset":"0x14"}},"functions":{}}

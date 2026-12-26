@@ -1,0 +1,1 @@
+{"name":"UNiagaraDataInterfaceSimpleCounter","parent":"UNiagaraDataInterfaceRWBase","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"GpuSyncMode":{"type":"enum class ENiagaraGpuSyncMode","offset":"0x40"},"pad_41":{"type":"uint8_t","offset":"0x41"},"InitialValue":{"type":"int32_t","offset":"0x44"}},"functions":{}}

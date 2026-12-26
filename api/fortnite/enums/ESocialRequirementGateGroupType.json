@@ -1,0 +1,1 @@
+{"name":"ESocialRequirementGateGroupType","values":{"Solo":"2","Party":"3"},"content":"// Enum /Script/FortniteGame.ESocialRequirementGateGroupType\nenum class ESocialRequirementGateGroupType : uint8_t\n{\n\tSolo = 0,\n\tParty = 1,\n\tSolo = 2,\n\tParty = 3,\n};"}

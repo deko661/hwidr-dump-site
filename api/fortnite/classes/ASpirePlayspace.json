@@ -1,0 +1,1 @@
+{"name":"ASpirePlayspace","parent":"AFortPlayspace","size":"0x688","members":{"pad_660":{"type":"uint8_t","offset":"0x660"},"SpireBGA":{"type":"class ABuildingGameplayActor*","offset":"0x670"},"pad_678":{"type":"uint8_t","offset":"0x678"}},"functions":{}}

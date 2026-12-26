@@ -1,0 +1,1 @@
+{"name":"ExecutionFrameHandle","parent":"","size":"0x10","members":{"StateTree":{"type":"class UStateTree*","offset":"0x0"},"RootState":{"type":"struct FStateTreeStateHandle","offset":"0x8"},"pad_a":{"type":"uint8_t","offset":"0xa"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FActiveTieredCollectionLayout","parent":"FFastArraySerializerItem","size":"0x20","members":{"pad_c":{"type":"uint8_t","offset":"0xc"},"Layout":{"type":"class UFortTieredCollectionLayout*","offset":"0x10"},"MaxTierUnlocked":{"type":"int32_t","offset":"0x18"},"pad_1d":{"type":"uint8_t","offset":"0x1d"},"bLocked":{"type":"bool","offset":"0x1c"}},"functions":{}}

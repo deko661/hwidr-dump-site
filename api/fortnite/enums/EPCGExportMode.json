@@ -1,0 +1,1 @@
+{"name":"EPCGExportMode","values":{"NoExport":"0","Inspection":"1","LogOutputData":"2","Success":"8","InvalidPin":"9"},"content":"// Enum /Script/PCG.EPCGExportMode\nenum class EPCGExportMode : uint8_t\n{\n\tNoExport = 0,\n\tInspection = 1,\n\tLogOutputData = 2,\n\tSuccess = 8,\n\tInvalidPin = 9,\n};"}

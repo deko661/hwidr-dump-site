@@ -1,0 +1,1 @@
+{"name":"UNiagaraDataInterfaceArray","parent":"UNiagaraDataInterfaceRWBase","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"GpuSyncMode":{"type":"enum class ENiagaraGpuSyncMode","offset":"0x48"},"pad_49":{"type":"uint8_t","offset":"0x49"},"MaxElements":{"type":"int32_t","offset":"0x4c"}},"functions":{}}

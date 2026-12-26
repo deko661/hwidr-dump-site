@@ -1,0 +1,1 @@
+{"name":"ShallowWaterPhysicsAssetOverride","parent":"","size":"0x20","members":{"PhysicsAsset":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"}},"functions":{}}

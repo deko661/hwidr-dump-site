@@ -1,0 +1,1 @@
+{"name":"EJunoRemovePOIResult","values":{"Success":"0","EJunoRemovePOIResult_MAX":"1","None":"2"},"content":"// Enum /Script/JunoProceduralWorld.EJunoRemovePOIResult\nenum class EJunoRemovePOIResult : uint8_t\n{\n\tSuccess = 0,\n\tEJunoRemovePOIResult_MAX = 1,\n\tNone = 2,\n};"}

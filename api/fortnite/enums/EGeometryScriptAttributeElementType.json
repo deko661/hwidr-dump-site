@@ -1,0 +1,1 @@
+{"name":"EGeometryScriptAttributeElementType","values":{"Vertex":"0","EGeometryScriptAttributeElementType_MAX":"1","X":"2"},"content":"// Enum /Script/GeometryScriptingCore.EGeometryScriptAttributeElementType\nenum class EGeometryScriptAttributeElementType : uint8_t\n{\n\tVertex = 0,\n\tEGeometryScriptAttributeElementType_MAX = 1,\n\tX = 2,\n};"}

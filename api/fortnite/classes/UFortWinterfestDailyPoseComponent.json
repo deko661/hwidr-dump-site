@@ -1,0 +1,1 @@
+{"name":"UFortWinterfestDailyPoseComponent","parent":"UActorComponent","size":"0x108","members":{"Schedule":{"type":"struct TArray<struct FFortWinterfestDailyPose>","offset":"0xb8"},"PoseMesh":{"type":"struct FComponentReference","offset":"0xc8"},"pad_f0":{"type":"uint8_t","offset":"0xf0"}},"functions":{}}

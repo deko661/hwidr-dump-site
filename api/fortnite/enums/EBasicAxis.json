@@ -1,0 +1,1 @@
+{"name":"EBasicAxis","values":{"X":"0","Z":"1","NegY":"2","EBasicAxis_MAX":"3","None":"4","OneToOne":"5","MatchChain":"6"},"content":"// Enum /Script/IKRig.EBasicAxis\nenum class EBasicAxis : uint8_t\n{\n\tX = 0,\n\tZ = 1,\n\tNegY = 2,\n\tEBasicAxis_MAX = 3,\n\tNone = 4,\n\tOneToOne = 5,\n\tMatchChain = 6,\n};"}

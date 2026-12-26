@@ -1,0 +1,1 @@
+{"name":"EJunoGetMergedCaveDataRegistryDataResult","values":{"Success":"2","EJunoGetMergedCaveDataRegistryDataResult_MAX":"1"},"content":"// Enum /Script/JunoProceduralWorld.EJunoGetMergedCaveDataRegistryDataResult\nenum class EJunoGetMergedCaveDataRegistryDataResult : uint8_t\n{\n\tSuccess = 0,\n\tEJunoGetMergedCaveDataRegistryDataResult_MAX = 1,\n\tSuccess = 2,\n};"}

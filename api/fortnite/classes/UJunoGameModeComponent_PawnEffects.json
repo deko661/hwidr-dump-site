@@ -1,0 +1,1 @@
+{"name":"UJunoGameModeComponent_PawnEffects","parent":"UActorComponent","size":"0xd0","members":{"EffectRegistryType":{"type":"struct FDataRegistryType","offset":"0xb8"},"SetByCallerMagnitudeTag":{"type":"struct FGameplayTag","offset":"0xbc"},"CachedEffectMap":{"type":"uint8_t>","offset":"0xc0"}},"functions":{}}

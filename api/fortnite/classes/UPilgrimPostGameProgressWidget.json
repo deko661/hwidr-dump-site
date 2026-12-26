@@ -1,0 +1,1 @@
+{"name":"UPilgrimPostGameProgressWidget","parent":"UFortSeasonDataWidget","size":"0x4c8","members":{"pad_4c0":{"type":"uint8_t","offset":"0x4c0"}},"functions":{}}

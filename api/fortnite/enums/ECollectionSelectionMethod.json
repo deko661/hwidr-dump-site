@@ -1,0 +1,1 @@
+{"name":"ECollectionSelectionMethod","values":{"TierAsIndex":"0","Modulo":"1","None":"2"},"content":"// Enum /Script/FortniteGame.ECollectionSelectionMethod\nenum class ECollectionSelectionMethod : uint8_t\n{\n\tTierAsIndex = 0,\n\tModulo = 1,\n\tNone = 2,\n};"}

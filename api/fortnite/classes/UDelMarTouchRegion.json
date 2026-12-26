@@ -1,0 +1,1 @@
+{"name":"UDelMarTouchRegion","parent":"UDelMarTouchWidgetBase","size":"0x3e0","members":{"pad_3bd":{"type":"uint8_t","offset":"0x3bd"},"TouchActionButtons":{"type":"struct TArray<class UDelMarTouchActionButton*>","offset":"0x3d0"}},"functions":{}}

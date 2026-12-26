@@ -1,0 +1,1 @@
+{"name":"PushMontageData","parent":"","size":"0x98","members":{"MontageDataRequirement":{"type":"struct FGameplayTagRequirements","offset":"0x0"},"SizeToMontageMap":{"type":"uint8_t>","offset":"0x88"}},"functions":{}}

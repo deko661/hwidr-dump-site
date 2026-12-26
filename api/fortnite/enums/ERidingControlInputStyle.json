@@ -1,0 +1,1 @@
+{"name":"ERidingControlInputStyle","values":{"SteeringControl":"0","ERidingControlInputStyle_MAX":"1","Compact":"2"},"content":"// Enum /Script/RidingCodeRuntime.ERidingControlInputStyle\nenum class ERidingControlInputStyle : uint8_t\n{\n\tSteeringControl = 0,\n\tERidingControlInputStyle_MAX = 1,\n\tCompact = 2,\n};"}

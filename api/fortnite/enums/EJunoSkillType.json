@@ -1,0 +1,1 @@
+{"name":"EJunoSkillType","values":{"Passive":"0","Active":"1","EJunoSkillType_MAX":"2","Primary":"4"},"content":"// Enum /Script/JunoPlayerRoles.EJunoSkillType\nenum class EJunoSkillType : uint8_t\n{\n\tPassive = 0,\n\tActive = 1,\n\tEJunoSkillType_MAX = 2,\n\tPrimary = 4,\n};"}

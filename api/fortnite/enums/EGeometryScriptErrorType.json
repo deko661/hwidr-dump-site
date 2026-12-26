@@ -1,0 +1,1 @@
+{"name":"EGeometryScriptErrorType","values":{"NoError":"0","InvalidInputs":"1","EGeometryScriptErrorType_MAX":"2","Edit":"4"},"content":"// Enum /Script/GeometryScriptingCore.EGeometryScriptErrorType\nenum class EGeometryScriptErrorType : uint8_t\n{\n\tNoError = 0,\n\tInvalidInputs = 1,\n\tEGeometryScriptErrorType_MAX = 2,\n\tEdit = 4,\n};"}

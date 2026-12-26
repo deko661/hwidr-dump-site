@@ -1,0 +1,1 @@
+{"name":"CosmeticMorphMaterialChannelParameters","parent":"","size":"0x30","members":{"ScalarParameters":{"type":"struct TArray<struct FScalarParameterValue>","offset":"0x0"},"VectorParameters":{"type":"struct TArray<struct FVectorParameterValue>","offset":"0x10"},"TextureParameters":{"type":"struct TArray<struct FTextureParameterValue>","offset":"0x20"}},"functions":{}}

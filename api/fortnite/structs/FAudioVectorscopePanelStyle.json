@@ -1,0 +1,1 @@
+{"name":"FAudioVectorscopePanelStyle","parent":"FSlateWidgetStyle","size":"0x190","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ValueGridStyle":{"type":"struct FSampledSequenceValueGridOverlayStyle","offset":"0x8"},"VectorViewerStyle":{"type":"struct FSampledSequenceVectorViewerStyle","offset":"0xa0"}},"functions":{}}

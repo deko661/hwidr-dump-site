@@ -1,0 +1,1 @@
+{"name":"UHestiaConditionCollectionLevel","parent":"UHestiaConditionControllerBased","size":"0x60","members":{"MinCollectionLevel":{"type":"int32_t","offset":"0x50"},"MaxCollectionLevel":{"type":"int32_t","offset":"0x54"},"pad_58":{"type":"uint8_t","offset":"0x58"}},"functions":{}}

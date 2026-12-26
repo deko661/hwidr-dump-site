@@ -1,0 +1,1 @@
+{"name":"UHUDWidgetBehaviorCondition_PlayerAugment","parent":"UHUDWidgetBehaviorConditionBase","size":"0x50","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"bOnAugmentToolViewSwap":{"type":"bool","offset":"0x48"},"bOnAugmentSelectorOpenedStatusChanged":{"type":"bool","offset":"0x49"},"pad_4a":{"type":"uint8_t","offset":"0x4a"}},"functions":{}}

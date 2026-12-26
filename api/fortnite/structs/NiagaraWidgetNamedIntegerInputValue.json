@@ -1,0 +1,1 @@
+{"name":"NiagaraWidgetNamedIntegerInputValue","parent":"","size":"0x20","members":{"DisplayName":{"type":"class FText","offset":"0x0"},"ToolTip":{"type":"class FText","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"SupplyDropSpawnData","parent":"","size":"0x50","members":{"SupplyDropInfo":{"type":"class UFortSupplyDropInfo*","offset":"0x0"},"ZoneBasedData":{"type":"struct FSupplyDropZoneBasedSpawnData","offset":"0x8"},"ItemDeliveryData":{"type":"struct FSupplyDropItemDeliverySpawnData","offset":"0x30"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortAthenaSmartObjectUrgency","values":{"Low":"0","High":"1","Success":"2","Failed":"3"},"content":"// Enum /Script/FortniteAI.EFortAthenaSmartObjectUrgency\nenum class EFortAthenaSmartObjectUrgency : uint8_t\n{\n\tLow = 0,\n\tHigh = 1,\n\tSuccess = 2,\n\tFailed = 3,\n};"}

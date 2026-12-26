@@ -1,0 +1,1 @@
+{"name":"ESproutJobAvailabilityFilters","values":{"None":"0","NPC":"1","Additive":"2","ESproutPersistentEventDataIntModificationType_MAX":"3"},"content":"// Enum /Script/SproutNativeRuntime.ESproutJobAvailabilityFilters\nenum class ESproutJobAvailabilityFilters : uint8_t\n{\n\tNone = 0,\n\tNPC = 1,\n\tAdditive = 2,\n\tESproutPersistentEventDataIntModificationType_MAX = 3,\n};"}

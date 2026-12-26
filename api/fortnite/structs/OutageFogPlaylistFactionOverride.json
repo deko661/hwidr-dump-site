@@ -1,0 +1,1 @@
+{"name":"OutageFogPlaylistFactionOverride","parent":"","size":"0x58","members":{"PlaylistTagQuery":{"type":"struct FGameplayTagQuery","offset":"0x0"},"FactionTable":{"type":"struct FOutageFogFactionTable","offset":"0x48"}},"functions":{}}

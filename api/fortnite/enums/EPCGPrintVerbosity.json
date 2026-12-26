@@ -1,0 +1,1 @@
+{"name":"EPCGPrintVerbosity","values":{"NoLogging":"0","Warning":"5","Display":"3","SourceValue":"4","Add":"6"},"content":"// Enum /Script/PCG.EPCGPrintVerbosity\nenum class EPCGPrintVerbosity : uint8_t\n{\n\tNoLogging = 0,\n\tWarning = 5,\n\tDisplay = 3,\n\tSourceValue = 4,\n\tAdd = 6,\n};"}

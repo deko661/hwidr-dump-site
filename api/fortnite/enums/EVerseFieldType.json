@@ -1,0 +1,1 @@
+{"name":"EVerseFieldType","values":{"Logic":"0","Float":"1","Message":"2","Asset":"3"},"content":"// Enum /Script/VerseTypeEditorRuntime.EVerseFieldType\nenum class EVerseFieldType : uint8_t\n{\n\tLogic = 0,\n\tFloat = 1,\n\tMessage = 2,\n\tAsset = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EJunoConveyorBeltHopperType","values":{"PlaceItem":"0","EJunoConveyorBeltHopperType_MAX":"1","Xp":"2"},"content":"// Enum /Script/JunoConveyorBeltRuntime.EJunoConveyorBeltHopperType\nenum class EJunoConveyorBeltHopperType : uint8_t\n{\n\tPlaceItem = 0,\n\tEJunoConveyorBeltHopperType_MAX = 1,\n\tXp = 2,\n};"}

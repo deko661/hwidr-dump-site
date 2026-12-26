@@ -1,0 +1,1 @@
+{"name":"FortItemCard_TierMeter_Configuration","parent":"","size":"0x18","members":{"PipSize":{"type":"struct FVector2D","offset":"0x0"},"InterPipPadding":{"type":"float","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FMassSmartObjectLaneLocationRequestFragment","parent":"FMassFragment","size":"0x80","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"RequestingEntity":{"type":"struct FMassEntityHandle","offset":"0x10"},"UserTags":{"type":"struct FGameplayTagContainer","offset":"0x18"},"ActivityRequirements":{"type":"struct FGameplayTagQuery","offset":"0x38"}},"functions":{}}

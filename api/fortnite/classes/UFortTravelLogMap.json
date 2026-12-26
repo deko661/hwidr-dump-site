@@ -1,0 +1,1 @@
+{"name":"UFortTravelLogMap","parent":"UUserWidget","size":"0x338","members":{"pad_2f0":{"type":"uint8_t","offset":"0x2f0"},"MapSize":{"type":"float","offset":"0x308"},"CurrentTimeFraction":{"type":"float","offset":"0x30c"},"DistanceToCoalescePositions":{"type":"int32_t","offset":"0x310"},"pad_314":{"type":"uint8_t","offset":"0x314"}},"functions":{}}

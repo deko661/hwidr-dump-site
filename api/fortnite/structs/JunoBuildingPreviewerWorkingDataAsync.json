@@ -1,0 +1,1 @@
+{"name":"JunoBuildingPreviewerWorkingDataAsync","parent":"","size":"0x280","members":{"WorkingData":{"type":"struct FJunoBuildingPreviewerWorkingData","offset":"0x0"},"pad_260":{"type":"uint8_t","offset":"0x260"}},"functions":{}}

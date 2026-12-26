@@ -1,0 +1,1 @@
+{"name":"EMidiPlaybackStatus","values":{"Waiting":"0","Ended":"1","None":"2","OnDownbeat":"3"},"content":"// Enum /Script/SparksMidiParser.EMidiPlaybackStatus\nenum class EMidiPlaybackStatus : uint8_t\n{\n\tWaiting = 0,\n\tEnded = 1,\n\tNone = 2,\n\tOnDownbeat = 3,\n};"}

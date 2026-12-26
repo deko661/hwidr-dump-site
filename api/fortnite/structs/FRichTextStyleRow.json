@@ -1,0 +1,1 @@
+{"name":"FRichTextStyleRow","parent":"FTableRowBase","size":"0x2f0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TextStyle":{"type":"struct FTextBlockStyle","offset":"0x10"}},"functions":{}}

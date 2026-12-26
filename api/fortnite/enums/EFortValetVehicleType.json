@@ -1,0 +1,1 @@
+{"name":"EFortValetVehicleType","values":{"Default":"0","BasicTruck":"1","OpenMic":"2","Mute":"3"},"content":"// Enum /Script/FortniteGame.EFortValetVehicleType\nenum class EFortValetVehicleType : uint8_t\n{\n\tDefault = 0,\n\tBasicTruck = 1,\n\tOpenMic = 2,\n\tMute = 3,\n};"}

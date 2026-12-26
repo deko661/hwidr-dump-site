@@ -1,0 +1,1 @@
+{"name":"FRigUnit_ItemExists","parent":"FRigUnit_ItemBase","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Item":{"type":"struct FRigElementKey","offset":"0x8"},"Exists":{"type":"bool","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"},"CachedIndex":{"type":"struct FCachedRigElement","offset":"0x18"}},"functions":{}}

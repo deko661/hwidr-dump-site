@@ -1,0 +1,1 @@
+{"name":"UFortVehicleAnimInstance_MountedCannon","parent":"UFortMountedTurretAnimInstance","size":"0x560","members":{"pad_54c":{"type":"uint8_t","offset":"0x54c"},"AimingYawLastFrame":{"type":"float","offset":"0x550"},"MinTimeStepForInterpolatingTurnRate":{"type":"float","offset":"0x554"},"pad_558":{"type":"uint8_t","offset":"0x558"}},"functions":{}}

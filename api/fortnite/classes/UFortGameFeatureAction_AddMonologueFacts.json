@@ -1,0 +1,1 @@
+{"name":"UFortGameFeatureAction_AddMonologueFacts","parent":"UGameFeatureAction_AddMonologueFacts","size":"0x70","members":{"pad_5b":{"type":"uint8_t","offset":"0x5b"}},"functions":{}}

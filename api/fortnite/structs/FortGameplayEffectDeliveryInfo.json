@@ -1,0 +1,1 @@
+{"name":"FortGameplayEffectDeliveryInfo","parent":"","size":"0x138","members":{"DeliveryRequirements":{"type":"struct FFortDeliveryInfoRequirementsFilter","offset":"0x0"},"GameplayEffects":{"type":"struct TArray<struct FGameplayEffectApplicationInfo>","offset":"0x128"}},"functions":{}}

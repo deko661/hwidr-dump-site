@@ -1,0 +1,1 @@
+{"name":"UPilgrimPreviewingSongChallengeVM","parent":"UPilgrimSongChallengeBaseVM","size":"0xc0","members":{"pad_8d":{"type":"uint8_t","offset":"0x8d"},"WaitForEventRouterAction":{"type":"class UPilgrimWaitForEventRouterAction*","offset":"0xb8"}},"functions":{}}

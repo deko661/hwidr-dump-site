@@ -1,0 +1,1 @@
+{"name":"EFortNotificationPriority","values":{"Vote":"0","BoostedXP":"1","Max":"2","Toasts":"4","Messages":"5"},"content":"// Enum /Script/FortniteGame.EFortNotificationPriority\nenum class EFortNotificationPriority : uint8_t\n{\n\tVote = 0,\n\tBoostedXP = 1,\n\tMax = 2,\n\tToasts = 4,\n\tMessages = 5,\n};"}

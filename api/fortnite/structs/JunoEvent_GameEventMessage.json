@@ -1,0 +1,1 @@
+{"name":"JunoEvent_GameEventMessage","parent":"","size":"0x40","members":{"GameEventText":{"type":"class FText","offset":"0x0"},"TargetPlayerId":{"type":"struct FUniqueNetIdRepl","offset":"0x10"}},"functions":{}}

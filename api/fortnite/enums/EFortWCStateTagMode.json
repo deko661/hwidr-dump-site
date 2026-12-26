@@ -1,0 +1,1 @@
+{"name":"EFortWCStateTagMode","values":{"None":"0","ReplicatedTag":"1","ContextAware":"2","LocalOnly":"3"},"content":"// Enum /Script/FortniteGame.EFortWCStateTagMode\nenum class EFortWCStateTagMode : uint8_t\n{\n\tNone = 0,\n\tReplicatedTag = 1,\n\tContextAware = 2,\n\tLocalOnly = 3,\n};"}

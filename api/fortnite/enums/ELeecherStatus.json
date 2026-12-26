@@ -1,0 +1,1 @@
+{"name":"ELeecherStatus","values":{"NotReady":"0","Leecher":"1","Level":"2","ELevelManagementTerrainType_MAX":"3"},"content":"// Enum /Script/FortniteGame.ELeecherStatus\nenum class ELeecherStatus : uint8_t\n{\n\tNotReady = 0,\n\tLeecher = 1,\n\tLevel = 2,\n\tELevelManagementTerrainType_MAX = 3,\n};"}

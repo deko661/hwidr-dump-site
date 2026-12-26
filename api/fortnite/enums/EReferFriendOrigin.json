@@ -1,0 +1,1 @@
+{"name":"EReferFriendOrigin","values":{"AddFriend":"0","EReferFriendOrigin_MAX":"1","Hidden":"2"},"content":"// Enum /Script/FortniteUI.EReferFriendOrigin\nenum class EReferFriendOrigin : uint8_t\n{\n\tAddFriend = 0,\n\tEReferFriendOrigin_MAX = 1,\n\tHidden = 2,\n};"}

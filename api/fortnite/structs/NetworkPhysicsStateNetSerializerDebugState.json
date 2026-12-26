@@ -1,0 +1,1 @@
+{"name":"NetworkPhysicsStateNetSerializerDebugState","parent":"","size":"0x120","members":{"DebugData":{"type":"struct FNetworkPhysicsStateNetSerializerDebugData","offset":"0x0"},"pad_60":{"type":"uint8_t","offset":"0x60"}},"functions":{}}

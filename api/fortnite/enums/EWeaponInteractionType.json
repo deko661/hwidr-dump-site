@@ -1,0 +1,1 @@
+{"name":"EWeaponInteractionType","values":{"Usable":"0","Hidden":"1","KeepSelectionWhenRespawning":"2","EWeaponSelectionPreservationType_MAX":"3"},"content":"// Enum /Script/FortniteGame.EWeaponInteractionType\nenum class EWeaponInteractionType : uint8_t\n{\n\tUsable = 0,\n\tHidden = 1,\n\tKeepSelectionWhenRespawning = 2,\n\tEWeaponSelectionPreservationType_MAX = 3,\n};"}

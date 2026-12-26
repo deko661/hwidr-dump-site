@@ -1,0 +1,1 @@
+{"name":"InAppReviewConditionsStats","parent":"","size":"0x18","members":{"SessionCount":{"type":"int32_t","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"LastPromptedTimestamp":{"type":"int64_t","offset":"0x8"},"InGamePlaytime":{"type":"int32_t","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

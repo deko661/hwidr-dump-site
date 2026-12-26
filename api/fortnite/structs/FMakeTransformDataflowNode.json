@@ -1,0 +1,1 @@
+{"name":"FMakeTransformDataflowNode","parent":"FDataflowNode","size":"0x190","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"InTranslation":{"type":"struct FVector","offset":"0xe8"},"InRotation":{"type":"struct FVector","offset":"0x100"},"InScale":{"type":"struct FVector","offset":"0x118"},"OutTransform":{"type":"struct FTransform","offset":"0x130"}},"functions":{}}

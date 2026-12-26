@@ -1,0 +1,1 @@
+{"name":"FIKRetargetPelvisVolumeOp","parent":"FIKRetargetOpBase","size":"0x380","members":{"pad_11":{"type":"uint8_t","offset":"0x11"},"Settings":{"type":"struct FIKRetargetPelvisVolumeOpSettings","offset":"0x18"},"pad_248":{"type":"uint8_t","offset":"0x248"}},"functions":{}}

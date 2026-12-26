@@ -1,0 +1,1 @@
+{"name":"UPilgrimPerformanceTrackerComponent","parent":"UControllerComponent","size":"0xc8","members":{"GameScoreTracker":{"type":"class UPilgrimGameScoreTracker*","offset":"0xb8"},"PilgrimGame":{"type":"class UPilgrimGame*","offset":"0xc0"}},"functions":{}}

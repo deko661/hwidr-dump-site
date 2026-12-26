@@ -1,0 +1,1 @@
+{"name":"UIStateTreeWidgetCachingEntryInstanceData","parent":"","size":"0x30","members":{"CacheEntryName":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"WidgetClass":{"type":"uint8_t","offset":"0x8"},"InitialInstanceCount":{"type":"int32_t","offset":"0x28"},"MemoryTag":{"type":"struct FName","offset":"0x2c"}},"functions":{}}

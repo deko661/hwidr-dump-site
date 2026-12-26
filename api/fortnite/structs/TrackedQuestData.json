@@ -1,0 +1,1 @@
+{"name":"TrackedQuestData","parent":"","size":"0x10","members":{"TrackedQuestsComponent":{"type":"class UFortControllerComponent_TrackQuests*","offset":"0x0"},"bWasAutoTracked":{"type":"bool","offset":"0x8"},"pad_9":{"type":"uint8_t","offset":"0x9"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortLegacySlateWidget","values":{"None":"0","MAX":"1","AutoRunFirst":"2"},"content":"// Enum /Script/FortniteUI.EFortLegacySlateWidget\nenum class EFortLegacySlateWidget : uint8_t\n{\n\tNone = 0,\n\tMAX = 1,\n\tAutoRunFirst = 2,\n};"}

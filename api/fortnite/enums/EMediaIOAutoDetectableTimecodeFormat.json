@@ -1,0 +1,1 @@
+{"name":"EMediaIOAutoDetectableTimecodeFormat","values":{"None":"0","VITC":"1","EMediaIOAutoDetectableTimecodeFormat_MAX":"2","Linear":"256"},"content":"// Enum /Script/MediaIOCore.EMediaIOAutoDetectableTimecodeFormat\nenum class EMediaIOAutoDetectableTimecodeFormat : uint16_t\n{\n\tNone = 0,\n\tVITC = 1,\n\tEMediaIOAutoDetectableTimecodeFormat_MAX = 2,\n\tLinear = 256,\n};"}

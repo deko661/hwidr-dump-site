@@ -1,0 +1,1 @@
+{"name":"EModelContextProtocolAudience","values":{"None":"0","Assistant":"1","EModelContextProtocolAudience_MAX":"2","Version2024_11_05":"4"},"content":"// Enum /Script/ModelContextProtocol.EModelContextProtocolAudience\nenum class EModelContextProtocolAudience : uint8_t\n{\n\tNone = 0,\n\tAssistant = 1,\n\tEModelContextProtocolAudience_MAX = 2,\n\tVersion2024_11_05 = 4,\n};"}

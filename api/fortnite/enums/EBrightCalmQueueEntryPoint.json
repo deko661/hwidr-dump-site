@@ -1,0 +1,1 @@
+{"name":"EBrightCalmQueueEntryPoint","values":{"ContinueRun":"0","EBrightCalmQueueEntryPoint_MAX":"1","None":"2"},"content":"// Enum /Script/BrightCalmPersistenceInterface.EBrightCalmQueueEntryPoint\nenum class EBrightCalmQueueEntryPoint : uint8_t\n{\n\tContinueRun = 0,\n\tEBrightCalmQueueEntryPoint_MAX = 1,\n\tNone = 2,\n};"}

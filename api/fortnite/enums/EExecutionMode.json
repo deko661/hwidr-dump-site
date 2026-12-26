@@ -1,0 +1,1 @@
+{"name":"EExecutionMode","values":{"SEQUENTIAL":"0","EExecutionMode_MAX":"1","CPU":"2"},"content":"// Enum /Script/NNERuntimeORT.EExecutionMode\nenum class EExecutionMode : uint8_t\n{\n\tSEQUENTIAL = 0,\n\tEExecutionMode_MAX = 1,\n\tCPU = 2,\n};"}

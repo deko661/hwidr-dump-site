@@ -1,0 +1,1 @@
+{"name":"JunoPhysicsToyAbilitiesSharedPersistenceData","parent":"","size":"0x20","members":{"BoundControlChannels":{"type":"struct TArray<struct FJunoPhysicsToysAbilityBoundChannels>","offset":"0x0"},"SaveDataKeyInt":{"type":"struct TArray<struct FJunoPhysicsToysAbilityKeyInt>","offset":"0x10"}},"functions":{}}

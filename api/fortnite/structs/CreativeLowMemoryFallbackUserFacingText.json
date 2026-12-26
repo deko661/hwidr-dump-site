@@ -1,0 +1,1 @@
+{"name":"CreativeLowMemoryFallbackUserFacingText","parent":"","size":"0x30","members":{"ExitToMainMenuReasonText":{"type":"class FText","offset":"0x0"},"WarningToastTitle":{"type":"class FText","offset":"0x10"},"WarningToastDescription":{"type":"class FText","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"CustomizableObjectSprayVariantPayloadClamps","parent":"","size":"0x30","members":{"Saturation":{"type":"struct FFloatRange","offset":"0x0"},"Wear":{"type":"struct FFloatRange","offset":"0x10"},"Scale":{"type":"struct FFloatRange","offset":"0x20"}},"functions":{}}

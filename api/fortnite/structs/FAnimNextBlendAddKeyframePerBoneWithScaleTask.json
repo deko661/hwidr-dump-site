@@ -1,0 +1,1 @@
+{"name":"FAnimNextBlendAddKeyframePerBoneWithScaleTask","parent":"FAnimNextBlendAddKeyframeWithScaleTask","size":"0x28","members":{"pad_c":{"type":"uint8_t","offset":"0xc"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EMassCharacterCosmeticsState","values":{"Loading":"0","Ready":"1","EMassCharacterCosmeticsState_MAX":"2","Multiply":"4"},"content":"// Enum /Script/MassCharactersRuntime.EMassCharacterCosmeticsState\nenum class EMassCharacterCosmeticsState : uint8_t\n{\n\tLoading = 0,\n\tReady = 1,\n\tEMassCharacterCosmeticsState_MAX = 2,\n\tMultiply = 4,\n};"}

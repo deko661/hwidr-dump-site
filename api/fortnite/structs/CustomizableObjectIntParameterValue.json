@@ -1,0 +1,1 @@
+{"name":"CustomizableObjectIntParameterValue","parent":"","size":"0x40","members":{"ParameterName":{"type":"class FString","offset":"0x0"},"ParameterValueName":{"type":"class FString","offset":"0x10"},"ID":{"type":"struct FGuid","offset":"0x20"},"ParameterRangeValueNames":{"type":"struct TArray<class FString>","offset":"0x30"}},"functions":{}}

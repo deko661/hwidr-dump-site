@@ -1,0 +1,1 @@
+{"name":"FortPartyMemberCosmeticLoadoutSlot","parent":"","size":"0x20","members":{"I":{"type":"class FString","offset":"0x0"},"V":{"type":"struct TArray<class FString>","offset":"0x10"}},"functions":{}}

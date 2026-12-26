@@ -1,0 +1,1 @@
+{"name":"FFortWorldConditionAIGroup_AliveCountInGroup","parent":"FWorldConditionFortPawnBase","size":"0x48","members":{"Threshold":{"type":"struct FScalableFloat","offset":"0x18"},"Operation":{"type":"uint8_t","offset":"0x40"},"bExcludeSelf":{"type":"bool","offset":"0x41"},"pad_42":{"type":"uint8_t","offset":"0x42"}},"functions":{}}

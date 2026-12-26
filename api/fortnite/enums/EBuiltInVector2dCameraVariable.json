@@ -1,0 +1,1 @@
+{"name":"EBuiltInVector2dCameraVariable","values":{"None":"0","EBuiltInVector2dCameraVariable_MAX":"1","IsolatedTransient":"2"},"content":"// Enum /Script/GameplayCameras.EBuiltInVector2dCameraVariable\nenum class EBuiltInVector2dCameraVariable : uint8_t\n{\n\tNone = 0,\n\tEBuiltInVector2dCameraVariable_MAX = 1,\n\tIsolatedTransient = 2,\n};"}

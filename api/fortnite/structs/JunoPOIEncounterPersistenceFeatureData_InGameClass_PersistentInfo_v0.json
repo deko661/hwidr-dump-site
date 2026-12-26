@@ -1,0 +1,1 @@
+{"name":"JunoPOIEncounterPersistenceFeatureData_InGameClass_PersistentInfo_v0","parent":"","size":"0x80","members":{"SavedEncounterState":{"type":"struct FJunoPOIEncounterSaveData_v0","offset":"0x0"}},"functions":{}}

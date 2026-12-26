@@ -1,0 +1,1 @@
+{"name":"EJunoWorldConditionMustHaveLastUsedGatheringActor","values":{"None":"0","IsNotValid":"1","Unset":"2","CanIncrease":"3"},"content":"// Enum /Script/JunoGameNative.EJunoWorldConditionMustHaveLastUsedGatheringActor\nenum class EJunoWorldConditionMustHaveLastUsedGatheringActor : uint8_t\n{\n\tNone = 0,\n\tIsNotValid = 1,\n\tUnset = 2,\n\tCanIncrease = 3,\n};"}

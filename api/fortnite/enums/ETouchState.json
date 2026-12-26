@@ -1,0 +1,1 @@
+{"name":"ETouchState","values":{"None":"0","Started":"1","COUNT":"2","Hidden":"4","Countdown":"5"},"content":"// Enum /Script/FortniteUI.ETouchState\nenum class ETouchState : uint8_t\n{\n\tNone = 0,\n\tStarted = 1,\n\tCOUNT = 2,\n\tHidden = 4,\n\tCountdown = 5,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UAtomCollisionComponent","parent":"UPrimitiveComponent","size":"0x580","members":{"pad_560":{"type":"uint8_t","offset":"0x560"},"BodySetup":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x570"},"pad_578":{"type":"uint8_t","offset":"0x578"}},"functions":{}}

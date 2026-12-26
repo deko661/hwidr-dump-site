@@ -1,0 +1,1 @@
+{"name":"E_EZoomComponentType","values":{"CameraZoom":"0","FirstPersonMesh":"1","Count":"2","Invalid":"254","EZoomComponentType_MAX":"255"},"content":"// Object index 18491\n    enum class E_EZoomComponentType : std::uint8_t\n    {\n        CameraZoom = 0,\n        FirstPersonMesh = 1,\n        Count = 2,\n        Invalid = 254,\n        EZoomComponentType_MAX = 255,\n    };"}

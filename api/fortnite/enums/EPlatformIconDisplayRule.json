@@ -1,0 +1,1 @@
+{"name":"EPlatformIconDisplayRule","values":{"Always":"0","AlwaysWhenInCrossplayParty":"1","Never":"2","General":"4","Party":"5"},"content":"// Enum /Script/Party.EPlatformIconDisplayRule\nenum class EPlatformIconDisplayRule : uint8_t\n{\n\tAlways = 0,\n\tAlwaysWhenInCrossplayParty = 1,\n\tNever = 2,\n\tGeneral = 4,\n\tParty = 5,\n};"}

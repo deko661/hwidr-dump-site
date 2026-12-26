@@ -1,0 +1,1 @@
+{"name":"JunoContentModerationPersistenceFeatureData_InGameClass_PersistentInfo","parent":"","size":"0x10","members":{"ModerationSaveData":{"type":"struct FLFNContentModerationSaveData","offset":"0x0"}},"functions":{}}

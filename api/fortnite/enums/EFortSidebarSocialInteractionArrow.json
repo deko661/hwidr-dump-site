@@ -1,0 +1,1 @@
+{"name":"EFortSidebarSocialInteractionArrow","values":{"None":"4","Down":"1","Right":"2","GoRebootRally":"5"},"content":"// Enum /Script/FortniteUI.EFortSidebarSocialInteractionArrow\nenum class EFortSidebarSocialInteractionArrow : uint8_t\n{\n\tNone = 0,\n\tDown = 1,\n\tRight = 2,\n\tNone = 4,\n\tGoRebootRally = 5,\n};"}

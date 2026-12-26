@@ -1,0 +1,1 @@
+{"name":"EFortSpawnActorTime","values":{"PostPlaylistLoad":"0","EFortSpawnActorTime_MAX":"1","None":"2"},"content":"// Enum /Script/FortniteGame.EFortSpawnActorTime\nenum class EFortSpawnActorTime : uint8_t\n{\n\tPostPlaylistLoad = 0,\n\tEFortSpawnActorTime_MAX = 1,\n\tNone = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EOptionalLabel","values":{"Label_DS":"0","Max":"1","Locked":"2","WaitingForResponse":"3"},"content":"// Enum /Script/StoreSelectionUI.EOptionalLabel\nenum class EOptionalLabel : uint8_t\n{\n\tLabel_DS = 0,\n\tMax = 1,\n\tLocked = 2,\n\tWaitingForResponse = 3,\n};"}

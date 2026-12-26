@@ -1,0 +1,1 @@
+{"name":"NiagaraDynamicMeshMaterial","parent":"","size":"0x20","members":{"Material":{"type":"class UMaterialInterface*","offset":"0x0"},"MaterialUserParamBinding":{"type":"struct FNiagaraUserParameterBinding","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FSeasonPassOfferRewardItem","parent":"FItemQuantity","size":"0x40","members":{"bHiddenFromGiftbox":{"type":"bool","offset":"0x38"},"pad_39":{"type":"uint8_t","offset":"0x39"}},"functions":{}}

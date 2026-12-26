@@ -1,0 +1,1 @@
+{"name":"EEmitterRenderMode","values":{"ERM_Normal":"0","ERM_Cross":"1","ERM_None":"2","CameraFacing_NoneUP":"4","CameraFacing_NegativeZUp":"5"},"content":"// Enum /Script/CascadeRuntime.EEmitterRenderMode\nenum class EEmitterRenderMode : uint8_t\n{\n\tERM_Normal = 0,\n\tERM_Cross = 1,\n\tERM_None = 2,\n\tCameraFacing_NoneUP = 4,\n\tCameraFacing_NegativeZUp = 5,\n};"}

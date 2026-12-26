@@ -1,0 +1,1 @@
+{"name":"USmoothMeshToolProperties","parent":"UInteractiveToolPropertySet","size":"0x70","members":{"pad_49":{"type":"uint8_t","offset":"0x49"},"SmoothingType":{"type":"enum class ESmoothMeshToolSmoothType","offset":"0x68"},"pad_69":{"type":"uint8_t","offset":"0x69"}},"functions":{}}

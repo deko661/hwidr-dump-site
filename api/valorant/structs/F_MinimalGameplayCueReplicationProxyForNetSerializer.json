@@ -1,0 +1,1 @@
+{"name":"F_MinimalGameplayCueReplicationProxyForNetSerializer","parent":"","size":"0x20","members":{"Tags":{"type":"TArray<void>","offset":"0x0"},"Locations":{"type":"TArray<void>","offset":"0x10"}},"functions":{}}

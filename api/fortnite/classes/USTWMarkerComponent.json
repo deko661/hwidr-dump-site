@@ -1,0 +1,1 @@
+{"name":"USTWMarkerComponent","parent":"UAthenaMarkerComponent","size":"0x7c0","members":{"pad_3d0":{"type":"uint8_t","offset":"0x3d0"},"IndicatorSlateBrush":{"type":"struct FSlateBrush","offset":"0x700"},"IndicatorMap":{"type":"uint8_t>","offset":"0x7b0"}},"functions":{}}

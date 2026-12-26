@@ -1,0 +1,1 @@
+{"name":"UFortUIEpicConnectCreatorNotification","parent":"UFortUIFriendNotification","size":"0x188","members":{"CreatorAvatarImage":{"type":"class UTexture2D*","offset":"0x150"},"pad_158":{"type":"uint8_t","offset":"0x158"}},"functions":{}}

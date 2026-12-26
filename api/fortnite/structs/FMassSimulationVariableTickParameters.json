@@ -1,0 +1,1 @@
+{"name":"FMassSimulationVariableTickParameters","parent":"FMassConstSharedFragment","size":"0x14","members":{"TickRates":{"type":"float","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"bSpreadFirstSimulationUpdate":{"type":"bool","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"}},"functions":{}}

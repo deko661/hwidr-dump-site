@@ -1,0 +1,1 @@
+{"name":"EWaveShape","values":{"Sine":"0","SawUp":"1","Triangle":"2","Num":"3","EWaveShape_MAX":"4"},"content":"// Enum /Script/HarmonixDsp.EWaveShape\nenum class EWaveShape : uint8_t\n{\n\tSine = 0,\n\tSawUp = 1,\n\tTriangle = 2,\n\tNum = 3,\n\tEWaveShape_MAX = 4,\n};"}

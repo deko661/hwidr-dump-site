@@ -1,0 +1,1 @@
+{"name":"ETrackSide","values":{"Up":"0","ETrackSide_MAX":"1","None":"2"},"content":"// Enum /Script/DelMarCore.ETrackSide\nenum class ETrackSide : uint8_t\n{\n\tUp = 0,\n\tETrackSide_MAX = 1,\n\tNone = 2,\n};"}

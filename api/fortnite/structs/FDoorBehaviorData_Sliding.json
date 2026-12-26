@@ -1,0 +1,1 @@
+{"name":"FDoorBehaviorData_Sliding","parent":"FDoorBehaviorData","size":"0x68","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"DoorDesiredLocation":{"type":"struct FVector","offset":"0x50"}},"functions":{}}

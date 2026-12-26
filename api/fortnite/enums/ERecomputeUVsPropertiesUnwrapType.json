@@ -1,0 +1,1 @@
+{"name":"ERecomputeUVsPropertiesUnwrapType","values":{"ExpMap":"0","SpectralConformal":"1","ERecomputeUVsPropertiesUnwrapType_MAX":"2"},"content":"// Enum /Script/ModelingOperators.ERecomputeUVsPropertiesUnwrapType\nenum class ERecomputeUVsPropertiesUnwrapType : uint8_t\n{\n\tExpMap = 0,\n\tSpectralConformal = 1,\n\tERecomputeUVsPropertiesUnwrapType_MAX = 2,\n};"}

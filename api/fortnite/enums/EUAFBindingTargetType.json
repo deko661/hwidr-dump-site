@@ -1,0 +1,1 @@
+{"name":"EUAFBindingTargetType","values":{"Variable":"0","EUAFBindingTargetType_MAX":"1","WeightFactor":"2"},"content":"// Enum /Script/UAF.EUAFBindingTargetType\nenum class EUAFBindingTargetType : uint8_t\n{\n\tVariable = 0,\n\tEUAFBindingTargetType_MAX = 1,\n\tWeightFactor = 2,\n};"}

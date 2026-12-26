@@ -1,0 +1,1 @@
+{"name":"ELocationSkelVertSurfaceSource","values":{"VERTSURFACESOURCE_Vert":"0","VERTSURFACESOURCE_MAX":"1","PSMA_MeshFaceCameraWithRoll":"2"},"content":"// Enum /Script/CascadeRuntime.ELocationSkelVertSurfaceSource\nenum class ELocationSkelVertSurfaceSource : uint8_t\n{\n\tVERTSURFACESOURCE_Vert = 0,\n\tVERTSURFACESOURCE_MAX = 1,\n\tPSMA_MeshFaceCameraWithRoll = 2,\n};"}

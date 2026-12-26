@@ -1,0 +1,1 @@
+{"name":"FLaunchHandling_MoveToActorOfClass","parent":"FLaunchHandling","size":"0x90","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ActorClass":{"type":"uint8_t","offset":"0x8"},"MaxDistanceInMeters":{"type":"float","offset":"0x28"},"pad_2c":{"type":"uint8_t","offset":"0x2c"},"MovementParameters":{"type":"struct FTriggeredSpawnMoveData","offset":"0x30"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UMonologuePlayerDialogueEventDescriber","parent":"UMonologueEventDescriber","size":"0x70","members":{"ObservedDialogueEventSignificance":{"type":"float","offset":"0x58"},"DefaultHearingRange":{"type":"float","offset":"0x5c"},"EventDescriptionTemplate":{"type":"class FText","offset":"0x60"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FObjectiveExtension_AbilitiesAndEffects","parent":"FObjectiveExtensionData","size":"0x20","members":{"GameplayAbilities":{"type":"struct TArray<uint8_t>","offset":"0x0"},"GameplayEffects":{"type":"struct TArray<struct FGameplayEffectEventData>","offset":"0x10"}},"functions":{}}

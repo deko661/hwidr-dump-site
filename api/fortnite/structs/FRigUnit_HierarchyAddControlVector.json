@@ -1,0 +1,1 @@
+{"name":"FRigUnit_HierarchyAddControlVector","parent":"FRigUnit_HierarchyAddControlElement","size":"0x1d0","members":{"pad_91":{"type":"uint8_t","offset":"0x91"},"InitialValue":{"type":"struct FVector","offset":"0xa0"},"pad_b8":{"type":"uint8_t","offset":"0xb8"},"Settings":{"type":"struct FRigUnit_HierarchyAddControlVector_Settings","offset":"0xc0"}},"functions":{}}

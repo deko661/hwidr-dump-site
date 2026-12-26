@@ -1,0 +1,1 @@
+{"name":"EGateCheckType","values":{"RequireAll":"0","RequireSequentialOrder":"1","Open":"2","EGateOpenState_MAX":"3"},"content":"// Enum /Script/FortniteGame.EGateCheckType\nenum class EGateCheckType : uint8_t\n{\n\tRequireAll = 0,\n\tRequireSequentialOrder = 1,\n\tOpen = 2,\n\tEGateOpenState_MAX = 3,\n};"}

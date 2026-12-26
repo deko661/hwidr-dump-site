@@ -1,0 +1,1 @@
+{"name":"FUIFrameworkOverlaySlot","parent":"FUIFrameworkSlotBase","size":"0x40","members":{"Padding":{"type":"struct FMargin","offset":"0x28"},"HorizontalAlignment":{"type":"uint8_t","offset":"0x38"},"VerticalAlignment":{"type":"uint8_t","offset":"0x39"},"pad_3a":{"type":"uint8_t","offset":"0x3a"},"Index":{"type":"int32_t","offset":"0x3c"}},"functions":{}}

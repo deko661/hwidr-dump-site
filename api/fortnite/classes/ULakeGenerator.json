@@ -1,0 +1,1 @@
+{"name":"ULakeGenerator","parent":"UWaterBodyGenerator","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"LakeMeshComp":{"type":"class UStaticMeshComponent*","offset":"0x28"},"LakeCollisionComp":{"type":"class UBoxComponent*","offset":"0x30"},"LakeCollision":{"type":"class ULakeCollisionComponent*","offset":"0x38"}},"functions":{}}

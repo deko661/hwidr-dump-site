@@ -1,0 +1,1 @@
+{"name":"PropertyOverrideRedirect","parent":"","size":"0x50","members":{"ClassName":{"type":"class FString","offset":"0x0"},"OldPropertyScope":{"type":"class FString","offset":"0x10"},"OldPropertyName":{"type":"class FString","offset":"0x20"},"NewPropertyScope":{"type":"class FString","offset":"0x30"},"NewPropertyName":{"type":"class FString","offset":"0x40"}},"functions":{}}

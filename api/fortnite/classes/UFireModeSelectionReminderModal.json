@@ -1,0 +1,1 @@
+{"name":"UFireModeSelectionReminderModal","parent":"UCommonActivatableWidget","size":"0x4d0","members":{"pad_49c":{"type":"uint8_t","offset":"0x49c"},"Button_Confirm":{"type":"class UCommonButtonBase*","offset":"0x4b8"},"Button_Cancel":{"type":"class UCommonButtonBase*","offset":"0x4c0"},"Button_TouchClose":{"type":"class UCommonButtonBase*","offset":"0x4c8"}},"functions":{}}

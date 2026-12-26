@@ -1,0 +1,1 @@
+{"name":"FortMoveConfig","parent":"","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"FocusTarget":{"type":"class AActor*","offset":"0x28"},"PushPawnClassOnBump":{"type":"class AFortPawn*","offset":"0x30"}},"functions":{}}

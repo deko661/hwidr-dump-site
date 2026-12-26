@@ -1,0 +1,1 @@
+{"name":"EFortItemAttribute","values":{"Damage":"0","MagazineSize":"1","EFortItemAttribute_MAX":"2","CanInteract":"4"},"content":"// Enum /Script/FortniteGame.EFortItemAttribute\nenum class EFortItemAttribute : uint8_t\n{\n\tDamage = 0,\n\tMagazineSize = 1,\n\tEFortItemAttribute_MAX = 2,\n\tCanInteract = 4,\n};"}

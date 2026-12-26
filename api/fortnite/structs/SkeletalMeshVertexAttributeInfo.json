@@ -1,0 +1,1 @@
+{"name":"SkeletalMeshVertexAttributeInfo","parent":"","size":"0x20","members":{"EnabledForRender":{"type":"struct FPerPlatformBool","offset":"0x0"},"Name":{"type":"struct FName","offset":"0x18"},"DataType":{"type":"enum class ESkeletalMeshVertexAttributeDataType","offset":"0x1c"}},"functions":{}}

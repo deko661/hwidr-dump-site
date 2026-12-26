@@ -1,0 +1,1 @@
+{"name":"F_RigVMFunction_MathVectorAngle","parent":"","size":"0x40","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"A":{"type":"std::uint8_t","offset":"0x8"},"B":{"type":"std::uint8_t","offset":"0x20"},"Result":{"type":"float","offset":"0x38"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

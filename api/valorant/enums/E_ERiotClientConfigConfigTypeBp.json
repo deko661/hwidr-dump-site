@@ -1,0 +1,1 @@
+{"name":"E_ERiotClientConfigConfigTypeBp","values":{"Public":"0","Player":"1","ERiotClientConfigConfigTypeBp_MAX":"2"},"content":"// Object index 14079\n    enum class E_ERiotClientConfigConfigTypeBp : std::uint8_t\n    {\n        Public = 0,\n        Player = 1,\n        ERiotClientConfigConfigTypeBp_MAX = 2,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"EditModeGuideMesh","parent":"","size":"0x20","members":{"Actor":{"type":"class AActor*","offset":"0x0"},"Component":{"type":"class UStaticMeshComponent*","offset":"0x8"},"Material":{"type":"class UMaterialInstanceDynamic*","offset":"0x10"},"pad_18":{"type":"uint8_t","offset":"0x18"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UAbilityTask_WaitGameplayTagQuery","parent":"UAbilityTask","size":"0x118","members":{"pad_70":{"type":"uint8_t","offset":"0x70"},"Triggered":{"type":"struct FMulticastScriptDelegate","offset":"0xf8"},"OptionalExternalTarget":{"type":"class UAbilitySystemComponent*","offset":"0x108"},"pad_110":{"type":"uint8_t","offset":"0x110"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"GLTFExportMessages","parent":"","size":"0x30","members":{"Suggestions":{"type":"struct TArray<class FString>","offset":"0x0"},"Warnings":{"type":"struct TArray<class FString>","offset":"0x10"},"Errors":{"type":"struct TArray<class FString>","offset":"0x20"}},"functions":{}}

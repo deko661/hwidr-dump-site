@@ -1,0 +1,1 @@
+{"name":"EJunoCustomIndicatorState","values":{"None":"0","Shown":"1","Neutral":"2","Resistant":"3"},"content":"// Enum /Script/JunoGameNative.EJunoCustomIndicatorState\nenum class EJunoCustomIndicatorState : uint8_t\n{\n\tNone = 0,\n\tShown = 1,\n\tNeutral = 2,\n\tResistant = 3,\n};"}

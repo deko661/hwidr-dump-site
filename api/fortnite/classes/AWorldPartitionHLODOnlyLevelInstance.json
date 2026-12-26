@@ -1,0 +1,1 @@
+{"name":"AWorldPartitionHLODOnlyLevelInstance","parent":"AActor","size":"0x308","members":{"pad_278":{"type":"uint8_t","offset":"0x278"},"WorldAsset":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x280"},"LevelInstanceSpawnGuid":{"type":"struct FGuid","offset":"0x2a0"},"pad_2b0":{"type":"uint8_t","offset":"0x2b0"}},"functions":{}}

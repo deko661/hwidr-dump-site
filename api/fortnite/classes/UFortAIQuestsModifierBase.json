@@ -1,0 +1,1 @@
+{"name":"UFortAIQuestsModifierBase","parent":"UFortAIBotModifierBase","size":"0x40","members":{"TransientQuestsComp":{"type":"class UFortControllerComponent_TransientQuests*","offset":"0x38"}},"functions":{}}

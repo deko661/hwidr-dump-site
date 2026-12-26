@@ -1,0 +1,1 @@
+{"name":"EGroomNiagaraSolvers","values":{"None":"9","AngularSprings":"2","EGroomNiagaraSolvers_MAX":"4"},"content":"// Enum /Script/HairStrandsCore.EGroomNiagaraSolvers\nenum class EGroomNiagaraSolvers : uint8_t\n{\n\tNone = 0,\n\tAngularSprings = 2,\n\tEGroomNiagaraSolvers_MAX = 4,\n\tNone = 9,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UJunoConversationTaskNode_GrantNPCCampReward","parent":"UFortConversationTaskNode_Service","size":"0x190","members":{"pad_189":{"type":"uint8_t","offset":"0x189"}},"functions":{}}

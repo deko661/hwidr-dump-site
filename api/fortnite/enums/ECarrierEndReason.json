@@ -1,0 +1,1 @@
+{"name":"ECarrierEndReason","values":{"None":"0","Error":"1","Square":"2","Portrait":"3"},"content":"// Enum /Script/PiggybackRuntime.ECarrierEndReason\nenum class ECarrierEndReason : uint8_t\n{\n\tNone = 0,\n\tError = 1,\n\tSquare = 2,\n\tPortrait = 3,\n};"}

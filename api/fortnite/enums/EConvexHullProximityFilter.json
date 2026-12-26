@@ -1,0 +1,1 @@
+{"name":"EConvexHullProximityFilter","values":{"None":"0","EConvexHullProximityFilter_MAX":"1","Chaos_Damage_Model_UserDefined_Damage_Threshold":"2"},"content":"// Enum /Script/Chaos.EConvexHullProximityFilter\nenum class EConvexHullProximityFilter : uint8_t\n{\n\tNone = 0,\n\tEConvexHullProximityFilter_MAX = 1,\n\tChaos_Damage_Model_UserDefined_Damage_Threshold = 2,\n};"}

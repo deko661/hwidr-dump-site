@@ -1,0 +1,1 @@
+{"name":"EMediaIOCoreSourceEncoding","values":{"Linear":"1","ST2084":"2","MAX":"3","SingleLink":"13"},"content":"// Enum /Script/MediaIOCore.EMediaIOCoreSourceEncoding\nenum class EMediaIOCoreSourceEncoding : uint8_t\n{\n\tLinear = 1,\n\tST2084 = 2,\n\tMAX = 3,\n\tSingleLink = 13,\n};"}

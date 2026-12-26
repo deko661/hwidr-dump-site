@@ -1,0 +1,1 @@
+{"name":"CrewSubscriptionStateModal","parent":"","size":"0x18","members":{"SubscriptionState":{"type":"enum class EMcpSubscriptionState","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"BulletPoints":{"type":"struct TArray<class FText>","offset":"0x8"}},"functions":{}}

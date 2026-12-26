@@ -1,0 +1,1 @@
+{"name":"PegasusJobMeta","parent":"","size":"0x38","members":{"PGS_VideoJobId":{"type":"class FString","offset":"0x0"},"PGS_AdditionalTags":{"type":"struct TArray<class FString>","offset":"0x10"},"PGS_RenderJobId":{"type":"class FString","offset":"0x20"},"PGS_RenderJobCreationEpoch":{"type":"int32_t","offset":"0x30"},"pad_34":{"type":"uint8_t","offset":"0x34"}},"functions":{}}

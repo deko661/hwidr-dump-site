@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionSubstrateTransmittanceToMFP","parent":"UMaterialExpressionSubstrateUtilityBase","size":"0x100","members":{"TransmittanceColor":{"type":"struct FExpressionInput","offset":"0xb0"},"Thickness":{"type":"struct FExpressionInput","offset":"0xd8"}},"functions":{}}

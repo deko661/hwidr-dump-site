@@ -1,0 +1,1 @@
+{"name":"EProcMeshSliceCapOption","values":{"NoCap":"0","UseLastSectionForCap":"1","Density":"2","Grid":"3"},"content":"// Enum /Script/ProceduralMeshComponent.EProcMeshSliceCapOption\nenum class EProcMeshSliceCapOption : uint8_t\n{\n\tNoCap = 0,\n\tUseLastSectionForCap = 1,\n\tDensity = 2,\n\tGrid = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FrontendLobbyCameraPositionOverride","parent":"","size":"0x38","members":{"Type":{"type":"enum class EFrontEndCamera","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"Position":{"type":"struct FLobbyCameraPositionData","offset":"0x8"}},"functions":{}}

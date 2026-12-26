@@ -1,0 +1,1 @@
+{"name":"UPCGSanityCheckPointDataSettings","parent":"UPCGSettings","size":"0xb0","members":{"pad_a4":{"type":"uint8_t","offset":"0xa4"},"MinPointCount":{"type":"int32_t","offset":"0xa8"},"MaxPointCount":{"type":"int32_t","offset":"0xac"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFaceComponentDebugMode","values":{"None":"2","ShowFaceMesh":"1","EGeoAnchorComponentDebugMode_MAX":"3"},"content":"// Enum /Script/AugmentedReality.EFaceComponentDebugMode\nenum class EFaceComponentDebugMode : uint8_t\n{\n\tNone = 0,\n\tShowFaceMesh = 1,\n\tNone = 2,\n\tEGeoAnchorComponentDebugMode_MAX = 3,\n};"}

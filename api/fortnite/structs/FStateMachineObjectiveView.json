@@ -1,0 +1,1 @@
+{"name":"FStateMachineObjectiveView","parent":"FObjectiveView","size":"0xa8","members":{"CurrentStateName":{"type":"struct FName","offset":"0x80"},"pad_84":{"type":"uint8_t","offset":"0x84"},"CurrentObjectiveView":{"type":"struct FInstancedStruct","offset":"0x88"},"CompletionStateNames":{"type":"struct TArray<struct FName>","offset":"0x98"}},"functions":{}}

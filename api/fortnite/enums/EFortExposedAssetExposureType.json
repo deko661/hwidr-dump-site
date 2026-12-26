@@ -1,0 +1,1 @@
+{"name":"EFortExposedAssetExposureType","values":{"PublicAlias":"0","Deprecated":"1","EFortExposedAssetExposureType_MAX":"2","Default":"4"},"content":"// Enum /Script/FortniteGame.EFortExposedAssetExposureType\nenum class EFortExposedAssetExposureType : uint8_t\n{\n\tPublicAlias = 0,\n\tDeprecated = 1,\n\tEFortExposedAssetExposureType_MAX = 2,\n\tDefault = 4,\n};"}

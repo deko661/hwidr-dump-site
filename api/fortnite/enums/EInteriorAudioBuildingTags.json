@@ -1,0 +1,1 @@
+{"name":"EInteriorAudioBuildingTags","values":{"None":"4","RotationDependant":"1","EInteriorAudioBuildingTags_MAX":"2"},"content":"// Enum /Script/FortniteGame.EInteriorAudioBuildingTags\nenum class EInteriorAudioBuildingTags : uint8_t\n{\n\tNone = 0,\n\tRotationDependant = 1,\n\tEInteriorAudioBuildingTags_MAX = 2,\n\tNone = 4,\n};"}

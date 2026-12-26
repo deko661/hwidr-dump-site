@@ -1,0 +1,1 @@
+{"name":"MaterialCacheFieldMomentsBlock","parent":"","size":"0x10","members":{"MaskLow":{"type":"uint32_t","offset":"0x0"},"MaskHigh":{"type":"uint32_t","offset":"0x4"},"First":{"type":"uint32_t","offset":"0x8"},"Pad":{"type":"uint32_t","offset":"0xc"}},"functions":{}}

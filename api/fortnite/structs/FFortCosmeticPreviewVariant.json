@@ -1,0 +1,1 @@
+{"name":"FFortCosmeticPreviewVariant","parent":"FCosmeticVariantInfo","size":"0x30","members":{"RichColor":{"type":"uint8_t","offset":"0x8"},"pad_1c":{"type":"uint8_t","offset":"0x1c"},"CustomData":{"type":"class FString","offset":"0x20"}},"functions":{}}

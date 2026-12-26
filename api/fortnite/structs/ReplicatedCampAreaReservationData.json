@@ -1,0 +1,1 @@
+{"name":"ReplicatedCampAreaReservationData","parent":"","size":"0x60","members":{"ReservationBounds":{"type":"struct FBox","offset":"0x0"},"ReservedCampTags":{"type":"struct FGameplayTagContainer","offset":"0x38"},"ReservationAreaID":{"type":"int64_t","offset":"0x58"}},"functions":{}}

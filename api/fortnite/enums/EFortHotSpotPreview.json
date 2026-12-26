@@ -1,0 +1,1 @@
+{"name":"EFortHotSpotPreview","values":{"None":"0","Shooting":"1","Husk":"2","MAX":"3"},"content":"// Enum /Script/FortniteAI.EFortHotSpotPreview\nenum class EFortHotSpotPreview : uint8_t\n{\n\tNone = 0,\n\tShooting = 1,\n\tHusk = 2,\n\tMAX = 3,\n};"}

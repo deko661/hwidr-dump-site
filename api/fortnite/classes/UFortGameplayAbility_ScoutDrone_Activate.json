@@ -1,0 +1,1 @@
+{"name":"UFortGameplayAbility_ScoutDrone_Activate","parent":"UFortGameplayAbility","size":"0xb60","members":{"RCActorClass":{"type":"class AFortScoutDrone*","offset":"0xb40"},"SpawnOffset":{"type":"struct FVector","offset":"0xb48"}},"functions":{}}

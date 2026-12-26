@@ -1,0 +1,1 @@
+{"name":"EMMSPlayersPerTeamPreset","values":{"Solos":"1","Trios":"2","Quintet":"3","Dynamic":"4"},"content":"// Enum /Script/FortniteGame.EMMSPlayersPerTeamPreset\nenum class EMMSPlayersPerTeamPreset : uint8_t\n{\n\tSolos = 1,\n\tTrios = 2,\n\tQuintet = 3,\n\tDynamic = 4,\n};"}

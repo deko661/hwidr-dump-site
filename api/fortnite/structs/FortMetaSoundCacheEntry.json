@@ -1,0 +1,1 @@
+{"name":"FortMetaSoundCacheEntry","parent":"","size":"0x28","members":{"Metasound":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"MaxInstancesToCache":{"type":"int32_t","offset":"0x20"},"bUseSharedCache":{"type":"bool","offset":"0x24"},"pad_25":{"type":"uint8_t","offset":"0x25"}},"functions":{}}

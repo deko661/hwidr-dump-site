@@ -1,0 +1,1 @@
+{"name":"E_EStopEffectType","values":{"Normal":"0","ForceKill":"1","EStopEffectType_MAX":"2"},"content":"// Object index 17494\n    enum class E_EStopEffectType : std::uint8_t\n    {\n        Normal = 0,\n        ForceKill = 1,\n        EStopEffectType_MAX = 2,\n    };"}

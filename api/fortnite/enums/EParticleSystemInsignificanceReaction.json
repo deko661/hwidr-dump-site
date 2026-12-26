@@ -1,0 +1,1 @@
+{"name":"EParticleSystemInsignificanceReaction","values":{"Auto":"0","DisableTick":"1","Num":"2","Mono":"4","Quad":"5"},"content":"// Enum /Script/CascadeRuntime.EParticleSystemInsignificanceReaction\nenum class EParticleSystemInsignificanceReaction : uint8_t\n{\n\tAuto = 0,\n\tDisableTick = 1,\n\tNum = 2,\n\tMono = 4,\n\tQuad = 5,\n};"}

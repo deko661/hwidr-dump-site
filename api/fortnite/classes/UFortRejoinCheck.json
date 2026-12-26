@@ -1,0 +1,1 @@
+{"name":"UFortRejoinCheck","parent":"URejoinCheck","size":"0x168","members":{"pad_2c":{"type":"uint8_t","offset":"0x2c"},"bAbandonAfterCheck":{"type":"bool","offset":"0x110"},"bAttemptingAbandon":{"type":"bool","offset":"0x111"},"CurrentJoinState":{"type":"enum class EJoinServerState","offset":"0x112"},"pad_113":{"type":"uint8_t","offset":"0x113"}},"functions":{}}

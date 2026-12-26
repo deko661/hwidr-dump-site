@@ -1,0 +1,1 @@
+{"name":"NiagaraParameterDataSetBindingCollection","parent":"","size":"0x20","members":{"FloatOffsets":{"type":"struct TArray<struct FNiagaraParameterDataSetBinding>","offset":"0x0"},"Int32Offsets":{"type":"struct TArray<struct FNiagaraParameterDataSetBinding>","offset":"0x10"}},"functions":{}}

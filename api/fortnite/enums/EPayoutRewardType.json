@@ -1,0 +1,1 @@
+{"name":"EPayoutRewardType","values":{"Invalid":"0","GameRelated":"1","Score":"2","Unassigned":"4","Combat":"5"},"content":"// Enum /Script/FortniteGame.EPayoutRewardType\nenum class EPayoutRewardType : uint8_t\n{\n\tInvalid = 0,\n\tGameRelated = 1,\n\tScore = 2,\n\tUnassigned = 4,\n\tCombat = 5,\n};"}

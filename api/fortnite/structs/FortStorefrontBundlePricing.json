@@ -1,0 +1,1 @@
+{"name":"FortStorefrontBundlePricing","parent":"","size":"0x30","members":{"BundleItems":{"type":"struct TArray<struct FFortStorefrontBundleItem>","offset":"0x0"},"DiscountedBasePrice":{"type":"double","offset":"0x10"},"FloorPrice":{"type":"double","offset":"0x18"},"CurrencyType":{"type":"class FString","offset":"0x20"}},"functions":{}}

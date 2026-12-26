@@ -1,0 +1,1 @@
+{"name":"UFortStrafeMechanicConfig","parent":"UFortPawnMechanicConfig","size":"0xf0","members":{"TargetLock":{"type":"class UObject*","offset":"0x98"},"TargetLockLocation":{"type":"struct FVector_NetQuantize","offset":"0xa0"},"bHasTargetLock":{"type":"bool","offset":"0xb8"},"pad_b9":{"type":"uint8_t","offset":"0xb9"}},"functions":{}}

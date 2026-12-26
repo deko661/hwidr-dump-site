@@ -1,0 +1,1 @@
+{"name":"EPCGPropertyInheritanceMode","values":{"FromInput":"0","EPCGPropertyInheritanceMode_MAX":"1","ByNativeElement":"2"},"content":"// Enum /Script/PCG.EPCGPropertyInheritanceMode\nenum class EPCGPropertyInheritanceMode : uint8_t\n{\n\tFromInput = 0,\n\tEPCGPropertyInheritanceMode_MAX = 1,\n\tByNativeElement = 2,\n};"}

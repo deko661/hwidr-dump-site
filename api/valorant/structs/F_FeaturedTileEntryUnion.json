@@ -1,0 +1,1 @@
+{"name":"F_FeaturedTileEntryUnion","parent":"","size":"0x128","members":{"Bundle":{"type":"std::uint8_t","offset":"0x0"},"CTA":{"type":"std::uint8_t","offset":"0x100"}},"functions":{}}

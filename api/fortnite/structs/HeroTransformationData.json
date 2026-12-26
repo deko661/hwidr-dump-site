@@ -1,0 +1,1 @@
+{"name":"HeroTransformationData","parent":"","size":"0x20","members":{"HeroTransformation":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"}},"functions":{}}

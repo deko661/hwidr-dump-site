@@ -1,0 +1,1 @@
+{"name":"EProgressionUnlockOp","values":{"Unlock":"0","UnlockAt":"1","ByWeight":"2","All":"3"},"content":"// Enum /Script/ProgressionUnlock.EProgressionUnlockOp\nenum class EProgressionUnlockOp : uint8_t\n{\n\tUnlock = 0,\n\tUnlockAt = 1,\n\tByWeight = 2,\n\tAll = 3,\n};"}

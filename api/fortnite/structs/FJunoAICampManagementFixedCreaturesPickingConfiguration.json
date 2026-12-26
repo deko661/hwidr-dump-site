@@ -1,0 +1,1 @@
+{"name":"FJunoAICampManagementFixedCreaturesPickingConfiguration","parent":"FTableRowBase","size":"0x1e8","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"DescriptorTag":{"type":"struct FGameplayTag","offset":"0x8"},"PointProviderTag":{"type":"struct FGameplayTag","offset":"0xc"},"OverridenEventTemplate":{"type":"uint8_t","offset":"0x10"}},"functions":{}}

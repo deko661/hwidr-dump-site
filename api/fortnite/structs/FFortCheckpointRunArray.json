@@ -1,0 +1,1 @@
+{"name":"FFortCheckpointRunArray","parent":"FFastArraySerializer","size":"0x60","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"Items":{"type":"struct TArray<struct FFortCheckpointRunState>","offset":"0x48"},"OwningParticipant":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x58"}},"functions":{}}

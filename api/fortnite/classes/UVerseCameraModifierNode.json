@@ -1,0 +1,1 @@
+{"name":"UVerseCameraModifierNode","parent":"UCameraNode","size":"0x48","members":{"pad_31":{"type":"uint8_t","offset":"0x31"},"NativeCameraRigNode":{"type":"class UCameraNode*","offset":"0x38"},"CameraModifier":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x40"}},"functions":{}}

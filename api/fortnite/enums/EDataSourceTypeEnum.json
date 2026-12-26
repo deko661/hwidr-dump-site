@@ -1,0 +1,1 @@
+{"name":"EDataSourceTypeEnum","values":{"ChaosNiagara_DataSourceType_Collision":"0","ChaosNiagara_DataSourceType_Trailing":"1","ChaosNiagara_Max":"2"},"content":"// Enum /Script/ChaosNiagara.EDataSourceTypeEnum\nenum class EDataSourceTypeEnum : uint8_t\n{\n\tChaosNiagara_DataSourceType_Collision = 0,\n\tChaosNiagara_DataSourceType_Trailing = 1,\n\tChaosNiagara_Max = 2,\n};"}

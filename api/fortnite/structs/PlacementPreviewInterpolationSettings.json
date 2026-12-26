@@ -1,0 +1,1 @@
+{"name":"PlacementPreviewInterpolationSettings","parent":"","size":"0x28","members":{"duration":{"type":"float","offset":"0x0"},"EasingFunction":{"type":"enum class EAlphaBlendOption","offset":"0x4"},"pad_5":{"type":"uint8_t","offset":"0x5"},"EasingCurve":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x8"}},"functions":{}}

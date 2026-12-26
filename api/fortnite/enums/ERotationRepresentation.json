@@ -1,0 +1,1 @@
+{"name":"ERotationRepresentation","values":{"EulerAngles":"0","ERotationRepresentation_MAX":"1","Degrees":"2"},"content":"// Enum /Script/RigLogicModule.ERotationRepresentation\nenum class ERotationRepresentation : uint8_t\n{\n\tEulerAngles = 0,\n\tERotationRepresentation_MAX = 1,\n\tDegrees = 2,\n};"}

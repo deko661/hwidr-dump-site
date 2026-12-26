@@ -1,0 +1,1 @@
+{"name":"UAFAnimOp","parent":"","size":"0x10","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"NumInputs":{"type":"uint8_t","offset":"0x8"},"NumOutputs":{"type":"uint8_t","offset":"0x9"},"pad_a":{"type":"uint8_t","offset":"0xa"}},"functions":{}}

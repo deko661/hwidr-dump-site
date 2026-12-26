@@ -1,0 +1,1 @@
+{"name":"UInstancedActorsComponent","parent":"UActorComponent","size":"0xc8","members":{"InstanceHandle":{"type":"struct FInstancedActorsInstanceHandle","offset":"0xb8"},"pad_c4":{"type":"uint8_t","offset":"0xc4"}},"functions":{}}

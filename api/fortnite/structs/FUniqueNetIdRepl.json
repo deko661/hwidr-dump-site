@@ -1,0 +1,1 @@
+{"name":"FUniqueNetIdRepl","parent":"FUniqueNetIdWrapper","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ReplicationBytes":{"type":"struct TArray<uint8_t>","offset":"0x20"}},"functions":{}}

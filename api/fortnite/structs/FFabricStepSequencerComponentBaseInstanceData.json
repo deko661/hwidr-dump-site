@@ -1,0 +1,1 @@
+{"name":"FFabricStepSequencerComponentBaseInstanceData","parent":"FActorComponentInstanceData","size":"0x90","members":{"PackedStepTable":{"type":"struct FFabricStepTablePacked","offset":"0x68"}},"functions":{}}

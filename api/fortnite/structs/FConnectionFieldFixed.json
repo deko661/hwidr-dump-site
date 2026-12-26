@@ -1,0 +1,1 @@
+{"name":"FConnectionFieldFixed","parent":"FConnectionFieldPoint","size":"0x50","members":{"pad_3f":{"type":"uint8_t","offset":"0x3f"},"Axes":{"type":"uint32_t","offset":"0x40"},"pad_44":{"type":"uint8_t","offset":"0x44"}},"functions":{}}

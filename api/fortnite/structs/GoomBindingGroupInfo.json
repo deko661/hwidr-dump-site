@@ -1,0 +1,1 @@
+{"name":"GoomBindingGroupInfo","parent":"","size":"0x10","members":{"RenRootCount":{"type":"int32_t","offset":"0x0"},"RenLODCount":{"type":"int32_t","offset":"0x4"},"SimRootCount":{"type":"int32_t","offset":"0x8"},"SimLODCount":{"type":"int32_t","offset":"0xc"}},"functions":{}}

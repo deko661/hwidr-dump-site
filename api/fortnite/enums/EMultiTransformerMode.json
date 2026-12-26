@@ -1,0 +1,1 @@
+{"name":"EMultiTransformerMode","values":{"DefaultGizmo":"1","EMultiTransformerMode_MAX":"2","OnDrag":"3"},"content":"// Enum /Script/ModelingComponents.EMultiTransformerMode\nenum class EMultiTransformerMode : uint8_t\n{\n\tDefaultGizmo = 1,\n\tEMultiTransformerMode_MAX = 2,\n\tOnDrag = 3,\n};"}

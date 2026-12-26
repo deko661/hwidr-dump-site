@@ -1,0 +1,1 @@
+{"name":"UTexture2DDynamic","parent":"UTexture","size":"0x138","members":{"pad_100":{"type":"uint8_t","offset":"0x100"},"Format":{"type":"uint8_t","offset":"0x128"},"pad_129":{"type":"uint8_t","offset":"0x129"}},"functions":{}}

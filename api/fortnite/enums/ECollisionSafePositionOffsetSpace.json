@@ -1,0 +1,1 @@
+{"name":"ECollisionSafePositionOffsetSpace","values":{"ActiveContext":"0","Pivot":"1","Pawn":"2"},"content":"// Enum /Script/GameplayCameras.ECollisionSafePositionOffsetSpace\nenum class ECollisionSafePositionOffsetSpace : uint8_t\n{\n\tActiveContext = 0,\n\tPivot = 1,\n\tPawn = 2,\n};"}

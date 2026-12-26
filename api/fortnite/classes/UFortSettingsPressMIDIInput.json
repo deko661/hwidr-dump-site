@@ -1,0 +1,1 @@
+{"name":"UFortSettingsPressMIDIInput","parent":"UFortActivatablePanel","size":"0x5c8","members":{"pad_571":{"type":"uint8_t","offset":"0x571"},"Switcher_Cancel":{"type":"class UCommonVisibilitySwitcher*","offset":"0x5c0"}},"functions":{}}

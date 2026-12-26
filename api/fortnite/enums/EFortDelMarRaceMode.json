@@ -1,0 +1,1 @@
+{"name":"EFortDelMarRaceMode","values":{"ChallengeMode":"0","DeathRaceMode":"1","Invalid":"2","Loading":"4","Ready":"5"},"content":"// Enum /Script/FortDelMarCore.EFortDelMarRaceMode\nenum class EFortDelMarRaceMode : uint8_t\n{\n\tChallengeMode = 0,\n\tDeathRaceMode = 1,\n\tInvalid = 2,\n\tLoading = 4,\n\tReady = 5,\n};"}

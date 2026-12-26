@@ -1,0 +1,1 @@
+{"name":"EAttributeBasedRootMotionMode","values":{"ApplyDelta":"0","EAttributeBasedRootMotionMode_MAX":"1","World":"2"},"content":"// Enum /Script/MotionWarping.EAttributeBasedRootMotionMode\nenum class EAttributeBasedRootMotionMode : uint8_t\n{\n\tApplyDelta = 0,\n\tEAttributeBasedRootMotionMode_MAX = 1,\n\tWorld = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UMassReplicationProcessor","parent":"UMassProcessor","size":"0x51c0","members":{"pad_5e":{"type":"uint8_t","offset":"0x5e"},"ReplicationSubsystem":{"type":"class UMassReplicationSubsystem*","offset":"0x128"},"pad_130":{"type":"uint8_t","offset":"0x130"}},"functions":{}}

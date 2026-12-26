@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionSkyAtmosphereAerialPerspective","parent":"UMaterialExpressionExternalCodeBase","size":"0xf0","members":{"WorldPosition":{"type":"struct FExpressionInput","offset":"0xc0"},"WorldPositionOriginType":{"type":"enum class EPositionOrigin","offset":"0xe8"},"pad_e9":{"type":"uint8_t","offset":"0xe9"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FoleySoundVariant","parent":"","size":"0x40","members":{"LibrariesToAdd":{"type":"struct TArray<struct TSoftObjectPtr<class UObject>>","offset":"0x0"},"LibrariesToRemove":{"type":"struct TArray<struct TSoftObjectPtr<class UObject>>","offset":"0x10"},"TagsToAdd":{"type":"struct FGameplayTagContainer","offset":"0x20"}},"functions":{}}

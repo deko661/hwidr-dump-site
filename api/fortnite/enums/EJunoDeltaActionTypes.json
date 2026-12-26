@@ -1,0 +1,1 @@
+{"name":"EJunoDeltaActionTypes","values":{"None":"0","Update":"1","EJunoDeltaActionTypes_MAX":"2","LevelDeltaCompressionMovedIntoJunoDeltaFile":"5"},"content":"// Enum /Script/JunoPersistence.EJunoDeltaActionTypes\nenum class EJunoDeltaActionTypes : uint8_t\n{\n\tNone = 0,\n\tUpdate = 1,\n\tEJunoDeltaActionTypes_MAX = 2,\n\tLevelDeltaCompressionMovedIntoJunoDeltaFile = 5,\n};"}

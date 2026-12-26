@@ -1,0 +1,1 @@
+{"name":"UBlackboardKeyType_NativeEnum","parent":"UBlackboardKeyType","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"EnumName":{"type":"class FString","offset":"0x30"},"EnumType":{"type":"class UEnum*","offset":"0x40"}},"functions":{}}

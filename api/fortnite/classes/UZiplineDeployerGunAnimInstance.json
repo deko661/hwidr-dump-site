@@ -1,0 +1,1 @@
+{"name":"UZiplineDeployerGunAnimInstance","parent":"UFortItemAnimInstance","size":"0x380","members":{"pad_361":{"type":"uint8_t","offset":"0x361"},"bHasAmmo":{"type":"bool","offset":"0x370"},"pad_371":{"type":"uint8_t","offset":"0x371"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortContextualTutorialDefinition_EquipWeaponAndAugment","parent":"UFortContextualTutorialDefinition","size":"0x120","members":{"TemplateIDs":{"type":"struct TArray<class FString>","offset":"0xf0"},"AugmentItemTags":{"type":"struct FGameplayTagContainer","offset":"0x100"}},"functions":{}}

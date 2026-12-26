@@ -1,0 +1,1 @@
+{"name":"WrappedStringElement","parent":"","size":"0x20","members":{"Value":{"type":"class FString","offset":"0x0"},"LineExtent":{"type":"struct FVector2D","offset":"0x10"}},"functions":{}}

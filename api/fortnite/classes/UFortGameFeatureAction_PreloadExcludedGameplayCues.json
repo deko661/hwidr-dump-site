@@ -1,0 +1,1 @@
+{"name":"UFortGameFeatureAction_PreloadExcludedGameplayCues","parent":"UGameFeatureAction","size":"0xb8","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PlaylistQuery":{"type":"struct FGameplayTagQuery","offset":"0x28"},"GameplayCueNotifyPathsToPreload":{"type":"struct TArray<class FString>","offset":"0x70"},"pad_80":{"type":"uint8_t","offset":"0x80"}},"functions":{}}

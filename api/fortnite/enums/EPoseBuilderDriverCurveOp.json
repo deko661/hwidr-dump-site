@@ -1,0 +1,1 @@
+{"name":"EPoseBuilderDriverCurveOp","values":{"Greater":"0","GreaterEqual":"1","Equal":"2","None":"4","DrivenBone":"5"},"content":"// Enum /Script/PoseBuilder.EPoseBuilderDriverCurveOp\nenum class EPoseBuilderDriverCurveOp : uint8_t\n{\n\tGreater = 0,\n\tGreaterEqual = 1,\n\tEqual = 2,\n\tNone = 4,\n\tDrivenBone = 5,\n};"}

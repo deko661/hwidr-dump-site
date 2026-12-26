@@ -1,0 +1,1 @@
+{"name":"ECinematicSequenceDisableInput","values":{"No":"0","ECinematicSequenceDisableInput_MAX":"1","Show":"2"},"content":"// Enum /Script/CRD_CinematicSequence.ECinematicSequenceDisableInput\nenum class ECinematicSequenceDisableInput : uint8_t\n{\n\tNo = 0,\n\tECinematicSequenceDisableInput_MAX = 1,\n\tShow = 2,\n};"}

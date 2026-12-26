@@ -1,0 +1,1 @@
+{"name":"UFortImpulseHandlerComponent","parent":"UActorComponent","size":"0xd0","members":{"ImpulseChangedEvent":{"type":"struct FMulticastScriptDelegate","offset":"0xb8"},"ImpulseResponseSet":{"type":"class UFortAthenaImpulseResponseSet*","offset":"0xc8"}},"functions":{}}

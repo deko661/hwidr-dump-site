@@ -1,0 +1,1 @@
+{"name":"EFortErrorSeverity","values":{"Unspecified":"0","Passive":"1","SevereBlocking":"2","Default":"4","NeverDrop":"5"},"content":"// Enum /Script/FortniteGame.EFortErrorSeverity\nenum class EFortErrorSeverity : uint8_t\n{\n\tUnspecified = 0,\n\tPassive = 1,\n\tSevereBlocking = 2,\n\tDefault = 4,\n\tNeverDrop = 5,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EActionWidgetDisplayType","values":{"Text":"0","EActionWidgetDisplayType_MAX":"1","None":"2"},"content":"// Enum /Script/FNE_UILibrary.EActionWidgetDisplayType\nenum class EActionWidgetDisplayType : uint8_t\n{\n\tText = 0,\n\tEActionWidgetDisplayType_MAX = 1,\n\tNone = 2,\n};"}

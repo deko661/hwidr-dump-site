@@ -1,0 +1,1 @@
+{"name":"BoolToAudioParameterFunctionInstanceData","parent":"","size":"0x98","members":{"ParameterName":{"type":"struct FName","offset":"0x0"},"Value":{"type":"bool","offset":"0x4"},"pad_5":{"type":"uint8_t","offset":"0x5"},"Result":{"type":"struct FAudioParameter","offset":"0x8"}},"functions":{}}

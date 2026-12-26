@@ -1,0 +1,1 @@
+{"name":"EPCGTexturePatchTessellationMode","values":{"NonAdaptive":"0","AdaptiveFast":"1","None":"2","ERigLogicTranslationType_MAX":"3"},"content":"// Enum /Script/PCGMeshPartitionInterop.EPCGTexturePatchTessellationMode\nenum class EPCGTexturePatchTessellationMode : uint8_t\n{\n\tNonAdaptive = 0,\n\tAdaptiveFast = 1,\n\tNone = 2,\n\tERigLogicTranslationType_MAX = 3,\n};"}

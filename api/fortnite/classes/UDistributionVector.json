@@ -1,0 +1,1 @@
+{"name":"UDistributionVector","parent":"UDistribution","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"pad_31":{"type":"uint8_t","offset":"0x31"},"bCanBeBaked":{"type":"bool","offset":"0x30"},"bIsDirty":{"type":"bool","offset":"0x30"},"bBakedDataSuccesfully":{"type":"bool","offset":"0x30"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UComputeGraphComponent","parent":"UActorComponent","size":"0xe8","members":{"ComputeGraph":{"type":"class UComputeGraph*","offset":"0xb8"},"DataProviderTemplates":{"type":"struct TArray<class UComputeDataProvider*>","offset":"0xc0"},"ComputeGraphInstance":{"type":"struct FComputeGraphInstance","offset":"0xd0"}},"functions":{}}

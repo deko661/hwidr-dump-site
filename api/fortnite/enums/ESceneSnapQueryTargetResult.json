@@ -1,0 +1,1 @@
+{"name":"ESceneSnapQueryTargetResult","values":{"NotSnapped":"0","Disabled":"1","ESceneSnapQueryTargetResult_MAX":"2","None":"4"},"content":"// Enum /Script/InteractiveToolsFramework.ESceneSnapQueryTargetResult\nenum class ESceneSnapQueryTargetResult : uint8_t\n{\n\tNotSnapped = 0,\n\tDisabled = 1,\n\tESceneSnapQueryTargetResult_MAX = 2,\n\tNone = 4,\n};"}

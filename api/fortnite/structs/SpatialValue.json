@@ -1,0 +1,1 @@
+{"name":"SpatialValue","parent":"","size":"0x10","members":{"Location":{"type":"struct FIntVector","offset":"0x0"},"Value":{"type":"int32_t","offset":"0xc"}},"functions":{}}

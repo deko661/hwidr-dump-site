@@ -1,0 +1,1 @@
+{"name":"AFortCreativeLockDevice","parent":"ABuildingProp","size":"0xb70","members":{"pad_b49":{"type":"uint8_t","offset":"0xb49"},"OnLocalPawnInventoryChanged":{"type":"struct FMulticastScriptDelegate","offset":"0xb50"},"pad_b60":{"type":"uint8_t","offset":"0xb60"},"CachedLocalController":{"type":"class AFortPlayerController*","offset":"0xb68"}},"functions":{}}

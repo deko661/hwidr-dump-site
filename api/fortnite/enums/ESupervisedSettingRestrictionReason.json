@@ -1,0 +1,1 @@
+{"name":"ESupervisedSettingRestrictionReason","values":{"ParentalLimit":"0","None":"5","MAX_NUM":"2","SameWindowsEveryDay":"4"},"content":"// Enum /Script/OnlineFrameworkParentalControls.ESupervisedSettingRestrictionReason\nenum class ESupervisedSettingRestrictionReason : uint8_t\n{\n\tParentalLimit = 0,\n\tNone = 1,\n\tMAX_NUM = 2,\n\tSameWindowsEveryDay = 4,\n\tNone = 5,\n};"}

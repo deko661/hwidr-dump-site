@@ -1,0 +1,1 @@
+{"name":"E_ERigVMTransformSpace","values":{"LocalSpace":"0","GlobalSpace":"1","Max":"2","ERigVMTransformSpace_MAX":"3"},"content":"// Object index 18570\n    enum class E_ERigVMTransformSpace : std::uint8_t\n    {\n        LocalSpace = 0,\n        GlobalSpace = 1,\n        Max = 2,\n        ERigVMTransformSpace_MAX = 3,\n    };"}

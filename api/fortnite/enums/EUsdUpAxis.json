@@ -1,0 +1,1 @@
+{"name":"EUsdUpAxis","values":{"YAxis":"0","EUsdUpAxis_MAX":"1","Immediate":"2"},"content":"// Enum /Script/USDClasses.EUsdUpAxis\nenum class EUsdUpAxis : uint8_t\n{\n\tYAxis = 0,\n\tEUsdUpAxis_MAX = 1,\n\tImmediate = 2,\n};"}

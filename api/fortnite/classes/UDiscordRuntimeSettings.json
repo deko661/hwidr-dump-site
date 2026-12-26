@@ -1,0 +1,1 @@
+{"name":"UDiscordRuntimeSettings","parent":"UObject","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"bEnableJoinSecrets":{"type":"bool","offset":"0x28"},"pad_29":{"type":"uint8_t","offset":"0x29"},"GameApplicationId":{"type":"class FString","offset":"0x30"},"UefnApplicationId":{"type":"class FString","offset":"0x40"}},"functions":{}}

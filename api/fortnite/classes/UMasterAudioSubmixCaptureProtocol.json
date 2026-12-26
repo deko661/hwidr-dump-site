@@ -1,0 +1,1 @@
+{"name":"UMasterAudioSubmixCaptureProtocol","parent":"UMovieSceneAudioCaptureProtocolBase","size":"0x90","members":{"pad_51":{"type":"uint8_t","offset":"0x51"},"Filename":{"type":"class FString","offset":"0x58"},"pad_68":{"type":"uint8_t","offset":"0x68"}},"functions":{}}

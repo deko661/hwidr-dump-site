@@ -1,0 +1,1 @@
+{"name":"F_ControlRotationOrder","parent":"","size":"0x2","members":{"RotationOrder":{"type":"std::uint8_t","offset":"0x0"},"bOverrideSetting":{"type":"std::uint8_t","offset":"0x1"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ENiagaraSystemPlaybackType","values":{"Undefined":"0","Continuous":"3","Auto":"2"},"content":"// Enum /Script/Niagara.ENiagaraSystemPlaybackType\nenum class ENiagaraSystemPlaybackType : uint8_t\n{\n\tUndefined = 0,\n\tContinuous = 1,\n\tAuto = 2,\n\tContinuous = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"LFNActorInstanceRecord","parent":"","size":"0x80","members":{"RelativeTransform":{"type":"struct FTransform","offset":"0x0"},"TemplateIndex":{"type":"int32_t","offset":"0x60"},"pad_64":{"type":"uint8_t","offset":"0x64"},"ActorMetadata":{"type":"struct FJunoSerializedStructStore","offset":"0x68"},"pad_78":{"type":"uint8_t","offset":"0x78"}},"functions":{}}

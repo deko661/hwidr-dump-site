@@ -1,0 +1,1 @@
+{"name":"UFortMobilePlayerAugmentTimer","parent":"UFortMobileHUDElement","size":"0x3f8","members":{"AugmentControllerComponent":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x3e8"},"Button_PlayerAugmentTimer":{"type":"class UCommonButtonBase*","offset":"0x3f0"}},"functions":{}}

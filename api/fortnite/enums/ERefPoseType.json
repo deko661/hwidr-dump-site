@@ -1,0 +1,1 @@
+{"name":"ERefPoseType","values":{"EIT_LocalSpace":"0","EIT_MAX":"1","RemoveSpecifiedCurves":"2"},"content":"// Enum /Script/AnimGraphRuntime.ERefPoseType\nenum class ERefPoseType : uint8_t\n{\n\tEIT_LocalSpace = 0,\n\tEIT_MAX = 1,\n\tRemoveSpecifiedCurves = 2,\n};"}

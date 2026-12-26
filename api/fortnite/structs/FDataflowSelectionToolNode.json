@@ -1,0 +1,1 @@
+{"name":"FDataflowSelectionToolNode","parent":"FDataflowToolNode","size":"0x178","members":{"Collection":{"type":"struct FManagedArrayCollection","offset":"0x120"},"Selection":{"type":"struct FDataflowSelectionTypes","offset":"0x150"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"SafeZoneOrderOptimizeMutatorRouteDefinition","parent":"","size":"0x40","members":{"StartLocation":{"type":"struct FVector","offset":"0x0"},"EndLocation":{"type":"struct FVector","offset":"0x18"},"DebugName":{"type":"class FText","offset":"0x30"}},"functions":{}}

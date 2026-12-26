@@ -1,0 +1,1 @@
+{"name":"EJunoAIRecruitmentVerbCountMode","values":{"Single":"0","EJunoAIRecruitmentVerbCountMode_MAX":"1","None":"2"},"content":"// Enum /Script/JunoGameNative.EJunoAIRecruitmentVerbCountMode\nenum class EJunoAIRecruitmentVerbCountMode : uint8_t\n{\n\tSingle = 0,\n\tEJunoAIRecruitmentVerbCountMode_MAX = 1,\n\tNone = 2,\n};"}

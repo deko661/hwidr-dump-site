@@ -1,0 +1,1 @@
+{"name":"UUsdLevelSequenceAssetUserData","parent":"UAssetUserData","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"LastCheckedSignature":{"type":"struct FGuid","offset":"0x28"},"HandledBindingGuids":{"type":"struct TSet<uint8_t>","offset":"0x38"}},"functions":{}}

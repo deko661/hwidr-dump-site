@@ -1,0 +1,1 @@
+{"name":"EGeoAnchorComponentDebugMode","values":{"None":"2","EGeoAnchorComponentDebugMode_MAX":"1"},"content":"// Enum /Script/AugmentedReality.EGeoAnchorComponentDebugMode\nenum class EGeoAnchorComponentDebugMode : uint8_t\n{\n\tNone = 0,\n\tEGeoAnchorComponentDebugMode_MAX = 1,\n\tNone = 2,\n};"}

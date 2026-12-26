@@ -1,0 +1,1 @@
+{"name":"NetSerializeScriptStructCache","parent":"","size":"0x20","members":{"ScriptStructs":{"type":"struct TArray<class UScriptStruct*>","offset":"0x0"},"BaseStructType":{"type":"class UScriptStruct*","offset":"0x10"},"pad_18":{"type":"uint8_t","offset":"0x18"}},"functions":{}}

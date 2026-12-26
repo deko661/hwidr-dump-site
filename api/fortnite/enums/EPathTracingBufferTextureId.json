@@ -1,0 +1,1 @@
+{"name":"EPathTracingBufferTextureId","values":{"PTBT_Radiance":"0","PTBT_Albedo":"1","PTBT_Variance":"2","Low":"4","High":"5"},"content":"// Enum /Script/Engine.EPathTracingBufferTextureId\nenum class EPathTracingBufferTextureId : uint8_t\n{\n\tPTBT_Radiance = 0,\n\tPTBT_Albedo = 1,\n\tPTBT_Variance = 2,\n\tLow = 4,\n\tHigh = 5,\n};"}

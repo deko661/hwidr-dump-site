@@ -1,0 +1,1 @@
+{"name":"ECombineCurvesMethod","values":{"LeaveSeparate":"0","Intersect":"1","ExclusiveOr":"2","DoNotFlatten":"4","AlongX":"5"},"content":"// Enum /Script/ModelingOperators.ECombineCurvesMethod\nenum class ECombineCurvesMethod : uint8_t\n{\n\tLeaveSeparate = 0,\n\tIntersect = 1,\n\tExclusiveOr = 2,\n\tDoNotFlatten = 4,\n\tAlongX = 5,\n};"}

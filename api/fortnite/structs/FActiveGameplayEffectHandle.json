@@ -1,0 +1,1 @@
+{"name":"FActiveGameplayEffectHandle","parent":"FOwnerUniqueHandleBase","size":"0x14","members":{"bPassedFiltersAndWasExecuted":{"type":"bool","offset":"0xc"},"pad_d":{"type":"uint8_t","offset":"0xd"},"Handle":{"type":"int32_t","offset":"0x10"}},"functions":{}}

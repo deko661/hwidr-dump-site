@@ -1,0 +1,1 @@
+{"name":"ULearningAgentsRecordBlob","parent":"UObject","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ObservationData":{"type":"struct TArray<float>","offset":"0x28"},"ActionData":{"type":"struct TArray<float>","offset":"0x38"}},"functions":{}}

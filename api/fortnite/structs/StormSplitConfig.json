@@ -1,0 +1,1 @@
+{"name":"StormSplitConfig","parent":"","size":"0x30","members":{"SafeZoneProxyClass":{"type":"class AActor*","offset":"0x0"},"ProxyUpdateFrequency":{"type":"struct FScalableFloat","offset":"0x8"}},"functions":{}}

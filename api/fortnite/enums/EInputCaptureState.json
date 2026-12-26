@@ -1,0 +1,1 @@
+{"name":"EInputCaptureState","values":{"Begin":"1","End":"2","EInputCaptureState_MAX":"3"},"content":"// Enum /Script/InteractiveToolsFramework.EInputCaptureState\nenum class EInputCaptureState : uint8_t\n{\n\tBegin = 1,\n\tEnd = 2,\n\tEInputCaptureState_MAX = 3,\n};"}

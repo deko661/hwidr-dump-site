@@ -1,0 +1,1 @@
+{"name":"UTransformableControlHandle","parent":"UTransformableHandle","size":"0x150","members":{"pad_44":{"type":"uint8_t","offset":"0x44"},"ControlRig":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x60"},"ControlName":{"type":"struct FName","offset":"0x80"},"pad_84":{"type":"uint8_t","offset":"0x84"}},"functions":{}}

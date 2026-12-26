@@ -1,0 +1,1 @@
+{"name":"SpinnerWheelInfo","parent":"","size":"0x10","members":{"bShouldSpin":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"SpinAccelRate":{"type":"float","offset":"0x4"},"SpinDecelRate":{"type":"float","offset":"0x8"},"SpinMaxSpeed":{"type":"float","offset":"0xc"}},"functions":{}}

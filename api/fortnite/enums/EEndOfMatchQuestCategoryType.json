@@ -1,0 +1,1 @@
+{"name":"EEndOfMatchQuestCategoryType","values":{"Completed":"0","EEndOfMatchQuestCategoryType_MAX":"1","Default":"2"},"content":"// Enum /Script/FortniteUI.EEndOfMatchQuestCategoryType\nenum class EEndOfMatchQuestCategoryType : uint8_t\n{\n\tCompleted = 0,\n\tEEndOfMatchQuestCategoryType_MAX = 1,\n\tDefault = 2,\n};"}

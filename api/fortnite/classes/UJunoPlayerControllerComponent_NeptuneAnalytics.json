@@ -1,0 +1,1 @@
+{"name":"UJunoPlayerControllerComponent_NeptuneAnalytics","parent":"UControllerComponent","size":"0x100","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"PawnEliminatedEventHandle":{"type":"struct FGameplayEventListenerHandle","offset":"0xe0"},"pad_fc":{"type":"uint8_t","offset":"0xfc"}},"functions":{}}

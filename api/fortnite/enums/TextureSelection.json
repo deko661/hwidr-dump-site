@@ -1,0 +1,1 @@
+{"name":"TextureSelection","values":{"Art01":"0","TextureSelection_MAX":"1","Player":"2"},"content":"// Enum /Script/FortniteGame.TextureSelection\nenum class TextureSelection : uint8_t\n{\n\tArt01 = 0,\n\tTextureSelection_MAX = 1,\n\tPlayer = 2,\n};"}

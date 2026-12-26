@@ -1,0 +1,1 @@
+{"name":"F_BlendSpaceBlendProfile","parent":"","size":"0x10","members":{"BlendProfile":{"type":"void*","offset":"0x0"},"TargetWeightInterpolationSpeedPerSec":{"type":"float","offset":"0x8"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

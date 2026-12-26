@@ -1,0 +1,1 @@
+{"name":"UPilgrimPartitionInitializer","parent":"UFortClientSettingRecordPartitionInitializer","size":"0xd0","members":{"PilgrimPresetSelectorClass":{"type":"uint8_t","offset":"0x90"},"PilgrimPresetConfiguration":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0xb0"}},"functions":{}}

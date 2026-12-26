@@ -1,0 +1,1 @@
+{"name":"ScaleTrack","parent":"","size":"0x20","members":{"ScaleKeys":{"type":"struct TArray<struct FVector3f>","offset":"0x0"},"Times":{"type":"struct TArray<float>","offset":"0x10"}},"functions":{}}

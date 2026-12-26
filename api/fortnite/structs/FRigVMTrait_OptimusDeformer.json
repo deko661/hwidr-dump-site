@@ -1,0 +1,1 @@
+{"name":"FRigVMTrait_OptimusDeformer","parent":"FRigVMTrait","size":"0x38","members":{"DeformerGraph":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x18"}},"functions":{}}

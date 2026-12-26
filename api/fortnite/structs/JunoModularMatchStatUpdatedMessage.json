@@ -1,0 +1,1 @@
+{"name":"JunoModularMatchStatUpdatedMessage","parent":"","size":"0x10","members":{"UpdatedStats":{"type":"struct TArray<struct FJunoModularMatchStatUpdateInfo>","offset":"0x0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ECinematicSequenceShowHUD","values":{"Show":"0","ECinematicSequenceShowHUD_MAX":"1","InstigatorOnly":"2"},"content":"// Enum /Script/CRD_CinematicSequence.ECinematicSequenceShowHUD\nenum class ECinematicSequenceShowHUD : uint8_t\n{\n\tShow = 0,\n\tECinematicSequenceShowHUD_MAX = 1,\n\tInstigatorOnly = 2,\n};"}

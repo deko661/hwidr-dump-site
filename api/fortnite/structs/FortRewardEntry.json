@@ -1,0 +1,1 @@
+{"name":"FortRewardEntry","parent":"","size":"0x10","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"pad_9":{"type":"uint8_t","offset":"0x9"},"bHideFromUI":{"type":"bool","offset":"0x8"}},"functions":{}}

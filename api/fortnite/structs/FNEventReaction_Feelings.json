@@ -1,0 +1,1 @@
+{"name":"FNEventReaction_Feelings","parent":"FEventReactionBase","size":"0x20","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"FeelingsToPush":{"type":"struct TArray<struct FNFeelingsPushEditorData>","offset":"0x8"},"RollChance":{"type":"int32_t","offset":"0x18"},"pad_1c":{"type":"uint8_t","offset":"0x1c"}},"functions":{}}

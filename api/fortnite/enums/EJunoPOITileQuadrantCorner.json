@@ -1,0 +1,1 @@
+{"name":"EJunoPOITileQuadrantCorner","values":{"NorthEast":"0","SouthEast":"1","Count":"2","NotReady":"4","Cached":"5"},"content":"// Enum /Script/JunoProceduralWorld.EJunoPOITileQuadrantCorner\nenum class EJunoPOITileQuadrantCorner : uint8_t\n{\n\tNorthEast = 0,\n\tSouthEast = 1,\n\tCount = 2,\n\tNotReady = 4,\n\tCached = 5,\n};"}

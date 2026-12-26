@@ -1,0 +1,1 @@
+{"name":"EFortUISpecialEvents","values":{"NoEvent":"0","EFortUISpecialEvents_MAX":"1","EndReached":"2"},"content":"// Enum /Script/FortniteUI.EFortUISpecialEvents\nenum class EFortUISpecialEvents : uint8_t\n{\n\tNoEvent = 0,\n\tEFortUISpecialEvents_MAX = 1,\n\tEndReached = 2,\n};"}

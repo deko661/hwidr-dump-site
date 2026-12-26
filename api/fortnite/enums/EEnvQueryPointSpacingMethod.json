@@ -1,0 +1,1 @@
+{"name":"EEnvQueryPointSpacingMethod","values":{"BySpaceBetween":"0","EEnvQueryPointSpacingMethod_MAX":"1","Default":"2"},"content":"// Enum /Script/AIModule.EEnvQueryPointSpacingMethod\nenum class EEnvQueryPointSpacingMethod : uint8_t\n{\n\tBySpaceBetween = 0,\n\tEEnvQueryPointSpacingMethod_MAX = 1,\n\tDefault = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EPlaysetOffsetType","values":{"CustomOffsetFromCorner":"0","EPlaysetOffsetType_MAX":"1","Undiscovered":"2"},"content":"// Enum /Script/FortniteGame.EPlaysetOffsetType\nenum class EPlaysetOffsetType : uint8_t\n{\n\tCustomOffsetFromCorner = 0,\n\tEPlaysetOffsetType_MAX = 1,\n\tUndiscovered = 2,\n};"}

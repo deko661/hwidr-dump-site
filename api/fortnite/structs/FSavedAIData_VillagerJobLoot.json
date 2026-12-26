@@ -1,0 +1,1 @@
+{"name":"FSavedAIData_VillagerJobLoot","parent":"FSavedAIData_BaseType","size":"0x10","members":{"PityStates":{"type":"struct TArray<struct FJunoVillagerJobLootPityState>","offset":"0x0"}},"functions":{}}

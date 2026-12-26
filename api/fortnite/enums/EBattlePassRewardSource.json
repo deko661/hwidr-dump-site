@@ -1,0 +1,1 @@
+{"name":"EBattlePassRewardSource","values":{"None":"0","Quest":"1","BTV_Active":"2","BTV_Either":"3"},"content":"// Enum /Script/FortniteGame.EBattlePassRewardSource\nenum class EBattlePassRewardSource : uint8_t\n{\n\tNone = 0,\n\tQuest = 1,\n\tBTV_Active = 2,\n\tBTV_Either = 3,\n};"}

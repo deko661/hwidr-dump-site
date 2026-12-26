@@ -1,0 +1,1 @@
+{"name":"FNiagaraReadinessSettings","parent":"FNiagaraSettingsProfile","size":"0x38","members":{"PlatformSet":{"type":"struct FNiagaraPlatformSet","offset":"0x0"},"PSOPrecacheSettings":{"type":"struct FNiagaraSystemPSOPrecacheSettings","offset":"0x30"},"pad_34":{"type":"uint8_t","offset":"0x34"}},"functions":{}}

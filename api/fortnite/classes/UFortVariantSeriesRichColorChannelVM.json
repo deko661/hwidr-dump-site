@@ -1,0 +1,1 @@
+{"name":"UFortVariantSeriesRichColorChannelVM","parent":"UFortVariantRichColorChannelVM","size":"0x220","members":{"pad_1f0":{"type":"uint8_t","offset":"0x1f0"}},"functions":{}}

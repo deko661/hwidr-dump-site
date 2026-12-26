@@ -1,0 +1,1 @@
+{"name":"EBackpackType","values":{"Jetpack":"0","StormTracker":"1","COUNT":"2"},"content":"// Enum /Script/FortniteGame.EBackpackType\nenum class EBackpackType : uint8_t\n{\n\tJetpack = 0,\n\tStormTracker = 1,\n\tCOUNT = 2,\n};"}

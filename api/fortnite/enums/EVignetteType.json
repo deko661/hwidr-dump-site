@@ -1,0 +1,1 @@
+{"name":"EVignetteType","values":{"CosineFourthLaw":"0","Oval":"1","None":"2","StackCount":"3"},"content":"// Enum /Script/Engine.EVignetteType\nenum class EVignetteType : uint8_t\n{\n\tCosineFourthLaw = 0,\n\tOval = 1,\n\tNone = 2,\n\tStackCount = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FTimeSignaturePoint","parent":"FMusicMapTimespanBase","size":"0x18","members":{"BarIndex":{"type":"int32_t","offset":"0x8"},"BeatIndex":{"type":"int32_t","offset":"0xc"},"TimeSignature":{"type":"struct FTimeSignature","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UMovieSceneSpawnableActorBindingBase","parent":"UMovieSceneSpawnableBindingBase","size":"0x38","members":{"pad_2a":{"type":"uint8_t","offset":"0x2a"},"bNetAddressableName":{"type":"bool","offset":"0x30"},"pad_31":{"type":"uint8_t","offset":"0x31"},"LevelName":{"type":"struct FName","offset":"0x34"}},"functions":{}}

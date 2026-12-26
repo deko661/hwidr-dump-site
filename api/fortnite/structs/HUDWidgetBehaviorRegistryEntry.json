@@ -1,0 +1,1 @@
+{"name":"HUDWidgetBehaviorRegistryEntry","parent":"","size":"0x10","members":{"HUDWidgetBehaviorTag":{"type":"struct FGameplayTag","offset":"0x0"},"HUDWidgetOverrideTag":{"type":"struct FGameplayTag","offset":"0x4"},"HUDWidgetBehaviorClass":{"type":"class UHUDWidgetBehavior*","offset":"0x8"}},"functions":{}}

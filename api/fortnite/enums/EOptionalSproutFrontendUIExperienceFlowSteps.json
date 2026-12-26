@@ -1,0 +1,1 @@
+{"name":"EOptionalSproutFrontendUIExperienceFlowSteps","values":{"TryShowCinematicTrailer":"0","BattleRoyaleUI":"1"},"content":"// Enum /Script/SproutFrontendUI.EOptionalSproutFrontendUIExperienceFlowSteps\nenum class EOptionalSproutFrontendUIExperienceFlowSteps : uint8_t\n{\n\tTryShowCinematicTrailer = 0,\n\tBattleRoyaleUI = 1,\n};"}

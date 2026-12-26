@@ -1,0 +1,1 @@
+{"name":"EFortModifiedStatus","values":{"IsDefault":"0","Unsupported":"1","Small":"2","Large":"3"},"content":"// Enum /Script/FortniteUI.EFortModifiedStatus\nenum class EFortModifiedStatus : uint8_t\n{\n\tIsDefault = 0,\n\tUnsupported = 1,\n\tSmall = 2,\n\tLarge = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UFortLockerCategoryGroupCollectionConfig","parent":"UObject","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"LoadoutArchetype":{"type":"class UCosmeticLoadoutArchetype*","offset":"0x28"},"CategoryGroups":{"type":"struct TArray<class UFortLockerCategoryGroupConfig*>","offset":"0x30"}},"functions":{}}

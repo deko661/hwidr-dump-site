@@ -1,0 +1,1 @@
+{"name":"UProceduralCustomGenerator","parent":"UProceduralGenerator","size":"0x48","members":{"pad_34":{"type":"uint8_t","offset":"0x34"},"GeneratorContextClass":{"type":"class UProceduralGeneratorContext*","offset":"0x38"},"GeneratorContext":{"type":"class UProceduralGeneratorContext*","offset":"0x40"}},"functions":{}}

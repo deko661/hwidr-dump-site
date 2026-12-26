@@ -1,0 +1,1 @@
+{"name":"RetryRequestResponse","parent":"","size":"0x10","members":{"RetryDelay":{"type":"float","offset":"0x0"},"ErrorCode":{"type":"int32_t","offset":"0x4"},"RetryAttempt":{"type":"int32_t","offset":"0x8"},"ShouldRetry":{"type":"bool","offset":"0xc"},"SwitchCDN":{"type":"bool","offset":"0xd"},"pad_e":{"type":"uint8_t","offset":"0xe"}},"functions":{}}

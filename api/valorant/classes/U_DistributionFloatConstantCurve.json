@@ -1,0 +1,1 @@
+{"name":"U_DistributionFloatConstantCurve","parent":"","size":"0x58","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"bCanBeBaked":{"type":"std::uint8_t","offset":"0x38"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"ConstantCurve":{"type":"std::uint8_t","offset":"0x40"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FRigUnit_AnimNextParameterBeginExecution","parent":"FRigUnit_AnimNextParameterBase","size":"0x130","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ExecuteContext":{"type":"struct FAnimNextExecuteContext","offset":"0x10"},"EntryPoint":{"type":"struct FName","offset":"0x120"},"pad_124":{"type":"uint8_t","offset":"0x124"}},"functions":{}}

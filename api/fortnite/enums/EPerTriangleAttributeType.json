@@ -1,0 +1,1 @@
+{"name":"EPerTriangleAttributeType","values":{"Integer":"0","EPerTriangleAttributeType_MAX":"1","BothSides":"2"},"content":"// Enum /Script/MeshModelingTools.EPerTriangleAttributeType\nenum class EPerTriangleAttributeType : uint8_t\n{\n\tInteger = 0,\n\tEPerTriangleAttributeType_MAX = 1,\n\tBothSides = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UDAD_CreativeUserOptionsCollection","parent":"UObject","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CreativeUserOptionAssets":{"type":"struct TArray<class UDAD_CreativeUserOptions*>","offset":"0x28"}},"functions":{}}

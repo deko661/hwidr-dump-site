@@ -1,0 +1,1 @@
+{"name":"UFortMantleMechanicConfig","parent":"UFortPawnMechanicConfig","size":"0xa0","members":{"MinLedgeHeight":{"type":"float","offset":"0x98"},"MinLedgeHeightInWater":{"type":"float","offset":"0x9c"}},"functions":{}}

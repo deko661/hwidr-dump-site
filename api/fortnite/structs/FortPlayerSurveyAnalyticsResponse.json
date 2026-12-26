@@ -1,0 +1,1 @@
+{"name":"FortPlayerSurveyAnalyticsResponse","parent":"","size":"0x38","members":{"InitialOrder":{"type":"uint32_t","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"ResponseTextID":{"type":"class FString","offset":"0x8"},"ResponseTextLocalized":{"type":"class FString","offset":"0x18"},"Selection":{"type":"class FString","offset":"0x28"}},"functions":{}}

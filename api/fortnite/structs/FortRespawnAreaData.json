@@ -1,0 +1,1 @@
+{"name":"FortRespawnAreaData","parent":"","size":"0x28","members":{"Location":{"type":"struct FVector","offset":"0x0"},"Radius":{"type":"float","offset":"0x18"},"MinDistPercent":{"type":"float","offset":"0x1c"},"MaxDistPercent":{"type":"float","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"}},"functions":{}}

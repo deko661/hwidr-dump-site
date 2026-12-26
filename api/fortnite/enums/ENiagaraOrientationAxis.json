@@ -1,0 +1,1 @@
+{"name":"ENiagaraOrientationAxis","values":{"XAxis":"0","ZAxis":"1","Default":"2","Disabled":"3"},"content":"// Enum /Script/Niagara.ENiagaraOrientationAxis\nenum class ENiagaraOrientationAxis : uint8_t\n{\n\tXAxis = 0,\n\tZAxis = 1,\n\tDefault = 2,\n\tDisabled = 3,\n};"}

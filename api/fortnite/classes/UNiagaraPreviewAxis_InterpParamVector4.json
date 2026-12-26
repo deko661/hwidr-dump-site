@@ -1,0 +1,1 @@
+{"name":"UNiagaraPreviewAxis_InterpParamVector4","parent":"UNiagaraPreviewAxis_InterpParamBase","size":"0x70","members":{"min":{"type":"struct FVector4","offset":"0x30"},"max":{"type":"struct FVector4","offset":"0x50"}},"functions":{}}

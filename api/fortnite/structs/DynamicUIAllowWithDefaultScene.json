@@ -1,0 +1,1 @@
+{"name":"DynamicUIAllowWithDefaultScene","parent":"","size":"0x98","members":{"Allow":{"type":"struct FDynamicUIAllowed","offset":"0x0"},"OwningCustomizableScene":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x78"}},"functions":{}}

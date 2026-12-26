@@ -1,0 +1,1 @@
+{"name":"UJunoControllerComponent_MapMarker","parent":"UFortControllerComponent","size":"0x108","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"NonCampSettingNames":{"type":"struct TSet<uint8_t>","offset":"0xd8"},"pad_e8":{"type":"uint8_t","offset":"0xe8"}},"functions":{}}

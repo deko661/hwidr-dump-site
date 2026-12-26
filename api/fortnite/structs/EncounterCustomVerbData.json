@@ -1,0 +1,1 @@
+{"name":"EncounterCustomVerbData","parent":"","size":"0x28","members":{"CustomVerbTag":{"type":"struct FGameplayTag","offset":"0x0"},"Amount":{"type":"uint32_t","offset":"0x4"},"Subjects":{"type":"struct TArray<struct FEncounterCustomVerbSubject>","offset":"0x8"},"Values":{"type":"struct TArray<struct FEncounterCustomVerbValue>","offset":"0x18"}},"functions":{}}

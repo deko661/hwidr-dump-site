@@ -1,0 +1,1 @@
+{"name":"ChaosOutfitBodySizeBodyParts","parent":"","size":"0x10","members":{"BodyParts":{"type":"struct TArray<class USkeletalMesh*>","offset":"0x0"}},"functions":{}}

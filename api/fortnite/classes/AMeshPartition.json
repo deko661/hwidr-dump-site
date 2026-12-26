@@ -1,0 +1,1 @@
+{"name":"AMeshPartition","parent":"AActor","size":"0x288","members":{"MegaMeshComponent":{"type":"class UMeshPartitionComponent*","offset":"0x278"},"MegaMeshDefinition":{"type":"class UMeshPartitionDefinition*","offset":"0x280"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortResultsBadgeLootWidget","parent":"UFortUserWidget","size":"0x330","members":{"pad_311":{"type":"uint8_t","offset":"0x311"},"Border_LeechWarning":{"type":"class UCommonBorder*","offset":"0x318"},"pad_320":{"type":"uint8_t","offset":"0x320"}},"functions":{}}

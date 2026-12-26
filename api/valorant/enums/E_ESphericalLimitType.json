@@ -1,0 +1,1 @@
+{"name":"E_ESphericalLimitType","values":{"Inner":"0","Outer":"1","ESphericalLimitType_MAX":"2"},"content":"// Object index 10459\n    enum class E_ESphericalLimitType : std::uint8_t\n    {\n        Inner = 0,\n        Outer = 1,\n        ESphericalLimitType_MAX = 2,\n    };"}

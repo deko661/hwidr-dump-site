@@ -1,0 +1,1 @@
+{"name":"ESmoothProgressState","values":{"Enabled":"0","ESmoothProgressState_MAX":"1","Disabled":"2"},"content":"// Enum /Script/FortniteGame.ESmoothProgressState\nenum class ESmoothProgressState : uint8_t\n{\n\tEnabled = 0,\n\tESmoothProgressState_MAX = 1,\n\tDisabled = 2,\n};"}

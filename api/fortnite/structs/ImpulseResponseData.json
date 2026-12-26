@@ -1,0 +1,1 @@
+{"name":"ImpulseResponseData","parent":"","size":"0x58","members":{"GameplayTag":{"type":"struct FGameplayTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"ImpulseMultiplier":{"type":"struct FScalableFloat","offset":"0x8"},"ImpulseInPawnLookDirection":{"type":"struct FScalableFloat","offset":"0x30"}},"functions":{}}

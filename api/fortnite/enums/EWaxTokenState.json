@@ -1,0 +1,1 @@
+{"name":"EWaxTokenState","values":{"None":"4","Interpolation":"1","Finished":"2","Paused":"5"},"content":"// Enum /Script/FortniteGame.EWaxTokenState\nenum class EWaxTokenState : uint8_t\n{\n\tNone = 0,\n\tInterpolation = 1,\n\tFinished = 2,\n\tNone = 4,\n\tPaused = 5,\n};"}

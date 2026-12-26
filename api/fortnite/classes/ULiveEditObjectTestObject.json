@@ -1,0 +1,1 @@
+{"name":"ULiveEditObjectTestObject","parent":"UObject","size":"0xf8","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"int32":{"type":"int32_t","offset":"0x28"},"pad_2c":{"type":"uint8_t","offset":"0x2c"},"StructProperty":{"type":"struct FLiveEditObjectTestStruct","offset":"0x38"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EAtomPlacementType","values":{"NoSnap":"0","EdgeSnapping":"1","Default":"2","UseApproximationForLODs":"3"},"content":"// Enum /Script/AtomRuntime.EAtomPlacementType\nenum class EAtomPlacementType : uint8_t\n{\n\tNoSnap = 0,\n\tEdgeSnapping = 1,\n\tDefault = 2,\n\tUseApproximationForLODs = 3,\n};"}

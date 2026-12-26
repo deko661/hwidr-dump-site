@@ -1,0 +1,1 @@
+{"name":"UFortScoutDroneCameraMode","parent":"UFort3PCameraMode","size":"0x230","members":{"pad_210":{"type":"uint8_t","offset":"0x210"},"bShouldInterpolateLocation":{"type":"bool","offset":"0x228"},"bShouldInterpolateRotation":{"type":"bool","offset":"0x229"},"pad_22a":{"type":"uint8_t","offset":"0x22a"}},"functions":{}}

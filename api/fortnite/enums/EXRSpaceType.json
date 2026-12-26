@@ -1,0 +1,1 @@
+{"name":"EXRSpaceType","values":{"UnrealWorldSpace":"0","EXRSpaceType_MAX":"1","None":"2"},"content":"// Enum /Script/HeadMountedDisplay.EXRSpaceType\nenum class EXRSpaceType : uint8_t\n{\n\tUnrealWorldSpace = 0,\n\tEXRSpaceType_MAX = 1,\n\tNone = 2,\n};"}

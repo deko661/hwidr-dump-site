@@ -1,0 +1,1 @@
+{"name":"FIKRetargetPreviewPropOp","parent":"FIKRetargetOpBase","size":"0x70","members":{"pad_11":{"type":"uint8_t","offset":"0x11"},"Settings":{"type":"struct FIKRetargetPreviewPropOpSettings","offset":"0x18"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FTowhookExtensionState","values":{"Hold":"0","Contract":"1","StandardCompetition":"2","RankingType_MAX":"3"},"content":"// Enum /Script/FortniteGame.FTowhookExtensionState\nenum class FTowhookExtensionState : uint8_t\n{\n\tHold = 0,\n\tContract = 1,\n\tStandardCompetition = 2,\n\tRankingType_MAX = 3,\n};"}

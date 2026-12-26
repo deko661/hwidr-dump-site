@@ -1,0 +1,1 @@
+{"name":"EFortTouchControlRegion","values":{"MovePlayer":"0","BroadcastDirectionEvents":"1","COUNT":"2","NoDownload":"4","PreparingDownload":"5"},"content":"// Enum /Script/FortniteUI.EFortTouchControlRegion\nenum class EFortTouchControlRegion : uint8_t\n{\n\tMovePlayer = 0,\n\tBroadcastDirectionEvents = 1,\n\tCOUNT = 2,\n\tNoDownload = 4,\n\tPreparingDownload = 5,\n};"}

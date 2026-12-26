@@ -1,0 +1,1 @@
+{"name":"F_NiagaraBakerTextureSource","parent":"","size":"0x20","members":{"DisplayString":{"type":"FString","offset":"0x0"},"SourceName":{"type":"FName","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

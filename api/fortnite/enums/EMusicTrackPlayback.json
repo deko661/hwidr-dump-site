@@ -1,0 +1,1 @@
+{"name":"EMusicTrackPlayback","values":{"Disabled":"0","EMusicTrackPlayback_MAX":"1","FortGameStateAthena":"2"},"content":"// Enum /Script/FortniteGame.EMusicTrackPlayback\nenum class EMusicTrackPlayback : uint8_t\n{\n\tDisabled = 0,\n\tEMusicTrackPlayback_MAX = 1,\n\tFortGameStateAthena = 2,\n};"}

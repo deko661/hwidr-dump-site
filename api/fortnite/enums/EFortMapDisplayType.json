@@ -1,0 +1,1 @@
+{"name":"EFortMapDisplayType","values":{"None":"0","CustomMaterial":"1","Count":"2","Default":"4","ClampWhileNew":"5"},"content":"// Enum /Script/FortniteGame.EFortMapDisplayType\nenum class EFortMapDisplayType : uint8_t\n{\n\tNone = 0,\n\tCustomMaterial = 1,\n\tCount = 2,\n\tDefault = 4,\n\tClampWhileNew = 5,\n};"}

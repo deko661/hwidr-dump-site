@@ -1,0 +1,1 @@
+{"name":"EWeaponSelectionPreservationType","values":{"KeepSelectionWhenRespawning":"0","EWeaponSelectionPreservationType_MAX":"1","Power":"2"},"content":"// Enum /Script/FortniteGame.EWeaponSelectionPreservationType\nenum class EWeaponSelectionPreservationType : uint8_t\n{\n\tKeepSelectionWhenRespawning = 0,\n\tEWeaponSelectionPreservationType_MAX = 1,\n\tPower = 2,\n};"}

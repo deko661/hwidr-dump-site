@@ -1,0 +1,1 @@
+{"name":"FGameplayAbilityTargetData_LocationInfo","parent":"FGameplayAbilityTargetData","size":"0x130","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SourceLocation":{"type":"struct FGameplayAbilityTargetingLocationInfo","offset":"0x10"},"TargetLocation":{"type":"struct FGameplayAbilityTargetingLocationInfo","offset":"0xa0"}},"functions":{}}

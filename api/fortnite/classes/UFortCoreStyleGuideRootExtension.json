@@ -1,0 +1,1 @@
+{"name":"UFortCoreStyleGuideRootExtension","parent":"UFortMenuRootExtension","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ViewModelClass":{"type":"class UFortPerUserViewModel*","offset":"0x28"},"DefaultTokens":{"type":"class UFortStyleGuideTokens*","offset":"0x30"}},"functions":{}}

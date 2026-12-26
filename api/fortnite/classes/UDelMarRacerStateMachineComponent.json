@@ -1,0 +1,1 @@
+{"name":"UDelMarRacerStateMachineComponent","parent":"UDelMarStateMachine","size":"0x1b0","members":{"pad_10c":{"type":"uint8_t","offset":"0x10c"},"RaceManager":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x180"},"PreviousStateTag":{"type":"struct FGameplayTag","offset":"0x188"},"pad_18c":{"type":"uint8_t","offset":"0x18c"}},"functions":{}}

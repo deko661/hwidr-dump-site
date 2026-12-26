@@ -1,0 +1,1 @@
+{"name":"UFortVehicleDynamicReticleWidgetComponent","parent":"UWidgetComponent","size":"0x780","members":{"pad_730":{"type":"uint8_t","offset":"0x730"},"WeaponSeatIndex":{"type":"uint32_t","offset":"0x770"},"pad_774":{"type":"uint8_t","offset":"0x774"}},"functions":{}}

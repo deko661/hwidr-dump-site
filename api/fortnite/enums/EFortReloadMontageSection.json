@@ -1,0 +1,1 @@
+{"name":"EFortReloadMontageSection","values":{"Intro":"0","Outro":"1","Single":"2","PercentRepaired":"3"},"content":"// Enum /Script/FortniteGame.EFortReloadMontageSection\nenum class EFortReloadMontageSection : uint8_t\n{\n\tIntro = 0,\n\tOutro = 1,\n\tSingle = 2,\n\tPercentRepaired = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EntitySampledEasingModifierNative","parent":"","size":"0x40","members":{"Type":{"type":"enum class EEntitySampledEasingModifierNativeType","offset":"0x0"},"QuantizedOffset":{"type":"uint16_t","offset":"0x2"},"QuantizedRange":{"type":"uint16_t","offset":"0x4"},"Samples":{"type":"uint16_t","offset":"0x6"},"pad_8":{"type":"uint8_t","offset":"0x8"}},"functions":{}}

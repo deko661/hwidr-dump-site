@@ -1,0 +1,1 @@
+{"name":"EMirrorToolAction","values":{"NoAction":"0","Left":"1","Up":"2","Forward":"3","EMirrorToolAction_MAX":"4"},"content":"// Enum /Script/MeshModelingToolsExp.EMirrorToolAction\nenum class EMirrorToolAction : uint8_t\n{\n\tNoAction = 0,\n\tLeft = 1,\n\tUp = 2,\n\tForward = 3,\n\tEMirrorToolAction_MAX = 4,\n};"}

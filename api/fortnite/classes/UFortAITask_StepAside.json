@@ -1,0 +1,1 @@
+{"name":"UFortAITask_StepAside","parent":"UFortAITask_Move","size":"0x1e0","members":{"pad_178":{"type":"uint8_t","offset":"0x178"},"GoalActor":{"type":"class AActor*","offset":"0x1a8"},"pad_1b0":{"type":"uint8_t","offset":"0x1b0"}},"functions":{}}

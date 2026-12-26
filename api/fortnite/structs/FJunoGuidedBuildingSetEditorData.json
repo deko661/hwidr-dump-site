@@ -1,0 +1,1 @@
+{"name":"FJunoGuidedBuildingSetEditorData","parent":"FJunoGuidedBuildingSetData","size":"0xb0","members":{"DestructionEditorEntries":{"type":"struct TArray<struct FJunoGuidedBuildingDestructionEditorEntry>","offset":"0x90"},"EditorSections":{"type":"struct TArray<struct FJunoGuidedBuildingSectionEditorData>","offset":"0xa0"}},"functions":{}}

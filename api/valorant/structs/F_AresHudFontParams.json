@@ -1,0 +1,1 @@
+{"name":"F_AresHudFontParams","parent":"","size":"0x78","members":{"Font":{"type":"std::uint8_t","offset":"0x0"},"bEnableShadow":{"type":"std::uint8_t","offset":"0x60"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"ShadowOffset":{"type":"std::uint8_t","offset":"0x68"}},"functions":{}}

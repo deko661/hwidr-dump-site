@@ -1,0 +1,1 @@
+{"name":"NiagaraSystemScalabilityOverrides","parent":"","size":"0x10","members":{"Overrides":{"type":"struct TArray<struct FNiagaraSystemScalabilityOverride>","offset":"0x0"}},"functions":{}}

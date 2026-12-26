@@ -1,0 +1,1 @@
+{"name":"STWEvent_OpenInspectScreenMessage","parent":"","size":"0x24","members":{"ItemInspectScreenParams":{"type":"struct FItemInspectScreenParams","offset":"0x0"}},"functions":{}}

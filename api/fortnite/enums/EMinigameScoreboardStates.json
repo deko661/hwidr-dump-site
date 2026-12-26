@@ -1,0 +1,1 @@
+{"name":"EMinigameScoreboardStates","values":{"RoundEndDisplayWinner":"0","RoundEndDisplayScoreboard":"1","Max":"2","Never":"4","OnlyIfLower":"5"},"content":"// Enum /Script/FortniteGame.EMinigameScoreboardStates\nenum class EMinigameScoreboardStates : uint8_t\n{\n\tRoundEndDisplayWinner = 0,\n\tRoundEndDisplayScoreboard = 1,\n\tMax = 2,\n\tNever = 4,\n\tOnlyIfLower = 5,\n};"}

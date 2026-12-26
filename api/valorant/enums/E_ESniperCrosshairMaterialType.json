@@ -1,0 +1,1 @@
+{"name":"E_ESniperCrosshairMaterialType","values":{"Static":"0","CenterDot":"1","ESniperCrosshairMaterialType_MAX":"2"},"content":"// Object index 18394\n    enum class E_ESniperCrosshairMaterialType : std::uint8_t\n    {\n        Static = 0,\n        CenterDot = 1,\n        ESniperCrosshairMaterialType_MAX = 2,\n    };"}

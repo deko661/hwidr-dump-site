@@ -1,0 +1,1 @@
+{"name":"U_MovieSceneScriptingBoolKey","parent":"","size":"0x68","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetTime":{"offset":"","flags":""},"GetValue":{"offset":"","flags":""},"SetTime":{"offset":"","flags":""},"SetValue":{"offset":"","flags":""}}}

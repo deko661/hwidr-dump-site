@@ -1,0 +1,1 @@
+{"name":"FUAFWritePoseToVariableNodeDesc","parent":"FUAFModifierAnimNodeDesc","size":"0x48","members":{"OutputPose":{"type":"struct FAnimNextVariableReference","offset":"0x18"}},"functions":{}}

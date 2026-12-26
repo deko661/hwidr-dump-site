@@ -1,0 +1,1 @@
+{"name":"FRigUnit_HierarchyAddControlElement","parent":"FRigUnit_HierarchyAddElement","size":"0xa0","members":{"pad_24":{"type":"uint8_t","offset":"0x24"},"OffsetTransform":{"type":"struct FTransform","offset":"0x30"},"OffsetSpace":{"type":"enum class ERigVMTransformSpace","offset":"0x90"},"pad_91":{"type":"uint8_t","offset":"0x91"}},"functions":{}}

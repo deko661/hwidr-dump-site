@@ -1,0 +1,1 @@
+{"name":"ESplitMeshesMethod","values":{"ByMeshTopology":"0","ByMaterialID":"1","ESplitMeshesMethod_MAX":"2","Ignore":"4"},"content":"// Enum /Script/MeshModelingToolsExp.ESplitMeshesMethod\nenum class ESplitMeshesMethod : uint8_t\n{\n\tByMeshTopology = 0,\n\tByMaterialID = 1,\n\tESplitMeshesMethod_MAX = 2,\n\tIgnore = 4,\n};"}

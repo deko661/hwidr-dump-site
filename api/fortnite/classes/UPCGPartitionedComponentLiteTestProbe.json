@@ -1,0 +1,1 @@
+{"name":"UPCGPartitionedComponentLiteTestProbe","parent":"UPCGComponentLite","size":"0x1f0","members":{"pad_1c0":{"type":"uint8_t","offset":"0x1c0"}},"functions":{}}

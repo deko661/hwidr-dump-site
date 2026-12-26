@@ -1,0 +1,1 @@
+{"name":"FAnimNode_PoseByName","parent":"FAnimNode_PoseHandler","size":"0xb8","members":{"pad_48":{"type":"uint8_t","offset":"0x48"},"PoseName":{"type":"struct FName","offset":"0xa8"},"PoseWeight":{"type":"float","offset":"0xac"},"pad_b0":{"type":"uint8_t","offset":"0xb0"}},"functions":{}}

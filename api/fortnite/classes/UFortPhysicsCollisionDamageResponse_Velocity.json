@@ -1,0 +1,1 @@
+{"name":"UFortPhysicsCollisionDamageResponse_Velocity","parent":"UFortPhysicsCollisionDamageResponse","size":"0x58","members":{"ModifierData":{"type":"struct TArray<struct FVelocityDamageHandlerData>","offset":"0x48"}},"functions":{}}

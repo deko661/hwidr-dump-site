@@ -1,0 +1,1 @@
+{"name":"JunoEvent_MarkerUnhovered","parent":"","size":"0x118","members":{"JunoMarker":{"type":"struct FJunoMarker","offset":"0x0"},"PlayerState":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x110"}},"functions":{}}

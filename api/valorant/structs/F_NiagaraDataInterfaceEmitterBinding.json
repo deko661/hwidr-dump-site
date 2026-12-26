@@ -1,0 +1,1 @@
+{"name":"F_NiagaraDataInterfaceEmitterBinding","parent":"","size":"0x10","members":{"BindingMode":{"type":"std::uint8_t","offset":"0x0"},"EmitterName":{"type":"FName","offset":"0x4"}},"functions":{}}

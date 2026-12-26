@@ -1,0 +1,1 @@
+{"name":"UPrefabSelectionComponent","parent":"UActorComponent","size":"0x118","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"ReplicatedInstances":{"type":"struct TArray<struct FPrefabInstanceSnapshot>","offset":"0xc0"},"pad_d0":{"type":"uint8_t","offset":"0xd0"}},"functions":{}}

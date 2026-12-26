@@ -1,0 +1,1 @@
+{"name":"AIPopulationCountSnapshot","parent":"","size":"0x14","members":{"NumTotalSpawnedBots":{"type":"int32_t","offset":"0x0"},"NumAliveBots":{"type":"int32_t","offset":"0x4"},"NumAlivePlayerBots":{"type":"int32_t","offset":"0x8"},"NumAliveNPCBots":{"type":"int32_t","offset":"0xc"},"NumAliveAIPawns":{"type":"int32_t","offset":"0x10"}},"functions":{}}

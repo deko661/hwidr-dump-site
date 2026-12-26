@@ -1,0 +1,1 @@
+{"name":"EMeshVertexPaintToolActions","values":{"NoAction":"0","EraseAll":"1","FillWhite":"2","EMeshVertexPaintToolActions_MAX":"3"},"content":"// Enum /Script/MeshModelingTools.EMeshVertexPaintToolActions\nenum class EMeshVertexPaintToolActions : uint8_t\n{\n\tNoAction = 0,\n\tEraseAll = 1,\n\tFillWhite = 2,\n\tEMeshVertexPaintToolActions_MAX = 3,\n};"}

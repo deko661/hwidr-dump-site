@@ -1,0 +1,1 @@
+{"name":"UNiagaraPreviewAxis_InterpParamFloat","parent":"UNiagaraPreviewAxis_InterpParamBase","size":"0x38","members":{"min":{"type":"float","offset":"0x30"},"max":{"type":"float","offset":"0x34"}},"functions":{}}

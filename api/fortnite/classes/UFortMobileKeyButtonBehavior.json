@@ -1,0 +1,1 @@
+{"name":"UFortMobileKeyButtonBehavior","parent":"UHUDWidgetBehavior","size":"0x148","members":{"pad_f0":{"type":"uint8_t","offset":"0xf0"},"Key":{"type":"struct FKey","offset":"0x128"},"button":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x140"}},"functions":{}}

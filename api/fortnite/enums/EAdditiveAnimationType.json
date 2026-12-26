@@ -1,0 +1,1 @@
+{"name":"EAdditiveAnimationType","values":{"AAT_None":"0","AAT_RotationOffsetMeshSpace":"1","Linear":"2","EAirAbsorptionMethod_MAX":"3"},"content":"// Enum /Script/Engine.EAdditiveAnimationType\nenum class EAdditiveAnimationType : uint8_t\n{\n\tAAT_None = 0,\n\tAAT_RotationOffsetMeshSpace = 1,\n\tLinear = 2,\n\tEAirAbsorptionMethod_MAX = 3,\n};"}

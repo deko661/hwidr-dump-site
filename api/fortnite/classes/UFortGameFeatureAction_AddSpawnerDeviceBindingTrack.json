@@ -1,0 +1,1 @@
+{"name":"UFortGameFeatureAction_AddSpawnerDeviceBindingTrack","parent":"UGameFeatureAction","size":"0x58","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SpawnerDeviceClassPath":{"type":"struct FSoftClassPath","offset":"0x28"},"BindingTrackClassPath":{"type":"struct FSoftClassPath","offset":"0x40"}},"functions":{}}

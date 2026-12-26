@@ -1,0 +1,1 @@
+{"name":"F_RequestReplayEventDataResponse","parent":"","size":"0x20","members":{"EventData":{"type":"void*","offset":"0x0"},"bSuccess":{"type":"std::uint8_t","offset":"0x8"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"FailureReason":{"type":"FString","offset":"0x10"}},"functions":{}}

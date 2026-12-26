@@ -1,0 +1,1 @@
+{"name":"EFortMotionMatchingLocomotionState","values":{"Idle":"0","Loop":"1","Stop":"2"},"content":"// Enum /Script/LocomotionInitiativeRuntime.EFortMotionMatchingLocomotionState\nenum class EFortMotionMatchingLocomotionState : uint8_t\n{\n\tIdle = 0,\n\tLoop = 1,\n\tStop = 2,\n};"}

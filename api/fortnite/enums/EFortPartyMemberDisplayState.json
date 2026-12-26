@@ -1,0 +1,1 @@
+{"name":"EFortPartyMemberDisplayState","values":{"Open":"0","Connected":"1","EFortPartyMemberDisplayState_MAX":"2","None":"4"},"content":"// Enum /Script/FortniteGame.EFortPartyMemberDisplayState\nenum class EFortPartyMemberDisplayState : uint8_t\n{\n\tOpen = 0,\n\tConnected = 1,\n\tEFortPartyMemberDisplayState_MAX = 2,\n\tNone = 4,\n};"}

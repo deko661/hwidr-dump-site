@@ -1,0 +1,1 @@
+{"name":"BPS_StatsOptionsModalButtonData","parent":"","size":"0x30","members":{"ModalButtonText_8_A6275EF24BBE802EE0A686B4CA3AEA7D":{"type":"class FText","offset":"0x0"},"OverrideTextForDisplayRow_11_AA7E220546D7A543A147918C0D004C91":{"type":"class FText","offset":"0x10"},"Id_6_815B2BDA444C78E8BFD92294901755C4":{"type":"class FString","offset":"0x20"}},"functions":{}}

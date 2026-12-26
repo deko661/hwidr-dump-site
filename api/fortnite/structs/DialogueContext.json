@@ -1,0 +1,1 @@
+{"name":"DialogueContext","parent":"","size":"0x18","members":{"Speaker":{"type":"class UDialogueVoice*","offset":"0x0"},"Targets":{"type":"struct TArray<class UDialogueVoice*>","offset":"0x8"}},"functions":{}}

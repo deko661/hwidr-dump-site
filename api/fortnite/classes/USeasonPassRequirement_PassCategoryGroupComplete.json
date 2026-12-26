@@ -1,0 +1,1 @@
+{"name":"USeasonPassRequirement_PassCategoryGroupComplete","parent":"USeasonPassRequirementBase","size":"0x68","members":{"GroupName":{"type":"class FString","offset":"0x48"},"DisplayName":{"type":"class FText","offset":"0x58"}},"functions":{}}

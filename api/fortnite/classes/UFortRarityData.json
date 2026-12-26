@@ -1,0 +1,1 @@
+{"name":"UFortRarityData","parent":"UDataAsset","size":"0x460","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"RarityCollection":{"type":"struct FFortRarityItemData","offset":"0x28"},"pad_a0":{"type":"uint8_t","offset":"0xa0"}},"functions":{}}

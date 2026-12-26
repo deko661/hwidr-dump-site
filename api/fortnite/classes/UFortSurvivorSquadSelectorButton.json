@@ -1,0 +1,1 @@
+{"name":"UFortSurvivorSquadSelectorButton","parent":"UFortSquadSelectorButton","size":"0x1660","members":{"pad_1634":{"type":"uint8_t","offset":"0x1634"},"FortStatAttributes":{"type":"struct TArray<struct FGameplayAttribute>","offset":"0x1640"},"FortTeamStatAttributes":{"type":"struct TArray<struct FGameplayAttribute>","offset":"0x1650"}},"functions":{}}

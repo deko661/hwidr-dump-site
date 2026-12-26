@@ -1,0 +1,1 @@
+{"name":"AFortPCGGrassBootstrap","parent":"AActor","size":"0x2c8","members":{"PCGActorClass":{"type":"uint8_t","offset":"0x278"},"TargetDataLayers":{"type":"struct TArray<struct TSoftObjectPtr<class UObject>>","offset":"0x298"},"PCGActor":{"type":"class AActor*","offset":"0x2a8"},"pad_2b0":{"type":"uint8_t","offset":"0x2b0"}},"functions":{}}

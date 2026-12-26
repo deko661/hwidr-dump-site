@@ -1,0 +1,1 @@
+{"name":"EInputDevices","values":{"None":"0","Mouse":"1","OculusTouch":"2","AnySpatialDevice":"4","EInputDevices_MAX":"8"},"content":"// Enum /Script/InteractiveToolsFramework.EInputDevices\nenum class EInputDevices : uint8_t\n{\n\tNone = 0,\n\tMouse = 1,\n\tOculusTouch = 2,\n\tAnySpatialDevice = 4,\n\tEInputDevices_MAX = 8,\n};"}

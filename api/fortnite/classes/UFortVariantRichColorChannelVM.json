@@ -1,0 +1,1 @@
+{"name":"UFortVariantRichColorChannelVM","parent":"UFortVariantChannelVM","size":"0x218","members":{"pad_180":{"type":"uint8_t","offset":"0x180"},"ColorSwatches":{"type":"struct TArray<class UCustomColorSwatch*>","offset":"0x1d8"},"CachedCosmeticVariant":{"type":"class UFortCosmeticRichColorVariant*","offset":"0x1e8"},"pad_1f0":{"type":"uint8_t","offset":"0x1f0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"F_EquippableEventPool","parent":"","size":"0x10","members":{"FreeObjects":{"type":"TArray<void*>","offset":"0x0"}},"functions":{}}

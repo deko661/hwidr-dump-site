@@ -1,0 +1,1 @@
+{"name":"E_EZoomMultiplierType","values":{"ADS":"0","Sniper":"1","EZoomMultiplierType_MAX":"2"},"content":"// Object index 18498\n    enum class E_EZoomMultiplierType : std::uint8_t\n    {\n        ADS = 0,\n        Sniper = 1,\n        EZoomMultiplierType_MAX = 2,\n    };\n}\n\n#pragma pack(pop)"}

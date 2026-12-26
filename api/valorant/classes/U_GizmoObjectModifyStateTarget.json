@@ -1,0 +1,1 @@
+{"name":"U_GizmoObjectModifyStateTarget","parent":"","size":"0x68","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"TransactionManager":{"type":"std::uint8_t","offset":"0x58"}},"functions":{}}

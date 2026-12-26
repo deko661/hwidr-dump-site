@@ -1,0 +1,1 @@
+{"name":"FFortInjectedBehaviorsDataTableRow","parent":"FTableRowBase","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"InjectedBehaviorsByTagQuery":{"type":"struct TArray<struct FFortAISpawnerTagQueryInjectedBehavior>","offset":"0x8"}},"functions":{}}

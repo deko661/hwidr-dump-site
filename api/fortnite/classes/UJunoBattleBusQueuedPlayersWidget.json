@@ -1,0 +1,1 @@
+{"name":"UJunoBattleBusQueuedPlayersWidget","parent":"UUserWidget","size":"0x358","members":{"pad_2f0":{"type":"uint8_t","offset":"0x2f0"},"PrioritizationData":{"type":"struct FFortPrioritizedWidgetData","offset":"0x348"},"pad_34a":{"type":"uint8_t","offset":"0x34a"}},"functions":{}}

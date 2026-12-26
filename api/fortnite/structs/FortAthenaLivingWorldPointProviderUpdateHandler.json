@@ -1,0 +1,1 @@
+{"name":"FortAthenaLivingWorldPointProviderUpdateHandler","parent":"","size":"0x58","members":{"LivingWorldManager":{"type":"class UFortAthenaLivingWorldManager*","offset":"0x0"},"pad_8":{"type":"uint8_t","offset":"0x8"}},"functions":{}}

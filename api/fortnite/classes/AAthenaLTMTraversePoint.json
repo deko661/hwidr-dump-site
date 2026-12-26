@@ -1,0 +1,1 @@
+{"name":"AAthenaLTMTraversePoint","parent":"AAthenaTraversePoint","size":"0xb00","members":{"pad_ac2":{"type":"uint8_t","offset":"0xac2"},"TraversePointGameplayTags":{"type":"struct FGameplayTagContainer","offset":"0xae0"}},"functions":{}}

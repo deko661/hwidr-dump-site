@@ -1,0 +1,1 @@
+{"name":"UImageSequenceProtocol","parent":"UFrameGrabberProtocol","size":"0x98","members":{"pad_51":{"type":"uint8_t","offset":"0x51"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EJunoKnowledgeState","values":{"Hidden":"0","Acquired":"1","None":"2","EJunoLandscapeVisualModifierType_MAX":"3"},"content":"// Enum /Script/JunoGameNative.EJunoKnowledgeState\nenum class EJunoKnowledgeState : uint8_t\n{\n\tHidden = 0,\n\tAcquired = 1,\n\tNone = 2,\n\tEJunoLandscapeVisualModifierType_MAX = 3,\n};"}

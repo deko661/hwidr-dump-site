@@ -1,0 +1,1 @@
+{"name":"EFortItemShopScrollDirection","values":{"NoScroll":"0","ScrolledUp":"1","NoForcedHold":"2","NeverShowHold":"3"},"content":"// Enum /Script/FortniteUI.EFortItemShopScrollDirection\nenum class EFortItemShopScrollDirection : uint8_t\n{\n\tNoScroll = 0,\n\tScrolledUp = 1,\n\tNoForcedHold = 2,\n\tNeverShowHold = 3,\n};"}

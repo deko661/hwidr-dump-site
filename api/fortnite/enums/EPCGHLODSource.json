@@ -1,0 +1,1 @@
+{"name":"EPCGHLODSource","values":{"Self":"0","Template":"1","All":"2","NonHiGenOnly":"3"},"content":"// Enum /Script/PCG.EPCGHLODSource\nenum class EPCGHLODSource : uint8_t\n{\n\tSelf = 0,\n\tTemplate = 1,\n\tAll = 2,\n\tNonHiGenOnly = 3,\n};"}

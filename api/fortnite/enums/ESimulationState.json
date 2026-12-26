@@ -1,0 +1,1 @@
+{"name":"ESimulationState","values":{"Edit":"0","Playing":"1","ESimulationState_MAX":"2"},"content":"// Enum /Script/NaliSnap.ESimulationState\nenum class ESimulationState : uint8_t\n{\n\tEdit = 0,\n\tPlaying = 1,\n\tESimulationState_MAX = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FPrivateTeamDataItem","parent":"FFastArraySerializerItem","size":"0x48","members":{"Value":{"type":"float","offset":"0xc"},"PlayerID":{"type":"struct FUniqueNetIdRepl","offset":"0x10"},"pad_40":{"type":"uint8_t","offset":"0x40"}},"functions":{}}

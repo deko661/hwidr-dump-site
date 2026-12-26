@@ -1,0 +1,1 @@
+{"name":"JunoBarterSaleItemData","parent":"","size":"0x28","members":{"SaleItemDefinition":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"SaleItemBulkQuantity":{"type":"int32_t","offset":"0x20"},"WantItemQuantity":{"type":"int32_t","offset":"0x24"}},"functions":{}}

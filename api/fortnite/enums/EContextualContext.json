@@ -1,0 +1,1 @@
+{"name":"EContextualContext","values":{"DoNotShow":"0","Skydiving":"1","EContextualContext_MAX":"2","Generic":"4"},"content":"// Enum /Script/FortniteGame.EContextualContext\nenum class EContextualContext : uint8_t\n{\n\tDoNotShow = 0,\n\tSkydiving = 1,\n\tEContextualContext_MAX = 2,\n\tGeneric = 4,\n};"}

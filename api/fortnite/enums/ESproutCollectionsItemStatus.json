@@ -1,0 +1,1 @@
+{"name":"ESproutCollectionsItemStatus","values":{"Unknown":"0","ESproutCollectionsItemStatus_MAX":"1","None":"2"},"content":"// Enum /Script/SproutGameUI.ESproutCollectionsItemStatus\nenum class ESproutCollectionsItemStatus : uint8_t\n{\n\tUnknown = 0,\n\tESproutCollectionsItemStatus_MAX = 1,\n\tNone = 2,\n};"}

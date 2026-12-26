@@ -1,0 +1,1 @@
+{"name":"ABuildingGameplayActorZeusThunderstorm","parent":"ABuildingGameplayActor","size":"0x9b0","members":{"Row_TelegraphDuration":{"type":"struct FScalableFloat","offset":"0x940"},"Row_LightningStrikeFXDelay":{"type":"struct FScalableFloat","offset":"0x968"},"pad_990":{"type":"uint8_t","offset":"0x990"}},"functions":{}}

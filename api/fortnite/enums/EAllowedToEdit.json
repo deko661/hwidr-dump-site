@@ -1,0 +1,1 @@
+{"name":"EAllowedToEdit","values":{"Default":"0","EAllowedToEdit_MAX":"1","Undecided":"2"},"content":"// Enum /Script/FortniteGame.EAllowedToEdit\nenum class EAllowedToEdit : uint8_t\n{\n\tDefault = 0,\n\tEAllowedToEdit_MAX = 1,\n\tUndecided = 2,\n};"}

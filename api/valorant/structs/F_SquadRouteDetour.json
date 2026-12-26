@@ -1,0 +1,1 @@
+{"name":"F_SquadRouteDetour","parent":"","size":"0x28","members":{"TargetLocation":{"type":"std::uint8_t","offset":"0x0"},"DebugLabel":{"type":"FName","offset":"0x18"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

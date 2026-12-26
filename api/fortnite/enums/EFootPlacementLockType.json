@@ -1,0 +1,1 @@
+{"name":"EFootPlacementLockType","values":{"Unlocked":"0","PivotAroundAnkle":"1","EFootPlacementLockType_MAX":"2","Accumulate":"4"},"content":"// Enum /Script/AnimationWarpingRuntime.EFootPlacementLockType\nenum class EFootPlacementLockType : uint8_t\n{\n\tUnlocked = 0,\n\tPivotAroundAnkle = 1,\n\tEFootPlacementLockType_MAX = 2,\n\tAccumulate = 4,\n};"}

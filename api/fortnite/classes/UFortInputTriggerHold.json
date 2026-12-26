@@ -1,0 +1,1 @@
+{"name":"UFortInputTriggerHold","parent":"UInputTriggerTimedBase","size":"0x68","members":{"pad_55":{"type":"uint8_t","offset":"0x55"},"HoldTimeThreshold":{"type":"float","offset":"0x5c"},"bIsOneShot":{"type":"bool","offset":"0x60"},"bCompleteAfterOneShotTrigger":{"type":"bool","offset":"0x61"},"pad_62":{"type":"uint8_t","offset":"0x62"}},"functions":{}}

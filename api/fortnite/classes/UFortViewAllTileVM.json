@@ -1,0 +1,1 @@
+{"name":"UFortViewAllTileVM","parent":"UFortDiscoverTileItemVM","size":"0x268","members":{"pad_199":{"type":"uint8_t","offset":"0x199"},"ContentItemType":{"type":"enum class EActivityItemType","offset":"0x260"},"pad_261":{"type":"uint8_t","offset":"0x261"}},"functions":{}}

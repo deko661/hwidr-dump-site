@@ -1,0 +1,1 @@
+{"name":"EZiplineMovementDirection","values":{"Unset":"0","Backward":"1","DoNothing":"2","OverrideOther":"3"},"content":"// Enum /Script/FortniteGame.EZiplineMovementDirection\nenum class EZiplineMovementDirection : uint8_t\n{\n\tUnset = 0,\n\tBackward = 1,\n\tDoNothing = 2,\n\tOverrideOther = 3,\n};"}

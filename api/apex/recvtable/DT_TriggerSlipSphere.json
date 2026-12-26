@@ -1,0 +1,1 @@
+{"name":"DT_TriggerSlipSphere","fields":[{"name":"DT_TriggerSlipSphere","offset":"0x0"},{"name":"m_defaultSlipDirection","offset":"0x980"},{"name":"m_slipAcceleration","offset":"0x990"},{"name":"m_slipSpeed","offset":"0x98c"},{"name":"m_sphereOverrideRadius","offset":"0x9a0"}]}

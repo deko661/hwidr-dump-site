@@ -1,0 +1,1 @@
+{"name":"EOffsetMeshSelectionDirectionMode","values":{"VertexNormals":"0","ConstantWidth":"1","ByCount":"2","Packed":"3"},"content":"// Enum /Script/MeshModelingToolsExp.EOffsetMeshSelectionDirectionMode\nenum class EOffsetMeshSelectionDirectionMode : uint8_t\n{\n\tVertexNormals = 0,\n\tConstantWidth = 1,\n\tByCount = 2,\n\tPacked = 3,\n};"}

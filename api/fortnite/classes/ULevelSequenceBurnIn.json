@@ -1,0 +1,1 @@
+{"name":"ULevelSequenceBurnIn","parent":"UUserWidget","size":"0x3b0","members":{"pad_2f0":{"type":"uint8_t","offset":"0x2f0"},"FrameInformation":{"type":"struct FLevelSequencePlayerSnapshot","offset":"0x308"},"LevelSequenceActor":{"type":"class ALevelSequenceActor*","offset":"0x3a8"}},"functions":{}}

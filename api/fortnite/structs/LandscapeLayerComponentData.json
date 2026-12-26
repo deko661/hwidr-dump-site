@@ -1,0 +1,1 @@
+{"name":"LandscapeLayerComponentData","parent":"","size":"0x38","members":{"HeightmapData":{"type":"struct FHeightmapData","offset":"0x0"},"WeightmapData":{"type":"struct FWeightmapData","offset":"0x8"}},"functions":{}}

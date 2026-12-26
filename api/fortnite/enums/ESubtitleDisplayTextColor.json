@@ -1,0 +1,1 @@
+{"name":"ESubtitleDisplayTextColor","values":{"White":"0","ESubtitleDisplayTextColor_MAX":"1","Enabled":"2"},"content":"// Enum /Script/SubtitlesWidgets.ESubtitleDisplayTextColor\nenum class ESubtitleDisplayTextColor : uint8_t\n{\n\tWhite = 0,\n\tESubtitleDisplayTextColor_MAX = 1,\n\tEnabled = 2,\n};"}

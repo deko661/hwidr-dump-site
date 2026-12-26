@@ -1,0 +1,1 @@
+{"name":"ETileMapProjectionMode","values":{"Orthogonal":"0","IsometricStaggered":"1","ETileMapProjectionMode_MAX":"2","None":"4"},"content":"// Enum /Script/Paper2D.ETileMapProjectionMode\nenum class ETileMapProjectionMode : uint8_t\n{\n\tOrthogonal = 0,\n\tIsometricStaggered = 1,\n\tETileMapProjectionMode_MAX = 2,\n\tNone = 4,\n};"}

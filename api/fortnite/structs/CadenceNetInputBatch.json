@@ -1,0 +1,1 @@
+{"name":"CadenceNetInputBatch","parent":"","size":"0x10","members":{"Windows":{"type":"struct TArray<struct FCadenceNetInputActionWindow>","offset":"0x0"}},"functions":{}}

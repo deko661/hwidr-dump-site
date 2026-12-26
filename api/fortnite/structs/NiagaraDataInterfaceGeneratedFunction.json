@@ -1,0 +1,1 @@
+{"name":"NiagaraDataInterfaceGeneratedFunction","parent":"","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"VariadicInputs":{"type":"struct TArray<struct FNiagaraVariableCommonReference>","offset":"0x30"},"VariadicOutputs":{"type":"struct TArray<struct FNiagaraVariableCommonReference>","offset":"0x40"}},"functions":{}}

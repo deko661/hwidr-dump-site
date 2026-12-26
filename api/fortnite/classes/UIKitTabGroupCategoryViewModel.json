@@ -1,0 +1,1 @@
+{"name":"UIKitTabGroupCategoryViewModel","parent":"UMVVMViewModelBase","size":"0x80","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Category":{"type":"class UIKitTabGroupButtonViewModel*","offset":"0x68"},"Tabs":{"type":"struct TArray<class UIKitTabGroupButtonViewModel*>","offset":"0x70"}},"functions":{}}

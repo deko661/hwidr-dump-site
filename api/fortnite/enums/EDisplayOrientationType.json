@@ -1,0 +1,1 @@
+{"name":"EDisplayOrientationType","values":{"Landscape":"0","EDisplayOrientationType_MAX":"1","FirstToLast":"2"},"content":"// Enum /Script/FortniteUI.EDisplayOrientationType\nenum class EDisplayOrientationType : uint8_t\n{\n\tLandscape = 0,\n\tEDisplayOrientationType_MAX = 1,\n\tFirstToLast = 2,\n};"}

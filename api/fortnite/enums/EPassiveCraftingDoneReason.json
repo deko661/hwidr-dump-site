@@ -1,0 +1,1 @@
+{"name":"EPassiveCraftingDoneReason","values":{"UnexpectedError":"0","NoOutputSpace":"1","EPassiveCraftingDoneReason_MAX":"2","Disabled":"4"},"content":"// Enum /Script/JunoGameNative.EPassiveCraftingDoneReason\nenum class EPassiveCraftingDoneReason : uint8_t\n{\n\tUnexpectedError = 0,\n\tNoOutputSpace = 1,\n\tEPassiveCraftingDoneReason_MAX = 2,\n\tDisabled = 4,\n};"}

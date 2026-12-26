@@ -1,0 +1,1 @@
+{"name":"FDynamicXpPlayerSession","parent":"FDynamicXpPlayerSessionTransient","size":"0x1f8","members":{"pad_cc":{"type":"uint8_t","offset":"0xcc"},"EndMatchPersistence":{"type":"class UFortControllerComponent_EndMatchPersistence*","offset":"0x1c8"},"pad_1d0":{"type":"uint8_t","offset":"0x1d0"}},"functions":{}}

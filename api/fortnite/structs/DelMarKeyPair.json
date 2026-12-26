@@ -1,0 +1,1 @@
+{"name":"DelMarKeyPair","parent":"","size":"0x30","members":{"KBMKey":{"type":"struct FKey","offset":"0x0"},"GamepadKey":{"type":"struct FKey","offset":"0x18"}},"functions":{}}

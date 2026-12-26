@@ -1,0 +1,1 @@
+{"name":"UCTD_OnCosmeticStatChanged","parent":"UCosmeticTriggerDefinition","size":"0x70","members":{"StatTag":{"type":"struct FFortStatManagerTag","offset":"0x58"},"pad_5c":{"type":"uint8_t","offset":"0x5c"},"StatValueRequirement":{"type":"struct FInstancedStruct","offset":"0x60"}},"functions":{}}

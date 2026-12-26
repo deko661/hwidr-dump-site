@@ -1,0 +1,1 @@
+{"name":"AFortLobbyBeaconStatePvE","parent":"AFortLobbyBeaconState","size":"0x3a8","members":{"pad_38a":{"type":"uint8_t","offset":"0x38a"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EVectorVMOperandLocation","values":{"Register":"0","Num":"1","Four":"2","Twelve":"3"},"content":"// Enum /Script/VectorVM.EVectorVMOperandLocation\nenum class EVectorVMOperandLocation : uint8_t\n{\n\tRegister = 0,\n\tNum = 1,\n\tFour = 2,\n\tTwelve = 3,\n};"}

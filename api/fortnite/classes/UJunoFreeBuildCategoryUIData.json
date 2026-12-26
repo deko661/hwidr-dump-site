@@ -1,0 +1,1 @@
+{"name":"UJunoFreeBuildCategoryUIData","parent":"UDataAsset","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Categories":{"type":"struct TArray<struct FJunoFreeBuildCategoryUIDataEntry>","offset":"0x28"},"SubCategories":{"type":"struct TArray<struct FJunoFreeBuildSubCategoryUIDataEntry>","offset":"0x38"}},"functions":{}}

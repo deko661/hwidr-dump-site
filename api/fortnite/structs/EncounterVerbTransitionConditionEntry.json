@@ -1,0 +1,1 @@
+{"name":"EncounterVerbTransitionConditionEntry","parent":"","size":"0x38","members":{"ObjectiveVerbs":{"type":"struct TArray<struct FInstancedStruct>","offset":"0x0"},"ObjectiveValueThreshold":{"type":"int32_t","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

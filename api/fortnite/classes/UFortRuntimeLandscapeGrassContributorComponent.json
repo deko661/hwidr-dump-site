@@ -1,0 +1,1 @@
+{"name":"UFortRuntimeLandscapeGrassContributorComponent","parent":"UFortRuntimeLandscapeModificationComponent","size":"0x680","members":{"pad_5c4":{"type":"uint8_t","offset":"0x5c4"},"Material":{"type":"class UMaterialInterface*","offset":"0x670"},"pad_678":{"type":"uint8_t","offset":"0x678"}},"functions":{}}

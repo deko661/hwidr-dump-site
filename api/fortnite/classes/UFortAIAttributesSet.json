@@ -1,0 +1,1 @@
+{"name":"UFortAIAttributesSet","parent":"UFortCharacterAttrSet","size":"0x138","members":{"AlertnessMeter":{"type":"struct FFortGameplayAttributeData","offset":"0x110"}},"functions":{}}

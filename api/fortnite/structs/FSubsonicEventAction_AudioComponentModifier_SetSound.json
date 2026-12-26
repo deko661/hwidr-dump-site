@@ -1,0 +1,1 @@
+{"name":"FSubsonicEventAction_AudioComponentModifier_SetSound","parent":"FSubsonicEventAction_AudioComponentModifierBase","size":"0x10","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Sound":{"type":"class USoundBase*","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FRigVMFunction_MathBoxIsValid","parent":"FRigVMFunction_MathBoxBase","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Box":{"type":"struct FBox","offset":"0x8"},"Valid":{"type":"bool","offset":"0x40"},"pad_41":{"type":"uint8_t","offset":"0x41"}},"functions":{}}

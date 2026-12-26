@@ -1,0 +1,1 @@
+{"name":"USparksActivityVM","parent":"UMVVMViewModelBase","size":"0xb0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ProductModes":{"type":"struct TArray<class FString>","offset":"0x78"},"CurrentProductMode":{"type":"class FString","offset":"0x88"},"pad_98":{"type":"uint8_t","offset":"0x98"}},"functions":{}}

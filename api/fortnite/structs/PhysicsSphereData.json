@@ -1,0 +1,1 @@
+{"name":"PhysicsSphereData","parent":"","size":"0xa0","members":{"Radius":{"type":"float","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Transform":{"type":"struct FTransform","offset":"0x10"},"Element":{"type":"struct FKShapeElem","offset":"0x70"},"pad_98":{"type":"uint8_t","offset":"0x98"}},"functions":{}}

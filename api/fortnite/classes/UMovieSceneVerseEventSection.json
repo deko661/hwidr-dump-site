@@ -1,0 +1,1 @@
+{"name":"UMovieSceneVerseEventSection","parent":"UMovieSceneSection","size":"0x200","members":{"pad_123":{"type":"uint8_t","offset":"0x123"},"EventChannel":{"type":"struct FMovieSceneVerseEventChannel","offset":"0x148"}},"functions":{}}

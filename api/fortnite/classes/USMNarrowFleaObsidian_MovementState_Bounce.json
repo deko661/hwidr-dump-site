@@ -1,0 +1,1 @@
+{"name":"USMNarrowFleaObsidian_MovementState_Bounce","parent":"USM_MovementState","size":"0x310","members":{"pad_2d0":{"type":"uint8_t","offset":"0x2d0"}},"functions":{}}

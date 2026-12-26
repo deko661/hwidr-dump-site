@@ -1,0 +1,1 @@
+{"name":"FortDelilahShopToken","parent":"","size":"0x28","members":{"TemplateId":{"type":"class FString","offset":"0x0"},"StartDate":{"type":"struct FDateTime","offset":"0x10"},"EndDate":{"type":"struct FDateTime","offset":"0x18"},"DurationDays":{"type":"int32_t","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"}},"functions":{}}

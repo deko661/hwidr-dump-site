@@ -1,0 +1,1 @@
+{"name":"F_PlayerRestrictions","parent":"","size":"0x30","members":{"TimeUntilIneligibilityExpiresInSeconds":{"type":"std::int64_t","offset":"0x0"},"TimeUntilDisqualificationExpiresInSeconds":{"type":"std::int64_t","offset":"0x8"},"DisqualificationSeasonID":{"type":"FString","offset":"0x10"},"Sources":{"type":"TArray<FString>","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"OnlineISORegionInfo","parent":"","size":"0x30","members":{"DisplayName":{"type":"class FText","offset":"0x0"},"RegionId":{"type":"class FString","offset":"0x10"},"BackendId":{"type":"class FString","offset":"0x20"}},"functions":{}}

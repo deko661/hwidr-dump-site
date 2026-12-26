@@ -1,0 +1,1 @@
+{"name":"CatalogOfferRequirement","parent":"","size":"0x18","members":{"RequirementType":{"type":"enum class ECatalogRequirementType","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"MinQuantity":{"type":"int32_t","offset":"0x4"},"RequiredId":{"type":"class FString","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortShowdownPinState","values":{"None":"0","Unlocked":"1","Editable":"2","EContextLayoutAccessLevel_MAX":"3"},"content":"// Enum /Script/FortniteUI.EFortShowdownPinState\nenum class EFortShowdownPinState : uint8_t\n{\n\tNone = 0,\n\tUnlocked = 1,\n\tEditable = 2,\n\tEContextLayoutAccessLevel_MAX = 3,\n};"}

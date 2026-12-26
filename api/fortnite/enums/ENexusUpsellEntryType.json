@@ -1,0 +1,1 @@
+{"name":"ENexusUpsellEntryType","values":{"Free":"0","Bundle":"1","ENexusUpsellEntryType_MAX":"2"},"content":"// Enum /Script/FortniteUI.ENexusUpsellEntryType\nenum class ENexusUpsellEntryType : uint8_t\n{\n\tFree = 0,\n\tBundle = 1,\n\tENexusUpsellEntryType_MAX = 2,\n};"}

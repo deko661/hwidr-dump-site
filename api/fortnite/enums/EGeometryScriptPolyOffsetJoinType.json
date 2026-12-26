@@ -1,0 +1,1 @@
+{"name":"EGeometryScriptPolyOffsetJoinType","values":{"Square":"0","Miter":"1","EntireSelection":"2","PerTriangle":"3"},"content":"// Enum /Script/GeometryScriptingCore.EGeometryScriptPolyOffsetJoinType\nenum class EGeometryScriptPolyOffsetJoinType : uint8_t\n{\n\tSquare = 0,\n\tMiter = 1,\n\tEntireSelection = 2,\n\tPerTriangle = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"APCGSpawnActorTestActorWithLegacyComponent","parent":"AActor","size":"0x288","members":{"Bounds":{"type":"class UBoxComponent*","offset":"0x278"},"PCGComponent":{"type":"class UPCGComponent*","offset":"0x280"}},"functions":{}}

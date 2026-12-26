@@ -1,0 +1,1 @@
+{"name":"McpLeaderboardResultRow","parent":"","size":"0x48","members":{"PlayerUniqueNetId":{"type":"struct FUniqueNetIdRepl","offset":"0x0"},"Rank":{"type":"int32_t","offset":"0x30"},"Value":{"type":"int32_t","offset":"0x34"},"pad_38":{"type":"uint8_t","offset":"0x38"}},"functions":{}}

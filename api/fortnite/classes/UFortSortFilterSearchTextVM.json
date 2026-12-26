@@ -1,0 +1,1 @@
+{"name":"UFortSortFilterSearchTextVM","parent":"UMVVMViewModelBase","size":"0x88","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SearchText":{"type":"class FText","offset":"0x68"},"StringSuggestions":{"type":"struct TArray<class FText>","offset":"0x78"}},"functions":{}}

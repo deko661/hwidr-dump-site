@@ -1,0 +1,1 @@
+{"name":"UFortControllerComponent_UIExtensionWidget","parent":"UControllerComponent","size":"0xc8","members":{"ExtensionTabInfos":{"type":"struct TArray<struct FFortUIExtensionTabInfo>","offset":"0xb8"}},"functions":{}}

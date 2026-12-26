@@ -1,0 +1,1 @@
+{"name":"UFortAthenaHUDInfoDataAsset","parent":"UPrimaryDataAsset","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TeamInfo":{"type":"uint8_t>","offset":"0x28"},"TeamAffiliationInfo":{"type":"uint8_t>","offset":"0x38"}},"functions":{}}

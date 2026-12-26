@@ -1,0 +1,1 @@
+{"name":"EFortMotionYawAxis","values":{"Yaw":"0","EFortMotionYawAxis_MAX":"1","Deactivate":"2"},"content":"// Enum /Script/FortniteGame.EFortMotionYawAxis\nenum class EFortMotionYawAxis : uint8_t\n{\n\tYaw = 0,\n\tEFortMotionYawAxis_MAX = 1,\n\tDeactivate = 2,\n};"}

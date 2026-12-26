@@ -1,0 +1,1 @@
+{"name":"UOptimusFunctionNodeGraph","parent":"UOptimusNodeSubGraph","size":"0x160","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"Category":{"type":"struct FName","offset":"0x148"},"AccessSpecifier":{"type":"struct FName","offset":"0x14c"},"Guid":{"type":"struct FGuid","offset":"0x150"}},"functions":{}}

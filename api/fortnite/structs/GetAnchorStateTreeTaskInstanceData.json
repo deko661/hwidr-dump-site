@@ -1,0 +1,1 @@
+{"name":"GetAnchorStateTreeTaskInstanceData","parent":"","size":"0x58","members":{"AnchorQuery":{"type":"struct FGameplayTagQuery","offset":"0x0"},"AnchorActor":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x48"},"UserActor":{"type":"class AActor*","offset":"0x50"}},"functions":{}}

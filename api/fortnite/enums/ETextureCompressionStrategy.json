@@ -1,0 +1,1 @@
+{"name":"ETextureCompressionStrategy","values":{"None":"0","NeverCompress":"1","ExactMatch":"2","EGameplayMessageMatchType_MAX":"3"},"content":"// Enum /Script/MutableRuntime.ETextureCompressionStrategy\nenum class ETextureCompressionStrategy : uint8_t\n{\n\tNone = 0,\n\tNeverCompress = 1,\n\tExactMatch = 2,\n\tEGameplayMessageMatchType_MAX = 3,\n};"}

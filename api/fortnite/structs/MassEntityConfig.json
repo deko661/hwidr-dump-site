@@ -1,0 +1,1 @@
+{"name":"MassEntityConfig","parent":"","size":"0x30","members":{"Parent":{"type":"class UMassEntityConfigAsset*","offset":"0x0"},"Traits":{"type":"struct TArray<class UMassEntityTraitBase*>","offset":"0x8"},"ConfigOwner":{"type":"class UObject*","offset":"0x18"},"ConfigGuid":{"type":"struct FGuid","offset":"0x20"}},"functions":{}}

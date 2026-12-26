@@ -1,0 +1,1 @@
+{"name":"EAimMode","values":{"AimAtTarget":"0","MAX":"1","Override":"2"},"content":"// Enum /Script/ControlRig.EAimMode\nenum class EAimMode : uint8_t\n{\n\tAimAtTarget = 0,\n\tMAX = 1,\n\tOverride = 2,\n};"}

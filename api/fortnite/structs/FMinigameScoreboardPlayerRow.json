@@ -1,0 +1,1 @@
+{"name":"FMinigameScoreboardPlayerRow","parent":"FMingiameScoreboardRow","size":"0x40","members":{"pad_2d":{"type":"uint8_t","offset":"0x2d"},"PlayerState":{"type":"class AFortPlayerState*","offset":"0x30"},"bHasLeftGame":{"type":"bool","offset":"0x38"},"bHideFromDisplay":{"type":"bool","offset":"0x39"},"pad_3a":{"type":"uint8_t","offset":"0x3a"}},"functions":{}}

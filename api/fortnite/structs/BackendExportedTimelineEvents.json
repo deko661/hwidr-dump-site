@@ -1,0 +1,1 @@
+{"name":"BackendExportedTimelineEvents","parent":"","size":"0x30","members":{"PGS_DatabaseId":{"type":"class FString","offset":"0x0"},"PGS_DatabaseIdPartitionKey":{"type":"class FString","offset":"0x10"},"PGS_TimelineEvents":{"type":"struct TArray<struct FPegasusTimelineEvent>","offset":"0x20"}},"functions":{}}

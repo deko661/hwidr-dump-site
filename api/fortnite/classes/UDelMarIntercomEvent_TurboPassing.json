@@ -1,0 +1,1 @@
+{"name":"UDelMarIntercomEvent_TurboPassing","parent":"UDelMarIntercomEvent","size":"0x50","members":{"PlayerAhead":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x40"},"RaceData":{"type":"class UDelMarPlayerRaceDataComponent*","offset":"0x48"}},"functions":{}}

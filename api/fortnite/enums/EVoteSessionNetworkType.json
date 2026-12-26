@@ -1,0 +1,1 @@
+{"name":"EVoteSessionNetworkType","values":{"NotDetermined":"0","MeshNetwork":"1","Viewport":"2","EWidgetEntityRootType_MAX":"3"},"content":"// Enum /Script/VotingFramework.EVoteSessionNetworkType\nenum class EVoteSessionNetworkType : uint8_t\n{\n\tNotDetermined = 0,\n\tMeshNetwork = 1,\n\tViewport = 2,\n\tEWidgetEntityRootType_MAX = 3,\n};"}

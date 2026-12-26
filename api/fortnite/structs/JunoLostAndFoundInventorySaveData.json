@@ -1,0 +1,1 @@
+{"name":"JunoLostAndFoundInventorySaveData","parent":"","size":"0x20","members":{"LostAndFoundMap":{"type":"uint8_t>","offset":"0x0"},"ProcessedLostInventories":{"type":"uint8_t>","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UConditionalProxyCostProvider","parent":"UBudgetCategoryCostProvider","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ConditionalCostProviders":{"type":"struct TArray<struct FConditionalCostProviderEntry>","offset":"0x30"},"ResolvedCostProvider":{"type":"class UBudgetCategoryCostProvider*","offset":"0x40"}},"functions":{}}

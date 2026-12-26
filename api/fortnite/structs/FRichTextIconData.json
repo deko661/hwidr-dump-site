@@ -1,0 +1,1 @@
+{"name":"FRichTextIconData","parent":"FTableRowBase","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"DisplayName":{"type":"class FText","offset":"0x8"},"ResourceObject":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x18"},"ImageSize":{"type":"struct FVector2D","offset":"0x38"}},"functions":{}}

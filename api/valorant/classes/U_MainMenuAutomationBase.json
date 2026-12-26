@@ -1,0 +1,1 @@
+{"name":"U_MainMenuAutomationBase","parent":"","size":"0x38","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetMainMenuParentWidget":{"offset":"","flags":""},"GetMenuScreenByType":{"offset":"","flags":""},"WaitForMainMenuParentWidget":{"offset":"","flags":""},"WaitForMenuScreenByType":{"offset":"","flags":""}}}

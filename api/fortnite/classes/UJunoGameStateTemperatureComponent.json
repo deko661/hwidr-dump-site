@@ -1,0 +1,1 @@
+{"name":"UJunoGameStateTemperatureComponent","parent":"UGameStateComponent","size":"0xf8","members":{"TemperatureToFloatMap":{"type":"uint8_t>","offset":"0xb8"},"TemperatureThresholdsMap":{"type":"uint8_t>","offset":"0xc8"},"TemperatureRange":{"type":"struct FFloatRange","offset":"0xd8"},"pad_e8":{"type":"uint8_t","offset":"0xe8"}},"functions":{}}

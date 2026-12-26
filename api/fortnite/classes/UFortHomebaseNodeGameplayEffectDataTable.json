@@ -1,0 +1,1 @@
+{"name":"UFortHomebaseNodeGameplayEffectDataTable","parent":"UDataTable","size":"0xa8","members":{"pad_58":{"type":"uint8_t","offset":"0x58"},"TemplateAttributeGEs":{"type":"struct TArray<class UGameplayEffect*>","offset":"0x98"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortniteAnimationType","values":{"FN_Legacy":"0","MHFDS_Version_1":"1","EFortniteAnimationType_MAX":"2"},"content":"// Enum /Script/FortniteGame.EFortniteAnimationType\nenum class EFortniteAnimationType : uint8_t\n{\n\tFN_Legacy = 0,\n\tMHFDS_Version_1 = 1,\n\tEFortniteAnimationType_MAX = 2,\n};"}

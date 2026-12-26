@@ -1,0 +1,1 @@
+{"name":"OratorDebugStreamBandwidthEntry","parent":"","size":"0x20","members":{"StreamType":{"type":"class FString","offset":"0x0"},"OutCurrentKBps":{"type":"float","offset":"0x10"},"OutMaxKBps":{"type":"float","offset":"0x14"},"InCurrentKBps":{"type":"float","offset":"0x18"},"InMaxKBps":{"type":"float","offset":"0x1c"}},"functions":{}}

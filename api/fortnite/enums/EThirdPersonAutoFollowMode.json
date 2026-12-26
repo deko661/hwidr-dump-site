@@ -1,0 +1,1 @@
+{"name":"EThirdPersonAutoFollowMode","values":{"Off":"0","Lazy":"1","Single":"2","ETimeElapsedFilterIncrementType_MAX":"3"},"content":"// Enum /Script/FortniteGame.EThirdPersonAutoFollowMode\nenum class EThirdPersonAutoFollowMode : uint8_t\n{\n\tOff = 0,\n\tLazy = 1,\n\tSingle = 2,\n\tETimeElapsedFilterIncrementType_MAX = 3,\n};"}

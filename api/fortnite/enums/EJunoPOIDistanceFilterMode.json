@@ -1,0 +1,1 @@
+{"name":"EJunoPOIDistanceFilterMode","values":{"CloserThan":"0","Between":"1","Nothing":"2","Replace":"3"},"content":"// Enum /Script/JunoProceduralWorld.EJunoPOIDistanceFilterMode\nenum class EJunoPOIDistanceFilterMode : uint8_t\n{\n\tCloserThan = 0,\n\tBetween = 1,\n\tNothing = 2,\n\tReplace = 3,\n};"}

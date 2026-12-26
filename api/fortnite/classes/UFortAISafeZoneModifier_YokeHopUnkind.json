@@ -1,0 +1,1 @@
+{"name":"UFortAISafeZoneModifier_YokeHopUnkind","parent":"UFortAISafeZoneModifierBase","size":"0x50","members":{"SafeZoneComponent":{"type":"class UFortControllerComponent_AISafeZone*","offset":"0x40"},"GameStateComponent":{"type":"class UFortGameStateComponent_YokeHopUnkind*","offset":"0x48"}},"functions":{}}

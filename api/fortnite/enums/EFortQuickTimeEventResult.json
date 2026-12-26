@@ -1,0 +1,1 @@
+{"name":"EFortQuickTimeEventResult","values":{"None":"0","Good":"1","Perfect":"2","Bottom":"4","Left":"5"},"content":"// Enum /Script/FortniteGame.EFortQuickTimeEventResult\nenum class EFortQuickTimeEventResult : uint8_t\n{\n\tNone = 0,\n\tGood = 1,\n\tPerfect = 2,\n\tBottom = 4,\n\tLeft = 5,\n};"}

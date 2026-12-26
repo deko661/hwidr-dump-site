@@ -1,0 +1,1 @@
+{"name":"F_RGIPermissionsLoggedPlayerPermissions","parent":"","size":"0x30","members":{"Permissions":{"type":"TArray<void>","offset":"0x0"},"DetailedCrossPlayPermissions":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

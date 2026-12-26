@@ -1,0 +1,1 @@
+{"name":"URockVehicleAbility","parent":"UActorComponent","size":"0xc8","members":{"Vehicle":{"type":"class ARockVehicle*","offset":"0xb8"},"ActiveSeconds":{"type":"float","offset":"0xc0"},"LastDeactivationTimeSeconds":{"type":"float","offset":"0xc4"}},"functions":{}}

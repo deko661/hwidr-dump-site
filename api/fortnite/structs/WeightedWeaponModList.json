@@ -1,0 +1,1 @@
+{"name":"WeightedWeaponModList","parent":"","size":"0x10","members":{"WeightedWeaponMods":{"type":"struct TArray<struct FWeaponModItemDefinitionWeightData>","offset":"0x0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortCreativeAdTile","parent":"UCommonUserWidget","size":"0x3a0","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"Image_CreativeAd":{"type":"class UEpicCMSImage*","offset":"0x330"},"CMSAdEntry":{"type":"struct FCreativeAdData","offset":"0x338"}},"functions":{}}

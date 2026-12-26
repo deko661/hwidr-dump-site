@@ -1,0 +1,1 @@
+{"name":"Voter","parent":"","size":"0x40","members":{"VoteDecision":{"type":"int32_t","offset":"0x0"},"LastVoteDecision":{"type":"int32_t","offset":"0x4"},"NetID":{"type":"struct FUniqueNetIdRepl","offset":"0x8"},"NumVotesCast":{"type":"int32_t","offset":"0x38"},"pad_3c":{"type":"uint8_t","offset":"0x3c"}},"functions":{}}

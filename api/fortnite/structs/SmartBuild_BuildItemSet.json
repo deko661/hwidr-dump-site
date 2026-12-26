@@ -1,0 +1,1 @@
+{"name":"SmartBuild_BuildItemSet","parent":"","size":"0x10","members":{"ItemDefinitions":{"type":"struct TArray<class UFortBuildingItemDefinition*>","offset":"0x0"}},"functions":{}}

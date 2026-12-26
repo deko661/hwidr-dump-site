@@ -1,0 +1,1 @@
+{"name":"EPilgrimPlayerHistoryScoreParam","values":{"AllScores":"0","LowerScores":"1","IncludeModifiers":"2","EPilgrimScoringMode_MAX":"3"},"content":"// Enum /Script/PilgrimCoreRuntime.EPilgrimPlayerHistoryScoreParam\nenum class EPilgrimPlayerHistoryScoreParam : uint8_t\n{\n\tAllScores = 0,\n\tLowerScores = 1,\n\tIncludeModifiers = 2,\n\tEPilgrimScoringMode_MAX = 3,\n};"}

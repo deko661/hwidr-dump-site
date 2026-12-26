@@ -1,0 +1,1 @@
+{"name":"GrantedItemsArray","parent":"","size":"0x10","members":{"ItemsGranted":{"type":"struct TArray<struct FReactionGrantedObject>","offset":"0x0"}},"functions":{}}

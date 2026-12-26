@@ -1,0 +1,1 @@
+{"name":"JunoHUDMenuVillageInteractEvent","parent":"","size":"0x10","members":{"CampActor":{"type":"class AJunoCampActor*","offset":"0x0"},"CampActorMembershipActorComponent":{"type":"class UJunoCampMembershipActorComponent*","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FCollectionLootSetData","parent":"FTieredCollectionProgressionDataBase","size":"0x18","members":{"pad_1":{"type":"uint8_t","offset":"0x1"},"LootSetNames":{"type":"struct TArray<struct FName>","offset":"0x8"}},"functions":{}}

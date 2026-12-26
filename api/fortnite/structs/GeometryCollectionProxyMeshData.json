@@ -1,0 +1,1 @@
+{"name":"GeometryCollectionProxyMeshData","parent":"","size":"0x30","members":{"ProxyMeshes":{"type":"struct TArray<class UStaticMesh*>","offset":"0x0"},"MeshTransforms":{"type":"struct TArray<struct FTransform3f>","offset":"0x10"},"MeshOverrideMaterials":{"type":"struct TArray<struct FGeometryCollectionProxyMeshMaterials>","offset":"0x20"}},"functions":{}}

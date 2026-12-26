@@ -1,0 +1,1 @@
+{"name":"UFortAIDefendSpotsBuilder","parent":"UObject","size":"0x70","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TickFunction":{"type":"struct FFortAIDefendSpotsBuilderTickFunction","offset":"0x28"},"ActiveBuilds":{"type":"struct TArray<class UFortAIDefendSpotsBuilder_ActiveBuild*>","offset":"0x58"},"pad_68":{"type":"uint8_t","offset":"0x68"}},"functions":{}}

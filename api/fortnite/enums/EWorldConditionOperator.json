@@ -1,0 +1,1 @@
+{"name":"EWorldConditionOperator","values":{"And":"0","Copy":"1","IsFalse":"2","Invalid":"3"},"content":"// Enum /Script/WorldConditions.EWorldConditionOperator\nenum class EWorldConditionOperator : uint8_t\n{\n\tAnd = 0,\n\tCopy = 1,\n\tIsFalse = 2,\n\tInvalid = 3,\n};"}

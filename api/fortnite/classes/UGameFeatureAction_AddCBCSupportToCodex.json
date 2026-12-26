@@ -1,0 +1,1 @@
+{"name":"UGameFeatureAction_AddCBCSupportToCodex","parent":"UGameFeatureAction","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ComponentSlotWidgetClass":{"type":"uint8_t","offset":"0x28"}},"functions":{}}

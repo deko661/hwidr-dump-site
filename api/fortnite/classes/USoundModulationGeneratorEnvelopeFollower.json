@@ -1,0 +1,1 @@
+{"name":"USoundModulationGeneratorEnvelopeFollower","parent":"USoundModulationGenerator","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Params":{"type":"struct FEnvelopeFollowerGeneratorParams","offset":"0x30"}},"functions":{}}

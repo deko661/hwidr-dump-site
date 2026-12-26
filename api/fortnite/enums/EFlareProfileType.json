@@ -1,0 +1,1 @@
+{"name":"EFlareProfileType","values":{"SinMode":"0","TriangleMode":"1","Retriangulate":"2","EGroupEdgeInsertionMode_MAX":"3"},"content":"// Enum /Script/MeshModelingTools.EFlareProfileType\nenum class EFlareProfileType : uint8_t\n{\n\tSinMode = 0,\n\tTriangleMode = 1,\n\tRetriangulate = 2,\n\tEGroupEdgeInsertionMode_MAX = 3,\n};"}

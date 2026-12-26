@@ -1,0 +1,1 @@
+{"name":"EJunoPOISlotInclusionMode","values":{"PopulatedOnly":"0","All":"1","Default":"2","CosmeticPOI":"3"},"content":"// Enum /Script/JunoProceduralWorld.EJunoPOISlotInclusionMode\nenum class EJunoPOISlotInclusionMode : uint8_t\n{\n\tPopulatedOnly = 0,\n\tAll = 1,\n\tDefault = 2,\n\tCosmeticPOI = 3,\n};"}

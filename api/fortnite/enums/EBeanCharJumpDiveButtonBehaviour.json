@@ -1,0 +1,1 @@
+{"name":"EBeanCharJumpDiveButtonBehaviour","values":{"Jump":"0","EBeanCharJumpDiveButtonBehaviour_MAX":"1","Additive":"2"},"content":"// Enum /Script/BeanstalkRuntime.EBeanCharJumpDiveButtonBehaviour\nenum class EBeanCharJumpDiveButtonBehaviour : uint8_t\n{\n\tJump = 0,\n\tEBeanCharJumpDiveButtonBehaviour_MAX = 1,\n\tAdditive = 2,\n};"}

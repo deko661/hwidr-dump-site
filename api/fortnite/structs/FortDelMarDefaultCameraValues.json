@@ -1,0 +1,1 @@
+{"name":"FortDelMarDefaultCameraValues","parent":"","size":"0x10","members":{"FOV":{"type":"float","offset":"0x0"},"Distance":{"type":"float","offset":"0x4"},"Height":{"type":"float","offset":"0x8"},"AngleToOriginDegrees":{"type":"float","offset":"0xc"}},"functions":{}}

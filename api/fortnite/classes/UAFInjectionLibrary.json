@@ -1,0 +1,1 @@
+{"name":"UAFInjectionLibrary","parent":"UBlueprintFunctionLibrary","size":"0x28","members":{"pad_0":{"type":"uint8_t","offset":"0x0"}},"functions":{"IsSlotActive":{"offset":"0x7987304","flags":"Final | Static | RequiredAPI | Native | NetServer | BlueprintCallable"}}}

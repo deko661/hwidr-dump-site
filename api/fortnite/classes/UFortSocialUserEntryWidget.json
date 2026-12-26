@@ -1,0 +1,1 @@
+{"name":"UFortSocialUserEntryWidget","parent":"USocialListEntryBase","size":"0x1650","members":{"pad_1620":{"type":"uint8_t","offset":"0x1620"},"AssignedMenuAnchor":{"type":"class UMenuAnchor*","offset":"0x1640"},"pad_1648":{"type":"uint8_t","offset":"0x1648"}},"functions":{}}

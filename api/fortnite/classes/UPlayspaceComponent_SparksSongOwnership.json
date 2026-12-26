@@ -1,0 +1,1 @@
+{"name":"UPlayspaceComponent_SparksSongOwnership","parent":"UPlayspaceComponent","size":"0xe8","members":{"OnAvailableSongsChanged":{"type":"struct FMulticastScriptDelegate","offset":"0xb8"},"pad_c8":{"type":"uint8_t","offset":"0xc8"},"AvailableSongs":{"type":"struct TArray<struct FName>","offset":"0xd8"}},"functions":{}}

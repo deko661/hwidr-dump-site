@@ -1,0 +1,1 @@
+{"name":"EFortMovementModeExt_EndReason","values":{"None":"0","NaturallyEnded":"1","EFortMovementModeExt_MAX":"2","Updating":"5"},"content":"// Enum /Script/FortniteGame.EFortMovementModeExt_EndReason\nenum class EFortMovementModeExt_EndReason : uint8_t\n{\n\tNone = 0,\n\tNaturallyEnded = 1,\n\tEFortMovementModeExt_MAX = 2,\n\tUpdating = 5,\n};"}

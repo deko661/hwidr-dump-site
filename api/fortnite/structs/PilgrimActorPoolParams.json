@@ -1,0 +1,1 @@
+{"name":"PilgrimActorPoolParams","parent":"","size":"0x80","members":{"ActorClass":{"type":"class AActor*","offset":"0x0"},"InitialPoolSize":{"type":"int32_t","offset":"0x8"},"bDeferActorSpawnAndDestroy":{"type":"bool","offset":"0xc"},"bKeepExcessActors":{"type":"bool","offset":"0xd"},"pad_e":{"type":"uint8_t","offset":"0xe"}},"functions":{}}

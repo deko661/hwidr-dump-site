@@ -1,0 +1,1 @@
+{"name":"ERetargetSourceOrTarget","values":{"Source":"0","ERetargetSourceOrTarget_MAX":"1","CopyHeightFromSource":"2"},"content":"// Enum /Script/IKRig.ERetargetSourceOrTarget\nenum class ERetargetSourceOrTarget : uint8_t\n{\n\tSource = 0,\n\tERetargetSourceOrTarget_MAX = 1,\n\tCopyHeightFromSource = 2,\n};"}

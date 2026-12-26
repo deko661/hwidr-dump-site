@@ -1,0 +1,1 @@
+{"name":"ParticleTransformTrack","parent":"","size":"0x48","members":{"RawTransformTrack":{"type":"struct FRawAnimSequenceTrack","offset":"0x0"},"BeginOffset":{"type":"float","offset":"0x30"},"bDeactivateOnEnd":{"type":"bool","offset":"0x34"},"pad_35":{"type":"uint8_t","offset":"0x35"},"KeyTimestamps":{"type":"struct TArray<float>","offset":"0x38"}},"functions":{}}

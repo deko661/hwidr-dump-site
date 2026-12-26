@@ -1,0 +1,1 @@
+{"name":"EVerseURIInstallState","values":{"Installed":"0","NeedsUpdate":"1","Count":"2","INVALID":"3","ScrubbingReplay":"4"},"content":"// Enum /Script/FortniteGame.EVerseURIInstallState\nenum class EVerseURIInstallState : uint8_t\n{\n\tInstalled = 0,\n\tNeedsUpdate = 1,\n\tCount = 2,\n\tINVALID = 3,\n\tScrubbingReplay = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FGameplayProviderNumerical_QuerySelection","parent":"FGameplayProviderNumerical","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SelectionQuery":{"type":"struct FInstancedStruct","offset":"0x8"},"SuccessValue":{"type":"struct FInstancedStruct","offset":"0x18"},"FailureValue":{"type":"struct FInstancedStruct","offset":"0x28"}},"functions":{}}

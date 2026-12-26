@@ -1,0 +1,1 @@
+{"name":"ULiveLinkCurveRemapSettings","parent":"ULiveLinkSourceSettings","size":"0xc8","members":{"pad_b4":{"type":"uint8_t","offset":"0xb4"},"CurveConversionSettings":{"type":"struct FLiveLinkCurveConversionSettings","offset":"0xb8"}},"functions":{}}

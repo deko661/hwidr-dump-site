@@ -1,0 +1,1 @@
+{"name":"PilgrimEvent_PlayerState_DifficultyChanged","parent":"","size":"0x10","members":{"PlayerState":{"type":"class APlayerState*","offset":"0x0"},"NewSongDifficulty":{"type":"enum class EPilgrimSongDifficulty","offset":"0x8"},"PrevSongDifficulty":{"type":"enum class EPilgrimSongDifficulty","offset":"0x9"},"pad_a":{"type":"uint8_t","offset":"0xa"}},"functions":{}}

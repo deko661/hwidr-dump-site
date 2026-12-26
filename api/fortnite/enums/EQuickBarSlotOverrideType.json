@@ -1,0 +1,1 @@
+{"name":"EQuickBarSlotOverrideType","values":{"FullOverride":"0","CopyFromAnotherDefaultSlot":"1","EQuickBarSlotOverrideType_MAX":"2","Nothing":"4"},"content":"// Enum /Script/FortniteGame.EQuickBarSlotOverrideType\nenum class EQuickBarSlotOverrideType : uint8_t\n{\n\tFullOverride = 0,\n\tCopyFromAnotherDefaultSlot = 1,\n\tEQuickBarSlotOverrideType_MAX = 2,\n\tNothing = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ENiagaraEditorPreviewActorRotationMode","values":{"None":"0","Blueprint":"1","Dynamic":"2","Programmable":"3"},"content":"// Enum /Script/Niagara.ENiagaraEditorPreviewActorRotationMode\nenum class ENiagaraEditorPreviewActorRotationMode : uint8_t\n{\n\tNone = 0,\n\tBlueprint = 1,\n\tDynamic = 2,\n\tProgrammable = 3,\n};"}

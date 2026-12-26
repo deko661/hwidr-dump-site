@@ -1,0 +1,1 @@
+{"name":"EMediaWebcamCaptureDeviceFilter","values":{"None":"0","Front":"1","Unknown":"2","MTORI_Original":"8","MTORI_CW180":"9"},"content":"// Enum /Script/MediaAssets.EMediaWebcamCaptureDeviceFilter\nenum class EMediaWebcamCaptureDeviceFilter : uint8_t\n{\n\tNone = 0,\n\tFront = 1,\n\tUnknown = 2,\n\tMTORI_Original = 8,\n\tMTORI_CW180 = 9,\n};"}

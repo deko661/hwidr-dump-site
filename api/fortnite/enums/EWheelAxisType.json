@@ -1,0 +1,1 @@
+{"name":"EWheelAxisType","values":{"X":"0","EWheelAxisType_MAX":"1","LinearFunction":"2"},"content":"// Enum /Script/ChaosModularVehicleEngine.EWheelAxisType\nenum class EWheelAxisType : uint8_t\n{\n\tX = 0,\n\tEWheelAxisType_MAX = 1,\n\tLinearFunction = 2,\n};"}

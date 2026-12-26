@@ -1,0 +1,1 @@
+{"name":"FTesterKeepAliveMessage","parent":"FTesterBaseMessage","size":"0x30","members":{"KeepAliveNumber":{"type":"uint64_t","offset":"0x20"},"bReliablySent":{"type":"bool","offset":"0x28"},"State":{"type":"enum class EMessageBusTesterState","offset":"0x29"},"pad_2a":{"type":"uint8_t","offset":"0x2a"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortCheatManager_Vehicles","parent":"UChildCheatManager","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"AllVehiclesToRandomlySpawn":{"type":"struct TArray<class FString>","offset":"0x28"},"RemainingVehiclesToRandomlySpawn":{"type":"struct TArray<class FString>","offset":"0x38"}},"functions":{}}

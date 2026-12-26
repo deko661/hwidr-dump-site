@@ -1,0 +1,1 @@
+{"name":"ECustomControlsLockOnMode","values":{"Never":"0","Shooting":"1","ShootingOrAiming":"2","None":"4","Windup":"5"},"content":"// Enum /Script/CustomControlsRuntime.ECustomControlsLockOnMode\nenum class ECustomControlsLockOnMode : uint8_t\n{\n\tNever = 0,\n\tShooting = 1,\n\tShootingOrAiming = 2,\n\tNone = 4,\n\tWindup = 5,\n};"}

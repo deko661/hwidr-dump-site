@@ -1,0 +1,1 @@
+{"name":"FortVerseSubChannel","parent":"","size":"0x60","members":{"Info":{"type":"struct FFortVerseSubChannelInfo","offset":"0x0"},"Members":{"type":"struct TArray<struct FFortVerseSubChannelMember>","offset":"0x50"}},"functions":{}}

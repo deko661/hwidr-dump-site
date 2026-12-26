@@ -1,0 +1,1 @@
+{"name":"MoverOnImpactParams","parent":"","size":"0x118","members":{"MovementModeName":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"HitResult":{"type":"struct FHitResult","offset":"0x8"},"AttemptedMoveDelta":{"type":"struct FVector","offset":"0x100"}},"functions":{}}

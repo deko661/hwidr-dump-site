@@ -1,0 +1,1 @@
+{"name":"SubscriptionModalInfo","parent":"","size":"0x38","members":{"ModalId":{"type":"class FString","offset":"0x0"},"PlatformId":{"type":"enum class EAppStore","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"},"Entries":{"type":"struct TArray<class FText>","offset":"0x18"},"QRCodeImage":{"type":"class FString","offset":"0x28"}},"functions":{}}

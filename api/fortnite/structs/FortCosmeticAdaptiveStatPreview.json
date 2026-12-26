@@ -1,0 +1,1 @@
+{"name":"FortCosmeticAdaptiveStatPreview","parent":"","size":"0x20","members":{"UnlockCondition":{"type":"class FText","offset":"0x0"},"StatValues":{"type":"struct TArray<struct FFortCosmeticAdaptiveStatPair>","offset":"0x10"}},"functions":{}}

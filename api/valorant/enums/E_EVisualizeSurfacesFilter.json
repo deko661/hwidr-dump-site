@@ -1,0 +1,1 @@
+{"name":"E_EVisualizeSurfacesFilter","values":{"Weapon":"0","Player":"1","EVisualizeSurfacesFilter_MAX":"2"},"content":"// Object index 18347\n    enum class E_EVisualizeSurfacesFilter : std::uint8_t\n    {\n        Weapon = 0,\n        Player = 1,\n        EVisualizeSurfacesFilter_MAX = 2,\n    };"}

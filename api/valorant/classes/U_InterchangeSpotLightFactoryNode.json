@@ -1,0 +1,1 @@
+{"name":"U_InterchangeSpotLightFactoryNode","parent":"","size":"0x228","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetCustomInnerConeAngle":{"offset":"","flags":""},"GetCustomOuterConeAngle":{"offset":"","flags":""},"SetCustomInnerConeAngle":{"offset":"","flags":""},"SetCustomOuterConeAngle":{"offset":"","flags":""}}}

@@ -1,0 +1,1 @@
+{"name":"E_EInfluenceSourceTag","values":{"TestTagA":"0","Count":"1","EInfluenceSourceTag_MAX":"2"},"content":"// Object index 14698\n    enum class E_EInfluenceSourceTag : std::uint8_t\n    {\n        TestTagA = 0,\n        Count = 1,\n        EInfluenceSourceTag_MAX = 2,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"EMegaStormState","values":{"GatheringActorList":"0","EMegaStormState_MAX":"1","ToyOwner":"2"},"content":"// Enum /Script/FortniteGame.EMegaStormState\nenum class EMegaStormState : uint8_t\n{\n\tGatheringActorList = 0,\n\tEMegaStormState_MAX = 1,\n\tToyOwner = 2,\n};"}

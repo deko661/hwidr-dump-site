@@ -1,0 +1,1 @@
+{"name":"UAthenaWinConditionMsgBase","parent":"UFortHUDElementWidget","size":"0x448","members":{"pad_370":{"type":"uint8_t","offset":"0x370"},"PrioritizedWidgetData":{"type":"struct FFortPrioritizedWidgetData","offset":"0x440"},"pad_442":{"type":"uint8_t","offset":"0x442"}},"functions":{}}

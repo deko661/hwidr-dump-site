@@ -1,0 +1,1 @@
+{"name":"LACombatObservationOptions","parent":"","size":"0xa8","members":{"Self":{"type":"struct FLACombatSelfObservationOptions","offset":"0x0"},"Weapon":{"type":"struct FLACombatWeaponObservationOptions","offset":"0x78"},"pad_7d":{"type":"uint8_t","offset":"0x7d"},"Target":{"type":"struct FLACombatTargetObservationOptions","offset":"0x80"}},"functions":{}}

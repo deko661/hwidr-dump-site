@@ -1,0 +1,1 @@
+{"name":"PulseBar","parent":"","size":"0x10","members":{"StartTick":{"type":"int32_t","offset":"0x0"},"LengthTicks":{"type":"int32_t","offset":"0x4"},"FirstIncludedBeatIndex":{"type":"int32_t","offset":"0x8"},"LastIncludedBeatIndex":{"type":"int32_t","offset":"0xc"}},"functions":{}}

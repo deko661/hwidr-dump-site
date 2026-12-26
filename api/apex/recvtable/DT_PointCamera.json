@@ -1,0 +1,1 @@
+{"name":"DT_PointCamera","fields":[{"name":"DT_PointCamera","offset":"0x0"},{"name":"m_FOV","offset":"0x9a0"},{"name":"m_bActive","offset":"0x9e1"},{"name":"m_bFogEnable","offset":"0x9e0"}]}

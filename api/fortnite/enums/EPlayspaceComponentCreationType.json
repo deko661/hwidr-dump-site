@@ -1,0 +1,1 @@
+{"name":"EPlayspaceComponentCreationType","values":{"Root":"0","ByTags":"1","Initialized":"2","Resolved":"3"},"content":"// Enum /Script/PlayspaceSystem.EPlayspaceComponentCreationType\nenum class EPlayspaceComponentCreationType : uint8_t\n{\n\tRoot = 0,\n\tByTags = 1,\n\tInitialized = 2,\n\tResolved = 3,\n};"}

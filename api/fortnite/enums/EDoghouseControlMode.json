@@ -1,0 +1,1 @@
+{"name":"EDoghouseControlMode","values":{"GroundControls":"0","MaxCount":"1","InProgress":"2","EDownloadRequestStatus_MAX":"3"},"content":"// Enum /Script/FortniteGame.EDoghouseControlMode\nenum class EDoghouseControlMode : uint8_t\n{\n\tGroundControls = 0,\n\tMaxCount = 1,\n\tInProgress = 2,\n\tEDownloadRequestStatus_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UFortContextualTutorialDefinition_EquipWeapon","parent":"UFortContextualTutorialDefinition","size":"0xf8","members":{"WeaponItemTag":{"type":"struct FGameplayTag","offset":"0xf0"},"pad_f4":{"type":"uint8_t","offset":"0xf4"}},"functions":{}}

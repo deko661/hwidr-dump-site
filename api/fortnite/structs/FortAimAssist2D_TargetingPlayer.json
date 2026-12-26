@@ -1,0 +1,1 @@
+{"name":"FortAimAssist2D_TargetingPlayer","parent":"","size":"0x30","members":{"TargetCache0":{"type":"struct TArray<struct FFortAimAssist2D_VisibilityTarget>","offset":"0x0"},"TargetCache1":{"type":"struct TArray<struct FFortAimAssist2D_VisibilityTarget>","offset":"0x10"},"pad_20":{"type":"uint8_t","offset":"0x20"}},"functions":{}}

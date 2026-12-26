@@ -1,0 +1,1 @@
+{"name":"E_EVectorCurveChannel","values":{"X":"0","Y":"1","Z":"2","Invalid":"3","EVectorCurveChannel_MAX":"4"},"content":"// Object index 11237\n    enum class E_EVectorCurveChannel : std::uint8_t\n    {\n        X = 0,\n        Y = 1,\n        Z = 2,\n        Invalid = 3,\n        EVectorCurveChannel_MAX = 4,\n    };"}

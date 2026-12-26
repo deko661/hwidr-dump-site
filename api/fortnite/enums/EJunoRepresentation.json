@@ -1,0 +1,1 @@
+{"name":"EJunoRepresentation","values":{"None":"0","Instance":"1","Success":"2","InvalidPath":"3"},"content":"// Enum /Script/JunoProceduralWorld.EJunoRepresentation\nenum class EJunoRepresentation : uint8_t\n{\n\tNone = 0,\n\tInstance = 1,\n\tSuccess = 2,\n\tInvalidPath = 3,\n};"}

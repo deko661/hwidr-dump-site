@@ -1,0 +1,1 @@
+{"name":"EJunoMagnitudeRoundingBehavior","values":{"RoundToFloat":"0","RoundToInt":"1","EJunoMagnitudeRoundingBehavior_MAX":"2","NoRotation":"4"},"content":"// Enum /Script/JunoGameNative.EJunoMagnitudeRoundingBehavior\nenum class EJunoMagnitudeRoundingBehavior : uint8_t\n{\n\tRoundToFloat = 0,\n\tRoundToInt = 1,\n\tEJunoMagnitudeRoundingBehavior_MAX = 2,\n\tNoRotation = 4,\n};"}

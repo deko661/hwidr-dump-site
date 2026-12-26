@@ -1,0 +1,1 @@
+{"name":"EMusicClockState","values":{"Stopped":"0","Running":"1","Private":"2","Default":"3"},"content":"// Enum /Script/HarmonixMetasound.EMusicClockState\nenum class EMusicClockState : uint8_t\n{\n\tStopped = 0,\n\tRunning = 1,\n\tPrivate = 2,\n\tDefault = 3,\n};"}

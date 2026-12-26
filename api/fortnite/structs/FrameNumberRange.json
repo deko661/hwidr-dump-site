@@ -1,0 +1,1 @@
+{"name":"FrameNumberRange","parent":"","size":"0x10","members":{"LowerBound":{"type":"struct FFrameNumberRangeBound","offset":"0x0"},"UpperBound":{"type":"struct FFrameNumberRangeBound","offset":"0x8"}},"functions":{}}

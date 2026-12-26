@@ -1,0 +1,1 @@
+{"name":"UFortMenuFlowStep_TryShowMobileDefaultSettingsChangeModal","parent":"UFortMenuFlowStep_StartupWidget","size":"0x50","members":{"MobileDefaultSettingsChangedClass":{"type":"class UCommonActivatableWidget*","offset":"0x48"}},"functions":{}}

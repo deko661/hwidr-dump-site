@@ -1,0 +1,1 @@
+{"name":"AMonologueContextVolume","parent":"AVolume","size":"0x2c0","members":{"Contexts":{"type":"struct TArray<struct FMonologueContext>","offset":"0x2b0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UAthenaRebootChipDirective","parent":"UFortHUDElementWidget","size":"0x390","members":{"PlayerVM":{"type":"class UAthenaPlayerViewModel*","offset":"0x370"},"RebootableAllies":{"type":"struct TArray<class AFortPlayerStateAthena*>","offset":"0x378"},"pad_388":{"type":"uint8_t","offset":"0x388"}},"functions":{}}

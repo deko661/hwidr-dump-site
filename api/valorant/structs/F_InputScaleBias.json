@@ -1,0 +1,1 @@
+{"name":"F_InputScaleBias","parent":"","size":"0x8","members":{"Scale":{"type":"float","offset":"0x0"},"Bias":{"type":"float","offset":"0x4"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EChallengeBundleTokenRemovalBehavior","values":{"Default":"0","OnBundleRemoved":"1","Dirty":"2","EChangeInStructDetected_MAX":"3"},"content":"// Enum /Script/FortniteGame.EChallengeBundleTokenRemovalBehavior\nenum class EChallengeBundleTokenRemovalBehavior : uint8_t\n{\n\tDefault = 0,\n\tOnBundleRemoved = 1,\n\tDirty = 2,\n\tEChangeInStructDetected_MAX = 3,\n};"}

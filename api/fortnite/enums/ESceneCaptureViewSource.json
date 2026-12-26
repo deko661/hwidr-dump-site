@@ -1,0 +1,1 @@
+{"name":"ESceneCaptureViewSource","values":{"PlayerCamera":"0","EditorViewport":"1","Refresh":"2","EJamTouchAction_MAX":"3"},"content":"// Enum /Script/SceneCaptureToolset.ESceneCaptureViewSource\nenum class ESceneCaptureViewSource : uint8_t\n{\n\tPlayerCamera = 0,\n\tEditorViewport = 1,\n\tRefresh = 2,\n\tEJamTouchAction_MAX = 3,\n};"}

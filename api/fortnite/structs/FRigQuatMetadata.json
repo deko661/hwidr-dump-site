@@ -1,0 +1,1 @@
+{"name":"FRigQuatMetadata","parent":"FRigBaseMetadata","size":"0x40","members":{"pad_d":{"type":"uint8_t","offset":"0xd"},"Value":{"type":"struct FQuat","offset":"0x20"}},"functions":{}}

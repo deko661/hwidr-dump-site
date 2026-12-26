@@ -1,0 +1,1 @@
+{"name":"E_EBrushType","values":{"Brush_Default":"0","Brush_Add":"1","Brush_Subtract":"2","Brush_MAX":"3"},"content":"// Object index 10934\n    enum class E_EBrushType : std::uint8_t\n    {\n        Brush_Default = 0,\n        Brush_Add = 1,\n        Brush_Subtract = 2,\n        Brush_MAX = 3,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"UParticleModuleLocationPrimitiveSphere","parent":"UParticleModuleLocationPrimitiveBase","size":"0xf8","members":{"StartRadius":{"type":"struct FRawDistributionFloat","offset":"0xc8"}},"functions":{}}

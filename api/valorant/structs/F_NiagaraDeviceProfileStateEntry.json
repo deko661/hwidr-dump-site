@@ -1,0 +1,1 @@
+{"name":"F_NiagaraDeviceProfileStateEntry","parent":"","size":"0x14","members":{"ProfileName":{"type":"FName","offset":"0x0"},"QualityLevelMask":{"type":"std::uint32_t","offset":"0xC"},"SetQualityLevelMask":{"type":"std::uint32_t","offset":"0x10"}},"functions":{}}

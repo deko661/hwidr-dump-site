@@ -1,0 +1,1 @@
+{"name":"ELegendPosition","values":{"Outside":"0","ELegendPosition_MAX":"1","QuatInterp":"2"},"content":"// Enum /Script/Engine.ELegendPosition\nenum class ELegendPosition : uint8_t\n{\n\tOutside = 0,\n\tELegendPosition_MAX = 1,\n\tQuatInterp = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EAvailableSquadSlotsListEntryState","values":{"Detailed":"0","EAvailableSquadSlotsListEntryState_MAX":"1","UnpurchasedBP":"2"},"content":"// Enum /Script/FortniteUI.EAvailableSquadSlotsListEntryState\nenum class EAvailableSquadSlotsListEntryState : uint8_t\n{\n\tDetailed = 0,\n\tEAvailableSquadSlotsListEntryState_MAX = 1,\n\tUnpurchasedBP = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UFrameBasedMusicMap","parent":"UObject","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TempoMap":{"type":"struct TArray<struct FFrameBasedTempoPoint>","offset":"0x28"},"BarMap":{"type":"struct TArray<struct FFrameBasedTimeSignaturePoint>","offset":"0x38"},"FrameResolution":{"type":"struct FFrameRate","offset":"0x48"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UBuildingEditModeSupport_Roof","parent":"UBuildingEditModeSupport_BinaryToggle","size":"0x2f8","members":{"pad_2c4":{"type":"uint8_t","offset":"0x2c4"},"TileInterpData":{"type":"struct TArray<struct FTileCompInterpData>","offset":"0x2c8"},"pad_2d8":{"type":"uint8_t","offset":"0x2d8"}},"functions":{}}

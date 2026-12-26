@@ -1,0 +1,1 @@
+{"name":"FFortEventReaction_SetVisibility","parent":"FEventReaction_WithTargetQuery","size":"0x58","members":{"VisibilityDesired":{"type":"enum class ESideEffect_NewTargetVisibility","offset":"0x50"},"pad_51":{"type":"uint8_t","offset":"0x51"}},"functions":{}}

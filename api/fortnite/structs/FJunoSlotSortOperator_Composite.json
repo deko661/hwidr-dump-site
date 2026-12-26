@@ -1,0 +1,1 @@
+{"name":"FJunoSlotSortOperator_Composite","parent":"FJunoSlotSortOperator","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"WeightedOperators":{"type":"struct TArray<struct FJunoWeightedSlotSortOperator>","offset":"0x8"}},"functions":{}}

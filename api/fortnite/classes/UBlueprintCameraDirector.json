@@ -1,0 +1,1 @@
+{"name":"UBlueprintCameraDirector","parent":"UCameraDirector","size":"0x50","members":{"CameraDirectorEvaluatorClass":{"type":"class UBlueprintCameraDirectorEvaluator*","offset":"0x48"}},"functions":{}}

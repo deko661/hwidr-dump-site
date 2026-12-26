@@ -1,0 +1,1 @@
+{"name":"UDelMarDeathRacerState_ActiveRace","parent":"UDelMarRacerState_WithSpectatorTransitionBase","size":"0x40","members":{"pad_2c":{"type":"uint8_t","offset":"0x2c"},"DeathRaceManager":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x30"},"bFinishedRound":{"type":"bool","offset":"0x38"},"pad_39":{"type":"uint8_t","offset":"0x39"}},"functions":{}}

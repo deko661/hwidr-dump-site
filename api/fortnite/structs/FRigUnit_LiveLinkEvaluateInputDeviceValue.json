@@ -1,0 +1,1 @@
+{"name":"FRigUnit_LiveLinkEvaluateInputDeviceValue","parent":"FRigUnit","size":"0xf0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SubjectName":{"type":"struct FName","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"},"InputDeviceData":{"type":"struct FLiveLinkGamepadInputDeviceFrameData","offset":"0x10"}},"functions":{}}

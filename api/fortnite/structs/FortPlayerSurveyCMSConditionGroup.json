@@ -1,0 +1,1 @@
+{"name":"FortPlayerSurveyCMSConditionGroup","parent":"","size":"0x20","members":{"ConditionGroupID":{"type":"class FString","offset":"0x0"},"Conditions":{"type":"struct TArray<struct FFortPlayerSurveyCMSCondition>","offset":"0x10"}},"functions":{}}

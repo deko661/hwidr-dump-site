@@ -1,0 +1,1 @@
+{"name":"EFirstPersonState","values":{"Disabled":"0","EFirstPersonState_MAX":"1","Linear":"2"},"content":"// Enum /Script/FortniteGame.EFirstPersonState\nenum class EFirstPersonState : uint8_t\n{\n\tDisabled = 0,\n\tEFirstPersonState_MAX = 1,\n\tLinear = 2,\n};"}

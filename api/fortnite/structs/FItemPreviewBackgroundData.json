@@ -1,0 +1,1 @@
+{"name":"FItemPreviewBackgroundData","parent":"FItemPreviewRigData","size":"0xd0","members":{"Rig":{"type":"uint8_t","offset":"0x80"},"BackgroundDirector":{"type":"uint8_t","offset":"0xa0"},"bHidePreviewActorMeshes":{"type":"bool","offset":"0xc0"},"bHideParentHierarchyMeshes":{"type":"bool","offset":"0xc1"},"pad_c2":{"type":"uint8_t","offset":"0xc2"}},"functions":{}}

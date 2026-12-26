@@ -1,0 +1,1 @@
+{"name":"F_RCActorsChangedData","parent":"","size":"0x30","members":{"AddedActors":{"type":"TArray<void>","offset":"0x0"},"RenamedActors":{"type":"TArray<void>","offset":"0x10"},"DeletedActors":{"type":"TArray<void>","offset":"0x20"}},"functions":{}}

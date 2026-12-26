@@ -1,0 +1,1 @@
+{"name":"EFOVScalingType","values":{"Standard":"0","EFOVScalingType_MAX":"1","TakeHighestAbsoluteValue":"2"},"content":"// Enum /Script/EnhancedInput.EFOVScalingType\nenum class EFOVScalingType : uint8_t\n{\n\tStandard = 0,\n\tEFOVScalingType_MAX = 1,\n\tTakeHighestAbsoluteValue = 2,\n};"}

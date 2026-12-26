@@ -1,0 +1,1 @@
+{"name":"UProceduralTorusToolProperties","parent":"UProceduralShapeToolProperties","size":"0x88","members":{"pad_73":{"type":"uint8_t","offset":"0x73"},"MajorRadius":{"type":"float","offset":"0x78"},"MinorRadius":{"type":"float","offset":"0x7c"},"MajorSlices":{"type":"int32_t","offset":"0x80"},"MinorSlices":{"type":"int32_t","offset":"0x84"}},"functions":{}}

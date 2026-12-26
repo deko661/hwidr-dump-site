@@ -1,0 +1,1 @@
+{"name":"UFortGameFeatureAction_InjectAIEvaluators","parent":"UGameFeatureAction","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"AIEvaluatorList":{"type":"struct TArray<struct FGameFeatureFortAIEvaluatorEntry>","offset":"0x28"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UNiagaraDataInterfaceArrayMatrix","parent":"UNiagaraDataInterfaceArray","size":"0x60","members":{"InternalMatrixData":{"type":"struct TArray<struct FMatrix44f>","offset":"0x50"}},"functions":{}}

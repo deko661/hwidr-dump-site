@@ -1,0 +1,1 @@
+{"name":"UFortPlayerControllerComponent_Xp","parent":"UFortControllerComponent","size":"0x150","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"BoosterCalculator":{"type":"struct FXpBoosterCalculator","offset":"0xe0"},"pad_140":{"type":"uint8_t","offset":"0x140"}},"functions":{}}

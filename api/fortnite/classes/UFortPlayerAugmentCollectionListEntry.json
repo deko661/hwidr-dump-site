@@ -1,0 +1,1 @@
+{"name":"UFortPlayerAugmentCollectionListEntry","parent":"UAthenaCollectionListEntry","size":"0x16f0","members":{"pad_1658":{"type":"uint8_t","offset":"0x1658"},"Image_Background":{"type":"class UImage*","offset":"0x16e0"},"ParamName_ItemIcon":{"type":"struct FName","offset":"0x16e8"},"ParamName_IsDiscovered":{"type":"struct FName","offset":"0x16ec"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EJunoMissionUpdateState","values":{"Started":"0","EJunoMissionUpdateState_MAX":"1","Spring":"2"},"content":"// Enum /Script/JunoMissionBaseRuntime.EJunoMissionUpdateState\nenum class EJunoMissionUpdateState : uint8_t\n{\n\tStarted = 0,\n\tEJunoMissionUpdateState_MAX = 1,\n\tSpring = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"PCGWeightedByCategoryStructEntryList","parent":"","size":"0x28","members":{"CategoryEntry":{"type":"class FString","offset":"0x0"},"IsDefault":{"type":"bool","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"},"WeightedMeshEntries":{"type":"struct TArray<struct FPCGMeshSelectorWeightedStructEntry>","offset":"0x18"}},"functions":{}}

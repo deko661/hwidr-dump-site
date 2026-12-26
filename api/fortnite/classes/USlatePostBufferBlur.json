@@ -1,0 +1,1 @@
+{"name":"USlatePostBufferBlur","parent":"USlatePostBufferProcessor","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"GaussianBlurStrength":{"type":"float","offset":"0x38"},"pad_3c":{"type":"uint8_t","offset":"0x3c"}},"functions":{}}

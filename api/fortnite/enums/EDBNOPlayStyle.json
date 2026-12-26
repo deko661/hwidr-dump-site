@@ -1,0 +1,1 @@
+{"name":"EDBNOPlayStyle","values":{"Thirsty":"0","Passive":"1","DefaultButPassiveOnPlayers":"2"},"content":"// Enum /Script/FortniteAI.EDBNOPlayStyle\nenum class EDBNOPlayStyle : uint8_t\n{\n\tThirsty = 0,\n\tPassive = 1,\n\tDefaultButPassiveOnPlayers = 2,\n};"}

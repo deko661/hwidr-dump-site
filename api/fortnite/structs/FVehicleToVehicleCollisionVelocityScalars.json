@@ -1,0 +1,1 @@
+{"name":"FVehicleToVehicleCollisionVelocityScalars","parent":"FVehicleToVehicleCollisionData","size":"0x30","members":{"LinearVelocityScalar":{"type":"struct FVector","offset":"0x0"},"AngularVelocityScalar":{"type":"struct FVector","offset":"0x18"}},"functions":{}}

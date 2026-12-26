@@ -1,0 +1,1 @@
+{"name":"EFortDelMarTimerDirection","values":{"CountUp":"0","EFortDelMarTimerDirection_MAX":"1","FullMesh":"2"},"content":"// Enum /Script/FortDelMarCore.EFortDelMarTimerDirection\nenum class EFortDelMarTimerDirection : uint8_t\n{\n\tCountUp = 0,\n\tEFortDelMarTimerDirection_MAX = 1,\n\tFullMesh = 2,\n};"}

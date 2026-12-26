@@ -1,0 +1,1 @@
+{"name":"UGeometryCacheTrackStreamable","parent":"UGeometryCacheTrack","size":"0xd0","members":{"pad_2c":{"type":"uint8_t","offset":"0x2c"},"Codec":{"type":"class UGeometryCacheCodecBase*","offset":"0x58"},"pad_60":{"type":"uint8_t","offset":"0x60"},"StartSampleTime":{"type":"float","offset":"0xc0"},"pad_c4":{"type":"uint8_t","offset":"0xc4"}},"functions":{}}

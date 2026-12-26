@@ -1,0 +1,1 @@
+{"name":"ECustomizableWidgetCategory","values":{"Button":"0","Count":"1","AddedByDefault":"2","Required":"3"},"content":"// Enum /Script/CustomizableUIRuntime.ECustomizableWidgetCategory\nenum class ECustomizableWidgetCategory : uint8_t\n{\n\tButton = 0,\n\tCount = 1,\n\tAddedByDefault = 2,\n\tRequired = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"AthenaCollectionScreenContainerTabInfo","parent":"","size":"0x70","members":{"TabTitle":{"type":"class FText","offset":"0x0"},"TabIcon":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x10"},"TabClass":{"type":"uint8_t","offset":"0x30"},"TabCategoryTags":{"type":"struct FGameplayTagContainer","offset":"0x50"}},"functions":{}}

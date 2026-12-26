@@ -1,0 +1,1 @@
+{"name":"UBrickSailConsumableWeaponAnimInstance","parent":"UFortWeaponAnimInstance","size":"0x3a0","members":{"pad_388":{"type":"uint8_t","offset":"0x388"},"OffsetAlpha":{"type":"float","offset":"0x390"},"Y_Offset":{"type":"float","offset":"0x394"},"TailAlpha":{"type":"float","offset":"0x398"},"pad_39c":{"type":"uint8_t","offset":"0x39c"}},"functions":{}}

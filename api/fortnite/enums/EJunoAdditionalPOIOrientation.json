@@ -1,0 +1,1 @@
+{"name":"EJunoAdditionalPOIOrientation","values":{"Random":"0","Identity":"1","Deferred":"2","EJunoAdditionalPOIUGCTest_MAX":"3"},"content":"// Enum /Script/JunoProceduralWorld.EJunoAdditionalPOIOrientation\nenum class EJunoAdditionalPOIOrientation : uint8_t\n{\n\tRandom = 0,\n\tIdentity = 1,\n\tDeferred = 2,\n\tEJunoAdditionalPOIUGCTest_MAX = 3,\n};"}

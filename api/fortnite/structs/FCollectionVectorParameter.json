@@ -1,0 +1,1 @@
+{"name":"FCollectionVectorParameter","parent":"FCollectionParameterBase","size":"0x24","members":{"DefaultValue":{"type":"struct FLinearColor","offset":"0x14"}},"functions":{}}

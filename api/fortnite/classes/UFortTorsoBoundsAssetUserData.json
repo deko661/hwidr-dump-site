@@ -1,0 +1,1 @@
+{"name":"UFortTorsoBoundsAssetUserData","parent":"UAssetUserData","size":"0x68","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TorsoBounds":{"type":"struct FBox","offset":"0x28"},"SourceVertexCount":{"type":"int32_t","offset":"0x60"},"pad_64":{"type":"uint8_t","offset":"0x64"}},"functions":{}}

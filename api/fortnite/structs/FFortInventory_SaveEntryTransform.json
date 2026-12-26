@@ -1,0 +1,1 @@
+{"name":"FFortInventory_SaveEntryTransform","parent":"FFortInventory_SaveEntryAttributeBase","size":"0x40","members":{"pad_1":{"type":"uint8_t","offset":"0x1"},"LocationValue":{"type":"struct FVector","offset":"0x8"},"RotationValue":{"type":"struct FQuat","offset":"0x20"}},"functions":{}}

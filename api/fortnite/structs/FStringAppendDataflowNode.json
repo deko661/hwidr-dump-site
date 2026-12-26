@@ -1,0 +1,1 @@
+{"name":"FStringAppendDataflowNode","parent":"FDataflowNode","size":"0x118","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"String1":{"type":"class FString","offset":"0xe8"},"String2":{"type":"class FString","offset":"0xf8"},"String":{"type":"class FString","offset":"0x108"}},"functions":{}}

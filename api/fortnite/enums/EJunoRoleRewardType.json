@@ -1,0 +1,1 @@
+{"name":"EJunoRoleRewardType","values":{"Xp":"0","EJunoRoleRewardType_MAX":"1","Single":"2"},"content":"// Enum /Script/JunoPlayerRoles.EJunoRoleRewardType\nenum class EJunoRoleRewardType : uint8_t\n{\n\tXp = 0,\n\tEJunoRoleRewardType_MAX = 1,\n\tSingle = 2,\n};"}

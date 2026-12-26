@@ -1,0 +1,1 @@
+{"name":"ESideEffect_NewIconVisibility","values":{"MakeIconVisible":"0","ESideEffect_MAX":"1","MakeActorVisible":"2"},"content":"// Enum /Script/FortniteGame.ESideEffect_NewIconVisibility\nenum class ESideEffect_NewIconVisibility : uint8_t\n{\n\tMakeIconVisible = 0,\n\tESideEffect_MAX = 1,\n\tMakeActorVisible = 2,\n};"}

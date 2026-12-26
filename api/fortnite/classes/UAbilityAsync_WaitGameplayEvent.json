@@ -1,0 +1,1 @@
+{"name":"UAbilityAsync_WaitGameplayEvent","parent":"UAbilityAsync","size":"0x58","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"EventReceived":{"type":"struct FMulticastScriptDelegate","offset":"0x38"},"pad_48":{"type":"uint8_t","offset":"0x48"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FFortObjectiveFilter_AugmentSelected","parent":"FObjectiveFilter","size":"0xe8","members":{"Augment":{"type":"struct FObjectiveSubjectTags","offset":"0xa0"}},"functions":{}}

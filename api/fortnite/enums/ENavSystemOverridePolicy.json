@@ -1,0 +1,1 @@
+{"name":"ENavSystemOverridePolicy","values":{"Override":"0","Skip":"1","Recast":"2","UseStepHeightFromAgentMaxSlope":"3"},"content":"// Enum /Script/NavigationSystem.ENavSystemOverridePolicy\nenum class ENavSystemOverridePolicy : uint8_t\n{\n\tOverride = 0,\n\tSkip = 1,\n\tRecast = 2,\n\tUseStepHeightFromAgentMaxSlope = 3,\n};"}

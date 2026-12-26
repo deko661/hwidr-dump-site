@@ -1,0 +1,1 @@
+{"name":"ESqueegeeWidgetInjection","values":{"None":"0","RatingCard":"1","PinModalInfo":"2","ParentalControlsModal":"3","VideoBumper":"4"},"content":"// Enum /Script/FortniteUI.ESqueegeeWidgetInjection\nenum class ESqueegeeWidgetInjection : uint8_t\n{\n\tNone = 0,\n\tRatingCard = 1,\n\tPinModalInfo = 2,\n\tParentalControlsModal = 3,\n\tVideoBumper = 4,\n};"}

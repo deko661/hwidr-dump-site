@@ -1,0 +1,1 @@
+{"name":"ERemoteSessionConnectionChange","values":{"Connected":"0","ERemoteSessionConnectionChange_MAX":"1","QuestService":"2"},"content":"// Enum /Script/RemoteSession.ERemoteSessionConnectionChange\nenum class ERemoteSessionConnectionChange : uint8_t\n{\n\tConnected = 0,\n\tERemoteSessionConnectionChange_MAX = 1,\n\tQuestService = 2,\n};"}

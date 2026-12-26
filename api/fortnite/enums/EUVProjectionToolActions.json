@@ -1,0 +1,1 @@
+{"name":"EUVProjectionToolActions","values":{"NoAction":"0","AutoFitAlign":"1","EUVProjectionToolActions_MAX":"2","Default":"4"},"content":"// Enum /Script/MeshModelingTools.EUVProjectionToolActions\nenum class EUVProjectionToolActions : uint8_t\n{\n\tNoAction = 0,\n\tAutoFitAlign = 1,\n\tEUVProjectionToolActions_MAX = 2,\n\tDefault = 4,\n};"}

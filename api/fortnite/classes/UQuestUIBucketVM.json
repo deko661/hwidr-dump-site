@@ -1,0 +1,1 @@
+{"name":"UQuestUIBucketVM","parent":"UQuestUIBaseContentVM","size":"0xf0","members":{"pad_a9":{"type":"uint8_t","offset":"0xa9"},"DisplayName":{"type":"class FText","offset":"0xb0"},"Icon":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0xc0"},"OrderedContentVMs":{"type":"struct TArray<class UQuestUIBaseContentVM*>","offset":"0xe0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortCheckpointVisualState","values":{"Hidden":"0","Active":"1","Count":"2","SourceToClosestTarget":"4","AllWithinRadius":"5"},"content":"// Enum /Script/CheckpointFrameworkRuntime.EFortCheckpointVisualState\nenum class EFortCheckpointVisualState : uint8_t\n{\n\tHidden = 0,\n\tActive = 1,\n\tCount = 2,\n\tSourceToClosestTarget = 4,\n\tAllWithinRadius = 5,\n};"}

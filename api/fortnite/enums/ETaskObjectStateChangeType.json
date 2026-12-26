@@ -1,0 +1,1 @@
+{"name":"ETaskObjectStateChangeType","values":{"None":"0","EndState":"1","Evaluated":"2","ForcedFalse":"3"},"content":"// Enum /Script/FortniteGameFramework.ETaskObjectStateChangeType\nenum class ETaskObjectStateChangeType : uint8_t\n{\n\tNone = 0,\n\tEndState = 1,\n\tEvaluated = 2,\n\tForcedFalse = 3,\n};"}

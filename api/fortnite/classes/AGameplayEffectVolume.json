@@ -1,0 +1,1 @@
+{"name":"AGameplayEffectVolume","parent":"APhysicsVolume","size":"0x2e0","members":{"pad_2bd":{"type":"uint8_t","offset":"0x2bd"},"GameplayEffect":{"type":"class UGameplayEffect*","offset":"0x2c0"},"GameplayEffectLevel":{"type":"int32_t","offset":"0x2c8"},"pad_2cc":{"type":"uint8_t","offset":"0x2cc"}},"functions":{}}

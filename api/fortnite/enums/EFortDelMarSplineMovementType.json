@@ -1,0 +1,1 @@
+{"name":"EFortDelMarSplineMovementType","values":{"OneShot":"0","PingPong":"1","CountUp":"2","EFortDelMarTimerDirection_MAX":"3"},"content":"// Enum /Script/FortDelMarCore.EFortDelMarSplineMovementType\nenum class EFortDelMarSplineMovementType : uint8_t\n{\n\tOneShot = 0,\n\tPingPong = 1,\n\tCountUp = 2,\n\tEFortDelMarTimerDirection_MAX = 3,\n};"}

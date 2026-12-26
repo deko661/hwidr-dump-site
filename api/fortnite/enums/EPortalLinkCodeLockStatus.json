@@ -1,0 +1,1 @@
+{"name":"EPortalLinkCodeLockStatus","values":{"Unlocked_NotSet":"0","Locked":"1","Unset":"2","Enabled":"3"},"content":"// Enum /Script/FortniteGame.EPortalLinkCodeLockStatus\nenum class EPortalLinkCodeLockStatus : uint8_t\n{\n\tUnlocked_NotSet = 0,\n\tLocked = 1,\n\tUnset = 2,\n\tEnabled = 3,\n};"}

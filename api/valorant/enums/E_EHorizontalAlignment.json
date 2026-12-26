@@ -1,0 +1,1 @@
+{"name":"E_EHorizontalAlignment","values":{"HAlign_Fill":"0","HAlign_Left":"1","HAlign_Center":"2","HAlign_Right":"3","HAlign_MAX":"4"},"content":"// Object index 9336\n    enum class E_EHorizontalAlignment : std::uint8_t\n    {\n        HAlign_Fill = 0,\n        HAlign_Left = 1,\n        HAlign_Center = 2,\n        HAlign_Right = 3,\n        HAlign_MAX = 4,\n    };"}

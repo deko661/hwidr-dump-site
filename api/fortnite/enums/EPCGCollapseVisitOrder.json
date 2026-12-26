@@ -1,0 +1,1 @@
+{"name":"EPCGCollapseVisitOrder","values":{"Ordered":"0","MinAttribute":"1","EPCGCollapseVisitOrder_MAX":"2","Simple":"4"},"content":"// Enum /Script/PCG.EPCGCollapseVisitOrder\nenum class EPCGCollapseVisitOrder : uint8_t\n{\n\tOrdered = 0,\n\tMinAttribute = 1,\n\tEPCGCollapseVisitOrder_MAX = 2,\n\tSimple = 4,\n};"}

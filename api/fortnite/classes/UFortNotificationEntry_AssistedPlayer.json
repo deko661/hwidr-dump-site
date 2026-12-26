@@ -1,0 +1,1 @@
+{"name":"UFortNotificationEntry_AssistedPlayer","parent":"UFortNotificationEntry","size":"0x388","members":{"pad_368":{"type":"uint8_t","offset":"0x368"},"Text_Header":{"type":"class UCommonTextBlock*","offset":"0x378"},"Text_Description":{"type":"class UCommonTextBlock*","offset":"0x380"}},"functions":{}}

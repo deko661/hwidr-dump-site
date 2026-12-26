@@ -1,0 +1,1 @@
+{"name":"EJunoRecycleInputOverrideType","values":{"SpecificItem":"0","EJunoRecycleInputOverrideType_MAX":"1","Push":"2"},"content":"// Enum /Script/JunoRecycleStation.EJunoRecycleInputOverrideType\nenum class EJunoRecycleInputOverrideType : uint8_t\n{\n\tSpecificItem = 0,\n\tEJunoRecycleInputOverrideType_MAX = 1,\n\tPush = 2,\n};"}

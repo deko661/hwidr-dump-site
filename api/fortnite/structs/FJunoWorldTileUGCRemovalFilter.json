@@ -1,0 +1,1 @@
+{"name":"FJunoWorldTileUGCRemovalFilter","parent":"FTableRowBase","size":"0x20","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ActorClassesThatPreventRemoval":{"type":"struct TArray<class UObject*>","offset":"0x8"},"MinPrefabCountToPreventRemoval":{"type":"int32_t","offset":"0x18"},"MinBuildingTypeCountToPreventRemoval":{"type":"int32_t","offset":"0x1c"}},"functions":{}}

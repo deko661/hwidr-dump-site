@@ -1,0 +1,1 @@
+{"name":"UFortNPCTextDisplay","parent":"UUserWidget","size":"0x318","members":{"pad_2f0":{"type":"uint8_t","offset":"0x2f0"},"Text_Message":{"type":"class UCommonRichTextBlock*","offset":"0x308"},"LazyImage_NPCImage":{"type":"class UFortLazyImage*","offset":"0x310"}},"functions":{}}

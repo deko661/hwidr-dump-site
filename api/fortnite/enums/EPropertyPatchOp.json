@@ -1,0 +1,1 @@
+{"name":"EPropertyPatchOp","values":{"Set":"0","RemoveObject":"1","RemoveElement":"2"},"content":"// Enum /Script/PropertyHotfix.EPropertyPatchOp\nenum class EPropertyPatchOp : uint8_t\n{\n\tSet = 0,\n\tRemoveObject = 1,\n\tRemoveElement = 2,\n};"}

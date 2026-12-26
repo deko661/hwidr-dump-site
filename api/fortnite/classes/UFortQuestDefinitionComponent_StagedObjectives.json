@@ -1,0 +1,1 @@
+{"name":"UFortQuestDefinitionComponent_StagedObjectives","parent":"UFortQuestDefinitionComponent","size":"0x48","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"StageProgressionLimit":{"type":"uint32_t","offset":"0x44"},"bDisplayStageCompletionCount":{"type":"bool","offset":"0x40"}},"functions":{}}

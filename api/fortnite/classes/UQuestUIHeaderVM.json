@@ -1,0 +1,1 @@
+{"name":"UQuestUIHeaderVM","parent":"UQuestUIBaseContentVM","size":"0xf0","members":{"pad_a9":{"type":"uint8_t","offset":"0xa9"},"HeaderRuntimeProvider":{"type":"struct TScriptInterface<class UObject>","offset":"0xe0"}},"functions":{}}

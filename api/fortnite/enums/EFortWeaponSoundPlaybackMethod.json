@@ -1,0 +1,1 @@
+{"name":"EFortWeaponSoundPlaybackMethod","values":{"SpawnAttached":"0","EFortWeaponSoundPlaybackMethod_MAX":"1","None":"2"},"content":"// Enum /Script/FortRichWeaponSoundLibrary.EFortWeaponSoundPlaybackMethod\nenum class EFortWeaponSoundPlaybackMethod : uint8_t\n{\n\tSpawnAttached = 0,\n\tEFortWeaponSoundPlaybackMethod_MAX = 1,\n\tNone = 2,\n};"}

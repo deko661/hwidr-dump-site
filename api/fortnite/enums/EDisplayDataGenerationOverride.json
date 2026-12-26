@@ -1,0 +1,1 @@
+{"name":"EDisplayDataGenerationOverride","values":{"Unset":"0","Never":"1","Interpolated":"2","EDistanceScoreInterpolation_MAX":"3"},"content":"// Enum /Script/FortniteGame.EDisplayDataGenerationOverride\nenum class EDisplayDataGenerationOverride : uint8_t\n{\n\tUnset = 0,\n\tNever = 1,\n\tInterpolated = 2,\n\tEDistanceScoreInterpolation_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"JunoActorRecord","parent":"","size":"0x50","members":{"TemplateRecords":{"type":"struct TArray<struct FJunoActorTemplateRecord>","offset":"0x0"},"InstanceRecords":{"type":"struct TArray<struct FJunoActorInstanceRecord>","offset":"0x10"},"AnchorLocation":{"type":"struct FVector","offset":"0x20"},"AnchorRotation":{"type":"struct FRotator","offset":"0x38"}},"functions":{}}

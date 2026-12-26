@@ -1,0 +1,1 @@
+{"name":"EGameplayEffectPeriodInhibitionRemovedPolicy","values":{"NeverReset":"0","ExecuteAndResetPeriod":"1","Minimal":"2","Full":"3"},"content":"// Enum /Script/GameplayAbilities.EGameplayEffectPeriodInhibitionRemovedPolicy\nenum class EGameplayEffectPeriodInhibitionRemovedPolicy : uint8_t\n{\n\tNeverReset = 0,\n\tExecuteAndResetPeriod = 1,\n\tMinimal = 2,\n\tFull = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EnvDirection","parent":"","size":"0x20","members":{"LineFrom":{"type":"class UEnvQueryContext*","offset":"0x0"},"LineTo":{"type":"class UEnvQueryContext*","offset":"0x8"},"Rotation":{"type":"class UEnvQueryContext*","offset":"0x10"},"DirMode":{"type":"uint8_t","offset":"0x18"},"pad_19":{"type":"uint8_t","offset":"0x19"}},"functions":{}}

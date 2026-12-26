@@ -1,0 +1,1 @@
+{"name":"UFortVehicleInteractionOverrideComponent","parent":"UActorComponent","size":"0xc8","members":{"SecondContextOverrideWidget":{"type":"class UFortInteractContextInfoWidget*","offset":"0xb8"},"bContextOverrideWidgetApplied":{"type":"bool","offset":"0xc0"},"pad_c1":{"type":"uint8_t","offset":"0xc1"}},"functions":{}}

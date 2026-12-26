@@ -1,0 +1,1 @@
+{"name":"ESparksCameraShotSource","values":{"Dynamic":"0","Intermission":"1","ESparksCameraShotSource_MAX":"2","Success":"4"},"content":"// Enum /Script/SparksCameraDirectorRuntime.ESparksCameraShotSource\nenum class ESparksCameraShotSource : uint8_t\n{\n\tDynamic = 0,\n\tIntermission = 1,\n\tESparksCameraShotSource_MAX = 2,\n\tSuccess = 4,\n};"}

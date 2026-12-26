@@ -1,0 +1,1 @@
+{"name":"EJobProgressionFlowCheck","values":{"Ignore":"2","UsingOldFlowWithTaskSpamming":"1","EJobProgressionThresholdsCheck_MAX":"3"},"content":"// Enum /Script/SproutNativeRuntime.EJobProgressionFlowCheck\nenum class EJobProgressionFlowCheck : uint8_t\n{\n\tIgnore = 0,\n\tUsingOldFlowWithTaskSpamming = 1,\n\tIgnore = 2,\n\tEJobProgressionThresholdsCheck_MAX = 3,\n};"}

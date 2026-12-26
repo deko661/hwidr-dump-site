@@ -1,0 +1,1 @@
+{"name":"ComputeGraphDataInterfaceDesc","parent":"","size":"0x18","members":{"Name":{"type":"struct FName","offset":"0x0"},"BindingObjectName":{"type":"struct FName","offset":"0x4"},"Type":{"type":"class UObject*","offset":"0x8"},"Settings":{"type":"class UComputeDataInterface*","offset":"0x10"}},"functions":{}}

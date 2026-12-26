@@ -1,0 +1,1 @@
+{"name":"ESessionDataResaveBehavior","values":{"BlockOverwritingOnDuplicateGuid":"0","WarnOnDuplicateGuid":"1","Numeric":"2","ESetCVarType_MAX":"3"},"content":"// Enum /Script/FortniteGame.ESessionDataResaveBehavior\nenum class ESessionDataResaveBehavior : uint8_t\n{\n\tBlockOverwritingOnDuplicateGuid = 0,\n\tWarnOnDuplicateGuid = 1,\n\tNumeric = 2,\n\tESetCVarType_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EPilgrimGemActionResult","values":{"Hit":"0","Pass":"1","EPilgrimGemActionResult_MAX":"2","FeedbackSuccess":"4"},"content":"// Enum /Script/PilgrimCoreRuntime.EPilgrimGemActionResult\nenum class EPilgrimGemActionResult : uint8_t\n{\n\tHit = 0,\n\tPass = 1,\n\tEPilgrimGemActionResult_MAX = 2,\n\tFeedbackSuccess = 4,\n};"}

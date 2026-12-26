@@ -1,0 +1,1 @@
+{"name":"EFortCrouchActions","values":{"None":"2","Uncrouch":"1","CurrentSession":"3"},"content":"// Enum /Script/FortniteGame.EFortCrouchActions\nenum class EFortCrouchActions : uint8_t\n{\n\tNone = 0,\n\tUncrouch = 1,\n\tNone = 2,\n\tCurrentSession = 3,\n};"}

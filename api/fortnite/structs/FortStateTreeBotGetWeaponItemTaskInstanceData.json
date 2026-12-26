@@ -1,0 +1,1 @@
+{"name":"FortStateTreeBotGetWeaponItemTaskInstanceData","parent":"","size":"0x18","members":{"BotController":{"type":"class AFortAthenaAIBotController*","offset":"0x0"},"Weapon":{"type":"class AFortWeapon*","offset":"0x8"},"Item":{"type":"class UFortItem*","offset":"0x10"}},"functions":{}}

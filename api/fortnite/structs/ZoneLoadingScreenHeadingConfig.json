@@ -1,0 +1,1 @@
+{"name":"ZoneLoadingScreenHeadingConfig","parent":"","size":"0x28","members":{"HeadingImage":{"type":"class UTexture2D*","offset":"0x0"},"Heading":{"type":"class FText","offset":"0x8"},"HeadingDescription":{"type":"class FText","offset":"0x18"}},"functions":{}}

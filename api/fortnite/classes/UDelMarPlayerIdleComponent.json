@@ -1,0 +1,1 @@
+{"name":"UDelMarPlayerIdleComponent","parent":"UDelMarPlayerStateComponent","size":"0xe8","members":{"CachedRaceManager":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0xb8"},"CachedDelMarVehicle":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0xc0"},"pad_c8":{"type":"uint8_t","offset":"0xc8"}},"functions":{}}

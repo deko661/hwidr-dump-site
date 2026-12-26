@@ -1,0 +1,1 @@
+{"name":"FortCheckpointEffect","parent":"","size":"0x40","members":{"VFX":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"SFX":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x20"}},"functions":{}}

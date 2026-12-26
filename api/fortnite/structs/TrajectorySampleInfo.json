@@ -1,0 +1,1 @@
+{"name":"TrajectorySampleInfo","parent":"","size":"0xb0","members":{"Transform":{"type":"struct FTransform","offset":"0x0"},"LinearVelocity":{"type":"struct FVector","offset":"0x60"},"InstantaneousAcceleration":{"type":"struct FVector","offset":"0x78"},"AngularVelocity":{"type":"struct FRotator","offset":"0x90"},"SimTimeMs":{"type":"double","offset":"0xa8"}},"functions":{}}

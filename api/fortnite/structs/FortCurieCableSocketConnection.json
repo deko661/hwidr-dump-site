@@ -1,0 +1,1 @@
+{"name":"FortCurieCableSocketConnection","parent":"","size":"0x18","members":{"ConnectedActor":{"type":"class AActor*","offset":"0x0"},"ConnectedSocketIdentifier":{"type":"struct FFortCurieCableSocketIdentifier","offset":"0x8"},"ConnectedSocketComponent":{"type":"class UFortCurieCableSocketComponent*","offset":"0x10"}},"functions":{}}

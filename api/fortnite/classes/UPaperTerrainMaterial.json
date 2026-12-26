@@ -1,0 +1,1 @@
+{"name":"UPaperTerrainMaterial","parent":"UDataAsset","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Rules":{"type":"struct TArray<struct FPaperTerrainMaterialRule>","offset":"0x28"},"InteriorFill":{"type":"class UPaperSprite*","offset":"0x38"}},"functions":{}}

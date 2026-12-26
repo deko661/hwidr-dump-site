@@ -1,0 +1,1 @@
+{"name":"EFortAuroraOfferType","values":{"Consumable":"0","Bundle":"1","BlackToWhite":"2","EAudioColorGradient_MAX":"3"},"content":"// Enum /Script/AuroraFortniteUI.EFortAuroraOfferType\nenum class EFortAuroraOfferType : uint8_t\n{\n\tConsumable = 0,\n\tBundle = 1,\n\tBlackToWhite = 2,\n\tEAudioColorGradient_MAX = 3,\n};"}

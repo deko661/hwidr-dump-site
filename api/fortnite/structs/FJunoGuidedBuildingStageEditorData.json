@@ -1,0 +1,1 @@
+{"name":"FJunoGuidedBuildingStageEditorData","parent":"FJunoGuidedBuildingStageData","size":"0x80","members":{"StageTag":{"type":"struct FGameplayTag","offset":"0x58"},"pad_5c":{"type":"uint8_t","offset":"0x5c"},"ActorNames":{"type":"struct TArray<struct FName>","offset":"0x60"},"AutoCompleteActorNames":{"type":"struct TArray<struct FName>","offset":"0x70"}},"functions":{}}

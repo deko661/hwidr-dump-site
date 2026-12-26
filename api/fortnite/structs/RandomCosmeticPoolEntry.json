@@ -1,0 +1,1 @@
+{"name":"RandomCosmeticPoolEntry","parent":"","size":"0x18","members":{"CosmeticItemDefinitions":{"type":"struct TArray<class UAthenaCosmeticItemDefinition*>","offset":"0x0"},"CurrentSelectionIndex":{"type":"int32_t","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

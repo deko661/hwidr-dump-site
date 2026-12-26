@@ -1,0 +1,1 @@
+{"name":"EInterchangeSparseVolumeTextureFormat","values":{"Unorm8":"0","Float32":"1","Standard":"2","All":"3"},"content":"// Enum /Script/InterchangeCommon.EInterchangeSparseVolumeTextureFormat\nenum class EInterchangeSparseVolumeTextureFormat : uint8_t\n{\n\tUnorm8 = 0,\n\tFloat32 = 1,\n\tStandard = 2,\n\tAll = 3,\n};"}

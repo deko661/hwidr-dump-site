@@ -1,0 +1,1 @@
+{"name":"SparksYINPitchDetectorSettings","parent":"","size":"0x10","members":{"AnalysisHopSeconds":{"type":"float","offset":"0x0"},"MinimumFrequency":{"type":"float","offset":"0x4"},"MaximumFrequency":{"type":"float","offset":"0x8"},"Threshold":{"type":"float","offset":"0xc"}},"functions":{}}

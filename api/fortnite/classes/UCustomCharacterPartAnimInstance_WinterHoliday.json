@@ -1,0 +1,1 @@
+{"name":"UCustomCharacterPartAnimInstance_WinterHoliday","parent":"UCustomCharacterPartAnimInstance","size":"0x670","members":{"pad_658":{"type":"uint8_t","offset":"0x658"},"bIsCrouchingOrSprinting":{"type":"bool","offset":"0x660"},"bUsePonytailAdjustment":{"type":"bool","offset":"0x661"},"pad_662":{"type":"uint8_t","offset":"0x662"}},"functions":{}}

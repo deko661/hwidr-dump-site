@@ -1,0 +1,1 @@
+{"name":"FFortMovementMode_HurdleCreationData","parent":"FFortMovementMode_TraversalBaseCreationData","size":"0x140","members":{"pad_126":{"type":"uint8_t","offset":"0x126"},"Type":{"type":"enum class EHurdleType","offset":"0x130"},"pad_131":{"type":"uint8_t","offset":"0x131"}},"functions":{}}

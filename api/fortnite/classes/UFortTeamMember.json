@@ -1,0 +1,1 @@
+{"name":"UFortTeamMember","parent":"UObject","size":"0xb0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SocialUser":{"type":"class UFortSocialUser*","offset":"0x28"},"pad_30":{"type":"uint8_t","offset":"0x30"}},"functions":{}}

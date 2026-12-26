@@ -1,0 +1,1 @@
+{"name":"UBTTask_Wait","parent":"UBTTaskNode","size":"0xa0","members":{"pad_69":{"type":"uint8_t","offset":"0x69"},"WaitTime":{"type":"struct FValueOrBBKey_Float","offset":"0x70"},"RandomDeviation":{"type":"struct FValueOrBBKey_Float","offset":"0x88"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UGizmoElementCircle","parent":"UGizmoElementCircleBase","size":"0x310","members":{"bDrawMesh":{"type":"bool","offset":"0x300"},"bDrawLine":{"type":"bool","offset":"0x301"},"bHitMesh":{"type":"bool","offset":"0x302"},"bHitLine":{"type":"bool","offset":"0x303"},"pad_304":{"type":"uint8_t","offset":"0x304"}},"functions":{}}

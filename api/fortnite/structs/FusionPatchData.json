@@ -1,0 +1,1 @@
+{"name":"FusionPatchData","parent":"","size":"0x5b8","members":{"Keyzones":{"type":"struct TArray<struct FKeyzoneSettings>","offset":"0x0"},"Settings":{"type":"struct FFusionPatchSettings","offset":"0x10"},"Presets":{"type":"struct TArray<struct FFusionPatchSettings>","offset":"0x598"},"pad_5a8":{"type":"uint8_t","offset":"0x5a8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortHUDCarouselDotState","values":{"Normal":"0","Overflow":"1","All":"2","ERecipientFilterType_MAX":"3"},"content":"// Enum /Script/FortniteUI.EFortHUDCarouselDotState\nenum class EFortHUDCarouselDotState : uint8_t\n{\n\tNormal = 0,\n\tOverflow = 1,\n\tAll = 2,\n\tERecipientFilterType_MAX = 3,\n};"}

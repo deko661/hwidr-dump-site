@@ -1,0 +1,1 @@
+{"name":"UAthenaQuestMarkedActorIndicator","parent":"UAthenaMarkedActorIndicator","size":"0x6f0","members":{"Switcher_PinImages":{"type":"class UCommonVisibilitySwitcher*","offset":"0x6d8"},"Image_PinDefault":{"type":"class UImage*","offset":"0x6e0"},"LazyImage_PinCustom":{"type":"class UFortLazyImage*","offset":"0x6e8"}},"functions":{}}

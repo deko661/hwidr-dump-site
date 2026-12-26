@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionCurveAtlasRowParameter","parent":"UMaterialExpressionScalarParameter","size":"0x140","members":{"pad_103":{"type":"uint8_t","offset":"0x103"},"Curve":{"type":"class UCurveLinearColor*","offset":"0x108"},"Atlas":{"type":"class UCurveLinearColorAtlas*","offset":"0x110"},"InputTime":{"type":"struct FExpressionInput","offset":"0x118"}},"functions":{}}

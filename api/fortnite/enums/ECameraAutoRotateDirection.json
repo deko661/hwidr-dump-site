@@ -1,0 +1,1 @@
+{"name":"ECameraAutoRotateDirection","values":{"Facing":"0","MovementOrFacing":"1","ECameraAutoRotateDirection_MAX":"2","Clean":"4"},"content":"// Enum /Script/GameplayCameras.ECameraAutoRotateDirection\nenum class ECameraAutoRotateDirection : uint8_t\n{\n\tFacing = 0,\n\tMovementOrFacing = 1,\n\tECameraAutoRotateDirection_MAX = 2,\n\tClean = 4,\n};"}

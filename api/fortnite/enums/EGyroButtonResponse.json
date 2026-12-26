@@ -1,0 +1,1 @@
+{"name":"EGyroButtonResponse","values":{"NoChange":"0","Trackball":"1","Enable":"2"},"content":"// Enum /Script/FortniteGame.EGyroButtonResponse\nenum class EGyroButtonResponse : uint8_t\n{\n\tNoChange = 0,\n\tTrackball = 1,\n\tEnable = 2,\n};"}

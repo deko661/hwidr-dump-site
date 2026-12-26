@@ -1,0 +1,1 @@
+{"name":"StreamingChannelParamsArray","parent":"","size":"0x10","members":{"ChannelParams":{"type":"struct TArray<struct FStreamingChannelParams>","offset":"0x0"}},"functions":{}}

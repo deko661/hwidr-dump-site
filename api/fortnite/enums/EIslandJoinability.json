@@ -1,0 +1,1 @@
+{"name":"EIslandJoinability","values":{"CanNotBeJoinedOrWatched":"0","EditSession":"1","EIslandJoinability_MAX":"2","NoEvolutions":"4"},"content":"// Enum /Script/FortniteGame.EIslandJoinability\nenum class EIslandJoinability : uint8_t\n{\n\tCanNotBeJoinedOrWatched = 0,\n\tEditSession = 1,\n\tEIslandJoinability_MAX = 2,\n\tNoEvolutions = 4,\n};"}

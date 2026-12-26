@@ -1,0 +1,1 @@
+{"name":"FortAthenaMutator_RespawnWaveTeamData","parent":"","size":"0x20","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ReplicatedTimeStamp":{"type":"float","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"},"PlayerStates":{"type":"struct TArray<struct TWeakObjectPtr<class UObject>>","offset":"0x10"}},"functions":{}}

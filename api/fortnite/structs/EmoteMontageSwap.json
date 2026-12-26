@@ -1,0 +1,1 @@
+{"name":"EmoteMontageSwap","parent":"","size":"0x40","members":{"ToSwapFrom":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"ToSwapTo":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x20"}},"functions":{}}

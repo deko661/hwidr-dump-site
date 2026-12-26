@@ -1,0 +1,1 @@
+{"name":"UInterchangeMaterialXPipeline","parent":"UInterchangePipelineBase","size":"0xb8","members":{"pad_98":{"type":"uint8_t","offset":"0x98"},"bVolumetricMaterial":{"type":"bool","offset":"0xb0"},"bRecomputeNormals":{"type":"bool","offset":"0xb1"},"pad_b2":{"type":"uint8_t","offset":"0xb2"}},"functions":{}}

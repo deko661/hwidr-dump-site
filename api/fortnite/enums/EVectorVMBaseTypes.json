@@ -1,0 +1,1 @@
+{"name":"EVectorVMBaseTypes","values":{"Float":"0","Bool":"1","EVectorVMBaseTypes_MAX":"2","COGT_TOGGLE":"4"},"content":"// Enum /Script/VectorVM.EVectorVMBaseTypes\nenum class EVectorVMBaseTypes : uint8_t\n{\n\tFloat = 0,\n\tBool = 1,\n\tEVectorVMBaseTypes_MAX = 2,\n\tCOGT_TOGGLE = 4,\n};"}

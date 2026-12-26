@@ -1,0 +1,1 @@
+{"name":"EJunoDamageAffinity","values":{"Neutral":"0","Resistant":"1","Success":"2","EJunoCreateLevelResult_MAX":"3"},"content":"// Enum /Script/JunoGameNative.EJunoDamageAffinity\nenum class EJunoDamageAffinity : uint8_t\n{\n\tNeutral = 0,\n\tResistant = 1,\n\tSuccess = 2,\n\tEJunoCreateLevelResult_MAX = 3,\n};"}

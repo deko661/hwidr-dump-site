@@ -1,0 +1,1 @@
+{"name":"UVoiceRepPanel_Submitted","parent":"UCommonActivatableWidget","size":"0x4a8","members":{"pad_49c":{"type":"uint8_t","offset":"0x49c"},"Text_ReportId":{"type":"class UFortRichTextBlockLegacy*","offset":"0x4a0"}},"functions":{}}

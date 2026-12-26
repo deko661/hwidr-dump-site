@@ -1,0 +1,1 @@
+{"name":"AFortDelMarTrackSplineMeshSegment","parent":"AFortDelMarTrackSegmentBase","size":"0x370","members":{"pad_358":{"type":"uint8_t","offset":"0x358"},"SplineMesh":{"type":"class USplineMeshComponent*","offset":"0x360"},"SegmentLengthScaler":{"type":"float","offset":"0x368"},"pad_36c":{"type":"uint8_t","offset":"0x36c"}},"functions":{}}

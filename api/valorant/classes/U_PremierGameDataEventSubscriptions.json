@@ -1,0 +1,1 @@
+{"name":"U_PremierGameDataEventSubscriptions","parent":"","size":"0x48","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"GameDataEventForwarder":{"type":"void*","offset":"0x30"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

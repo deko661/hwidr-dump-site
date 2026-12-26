@@ -1,0 +1,1 @@
+{"name":"UCAD_NotifyCosmeticReactivityEvent","parent":"UCosmeticActionDefinition","size":"0x38","members":{"pad_2d":{"type":"uint8_t","offset":"0x2d"},"ReactivityEventTag":{"type":"struct FGameplayTag","offset":"0x30"},"pad_34":{"type":"uint8_t","offset":"0x34"}},"functions":{}}

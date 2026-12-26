@@ -1,0 +1,1 @@
+{"name":"EUIStateTransitionUrgency","values":{"Normal":"0","EUIStateTransitionUrgency_MAX":"1","WaitForAnimations":"2"},"content":"// Enum /Script/UIChart.EUIStateTransitionUrgency\nenum class EUIStateTransitionUrgency : uint8_t\n{\n\tNormal = 0,\n\tEUIStateTransitionUrgency_MAX = 1,\n\tWaitForAnimations = 2,\n};"}

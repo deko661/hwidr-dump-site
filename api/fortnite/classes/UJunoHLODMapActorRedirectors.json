@@ -1,0 +1,1 @@
+{"name":"UJunoHLODMapActorRedirectors","parent":"UObject","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"DefaultMapActorRedirectors":{"type":"struct TArray<struct FJunoHLODMapActorRedirectorsEntry>","offset":"0x28"},"MapActorRedirectorsLookup":{"type":"uint8_t>","offset":"0x38"}},"functions":{}}

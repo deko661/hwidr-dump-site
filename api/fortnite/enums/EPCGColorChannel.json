@@ -1,0 +1,1 @@
+{"name":"EPCGColorChannel","values":{"Red":"0","Blue":"1","EPCGColorChannel_MAX":"2","PointPerEntity":"4"},"content":"// Enum /Script/PCGGeometryScriptInterop.EPCGColorChannel\nenum class EPCGColorChannel : uint8_t\n{\n\tRed = 0,\n\tBlue = 1,\n\tEPCGColorChannel_MAX = 2,\n\tPointPerEntity = 4,\n};"}

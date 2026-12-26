@@ -1,0 +1,1 @@
+{"name":"UefnPlaytimeBonusGoalData","parent":"","size":"0x30","members":{"ObjectiveToComplete":{"type":"class FString","offset":"0x0"},"BonusGoalsToProgressWhenCompleted":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x10"}},"functions":{}}

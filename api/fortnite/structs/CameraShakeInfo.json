@@ -1,0 +1,1 @@
+{"name":"CameraShakeInfo","parent":"","size":"0x10","members":{"duration":{"type":"struct FCameraShakeDuration","offset":"0x0"},"BlendIn":{"type":"float","offset":"0x8"},"BlendOut":{"type":"float","offset":"0xc"}},"functions":{}}

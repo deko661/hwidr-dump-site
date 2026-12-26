@@ -1,0 +1,1 @@
+{"name":"USourceEffectDynamicsProcessorPreset","parent":"USoundEffectSourcePreset","size":"0xe8","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Settings":{"type":"struct FSourceEffectDynamicsProcessorSettings","offset":"0xbc"}},"functions":{}}

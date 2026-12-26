@@ -1,0 +1,1 @@
+{"name":"EShaderResourceType","values":{"None":"0","Texture2D":"1","TextureCube":"2","StructuredBuffer":"3","EShaderResourceType_MAX":"4"},"content":"// Enum /Script/ComputeFramework.EShaderResourceType\nenum class EShaderResourceType : uint8_t\n{\n\tNone = 0,\n\tTexture2D = 1,\n\tTextureCube = 2,\n\tStructuredBuffer = 3,\n\tEShaderResourceType_MAX = 4,\n};"}

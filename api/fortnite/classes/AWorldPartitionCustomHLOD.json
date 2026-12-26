@@ -1,0 +1,1 @@
+{"name":"AWorldPartitionCustomHLOD","parent":"AActor","size":"0x298","members":{"pad_278":{"type":"uint8_t","offset":"0x278"},"StaticMeshComponent":{"type":"class UStaticMeshComponent*","offset":"0x280"},"HLODInstanceGuid":{"type":"struct FGuid","offset":"0x288"}},"functions":{}}

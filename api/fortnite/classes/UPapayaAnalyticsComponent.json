@@ -1,0 +1,1 @@
+{"name":"UPapayaAnalyticsComponent","parent":"UFortPlayspaceComponent","size":"0x130","members":{"pad_109":{"type":"uint8_t","offset":"0x109"},"ParentAnalyticsComp":{"type":"class UPapayaAnalyticsComponent*","offset":"0x120"},"ChildAnalyticsComp":{"type":"class UPapayaAnalyticsComponent*","offset":"0x128"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortMobileButtonBehaviorComponent_QuickhealPriorityExtension","parent":"UFortMobileButtonBehaviorComponent","size":"0x68","members":{"pad_51":{"type":"uint8_t","offset":"0x51"},"QuickhealExtensions":{"type":"struct TArray<struct FQuickHealPriorityExtension>","offset":"0x58"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ENSMMeshIndexSelectionMode","values":{"Standard":"0","ENSMMeshIndexSelectionMode_MAX":"1","Rotation":"2"},"content":"// Enum /Script/Niagara.ENSMMeshIndexSelectionMode\nenum class ENSMMeshIndexSelectionMode : uint8_t\n{\n\tStandard = 0,\n\tENSMMeshIndexSelectionMode_MAX = 1,\n\tRotation = 2,\n};"}

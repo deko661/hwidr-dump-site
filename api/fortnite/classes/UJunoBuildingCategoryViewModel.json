@@ -1,0 +1,1 @@
+{"name":"UJunoBuildingCategoryViewModel","parent":"UJunoBuildingCategoryBaseViewModel","size":"0xc0","members":{"SubCategories":{"type":"struct TArray<class UJunoBuildingSubCategoryViewModel*>","offset":"0xb0"}},"functions":{}}

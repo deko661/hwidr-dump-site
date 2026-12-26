@@ -1,0 +1,1 @@
+{"name":"AtomPrimitiveCollisionGeometryBox","parent":"","size":"0x40","members":{"Center":{"type":"struct FVector","offset":"0x0"},"Rotation":{"type":"struct FRotator","offset":"0x18"},"X":{"type":"float","offset":"0x30"},"Y":{"type":"float","offset":"0x34"},"Z":{"type":"float","offset":"0x38"},"pad_3c":{"type":"uint8_t","offset":"0x3c"}},"functions":{}}

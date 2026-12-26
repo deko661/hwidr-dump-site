@@ -1,0 +1,1 @@
+{"name":"UFastLandingIslandRequestCardViewModel","parent":"UFortPerUserViewModel","size":"0x98","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"DownloadViewModel":{"type":"class UFortIslandDownloadViewModel*","offset":"0x90"}},"functions":{}}

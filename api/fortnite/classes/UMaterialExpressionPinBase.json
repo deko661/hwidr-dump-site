@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionPinBase","parent":"UMaterialExpression","size":"0xc8","members":{"ReroutePins":{"type":"struct TArray<struct FCompositeReroute>","offset":"0xb0"},"PinDirection":{"type":"uint8_t","offset":"0xc0"},"pad_c1":{"type":"uint8_t","offset":"0xc1"}},"functions":{}}

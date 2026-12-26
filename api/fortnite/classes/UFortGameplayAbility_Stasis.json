@@ -1,0 +1,1 @@
+{"name":"UFortGameplayAbility_Stasis","parent":"UFortGameplayAbility","size":"0xb68","members":{"pad_b40":{"type":"uint8_t","offset":"0xb40"},"AllowedActionTags":{"type":"struct FGameplayTagContainer","offset":"0xb48"}},"functions":{}}

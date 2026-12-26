@@ -1,0 +1,1 @@
+{"name":"ETimedDataInputEvaluationType","values":{"None":"0","PlatformTime":"1","Connected":"2","Disconnected":"3"},"content":"// Enum /Script/TimeManagement.ETimedDataInputEvaluationType\nenum class ETimedDataInputEvaluationType : uint8_t\n{\n\tNone = 0,\n\tPlatformTime = 1,\n\tConnected = 2,\n\tDisconnected = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"F_OverrideCrosshairID","parent":"","size":"0x18","members":{"CrosshairComponent":{"type":"void*","offset":"0x0"},"OverrideCrosshair":{"type":"void*","offset":"0x8"},"OverrideID":{"type":"std::int64_t","offset":"0x10"}},"functions":{}}

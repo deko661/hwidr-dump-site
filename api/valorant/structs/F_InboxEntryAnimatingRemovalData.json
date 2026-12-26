@@ -1,0 +1,1 @@
+{"name":"F_InboxEntryAnimatingRemovalData","parent":"","size":"0x8","members":{"ActiveAnimationCount":{"type":"std::int32_t","offset":"0x0"},"bRemovedFromManager":{"type":"std::uint8_t","offset":"0x4"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

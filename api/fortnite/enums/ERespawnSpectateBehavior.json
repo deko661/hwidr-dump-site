@@ -1,0 +1,1 @@
+{"name":"ERespawnSpectateBehavior","values":{"Spectate":"0","ERespawnSpectateBehavior_MAX":"1","Default":"2"},"content":"// Enum /Script/FortniteGame.ERespawnSpectateBehavior\nenum class ERespawnSpectateBehavior : uint8_t\n{\n\tSpectate = 0,\n\tERespawnSpectateBehavior_MAX = 1,\n\tDefault = 2,\n};"}

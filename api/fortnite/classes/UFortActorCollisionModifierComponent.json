@@ -1,0 +1,1 @@
+{"name":"UFortActorCollisionModifierComponent","parent":"UFortActorComponent_FortInteractExtension","size":"0x130","members":{"pad_c8":{"type":"uint8_t","offset":"0xc8"}},"functions":{}}

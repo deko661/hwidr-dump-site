@@ -1,0 +1,1 @@
+{"name":"NDCAccessContextInst","parent":"","size":"0x10","members":{"AccessContext":{"type":"struct FInstancedStruct","offset":"0x0"}},"functions":{}}

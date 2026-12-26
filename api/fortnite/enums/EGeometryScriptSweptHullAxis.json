@@ -1,0 +1,1 @@
+{"name":"EGeometryScriptSweptHullAxis","values":{"X":"0","Z":"1","SmallestVolume":"2","SanderL2Stretch":"4","EllipticalEccentricity":"5"},"content":"// Enum /Script/GeometryScriptingCore.EGeometryScriptSweptHullAxis\nenum class EGeometryScriptSweptHullAxis : uint8_t\n{\n\tX = 0,\n\tZ = 1,\n\tSmallestVolume = 2,\n\tSanderL2Stretch = 4,\n\tEllipticalEccentricity = 5,\n};"}

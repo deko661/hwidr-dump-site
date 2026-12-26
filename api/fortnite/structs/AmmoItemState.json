@@ -1,0 +1,1 @@
+{"name":"AmmoItemState","parent":"","size":"0x10","members":{"AmmoItemDefintion":{"type":"class UFortWorldItemDefinition*","offset":"0x0"},"AmmoLoadedCount":{"type":"int32_t","offset":"0x8"},"AmmoMaxCount":{"type":"int32_t","offset":"0xc"}},"functions":{}}

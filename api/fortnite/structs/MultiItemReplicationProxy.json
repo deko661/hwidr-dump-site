@@ -1,0 +1,1 @@
+{"name":"MultiItemReplicationProxy","parent":"","size":"0x14","members":{"SelectedItemIndex":{"type":"int32_t","offset":"0x0"},"PendingPowerUpItemIndex":{"type":"int32_t","offset":"0x4"},"ItemXPValue":{"type":"float","offset":"0x8"},"ItemXPChangeAmount":{"type":"float","offset":"0xc"},"ItemXPPercentage":{"type":"float","offset":"0x10"}},"functions":{}}

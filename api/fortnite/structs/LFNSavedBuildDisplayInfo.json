@@ -1,0 +1,1 @@
+{"name":"LFNSavedBuildDisplayInfo","parent":"","size":"0x18","members":{"DisplayName":{"type":"class FString","offset":"0x0"},"IconRowName":{"type":"struct FName","offset":"0x10"},"IconColor":{"type":"struct FColor","offset":"0x14"}},"functions":{}}

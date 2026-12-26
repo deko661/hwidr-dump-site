@@ -1,0 +1,1 @@
+{"name":"AudioMetadataSubmixSettings","parent":"","size":"0x10","members":{"LicensedAudioSubmix":{"type":"class USoundSubmix*","offset":"0x0"},"PostPartySubmix":{"type":"class USoundSubmix*","offset":"0x8"}},"functions":{}}

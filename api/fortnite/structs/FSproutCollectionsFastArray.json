@@ -1,0 +1,1 @@
+{"name":"FSproutCollectionsFastArray","parent":"FIrisFastArraySerializer","size":"0x78","members":{"pad_54":{"type":"uint8_t","offset":"0x54"},"Entries":{"type":"struct TArray<struct FSproutCollectionsFastArrayItem>","offset":"0x60"},"ParentComp":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x70"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UDelMarPlayerDeathRaceDataComponent","parent":"UDelMarPlayerRaceDataComponent","size":"0x1c0","members":{"pad_1b4":{"type":"uint8_t","offset":"0x1b4"},"Score":{"type":"int32_t","offset":"0x1b8"},"pad_1bc":{"type":"uint8_t","offset":"0x1bc"}},"functions":{}}

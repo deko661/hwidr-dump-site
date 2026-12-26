@@ -1,0 +1,1 @@
+{"name":"NiagaraDataSetProperties","parent":"","size":"0x18","members":{"ID":{"type":"struct FNiagaraDataSetID","offset":"0x0"},"Variables":{"type":"struct TArray<struct FNiagaraVariableBase>","offset":"0x8"}},"functions":{}}

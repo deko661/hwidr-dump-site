@@ -1,0 +1,1 @@
+{"name":"InterchangeStaticMeshBuildSettings","parent":"","size":"0xb8","members":{"BuildSettings":{"type":"struct FMeshBuildSettings","offset":"0x0"},"NaniteSettings":{"type":"struct FMeshNaniteSettings","offset":"0x48"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"TimeOfDayControlledLightData","parent":"","size":"0x28","members":{"LightComponent":{"type":"class ULightComponent*","offset":"0x0"},"Position":{"type":"struct FVector","offset":"0x8"},"InitialIntensity":{"type":"float","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"}},"functions":{}}

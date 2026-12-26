@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionLocalPosition","parent":"UMaterialExpression","size":"0xb8","members":{"IncludedOffsets":{"type":"enum class EPositionIncludedOffsets","offset":"0xb0"},"LocalOrigin":{"type":"enum class ELocalPositionOrigin","offset":"0xb4"}},"functions":{}}

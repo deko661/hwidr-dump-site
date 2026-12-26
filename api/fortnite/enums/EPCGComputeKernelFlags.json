@@ -1,0 +1,1 @@
+{"name":"EPCGComputeKernelFlags","values":{"None":"0","LogDataDescriptions":"1","EPCGComputeKernelFlags_MAX":"2","Element":"5"},"content":"// Enum /Script/PCG.EPCGComputeKernelFlags\nenum class EPCGComputeKernelFlags : uint8_t\n{\n\tNone = 0,\n\tLogDataDescriptions = 1,\n\tEPCGComputeKernelFlags_MAX = 2,\n\tElement = 5,\n};"}

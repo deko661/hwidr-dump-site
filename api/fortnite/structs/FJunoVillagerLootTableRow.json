@@ -1,0 +1,1 @@
+{"name":"FJunoVillagerLootTableRow","parent":"FTableRowBase","size":"0x20","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TableId":{"type":"struct FGameplayTag","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"},"Entries":{"type":"struct TArray<struct FJunoVillagerLootEntry>","offset":"0x10"}},"functions":{}}

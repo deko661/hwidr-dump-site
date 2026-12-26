@@ -1,0 +1,1 @@
+{"name":"UFirstPersonHeadMotionUpdateFunction","parent":"UFirstPersonUpdateFunction","size":"0xb0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TranslationInheritRatios":{"type":"struct FVector","offset":"0x28"},"RotationInheritRatios":{"type":"struct FRotator","offset":"0x40"},"pad_58":{"type":"uint8_t","offset":"0x58"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortHarvesterToolAssetUserData","parent":"UAssetUserData","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Swings":{"type":"struct TArray<struct FFortHarvesterSwing>","offset":"0x28"},"Bounce":{"type":"class UAnimSequence*","offset":"0x38"}},"functions":{}}

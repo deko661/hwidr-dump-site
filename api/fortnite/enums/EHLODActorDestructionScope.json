@@ -1,0 +1,1 @@
+{"name":"EHLODActorDestructionScope","values":{"Visit":"0","Never":"1","ActorClass":"2","EJunoPOIHLODActorInfoType_MAX":"3"},"content":"// Enum /Script/JunoEncountersPOIRuntime.EHLODActorDestructionScope\nenum class EHLODActorDestructionScope : uint8_t\n{\n\tVisit = 0,\n\tNever = 1,\n\tActorClass = 2,\n\tEJunoPOIHLODActorInfoType_MAX = 3,\n};"}

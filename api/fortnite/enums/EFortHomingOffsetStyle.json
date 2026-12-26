@@ -1,0 +1,1 @@
+{"name":"EFortHomingOffsetStyle","values":{"Auto":"0","Relative":"1","Hidden":"2","Visible":"3"},"content":"// Enum /Script/FortniteGame.EFortHomingOffsetStyle\nenum class EFortHomingOffsetStyle : uint8_t\n{\n\tAuto = 0,\n\tRelative = 1,\n\tHidden = 2,\n\tVisible = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ERotationDirection","values":{"None":"0","Negative":"1","EulerAngles":"255","ERotationRepresentation_MAX":"256"},"content":"// Enum /Script/RigLogicModule.ERotationDirection\nenum class ERotationDirection : uint16_t\n{\n\tNone = 0,\n\tNegative = 1,\n\tEulerAngles = 255,\n\tERotationRepresentation_MAX = 256,\n};"}

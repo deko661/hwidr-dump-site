@@ -1,0 +1,1 @@
+{"name":"FExpandBoundingSphereDataflowNode","parent":"FDataflowNode","size":"0x128","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"BoundingSphere":{"type":"struct FSphere","offset":"0xe8"},"Center":{"type":"struct FVector","offset":"0x108"},"Radius":{"type":"float","offset":"0x120"},"Volume":{"type":"float","offset":"0x124"}},"functions":{}}

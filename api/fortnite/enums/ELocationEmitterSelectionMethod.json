@@ -1,0 +1,1 @@
+{"name":"ELocationEmitterSelectionMethod","values":{"ELESM_Random":"0","ELESM_MAX":"1","VERTSURFACESOURCE_Vert":"2"},"content":"// Enum /Script/CascadeRuntime.ELocationEmitterSelectionMethod\nenum class ELocationEmitterSelectionMethod : uint8_t\n{\n\tELESM_Random = 0,\n\tELESM_MAX = 1,\n\tVERTSURFACESOURCE_Vert = 2,\n};"}

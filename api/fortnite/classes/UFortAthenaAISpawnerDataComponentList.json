@@ -1,0 +1,1 @@
+{"name":"UFortAthenaAISpawnerDataComponentList","parent":"UObject","size":"0xa0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ComponentsList":{"type":"struct TArray<struct FFortAthenaAISpawnerDataComponentListEntry>","offset":"0x70"},"DescriptorTag":{"type":"struct FGameplayTagContainer","offset":"0x80"}},"functions":{}}

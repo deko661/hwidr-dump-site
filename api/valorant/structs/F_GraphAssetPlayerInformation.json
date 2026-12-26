@@ -1,0 +1,1 @@
+{"name":"F_GraphAssetPlayerInformation","parent":"","size":"0x10","members":{"PlayerNodeIndices":{"type":"TArray<std::int32_t>","offset":"0x0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UGameplayCaptureActorBindingMetadata","parent":"UGameplayCaptureBindingMetadata","size":"0x60","members":{"BoundObjectClass":{"type":"struct FSoftClassPath","offset":"0x40"},"bIsPlayerControlledCharacter":{"type":"bool","offset":"0x58"},"pad_59":{"type":"uint8_t","offset":"0x59"}},"functions":{}}

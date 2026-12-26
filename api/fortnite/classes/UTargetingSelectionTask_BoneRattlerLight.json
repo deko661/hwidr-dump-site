@@ -1,0 +1,1 @@
+{"name":"UTargetingSelectionTask_BoneRattlerLight","parent":"UTargetingSelectionTask_AOE_FromCamera","size":"0x1d8","members":{"RarityToTraceDistance":{"type":"uint8_t>","offset":"0x1c8"}},"functions":{}}

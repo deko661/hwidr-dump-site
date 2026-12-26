@@ -1,0 +1,1 @@
+{"name":"EFortMovementMode_GrindingState","values":{"Created":"0","AnchorJump":"1","EFortMovementMode_MAX":"2","CameraSteering":"4"},"content":"// Enum /Script/GrindingCode.EFortMovementMode_GrindingState\nenum class EFortMovementMode_GrindingState : uint8_t\n{\n\tCreated = 0,\n\tAnchorJump = 1,\n\tEFortMovementMode_MAX = 2,\n\tCameraSteering = 4,\n};"}

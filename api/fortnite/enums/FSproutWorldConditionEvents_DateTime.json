@@ -1,0 +1,1 @@
+{"name":"FSproutWorldConditionEvents_DateTime","values":{"None":"0","DifferentYearOrMonthOrDayAsToday":"1","FTUE":"2","Collection":"3"},"content":"// Enum /Script/SproutNativeRuntime.FSproutWorldConditionEvents_DateTime\nenum class FSproutWorldConditionEvents_DateTime : uint8_t\n{\n\tNone = 0,\n\tDifferentYearOrMonthOrDayAsToday = 1,\n\tFTUE = 2,\n\tCollection = 3,\n};"}

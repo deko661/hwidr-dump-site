@@ -1,0 +1,1 @@
+{"name":"UFortSettingVolumeMarkup","parent":"UFortSettingMarkup","size":"0x98","members":{"DefaultValue":{"type":"double","offset":"0x88"},"ControlBus":{"type":"class USoundControlBus*","offset":"0x90"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UJunoCaveLivingWorldEventData","parent":"UFortAthenaLivingWorldEventData","size":"0x1b8","members":{"pad_160":{"type":"uint8_t","offset":"0x160"},"CaveRoomDistanceMin":{"type":"struct FScalableFloat","offset":"0x168"},"CaveRoomDistanceMax":{"type":"struct FScalableFloat","offset":"0x190"}},"functions":{}}

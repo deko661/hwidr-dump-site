@@ -1,0 +1,1 @@
+{"name":"UOptimusGroomExecDataProvider","parent":"UComputeDataProvider","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"MeshComponent":{"type":"class UMeshComponent*","offset":"0x28"},"Domain":{"type":"enum class EOptimusGroomExecDomain","offset":"0x30"},"pad_31":{"type":"uint8_t","offset":"0x31"}},"functions":{}}

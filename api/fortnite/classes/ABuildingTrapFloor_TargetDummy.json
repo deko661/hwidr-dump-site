@@ -1,0 +1,1 @@
+{"name":"ABuildingTrapFloor_TargetDummy","parent":"ABuildingTrapFloor","size":"0xe08","members":{"PathPointLocations":{"type":"struct TArray<struct FVector>","offset":"0xdf8"}},"functions":{}}

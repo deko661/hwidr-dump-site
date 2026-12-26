@@ -1,0 +1,1 @@
+{"name":"EFortOfferSeenLevel","values":{"Unseen":"0","ItemShopVisited":"1","Purchased":"2","Visible":"4","HiddenCastShadow":"5"},"content":"// Enum /Script/FortniteGame.EFortOfferSeenLevel\nenum class EFortOfferSeenLevel : uint8_t\n{\n\tUnseen = 0,\n\tItemShopVisited = 1,\n\tPurchased = 2,\n\tVisible = 4,\n\tHiddenCastShadow = 5,\n};"}

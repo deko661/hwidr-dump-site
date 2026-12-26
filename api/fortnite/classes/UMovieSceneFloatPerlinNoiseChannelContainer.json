@@ -1,0 +1,1 @@
+{"name":"UMovieSceneFloatPerlinNoiseChannelContainer","parent":"UMovieSceneChannelOverrideContainer","size":"0xc0","members":{"pad_3c":{"type":"uint8_t","offset":"0x3c"},"PerlinNoiseChannel":{"type":"struct FMovieSceneFloatPerlinNoiseChannel","offset":"0x58"}},"functions":{}}

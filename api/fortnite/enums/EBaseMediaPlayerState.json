@@ -1,0 +1,1 @@
+{"name":"EBaseMediaPlayerState","values":{"None":"0","Stopped":"1","Opened":"2","Ended":"3","EBaseMediaPlayerState_MAX":"4"},"content":"// Enum /Script/EpicMediaBasePlayer.EBaseMediaPlayerState\nenum class EBaseMediaPlayerState : uint8_t\n{\n\tNone = 0,\n\tStopped = 1,\n\tOpened = 2,\n\tEnded = 3,\n\tEBaseMediaPlayerState_MAX = 4,\n};"}

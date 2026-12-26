@@ -1,0 +1,1 @@
+{"name":"EExitCraftState","values":{"None":"0","Landed":"1","GettingIntoPosition":"2","WaitingForPawns":"3","EExitCraftState_MAX":"4"},"content":"// Enum /Script/FortniteGame.EExitCraftState\nenum class EExitCraftState : uint8_t\n{\n\tNone = 0,\n\tLanded = 1,\n\tGettingIntoPosition = 2,\n\tWaitingForPawns = 3,\n\tEExitCraftState_MAX = 4,\n};"}

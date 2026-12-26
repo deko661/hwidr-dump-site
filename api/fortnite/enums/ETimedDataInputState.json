@@ -1,0 +1,1 @@
+{"name":"ETimedDataInputState","values":{"Connected":"0","Disconnected":"1","AtStartOfEvaluation":"2","AfterSpawn":"3"},"content":"// Enum /Script/TimeManagement.ETimedDataInputState\nenum class ETimedDataInputState : uint8_t\n{\n\tConnected = 0,\n\tDisconnected = 1,\n\tAtStartOfEvaluation = 2,\n\tAfterSpawn = 3,\n};"}

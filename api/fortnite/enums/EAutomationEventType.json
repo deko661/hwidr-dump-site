@@ -1,0 +1,1 @@
+{"name":"EAutomationEventType","values":{"Info":"0","Error":"1","Invalid":"2","NotValidated":"3"},"content":"// Enum /Script/CoreUObject.EAutomationEventType\nenum class EAutomationEventType : uint8_t\n{\n\tInfo = 0,\n\tError = 1,\n\tInvalid = 2,\n\tNotValidated = 3,\n};"}

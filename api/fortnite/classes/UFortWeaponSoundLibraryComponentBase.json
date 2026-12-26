@@ -1,0 +1,1 @@
+{"name":"UFortWeaponSoundLibraryComponentBase","parent":"UFortSoundLibraryComponent","size":"0x1a8","members":{"EventStateByTag":{"type":"uint8_t>","offset":"0x188"},"WeaponFireSound":{"type":"class USoundBase*","offset":"0x198"},"pad_1a0":{"type":"uint8_t","offset":"0x1a0"}},"functions":{}}

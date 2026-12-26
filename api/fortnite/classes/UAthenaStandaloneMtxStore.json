@@ -1,0 +1,1 @@
+{"name":"UAthenaStandaloneMtxStore","parent":"UCommonActivatableWidget","size":"0x4c0","members":{"pad_49c":{"type":"uint8_t","offset":"0x49c"},"Panel_MTXStore":{"type":"class UFortMtxStoreRootBase*","offset":"0x4a8"},"Button_Back":{"type":"class UCommonButtonBase*","offset":"0x4b0"},"Button_CloseTouch":{"type":"class UCommonButtonBase*","offset":"0x4b8"}},"functions":{}}

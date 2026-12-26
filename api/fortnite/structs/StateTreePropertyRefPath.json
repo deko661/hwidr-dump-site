@@ -1,0 +1,1 @@
+{"name":"StateTreePropertyRefPath","parent":"","size":"0x18","members":{"SourcePropertyPath":{"type":"struct FPropertyBindingPath","offset":"0x0"},"SourceDataHandle":{"type":"struct FStateTreeDataHandle","offset":"0x10"},"pad_16":{"type":"uint8_t","offset":"0x16"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FortActiveSubscriptionUpgrade","parent":"","size":"0x18","members":{"Tags":{"type":"struct TArray<class FString>","offset":"0x0"},"EndDate":{"type":"struct FDateTime","offset":"0x10"}},"functions":{}}

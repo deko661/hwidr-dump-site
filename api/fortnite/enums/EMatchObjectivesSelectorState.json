@@ -1,0 +1,1 @@
+{"name":"EMatchObjectivesSelectorState","values":{"EMinimized":"0","EMinimizing":"1","Any":"2","None":"3"},"content":"// Enum /Script/MatchObjectivesUI.EMatchObjectivesSelectorState\nenum class EMatchObjectivesSelectorState : uint8_t\n{\n\tEMinimized = 0,\n\tEMinimizing = 1,\n\tAny = 2,\n\tNone = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EFortMotionMatchingLocomotionStyle","values":{"Idle":"0","Jog":"1","Sprint":"2","None":"4","NaturallyEnded":"5"},"content":"// Enum /Script/FortniteGame.EFortMotionMatchingLocomotionStyle\nenum class EFortMotionMatchingLocomotionStyle : uint8_t\n{\n\tIdle = 0,\n\tJog = 1,\n\tSprint = 2,\n\tNone = 4,\n\tNaturallyEnded = 5,\n};"}

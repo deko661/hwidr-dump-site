@@ -1,0 +1,1 @@
+{"name":"EFortMovementStyle","values":{"Running":"0","Charging":"1","PersonalVehicle":"2","Tethered":"3","EFortMovementStyle_MAX":"4"},"content":"// Enum /Script/FortniteGame.EFortMovementStyle\nenum class EFortMovementStyle : uint8_t\n{\n\tRunning = 0,\n\tCharging = 1,\n\tPersonalVehicle = 2,\n\tTethered = 3,\n\tEFortMovementStyle_MAX = 4,\n};"}

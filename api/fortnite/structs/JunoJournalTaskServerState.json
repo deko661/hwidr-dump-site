@@ -1,0 +1,1 @@
+{"name":"JunoJournalTaskServerState","parent":"","size":"0x10","members":{"Prereqs":{"type":"struct TArray<struct FJunoJournalTaskPrereq>","offset":"0x0"}},"functions":{}}

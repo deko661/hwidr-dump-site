@@ -1,0 +1,1 @@
+{"name":"EAthenaInventorySpawnOverride","values":{"NoOverride":"4","IntialSpawn":"1","AfterWarmup":"2","ForceKeep":"5"},"content":"// Enum /Script/FortniteGame.EAthenaInventorySpawnOverride\nenum class EAthenaInventorySpawnOverride : uint8_t\n{\n\tNoOverride = 0,\n\tIntialSpawn = 1,\n\tAfterWarmup = 2,\n\tNoOverride = 4,\n\tForceKeep = 5,\n};"}

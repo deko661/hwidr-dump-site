@@ -1,0 +1,1 @@
+{"name":"UFortSpectatorAmbientSettingsTab","parent":"UFortReplayViewSettingsTabBase","size":"0x590","members":{"pad_580":{"type":"uint8_t","offset":"0x580"},"TimeOfDaySlider":{"type":"class UWidget*","offset":"0x588"}},"functions":{}}

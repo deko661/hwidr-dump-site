@@ -1,0 +1,1 @@
+{"name":"RigUnit_TwoBoneIKSimple_DebugSettings","parent":"","size":"0x70","members":{"bEnabled":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"Scale":{"type":"float","offset":"0x4"},"pad_8":{"type":"uint8_t","offset":"0x8"},"WorldOffset":{"type":"struct FTransform","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FPilgrimObjectiveFilter_SongStarted","parent":"FPilgrimObjectiveFilterBase","size":"0x1c0","members":{"pad_1b9":{"type":"uint8_t","offset":"0x1b9"}},"functions":{}}

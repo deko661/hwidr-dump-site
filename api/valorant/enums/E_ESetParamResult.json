@@ -1,0 +1,1 @@
+{"name":"E_ESetParamResult","values":{"Succeeded":"0","Failed":"1","ESetParamResult_MAX":"2"},"content":"// Object index 18804\n    enum class E_ESetParamResult : std::uint8_t\n    {\n        Succeeded = 0,\n        Failed = 1,\n        ESetParamResult_MAX = 2,\n    };"}

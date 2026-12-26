@@ -1,0 +1,1 @@
+{"name":"UFortItemCategoryIndicator","parent":"UFortIconWithLabel","size":"0x1a8","members":{"pad_178":{"type":"uint8_t","offset":"0x178"},"ItemToRepresent":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x188"},"OrdinalOfCategoryToRepresent":{"type":"enum class EFortItemCategoryOrdinal","offset":"0x190"},"pad_191":{"type":"uint8_t","offset":"0x191"}},"functions":{}}

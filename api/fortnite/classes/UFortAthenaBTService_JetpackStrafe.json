@@ -1,0 +1,1 @@
+{"name":"UFortAthenaBTService_JetpackStrafe","parent":"UFortAthenaBTService_Jump","size":"0x90","members":{"pad_84":{"type":"uint8_t","offset":"0x84"},"JetpackStrafeExecutionStatusName":{"type":"struct FName","offset":"0x88"},"pad_8c":{"type":"uint8_t","offset":"0x8c"}},"functions":{}}

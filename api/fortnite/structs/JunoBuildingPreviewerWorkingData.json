@@ -1,0 +1,1 @@
+{"name":"JunoBuildingPreviewerWorkingData","parent":"","size":"0x260","members":{"DefaultComponents":{"type":"struct TArray<class UActorComponent*>","offset":"0x0"},"RequestData":{"type":"struct FJunoBuildingPreviewerRequestData","offset":"0x10"},"Result":{"type":"struct FJunoBuildingSelectionPreview","offset":"0xf0"}},"functions":{}}

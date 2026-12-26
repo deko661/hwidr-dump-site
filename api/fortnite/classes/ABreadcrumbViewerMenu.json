@@ -1,0 +1,1 @@
+{"name":"ABreadcrumbViewerMenu","parent":"AImGuiDebugMenuBase","size":"0x520","members":{"pad_2a0":{"type":"uint8_t","offset":"0x2a0"},"ActiveCallsiteIds":{"type":"uint8_t>","offset":"0x440"},"TimelineSearchString":{"type":"class FString","offset":"0x450"},"pad_460":{"type":"uint8_t","offset":"0x460"}},"functions":{}}

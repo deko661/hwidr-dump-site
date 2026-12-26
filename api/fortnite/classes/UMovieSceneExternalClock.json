@@ -1,0 +1,1 @@
+{"name":"UMovieSceneExternalClock","parent":"UMovieSceneClock","size":"0x70","members":{"pad_3c":{"type":"uint8_t","offset":"0x3c"},"CustomClockSourcePath":{"type":"struct FSoftObjectPath","offset":"0x58"}},"functions":{}}

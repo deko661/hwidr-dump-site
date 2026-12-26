@@ -1,0 +1,1 @@
+{"name":"UCharacterPersonaAsset","parent":"UDataAsset","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"VoiceModel":{"type":"class UObject*","offset":"0x38"},"CharacterPrompt":{"type":"class UPersonaPrompt*","offset":"0x40"},"bIsFinalPersonaData":{"type":"bool","offset":"0x48"},"pad_49":{"type":"uint8_t","offset":"0x49"}},"functions":{}}

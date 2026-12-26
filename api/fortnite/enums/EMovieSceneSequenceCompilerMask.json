@@ -1,0 +1,1 @@
+{"name":"EMovieSceneSequenceCompilerMask","values":{"Hierarchy":"1","EvaluationTemplateField":"2","None":"0","BlockingEvaluation":"16"},"content":"// Enum /Script/MovieScene.EMovieSceneSequenceCompilerMask\nenum class EMovieSceneSequenceCompilerMask : uint8_t\n{\n\tHierarchy = 1,\n\tEvaluationTemplateField = 2,\n\tNone = 4,\n\tNone = 0,\n\tBlockingEvaluation = 16,\n};"}

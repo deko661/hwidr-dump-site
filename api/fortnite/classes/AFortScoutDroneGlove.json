@@ -1,0 +1,1 @@
+{"name":"AFortScoutDroneGlove","parent":"AFortWeapon","size":"0x1c38","members":{"HoldToDeployTime":{"type":"struct FScalableFloat","offset":"0x1bf0"},"pad_1c18":{"type":"uint8_t","offset":"0x1c18"}},"functions":{}}

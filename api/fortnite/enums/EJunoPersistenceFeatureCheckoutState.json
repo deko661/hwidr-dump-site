@@ -1,0 +1,1 @@
+{"name":"EJunoPersistenceFeatureCheckoutState","values":{"None":"4","CheckedIn":"1","EJunoPersistenceFeatureCheckoutState_MAX":"2"},"content":"// Enum /Script/JunoPersistence.EJunoPersistenceFeatureCheckoutState\nenum class EJunoPersistenceFeatureCheckoutState : uint8_t\n{\n\tNone = 0,\n\tCheckedIn = 1,\n\tEJunoPersistenceFeatureCheckoutState_MAX = 2,\n\tNone = 4,\n};"}

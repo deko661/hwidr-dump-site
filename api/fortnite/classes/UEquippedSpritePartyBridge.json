@@ -1,0 +1,1 @@
+{"name":"UEquippedSpritePartyBridge","parent":"UGameInstanceSubsystem","size":"0x110","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"OnSquadSpriteMappingIdUpdated":{"type":"struct FMulticastScriptDelegate","offset":"0x38"},"pad_48":{"type":"uint8_t","offset":"0x48"}},"functions":{}}

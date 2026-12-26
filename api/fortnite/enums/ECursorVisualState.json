@@ -1,0 +1,1 @@
+{"name":"ECursorVisualState","values":{"Default":"0","Pressed":"1","Hold":"2","Enabled":"8","Hidden":"9"},"content":"// Enum /Script/CommonUI.ECursorVisualState\nenum class ECursorVisualState : uint8_t\n{\n\tDefault = 0,\n\tPressed = 1,\n\tHold = 2,\n\tEnabled = 8,\n\tHidden = 9,\n};"}

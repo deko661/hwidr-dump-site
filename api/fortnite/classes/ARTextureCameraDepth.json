@@ -1,0 +1,1 @@
+{"name":"ARTextureCameraDepth","parent":"ARTexture","size":"0x148","members":{"DepthQuality":{"type":"enum class EARDepthQuality","offset":"0x140"},"DepthAccuracy":{"type":"enum class EARDepthAccuracy","offset":"0x141"},"bIsTemporallySmoothed":{"type":"bool","offset":"0x142"},"pad_143":{"type":"uint8_t","offset":"0x143"}},"functions":{}}

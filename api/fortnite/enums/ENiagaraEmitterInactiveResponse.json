@@ -1,0 +1,1 @@
+{"name":"ENiagaraEmitterInactiveResponse","values":{"Complete":"0","ENiagaraEmitterInactiveResponse_MAX":"1","Standard":"2"},"content":"// Enum /Script/Niagara.ENiagaraEmitterInactiveResponse\nenum class ENiagaraEmitterInactiveResponse : uint8_t\n{\n\tComplete = 0,\n\tENiagaraEmitterInactiveResponse_MAX = 1,\n\tStandard = 2,\n};"}

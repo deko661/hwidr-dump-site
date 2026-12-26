@@ -1,0 +1,1 @@
+{"name":"EWaveTableSamplingMode","values":{"FixedSampleRate":"0","COUNT":"1","ChannelEnum":"2","ECatDiscreteOrderPolicy_MAX":"3"},"content":"// Enum /Script/WaveTable.EWaveTableSamplingMode\nenum class EWaveTableSamplingMode : uint8_t\n{\n\tFixedSampleRate = 0,\n\tCOUNT = 1,\n\tChannelEnum = 2,\n\tECatDiscreteOrderPolicy_MAX = 3,\n};"}

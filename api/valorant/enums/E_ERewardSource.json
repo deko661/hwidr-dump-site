@@ -1,0 +1,1 @@
+{"name":"E_ERewardSource","values":{"Other":"0","Kill":"1","Death":"2","Spike":"3","Orb":"4","Count":"5","ERewardSource_MAX":"6"},"content":"// Object index 16710\n    enum class E_ERewardSource : std::uint8_t\n    {\n        Other = 0,\n        Kill = 1,\n        Death = 2,\n        Spike = 3,\n        Orb = 4,\n        Count = 5,\n        ERewardSource_MAX = 6,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"UFortUIGroupInviteNotification","parent":"UFortUIFriendNotification","size":"0x178","members":{"pad_150":{"type":"uint8_t","offset":"0x150"},"GroupConversationVM":{"type":"class UFortTextChatGroupConversationVM*","offset":"0x158"},"pad_160":{"type":"uint8_t","offset":"0x160"}},"functions":{}}

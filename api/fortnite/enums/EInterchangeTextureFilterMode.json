@@ -1,0 +1,1 @@
+{"name":"EInterchangeTextureFilterMode","values":{"Nearest":"0","Trilinear":"1","EInterchangeTextureFilterMode_MAX":"2","Unknown":"4"},"content":"// Enum /Script/InterchangeNodes.EInterchangeTextureFilterMode\nenum class EInterchangeTextureFilterMode : uint8_t\n{\n\tNearest = 0,\n\tTrilinear = 1,\n\tEInterchangeTextureFilterMode_MAX = 2,\n\tUnknown = 4,\n};"}

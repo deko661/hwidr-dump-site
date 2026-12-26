@@ -1,0 +1,1 @@
+{"name":"E_EEnvTestCost","values":{"Low":"0","Medium":"1","High":"2","EEnvTestCost_MAX":"3"},"content":"// Object index 11720\n    enum class E_EEnvTestCost : std::uint8_t\n    {\n        Low = 0,\n        Medium = 1,\n        High = 2,\n        EEnvTestCost_MAX = 3,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"EUnableToUnloadReason","values":{"None":"0","EUnableToUnloadReason_MAX":"1","Disabled":"2"},"content":"// Enum /Script/FortniteGame.EUnableToUnloadReason\nenum class EUnableToUnloadReason : uint8_t\n{\n\tNone = 0,\n\tEUnableToUnloadReason_MAX = 1,\n\tDisabled = 2,\n};"}

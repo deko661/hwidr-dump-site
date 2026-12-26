@@ -1,0 +1,1 @@
+{"name":"EFortAIGamePhaseBehavior","values":{"None":"0","Gameplay":"1","EFortAIGamePhaseBehavior_MAX":"2"},"content":"// Enum /Script/FortniteAI.EFortAIGamePhaseBehavior\nenum class EFortAIGamePhaseBehavior : uint8_t\n{\n\tNone = 0,\n\tGameplay = 1,\n\tEFortAIGamePhaseBehavior_MAX = 2,\n};"}

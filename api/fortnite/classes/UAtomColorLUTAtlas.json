@@ -1,0 +1,1 @@
+{"name":"UAtomColorLUTAtlas","parent":"UObject","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"AtlasTexture":{"type":"class UTexture2D*","offset":"0x28"},"Textures":{"type":"struct TArray<class UTexture2D*>","offset":"0x30"},"pad_40":{"type":"uint8_t","offset":"0x40"}},"functions":{}}

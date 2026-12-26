@@ -1,0 +1,1 @@
+{"name":"UQuestUIScreen","parent":"UCommonActivatableWidget","size":"0x540","members":{"pad_49c":{"type":"uint8_t","offset":"0x49c"},"OnQuestModalDeactivated":{"type":"struct FMulticastScriptDelegate","offset":"0x4c8"},"MapTabInfo":{"type":"struct FAthenaMapScreenContainerTabInfo","offset":"0x4d8"},"pad_518":{"type":"uint8_t","offset":"0x518"}},"functions":{}}

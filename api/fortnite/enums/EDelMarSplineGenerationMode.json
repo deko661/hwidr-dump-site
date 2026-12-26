@@ -1,0 +1,1 @@
+{"name":"EDelMarSplineGenerationMode","values":{"PerSplinePoint":"0","EDelMarSplineGenerationMode_MAX":"1","OneShot":"2"},"content":"// Enum /Script/DelMarCore.EDelMarSplineGenerationMode\nenum class EDelMarSplineGenerationMode : uint8_t\n{\n\tPerSplinePoint = 0,\n\tEDelMarSplineGenerationMode_MAX = 1,\n\tOneShot = 2,\n};"}

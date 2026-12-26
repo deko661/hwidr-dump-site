@@ -1,0 +1,1 @@
+{"name":"PilgrimTeleportDestination","parent":"","size":"0x70","members":{"PlayerStart":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x0"},"pad_8":{"type":"uint8_t","offset":"0x8"},"Transform":{"type":"struct FTransform","offset":"0x10"}},"functions":{}}

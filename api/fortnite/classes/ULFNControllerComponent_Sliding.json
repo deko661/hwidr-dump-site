@@ -1,0 +1,1 @@
+{"name":"ULFNControllerComponent_Sliding","parent":"UFortControllerComponent_Sliding","size":"0x278","members":{"pad_1e0":{"type":"uint8_t","offset":"0x1e0"},"StealthTag":{"type":"struct FGameplayTag","offset":"0x270"},"pad_274":{"type":"uint8_t","offset":"0x274"}},"functions":{}}

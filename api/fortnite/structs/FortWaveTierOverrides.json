@@ -1,0 +1,1 @@
+{"name":"FortWaveTierOverrides","parent":"","size":"0xb0","members":{"TransformOverrides":{"type":"struct FFortWaveTier_TransformOverride","offset":"0x0"},"IndicatorOverrides":{"type":"struct FFortWaveTierVFXParams","offset":"0x80"}},"functions":{}}

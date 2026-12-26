@@ -1,0 +1,1 @@
+{"name":"FSproutItemBaseConfigurationWithRuntime","parent":"FSproutItemBaseConfiguration","size":"0x20","members":{"RuntimeItem":{"type":"class UFortItem*","offset":"0x18"}},"functions":{}}

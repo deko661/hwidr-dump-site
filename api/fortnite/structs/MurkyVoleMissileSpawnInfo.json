@@ -1,0 +1,1 @@
+{"name":"MurkyVoleMissileSpawnInfo","parent":"","size":"0x50","members":{"TraceStart":{"type":"struct FVector","offset":"0x0"},"TraceEnd":{"type":"struct FVector","offset":"0x18"},"SpawnRotation":{"type":"struct FRotator","offset":"0x30"},"HomingTarget":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x48"}},"functions":{}}

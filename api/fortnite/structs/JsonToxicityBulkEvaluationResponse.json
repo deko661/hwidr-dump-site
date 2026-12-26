@@ -1,0 +1,1 @@
+{"name":"JsonToxicityBulkEvaluationResponse","parent":"","size":"0x10","members":{"isToxic":{"type":"struct TArray<bool>","offset":"0x0"}},"functions":{}}

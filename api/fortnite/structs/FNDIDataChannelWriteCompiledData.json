@@ -1,0 +1,1 @@
+{"name":"FNDIDataChannelWriteCompiledData","parent":"FNDIDataChannelCompiledData","size":"0x70","members":{"pad_29":{"type":"uint8_t","offset":"0x29"},"DataLayout":{"type":"struct FNiagaraDataSetCompiledData","offset":"0x30"}},"functions":{}}

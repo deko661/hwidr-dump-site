@@ -1,0 +1,1 @@
+{"name":"EGizmoElementDrawType","values":{"None":"0","Line":"2","EGizmoElementDrawType_MAX":"4","Closest":"7"},"content":"// Enum /Script/InteractiveToolsFramework.EGizmoElementDrawType\nenum class EGizmoElementDrawType : uint8_t\n{\n\tNone = 0,\n\tLine = 2,\n\tEGizmoElementDrawType_MAX = 4,\n\tClosest = 7,\n};"}

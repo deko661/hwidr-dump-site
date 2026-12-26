@@ -1,0 +1,1 @@
+{"name":"UpdatingQuestsByObjectiveInfo","parent":"","size":"0x10","members":{"QuestList":{"type":"struct TArray<class UFortQuestItem*>","offset":"0x0"}},"functions":{}}

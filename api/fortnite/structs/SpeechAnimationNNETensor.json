@@ -1,0 +1,1 @@
+{"name":"SpeechAnimationNNETensor","parent":"","size":"0x20","members":{"Shape":{"type":"struct TArray<int32_t>","offset":"0x0"},"Data":{"type":"struct TArray<float>","offset":"0x10"}},"functions":{}}

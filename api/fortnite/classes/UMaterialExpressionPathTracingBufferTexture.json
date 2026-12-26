@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionPathTracingBufferTexture","parent":"UMaterialExpression","size":"0xe0","members":{"Coordinates":{"type":"struct FExpressionInput","offset":"0xb0"},"PathTracingBufferTextureId":{"type":"uint8_t","offset":"0xd8"},"pad_d9":{"type":"uint8_t","offset":"0xd9"}},"functions":{}}

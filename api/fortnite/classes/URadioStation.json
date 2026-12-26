@@ -1,0 +1,1 @@
+{"name":"URadioStation","parent":"UObject","size":"0x58","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"OnStationImageIsLoaded":{"type":"struct FMulticastScriptDelegate","offset":"0x28"},"StationCMSImage":{"type":"class UEpicCMSImage*","offset":"0x38"},"pad_40":{"type":"uint8_t","offset":"0x40"}},"functions":{}}

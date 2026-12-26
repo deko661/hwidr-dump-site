@@ -1,0 +1,1 @@
+{"name":"UJunoAtomColorAssetUserData","parent":"UAssetUserData","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ColorLUTAtlas":{"type":"class UAtomColorLUTAtlas*","offset":"0x28"},"ColorLUTTexture":{"type":"class UTexture2D*","offset":"0x30"}},"functions":{}}

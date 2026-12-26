@@ -1,0 +1,1 @@
+{"name":"AFortWeap_EditingTool","parent":"AFortWeap_BuildingToolBase","size":"0x1c60","members":{"pad_1c40":{"type":"uint8_t","offset":"0x1c40"},"EditActor":{"type":"class ABuildingSMActor*","offset":"0x1c50"},"bEditConfirmed":{"type":"bool","offset":"0x1c58"},"pad_1c59":{"type":"uint8_t","offset":"0x1c59"}},"functions":{}}

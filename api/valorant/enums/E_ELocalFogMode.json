@@ -1,0 +1,1 @@
+{"name":"E_ELocalFogMode","values":{"LocalHeightFog":"0","LocalSphereFog":"1","ELocalFogMode_MAX":"2"},"content":"// Object index 11270\n    enum class E_ELocalFogMode : std::uint8_t\n    {\n        LocalHeightFog = 0,\n        LocalSphereFog = 1,\n        ELocalFogMode_MAX = 2,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"EContainerFillType","values":{"Instant":"0","EContainerFillType_MAX":"1","Idle":"2"},"content":"// Enum /Script/FortniteGame.EContainerFillType\nenum class EContainerFillType : uint8_t\n{\n\tInstant = 0,\n\tEContainerFillType_MAX = 1,\n\tIdle = 2,\n};"}

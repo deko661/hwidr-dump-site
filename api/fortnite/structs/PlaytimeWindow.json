@@ -1,0 +1,1 @@
+{"name":"PlaytimeWindow","parent":"","size":"0x10","members":{"StartTime":{"type":"struct FDateTime","offset":"0x0"},"EndTime":{"type":"struct FDateTime","offset":"0x8"}},"functions":{}}

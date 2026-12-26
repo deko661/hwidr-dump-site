@@ -1,0 +1,1 @@
+{"name":"UPoseSearchFeatureChannel_Trajectory","parent":"UPoseSearchFeatureChannel_GroupBase","size":"0x78","members":{"Samples":{"type":"struct TArray<struct FPoseSearchTrajectorySample>","offset":"0x58"},"SubChannels":{"type":"struct TArray<class UPoseSearchFeatureChannel*>","offset":"0x68"}},"functions":{}}

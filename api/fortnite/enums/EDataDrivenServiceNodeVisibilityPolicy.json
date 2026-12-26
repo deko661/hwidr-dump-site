@@ -1,0 +1,1 @@
+{"name":"EDataDrivenServiceNodeVisibilityPolicy","values":{"StockCountDriven":"0","EDataDrivenServiceNodeVisibilityPolicy_MAX":"1","None":"2"},"content":"// Enum /Script/FortniteGame.EDataDrivenServiceNodeVisibilityPolicy\nenum class EDataDrivenServiceNodeVisibilityPolicy : uint8_t\n{\n\tStockCountDriven = 0,\n\tEDataDrivenServiceNodeVisibilityPolicy_MAX = 1,\n\tNone = 2,\n};"}

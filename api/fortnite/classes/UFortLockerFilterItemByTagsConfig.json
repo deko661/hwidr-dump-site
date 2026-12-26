@@ -1,0 +1,1 @@
+{"name":"UFortLockerFilterItemByTagsConfig","parent":"UFortLockerCategoryFilterConfig","size":"0x170","members":{"pad_114":{"type":"uint8_t","offset":"0x114"},"ItemTagQuery":{"type":"struct FGameplayTagQuery","offset":"0x120"},"pad_168":{"type":"uint8_t","offset":"0x168"}},"functions":{}}

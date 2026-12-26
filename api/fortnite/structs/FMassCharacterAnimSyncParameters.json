@@ -1,0 +1,1 @@
+{"name":"FMassCharacterAnimSyncParameters","parent":"FMassConstSharedFragment","size":"0x10","members":{"AnimSequenceToIndexOverrides":{"type":"uint8_t>","offset":"0x0"}},"functions":{}}

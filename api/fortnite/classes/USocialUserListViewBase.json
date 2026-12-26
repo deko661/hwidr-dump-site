@@ -1,0 +1,1 @@
+{"name":"USocialUserListViewBase","parent":"UListViewBase","size":"0x4d8","members":{"pad_268":{"type":"uint8_t","offset":"0x268"},"EntrySpacing":{"type":"float","offset":"0x4d0"},"pad_4d4":{"type":"uint8_t","offset":"0x4d4"}},"functions":{}}

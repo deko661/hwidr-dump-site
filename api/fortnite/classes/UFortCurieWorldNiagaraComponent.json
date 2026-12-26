@@ -1,0 +1,1 @@
+{"name":"UFortCurieWorldNiagaraComponent","parent":"UNiagaraComponent","size":"0x7d0","members":{"AssociatedControllerId":{"type":"int32_t","offset":"0x7c0"},"LastSampleTimestamp":{"type":"float","offset":"0x7c4"},"LastAudioSampleTimestamp":{"type":"float","offset":"0x7c8"},"pad_7cc":{"type":"uint8_t","offset":"0x7cc"}},"functions":{}}

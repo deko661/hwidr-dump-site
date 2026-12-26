@@ -1,0 +1,1 @@
+{"name":"ClearAreaParams","parent":"","size":"0x40","members":{"Location":{"type":"struct FVector","offset":"0x0"},"CapsuleHalfHeight":{"type":"float","offset":"0x18"},"CapsuleRadius":{"type":"float","offset":"0x1c"},"IgnoreTags":{"type":"struct FGameplayTagContainer","offset":"0x20"}},"functions":{}}

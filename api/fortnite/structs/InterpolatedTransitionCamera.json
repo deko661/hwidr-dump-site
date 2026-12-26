@@ -1,0 +1,1 @@
+{"name":"InterpolatedTransitionCamera","parent":"","size":"0x70","members":{"CameraTransform":{"type":"struct FTransform","offset":"0x0"},"FieldOfView":{"type":"float","offset":"0x60"},"pad_64":{"type":"uint8_t","offset":"0x64"}},"functions":{}}

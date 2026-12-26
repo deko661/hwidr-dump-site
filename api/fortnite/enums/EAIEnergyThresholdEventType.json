@@ -1,0 +1,1 @@
+{"name":"EAIEnergyThresholdEventType","values":{"OnDecrease":"0","EAIEnergyThresholdEventType_MAX":"1","All":"2"},"content":"// Enum /Script/FortniteAI.EAIEnergyThresholdEventType\nenum class EAIEnergyThresholdEventType : uint8_t\n{\n\tOnDecrease = 0,\n\tEAIEnergyThresholdEventType_MAX = 1,\n\tAll = 2,\n};"}

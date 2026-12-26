@@ -1,0 +1,1 @@
+{"name":"FSproutBountyTelemetryType","values":{"Start":"0","Complete":"1","None":"2","DifferentYearOrMonthOrDayAsToday":"3"},"content":"// Enum /Script/SproutNativeRuntime.FSproutBountyTelemetryType\nenum class FSproutBountyTelemetryType : uint8_t\n{\n\tStart = 0,\n\tComplete = 1,\n\tNone = 2,\n\tDifferentYearOrMonthOrDayAsToday = 3,\n};"}

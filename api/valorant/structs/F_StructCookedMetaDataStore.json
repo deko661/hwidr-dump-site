@@ -1,0 +1,1 @@
+{"name":"F_StructCookedMetaDataStore","parent":"","size":"0xA0","members":{"ObjectMetaData":{"type":"std::uint8_t","offset":"0x0"},"PropertiesMetaData":{"type":"std::uint8_t","offset":"0x50"}},"functions":{}}

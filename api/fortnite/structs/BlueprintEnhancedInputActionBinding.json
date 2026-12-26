@@ -1,0 +1,1 @@
+{"name":"BlueprintEnhancedInputActionBinding","parent":"","size":"0x10","members":{"InputAction":{"type":"class UInputAction*","offset":"0x0"},"TriggerEvent":{"type":"enum class ETriggerEvent","offset":"0x8"},"pad_9":{"type":"uint8_t","offset":"0x9"},"FunctionNameToBind":{"type":"struct FName","offset":"0xc"}},"functions":{}}

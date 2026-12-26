@@ -1,0 +1,1 @@
+{"name":"FMassLightAssetsFragment","parent":"FMassConstSharedFragment","size":"0x18","members":{"IESTexture":{"type":"class UTextureLightProfile*","offset":"0x0"},"LightFunctionMaterial":{"type":"class UMaterialInterface*","offset":"0x8"},"SourceTexture":{"type":"class UTexture*","offset":"0x10"}},"functions":{}}

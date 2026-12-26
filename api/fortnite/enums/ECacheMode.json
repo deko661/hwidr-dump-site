@@ -1,0 +1,1 @@
+{"name":"ECacheMode","values":{"None":"0","Record":"1","QuatInterp":"2","DualQuatInterp":"3"},"content":"// Enum /Script/ChaosCaching.ECacheMode\nenum class ECacheMode : uint8_t\n{\n\tNone = 0,\n\tRecord = 1,\n\tQuatInterp = 2,\n\tDualQuatInterp = 3,\n};"}

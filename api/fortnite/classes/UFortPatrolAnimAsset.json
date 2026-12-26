@@ -1,0 +1,1 @@
+{"name":"UFortPatrolAnimAsset","parent":"UDataAsset","size":"0x68","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"AnimSet":{"type":"struct FFortAnimInput_PatrolAnimSet","offset":"0x28"}},"functions":{}}

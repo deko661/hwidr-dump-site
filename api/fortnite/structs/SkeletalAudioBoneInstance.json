@@ -1,0 +1,1 @@
+{"name":"SkeletalAudioBoneInstance","parent":"","size":"0x150","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"LoopInstance":{"type":"class UAudioComponent*","offset":"0x10"},"Delta":{"type":"float","offset":"0x18"},"pad_1c":{"type":"uint8_t","offset":"0x1c"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"AFortGameModeHestiaBeauty","parent":"AFortGameModePvE","size":"0xbe0","members":{"pad_b98":{"type":"uint8_t","offset":"0xb98"},"OwnedZoneComponent":{"type":"class UFortGameModeComponent_OwnedZone*","offset":"0xbc0"},"pad_bc8":{"type":"uint8_t","offset":"0xbc8"}},"functions":{}}

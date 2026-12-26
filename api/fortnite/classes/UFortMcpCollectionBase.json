@@ -1,0 +1,1 @@
+{"name":"UFortMcpCollectionBase","parent":"UObject","size":"0x98","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Collected":{"type":"struct TArray<struct FFortMcpCollectedItemProperties>","offset":"0x50"},"pad_60":{"type":"uint8_t","offset":"0x60"}},"functions":{}}

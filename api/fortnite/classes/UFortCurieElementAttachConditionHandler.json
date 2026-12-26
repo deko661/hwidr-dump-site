@@ -1,0 +1,1 @@
+{"name":"UFortCurieElementAttachConditionHandler","parent":"UCurieElementAttachConditionHandler","size":"0x40","members":{"ElementMagnitudeToIntensityCurve":{"type":"struct FCurveTableRowHandle","offset":"0x30"}},"functions":{}}

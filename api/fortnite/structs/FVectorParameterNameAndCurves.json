@@ -1,0 +1,1 @@
+{"name":"FVectorParameterNameAndCurves","parent":"FBaseParameterNameAndValue","size":"0x278","members":{"pad_4":{"type":"uint8_t","offset":"0x4"},"XCurve":{"type":"struct FMovieSceneFloatChannel","offset":"0x8"},"YCurve":{"type":"struct FMovieSceneFloatChannel","offset":"0xd8"},"ZCurve":{"type":"struct FMovieSceneFloatChannel","offset":"0x1a8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FabricStepTrackPacked","parent":"","size":"0x28","members":{"PackedEnabledSquares":{"type":"struct TArray<int32_t>","offset":"0x0"},"PackedContinuationSquares":{"type":"struct TArray<int32_t>","offset":"0x10"},"TrackIndex":{"type":"int32_t","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"}},"functions":{}}

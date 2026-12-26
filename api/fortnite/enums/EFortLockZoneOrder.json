@@ -1,0 +1,1 @@
+{"name":"EFortLockZoneOrder","values":{"AutoRunFirst":"0","EFortLockZoneOrder_MAX":"1","Add":"2"},"content":"// Enum /Script/FortniteUI.EFortLockZoneOrder\nenum class EFortLockZoneOrder : uint8_t\n{\n\tAutoRunFirst = 0,\n\tEFortLockZoneOrder_MAX = 1,\n\tAdd = 2,\n};"}

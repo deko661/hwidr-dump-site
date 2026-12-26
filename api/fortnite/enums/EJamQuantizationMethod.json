@@ -1,0 +1,1 @@
+{"name":"EJamQuantizationMethod","values":{"Bar":"0","Off":"1","Active":"2","EDeviceCableActivatedState_MAX":"3"},"content":"// Enum /Script/FMJamCoreRuntime.EJamQuantizationMethod\nenum class EJamQuantizationMethod : uint8_t\n{\n\tBar = 0,\n\tOff = 1,\n\tActive = 2,\n\tEDeviceCableActivatedState_MAX = 3,\n};"}

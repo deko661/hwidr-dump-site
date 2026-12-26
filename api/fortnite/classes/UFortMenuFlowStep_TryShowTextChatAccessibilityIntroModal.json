@@ -1,0 +1,1 @@
+{"name":"UFortMenuFlowStep_TryShowTextChatAccessibilityIntroModal","parent":"UFortMenuFlowStep_RunOnInit","size":"0x50","members":{"TextChatAccessibilityIntroModalClass":{"type":"class UCommonActivatableWidget*","offset":"0x48"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"RigMapperValidationContext","parent":"","size":"0x10","members":{"Messages":{"type":"struct TArray<struct FRigMapperValidationMessage>","offset":"0x0"}},"functions":{}}

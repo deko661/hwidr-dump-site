@@ -1,0 +1,1 @@
+{"name":"UBaseEntity","parent":"UBaseVerseSubobject","size":"0x68","members":{"pad_40":{"type":"uint8_t","offset":"0x40"},"Components":{"type":"struct TArray<class UObject*>","offset":"0x48"},"OwnedEntities":{"type":"struct TArray<class UObject*>","offset":"0x58"}},"functions":{}}

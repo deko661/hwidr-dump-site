@@ -1,0 +1,1 @@
+{"name":"EModalContainerSlot","values":{"Top":"0","Bottom":"1","Max":"2","Numeric":"4","Short":"5"},"content":"// Enum /Script/FortniteUI.EModalContainerSlot\nenum class EModalContainerSlot : uint8_t\n{\n\tTop = 0,\n\tBottom = 1,\n\tMax = 2,\n\tNumeric = 4,\n\tShort = 5,\n};"}

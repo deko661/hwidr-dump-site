@@ -1,0 +1,1 @@
+{"name":"F_RiotRsoAuthDeniedPermissionBp","parent":"","size":"0x40","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Permission":{"type":"FString","offset":"0x18"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

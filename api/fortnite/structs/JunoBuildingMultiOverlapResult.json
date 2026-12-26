@@ -1,0 +1,1 @@
+{"name":"JunoBuildingMultiOverlapResult","parent":"","size":"0x10","members":{"Overlaps":{"type":"struct TArray<struct FJunoBuildingOverlapResult>","offset":"0x0"}},"functions":{}}

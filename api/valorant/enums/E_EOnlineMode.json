@@ -1,0 +1,1 @@
+{"name":"E_EOnlineMode","values":{"Offline":"0","LAN":"1","Online":"2","EOnlineMode_MAX":"3"},"content":"// Object index 17792\n    enum class E_EOnlineMode : std::uint8_t\n    {\n        Offline = 0,\n        LAN = 1,\n        Online = 2,\n        EOnlineMode_MAX = 3,\n    };"}

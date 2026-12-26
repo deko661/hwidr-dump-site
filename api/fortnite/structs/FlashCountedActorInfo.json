@@ -1,0 +1,1 @@
+{"name":"FlashCountedActorInfo","parent":"","size":"0x18","members":{"Actors":{"type":"struct TArray<struct FCreativeSelectedActorInfo>","offset":"0x0"},"FlashCounter":{"type":"int8_t","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"}},"functions":{}}

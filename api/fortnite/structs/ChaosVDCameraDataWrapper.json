@@ -1,0 +1,1 @@
+{"name":"ChaosVDCameraDataWrapper","parent":"","size":"0x60","members":{"Camera":{"type":"struct FChaosVDCameraIdentifier","offset":"0x0"},"Position":{"type":"struct FVector","offset":"0x18"},"Rotation":{"type":"struct FQuat","offset":"0x30"},"FOV":{"type":"float","offset":"0x50"},"pad_54":{"type":"uint8_t","offset":"0x54"}},"functions":{}}

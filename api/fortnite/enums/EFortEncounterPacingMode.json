@@ -1,0 +1,1 @@
+{"name":"EFortEncounterPacingMode","values":{"SpawnPointsPercentageCurve":"0","Burst":"1","EFortEncounterPacingMode_MAX":"2","NoLimit":"4"},"content":"// Enum /Script/FortniteGame.EFortEncounterPacingMode\nenum class EFortEncounterPacingMode : uint8_t\n{\n\tSpawnPointsPercentageCurve = 0,\n\tBurst = 1,\n\tEFortEncounterPacingMode_MAX = 2,\n\tNoLimit = 4,\n};"}

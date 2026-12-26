@@ -1,0 +1,1 @@
+{"name":"FFortObjectiveFilter_BuildingWasDestroyed","parent":"FObjectiveFilter","size":"0xf0","members":{"DamageSource":{"type":"struct FObjectiveSubjectTags_Progressible","offset":"0xa0"}},"functions":{}}

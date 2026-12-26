@@ -1,0 +1,1 @@
+{"name":"JunoBuildChallengeQueriesChanged","parent":"","size":"0x10","members":{"BuildChallengeQueries":{"type":"struct TArray<struct FGameplayTagQuery>","offset":"0x0"}},"functions":{}}

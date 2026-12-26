@@ -1,0 +1,1 @@
+{"name":"UActorComponent_JamSessionNotifier","parent":"UActorComponent","size":"0xf8","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"OnJamSessionChangedBP":{"type":"struct FMulticastScriptDelegate","offset":"0xd0"},"pad_e0":{"type":"uint8_t","offset":"0xe0"}},"functions":{}}

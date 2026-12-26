@@ -1,0 +1,1 @@
+{"name":"FFortSettingLocalization_DebugCommand","parent":"FFortSettingLocalization_SingleText","size":"0x38","members":{"EnabledStateText":{"type":"class FText","offset":"0x18"},"DisabledStateText":{"type":"class FText","offset":"0x28"}},"functions":{}}

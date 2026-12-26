@@ -1,0 +1,1 @@
+{"name":"FortVariantFilterSet","parent":"","size":"0x18","members":{"PrimaryTabs":{"type":"struct TArray<struct FFortVariantFilterTabInfo_Primary>","offset":"0x0"},"bDisplayFullSize":{"type":"bool","offset":"0x10"},"bShouldEquipOnTabChange":{"type":"bool","offset":"0x11"},"pad_12":{"type":"uint8_t","offset":"0x12"}},"functions":{}}

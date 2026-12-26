@@ -1,0 +1,1 @@
+{"name":"AutoCompleteCommand","parent":"","size":"0x28","members":{"Command":{"type":"class FString","offset":"0x0"},"Desc":{"type":"class FString","offset":"0x10"},"pad_20":{"type":"uint8_t","offset":"0x20"}},"functions":{}}

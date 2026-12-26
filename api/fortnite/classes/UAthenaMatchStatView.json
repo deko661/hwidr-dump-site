@@ -1,0 +1,1 @@
+{"name":"UAthenaMatchStatView","parent":"UAthenaBaseStatView","size":"0xf0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"WeaponStatViews":{"type":"struct TArray<class UAthenaWeaponStatView*>","offset":"0xe0"}},"functions":{}}

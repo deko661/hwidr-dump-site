@@ -1,0 +1,1 @@
+{"name":"UFortSimpleOfferVM","parent":"UFortCatalogOfferVM","size":"0xc0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"bIsOwned":{"type":"bool","offset":"0x8c"},"pad_8d":{"type":"uint8_t","offset":"0x8d"},"InDate":{"type":"struct FDateTime","offset":"0x90"},"OutDate":{"type":"struct FDateTime","offset":"0x98"},"pad_a0":{"type":"uint8_t","offset":"0xa0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_SE_BlockHUD","parent":"AFortAthenaMutator_SpecialEventBase","size":"0x318","members":{"pad_2e9":{"type":"uint8_t","offset":"0x2e9"},"HideUITags":{"type":"struct FGameplayTagContainer","offset":"0x2f8"}},"functions":{}}

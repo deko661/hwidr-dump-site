@@ -1,0 +1,1 @@
+{"name":"CharacterTypePreset","parent":"","size":"0x60","members":{"SpawnerData":{"type":"uint8_t","offset":"0x0"},"AdditionalData":{"type":"uint8_t","offset":"0x20"},"CharacterDefinitionThumbnail":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x40"}},"functions":{}}

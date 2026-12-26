@@ -1,0 +1,1 @@
+{"name":"ETweenPlayDirection","values":{"Forward":"0","ETweenPlayDirection_MAX":"1","Beginning":"2"},"content":"// Enum /Script/Tweening.ETweenPlayDirection\nenum class ETweenPlayDirection : uint8_t\n{\n\tForward = 0,\n\tETweenPlayDirection_MAX = 1,\n\tBeginning = 2,\n};"}

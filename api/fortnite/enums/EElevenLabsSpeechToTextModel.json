@@ -1,0 +1,1 @@
+{"name":"EElevenLabsSpeechToTextModel","values":{"ScribeV1":"0","EElevenLabsSpeechToTextModel_MAX":"1","Creative":"2"},"content":"// Enum /Script/ElevenLabs.EElevenLabsSpeechToTextModel\nenum class EElevenLabsSpeechToTextModel : uint8_t\n{\n\tScribeV1 = 0,\n\tEElevenLabsSpeechToTextModel_MAX = 1,\n\tCreative = 2,\n};"}

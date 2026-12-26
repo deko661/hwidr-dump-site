@@ -1,0 +1,1 @@
+{"name":"U_VTSPlayerTimelineSynchronizer","parent":"","size":"0xA0","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"bHasBasis":{"type":"std::uint8_t","offset":"0x30"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"Basis":{"type":"std::int32_t","offset":"0x34"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EQuartzGunfireState","values":{"FirstShot":"0","Stopped":"1","EQuartzGunfireState_MAX":"2","Granted":"4"},"content":"// Enum /Script/FortniteGame.EQuartzGunfireState\nenum class EQuartzGunfireState : uint8_t\n{\n\tFirstShot = 0,\n\tStopped = 1,\n\tEQuartzGunfireState_MAX = 2,\n\tGranted = 4,\n};"}

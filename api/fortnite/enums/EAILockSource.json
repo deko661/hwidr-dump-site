@@ -1,0 +1,1 @@
+{"name":"EAILockSource","values":{"Animation":"0","Script":"1","MAX":"2"},"content":"// Enum /Script/AIModule.EAILockSource\nenum class EAILockSource : uint8_t\n{\n\tAnimation = 0,\n\tScript = 1,\n\tMAX = 2,\n};"}

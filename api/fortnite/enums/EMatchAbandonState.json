@@ -1,0 +1,1 @@
+{"name":"EMatchAbandonState","values":{"None":"4","CanAbandon":"1","EMatchAbandonState_MAX":"2"},"content":"// Enum /Script/FortniteGame.EMatchAbandonState\nenum class EMatchAbandonState : uint8_t\n{\n\tNone = 0,\n\tCanAbandon = 1,\n\tEMatchAbandonState_MAX = 2,\n\tNone = 4,\n};"}

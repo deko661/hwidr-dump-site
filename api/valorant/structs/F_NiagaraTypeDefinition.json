@@ -1,0 +1,1 @@
+{"name":"F_NiagaraTypeDefinition","parent":"","size":"0x10","members":{"ClassStructOrEnum":{"type":"void*","offset":"0x0"},"UnderlyingType":{"type":"std::uint16_t","offset":"0x8"},"Flags":{"type":"std::uint8_t","offset":"0xA"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

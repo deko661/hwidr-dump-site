@@ -1,0 +1,1 @@
+{"name":"UCompositeDataTable","parent":"UDataTable","size":"0xc0","members":{"pad_58":{"type":"uint8_t","offset":"0x58"},"ParentTables":{"type":"struct TArray<class UDataTable*>","offset":"0x98"},"OldParentTables":{"type":"struct TArray<class UDataTable*>","offset":"0xa8"},"pad_b8":{"type":"uint8_t","offset":"0xb8"}},"functions":{}}

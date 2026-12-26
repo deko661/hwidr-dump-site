@@ -1,0 +1,1 @@
+{"name":"UJunoWorldManagerSubsystemData","parent":"UPrimaryDataAsset","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"AvailableWorldManagementHandlerClasses":{"type":"struct TArray<class UJunoWorldManagementHandler*>","offset":"0x28"},"DefaultWorldManagementHandlerClass":{"type":"class UJunoWorldManagementHandler*","offset":"0x38"}},"functions":{}}

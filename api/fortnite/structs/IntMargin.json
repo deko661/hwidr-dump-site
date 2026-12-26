@@ -1,0 +1,1 @@
+{"name":"IntMargin","parent":"","size":"0x10","members":{"Left":{"type":"int32_t","offset":"0x0"},"Top":{"type":"int32_t","offset":"0x4"},"Right":{"type":"int32_t","offset":"0x8"},"Bottom":{"type":"int32_t","offset":"0xc"}},"functions":{}}

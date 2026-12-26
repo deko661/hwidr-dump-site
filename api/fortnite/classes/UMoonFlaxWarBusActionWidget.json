@@ -1,0 +1,1 @@
+{"name":"UMoonFlaxWarBusActionWidget","parent":"UUserWidget","size":"0x358","members":{"pad_2f0":{"type":"uint8_t","offset":"0x2f0"},"ActionActiveTag":{"type":"struct FGameplayTag","offset":"0x348"},"ActionCooldownTag":{"type":"struct FGameplayTag","offset":"0x34c"},"pad_350":{"type":"uint8_t","offset":"0x350"}},"functions":{}}

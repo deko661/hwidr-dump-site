@@ -1,0 +1,1 @@
+{"name":"EItemInteractionStatus","values":{"Interrupted":"0","TimedOut":"1","Search":"2","None":"3"},"content":"// Enum /Script/FortniteGame.EItemInteractionStatus\nenum class EItemInteractionStatus : uint8_t\n{\n\tInterrupted = 0,\n\tTimedOut = 1,\n\tSearch = 2,\n\tNone = 3,\n};"}

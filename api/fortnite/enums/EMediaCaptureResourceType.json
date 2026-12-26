@@ -1,0 +1,1 @@
+{"name":"EMediaCaptureResourceType","values":{"Texture":"0","EMediaCaptureResourceType_MAX":"1","Fill":"2"},"content":"// Enum /Script/MediaIOCore.EMediaCaptureResourceType\nenum class EMediaCaptureResourceType : uint8_t\n{\n\tTexture = 0,\n\tEMediaCaptureResourceType_MAX = 1,\n\tFill = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UpdateLeashAlertLevelOverrideEntry","parent":"","size":"0x58","members":{"AlertLevel":{"type":"enum class EAlertLevel","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"LeashRadiusInner":{"type":"struct FScalableFloat","offset":"0x8"},"LeashRadiusOuter":{"type":"struct FScalableFloat","offset":"0x30"}},"functions":{}}

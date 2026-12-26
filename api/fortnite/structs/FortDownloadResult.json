@@ -1,0 +1,1 @@
+{"name":"FortDownloadResult","parent":"","size":"0x58","members":{"bSuccess":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"}},"functions":{}}

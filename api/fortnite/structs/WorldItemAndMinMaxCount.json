@@ -1,0 +1,1 @@
+{"name":"WorldItemAndMinMaxCount","parent":"","size":"0x28","members":{"MinCurveTable":{"type":"struct FCurveTableRowHandle","offset":"0x0"},"MaxCurveTable":{"type":"struct FCurveTableRowHandle","offset":"0x10"},"Item":{"type":"class UFortWorldItemDefinition*","offset":"0x20"}},"functions":{}}

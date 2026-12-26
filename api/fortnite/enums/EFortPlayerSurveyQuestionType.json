@@ -1,0 +1,1 @@
+{"name":"EFortPlayerSurveyQuestionType","values":{"SingleChoice":"0","Rating":"1","RatingFromZero":"2","Priority_0":"4","Priority_2":"5"},"content":"// Enum /Script/FortniteUI.EFortPlayerSurveyQuestionType\nenum class EFortPlayerSurveyQuestionType : uint8_t\n{\n\tSingleChoice = 0,\n\tRating = 1,\n\tRatingFromZero = 2,\n\tPriority_0 = 4,\n\tPriority_2 = 5,\n};"}

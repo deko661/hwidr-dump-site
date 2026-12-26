@@ -1,0 +1,1 @@
+{"name":"RigPhysicsTwistLimit","parent":"","size":"0x1c","members":{"TwistConstraint":{"type":"struct FTwistConstraint","offset":"0x0"}},"functions":{}}

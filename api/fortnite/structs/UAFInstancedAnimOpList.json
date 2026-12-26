@@ -1,0 +1,1 @@
+{"name":"UAFInstancedAnimOpList","parent":"","size":"0x10","members":{"AnimOps":{"type":"struct TArray<struct FInstancedStruct>","offset":"0x0"}},"functions":{}}

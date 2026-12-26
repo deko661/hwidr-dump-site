@@ -1,0 +1,1 @@
+{"name":"PlotTwistForceHeldObjectTypeWithTargetLocation","parent":"","size":"0x20","members":{"ObjectType":{"type":"enum class EPlotTwistForcePowersHeldObjectType","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"TargetLocation":{"type":"struct FVector","offset":"0x8"}},"functions":{}}

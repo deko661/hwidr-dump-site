@@ -1,0 +1,1 @@
+{"name":"HitReactionZone","parent":"","size":"0x30","members":{"Bones":{"type":"struct TArray<struct FName>","offset":"0x0"},"ZoneIdentifier":{"type":"struct FGameplayTagContainer","offset":"0x10"}},"functions":{}}

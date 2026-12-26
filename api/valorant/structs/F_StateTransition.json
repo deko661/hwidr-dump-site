@@ -1,0 +1,1 @@
+{"name":"F_StateTransition","parent":"","size":"0x20","members":{"DeltaTimeConsumed":{"type":"float","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"NextState":{"type":"void*","offset":"0x8"},"TransitionContext":{"type":"void*","offset":"0x10"},"bIsSet":{"type":"std::uint8_t","offset":"0x18"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

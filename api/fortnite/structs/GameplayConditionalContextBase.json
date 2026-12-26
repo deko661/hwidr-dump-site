@@ -1,0 +1,1 @@
+{"name":"GameplayConditionalContextBase","parent":"","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Instigator":{"type":"class UObject*","offset":"0x8"},"Delta":{"type":"double","offset":"0x10"}},"functions":{}}

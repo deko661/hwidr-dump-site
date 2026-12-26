@@ -1,0 +1,1 @@
+{"name":"UJamMusicSlotManagerVM","parent":"UFortPerUserViewModel","size":"0x98","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"MusicSlots":{"type":"struct TArray<class UJamMusicSlotVM*>","offset":"0x78"},"bIsInJamSession":{"type":"bool","offset":"0x88"},"bIsJamming":{"type":"bool","offset":"0x89"},"pad_8a":{"type":"uint8_t","offset":"0x8a"}},"functions":{}}

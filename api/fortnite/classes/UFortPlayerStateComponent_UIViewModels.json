@@ -1,0 +1,1 @@
+{"name":"UFortPlayerStateComponent_UIViewModels","parent":"UPlayerStateComponent","size":"0xc8","members":{"ViewModels":{"type":"struct TArray<class UMVVMViewModelBase*>","offset":"0xb8"}},"functions":{}}

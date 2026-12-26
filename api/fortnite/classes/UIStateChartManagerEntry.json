@@ -1,0 +1,1 @@
+{"name":"UIStateChartManagerEntry","parent":"UObject","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"MainRegion":{"type":"class UIStateChartRegion*","offset":"0x28"},"ManagerPlayer":{"type":"class UIStateChartManagerPlayer*","offset":"0x30"},"StateChartResources":{"type":"class UIStateChartResourceCollection*","offset":"0x38"}},"functions":{}}

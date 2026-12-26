@@ -1,0 +1,1 @@
+{"name":"SoftDataRegistryOrTable","parent":"","size":"0x30","members":{"bUseDataRegistry":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"Table":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x8"},"RegistryType":{"type":"struct FDataRegistryType","offset":"0x28"},"pad_2c":{"type":"uint8_t","offset":"0x2c"}},"functions":{}}

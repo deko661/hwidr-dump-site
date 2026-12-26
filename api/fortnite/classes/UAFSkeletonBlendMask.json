@@ -1,0 +1,1 @@
+{"name":"UAFSkeletonBlendMask","parent":"UAFBlendMask","size":"0x98","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CachedBlendProfileData":{"type":"struct FBlendProfileStandaloneCachedData","offset":"0x28"},"skeleton":{"type":"class Uskeleton*","offset":"0x90"}},"functions":{}}

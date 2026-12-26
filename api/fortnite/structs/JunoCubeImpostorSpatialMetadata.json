@@ -1,0 +1,1 @@
+{"name":"JunoCubeImpostorSpatialMetadata","parent":"","size":"0x20","members":{"Cell":{"type":"struct FIntVector","offset":"0x0"},"pad_c":{"type":"uint8_t","offset":"0xc"},"CellSize":{"type":"double","offset":"0x10"},"ManagerInstanceId":{"type":"uint32_t","offset":"0x18"},"pad_1c":{"type":"uint8_t","offset":"0x1c"}},"functions":{}}

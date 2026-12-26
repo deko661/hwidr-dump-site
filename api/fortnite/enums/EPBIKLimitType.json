@@ -1,0 +1,1 @@
+{"name":"EPBIKLimitType","values":{"Free":"3","Locked":"1","PrePull":"2"},"content":"// Enum /Script/PBIK.EPBIKLimitType\nenum class EPBIKLimitType : uint8_t\n{\n\tFree = 0,\n\tLocked = 1,\n\tPrePull = 2,\n\tFree = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"F_EnvQueryRequest","parent":"","size":"0x68","members":{"QueryTemplate":{"type":"void*","offset":"0x0"},"Owner":{"type":"void*","offset":"0x8"},"World":{"type":"void*","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

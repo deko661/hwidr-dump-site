@@ -1,0 +1,1 @@
+{"name":"EOpusFailureReason","values":{"Ok":"0","InitError":"1","OpusBufferFull":"2","Default":"4","PerformFromCurrent":"5"},"content":"// Enum /Script/OratorRuntime.EOpusFailureReason\nenum class EOpusFailureReason : uint8_t\n{\n\tOk = 0,\n\tInitError = 1,\n\tOpusBufferFull = 2,\n\tDefault = 4,\n\tPerformFromCurrent = 5,\n};"}

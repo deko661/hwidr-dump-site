@@ -1,0 +1,1 @@
+{"name":"EOptimusDefaultDeformerMode","values":{"Never":"0","Always":"1","None":"2","CameraModifier":"3"},"content":"// Enum /Script/OptimusSettings.EOptimusDefaultDeformerMode\nenum class EOptimusDefaultDeformerMode : uint8_t\n{\n\tNever = 0,\n\tAlways = 1,\n\tNone = 2,\n\tCameraModifier = 3,\n};"}

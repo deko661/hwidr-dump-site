@@ -1,0 +1,1 @@
+{"name":"EBakeTextureBitDepth","values":{"ChannelBits8":"0","EBakeTextureBitDepth_MAX":"1","NewObject":"2"},"content":"// Enum /Script/ModelingComponents.EBakeTextureBitDepth\nenum class EBakeTextureBitDepth : uint8_t\n{\n\tChannelBits8 = 0,\n\tEBakeTextureBitDepth_MAX = 1,\n\tNewObject = 2,\n};"}

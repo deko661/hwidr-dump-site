@@ -1,0 +1,1 @@
+{"name":"EFortMotorcycleAirTrickType","values":{"None":"0","Left":"1","EFortMotorcycleAirTrickType_MAX":"2","Disabled":"4"},"content":"// Enum /Script/MotorcycleRuntime.EFortMotorcycleAirTrickType\nenum class EFortMotorcycleAirTrickType : uint8_t\n{\n\tNone = 0,\n\tLeft = 1,\n\tEFortMotorcycleAirTrickType_MAX = 2,\n\tDisabled = 4,\n};"}

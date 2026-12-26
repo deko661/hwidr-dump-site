@@ -1,0 +1,1 @@
+{"name":"E_EAresIconButtonState","values":{"Disengaged":"0","Engaged":"1","EAresIconButtonState_MAX":"2"},"content":"// Object index 17830\n    enum class E_EAresIconButtonState : std::uint8_t\n    {\n        Disengaged = 0,\n        Engaged = 1,\n        EAresIconButtonState_MAX = 2,\n    };"}

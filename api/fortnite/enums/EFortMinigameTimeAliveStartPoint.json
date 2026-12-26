@@ -1,0 +1,1 @@
+{"name":"EFortMinigameTimeAliveStartPoint","values":{"RoundStart":"0","EFortMinigameTimeAliveStartPoint_MAX":"1","Accumulate":"2"},"content":"// Enum /Script/FortniteGame.EFortMinigameTimeAliveStartPoint\nenum class EFortMinigameTimeAliveStartPoint : uint8_t\n{\n\tRoundStart = 0,\n\tEFortMinigameTimeAliveStartPoint_MAX = 1,\n\tAccumulate = 2,\n};"}

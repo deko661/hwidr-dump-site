@@ -1,0 +1,1 @@
+{"name":"UFortMovementMode_OctArmsSuppressionRuntimeData","parent":"UFortMovementMode_MovementAttributeRuntimeData","size":"0x68","members":{"pad_4d":{"type":"uint8_t","offset":"0x4d"}},"functions":{}}

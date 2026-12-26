@@ -1,0 +1,1 @@
+{"name":"UGeneratedSearchTagData","parent":"UPrimaryDataAsset","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"LocalizedTags":{"type":"struct TArray<class FText>","offset":"0x28"}},"functions":{}}

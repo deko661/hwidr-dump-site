@@ -1,0 +1,1 @@
+{"name":"EInterchangeMaterialXVDF","values":{"Absorption":"0","MaxVDFCount":"1","Unorm8":"2","Float32":"3"},"content":"// Enum /Script/InterchangeCommon.EInterchangeMaterialXVDF\nenum class EInterchangeMaterialXVDF : uint8_t\n{\n\tAbsorption = 0,\n\tMaxVDFCount = 1,\n\tUnorm8 = 2,\n\tFloat32 = 3,\n};"}

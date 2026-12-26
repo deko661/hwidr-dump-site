@@ -1,0 +1,1 @@
+{"name":"DelMarEventRouterExt","parent":"","size":"0x18","members":{"bWorldIsTearingDown":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"EventRouter":{"type":"class UGameplayEventRouterComponent*","offset":"0x8"},"EventRouterContextObject":{"type":"class UObject*","offset":"0x10"}},"functions":{}}

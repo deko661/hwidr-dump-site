@@ -1,0 +1,1 @@
+{"name":"UFortSettingsScreenViewModel","parent":"UMVVMViewModelBase","size":"0x80","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TopNavTabs":{"type":"struct TArray<class UIKitTabGroupButtonViewModel*>","offset":"0x68"},"SelectedTopNavTabID":{"type":"struct FName","offset":"0x78"},"pad_7c":{"type":"uint8_t","offset":"0x7c"}},"functions":{}}

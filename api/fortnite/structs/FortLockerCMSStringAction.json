@@ -1,0 +1,1 @@
+{"name":"FortLockerCMSStringAction","parent":"","size":"0x18","members":{"String":{"type":"class FText","offset":"0x0"},"Action":{"type":"enum class EFortLockerCMSStringAction","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"}},"functions":{}}

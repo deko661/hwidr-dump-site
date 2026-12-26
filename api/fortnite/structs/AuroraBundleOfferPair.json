@@ -1,0 +1,1 @@
+{"name":"AuroraBundleOfferPair","parent":"","size":"0x18","members":{"offer":{"type":"struct FInstancedStruct","offset":"0x0"},"Count":{"type":"int64_t","offset":"0x10"}},"functions":{}}

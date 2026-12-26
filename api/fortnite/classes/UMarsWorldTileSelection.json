@@ -1,0 +1,1 @@
+{"name":"UMarsWorldTileSelection","parent":"UJunoWorldTileSelectionBase","size":"0x88","members":{"pad_60":{"type":"uint8_t","offset":"0x60"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UMovieSceneTrackInstanceSystem","parent":"UMovieSceneEntitySystem","size":"0x48","members":{"pad_30":{"type":"uint8_t","offset":"0x30"},"Instantiator":{"type":"class UMovieSceneTrackInstanceInstantiator*","offset":"0x40"}},"functions":{}}

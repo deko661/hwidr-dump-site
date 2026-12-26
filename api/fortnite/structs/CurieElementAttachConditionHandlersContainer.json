@@ -1,0 +1,1 @@
+{"name":"CurieElementAttachConditionHandlersContainer","parent":"","size":"0x10","members":{"Handlers":{"type":"struct TArray<class UCurieElementAttachConditionHandler*>","offset":"0x0"}},"functions":{}}

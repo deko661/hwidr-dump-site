@@ -1,0 +1,1 @@
+{"name":"UFortControllerComponent_EliminationFeed","parent":"UActorComponent","size":"0x180","members":{"OnEliminationFeedMessageRecieved":{"type":"struct FMulticastScriptDelegate","offset":"0xb8"},"EliminationFeedMessageBatch":{"type":"struct FEliminationFeedMessageRingBuffer","offset":"0xc8"},"pad_138":{"type":"uint8_t","offset":"0x138"}},"functions":{}}

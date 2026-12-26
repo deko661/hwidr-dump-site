@@ -1,0 +1,1 @@
+{"name":"F_ModeCategoryDisplay","parent":"","size":"0x30","members":{"CategoryTag":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"DisplayName":{"type":"std::uint8_t","offset":"0x10"},"Icon":{"type":"void*","offset":"0x28"}},"functions":{}}

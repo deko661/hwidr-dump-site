@@ -1,0 +1,1 @@
+{"name":"UNiagaraDataInterfaceArrayPosition","parent":"UNiagaraDataInterfaceArray","size":"0x60","members":{"PositionData":{"type":"struct TArray<struct FNiagaraPosition>","offset":"0x50"}},"functions":{}}

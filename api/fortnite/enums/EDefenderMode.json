@@ -1,0 +1,1 @@
+{"name":"EDefenderMode","values":{"Follow":"0","EDefenderMode_MAX":"1","FloatRGBA":"2"},"content":"// Enum /Script/SaveTheWorldRuntime.EDefenderMode\nenum class EDefenderMode : uint8_t\n{\n\tFollow = 0,\n\tEDefenderMode_MAX = 1,\n\tFloatRGBA = 2,\n};"}

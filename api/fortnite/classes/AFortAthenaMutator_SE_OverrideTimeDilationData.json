@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_SE_OverrideTimeDilationData","parent":"AFortAthenaMutator","size":"0x318","members":{"pad_2e6":{"type":"uint8_t","offset":"0x2e6"},"TimeDilationCurve":{"type":"class UCurveFloat*","offset":"0x2e8"},"TimeDilationDuration":{"type":"struct FScalableFloat","offset":"0x2f0"}},"functions":{}}

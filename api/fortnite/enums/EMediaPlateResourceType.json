@@ -1,0 +1,1 @@
+{"name":"EMediaPlateResourceType","values":{"Playlist":"0","Asset":"1","EMinimized":"2","EMinimizing":"3"},"content":"// Enum /Script/MediaPlate.EMediaPlateResourceType\nenum class EMediaPlateResourceType : uint8_t\n{\n\tPlaylist = 0,\n\tAsset = 1,\n\tEMinimized = 2,\n\tEMinimizing = 3,\n};"}

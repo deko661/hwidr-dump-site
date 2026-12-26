@@ -1,0 +1,1 @@
+{"name":"FMaterialInterfaceTerminalDataflowNode","parent":"FDataflowTerminalNode","size":"0x130","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"Material":{"type":"class UMaterialInterface*","offset":"0xe8"},"AssetPath":{"type":"class FString","offset":"0xf0"},"MaterialParameters":{"type":"struct FDataflowMaterialParameters","offset":"0x100"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EImageComponentDebugMode","values":{"None":"2","EImageComponentDebugMode_MAX":"1"},"content":"// Enum /Script/AugmentedReality.EImageComponentDebugMode\nenum class EImageComponentDebugMode : uint8_t\n{\n\tNone = 0,\n\tEImageComponentDebugMode_MAX = 1,\n\tNone = 2,\n};"}

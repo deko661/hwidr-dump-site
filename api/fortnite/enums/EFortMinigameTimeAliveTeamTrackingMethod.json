@@ -1,0 +1,1 @@
+{"name":"EFortMinigameTimeAliveTeamTrackingMethod","values":{"Accumulate":"0","Min":"1","UseVisibility":"2","Inaudible":"3"},"content":"// Enum /Script/FortniteGame.EFortMinigameTimeAliveTeamTrackingMethod\nenum class EFortMinigameTimeAliveTeamTrackingMethod : uint8_t\n{\n\tAccumulate = 0,\n\tMin = 1,\n\tUseVisibility = 2,\n\tInaudible = 3,\n};"}

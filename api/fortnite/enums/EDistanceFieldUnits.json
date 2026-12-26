@@ -1,0 +1,1 @@
+{"name":"EDistanceFieldUnits","values":{"NumberOfVoxels":"0","EDistanceFieldUnits_MAX":"1","High":"2"},"content":"// Enum /Script/GeometryScriptingCore.EDistanceFieldUnits\nenum class EDistanceFieldUnits : uint8_t\n{\n\tNumberOfVoxels = 0,\n\tEDistanceFieldUnits_MAX = 1,\n\tHigh = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"RigMapperMathInput","parent":"","size":"0x18","members":{"NodeName":{"type":"class FString","offset":"0x0"},"ConstantValue":{"type":"double","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EMissingPOIWaiverState","values":{"Uninitialized":"0","PendingRestore":"1","Skipped":"2","None":"4","NonHLOD":"5"},"content":"// Enum /Script/JunoProceduralWorld.EMissingPOIWaiverState\nenum class EMissingPOIWaiverState : uint8_t\n{\n\tUninitialized = 0,\n\tPendingRestore = 1,\n\tSkipped = 2,\n\tNone = 4,\n\tNonHLOD = 5,\n};"}

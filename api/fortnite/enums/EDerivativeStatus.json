@@ -1,0 +1,1 @@
+{"name":"EDerivativeStatus","values":{"NotAware":"0","Zero":"1","EDerivativeStatus_MAX":"2"},"content":"// Enum /Script/Engine.EDerivativeStatus\nenum class EDerivativeStatus : uint8_t\n{\n\tNotAware = 0,\n\tZero = 1,\n\tEDerivativeStatus_MAX = 2,\n};"}

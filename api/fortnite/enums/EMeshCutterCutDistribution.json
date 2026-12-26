@@ -1,0 +1,1 @@
+{"name":"EMeshCutterCutDistribution","values":{"SingleCut":"0","Grid":"1","All":"2","Sequential":"3"},"content":"// Enum /Script/FractureEngine.EMeshCutterCutDistribution\nenum class EMeshCutterCutDistribution : uint8_t\n{\n\tSingleCut = 0,\n\tGrid = 1,\n\tAll = 2,\n\tSequential = 3,\n};"}

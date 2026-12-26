@@ -1,0 +1,1 @@
+{"name":"EJunoPCGVolumeSource","values":{"Transient":"0","EJunoPCGVolumeSource_MAX":"1","CloserThan":"2"},"content":"// Enum /Script/JunoProceduralWorld.EJunoPCGVolumeSource\nenum class EJunoPCGVolumeSource : uint8_t\n{\n\tTransient = 0,\n\tEJunoPCGVolumeSource_MAX = 1,\n\tCloserThan = 2,\n};"}

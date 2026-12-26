@@ -1,0 +1,1 @@
+{"name":"EVkOwnerType","values":{"Unknown":"0","Team":"1","EVkOwnerType_MAX":"2","Private":"4"},"content":"// Enum /Script/VkEngineTypes.EVkOwnerType\nenum class EVkOwnerType : uint8_t\n{\n\tUnknown = 0,\n\tTeam = 1,\n\tEVkOwnerType_MAX = 2,\n\tPrivate = 4,\n};"}

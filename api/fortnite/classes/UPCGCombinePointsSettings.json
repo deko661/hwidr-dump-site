@@ -1,0 +1,1 @@
+{"name":"UPCGCombinePointsSettings","parent":"UPCGSettings","size":"0x110","members":{"pad_a4":{"type":"uint8_t","offset":"0xa4"},"bCenterPivot":{"type":"bool","offset":"0xa8"},"bUseFirstPointTransform":{"type":"bool","offset":"0xa9"},"pad_aa":{"type":"uint8_t","offset":"0xaa"},"PointTransform":{"type":"struct FTransform","offset":"0xb0"}},"functions":{}}

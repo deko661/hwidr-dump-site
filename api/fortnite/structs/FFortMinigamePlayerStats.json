@@ -1,0 +1,1 @@
+{"name":"FFortMinigamePlayerStats","parent":"FFortMinigameGroupStats","size":"0x40","members":{"player":{"type":"struct FUniqueNetIdRepl","offset":"0x10"}},"functions":{}}

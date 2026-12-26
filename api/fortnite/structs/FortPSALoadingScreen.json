@@ -1,0 +1,1 @@
+{"name":"FortPSALoadingScreen","parent":"","size":"0x28","members":{"PercentChance":{"type":"int32_t","offset":"0x0"},"MinimumGames":{"type":"int32_t","offset":"0x4"},"WidgetClass":{"type":"uint8_t","offset":"0x8"}},"functions":{}}

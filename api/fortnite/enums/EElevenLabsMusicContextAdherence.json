@@ -1,0 +1,1 @@
+{"name":"EElevenLabsMusicContextAdherence","values":{"Low":"0","High":"1","MusicV1":"2","EElevenLabsMusicModel_MAX":"3"},"content":"// Enum /Script/ElevenLabs.EElevenLabsMusicContextAdherence\nenum class EElevenLabsMusicContextAdherence : uint8_t\n{\n\tLow = 0,\n\tHigh = 1,\n\tMusicV1 = 2,\n\tEElevenLabsMusicModel_MAX = 3,\n};"}

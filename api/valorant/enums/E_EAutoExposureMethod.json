@@ -1,0 +1,1 @@
+{"name":"E_EAutoExposureMethod","values":{"AEM_Histogram":"0","AEM_Basic":"1","AEM_Manual":"2","AEM_MAX":"3"},"content":"// Object index 11121\n    enum class E_EAutoExposureMethod : std::uint8_t\n    {\n        AEM_Histogram = 0,\n        AEM_Basic = 1,\n        AEM_Manual = 2,\n        AEM_MAX = 3,\n    };"}

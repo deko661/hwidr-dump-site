@@ -1,0 +1,1 @@
+{"name":"FItemPreviewLightingData","parent":"FItemPreviewRigData","size":"0xa0","members":{"Rig":{"type":"uint8_t","offset":"0x80"}},"functions":{}}

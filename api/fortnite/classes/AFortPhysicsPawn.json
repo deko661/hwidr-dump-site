@@ -1,0 +1,1 @@
+{"name":"AFortPhysicsPawn","parent":"APawn","size":"0x4f0","members":{"pad_2f8":{"type":"uint8_t","offset":"0x2f8"},"ReplicatedTransformReq":{"type":"struct FVehicleTransformInfo","offset":"0x300"},"GravityMultiplier":{"type":"float","offset":"0x338"},"pad_33d":{"type":"uint8_t","offset":"0x33d"},"bUseNetPrediction":{"type":"bool","offset":"0x33c"}},"functions":{}}

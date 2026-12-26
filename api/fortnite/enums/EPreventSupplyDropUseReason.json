@@ -1,0 +1,1 @@
+{"name":"EPreventSupplyDropUseReason","values":{"CannotAfford":"4","None":"1","EPreventSupplyDropUseReason_MAX":"2"},"content":"// Enum /Script/FortniteGame.EPreventSupplyDropUseReason\nenum class EPreventSupplyDropUseReason : uint8_t\n{\n\tCannotAfford = 0,\n\tNone = 1,\n\tEPreventSupplyDropUseReason_MAX = 2,\n\tCannotAfford = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FabricMeshInstanceReference","parent":"","size":"0x48","members":{"MeshReference":{"type":"struct FFabricMeshProviderMeshReference","offset":"0x0"},"InstanceTransforms":{"type":"struct TArray<struct FTransform>","offset":"0x38"}},"functions":{}}

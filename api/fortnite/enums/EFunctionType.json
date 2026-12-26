@@ -1,0 +1,1 @@
+{"name":"EFunctionType","values":{"LinearFunction":"0","CustomCurve":"1","Override":"2","Average":"3"},"content":"// Enum /Script/ChaosVehiclesCore.EFunctionType\nenum class EFunctionType : uint8_t\n{\n\tLinearFunction = 0,\n\tCustomCurve = 1,\n\tOverride = 2,\n\tAverage = 3,\n};"}

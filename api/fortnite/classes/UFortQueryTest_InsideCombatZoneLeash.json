@@ -1,0 +1,1 @@
+{"name":"UFortQueryTest_InsideCombatZoneLeash","parent":"UFortQueryTest_InsideAthenaLeash","size":"0x280","members":{"pad_271":{"type":"uint8_t","offset":"0x271"},"FallbackResultWhenLeashIsNotACombatZone":{"type":"enum class ECombatZoneLeashFallbackResult","offset":"0x278"},"pad_279":{"type":"uint8_t","offset":"0x279"}},"functions":{}}

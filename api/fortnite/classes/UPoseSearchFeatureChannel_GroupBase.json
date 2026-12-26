@@ -1,0 +1,1 @@
+{"name":"UPoseSearchFeatureChannel_GroupBase","parent":"UPoseSearchFeatureChannel","size":"0x58","members":{"SampleRole":{"type":"struct FName","offset":"0x50"},"DebugWeightGroupID":{"type":"int32_t","offset":"0x54"}},"functions":{}}

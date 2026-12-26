@@ -1,0 +1,1 @@
+{"name":"SpecialEventTODMPhaseData","parent":"","size":"0x20","members":{"PhaseTag":{"type":"struct FGameplayTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"SubphaseDataArray":{"type":"struct TArray<struct FSpecialEventTODMSubphaseData>","offset":"0x8"},"pad_18":{"type":"uint8_t","offset":"0x18"}},"functions":{}}

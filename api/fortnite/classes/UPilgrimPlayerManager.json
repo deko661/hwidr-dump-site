@@ -1,0 +1,1 @@
+{"name":"UPilgrimPlayerManager","parent":"UPlayspaceComponent","size":"0x118","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"bReadyTimerHasEverExpiredThisMatch":{"type":"bool","offset":"0x110"},"pad_111":{"type":"uint8_t","offset":"0x111"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ECollectionBookSectionNavTarget","values":{"SlotSelect":"0","ECollectionBookSectionNavTarget_MAX":"1","CloseScreen":"2"},"content":"// Enum /Script/SaveTheWorldUI.ECollectionBookSectionNavTarget\nenum class ECollectionBookSectionNavTarget : uint8_t\n{\n\tSlotSelect = 0,\n\tECollectionBookSectionNavTarget_MAX = 1,\n\tCloseScreen = 2,\n};"}

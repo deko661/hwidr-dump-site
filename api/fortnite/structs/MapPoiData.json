@@ -1,0 +1,1 @@
+{"name":"MapPoiData","parent":"","size":"0x10","members":{"ChallengeMapsPoiData":{"type":"struct TArray<struct FFortChallengeMapPoiData>","offset":"0x0"}},"functions":{}}

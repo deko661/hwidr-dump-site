@@ -1,0 +1,1 @@
+{"name":"E_EChatMode","values":{"None":"0","Team":"1","All":"2","Ping":"3","Count":"4","EChatMode_MAX":"5"},"content":"// Object index 15991\n    enum class E_EChatMode : std::uint8_t\n    {\n        None = 0,\n        Team = 1,\n        All = 2,\n        Ping = 3,\n        Count = 4,\n        EChatMode_MAX = 5,\n    };"}

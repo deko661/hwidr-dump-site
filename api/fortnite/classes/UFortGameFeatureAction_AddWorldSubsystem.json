@@ -1,0 +1,1 @@
+{"name":"UFortGameFeatureAction_AddWorldSubsystem","parent":"UFortGameFeatureAction_AddSubsystemBase","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SubsystemToAdd":{"type":"uint8_t","offset":"0x28"}},"functions":{}}

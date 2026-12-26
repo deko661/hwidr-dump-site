@@ -1,0 +1,1 @@
+{"name":"EFortEvaluatorLeashRequirement","values":{"InsideLeash":"0","EFortEvaluatorLeashRequirement_MAX":"1","Autonomous":"2"},"content":"// Enum /Script/FortniteAIServer.EFortEvaluatorLeashRequirement\nenum class EFortEvaluatorLeashRequirement : uint8_t\n{\n\tInsideLeash = 0,\n\tEFortEvaluatorLeashRequirement_MAX = 1,\n\tAutonomous = 2,\n};"}

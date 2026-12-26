@@ -1,0 +1,1 @@
+{"name":"InactiveUserWidgets","parent":"","size":"0x10","members":{"InactiveWidgets":{"type":"struct TArray<class UUserWidget*>","offset":"0x0"}},"functions":{}}

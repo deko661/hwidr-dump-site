@@ -1,0 +1,1 @@
+{"name":"PlaylistTagToMovementSetTag","parent":"","size":"0x50","members":{"PlaylistQuery":{"type":"struct FGameplayTagQuery","offset":"0x0"},"MovementSetTag":{"type":"struct FGameplayTag","offset":"0x48"},"bPlaylistSupportsMultipleGames":{"type":"bool","offset":"0x4c"},"pad_4d":{"type":"uint8_t","offset":"0x4d"}},"functions":{}}

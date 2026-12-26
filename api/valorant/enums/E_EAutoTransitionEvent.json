@@ -1,0 +1,1 @@
+{"name":"E_EAutoTransitionEvent","values":{"Advance":"0","Pause":"1","Play":"2","EAutoTransitionEvent_MAX":"3"},"content":"// Object index 15007\n    enum class E_EAutoTransitionEvent : std::uint8_t\n    {\n        Advance = 0,\n        Pause = 1,\n        Play = 2,\n        EAutoTransitionEvent_MAX = 3,\n    };"}

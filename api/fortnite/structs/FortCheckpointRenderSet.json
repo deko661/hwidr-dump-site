@@ -1,0 +1,1 @@
+{"name":"FortCheckpointRenderSet","parent":"","size":"0x50","members":{"Renderers":{"type":"struct FFortCheckpointStateRenderers","offset":"0x0"},"Visuals":{"type":"struct FFortCheckpointVisualCache","offset":"0x10"},"CustomData":{"type":"struct TArray<float>","offset":"0x40"}},"functions":{}}

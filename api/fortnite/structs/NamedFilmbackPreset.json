@@ -1,0 +1,1 @@
+{"name":"NamedFilmbackPreset","parent":"","size":"0x38","members":{"Name":{"type":"class FString","offset":"0x0"},"DisplayName":{"type":"class FText","offset":"0x10"},"FilmbackSettings":{"type":"struct FCameraFilmbackSettings","offset":"0x20"},"pad_34":{"type":"uint8_t","offset":"0x34"}},"functions":{}}

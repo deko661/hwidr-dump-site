@@ -1,0 +1,1 @@
+{"name":"FStateTreeDebugTextTask","parent":"FStateTreeTaskCommonBase","size":"0x58","members":{"pad_23":{"type":"uint8_t","offset":"0x23"},"Text":{"type":"class FString","offset":"0x28"},"TextColor":{"type":"struct FColor","offset":"0x38"},"FontScale":{"type":"float","offset":"0x3c"},"Offset":{"type":"struct FVector","offset":"0x40"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EGameplayEventNetPolicy","values":{"ServerOnly":"0","EGameplayEventNetPolicy_MAX":"1","Enabled":"2"},"content":"// Enum /Script/DataDrivenGameplayEventRouter.EGameplayEventNetPolicy\nenum class EGameplayEventNetPolicy : uint8_t\n{\n\tServerOnly = 0,\n\tEGameplayEventNetPolicy_MAX = 1,\n\tEnabled = 2,\n};"}

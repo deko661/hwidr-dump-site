@@ -1,0 +1,1 @@
+{"name":"GameActivityCheck","parent":"","size":"0x18","members":{"CheckText":{"type":"class FText","offset":"0x0"},"bPassedCheck":{"type":"bool","offset":"0x10"},"Solution":{"type":"enum class ESTWReadyUpError","offset":"0x11"},"pad_12":{"type":"uint8_t","offset":"0x12"}},"functions":{}}

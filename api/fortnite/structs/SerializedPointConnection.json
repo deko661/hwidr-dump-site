@@ -1,0 +1,1 @@
+{"name":"SerializedPointConnection","parent":"","size":"0x20","members":{"Connection":{"type":"struct FPointFieldConnectionInfo","offset":"0x0"},"FieldA":{"type":"struct FConnectivityFieldReference","offset":"0x10"},"FieldB":{"type":"struct FConnectivityFieldReference","offset":"0x18"}},"functions":{}}

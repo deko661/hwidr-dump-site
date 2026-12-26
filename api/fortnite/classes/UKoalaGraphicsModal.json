@@ -1,0 +1,1 @@
+{"name":"UKoalaGraphicsModal","parent":"UCommonActivatableWidget","size":"0x4c8","members":{"pad_49c":{"type":"uint8_t","offset":"0x49c"},"Button_KeepEnabled":{"type":"class UCommonButtonBase*","offset":"0x4b8"},"Button_Disable":{"type":"class UCommonButtonBase*","offset":"0x4c0"}},"functions":{}}

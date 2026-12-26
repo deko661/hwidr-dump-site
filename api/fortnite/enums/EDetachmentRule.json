@@ -1,0 +1,1 @@
+{"name":"EDetachmentRule","values":{"KeepRelative":"0","EDetachmentRule_MAX":"1","EDVMF_Same":"2"},"content":"// Enum /Script/Engine.EDetachmentRule\nenum class EDetachmentRule : uint8_t\n{\n\tKeepRelative = 0,\n\tEDetachmentRule_MAX = 1,\n\tEDVMF_Same = 2,\n};"}

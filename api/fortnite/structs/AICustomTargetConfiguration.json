@@ -1,0 +1,1 @@
+{"name":"AICustomTargetConfiguration","parent":"","size":"0x20","members":{"Offset":{"type":"struct FVector","offset":"0x0"},"ValidRequestTypes":{"type":"uint8_t","offset":"0x18"},"pad_19":{"type":"uint8_t","offset":"0x19"}},"functions":{}}

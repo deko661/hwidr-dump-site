@@ -1,0 +1,1 @@
+{"name":"UPawnComponent_LodeSwan","parent":"UPawnComponent","size":"0xd8","members":{"LaserHitLocation":{"type":"struct FVector","offset":"0xb8"},"FootDiveAngle":{"type":"float","offset":"0xd0"},"pad_d4":{"type":"uint8_t","offset":"0xd4"}},"functions":{}}

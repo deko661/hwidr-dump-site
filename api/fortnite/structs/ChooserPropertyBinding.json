@@ -1,0 +1,1 @@
+{"name":"ChooserPropertyBinding","parent":"","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PropertyBindingChain":{"type":"struct TArray<struct FName>","offset":"0x8"},"ContextIndex":{"type":"int32_t","offset":"0x18"},"IsBoundToRoot":{"type":"bool","offset":"0x1c"},"pad_1d":{"type":"uint8_t","offset":"0x1d"}},"functions":{}}

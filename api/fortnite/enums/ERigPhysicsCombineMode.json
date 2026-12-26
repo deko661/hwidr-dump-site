@@ -1,0 +1,1 @@
+{"name":"ERigPhysicsCombineMode","values":{"Avg":"0","Multiply":"1","ERigPhysicsCombineMode_MAX":"2","None":"4"},"content":"// Enum /Script/ControlRigPhysics.ERigPhysicsCombineMode\nenum class ERigPhysicsCombineMode : uint8_t\n{\n\tAvg = 0,\n\tMultiply = 1,\n\tERigPhysicsCombineMode_MAX = 2,\n\tNone = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UGameFeatureAction_RegisterSegmentedReloadWeapons","parent":"UGameFeatureAction","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Weapons":{"type":"uint8_t>","offset":"0x28"},"pad_38":{"type":"uint8_t","offset":"0x38"}},"functions":{}}

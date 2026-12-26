@@ -1,0 +1,1 @@
+{"name":"InputComboStepData","parent":"","size":"0x10","members":{"ComboStepAction":{"type":"class UInputAction*","offset":"0x0"},"ComboStepCompletionStates":{"type":"uint8_t","offset":"0x8"},"pad_9":{"type":"uint8_t","offset":"0x9"},"TimeToPressKey":{"type":"float","offset":"0xc"}},"functions":{}}

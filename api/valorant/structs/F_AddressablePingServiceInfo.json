@@ -1,0 +1,1 @@
+{"name":"F_AddressablePingServiceInfo","parent":"","size":"0x28","members":{"PingProxyAddresses":{"type":"TArray<FString>","offset":"0x0"},"SecurityHash":{"type":"std::uint32_t","offset":"0x10"},"ObfuscatedIP":{"type":"std::uint32_t","offset":"0x14"},"Address":{"type":"FString","offset":"0x18"}},"functions":{}}

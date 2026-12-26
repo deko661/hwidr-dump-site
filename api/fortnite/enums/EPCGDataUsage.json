@@ -1,0 +1,1 @@
+{"name":"EPCGDataUsage","values":{"None":"0","ComponentOutputData":"1","ComponentInspectionData":"2","One":"8","Three":"9"},"content":"// Enum /Script/PCG.EPCGDataUsage\nenum class EPCGDataUsage : uint8_t\n{\n\tNone = 0,\n\tComponentOutputData = 1,\n\tComponentInspectionData = 2,\n\tOne = 8,\n\tThree = 9,\n};"}

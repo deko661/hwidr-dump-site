@@ -1,0 +1,1 @@
+{"name":"FWorldConditionBotControllerBase","parent":"FWorldConditionBase","size":"0x18","members":{"pad_e":{"type":"uint8_t","offset":"0xe"},"BotControllerRef":{"type":"struct FWorldConditionContextDataRef","offset":"0x10"}},"functions":{}}

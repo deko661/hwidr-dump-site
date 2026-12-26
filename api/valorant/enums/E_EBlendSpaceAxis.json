@@ -1,0 +1,1 @@
+{"name":"E_EBlendSpaceAxis","values":{"BSA_None":"0","BSA_X":"1","BSA_Y":"2","BSA_MAX":"3"},"content":"// Object index 10924\n    enum class E_EBlendSpaceAxis : std::uint8_t\n    {\n        BSA_None = 0,\n        BSA_X = 1,\n        BSA_Y = 2,\n        BSA_MAX = 3,\n    };"}

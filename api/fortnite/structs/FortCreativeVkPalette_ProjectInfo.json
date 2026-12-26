@@ -1,0 +1,1 @@
+{"name":"FortCreativeVkPalette_ProjectInfo","parent":"","size":"0x18","members":{"LinkVersion":{"type":"int32_t","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"PublicModules":{"type":"struct TArray<struct FVKModuleVersion>","offset":"0x8"}},"functions":{}}

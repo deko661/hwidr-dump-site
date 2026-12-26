@@ -1,0 +1,1 @@
+{"name":"USproutPawnComponent_AMSCopier","parent":"UGameFrameworkComponent","size":"0xc0","members":{"CopyBehavior":{"type":"enum class EAMSCopierBehavior","offset":"0xb8"},"pad_b9":{"type":"uint8_t","offset":"0xb9"}},"functions":{}}

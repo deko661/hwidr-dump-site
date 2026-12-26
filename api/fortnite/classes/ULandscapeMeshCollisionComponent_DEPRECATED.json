@@ -1,0 +1,1 @@
+{"name":"ULandscapeMeshCollisionComponent_DEPRECATED","parent":"ULandscapeHeightfieldCollisionComponent","size":"0x6a0","members":{"pad_628":{"type":"uint8_t","offset":"0x628"},"MeshGuid":{"type":"struct FGuid","offset":"0x680"},"pad_690":{"type":"uint8_t","offset":"0x690"}},"functions":{}}

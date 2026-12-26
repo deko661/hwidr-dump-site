@@ -1,0 +1,1 @@
+{"name":"UFortGameFeatureAction_RegisterCosmeticStat","parent":"UFortGameFeatureAction_InterfaceWithGameInstanceSubsystem","size":"0x60","members":{"pad_31":{"type":"uint8_t","offset":"0x31"},"CosmeticStatObjects":{"type":"struct TArray<uint8_t>","offset":"0x50"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UPCGLoadDataTableSettings","parent":"UPCGExternalDataSettings","size":"0xe0","members":{"DataTable":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0xb8"},"OutputType":{"type":"enum class EPCGExclusiveDataType","offset":"0xd8"},"bSynchronousLoad":{"type":"bool","offset":"0xd9"},"pad_da":{"type":"uint8_t","offset":"0xda"}},"functions":{}}

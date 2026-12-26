@@ -1,0 +1,1 @@
+{"name":"F_BlueprintComponentDelegateBinding","parent":"","size":"0x24","members":{"ComponentPropertyName":{"type":"FName","offset":"0x0"},"DelegatePropertyName":{"type":"FName","offset":"0xC"},"FunctionNameToBind":{"type":"FName","offset":"0x18"}},"functions":{}}

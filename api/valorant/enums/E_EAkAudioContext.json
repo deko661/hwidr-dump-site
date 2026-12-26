@@ -1,0 +1,1 @@
+{"name":"E_EAkAudioContext","values":{"Foreign":"0","GameplayAudio":"1","EditorAudio":"2","AlwaysActive":"3","EAkAudioContext_MAX":"4"},"content":"// Object index 14411\n    enum class E_EAkAudioContext : std::uint8_t\n    {\n        Foreign = 0,\n        GameplayAudio = 1,\n        EditorAudio = 2,\n        AlwaysActive = 3,\n        EAkAudioContext_MAX = 4,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"EHairInterpolationWeight","values":{"Parametric":"0","Index":"1","Unknown":"2","Layout0":"4","Layout2":"5"},"content":"// Enum /Script/HairStrandsCore.EHairInterpolationWeight\nenum class EHairInterpolationWeight : uint8_t\n{\n\tParametric = 0,\n\tIndex = 1,\n\tUnknown = 2,\n\tLayout0 = 4,\n\tLayout2 = 5,\n};"}

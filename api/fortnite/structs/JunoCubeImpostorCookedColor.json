@@ -1,0 +1,1 @@
+{"name":"JunoCubeImpostorCookedColor","parent":"","size":"0x14","members":{"BuildingClassPath":{"type":"struct FName","offset":"0x0"},"Color":{"type":"struct FLinearColor","offset":"0x4"}},"functions":{}}

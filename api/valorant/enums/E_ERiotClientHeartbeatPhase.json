@@ -1,0 +1,1 @@
+{"name":"E_ERiotClientHeartbeatPhase","values":{"None":"0","Idle":"1","Gameplay":"2","Pending":"3","ERiotClientHeartbeatPhase_MAX":"4"},"content":"// Object index 18277\n    enum class E_ERiotClientHeartbeatPhase : std::uint8_t\n    {\n        None = 0,\n        Idle = 1,\n        Gameplay = 2,\n        Pending = 3,\n        ERiotClientHeartbeatPhase_MAX = 4,\n    };"}

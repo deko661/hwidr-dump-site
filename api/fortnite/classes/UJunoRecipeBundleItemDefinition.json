@@ -1,0 +1,1 @@
+{"name":"UJunoRecipeBundleItemDefinition","parent":"UFortWorldItemDefinition","size":"0xb8","members":{"pad_9b":{"type":"uint8_t","offset":"0x9b"},"CraftingFormulas":{"type":"struct TArray<struct FDataTableRowHandle>","offset":"0xa8"}},"functions":{}}

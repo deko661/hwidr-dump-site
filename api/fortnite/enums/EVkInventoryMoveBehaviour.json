@@ -1,0 +1,1 @@
+{"name":"EVkInventoryMoveBehaviour","values":{"SwapSlotNumber":"0","EVkInventoryMoveBehaviour_MAX":"1","WallClock":"2"},"content":"// Enum /Script/ItemizationCoreRuntime.EVkInventoryMoveBehaviour\nenum class EVkInventoryMoveBehaviour : uint8_t\n{\n\tSwapSlotNumber = 0,\n\tEVkInventoryMoveBehaviour_MAX = 1,\n\tWallClock = 2,\n};"}

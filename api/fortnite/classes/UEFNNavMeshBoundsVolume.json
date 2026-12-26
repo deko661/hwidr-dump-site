@@ -1,0 +1,1 @@
+{"name":"UEFNNavMeshBoundsVolume","parent":"ANavMeshBoundsVolume","size":"0x2b8","members":{"pad_2b5":{"type":"uint8_t","offset":"0x2b5"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortOpportunityLifespanMode","values":{"OneShot":"0","EFortOpportunityLifespanMode_MAX":"1","SnapOnce":"2"},"content":"// Enum /Script/FortniteAIServer.EFortOpportunityLifespanMode\nenum class EFortOpportunityLifespanMode : uint8_t\n{\n\tOneShot = 0,\n\tEFortOpportunityLifespanMode_MAX = 1,\n\tSnapOnce = 2,\n};"}

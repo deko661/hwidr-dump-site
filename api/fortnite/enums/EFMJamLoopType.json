@@ -1,0 +1,1 @@
+{"name":"EFMJamLoopType","values":{"Lead":"0","Bass":"1","Num":"2"},"content":"// Enum /Script/SparksCoreRuntime.EFMJamLoopType\nenum class EFMJamLoopType : uint8_t\n{\n\tLead = 0,\n\tBass = 1,\n\tNum = 2,\n};"}

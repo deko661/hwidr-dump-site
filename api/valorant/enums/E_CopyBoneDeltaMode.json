@@ -1,0 +1,1 @@
+{"name":"E_CopyBoneDeltaMode","values":{"Accumulate":"0","Copy":"1","CopyBoneDeltaMode_MAX":"2"},"content":"// Object index 10463\n    enum class E_CopyBoneDeltaMode : std::uint8_t\n    {\n        Accumulate = 0,\n        Copy = 1,\n        CopyBoneDeltaMode_MAX = 2,\n    };"}

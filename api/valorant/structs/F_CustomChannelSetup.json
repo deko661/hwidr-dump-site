@@ -1,0 +1,1 @@
+{"name":"F_CustomChannelSetup","parent":"","size":"0x10","members":{"Channel":{"type":"std::uint8_t","offset":"0x0"},"DefaultResponse":{"type":"std::uint8_t","offset":"0x1"},"bTraceType":{"type":"std::uint8_t","offset":"0x2"},"bStaticObject":{"type":"std::uint8_t","offset":"0x3"},"Name":{"type":"FName","offset":"0x4"}},"functions":{}}

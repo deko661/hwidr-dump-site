@@ -1,0 +1,1 @@
+{"name":"UAnimCompress_RemoveEverySecondKey","parent":"UAnimCompress","size":"0x48","members":{"pad_3f":{"type":"uint8_t","offset":"0x3f"},"MinKeys":{"type":"int32_t","offset":"0x40"},"pad_45":{"type":"uint8_t","offset":"0x45"},"bStartAtSecondKey":{"type":"bool","offset":"0x44"}},"functions":{}}

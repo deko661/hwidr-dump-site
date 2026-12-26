@@ -1,0 +1,1 @@
+{"name":"NiagaraMeshMaterialOverride","parent":"","size":"0x20","members":{"ExplicitMat":{"type":"class UMaterialInterface*","offset":"0x0"},"UserParamBinding":{"type":"struct FNiagaraUserParameterBinding","offset":"0x8"}},"functions":{}}

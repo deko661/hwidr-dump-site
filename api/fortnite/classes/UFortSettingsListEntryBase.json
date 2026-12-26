@@ -1,0 +1,1 @@
+{"name":"UFortSettingsListEntryBase","parent":"UCommonUserWidget","size":"0x360","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"EntrySetting":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x33c"},"pad_344":{"type":"uint8_t","offset":"0x344"},"Background":{"type":"class UUserWidget*","offset":"0x358"}},"functions":{}}

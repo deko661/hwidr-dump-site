@@ -1,0 +1,1 @@
+{"name":"E_EPostAudioEventCallbacks","values":{"None":"0","EndOfEvent":"1","Marker":"2","MIDIEvent":"3","EPostAudioEventCallbacks_MAX":"4"},"content":"// Object index 18006\n    enum class E_EPostAudioEventCallbacks : std::uint8_t\n    {\n        None = 0,\n        EndOfEvent = 1,\n        Marker = 2,\n        MIDIEvent = 3,\n        EPostAudioEventCallbacks_MAX = 4,\n    };"}

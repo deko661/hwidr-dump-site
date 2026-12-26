@@ -1,0 +1,1 @@
+{"name":"ELoadoutPresetLinkState","values":{"UNSET":"0","UNLINKED":"1","Found":"2","Unused":"3"},"content":"// Enum /Script/FortniteUI.ELoadoutPresetLinkState\nenum class ELoadoutPresetLinkState : uint8_t\n{\n\tUNSET = 0,\n\tUNLINKED = 1,\n\tFound = 2,\n\tUnused = 3,\n};"}

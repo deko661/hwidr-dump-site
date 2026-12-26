@@ -1,0 +1,1 @@
+{"name":"PhysicsControl","parent":"","size":"0xc8","members":{"ParentBoneName":{"type":"struct FName","offset":"0x0"},"ChildBoneName":{"type":"struct FName","offset":"0x4"},"ControlData":{"type":"struct FPhysicsControlData","offset":"0x8"},"ControlMultiplier":{"type":"struct FPhysicsControlMultiplier","offset":"0x58"}},"functions":{}}

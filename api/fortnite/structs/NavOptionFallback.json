@@ -1,0 +1,1 @@
+{"name":"NavOptionFallback","parent":"","size":"0x10","members":{"NavDir":{"type":"enum class ENavOptionFallbackDir","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"NavObj":{"type":"class AFortEventLevelNavigationActor*","offset":"0x8"}},"functions":{}}

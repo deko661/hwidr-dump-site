@@ -1,0 +1,1 @@
+{"name":"EExtractableWishlistSocialHeaderType","values":{"Party":"0","EExtractableWishlistSocialHeaderType_MAX":"1","Undetermined":"2"},"content":"// Enum /Script/SpriteExtractionCoreUI.EExtractableWishlistSocialHeaderType\nenum class EExtractableWishlistSocialHeaderType : uint8_t\n{\n\tParty = 0,\n\tEExtractableWishlistSocialHeaderType_MAX = 1,\n\tUndetermined = 2,\n};"}

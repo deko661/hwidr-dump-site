@@ -1,0 +1,1 @@
+{"name":"AControlPointMeshActor","parent":"AActor","size":"0x280","members":{"ControlPointMeshComponent":{"type":"class UControlPointMeshComponent*","offset":"0x278"}},"functions":{}}

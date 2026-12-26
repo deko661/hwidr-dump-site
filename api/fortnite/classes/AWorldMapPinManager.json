@@ -1,0 +1,1 @@
+{"name":"AWorldMapPinManager","parent":"AActor","size":"0x298","members":{"pad_278":{"type":"uint8_t","offset":"0x278"},"WorldMapMesh":{"type":"class AFortStaticMeshActor*","offset":"0x280"},"CurrentPins":{"type":"struct TArray<class AWorldMapPin*>","offset":"0x288"}},"functions":{}}

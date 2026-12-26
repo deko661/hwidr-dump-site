@@ -1,0 +1,1 @@
+{"name":"FBlastBerryVerbMessage_PlayerRespawned","parent":"FVerbMessage","size":"0x88","members":{"pad_60":{"type":"uint8_t","offset":"0x60"},"TeamLivesRemaining":{"type":"int32_t","offset":"0x80"},"pad_84":{"type":"uint8_t","offset":"0x84"}},"functions":{}}

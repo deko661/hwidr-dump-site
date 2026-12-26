@@ -1,0 +1,1 @@
+{"name":"EEffectorCategory","values":{"Tactile":"0","Structural":"1","Local":"2","EPairVectorMode_MAX":"3"},"content":"// Enum /Script/ProximityIKOp.EEffectorCategory\nenum class EEffectorCategory : uint8_t\n{\n\tTactile = 0,\n\tStructural = 1,\n\tLocal = 2,\n\tEPairVectorMode_MAX = 3,\n};"}

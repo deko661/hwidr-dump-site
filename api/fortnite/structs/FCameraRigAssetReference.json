@@ -1,0 +1,1 @@
+{"name":"FCameraRigAssetReference","parent":"FBaseCameraObjectReference","size":"0x130","members":{"CameraRig":{"type":"class UCameraRigAsset*","offset":"0x38"},"ParameterOverrideGuids":{"type":"struct TArray<struct FGuid>","offset":"0x40"},"ParameterOverrides":{"type":"struct FCameraRigParameterOverrides","offset":"0x50"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"F_RiotPlayerReportingUnsignedConversationContextBp","parent":"","size":"0x20","members":{"ConversationId":{"type":"FString","offset":"0x0"},"ConversationType":{"type":"FString","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ENiagaraSortMode","values":{"None":"0","ViewDistance":"1","CustomDecending":"2","Unaligned":"4","CustomAlignment":"5"},"content":"// Enum /Script/Niagara.ENiagaraSortMode\nenum class ENiagaraSortMode : uint8_t\n{\n\tNone = 0,\n\tViewDistance = 1,\n\tCustomDecending = 2,\n\tUnaligned = 4,\n\tCustomAlignment = 5,\n};"}

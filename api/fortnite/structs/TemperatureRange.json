@@ -1,0 +1,1 @@
+{"name":"TemperatureRange","parent":"","size":"0x14","members":{"Tag":{"type":"struct FGameplayTag","offset":"0x0"},"Range":{"type":"struct FFloatRange","offset":"0x4"}},"functions":{}}

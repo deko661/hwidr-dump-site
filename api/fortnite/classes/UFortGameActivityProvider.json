@@ -1,0 +1,1 @@
+{"name":"UFortGameActivityProvider","parent":"UObject","size":"0x58","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"OwningPlayer":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x38"},"pad_40":{"type":"uint8_t","offset":"0x40"}},"functions":{}}

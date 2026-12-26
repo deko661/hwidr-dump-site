@@ -1,0 +1,1 @@
+{"name":"EInterchangeMaterialImportOption","values":{"ImportAsMaterials":"0","EInterchangeMaterialImportOption_MAX":"1","FullyRandom":"2"},"content":"// Enum /Script/InterchangePipelines.EInterchangeMaterialImportOption\nenum class EInterchangeMaterialImportOption : uint8_t\n{\n\tImportAsMaterials = 0,\n\tEInterchangeMaterialImportOption_MAX = 1,\n\tFullyRandom = 2,\n};"}

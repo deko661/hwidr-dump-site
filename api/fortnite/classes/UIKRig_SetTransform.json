@@ -1,0 +1,1 @@
+{"name":"UIKRig_SetTransform","parent":"UIKRigSolver","size":"0x40","members":{"pad_29":{"type":"uint8_t","offset":"0x29"},"Goal":{"type":"struct FName","offset":"0x30"},"RootBone":{"type":"struct FName","offset":"0x34"},"Effector":{"type":"class UIKRig_SetTransformEffector*","offset":"0x38"}},"functions":{}}

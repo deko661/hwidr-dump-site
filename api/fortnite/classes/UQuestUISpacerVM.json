@@ -1,0 +1,1 @@
+{"name":"UQuestUISpacerVM","parent":"UQuestUIBaseContentVM","size":"0xb8","members":{"pad_a9":{"type":"uint8_t","offset":"0xa9"},"SpacerSize":{"type":"enum class EQuestUISpacerSize","offset":"0xb0"},"pad_b1":{"type":"uint8_t","offset":"0xb1"}},"functions":{}}

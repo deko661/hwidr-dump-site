@@ -1,0 +1,1 @@
+{"name":"UMassCharacterGridFilter","parent":"UNetObjectGridWorldLocFilter","size":"0x188","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ReplicationSystem":{"type":"class UReplicationSystem*","offset":"0x178"},"CharacterSubsystem":{"type":"class UMassCharacterSubsystem*","offset":"0x180"}},"functions":{}}

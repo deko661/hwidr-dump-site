@@ -1,0 +1,1 @@
+{"name":"SubtitleWidgetPriorityData","parent":"","size":"0x10","members":{"SubtitleWidget":{"type":"class USubtitleWidget*","offset":"0x0"},"pad_8":{"type":"uint8_t","offset":"0x8"}},"functions":{}}

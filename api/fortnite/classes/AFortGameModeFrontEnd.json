@@ -1,0 +1,1 @@
+{"name":"AFortGameModeFrontEnd","parent":"AFortGameMode","size":"0x760","members":{"TheaterMapViewer":{"type":"class AFortTheaterMapViewer*","offset":"0x708"},"pad_710":{"type":"uint8_t","offset":"0x710"}},"functions":{}}

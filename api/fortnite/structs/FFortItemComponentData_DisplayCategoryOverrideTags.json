@@ -1,0 +1,1 @@
+{"name":"FFortItemComponentData_DisplayCategoryOverrideTags","parent":"FFortItemComponentData","size":"0x40","members":{"SecondaryCategoryOverrideTags":{"type":"struct FGameplayTagContainer","offset":"0x0"},"TertiaryCategoryOverrideTags":{"type":"struct FGameplayTagContainer","offset":"0x20"}},"functions":{}}

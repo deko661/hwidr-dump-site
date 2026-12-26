@@ -1,0 +1,1 @@
+{"name":"SubTabAssetList","parent":"","size":"0x10","members":{"ConfigAssets":{"type":"struct TArray<class UDataAsset*>","offset":"0x0"}},"functions":{}}

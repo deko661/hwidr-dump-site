@@ -1,0 +1,1 @@
+{"name":"UMintPuntChargedAbility","parent":"UFortGameplayAbility","size":"0xba8","members":{"ChargeModifierGE":{"type":"class UGameplayEffect*","offset":"0xb40"},"MaxChargeCount":{"type":"struct FScalableFloat","offset":"0xb48"},"ChargeRechargeCooldown":{"type":"struct FScalableFloat","offset":"0xb70"},"pad_b98":{"type":"uint8_t","offset":"0xb98"}},"functions":{}}

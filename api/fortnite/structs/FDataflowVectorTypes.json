@@ -1,0 +1,1 @@
+{"name":"FDataflowVectorTypes","parent":"FDataflowAnyType","size":"0x20","members":{"Value":{"type":"struct FVector4","offset":"0x0"}},"functions":{}}

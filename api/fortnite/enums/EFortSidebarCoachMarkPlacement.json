@@ -1,0 +1,1 @@
+{"name":"EFortSidebarCoachMarkPlacement","values":{"Outside":"0","EFortSidebarCoachMarkPlacement_MAX":"1","Join":"2"},"content":"// Enum /Script/FortniteUI.EFortSidebarCoachMarkPlacement\nenum class EFortSidebarCoachMarkPlacement : uint8_t\n{\n\tOutside = 0,\n\tEFortSidebarCoachMarkPlacement_MAX = 1,\n\tJoin = 2,\n};"}

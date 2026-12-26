@@ -1,0 +1,1 @@
+{"name":"DamageImmunityTagQuery","parent":"","size":"0x90","members":{"DamageInstigatorQuery":{"type":"struct FGameplayTagQuery","offset":"0x0"},"DamageTargetQuery":{"type":"struct FGameplayTagQuery","offset":"0x48"}},"functions":{}}

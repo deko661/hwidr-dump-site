@@ -1,0 +1,1 @@
+{"name":"FortSpecialEventEmoteData","parent":"","size":"0x20","members":{"BoundActions":{"type":"struct TArray<struct FName>","offset":"0x0"},"Emotes":{"type":"struct TArray<class UAthenaDanceItemDefinition*>","offset":"0x10"}},"functions":{}}

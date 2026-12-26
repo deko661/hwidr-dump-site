@@ -1,0 +1,1 @@
+{"name":"EMoveComponentAction","values":{"Move":"0","Return":"1","Local":"2","ENaniteAssemblyNodeTransformSpace_MAX":"3"},"content":"// Enum /Script/Engine.EMoveComponentAction\nenum class EMoveComponentAction : uint8_t\n{\n\tMove = 0,\n\tReturn = 1,\n\tLocal = 2,\n\tENaniteAssemblyNodeTransformSpace_MAX = 3,\n};"}

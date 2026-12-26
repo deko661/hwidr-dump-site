@@ -1,0 +1,1 @@
+{"name":"ESparksSongStatusFlags","values":{"None":"0","Owned":"1","New":"2","Spotlighted":"4","AllHighlighted":"8","All":"16"},"content":"// Enum /Script/SparksCMS.ESparksSongStatusFlags\nenum class ESparksSongStatusFlags : uint8_t\n{\n\tNone = 0,\n\tOwned = 1,\n\tNew = 2,\n\tSpotlighted = 4,\n\tAllHighlighted = 8,\n\tAll = 16,\n};"}

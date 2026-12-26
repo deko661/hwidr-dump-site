@@ -1,0 +1,1 @@
+{"name":"EJunoVendorShopMode","values":{"Buy":"0","EJunoVendorShopMode_MAX":"1","None":"2"},"content":"// Enum /Script/JunoVendorShopUI.EJunoVendorShopMode\nenum class EJunoVendorShopMode : uint8_t\n{\n\tBuy = 0,\n\tEJunoVendorShopMode_MAX = 1,\n\tNone = 2,\n};"}

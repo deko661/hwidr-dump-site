@@ -1,0 +1,1 @@
+{"name":"AFortPlayerCameraSpectator","parent":"AFortPlayerCameraBase","size":"0x3db0","members":{"pad_3410":{"type":"uint8_t","offset":"0x3410"},"SpectatorCam":{"type":"class UFortCinematicCamera*","offset":"0x3490"},"pad_3498":{"type":"uint8_t","offset":"0x3498"}},"functions":{}}

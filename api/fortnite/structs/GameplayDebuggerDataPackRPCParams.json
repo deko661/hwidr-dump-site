@@ -1,0 +1,1 @@
+{"name":"GameplayDebuggerDataPackRPCParams","parent":"","size":"0x28","members":{"CategoryName":{"type":"struct FName","offset":"0x0"},"DataPackIdx":{"type":"int32_t","offset":"0x4"},"Header":{"type":"struct FGameplayDebuggerDataPackHeader","offset":"0x8"},"Data":{"type":"struct TArray<uint8_t>","offset":"0x18"}},"functions":{}}

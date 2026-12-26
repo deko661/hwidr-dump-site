@@ -1,0 +1,1 @@
+{"name":"PawnDamageZones","parent":"","size":"0x18","members":{"bActive":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"Bones":{"type":"struct TArray<struct FName>","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FAutoPunchCardGroup","parent":"FPunchCardGroup","size":"0x90","members":{"Data":{"type":"struct FAutoGoalCardData","offset":"0x30"}},"functions":{}}

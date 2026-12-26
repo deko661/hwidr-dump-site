@@ -1,0 +1,1 @@
+{"name":"UFortItemAnimInstance","parent":"UFortBaseAnimInstance","size":"0x370","members":{"pad_334":{"type":"uint8_t","offset":"0x334"},"Gender":{"type":"uint8_t","offset":"0x360"},"pad_361":{"type":"uint8_t","offset":"0x361"}},"functions":{}}

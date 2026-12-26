@@ -1,0 +1,1 @@
+{"name":"EGizmoElementState","values":{"None":"7","Hittable":"2","EGizmoElementState_MAX":"4"},"content":"// Enum /Script/InteractiveToolsFramework.EGizmoElementState\nenum class EGizmoElementState : uint8_t\n{\n\tNone = 0,\n\tHittable = 2,\n\tEGizmoElementState_MAX = 4,\n\tNone = 7,\n};"}

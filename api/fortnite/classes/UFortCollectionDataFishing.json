@@ -1,0 +1,1 @@
+{"name":"UFortCollectionDataFishing","parent":"UFortCollectionData","size":"0x58","members":{"pad_38":{"type":"uint8_t","offset":"0x38"},"TwoStarRating":{"type":"float","offset":"0x48"},"ThreeStarRating":{"type":"float","offset":"0x4c"},"pad_50":{"type":"uint8_t","offset":"0x50"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"PilgrimPlayerFeedResult","parent":"","size":"0x20","members":{"Entries":{"type":"struct TArray<struct FPilgrimPlayerFeedResultEntry>","offset":"0x0"},"SongSummary":{"type":"struct TArray<struct FPilgrimPlayerFeedSongSummary>","offset":"0x10"}},"functions":{}}

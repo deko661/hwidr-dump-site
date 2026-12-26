@@ -1,0 +1,1 @@
+{"name":"EVectorCurveChannel","values":{"X":"0","Z":"1","EVectorCurveChannel_MAX":"2","VNF_CellnoiseALU":"4"},"content":"// Enum /Script/Engine.EVectorCurveChannel\nenum class EVectorCurveChannel : uint8_t\n{\n\tX = 0,\n\tZ = 1,\n\tEVectorCurveChannel_MAX = 2,\n\tVNF_CellnoiseALU = 4,\n};"}

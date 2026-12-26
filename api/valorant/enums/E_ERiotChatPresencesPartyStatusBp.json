@@ -1,0 +1,1 @@
+{"name":"E_ERiotChatPresencesPartyStatusBp","values":{"Open":"0","Closed":"1","ERiotChatPresencesPartyStatusBp_MAX":"2"},"content":"// Object index 11919\n    enum class E_ERiotChatPresencesPartyStatusBp : std::uint8_t\n    {\n        Open = 0,\n        Closed = 1,\n        ERiotChatPresencesPartyStatusBp_MAX = 2,\n    };"}

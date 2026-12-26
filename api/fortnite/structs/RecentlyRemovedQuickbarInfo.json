@@ -1,0 +1,1 @@
+{"name":"RecentlyRemovedQuickbarInfo","parent":"","size":"0x20","members":{"ItemGuid":{"type":"struct FGuid","offset":"0x0"},"RemovedFromSlot":{"type":"int32_t","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"},"ItemDefinition":{"type":"class UItemDefinitionBase*","offset":"0x18"}},"functions":{}}

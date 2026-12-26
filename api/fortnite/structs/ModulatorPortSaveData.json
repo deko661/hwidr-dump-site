@@ -1,0 +1,1 @@
+{"name":"ModulatorPortSaveData","parent":"","size":"0x20","members":{"ConnectionGuid":{"type":"struct FGuid","offset":"0x0"},"ConnectedGuids":{"type":"struct TArray<struct FGuid>","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UGenericInventoryHUDContainer","parent":"UUserWidget","size":"0x338","members":{"pad_2f0":{"type":"uint8_t","offset":"0x2f0"},"Content_HUDWidget":{"type":"class UContentWidget*","offset":"0x330"}},"functions":{}}

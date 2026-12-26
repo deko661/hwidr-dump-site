@@ -1,0 +1,1 @@
+{"name":"UFortControllerComponent_SessionAnalytics","parent":"UControllerComponent","size":"0xe8","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"FortPlaySessionID":{"type":"struct FGuid","offset":"0xc0"},"pad_d0":{"type":"uint8_t","offset":"0xd0"},"SessionStartedTime":{"type":"double","offset":"0xe0"}},"functions":{}}

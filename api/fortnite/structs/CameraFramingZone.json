@@ -1,0 +1,1 @@
+{"name":"CameraFramingZone","parent":"","size":"0x20","members":{"Left":{"type":"double","offset":"0x0"},"Top":{"type":"double","offset":"0x8"},"Right":{"type":"double","offset":"0x10"},"Bottom":{"type":"double","offset":"0x18"}},"functions":{}}

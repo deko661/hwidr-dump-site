@@ -1,0 +1,1 @@
+{"name":"FSpawnSoundAtLocationTaskInstanceData","parent":"FSpawnSoundTaskInstanceData","size":"0x68","members":{"pad_28":{"type":"uint8_t","offset":"0x28"},"Location":{"type":"struct FVector","offset":"0x30"},"Rotation":{"type":"struct FRotator","offset":"0x48"},"AttenuationSettings":{"type":"class USoundAttenuation*","offset":"0x60"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortItemReceivedPrePrompt","parent":"UFortItemReceivedWidgetBase","size":"0x6f8","members":{"pad_6dc":{"type":"uint8_t","offset":"0x6dc"},"OnPrePromptClosed":{"type":"struct FMulticastScriptDelegate","offset":"0x6e8"}},"functions":{}}

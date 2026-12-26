@@ -1,0 +1,1 @@
+{"name":"ENDISkeletalMesh_SkinningMode","values":{"Invalid":"255","SkinOnTheFly":"0","ENDISkeletalMesh_MAX":"1","Default":"256"},"content":"// Enum /Script/Niagara.ENDISkeletalMesh_SkinningMode\nenum class ENDISkeletalMesh_SkinningMode : uint16_t\n{\n\tInvalid = 255,\n\tSkinOnTheFly = 0,\n\tENDISkeletalMesh_MAX = 1,\n\tDefault = 256,\n};"}

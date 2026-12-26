@@ -1,0 +1,1 @@
+{"name":"EPCGDataOverrideKeyPolicy","values":{"None":"0","ByIndex":"1","EPCGDataOverrideKeyPolicy_MAX":"2"},"content":"// Enum /Script/PCG.EPCGDataOverrideKeyPolicy\nenum class EPCGDataOverrideKeyPolicy : uint8_t\n{\n\tNone = 0,\n\tByIndex = 1,\n\tEPCGDataOverrideKeyPolicy_MAX = 2,\n};"}

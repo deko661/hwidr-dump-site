@@ -1,0 +1,1 @@
+{"name":"USourceEffectEQPreset","parent":"USoundEffectSourcePreset","size":"0xb0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Settings":{"type":"struct FSourceEffectEQSettings","offset":"0xa0"}},"functions":{}}

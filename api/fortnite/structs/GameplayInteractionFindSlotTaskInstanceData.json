@@ -1,0 +1,1 @@
+{"name":"GameplayInteractionFindSlotTaskInstanceData","parent":"","size":"0x28","members":{"ReferenceSlot":{"type":"struct FSmartObjectSlotHandle","offset":"0x0"},"ResultSlot":{"type":"struct FSmartObjectSlotHandle","offset":"0x14"}},"functions":{}}

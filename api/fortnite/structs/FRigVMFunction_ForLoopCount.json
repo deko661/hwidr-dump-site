@@ -1,0 +1,1 @@
+{"name":"FRigVMFunction_ForLoopCount","parent":"FRigVMStructMutable","size":"0x120","members":{"BlockToRun":{"type":"struct FName","offset":"0x10"},"Count":{"type":"int32_t","offset":"0x14"},"Index":{"type":"int32_t","offset":"0x18"},"Ratio":{"type":"float","offset":"0x1c"},"Completed":{"type":"struct FRigVMExecuteContext","offset":"0x20"}},"functions":{}}

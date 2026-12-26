@@ -1,0 +1,1 @@
+{"name":"UFortControllerComponent_ItemizedPropSpawner","parent":"UControllerComponent","size":"0xc8","members":{"TrackedInstances":{"type":"struct TArray<struct TWeakObjectPtr<class UObject>>","offset":"0xb8"}},"functions":{}}

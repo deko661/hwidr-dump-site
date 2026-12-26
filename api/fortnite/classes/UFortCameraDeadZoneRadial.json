@@ -1,0 +1,1 @@
+{"name":"UFortCameraDeadZoneRadial","parent":"UFortCameraDeadZone","size":"0x80","members":{"pad_38":{"type":"uint8_t","offset":"0x38"},"DeadZoneDiameter":{"type":"float","offset":"0x48"},"pad_4c":{"type":"uint8_t","offset":"0x4c"}},"functions":{}}

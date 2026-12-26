@@ -1,0 +1,1 @@
+{"name":"UCompactUIStyleSheetCollection","parent":"UStyleSheetCollection","size":"0x50","members":{"CompactUIStyleSheets":{"type":"struct TArray<class UStyleSheet*>","offset":"0x38"},"pad_48":{"type":"uint8_t","offset":"0x48"}},"functions":{}}

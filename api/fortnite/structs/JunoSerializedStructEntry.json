@@ -1,0 +1,1 @@
+{"name":"JunoSerializedStructEntry","parent":"","size":"0x30","members":{"StructType":{"type":"class FString","offset":"0x0"},"Payload":{"type":"struct FJsonObjectWrapper","offset":"0x10"}},"functions":{}}

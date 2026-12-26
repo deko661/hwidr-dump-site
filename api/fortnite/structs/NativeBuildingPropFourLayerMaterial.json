@@ -1,0 +1,1 @@
+{"name":"NativeBuildingPropFourLayerMaterial","parent":"","size":"0x20","members":{"Index":{"type":"int32_t","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"MID":{"type":"class UMaterialInstanceDynamic*","offset":"0x8"},"EmissiveColors":{"type":"uint8_t>","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FAthenaSeasonTitleEntry","parent":"FTableRowBase","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"DisplayChapterText":{"type":"class FText","offset":"0x8"},"DisplaySeasonText":{"type":"class FText","offset":"0x18"},"DisplayType":{"type":"enum class ESeasonTitleDisplayType","offset":"0x28"},"pad_29":{"type":"uint8_t","offset":"0x29"}},"functions":{}}

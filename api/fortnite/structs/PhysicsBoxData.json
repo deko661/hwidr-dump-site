@@ -1,0 +1,1 @@
+{"name":"PhysicsBoxData","parent":"","size":"0xb0","members":{"Dimensions":{"type":"struct FVector","offset":"0x0"},"pad_18":{"type":"uint8_t","offset":"0x18"},"Transform":{"type":"struct FTransform","offset":"0x20"},"Element":{"type":"struct FKShapeElem","offset":"0x80"},"pad_a8":{"type":"uint8_t","offset":"0xa8"}},"functions":{}}

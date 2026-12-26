@@ -1,0 +1,1 @@
+{"name":"JunoEncounterConditionalTags","parent":"","size":"0x28","members":{"Biome":{"type":"enum class EJunoBiome","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"TagsToApply":{"type":"struct FGameplayTagContainer","offset":"0x8"}},"functions":{}}

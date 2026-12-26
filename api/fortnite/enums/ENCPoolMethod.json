@@ -1,0 +1,1 @@
+{"name":"ENCPoolMethod","values":{"None":"0","ManualRelease":"1","FreeInPool":"2","Default":"4","GSDF":"5"},"content":"// Enum /Script/Niagara.ENCPoolMethod\nenum class ENCPoolMethod : uint8_t\n{\n\tNone = 0,\n\tManualRelease = 1,\n\tFreeInPool = 2,\n\tDefault = 4,\n\tGSDF = 5,\n};"}

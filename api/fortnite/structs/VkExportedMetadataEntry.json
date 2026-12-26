@@ -1,0 +1,1 @@
+{"name":"VkExportedMetadataEntry","parent":"","size":"0x40","members":{"Category":{"type":"class FString","offset":"0x0"},"Key":{"type":"class FString","offset":"0x10"},"Value":{"type":"class FString","offset":"0x20"},"SourceFilePath":{"type":"class FString","offset":"0x30"}},"functions":{}}

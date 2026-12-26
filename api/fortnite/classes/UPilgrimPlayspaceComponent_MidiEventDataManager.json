@@ -1,0 +1,1 @@
+{"name":"UPilgrimPlayspaceComponent_MidiEventDataManager","parent":"UPlayspaceComponent_MidiEventDataManager","size":"0x108","members":{"pad_f0":{"type":"uint8_t","offset":"0xf0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"F_RiotActivityJoinIntentV1Bp","parent":"","size":"0x48","members":{"ActivityId":{"type":"FString","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Patchline":{"type":"FString","offset":"0x28"},"Product":{"type":"FString","offset":"0x38"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EQuestRestorationResult","values":{"Success":"0","PopulationError":"1","EQuestRestorationResult_MAX":"2"},"content":"// Enum /Script/QuestPersistence.EQuestRestorationResult\nenum class EQuestRestorationResult : uint8_t\n{\n\tSuccess = 0,\n\tPopulationError = 1,\n\tEQuestRestorationResult_MAX = 2,\n};"}

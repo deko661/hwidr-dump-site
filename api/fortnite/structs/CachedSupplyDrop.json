@@ -1,0 +1,1 @@
+{"name":"CachedSupplyDrop","parent":"","size":"0x28","members":{"SupplyDrop":{"type":"class AFortAthenaSupplyDrop*","offset":"0x0"},"bInOctree":{"type":"bool","offset":"0x8"},"pad_9":{"type":"uint8_t","offset":"0x9"},"LastLocation":{"type":"struct FVector","offset":"0x10"}},"functions":{}}

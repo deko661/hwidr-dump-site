@@ -1,0 +1,1 @@
+{"name":"OrphanedFortSettings","parent":"","size":"0x10","members":{"Array":{"type":"struct TArray<class UFortSetting*>","offset":"0x0"}},"functions":{}}

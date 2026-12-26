@@ -1,0 +1,1 @@
+{"name":"EFaceWindingOrder","values":{"CCW":"0","EFaceWindingOrder_MAX":"1"},"content":"// Enum /Script/RigLogicModule.EFaceWindingOrder\nenum class EFaceWindingOrder : uint8_t\n{\n\tCCW = 0,\n\tEFaceWindingOrder_MAX = 1,\n};"}

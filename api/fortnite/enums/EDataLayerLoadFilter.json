@@ -1,0 +1,1 @@
+{"name":"EDataLayerLoadFilter","values":{"None":"0","ServerOnly":"1","Unloaded":"2","Activated":"3"},"content":"// Enum /Script/Engine.EDataLayerLoadFilter\nenum class EDataLayerLoadFilter : uint8_t\n{\n\tNone = 0,\n\tServerOnly = 1,\n\tUnloaded = 2,\n\tActivated = 3,\n};"}

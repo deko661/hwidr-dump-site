@@ -1,0 +1,1 @@
+{"name":"E_EMovieSceneObjectBindingSpace","values":{"Local":"0","Root":"1","Unused":"2","EMovieSceneObjectBindingSpace_MAX":"3"},"content":"// Object index 9544\n    enum class E_EMovieSceneObjectBindingSpace : std::uint8_t\n    {\n        Local = 0,\n        Root = 1,\n        Unused = 2,\n        EMovieSceneObjectBindingSpace_MAX = 3,\n    };"}

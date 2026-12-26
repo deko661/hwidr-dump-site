@@ -1,0 +1,1 @@
+{"name":"FortStateTreeGetItemFromInventoryTaskInstanceData","parent":"","size":"0x30","members":{"Controller":{"type":"class AController*","offset":"0x0"},"ItemVariant":{"type":"struct FItemVariantHandle","offset":"0x8"},"Item":{"type":"class UFortWorldItem*","offset":"0x28"}},"functions":{}}

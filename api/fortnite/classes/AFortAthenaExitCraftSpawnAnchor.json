@@ -1,0 +1,1 @@
+{"name":"AFortAthenaExitCraftSpawnAnchor","parent":"AFortStaticMeshActor","size":"0x338","members":{"pad_301":{"type":"uint8_t","offset":"0x301"},"SpawnInfo":{"type":"class UFortAthenaExitCraftInfo*","offset":"0x318"},"pad_320":{"type":"uint8_t","offset":"0x320"}},"functions":{}}

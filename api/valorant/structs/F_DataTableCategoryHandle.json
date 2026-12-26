@@ -1,0 +1,1 @@
+{"name":"F_DataTableCategoryHandle","parent":"","size":"0x20","members":{"DataTable":{"type":"void*","offset":"0x0"},"ColumnName":{"type":"FName","offset":"0x8"},"RowContents":{"type":"FName","offset":"0x14"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FLACombatAndData","parent":"FLACombatElementDataBase","size":"0x18","members":{"pad_1":{"type":"uint8_t","offset":"0x1"},"SubElements":{"type":"uint8_t>","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UPCGSettingsInstance","parent":"UPCGSettingsInterface","size":"0x58","members":{"pad_4a":{"type":"uint8_t","offset":"0x4a"},"Settings":{"type":"class UPCGSettings*","offset":"0x50"}},"functions":{}}

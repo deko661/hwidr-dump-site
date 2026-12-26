@@ -1,0 +1,1 @@
+{"name":"ACineCameraActor","parent":"ACameraActor","size":"0xad0","members":{"pad_a50":{"type":"uint8_t","offset":"0xa50"},"LookatTrackingSettings":{"type":"struct FCameraLookatTrackingSettings","offset":"0xa58"},"pad_ac0":{"type":"uint8_t","offset":"0xac0"}},"functions":{}}

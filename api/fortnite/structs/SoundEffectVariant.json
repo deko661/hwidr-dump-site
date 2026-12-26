@@ -1,0 +1,1 @@
+{"name":"SoundEffectVariant","parent":"","size":"0x40","members":{"SoundsToModify":{"type":"struct TArray<struct TSoftObjectPtr<class UObject>>","offset":"0x0"},"ComponentsToApplyTo":{"type":"struct TArray<struct FName>","offset":"0x10"},"EffectChain":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x20"}},"functions":{}}

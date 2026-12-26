@@ -1,0 +1,1 @@
+{"name":"EJamMusicSlotVMUserMode","values":{"UserIsHuman":"0","EJamMusicSlotVMUserMode_MAX":"1","ObjectInstanced":"2"},"content":"// Enum /Script/FMJamUI.EJamMusicSlotVMUserMode\nenum class EJamMusicSlotVMUserMode : uint8_t\n{\n\tUserIsHuman = 0,\n\tEJamMusicSlotVMUserMode_MAX = 1,\n\tObjectInstanced = 2,\n};"}

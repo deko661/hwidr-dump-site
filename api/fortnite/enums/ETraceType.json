@@ -1,0 +1,1 @@
+{"name":"ETraceType","values":{"Raycast":"0","ETraceType_MAX":"1","X":"2"},"content":"// Enum /Script/ChaosModularVehicleEngine.ETraceType\nenum class ETraceType : uint8_t\n{\n\tRaycast = 0,\n\tETraceType_MAX = 1,\n\tX = 2,\n};"}

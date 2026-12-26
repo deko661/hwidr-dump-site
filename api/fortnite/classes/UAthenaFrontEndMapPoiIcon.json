@@ -1,0 +1,1 @@
+{"name":"UAthenaFrontEndMapPoiIcon","parent":"UCommonUserWidget","size":"0x350","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"Text_PoiName":{"type":"class UCommonTextBlock*","offset":"0x330"},"pad_338":{"type":"uint8_t","offset":"0x338"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ItemCategory","parent":"","size":"0x450","members":{"TagContainer":{"type":"struct FGameplayTagContainer","offset":"0x0"},"CategoryName":{"type":"class FText","offset":"0x20"},"CategoryBrush":{"type":"struct FFortMultiSizeBrush","offset":"0x30"}},"functions":{}}

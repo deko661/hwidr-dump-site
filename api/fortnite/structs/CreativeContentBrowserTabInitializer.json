@@ -1,0 +1,1 @@
+{"name":"CreativeContentBrowserTabInitializer","parent":"","size":"0x38","members":{"TabLabel":{"type":"class FText","offset":"0x0"},"CreativeContentBrowserTabClass":{"type":"uint8_t","offset":"0x10"},"CreationCondition":{"type":"class UCreativeContentBrowserTab_CreationCondition*","offset":"0x30"}},"functions":{}}

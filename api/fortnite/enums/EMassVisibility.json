@@ -1,0 +1,1 @@
+{"name":"EMassVisibility","values":{"CanBeSeen":"0","CulledByDistance":"1","EMassVisibility_MAX":"2","None":"4"},"content":"// Enum /Script/MassLOD.EMassVisibility\nenum class EMassVisibility : uint8_t\n{\n\tCanBeSeen = 0,\n\tCulledByDistance = 1,\n\tEMassVisibility_MAX = 2,\n\tNone = 4,\n};"}

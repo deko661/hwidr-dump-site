@@ -1,0 +1,1 @@
+{"name":"EFilterApplicationScope","values":{"ApplyAnywhere":"0","OnlyApplyInGameContexts":"1","WhenPassingFilter":"2","Never":"3"},"content":"// Enum /Script/FortniteGame.EFilterApplicationScope\nenum class EFilterApplicationScope : uint8_t\n{\n\tApplyAnywhere = 0,\n\tOnlyApplyInGameContexts = 1,\n\tWhenPassingFilter = 2,\n\tNever = 3,\n};"}

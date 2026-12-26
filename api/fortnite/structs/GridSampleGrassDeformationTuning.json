@@ -1,0 +1,1 @@
+{"name":"GridSampleGrassDeformationTuning","parent":"","size":"0x14","members":{"BendReach":{"type":"float","offset":"0x0"},"RecoverySeconds":{"type":"float","offset":"0x4"},"HeightLoss":{"type":"float","offset":"0x8"},"BaseStrength":{"type":"float","offset":"0xc"},"SpeedStrengthScale":{"type":"float","offset":"0x10"}},"functions":{}}

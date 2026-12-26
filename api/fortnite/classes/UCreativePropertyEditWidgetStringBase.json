@@ -1,0 +1,1 @@
+{"name":"UCreativePropertyEditWidgetStringBase","parent":"UCreativePropertyEditWidgetUserOptionBase","size":"0x670","members":{"FilteredTextEntry_Widget":{"type":"class UFortEditableFilteredCountedTextBox*","offset":"0x650"},"pad_658":{"type":"uint8_t","offset":"0x658"}},"functions":{}}

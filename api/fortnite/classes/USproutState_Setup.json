@@ -1,0 +1,1 @@
+{"name":"USproutState_Setup","parent":"UJunoState_SetupBase","size":"0x90","members":{"pad_78":{"type":"uint8_t","offset":"0x78"}},"functions":{}}

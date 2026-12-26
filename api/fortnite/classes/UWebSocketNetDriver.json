@@ -1,0 +1,1 @@
+{"name":"UWebSocketNetDriver","parent":"UNetDriver","size":"0x680","members":{"pad_661":{"type":"uint8_t","offset":"0x661"},"WebSocketPort":{"type":"int32_t","offset":"0x670"},"pad_674":{"type":"uint8_t","offset":"0x674"}},"functions":{}}

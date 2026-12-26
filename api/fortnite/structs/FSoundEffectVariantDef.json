@@ -1,0 +1,1 @@
+{"name":"FSoundEffectVariantDef","parent":"FBaseVariantDef","size":"0xb0","members":{"SoundEffects":{"type":"struct TArray<struct FSoundEffectVariant>","offset":"0xa0"}},"functions":{}}

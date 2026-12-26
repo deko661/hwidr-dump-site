@@ -1,0 +1,1 @@
+{"name":"FEnumContextProperty","parent":"FChooserParameterEnumBase","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PropertyBindingChain":{"type":"struct TArray<struct FName>","offset":"0x8"},"Binding":{"type":"struct FChooserEnumPropertyBinding","offset":"0x18"}},"functions":{}}

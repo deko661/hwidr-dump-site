@@ -1,0 +1,1 @@
+{"name":"PreSetSkeletalMeshParams","parent":"","size":"0x10","members":{"Instance":{"type":"class UCustomizableObjectInstance*","offset":"0x0"},"SkeletalMesh":{"type":"class USkeletalMesh*","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FRigUnit_SetSplineTransforms","parent":"FRigUnit_ControlRigSplineBaseMutable","size":"0x38","members":{"Transforms":{"type":"struct TArray<struct FTransform>","offset":"0x10"},"Spline":{"type":"struct FControlRigSpline","offset":"0x20"}},"functions":{}}

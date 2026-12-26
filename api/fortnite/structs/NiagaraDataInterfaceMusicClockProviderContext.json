@@ -1,0 +1,1 @@
+{"name":"NiagaraDataInterfaceMusicClockProviderContext","parent":"","size":"0x20","members":{"MusicClockNDI":{"type":"class UNiagaraDataInterfaceMusicClock*","offset":"0x0"},"NiagaraSystem":{"type":"class UNiagaraSystem*","offset":"0x8"},"AttachComponent":{"type":"class USceneComponent*","offset":"0x10"},"World":{"type":"class UWorld*","offset":"0x18"}},"functions":{}}

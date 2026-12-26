@@ -1,0 +1,1 @@
+{"name":"ECommunityPostState","values":{"Invalid":"0","Success":"1","MAX":"2","BattleRoyale":"4"},"content":"// Enum /Script/FortniteUI.ECommunityPostState\nenum class ECommunityPostState : uint8_t\n{\n\tInvalid = 0,\n\tSuccess = 1,\n\tMAX = 2,\n\tBattleRoyale = 4,\n};"}

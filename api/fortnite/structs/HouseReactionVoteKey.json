@@ -1,0 +1,1 @@
+{"name":"HouseReactionVoteKey","parent":"","size":"0x70","members":{"SourcePlayer":{"type":"struct FUniqueNetIdRepl","offset":"0x0"},"TargetPlayer":{"type":"struct FUniqueNetIdRepl","offset":"0x30"},"HomeId":{"type":"struct FGuid","offset":"0x60"}},"functions":{}}

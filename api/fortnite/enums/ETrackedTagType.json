@@ -1,0 +1,1 @@
+{"name":"ETrackedTagType","values":{"TrackExactTagHierarchyMatches":"0","ETrackedTagType_MAX":"1","Invalid":"2"},"content":"// Enum /Script/FortniteGame.ETrackedTagType\nenum class ETrackedTagType : uint8_t\n{\n\tTrackExactTagHierarchyMatches = 0,\n\tETrackedTagType_MAX = 1,\n\tInvalid = 2,\n};"}

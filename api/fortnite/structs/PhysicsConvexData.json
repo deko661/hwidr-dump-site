@@ -1,0 +1,1 @@
+{"name":"PhysicsConvexData","parent":"","size":"0x30","members":{"NumVertices":{"type":"int32_t","offset":"0x0"},"NumFaces":{"type":"int32_t","offset":"0x4"},"Element":{"type":"struct FKShapeElem","offset":"0x8"}},"functions":{}}

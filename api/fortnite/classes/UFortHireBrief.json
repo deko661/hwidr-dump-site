@@ -1,0 +1,1 @@
+{"name":"UFortHireBrief","parent":"UFortItemTransactionBrief","size":"0x368","members":{"TextTemplate":{"type":"class FText","offset":"0x348"},"Text_Objective":{"type":"class UCommonRichTextBlock*","offset":"0x358"},"SpecializationsVisualDataTable":{"type":"class UDataTable*","offset":"0x360"}},"functions":{}}

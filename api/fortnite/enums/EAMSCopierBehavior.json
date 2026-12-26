@@ -1,0 +1,1 @@
+{"name":"EAMSCopierBehavior","values":{"None":"0","EAMSCopierBehavior_MAX":"1","Ignore":"2"},"content":"// Enum /Script/SproutNativeRuntime.EAMSCopierBehavior\nenum class EAMSCopierBehavior : uint8_t\n{\n\tNone = 0,\n\tEAMSCopierBehavior_MAX = 1,\n\tIgnore = 2,\n};"}

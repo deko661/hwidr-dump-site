@@ -1,0 +1,1 @@
+{"name":"AWaterBodyExclusionVolume","parent":"APhysicsVolume","size":"0x2d8","members":{"pad_2bd":{"type":"uint8_t","offset":"0x2bd"},"ExclusionMode":{"type":"enum class EWaterExclusionMode","offset":"0x2c0"},"pad_2c4":{"type":"uint8_t","offset":"0x2c4"},"WaterBodies":{"type":"struct TArray<struct TSoftObjectPtr<class UObject>>","offset":"0x2c8"}},"functions":{}}

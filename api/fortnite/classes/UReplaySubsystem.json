@@ -1,0 +1,1 @@
+{"name":"UReplaySubsystem","parent":"UGameInstanceSubsystem","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"bLoadDefaultMapOnStop":{"type":"bool","offset":"0x30"},"pad_31":{"type":"uint8_t","offset":"0x31"}},"functions":{}}

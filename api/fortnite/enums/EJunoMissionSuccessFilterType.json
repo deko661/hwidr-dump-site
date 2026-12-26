@@ -1,0 +1,1 @@
+{"name":"EJunoMissionSuccessFilterType","values":{"Passed":"0","Any":"3","Started":"2"},"content":"// Enum /Script/JunoMissionBaseRuntime.EJunoMissionSuccessFilterType\nenum class EJunoMissionSuccessFilterType : uint8_t\n{\n\tPassed = 0,\n\tAny = 1,\n\tStarted = 2,\n\tAny = 3,\n};"}

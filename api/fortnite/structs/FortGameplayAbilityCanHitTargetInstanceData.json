@@ -1,0 +1,1 @@
+{"name":"FortGameplayAbilityCanHitTargetInstanceData","parent":"","size":"0x30","members":{"Pawn":{"type":"class AFortPawn*","offset":"0x0"},"TargetActor":{"type":"class AActor*","offset":"0x8"},"AbilityTag":{"type":"struct FGameplayTagContainer","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FFortVerbMessage_StormPhaseChanged","parent":"FVerbMessage","size":"0x88","members":{"pad_60":{"type":"uint8_t","offset":"0x60"},"CurrentStormPhase":{"type":"int32_t","offset":"0x80"},"GamePhaseStepType":{"type":"enum class EAthenaGamePhaseStep","offset":"0x84"},"pad_85":{"type":"uint8_t","offset":"0x85"}},"functions":{}}

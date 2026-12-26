@@ -1,0 +1,1 @@
+{"name":"UFortChargedWeaponReticleExtensionWidget","parent":"UFortWeaponReticleExtensionWidgetBase","size":"0x3d8","members":{"pad_3a8":{"type":"uint8_t","offset":"0x3a8"},"UpdateFrequencySecs":{"type":"float","offset":"0x3d0"},"pad_3d4":{"type":"uint8_t","offset":"0x3d4"}},"functions":{}}

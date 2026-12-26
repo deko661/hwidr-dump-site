@@ -1,0 +1,1 @@
+{"name":"PoseAssetInfluences","parent":"","size":"0x10","members":{"Influences":{"type":"struct TArray<struct FPoseAssetInfluence>","offset":"0x0"}},"functions":{}}

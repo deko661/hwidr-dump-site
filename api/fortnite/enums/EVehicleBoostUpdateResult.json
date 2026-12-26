@@ -1,0 +1,1 @@
+{"name":"EVehicleBoostUpdateResult","values":{"Invalid":"0","Finished":"1","EVehicleBoostUpdateResult_MAX":"2","Unspecified":"4"},"content":"// Enum /Script/FortniteGame.EVehicleBoostUpdateResult\nenum class EVehicleBoostUpdateResult : uint8_t\n{\n\tInvalid = 0,\n\tFinished = 1,\n\tEVehicleBoostUpdateResult_MAX = 2,\n\tUnspecified = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"AGameplayCameraRigActor","parent":"AGameplayCameraActorBase","size":"0x288","members":{"CameraRigComponent":{"type":"class UGameplayCameraRigComponent*","offset":"0x278"},"OutputCameraComponent":{"type":"class UCineCameraComponent*","offset":"0x280"}},"functions":{}}

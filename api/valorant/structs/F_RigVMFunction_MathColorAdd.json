@@ -1,0 +1,1 @@
+{"name":"F_RigVMFunction_MathColorAdd","parent":"","size":"0x38","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"A":{"type":"std::uint8_t","offset":"0x8"},"B":{"type":"std::uint8_t","offset":"0x18"},"Result":{"type":"std::uint8_t","offset":"0x28"}},"functions":{}}

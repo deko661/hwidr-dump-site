@@ -1,0 +1,1 @@
+{"name":"ECountdownTimerState","values":{"None":"0","Live":"1","ECountdownTimerState_MAX":"2","Pending":"4"},"content":"// Enum /Script/FortniteUI.ECountdownTimerState\nenum class ECountdownTimerState : uint8_t\n{\n\tNone = 0,\n\tLive = 1,\n\tECountdownTimerState_MAX = 2,\n\tPending = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EAtomShaderType","values":{"Unknown":"0","MattePlastic":"1","ShinySteel":"2","MatteSteel":"3","Metallic":"4","EAtomShaderType_MAX":"5"},"content":"// Enum /Script/AtomRuntime.EAtomShaderType\nenum class EAtomShaderType : uint8_t\n{\n\tUnknown = 0,\n\tMattePlastic = 1,\n\tShinySteel = 2,\n\tMatteSteel = 3,\n\tMetallic = 4,\n\tEAtomShaderType_MAX = 5,\n};"}

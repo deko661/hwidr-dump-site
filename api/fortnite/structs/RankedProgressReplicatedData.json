@@ -1,0 +1,1 @@
+{"name":"RankedProgressReplicatedData","parent":"","size":"0x20","members":{"RankType":{"type":"class FString","offset":"0x0"},"Rank":{"type":"int32_t","offset":"0x10"},"HighestRank":{"type":"int32_t","offset":"0x14"},"CurrentMMR":{"type":"int32_t","offset":"0x18"},"CurrentPosition":{"type":"int32_t","offset":"0x1c"}},"functions":{}}

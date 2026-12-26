@@ -1,0 +1,1 @@
+{"name":"AIDataProvider_Random","parent":"AIDataProvider_QueryParams","size":"0x48","members":{"pad_35":{"type":"uint8_t","offset":"0x35"},"min":{"type":"float","offset":"0x38"},"max":{"type":"float","offset":"0x3c"},"pad_41":{"type":"uint8_t","offset":"0x41"},"bInteger":{"type":"bool","offset":"0x40"}},"functions":{}}

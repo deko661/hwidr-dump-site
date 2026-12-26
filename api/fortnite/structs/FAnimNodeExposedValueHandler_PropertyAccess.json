@@ -1,0 +1,1 @@
+{"name":"FAnimNodeExposedValueHandler_PropertyAccess","parent":"FAnimNodeExposedValueHandler_Base","size":"0x30","members":{"pad_14":{"type":"uint8_t","offset":"0x14"},"CopyRecords":{"type":"struct TArray<struct FExposedValueCopyRecord>","offset":"0x18"},"pad_28":{"type":"uint8_t","offset":"0x28"}},"functions":{}}

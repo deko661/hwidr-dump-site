@@ -1,0 +1,1 @@
+{"name":"FRigUnit_RigLogic","parent":"FRigUnitMutable","size":"0xc0","members":{"Data":{"type":"struct FRigUnit_RigLogic_Data","offset":"0x10"},"bIsInitialized":{"type":"bool","offset":"0xb8"},"pad_b9":{"type":"uint8_t","offset":"0xb9"}},"functions":{}}

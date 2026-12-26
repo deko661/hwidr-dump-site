@@ -1,0 +1,1 @@
+{"name":"FSubsonicEventAction_AudioComponentModifierActionBase","parent":"FSubsonicEventActionBase","size":"0x20","members":{"Name":{"type":"struct FName","offset":"0x18"},"Scope":{"type":"enum class ESubsonicExecutionScope","offset":"0x1c"},"Access":{"type":"enum class ESubsonicAudioComponentAccess","offset":"0x1d"},"pad_1e":{"type":"uint8_t","offset":"0x1e"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortCreativeWeaponRangedItemDefinition","parent":"UFortWeaponRangedItemDefinition","size":"0x5d8","members":{"pad_5ba":{"type":"uint8_t","offset":"0x5ba"},"ItemOptions":{"type":"class UPlaylistUserOptions*","offset":"0x5c8"},"ItemTemplateClass":{"type":"class UFortCreativeItemTemplate*","offset":"0x5d0"}},"functions":{}}

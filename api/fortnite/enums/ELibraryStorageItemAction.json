@@ -1,0 +1,1 @@
+{"name":"ELibraryStorageItemAction","values":{"Download":"0","Cancel":"1","ELibraryStorageItemAction_MAX":"2","Core":"4"},"content":"// Enum /Script/FortniteGame.ELibraryStorageItemAction\nenum class ELibraryStorageItemAction : uint8_t\n{\n\tDownload = 0,\n\tCancel = 1,\n\tELibraryStorageItemAction_MAX = 2,\n\tCore = 4,\n};"}

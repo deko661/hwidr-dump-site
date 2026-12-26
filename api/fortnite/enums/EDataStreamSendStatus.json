@@ -1,0 +1,1 @@
+{"name":"EDataStreamSendStatus","values":{"Pause":"0","EDataStreamSendStatus_MAX":"1","RoundRobin":"2"},"content":"// Enum /Script/IrisCore.EDataStreamSendStatus\nenum class EDataStreamSendStatus : uint8_t\n{\n\tPause = 0,\n\tEDataStreamSendStatus_MAX = 1,\n\tRoundRobin = 2,\n};"}

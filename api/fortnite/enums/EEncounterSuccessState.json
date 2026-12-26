@@ -1,0 +1,1 @@
+{"name":"EEncounterSuccessState","values":{"Passed":"0","Any":"1","ExclusiveSet":"2","Remove":"3"},"content":"// Enum /Script/EncountersRuntime.EEncounterSuccessState\nenum class EEncounterSuccessState : uint8_t\n{\n\tPassed = 0,\n\tAny = 1,\n\tExclusiveSet = 2,\n\tRemove = 3,\n};"}

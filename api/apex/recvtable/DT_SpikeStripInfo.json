@@ -1,0 +1,1 @@
+{"name":"DT_SpikeStripInfo","fields":[{"name":"m_arePlayersInStrip","offset":"0x948"},{"name":"m_enabledLocations","offset":"0x940"},{"name":"m_mainSpike","offset":"0x94c"},{"name":"m_mainSpikeCreationTime","offset":"0x950"},{"name":"m_spikeLocalAngles","offset":"0xc24"},{"name":"m_spikeLocalOffsets","offset":"0xa08"},{"name":"m_spikeParents","offset":"0x954"}]}

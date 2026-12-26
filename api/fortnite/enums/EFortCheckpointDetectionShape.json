@@ -1,0 +1,1 @@
+{"name":"EFortCheckpointDetectionShape","values":{"Sphere":"0","EFortCheckpointDetectionShape_MAX":"1","ClearStateOnly":"2"},"content":"// Enum /Script/CheckpointFrameworkRuntime.EFortCheckpointDetectionShape\nenum class EFortCheckpointDetectionShape : uint8_t\n{\n\tSphere = 0,\n\tEFortCheckpointDetectionShape_MAX = 1,\n\tClearStateOnly = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ULiveLinkTimeSynchronizationSource","parent":"UTimeSynchronizationSource","size":"0x80","members":{"SubjectName":{"type":"struct FLiveLinkSubjectName","offset":"0x30"},"pad_34":{"type":"uint8_t","offset":"0x34"}},"functions":{}}

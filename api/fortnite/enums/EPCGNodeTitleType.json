@@ -1,0 +1,1 @@
+{"name":"EPCGNodeTitleType","values":{"FullTitle":"0","EPCGNodeTitleType_MAX":"1","NoExtract":"2"},"content":"// Enum /Script/PCG.EPCGNodeTitleType\nenum class EPCGNodeTitleType : uint8_t\n{\n\tFullTitle = 0,\n\tEPCGNodeTitleType_MAX = 1,\n\tNoExtract = 2,\n};"}

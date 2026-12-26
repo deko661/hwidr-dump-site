@@ -1,0 +1,1 @@
+{"name":"EDuelSource","values":{"NotCategorized":"0","Contract":"1","RivalRematch":"2","Cheat":"3"},"content":"// Enum /Script/HazelnutSpreadRuntime.EDuelSource\nenum class EDuelSource : uint8_t\n{\n\tNotCategorized = 0,\n\tContract = 1,\n\tRivalRematch = 2,\n\tCheat = 3,\n};"}

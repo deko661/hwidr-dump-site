@@ -1,0 +1,1 @@
+{"name":"EVerseRpcMockFixtureOutcomeStatus","values":{"Served":"0","ErrorApp":"1","ErrorTimeout":"2","EVerseRpcMockFixtureOutcomeStatus_MAX":"3"},"content":"// Enum /Script/VerseRpc.EVerseRpcMockFixtureOutcomeStatus\nenum class EVerseRpcMockFixtureOutcomeStatus : uint8_t\n{\n\tServed = 0,\n\tErrorApp = 1,\n\tErrorTimeout = 2,\n\tEVerseRpcMockFixtureOutcomeStatus_MAX = 3,\n};"}

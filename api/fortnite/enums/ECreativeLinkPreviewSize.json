@@ -1,0 +1,1 @@
+{"name":"ECreativeLinkPreviewSize","values":{"Small":"0","Large":"1","NUM_SIZES":"2","None":"4","TransitionOut":"5"},"content":"// Enum /Script/FortniteGame.ECreativeLinkPreviewSize\nenum class ECreativeLinkPreviewSize : uint8_t\n{\n\tSmall = 0,\n\tLarge = 1,\n\tNUM_SIZES = 2,\n\tNone = 4,\n\tTransitionOut = 5,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EMakeMeshPivotLocation","values":{"Base":"0","Top":"1","GroundPlane":"2","AtOrigin":"3"},"content":"// Enum /Script/MeshModelingTools.EMakeMeshPivotLocation\nenum class EMakeMeshPivotLocation : uint8_t\n{\n\tBase = 0,\n\tTop = 1,\n\tGroundPlane = 2,\n\tAtOrigin = 3,\n};"}

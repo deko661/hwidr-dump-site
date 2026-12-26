@@ -1,0 +1,1 @@
+{"name":"UFortProfileItem","parent":"UFortPersistableItem","size":"0xe0","members":{"pad_d4":{"type":"uint8_t","offset":"0xd4"},"pad_d9":{"type":"uint8_t","offset":"0xd9"},"item_seen":{"type":"bool","offset":"0xd8"},"Favorite":{"type":"bool","offset":"0xd8"}},"functions":{}}

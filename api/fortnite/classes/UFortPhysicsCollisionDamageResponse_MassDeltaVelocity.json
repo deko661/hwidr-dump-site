@@ -1,0 +1,1 @@
+{"name":"UFortPhysicsCollisionDamageResponse_MassDeltaVelocity","parent":"UFortPhysicsCollisionDamageResponse","size":"0x58","members":{"ModifierData":{"type":"struct TArray<struct FMassDeltaVelocityDamageHandlerData>","offset":"0x48"}},"functions":{}}

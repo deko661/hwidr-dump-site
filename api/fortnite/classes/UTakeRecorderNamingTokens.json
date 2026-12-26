@@ -1,0 +1,1 @@
+{"name":"UTakeRecorderNamingTokens","parent":"UNamingTokens","size":"0xe0","members":{"pad_c9":{"type":"uint8_t","offset":"0xc9"},"TakeMetaData":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0xd0"},"Context":{"type":"class UTakeRecorderNamingTokensContext*","offset":"0xd8"}},"functions":{}}

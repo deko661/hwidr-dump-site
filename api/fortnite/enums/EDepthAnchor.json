@@ -1,0 +1,1 @@
+{"name":"EDepthAnchor","values":{"None":"0","Back":"1","EDepthAnchor_MAX":"2"},"content":"// Enum /Script/PelvisVolumeOp.EDepthAnchor\nenum class EDepthAnchor : uint8_t\n{\n\tNone = 0,\n\tBack = 1,\n\tEDepthAnchor_MAX = 2,\n};"}

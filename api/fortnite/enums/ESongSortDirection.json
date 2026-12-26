@@ -1,0 +1,1 @@
+{"name":"ESongSortDirection","values":{"Ascending":"0","None":"1","KeepRelativeTransform":"2","EDatasmithActorAttachmentRule_MAX":"3"},"content":"// Enum /Script/SparksCMS.ESongSortDirection\nenum class ESongSortDirection : uint8_t\n{\n\tAscending = 0,\n\tNone = 1,\n\tKeepRelativeTransform = 2,\n\tEDatasmithActorAttachmentRule_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UFortMovementMode_ExtLeap","parent":"UFortMovementMode_BaseExtLogic","size":"0x250","members":{"pad_20c":{"type":"uint8_t","offset":"0x20c"},"bEndWithRootMotion":{"type":"bool","offset":"0x24a"},"bAffectByGravity":{"type":"bool","offset":"0x24b"},"pad_24c":{"type":"uint8_t","offset":"0x24c"}},"functions":{}}

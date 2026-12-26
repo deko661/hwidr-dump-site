@@ -1,0 +1,1 @@
+{"name":"ELastLaunchPushNotificationState","values":{"NotSet":"0","Enabled":"1","None":"2","Linear":"3"},"content":"// Enum /Script/FortniteGame.ELastLaunchPushNotificationState\nenum class ELastLaunchPushNotificationState : uint8_t\n{\n\tNotSet = 0,\n\tEnabled = 1,\n\tNone = 2,\n\tLinear = 3,\n};"}

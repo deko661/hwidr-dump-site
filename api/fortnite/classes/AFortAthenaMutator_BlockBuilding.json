@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_BlockBuilding","parent":"AFortAthenaMutator","size":"0x2f8","members":{"pad_2e6":{"type":"uint8_t","offset":"0x2e6"},"AllowBuilding":{"type":"enum class EBuildingMode","offset":"0x2f0"},"pad_2f1":{"type":"uint8_t","offset":"0x2f1"}},"functions":{}}

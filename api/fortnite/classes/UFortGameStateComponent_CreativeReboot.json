@@ -1,0 +1,1 @@
+{"name":"UFortGameStateComponent_CreativeReboot","parent":"UFortGameStateComponent_Reboot","size":"0x308","members":{"pad_2c8":{"type":"uint8_t","offset":"0x2c8"}},"functions":{}}

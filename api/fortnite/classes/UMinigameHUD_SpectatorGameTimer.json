@@ -1,0 +1,1 @@
+{"name":"UMinigameHUD_SpectatorGameTimer","parent":"UMinigameWidgetBase","size":"0x458","members":{"Text_Time":{"type":"class UCommonTextBlock*","offset":"0x438"},"Text_Centiseconds":{"type":"class UCommonTextBlock*","offset":"0x440"},"pad_448":{"type":"uint8_t","offset":"0x448"}},"functions":{}}

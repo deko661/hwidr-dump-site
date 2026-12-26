@@ -1,0 +1,1 @@
+{"name":"UFortGameFeatureAction_AddToAllGames","parent":"UGameFeatureAction","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"bActivateSelf":{"type":"bool","offset":"0x28"},"pad_29":{"type":"uint8_t","offset":"0x29"},"OptionalAdditionalPluginsToActivate":{"type":"struct TArray<struct FName>","offset":"0x30"}},"functions":{}}

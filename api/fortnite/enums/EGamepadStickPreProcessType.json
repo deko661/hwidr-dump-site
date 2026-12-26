@@ -1,0 +1,1 @@
+{"name":"EGamepadStickPreProcessType","values":{"Radial":"0","UE3Axial":"1","EGamepadStickPreProcessType_MAX":"2","Plus":"3"},"content":"// Enum /Script/FortniteGame.EGamepadStickPreProcessType\nenum class EGamepadStickPreProcessType : uint8_t\n{\n\tRadial = 0,\n\tUE3Axial = 1,\n\tEGamepadStickPreProcessType_MAX = 2,\n\tPlus = 3,\n};"}

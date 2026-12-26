@@ -1,0 +1,1 @@
+{"name":"EFortCustomBodyType","values":{"NONE":"0","Medium":"1","Large":"2","LargeAndMedium":"3","Deprecated":"4"},"content":"// Enum /Script/FortniteGame.EFortCustomBodyType\nenum class EFortCustomBodyType : uint8_t\n{\n\tNONE = 0,\n\tMedium = 1,\n\tLarge = 2,\n\tLargeAndMedium = 3,\n\tDeprecated = 4,\n};"}

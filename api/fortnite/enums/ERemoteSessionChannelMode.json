@@ -1,0 +1,1 @@
+{"name":"ERemoteSessionChannelMode","values":{"Unknown":"0","Write":"1","ERemoteSessionChannelMode_MAX":"2","Set":"4"},"content":"// Enum /Script/RemoteSession.ERemoteSessionChannelMode\nenum class ERemoteSessionChannelMode : uint8_t\n{\n\tUnknown = 0,\n\tWrite = 1,\n\tERemoteSessionChannelMode_MAX = 2,\n\tSet = 4,\n};"}

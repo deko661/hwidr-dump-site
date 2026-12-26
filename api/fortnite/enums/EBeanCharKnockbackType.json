@@ -1,0 +1,1 @@
+{"name":"EBeanCharKnockbackType","values":{"Additive":"0","Absolute":"1","Lower":"2","Count":"3"},"content":"// Enum /Script/BeanstalkRuntime.EBeanCharKnockbackType\nenum class EBeanCharKnockbackType : uint8_t\n{\n\tAdditive = 0,\n\tAbsolute = 1,\n\tLower = 2,\n\tCount = 3,\n};"}

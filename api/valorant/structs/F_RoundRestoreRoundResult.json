@@ -1,0 +1,1 @@
+{"name":"F_RoundRestoreRoundResult","parent":"","size":"0x20","members":{"WinningTeam":{"type":"FName","offset":"0x0"},"WinningTeamRole":{"type":"std::uint8_t","offset":"0xC"},"RoundResult":{"type":"std::uint8_t","offset":"0xD"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"EliminatedTeams":{"type":"TArray<FName>","offset":"0x10"}},"functions":{}}

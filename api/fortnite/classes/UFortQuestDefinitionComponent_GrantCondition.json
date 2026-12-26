@@ -1,0 +1,1 @@
+{"name":"UFortQuestDefinitionComponent_GrantCondition","parent":"UFortQuestDefinitionComponent","size":"0x50","members":{"GameplayQuery":{"type":"struct FInstancedStruct","offset":"0x40"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortPlayerCompanionGridFilter","parent":"UNetObjectGridWorldLocFilter","size":"0x198","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ReplicationSystem":{"type":"class UReplicationSystem*","offset":"0x180"},"Config":{"type":"class UFortPlayerCompanionGridFilterConfig*","offset":"0x188"},"pad_190":{"type":"uint8_t","offset":"0x190"}},"functions":{}}

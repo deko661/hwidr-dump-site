@@ -1,0 +1,1 @@
+{"name":"UFortNotificationHandler","parent":"UObject","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"OnNotificationCleared":{"type":"struct FMulticastScriptDelegate","offset":"0x28"},"bNotificationCleared":{"type":"bool","offset":"0x38"},"pad_39":{"type":"uint8_t","offset":"0x39"}},"functions":{}}

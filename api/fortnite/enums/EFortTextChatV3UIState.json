@@ -1,0 +1,1 @@
+{"name":"EFortTextChatV3UIState","values":{"None":"4","HasPreview":"1","MAX_NUM":"2","Playing":"5"},"content":"// Enum /Script/FortniteGame.EFortTextChatV3UIState\nenum class EFortTextChatV3UIState : uint8_t\n{\n\tNone = 0,\n\tHasPreview = 1,\n\tMAX_NUM = 2,\n\tNone = 4,\n\tPlaying = 5,\n};"}

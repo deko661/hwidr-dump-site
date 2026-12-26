@@ -1,0 +1,1 @@
+{"name":"ENiagaraInlineDynamicInputFormatTokenUsage","values":{"Input":"0","LineBreak":"1","NoInterpolation":"2","Interpolation":"3"},"content":"// Enum /Script/Niagara.ENiagaraInlineDynamicInputFormatTokenUsage\nenum class ENiagaraInlineDynamicInputFormatTokenUsage : uint8_t\n{\n\tInput = 0,\n\tLineBreak = 1,\n\tNoInterpolation = 2,\n\tInterpolation = 3,\n};"}

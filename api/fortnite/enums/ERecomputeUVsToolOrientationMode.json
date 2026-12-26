@@ -1,0 +1,1 @@
+{"name":"ERecomputeUVsToolOrientationMode","values":{"None":"0","ERecomputeUVsToolOrientationMode_MAX":"1","Single":"2"},"content":"// Enum /Script/ModelingOperators.ERecomputeUVsToolOrientationMode\nenum class ERecomputeUVsToolOrientationMode : uint8_t\n{\n\tNone = 0,\n\tERecomputeUVsToolOrientationMode_MAX = 1,\n\tSingle = 2,\n};"}

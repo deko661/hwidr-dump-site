@@ -1,0 +1,1 @@
+{"name":"ECenterPopupMessageStateEnum","values":{"NotVisible":"0","ECenterPopupMessageStateEnum_MAX":"1","None":"2"},"content":"// Enum /Script/FortniteUI.ECenterPopupMessageStateEnum\nenum class ECenterPopupMessageStateEnum : uint8_t\n{\n\tNotVisible = 0,\n\tECenterPopupMessageStateEnum_MAX = 1,\n\tNone = 2,\n};"}

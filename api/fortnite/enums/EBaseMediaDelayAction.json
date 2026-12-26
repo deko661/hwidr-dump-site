@@ -1,0 +1,1 @@
+{"name":"EBaseMediaDelayAction","values":{"Open":"0","Start":"1","EveryParticle":"2","SingleParticle":"3"},"content":"// Enum /Script/EpicMediaBasePlayer.EBaseMediaDelayAction\nenum class EBaseMediaDelayAction : uint8_t\n{\n\tOpen = 0,\n\tStart = 1,\n\tEveryParticle = 2,\n\tSingleParticle = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"F_RigUnit_HierarchyGetParentWeightsArray","parent":"","size":"0x38","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Child":{"type":"std::uint8_t","offset":"0x8"},"Weights":{"type":"TArray<void>","offset":"0x18"},"Parents":{"type":"TArray<void>","offset":"0x28"}},"functions":{}}

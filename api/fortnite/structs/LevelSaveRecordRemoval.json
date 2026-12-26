@@ -1,0 +1,1 @@
+{"name":"LevelSaveRecordRemoval","parent":"","size":"0x20","members":{"AssetPath":{"type":"class FString","offset":"0x0"},"ConditionTags":{"type":"struct TArray<struct FName>","offset":"0x10"}},"functions":{}}

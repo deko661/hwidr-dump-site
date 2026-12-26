@@ -1,0 +1,1 @@
+{"name":"EPoseSearchMirrorOption","values":{"UnmirroredOnly":"0","UnmirroredAndMirrored":"1","ApplyDelta":"2","EAttributeBasedRootMotionMode_MAX":"3"},"content":"// Enum /Script/PoseSearch.EPoseSearchMirrorOption\nenum class EPoseSearchMirrorOption : uint8_t\n{\n\tUnmirroredOnly = 0,\n\tUnmirroredAndMirrored = 1,\n\tApplyDelta = 2,\n\tEAttributeBasedRootMotionMode_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ECatchupPlayerDeathBehavior","values":{"DoNothing":"0","RespawnAtTargetCheckpoint":"1","Initiated":"2","VisualsPerformed":"3"},"content":"// Enum /Script/SpecialEventGameplayRuntime.ECatchupPlayerDeathBehavior\nenum class ECatchupPlayerDeathBehavior : uint8_t\n{\n\tDoNothing = 0,\n\tRespawnAtTargetCheckpoint = 1,\n\tInitiated = 2,\n\tVisualsPerformed = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EFortTravelGroupSetting","values":{"PartyTravel":"0","EFortTravelGroupSetting_MAX":"1","Default":"2"},"content":"// Enum /Script/FortPlaylistTravelRuntime.EFortTravelGroupSetting\nenum class EFortTravelGroupSetting : uint8_t\n{\n\tPartyTravel = 0,\n\tEFortTravelGroupSetting_MAX = 1,\n\tDefault = 2,\n};"}

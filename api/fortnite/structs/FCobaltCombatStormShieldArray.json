@@ -1,0 +1,1 @@
+{"name":"FCobaltCombatStormShieldArray","parent":"FFastArraySerializer","size":"0x58","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"Entries":{"type":"struct TArray<struct FCobaltCombatStormShieldDataEntry>","offset":"0x48"}},"functions":{}}

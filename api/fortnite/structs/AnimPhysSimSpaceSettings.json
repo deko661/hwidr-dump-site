@@ -1,0 +1,1 @@
+{"name":"AnimPhysSimSpaceSettings","parent":"","size":"0x28","members":{"SimSpaceAngularAlpha":{"type":"float","offset":"0x0"},"MaxAngularVelocity":{"type":"float","offset":"0x4"},"MaxAngularAcceleration":{"type":"float","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"},"ExternalAngularVelocity":{"type":"struct FVector","offset":"0x10"}},"functions":{}}

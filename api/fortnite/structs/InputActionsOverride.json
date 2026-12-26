@@ -1,0 +1,1 @@
+{"name":"InputActionsOverride","parent":"","size":"0x20","members":{"ActionNames":{"type":"struct TArray<struct FName>","offset":"0x0"},"InputActionsData":{"type":"struct TArray<struct FMobileEnhancedInputData>","offset":"0x10"}},"functions":{}}

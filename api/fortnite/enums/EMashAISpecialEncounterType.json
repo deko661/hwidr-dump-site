@@ -1,0 +1,1 @@
+{"name":"EMashAISpecialEncounterType","values":{"Boss":"0","EMashAISpecialEncounterType_MAX":"1","Private":"2"},"content":"// Enum /Script/FortniteGame.EMashAISpecialEncounterType\nenum class EMashAISpecialEncounterType : uint8_t\n{\n\tBoss = 0,\n\tEMashAISpecialEncounterType_MAX = 1,\n\tPrivate = 2,\n};"}

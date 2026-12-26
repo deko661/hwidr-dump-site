@@ -1,0 +1,1 @@
+{"name":"ESupervisedSettingScheduleCadence","values":{"SameWindowsEveryDay":"0","None":"1","ESupervisedSettingScheduleCadence_MAX":"2"},"content":"// Enum /Script/OnlineFrameworkParentalControls.ESupervisedSettingScheduleCadence\nenum class ESupervisedSettingScheduleCadence : uint8_t\n{\n\tSameWindowsEveryDay = 0,\n\tNone = 1,\n\tESupervisedSettingScheduleCadence_MAX = 2,\n};"}

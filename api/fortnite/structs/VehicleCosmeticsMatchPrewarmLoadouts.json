@@ -1,0 +1,1 @@
+{"name":"VehicleCosmeticsMatchPrewarmLoadouts","parent":"","size":"0x10","members":{"Loadouts":{"type":"struct TArray<struct FCosmeticLoadout>","offset":"0x0"}},"functions":{}}

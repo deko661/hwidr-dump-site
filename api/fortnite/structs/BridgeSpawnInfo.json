@@ -1,0 +1,1 @@
+{"name":"BridgeSpawnInfo","parent":"","size":"0x30","members":{"Start":{"type":"struct FVector","offset":"0x0"},"End":{"type":"struct FVector","offset":"0x18"}},"functions":{}}

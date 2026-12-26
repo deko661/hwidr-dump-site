@@ -1,0 +1,1 @@
+{"name":"FortDelayRTMMData","parent":"","size":"0x10","members":{"bDelayRTTM":{"type":"bool","offset":"0x0"},"bAllowMultipleRTMMCalls":{"type":"bool","offset":"0x1"},"pad_2":{"type":"uint8_t","offset":"0x2"},"MinRTTMDelay":{"type":"float","offset":"0x4"},"MaxRTTMDelay":{"type":"float","offset":"0x8"},"Timestamp":{"type":"float","offset":"0xc"}},"functions":{}}

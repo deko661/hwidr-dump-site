@@ -1,0 +1,1 @@
+{"name":"UInputDeviceTriggerVibrationProperty","parent":"UInputDeviceTriggerEffect","size":"0x80","members":{"pad_32":{"type":"uint8_t","offset":"0x32"},"TriggerData":{"type":"struct FDeviceTriggerTriggerVibrationData","offset":"0x40"},"DeviceOverrideData":{"type":"uint8_t>","offset":"0x58"},"pad_68":{"type":"uint8_t","offset":"0x68"}},"functions":{}}

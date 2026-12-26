@@ -1,0 +1,1 @@
+{"name":"ContextualAnimStartSceneParams","parent":"","size":"0x28","members":{"RoleToActorMap":{"type":"uint8_t>","offset":"0x0"},"SectionIdx":{"type":"int32_t","offset":"0x10"},"AnimSetIdx":{"type":"int32_t","offset":"0x14"},"pad_18":{"type":"uint8_t","offset":"0x18"}},"functions":{}}

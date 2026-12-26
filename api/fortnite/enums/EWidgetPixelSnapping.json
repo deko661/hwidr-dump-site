@@ -1,0 +1,1 @@
+{"name":"EWidgetPixelSnapping","values":{"Inherit":"0","SnapToPixel":"1","None":"2","PS4":"3"},"content":"// Enum /Script/SlateCore.EWidgetPixelSnapping\nenum class EWidgetPixelSnapping : uint8_t\n{\n\tInherit = 0,\n\tSnapToPixel = 1,\n\tNone = 2,\n\tPS4 = 3,\n};"}

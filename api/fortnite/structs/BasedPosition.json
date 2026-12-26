@@ -1,0 +1,1 @@
+{"name":"BasedPosition","parent":"","size":"0x68","members":{"base":{"type":"class AActor*","offset":"0x0"},"Position":{"type":"struct FVector","offset":"0x8"},"CachedBaseLocation":{"type":"struct FVector","offset":"0x20"},"CachedBaseRotation":{"type":"struct FRotator","offset":"0x38"},"CachedTransPosition":{"type":"struct FVector","offset":"0x50"}},"functions":{}}

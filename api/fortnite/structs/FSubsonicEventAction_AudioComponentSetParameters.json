@@ -1,0 +1,1 @@
+{"name":"FSubsonicEventAction_AudioComponentSetParameters","parent":"FSubsonicEventAction_AudioComponentModifierActionBase","size":"0x50","members":{"pad_1e":{"type":"uint8_t","offset":"0x1e"},"modifier":{"type":"struct FSubsonicEventAction_AudioComponentModifier_SetParameters","offset":"0x20"}},"functions":{}}

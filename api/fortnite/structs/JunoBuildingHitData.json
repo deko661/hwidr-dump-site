@@ -1,0 +1,1 @@
+{"name":"JunoBuildingHitData","parent":"","size":"0x18","members":{"BuildingActor":{"type":"class ABuildingActor*","offset":"0x0"},"HealthRegenHandle":{"type":"struct FTimerHandle","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UPolarisInterstitialsChannel","parent":"UPolarisChannel","size":"0x1a0","members":{"pad_50":{"type":"uint8_t","offset":"0x50"},"Interstitials":{"type":"struct TArray<class UPolarisInterstitial*>","offset":"0x160"},"pad_170":{"type":"uint8_t","offset":"0x170"}},"functions":{}}

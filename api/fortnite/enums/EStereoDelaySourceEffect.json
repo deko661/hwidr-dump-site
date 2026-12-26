@@ -1,0 +1,1 @@
+{"name":"EStereoDelaySourceEffect","values":{"Normal":"0","PingPong":"1","EStereoDelaySourceEffect_MAX":"2","OnePole":"4"},"content":"// Enum /Script/Synthesis.EStereoDelaySourceEffect\nenum class EStereoDelaySourceEffect : uint8_t\n{\n\tNormal = 0,\n\tPingPong = 1,\n\tEStereoDelaySourceEffect_MAX = 2,\n\tOnePole = 4,\n};"}

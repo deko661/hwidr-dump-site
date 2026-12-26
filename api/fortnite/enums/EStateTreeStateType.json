@@ -1,0 +1,1 @@
+{"name":"EStateTreeStateType","values":{"State":"0","Linked":"1","Subtree":"2","TracesStarted":"4","TracesStopped":"5"},"content":"// Enum /Script/StateTreeModule.EStateTreeStateType\nenum class EStateTreeStateType : uint8_t\n{\n\tState = 0,\n\tLinked = 1,\n\tSubtree = 2,\n\tTracesStarted = 4,\n\tTracesStopped = 5,\n};"}

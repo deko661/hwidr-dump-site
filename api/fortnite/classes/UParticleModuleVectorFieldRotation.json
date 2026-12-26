@@ -1,0 +1,1 @@
+{"name":"UParticleModuleVectorFieldRotation","parent":"UParticleModuleVectorFieldBase","size":"0x60","members":{"pad_2b":{"type":"uint8_t","offset":"0x2b"},"MinInitialRotation":{"type":"struct FVector","offset":"0x30"},"MaxInitialRotation":{"type":"struct FVector","offset":"0x48"}},"functions":{}}

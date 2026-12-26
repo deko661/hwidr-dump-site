@@ -1,0 +1,1 @@
+{"name":"EValueSpecificationMethod","values":{"Explicit":"0","CVar":"1","CurveTableRow":"2","PreStep":"4","PostStep":"5"},"content":"// Enum /Script/CosmeticsFrameworkBudgeting.EValueSpecificationMethod\nenum class EValueSpecificationMethod : uint8_t\n{\n\tExplicit = 0,\n\tCVar = 1,\n\tCurveTableRow = 2,\n\tPreStep = 4,\n\tPostStep = 5,\n};"}

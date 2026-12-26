@@ -1,0 +1,1 @@
+{"name":"ULineSetComponent","parent":"UMeshComponent","size":"0x650","members":{"pad_5a1":{"type":"uint8_t","offset":"0x5a1"},"LineMaterial":{"type":"class UMaterialInterface*","offset":"0x5d0"},"Bounds":{"type":"struct FBoxSphereBounds","offset":"0x5d8"},"bBoundsDirty":{"type":"bool","offset":"0x610"},"pad_611":{"type":"uint8_t","offset":"0x611"}},"functions":{}}

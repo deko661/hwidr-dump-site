@@ -1,0 +1,1 @@
+{"name":"UJuno_GFA_AddRegisteredClass","parent":"UGameFeatureAction","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"RegisteredClasses":{"type":"struct TArray<struct FJunoRegisteredClassEntry>","offset":"0x28"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FortCharacterMovementNetworkSettingsCollection","parent":"","size":"0x1a8","members":{"SettingsPerServerTick":{"type":"uint8_t>","offset":"0x0"},"DefaultSettings":{"type":"struct FFortCharacterMovementNetworkSettings","offset":"0x10"}},"functions":{}}

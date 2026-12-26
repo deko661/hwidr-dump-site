@@ -1,0 +1,1 @@
+{"name":"ASpecialRelevancyPlayerStart","parent":"AFortPlayerStartWarmup","size":"0x2c0","members":{"pad_2ae":{"type":"uint8_t","offset":"0x2ae"},"RelevancyGroups":{"type":"uint8_t>","offset":"0x2b0"}},"functions":{}}

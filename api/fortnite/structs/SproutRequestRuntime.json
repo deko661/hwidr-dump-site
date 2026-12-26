@@ -1,0 +1,1 @@
+{"name":"SproutRequestRuntime","parent":"","size":"0x14","members":{"RequestTag":{"type":"struct FGameplayTag","offset":"0x0"},"StartTime":{"type":"float","offset":"0x4"},"EndTime":{"type":"float","offset":"0x8"},"PickedInJobVolumeJobTag":{"type":"struct FGameplayTag","offset":"0xc"},"PickedForJobLevel":{"type":"int32_t","offset":"0x10"}},"functions":{}}

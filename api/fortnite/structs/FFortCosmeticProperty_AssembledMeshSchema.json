@@ -1,0 +1,1 @@
+{"name":"FFortCosmeticProperty_AssembledMeshSchema","parent":"FCosmeticPropertyBase","size":"0x28","members":{"pad_4":{"type":"uint8_t","offset":"0x4"},"AssembledMeshSchema":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x8"}},"functions":{}}

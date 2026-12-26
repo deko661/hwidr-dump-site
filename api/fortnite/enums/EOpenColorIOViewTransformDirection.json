@@ -1,0 +1,1 @@
+{"name":"EOpenColorIOViewTransformDirection","values":{"Forward":"0","EOpenColorIOViewTransformDirection_MAX":"1","Unlocked":"2"},"content":"// Enum /Script/OpenColorIO.EOpenColorIOViewTransformDirection\nenum class EOpenColorIOViewTransformDirection : uint8_t\n{\n\tForward = 0,\n\tEOpenColorIOViewTransformDirection_MAX = 1,\n\tUnlocked = 2,\n};"}

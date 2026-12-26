@@ -1,0 +1,1 @@
+{"name":"UFortSkilledInteractionPlayerListViewModel","parent":"UMVVMViewModelBase","size":"0x80","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Players":{"type":"struct TArray<class UFortSkilledInteractionPlayerViewModel*>","offset":"0x68"},"SuccessTarget":{"type":"int32_t","offset":"0x78"},"FailureLimit":{"type":"int32_t","offset":"0x7c"}},"functions":{}}

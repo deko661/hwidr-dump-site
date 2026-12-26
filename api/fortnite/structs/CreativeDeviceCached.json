@@ -1,0 +1,1 @@
+{"name":"CreativeDeviceCached","parent":"","size":"0x38","members":{"DisplayName":{"type":"class FText","offset":"0x0"},"NumBoundEvents":{"type":"int32_t","offset":"0x10"},"NumBoundFunctions":{"type":"int32_t","offset":"0x14"},"ActorPtr":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x18"}},"functions":{}}

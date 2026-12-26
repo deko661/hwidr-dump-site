@@ -1,0 +1,1 @@
+{"name":"ASupplyDropSpawner","parent":"ABuildingProp","size":"0xb58","members":{"pad_b49":{"type":"uint8_t","offset":"0xb49"},"MinSpawnHeightOverride":{"type":"float","offset":"0xb50"},"MaxSpawnHeightOverride":{"type":"float","offset":"0xb54"}},"functions":{}}

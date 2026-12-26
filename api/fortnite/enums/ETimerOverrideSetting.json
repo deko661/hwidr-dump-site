@@ -1,0 +1,1 @@
+{"name":"ETimerOverrideSetting","values":{"DefaultBehavior":"0","ForceHide":"1","ETimerOverrideSetting_MAX":"2","DaysHoursMinutesSeconds":"4"},"content":"// Enum /Script/FortniteGame.ETimerOverrideSetting\nenum class ETimerOverrideSetting : uint8_t\n{\n\tDefaultBehavior = 0,\n\tForceHide = 1,\n\tETimerOverrideSetting_MAX = 2,\n\tDaysHoursMinutesSeconds = 4,\n};"}

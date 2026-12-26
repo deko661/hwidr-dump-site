@@ -1,0 +1,1 @@
+{"name":"UJunoMeshNetworkWeatherComponent","parent":"UMeshNetworkComponent","size":"0x140","members":{"pad_e0":{"type":"uint8_t","offset":"0xe0"},"SynchronizedWeatherStates":{"type":"struct TArray<struct FJunoSynchronizedWeatherState>","offset":"0xe8"},"pad_f8":{"type":"uint8_t","offset":"0xf8"}},"functions":{}}

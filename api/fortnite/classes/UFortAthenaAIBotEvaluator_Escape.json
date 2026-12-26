@@ -1,0 +1,1 @@
+{"name":"UFortAthenaAIBotEvaluator_Escape","parent":"UFortAthenaAIBotEvaluator_Movement","size":"0x1e8","members":{"EscapeTags":{"type":"struct FGameplayTagContainer","offset":"0x1b8"},"CooldownBetweenAggressivenessChanges":{"type":"float","offset":"0x1d8"},"AggressivenessName":{"type":"struct FName","offset":"0x1dc"},"pad_1e0":{"type":"uint8_t","offset":"0x1e0"}},"functions":{}}

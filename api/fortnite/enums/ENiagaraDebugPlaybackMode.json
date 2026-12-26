@@ -1,0 +1,1 @@
+{"name":"ENiagaraDebugPlaybackMode","values":{"Play":"0","ENiagaraDebugPlaybackMode_MAX":"1","Immediate":"2"},"content":"// Enum /Script/Niagara.ENiagaraDebugPlaybackMode\nenum class ENiagaraDebugPlaybackMode : uint8_t\n{\n\tPlay = 0,\n\tENiagaraDebugPlaybackMode_MAX = 1,\n\tImmediate = 2,\n};"}

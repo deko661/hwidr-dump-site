@@ -1,0 +1,1 @@
+{"name":"EGeometryScriptTopologyConnectionType","values":{"Geometric":"0","MaterialID":"1","ExpMap":"2","SpectralConformal":"3"},"content":"// Enum /Script/GeometryScriptingCore.EGeometryScriptTopologyConnectionType\nenum class EGeometryScriptTopologyConnectionType : uint8_t\n{\n\tGeometric = 0,\n\tMaterialID = 1,\n\tExpMap = 2,\n\tSpectralConformal = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"MassAgentInitializationQueue","parent":"","size":"0x10","members":{"AgentComponents":{"type":"struct TArray<class UMassAgentComponent*>","offset":"0x0"}},"functions":{}}

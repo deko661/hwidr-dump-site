@@ -1,0 +1,1 @@
+{"name":"MaterialExpressionEvaluateInput","parent":"","size":"0x30","members":{"Name":{"type":"struct FName","offset":"0x0"},"Type":{"type":"enum class EMaterialExpressionEvaluateType","offset":"0x4"},"Input":{"type":"struct FExpressionInput","offset":"0x8"}},"functions":{}}

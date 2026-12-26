@@ -1,0 +1,1 @@
+{"name":"FortInputActionDetails","parent":"","size":"0x20","members":{"InputActionType":{"type":"enum class EFortInputActionType","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"ActionKey":{"type":"struct FKey","offset":"0x8"}},"functions":{}}

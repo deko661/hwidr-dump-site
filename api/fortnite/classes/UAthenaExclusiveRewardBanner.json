@@ -1,0 +1,1 @@
+{"name":"UAthenaExclusiveRewardBanner","parent":"UCommonUserWidget","size":"0x350","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"RichText_RewardMessage":{"type":"class UCommonRichTextBlock*","offset":"0x340"},"Image_RewardIcon":{"type":"class UFortLazyImage*","offset":"0x348"}},"functions":{}}

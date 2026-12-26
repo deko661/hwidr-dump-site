@@ -1,0 +1,1 @@
+{"name":"UFortPresentationItemLootInfo","parent":"UObject","size":"0x208","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ItemReceivedInfo":{"type":"struct FFortReceivedItemLootInfo","offset":"0x28"}},"functions":{}}

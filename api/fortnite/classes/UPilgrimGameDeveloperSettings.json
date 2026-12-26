@@ -1,0 +1,1 @@
+{"name":"UPilgrimGameDeveloperSettings","parent":"UDeveloperSettings","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SongOverrides":{"type":"struct FPilgrimSongSettings","offset":"0x30"},"bEnforceSongEntitlements":{"type":"bool","offset":"0x40"},"pad_41":{"type":"uint8_t","offset":"0x41"}},"functions":{}}

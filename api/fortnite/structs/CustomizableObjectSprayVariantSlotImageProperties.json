@@ -1,0 +1,1 @@
+{"name":"CustomizableObjectSprayVariantSlotImageProperties","parent":"","size":"0x40","members":{"SprayNotAssignedImage":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"SprayAssignedImage":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x20"}},"functions":{}}

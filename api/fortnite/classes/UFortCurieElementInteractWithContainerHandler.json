@@ -1,0 +1,1 @@
+{"name":"UFortCurieElementInteractWithContainerHandler","parent":"UCurieElementInteractWithContainerHandler","size":"0x90","members":{"pad_70":{"type":"uint8_t","offset":"0x70"},"pad_79":{"type":"uint8_t","offset":"0x79"},"DamageDataTableRowHandle":{"type":"struct FDataTableRowHandle","offset":"0x80"},"bActAsDmgSrcDirectly":{"type":"bool","offset":"0x78"}},"functions":{}}

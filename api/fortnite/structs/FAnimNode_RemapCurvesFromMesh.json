@@ -1,0 +1,1 @@
+{"name":"FAnimNode_RemapCurvesFromMesh","parent":"FAnimNode_RemapCurvesBase","size":"0xc8","members":{"pad_68":{"type":"uint8_t","offset":"0x68"},"SourceMeshComponent":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x90"},"bUseAttachedParent":{"type":"bool","offset":"0x98"},"pad_99":{"type":"uint8_t","offset":"0x99"}},"functions":{}}

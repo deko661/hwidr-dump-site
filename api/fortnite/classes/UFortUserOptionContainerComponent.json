@@ -1,0 +1,1 @@
+{"name":"UFortUserOptionContainerComponent","parent":"UActorComponent","size":"0x170","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"UserOptionData":{"type":"struct FPropertyOverrideData","offset":"0xd8"},"pad_128":{"type":"uint8_t","offset":"0x128"},"BehaviorSetNodes":{"type":"struct TArray<class UFortUserDefinedBehaviorSetNode*>","offset":"0x160"}},"functions":{}}

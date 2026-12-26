@@ -1,0 +1,1 @@
+{"name":"EFortUIFeatureState","values":{"Enabled":"0","Hidden":"1","EFortUIFeatureState_MAX":"2","InvalidIsland":"4"},"content":"// Enum /Script/FortniteUI.EFortUIFeatureState\nenum class EFortUIFeatureState : uint8_t\n{\n\tEnabled = 0,\n\tHidden = 1,\n\tEFortUIFeatureState_MAX = 2,\n\tInvalidIsland = 4,\n};"}

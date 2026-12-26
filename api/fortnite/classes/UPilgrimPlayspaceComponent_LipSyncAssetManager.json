@@ -1,0 +1,1 @@
+{"name":"UPilgrimPlayspaceComponent_LipSyncAssetManager","parent":"UPlayspaceComponent_LipSyncAssetManager","size":"0x120","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"LipSyncSkeleton":{"type":"class Uskeleton*","offset":"0xf8"},"pad_100":{"type":"uint8_t","offset":"0x100"}},"functions":{}}

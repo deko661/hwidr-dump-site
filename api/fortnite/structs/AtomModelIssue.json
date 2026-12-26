@@ -1,0 +1,1 @@
+{"name":"AtomModelIssue","parent":"","size":"0x18","members":{"Issue":{"type":"enum class EAtomIssue","offset":"0x0"},"ID":{"type":"int32_t","offset":"0x4"},"StringData":{"type":"class FString","offset":"0x8"}},"functions":{}}

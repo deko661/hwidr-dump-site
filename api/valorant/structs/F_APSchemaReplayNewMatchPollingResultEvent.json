@@ -1,0 +1,1 @@
+{"name":"F_APSchemaReplayNewMatchPollingResultEvent","parent":"","size":"0x28","members":{"MatchId":{"type":"FString","offset":"0x0"},"Subject":{"type":"FString","offset":"0x10"},"IsSuccess":{"type":"std::uint8_t","offset":"0x20"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"PollingTimeMS":{"type":"float","offset":"0x24"}},"functions":{}}

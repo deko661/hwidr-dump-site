@@ -1,0 +1,1 @@
+{"name":"ECheatBotTargetingCategory","values":{"HumanPlayer":"0","NPC":"1","COUNT":"2"},"content":"// Enum /Script/FortniteAI.ECheatBotTargetingCategory\nenum class ECheatBotTargetingCategory : uint8_t\n{\n\tHumanPlayer = 0,\n\tNPC = 1,\n\tCOUNT = 2,\n};"}

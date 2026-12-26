@@ -1,0 +1,1 @@
+{"name":"U_InterchangeTransformAnimationTrackNode","parent":"","size":"0xD8","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetCustomUsedChannels":{"offset":"","flags":""},"SetCustomUsedChannels":{"offset":"","flags":""}}}

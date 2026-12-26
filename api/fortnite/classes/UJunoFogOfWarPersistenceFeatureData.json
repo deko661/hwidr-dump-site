@@ -1,0 +1,1 @@
+{"name":"UJunoFogOfWarPersistenceFeatureData","parent":"UJunoBasePFWPersistenceFeatureData","size":"0x78","members":{"pad_52":{"type":"uint8_t","offset":"0x52"},"FogOfWarSaveDatas":{"type":"struct FJunoFogOfWarSaveData","offset":"0x58"}},"functions":{}}

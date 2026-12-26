@@ -1,0 +1,1 @@
+{"name":"FMovieSceneBinding","parent":"FMovieSceneDecorationContainer","size":"0x40","members":{"ObjectGuid":{"type":"struct FGuid","offset":"0x10"},"BindingName":{"type":"class FString","offset":"0x20"},"Tracks":{"type":"struct TArray<class UMovieSceneTrack*>","offset":"0x30"}},"functions":{}}

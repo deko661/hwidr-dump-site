@@ -1,0 +1,1 @@
+{"name":"UDemonMaskVoidLayerAnimInstance","parent":"UFortPlayerAnimInstanceProxy","size":"0x11c0","members":{"pad_11a2":{"type":"uint8_t","offset":"0x11a2"},"IsCasting":{"type":"float","offset":"0x11b0"},"pad_11b4":{"type":"uint8_t","offset":"0x11b4"}},"functions":{}}

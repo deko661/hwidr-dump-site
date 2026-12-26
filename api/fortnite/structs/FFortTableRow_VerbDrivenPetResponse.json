@@ -1,0 +1,1 @@
+{"name":"FFortTableRow_VerbDrivenPetResponse","parent":"FTableRowBase","size":"0x20","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"VerbTriggers":{"type":"struct TArray<struct FInstancedStruct>","offset":"0x8"},"ResponseTag":{"type":"struct FGameplayTag","offset":"0x18"},"ResponseDuration":{"type":"float","offset":"0x1c"}},"functions":{}}

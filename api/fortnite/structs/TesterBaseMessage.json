@@ -1,0 +1,1 @@
+{"name":"TesterBaseMessage","parent":"","size":"0x20","members":{"Identifier":{"type":"struct FGuid","offset":"0x0"},"FrameTime":{"type":"struct FQualifiedFrameTime","offset":"0x10"}},"functions":{}}

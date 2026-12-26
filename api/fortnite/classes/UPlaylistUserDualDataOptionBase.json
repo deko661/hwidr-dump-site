@@ -1,0 +1,1 @@
+{"name":"UPlaylistUserDualDataOptionBase","parent":"UPlaylistUserOptionBase","size":"0x1c0","members":{"SecondaryOptionKey":{"type":"class FString","offset":"0x1b0"}},"functions":{}}

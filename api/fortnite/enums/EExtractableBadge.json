@@ -1,0 +1,1 @@
+{"name":"EExtractableBadge","values":{"FirstEdition":"0","EExtractableBadge_MAX":"1","Sprite":"2"},"content":"// Enum /Script/ExtractionCoreRuntime.EExtractableBadge\nenum class EExtractableBadge : uint8_t\n{\n\tFirstEdition = 0,\n\tEExtractableBadge_MAX = 1,\n\tSprite = 2,\n};"}

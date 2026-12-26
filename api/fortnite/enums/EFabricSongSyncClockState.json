@@ -1,0 +1,1 @@
+{"name":"EFabricSongSyncClockState","values":{"Playing":"0","WillRestartFollower":"1","ControlsTempo":"2","FromStart":"3"},"content":"// Enum /Script/FabricLevelSequencer.EFabricSongSyncClockState\nenum class EFabricSongSyncClockState : uint8_t\n{\n\tPlaying = 0,\n\tWillRestartFollower = 1,\n\tControlsTempo = 2,\n\tFromStart = 3,\n};"}

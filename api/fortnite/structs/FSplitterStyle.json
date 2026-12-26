@@ -1,0 +1,1 @@
+{"name":"FSplitterStyle","parent":"FSlateWidgetStyle","size":"0x170","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"HandleNormalBrush":{"type":"struct FSlateBrush","offset":"0x10"},"HandleHighlightBrush":{"type":"struct FSlateBrush","offset":"0xc0"}},"functions":{}}

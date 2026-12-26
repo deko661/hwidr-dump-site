@@ -1,0 +1,1 @@
+{"name":"EMaterialSceneAttributeInputMode","values":{"Coordinates":"0","EMaterialSceneAttributeInputMode_MAX":"1","Compatibility":"2"},"content":"// Enum /Script/Engine.EMaterialSceneAttributeInputMode\nenum class EMaterialSceneAttributeInputMode : uint8_t\n{\n\tCoordinates = 0,\n\tEMaterialSceneAttributeInputMode_MAX = 1,\n\tCompatibility = 2,\n};"}

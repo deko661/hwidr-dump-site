@@ -1,0 +1,1 @@
+{"name":"AFortBladeHazard","parent":"ABuildingGameplayActor","size":"0x958","members":{"SpinningDirection":{"type":"enum class EFortSawBladeSpinningDirection","offset":"0x940"},"pad_941":{"type":"uint8_t","offset":"0x941"},"CustomForceDirections":{"type":"struct TArray<struct FTransform>","offset":"0x948"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UOrthographicCameraNode","parent":"UCameraNode","size":"0x58","members":{"pad_31":{"type":"uint8_t","offset":"0x31"},"EnableOrthographicMode":{"type":"struct FBooleanCameraParameter","offset":"0x38"},"OrthographicWidth":{"type":"struct FFloatCameraParameter","offset":"0x48"}},"functions":{}}

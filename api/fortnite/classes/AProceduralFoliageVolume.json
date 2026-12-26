@@ -1,0 +1,1 @@
+{"name":"AProceduralFoliageVolume","parent":"AVolume","size":"0x2c0","members":{"pad_2b0":{"type":"uint8_t","offset":"0x2b0"},"ProceduralComponent":{"type":"class UProceduralFoliageComponent*","offset":"0x2b8"}},"functions":{}}

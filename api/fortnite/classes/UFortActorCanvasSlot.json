@@ -1,0 +1,1 @@
+{"name":"UFortActorCanvasSlot","parent":"UPanelSlot","size":"0x50","members":{"HorizontalAlignment":{"type":"uint8_t","offset":"0x38"},"VerticalAlignment":{"type":"uint8_t","offset":"0x39"},"bCanAutoRemove":{"type":"bool","offset":"0x3a"},"pad_3b":{"type":"uint8_t","offset":"0x3b"}},"functions":{}}

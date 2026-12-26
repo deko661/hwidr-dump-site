@@ -1,0 +1,1 @@
+{"name":"EFortAnimSpeed","values":{"Instant":"0","Normal":"1","AthenaSolo":"2","AthenaSquad":"3"},"content":"// Enum /Script/FortniteUI.EFortAnimSpeed\nenum class EFortAnimSpeed : uint8_t\n{\n\tInstant = 0,\n\tNormal = 1,\n\tAthenaSolo = 2,\n\tAthenaSquad = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EFortTournamentAlertType","values":{"Warning":"0","EFortTournamentAlertType_MAX":"1","NotUsed":"2"},"content":"// Enum /Script/FortniteGame.EFortTournamentAlertType\nenum class EFortTournamentAlertType : uint8_t\n{\n\tWarning = 0,\n\tEFortTournamentAlertType_MAX = 1,\n\tNotUsed = 2,\n};"}

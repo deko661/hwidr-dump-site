@@ -1,0 +1,1 @@
+{"name":"AtomDecorationAssignment","parent":"","size":"0x30","members":{"SurfaceName":{"type":"class FString","offset":"0x0"},"TextureName":{"type":"class FString","offset":"0x10"},"Version":{"type":"class FString","offset":"0x20"}},"functions":{}}

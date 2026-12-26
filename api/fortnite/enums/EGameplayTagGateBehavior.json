@@ -1,0 +1,1 @@
+{"name":"EGameplayTagGateBehavior","values":{"OpenOnAdded":"0","OpenOnRemoved":"1","EGameplayTagGateBehavior_MAX":"2","Added":"4"},"content":"// Enum /Script/FortniteGame.EGameplayTagGateBehavior\nenum class EGameplayTagGateBehavior : uint8_t\n{\n\tOpenOnAdded = 0,\n\tOpenOnRemoved = 1,\n\tEGameplayTagGateBehavior_MAX = 2,\n\tAdded = 4,\n};"}

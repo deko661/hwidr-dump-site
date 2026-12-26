@@ -1,0 +1,1 @@
+{"name":"InFlightEmoteValidation","parent":"","size":"0x80","members":{"EmoteAsset":{"type":"class UFortMontageItemDefinitionBase*","offset":"0x0"},"pad_8":{"type":"uint8_t","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FRemoteObjectTables","parent":"FRemoteObjectNameTables","size":"0x30","members":{"PathNames":{"type":"struct TArray<struct FPackedRemoteObjectPathName>","offset":"0x20"}},"functions":{}}

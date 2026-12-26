@@ -1,0 +1,1 @@
+{"name":"QuickBuildFocusInfo","parent":"","size":"0x14","members":{"QuickBuildTargetActor":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x0"},"bHasValidFocus":{"type":"bool","offset":"0x8"},"pad_9":{"type":"uint8_t","offset":"0x9"},"FocusBuildItemID":{"type":"int32_t","offset":"0xc"},"Recipe":{"type":"struct FName","offset":"0x10"}},"functions":{}}

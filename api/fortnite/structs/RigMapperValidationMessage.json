@@ -1,0 +1,1 @@
+{"name":"RigMapperValidationMessage","parent":"","size":"0x20","members":{"Severity":{"type":"enum class ERigMapperValidationSeverity","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"Message":{"type":"class FString","offset":"0x8"},"DefinitionIndex":{"type":"int32_t","offset":"0x18"},"pad_1c":{"type":"uint8_t","offset":"0x1c"}},"functions":{}}

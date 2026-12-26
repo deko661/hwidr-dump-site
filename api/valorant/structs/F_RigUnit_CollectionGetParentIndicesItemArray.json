@@ -1,0 +1,1 @@
+{"name":"F_RigUnit_CollectionGetParentIndicesItemArray","parent":"","size":"0x28","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Items":{"type":"TArray<void>","offset":"0x8"},"ParentIndices":{"type":"TArray<std::int32_t>","offset":"0x18"}},"functions":{}}

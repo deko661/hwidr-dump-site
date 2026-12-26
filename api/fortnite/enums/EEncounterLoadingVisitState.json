@@ -1,0 +1,1 @@
+{"name":"EEncounterLoadingVisitState","values":{"Unvisited":"0","Any":"1","VolumeBased":"2","EEncounterMobSpawnType_MAX":"3"},"content":"// Enum /Script/EncountersRuntime.EEncounterLoadingVisitState\nenum class EEncounterLoadingVisitState : uint8_t\n{\n\tUnvisited = 0,\n\tAny = 1,\n\tVolumeBased = 2,\n\tEEncounterMobSpawnType_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EFortCheckpointTimerMode","values":{"None":"0","Overall":"1","Specific":"2","AnyType":"3"},"content":"// Enum /Script/CheckpointFrameworkRuntime.EFortCheckpointTimerMode\nenum class EFortCheckpointTimerMode : uint8_t\n{\n\tNone = 0,\n\tOverall = 1,\n\tSpecific = 2,\n\tAnyType = 3,\n};"}

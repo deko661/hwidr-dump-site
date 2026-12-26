@@ -1,0 +1,1 @@
+{"name":"ULiveStreamHUDElement","parent":"UFortHUDElementWidget","size":"0x410","members":{"SourceBus":{"type":"class USoundSourceBus*","offset":"0x370"},"DefaultAudioSubmix":{"type":"class USoundSubmixBase*","offset":"0x378"},"LicensedAudioSubmix":{"type":"class USoundSubmixBase*","offset":"0x380"},"pad_388":{"type":"uint8_t","offset":"0x388"}},"functions":{}}

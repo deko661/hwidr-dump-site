@@ -1,0 +1,1 @@
+{"name":"AEncounterVolumePointProvider","parent":"AFortAthenaLivingWorldVolume","size":"0x5a8","members":{"pad_428":{"type":"uint8_t","offset":"0x428"},"MarkupRadius":{"type":"struct FScalableFloat","offset":"0x578"},"SphereCollision":{"type":"class USphereComponent*","offset":"0x5a0"}},"functions":{}}

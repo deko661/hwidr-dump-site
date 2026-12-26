@@ -1,0 +1,1 @@
+{"name":"UFortMissionBuildingDamagedParams","parent":"UFortMissionEventParams","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Actor":{"type":"class AActor*","offset":"0x28"},"DamagedBy":{"type":"class AController*","offset":"0x30"},"pad_38":{"type":"uint8_t","offset":"0x38"}},"functions":{}}

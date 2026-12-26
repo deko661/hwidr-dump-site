@@ -1,0 +1,1 @@
+{"name":"VehicleAudioCosmeticChooserInput","parent":"","size":"0x20","members":{"InCosmeticTags":{"type":"struct FGameplayTagContainer","offset":"0x0"}},"functions":{}}

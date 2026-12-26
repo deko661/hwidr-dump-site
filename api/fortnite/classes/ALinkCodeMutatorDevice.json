@@ -1,0 +1,1 @@
+{"name":"ALinkCodeMutatorDevice","parent":"AFortCreativeDeviceProp","size":"0xb70","members":{"pad_b5c":{"type":"uint8_t","offset":"0xb5c"},"MutatorsToApply":{"type":"struct TArray<class FString>","offset":"0xb60"}},"functions":{}}

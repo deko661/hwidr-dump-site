@@ -1,0 +1,1 @@
+{"name":"AFortContentBeaconClientV2","parent":"AContentBeaconClientV2","size":"0x6a8","members":{"pad_5a0":{"type":"uint8_t","offset":"0x5a0"},"IsPendingProjectIDSet":{"type":"bool","offset":"0x681"},"pad_682":{"type":"uint8_t","offset":"0x682"},"PendingProjectID":{"type":"class FString","offset":"0x688"},"pad_698":{"type":"uint8_t","offset":"0x698"}},"functions":{}}

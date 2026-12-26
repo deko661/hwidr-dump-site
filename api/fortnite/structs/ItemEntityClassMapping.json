@@ -1,0 +1,1 @@
+{"name":"ItemEntityClassMapping","parent":"","size":"0x20","members":{"ItemDefinition":{"type":"class FString","offset":"0x0"},"EntityClass":{"type":"class FString","offset":"0x10"}},"functions":{}}

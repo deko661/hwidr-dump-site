@@ -1,0 +1,1 @@
+{"name":"EJamMusicSlotVMResolveState","values":{"Unknown":"0","Failed":"1","Flagged_Suppressed":"2","Start":"4","Stop":"5"},"content":"// Enum /Script/FMJamUI.EJamMusicSlotVMResolveState\nenum class EJamMusicSlotVMResolveState : uint8_t\n{\n\tUnknown = 0,\n\tFailed = 1,\n\tFlagged_Suppressed = 2,\n\tStart = 4,\n\tStop = 5,\n};"}

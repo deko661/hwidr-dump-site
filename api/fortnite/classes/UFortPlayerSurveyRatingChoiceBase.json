@@ -1,0 +1,1 @@
+{"name":"UFortPlayerSurveyRatingChoiceBase","parent":"UCommonButtonBase","size":"0x15e0","members":{"Text_RatingValue":{"type":"class UCommonTextBlock*","offset":"0x15d0"},"Text_Label":{"type":"class UCommonTextBlock*","offset":"0x15d8"}},"functions":{}}

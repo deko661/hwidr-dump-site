@@ -1,0 +1,1 @@
+{"name":"FLiveLinkCameraBlueprintData","parent":"FLiveLinkBaseBlueprintData","size":"0x110","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"StaticData":{"type":"struct FLiveLinkCameraStaticData","offset":"0x8"},"FrameData":{"type":"struct FLiveLinkCameraFrameData","offset":"0x30"}},"functions":{}}

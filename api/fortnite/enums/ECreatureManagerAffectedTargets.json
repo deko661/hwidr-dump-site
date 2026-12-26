@@ -1,0 +1,1 @@
+{"name":"ECreatureManagerAffectedTargets","values":{"NewPawnsOnly":"0","ECreatureManagerAffectedTargets_MAX":"1","DoNothing":"2"},"content":"// Enum /Script/FortniteGame.ECreatureManagerAffectedTargets\nenum class ECreatureManagerAffectedTargets : uint8_t\n{\n\tNewPawnsOnly = 0,\n\tECreatureManagerAffectedTargets_MAX = 1,\n\tDoNothing = 2,\n};"}

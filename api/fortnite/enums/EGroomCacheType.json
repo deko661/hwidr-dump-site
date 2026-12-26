@@ -1,0 +1,1 @@
+{"name":"EGroomCacheType","values":{"None":"0","Guides":"1","Cubic":"2","VariableOrder":"3"},"content":"// Enum /Script/HairStrandsCore.EGroomCacheType\nenum class EGroomCacheType : uint8_t\n{\n\tNone = 0,\n\tGuides = 1,\n\tCubic = 2,\n\tVariableOrder = 3,\n};"}

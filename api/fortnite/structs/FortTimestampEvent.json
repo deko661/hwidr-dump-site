@@ -1,0 +1,1 @@
+{"name":"FortTimestampEvent","parent":"","size":"0x10","members":{"Type":{"type":"enum class ETimestampEventType","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"Name":{"type":"struct FName","offset":"0x4"},"PositionSecond":{"type":"float","offset":"0x8"},"Bpm":{"type":"float","offset":"0xc"}},"functions":{}}

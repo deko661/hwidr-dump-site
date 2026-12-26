@@ -1,0 +1,1 @@
+{"name":"EPoseSearchAssetSamplerSpace","values":{"Local":"0","World":"1","UnmirroredOnly":"2","UnmirroredAndMirrored":"3"},"content":"// Enum /Script/PoseSearch.EPoseSearchAssetSamplerSpace\nenum class EPoseSearchAssetSamplerSpace : uint8_t\n{\n\tLocal = 0,\n\tWorld = 1,\n\tUnmirroredOnly = 2,\n\tUnmirroredAndMirrored = 3,\n};"}

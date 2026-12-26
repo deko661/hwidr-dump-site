@@ -1,0 +1,1 @@
+{"name":"UClassSelectorTeamTile","parent":"UCreativeClassSelectorButton","size":"0x16b0","members":{"pad_1601":{"type":"uint8_t","offset":"0x1601"},"PlayerCount":{"type":"class UTextBlock*","offset":"0x1690"},"TeamIconImage":{"type":"class UCommonLazyImage*","offset":"0x1698"},"pad_16a0":{"type":"uint8_t","offset":"0x16a0"}},"functions":{}}

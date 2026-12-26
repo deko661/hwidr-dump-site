@@ -1,0 +1,1 @@
+{"name":"UFortCreativeServerInfoTile","parent":"UFortServerInfoTileBase","size":"0x16a0","members":{"Text_FriendsPlaying":{"type":"class UCommonTextBlock*","offset":"0x1690"},"RichText_RemainingFriends":{"type":"class URichTextBlock*","offset":"0x1698"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ESubsonicParameterSetMode","values":{"Merge":"0","ESubsonicParameterSetMode_MAX":"1","Off":"2"},"content":"// Enum /Script/SubsonicCore.ESubsonicParameterSetMode\nenum class ESubsonicParameterSetMode : uint8_t\n{\n\tMerge = 0,\n\tESubsonicParameterSetMode_MAX = 1,\n\tOff = 2,\n};"}

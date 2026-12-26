@@ -1,0 +1,1 @@
+{"name":"E_EEnvTestPurpose","values":{"Filter":"0","Score":"1","FilterAndScore":"2","EEnvTestPurpose_MAX":"3"},"content":"// Object index 11716\n    enum class E_EEnvTestPurpose : std::uint8_t\n    {\n        Filter = 0,\n        Score = 1,\n        FilterAndScore = 2,\n        EEnvTestPurpose_MAX = 3,\n    };"}

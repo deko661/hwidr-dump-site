@@ -1,0 +1,1 @@
+{"name":"NPCServiceData","parent":"","size":"0x30","members":{"Name":{"type":"class FText","offset":"0x0"},"Icon":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"GlobalCurrencyTransactionData","parent":"","size":"0x20","members":{"ServerTime":{"type":"float","offset":"0x0"},"Amount":{"type":"int32_t","offset":"0x4"},"Total":{"type":"int32_t","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"},"SourceType":{"type":"class FString","offset":"0x10"}},"functions":{}}

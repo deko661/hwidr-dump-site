@@ -1,0 +1,1 @@
+{"name":"AISenseConfig_Damage","parent":"AISenseConfig","size":"0x50","members":{"pad_31":{"type":"uint8_t","offset":"0x31"},"Implementation":{"type":"class AISense_Damage*","offset":"0x48"}},"functions":{}}

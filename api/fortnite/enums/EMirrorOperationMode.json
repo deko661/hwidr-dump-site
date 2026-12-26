@@ -1,0 +1,1 @@
+{"name":"EMirrorOperationMode","values":{"MirrorAndAppend":"0","EMirrorOperationMode_MAX":"1","InputObjects":"2"},"content":"// Enum /Script/MeshModelingToolsExp.EMirrorOperationMode\nenum class EMirrorOperationMode : uint8_t\n{\n\tMirrorAndAppend = 0,\n\tEMirrorOperationMode_MAX = 1,\n\tInputObjects = 2,\n};"}

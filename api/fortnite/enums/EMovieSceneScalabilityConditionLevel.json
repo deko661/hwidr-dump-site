@@ -1,0 +1,1 @@
+{"name":"EMovieSceneScalabilityConditionLevel","values":{"Low":"0","High":"1","Cinematic":"2","LessThan":"4","EqualTo":"5"},"content":"// Enum /Script/MovieSceneTracks.EMovieSceneScalabilityConditionLevel\nenum class EMovieSceneScalabilityConditionLevel : uint8_t\n{\n\tLow = 0,\n\tHigh = 1,\n\tCinematic = 2,\n\tLessThan = 4,\n\tEqualTo = 5,\n};"}

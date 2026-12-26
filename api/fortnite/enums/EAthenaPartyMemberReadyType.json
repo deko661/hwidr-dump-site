@@ -1,0 +1,1 @@
+{"name":"EAthenaPartyMemberReadyType","values":{"Ready":"0","Playing":"1","WatchingReplay":"2","Normal":"4","GiftboxHiddenReward":"5"},"content":"// Enum /Script/FortniteGame.EAthenaPartyMemberReadyType\nenum class EAthenaPartyMemberReadyType : uint8_t\n{\n\tReady = 0,\n\tPlaying = 1,\n\tWatchingReplay = 2,\n\tNormal = 4,\n\tGiftboxHiddenReward = 5,\n};"}

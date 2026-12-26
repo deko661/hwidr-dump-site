@@ -1,0 +1,1 @@
+{"name":"ECollectionBookPrimaryNavTarget","values":{"Overview":"0","ECollectionBookPrimaryNavTarget_MAX":"1","Unknown":"2"},"content":"// Enum /Script/SaveTheWorldUI.ECollectionBookPrimaryNavTarget\nenum class ECollectionBookPrimaryNavTarget : uint8_t\n{\n\tOverview = 0,\n\tECollectionBookPrimaryNavTarget_MAX = 1,\n\tUnknown = 2,\n};"}

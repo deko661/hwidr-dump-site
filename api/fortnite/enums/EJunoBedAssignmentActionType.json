@@ -1,0 +1,1 @@
+{"name":"EJunoBedAssignmentActionType","values":{"None":"0","ReassignExisting":"1","EJunoBedAssignmentActionType_MAX":"2","Unknown":"4"},"content":"// Enum /Script/JunoGameUI.EJunoBedAssignmentActionType\nenum class EJunoBedAssignmentActionType : uint8_t\n{\n\tNone = 0,\n\tReassignExisting = 1,\n\tEJunoBedAssignmentActionType_MAX = 2,\n\tUnknown = 4,\n};"}

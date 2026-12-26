@@ -1,0 +1,1 @@
+{"name":"FortQuestHotfix","parent":"","size":"0x30","members":{"QuestTemplateId":{"type":"class FString","offset":"0x0"},"QuestHotfixSyntax":{"type":"class FString","offset":"0x10"},"QuestDisplayDataHotfixSyntax":{"type":"class FString","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EShowOnHudMode","values":{"No":"0","List":"1","MAX":"2","Disabled":"4"},"content":"// Enum /Script/FortniteGame.EShowOnHudMode\nenum class EShowOnHudMode : uint8_t\n{\n\tNo = 0,\n\tList = 1,\n\tMAX = 2,\n\tDisabled = 4,\n};"}

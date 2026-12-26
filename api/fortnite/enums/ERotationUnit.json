@@ -1,0 +1,1 @@
+{"name":"ERotationUnit","values":{"Degrees":"0","ERotationUnit_MAX":"1","CM":"2"},"content":"// Enum /Script/RigLogicModule.ERotationUnit\nenum class ERotationUnit : uint8_t\n{\n\tDegrees = 0,\n\tERotationUnit_MAX = 1,\n\tCM = 2,\n};"}

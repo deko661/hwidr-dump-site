@@ -1,0 +1,1 @@
+{"name":"UItemizationDynamicUIDirectorComponent","parent":"UFortDynamicUIDirectorComponent","size":"0xf0","members":{"ItemizationScenes":{"type":"struct TArray<class UDynamicUIScene*>","offset":"0xb8"},"InventoryScreenOverrideScene":{"type":"class UDynamicUIScene*","offset":"0xc8"},"pad_d0":{"type":"uint8_t","offset":"0xd0"}},"functions":{}}

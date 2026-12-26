@@ -1,0 +1,1 @@
+{"name":"AtomRigidElement","parent":"","size":"0x28","members":{"BoneReferences":{"type":"struct TArray<struct FAtomBoneReference>","offset":"0x0"},"Connections":{"type":"struct TArray<struct FAtomRigidElementConnection>","offset":"0x10"},"Name":{"type":"struct FName","offset":"0x20"},"IndexOfMetaBone":{"type":"int32_t","offset":"0x24"}},"functions":{}}

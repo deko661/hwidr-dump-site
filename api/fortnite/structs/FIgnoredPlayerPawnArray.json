@@ -1,0 +1,1 @@
+{"name":"FIgnoredPlayerPawnArray","parent":"FFastArraySerializer","size":"0x60","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"OwningHoldingArea":{"type":"class AAthenaHoldingArea*","offset":"0x48"},"IgnorePawnEntries":{"type":"struct TArray<struct FIgnoredPlayerPawnDataEntry>","offset":"0x50"}},"functions":{}}

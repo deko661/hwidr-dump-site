@@ -1,0 +1,1 @@
+{"name":"FObjectiveExtension_DisplaySettings","parent":"FFortQuestObjectiveDisplayExtensionData","size":"0x20","members":{"QuestGiverIcon":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"}},"functions":{}}

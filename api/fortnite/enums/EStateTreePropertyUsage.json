@@ -1,0 +1,1 @@
+{"name":"EStateTreePropertyUsage","values":{"Invalid":"0","Input":"1","Output":"2","Running":"4","Succeeded":"5"},"content":"// Enum /Script/StateTreeModule.EStateTreePropertyUsage\nenum class EStateTreePropertyUsage : uint8_t\n{\n\tInvalid = 0,\n\tInput = 1,\n\tOutput = 2,\n\tRunning = 4,\n\tSucceeded = 5,\n};"}

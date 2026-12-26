@@ -1,0 +1,1 @@
+{"name":"UJunoPOIEncounterPersistenceFeatureData","parent":"UJunoBasePFWPersistenceFeatureData","size":"0x158","members":{"pad_52":{"type":"uint8_t","offset":"0x52"},"LoadedObjects":{"type":"struct TArray<class UObject*>","offset":"0x58"},"SavedEncounterState":{"type":"struct FJunoPOIEncounterSaveData","offset":"0x68"}},"functions":{}}

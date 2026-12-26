@@ -1,0 +1,1 @@
+{"name":"FUserOptionDefinitionFMIncomingConnectionMetaData","parent":"FUserOptionDefinitionMetaData","size":"0x58","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"DefaultValue":{"type":"struct FMIncomingCableConnection","offset":"0x8"}},"functions":{}}

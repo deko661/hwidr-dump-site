@@ -1,0 +1,1 @@
+{"name":"UPCGMeshSpawnerAnalysisKernel","parent":"UPCGAttributeAnalysisKernelBase","size":"0xd0","members":{"pad_c3":{"type":"uint8_t","offset":"0xc3"},"MeshAttributeName":{"type":"struct FName","offset":"0xc8"},"CullingCellExtent":{"type":"int32_t","offset":"0xcc"}},"functions":{}}

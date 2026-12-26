@@ -1,0 +1,1 @@
+{"name":"FIKRetargetLimbTwistOp","parent":"FIKRetargetOpBase","size":"0xb8","members":{"pad_11":{"type":"uint8_t","offset":"0x11"},"Settings":{"type":"struct FIKRetargetLimbTwistOpSettings","offset":"0x18"},"ChainMapping":{"type":"struct FRetargetChainMapping","offset":"0x88"},"pad_a8":{"type":"uint8_t","offset":"0xa8"}},"functions":{}}

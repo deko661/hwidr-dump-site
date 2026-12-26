@@ -1,0 +1,1 @@
+{"name":"UJuno_GFA_RegisterMapViewModelClasses","parent":"UGameFeatureAction","size":"0x58","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"MapViewModelClasses":{"type":"uint8_t>","offset":"0x30"},"MapViewModelLoadedClassRefs":{"type":"uint8_t>","offset":"0x40"},"pad_50":{"type":"uint8_t","offset":"0x50"}},"functions":{}}

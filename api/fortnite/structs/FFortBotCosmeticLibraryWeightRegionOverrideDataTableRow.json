@@ -1,0 +1,1 @@
+{"name":"FFortBotCosmeticLibraryWeightRegionOverrideDataTableRow","parent":"FTableRowBase","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"RegionId":{"type":"class FString","offset":"0x8"},"RegionWeights":{"type":"struct FScalableFloat","offset":"0x18"}},"functions":{}}

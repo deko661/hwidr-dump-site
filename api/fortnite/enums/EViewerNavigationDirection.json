@@ -1,0 +1,1 @@
+{"name":"EViewerNavigationDirection","values":{"Previous":"0","EViewerNavigationDirection_MAX":"1","Follow":"2"},"content":"// Enum /Script/SaveTheWorldUI.EViewerNavigationDirection\nenum class EViewerNavigationDirection : uint8_t\n{\n\tPrevious = 0,\n\tEViewerNavigationDirection_MAX = 1,\n\tFollow = 2,\n};"}

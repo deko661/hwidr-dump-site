@@ -1,0 +1,1 @@
+{"name":"CampsiteAccountData","parent":"","size":"0x28","members":{"data_is_valid_for_mcp":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"stashed_items":{"type":"struct TArray<struct FCachedItemData>","offset":"0x8"},"camp_spawn_locations":{"type":"struct TArray<struct FCachedCampSpawnLocation>","offset":"0x18"}},"functions":{}}

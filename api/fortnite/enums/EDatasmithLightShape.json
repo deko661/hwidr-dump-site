@@ -1,0 +1,1 @@
+{"name":"EDatasmithLightShape","values":{"Rectangle":"0","Sphere":"1","None":"2","Nearest":"4","Trilinear":"5"},"content":"// Enum /Script/DatasmithCore.EDatasmithLightShape\nenum class EDatasmithLightShape : uint8_t\n{\n\tRectangle = 0,\n\tSphere = 1,\n\tNone = 2,\n\tNearest = 4,\n\tTrilinear = 5,\n};"}

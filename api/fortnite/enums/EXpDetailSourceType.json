@@ -1,0 +1,1 @@
+{"name":"EXpDetailSourceType","values":{"None":"0","Playtime":"1","Downtime":"2","Nothing":"4","Vehicle":"5"},"content":"// Enum /Script/FortniteGame.EXpDetailSourceType\nenum class EXpDetailSourceType : uint8_t\n{\n\tNone = 0,\n\tPlaytime = 1,\n\tDowntime = 2,\n\tNothing = 4,\n\tVehicle = 5,\n};"}

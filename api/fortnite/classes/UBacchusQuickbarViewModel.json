@@ -1,0 +1,1 @@
+{"name":"UBacchusQuickbarViewModel","parent":"UMVVMViewModelBase","size":"0x80","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CombatQuickbarsCount":{"type":"int32_t","offset":"0x68"},"BackwardsCombatQuickbarsCount":{"type":"int32_t","offset":"0x6c"},"Quickbars":{"type":"struct TArray<class UBacchusQuickbar*>","offset":"0x70"}},"functions":{}}

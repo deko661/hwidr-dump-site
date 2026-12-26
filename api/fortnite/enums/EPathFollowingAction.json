@@ -1,0 +1,1 @@
+{"name":"EPathFollowingAction","values":{"Error":"0","DirectMove":"1","PathToGoal":"2","Success":"4","OffPath":"5"},"content":"// Enum /Script/AIModule.EPathFollowingAction\nenum class EPathFollowingAction : uint8_t\n{\n\tError = 0,\n\tDirectMove = 1,\n\tPathToGoal = 2,\n\tSuccess = 4,\n\tOffPath = 5,\n};"}

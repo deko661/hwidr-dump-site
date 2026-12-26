@@ -1,0 +1,1 @@
+{"name":"AFortDecoTool_ContextTrap","parent":"AFortTrapTool","size":"0x1c50","members":{"pad_1c41":{"type":"uint8_t","offset":"0x1c41"},"ContextTrapItemDefinition":{"type":"class UFortContextTrapItemDefinition*","offset":"0x1c48"}},"functions":{}}

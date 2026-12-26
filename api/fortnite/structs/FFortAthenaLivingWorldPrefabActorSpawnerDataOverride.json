@@ -1,0 +1,1 @@
+{"name":"FFortAthenaLivingWorldPrefabActorSpawnerDataOverride","parent":"FFortAthenaLivingWorldPrefabActorSpawnerData","size":"0x128","members":{"bRemove":{"type":"bool","offset":"0x120"},"pad_121":{"type":"uint8_t","offset":"0x121"}},"functions":{}}

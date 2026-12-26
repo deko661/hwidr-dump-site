@@ -1,0 +1,1 @@
+{"name":"EFortMtxStoreLoadingState","values":{"Uninitialized":"0","Ready":"1","PurchasingDisabled":"2","FoundersPack":"4","Unknown":"5"},"content":"// Enum /Script/FortniteUI.EFortMtxStoreLoadingState\nenum class EFortMtxStoreLoadingState : uint8_t\n{\n\tUninitialized = 0,\n\tReady = 1,\n\tPurchasingDisabled = 2,\n\tFoundersPack = 4,\n\tUnknown = 5,\n};"}

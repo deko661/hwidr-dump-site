@@ -1,0 +1,1 @@
+{"name":"UFortAIPawnComponent_CustomControls","parent":"UFortPawnComponent_BaseCC","size":"0x128","members":{"pad_120":{"type":"uint8_t","offset":"0x120"}},"functions":{}}

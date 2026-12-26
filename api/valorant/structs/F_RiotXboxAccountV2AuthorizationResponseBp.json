@@ -1,0 +1,1 @@
+{"name":"F_RiotXboxAccountV2AuthorizationResponseBp","parent":"","size":"0x50","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Type":{"type":"std::uint8_t","offset":"0x48"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortAthenaBTTask_Conversation","parent":"UBTTaskNode","size":"0x78","members":{"pad_69":{"type":"uint8_t","offset":"0x69"},"ConversationStatusKeyName":{"type":"struct FName","offset":"0x70"},"pad_74":{"type":"uint8_t","offset":"0x74"},"bResetEvaluatorStatusKeyOnFinish":{"type":"bool","offset":"0x76"},"pad_77":{"type":"uint8_t","offset":"0x77"}},"functions":{}}

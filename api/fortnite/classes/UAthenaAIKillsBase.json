@@ -1,0 +1,1 @@
+{"name":"UAthenaAIKillsBase","parent":"UFortHUDElementWidget","size":"0x388","members":{"KillsText":{"type":"class UTextBlock*","offset":"0x370"},"KillsSource":{"type":"class UObject*","offset":"0x378"},"bCustomKillSource":{"type":"bool","offset":"0x380"},"pad_381":{"type":"uint8_t","offset":"0x381"}},"functions":{}}

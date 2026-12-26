@@ -1,0 +1,1 @@
+{"name":"UPCGSplineProjectionData","parent":"UPCGProjectionData","size":"0x198","members":{"ProjectedPosition":{"type":"struct FInterpCurveVector2D","offset":"0x180"}},"functions":{}}

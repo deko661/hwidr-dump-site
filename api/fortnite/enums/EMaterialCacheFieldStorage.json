@@ -1,0 +1,1 @@
+{"name":"EMaterialCacheFieldStorage","values":{"Dense":"0","EMaterialCacheFieldStorage_MAX":"1","Query":"2"},"content":"// Enum /Script/Engine.EMaterialCacheFieldStorage\nenum class EMaterialCacheFieldStorage : uint8_t\n{\n\tDense = 0,\n\tEMaterialCacheFieldStorage_MAX = 1,\n\tQuery = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EditModeManipulationUpdate","parent":"","size":"0x80","members":{"Pivot":{"type":"struct FTransform","offset":"0x0"},"DeltaScale":{"type":"struct FVector","offset":"0x60"},"Mode":{"type":"enum class EEditModeManipulationMode","offset":"0x78"},"pad_79":{"type":"uint8_t","offset":"0x79"}},"functions":{}}

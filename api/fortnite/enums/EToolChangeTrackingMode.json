@@ -1,0 +1,1 @@
+{"name":"EToolChangeTrackingMode","values":{"NoChangeTracking":"1","FullUndoRedo":"2","World":"3","Screen":"4"},"content":"// Enum /Script/InteractiveToolsFramework.EToolChangeTrackingMode\nenum class EToolChangeTrackingMode : uint8_t\n{\n\tNoChangeTracking = 1,\n\tFullUndoRedo = 2,\n\tWorld = 3,\n\tScreen = 4,\n};"}

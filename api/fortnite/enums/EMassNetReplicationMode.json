@@ -1,0 +1,1 @@
+{"name":"EMassNetReplicationMode","values":{"ProxyPerEntity":"0","Default":"1"},"content":"// Enum /Script/MassIrisReplication.EMassNetReplicationMode\nenum class EMassNetReplicationMode : uint8_t\n{\n\tProxyPerEntity = 0,\n\tDefault = 1,\n};"}

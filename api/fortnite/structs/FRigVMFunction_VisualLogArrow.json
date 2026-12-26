@@ -1,0 +1,1 @@
+{"name":"FRigVMFunction_VisualLogArrow","parent":"FRigVMFunction_VisualLogObject","size":"0x78","members":{"SegmentStart":{"type":"struct FVector","offset":"0x40"},"SegmentEnd":{"type":"struct FVector","offset":"0x58"},"ArrowHeadSize":{"type":"float","offset":"0x70"},"pad_74":{"type":"uint8_t","offset":"0x74"}},"functions":{}}

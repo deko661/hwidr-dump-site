@@ -1,0 +1,1 @@
+{"name":"InterchangeImportPresetProfile","parent":"","size":"0x20","members":{"ProfileName":{"type":"class FString","offset":"0x0"},"PresetAssets":{"type":"struct TArray<struct FInterchangeImportPresetAssetSettings>","offset":"0x10"}},"functions":{}}

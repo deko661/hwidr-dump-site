@@ -1,0 +1,1 @@
+{"name":"FortTooltipDisplayInfo","parent":"","size":"0x38","members":{"PrimaryObjectClass":{"type":"class UObject*","offset":"0x0"},"SecondaryObjectClass":{"type":"class UObject*","offset":"0x8"},"DescriptionStatsTags":{"type":"struct FGameplayTagContainer","offset":"0x10"},"TooltipStatsList":{"type":"class UFortTooltipDisplayStatsList*","offset":"0x30"}},"functions":{}}

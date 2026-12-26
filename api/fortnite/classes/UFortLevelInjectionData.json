@@ -1,0 +1,1 @@
+{"name":"UFortLevelInjectionData","parent":"UFortLevelInjectionDataBase","size":"0x108","members":{"LimitedInjectableLocationsEQS":{"type":"class UEnvQuery*","offset":"0xc8"},"QueryParams":{"type":"struct TArray<struct FFortHotfixableInjectionEQSFloatParam>","offset":"0xd0"},"InjectableLocationsLimit":{"type":"struct FScalableFloat","offset":"0xe0"}},"functions":{}}

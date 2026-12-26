@@ -1,0 +1,1 @@
+{"name":"FFortMovementMode_WingSuitCreationData","parent":"FFortMovementMode_BaseExtCreationData","size":"0x18","members":{"bApplyInitialBoost":{"type":"bool","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EGfeSDKHighlightType","values":{"NONE":"0","Achievement":"1","StateChange":"2","Granted":"8","MustAsk":"16"},"content":"// Enum /Script/NVIDIAGfeSDK.EGfeSDKHighlightType\nenum class EGfeSDKHighlightType : uint8_t\n{\n\tNONE = 0,\n\tAchievement = 1,\n\tStateChange = 2,\n\tGranted = 8,\n\tMustAsk = 16,\n};"}

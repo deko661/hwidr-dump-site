@@ -1,0 +1,1 @@
+{"name":"PurchaseProcessingOverride","parent":"","size":"0x10","members":{"NoVbucksDeductionOnTPCPurchase":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"DelilahShopUntil":{"type":"struct FDateTime","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UClientInstancedActorsSpawnerSubsystem","parent":"UMassActorSpawnerSubsystem","size":"0xd0","members":{"pad_70":{"type":"uint8_t","offset":"0x70"}},"functions":{}}

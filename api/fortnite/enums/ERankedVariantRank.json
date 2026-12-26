@@ -1,0 +1,1 @@
+{"name":"ERankedVariantRank","values":{"Bronze":"0","Gold":"1","Diamond":"2","Champion":"3","MAX_None":"4"},"content":"// Enum /Script/FortniteGame.ERankedVariantRank\nenum class ERankedVariantRank : uint8_t\n{\n\tBronze = 0,\n\tGold = 1,\n\tDiamond = 2,\n\tChampion = 3,\n\tMAX_None = 4,\n};"}

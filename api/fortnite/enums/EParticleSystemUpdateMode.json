@@ -1,0 +1,1 @@
+{"name":"EParticleSystemUpdateMode","values":{"EPSUM_RealTime":"0","EPSUM_MAX":"1","PET2SRCM_Default":"2"},"content":"// Enum /Script/CascadeRuntime.EParticleSystemUpdateMode\nenum class EParticleSystemUpdateMode : uint8_t\n{\n\tEPSUM_RealTime = 0,\n\tEPSUM_MAX = 1,\n\tPET2SRCM_Default = 2,\n};"}

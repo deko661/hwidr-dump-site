@@ -1,0 +1,1 @@
+{"name":"USmartObjectTest","parent":"UObject","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SmartObjectTestingActor":{"type":"class ASmartObjectTestingActor*","offset":"0x28"}},"functions":{}}

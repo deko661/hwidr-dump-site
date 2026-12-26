@@ -1,0 +1,1 @@
+{"name":"AFortDelMarCreativeUIDirector","parent":"ADynamicUIDirectorBase","size":"0x2c0","members":{"CachedFortDelMarVehicle":{"type":"class AFortDelMarVehicle*","offset":"0x2a8"},"CreativeFortDelMarUI":{"type":"class UDynamicUIScene*","offset":"0x2b0"},"VehicleInAirTag":{"type":"struct FGameplayTag","offset":"0x2b8"},"pad_2bc":{"type":"uint8_t","offset":"0x2bc"}},"functions":{}}

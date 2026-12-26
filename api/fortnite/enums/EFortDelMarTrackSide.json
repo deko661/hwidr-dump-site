@@ -1,0 +1,1 @@
+{"name":"EFortDelMarTrackSide","values":{"Neither":"0","Right":"1","EFortDelMarTrackSide_MAX":"2","NotActive":"4"},"content":"// Enum /Script/FortDelMarTrackRuntime.EFortDelMarTrackSide\nenum class EFortDelMarTrackSide : uint8_t\n{\n\tNeither = 0,\n\tRight = 1,\n\tEFortDelMarTrackSide_MAX = 2,\n\tNotActive = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FChaosGetClothAssetNode","parent":"FDataflowNode","size":"0xf0","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"ClothAsset":{"type":"class UChaosClothAsset*","offset":"0xe8"}},"functions":{}}

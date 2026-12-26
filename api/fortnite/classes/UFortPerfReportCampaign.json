@@ -1,0 +1,1 @@
+{"name":"UFortPerfReportCampaign","parent":"UFortPerfReport","size":"0x70","members":{"pad_6b":{"type":"uint8_t","offset":"0x6b"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"JunoWorldSettingsSaveData","parent":"","size":"0x10","members":{"FirstObservedSettings":{"type":"struct TArray<struct FJunoObservedSetting>","offset":"0x0"}},"functions":{}}

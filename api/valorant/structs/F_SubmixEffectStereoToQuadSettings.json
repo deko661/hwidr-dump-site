@@ -1,0 +1,1 @@
+{"name":"F_SubmixEffectStereoToQuadSettings","parent":"","size":"0x8","members":{"bFlipChannels":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"RearChannelGain":{"type":"float","offset":"0x4"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"PatrolBehaviorSettings","parent":"","size":"0x48","members":{"PatrolEmote":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"PatrolSpeed":{"type":"struct FScalableFloat","offset":"0x20"}},"functions":{}}

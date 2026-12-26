@@ -1,0 +1,1 @@
+{"name":"ULearningAgentsManagerListener","parent":"UObject","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Manager":{"type":"class ULearningAgentsManager*","offset":"0x30"},"VisualLoggerObjects":{"type":"uint8_t>","offset":"0x38"}},"functions":{}}

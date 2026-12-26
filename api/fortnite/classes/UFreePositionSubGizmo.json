@@ -1,0 +1,1 @@
+{"name":"UFreePositionSubGizmo","parent":"UPlanePositionGizmo","size":"0x290","members":{"pad_1c8":{"type":"uint8_t","offset":"0x1c8"},"TransformSource":{"type":"struct TScriptInterface<class UObject>","offset":"0x280"}},"functions":{}}

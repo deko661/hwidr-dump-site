@@ -1,0 +1,1 @@
+{"name":"ModularRigModuleSettingsForClipboard","parent":"","size":"0x48","members":{"ModuleClass":{"type":"struct FSoftObjectPath","offset":"0x0"},"Defaults":{"type":"uint8_t>","offset":"0x18"},"Overrides":{"type":"uint8_t>","offset":"0x28"},"Bindings":{"type":"uint8_t>","offset":"0x38"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FFortVerbMessage_RevivePlayer","parent":"FVerbMessage","size":"0xc0","members":{"pad_60":{"type":"uint8_t","offset":"0x60"},"bRevivedSquadMember":{"type":"bool","offset":"0x80"},"bSelfRevived":{"type":"bool","offset":"0x81"},"pad_82":{"type":"uint8_t","offset":"0x82"},"RevivedPlayer":{"type":"struct FSubjectTagsPair","offset":"0x88"}},"functions":{}}

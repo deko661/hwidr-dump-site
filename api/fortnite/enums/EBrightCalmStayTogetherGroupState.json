@@ -1,0 +1,1 @@
+{"name":"EBrightCalmStayTogetherGroupState","values":{"Undecided":"0","Committed":"1","Declined":"2","None":"4","Party":"5"},"content":"// Enum /Script/BrightCalmRuntime.EBrightCalmStayTogetherGroupState\nenum class EBrightCalmStayTogetherGroupState : uint8_t\n{\n\tUndecided = 0,\n\tCommitted = 1,\n\tDeclined = 2,\n\tNone = 4,\n\tParty = 5,\n};"}

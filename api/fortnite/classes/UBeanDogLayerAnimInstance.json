@@ -1,0 +1,1 @@
+{"name":"UBeanDogLayerAnimInstance","parent":"UFortItemLayerAnimInstance_ExplosiveBow","size":"0x12a0","members":{"PelvisTwist":{"type":"float","offset":"0x1290"},"ChargeBlendSpaceCrouchSpeed":{"type":"float","offset":"0x1294"},"NW_Run_Alpha":{"type":"double","offset":"0x1298"}},"functions":{}}

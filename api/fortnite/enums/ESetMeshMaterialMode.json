@@ -1,0 +1,1 @@
+{"name":"ESetMeshMaterialMode","values":{"Original":"0","Override":"1","Iterative":"2","Diffusion":"3"},"content":"// Enum /Script/MeshModelingTools.ESetMeshMaterialMode\nenum class ESetMeshMaterialMode : uint8_t\n{\n\tOriginal = 0,\n\tOverride = 1,\n\tIterative = 2,\n\tDiffusion = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"USparksAnimIntensitySet","parent":"UDataAsset","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Intensities":{"type":"struct TArray<struct FSparksAnimVariations>","offset":"0x28"},"Bpm":{"type":"float","offset":"0x38"},"pad_3c":{"type":"uint8_t","offset":"0x3c"}},"functions":{}}

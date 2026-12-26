@@ -1,0 +1,1 @@
+{"name":"UIKitTabData","parent":"","size":"0x10","members":{"bEnableTabID":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"TabID":{"type":"struct FName","offset":"0x4"},"TabViewModel":{"type":"class UMVVMViewModelBase*","offset":"0x8"}},"functions":{}}

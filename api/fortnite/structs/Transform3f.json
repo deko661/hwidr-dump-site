@@ -1,0 +1,1 @@
+{"name":"Transform3f","parent":"","size":"0x30","members":{"Rotation":{"type":"struct FQuat4f","offset":"0x0"},"Translation":{"type":"struct FVector3f","offset":"0x10"},"pad_1c":{"type":"uint8_t","offset":"0x1c"},"Scale3D":{"type":"struct FVector3f","offset":"0x20"},"pad_2c":{"type":"uint8_t","offset":"0x2c"}},"functions":{}}

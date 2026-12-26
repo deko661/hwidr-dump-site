@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionColorRamp","parent":"UMaterialExpression","size":"0xe8","members":{"Input":{"type":"struct FExpressionInput","offset":"0xb0"},"ConstInput":{"type":"float","offset":"0xd8"},"pad_dc":{"type":"uint8_t","offset":"0xdc"},"ColorCurve":{"type":"class UCurveLinearColor*","offset":"0xe0"}},"functions":{}}

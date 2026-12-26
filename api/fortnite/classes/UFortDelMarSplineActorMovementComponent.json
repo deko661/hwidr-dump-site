@@ -1,0 +1,1 @@
+{"name":"UFortDelMarSplineActorMovementComponent","parent":"UActorComponent","size":"0xc8","members":{"MovementSpline":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0xb8"},"MovementSpeed":{"type":"float","offset":"0xc0"},"pad_c4":{"type":"uint8_t","offset":"0xc4"}},"functions":{}}

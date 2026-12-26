@@ -1,0 +1,1 @@
+{"name":"JunoKnowledgeReplicatedRecipeDiscoverer","parent":"","size":"0x18","members":{"RecipeGUID":{"type":"struct FGuid","offset":"0x0"},"DiscoveredByPlayerState":{"type":"class AFortPlayerState*","offset":"0x10"}},"functions":{}}

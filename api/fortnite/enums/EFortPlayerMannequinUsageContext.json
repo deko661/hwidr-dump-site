@@ -1,0 +1,1 @@
+{"name":"EFortPlayerMannequinUsageContext","values":{"Default":"0","Gameplay":"1","EFortPlayerMannequinUsageContext_MAX":"2"},"content":"// Enum /Script/FortniteGame.EFortPlayerMannequinUsageContext\nenum class EFortPlayerMannequinUsageContext : uint8_t\n{\n\tDefault = 0,\n\tGameplay = 1,\n\tEFortPlayerMannequinUsageContext_MAX = 2,\n};"}

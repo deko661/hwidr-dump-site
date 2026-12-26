@@ -1,0 +1,1 @@
+{"name":"EFabricMetaSoundPatchWrapperQuality","values":{"High":"0","EFabricMetaSoundPatchWrapperQuality_MAX":"1","Input":"2"},"content":"// Enum /Script/FabricRuntime.EFabricMetaSoundPatchWrapperQuality\nenum class EFabricMetaSoundPatchWrapperQuality : uint8_t\n{\n\tHigh = 0,\n\tEFabricMetaSoundPatchWrapperQuality_MAX = 1,\n\tInput = 2,\n};"}

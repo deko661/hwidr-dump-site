@@ -1,0 +1,1 @@
+{"name":"RealitySaplingAccountData","parent":"","size":"0x18","members":{"data_is_valid_for_mcp":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"saplings":{"type":"struct TArray<struct FCachedRealitySaplingData>","offset":"0x8"}},"functions":{}}

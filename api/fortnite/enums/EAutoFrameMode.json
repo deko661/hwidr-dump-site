@@ -1,0 +1,1 @@
+{"name":"EAutoFrameMode","values":{"Off":"0","AutoFrame":"1","Disabled":"2","EnabledWithoutSprintButton":"3"},"content":"// Enum /Script/FortniteGame.EAutoFrameMode\nenum class EAutoFrameMode : uint8_t\n{\n\tOff = 0,\n\tAutoFrame = 1,\n\tDisabled = 2,\n\tEnabledWithoutSprintButton = 3,\n};"}

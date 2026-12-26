@@ -1,0 +1,1 @@
+{"name":"UCosmeticShoesItemDefinition","parent":"UAthenaCharacterPartItemDefinition","size":"0x438","members":{"pad_400":{"type":"uint8_t","offset":"0x400"},"LeftShoesPosition":{"type":"struct FVector","offset":"0x408"},"RightShoesPosition":{"type":"struct FVector","offset":"0x420"}},"functions":{}}

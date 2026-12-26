@@ -1,0 +1,1 @@
+{"name":"EBadMatchType","values":{"None":"0","PacketLoss":"1","EBadMatchType_MAX":"2","NotStarted":"4"},"content":"// Enum /Script/FortniteGame.EBadMatchType\nenum class EBadMatchType : uint8_t\n{\n\tNone = 0,\n\tPacketLoss = 1,\n\tEBadMatchType_MAX = 2,\n\tNotStarted = 4,\n};"}

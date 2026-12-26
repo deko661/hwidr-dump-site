@@ -1,0 +1,1 @@
+{"name":"FRigUnit_HierarchySetPhysicsSolverAllowCCD","parent":"FRigUnit_PhysicsBaseMutable","size":"0x20","members":{"PhysicsSolverComponentKey":{"type":"struct FRigComponentKey","offset":"0x10"},"bAllowCCD":{"type":"bool","offset":"0x1c"},"pad_1d":{"type":"uint8_t","offset":"0x1d"}},"functions":{}}

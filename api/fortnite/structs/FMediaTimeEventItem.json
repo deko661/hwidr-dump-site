@@ -1,0 +1,1 @@
+{"name":"FMediaTimeEventItem","parent":"FFastArraySerializerItem","size":"0x38","members":{"pad_c":{"type":"uint8_t","offset":"0xc"},"EventName":{"type":"class FString","offset":"0x10"},"time":{"type":"int64_t","offset":"0x20"},"Parameter":{"type":"class FString","offset":"0x28"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortHUDPlayerAudience","values":{"NewPlayers":"0","EFortHUDPlayerAudience_MAX":"1","Frontend":"2"},"content":"// Enum /Script/FortniteUI.EFortHUDPlayerAudience\nenum class EFortHUDPlayerAudience : uint8_t\n{\n\tNewPlayers = 0,\n\tEFortHUDPlayerAudience_MAX = 1,\n\tFrontend = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ENiagaraRibbonTessellationMode","values":{"Automatic":"0","Disabled":"1","SmoothTransition":"2","ENiagaraRibbonUVEdgeMode_MAX":"3"},"content":"// Enum /Script/Niagara.ENiagaraRibbonTessellationMode\nenum class ENiagaraRibbonTessellationMode : uint8_t\n{\n\tAutomatic = 0,\n\tDisabled = 1,\n\tSmoothTransition = 2,\n\tENiagaraRibbonUVEdgeMode_MAX = 3,\n};"}

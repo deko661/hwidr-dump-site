@@ -1,0 +1,1 @@
+{"name":"UCustomDebugCommandKeybindListEntry","parent":"UCommonUserWidget","size":"0x348","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"KeyBindWidget":{"type":"class UCustomDebugCommandKeybindWidget*","offset":"0x338"},"Text_CommandName":{"type":"class UCommonTextBlock*","offset":"0x340"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EBubbleChatStyle","values":{"Default":"0","Comic":"1","Gothic":"2","Pixelated":"3","Retro":"4","Custom":"5"},"content":"// Enum /Script/CreativeCommunicationRuntime.EBubbleChatStyle\nenum class EBubbleChatStyle : uint8_t\n{\n\tDefault = 0,\n\tComic = 1,\n\tGothic = 2,\n\tPixelated = 3,\n\tRetro = 4,\n\tCustom = 5,\n};"}

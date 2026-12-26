@@ -1,0 +1,1 @@
+{"name":"UModularQuestDefinition","parent":"UBasicQuestDefinition","size":"0x100","members":{"pad_d8":{"type":"uint8_t","offset":"0xd8"},"DefinitionExtensions":{"type":"struct TArray<class UObject*>","offset":"0xf0"}},"functions":{}}

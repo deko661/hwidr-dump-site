@@ -1,0 +1,1 @@
+{"name":"FTTLinearColorTrack","parent":"FTTPropertyTrack","size":"0x20","members":{"pad_14":{"type":"uint8_t","offset":"0x14"},"CurveLinearColor":{"type":"class UCurveLinearColor*","offset":"0x18"}},"functions":{}}

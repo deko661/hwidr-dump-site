@@ -1,0 +1,1 @@
+{"name":"UNaliSnapFortniteUIGameFeatureAction_RegisterAIAssistantNavigator","parent":"UFortUIGameFeatureAction","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ChatFont":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x28"},"LoadedChatFont":{"type":"class UFont*","offset":"0x48"}},"functions":{}}

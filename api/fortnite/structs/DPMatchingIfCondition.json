@@ -1,0 +1,1 @@
+{"name":"DPMatchingIfCondition","parent":"","size":"0x28","members":{"Operator":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Arg1":{"type":"class FString","offset":"0x8"},"Arg2":{"type":"class FString","offset":"0x18"}},"functions":{}}

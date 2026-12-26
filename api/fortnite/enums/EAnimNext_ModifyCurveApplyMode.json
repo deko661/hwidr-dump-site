@@ -1,0 +1,1 @@
+{"name":"EAnimNext_ModifyCurveApplyMode","values":{"Add":"0","Blend":"1","TimeInSeconds":"2","EAnimationStartTimeType_MAX":"3"},"content":"// Enum /Script/UAFAnimGraph.EAnimNext_ModifyCurveApplyMode\nenum class EAnimNext_ModifyCurveApplyMode : uint8_t\n{\n\tAdd = 0,\n\tBlend = 1,\n\tTimeInSeconds = 2,\n\tEAnimationStartTimeType_MAX = 3,\n};"}

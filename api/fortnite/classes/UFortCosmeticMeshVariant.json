@@ -1,0 +1,1 @@
+{"name":"UFortCosmeticMeshVariant","parent":"UFortCosmeticVariantBackedByArray","size":"0x98","members":{"pad_79":{"type":"uint8_t","offset":"0x79"},"MeshOptions":{"type":"struct TArray<struct FMeshVariantDef>","offset":"0x80"},"bShouldResetOverrideMaterialsOnMeshSwap":{"type":"bool","offset":"0x90"},"pad_91":{"type":"uint8_t","offset":"0x91"}},"functions":{}}

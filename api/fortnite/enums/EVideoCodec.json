@@ -1,0 +1,1 @@
+{"name":"EVideoCodec","values":{"Undefined":"0","H265":"1","VP9":"2","MAX":"3","Unknown":"4","AESMissingIV":"5","AESMissingPayload":"6"},"content":"// Enum /Script/AVCodecsCore.EVideoCodec\nenum class EVideoCodec : uint8_t\n{\n\tUndefined = 0,\n\tH265 = 1,\n\tVP9 = 2,\n\tMAX = 3,\n\tUnknown = 4,\n\tAESMissingIV = 5,\n\tAESMissingPayload = 6,\n};"}

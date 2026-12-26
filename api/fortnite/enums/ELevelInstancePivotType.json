@@ -1,0 +1,1 @@
+{"name":"ELevelInstancePivotType","values":{"CenterMinZ":"0","Actor":"1","ELevelInstancePivotType_MAX":"2","None":"4"},"content":"// Enum /Script/Engine.ELevelInstancePivotType\nenum class ELevelInstancePivotType : uint8_t\n{\n\tCenterMinZ = 0,\n\tActor = 1,\n\tELevelInstancePivotType_MAX = 2,\n\tNone = 4,\n};"}

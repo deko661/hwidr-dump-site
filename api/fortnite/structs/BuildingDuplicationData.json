@@ -1,0 +1,1 @@
+{"name":"BuildingDuplicationData","parent":"","size":"0x28","members":{"ClassData":{"type":"class UObject*","offset":"0x0"},"TextureData":{"type":"class UBuildingTextureData*","offset":"0x8"},"pad_10":{"type":"uint8_t","offset":"0x10"}},"functions":{}}

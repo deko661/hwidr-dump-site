@@ -1,0 +1,1 @@
+{"name":"FCameraShakeAssetReference","parent":"FBaseCameraObjectReference","size":"0x40","members":{"CameraShake":{"type":"class UCameraShakeAsset*","offset":"0x38"}},"functions":{}}

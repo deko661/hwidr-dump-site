@@ -1,0 +1,1 @@
+{"name":"UFortPerkTierWidget_NUI","parent":"UCommonUserWidget","size":"0x370","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"FortPerkTier":{"type":"struct FFortUIPerkTier","offset":"0x338"},"pad_348":{"type":"uint8_t","offset":"0x348"}},"functions":{}}

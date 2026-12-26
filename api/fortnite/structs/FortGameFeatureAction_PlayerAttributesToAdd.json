@@ -1,0 +1,1 @@
+{"name":"FortGameFeatureAction_PlayerAttributesToAdd","parent":"","size":"0x28","members":{"AttributeSet":{"type":"uint8_t","offset":"0x0"},"AttributeInitKey":{"type":"struct FFortAttributeInitializationKey","offset":"0x20"}},"functions":{}}

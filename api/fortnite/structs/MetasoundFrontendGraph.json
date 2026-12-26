@@ -1,0 +1,1 @@
+{"name":"MetasoundFrontendGraph","parent":"","size":"0x40","members":{"Nodes":{"type":"struct TArray<struct FMetasoundFrontendNode>","offset":"0x0"},"Edges":{"type":"struct TArray<struct FMetasoundFrontendEdge>","offset":"0x10"},"Variables":{"type":"struct TArray<struct FMetasoundFrontendVariable>","offset":"0x20"},"PageId":{"type":"struct FGuid","offset":"0x30"}},"functions":{}}

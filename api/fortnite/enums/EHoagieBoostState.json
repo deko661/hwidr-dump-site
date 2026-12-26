@@ -1,0 +1,1 @@
+{"name":"EHoagieBoostState","values":{"Unknown":"0","Started":"1","Failed":"2"},"content":"// Enum /Script/HoagieRuntime.EHoagieBoostState\nenum class EHoagieBoostState : uint8_t\n{\n\tUnknown = 0,\n\tStarted = 1,\n\tFailed = 2,\n};"}

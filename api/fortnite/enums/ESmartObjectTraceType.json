@@ -1,0 +1,1 @@
+{"name":"ESmartObjectTraceType","values":{"ByChannel":"0","ByObjectTypes":"1","No":"2","ETrySpawnActorIfDehydrated_MAX":"3"},"content":"// Enum /Script/SmartObjectsModule.ESmartObjectTraceType\nenum class ESmartObjectTraceType : uint8_t\n{\n\tByChannel = 0,\n\tByObjectTypes = 1,\n\tNo = 2,\n\tETrySpawnActorIfDehydrated_MAX = 3,\n};"}

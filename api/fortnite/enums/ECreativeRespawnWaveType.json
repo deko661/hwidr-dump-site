@@ -1,0 +1,1 @@
+{"name":"ECreativeRespawnWaveType","values":{"None":"0","UniversalWave":"1","Relationship":"2","ECreativeUITeamColors_MAX":"3"},"content":"// Enum /Script/FortniteGame.ECreativeRespawnWaveType\nenum class ECreativeRespawnWaveType : uint8_t\n{\n\tNone = 0,\n\tUniversalWave = 1,\n\tRelationship = 2,\n\tECreativeUITeamColors_MAX = 3,\n};"}

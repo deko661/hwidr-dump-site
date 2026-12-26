@@ -1,0 +1,1 @@
+{"name":"USpatialReadinessVolumeComponent","parent":"UActorComponent","size":"0x160","members":{"Description":{"type":"class FString","offset":"0xb8"},"Bounds":{"type":"struct FBox","offset":"0xc8"},"bStartReady":{"type":"bool","offset":"0x100"},"pad_101":{"type":"uint8_t","offset":"0x101"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EContextPositionPlatform","values":{"NonMobile":"0","EContextPositionPlatform_MAX":"1","AllKeys":"2"},"content":"// Enum /Script/FortniteUI.EContextPositionPlatform\nenum class EContextPositionPlatform : uint8_t\n{\n\tNonMobile = 0,\n\tEContextPositionPlatform_MAX = 1,\n\tAllKeys = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"USproutShoppingCategoryViewModel","parent":"UFortPerUserViewModel","size":"0xe0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CategoryEntry":{"type":"struct FJunoCraftingCategoryUIDataEntry","offset":"0x78"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EAnimNextModuleInitMethod","values":{"None":"0","InitializeAndPauseInEditor":"1","EAnimNextModuleInitMethod_MAX":"2","FireAll":"4"},"content":"// Enum /Script/UAF.EAnimNextModuleInitMethod\nenum class EAnimNextModuleInitMethod : uint8_t\n{\n\tNone = 0,\n\tInitializeAndPauseInEditor = 1,\n\tEAnimNextModuleInitMethod_MAX = 2,\n\tFireAll = 4,\n};"}

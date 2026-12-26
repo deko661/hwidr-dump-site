@@ -1,0 +1,1 @@
+{"name":"UFortMessageReceivedScreen","parent":"UFortActivatablePanel","size":"0x5a0","members":{"pad_571":{"type":"uint8_t","offset":"0x571"},"OnMessageClosed":{"type":"struct FMulticastScriptDelegate","offset":"0x580"},"GiftBoxItem":{"type":"class UFortGiftBoxItem*","offset":"0x590"},"GiftBoxImage":{"type":"class UCommonLazyImage*","offset":"0x598"}},"functions":{}}

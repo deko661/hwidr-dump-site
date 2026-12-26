@@ -1,0 +1,1 @@
+{"name":"AnimNextSimpleAnimGraphBuilderTraitStackDesc","parent":"","size":"0x20","members":{"TraitDescs":{"type":"struct TArray<struct FAnimNextSimpleAnimGraphBuilderTraitDesc>","offset":"0x0"},"Link":{"type":"struct FAnimNextSimpleAnimGraphBuilderLinkDesc","offset":"0x10"},"pad_1c":{"type":"uint8_t","offset":"0x1c"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EJunoQueryCaveDataResult","values":{"NotReady":"4","Cached":"1","EJunoQueryCaveDataResult_MAX":"2"},"content":"// Enum /Script/JunoProceduralWorld.EJunoQueryCaveDataResult\nenum class EJunoQueryCaveDataResult : uint8_t\n{\n\tNotReady = 0,\n\tCached = 1,\n\tEJunoQueryCaveDataResult_MAX = 2,\n\tNotReady = 4,\n};"}

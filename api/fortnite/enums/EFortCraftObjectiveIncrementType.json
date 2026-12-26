@@ -1,0 +1,1 @@
+{"name":"EFortCraftObjectiveIncrementType","values":{"Single":"0","ItemCount":"1","Locked":"2","EFortCreativeDiscoveryPanelOrdering_MAX":"3"},"content":"// Enum /Script/FortniteGame.EFortCraftObjectiveIncrementType\nenum class EFortCraftObjectiveIncrementType : uint8_t\n{\n\tSingle = 0,\n\tItemCount = 1,\n\tLocked = 2,\n\tEFortCreativeDiscoveryPanelOrdering_MAX = 3,\n};"}

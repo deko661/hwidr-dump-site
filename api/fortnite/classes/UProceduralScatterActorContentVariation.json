@@ -1,0 +1,1 @@
+{"name":"UProceduralScatterActorContentVariation","parent":"UProceduralScatterContentVariation","size":"0xf0","members":{"pad_60":{"type":"uint8_t","offset":"0x60"},"ActorClass":{"type":"class AActor*","offset":"0xe8"}},"functions":{}}

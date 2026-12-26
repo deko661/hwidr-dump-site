@@ -1,0 +1,1 @@
+{"name":"E_CylinderHeightAxis","values":{"PMLPC_HEIGHTAXIS_X":"0","PMLPC_HEIGHTAXIS_Y":"1","PMLPC_HEIGHTAXIS_Z":"2","PMLPC_HEIGHTAXIS_MAX":"3"},"content":"// Object index 11087\n    enum class E_CylinderHeightAxis : std::uint8_t\n    {\n        PMLPC_HEIGHTAXIS_X = 0,\n        PMLPC_HEIGHTAXIS_Y = 1,\n        PMLPC_HEIGHTAXIS_Z = 2,\n        PMLPC_HEIGHTAXIS_MAX = 3,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"ECompanionPreviewSpawnAnimMode","values":{"Default":"0","Emote":"1","ECompanionPreviewSpawnAnimMode_MAX":"2","Walk":"4"},"content":"// Enum /Script/CosmeticCompanionsRuntime.ECompanionPreviewSpawnAnimMode\nenum class ECompanionPreviewSpawnAnimMode : uint8_t\n{\n\tDefault = 0,\n\tEmote = 1,\n\tECompanionPreviewSpawnAnimMode_MAX = 2,\n\tWalk = 4,\n};"}

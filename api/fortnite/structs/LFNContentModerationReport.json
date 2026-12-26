@@ -1,0 +1,1 @@
+{"name":"LFNContentModerationReport","parent":"","size":"0x20","members":{"Json":{"type":"uint8_t","offset":"0x0"},"Screenshot":{"type":"struct TArray<uint8_t>","offset":"0x10"}},"functions":{}}

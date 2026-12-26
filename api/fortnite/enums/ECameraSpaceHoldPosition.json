@@ -1,0 +1,1 @@
+{"name":"ECameraSpaceHoldPosition","values":{"AsPickup":"0","Center":"1","ECameraSpaceHoldPosition_MAX":"2","Unknown":"4"},"content":"// Enum /Script/FortniteGame.ECameraSpaceHoldPosition\nenum class ECameraSpaceHoldPosition : uint8_t\n{\n\tAsPickup = 0,\n\tCenter = 1,\n\tECameraSpaceHoldPosition_MAX = 2,\n\tUnknown = 4,\n};"}

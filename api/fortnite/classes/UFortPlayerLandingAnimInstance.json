@@ -1,0 +1,1 @@
+{"name":"UFortPlayerLandingAnimInstance","parent":"UFortPlayerAnimInstanceProxy","size":"0x11c0","members":{"pad_11a2":{"type":"uint8_t","offset":"0x11a2"},"GroundLandingAlphaDamper":{"type":"float","offset":"0x11b0"},"bHasLandingOverride":{"type":"bool","offset":"0x11b4"},"pad_11b5":{"type":"uint8_t","offset":"0x11b5"}},"functions":{}}

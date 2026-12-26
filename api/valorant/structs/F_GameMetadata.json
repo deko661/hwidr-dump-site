@@ -1,0 +1,1 @@
+{"name":"F_GameMetadata","parent":"","size":"0xC0","members":{"Config":{"type":"std::uint8_t","offset":"0x0"},"Rules":{"type":"std::uint8_t","offset":"0x50"},"TeamIDs":{"type":"TArray<FName>","offset":"0xA0"},"TeamNumbers":{"type":"TArray<std::int32_t>","offset":"0xB0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EPCGUnionType","values":{"LeftToRightPriority":"0","KeepAll":"1","One":"2","Three":"3"},"content":"// Enum /Script/PCG.EPCGUnionType\nenum class EPCGUnionType : uint8_t\n{\n\tLeftToRightPriority = 0,\n\tKeepAll = 1,\n\tOne = 2,\n\tThree = 3,\n};"}

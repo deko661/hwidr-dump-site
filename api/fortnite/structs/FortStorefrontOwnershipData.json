@@ -1,0 +1,1 @@
+{"name":"FortStorefrontOwnershipData","parent":"","size":"0x40","members":{"ItemGrantTemplateIds":{"type":"struct TArray<class FString>","offset":"0x0"},"DynamicBundlePricingData":{"type":"struct FFortStorefrontBundlePricing","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ECommonButtonAcceptKeyHandling","values":{"Ignore":"0","ECommonButtonAcceptKeyHandling_MAX":"1","IconOnly":"2"},"content":"// Enum /Script/CommonUI.ECommonButtonAcceptKeyHandling\nenum class ECommonButtonAcceptKeyHandling : uint8_t\n{\n\tIgnore = 0,\n\tECommonButtonAcceptKeyHandling_MAX = 1,\n\tIconOnly = 2,\n};"}

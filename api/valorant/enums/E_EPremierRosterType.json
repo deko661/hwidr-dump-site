@@ -1,0 +1,1 @@
+{"name":"E_EPremierRosterType","values":{"NONE":"0","VCT":"1","CL":"2","Count":"3","EPremierRosterType_MAX":"4"},"content":"// Object index 15266\n    enum class E_EPremierRosterType : std::uint8_t\n    {\n        NONE = 0,\n        VCT = 1,\n        CL = 2,\n        Count = 3,\n        EPremierRosterType_MAX = 4,\n    };"}

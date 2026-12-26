@@ -1,0 +1,1 @@
+{"name":"UFortDynamicMotdFullscreenWidget","parent":"UMotdWidgetBase","size":"0x4c0","members":{"pad_49c":{"type":"uint8_t","offset":"0x49c"},"ScrollBox":{"type":"class UAthenaScrollBox*","offset":"0x4b8"}},"functions":{}}

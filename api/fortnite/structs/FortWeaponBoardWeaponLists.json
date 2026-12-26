@@ -1,0 +1,1 @@
+{"name":"FortWeaponBoardWeaponLists","parent":"","size":"0x20","members":{"Ranged":{"type":"struct TArray<class UFortWeaponItemDefinition*>","offset":"0x0"},"Melee":{"type":"struct TArray<class UFortWeaponItemDefinition*>","offset":"0x10"}},"functions":{}}

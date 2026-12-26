@@ -1,0 +1,1 @@
+{"name":"FortBoutiqueEligibleOfferDetails","parent":"","size":"0x30","members":{"EligibleFrom":{"type":"uint8_t","offset":"0x0"},"EligibleUntil":{"type":"uint8_t","offset":"0x10"},"SupersededOfferIds":{"type":"struct TArray<class FString>","offset":"0x20"}},"functions":{}}

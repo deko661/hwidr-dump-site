@@ -1,0 +1,1 @@
+{"name":"UPCGBakeMeshTerrainSectionMeshSettings","parent":"UPCGSettings","size":"0xc0","members":{"pad_a4":{"type":"uint8_t","offset":"0xa4"},"BakeParams":{"type":"struct FPCGBakeMeshAttributesParams","offset":"0xa8"},"pad_bc":{"type":"uint8_t","offset":"0xbc"}},"functions":{}}

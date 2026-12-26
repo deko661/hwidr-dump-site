@@ -1,0 +1,1 @@
+{"name":"EMotionWarpRotationMethod","values":{"Slerp":"0","ConstantRate":"1","EMotionWarpRotationMethod_MAX":"2","Default":"4"},"content":"// Enum /Script/MotionWarping.EMotionWarpRotationMethod\nenum class EMotionWarpRotationMethod : uint8_t\n{\n\tSlerp = 0,\n\tConstantRate = 1,\n\tEMotionWarpRotationMethod_MAX = 2,\n\tDefault = 4,\n};"}

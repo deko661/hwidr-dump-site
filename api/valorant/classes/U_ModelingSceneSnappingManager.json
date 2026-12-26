@@ -1,0 +1,1 @@
+{"name":"U_ModelingSceneSnappingManager","parent":"","size":"0x158","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"ParentContext":{"type":"void*","offset":"0x30"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

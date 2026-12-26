@@ -1,0 +1,1 @@
+{"name":"EQuestExpirationDisplayMode","values":{"Countdown":"0","EQuestExpirationDisplayMode_MAX":"1","BackendQuery":"2"},"content":"// Enum /Script/FortniteGame.EQuestExpirationDisplayMode\nenum class EQuestExpirationDisplayMode : uint8_t\n{\n\tCountdown = 0,\n\tEQuestExpirationDisplayMode_MAX = 1,\n\tBackendQuery = 2,\n};"}

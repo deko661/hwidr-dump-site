@@ -1,0 +1,1 @@
+{"name":"EFortHealingIncrementType","values":{"Single":"0","HealthOverHealing":"1","TotalHealingDone":"2","North":"4","SouthEast":"5"},"content":"// Enum /Script/FortniteGame.EFortHealingIncrementType\nenum class EFortHealingIncrementType : uint8_t\n{\n\tSingle = 0,\n\tHealthOverHealing = 1,\n\tTotalHealingDone = 2,\n\tNorth = 4,\n\tSouthEast = 5,\n};"}

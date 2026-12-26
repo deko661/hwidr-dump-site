@@ -1,0 +1,1 @@
+{"name":"EContentInstallState","values":{"NotInstalled":"0","Installed":"1","Error":"2","DoNotShow":"4","Skydiving":"5"},"content":"// Enum /Script/FortniteGame.EContentInstallState\nenum class EContentInstallState : uint8_t\n{\n\tNotInstalled = 0,\n\tInstalled = 1,\n\tError = 2,\n\tDoNotShow = 4,\n\tSkydiving = 5,\n};"}

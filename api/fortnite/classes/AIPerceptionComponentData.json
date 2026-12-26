@@ -1,0 +1,1 @@
+{"name":"AIPerceptionComponentData","parent":"UObject","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"}},"functions":{"NotifyTargetPerceptionForgotten":{"offset":"0x7a3bb86","flags":"Final | Static | Native"},"NotifyTargetPerceptionUpdated":{"offset":"0x7a3bd0a","flags":"Final | Static | Native"}}}

@@ -1,0 +1,1 @@
+{"name":"FortLWPredictionInitData","parent":"","size":"0x78","members":{"PredictionTriggeringCondition":{"type":"struct FWorldConditionQueryDefinition","offset":"0x0"},"DelayBeforePrediction":{"type":"struct FScalableFloat","offset":"0x28"},"PredictionDuration":{"type":"struct FScalableFloat","offset":"0x50"}},"functions":{}}

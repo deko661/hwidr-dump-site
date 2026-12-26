@@ -1,0 +1,1 @@
+{"name":"UFortParentalControls_SetupPin","parent":"UFortParentalControls_PinSubScreen","size":"0x538","members":{"pad_500":{"type":"uint8_t","offset":"0x500"}},"functions":{}}

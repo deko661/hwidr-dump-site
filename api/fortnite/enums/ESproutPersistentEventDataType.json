@@ -1,0 +1,1 @@
+{"name":"ESproutPersistentEventDataType","values":{"Type_Bool":"0","Type_MAX":"1","ContentLock":"2"},"content":"// Enum /Script/SproutNativeRuntime.ESproutPersistentEventDataType\nenum class ESproutPersistentEventDataType : uint8_t\n{\n\tType_Bool = 0,\n\tType_MAX = 1,\n\tContentLock = 2,\n};"}

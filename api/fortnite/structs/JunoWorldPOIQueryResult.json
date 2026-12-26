@@ -1,0 +1,1 @@
+{"name":"JunoWorldPOIQueryResult","parent":"","size":"0x58","members":{"Info":{"type":"struct FJunoWorldPOIInfo","offset":"0x0"},"POIVolume":{"type":"class AJunoPOIGameplayVolume*","offset":"0x50"}},"functions":{}}

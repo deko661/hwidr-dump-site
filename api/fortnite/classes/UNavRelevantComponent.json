@@ -1,0 +1,1 @@
+{"name":"UNavRelevantComponent","parent":"UActorComponent","size":"0x108","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"pad_f9":{"type":"uint8_t","offset":"0xf9"},"CachedNavParent":{"type":"class UObject*","offset":"0x100"},"bAttachToOwnersRoot":{"type":"bool","offset":"0xf8"}},"functions":{}}

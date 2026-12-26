@@ -1,0 +1,1 @@
+{"name":"ECosmeticCompatibleMode","values":{"BattleRoyale":"0","DelMar":"1","ECosmeticCompatibleMode_MAX":"2","None":"4"},"content":"// Enum /Script/FortniteUI.ECosmeticCompatibleMode\nenum class ECosmeticCompatibleMode : uint8_t\n{\n\tBattleRoyale = 0,\n\tDelMar = 1,\n\tECosmeticCompatibleMode_MAX = 2,\n\tNone = 4,\n};"}

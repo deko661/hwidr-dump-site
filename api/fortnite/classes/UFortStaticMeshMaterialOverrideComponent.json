@@ -1,0 +1,1 @@
+{"name":"UFortStaticMeshMaterialOverrideComponent","parent":"UActorComponent","size":"0xc8","members":{"OverrideMaterials":{"type":"struct TArray<struct FFortStaticMeshActorMaterialOverrideInfo>","offset":"0xb8"}},"functions":{}}

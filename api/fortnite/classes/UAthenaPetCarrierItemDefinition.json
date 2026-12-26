@@ -1,0 +1,1 @@
+{"name":"UAthenaPetCarrierItemDefinition","parent":"UAthenaBackpackItemDefinition","size":"0x430","members":{"pad_400":{"type":"uint8_t","offset":"0x400"},"DefaultPet":{"type":"class UAthenaPetItemDefinition*","offset":"0x408"},"CameraFramingBounds":{"type":"struct FFortUICameraFrameTargetBounds","offset":"0x410"}},"functions":{}}

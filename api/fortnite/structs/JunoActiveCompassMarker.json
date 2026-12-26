@@ -1,0 +1,1 @@
+{"name":"JunoActiveCompassMarker","parent":"","size":"0x28","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"MID":{"type":"class UMaterialInstanceDynamic*","offset":"0x18"},"pad_20":{"type":"uint8_t","offset":"0x20"}},"functions":{}}

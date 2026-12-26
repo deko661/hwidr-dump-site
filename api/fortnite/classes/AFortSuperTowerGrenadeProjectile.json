@@ -1,0 +1,1 @@
+{"name":"AFortSuperTowerGrenadeProjectile","parent":"AFortProjectileBase","size":"0xb18","members":{"BuildingActorsToDestroy":{"type":"struct TArray<class AActor*>","offset":"0xaf8"},"BuildingActorsToIgnore":{"type":"struct TArray<class AActor*>","offset":"0xb08"}},"functions":{}}

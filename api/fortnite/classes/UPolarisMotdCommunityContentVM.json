@@ -1,0 +1,1 @@
+{"name":"UPolarisMotdCommunityContentVM","parent":"UPolarisMotdTextContentVM","size":"0x90","members":{"CommunityAnnouncementVM":{"type":"class UCommunityAnnouncementVM*","offset":"0x88"}},"functions":{}}

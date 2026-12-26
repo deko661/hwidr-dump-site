@@ -1,0 +1,1 @@
+{"name":"UMouseHoverComponent","parent":"UIComponent","size":"0x60","members":{"pad_38":{"type":"uint8_t","offset":"0x38"},"bIsHovered":{"type":"bool","offset":"0x58"},"pad_59":{"type":"uint8_t","offset":"0x59"}},"functions":{}}

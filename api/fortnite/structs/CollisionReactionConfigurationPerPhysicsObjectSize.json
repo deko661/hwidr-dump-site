@@ -1,0 +1,1 @@
+{"name":"CollisionReactionConfigurationPerPhysicsObjectSize","parent":"","size":"0x30","members":{"LaunchVelocity":{"type":"struct FVector","offset":"0x0"},"LaunchAngularVelocity":{"type":"struct FVector","offset":"0x18"}},"functions":{}}

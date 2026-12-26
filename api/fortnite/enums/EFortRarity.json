@@ -1,0 +1,1 @@
+{"name":"EFortRarity","values":{"Common":"0","Rare":"1","Legendary":"2","Transcendent":"3","Unattainable":"4","EFortRarity_MAX":"5"},"content":"// Enum /Script/FortniteGame.EFortRarity\nenum class EFortRarity : uint8_t\n{\n\tCommon = 0,\n\tRare = 1,\n\tLegendary = 2,\n\tTranscendent = 3,\n\tUnattainable = 4,\n\tEFortRarity_MAX = 5,\n};"}

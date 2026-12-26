@@ -1,0 +1,1 @@
+{"name":"UUsdMaterialAssetUserData","parent":"UUsdAssetUserData","size":"0x78","members":{"ParameterToPrimvar":{"type":"uint8_t>","offset":"0x58"},"PrimvarToUVIndex":{"type":"uint8_t>","offset":"0x68"}},"functions":{}}

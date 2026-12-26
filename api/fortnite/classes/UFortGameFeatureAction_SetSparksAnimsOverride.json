@@ -1,0 +1,1 @@
+{"name":"UFortGameFeatureAction_SetSparksAnimsOverride","parent":"UGameFeatureAction","size":"0x118","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"AnimsOverride":{"type":"struct FSparksAnimationsOverride","offset":"0x40"},"pad_108":{"type":"uint8_t","offset":"0x108"}},"functions":{}}

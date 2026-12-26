@@ -1,0 +1,1 @@
+{"name":"UFortLlamaStoreOfferInfo","parent":"UFortStoreFrontOfferInfo","size":"0x70","members":{"pad_50":{"type":"uint8_t","offset":"0x50"},"LlamaOfferDisplayAsset":{"type":"class UFortCardPackItemDefinition*","offset":"0x68"}},"functions":{}}

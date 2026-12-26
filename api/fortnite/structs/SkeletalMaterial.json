@@ -1,0 +1,1 @@
+{"name":"SkeletalMaterial","parent":"","size":"0x28","members":{"MaterialInterface":{"type":"class UMaterialInterface*","offset":"0x0"},"MaterialSlotName":{"type":"struct FName","offset":"0x8"},"UVChannelData":{"type":"struct FMeshUVChannelInfo","offset":"0xc"},"OverlayMaterialInterface":{"type":"class UMaterialInterface*","offset":"0x20"}},"functions":{}}

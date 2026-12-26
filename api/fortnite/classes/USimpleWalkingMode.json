@@ -1,0 +1,1 @@
+{"name":"USimpleWalkingMode","parent":"UWalkingMode","size":"0x90","members":{"pad_80":{"type":"uint8_t","offset":"0x80"},"MaxSpeedOverride":{"type":"float","offset":"0x88"},"pad_8c":{"type":"uint8_t","offset":"0x8c"}},"functions":{}}

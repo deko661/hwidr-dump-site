@@ -1,0 +1,1 @@
+{"name":"EFortAIDirectorEventParticipant","values":{"Target":"0","Either":"1","EFortAIDirectorEventParticipant_MAX":"2","None":"4"},"content":"// Enum /Script/FortniteGame.EFortAIDirectorEventParticipant\nenum class EFortAIDirectorEventParticipant : uint8_t\n{\n\tTarget = 0,\n\tEither = 1,\n\tEFortAIDirectorEventParticipant_MAX = 2,\n\tNone = 4,\n};"}

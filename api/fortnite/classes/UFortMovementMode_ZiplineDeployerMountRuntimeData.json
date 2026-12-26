@@ -1,0 +1,1 @@
+{"name":"UFortMovementMode_ZiplineDeployerMountRuntimeData","parent":"UFortMovementMode_GuidedMotionRuntimeData","size":"0x290","members":{"DeployDirection":{"type":"struct FRotator","offset":"0x260"},"DeployLocation":{"type":"struct FVector_NetQuantize","offset":"0x278"}},"functions":{}}

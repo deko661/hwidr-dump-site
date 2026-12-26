@@ -1,0 +1,1 @@
+{"name":"EPortamentoMode","values":{"Legato":"0","Num":"1","EPortamentoMode_MAX":"2"},"content":"// Enum /Script/HarmonixDsp.EPortamentoMode\nenum class EPortamentoMode : uint8_t\n{\n\tLegato = 0,\n\tNum = 1,\n\tEPortamentoMode_MAX = 2,\n};"}

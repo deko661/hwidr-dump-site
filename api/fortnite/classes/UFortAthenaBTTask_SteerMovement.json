@@ -1,0 +1,1 @@
+{"name":"UFortAthenaBTTask_SteerMovement","parent":"UBTTaskNode","size":"0xa0","members":{"pad_69":{"type":"uint8_t","offset":"0x69"},"SteerDirectionKeySelector":{"type":"struct FBlackboardKeySelector","offset":"0x70"},"pad_99":{"type":"uint8_t","offset":"0x99"},"bSetControlRotation":{"type":"bool","offset":"0x98"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UCustomDebugCommand_ExperienceSettingOverride_Toggle","parent":"UCustomDebugCommand_ExperienceSettingOverride","size":"0x120","members":{"InitialCommandState":{"type":"enum class EDebugCommandState","offset":"0x118"},"pad_119":{"type":"uint8_t","offset":"0x119"}},"functions":{}}

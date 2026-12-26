@@ -1,0 +1,1 @@
+{"name":"EPCGMetadataTransformOperation","values":{"Compose":"0","Lerp":"1","String":"2","SoftClassPath":"3"},"content":"// Enum /Script/PCG.EPCGMetadataTransformOperation\nenum class EPCGMetadataTransformOperation : uint8_t\n{\n\tCompose = 0,\n\tLerp = 1,\n\tString = 2,\n\tSoftClassPath = 3,\n};"}

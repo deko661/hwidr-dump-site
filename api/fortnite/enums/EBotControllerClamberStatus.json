@@ -1,0 +1,1 @@
+{"name":"EBotControllerClamberStatus","values":{"Invalid":"0","MoveDone":"1","EBotControllerClamberStatus_MAX":"2","RealName":"4"},"content":"// Enum /Script/FortniteAI.EBotControllerClamberStatus\nenum class EBotControllerClamberStatus : uint8_t\n{\n\tInvalid = 0,\n\tMoveDone = 1,\n\tEBotControllerClamberStatus_MAX = 2,\n\tRealName = 4,\n};"}

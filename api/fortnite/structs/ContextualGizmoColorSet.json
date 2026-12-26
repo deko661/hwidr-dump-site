@@ -1,0 +1,1 @@
+{"name":"ContextualGizmoColorSet","parent":"","size":"0x10","members":{"X":{"type":"struct FColor","offset":"0x0"},"Y":{"type":"struct FColor","offset":"0x4"},"Z":{"type":"struct FColor","offset":"0x8"},"Fallback":{"type":"struct FColor","offset":"0xc"}},"functions":{}}

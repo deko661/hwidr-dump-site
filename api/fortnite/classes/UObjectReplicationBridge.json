@@ -1,0 +1,1 @@
+{"name":"UObjectReplicationBridge","parent":"UReplicationBridge","size":"0x330","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"NetObjectFactories":{"type":"struct TArray<class UNetObjectFactory*>","offset":"0x280"},"pad_290":{"type":"uint8_t","offset":"0x290"}},"functions":{}}

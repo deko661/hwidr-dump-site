@@ -1,0 +1,1 @@
+{"name":"FLevelSaveRecordRedirect","parent":"FAssetManagerRedirect","size":"0x30","members":{"ConditionTags":{"type":"struct TArray<struct FName>","offset":"0x20"}},"functions":{}}

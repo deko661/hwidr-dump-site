@@ -1,0 +1,1 @@
+{"name":"EDeployableBaseBuildingState","values":{"Empty":"0","Unoccupied":"1","Building":"2","Destroying":"3","Resetting":"4"},"content":"// Enum /Script/FortniteGame.EDeployableBaseBuildingState\nenum class EDeployableBaseBuildingState : uint8_t\n{\n\tEmpty = 0,\n\tUnoccupied = 1,\n\tBuilding = 2,\n\tDestroying = 3,\n\tResetting = 4,\n};"}

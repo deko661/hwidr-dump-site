@@ -1,0 +1,1 @@
+{"name":"FRigVMFunction_VisualLogCircle","parent":"FRigVMFunction_VisualLogWireframeOptional","size":"0x80","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"Center":{"type":"struct FVector","offset":"0x48"},"UpAxis":{"type":"struct FVector","offset":"0x60"},"Radius":{"type":"float","offset":"0x78"},"Thickness":{"type":"float","offset":"0x7c"}},"functions":{}}

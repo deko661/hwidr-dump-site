@@ -1,0 +1,1 @@
+{"name":"UFortMcpProfileCreative","parent":"UFortMcpProfile","size":"0x410","members":{"pad_110":{"type":"uint8_t","offset":"0x110"},"bEnablePublishing":{"type":"bool","offset":"0x240"},"bRequirePublishingPermissions":{"type":"bool","offset":"0x241"},"pad_242":{"type":"uint8_t","offset":"0x242"}},"functions":{}}

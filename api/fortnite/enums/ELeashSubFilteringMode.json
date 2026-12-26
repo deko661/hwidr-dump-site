@@ -1,0 +1,1 @@
+{"name":"ELeashSubFilteringMode","values":{"Always":"0","OnlyWhenOutside":"1","NavmeshRaycast2D":"2","RegularPathFinding":"3"},"content":"// Enum /Script/FortniteAIServer.ELeashSubFilteringMode\nenum class ELeashSubFilteringMode : uint8_t\n{\n\tAlways = 0,\n\tOnlyWhenOutside = 1,\n\tNavmeshRaycast2D = 2,\n\tRegularPathFinding = 3,\n};"}

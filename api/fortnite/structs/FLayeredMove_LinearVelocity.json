@@ -1,0 +1,1 @@
+{"name":"FLayeredMove_LinearVelocity","parent":"FLayeredMoveBase","size":"0x60","members":{"Velocity":{"type":"struct FVector","offset":"0x38"},"MagnitudeOverTime":{"type":"class UCurveFloat*","offset":"0x50"},"SettingsFlags":{"type":"uint8_t","offset":"0x58"},"pad_59":{"type":"uint8_t","offset":"0x59"}},"functions":{}}

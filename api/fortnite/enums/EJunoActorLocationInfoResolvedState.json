@@ -1,0 +1,1 @@
+{"name":"EJunoActorLocationInfoResolvedState","values":{"WorldTile":"0","EJunoActorLocationInfoResolvedState_MAX":"1","Full":"2"},"content":"// Enum /Script/JunoGameNative.EJunoActorLocationInfoResolvedState\nenum class EJunoActorLocationInfoResolvedState : uint8_t\n{\n\tWorldTile = 0,\n\tEJunoActorLocationInfoResolvedState_MAX = 1,\n\tFull = 2,\n};"}

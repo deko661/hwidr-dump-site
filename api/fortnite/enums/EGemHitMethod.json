@@ -1,0 +1,1 @@
+{"name":"EGemHitMethod","values":{"Press":"0","EGemHitMethod_MAX":"1","None":"2"},"content":"// Enum /Script/SparksCoreRuntime.EGemHitMethod\nenum class EGemHitMethod : uint8_t\n{\n\tPress = 0,\n\tEGemHitMethod_MAX = 1,\n\tNone = 2,\n};"}

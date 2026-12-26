@@ -1,0 +1,1 @@
+{"name":"EGroupBoundaryConstraint","values":{"Fixed":"15","Free":"5","EGroupBoundaryConstraint_MAX":"1"},"content":"// Enum /Script/MeshModelingTools.EGroupBoundaryConstraint\nenum class EGroupBoundaryConstraint : uint8_t\n{\n\tFixed = 15,\n\tFree = 5,\n\tEGroupBoundaryConstraint_MAX = 1,\n};"}

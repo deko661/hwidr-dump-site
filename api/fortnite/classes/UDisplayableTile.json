@@ -1,0 +1,1 @@
+{"name":"UDisplayableTile","parent":"UObject","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Coordinates":{"type":"struct FIntPoint","offset":"0x28"},"ClearedPixelCount":{"type":"int32_t","offset":"0x30"},"pad_34":{"type":"uint8_t","offset":"0x34"},"FogMask":{"type":"class UTexture2D*","offset":"0x38"}},"functions":{}}

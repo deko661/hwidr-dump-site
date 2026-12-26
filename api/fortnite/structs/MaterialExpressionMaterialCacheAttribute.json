@@ -1,0 +1,1 @@
+{"name":"MaterialExpressionMaterialCacheAttribute","parent":"","size":"0x40","members":{"Decoration":{"type":"class FString","offset":"0x0"},"ValueType":{"type":"uint64_t","offset":"0x10"},"Input":{"type":"struct FExpressionInput","offset":"0x18"}},"functions":{}}

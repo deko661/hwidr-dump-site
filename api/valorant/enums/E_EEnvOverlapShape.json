@@ -1,0 +1,1 @@
+{"name":"E_EEnvOverlapShape","values":{"Box":"0","Sphere":"1","Capsule":"2","EEnvOverlapShape_MAX":"3"},"content":"// Object index 11729\n    enum class E_EEnvOverlapShape : std::uint8_t\n    {\n        Box = 0,\n        Sphere = 1,\n        Capsule = 2,\n        EEnvOverlapShape_MAX = 3,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"EWorldType","values":{"None":"0","Editor":"1","EditorPreview":"2","GameRPC":"3","EWorldType_MAX":"4"},"content":"// Enum /Script/Engine.EWorldType\nenum class EWorldType : uint8_t\n{\n\tNone = 0,\n\tEditor = 1,\n\tEditorPreview = 2,\n\tGameRPC = 3,\n\tEWorldType_MAX = 4,\n};"}

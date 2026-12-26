@@ -1,0 +1,1 @@
+{"name":"UAthenaSpectatorPlayerListScreenBase","parent":"UCommonUserWidget","size":"0x340","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"RowDataArray":{"type":"struct TArray<class UAthenaSpectatorPlayerListRowData*>","offset":"0x330"}},"functions":{}}

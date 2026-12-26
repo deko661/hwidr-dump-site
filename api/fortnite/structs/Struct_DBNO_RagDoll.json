@@ -1,0 +1,1 @@
+{"name":"Struct_DBNO_RagDoll","parent":"","size":"0x18","members":{"Surface_5_48CF6667487FC809D049D8B9BA4415D9":{"type":"uint8_t","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"FallingSounds_6_0BD154FB44C999F60E7A9BAEE8E4FBDC":{"type":"struct TArray<class USoundWave*>","offset":"0x8"}},"functions":{}}

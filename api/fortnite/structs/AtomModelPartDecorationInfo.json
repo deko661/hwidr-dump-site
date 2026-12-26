@@ -1,0 +1,1 @@
+{"name":"AtomModelPartDecorationInfo","parent":"","size":"0x28","members":{"Material":{"type":"class UMaterialInterface*","offset":"0x0"},"Texture":{"type":"class UTexture*","offset":"0x8"},"PrimitiveSurfaceName":{"type":"class FString","offset":"0x10"},"PrimitiveSurfaceIndex":{"type":"int32_t","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"}},"functions":{}}

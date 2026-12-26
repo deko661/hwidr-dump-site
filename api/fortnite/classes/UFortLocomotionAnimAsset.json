@@ -1,0 +1,1 @@
+{"name":"UFortLocomotionAnimAsset","parent":"UDataAsset","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Parent":{"type":"class UFortLocomotionAnimAsset*","offset":"0x28"},"MasculineSet":{"type":"class UFortLocomotionAnimSetData*","offset":"0x30"},"FeminineSet":{"type":"class UFortLocomotionAnimSetData*","offset":"0x38"}},"functions":{}}

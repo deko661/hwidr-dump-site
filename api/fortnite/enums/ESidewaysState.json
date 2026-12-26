@@ -1,0 +1,1 @@
+{"name":"ESidewaysState","values":{"InNormalWorld":"0","ESidewaysState_MAX":"1","Add":"2"},"content":"// Enum /Script/SidewaysCodeRuntime.ESidewaysState\nenum class ESidewaysState : uint8_t\n{\n\tInNormalWorld = 0,\n\tESidewaysState_MAX = 1,\n\tAdd = 2,\n};"}

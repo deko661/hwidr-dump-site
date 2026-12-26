@@ -1,0 +1,1 @@
+{"name":"E_EWidgetTickFrequency","values":{"Never":"0","Auto":"1","EWidgetTickFrequency_MAX":"2"},"content":"// Object index 10848\n    enum class E_EWidgetTickFrequency : std::uint8_t\n    {\n        Never = 0,\n        Auto = 1,\n        EWidgetTickFrequency_MAX = 2,\n    };"}

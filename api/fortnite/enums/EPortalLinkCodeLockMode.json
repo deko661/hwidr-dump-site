@@ -1,0 +1,1 @@
+{"name":"EPortalLinkCodeLockMode","values":{"NeverLocked":"0","AlwaysLocked":"1","Unlocked_NotSet":"2","Locked":"3"},"content":"// Enum /Script/FortniteGame.EPortalLinkCodeLockMode\nenum class EPortalLinkCodeLockMode : uint8_t\n{\n\tNeverLocked = 0,\n\tAlwaysLocked = 1,\n\tUnlocked_NotSet = 2,\n\tLocked = 3,\n};"}

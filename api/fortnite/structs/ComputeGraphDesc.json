@@ -1,0 +1,1 @@
+{"name":"ComputeGraphDesc","parent":"","size":"0x30","members":{"Kernels":{"type":"struct TArray<struct FComputeGraphKernelDesc>","offset":"0x0"},"BindingObjects":{"type":"struct TArray<struct FComputeGraphDataBindingObjectDesc>","offset":"0x10"},"DataInterfaces":{"type":"struct TArray<struct FComputeGraphDataInterfaceDesc>","offset":"0x20"}},"functions":{}}

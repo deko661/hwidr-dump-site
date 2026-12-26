@@ -1,0 +1,1 @@
+{"name":"InjectedInputArray","parent":"","size":"0x10","members":{"Injected":{"type":"struct TArray<struct FInjectedInput>","offset":"0x0"}},"functions":{}}

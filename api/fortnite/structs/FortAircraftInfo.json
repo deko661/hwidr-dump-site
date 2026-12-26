@@ -1,0 +1,1 @@
+{"name":"FortAircraftInfo","parent":"","size":"0x50","members":{"Aircraft":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x0"},"FlightInfo":{"type":"struct FAircraftFlightInfo","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FortSearchBounceData","parent":"","size":"0x18","members":{"BounceNormal":{"type":"struct FVector3f","offset":"0x0"},"SearchAnimationCount":{"type":"uint32_t","offset":"0xc"},"SearchingPawn":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x10"}},"functions":{}}

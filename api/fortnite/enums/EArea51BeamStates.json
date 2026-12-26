@@ -1,0 +1,1 @@
+{"name":"EArea51BeamStates","values":{"Active":"0","Cooling":"1","None":"2","ZeroBuild":"3"},"content":"// Enum /Script/Area51GunRuntime.EArea51BeamStates\nenum class EArea51BeamStates : uint8_t\n{\n\tActive = 0,\n\tCooling = 1,\n\tNone = 2,\n\tZeroBuild = 3,\n};"}

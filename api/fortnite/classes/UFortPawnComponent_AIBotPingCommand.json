@@ -1,0 +1,1 @@
+{"name":"UFortPawnComponent_AIBotPingCommand","parent":"UFortPawnComponent_PingCommand","size":"0x1e8","members":{"pad_1c0":{"type":"uint8_t","offset":"0x1c0"},"CachedOwnerController":{"type":"class AIController*","offset":"0x1d8"},"pad_1e0":{"type":"uint8_t","offset":"0x1e0"}},"functions":{}}

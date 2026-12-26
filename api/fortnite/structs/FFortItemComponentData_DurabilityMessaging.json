@@ -1,0 +1,1 @@
+{"name":"FFortItemComponentData_DurabilityMessaging","parent":"FFortItemComponentData","size":"0x20","members":{"DurabilityLowWarningMessage":{"type":"class FText","offset":"0x0"},"DurabilityBrokeMessage":{"type":"class FText","offset":"0x10"}},"functions":{}}

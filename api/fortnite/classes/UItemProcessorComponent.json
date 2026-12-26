@@ -1,0 +1,1 @@
+{"name":"UItemProcessorComponent","parent":"UActorComponent","size":"0xf8","members":{"OnProcessComplete":{"type":"struct FMulticastScriptDelegate","offset":"0xb8"},"ItemProcessorData":{"type":"struct FSoftDataRegistryOrTable","offset":"0xc8"}},"functions":{}}

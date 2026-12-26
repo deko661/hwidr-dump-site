@@ -1,0 +1,1 @@
+{"name":"UTargetingFilter_CC_Base","parent":"USimpleTargetingFilterTask","size":"0x78","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TargetingData":{"type":"struct FCustomControlTargetingData","offset":"0x30"}},"functions":{}}

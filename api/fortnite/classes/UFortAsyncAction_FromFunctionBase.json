@@ -1,0 +1,1 @@
+{"name":"UFortAsyncAction_FromFunctionBase","parent":"UBlueprintAsyncActionBase","size":"0x68","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"OnOperationCompleted":{"type":"struct FMulticastScriptDelegate","offset":"0x30"},"pad_40":{"type":"uint8_t","offset":"0x40"}},"functions":{}}

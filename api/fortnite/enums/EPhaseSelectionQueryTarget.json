@@ -1,0 +1,1 @@
+{"name":"EPhaseSelectionQueryTarget","values":{"OwningActor":"0","ConditionalInstigator":"1","Wall":"2","EAIActionBuildData_MAX":"3"},"content":"// Enum /Script/ConditionalTransitionsRuntime.EPhaseSelectionQueryTarget\nenum class EPhaseSelectionQueryTarget : uint8_t\n{\n\tOwningActor = 0,\n\tConditionalInstigator = 1,\n\tWall = 2,\n\tEAIActionBuildData_MAX = 3,\n};"}

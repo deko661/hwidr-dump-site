@@ -1,0 +1,1 @@
+{"name":"EJamSessionBlockerColliderTarget","values":{"InnerCollider":"0","EJamSessionBlockerColliderTarget_MAX":"1","AllEvents":"2"},"content":"// Enum /Script/FMJamSessionRuntime.EJamSessionBlockerColliderTarget\nenum class EJamSessionBlockerColliderTarget : uint8_t\n{\n\tInnerCollider = 0,\n\tEJamSessionBlockerColliderTarget_MAX = 1,\n\tAllEvents = 2,\n};"}

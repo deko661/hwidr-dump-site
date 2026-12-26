@@ -1,0 +1,1 @@
+{"name":"F_DestructibleChunkParameters","parent":"","size":"0x4","members":{"bIsSupportChunk":{"type":"std::uint8_t","offset":"0x0"},"bDoNotFracture":{"type":"std::uint8_t","offset":"0x1"},"bDoNotDamage":{"type":"std::uint8_t","offset":"0x2"},"bDoNotCrumble":{"type":"std::uint8_t","offset":"0x3"}},"functions":{}}

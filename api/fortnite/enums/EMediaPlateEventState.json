@@ -1,0 +1,1 @@
+{"name":"EMediaPlateEventState","values":{"Play":"0","Close":"1","Reverse":"2","Rewind":"3","Previous":"4","JumpToEnd":"5","StepBackward":"6"},"content":"// Enum /Script/MediaPlate.EMediaPlateEventState\nenum class EMediaPlateEventState : uint8_t\n{\n\tPlay = 0,\n\tClose = 1,\n\tReverse = 2,\n\tRewind = 3,\n\tPrevious = 4,\n\tJumpToEnd = 5,\n\tStepBackward = 6,\n};"}

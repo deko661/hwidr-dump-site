@@ -1,0 +1,1 @@
+{"name":"EGroomOverrideType","values":{"Auto":"0","Disable":"1","Generated":"2","EHairCardsGuideType_MAX":"3"},"content":"// Enum /Script/HairStrandsCore.EGroomOverrideType\nenum class EGroomOverrideType : uint8_t\n{\n\tAuto = 0,\n\tDisable = 1,\n\tGenerated = 2,\n\tEHairCardsGuideType_MAX = 3,\n};"}

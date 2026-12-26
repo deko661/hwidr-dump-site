@@ -1,0 +1,1 @@
+{"name":"FMaterialAttributesInput","parent":"FExpressionInput","size":"0x30","members":{"pad_24":{"type":"uint8_t","offset":"0x24"},"PropertyConnectedMask":{"type":"int64_t","offset":"0x28"}},"functions":{}}

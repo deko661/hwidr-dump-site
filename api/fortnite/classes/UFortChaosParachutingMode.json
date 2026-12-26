@@ -1,0 +1,1 @@
+{"name":"UFortChaosParachutingMode","parent":"UChaosFallingMode","size":"0x160","members":{"pad_94":{"type":"uint8_t","offset":"0x94"},"bCanLand":{"type":"bool","offset":"0x158"},"pad_159":{"type":"uint8_t","offset":"0x159"}},"functions":{}}

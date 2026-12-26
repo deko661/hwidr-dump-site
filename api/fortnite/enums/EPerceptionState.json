@@ -1,0 +1,1 @@
+{"name":"EPerceptionState","values":{"Threat_Seeing":"0","Threat_Alerted":"1","ObstacleBlockedBy":"2","Unknown":"3","Threat_Count":"4"},"content":"// Enum /Script/FortniteAI.EPerceptionState\nenum class EPerceptionState : uint8_t\n{\n\tThreat_Seeing = 0,\n\tThreat_Alerted = 1,\n\tObstacleBlockedBy = 2,\n\tUnknown = 3,\n\tThreat_Count = 4,\n};"}

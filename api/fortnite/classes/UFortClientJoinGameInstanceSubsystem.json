@@ -1,0 +1,1 @@
+{"name":"UFortClientJoinGameInstanceSubsystem","parent":"UGameInstanceSubsystem","size":"0xd0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"NodesToSendEvents":{"type":"struct TArray<struct FName>","offset":"0xb0"},"IntermittentFailures":{"type":"struct TArray<class FString>","offset":"0xc0"}},"functions":{}}

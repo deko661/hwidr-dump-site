@@ -1,0 +1,1 @@
+{"name":"UAudioWorldizationVolumeComponent","parent":"UAudioGameplayVolumeComponentBase","size":"0xd0","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"Settings":{"type":"class UAudioWorldizationData*","offset":"0xc8"}},"functions":{}}

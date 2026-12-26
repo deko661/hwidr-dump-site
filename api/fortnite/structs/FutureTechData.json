@@ -1,0 +1,1 @@
+{"name":"FutureTechData","parent":"","size":"0x18","members":{"UnlockLevel":{"type":"int32_t","offset":"0x0"},"XpToGetThisLevelFromRoundStartLevel":{"type":"int32_t","offset":"0x4"},"SingleLevelRequiredXp":{"type":"int32_t","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"},"PerkItemDef":{"type":"class UFortSpyTechItemDefinition*","offset":"0x10"}},"functions":{}}

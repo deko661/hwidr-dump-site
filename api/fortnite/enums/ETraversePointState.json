@@ -1,0 +1,1 @@
+{"name":"ETraversePointState","values":{"None":"0","Active":"1","Finished":"2"},"content":"// Enum /Script/FortniteGame.ETraversePointState\nenum class ETraversePointState : uint8_t\n{\n\tNone = 0,\n\tActive = 1,\n\tFinished = 2,\n};"}

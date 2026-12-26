@@ -1,0 +1,1 @@
+{"name":"E_EPawnSubActionTriggeringPolicy","values":{"CopyBeforeTriggering":"0","ReuseInstances":"1","EPawnSubActionTriggeringPolicy_MAX":"2"},"content":"// Object index 11733\n    enum class E_EPawnSubActionTriggeringPolicy : std::uint8_t\n    {\n        CopyBeforeTriggering = 0,\n        ReuseInstances = 1,\n        EPawnSubActionTriggeringPolicy_MAX = 2,\n    };"}

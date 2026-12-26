@@ -1,0 +1,1 @@
+{"name":"E_EWidgetEnabledState","values":{"Enabled":"0","Disabled":"1","EWidgetEnabledState_MAX":"2"},"content":"// Object index 17898\n    enum class E_EWidgetEnabledState : std::uint8_t\n    {\n        Enabled = 0,\n        Disabled = 1,\n        EWidgetEnabledState_MAX = 2,\n    };"}

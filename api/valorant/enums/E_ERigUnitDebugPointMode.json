@@ -1,0 +1,1 @@
+{"name":"E_ERigUnitDebugPointMode","values":{"Point":"0","Vector":"1","Max":"2","ERigUnitDebugPointMode_MAX":"3"},"content":"// Object index 18580\n    enum class E_ERigUnitDebugPointMode : std::uint8_t\n    {\n        Point = 0,\n        Vector = 1,\n        Max = 2,\n        ERigUnitDebugPointMode_MAX = 3,\n    };"}

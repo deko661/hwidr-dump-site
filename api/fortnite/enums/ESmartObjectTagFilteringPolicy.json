@@ -1,0 +1,1 @@
+{"name":"ESmartObjectTagFilteringPolicy","values":{"NoFilter":"0","Override":"1","Combine":"2","ESmartObjectTagMergingPolicy_MAX":"3"},"content":"// Enum /Script/SmartObjectsModule.ESmartObjectTagFilteringPolicy\nenum class ESmartObjectTagFilteringPolicy : uint8_t\n{\n\tNoFilter = 0,\n\tOverride = 1,\n\tCombine = 2,\n\tESmartObjectTagMergingPolicy_MAX = 3,\n};"}

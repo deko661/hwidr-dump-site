@@ -1,0 +1,1 @@
+{"name":"EFortUISurvivorSquadMatchType","values":{"Multi":"0","Summary":"1","EFortUISurvivorSquadMatchType_MAX":"2","CommanderSlot":"4"},"content":"// Enum /Script/SaveTheWorldUI.EFortUISurvivorSquadMatchType\nenum class EFortUISurvivorSquadMatchType : uint8_t\n{\n\tMulti = 0,\n\tSummary = 1,\n\tEFortUISurvivorSquadMatchType_MAX = 2,\n\tCommanderSlot = 4,\n};"}

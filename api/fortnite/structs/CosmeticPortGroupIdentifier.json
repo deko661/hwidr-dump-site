@@ -1,0 +1,1 @@
+{"name":"CosmeticPortGroupIdentifier","parent":"","size":"0x48","members":{"PortIdentifierTags":{"type":"struct FGameplayTagContainer","offset":"0x0"},"PartTypeTags":{"type":"struct FGameplayTagContainer","offset":"0x20"},"PartTypeIndex":{"type":"int32_t","offset":"0x40"},"pad_44":{"type":"uint8_t","offset":"0x44"}},"functions":{}}

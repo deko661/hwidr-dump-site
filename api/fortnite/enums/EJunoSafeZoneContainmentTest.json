@@ -1,0 +1,1 @@
+{"name":"EJunoSafeZoneContainmentTest","values":{"PointInside":"0","Intersects":"1","Failed":"2","EndPlay":"3"},"content":"// Enum /Script/JunoGameNative.EJunoSafeZoneContainmentTest\nenum class EJunoSafeZoneContainmentTest : uint8_t\n{\n\tPointInside = 0,\n\tIntersects = 1,\n\tFailed = 2,\n\tEndPlay = 3,\n};"}

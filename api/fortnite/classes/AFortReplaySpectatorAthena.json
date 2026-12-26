@@ -1,0 +1,1 @@
+{"name":"AFortReplaySpectatorAthena","parent":"AFortReplaySpectator","size":"0x4370","members":{"pad_4298":{"type":"uint8_t","offset":"0x4298"},"OnTogglePlayPause":{"type":"struct FMulticastScriptDelegate","offset":"0x4310"},"pad_4320":{"type":"uint8_t","offset":"0x4320"}},"functions":{}}

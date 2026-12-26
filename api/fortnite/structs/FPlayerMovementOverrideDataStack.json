@@ -1,0 +1,1 @@
+{"name":"FPlayerMovementOverrideDataStack","parent":"FMovementOverrideDataStack","size":"0xa8","members":{"DataRegistryResolverScopes":{"type":"struct TArray<struct FOverrideDataRegistryResolverScopeEntry>","offset":"0x98"}},"functions":{}}

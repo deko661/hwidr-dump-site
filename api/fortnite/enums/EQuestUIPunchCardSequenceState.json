@@ -1,0 +1,1 @@
+{"name":"EQuestUIPunchCardSequenceState","values":{"Complete":"0","Incomplete":"1","Small":"2","Large":"3"},"content":"// Enum /Script/QuestUI.EQuestUIPunchCardSequenceState\nenum class EQuestUIPunchCardSequenceState : uint8_t\n{\n\tComplete = 0,\n\tIncomplete = 1,\n\tSmall = 2,\n\tLarge = 3,\n};"}

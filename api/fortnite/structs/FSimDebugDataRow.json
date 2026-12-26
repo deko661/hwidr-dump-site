@@ -1,0 +1,1 @@
+{"name":"FSimDebugDataRow","parent":"FTableRowBase","size":"0x20","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Mesh":{"type":"class UStaticMesh*","offset":"0x8"},"MaterialOverride":{"type":"class UMaterialInterface*","offset":"0x10"},"Scale":{"type":"float","offset":"0x18"},"pad_1c":{"type":"uint8_t","offset":"0x1c"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortGameStateComponent_WorldStatManager","parent":"UGameStateComponent","size":"0x138","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"WorldStatsInstanceData":{"type":"uint8_t>","offset":"0xf0"},"pad_100":{"type":"uint8_t","offset":"0x100"},"SaveControl":{"type":"struct FPersistenceFrameworkSaveControl","offset":"0x128"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"U_SoundClass","parent":"","size":"0x1F0","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Properties":{"type":"std::uint8_t","offset":"0x30"},"ChildClasses":{"type":"TArray<void*>","offset":"0x1C8"},"PassiveSoundMixModifiers":{"type":"TArray<void>","offset":"0x1D8"},"ParentClass":{"type":"void*","offset":"0x1E8"}},"functions":{}}

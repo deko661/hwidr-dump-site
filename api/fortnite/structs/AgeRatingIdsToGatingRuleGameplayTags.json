@@ -1,0 +1,1 @@
+{"name":"AgeRatingIdsToGatingRuleGameplayTags","parent":"","size":"0x40","members":{"AgeRatingIDs":{"type":"struct TSet<uint8_t>","offset":"0x0"},"AgeRatingIdsWithDescriptorRequirements":{"type":"uint8_t>","offset":"0x10"},"GatingRuleGameplayTags":{"type":"struct FGameplayTagContainer","offset":"0x20"}},"functions":{}}

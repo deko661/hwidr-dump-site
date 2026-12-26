@@ -1,0 +1,1 @@
+{"name":"UFortDataRegistrySource_ScopedDataTable","parent":"UDataRegistrySource_DataTable","size":"0xa8","members":{"pad_70":{"type":"uint8_t","offset":"0x70"}},"functions":{}}

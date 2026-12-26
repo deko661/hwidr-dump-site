@@ -1,0 +1,1 @@
+{"name":"ULandmassProceduralRoadGenRules","parent":"UDataAsset","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"RuleSet":{"type":"uint8_t>","offset":"0x28"},"RoadGridGridSize":{"type":"float","offset":"0x38"},"RasterizeToRoadGridExtent":{"type":"int32_t","offset":"0x3c"}},"functions":{}}

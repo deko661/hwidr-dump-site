@@ -1,0 +1,1 @@
+{"name":"FRigUnit_BinaryVectorOp","parent":"FRigUnit","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Argument0":{"type":"struct FVector","offset":"0x8"},"Argument1":{"type":"struct FVector","offset":"0x20"},"Result":{"type":"struct FVector","offset":"0x38"}},"functions":{}}

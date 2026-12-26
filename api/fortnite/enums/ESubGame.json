@@ -1,0 +1,1 @@
+{"name":"ESubGame","values":{"Campaign":"0","Invalid":"1","Creative":"2","NoAccess":"3","TokenItemAccess":"4"},"content":"// Enum /Script/FortniteGame.ESubGame\nenum class ESubGame : uint8_t\n{\n\tCampaign = 0,\n\tInvalid = 1,\n\tCreative = 2,\n\tNoAccess = 3,\n\tTokenItemAccess = 4,\n};"}

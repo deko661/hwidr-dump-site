@@ -1,0 +1,1 @@
+{"name":"F_RSOParsedIdToken","parent":"","size":"0x48","members":{"Sub":{"type":"FString","offset":"0x0"},"Country":{"type":"FString","offset":"0x10"},"Exp":{"type":"std::uint64_t","offset":"0x20"},"Acct":{"type":"std::uint8_t","offset":"0x28"}},"functions":{}}

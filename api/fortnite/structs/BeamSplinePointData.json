@@ -1,0 +1,1 @@
+{"name":"BeamSplinePointData","parent":"","size":"0x58","members":{"Position":{"type":"struct FVector","offset":"0x0"},"ArriveTangent":{"type":"struct FVector","offset":"0x18"},"LeaveTangent":{"type":"struct FVector","offset":"0x30"},"ID":{"type":"struct FGuid","offset":"0x48"}},"functions":{}}

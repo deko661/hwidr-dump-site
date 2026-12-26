@@ -1,0 +1,1 @@
+{"name":"FortAvatarV2Info","parent":"","size":"0x20","members":{"AvatarId":{"type":"class FString","offset":"0x0"},"ImageUrlTemplate":{"type":"class FString","offset":"0x10"}},"functions":{}}

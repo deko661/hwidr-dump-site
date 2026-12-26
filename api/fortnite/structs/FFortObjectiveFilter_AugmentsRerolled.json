@@ -1,0 +1,1 @@
+{"name":"FFortObjectiveFilter_AugmentsRerolled","parent":"FObjectiveFilter","size":"0xa8","members":{"ReRollType":{"type":"enum class EAugmentReRollType","offset":"0xa0"},"pad_a1":{"type":"uint8_t","offset":"0xa1"}},"functions":{}}

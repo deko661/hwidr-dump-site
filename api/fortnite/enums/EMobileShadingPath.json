@@ -1,0 +1,1 @@
+{"name":"EMobileShadingPath","values":{"Forward":"0","EMobileShadingPath_MAX":"1","Linear":"2"},"content":"// Enum /Script/Engine.EMobileShadingPath\nenum class EMobileShadingPath : uint8_t\n{\n\tForward = 0,\n\tEMobileShadingPath_MAX = 1,\n\tLinear = 2,\n};"}

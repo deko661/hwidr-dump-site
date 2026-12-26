@@ -1,0 +1,1 @@
+{"name":"UVerbSubsystem","parent":"UWorldSubsystem","size":"0x88","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"VerbListenerCache":{"type":"struct FVerbListenerCacheContainer","offset":"0x38"},"pad_68":{"type":"uint8_t","offset":"0x68"}},"functions":{}}

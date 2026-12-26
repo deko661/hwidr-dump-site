@@ -1,0 +1,1 @@
+{"name":"ElevenLabsAudioResult","parent":"","size":"0x28","members":{"Result":{"type":"enum class EElevenLabsRequestResult","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"RequestID":{"type":"struct FGuid","offset":"0x4"},"pad_14":{"type":"uint8_t","offset":"0x14"},"AudioData":{"type":"struct TArray<uint8_t>","offset":"0x18"}},"functions":{}}

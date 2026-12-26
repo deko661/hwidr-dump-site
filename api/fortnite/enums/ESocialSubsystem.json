@@ -1,0 +1,1 @@
+{"name":"ESocialSubsystem","values":{"Primary":"0","MAX":"1","Inactive":"2"},"content":"// Enum /Script/Party.ESocialSubsystem\nenum class ESocialSubsystem : uint8_t\n{\n\tPrimary = 0,\n\tMAX = 1,\n\tInactive = 2,\n};"}

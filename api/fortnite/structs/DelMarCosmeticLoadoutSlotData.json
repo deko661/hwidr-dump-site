@@ -1,0 +1,1 @@
+{"name":"DelMarCosmeticLoadoutSlotData","parent":"","size":"0x40","members":{"SlotTemplate":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"EquippedItemDefinitionObject":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x20"}},"functions":{}}

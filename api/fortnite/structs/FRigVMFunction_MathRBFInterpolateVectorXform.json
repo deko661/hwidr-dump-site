@@ -1,0 +1,1 @@
+{"name":"FRigVMFunction_MathRBFInterpolateVectorXform","parent":"FRigVMFunction_MathRBFInterpolateVectorBase","size":"0x120","members":{"Targets":{"type":"struct TArray<struct FMathRBFInterpolateVectorXform_Target>","offset":"0xb0"},"Output":{"type":"struct FTransform","offset":"0xc0"}},"functions":{}}

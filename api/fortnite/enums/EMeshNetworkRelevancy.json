@@ -1,0 +1,1 @@
+{"name":"EMeshNetworkRelevancy","values":{"NotRelevant":"0","RelevantToClients":"1","B8G8R8A8":"2","EFileMediaOutputPixelFormat_MAX":"3"},"content":"// Enum /Script/MeshNetwork.EMeshNetworkRelevancy\nenum class EMeshNetworkRelevancy : uint8_t\n{\n\tNotRelevant = 0,\n\tRelevantToClients = 1,\n\tB8G8R8A8 = 2,\n\tEFileMediaOutputPixelFormat_MAX = 3,\n};"}

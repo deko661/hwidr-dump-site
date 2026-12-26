@@ -1,0 +1,1 @@
+{"name":"VkValidationSessionResult","parent":"","size":"0x48","members":{"Success":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"SessionID":{"type":"class FString","offset":"0x8"},"OwnerAccountId":{"type":"class FString","offset":"0x18"},"Results":{"type":"struct FVkValidationSessionCandidateResults","offset":"0x28"}},"functions":{}}

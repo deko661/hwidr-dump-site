@@ -1,0 +1,1 @@
+{"name":"ECinematicSequenceVisibility","values":{"InstigatorOnly":"0","Everyone":"1","Preview":"2","EInteractionRange_MAX":"3"},"content":"// Enum /Script/CRD_CinematicSequence.ECinematicSequenceVisibility\nenum class ECinematicSequenceVisibility : uint8_t\n{\n\tInstigatorOnly = 0,\n\tEveryone = 1,\n\tPreview = 2,\n\tEInteractionRange_MAX = 3,\n};"}

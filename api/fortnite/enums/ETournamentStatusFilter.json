@@ -1,0 +1,1 @@
+{"name":"ETournamentStatusFilter","values":{"All":"0","Live":"1","Count":"2"},"content":"// Enum /Script/CompeteUI.ETournamentStatusFilter\nenum class ETournamentStatusFilter : uint8_t\n{\n\tAll = 0,\n\tLive = 1,\n\tCount = 2,\n};"}

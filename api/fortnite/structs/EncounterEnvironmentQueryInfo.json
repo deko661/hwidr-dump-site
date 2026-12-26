@@ -1,0 +1,1 @@
+{"name":"EncounterEnvironmentQueryInfo","parent":"","size":"0x28","members":{"EnvironmentQuery":{"type":"class UEnvQuery*","offset":"0x0"},"QueryParams":{"type":"struct TArray<struct FEnvNamedValue>","offset":"0x8"},"pad_18":{"type":"uint8_t","offset":"0x18"},"bIsDirectional":{"type":"bool","offset":"0x20"},"pad_21":{"type":"uint8_t","offset":"0x21"}},"functions":{}}

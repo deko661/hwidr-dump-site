@@ -1,0 +1,1 @@
+{"name":"SpecialEventRewindComponentRecording","parent":"","size":"0x20","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"RewindComponent":{"type":"class USpecialEventRewindComponent*","offset":"0x8"},"StartFrameIndex":{"type":"int32_t","offset":"0x10"},"EndFrameIndex":{"type":"int32_t","offset":"0x14"},"pad_18":{"type":"uint8_t","offset":"0x18"}},"functions":{}}

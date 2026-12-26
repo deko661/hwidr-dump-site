@@ -1,0 +1,1 @@
+{"name":"ETeammateHealingRequirement","values":{"Ignored":"0","Prohibited":"1","Default":"2","Custom":"3"},"content":"// Enum /Script/FortniteGame.ETeammateHealingRequirement\nenum class ETeammateHealingRequirement : uint8_t\n{\n\tIgnored = 0,\n\tProhibited = 1,\n\tDefault = 2,\n\tCustom = 3,\n};"}

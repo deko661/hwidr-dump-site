@@ -1,0 +1,1 @@
+{"name":"EModuleTransType","values":{"Manual":"0","EModuleTransType_MAX":"1","Raycast":"2"},"content":"// Enum /Script/ChaosModularVehicleEngine.EModuleTransType\nenum class EModuleTransType : uint8_t\n{\n\tManual = 0,\n\tEModuleTransType_MAX = 1,\n\tRaycast = 2,\n};"}

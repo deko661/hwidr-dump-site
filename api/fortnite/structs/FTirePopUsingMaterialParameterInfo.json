@@ -1,0 +1,1 @@
+{"name":"FTirePopUsingMaterialParameterInfo","parent":"FTirePopInfo","size":"0x18","members":{"WheelMaterialSlotNames":{"type":"struct TArray<struct FName>","offset":"0x0"},"WheelMaterialParameterName":{"type":"struct FName","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

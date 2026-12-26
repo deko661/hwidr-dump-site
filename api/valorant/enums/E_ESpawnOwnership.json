@@ -1,0 +1,1 @@
+{"name":"E_ESpawnOwnership","values":{"InnerSequence":"0","RootSequence":"1","External":"2","ESpawnOwnership_MAX":"3"},"content":"// Object index 9547\n    enum class E_ESpawnOwnership : std::uint8_t\n    {\n        InnerSequence = 0,\n        RootSequence = 1,\n        External = 2,\n        ESpawnOwnership_MAX = 3,\n    };\n}\n\n#pragma pack(pop)"}

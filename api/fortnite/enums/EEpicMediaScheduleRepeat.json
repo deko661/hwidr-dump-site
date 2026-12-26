@@ -1,0 +1,1 @@
+{"name":"EEpicMediaScheduleRepeat","values":{"None":"0","Daily":"1","Compressed":"2","EPackedMeshTransformPrecision_MAX":"3"},"content":"// Enum /Script/EpicMediaSchedule.EEpicMediaScheduleRepeat\nenum class EEpicMediaScheduleRepeat : uint8_t\n{\n\tNone = 0,\n\tDaily = 1,\n\tCompressed = 2,\n\tEPackedMeshTransformPrecision_MAX = 3,\n};"}

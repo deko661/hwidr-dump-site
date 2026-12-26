@@ -1,0 +1,1 @@
+{"name":"FPrivateTeamDataArray","parent":"FFastArraySerializer","size":"0x90","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"Items":{"type":"struct TArray<struct FPrivateTeamDataItem>","offset":"0x48"},"pad_58":{"type":"uint8_t","offset":"0x58"}},"functions":{}}

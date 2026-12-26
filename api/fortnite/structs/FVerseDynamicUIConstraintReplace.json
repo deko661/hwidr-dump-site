@@ -1,0 +1,1 @@
+{"name":"FVerseDynamicUIConstraintReplace","parent":"FVerseDynamicUIConstraintBase","size":"0x38","members":{"Widget":{"type":"uint8_t","offset":"0x10"},"UniqueID":{"type":"struct FName","offset":"0x30"},"pad_34":{"type":"uint8_t","offset":"0x34"}},"functions":{}}

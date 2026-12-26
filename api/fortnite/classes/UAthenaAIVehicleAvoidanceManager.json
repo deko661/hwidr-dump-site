@@ -1,0 +1,1 @@
+{"name":"UAthenaAIVehicleAvoidanceManager","parent":"AISubsystem","size":"0x88","members":{"pad_38":{"type":"uint8_t","offset":"0x38"},"TimeToRefreshTree":{"type":"float","offset":"0x84"}},"functions":{}}

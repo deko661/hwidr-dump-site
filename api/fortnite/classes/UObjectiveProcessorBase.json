@@ -1,0 +1,1 @@
+{"name":"UObjectiveProcessorBase","parent":"UObject","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"VerbListenerHandles":{"type":"struct TArray<class UVerbListenerHandle*>","offset":"0x28"},"OwningProcessorSubsystem":{"type":"class UObjectiveProcessorSubsystem*","offset":"0x38"}},"functions":{}}

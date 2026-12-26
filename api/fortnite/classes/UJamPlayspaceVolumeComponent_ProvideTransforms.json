@@ -1,0 +1,1 @@
+{"name":"UJamPlayspaceVolumeComponent_ProvideTransforms","parent":"UActorComponent","size":"0x110","members":{"TransformsBaseComponent":{"type":"struct FComponentReference","offset":"0xb8"},"SignificantTransforms":{"type":"struct TArray<struct FTransform>","offset":"0xe0"},"ProviderTags":{"type":"struct FGameplayTagContainer","offset":"0xf0"}},"functions":{}}

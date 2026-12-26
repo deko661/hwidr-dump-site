@@ -1,0 +1,1 @@
+{"name":"ESproutOnlinePollComparisonSource","values":{"Rank":"0","ESproutOnlinePollComparisonSource_MAX":"1","None":"2"},"content":"// Enum /Script/SproutOnlinePollRuntime.ESproutOnlinePollComparisonSource\nenum class ESproutOnlinePollComparisonSource : uint8_t\n{\n\tRank = 0,\n\tESproutOnlinePollComparisonSource_MAX = 1,\n\tNone = 2,\n};"}

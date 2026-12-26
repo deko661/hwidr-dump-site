@@ -1,0 +1,1 @@
+{"name":"EVLAActionTriggerEvent","values":{"None":"0","Triggered":"1","EVLAActionTriggerEvent_MAX":"2"},"content":"// Enum /Script/VLACaptureRuntime.EVLAActionTriggerEvent\nenum class EVLAActionTriggerEvent : uint8_t\n{\n\tNone = 0,\n\tTriggered = 1,\n\tEVLAActionTriggerEvent_MAX = 2,\n};"}

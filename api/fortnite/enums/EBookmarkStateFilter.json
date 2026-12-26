@@ -1,0 +1,1 @@
+{"name":"EBookmarkStateFilter","values":{"All":"0","NotBookmarked":"1","EBookmarkStateFilter_MAX":"2"},"content":"// Enum /Script/CompeteUI.EBookmarkStateFilter\nenum class EBookmarkStateFilter : uint8_t\n{\n\tAll = 0,\n\tNotBookmarked = 1,\n\tEBookmarkStateFilter_MAX = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"USproutChatWheelEntryViewModel_ItemRequest","parent":"USproutChatWheelEntryViewModel","size":"0x1a8","members":{"pad_180":{"type":"uint8_t","offset":"0x180"},"SmartObjectUIViewModel":{"type":"class USproutSmartObjectUIVariationViewModel*","offset":"0x1a0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"PilgrimPlacementAnalyticsData","parent":"","size":"0x10","members":{"Placement":{"type":"int32_t","offset":"0x0"},"bIsEliminated":{"type":"bool","offset":"0x4"},"pad_5":{"type":"uint8_t","offset":"0x5"},"MatchmakingRating":{"type":"int32_t","offset":"0x8"},"RoundNumber":{"type":"int32_t","offset":"0xc"}},"functions":{}}

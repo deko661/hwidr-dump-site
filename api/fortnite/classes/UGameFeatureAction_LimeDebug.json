@@ -1,0 +1,1 @@
+{"name":"UGameFeatureAction_LimeDebug","parent":"UGameFeatureAction","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ForcePawnActions":{"type":"struct TArray<class UGameFeatureAction*>","offset":"0x28"}},"functions":{}}

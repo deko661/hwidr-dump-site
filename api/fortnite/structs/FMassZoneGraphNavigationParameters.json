@@ -1,0 +1,1 @@
+{"name":"FMassZoneGraphNavigationParameters","parent":"FMassConstSharedFragment","size":"0x10","members":{"LaneFilter":{"type":"struct FZoneGraphTagFilter","offset":"0x0"},"QueryRadius":{"type":"float","offset":"0xc"}},"functions":{}}

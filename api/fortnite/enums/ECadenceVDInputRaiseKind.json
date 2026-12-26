@@ -1,0 +1,1 @@
+{"name":"ECadenceVDInputRaiseKind","values":{"Whole":"0","WeightedMean":"1","ECadenceVDInputRaiseKind_MAX":"2","ClientLocal":"4"},"content":"// Enum /Script/Cadence.ECadenceVDInputRaiseKind\nenum class ECadenceVDInputRaiseKind : uint8_t\n{\n\tWhole = 0,\n\tWeightedMean = 1,\n\tECadenceVDInputRaiseKind_MAX = 2,\n\tClientLocal = 4,\n};"}

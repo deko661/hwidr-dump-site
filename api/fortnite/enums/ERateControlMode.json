@@ -1,0 +1,1 @@
+{"name":"ERateControlMode","values":{"Unknown":"0","VBR":"1","ERateControlMode_MAX":"2"},"content":"// Enum /Script/AVCodecsCore.ERateControlMode\nenum class ERateControlMode : uint8_t\n{\n\tUnknown = 0,\n\tVBR = 1,\n\tERateControlMode_MAX = 2,\n};"}

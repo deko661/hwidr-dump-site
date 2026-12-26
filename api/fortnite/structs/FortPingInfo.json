@@ -1,0 +1,1 @@
+{"name":"FortPingInfo","parent":"","size":"0x100","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"MarkerData":{"type":"struct FFortWorldMarkerData","offset":"0x8"},"pad_e8":{"type":"uint8_t","offset":"0xe8"}},"functions":{}}

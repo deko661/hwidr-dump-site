@@ -1,0 +1,1 @@
+{"name":"UFortInputModiferDeadZone","parent":"UInputModifier","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Type":{"type":"enum class EDeadZoneType","offset":"0x28"},"DeadZone":{"type":"enum class EFortInputDeadZoneType","offset":"0x29"},"pad_2a":{"type":"uint8_t","offset":"0x2a"},"UpperThreshold":{"type":"float","offset":"0x2c"}},"functions":{}}

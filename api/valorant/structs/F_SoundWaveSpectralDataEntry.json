@@ -1,0 +1,1 @@
+{"name":"F_SoundWaveSpectralDataEntry","parent":"","size":"0x8","members":{"Magnitude":{"type":"float","offset":"0x0"},"NormalizedMagnitude":{"type":"float","offset":"0x4"}},"functions":{}}

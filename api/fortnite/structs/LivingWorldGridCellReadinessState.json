@@ -1,0 +1,1 @@
+{"name":"LivingWorldGridCellReadinessState","parent":"","size":"0x48","members":{"ActiveChecks":{"type":"struct TArray<class UFortAthenaLivingWorldGridReadinessCheck*>","offset":"0x0"},"pad_10":{"type":"uint8_t","offset":"0x10"},"PendingPointProviders":{"type":"struct TArray<struct TScriptInterface<class UObject>>","offset":"0x38"}},"functions":{}}

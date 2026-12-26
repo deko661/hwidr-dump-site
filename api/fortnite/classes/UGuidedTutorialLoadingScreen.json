@@ -1,0 +1,1 @@
+{"name":"UGuidedTutorialLoadingScreen","parent":"UAthenaLoadingScreenPreviewPanelBase","size":"0x590","members":{"GuidedTutorialPlaylist":{"type":"class UFortPlaylistAthena*","offset":"0x588"}},"functions":{}}

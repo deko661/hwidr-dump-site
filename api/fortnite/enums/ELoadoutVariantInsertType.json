@@ -1,0 +1,1 @@
+{"name":"ELoadoutVariantInsertType","values":{"StartOfArray":"0","ELoadoutVariantInsertType_MAX":"1","Unknown":"2"},"content":"// Enum /Script/FortniteGame.ELoadoutVariantInsertType\nenum class ELoadoutVariantInsertType : uint8_t\n{\n\tStartOfArray = 0,\n\tELoadoutVariantInsertType_MAX = 1,\n\tUnknown = 2,\n};"}

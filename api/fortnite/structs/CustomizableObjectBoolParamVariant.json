@@ -1,0 +1,1 @@
+{"name":"CustomizableObjectBoolParamVariant","parent":"","size":"0x10","members":{"Parameters":{"type":"struct TArray<struct FCustomizableObjectBoolValue>","offset":"0x0"}},"functions":{}}

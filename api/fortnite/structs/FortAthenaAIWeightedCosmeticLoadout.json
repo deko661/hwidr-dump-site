@@ -1,0 +1,1 @@
+{"name":"FortAthenaAIWeightedCosmeticLoadout","parent":"","size":"0x60","members":{"Loadout":{"type":"struct FCosmeticLoadout","offset":"0x0"},"VariantSelections":{"type":"struct TArray<struct FMcpVariantChannelSelection>","offset":"0x28"},"Weight":{"type":"struct FScalableFloat","offset":"0x38"}},"functions":{}}

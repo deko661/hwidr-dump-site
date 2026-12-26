@@ -1,0 +1,1 @@
+{"name":"UAudioWorldizationVolumeProxy","parent":"AGVPrimitiveComponentProxy","size":"0x68","members":{"pad_58":{"type":"uint8_t","offset":"0x58"},"EnclosureTarget":{"type":"float","offset":"0x60"},"Requirement":{"type":"enum class EAudioWorldizationThresholdOperation","offset":"0x64"},"pad_65":{"type":"uint8_t","offset":"0x65"}},"functions":{}}

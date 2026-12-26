@@ -1,0 +1,1 @@
+{"name":"CatDiscreteChannel","parent":"","size":"0x10","members":{"ElevationDegrees":{"type":"float","offset":"0x0"},"AzimuthDegrees":{"type":"float","offset":"0x4"},"ID":{"type":"struct FName","offset":"0x8"},"bIsSpatialized":{"type":"bool","offset":"0xc"},"pad_d":{"type":"uint8_t","offset":"0xd"}},"functions":{}}

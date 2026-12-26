@@ -1,0 +1,1 @@
+{"name":"UAthenaMapPlayersLeftWidget","parent":"UFortHUDElementWidget","size":"0x398","members":{"Text_PlayersTeamsLeft":{"type":"class UCommonTextBlock*","offset":"0x370"},"PlayersTeamsLeftTextFormat":{"type":"class FText","offset":"0x378"},"pad_388":{"type":"uint8_t","offset":"0x388"}},"functions":{}}

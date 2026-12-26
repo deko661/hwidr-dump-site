@@ -1,0 +1,1 @@
+{"name":"U_LocalizableMessageLibrary","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"Conv_LocalizableMessageToText":{"offset":"","flags":""},"IsEmpty_LocalizableMessage":{"offset":"","flags":""},"Reset_LocalizableMessage":{"offset":"","flags":""}}}

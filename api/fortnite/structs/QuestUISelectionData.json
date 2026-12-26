@@ -1,0 +1,1 @@
+{"name":"QuestUISelectionData","parent":"","size":"0x20","members":{"ProductVM":{"type":"class UQuestUIProductVM*","offset":"0x0"},"CategoryVM":{"type":"class UQuestUICategoryVM*","offset":"0x8"},"ContentVM":{"type":"class UQuestUIBaseContentVM*","offset":"0x10"},"ContentChildVM":{"type":"class UQuestUIBaseContentVM*","offset":"0x18"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortSocialPanel","parent":"UFortActivatablePanel","size":"0x590","members":{"pad_571":{"type":"uint8_t","offset":"0x571"},"PanelView_UserLists":{"type":"class UFortSocialPanelView_UserLists*","offset":"0x588"}},"functions":{}}

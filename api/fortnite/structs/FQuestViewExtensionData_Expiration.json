@@ -1,0 +1,1 @@
+{"name":"FQuestViewExtensionData_Expiration","parent":"FQuestViewExtension","size":"0x10","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ExpirationTime":{"type":"struct FDateTime","offset":"0x8"}},"functions":{}}

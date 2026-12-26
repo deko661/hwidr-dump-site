@@ -1,0 +1,1 @@
+{"name":"ENiagaraGpuSyncMode","values":{"None":"0","SyncGpuToCpu":"1","ENiagaraGpuSyncMode_MAX":"2","Undefined":"4"},"content":"// Enum /Script/Niagara.ENiagaraGpuSyncMode\nenum class ENiagaraGpuSyncMode : uint8_t\n{\n\tNone = 0,\n\tSyncGpuToCpu = 1,\n\tENiagaraGpuSyncMode_MAX = 2,\n\tUndefined = 4,\n};"}

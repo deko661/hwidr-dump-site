@@ -1,0 +1,1 @@
+{"name":"FFortMovementMode_MantisCreationData","parent":"FFortMovementMode_GuidedMotionCreationData","size":"0x168","members":{"pad_70":{"type":"uint8_t","offset":"0x70"}},"functions":{}}

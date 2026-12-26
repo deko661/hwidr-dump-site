@@ -1,0 +1,1 @@
+{"name":"EQosDatacenterResult","values":{"Invalid":"0","Incomplete":"1","NoResponse":"2","Failure":"3"},"content":"// Enum /Script/Qos.EQosDatacenterResult\nenum class EQosDatacenterResult : uint8_t\n{\n\tInvalid = 0,\n\tIncomplete = 1,\n\tNoResponse = 2,\n\tFailure = 3,\n};"}

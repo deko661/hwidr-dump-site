@@ -1,0 +1,1 @@
+{"name":"EInterchangeAnimationRange","values":{"Timeline":"0","SetRange":"1","BySkeleton":"2","DoNotCombine":"3"},"content":"// Enum /Script/InterchangePipelines.EInterchangeAnimationRange\nenum class EInterchangeAnimationRange : uint8_t\n{\n\tTimeline = 0,\n\tSetRange = 1,\n\tBySkeleton = 2,\n\tDoNotCombine = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ELandscapeLayerDisplayMode","values":{"Default":"0","UserSpecific":"1","ELandscapeLayerDisplayMode_MAX":"2","None":"4"},"content":"// Enum /Script/Landscape.ELandscapeLayerDisplayMode\nenum class ELandscapeLayerDisplayMode : uint8_t\n{\n\tDefault = 0,\n\tUserSpecific = 1,\n\tELandscapeLayerDisplayMode_MAX = 2,\n\tNone = 4,\n};"}

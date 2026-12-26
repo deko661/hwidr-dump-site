@@ -1,0 +1,1 @@
+{"name":"PilgrimSetlistTrackDiffAnalyticsInfo","parent":"","size":"0x38","members":{"TrackId":{"type":"class FString","offset":"0x0"},"TrackTitle":{"type":"class FString","offset":"0x10"},"TrackArtist":{"type":"class FString","offset":"0x20"},"QuantityAdded":{"type":"int32_t","offset":"0x30"},"pad_34":{"type":"uint8_t","offset":"0x34"}},"functions":{}}

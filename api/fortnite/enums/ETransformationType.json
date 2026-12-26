@@ -1,0 +1,1 @@
+{"name":"ETransformationType","values":{"Translation":"0","Scale":"1","ETransformationType_MAX":"2","None":"4"},"content":"// Enum /Script/FortniteGame.ETransformationType\nenum class ETransformationType : uint8_t\n{\n\tTranslation = 0,\n\tScale = 1,\n\tETransformationType_MAX = 2,\n\tNone = 4,\n};"}

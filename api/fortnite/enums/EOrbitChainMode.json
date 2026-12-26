@@ -1,0 +1,1 @@
+{"name":"EOrbitChainMode","values":{"EOChainMode_Add":"0","EOChainMode_Link":"1","EPBM_Instant":"2","EPBM_MAX":"3"},"content":"// Enum /Script/CascadeRuntime.EOrbitChainMode\nenum class EOrbitChainMode : uint8_t\n{\n\tEOChainMode_Add = 0,\n\tEOChainMode_Link = 1,\n\tEPBM_Instant = 2,\n\tEPBM_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EGroupTopologyDeformationStrategy","values":{"Linear":"0","EGroupTopologyDeformationStrategy_MAX":"1","NoAction":"2"},"content":"// Enum /Script/MeshModelingTools.EGroupTopologyDeformationStrategy\nenum class EGroupTopologyDeformationStrategy : uint8_t\n{\n\tLinear = 0,\n\tEGroupTopologyDeformationStrategy_MAX = 1,\n\tNoAction = 2,\n};"}

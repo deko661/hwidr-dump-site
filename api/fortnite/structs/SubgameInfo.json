@@ -1,0 +1,1 @@
+{"name":"SubgameInfo","parent":"","size":"0x10","members":{"AccessToken":{"type":"class UFortTokenType*","offset":"0x0"},"RequiredFullInstall":{"type":"bool","offset":"0x8"},"bCanPartyWithoutFullInstall":{"type":"bool","offset":"0x9"},"pad_a":{"type":"uint8_t","offset":"0xa"}},"functions":{}}

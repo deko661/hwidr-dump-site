@@ -1,0 +1,1 @@
+{"name":"ATofuGardenLobbyDetailsUIDirector","parent":"ADynamicUIDirectorBase","size":"0x2e8","members":{"ValidProductIslands":{"type":"struct FGameplayTagContainer","offset":"0x2a8"},"pad_2c8":{"type":"uint8_t","offset":"0x2c8"}},"functions":{}}

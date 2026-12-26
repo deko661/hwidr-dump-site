@@ -1,0 +1,1 @@
+{"name":"USimpleFlyingMode","parent":"UFlyingMode","size":"0x88","members":{"pad_71":{"type":"uint8_t","offset":"0x71"},"MaxSpeedOverride":{"type":"float","offset":"0x80"},"pad_84":{"type":"uint8_t","offset":"0x84"}},"functions":{}}

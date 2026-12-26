@@ -1,0 +1,1 @@
+{"name":"EAtomMaterialTranslucencyType","values":{"Translucent":"0","Dithering":"1","NoSnap":"2","EdgeSnapping":"3"},"content":"// Enum /Script/AtomRuntime.EAtomMaterialTranslucencyType\nenum class EAtomMaterialTranslucencyType : uint8_t\n{\n\tTranslucent = 0,\n\tDithering = 1,\n\tNoSnap = 2,\n\tEdgeSnapping = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ESingularFork","values":{"Backend":"0","EditSession":"1","ESingularFork_MAX":"2"},"content":"// Enum /Script/VkContentService.ESingularFork\nenum class ESingularFork : uint8_t\n{\n\tBackend = 0,\n\tEditSession = 1,\n\tESingularFork_MAX = 2,\n};"}

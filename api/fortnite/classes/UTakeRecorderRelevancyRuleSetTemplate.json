@@ -1,0 +1,1 @@
+{"name":"UTakeRecorderRelevancyRuleSetTemplate","parent":"UObject","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Evaluators":{"type":"struct TArray<struct FTakeRecorderRelevancyRuleSetTemplateEntry>","offset":"0x28"}},"functions":{}}

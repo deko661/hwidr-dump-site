@@ -1,0 +1,1 @@
+{"name":"StageManagerSequenceSteps","parent":"","size":"0x10","members":{"StepEvents":{"type":"struct TArray<class UStageShowEvent*>","offset":"0x0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UDemonMaskVoidGadgetAnimInstance","parent":"UMaskBaseCCPAnimInstance","size":"0x6e0","members":{"pad_6b1":{"type":"uint8_t","offset":"0x6b1"},"Floater":{"type":"struct FVector","offset":"0x6c0"},"ElapsedTime":{"type":"double","offset":"0x6d8"}},"functions":{}}

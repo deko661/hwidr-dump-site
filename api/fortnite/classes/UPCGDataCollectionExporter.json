@@ -1,0 +1,1 @@
+{"name":"UPCGDataCollectionExporter","parent":"UPCGAssetExporter","size":"0x58","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Data":{"type":"struct FPCGDataCollection","offset":"0x28"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UAbstractSkeletonSetCollection","parent":"UObject","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SetHierarchy":{"type":"struct TArray<struct FUAFSet>","offset":"0x28"},"Sets":{"type":"struct TArray<struct FUAFSet>","offset":"0x38"}},"functions":{}}

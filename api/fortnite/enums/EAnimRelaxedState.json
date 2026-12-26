@@ -1,0 +1,1 @@
+{"name":"EAnimRelaxedState","values":{"None":"0","RelaxedLevel1":"1","EAnimRelaxedState_MAX":"2","Purple":"4"},"content":"// Enum /Script/FortniteGame.EAnimRelaxedState\nenum class EAnimRelaxedState : uint8_t\n{\n\tNone = 0,\n\tRelaxedLevel1 = 1,\n\tEAnimRelaxedState_MAX = 2,\n\tPurple = 4,\n};"}

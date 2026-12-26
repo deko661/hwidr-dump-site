@@ -1,0 +1,1 @@
+{"name":"FortDelMarScaledCurve","parent":"","size":"0x50","members":{"Scale":{"type":"float","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Curve":{"type":"struct FRuntimeFloatCurve","offset":"0x8"}},"functions":{}}

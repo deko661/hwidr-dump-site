@@ -1,0 +1,1 @@
+{"name":"FortNDC_Attached_PerComponentData","parent":"","size":"0x20","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SpawnedComponents":{"type":"struct TArray<class UNiagaraComponent*>","offset":"0x10"}},"functions":{}}

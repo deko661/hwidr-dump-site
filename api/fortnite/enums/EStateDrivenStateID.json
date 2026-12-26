@@ -1,0 +1,1 @@
+{"name":"EStateDrivenStateID","values":{"Invalid":"0","Failure":"1","State_B":"2","State_D":"3","State_F":"4","State_H":"5","State_J":"6"},"content":"// Enum /Script/StateDrivenActorRuntime.EStateDrivenStateID\nenum class EStateDrivenStateID : uint8_t\n{\n\tInvalid = 0,\n\tFailure = 1,\n\tState_B = 2,\n\tState_D = 3,\n\tState_F = 4,\n\tState_H = 5,\n\tState_J = 6,\n};"}

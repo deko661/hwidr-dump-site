@@ -1,0 +1,1 @@
+{"name":"AgingActorArray","parent":"","size":"0x10","members":{"AgingActors":{"type":"struct TArray<struct FActorAndTimePair>","offset":"0x0"}},"functions":{}}

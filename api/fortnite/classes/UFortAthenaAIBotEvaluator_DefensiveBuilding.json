@@ -1,0 +1,1 @@
+{"name":"UFortAthenaAIBotEvaluator_DefensiveBuilding","parent":"UFortAthenaAIBotEvaluator","size":"0xc0","members":{"pad_a8":{"type":"uint8_t","offset":"0xa8"},"CachedBuildingDigestedSkillSet":{"type":"class UFortAthenaAIBotBuildingDigestedSkillSet*","offset":"0xb0"},"CachedBuildingComponent":{"type":"class UFortAthenaAIBotBuildingComponent*","offset":"0xb8"}},"functions":{}}

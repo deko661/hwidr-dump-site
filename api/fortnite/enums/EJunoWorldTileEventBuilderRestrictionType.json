@@ -1,0 +1,1 @@
+{"name":"EJunoWorldTileEventBuilderRestrictionType","values":{"Exclude":"0","EJunoWorldTileEventBuilderRestrictionType_MAX":"1","POI":"2"},"content":"// Enum /Script/JunoProceduralWorld.EJunoWorldTileEventBuilderRestrictionType\nenum class EJunoWorldTileEventBuilderRestrictionType : uint8_t\n{\n\tExclude = 0,\n\tEJunoWorldTileEventBuilderRestrictionType_MAX = 1,\n\tPOI = 2,\n};"}

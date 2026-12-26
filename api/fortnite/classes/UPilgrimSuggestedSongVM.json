@@ -1,0 +1,1 @@
+{"name":"UPilgrimSuggestedSongVM","parent":"UFortPerUserViewModel","size":"0xa0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"AllSongs":{"type":"struct TArray<class UPilgrimSongCatalogItemVM*>","offset":"0x78"},"NewSongSelectionVM":{"type":"class UPilgrimSongCatalogItemVM*","offset":"0x88"},"pad_90":{"type":"uint8_t","offset":"0x90"}},"functions":{}}

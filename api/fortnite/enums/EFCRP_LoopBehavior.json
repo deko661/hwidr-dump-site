@@ -1,0 +1,1 @@
+{"name":"EFCRP_LoopBehavior","values":{"StopAtEnd":"0","WrapAround":"1","CatchingUp":"2","StateEnded":"3"},"content":"// Enum /Script/FortniteGame.EFCRP_LoopBehavior\nenum class EFCRP_LoopBehavior : uint8_t\n{\n\tStopAtEnd = 0,\n\tWrapAround = 1,\n\tCatchingUp = 2,\n\tStateEnded = 3,\n};"}

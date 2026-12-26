@@ -1,0 +1,1 @@
+{"name":"AthenaPawnReplayData","parent":"","size":"0x30","members":{"HealthRatio":{"type":"float","offset":"0x0"},"ShieldRatio":{"type":"float","offset":"0x4"},"CipherText":{"type":"struct TArray<uint8_t>","offset":"0x8"},"World":{"type":"class UWorld*","offset":"0x18"},"pad_20":{"type":"uint8_t","offset":"0x20"}},"functions":{}}

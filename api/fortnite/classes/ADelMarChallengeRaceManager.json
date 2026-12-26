@@ -1,0 +1,1 @@
+{"name":"ADelMarChallengeRaceManager","parent":"ADelMarRaceManager","size":"0x448","members":{"bIsOvertime":{"type":"bool","offset":"0x430"},"pad_431":{"type":"uint8_t","offset":"0x431"},"OvertimeTimer":{"type":"struct FTimerHandle","offset":"0x438"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EGameplayQueryResult","values":{"Passed":"0","EGameplayQueryResult_MAX":"1","RequireAll":"2"},"content":"// Enum /Script/FortniteGame.EGameplayQueryResult\nenum class EGameplayQueryResult : uint8_t\n{\n\tPassed = 0,\n\tEGameplayQueryResult_MAX = 1,\n\tRequireAll = 2,\n};"}

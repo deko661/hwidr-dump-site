@@ -1,0 +1,1 @@
+{"name":"UFortUIManagerComponent_VictoryCrowns","parent":"UFortControllerComponent","size":"0x118","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"VictoryCrownsIndicatorClass":{"type":"class UVictoryCrownsIndicator*","offset":"0xc0"},"IndicatorPool":{"type":"struct FUserWidgetPool","offset":"0xc8"},"pad_110":{"type":"uint8_t","offset":"0x110"}},"functions":{}}

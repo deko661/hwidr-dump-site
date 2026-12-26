@@ -1,0 +1,1 @@
+{"name":"UGameEngine","parent":"UEngine","size":"0x1150","members":{"pad_106c":{"type":"uint8_t","offset":"0x106c"},"MaxDeltaTime":{"type":"float","offset":"0x10f8"},"ServerFlushLogInterval":{"type":"float","offset":"0x10fc"},"GameInstance":{"type":"class UGameInstance*","offset":"0x1100"},"pad_1108":{"type":"uint8_t","offset":"0x1108"}},"functions":{}}

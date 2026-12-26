@@ -1,0 +1,1 @@
+{"name":"GeometryScriptIndexList","parent":"","size":"0x18","members":{"IndexType":{"type":"enum class EGeometryScriptIndexType","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"}},"functions":{}}

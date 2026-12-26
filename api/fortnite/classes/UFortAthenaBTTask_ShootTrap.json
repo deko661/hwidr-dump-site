@@ -1,0 +1,1 @@
+{"name":"UFortAthenaBTTask_ShootTrap","parent":"UBTTask_Wait","size":"0xd0","members":{"TargetActorKey":{"type":"struct FBlackboardKeySelector","offset":"0xa0"},"TrapOnPathKeyName":{"type":"struct FName","offset":"0xc8"},"pad_cc":{"type":"uint8_t","offset":"0xcc"}},"functions":{}}

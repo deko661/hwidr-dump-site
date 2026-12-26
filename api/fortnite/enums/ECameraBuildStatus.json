@@ -1,0 +1,1 @@
+{"name":"ECameraBuildStatus","values":{"Clean":"0","WithErrors":"1","ECameraBuildStatus_MAX":"2","Name":"4"},"content":"// Enum /Script/GameplayCameras.ECameraBuildStatus\nenum class ECameraBuildStatus : uint8_t\n{\n\tClean = 0,\n\tWithErrors = 1,\n\tECameraBuildStatus_MAX = 2,\n\tName = 4,\n};"}

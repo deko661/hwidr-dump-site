@@ -1,0 +1,1 @@
+{"name":"FMetasoundFrontendInterface","parent":"FMetasoundFrontendClassInterface","size":"0x60","members":{"MetaData":{"type":"struct FMetasoundFrontendInterfaceMetadata","offset":"0x40"}},"functions":{}}

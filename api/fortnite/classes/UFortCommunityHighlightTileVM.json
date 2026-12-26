@@ -1,0 +1,1 @@
+{"name":"UFortCommunityHighlightTileVM","parent":"UFortDiscoverTileItemVM","size":"0x280","members":{"pad_199":{"type":"uint8_t","offset":"0x199"},"Highlight":{"type":"class UCommunityHighlightVM*","offset":"0x250"},"pad_258":{"type":"uint8_t","offset":"0x258"}},"functions":{}}

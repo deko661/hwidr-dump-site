@@ -1,0 +1,1 @@
+{"name":"ClusterUnionInitializationData","parent":"","size":"0x18","members":{"ClusterUnionComponent":{"type":"class UClusterUnionComponent*","offset":"0x0"},"ProcessedComponents":{"type":"struct TArray<class UPrimitiveComponent*>","offset":"0x8"}},"functions":{}}

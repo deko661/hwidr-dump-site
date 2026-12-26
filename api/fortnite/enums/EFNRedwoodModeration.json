@@ -1,0 +1,1 @@
+{"name":"EFNRedwoodModeration","values":{"Passed":"0","EFNRedwoodModeration_MAX":"1","BeginPlay":"2"},"content":"// Enum /Script/FNRedwoodRuntime.EFNRedwoodModeration\nenum class EFNRedwoodModeration : uint8_t\n{\n\tPassed = 0,\n\tEFNRedwoodModeration_MAX = 1,\n\tBeginPlay = 2,\n};"}

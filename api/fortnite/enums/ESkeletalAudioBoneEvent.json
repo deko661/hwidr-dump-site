@@ -1,0 +1,1 @@
+{"name":"ESkeletalAudioBoneEvent","values":{"None":"0","SlowThresholdStop":"1","FastThreshold":"2"},"content":"// Enum /Script/FortniteGame.ESkeletalAudioBoneEvent\nenum class ESkeletalAudioBoneEvent : uint8_t\n{\n\tNone = 0,\n\tSlowThresholdStop = 1,\n\tFastThreshold = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EMobileInteractionIconTypes","values":{"Interact":"0","Revive":"1","MAX":"2"},"content":"// Enum /Script/FortniteGame.EMobileInteractionIconTypes\nenum class EMobileInteractionIconTypes : uint8_t\n{\n\tInteract = 0,\n\tRevive = 1,\n\tMAX = 2,\n};"}

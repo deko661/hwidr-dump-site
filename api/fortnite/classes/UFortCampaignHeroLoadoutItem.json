@@ -1,0 +1,1 @@
+{"name":"UFortCampaignHeroLoadoutItem","parent":"UFortCampaignLoadoutItem","size":"0x138","members":{"Gadgets":{"type":"struct TArray<struct FFilledGadgetSlot>","offset":"0x118"},"team_perk":{"type":"class FString","offset":"0x128"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortPlayerFoleyPlaybackSettingsContainer","parent":"UDataAsset","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Attenuation":{"type":"class USoundAttenuation*","offset":"0x28"},"Concurrency":{"type":"class USoundConcurrency*","offset":"0x30"}},"functions":{}}

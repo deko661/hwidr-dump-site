@@ -1,0 +1,1 @@
+{"name":"FortMtxDescriptionAndDetails","parent":"","size":"0x20","members":{"ShortDescription":{"type":"class FText","offset":"0x0"},"AssociatedDetailsAttributes":{"type":"struct TArray<struct FFortMtxDetailsAttribute>","offset":"0x10"}},"functions":{}}

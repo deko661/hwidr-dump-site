@@ -1,0 +1,1 @@
+{"name":"WeightedScorerEntry","parent":"","size":"0x38","members":{"Scorer":{"type":"class UBudgetCategoryScorer*","offset":"0x0"},"Weight":{"type":"struct FDynamicallySourcedValue","offset":"0x8"}},"functions":{}}

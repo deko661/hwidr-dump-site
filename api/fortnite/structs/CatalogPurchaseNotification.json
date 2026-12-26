@@ -1,0 +1,1 @@
+{"name":"CatalogPurchaseNotification","parent":"","size":"0x20","members":{"LootResult":{"type":"struct FMcpLootResult","offset":"0x0"}},"functions":{}}

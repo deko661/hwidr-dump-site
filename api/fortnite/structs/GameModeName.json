@@ -1,0 +1,1 @@
+{"name":"GameModeName","parent":"","size":"0x28","members":{"Name":{"type":"class FString","offset":"0x0"},"GameMode":{"type":"struct FSoftClassPath","offset":"0x10"}},"functions":{}}

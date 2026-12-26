@@ -1,0 +1,1 @@
+{"name":"EFortSpeechToTextMicrophoneStatus","values":{"Available":"0","PlatformChat":"1","EFortSpeechToTextMicrophoneStatus_MAX":"2","Idle":"4"},"content":"// Enum /Script/FortniteGame.EFortSpeechToTextMicrophoneStatus\nenum class EFortSpeechToTextMicrophoneStatus : uint8_t\n{\n\tAvailable = 0,\n\tPlatformChat = 1,\n\tEFortSpeechToTextMicrophoneStatus_MAX = 2,\n\tIdle = 4,\n};"}

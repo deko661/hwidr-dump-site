@@ -1,0 +1,1 @@
+{"name":"EPreviewTimelinePlaybackType","values":{"Play":"0","Reverse":"1","EPreviewTimelinePlaybackType_MAX":"2","FramePro":"4"},"content":"// Enum /Script/FortniteGame.EPreviewTimelinePlaybackType\nenum class EPreviewTimelinePlaybackType : uint8_t\n{\n\tPlay = 0,\n\tReverse = 1,\n\tEPreviewTimelinePlaybackType_MAX = 2,\n\tFramePro = 4,\n};"}

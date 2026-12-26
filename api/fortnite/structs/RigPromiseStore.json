@@ -1,0 +1,1 @@
+{"name":"RigPromiseStore","parent":"","size":"0x20","members":{"TenablePromises":{"type":"struct TArray<struct FRigPromise>","offset":"0x0"},"UntenablePromises":{"type":"struct TArray<struct FRigPromise>","offset":"0x10"}},"functions":{}}

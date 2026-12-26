@@ -1,0 +1,1 @@
+{"name":"FortImguiCoreCheatInputBindingSet","parent":"","size":"0x20","members":{"RequiredInputs":{"type":"struct TArray<struct FInputChord>","offset":"0x0"},"SpecificImguiMenu":{"type":"class FString","offset":"0x10"}},"functions":{}}

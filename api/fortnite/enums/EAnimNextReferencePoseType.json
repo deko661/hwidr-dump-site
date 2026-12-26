@@ -1,0 +1,1 @@
+{"name":"EAnimNextReferencePoseType","values":{"MeshLocalSpace":"0","EAnimNextReferencePoseType_MAX":"1","Add":"2"},"content":"// Enum /Script/UAFAnimGraph.EAnimNextReferencePoseType\nenum class EAnimNextReferencePoseType : uint8_t\n{\n\tMeshLocalSpace = 0,\n\tEAnimNextReferencePoseType_MAX = 1,\n\tAdd = 2,\n};"}

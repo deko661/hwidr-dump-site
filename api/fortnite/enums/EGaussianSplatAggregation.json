@@ -1,0 +1,1 @@
+{"name":"EGaussianSplatAggregation","values":{"Average":"0","EGaussianSplatAggregation_MAX":"1","None":"2"},"content":"// Enum /Script/GaussianSplat.EGaussianSplatAggregation\nenum class EGaussianSplatAggregation : uint8_t\n{\n\tAverage = 0,\n\tEGaussianSplatAggregation_MAX = 1,\n\tNone = 2,\n};"}

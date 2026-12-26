@@ -1,0 +1,1 @@
+{"name":"F_PhysicalMaterialStrength","parent":"","size":"0xC","members":{"TensileStrength":{"type":"float","offset":"0x0"},"CompressionStrength":{"type":"float","offset":"0x4"},"ShearStrength":{"type":"float","offset":"0x8"}},"functions":{}}

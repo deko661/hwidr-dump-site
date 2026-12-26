@@ -1,0 +1,1 @@
+{"name":"F_AresMenuUrl","parent":"","size":"0x60","members":{"URL":{"type":"TArray<FName>","offset":"0x0"},"Parameters":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

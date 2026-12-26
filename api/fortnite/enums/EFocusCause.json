@@ -1,0 +1,1 @@
+{"name":"EFocusCause","values":{"Mouse":"0","SetDirectly":"1","OtherWidgetLostFocus":"2","EFocusCause_MAX":"3"},"content":"// Enum /Script/SlateCore.EFocusCause\nenum class EFocusCause : uint8_t\n{\n\tMouse = 0,\n\tSetDirectly = 1,\n\tOtherWidgetLostFocus = 2,\n\tEFocusCause_MAX = 3,\n};"}

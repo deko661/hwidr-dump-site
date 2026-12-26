@@ -1,0 +1,1 @@
+{"name":"EARTrackingState","values":{"Unknown":"0","NotTracking":"1","EARTrackingState_MAX":"2","NotAvailable":"4"},"content":"// Enum /Script/AugmentedReality.EARTrackingState\nenum class EARTrackingState : uint8_t\n{\n\tUnknown = 0,\n\tNotTracking = 1,\n\tEARTrackingState_MAX = 2,\n\tNotAvailable = 4,\n};"}

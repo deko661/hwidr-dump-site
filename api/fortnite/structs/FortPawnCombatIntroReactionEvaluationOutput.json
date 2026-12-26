@@ -1,0 +1,1 @@
+{"name":"FortPawnCombatIntroReactionEvaluationOutput","parent":"","size":"0x18","members":{"Montage":{"type":"class UAnimMontage*","offset":"0x0"},"SectionName":{"type":"struct FName","offset":"0x8"},"AnimRootMotionScale":{"type":"float","offset":"0xc"},"ReactionDelay":{"type":"float","offset":"0x10"},"ReactionDelayVariance":{"type":"float","offset":"0x14"}},"functions":{}}

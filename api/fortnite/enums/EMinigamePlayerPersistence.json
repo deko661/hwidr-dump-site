@@ -1,0 +1,1 @@
+{"name":"EMinigamePlayerPersistence","values":{"None":"0","AllPlayers":"1","Time":"2","EMinigameScoreType_MAX":"3"},"content":"// Enum /Script/FortniteGame.EMinigamePlayerPersistence\nenum class EMinigamePlayerPersistence : uint8_t\n{\n\tNone = 0,\n\tAllPlayers = 1,\n\tTime = 2,\n\tEMinigameScoreType_MAX = 3,\n};"}

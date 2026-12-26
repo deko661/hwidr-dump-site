@@ -1,0 +1,1 @@
+{"name":"FQuestExternalLink_SeasonPass","parent":"FQuestExternalLinkBase","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SeasonPassAsset":{"type":"struct FPrimaryAssetId","offset":"0x8"},"ItemAsset":{"type":"struct FPrimaryAssetId","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FRepParamFloatArray","parent":"FRepParamBaseArray","size":"0x60","members":{"RepParamArray":{"type":"struct TArray<struct FRepParamFloat>","offset":"0x50"}},"functions":{}}

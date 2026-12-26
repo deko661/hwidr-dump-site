@@ -1,0 +1,1 @@
+{"name":"EPilgrimProVocalsLyricsDisplayMode","values":{"Scrolling":"0","EPilgrimProVocalsLyricsDisplayMode_MAX":"1","Full":"2"},"content":"// Enum /Script/PilgrimSettingsRuntime.EPilgrimProVocalsLyricsDisplayMode\nenum class EPilgrimProVocalsLyricsDisplayMode : uint8_t\n{\n\tScrolling = 0,\n\tEPilgrimProVocalsLyricsDisplayMode_MAX = 1,\n\tFull = 2,\n};"}

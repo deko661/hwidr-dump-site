@@ -1,0 +1,1 @@
+{"name":"PCGPartitionActorRecord","parent":"","size":"0x20","members":{"GridGuid":{"type":"struct FGuid","offset":"0x0"},"GridSize":{"type":"uint32_t","offset":"0x10"},"GridCoords":{"type":"struct FIntVector","offset":"0x14"}},"functions":{}}

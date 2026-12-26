@@ -1,0 +1,1 @@
+{"name":"UCosmeticStepDependencyBuilder","parent":"UObject","size":"0x178","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ComputedStepSequence":{"type":"struct FCosmeticsStepSequenceContainer","offset":"0x38"},"pad_98":{"type":"uint8_t","offset":"0x98"}},"functions":{}}

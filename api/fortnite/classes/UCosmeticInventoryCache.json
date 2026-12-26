@@ -1,0 +1,1 @@
+{"name":"UCosmeticInventoryCache","parent":"UObject","size":"0x70","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"DebugName":{"type":"class FString","offset":"0x58"},"pad_68":{"type":"uint8_t","offset":"0x68"}},"functions":{}}

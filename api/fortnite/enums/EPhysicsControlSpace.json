@@ -1,0 +1,1 @@
+{"name":"EPhysicsControlSpace","values":{"World":"0","Body":"1","WorldSpace":"2","EPhysicsControlType_MAX":"3"},"content":"// Enum /Script/PhysicsControl.EPhysicsControlSpace\nenum class EPhysicsControlSpace : uint8_t\n{\n\tWorld = 0,\n\tBody = 1,\n\tWorldSpace = 2,\n\tEPhysicsControlType_MAX = 3,\n};"}

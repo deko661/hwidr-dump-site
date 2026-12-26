@@ -1,0 +1,1 @@
+{"name":"FortObjectiveBlock","parent":"","size":"0x10","members":{"ObjectiveEntries":{"type":"struct TArray<struct FFortObjectiveEntry>","offset":"0x0"}},"functions":{}}

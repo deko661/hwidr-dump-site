@@ -1,0 +1,1 @@
+{"name":"SproutCanvasElementParams","parent":"","size":"0x90","members":{"StaticMesh":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"Color":{"type":"uint32_t","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"},"Offset":{"type":"struct FTransform","offset":"0x30"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EDisengagementReason","values":{"TargetInterest":"0","EDisengagementReason_MAX":"1","DistItemToContext":"2"},"content":"// Enum /Script/FortniteAIServer.EDisengagementReason\nenum class EDisengagementReason : uint8_t\n{\n\tTargetInterest = 0,\n\tEDisengagementReason_MAX = 1,\n\tDistItemToContext = 2,\n};"}

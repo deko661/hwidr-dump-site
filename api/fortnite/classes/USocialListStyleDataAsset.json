@@ -1,0 +1,1 @@
+{"name":"USocialListStyleDataAsset","parent":"UDataAsset","size":"0x32e0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Style":{"type":"struct FSocialListStyle","offset":"0x30"}},"functions":{}}

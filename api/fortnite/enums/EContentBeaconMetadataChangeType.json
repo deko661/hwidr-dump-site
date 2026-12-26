@@ -1,0 +1,1 @@
+{"name":"EContentBeaconMetadataChangeType","values":{"Add":"0","EContentBeaconMetadataChangeType_MAX":"1","MajorityWins":"2"},"content":"// Enum /Script/FortniteGame.EContentBeaconMetadataChangeType\nenum class EContentBeaconMetadataChangeType : uint8_t\n{\n\tAdd = 0,\n\tEContentBeaconMetadataChangeType_MAX = 1,\n\tMajorityWins = 2,\n};"}

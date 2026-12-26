@@ -1,0 +1,1 @@
+{"name":"UTargetingFilterTask_GameplayTagRequirements","parent":"UTargetingFilterTask_BasicFilterTemplate","size":"0xb0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"GameplayTagReqs":{"type":"struct FGameplayTagRequirements","offset":"0x28"}},"functions":{}}

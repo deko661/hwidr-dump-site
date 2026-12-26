@@ -1,0 +1,1 @@
+{"name":"UFortReactorGradeReticleExtensionWidget","parent":"UFortWeaponReticleExtensionWidgetBase","size":"0x3c0","members":{"pad_3a8":{"type":"uint8_t","offset":"0x3a8"}},"functions":{}}

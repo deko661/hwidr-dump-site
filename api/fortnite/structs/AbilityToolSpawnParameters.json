@@ -1,0 +1,1 @@
+{"name":"AbilityToolSpawnParameters","parent":"","size":"0x40","members":{"SpawnClass":{"type":"class ABuildingActor*","offset":"0x0"},"Location":{"type":"struct FVector","offset":"0x8"},"Rotation":{"type":"struct FRotator","offset":"0x20"},"AttachedToActor":{"type":"class ABuildingSMActor*","offset":"0x38"}},"functions":{}}

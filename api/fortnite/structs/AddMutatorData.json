@@ -1,0 +1,1 @@
+{"name":"AddMutatorData","parent":"","size":"0x28","members":{"Target":{"type":"enum class EMutatorAddTarget","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"Mutator":{"type":"uint8_t","offset":"0x8"}},"functions":{}}

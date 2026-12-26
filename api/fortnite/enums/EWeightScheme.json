@@ -1,0 +1,1 @@
+{"name":"EWeightScheme","values":{"Uniform":"0","Valence":"1","Cotangent":"2","IDTCotangent":"3","Box":"4","Cylinder":"5","MAX":"6"},"content":"// Enum /Script/MeshModelingTools.EWeightScheme\nenum class EWeightScheme : uint8_t\n{\n\tUniform = 0,\n\tValence = 1,\n\tCotangent = 2,\n\tIDTCotangent = 3,\n\tBox = 4,\n\tCylinder = 5,\n\tMAX = 6,\n};"}

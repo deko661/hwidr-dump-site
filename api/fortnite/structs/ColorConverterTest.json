@@ -1,0 +1,1 @@
+{"name":"ColorConverterTest","parent":"","size":"0x14","members":{"TestColor":{"type":"struct FColor","offset":"0x0"},"TestLinearColor":{"type":"struct FLinearColor","offset":"0x4"}},"functions":{}}

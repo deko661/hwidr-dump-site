@@ -1,0 +1,1 @@
+{"name":"EPCGDispatchThreadCount","values":{"FromFirstOutputPin":"0","FromProductOfInputPins":"1","Texture2D":"2","EPCGDownsampleTextureType_MAX":"3"},"content":"// Enum /Script/PCG.EPCGDispatchThreadCount\nenum class EPCGDispatchThreadCount : uint8_t\n{\n\tFromFirstOutputPin = 0,\n\tFromProductOfInputPins = 1,\n\tTexture2D = 2,\n\tEPCGDownsampleTextureType_MAX = 3,\n};"}

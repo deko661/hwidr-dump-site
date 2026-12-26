@@ -1,0 +1,1 @@
+{"name":"UAthenaAISense_Hearing","parent":"AISense_Hearing","size":"0xb0","members":{"pad_8c":{"type":"uint8_t","offset":"0x8c"}},"functions":{}}

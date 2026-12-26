@@ -1,0 +1,1 @@
+{"name":"FSKPushVehicleOutPersistent","parent":"FFortVehicleOutPersistent","size":"0x30","members":{"StandingInPlaceSteerAngle":{"type":"float","offset":"0x28"},"pad_2c":{"type":"uint8_t","offset":"0x2c"}},"functions":{}}

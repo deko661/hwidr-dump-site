@@ -1,0 +1,1 @@
+{"name":"UAthenaCustomizationScreenBase","parent":"UFortActivatablePanel","size":"0x5a0","members":{"pad_571":{"type":"uint8_t","offset":"0x571"},"Button_BackToGame":{"type":"class UCommonButtonBase*","offset":"0x580"},"pad_588":{"type":"uint8_t","offset":"0x588"}},"functions":{}}

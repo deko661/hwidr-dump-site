@@ -1,0 +1,1 @@
+{"name":"F_GeometryCollectionEmbeddedExemplar","parent":"","size":"0x38","members":{"StaticMeshExemplar":{"type":"std::uint8_t","offset":"0x0"},"StartCullDistance":{"type":"float","offset":"0x28"},"EndCullDistance":{"type":"float","offset":"0x2C"},"InstanceCount":{"type":"std::int32_t","offset":"0x30"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

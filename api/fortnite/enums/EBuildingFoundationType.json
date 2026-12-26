@@ -1,0 +1,1 @@
+{"name":"EBuildingFoundationType","values":{"BFT_3x3":"0","BFT_5x10":"1","BFT_MAX":"2","Primary":"4"},"content":"// Enum /Script/FortniteGame.EBuildingFoundationType\nenum class EBuildingFoundationType : uint8_t\n{\n\tBFT_3x3 = 0,\n\tBFT_5x10 = 1,\n\tBFT_MAX = 2,\n\tPrimary = 4,\n};"}

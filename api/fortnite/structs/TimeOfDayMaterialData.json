@@ -1,0 +1,1 @@
+{"name":"TimeOfDayMaterialData","parent":"","size":"0x58","members":{"MaterialParamName":{"type":"struct FName","offset":"0x0"},"bIsAFloatParam":{"type":"bool","offset":"0x4"},"pad_5":{"type":"uint8_t","offset":"0x5"},"FloatValues":{"type":"struct FTimeOfDayFloats","offset":"0x8"},"ColorValues":{"type":"struct FTimeOfDayColors","offset":"0x18"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"JunoWorldTileCaveSurfaceSaveData","parent":"","size":"0x18","members":{"CaveSurfaceData":{"type":"struct TArray<struct FJunoCaveSurfaceData>","offset":"0x0"},"FixupVersion":{"type":"enum class EJunoWorldTileCaveSurfaceSaveDataFixupVersion","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"}},"functions":{}}

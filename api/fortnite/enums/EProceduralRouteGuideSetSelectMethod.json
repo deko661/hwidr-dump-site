@@ -1,0 +1,1 @@
+{"name":"EProceduralRouteGuideSetSelectMethod","values":{"UseTileId":"0","EProceduralRouteGuideSetSelectMethod_MAX":"1","Disc":"2"},"content":"// Enum /Script/JunoProceduralWorld.EProceduralRouteGuideSetSelectMethod\nenum class EProceduralRouteGuideSetSelectMethod : uint8_t\n{\n\tUseTileId = 0,\n\tEProceduralRouteGuideSetSelectMethod_MAX = 1,\n\tDisc = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UFortAthenaAIServiceModifierPlayerBots_YokeHopTrumpet","parent":"UFortAIServiceModifierPlayerBots","size":"0x78","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CachedGameStateComponent":{"type":"class UFortGameStateComponent_YokeHopTrumpet*","offset":"0x30"},"pad_38":{"type":"uint8_t","offset":"0x38"}},"functions":{}}

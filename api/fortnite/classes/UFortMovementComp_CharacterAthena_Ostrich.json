@@ -1,0 +1,1 @@
+{"name":"UFortMovementComp_CharacterAthena_Ostrich","parent":"UFortMovementComp_CharacterAthena","size":"0x6320","members":{"pad_60ee":{"type":"uint8_t","offset":"0x60ee"}},"functions":{}}

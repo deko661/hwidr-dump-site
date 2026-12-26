@@ -1,0 +1,1 @@
+{"name":"UDelMarEliminationRaceManagerComponent","parent":"UDelMarRaceManagerComponent","size":"0xd0","members":{"EliminationsConfig":{"type":"struct TArray<struct FDelMarEliminationMMRCountPair>","offset":"0xb8"},"ParsedNumberOfPlayersToEliminate":{"type":"int32_t","offset":"0xc8"},"pad_cc":{"type":"uint8_t","offset":"0xcc"}},"functions":{}}

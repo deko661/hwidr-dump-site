@@ -1,0 +1,1 @@
+{"name":"UFortStoreSelectionData","parent":"UFortGameFeatureData","size":"0x448","members":{"StoreSelectionScreenClass":{"type":"uint8_t","offset":"0x428"}},"functions":{}}

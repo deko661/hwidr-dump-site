@@ -1,0 +1,1 @@
+{"name":"EFortTournamentMatchPointState","values":{"Uninitialized":"0","OnMatchPoint":"1","NoBounds":"2","TopBoundOnly":"3"},"content":"// Enum /Script/FortniteGame.EFortTournamentMatchPointState\nenum class EFortTournamentMatchPointState : uint8_t\n{\n\tUninitialized = 0,\n\tOnMatchPoint = 1,\n\tNoBounds = 2,\n\tTopBoundOnly = 3,\n};"}

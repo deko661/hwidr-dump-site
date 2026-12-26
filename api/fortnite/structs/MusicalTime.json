@@ -1,0 +1,1 @@
+{"name":"MusicalTime","parent":"","size":"0x10","members":{"Bar":{"type":"int32_t","offset":"0x0"},"TickInBar":{"type":"int32_t","offset":"0x4"},"TicksPerBar":{"type":"int32_t","offset":"0x8"},"TicksPerBeat":{"type":"int32_t","offset":"0xc"}},"functions":{}}

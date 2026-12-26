@@ -1,0 +1,1 @@
+{"name":"EInteractionComparisonType","values":{"HasAny":"0","EInteractionComparisonType_MAX":"1","Close":"2"},"content":"// Enum /Script/FortniteUI.EInteractionComparisonType\nenum class EInteractionComparisonType : uint8_t\n{\n\tHasAny = 0,\n\tEInteractionComparisonType_MAX = 1,\n\tClose = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FRigUnit_GetRotatorAnimationChannel","parent":"FRigUnit_GetAnimationChannelBase","size":"0x38","members":{"Value":{"type":"struct FRotator","offset":"0x20"}},"functions":{}}

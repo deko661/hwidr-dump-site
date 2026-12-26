@@ -1,0 +1,1 @@
+{"name":"JamDecksEventReactionParams","parent":"","size":"0x10","members":{"Target":{"type":"class UObject*","offset":"0x0"},"Source":{"type":"class UObject*","offset":"0x8"}},"functions":{}}

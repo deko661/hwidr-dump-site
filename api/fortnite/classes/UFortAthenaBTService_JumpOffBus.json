@@ -1,0 +1,1 @@
+{"name":"UFortAthenaBTService_JumpOffBus","parent":"UBTService","size":"0x78","members":{"pad_69":{"type":"uint8_t","offset":"0x69"},"JumpOffBusExecutionStatusName":{"type":"struct FName","offset":"0x70"},"pad_74":{"type":"uint8_t","offset":"0x74"}},"functions":{}}

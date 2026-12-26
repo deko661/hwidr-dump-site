@@ -1,0 +1,1 @@
+{"name":"UPCGCopyPointsKernel","parent":"UPCGComputeKernel","size":"0xc0","members":{"pad_a8":{"type":"uint8_t","offset":"0xa8"},"bMatchBasedOnAttribute":{"type":"bool","offset":"0xb8"},"pad_b9":{"type":"uint8_t","offset":"0xb9"}},"functions":{}}

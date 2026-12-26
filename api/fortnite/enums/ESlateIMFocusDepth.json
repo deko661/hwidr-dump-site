@@ -1,0 +1,1 @@
+{"name":"ESlateIMFocusDepth","values":{"SelfOnly":"0","ESlateIMFocusDepth_MAX":"1","EveryFrame":"2"},"content":"// Enum /Script/SlateIM.ESlateIMFocusDepth\nenum class ESlateIMFocusDepth : uint8_t\n{\n\tSelfOnly = 0,\n\tESlateIMFocusDepth_MAX = 1,\n\tEveryFrame = 2,\n};"}

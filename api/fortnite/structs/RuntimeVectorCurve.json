@@ -1,0 +1,1 @@
+{"name":"RuntimeVectorCurve","parent":"","size":"0xc8","members":{"VectorCurves":{"type":"struct FRichCurve","offset":"0x0"},"pad_40":{"type":"uint8_t","offset":"0x40"},"ExternalCurve":{"type":"class UCurveVector*","offset":"0xc0"}},"functions":{}}

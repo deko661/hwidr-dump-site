@@ -1,0 +1,1 @@
+{"name":"E_ECameraAlphaBlendMode","values":{"CABM_Linear":"0","CABM_Cubic":"1","CABM_MAX":"2"},"content":"// Object index 11264\n    enum class E_ECameraAlphaBlendMode : std::uint8_t\n    {\n        CABM_Linear = 0,\n        CABM_Cubic = 1,\n        CABM_MAX = 2,\n    };"}

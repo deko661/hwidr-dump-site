@@ -1,0 +1,1 @@
+{"name":"UJunoAIMerchantComponent","parent":"UFortPawnComponent","size":"0x138","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"bRestockInRealWorldTime":{"type":"bool","offset":"0x129"},"bRefreshTimeOnTransaction":{"type":"bool","offset":"0x12a"},"pad_12b":{"type":"uint8_t","offset":"0x12b"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EOperationsTeamFaction","values":{"Alter":"0","NumFactions":"1","No":"2","EOverrideCubemapType_MAX":"3"},"content":"// Enum /Script/FortniteGame.EOperationsTeamFaction\nenum class EOperationsTeamFaction : uint8_t\n{\n\tAlter = 0,\n\tNumFactions = 1,\n\tNo = 2,\n\tEOverrideCubemapType_MAX = 3,\n};"}

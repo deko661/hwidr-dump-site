@@ -1,0 +1,1 @@
+{"name":"EDatasmithTextureMode","values":{"Diffuse":"0","Normal":"1","UNUSED_Displace":"2","Bump":"3","EDatasmithTextureMode_MAX":"4"},"content":"// Enum /Script/DatasmithCore.EDatasmithTextureMode\nenum class EDatasmithTextureMode : uint8_t\n{\n\tDiffuse = 0,\n\tNormal = 1,\n\tUNUSED_Displace = 2,\n\tBump = 3,\n\tEDatasmithTextureMode_MAX = 4,\n};"}

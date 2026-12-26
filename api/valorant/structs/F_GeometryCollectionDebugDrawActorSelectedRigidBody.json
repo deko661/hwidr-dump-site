@@ -1,0 +1,1 @@
+{"name":"F_GeometryCollectionDebugDrawActorSelectedRigidBody","parent":"","size":"0x18","members":{"ID":{"type":"std::int32_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Solver":{"type":"void*","offset":"0x8"},"GeometryCollection":{"type":"void*","offset":"0x10"}},"functions":{}}

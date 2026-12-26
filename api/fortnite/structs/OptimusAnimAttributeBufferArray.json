@@ -1,0 +1,1 @@
+{"name":"OptimusAnimAttributeBufferArray","parent":"","size":"0x10","members":{"InnerArray":{"type":"struct TArray<struct FOptimusAnimAttributeBufferDescription>","offset":"0x0"}},"functions":{}}

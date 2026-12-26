@@ -1,0 +1,1 @@
+{"name":"EContextualAnimLoadBehavior","values":{"Async":"0","AsyncPrefetchAllSets":"1","FirstFrame":"2","LastFrame":"3"},"content":"// Enum /Script/ContextualAnimation.EContextualAnimLoadBehavior\nenum class EContextualAnimLoadBehavior : uint8_t\n{\n\tAsync = 0,\n\tAsyncPrefetchAllSets = 1,\n\tFirstFrame = 2,\n\tLastFrame = 3,\n};"}

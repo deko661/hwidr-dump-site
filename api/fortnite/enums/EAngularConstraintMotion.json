@@ -1,0 +1,1 @@
+{"name":"EAngularConstraintMotion","values":{"ACM_Free":"0","ACM_Locked":"1","BodyCollision_Enabled":"2","BodyCollision_MAX":"3"},"content":"// Enum /Script/PhysicsCore.EAngularConstraintMotion\nenum class EAngularConstraintMotion : uint8_t\n{\n\tACM_Free = 0,\n\tACM_Locked = 1,\n\tBodyCollision_Enabled = 2,\n\tBodyCollision_MAX = 3,\n};"}

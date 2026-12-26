@@ -1,0 +1,1 @@
+{"name":"EItemDataQueryResult","values":{"Found":"0","EItemDataQueryResult_MAX":"1","InInventory":"2"},"content":"// Enum /Script/ItemizationCoreRuntime.EItemDataQueryResult\nenum class EItemDataQueryResult : uint8_t\n{\n\tFound = 0,\n\tEItemDataQueryResult_MAX = 1,\n\tInInventory = 2,\n};"}

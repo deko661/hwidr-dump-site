@@ -1,0 +1,1 @@
+{"name":"EFortCurieApplicationEvent","values":{"OnHit":"0","OnEndOverlap":"1","EFortCurieApplicationEvent_MAX":"2","None":"4"},"content":"// Enum /Script/FortniteGame.EFortCurieApplicationEvent\nenum class EFortCurieApplicationEvent : uint8_t\n{\n\tOnHit = 0,\n\tOnEndOverlap = 1,\n\tEFortCurieApplicationEvent_MAX = 2,\n\tNone = 4,\n};"}

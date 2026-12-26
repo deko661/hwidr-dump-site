@@ -1,0 +1,1 @@
+{"name":"UFortDifficultyOptionEncounter_ModifierTags","parent":"UFortDifficultyOptionEncounter","size":"0x68","members":{"pad_40":{"type":"uint8_t","offset":"0x40"},"ModifierTags":{"type":"struct FGameplayTagContainer","offset":"0x48"}},"functions":{}}

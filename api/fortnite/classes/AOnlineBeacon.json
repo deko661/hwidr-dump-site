@@ -1,0 +1,1 @@
+{"name":"AOnlineBeacon","parent":"AActor","size":"0x2b8","members":{"pad_278":{"type":"uint8_t","offset":"0x278"},"BeaconConnectionInitialTimeout":{"type":"float","offset":"0x280"},"BeaconConnectionTimeout":{"type":"float","offset":"0x284"},"NetDriver":{"type":"class UNetDriver*","offset":"0x288"},"pad_290":{"type":"uint8_t","offset":"0x290"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"F_GameplayMessageListenerHandle","parent":"","size":"0x20","members":{"Subsystem":{"type":"std::uint8_t","offset":"0x0"},"Channel":{"type":"std::uint8_t","offset":"0x8"},"ID":{"type":"std::int32_t","offset":"0x14"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

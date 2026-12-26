@@ -1,0 +1,1 @@
+{"name":"ENiagaraEmitterDefaultSummaryState","values":{"Default":"0","ENiagaraEmitterDefaultSummaryState_MAX":"1","Critical":"2"},"content":"// Enum /Script/Niagara.ENiagaraEmitterDefaultSummaryState\nenum class ENiagaraEmitterDefaultSummaryState : uint8_t\n{\n\tDefault = 0,\n\tENiagaraEmitterDefaultSummaryState_MAX = 1,\n\tCritical = 2,\n};"}

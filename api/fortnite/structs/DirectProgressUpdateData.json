@@ -1,0 +1,1 @@
+{"name":"DirectProgressUpdateData","parent":"","size":"0x14","members":{"ProgressPercent":{"type":"float","offset":"0x0"},"ItemDef":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x4"},"OwningPawn":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0xc"}},"functions":{}}

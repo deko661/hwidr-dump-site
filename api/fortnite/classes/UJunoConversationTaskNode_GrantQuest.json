@@ -1,0 +1,1 @@
+{"name":"UJunoConversationTaskNode_GrantQuest","parent":"UFortConversationTaskNode","size":"0x190","members":{"QuestToGrant":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x170"}},"functions":{}}

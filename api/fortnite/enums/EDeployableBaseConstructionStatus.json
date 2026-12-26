@@ -1,0 +1,1 @@
+{"name":"EDeployableBaseConstructionStatus","values":{"Constructing":"0","Finished":"1","Neighborhood":"2","EDeployableBaseUseType_MAX":"3"},"content":"// Enum /Script/FortniteGame.EDeployableBaseConstructionStatus\nenum class EDeployableBaseConstructionStatus : uint8_t\n{\n\tConstructing = 0,\n\tFinished = 1,\n\tNeighborhood = 2,\n\tEDeployableBaseUseType_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"AITask","parent":"UGameplayTask","size":"0x68","members":{"OwnerController":{"type":"class AIController*","offset":"0x60"}},"functions":{}}

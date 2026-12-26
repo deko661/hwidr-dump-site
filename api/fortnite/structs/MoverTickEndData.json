@@ -1,0 +1,1 @@
+{"name":"MoverTickEndData","parent":"","size":"0x160","members":{"SyncState":{"type":"struct FMoverSyncState","offset":"0x0"},"AuxState":{"type":"struct FMoverAuxStateContext","offset":"0xf8"},"MovementEndState":{"type":"struct FMovementModeTickEndState","offset":"0x108"},"pad_114":{"type":"uint8_t","offset":"0x114"}},"functions":{}}

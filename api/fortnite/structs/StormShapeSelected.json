@@ -1,0 +1,1 @@
+{"name":"StormShapeSelected","parent":"","size":"0x10","members":{"CurrentStormPhase":{"type":"int32_t","offset":"0x0"},"ShapeConfigIdTag":{"type":"struct FGameplayTag","offset":"0x4"},"ShapeProviderSetIndex":{"type":"int32_t","offset":"0x8"},"ShapeProviderIndex":{"type":"int32_t","offset":"0xc"}},"functions":{}}

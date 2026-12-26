@@ -1,0 +1,1 @@
+{"name":"UConstantQNRT","parent":"UAudioSynesthesiaNRT","size":"0x80","members":{"pad_34":{"type":"uint8_t","offset":"0x34"},"Settings":{"type":"class UConstantQNRTSettings*","offset":"0x78"}},"functions":{}}

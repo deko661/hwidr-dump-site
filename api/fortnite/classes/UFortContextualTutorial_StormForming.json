@@ -1,0 +1,1 @@
+{"name":"UFortContextualTutorial_StormForming","parent":"UFortContextualTutorial","size":"0x158","members":{"pad_110":{"type":"uint8_t","offset":"0x110"},"bPreviousMapOpen":{"type":"bool","offset":"0x120"},"pad_121":{"type":"uint8_t","offset":"0x121"},"UpdateMapHandle":{"type":"struct FTimerHandle","offset":"0x128"},"pad_138":{"type":"uint8_t","offset":"0x138"}},"functions":{}}

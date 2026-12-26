@@ -1,0 +1,1 @@
+{"name":"UFortItemMatchingRule_ItemGroup","parent":"UFortItemMatchingRule","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ItemGroupingPolicies":{"type":"struct TArray<class UFortItemGroupingPolicy*>","offset":"0x28"}},"functions":{}}

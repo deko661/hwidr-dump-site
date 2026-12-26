@@ -1,0 +1,1 @@
+{"name":"UFastLandingAdmissionSubsystem","parent":"ULocalPlayerSubsystem","size":"0x148","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TileViewModels":{"type":"struct TArray<class UFastLandingTileViewModel*>","offset":"0x50"},"pad_60":{"type":"uint8_t","offset":"0x60"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FRichCurve","parent":"FRealCurve","size":"0x40","members":{"pad_2e":{"type":"uint8_t","offset":"0x2e"},"Keys":{"type":"struct TArray<struct FRichCurveKey>","offset":"0x30"}},"functions":{}}

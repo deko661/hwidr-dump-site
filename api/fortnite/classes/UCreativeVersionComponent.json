@@ -1,0 +1,1 @@
+{"name":"UCreativeVersionComponent","parent":"UActorComponent","size":"0xd8","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"HandleVersionUpgrades":{"type":"struct FMulticastScriptDelegate","offset":"0xc0"},"LastSavedReleaseVersion":{"type":"struct FCreativeVersionId","offset":"0xd0"},"pad_d4":{"type":"uint8_t","offset":"0xd4"}},"functions":{}}

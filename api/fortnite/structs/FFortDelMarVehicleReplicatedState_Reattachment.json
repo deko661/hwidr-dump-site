@@ -1,0 +1,1 @@
+{"name":"FFortDelMarVehicleReplicatedState_Reattachment","parent":"FFortDelMarVehicleReplicatedState_Ability","size":"0x28","members":{"AttachmentDirection":{"type":"struct FVector_NetQuantizeNormal","offset":"0x8"},"bCanActivate":{"type":"bool","offset":"0x20"},"pad_21":{"type":"uint8_t","offset":"0x21"}},"functions":{}}

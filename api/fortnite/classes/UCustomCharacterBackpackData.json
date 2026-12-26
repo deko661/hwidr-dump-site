@@ -1,0 +1,1 @@
+{"name":"UCustomCharacterBackpackData","parent":"UCustomCharacterAccessoryData","size":"0x140","members":{"pad_120":{"type":"uint8_t","offset":"0x120"},"LootSocketName":{"type":"struct FName","offset":"0x130"},"pad_134":{"type":"uint8_t","offset":"0x134"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FFortRewardEntry_HiddenDefender","parent":"FFortRewardEntry_Defender","size":"0x38","members":{"pad_34":{"type":"uint8_t","offset":"0x34"}},"functions":{}}

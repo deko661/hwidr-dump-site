@@ -1,0 +1,1 @@
+{"name":"UStreamlineReflexMode","values":{"Disabled":"0","EnabledPlusBoost":"1","None":"3","MovingToEnd":"4"},"content":"// Enum /Script/StreamlineBlueprint.UStreamlineReflexMode\nenum class UStreamlineReflexMode : uint8_t\n{\n\tDisabled = 0,\n\tEnabledPlusBoost = 1,\n\tNone = 3,\n\tMovingToEnd = 4,\n};"}

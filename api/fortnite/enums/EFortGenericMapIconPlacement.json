@@ -1,0 +1,1 @@
+{"name":"EFortGenericMapIconPlacement","values":{"Border":"0","EFortGenericMapIconPlacement_MAX":"1","ConstantPixelSize":"2"},"content":"// Enum /Script/FortGenericMapUI.EFortGenericMapIconPlacement\nenum class EFortGenericMapIconPlacement : uint8_t\n{\n\tBorder = 0,\n\tEFortGenericMapIconPlacement_MAX = 1,\n\tConstantPixelSize = 2,\n};"}

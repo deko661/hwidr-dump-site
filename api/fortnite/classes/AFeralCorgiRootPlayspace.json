@@ -1,0 +1,1 @@
+{"name":"AFeralCorgiRootPlayspace","parent":"AFortPlayspace","size":"0x678","members":{"pad_660":{"type":"uint8_t","offset":"0x660"},"FeralCorgiStateMachineClass":{"type":"class UFortGameplayStateMachine*","offset":"0x670"}},"functions":{}}

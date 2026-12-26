@@ -1,0 +1,1 @@
+{"name":"GameStateLootInfo","parent":"","size":"0x20","members":{"TreasureChestSpawnInfos":{"type":"struct TArray<struct FFortTreasureChestSpawnInfo>","offset":"0x0"},"AmmoBoxSpawnInfos":{"type":"struct TArray<struct FFortAmmoBoxSpawnInfo>","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FFortWeaponRangedProxyHostWeaponChanged","parent":"FFortWeaponRangedProxyEventBase","size":"0x18","members":{"PreviousHostWeapon":{"type":"class AFortWeapon*","offset":"0x8"},"HostWeapon":{"type":"class AFortWeapon*","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FJunoRecipeUnlockType_KnowledgeBundle","parent":"FJunoRecipeUnlockType","size":"0x10","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"KnowledgeBundle":{"type":"class UJunoKnowledgeBundle*","offset":"0x8"}},"functions":{}}

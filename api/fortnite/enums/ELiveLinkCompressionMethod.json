@@ -1,0 +1,1 @@
+{"name":"ELiveLinkCompressionMethod","values":{"Uncompressed":"0","Zlib":"1","None":"2","Always":"3"},"content":"// Enum /Script/LiveLinkMessageBusFramework.ELiveLinkCompressionMethod\nenum class ELiveLinkCompressionMethod : uint8_t\n{\n\tUncompressed = 0,\n\tZlib = 1,\n\tNone = 2,\n\tAlways = 3,\n};"}

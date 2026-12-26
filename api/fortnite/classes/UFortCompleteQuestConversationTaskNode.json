@@ -1,0 +1,1 @@
+{"name":"UFortCompleteQuestConversationTaskNode","parent":"UFortConversationTaskNode","size":"0x198","members":{"bResolveQuestDetailsFromServiceProvider":{"type":"bool","offset":"0x170"},"pad_171":{"type":"uint8_t","offset":"0x171"},"SoftQuestToGrant":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x178"}},"functions":{}}

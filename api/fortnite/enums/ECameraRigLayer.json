@@ -1,0 +1,1 @@
+{"name":"ECameraRigLayer","values":{"None":"4","Main":"1","Visual":"2","SmoothStep":"5"},"content":"// Enum /Script/GameplayCameras.ECameraRigLayer\nenum class ECameraRigLayer : uint8_t\n{\n\tNone = 0,\n\tMain = 1,\n\tVisual = 2,\n\tNone = 4,\n\tSmoothStep = 5,\n};"}

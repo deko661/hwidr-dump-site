@@ -1,0 +1,1 @@
+{"name":"ELookAtType","values":{"ScanAround":"0","HeardSound":"1","GlanceAtThreat":"2","Pickup":"4","SupplyDrop":"5"},"content":"// Enum /Script/FortniteAI.ELookAtType\nenum class ELookAtType : uint8_t\n{\n\tScanAround = 0,\n\tHeardSound = 1,\n\tGlanceAtThreat = 2,\n\tPickup = 4,\n\tSupplyDrop = 5,\n};"}

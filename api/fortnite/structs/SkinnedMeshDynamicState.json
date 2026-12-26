@@ -1,0 +1,1 @@
+{"name":"SkinnedMeshDynamicState","parent":"","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Transform":{"type":"struct FTransformHandle","offset":"0x8"},"SkinnedAsset":{"type":"class USkinnedAsset*","offset":"0x18"},"OverrideMaterials":{"type":"struct TArray<class UMaterialInterface*>","offset":"0x20"}},"functions":{}}

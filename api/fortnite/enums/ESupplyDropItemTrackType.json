@@ -1,0 +1,1 @@
+{"name":"ESupplyDropItemTrackType","values":{"SpecialActors":"0","MaxDifference":"1"},"content":"// Enum /Script/FortniteGame.ESupplyDropItemTrackType\nenum class ESupplyDropItemTrackType : uint8_t\n{\n\tSpecialActors = 0,\n\tMaxDifference = 1,\n};"}

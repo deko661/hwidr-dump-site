@@ -1,0 +1,1 @@
+{"name":"UFirstPersonWeaponLODComponent","parent":"UFortWeaponComponent","size":"0xe8","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"FirstPersonMesh":{"type":"class USkeletalMesh*","offset":"0xd8"},"pad_e0":{"type":"uint8_t","offset":"0xe0"}},"functions":{}}

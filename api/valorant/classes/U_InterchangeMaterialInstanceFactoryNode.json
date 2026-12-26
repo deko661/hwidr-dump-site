@@ -1,0 +1,1 @@
+{"name":"U_InterchangeMaterialInstanceFactoryNode","parent":"","size":"0x168","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetCustomInstanceClassName":{"offset":"","flags":""},"GetCustomParent":{"offset":"","flags":""},"SetCustomInstanceClassName":{"offset":"","flags":""},"SetCustomParent":{"offset":"","flags":""}}}

@@ -1,0 +1,1 @@
+{"name":"EDroneFollowMode","values":{"None":"0","ForceFacingFollowedPlayer":"1","MAX":"2"},"content":"// Enum /Script/FortniteGame.EDroneFollowMode\nenum class EDroneFollowMode : uint8_t\n{\n\tNone = 0,\n\tForceFacingFollowedPlayer = 1,\n\tMAX = 2,\n};"}

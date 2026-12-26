@@ -1,0 +1,1 @@
+{"name":"EFortMantisWarpRotationMethod","values":{"None":"0","StaticRotation":"1","Shared":"2","EGoogleGeminiRequestType_MAX":"3"},"content":"// Enum /Script/MantisRuntime.EFortMantisWarpRotationMethod\nenum class EFortMantisWarpRotationMethod : uint8_t\n{\n\tNone = 0,\n\tStaticRotation = 1,\n\tShared = 2,\n\tEGoogleGeminiRequestType_MAX = 3,\n};"}

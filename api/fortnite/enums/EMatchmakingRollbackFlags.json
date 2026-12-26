@@ -1,0 +1,1 @@
+{"name":"EMatchmakingRollbackFlags","values":{"None":"256","ClientSizingFromLink":"1","EMatchmakingSelectionFlags_MAX":"257"},"content":"// Enum /Script/FortniteGame.EMatchmakingRollbackFlags\nenum class EMatchmakingRollbackFlags : uint16_t\n{\n\tNone = 0,\n\tClientSizingFromLink = 1,\n\tNone = 256,\n\tEMatchmakingSelectionFlags_MAX = 257,\n};"}

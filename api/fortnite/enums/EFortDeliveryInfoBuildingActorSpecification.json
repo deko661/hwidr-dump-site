@@ -1,0 +1,1 @@
+{"name":"EFortDeliveryInfoBuildingActorSpecification","values":{"All":"0","NonPlayerBuildable":"1","None":"2","ProductChange":"3"},"content":"// Enum /Script/FortniteGame.EFortDeliveryInfoBuildingActorSpecification\nenum class EFortDeliveryInfoBuildingActorSpecification : uint8_t\n{\n\tAll = 0,\n\tNonPlayerBuildable = 1,\n\tNone = 2,\n\tProductChange = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EConsideredForActorEntityInterop","values":{"No":"0","Yes":"1","Unset":"2","Ground":"3"},"content":"// Enum /Script/ActorEntity.EConsideredForActorEntityInterop\nenum class EConsideredForActorEntityInterop : uint8_t\n{\n\tNo = 0,\n\tYes = 1,\n\tUnset = 2,\n\tGround = 3,\n};"}

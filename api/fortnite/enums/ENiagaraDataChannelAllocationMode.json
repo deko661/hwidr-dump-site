@@ -1,0 +1,1 @@
+{"name":"ENiagaraDataChannelAllocationMode","values":{"Static":"0","ENiagaraDataChannelAllocationMode_MAX":"1","Self":"2"},"content":"// Enum /Script/Niagara.ENiagaraDataChannelAllocationMode\nenum class ENiagaraDataChannelAllocationMode : uint8_t\n{\n\tStatic = 0,\n\tENiagaraDataChannelAllocationMode_MAX = 1,\n\tSelf = 2,\n};"}

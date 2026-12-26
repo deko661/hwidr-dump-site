@@ -1,0 +1,1 @@
+{"name":"EVolumeValidityResult","values":{"Valid":"0","EVolumeValidityResult_MAX":"1","None":"2"},"content":"// Enum /Script/FortniteGame.EVolumeValidityResult\nenum class EVolumeValidityResult : uint8_t\n{\n\tValid = 0,\n\tEVolumeValidityResult_MAX = 1,\n\tNone = 2,\n};"}

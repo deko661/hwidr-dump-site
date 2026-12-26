@@ -1,0 +1,1 @@
+{"name":"EFortStreamingVideoDeviceState","values":{"No_Stream":"0","Listener":"1","Priority":"2","Mirror":"3"},"content":"// Enum /Script/FortCreativeStreamingComponent.EFortStreamingVideoDeviceState\nenum class EFortStreamingVideoDeviceState : uint8_t\n{\n\tNo_Stream = 0,\n\tListener = 1,\n\tPriority = 2,\n\tMirror = 3,\n};"}

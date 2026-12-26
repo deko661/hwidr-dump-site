@@ -1,0 +1,1 @@
+{"name":"FJunoWorldConditionHasConveyorBeltSpace","parent":"FWorldConditionCommonActorBase","size":"0x20","members":{"pad_e":{"type":"uint8_t","offset":"0xe"},"ConveyorBeltActorRef":{"type":"struct FWorldConditionContextDataRef","offset":"0x10"},"RequiredAvailabilityFraction":{"type":"float","offset":"0x18"},"pad_1c":{"type":"uint8_t","offset":"0x1c"}},"functions":{}}

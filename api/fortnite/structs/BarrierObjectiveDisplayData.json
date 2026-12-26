@@ -1,0 +1,1 @@
+{"name":"BarrierObjectiveDisplayData","parent":"","size":"0x48","members":{"HeadMesh":{"type":"class UStaticMesh*","offset":"0x0"},"MeshScale":{"type":"struct FVector","offset":"0x8"},"MeshRelativeOffset":{"type":"struct FVector","offset":"0x20"},"MaterialsToSwap":{"type":"struct TArray<class UMaterialInterface*>","offset":"0x38"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FReplayTimecodeEventInfo","parent":"FBaseReplayEventInfo","size":"0x20","members":{"pad_14":{"type":"uint8_t","offset":"0x14"},"UTCTimecode":{"type":"int64_t","offset":"0x18"}},"functions":{}}

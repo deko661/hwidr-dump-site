@@ -1,0 +1,1 @@
+{"name":"PaperFlipbookKeyFrame","parent":"","size":"0x10","members":{"Sprite":{"type":"class UPaperSprite*","offset":"0x0"},"FrameRun":{"type":"int32_t","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"}},"functions":{}}

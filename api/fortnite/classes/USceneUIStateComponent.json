@@ -1,0 +1,1 @@
+{"name":"USceneUIStateComponent","parent":"UIStateComponent","size":"0x70","members":{"Configuration":{"type":"class USceneUIStateComponentConfiguration*","offset":"0x48"},"ConditionContextKeys":{"type":"struct TSet<uint8_t>","offset":"0x50"},"pad_60":{"type":"uint8_t","offset":"0x60"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortDebugInfoCategory","values":{"Info":"0","Negative":"1","Deemphasize":"2","None":"4","NoEditPermission":"5"},"content":"// Enum /Script/FortniteGame.EFortDebugInfoCategory\nenum class EFortDebugInfoCategory : uint8_t\n{\n\tInfo = 0,\n\tNegative = 1,\n\tDeemphasize = 2,\n\tNone = 4,\n\tNoEditPermission = 5,\n};"}

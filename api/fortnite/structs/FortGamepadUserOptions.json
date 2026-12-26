@@ -1,0 +1,1 @@
+{"name":"FortGamepadUserOptions","parent":"","size":"0x58","members":{"Basic":{"type":"struct FFortGamepadBasicOptions","offset":"0x0"},"Advanced":{"type":"struct FFortGamepadAdvancedOptions","offset":"0x10"}},"functions":{}}

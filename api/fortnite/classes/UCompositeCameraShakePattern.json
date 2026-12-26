@@ -1,0 +1,1 @@
+{"name":"UCompositeCameraShakePattern","parent":"UCameraShakePattern","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ChildPatterns":{"type":"struct TArray<class UCameraShakePattern*>","offset":"0x28"}},"functions":{}}

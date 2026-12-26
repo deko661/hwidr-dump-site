@@ -1,0 +1,1 @@
+{"name":"UJunoMotdListViewModel","parent":"UFortPerUserViewModel","size":"0x90","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Motds":{"type":"struct TArray<class UJunoMotdViewModel*>","offset":"0x80"}},"functions":{}}

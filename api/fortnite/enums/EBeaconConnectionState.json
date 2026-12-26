@@ -1,0 +1,1 @@
+{"name":"EBeaconConnectionState","values":{"Invalid":"4","Pending":"1","EBeaconConnectionState_MAX":"2"},"content":"// Enum /Script/OnlineSubsystemUtils.EBeaconConnectionState\nenum class EBeaconConnectionState : uint8_t\n{\n\tInvalid = 0,\n\tPending = 1,\n\tEBeaconConnectionState_MAX = 2,\n\tInvalid = 4,\n};"}

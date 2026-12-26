@@ -1,0 +1,1 @@
+{"name":"EPCGContainerExtractorBehavior","values":{"FlattenLastAndDiscardNested":"0","FlattenLast":"1","Integer":"2","String":"3"},"content":"// Enum /Script/PCG.EPCGContainerExtractorBehavior\nenum class EPCGContainerExtractorBehavior : uint8_t\n{\n\tFlattenLastAndDiscardNested = 0,\n\tFlattenLast = 1,\n\tInteger = 2,\n\tString = 3,\n};"}

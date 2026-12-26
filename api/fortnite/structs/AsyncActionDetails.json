@@ -1,0 +1,1 @@
+{"name":"AsyncActionDetails","parent":"","size":"0x18","members":{"bIsInProgress":{"type":"bool","offset":"0x0"},"LastResult":{"type":"enum class ELastAsyncActionResult","offset":"0x1"},"pad_2":{"type":"uint8_t","offset":"0x2"},"LastResultMessage":{"type":"class FText","offset":"0x8"}},"functions":{}}

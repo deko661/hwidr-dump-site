@@ -1,0 +1,1 @@
+{"name":"EInlineObjectiveStatTagCheckEntryType","values":{"Target":"0","Context":"1","Multiply":"2","Modulo":"3"},"content":"// Enum /Script/FortniteGame.EInlineObjectiveStatTagCheckEntryType\nenum class EInlineObjectiveStatTagCheckEntryType : uint8_t\n{\n\tTarget = 0,\n\tContext = 1,\n\tMultiply = 2,\n\tModulo = 3,\n};"}

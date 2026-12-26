@@ -1,0 +1,1 @@
+{"name":"FVerseInternalFieldBindingVector3","parent":"FVerseInternalFieldBinding","size":"0x14","members":{"VectorUsage":{"type":"enum class EVerseInternalFieldBindingVectorUsage","offset":"0x10"}},"functions":{}}

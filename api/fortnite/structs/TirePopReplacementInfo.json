@@ -1,0 +1,1 @@
+{"name":"TirePopReplacementInfo","parent":"","size":"0x10","members":{"ReplacementWheelMesh":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x0"},"ReplacementDuallyWheelMesh":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x8"}},"functions":{}}

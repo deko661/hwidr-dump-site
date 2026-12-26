@@ -1,0 +1,1 @@
+{"name":"FDataflowVectorDeviationFloatSampler","parent":"FDataflowFloatSamplerBase","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ReferenceVector":{"type":"struct FVector","offset":"0x8"},"pad_20":{"type":"uint8_t","offset":"0x20"}},"functions":{}}

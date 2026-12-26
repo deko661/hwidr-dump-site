@@ -1,0 +1,1 @@
+{"name":"EStyleSpecificationMethod","values":{"StyleSetLookup":"0","EStyleSpecificationMethod_MAX":"1","Disabled":"2"},"content":"// Enum /Script/FortniteGame.EStyleSpecificationMethod\nenum class EStyleSpecificationMethod : uint8_t\n{\n\tStyleSetLookup = 0,\n\tEStyleSpecificationMethod_MAX = 1,\n\tDisabled = 2,\n};"}

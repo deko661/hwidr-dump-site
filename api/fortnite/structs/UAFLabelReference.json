@@ -1,0 +1,1 @@
+{"name":"UAFLabelReference","parent":"","size":"0x18","members":{"LabelCollection":{"type":"class UAbstractSkeletonLabelCollection*","offset":"0x0"},"LabelGuid":{"type":"struct FUAFLabelGuid","offset":"0x8"}},"functions":{}}

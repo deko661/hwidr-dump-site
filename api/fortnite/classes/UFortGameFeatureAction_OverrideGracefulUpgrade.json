@@ -1,0 +1,1 @@
+{"name":"UFortGameFeatureAction_OverrideGracefulUpgrade","parent":"UMatchmakingGameFeatureAction","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"OverrideClass":{"type":"class UGracefulUpgradeOverrider*","offset":"0x28"}},"functions":{}}

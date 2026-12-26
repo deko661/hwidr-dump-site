@@ -1,0 +1,1 @@
+{"name":"ValkyrieUniverseMapping","parent":"","size":"0x20","members":{"GameFeatureSet":{"type":"class FString","offset":"0x0"},"UniversePlugin":{"type":"struct FName","offset":"0x10"},"ProgramPlugin":{"type":"struct FName","offset":"0x14"},"bIsDefault":{"type":"bool","offset":"0x18"},"pad_19":{"type":"uint8_t","offset":"0x19"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UNiagaraStatelessModule_Drag","parent":"UNiagaraStatelessModule","size":"0x60","members":{"pad_29":{"type":"uint8_t","offset":"0x29"},"DragDistribution":{"type":"struct FNiagaraDistributionRangeFloat","offset":"0x30"}},"functions":{}}

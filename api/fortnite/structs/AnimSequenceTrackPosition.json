@@ -1,0 +1,1 @@
+{"name":"AnimSequenceTrackPosition","parent":"","size":"0x10","members":{"SourcePosition":{"type":"float","offset":"0x0"},"TargetPosition":{"type":"float","offset":"0x4"},"BlendWeight":{"type":"float","offset":"0x8"},"BlendTime":{"type":"float","offset":"0xc"}},"functions":{}}

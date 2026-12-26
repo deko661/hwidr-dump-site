@@ -1,0 +1,1 @@
+{"name":"EBallisticShieldPlayerActionState","values":{"Idling":"0","Charging":"1","Created":"2","RequestToEnd":"3"},"content":"// Enum /Script/BallisticShieldBaseRuntime.EBallisticShieldPlayerActionState\nenum class EBallisticShieldPlayerActionState : uint8_t\n{\n\tIdling = 0,\n\tCharging = 1,\n\tCreated = 2,\n\tRequestToEnd = 3,\n};"}

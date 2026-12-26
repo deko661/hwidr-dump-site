@@ -1,0 +1,1 @@
+{"name":"BeanCharIdleBreakDef","parent":"","size":"0x28","members":{"IdleAnim":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"Weighting":{"type":"float","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"}},"functions":{}}

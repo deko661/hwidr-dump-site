@@ -1,0 +1,1 @@
+{"name":"StoreCallout","parent":"","size":"0x70","members":{"ToastDisplayInfo":{"type":"struct FFortToastDisplayInfo","offset":"0x0"},"ItemName":{"type":"class FText","offset":"0x48"},"ItemSet":{"type":"class FText","offset":"0x58"},"LayoutId":{"type":"struct FName","offset":"0x68"},"pad_6c":{"type":"uint8_t","offset":"0x6c"}},"functions":{}}

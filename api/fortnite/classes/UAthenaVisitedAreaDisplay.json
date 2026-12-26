@@ -1,0 +1,1 @@
+{"name":"UAthenaVisitedAreaDisplay","parent":"UAthenaDiscoverabilityBase","size":"0x3d0","members":{"CommonTextBlock_AvailableChallenges":{"type":"class UCommonTextBlock*","offset":"0x3c8"}},"functions":{}}

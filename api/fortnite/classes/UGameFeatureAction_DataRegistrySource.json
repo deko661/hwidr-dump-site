@@ -1,0 +1,1 @@
+{"name":"UGameFeatureAction_DataRegistrySource","parent":"UGameFeatureAction","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SourcesToAdd":{"type":"struct TArray<struct FDataRegistrySourceToAdd>","offset":"0x28"},"bPreloadInEditor":{"type":"bool","offset":"0x38"},"pad_39":{"type":"uint8_t","offset":"0x39"}},"functions":{}}

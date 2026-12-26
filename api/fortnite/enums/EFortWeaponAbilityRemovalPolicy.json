@@ -1,0 +1,1 @@
+{"name":"EFortWeaponAbilityRemovalPolicy","values":{"GameDefault":"0","Persist":"1","Hostile":"2","HostileAndFriendly":"3"},"content":"// Enum /Script/FortniteGame.EFortWeaponAbilityRemovalPolicy\nenum class EFortWeaponAbilityRemovalPolicy : uint8_t\n{\n\tGameDefault = 0,\n\tPersist = 1,\n\tHostile = 2,\n\tHostileAndFriendly = 3,\n};"}

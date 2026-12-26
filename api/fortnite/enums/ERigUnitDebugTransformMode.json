@@ -1,0 +1,1 @@
+{"name":"ERigUnitDebugTransformMode","values":{"Point":"0","Box":"1","ERigUnitDebugTransformMode_MAX":"2","RVMA_Unknown":"4"},"content":"// Enum /Script/RigVM.ERigUnitDebugTransformMode\nenum class ERigUnitDebugTransformMode : uint8_t\n{\n\tPoint = 0,\n\tBox = 1,\n\tERigUnitDebugTransformMode_MAX = 2,\n\tRVMA_Unknown = 4,\n};"}

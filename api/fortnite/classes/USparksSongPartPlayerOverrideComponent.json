@@ -1,0 +1,1 @@
+{"name":"USparksSongPartPlayerOverrideComponent","parent":"UControllerComponent","size":"0x118","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"OverrideOverlayWidget":{"type":"uint8_t","offset":"0xd8"},"NewOverrideOverlayWidget":{"type":"uint8_t","offset":"0xf8"}},"functions":{}}

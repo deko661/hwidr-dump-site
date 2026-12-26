@@ -1,0 +1,1 @@
+{"name":"ELiveLinkCompressionBias","values":{"None":"0","Speed":"1","Uncompressed":"2","Zlib":"3"},"content":"// Enum /Script/LiveLinkMessageBusFramework.ELiveLinkCompressionBias\nenum class ELiveLinkCompressionBias : uint8_t\n{\n\tNone = 0,\n\tSpeed = 1,\n\tUncompressed = 2,\n\tZlib = 3,\n};"}

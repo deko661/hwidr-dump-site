@@ -1,0 +1,1 @@
+{"name":"FFortVerbMessage_ScoredPlayerElimination","parent":"FVerbMessage","size":"0xf8","members":{"pad_60":{"type":"uint8_t","offset":"0x60"},"KilledFortPawn":{"type":"struct FSubjectTagsPair","offset":"0x80"},"KillerTags":{"type":"struct FSubjectTagsPair","offset":"0xb8"},"Distance":{"type":"float","offset":"0xf0"},"pad_f4":{"type":"uint8_t","offset":"0xf4"}},"functions":{}}

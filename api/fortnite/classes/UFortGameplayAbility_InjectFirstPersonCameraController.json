@@ -1,0 +1,1 @@
+{"name":"UFortGameplayAbility_InjectFirstPersonCameraController","parent":"UFortGameplayAbility","size":"0xb68","members":{"CameraControllerClass":{"type":"uint8_t","offset":"0xb40"},"CameraControllerPriority":{"type":"float","offset":"0xb60"},"pad_b64":{"type":"uint8_t","offset":"0xb64"}},"functions":{}}

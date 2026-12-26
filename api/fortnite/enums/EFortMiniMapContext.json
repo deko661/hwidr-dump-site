@@ -1,0 +1,1 @@
+{"name":"EFortMiniMapContext","values":{"EFMC_MiniMap":"0","EFMC_MAX":"1","EFMH_Equal":"2"},"content":"// Enum /Script/FortniteGame.EFortMiniMapContext\nenum class EFortMiniMapContext : uint8_t\n{\n\tEFMC_MiniMap = 0,\n\tEFMC_MAX = 1,\n\tEFMH_Equal = 2,\n};"}

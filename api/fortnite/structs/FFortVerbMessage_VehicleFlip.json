@@ -1,0 +1,1 @@
+{"name":"FFortVerbMessage_VehicleFlip","parent":"FFortVerbMessage_VehicleBase","size":"0x110","members":{"pad_109":{"type":"uint8_t","offset":"0x109"}},"functions":{}}

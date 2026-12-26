@@ -1,0 +1,1 @@
+{"name":"JunoEvent_ShowNPCBossHealthBar","parent":"","size":"0x18","members":{"NPCPawn":{"type":"class AFortPlayerPawnAthena*","offset":"0x0"},"PlayerController":{"type":"class APlayerController*","offset":"0x8"},"bShowHealthBar":{"type":"bool","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"}},"functions":{}}

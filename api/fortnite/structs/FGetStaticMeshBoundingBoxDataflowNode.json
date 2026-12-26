@@ -1,0 +1,1 @@
+{"name":"FGetStaticMeshBoundingBoxDataflowNode","parent":"FDataflowNode","size":"0x158","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"StaticMesh":{"type":"class UStaticMesh*","offset":"0xe8"},"BoundingBox":{"type":"struct FBox","offset":"0xf0"},"Center":{"type":"struct FVector","offset":"0x128"},"Dimensions":{"type":"struct FVector","offset":"0x140"}},"functions":{}}

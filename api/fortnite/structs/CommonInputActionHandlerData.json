@@ -1,0 +1,1 @@
+{"name":"CommonInputActionHandlerData","parent":"","size":"0x20","members":{"InputActionRow":{"type":"struct FDataTableRowHandle","offset":"0x0"},"State":{"type":"enum class EInputActionState","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"}},"functions":{}}

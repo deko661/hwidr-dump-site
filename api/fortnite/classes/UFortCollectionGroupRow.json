@@ -1,0 +1,1 @@
+{"name":"UFortCollectionGroupRow","parent":"UObject","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Name":{"type":"class FText","offset":"0x28"},"RowItems":{"type":"struct TArray<class UFortItemVM*>","offset":"0x38"}},"functions":{}}

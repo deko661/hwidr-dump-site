@@ -1,0 +1,1 @@
+{"name":"FRigUnit_HierarchyGetParentWeights","parent":"FRigUnit_DynamicHierarchyBase","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Child":{"type":"struct FRigElementKey","offset":"0x8"},"Weights":{"type":"struct TArray<struct FRigElementWeight>","offset":"0x10"},"Parents":{"type":"struct FRigElementKeyCollection","offset":"0x20"}},"functions":{}}

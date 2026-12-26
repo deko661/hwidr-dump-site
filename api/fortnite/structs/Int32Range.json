@@ -1,0 +1,1 @@
+{"name":"Int32Range","parent":"","size":"0x10","members":{"LowerBound":{"type":"struct FInt32RangeBound","offset":"0x0"},"UpperBound":{"type":"struct FInt32RangeBound","offset":"0x8"}},"functions":{}}

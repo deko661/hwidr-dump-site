@@ -1,0 +1,1 @@
+{"name":"UItemCardWidgetBase","parent":"Ubutton","size":"0x660","members":{"pad_649":{"type":"uint8_t","offset":"0x649"},"LootInfo":{"type":"class UFortGiftInfo*","offset":"0x650"},"FortMultiSizeItemCard_Widget":{"type":"class UFortMultiSizeItemCard*","offset":"0x658"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortTextureDataType","values":{"Any":"0","InnerWall":"1","Floor":"2","Trim":"3","Pillar":"4","None":"5"},"content":"// Enum /Script/FortniteGame.EFortTextureDataType\nenum class EFortTextureDataType : uint8_t\n{\n\tAny = 0,\n\tInnerWall = 1,\n\tFloor = 2,\n\tTrim = 3,\n\tPillar = 4,\n\tNone = 5,\n};"}

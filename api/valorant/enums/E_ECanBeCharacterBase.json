@@ -1,0 +1,1 @@
+{"name":"E_ECanBeCharacterBase","values":{"ECB_No":"0","ECB_Yes":"1","ECB_Owner":"2","ECB_MAX":"3"},"content":"// Object index 10365\n    enum class E_ECanBeCharacterBase : std::uint8_t\n    {\n        ECB_No = 0,\n        ECB_Yes = 1,\n        ECB_Owner = 2,\n        ECB_MAX = 3,\n    };"}

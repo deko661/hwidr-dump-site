@@ -1,0 +1,1 @@
+{"name":"RegionalAIDisclosureMessage","parent":"","size":"0x90","members":{"MessageId":{"type":"class FString","offset":"0x0"},"StringTableKey":{"type":"class FString","offset":"0x10"},"Text":{"type":"struct FPolyglotTextData","offset":"0x20"}},"functions":{}}

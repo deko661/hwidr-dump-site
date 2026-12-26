@@ -1,0 +1,1 @@
+{"name":"FortPlayerAnimAssets","parent":"","size":"0x10","members":{"TacticalStateAnimAsset":{"type":"class UFortTacticalStateAnimAsset*","offset":"0x0"},"FirstPersonWeaponAnimAsset":{"type":"class UFortFirstPersonAnimAsset*","offset":"0x8"}},"functions":{}}

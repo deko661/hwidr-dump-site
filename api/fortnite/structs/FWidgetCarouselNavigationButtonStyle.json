@@ -1,0 +1,1 @@
+{"name":"FWidgetCarouselNavigationButtonStyle","parent":"FSlateWidgetStyle","size":"0x500","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"InnerButtonStyle":{"type":"struct FButtonStyle","offset":"0x10"},"NavigationButtonLeftImage":{"type":"struct FSlateBrush","offset":"0x3a0"},"NavigationButtonRightImage":{"type":"struct FSlateBrush","offset":"0x450"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ELatticeDeformerToolAction","values":{"NoAction":"0","ClearConstraints":"1","FromObject":"2","ELocalFrameMode_MAX":"3"},"content":"// Enum /Script/MeshModelingTools.ELatticeDeformerToolAction\nenum class ELatticeDeformerToolAction : uint8_t\n{\n\tNoAction = 0,\n\tClearConstraints = 1,\n\tFromObject = 2,\n\tELocalFrameMode_MAX = 3,\n};"}

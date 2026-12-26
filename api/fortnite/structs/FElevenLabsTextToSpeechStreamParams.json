@@ -1,0 +1,1 @@
+{"name":"FElevenLabsTextToSpeechStreamParams","parent":"FElevenLabsTextToSpeechRequestParams","size":"0x78","members":{"GenerationConfig":{"type":"struct FElevenLabsStreamGenerationConfig","offset":"0x60"}},"functions":{}}

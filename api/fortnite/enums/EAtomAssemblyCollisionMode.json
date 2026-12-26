@@ -1,0 +1,1 @@
+{"name":"EAtomAssemblyCollisionMode","values":{"AlwaysOn":"0","OnIfAssembled":"1","InstantProgress":"2","ResetProgress":"3"},"content":"// Enum /Script/CRD_LimeAssembleRuntime.EAtomAssemblyCollisionMode\nenum class EAtomAssemblyCollisionMode : uint8_t\n{\n\tAlwaysOn = 0,\n\tOnIfAssembled = 1,\n\tInstantProgress = 2,\n\tResetProgress = 3,\n};"}

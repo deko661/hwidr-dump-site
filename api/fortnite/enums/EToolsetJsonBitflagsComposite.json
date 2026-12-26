@@ -1,0 +1,1 @@
+{"name":"EToolsetJsonBitflagsComposite","values":{"None":"0","Execute":"3","Alpha":"4","EToolsetJsonByteEnum_MAX":"5"},"content":"// Enum /Script/ToolsetRegistry.EToolsetJsonBitflagsComposite\nenum class EToolsetJsonBitflagsComposite : uint8_t\n{\n\tNone = 0,\n\tExecute = 3,\n\tAlpha = 4,\n\tEToolsetJsonByteEnum_MAX = 5,\n};"}

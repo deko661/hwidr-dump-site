@@ -1,0 +1,1 @@
+{"name":"EVoiceChatRecordingPreference","values":{"PreferRecording":"0","EVoiceChatRecordingPreference_MAX":"1","Sphere":"2"},"content":"// Enum /Script/FortniteGame.EVoiceChatRecordingPreference\nenum class EVoiceChatRecordingPreference : uint8_t\n{\n\tPreferRecording = 0,\n\tEVoiceChatRecordingPreference_MAX = 1,\n\tSphere = 2,\n};"}

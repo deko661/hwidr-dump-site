@@ -1,0 +1,1 @@
+{"name":"ELootElementType","values":{"Pickup":"0","SupplyDrop":"1","ELootElementType_MAX":"2","Low":"256"},"content":"// Enum /Script/FortniteAI.ELootElementType\nenum class ELootElementType : uint16_t\n{\n\tPickup = 0,\n\tSupplyDrop = 1,\n\tELootElementType_MAX = 2,\n\tLow = 256,\n};"}

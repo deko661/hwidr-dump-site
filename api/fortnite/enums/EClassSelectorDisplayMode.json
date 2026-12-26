@@ -1,0 +1,1 @@
+{"name":"EClassSelectorDisplayMode","values":{"ClassesOnly":"0","TeamsAndClasses":"1","No":"2","ECinematicSequenceDisableInput_MAX":"3"},"content":"// Enum /Script/CRD_ClassSelectorRuntime.EClassSelectorDisplayMode\nenum class EClassSelectorDisplayMode : uint8_t\n{\n\tClassesOnly = 0,\n\tTeamsAndClasses = 1,\n\tNo = 2,\n\tECinematicSequenceDisableInput_MAX = 3,\n};"}

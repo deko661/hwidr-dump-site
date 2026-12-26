@@ -1,0 +1,1 @@
+{"name":"FInvertTransformDataflowNode","parent":"FDataflowNode","size":"0x1b0","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"InTransform":{"type":"struct FTransform","offset":"0xf0"},"OutTransform":{"type":"struct FTransform","offset":"0x150"}},"functions":{}}

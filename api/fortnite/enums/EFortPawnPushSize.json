@@ -1,0 +1,1 @@
+{"name":"EFortPawnPushSize","values":{"FFPS_Normal":"0","FPPS_Large":"1","EFortPawnPushSize_MAX":"2","None":"4"},"content":"// Enum /Script/FortniteGame.EFortPawnPushSize\nenum class EFortPawnPushSize : uint8_t\n{\n\tFFPS_Normal = 0,\n\tFPPS_Large = 1,\n\tEFortPawnPushSize_MAX = 2,\n\tNone = 4,\n};"}

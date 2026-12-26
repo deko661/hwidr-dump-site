@@ -1,0 +1,1 @@
+{"name":"FFortVerbMessage_MatchFinished","parent":"FVerbMessage","size":"0xc0","members":{"pad_60":{"type":"uint8_t","offset":"0x60"},"MatchMetaData":{"type":"struct FSubjectTagsPair","offset":"0x80"},"PlayerRank":{"type":"int32_t","offset":"0xb8"},"PlayersOutLived":{"type":"int32_t","offset":"0xbc"}},"functions":{}}

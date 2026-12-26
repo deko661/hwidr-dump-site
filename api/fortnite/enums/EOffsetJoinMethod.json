@@ -1,0 +1,1 @@
+{"name":"EOffsetJoinMethod","values":{"Square":"0","Round":"1","TreatAsClosed":"2","EOffsetOpenCurvesMethod_MAX":"3"},"content":"// Enum /Script/ModelingOperators.EOffsetJoinMethod\nenum class EOffsetJoinMethod : uint8_t\n{\n\tSquare = 0,\n\tRound = 1,\n\tTreatAsClosed = 2,\n\tEOffsetOpenCurvesMethod_MAX = 3,\n};"}

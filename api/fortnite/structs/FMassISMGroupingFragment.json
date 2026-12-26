@@ -1,0 +1,1 @@
+{"name":"FMassISMGroupingFragment","parent":"FMassConstSharedFragment","size":"0x10","members":{"GroupID":{"type":"struct FGuid","offset":"0x0"}},"functions":{}}

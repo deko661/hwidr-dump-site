@@ -1,0 +1,1 @@
+{"name":"EFortQuickbarTouchAction","values":{"None":"0","Use":"1","EFortQuickbarTouchAction_MAX":"2"},"content":"// Enum /Script/FortniteGame.EFortQuickbarTouchAction\nenum class EFortQuickbarTouchAction : uint8_t\n{\n\tNone = 0,\n\tUse = 1,\n\tEFortQuickbarTouchAction_MAX = 2,\n};"}

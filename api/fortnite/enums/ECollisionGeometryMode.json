@@ -1,0 +1,1 @@
+{"name":"ECollisionGeometryMode","values":{"Default":"0","UseSimpleAsComplex":"1","ECollisionGeometryMode_MAX":"2","OutsideBasedOnNormal":"4"},"content":"// Enum /Script/MeshModelingToolsExp.ECollisionGeometryMode\nenum class ECollisionGeometryMode : uint8_t\n{\n\tDefault = 0,\n\tUseSimpleAsComplex = 1,\n\tECollisionGeometryMode_MAX = 2,\n\tOutsideBasedOnNormal = 4,\n};"}

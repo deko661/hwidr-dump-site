@@ -1,0 +1,1 @@
+{"name":"JunoSaveABuildPreviewComponents","parent":"","size":"0x20","members":{"Components":{"type":"struct TArray<class UPrimitiveComponent*>","offset":"0x0"},"MeshToEntry":{"type":"struct TArray<struct FTransform>","offset":"0x10"}},"functions":{}}

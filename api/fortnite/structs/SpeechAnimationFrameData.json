@@ -1,0 +1,1 @@
+{"name":"SpeechAnimationFrameData","parent":"","size":"0x68","members":{"CurveNames":{"type":"struct TArray<struct FName>","offset":"0x0"},"CurveValues":{"type":"struct TArray<float>","offset":"0x10"},"AudioFrame":{"type":"struct FSpeechAnimationAudioFrame","offset":"0x20"},"SolvedTime":{"type":"double","offset":"0x60"}},"functions":{}}

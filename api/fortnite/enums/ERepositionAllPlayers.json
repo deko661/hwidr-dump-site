@@ -1,0 +1,1 @@
+{"name":"ERepositionAllPlayers","values":{"HumanPlayers":"0","HumanPlayersAndPlayerBotsAndNPCs":"1","ERepositionAllPlayers_MAX":"2"},"content":"// Enum /Script/FortniteGame.ERepositionAllPlayers\nenum class ERepositionAllPlayers : uint8_t\n{\n\tHumanPlayers = 0,\n\tHumanPlayersAndPlayerBotsAndNPCs = 1,\n\tERepositionAllPlayers_MAX = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UUniformGridPanel","parent":"UPanelWidget","size":"0x1e0","members":{"pad_180":{"type":"uint8_t","offset":"0x180"},"SlotPadding":{"type":"struct FMargin","offset":"0x1b8"},"MinDesiredSlotWidth":{"type":"float","offset":"0x1c8"},"MinDesiredSlotHeight":{"type":"float","offset":"0x1cc"},"pad_1d0":{"type":"uint8_t","offset":"0x1d0"}},"functions":{}}

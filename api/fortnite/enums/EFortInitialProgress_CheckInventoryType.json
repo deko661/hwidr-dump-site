@@ -1,0 +1,1 @@
+{"name":"EFortInitialProgress_CheckInventoryType","values":{"SumAllParticipants":"0","EFortInitialProgress_MAX":"1","SaveTheWorld":"2"},"content":"// Enum /Script/FortniteGame.EFortInitialProgress_CheckInventoryType\nenum class EFortInitialProgress_CheckInventoryType : uint8_t\n{\n\tSumAllParticipants = 0,\n\tEFortInitialProgress_MAX = 1,\n\tSaveTheWorld = 2,\n};"}

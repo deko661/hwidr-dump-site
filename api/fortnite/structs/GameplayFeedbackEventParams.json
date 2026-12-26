@@ -1,0 +1,1 @@
+{"name":"GameplayFeedbackEventParams","parent":"","size":"0x50","members":{"EventTag":{"type":"struct FGameplayTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"InstigatorPlayerId":{"type":"struct FUniqueNetIdRepl","offset":"0x8"},"EventLocation":{"type":"struct FVector","offset":"0x38"}},"functions":{}}

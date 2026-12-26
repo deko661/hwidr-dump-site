@@ -1,0 +1,1 @@
+{"name":"EJunoLivingWorldModifierChangeType","values":{"Added":"0","EJunoLivingWorldModifierChangeType_MAX":"1","Modify":"2"},"content":"// Enum /Script/JunoProceduralWorld.EJunoLivingWorldModifierChangeType\nenum class EJunoLivingWorldModifierChangeType : uint8_t\n{\n\tAdded = 0,\n\tEJunoLivingWorldModifierChangeType_MAX = 1,\n\tModify = 2,\n};"}

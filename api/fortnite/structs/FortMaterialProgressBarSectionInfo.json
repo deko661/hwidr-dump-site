@@ -1,0 +1,1 @@
+{"name":"FortMaterialProgressBarSectionInfo","parent":"","size":"0x34","members":{"SectionStyle":{"type":"struct FFortMaterialProgressBarSectionStyle","offset":"0x0"},"Percent":{"type":"float","offset":"0x30"}},"functions":{}}

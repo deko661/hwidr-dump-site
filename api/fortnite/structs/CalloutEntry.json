@@ -1,0 +1,1 @@
+{"name":"CalloutEntry","parent":"","size":"0xc0","members":{"CalloutTag":{"type":"struct FGameplayTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"CalloutIcon":{"type":"struct FSlateBrush","offset":"0x10"}},"functions":{}}

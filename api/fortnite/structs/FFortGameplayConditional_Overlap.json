@@ -1,0 +1,1 @@
+{"name":"FFortGameplayConditional_Overlap","parent":"FFortGameplayConditional_ActorModifierBase","size":"0x68","members":{"OverlapActorTagQuery":{"type":"struct FGameplayTagQuery","offset":"0x18"},"OverlapRadius":{"type":"float","offset":"0x60"},"SphereCollisionComponentTagName":{"type":"struct FName","offset":"0x64"}},"functions":{}}

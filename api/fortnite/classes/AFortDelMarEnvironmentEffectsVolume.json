@@ -1,0 +1,1 @@
+{"name":"AFortDelMarEnvironmentEffectsVolume","parent":"AActor","size":"0x298","members":{"AppliedEffect":{"type":"class UGameplayEffect*","offset":"0x278"},"BoxCollider":{"type":"class UBoxComponent*","offset":"0x280"},"pad_288":{"type":"uint8_t","offset":"0x288"}},"functions":{}}

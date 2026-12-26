@@ -1,0 +1,1 @@
+{"name":"FScriptedActionVariantDef","parent":"FBaseVariantDef","size":"0xf0","members":{"VariantActions":{"type":"struct TArray<struct FScriptedActionVariant>","offset":"0xa0"},"MetaTags":{"type":"struct FCosmeticMetaTagContainer","offset":"0xb0"}},"functions":{}}

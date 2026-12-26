@@ -1,0 +1,1 @@
+{"name":"UFortItemWidget_NUI","parent":"UWidget","size":"0x190","members":{"pad_148":{"type":"uint8_t","offset":"0x148"},"ItemToRepresent":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x168"},"ItemViewContext":{"type":"struct TScriptInterface<class UObject>","offset":"0x170"},"pad_180":{"type":"uint8_t","offset":"0x180"}},"functions":{}}

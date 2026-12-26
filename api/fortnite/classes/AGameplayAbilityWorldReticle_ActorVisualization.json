@@ -1,0 +1,1 @@
+{"name":"AGameplayAbilityWorldReticle_ActorVisualization","parent":"AGameplayAbilityWorldReticle","size":"0x2c0","members":{"CollisionComponent":{"type":"class UCapsuleComponent*","offset":"0x2a8"},"VisualizationComponents":{"type":"struct TArray<class UActorComponent*>","offset":"0x2b0"}},"functions":{}}

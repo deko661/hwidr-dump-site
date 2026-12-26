@@ -1,0 +1,1 @@
+{"name":"E_EInputAxisSwizzle","values":{"YXZ":"0","ZYX":"1","XZY":"2","YZX":"3","ZXY":"4","EInputAxisSwizzle_MAX":"5"},"content":"// Object index 14143\n    enum class E_EInputAxisSwizzle : std::uint8_t\n    {\n        YXZ = 0,\n        ZYX = 1,\n        XZY = 2,\n        YZX = 3,\n        ZXY = 4,\n        EInputAxisSwizzle_MAX = 5,\n    };"}

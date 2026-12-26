@@ -1,0 +1,1 @@
+{"name":"ThighMod_LegBankSpring","parent":"","size":"0x14","members":{"LegBankStiffness":{"type":"float","offset":"0x0"},"LegBankDampening":{"type":"float","offset":"0x4"},"LegBankMass":{"type":"float","offset":"0x8"},"LegBankClampMin":{"type":"float","offset":"0xc"},"LegBankClampMax":{"type":"float","offset":"0x10"}},"functions":{}}

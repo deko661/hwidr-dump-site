@@ -1,0 +1,1 @@
+{"name":"WaterJumpParams","parent":"","size":"0xa0","members":{"WaterJumpMinVelocityZ":{"type":"struct FScalableFloat","offset":"0x0"},"WaterJumpMaxVelocityZ":{"type":"struct FScalableFloat","offset":"0x28"},"WaterJumpForceZ":{"type":"struct FScalableFloat","offset":"0x50"},"JumpForceDuration":{"type":"struct FScalableFloat","offset":"0x78"}},"functions":{}}

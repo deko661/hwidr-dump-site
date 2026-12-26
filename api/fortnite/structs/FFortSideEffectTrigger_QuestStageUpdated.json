@@ -1,0 +1,1 @@
+{"name":"FFortSideEffectTrigger_QuestStageUpdated","parent":"FFortSideEffectTrigger_QuestBase","size":"0x20","members":{"QuestStageTriggers":{"type":"struct TSet<uint8_t>","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UTidalCraneSwarmBossAnimInstance","parent":"UFortAIAnimInstance","size":"0x4f0","members":{"pad_4c8":{"type":"uint8_t","offset":"0x4c8"},"LookAt":{"type":"struct FRotator","offset":"0x4d0"},"AOAlpha":{"type":"float","offset":"0x4e8"},"pad_4ec":{"type":"uint8_t","offset":"0x4ec"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"RigVMFunction_DebugTransformArrayMutable_WorkData","parent":"","size":"0x10","members":{"DrawTransforms":{"type":"struct TArray<struct FTransform>","offset":"0x0"}},"functions":{}}

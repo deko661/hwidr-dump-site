@@ -1,0 +1,1 @@
+{"name":"UFortDiscoverRootSurfaceManager","parent":"UGameInstanceSubsystem","size":"0x80","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"RootSurfaces":{"type":"struct TArray<class UFortCreativeDiscoverySurface*>","offset":"0x60"},"pad_70":{"type":"uint8_t","offset":"0x70"}},"functions":{}}

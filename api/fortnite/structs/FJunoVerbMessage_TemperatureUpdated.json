@@ -1,0 +1,1 @@
+{"name":"FJunoVerbMessage_TemperatureUpdated","parent":"FVerbMessage","size":"0xf0","members":{"pad_60":{"type":"uint8_t","offset":"0x60"},"PreviousTemperature":{"type":"struct FSubjectTagsPair","offset":"0x80"},"NewTemperature":{"type":"struct FSubjectTagsPair","offset":"0xb8"}},"functions":{}}

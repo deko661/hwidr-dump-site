@@ -1,0 +1,1 @@
+{"name":"EWaterBodyType","values":{"River":"0","Ocean":"1","Num":"2","AlphaBlend":"4","Max":"5"},"content":"// Enum /Script/Water.EWaterBodyType\nenum class EWaterBodyType : uint8_t\n{\n\tRiver = 0,\n\tOcean = 1,\n\tNum = 2,\n\tAlphaBlend = 4,\n\tMax = 5,\n};"}

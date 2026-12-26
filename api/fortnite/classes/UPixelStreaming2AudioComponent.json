@@ -1,0 +1,1 @@
+{"name":"UPixelStreaming2AudioComponent","parent":"USynthComponent","size":"0x670","members":{"pad_5f8":{"type":"uint8_t","offset":"0x5f8"},"StreamerToHear":{"type":"class FString","offset":"0x628"},"PlayerToHear":{"type":"class FString","offset":"0x638"},"bAutoFindPeer":{"type":"bool","offset":"0x648"},"pad_649":{"type":"uint8_t","offset":"0x649"}},"functions":{}}

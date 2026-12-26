@@ -1,0 +1,1 @@
+{"name":"ULinearTurnGenerator","parent":"UObject","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"HeadingRate":{"type":"float","offset":"0x30"},"PitchRate":{"type":"float","offset":"0x34"},"RollRate":{"type":"float","offset":"0x38"},"pad_3c":{"type":"uint8_t","offset":"0x3c"}},"functions":{}}

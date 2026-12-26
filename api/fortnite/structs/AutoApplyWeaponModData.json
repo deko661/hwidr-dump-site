@@ -1,0 +1,1 @@
+{"name":"AutoApplyWeaponModData","parent":"","size":"0x40","members":{"ApplicableWeaponTags":{"type":"struct TArray<struct FGameplayTag>","offset":"0x0"},"WeightedNumModsToRoll":{"type":"struct TArray<struct FScalableFloat>","offset":"0x10"},"WeightedSlotsToRoll":{"type":"uint8_t>","offset":"0x20"},"ModSlotsToWeightedMods":{"type":"uint8_t>","offset":"0x30"}},"functions":{}}

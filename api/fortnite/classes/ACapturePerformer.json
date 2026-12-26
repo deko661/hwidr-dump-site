@@ -1,0 +1,1 @@
+{"name":"ACapturePerformer","parent":"ASkeletalMeshActor","size":"0x2c8","members":{"pad_2a8":{"type":"uint8_t","offset":"0x2a8"},"SubjectName":{"type":"struct FLiveLinkSubjectName","offset":"0x2b8"},"bForceAllMeshesToFollowLeader":{"type":"bool","offset":"0x2bc"},"bEvaluateAnimation":{"type":"bool","offset":"0x2bd"},"pad_2be":{"type":"uint8_t","offset":"0x2be"}},"functions":{}}

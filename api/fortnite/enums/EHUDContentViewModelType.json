@@ -1,0 +1,1 @@
+{"name":"EHUDContentViewModelType","values":{"Resolved":"0","EHUDContentViewModelType_MAX":"1","Warning":"2"},"content":"// Enum /Script/FortniteUI.EHUDContentViewModelType\nenum class EHUDContentViewModelType : uint8_t\n{\n\tResolved = 0,\n\tEHUDContentViewModelType_MAX = 1,\n\tWarning = 2,\n};"}

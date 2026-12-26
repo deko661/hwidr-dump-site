@@ -1,0 +1,1 @@
+{"name":"E_EViewInteractionState","values":{"None":"0","Hovered":"1","Focused":"2","EViewInteractionState_MAX":"3"},"content":"// Object index 14572\n    enum class E_EViewInteractionState : std::uint8_t\n    {\n        None = 0,\n        Hovered = 1,\n        Focused = 2,\n        EViewInteractionState_MAX = 3,\n    };"}

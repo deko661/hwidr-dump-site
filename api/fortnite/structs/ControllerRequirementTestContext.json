@@ -1,0 +1,1 @@
+{"name":"ControllerRequirementTestContext","parent":"","size":"0x20","members":{"TestSubjectActor":{"type":"class AActor*","offset":"0x0"},"TestSubjectController":{"type":"class AController*","offset":"0x8"},"OtherActor":{"type":"class AActor*","offset":"0x10"},"OtherController":{"type":"class AController*","offset":"0x18"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"OptimusKernelConstantContainer","parent":"","size":"0x30","members":{"InputConstants":{"type":"struct TArray<struct FOptimusConstant>","offset":"0x0"},"OutputConstants":{"type":"struct TArray<struct FOptimusConstant>","offset":"0x10"},"GroupNameToBindingIndex":{"type":"uint8_t>","offset":"0x20"}},"functions":{}}

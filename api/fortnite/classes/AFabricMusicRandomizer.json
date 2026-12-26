@@ -1,0 +1,1 @@
+{"name":"AFabricMusicRandomizer","parent":"ABuildingActor","size":"0x6c8","members":{"RandomSeed":{"type":"int32_t","offset":"0x6b8"},"pad_6bc":{"type":"uint8_t","offset":"0x6bc"},"OwnerZoneSystem":{"type":"class AFabricZoneSystem*","offset":"0x6c0"}},"functions":{}}

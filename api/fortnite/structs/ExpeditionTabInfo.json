@@ -1,0 +1,1 @@
+{"name":"ExpeditionTabInfo","parent":"","size":"0x100","members":{"TabNameId":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"TabLabelInfo":{"type":"struct FFortTabButtonLabelInfo","offset":"0x10"}},"functions":{}}

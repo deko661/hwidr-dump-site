@@ -1,0 +1,1 @@
+{"name":"FHeistExitCraftSpawnData","parent":"FFortPieSliceSpawnData","size":"0x118","members":{"SpawnDelayTime":{"type":"struct FScalableFloat","offset":"0xa0"},"SafeZonePhaseWhenToSpawn":{"type":"struct FScalableFloat","offset":"0xc8"},"SafeZonePhaseWhereToSpawn":{"type":"struct FScalableFloat","offset":"0xf0"}},"functions":{}}

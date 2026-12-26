@@ -1,0 +1,1 @@
+{"name":"ControlSettingsData","parent":"","size":"0xd0","members":{"ShapeSettings":{"type":"struct FRigControlShapeData","offset":"0x0"},"Customization":{"type":"struct FRigControlElementCustomization","offset":"0x90"},"DrivenControls":{"type":"struct TArray<struct FRigElementKey>","offset":"0xb0"},"pad_c0":{"type":"uint8_t","offset":"0xc0"}},"functions":{}}

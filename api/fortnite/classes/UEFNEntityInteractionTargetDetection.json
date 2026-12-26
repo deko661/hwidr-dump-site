@@ -1,0 +1,1 @@
+{"name":"UEFNEntityInteractionTargetDetection","parent":"UInteractionTargetDetection","size":"0x40","members":{"pad_30":{"type":"uint8_t","offset":"0x30"}},"functions":{"ServerRunTraceOperations":{"offset":"0x8d56818","flags":"Static | NetReliable | NetRequest | Native | Event"}}}

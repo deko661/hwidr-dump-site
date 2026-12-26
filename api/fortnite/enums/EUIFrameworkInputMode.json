@@ -1,0 +1,1 @@
+{"name":"EUIFrameworkInputMode","values":{"UI":"0","EUIFrameworkInputMode_MAX":"1","RemoveFromWorld":"2"},"content":"// Enum /Script/UIFramework.EUIFrameworkInputMode\nenum class EUIFrameworkInputMode : uint8_t\n{\n\tUI = 0,\n\tEUIFrameworkInputMode_MAX = 1,\n\tRemoveFromWorld = 2,\n};"}

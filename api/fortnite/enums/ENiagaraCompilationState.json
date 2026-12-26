@@ -1,0 +1,1 @@
+{"name":"ENiagaraCompilationState","values":{"CheckDDC":"0","StartCompileJob":"1","OptimizeByteCode":"2","PutToDDC":"3","Aborted":"4"},"content":"// Enum /Script/Niagara.ENiagaraCompilationState\nenum class ENiagaraCompilationState : uint8_t\n{\n\tCheckDDC = 0,\n\tStartCompileJob = 1,\n\tOptimizeByteCode = 2,\n\tPutToDDC = 3,\n\tAborted = 4,\n};"}

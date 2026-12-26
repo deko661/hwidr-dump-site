@@ -1,0 +1,1 @@
+{"name":"E_EAresExpressionType","values":{"Spray":"0","Totem":"1","Expression":"2","EAresExpressionType_MAX":"3"},"content":"// Object index 18069\n    enum class E_EAresExpressionType : std::uint8_t\n    {\n        Spray = 0,\n        Totem = 1,\n        Expression = 2,\n        EAresExpressionType_MAX = 3,\n    };"}

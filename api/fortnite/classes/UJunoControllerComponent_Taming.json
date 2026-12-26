@@ -1,0 +1,1 @@
+{"name":"UJunoControllerComponent_Taming","parent":"UFortControllerComponent","size":"0x128","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"FollowingAnimalAIDescriptorTag":{"type":"struct FGameplayTag","offset":"0x108"},"pad_10c":{"type":"uint8_t","offset":"0x10c"}},"functions":{}}

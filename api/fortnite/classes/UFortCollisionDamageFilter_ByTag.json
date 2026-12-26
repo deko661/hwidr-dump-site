@@ -1,0 +1,1 @@
+{"name":"UFortCollisionDamageFilter_ByTag","parent":"UFortPhysicsCollisionDamageFilter","size":"0x38","members":{"pad_29":{"type":"uint8_t","offset":"0x29"},"SourceActorTag":{"type":"struct FGameplayTag","offset":"0x30"},"TargetActorTag":{"type":"struct FGameplayTag","offset":"0x34"}},"functions":{}}

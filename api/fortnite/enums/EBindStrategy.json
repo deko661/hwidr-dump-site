@@ -1,0 +1,1 @@
+{"name":"EBindStrategy","values":{"FirstPlayer":"0","AllPlayers":"1","SupplyDrop":"2","EBlingObjectiveSpawnType_MAX":"3"},"content":"// Enum /Script/FortniteGame.EBindStrategy\nenum class EBindStrategy : uint8_t\n{\n\tFirstPlayer = 0,\n\tAllPlayers = 1,\n\tSupplyDrop = 2,\n\tEBlingObjectiveSpawnType_MAX = 3,\n};"}

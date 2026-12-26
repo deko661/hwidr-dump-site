@@ -1,0 +1,1 @@
+{"name":"AFortEQSTestingPawn","parent":"EQSTestingPawn","size":"0x6f0","members":{"pad_6d8":{"type":"uint8_t","offset":"0x6d8"},"bUseDoorNavLinks":{"type":"bool","offset":"0x6e0"},"bUseClamberNavLinks":{"type":"bool","offset":"0x6e1"},"bUseHurdleNavLinks":{"type":"bool","offset":"0x6e2"},"pad_6e3":{"type":"uint8_t","offset":"0x6e3"}},"functions":{}}

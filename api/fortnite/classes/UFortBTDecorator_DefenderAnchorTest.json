@@ -1,0 +1,1 @@
+{"name":"UFortBTDecorator_DefenderAnchorTest","parent":"UBTDecorator","size":"0xb0","members":{"pad_65":{"type":"uint8_t","offset":"0x65"},"CheckIfTethered":{"type":"struct FValueOrBBKey_Bool","offset":"0x68"},"CheckIfInBounds":{"type":"struct FValueOrBBKey_Bool","offset":"0x80"},"CheckIfGoalIsInBounds":{"type":"struct FValueOrBBKey_Bool","offset":"0x98"}},"functions":{}}

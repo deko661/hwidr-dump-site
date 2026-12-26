@@ -1,0 +1,1 @@
+{"name":"ECampRemovalStatus","values":{"NotRemoved":"0","HardRemoved":"1","LocalImpact":"2","OtherDamage":"3"},"content":"// Enum /Script/JunoGameNative.ECampRemovalStatus\nenum class ECampRemovalStatus : uint8_t\n{\n\tNotRemoved = 0,\n\tHardRemoved = 1,\n\tLocalImpact = 2,\n\tOtherDamage = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UMaxCountCapacityProvider","parent":"UBudgetCategoryCapacityProvider","size":"0x88","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Count":{"type":"struct FDynamicallySourcedValue","offset":"0x50"},"pad_80":{"type":"uint8_t","offset":"0x80"}},"functions":{}}

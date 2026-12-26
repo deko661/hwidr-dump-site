@@ -1,0 +1,1 @@
+{"name":"UFortBTDecorator_HasToken","parent":"UBTDecorator_BlackboardBase","size":"0xd0","members":{"TokenQuery":{"type":"struct FValueOrBBKey_Struct","offset":"0x90"},"ActivationTagQuery":{"type":"struct FValueOrBBKey_Struct","offset":"0xb0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"PilgrimEvent_KeybindPresetChanged","parent":"","size":"0x18","members":{"Name":{"type":"class FString","offset":"0x0"},"InputMappingContext":{"type":"class UInputMappingContext*","offset":"0x10"}},"functions":{}}

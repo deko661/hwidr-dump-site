@@ -1,0 +1,1 @@
+{"name":"AFortHexMapMarkerBase","parent":"AActor","size":"0x298","members":{"CurrentMIDs":{"type":"struct TArray<class UMaterialInstanceDynamic*>","offset":"0x278"},"IdleAnimation":{"type":"class UAnimationAsset*","offset":"0x288"},"SkelMeshComponent":{"type":"class USkeletalMeshComponent*","offset":"0x290"}},"functions":{}}

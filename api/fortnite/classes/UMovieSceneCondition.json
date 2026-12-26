@@ -1,0 +1,1 @@
+{"name":"UMovieSceneCondition","parent":"UMovieSceneSignedObject","size":"0x60","members":{"pad_3c":{"type":"uint8_t","offset":"0x3c"},"bInvert":{"type":"bool","offset":"0x58"},"pad_59":{"type":"uint8_t","offset":"0x59"}},"functions":{}}

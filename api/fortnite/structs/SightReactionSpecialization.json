@@ -1,0 +1,1 @@
+{"name":"SightReactionSpecialization","parent":"","size":"0x70","members":{"Tags":{"type":"struct FGameplayTagContainer","offset":"0x0"},"SightMinAdditionTime":{"type":"struct FScalableFloat","offset":"0x20"},"SightMaxAdditionTime":{"type":"struct FScalableFloat","offset":"0x48"}},"functions":{}}

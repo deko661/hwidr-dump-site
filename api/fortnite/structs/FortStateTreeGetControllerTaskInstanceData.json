@@ -1,0 +1,1 @@
+{"name":"FortStateTreeGetControllerTaskInstanceData","parent":"","size":"0x10","members":{"Pawn":{"type":"class APawn*","offset":"0x0"},"Controller":{"type":"class AController*","offset":"0x8"}},"functions":{}}

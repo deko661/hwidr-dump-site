@@ -1,0 +1,1 @@
+{"name":"EAthenaTierDisplayMode","values":{"FromTier":"0","EAthenaTierDisplayMode_MAX":"1","Detailed":"2"},"content":"// Enum /Script/FortniteUI.EAthenaTierDisplayMode\nenum class EAthenaTierDisplayMode : uint8_t\n{\n\tFromTier = 0,\n\tEAthenaTierDisplayMode_MAX = 1,\n\tDetailed = 2,\n};"}

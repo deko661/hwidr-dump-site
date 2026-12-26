@@ -1,0 +1,1 @@
+{"name":"ERecipientFilterType","values":{"All":"0","ERecipientFilterType_MAX":"1","Default":"2"},"content":"// Enum /Script/GiftBox.ERecipientFilterType\nenum class ERecipientFilterType : uint8_t\n{\n\tAll = 0,\n\tERecipientFilterType_MAX = 1,\n\tDefault = 2,\n};"}

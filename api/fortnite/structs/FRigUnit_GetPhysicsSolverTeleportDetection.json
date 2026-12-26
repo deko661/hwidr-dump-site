@@ -1,0 +1,1 @@
+{"name":"FRigUnit_GetPhysicsSolverTeleportDetection","parent":"FRigUnit_PhysicsBase","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PhysicsSolverComponentKey":{"type":"struct FRigComponentKey","offset":"0x8"},"TeleportDetection":{"type":"struct FRigPhysicsTeleportDetectionSettings","offset":"0x14"},"pad_34":{"type":"uint8_t","offset":"0x34"}},"functions":{}}

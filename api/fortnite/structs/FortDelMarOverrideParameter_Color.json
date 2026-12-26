@@ -1,0 +1,1 @@
+{"name":"FortDelMarOverrideParameter_Color","parent":"","size":"0x14","members":{"Name":{"type":"struct FName","offset":"0x0"},"Value":{"type":"struct FLinearColor","offset":"0x4"}},"functions":{}}

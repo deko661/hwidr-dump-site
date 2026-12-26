@@ -1,0 +1,1 @@
+{"name":"EFortPlaylistTravelPrivacyOverride","values":{"None":"0","NoFill":"1","PartyTravel":"2","EFortTravelGroupSetting_MAX":"3"},"content":"// Enum /Script/FortPlaylistTravelRuntime.EFortPlaylistTravelPrivacyOverride\nenum class EFortPlaylistTravelPrivacyOverride : uint8_t\n{\n\tNone = 0,\n\tNoFill = 1,\n\tPartyTravel = 2,\n\tEFortTravelGroupSetting_MAX = 3,\n};"}

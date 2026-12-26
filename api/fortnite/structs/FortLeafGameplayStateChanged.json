@@ -1,0 +1,1 @@
+{"name":"FortLeafGameplayStateChanged","parent":"","size":"0x10","members":{"RootStateMachine":{"type":"class UFortGameplayStateMachine*","offset":"0x0"},"OldLeafStateId":{"type":"struct FGameplayTag","offset":"0x8"},"NewLeafStateId":{"type":"struct FGameplayTag","offset":"0xc"}},"functions":{}}

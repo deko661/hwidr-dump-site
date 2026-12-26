@@ -1,0 +1,1 @@
+{"name":"EMapZoomingMode","values":{"None":"0","ZoomingOut":"1","Boss":"2","EMashAISpecialEncounterType_MAX":"3"},"content":"// Enum /Script/FortniteGame.EMapZoomingMode\nenum class EMapZoomingMode : uint8_t\n{\n\tNone = 0,\n\tZoomingOut = 1,\n\tBoss = 2,\n\tEMashAISpecialEncounterType_MAX = 3,\n};"}

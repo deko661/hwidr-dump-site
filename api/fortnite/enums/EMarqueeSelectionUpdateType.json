@@ -1,0 +1,1 @@
+{"name":"EMarqueeSelectionUpdateType","values":{"OnDrag":"0","OnRelease":"1","None":"2","Lasso":"3"},"content":"// Enum /Script/ModelingComponents.EMarqueeSelectionUpdateType\nenum class EMarqueeSelectionUpdateType : uint8_t\n{\n\tOnDrag = 0,\n\tOnRelease = 1,\n\tNone = 2,\n\tLasso = 3,\n};"}

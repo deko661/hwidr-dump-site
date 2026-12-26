@@ -1,0 +1,1 @@
+{"name":"UPCGManagedPatchModifier","parent":"UPCGManagedComponent","size":"0x88","members":{"SettingsUID":{"type":"uint64_t","offset":"0x58"},"Descriptor":{"type":"struct FPCGPatchInstanceModifierDescriptor","offset":"0x60"}},"functions":{}}

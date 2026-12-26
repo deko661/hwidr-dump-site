@@ -1,0 +1,1 @@
+{"name":"FortCraftingResultNotification","parent":"","size":"0x10","members":{"ItemsCrafted":{"type":"struct TArray<struct FMcpLootEntry>","offset":"0x0"}},"functions":{}}

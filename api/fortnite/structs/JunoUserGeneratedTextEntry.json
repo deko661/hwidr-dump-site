@@ -1,0 +1,1 @@
+{"name":"JunoUserGeneratedTextEntry","parent":"","size":"0x40","members":{"Text":{"type":"class FText","offset":"0x0"},"LastUpdatePlayerId":{"type":"struct FUniqueNetIdRepl","offset":"0x10"}},"functions":{}}

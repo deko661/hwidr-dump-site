@@ -1,0 +1,1 @@
+{"name":"FortCreativeIslandSelectCollabProperties","parent":"","size":"0x60","members":{"CollabIcon":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"CollabDisabledDisclaimerText":{"type":"class FText","offset":"0x20"},"CollabEnabledDisclaimerText":{"type":"class FText","offset":"0x30"},"CollabInfoDialog":{"type":"uint8_t","offset":"0x40"}},"functions":{}}

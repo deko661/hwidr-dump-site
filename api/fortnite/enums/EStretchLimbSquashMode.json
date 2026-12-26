@@ -1,0 +1,1 @@
+{"name":"EStretchLimbSquashMode","values":{"None":"0","Bulge":"1","Goals":"2","RootBone":"3"},"content":"// Enum /Script/IKRig.EStretchLimbSquashMode\nenum class EStretchLimbSquashMode : uint8_t\n{\n\tNone = 0,\n\tBulge = 1,\n\tGoals = 2,\n\tRootBone = 3,\n};"}

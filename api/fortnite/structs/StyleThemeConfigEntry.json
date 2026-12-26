@@ -1,0 +1,1 @@
+{"name":"StyleThemeConfigEntry","parent":"","size":"0x30","members":{"ThemeName":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Theme":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x8"},"ThemeInstance":{"type":"class UStyleSheetCollection*","offset":"0x28"}},"functions":{}}

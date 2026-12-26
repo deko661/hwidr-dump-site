@@ -1,0 +1,1 @@
+{"name":"EAtomDatabaseSourceTypeFlags","values":{"None":"0","Directory":"1","EAtomDatabaseSourceTypeFlags_MAX":"2"},"content":"// Enum /Script/AtomRuntime.EAtomDatabaseSourceTypeFlags\nenum class EAtomDatabaseSourceTypeFlags : uint8_t\n{\n\tNone = 0,\n\tDirectory = 1,\n\tEAtomDatabaseSourceTypeFlags_MAX = 2,\n};"}

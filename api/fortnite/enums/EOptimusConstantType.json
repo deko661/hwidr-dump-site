@@ -1,0 +1,1 @@
+{"name":"EOptimusConstantType","values":{"Input":"0","EOptimusConstantType_MAX":"1","Dimensional":"2"},"content":"// Enum /Script/OptimusCore.EOptimusConstantType\nenum class EOptimusConstantType : uint8_t\n{\n\tInput = 0,\n\tEOptimusConstantType_MAX = 1,\n\tDimensional = 2,\n};"}

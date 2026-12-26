@@ -1,0 +1,1 @@
+{"name":"ERBFNormalizeMethod","values":{"OnlyNormalizeAboveOne":"0","NormalizeWithinMedian":"1","ERBFNormalizeMethod_MAX":"2"},"content":"// Enum /Script/AnimGraphRuntime.ERBFNormalizeMethod\nenum class ERBFNormalizeMethod : uint8_t\n{\n\tOnlyNormalizeAboveOne = 0,\n\tNormalizeWithinMedian = 1,\n\tERBFNormalizeMethod_MAX = 2,\n};"}

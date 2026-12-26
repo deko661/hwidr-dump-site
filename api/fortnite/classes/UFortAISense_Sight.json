@@ -1,0 +1,1 @@
+{"name":"UFortAISense_Sight","parent":"AISense_Sight","size":"0x138","members":{"pad_fd":{"type":"uint8_t","offset":"0xfd"}},"functions":{}}

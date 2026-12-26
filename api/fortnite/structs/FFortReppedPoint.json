@@ -1,0 +1,1 @@
+{"name":"FFortReppedPoint","parent":"FFastArraySerializerItem","size":"0x30","members":{"LastServerIndex":{"type":"int32_t","offset":"0xc"},"BurnTime":{"type":"float","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"},"ReppedPoint":{"type":"struct FVector_NetQuantize","offset":"0x18"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"U_InventoryChangeModel","parent":"","size":"0x40","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Rewards":{"type":"void*","offset":"0x30"},"Costs":{"type":"void*","offset":"0x38"}},"functions":{}}

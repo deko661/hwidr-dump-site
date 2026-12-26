@@ -1,0 +1,1 @@
+{"name":"FabricMeshProviderMeshReference","parent":"","size":"0x38","members":{"Mesh":{"type":"class UStreamableRenderAsset*","offset":"0x0"},"Texture":{"type":"class UTexture*","offset":"0x8"},"Params":{"type":"struct FFabricMeshProviderMeshReferenceParams","offset":"0x10"}},"functions":{}}

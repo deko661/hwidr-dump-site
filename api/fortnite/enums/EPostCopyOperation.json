@@ -1,0 +1,1 @@
+{"name":"EPostCopyOperation","values":{"None":"2","EPostCopyOperation_MAX":"1"},"content":"// Enum /Script/Engine.EPostCopyOperation\nenum class EPostCopyOperation : uint8_t\n{\n\tNone = 0,\n\tEPostCopyOperation_MAX = 1,\n\tNone = 2,\n};"}

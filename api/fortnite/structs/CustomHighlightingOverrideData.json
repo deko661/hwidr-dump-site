@@ -1,0 +1,1 @@
+{"name":"CustomHighlightingOverrideData","parent":"","size":"0x10","members":{"CustomHighlightingOverride":{"type":"struct FCustomHighlighting","offset":"0x0"},"pad_5":{"type":"uint8_t","offset":"0x5"}},"functions":{}}

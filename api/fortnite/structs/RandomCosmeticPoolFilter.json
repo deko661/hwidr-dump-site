@@ -1,0 +1,1 @@
+{"name":"RandomCosmeticPoolFilter","parent":"","size":"0x20","members":{"MaxVersion":{"type":"struct FFortReleaseVersion","offset":"0x0"},"MinVersion":{"type":"struct FFortReleaseVersion","offset":"0x4"},"bExcludeFutureVersion":{"type":"bool","offset":"0x8"},"pad_9":{"type":"uint8_t","offset":"0x9"},"ItemName":{"type":"class FString","offset":"0x10"}},"functions":{}}

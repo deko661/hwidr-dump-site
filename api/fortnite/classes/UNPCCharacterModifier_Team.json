@@ -1,0 +1,1 @@
+{"name":"UNPCCharacterModifier_Team","parent":"UNPCCharacterModifier","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TeamOption":{"type":"enum class ETeamOption","offset":"0x28"},"pad_29":{"type":"uint8_t","offset":"0x29"},"TeamIndex":{"type":"uint32_t","offset":"0x2c"}},"functions":{}}

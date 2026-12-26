@@ -1,0 +1,1 @@
+{"name":"FFortObjectiveFilter_RidingNPC","parent":"FObjectiveFilter","size":"0xf0","members":{"RiddenNPC":{"type":"struct FObjectiveSubjectTags","offset":"0xa0"},"pad_e9":{"type":"uint8_t","offset":"0xe9"},"bRequireStartedRiding":{"type":"bool","offset":"0xe8"}},"functions":{}}

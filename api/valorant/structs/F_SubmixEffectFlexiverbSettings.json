@@ -1,0 +1,1 @@
+{"name":"F_SubmixEffectFlexiverbSettings","parent":"","size":"0x10","members":{"PreDelay":{"type":"float","offset":"0x0"},"DecayTime":{"type":"float","offset":"0x4"},"RoomDampening":{"type":"float","offset":"0x8"},"Complexity":{"type":"std::int32_t","offset":"0xC"}},"functions":{}}

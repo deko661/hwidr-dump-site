@@ -1,0 +1,1 @@
+{"name":"EStormShieldDefense","values":{"NotSSD":"0","WargameSimulation":"1","Any":"2","OnlyStormShrinking":"3"},"content":"// Enum /Script/FortniteGame.EStormShieldDefense\nenum class EStormShieldDefense : uint8_t\n{\n\tNotSSD = 0,\n\tWargameSimulation = 1,\n\tAny = 2,\n\tOnlyStormShrinking = 3,\n};"}

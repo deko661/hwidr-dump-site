@@ -1,0 +1,1 @@
+{"name":"UJunoPawnComponent","parent":"UFortPawnComponent","size":"0xc8","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"bShouldSpawnDeathChest":{"type":"bool","offset":"0xc0"},"pad_c1":{"type":"uint8_t","offset":"0xc1"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FVarRow_ItemDefinition","parent":"FVarRow","size":"0x28","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Value":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x8"}},"functions":{}}

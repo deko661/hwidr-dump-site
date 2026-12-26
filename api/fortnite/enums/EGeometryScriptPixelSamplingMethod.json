@@ -1,0 +1,1 @@
+{"name":"EGeometryScriptPixelSamplingMethod","values":{"Bilinear":"0","EGeometryScriptPixelSamplingMethod_MAX":"1","Square":"2"},"content":"// Enum /Script/GeometryScriptingCore.EGeometryScriptPixelSamplingMethod\nenum class EGeometryScriptPixelSamplingMethod : uint8_t\n{\n\tBilinear = 0,\n\tEGeometryScriptPixelSamplingMethod_MAX = 1,\n\tSquare = 2,\n};"}

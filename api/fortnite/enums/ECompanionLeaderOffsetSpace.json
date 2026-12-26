@@ -1,0 +1,1 @@
+{"name":"ECompanionLeaderOffsetSpace","values":{"World":"0","ECompanionLeaderOffsetSpace_MAX":"1","Normal":"2"},"content":"// Enum /Script/PlayerCompanionRuntime.ECompanionLeaderOffsetSpace\nenum class ECompanionLeaderOffsetSpace : uint8_t\n{\n\tWorld = 0,\n\tECompanionLeaderOffsetSpace_MAX = 1,\n\tNormal = 2,\n};"}

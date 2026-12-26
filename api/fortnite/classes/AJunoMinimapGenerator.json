@@ -1,0 +1,1 @@
+{"name":"AJunoMinimapGenerator","parent":"AActor","size":"0x288","members":{"OnTexture2DPackageCreatedDelegate":{"type":"struct FMulticastScriptDelegate","offset":"0x278"}},"functions":{}}

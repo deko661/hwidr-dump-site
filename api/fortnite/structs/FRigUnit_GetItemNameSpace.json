@@ -1,0 +1,1 @@
+{"name":"FRigUnit_GetItemNameSpace","parent":"FRigUnit_RigModulesBase","size":"0x28","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Item":{"type":"struct FRigElementKey","offset":"0x8"},"HasNameSpace":{"type":"bool","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"},"Namespace":{"type":"class FString","offset":"0x18"}},"functions":{}}

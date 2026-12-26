@@ -1,0 +1,1 @@
+{"name":"USimpleSingleClickGizmo","parent":"UInteractiveGizmo","size":"0x78","members":{"pad_38":{"type":"uint8_t","offset":"0x38"},"HitTarget":{"type":"struct TScriptInterface<class UObject>","offset":"0x60"},"ClickBehavior":{"type":"class USingleClickInputBehavior*","offset":"0x70"}},"functions":{}}

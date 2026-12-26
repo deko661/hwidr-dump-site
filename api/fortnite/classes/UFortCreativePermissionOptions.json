@@ -1,0 +1,1 @@
+{"name":"UFortCreativePermissionOptions","parent":"UFortMatchmakingKnobsModal","size":"0x650","members":{"pad_5d8":{"type":"uint8_t","offset":"0x5d8"},"bCanEdit":{"type":"bool","offset":"0x648"},"pad_649":{"type":"uint8_t","offset":"0x649"}},"functions":{}}

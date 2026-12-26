@@ -1,0 +1,1 @@
+{"name":"UFortGameFeatureAction_AddMovementModeExtension","parent":"UGameFeatureAction","size":"0xa0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"MovementModeRuntimeRef":{"type":"uint8_t","offset":"0x28"},"MovementModeRuntimeRefList":{"type":"struct TArray<uint8_t>","offset":"0x48"},"pad_58":{"type":"uint8_t","offset":"0x58"}},"functions":{}}

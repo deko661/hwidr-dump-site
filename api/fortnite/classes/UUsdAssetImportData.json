@@ -1,0 +1,1 @@
+{"name":"UUsdAssetImportData","parent":"UAssetImportData","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PrimPath":{"type":"class FString","offset":"0x28"},"ImportOptions":{"type":"class UObject*","offset":"0x38"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UVerseUISceneGraphPlayerComponent","parent":"UActorComponent","size":"0xe8","members":{"ViewportRoot":{"type":"struct FVerseUIViewportWidgetRoot","offset":"0xb8"},"PlatformViewportRoot":{"type":"struct FVerseUIViewportWidgetRoot","offset":"0xd0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FSproutVerbMessage_FailedRequest","parent":"FVerbMessage","size":"0x88","members":{"pad_60":{"type":"uint8_t","offset":"0x60"},"RequestTag":{"type":"struct FGameplayTag","offset":"0x80"},"pad_84":{"type":"uint8_t","offset":"0x84"}},"functions":{}}

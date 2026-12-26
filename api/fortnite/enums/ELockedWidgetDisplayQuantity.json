@@ -1,0 +1,1 @@
+{"name":"ELockedWidgetDisplayQuantity","values":{"ShowAll":"0","ELockedWidgetDisplayQuantity_MAX":"1","Default":"2"},"content":"// Enum /Script/FortniteGame.ELockedWidgetDisplayQuantity\nenum class ELockedWidgetDisplayQuantity : uint8_t\n{\n\tShowAll = 0,\n\tELockedWidgetDisplayQuantity_MAX = 1,\n\tDefault = 2,\n};"}

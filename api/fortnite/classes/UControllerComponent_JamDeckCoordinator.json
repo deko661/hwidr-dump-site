@@ -1,0 +1,1 @@
+{"name":"UControllerComponent_JamDeckCoordinator","parent":"UControllerComponent","size":"0x190","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"LastFocusedActor":{"type":"class AActor*","offset":"0xe0"},"pad_e8":{"type":"uint8_t","offset":"0xe8"},"JamSessionActor":{"type":"class AActor*","offset":"0x188"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FortItemCard_M_TransformKey_Configuration","parent":"","size":"0x48","members":{"BackgroundPadding":{"type":"struct FMargin","offset":"0x0"},"StackCountBlock":{"type":"struct FFortItemCard_StackCountBlock_Configuration","offset":"0x10"},"TransformKeyIconSize":{"type":"struct FVector2D","offset":"0x38"}},"functions":{}}

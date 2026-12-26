@@ -1,0 +1,1 @@
+{"name":"EPoseBuilderSoftIsolateMode","values":{"None":"0","PoseFull":"1","SingleTrace":"2","EFortRigUnitTraceType_MAX":"3"},"content":"// Enum /Script/PoseBuilder.EPoseBuilderSoftIsolateMode\nenum class EPoseBuilderSoftIsolateMode : uint8_t\n{\n\tNone = 0,\n\tPoseFull = 1,\n\tSingleTrace = 2,\n\tEFortRigUnitTraceType_MAX = 3,\n};"}

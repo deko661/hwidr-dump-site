@@ -1,0 +1,1 @@
+{"name":"UCustomCharacterPartAnimInstance_ColumbusHead","parent":"UCustomCharacterPartAnimInstance","size":"0x680","members":{"pad_658":{"type":"uint8_t","offset":"0x658"},"HeadRotation":{"type":"struct FRotator","offset":"0x660"},"pad_678":{"type":"uint8_t","offset":"0x678"}},"functions":{}}

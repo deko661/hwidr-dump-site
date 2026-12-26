@@ -1,0 +1,1 @@
+{"name":"EMontageInterrupt","values":{"Any":"0","None":"1","RequiredItem":"2","MetaTagQuery":"3"},"content":"// Enum /Script/FortniteGame.EMontageInterrupt\nenum class EMontageInterrupt : uint8_t\n{\n\tAny = 0,\n\tNone = 1,\n\tRequiredItem = 2,\n\tMetaTagQuery = 3,\n};"}

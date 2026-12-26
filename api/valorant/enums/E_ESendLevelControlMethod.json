@@ -1,0 +1,1 @@
+{"name":"E_ESendLevelControlMethod","values":{"Linear":"0","CustomCurve":"1","Manual":"2","ESendLevelControlMethod_MAX":"3"},"content":"// Object index 11376\n    enum class E_ESendLevelControlMethod : std::uint8_t\n    {\n        Linear = 0,\n        CustomCurve = 1,\n        Manual = 2,\n        ESendLevelControlMethod_MAX = 3,\n    };"}

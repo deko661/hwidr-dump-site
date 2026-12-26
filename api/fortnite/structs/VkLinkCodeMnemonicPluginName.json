@@ -1,0 +1,1 @@
+{"name":"VkLinkCodeMnemonicPluginName","parent":"","size":"0x20","members":{"LinkCodeMnemonic":{"type":"class FString","offset":"0x0"},"PluginName":{"type":"class FString","offset":"0x10"}},"functions":{}}

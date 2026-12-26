@@ -1,0 +1,1 @@
+{"name":"EDLSSSettingOverride","values":{"Enabled":"0","UseProjectSettings":"1","Invalid":"2","Element":"3"},"content":"// Enum /Script/DLSS.EDLSSSettingOverride\nenum class EDLSSSettingOverride : uint8_t\n{\n\tEnabled = 0,\n\tUseProjectSettings = 1,\n\tInvalid = 2,\n\tElement = 3,\n};"}

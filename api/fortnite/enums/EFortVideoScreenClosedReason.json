@@ -1,0 +1,1 @@
+{"name":"EFortVideoScreenClosedReason","values":{"EndReached":"0","Error":"1","AfterLastUsage":"2","EFortViewModelsDestructionType_MAX":"3"},"content":"// Enum /Script/FortniteUI.EFortVideoScreenClosedReason\nenum class EFortVideoScreenClosedReason : uint8_t\n{\n\tEndReached = 0,\n\tError = 1,\n\tAfterLastUsage = 2,\n\tEFortViewModelsDestructionType_MAX = 3,\n};"}

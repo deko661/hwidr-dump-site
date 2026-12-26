@@ -1,0 +1,1 @@
+{"name":"SmartObjectBanned","parent":"","size":"0x14","members":{"SmartObjectHandle":{"type":"struct FSmartObjectHandle","offset":"0x0"},"BannedTimestamp":{"type":"float","offset":"0x10"}},"functions":{}}

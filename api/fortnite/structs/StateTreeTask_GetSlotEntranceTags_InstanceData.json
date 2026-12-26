@@ -1,0 +1,1 @@
+{"name":"StateTreeTask_GetSlotEntranceTags_InstanceData","parent":"","size":"0x38","members":{"SlotEntranceHandle":{"type":"struct FSmartObjectSlotEntranceHandle","offset":"0x0"},"EntranceTags":{"type":"struct FGameplayTagContainer","offset":"0x18"}},"functions":{}}

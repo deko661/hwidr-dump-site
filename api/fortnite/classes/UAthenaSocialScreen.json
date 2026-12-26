@@ -1,0 +1,1 @@
+{"name":"UAthenaSocialScreen","parent":"UCommonActivatablePanelLegacy","size":"0x568","members":{"pad_4cb":{"type":"uint8_t","offset":"0x4cb"},"Button_ViewCareer":{"type":"class UCommonButtonBase*","offset":"0x560"}},"functions":{}}

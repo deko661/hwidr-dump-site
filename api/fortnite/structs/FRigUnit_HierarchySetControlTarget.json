@@ -1,0 +1,1 @@
+{"name":"FRigUnit_HierarchySetControlTarget","parent":"FRigUnit_PhysicsBaseMutable","size":"0x88","members":{"PhysicsControlComponentKey":{"type":"struct FRigComponentKey","offset":"0x10"},"pad_1c":{"type":"uint8_t","offset":"0x1c"},"ControlTarget":{"type":"struct FPhysicsControlTarget","offset":"0x20"}},"functions":{}}

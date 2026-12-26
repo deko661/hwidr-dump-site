@@ -1,0 +1,1 @@
+{"name":"FNevadaOutPersistent","parent":"FFortVehicleOutPersistent","size":"0x470","members":{"pad_28":{"type":"uint8_t","offset":"0x28"}},"functions":{}}

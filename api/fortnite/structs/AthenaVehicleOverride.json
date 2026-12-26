@@ -1,0 +1,1 @@
+{"name":"AthenaVehicleOverride","parent":"","size":"0x50","members":{"RequiredCalendarEvent":{"type":"class FString","offset":"0x0"},"DefaultVehicleClass":{"type":"uint8_t","offset":"0x10"},"OverrideVehicleClass":{"type":"uint8_t","offset":"0x30"}},"functions":{}}

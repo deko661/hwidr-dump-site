@@ -1,0 +1,1 @@
+{"name":"UPCGData","parent":"UObject","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"UID":{"type":"uint64_t","offset":"0x28"},"pad_30":{"type":"uint8_t","offset":"0x30"},"MetaData":{"type":"class UPCGMetadata*","offset":"0x38"},"pad_40":{"type":"uint8_t","offset":"0x40"}},"functions":{}}

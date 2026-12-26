@@ -1,0 +1,1 @@
+{"name":"URadialVector","parent":"UFieldNodeVector","size":"0xd8","members":{"Magnitude":{"type":"float","offset":"0xb8"},"pad_bc":{"type":"uint8_t","offset":"0xbc"},"Position":{"type":"struct FVector","offset":"0xc0"}},"functions":{}}

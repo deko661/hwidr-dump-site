@@ -1,0 +1,1 @@
+{"name":"ERigVMTransformSpace","values":{"LocalSpace":"0","Max":"1","Default":"2","LocalPlayer":"3"},"content":"// Enum /Script/RigVM.ERigVMTransformSpace\nenum class ERigVMTransformSpace : uint8_t\n{\n\tLocalSpace = 0,\n\tMax = 1,\n\tDefault = 2,\n\tLocalPlayer = 3,\n};"}

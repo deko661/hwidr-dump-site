@@ -1,0 +1,1 @@
+{"name":"EPCGMergeTagsMode","values":{"MergeAllTags":"0","SelectTagsFromFirstData":"1","EPCGMergeTagsMode_MAX":"2","None":"4"},"content":"// Enum /Script/PCG.EPCGMergeTagsMode\nenum class EPCGMergeTagsMode : uint8_t\n{\n\tMergeAllTags = 0,\n\tSelectTagsFromFirstData = 1,\n\tEPCGMergeTagsMode_MAX = 2,\n\tNone = 4,\n};"}

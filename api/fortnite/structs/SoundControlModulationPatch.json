@@ -1,0 +1,1 @@
+{"name":"SoundControlModulationPatch","parent":"","size":"0x20","members":{"bBypass":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"OutputParameter":{"type":"class USoundModulationParameter*","offset":"0x8"},"Inputs":{"type":"struct TArray<struct FSoundControlModulationInput>","offset":"0x10"}},"functions":{}}

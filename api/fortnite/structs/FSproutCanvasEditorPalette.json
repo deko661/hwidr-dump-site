@@ -1,0 +1,1 @@
+{"name":"FSproutCanvasEditorPalette","parent":"FSproutCanvasDesignPalette","size":"0x20","members":{"Colors":{"type":"struct TArray<uint32_t>","offset":"0x10"}},"functions":{}}

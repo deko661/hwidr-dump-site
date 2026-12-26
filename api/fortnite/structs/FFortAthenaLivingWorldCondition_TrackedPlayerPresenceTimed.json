@@ -1,0 +1,1 @@
+{"name":"FFortAthenaLivingWorldCondition_TrackedPlayerPresenceTimed","parent":"FFortAthenaLivingWorldCondition_TrackedPlayerPresence","size":"0x90","members":{"RequiredDuration":{"type":"struct FScalableFloat","offset":"0x68"}},"functions":{}}

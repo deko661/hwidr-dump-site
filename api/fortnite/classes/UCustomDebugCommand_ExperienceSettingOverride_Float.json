@@ -1,0 +1,1 @@
+{"name":"UCustomDebugCommand_ExperienceSettingOverride_Float","parent":"UCustomDebugCommand_ExperienceSettingOverride","size":"0x120","members":{"ScalableFloatOverrideValue":{"type":"float","offset":"0x118"},"pad_11c":{"type":"uint8_t","offset":"0x11c"}},"functions":{}}

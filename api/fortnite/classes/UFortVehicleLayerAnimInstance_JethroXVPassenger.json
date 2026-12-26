@@ -1,0 +1,1 @@
+{"name":"UFortVehicleLayerAnimInstance_JethroXVPassenger","parent":"UFortVehicleLayerAnimInstance_FerretPassenger","size":"0x440","members":{"pad_428":{"type":"uint8_t","offset":"0x428"},"ReturnValueYPitch":{"type":"float","offset":"0x430"},"ReturnValueXRoll":{"type":"float","offset":"0x434"},"pad_438":{"type":"uint8_t","offset":"0x438"}},"functions":{}}

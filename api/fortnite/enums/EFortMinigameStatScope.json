@@ -1,0 +1,1 @@
+{"name":"EFortMinigameStatScope","values":{"Group":"0","Player":"1","RoundStart":"2","EFortMinigameTimeAliveStartPoint_MAX":"3"},"content":"// Enum /Script/FortniteGame.EFortMinigameStatScope\nenum class EFortMinigameStatScope : uint8_t\n{\n\tGroup = 0,\n\tPlayer = 1,\n\tRoundStart = 2,\n\tEFortMinigameTimeAliveStartPoint_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UFortGameplayEffectUIData","parent":"UGameplayEffectUIData","size":"0x58","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"DisplayName":{"type":"class FText","offset":"0x28"},"Description":{"type":"class FText","offset":"0x38"},"TooltipName":{"type":"class FString","offset":"0x48"}},"functions":{}}

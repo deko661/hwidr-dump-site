@@ -1,0 +1,1 @@
+{"name":"FFabricMetaSoundPatchWrapper_PerPlatformBoolInputTuning","parent":"FFabricMetaSoundPatchWrapper_PerPlatformInputTuning","size":"0x20","members":{"pad_5":{"type":"uint8_t","offset":"0x5"},"bDefaultValue":{"type":"bool","offset":"0x8"},"pad_9":{"type":"uint8_t","offset":"0x9"},"PerPlatformTuning":{"type":"uint8_t>","offset":"0x10"}},"functions":{}}

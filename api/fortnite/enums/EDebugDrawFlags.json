@@ -1,0 +1,1 @@
+{"name":"EDebugDrawFlags","values":{"DrawConnectingFields":"1","DrawReceivingActors":"2","DrawDetailedCollision":"4","DrawConnectedBricks":"8"},"content":"// Enum /Script/AtomRuntime.EDebugDrawFlags\nenum class EDebugDrawFlags : uint8_t\n{\n\tDrawConnectingFields = 1,\n\tDrawReceivingActors = 2,\n\tDrawDetailedCollision = 4,\n\tDrawConnectedBricks = 8,\n};"}

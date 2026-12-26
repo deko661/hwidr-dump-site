@@ -1,0 +1,1 @@
+{"name":"ESplineType","values":{"BSpline":"0","Max":"1","Live":"2","PredictOnStall":"3"},"content":"// Enum /Script/ControlRigSpline.ESplineType\nenum class ESplineType : uint8_t\n{\n\tBSpline = 0,\n\tMax = 1,\n\tLive = 2,\n\tPredictOnStall = 3,\n};"}

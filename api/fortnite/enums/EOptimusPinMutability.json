@@ -1,0 +1,1 @@
+{"name":"EOptimusPinMutability","values":{"Undefined":"0","Mutable":"1","None":"2","Triangle":"3"},"content":"// Enum /Script/OptimusCore.EOptimusPinMutability\nenum class EOptimusPinMutability : uint8_t\n{\n\tUndefined = 0,\n\tMutable = 1,\n\tNone = 2,\n\tTriangle = 3,\n};"}

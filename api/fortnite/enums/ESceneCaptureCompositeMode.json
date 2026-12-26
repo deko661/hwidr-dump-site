@@ -1,0 +1,1 @@
+{"name":"ESceneCaptureCompositeMode","values":{"SCCM_Overwrite":"0","SCCM_Composite":"1","PRM_LegacySceneCapture":"2","PRM_UseShowOnlyList":"3"},"content":"// Enum /Script/Engine.ESceneCaptureCompositeMode\nenum class ESceneCaptureCompositeMode : uint8_t\n{\n\tSCCM_Overwrite = 0,\n\tSCCM_Composite = 1,\n\tPRM_LegacySceneCapture = 2,\n\tPRM_UseShowOnlyList = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EEncounterLoadingCompletionState","values":{"Finished":"0","Successful":"1","Any":"2","Destroy":"4","Persistent":"5"},"content":"// Enum /Script/EncountersRuntime.EEncounterLoadingCompletionState\nenum class EEncounterLoadingCompletionState : uint8_t\n{\n\tFinished = 0,\n\tSuccessful = 1,\n\tAny = 2,\n\tDestroy = 4,\n\tPersistent = 5,\n};"}

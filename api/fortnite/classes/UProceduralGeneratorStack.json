@@ -1,0 +1,1 @@
+{"name":"UProceduralGeneratorStack","parent":"UProceduralGenerator","size":"0x48","members":{"pad_34":{"type":"uint8_t","offset":"0x34"},"Generators":{"type":"struct TArray<struct FProceduralGenerationStackElement>","offset":"0x38"}},"functions":{}}

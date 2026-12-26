@@ -1,0 +1,1 @@
+{"name":"UFortMenuFlowStep_TryShowInterestsSelectionModal","parent":"UFortMenuFlowStep","size":"0x50","members":{"InterestsSelectionModalClass":{"type":"class UCommonActivatableWidget*","offset":"0x48"}},"functions":{}}

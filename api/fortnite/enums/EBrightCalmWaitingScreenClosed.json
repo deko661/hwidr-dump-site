@@ -1,0 +1,1 @@
+{"name":"EBrightCalmWaitingScreenClosed","values":{"Outro":"0","NoOutro":"1","OutroNotWatched":"2","SplitDecided":"4","Closed":"5"},"content":"// Enum /Script/BrightCalmRuntime.EBrightCalmWaitingScreenClosed\nenum class EBrightCalmWaitingScreenClosed : uint8_t\n{\n\tOutro = 0,\n\tNoOutro = 1,\n\tOutroNotWatched = 2,\n\tSplitDecided = 4,\n\tClosed = 5,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ESlateBrushTileType","values":{"NoTile":"0","Vertical":"1","ESlateBrushTileType_MAX":"2","UseColor_Specified":"4"},"content":"// Enum /Script/SlateCore.ESlateBrushTileType\nenum class ESlateBrushTileType : uint8_t\n{\n\tNoTile = 0,\n\tVertical = 1,\n\tESlateBrushTileType_MAX = 2,\n\tUseColor_Specified = 4,\n};"}

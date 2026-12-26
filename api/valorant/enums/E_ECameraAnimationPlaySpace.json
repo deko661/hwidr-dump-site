@@ -1,0 +1,1 @@
+{"name":"E_ECameraAnimationPlaySpace","values":{"CameraLocal":"0","World":"1","UserDefined":"2","ECameraAnimationPlaySpace_MAX":"3"},"content":"// Object index 14552\n    enum class E_ECameraAnimationPlaySpace : std::uint8_t\n    {\n        CameraLocal = 0,\n        World = 1,\n        UserDefined = 2,\n        ECameraAnimationPlaySpace_MAX = 3,\n    };"}

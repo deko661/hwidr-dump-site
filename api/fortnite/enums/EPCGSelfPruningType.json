@@ -1,0 +1,1 @@
+{"name":"EPCGSelfPruningType","values":{"LargeToSmall":"0","AllEqual":"1","RemoveDuplicates":"2","Enabled":"4","Isolated":"5"},"content":"// Enum /Script/PCG.EPCGSelfPruningType\nenum class EPCGSelfPruningType : uint8_t\n{\n\tLargeToSmall = 0,\n\tAllEqual = 1,\n\tRemoveDuplicates = 2,\n\tEnabled = 4,\n\tIsolated = 5,\n};"}

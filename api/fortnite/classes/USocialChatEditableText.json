@@ -1,0 +1,1 @@
+{"name":"USocialChatEditableText","parent":"UWidget","size":"0x760","members":{"pad_148":{"type":"uint8_t","offset":"0x148"},"EditableTextStyle":{"type":"struct FEditableTextStyle","offset":"0x180"},"AutoCompleteStyle":{"type":"struct FTextBlockStyle","offset":"0x440"},"pad_720":{"type":"uint8_t","offset":"0x720"}},"functions":{}}

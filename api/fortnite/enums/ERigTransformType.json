@@ -1,0 +1,1 @@
+{"name":"ERigTransformType","values":{"InitialLocal":"0","InitialGlobal":"1","NumTransformTypes":"2","LocalSpace":"4","BaseSpace":"5"},"content":"// Enum /Script/ControlRig.ERigTransformType\nenum class ERigTransformType : uint8_t\n{\n\tInitialLocal = 0,\n\tInitialGlobal = 1,\n\tNumTransformTypes = 2,\n\tLocalSpace = 4,\n\tBaseSpace = 5,\n};"}

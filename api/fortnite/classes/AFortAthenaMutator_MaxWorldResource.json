@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_MaxWorldResource","parent":"AFortAthenaMutator","size":"0x2f8","members":{"pad_2e6":{"type":"uint8_t","offset":"0x2e6"},"MaxWorldResources":{"type":"int32_t","offset":"0x2f0"},"pad_2f4":{"type":"uint8_t","offset":"0x2f4"}},"functions":{}}

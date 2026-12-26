@@ -1,0 +1,1 @@
+{"name":"ERigVMPinDirection","values":{"Input":"0","IO":"1","Hidden":"2","ERigVMPinDirection_MAX":"3","Plain":"4","Name":"5","Invalid":"6"},"content":"// Enum /Script/RigVM.ERigVMPinDirection\nenum class ERigVMPinDirection : uint8_t\n{\n\tInput = 0,\n\tIO = 1,\n\tHidden = 2,\n\tERigVMPinDirection_MAX = 3,\n\tPlain = 4,\n\tName = 5,\n\tInvalid = 6,\n};"}

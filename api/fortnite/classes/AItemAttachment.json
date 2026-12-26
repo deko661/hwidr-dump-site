@@ -1,0 +1,1 @@
+{"name":"AItemAttachment","parent":"AActor","size":"0x290","members":{"Mesh":{"type":"class UMeshComponent*","offset":"0x278"},"AttachmentData":{"type":"class UItemAttachmentDefinition*","offset":"0x280"},"pad_288":{"type":"uint8_t","offset":"0x288"}},"functions":{}}

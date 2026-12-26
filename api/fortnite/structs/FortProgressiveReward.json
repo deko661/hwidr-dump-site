@@ -1,0 +1,1 @@
+{"name":"FortProgressiveReward","parent":"","size":"0x48","members":{"TileMaterial":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"bHidden":{"type":"bool","offset":"0x20"},"bAllowPreviewStyles":{"type":"bool","offset":"0x21"},"pad_22":{"type":"uint8_t","offset":"0x22"},"RewardDef":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x28"}},"functions":{}}

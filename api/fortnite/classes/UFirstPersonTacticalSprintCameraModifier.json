@@ -1,0 +1,1 @@
+{"name":"UFirstPersonTacticalSprintCameraModifier","parent":"UCameraModifier","size":"0x60","members":{"pad_44":{"type":"uint8_t","offset":"0x44"},"FovChange":{"type":"float","offset":"0x48"},"BlendInSeconds":{"type":"float","offset":"0x4c"},"BlendOutSeconds":{"type":"float","offset":"0x50"},"pad_54":{"type":"uint8_t","offset":"0x54"}},"functions":{}}

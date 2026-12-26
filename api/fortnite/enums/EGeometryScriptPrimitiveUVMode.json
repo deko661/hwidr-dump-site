@@ -1,0 +1,1 @@
+{"name":"EGeometryScriptPrimitiveUVMode","values":{"Uniform":"0","EGeometryScriptPrimitiveUVMode_MAX":"1","RenormalizeRemaining":"2"},"content":"// Enum /Script/GeometryScriptingCore.EGeometryScriptPrimitiveUVMode\nenum class EGeometryScriptPrimitiveUVMode : uint8_t\n{\n\tUniform = 0,\n\tEGeometryScriptPrimitiveUVMode_MAX = 1,\n\tRenormalizeRemaining = 2,\n};"}

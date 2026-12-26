@@ -1,0 +1,1 @@
+{"name":"FRivalActData","parent":"FTableRowBase","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"RequiredCalendarEvent":{"type":"struct FName","offset":"0x8"},"GameplayEvent":{"type":"struct FGameplayTag","offset":"0xc"},"ActNumber":{"type":"int32_t","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

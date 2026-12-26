@@ -1,0 +1,1 @@
+{"name":"UFortGameFeatureAction_AddCosmeticOptions","parent":"UFortGameFeatureAction_InterfaceWithGameInstanceSubsystem","size":"0x70","members":{"pad_31":{"type":"uint8_t","offset":"0x31"},"KeyOptionsPairs":{"type":"struct TArray<struct FCosmeticKeyOptionsPair>","offset":"0x50"},"pad_60":{"type":"uint8_t","offset":"0x60"}},"functions":{}}

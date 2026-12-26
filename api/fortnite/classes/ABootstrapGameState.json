@@ -1,0 +1,1 @@
+{"name":"ABootstrapGameState","parent":"AGameStateBase","size":"0x2e8","members":{"pad_2b8":{"type":"uint8_t","offset":"0x2b8"},"EventRouter":{"type":"class UGameplayEventRouterComponent*","offset":"0x2e0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ERigLogicRotationOrder","values":{"XYZ":"4","YXZ":"5","ZXY":"6","ERigLogicRotationOrder_MAX":"3"},"content":"// Enum /Script/RigLogicModule.ERigLogicRotationOrder\nenum class ERigLogicRotationOrder : uint8_t\n{\n\tXYZ = 0,\n\tYXZ = 1,\n\tZXY = 2,\n\tERigLogicRotationOrder_MAX = 3,\n\tXYZ = 4,\n\tYXZ = 5,\n\tZXY = 6,\n};"}

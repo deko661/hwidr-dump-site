@@ -1,0 +1,1 @@
+{"name":"PCGGraphTaskInput","parent":"","size":"0x70","members":{"TaskID":{"type":"uint64_t","offset":"0x0"},"UpstreamPin":{"type":"uint8_t","offset":"0x8"},"DownstreamPin":{"type":"uint8_t","offset":"0x38"},"bProvideData":{"type":"bool","offset":"0x68"},"bIsUsedMultipleTimes":{"type":"bool","offset":"0x69"},"pad_6a":{"type":"uint8_t","offset":"0x6a"}},"functions":{}}

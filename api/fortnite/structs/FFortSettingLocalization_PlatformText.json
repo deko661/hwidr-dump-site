@@ -1,0 +1,1 @@
+{"name":"FFortSettingLocalization_PlatformText","parent":"FFortSettingLocalization","size":"0x28","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"DefaultText":{"type":"class FText","offset":"0x8"},"PlatformTexts":{"type":"uint8_t>","offset":"0x18"}},"functions":{}}

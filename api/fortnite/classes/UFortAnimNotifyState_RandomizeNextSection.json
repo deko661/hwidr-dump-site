@@ -1,0 +1,1 @@
+{"name":"UFortAnimNotifyState_RandomizeNextSection","parent":"UAnimNotifyState","size":"0x48","members":{"pad_2a":{"type":"uint8_t","offset":"0x2a"},"MinLoopsBeforeChange":{"type":"int32_t","offset":"0x30"},"MaxLoopsBeforeChange":{"type":"int32_t","offset":"0x34"},"SectionsToJumpTo":{"type":"struct TArray<struct FName>","offset":"0x38"}},"functions":{}}

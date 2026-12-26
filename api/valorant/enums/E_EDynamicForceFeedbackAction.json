@@ -1,0 +1,1 @@
+{"name":"E_EDynamicForceFeedbackAction","values":{"Start":"0","Update":"1","Stop":"2","EDynamicForceFeedbackAction_MAX":"3"},"content":"// Object index 11335\n    enum class E_EDynamicForceFeedbackAction : std::uint8_t\n    {\n        Start = 0,\n        Update = 1,\n        Stop = 2,\n        EDynamicForceFeedbackAction_MAX = 3,\n    };"}

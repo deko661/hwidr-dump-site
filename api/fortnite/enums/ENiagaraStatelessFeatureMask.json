@@ -1,0 +1,1 @@
+{"name":"ENiagaraStatelessFeatureMask","values":{"ExecuteGPU":"1","None":"2","All":"0","CopyOnly":"3","Vector2":"4"},"content":"// Enum /Script/Niagara.ENiagaraStatelessFeatureMask\nenum class ENiagaraStatelessFeatureMask : uint8_t\n{\n\tExecuteGPU = 1,\n\tNone = 2,\n\tAll = 0,\n\tCopyOnly = 3,\n\tVector2 = 4,\n};"}

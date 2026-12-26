@@ -1,0 +1,1 @@
+{"name":"UFortSettingsRotator","parent":"UCommonRotator","size":"0x1650","members":{"pad_1620":{"type":"uint8_t","offset":"0x1620"},"bDisableNavigationControl":{"type":"bool","offset":"0x1640"},"pad_1641":{"type":"uint8_t","offset":"0x1641"}},"functions":{}}

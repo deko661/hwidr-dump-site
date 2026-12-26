@@ -1,0 +1,1 @@
+{"name":"FortHomeBaseInfo","parent":"","size":"0x38","members":{"BannerIconId":{"type":"class FString","offset":"0x0"},"BannerColorId":{"type":"class FString","offset":"0x10"},"Name":{"type":"class FText","offset":"0x20"},"ValidData":{"type":"bool","offset":"0x30"},"pad_31":{"type":"uint8_t","offset":"0x31"}},"functions":{}}

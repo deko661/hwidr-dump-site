@@ -1,0 +1,1 @@
+{"name":"StatGroupData","parent":"","size":"0xd0","members":{"GroupName":{"type":"class FText","offset":"0x0"},"Group":{"type":"struct FSlateBrush","offset":"0x10"},"Value":{"type":"float","offset":"0xc0"},"ChartValue":{"type":"float","offset":"0xc4"},"ChartOrigionalValue":{"type":"float","offset":"0xc8"},"pad_cc":{"type":"uint8_t","offset":"0xcc"}},"functions":{}}

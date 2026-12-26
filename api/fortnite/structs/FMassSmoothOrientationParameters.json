@@ -1,0 +1,1 @@
+{"name":"FMassSmoothOrientationParameters","parent":"FMassConstSharedFragment","size":"0x18","members":{"EndOfPathDuration":{"type":"float","offset":"0x0"},"OrientationSmoothingTime":{"type":"float","offset":"0x4"},"Moving":{"type":"struct FMassSmoothOrientationWeights","offset":"0x8"},"Standing":{"type":"struct FMassSmoothOrientationWeights","offset":"0x10"}},"functions":{}}

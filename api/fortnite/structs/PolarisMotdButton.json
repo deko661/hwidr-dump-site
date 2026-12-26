@@ -1,0 +1,1 @@
+{"name":"PolarisMotdButton","parent":"","size":"0x20","members":{"Text":{"type":"class FText","offset":"0x0"},"Style":{"type":"enum class EPolarisMotdButtonStyle","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"},"NavAction":{"type":"class UNavActionBase*","offset":"0x18"}},"functions":{}}

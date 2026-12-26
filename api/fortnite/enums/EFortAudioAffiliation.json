@@ -1,0 +1,1 @@
+{"name":"EFortAudioAffiliation","values":{"Local":"0","Enemy":"1","EFortAudioAffiliation_MAX":"2","None":"4"},"content":"// Enum /Script/FortMetasound.EFortAudioAffiliation\nenum class EFortAudioAffiliation : uint8_t\n{\n\tLocal = 0,\n\tEnemy = 1,\n\tEFortAudioAffiliation_MAX = 2,\n\tNone = 4,\n};"}

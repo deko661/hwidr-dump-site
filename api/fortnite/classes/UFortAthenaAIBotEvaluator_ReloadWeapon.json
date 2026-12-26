@@ -1,0 +1,1 @@
+{"name":"UFortAthenaAIBotEvaluator_ReloadWeapon","parent":"UFortAthenaAIBotEvaluator","size":"0xb0","members":{"WeaponKeyName":{"type":"struct FName","offset":"0xa8"},"pad_ac":{"type":"uint8_t","offset":"0xac"},"bCanReloadWeaponsInInventory":{"type":"bool","offset":"0xae"},"pad_af":{"type":"uint8_t","offset":"0xaf"}},"functions":{}}

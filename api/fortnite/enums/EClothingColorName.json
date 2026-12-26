@@ -1,0 +1,1 @@
+{"name":"EClothingColorName","values":{"EClothingColorName_AccessoryColor1":"0","EClothingColorName_NumTypes":"1","PC":"2","XBOX":"3"},"content":"// Enum /Script/FortniteGame.EClothingColorName\nenum class EClothingColorName : uint8_t\n{\n\tEClothingColorName_AccessoryColor1 = 0,\n\tEClothingColorName_NumTypes = 1,\n\tPC = 2,\n\tXBOX = 3,\n};"}

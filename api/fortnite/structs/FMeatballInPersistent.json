@@ -1,0 +1,1 @@
+{"name":"FMeatballInPersistent","parent":"FFortVehicleInPersistent","size":"0x1e8","members":{"pad_1c0":{"type":"uint8_t","offset":"0x1c0"},"FortMeatballVehicleConfigs":{"type":"class UFortMeatballVehicleConfigs*","offset":"0x1d8"},"PushForceCurrentMultiplier":{"type":"float","offset":"0x1e0"},"pad_1e4":{"type":"uint8_t","offset":"0x1e4"}},"functions":{}}

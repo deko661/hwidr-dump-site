@@ -1,0 +1,1 @@
+{"name":"UFortMobileButtonBehaviorComponent_BuildingButtonState","parent":"UFortMobileButtonBehaviorComponent_ButtonState","size":"0x68","members":{"pad_51":{"type":"uint8_t","offset":"0x51"},"WeakPlayerController":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x60"}},"functions":{}}

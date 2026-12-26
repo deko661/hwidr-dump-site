@@ -1,0 +1,1 @@
+{"name":"EWorldConditionContextDataType","values":{"Dynamic":"0","EWorldConditionContextDataType_MAX":"1","And":"2"},"content":"// Enum /Script/WorldConditions.EWorldConditionContextDataType\nenum class EWorldConditionContextDataType : uint8_t\n{\n\tDynamic = 0,\n\tEWorldConditionContextDataType_MAX = 1,\n\tAnd = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"USproutNeighborhoodPersistenceComponent","parent":"UFortPlayspaceComponent","size":"0x140","members":{"pad_109":{"type":"uint8_t","offset":"0x109"},"ActiveSaveID":{"type":"struct FUniqueNetIdRepl","offset":"0x110"}},"functions":{}}

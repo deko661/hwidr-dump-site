@@ -1,0 +1,1 @@
+{"name":"UFortTournamentLiveGameSessionData","parent":"UObject","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"UserInfo":{"type":"struct TArray<class USocialUser*>","offset":"0x40"}},"functions":{}}

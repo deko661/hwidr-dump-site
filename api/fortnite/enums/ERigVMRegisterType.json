@@ -1,0 +1,1 @@
+{"name":"ERigVMRegisterType","values":{"Plain":"0","Name":"1","Invalid":"2"},"content":"// Enum /Script/RigVM.ERigVMRegisterType\nenum class ERigVMRegisterType : uint8_t\n{\n\tPlain = 0,\n\tName = 1,\n\tInvalid = 2,\n};"}

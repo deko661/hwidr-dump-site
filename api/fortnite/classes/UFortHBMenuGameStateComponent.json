@@ -1,0 +1,1 @@
+{"name":"UFortHBMenuGameStateComponent","parent":"UActorComponent","size":"0xe0","members":{"MenuSubsystemClass":{"type":"uint8_t","offset":"0xb8"},"ActivatedMenuSubsystemClass":{"type":"class UFortHBMenuLocalPlayerSubsystem*","offset":"0xd8"}},"functions":{}}

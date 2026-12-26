@@ -1,0 +1,1 @@
+{"name":"HeroFactoryQueryParameters","parent":"","size":"0x28","members":{"QueryContextTags":{"type":"struct FGameplayTagContainer","offset":"0x0"},"bisFrontEnd":{"type":"bool","offset":"0x20"},"pad_21":{"type":"uint8_t","offset":"0x21"}},"functions":{}}

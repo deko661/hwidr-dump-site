@@ -1,0 +1,1 @@
+{"name":"FMeshNetworkEventStateData","parent":"FFastArraySerializerItem","size":"0x48","members":{"EventName":{"type":"struct FName","offset":"0xc"},"EventStartTime":{"type":"struct FDateTime","offset":"0x10"},"EventParameters":{"type":"class FString","offset":"0x18"},"EventFilters":{"type":"struct FGameplayTagContainer","offset":"0x28"}},"functions":{}}

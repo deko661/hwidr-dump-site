@@ -1,0 +1,1 @@
+{"name":"AScriptDevice","parent":"ABuildingProp","size":"0xb78","members":{"pad_b49":{"type":"uint8_t","offset":"0xb49"},"Script":{"type":"class UVerseCreativeDevice*","offset":"0xb58"},"ScriptInstance":{"type":"class UVerseCreativeDevice*","offset":"0xb60"},"pad_b68":{"type":"uint8_t","offset":"0xb68"}},"functions":{}}

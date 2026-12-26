@@ -1,0 +1,1 @@
+{"name":"UFortCosmeticMaterialParameterSetVariant","parent":"UFortCosmeticVariant","size":"0x190","members":{"pad_79":{"type":"uint8_t","offset":"0x79"},"InlineVariant":{"type":"struct FMaterialParameterSetVariantDef","offset":"0x80"}},"functions":{}}

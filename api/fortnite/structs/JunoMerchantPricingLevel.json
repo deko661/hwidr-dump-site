@@ -1,0 +1,1 @@
+{"name":"JunoMerchantPricingLevel","parent":"","size":"0x10","members":{"BarterPricingData":{"type":"class UDataTable*","offset":"0x0"},"TierGroup":{"type":"struct FName","offset":"0x8"},"NumberOfPackagesForSale":{"type":"int32_t","offset":"0xc"}},"functions":{}}

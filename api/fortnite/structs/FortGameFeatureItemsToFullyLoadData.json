@@ -1,0 +1,1 @@
+{"name":"FortGameFeatureItemsToFullyLoadData","parent":"","size":"0x30","members":{"PlaylistTags":{"type":"struct FGameplayTagContainer","offset":"0x0"},"ItemIdsToFullyLoad":{"type":"struct TArray<struct FPrimaryAssetId>","offset":"0x20"}},"functions":{}}

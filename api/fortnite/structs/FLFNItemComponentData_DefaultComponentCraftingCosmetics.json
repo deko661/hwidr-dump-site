@@ -1,0 +1,1 @@
+{"name":"FLFNItemComponentData_DefaultComponentCraftingCosmetics","parent":"FFortItemComponentData","size":"0x10","members":{"Data":{"type":"struct TArray<struct FLFNComponentCraftingDefaultCosmeticEntry>","offset":"0x0"}},"functions":{}}

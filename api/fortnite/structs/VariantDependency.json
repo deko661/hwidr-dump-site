@@ -1,0 +1,1 @@
+{"name":"VariantDependency","parent":"","size":"0x48","members":{"VariantSet":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"Variant":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x20"},"bEnabled":{"type":"bool","offset":"0x40"},"pad_41":{"type":"uint8_t","offset":"0x41"}},"functions":{}}

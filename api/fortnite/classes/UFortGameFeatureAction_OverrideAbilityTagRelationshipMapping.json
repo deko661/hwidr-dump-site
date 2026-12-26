@@ -1,0 +1,1 @@
+{"name":"UFortGameFeatureAction_OverrideAbilityTagRelationshipMapping","parent":"UFortGameFeatureAction_InterfaceWithGameInstanceSubsystem","size":"0x60","members":{"pad_31":{"type":"uint8_t","offset":"0x31"},"OverrideAbilityTagRelationships":{"type":"struct TArray<struct FFortAbilityTagRelationship>","offset":"0x50"}},"functions":{}}

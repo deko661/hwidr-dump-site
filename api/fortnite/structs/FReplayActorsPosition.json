@@ -1,0 +1,1 @@
+{"name":"FReplayActorsPosition","parent":"FBaseReplayEventInfo","size":"0x28","members":{"pad_14":{"type":"uint8_t","offset":"0x14"},"Chests":{"type":"struct TArray<struct FReplayDataActorPosition>","offset":"0x18"}},"functions":{}}

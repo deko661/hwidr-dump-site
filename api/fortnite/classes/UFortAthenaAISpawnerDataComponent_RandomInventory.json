@@ -1,0 +1,1 @@
+{"name":"UFortAthenaAISpawnerDataComponent_RandomInventory","parent":"UFortAthenaAISpawnerDataComponent_AIBotInventory","size":"0x188","members":{"pad_171":{"type":"uint8_t","offset":"0x171"},"Loadouts":{"type":"struct TArray<struct FWeightedAIInventoryLoadout>","offset":"0x178"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortButtonBehaviorComponentOverrideVisibility_Interaction","parent":"UFortButtonBehaviorComponentOverride","size":"0xa0","members":{"InteractionComponent":{"type":"class UFortControllerComponent_Interaction*","offset":"0x98"}},"functions":{}}

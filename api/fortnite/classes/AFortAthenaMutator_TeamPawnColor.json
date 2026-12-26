@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_TeamPawnColor","parent":"AFortAthenaMutator","size":"0x308","members":{"pad_2e6":{"type":"uint8_t","offset":"0x2e6"},"TeamPawnColorControllerComponentClass":{"type":"class UFortControllerComponent_TeamPawnColor*","offset":"0x2e8"},"TeamVisualsMap":{"type":"uint8_t>","offset":"0x2f0"},"pad_300":{"type":"uint8_t","offset":"0x300"}},"functions":{}}

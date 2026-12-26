@@ -1,0 +1,1 @@
+{"name":"ESeasonPassBuyLevelsAction","values":{"Disabled":"0","ClaimAll":"1","GetVBucks":"2","None":"4","Reward":"5"},"content":"// Enum /Script/SeasonPass.ESeasonPassBuyLevelsAction\nenum class ESeasonPassBuyLevelsAction : uint8_t\n{\n\tDisabled = 0,\n\tClaimAll = 1,\n\tGetVBucks = 2,\n\tNone = 4,\n\tReward = 5,\n};"}

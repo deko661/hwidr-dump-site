@@ -1,0 +1,1 @@
+{"name":"EControlRigComponentMapDirection","values":{"Input":"0","EControlRigComponentMapDirection_MAX":"1","Front":"2"},"content":"// Enum /Script/ControlRig.EControlRigComponentMapDirection\nenum class EControlRigComponentMapDirection : uint8_t\n{\n\tInput = 0,\n\tEControlRigComponentMapDirection_MAX = 1,\n\tFront = 2,\n};"}

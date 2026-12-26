@@ -1,0 +1,1 @@
+{"name":"UFortPhysicsMagneticForceComponent","parent":"UGameFrameworkComponent","size":"0xe8","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"ForcesToApply":{"type":"struct TArray<struct FPhysicsMagneticForceData>","offset":"0xd8"}},"functions":{}}

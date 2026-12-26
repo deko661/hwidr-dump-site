@@ -1,0 +1,1 @@
+{"name":"AJunoObjectivePrefab","parent":"ALivingWorldEncounterPrefab","size":"0xa88","members":{"pad_a78":{"type":"uint8_t","offset":"0xa78"},"ObjectiveStatus":{"type":"enum class EScenarioStatus","offset":"0xa80"},"pad_a81":{"type":"uint8_t","offset":"0xa81"}},"functions":{}}

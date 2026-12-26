@@ -1,0 +1,1 @@
+{"name":"UIStateChart","parent":"UDataAsset","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"RootState":{"type":"class UIStateConfiguration*","offset":"0x28"},"Transitions":{"type":"struct TArray<struct FUIStateTransitionData>","offset":"0x30"}},"functions":{}}

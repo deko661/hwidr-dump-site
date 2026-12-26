@@ -1,0 +1,1 @@
+{"name":"EFortShopImpressionTrigger","values":{"Unknown":"0","Scroll":"1","BackNavigation":"2","None":"4","DeepLink":"5"},"content":"// Enum /Script/FortniteUI.EFortShopImpressionTrigger\nenum class EFortShopImpressionTrigger : uint8_t\n{\n\tUnknown = 0,\n\tScroll = 1,\n\tBackNavigation = 2,\n\tNone = 4,\n\tDeepLink = 5,\n};"}

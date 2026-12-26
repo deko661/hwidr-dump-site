@@ -1,0 +1,1 @@
+{"name":"UHUDLayoutToolV2SettingsListEntry_Scalar","parent":"UFortSettingsListEntrySetting_Scalar","size":"0x398","members":{"Button_DecreaseValue":{"type":"class UHUDLayoutToolV2_Button*","offset":"0x388"},"Button_IncreaseValue":{"type":"class UHUDLayoutToolV2_Button*","offset":"0x390"}},"functions":{}}

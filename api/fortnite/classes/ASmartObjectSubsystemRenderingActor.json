@@ -1,0 +1,1 @@
+{"name":"ASmartObjectSubsystemRenderingActor","parent":"AActor","size":"0x280","members":{"RenderingComponent":{"type":"class USmartObjectSubsystemRenderingComponent*","offset":"0x278"}},"functions":{}}

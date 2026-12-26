@@ -1,0 +1,1 @@
+{"name":"ETranslationUnit","values":{"CM":"0","ETranslationUnit_MAX":"1","X":"2"},"content":"// Enum /Script/RigLogicModule.ETranslationUnit\nenum class ETranslationUnit : uint8_t\n{\n\tCM = 0,\n\tETranslationUnit_MAX = 1,\n\tX = 2,\n};"}

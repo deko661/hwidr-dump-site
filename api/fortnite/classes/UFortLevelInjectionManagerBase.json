@@ -1,0 +1,1 @@
+{"name":"UFortLevelInjectionManagerBase","parent":"UGameStateComponent","size":"0x130","members":{"InjectedLevels":{"type":"struct FFortLevelInjectionRuntimeDataArray","offset":"0xb8"}},"functions":{}}

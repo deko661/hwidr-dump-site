@@ -1,0 +1,1 @@
+{"name":"EMidiEventListenerInitBroadcast","values":{"NoPreviousEvents":"0","AllPreviousEvents":"1","Waiting":"2","Ended":"3"},"content":"// Enum /Script/SparksMidiParser.EMidiEventListenerInitBroadcast\nenum class EMidiEventListenerInitBroadcast : uint8_t\n{\n\tNoPreviousEvents = 0,\n\tAllPreviousEvents = 1,\n\tWaiting = 2,\n\tEnded = 3,\n};"}

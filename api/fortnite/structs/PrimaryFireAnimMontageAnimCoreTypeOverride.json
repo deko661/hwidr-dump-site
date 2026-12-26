@@ -1,0 +1,1 @@
+{"name":"PrimaryFireAnimMontageAnimCoreTypeOverride","parent":"","size":"0x60","members":{"CoreTypeToOverride":{"type":"uint8_t","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"OverridingMontageInfo":{"type":"struct FFortGameplayAbilityMontageInfo","offset":"0x8"}},"functions":{}}

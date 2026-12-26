@@ -1,0 +1,1 @@
+{"name":"EBeanImpactAnimType","values":{"None":"0","Medium":"1","EBeanImpactAnimType_MAX":"2","NoCorrection":"4"},"content":"// Enum /Script/BeanstalkRuntime.EBeanImpactAnimType\nenum class EBeanImpactAnimType : uint8_t\n{\n\tNone = 0,\n\tMedium = 1,\n\tEBeanImpactAnimType_MAX = 2,\n\tNoCorrection = 4,\n};"}

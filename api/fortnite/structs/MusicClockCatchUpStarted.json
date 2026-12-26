@@ -1,0 +1,1 @@
+{"name":"MusicClockCatchUpStarted","parent":"","size":"0x10","members":{"CatchupSpeed":{"type":"float","offset":"0x0"},"CurrentExperiencedTime":{"type":"float","offset":"0x4"},"WeakLocalPlayer":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x8"}},"functions":{}}

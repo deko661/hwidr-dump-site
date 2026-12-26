@@ -1,0 +1,1 @@
+{"name":"QuestUIUrgentQuestColorOverride","parent":"","size":"0x14","members":{"bIsSet":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"Color":{"type":"struct FLinearColor","offset":"0x4"}},"functions":{}}

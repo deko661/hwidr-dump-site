@@ -1,0 +1,1 @@
+{"name":"E_EAppMsgCategory","values":{"Warning":"0","Error":"1","Success":"2","Info":"3","EAppMsgCategory_MAX":"4"},"content":"// Object index 9312\n    enum class E_EAppMsgCategory : std::uint8_t\n    {\n        Warning = 0,\n        Error = 1,\n        Success = 2,\n        Info = 3,\n        EAppMsgCategory_MAX = 4,\n    };"}

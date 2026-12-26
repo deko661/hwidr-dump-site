@@ -1,0 +1,1 @@
+{"name":"CurveTrack","parent":"","size":"0x18","members":{"CurveName":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"CurveWeights":{"type":"struct TArray<float>","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"USoundSubmixWithParentBase","parent":"USoundSubmixBase","size":"0x78","members":{"pad_50":{"type":"uint8_t","offset":"0x50"},"ParentSubmix":{"type":"class USoundSubmixBase*","offset":"0x58"},"DynamicParentSubmix":{"type":"uint8_t>","offset":"0x60"},"pad_71":{"type":"uint8_t","offset":"0x71"},"bIsDynamic":{"type":"bool","offset":"0x70"}},"functions":{}}

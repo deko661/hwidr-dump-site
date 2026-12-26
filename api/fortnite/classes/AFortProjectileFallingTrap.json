@@ -1,0 +1,1 @@
+{"name":"AFortProjectileFallingTrap","parent":"AFortProjectileBase","size":"0xb00","members":{"MeshComponent":{"type":"class UStaticMeshComponent*","offset":"0xaf8"}},"functions":{}}

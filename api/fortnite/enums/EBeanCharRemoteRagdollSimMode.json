@@ -1,0 +1,1 @@
+{"name":"EBeanCharRemoteRagdollSimMode","values":{"Disabled":"0","Enabled":"1","EBeanCharRemoteRagdollSimMode_MAX":"2","Minimum":"4"},"content":"// Enum /Script/BeanstalkRuntime.EBeanCharRemoteRagdollSimMode\nenum class EBeanCharRemoteRagdollSimMode : uint8_t\n{\n\tDisabled = 0,\n\tEnabled = 1,\n\tEBeanCharRemoteRagdollSimMode_MAX = 2,\n\tMinimum = 4,\n};"}

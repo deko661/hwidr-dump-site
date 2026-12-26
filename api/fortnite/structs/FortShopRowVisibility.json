@@ -1,0 +1,1 @@
+{"name":"FortShopRowVisibility","parent":"","size":"0x18","members":{"RowIndex":{"type":"int32_t","offset":"0x0"},"VerticalPercentage":{"type":"float","offset":"0x4"},"Tiles":{"type":"struct TArray<struct FFortShopTileVisibility>","offset":"0x8"}},"functions":{}}

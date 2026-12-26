@@ -1,0 +1,1 @@
+{"name":"EShareButtonType","values":{"IOS":"0","Generic":"1","FromMinigameSettings":"2","ForceHide":"3"},"content":"// Enum /Script/FortniteUI.EShareButtonType\nenum class EShareButtonType : uint8_t\n{\n\tIOS = 0,\n\tGeneric = 1,\n\tFromMinigameSettings = 2,\n\tForceHide = 3,\n};"}

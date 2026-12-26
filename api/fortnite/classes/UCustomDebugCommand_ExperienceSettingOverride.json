@@ -1,0 +1,1 @@
+{"name":"UCustomDebugCommand_ExperienceSettingOverride","parent":"UCustomDebugCommand_Base","size":"0x118","members":{"pad_91":{"type":"uint8_t","offset":"0x91"},"TargetScalableFloat":{"type":"struct FScalableFloat","offset":"0xe0"},"pad_108":{"type":"uint8_t","offset":"0x108"},"CachedMinigame":{"type":"class AFortMinigame*","offset":"0x110"}},"functions":{}}

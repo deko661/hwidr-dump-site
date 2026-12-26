@@ -1,0 +1,1 @@
+{"name":"ENeuralMorphMaskVizMode","values":{"Off":"0","Always":"1","Local":"2","ENeuralMorphMode_MAX":"3"},"content":"// Enum /Script/NeuralMorphModel.ENeuralMorphMaskVizMode\nenum class ENeuralMorphMaskVizMode : uint8_t\n{\n\tOff = 0,\n\tAlways = 1,\n\tLocal = 2,\n\tENeuralMorphMode_MAX = 3,\n};"}

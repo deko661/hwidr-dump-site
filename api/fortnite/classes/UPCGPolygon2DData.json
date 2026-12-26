@@ -1,0 +1,1 @@
+{"name":"UPCGPolygon2DData","parent":"UPCGPolyLineData","size":"0x1b0","members":{"pad_d8":{"type":"uint8_t","offset":"0xd8"},"VertexEntryKeys":{"type":"struct TArray<int64_t>","offset":"0x108"},"pad_118":{"type":"uint8_t","offset":"0x118"},"Transform":{"type":"struct FTransform","offset":"0x120"},"pad_180":{"type":"uint8_t","offset":"0x180"}},"functions":{}}

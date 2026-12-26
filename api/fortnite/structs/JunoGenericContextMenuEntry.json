@@ -1,0 +1,1 @@
+{"name":"JunoGenericContextMenuEntry","parent":"","size":"0x58","members":{"UIData":{"type":"struct FJunoGenericContextMenuUIData","offset":"0x0"},"QuantitySelectStart":{"type":"int32_t","offset":"0x38"},"QuantitySelectMax":{"type":"int32_t","offset":"0x3c"},"QuantitySelectIncrement":{"type":"int32_t","offset":"0x40"},"pad_44":{"type":"uint8_t","offset":"0x44"}},"functions":{}}

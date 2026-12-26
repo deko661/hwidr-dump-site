@@ -1,0 +1,1 @@
+{"name":"FFortBehaviorValue_Object","parent":"FFortBehaviorValueBase","size":"0x18","members":{"pad_4":{"type":"uint8_t","offset":"0x4"},"DefaultValue":{"type":"class UObject*","offset":"0x8"},"BaseClass":{"type":"class UObject*","offset":"0x10"}},"functions":{}}

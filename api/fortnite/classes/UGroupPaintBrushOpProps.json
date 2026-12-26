@@ -1,0 +1,1 @@
+{"name":"UGroupPaintBrushOpProps","parent":"UMeshSculptBrushOpProps","size":"0xb0","members":{"pad_69":{"type":"uint8_t","offset":"0x69"},"Group":{"type":"int32_t","offset":"0x70"},"bOnlyPaintUngrouped":{"type":"bool","offset":"0x74"},"pad_75":{"type":"uint8_t","offset":"0x75"}},"functions":{}}

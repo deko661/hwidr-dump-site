@@ -1,0 +1,1 @@
+{"name":"EPilgrimQuickIntroPoseRelease","values":{"CameraFinished":"0","EndPlay":"1","EPilgrimQuickIntroPoseRelease_MAX":"2","Back":"4"},"content":"// Enum /Script/PilgrimQuickplayRuntime.EPilgrimQuickIntroPoseRelease\nenum class EPilgrimQuickIntroPoseRelease : uint8_t\n{\n\tCameraFinished = 0,\n\tEndPlay = 1,\n\tEPilgrimQuickIntroPoseRelease_MAX = 2,\n\tBack = 4,\n};"}

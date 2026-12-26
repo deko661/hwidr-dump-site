@@ -1,0 +1,1 @@
+{"name":"EExtractableItemType","values":{"Sprite":"0","EExtractableItemType_MAX":"1","None":"2"},"content":"// Enum /Script/ExtractionCoreRuntime.EExtractableItemType\nenum class EExtractableItemType : uint8_t\n{\n\tSprite = 0,\n\tEExtractableItemType_MAX = 1,\n\tNone = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ESpriteShapeType","values":{"Box":"0","Polygon":"1","Min":"2","Center":"3"},"content":"// Enum /Script/Paper2D.ESpriteShapeType\nenum class ESpriteShapeType : uint8_t\n{\n\tBox = 0,\n\tPolygon = 1,\n\tMin = 2,\n\tCenter = 3,\n};"}

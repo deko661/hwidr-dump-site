@@ -1,0 +1,1 @@
+{"name":"F_AnimNode_CustomProperty","parent":"","size":"0x58","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"SourcePropertyNames":{"type":"TArray<FName>","offset":"0x10"},"DestPropertyNames":{"type":"TArray<FName>","offset":"0x20"},"TargetInstance":{"type":"void*","offset":"0x30"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

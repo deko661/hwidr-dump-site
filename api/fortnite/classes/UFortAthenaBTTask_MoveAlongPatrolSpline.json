@@ -1,0 +1,1 @@
+{"name":"UFortAthenaBTTask_MoveAlongPatrolSpline","parent":"UBTTaskNode","size":"0x90","members":{"pad_69":{"type":"uint8_t","offset":"0x69"},"SplineFollowMMEClass":{"type":"struct FValueOrBBKey_Class","offset":"0x70"}},"functions":{}}

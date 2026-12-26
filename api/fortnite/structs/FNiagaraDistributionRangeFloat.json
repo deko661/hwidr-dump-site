@@ -1,0 +1,1 @@
+{"name":"FNiagaraDistributionRangeFloat","parent":"FNiagaraDistributionBase","size":"0x30","members":{"min":{"type":"float","offset":"0x28"},"max":{"type":"float","offset":"0x2c"}},"functions":{}}

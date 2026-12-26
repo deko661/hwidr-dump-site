@@ -1,0 +1,1 @@
+{"name":"UFortGameModeComponent_OwnedZone","parent":"UActorComponent","size":"0xc0","members":{"bShouldLockPlayerProfiles":{"type":"bool","offset":"0xb8"},"pad_b9":{"type":"uint8_t","offset":"0xb9"}},"functions":{}}

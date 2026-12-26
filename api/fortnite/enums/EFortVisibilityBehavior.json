@@ -1,0 +1,1 @@
+{"name":"EFortVisibilityBehavior","values":{"Proximity":"0","AlwaysSeen":"1","EFortVisibilityBehavior_MAX":"2"},"content":"// Enum /Script/FortniteGame.EFortVisibilityBehavior\nenum class EFortVisibilityBehavior : uint8_t\n{\n\tProximity = 0,\n\tAlwaysSeen = 1,\n\tEFortVisibilityBehavior_MAX = 2,\n};"}

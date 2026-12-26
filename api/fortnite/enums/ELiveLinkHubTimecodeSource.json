@@ -1,0 +1,1 @@
+{"name":"ELiveLinkHubTimecodeSource","values":{"NotDefined":"0","UseSubjectName":"1","Positive":"2","EAxisSign_MAX":"3"},"content":"// Enum /Script/LiveLinkHubMessaging.ELiveLinkHubTimecodeSource\nenum class ELiveLinkHubTimecodeSource : uint8_t\n{\n\tNotDefined = 0,\n\tUseSubjectName = 1,\n\tPositive = 2,\n\tEAxisSign_MAX = 3,\n};"}

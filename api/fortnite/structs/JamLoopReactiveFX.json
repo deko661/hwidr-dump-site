@@ -1,0 +1,1 @@
+{"name":"JamLoopReactiveFX","parent":"","size":"0x18","members":{"NiagaraComponents":{"type":"struct TArray<struct TWeakObjectPtr<class UObject>>","offset":"0x0"},"SlotIndex":{"type":"int32_t","offset":"0x10"},"LoopType":{"type":"enum class EFMJamLoopType","offset":"0x14"},"pad_15":{"type":"uint8_t","offset":"0x15"}},"functions":{}}

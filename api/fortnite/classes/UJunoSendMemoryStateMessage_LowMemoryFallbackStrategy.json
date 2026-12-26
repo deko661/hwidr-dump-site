@@ -1,0 +1,1 @@
+{"name":"UJunoSendMemoryStateMessage_LowMemoryFallbackStrategy","parent":"ULowMemoryFallbackStrategy","size":"0x40","members":{"MemoryState":{"type":"enum class EJunoLowMemoryState","offset":"0x38"},"pad_39":{"type":"uint8_t","offset":"0x39"}},"functions":{}}

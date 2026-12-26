@@ -1,0 +1,1 @@
+{"name":"FortMobileSchemaModificationContainer","parent":"","size":"0x10","members":{"Modifications":{"type":"struct TArray<struct FFortMobileSchemaModification>","offset":"0x0"}},"functions":{}}

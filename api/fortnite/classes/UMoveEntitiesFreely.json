@@ -1,0 +1,1 @@
+{"name":"UMoveEntitiesFreely","parent":"UMoveObjectsFreely","size":"0x148","members":{"pad_139":{"type":"uint8_t","offset":"0x139"},"OwningEntityInteractionMode":{"type":"class APhoneToolEntityInteractionMode*","offset":"0x140"}},"functions":{}}

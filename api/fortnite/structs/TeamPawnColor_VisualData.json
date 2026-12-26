@@ -1,0 +1,1 @@
+{"name":"TeamPawnColor_VisualData","parent":"","size":"0x20","members":{"GE_Glow":{"type":"class UGameplayEffect*","offset":"0x0"},"GlowTag":{"type":"struct FGameplayTag","offset":"0x8"},"MinimapColor":{"type":"struct FLinearColor","offset":"0xc"},"pad_1c":{"type":"uint8_t","offset":"0x1c"}},"functions":{}}

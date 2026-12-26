@@ -1,0 +1,1 @@
+{"name":"FFortItemComponentData_LivingWorld","parent":"FFortItemComponentData","size":"0x10","members":{"TagRegistrations":{"type":"struct TArray<struct FFortAthenaLivingWorldEventTagDensityRegistration>","offset":"0x0"}},"functions":{}}

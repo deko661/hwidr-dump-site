@@ -1,0 +1,1 @@
+{"name":"FVectorCurve","parent":"FAnimCurveBase","size":"0xc8","members":{"FloatCurves":{"type":"struct FRichCurve","offset":"0x8"},"pad_48":{"type":"uint8_t","offset":"0x48"}},"functions":{}}

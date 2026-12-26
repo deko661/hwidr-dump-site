@@ -1,0 +1,1 @@
+{"name":"IssuedFriendCode","parent":"","size":"0x28","members":{"CodeId":{"type":"class FString","offset":"0x0"},"CodeType":{"type":"class FString","offset":"0x10"},"DateCreated":{"type":"struct FDateTime","offset":"0x20"}},"functions":{}}

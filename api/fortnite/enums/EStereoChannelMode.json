@@ -1,0 +1,1 @@
+{"name":"EStereoChannelMode","values":{"MidSide":"0","count":"1","BlockSize256":"2","BlockSize1024":"3"},"content":"// Enum /Script/Synthesis.EStereoChannelMode\nenum class EStereoChannelMode : uint8_t\n{\n\tMidSide = 0,\n\tcount = 1,\n\tBlockSize256 = 2,\n\tBlockSize1024 = 3,\n};"}

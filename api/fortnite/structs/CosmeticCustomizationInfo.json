@@ -1,0 +1,1 @@
+{"name":"CosmeticCustomizationInfo","parent":"","size":"0x18","members":{"ChannelTag":{"type":"struct FGameplayTag","offset":"0x0"},"VariantTag":{"type":"struct FGameplayTag","offset":"0x4"},"AdditionalData":{"type":"class FString","offset":"0x8"}},"functions":{}}

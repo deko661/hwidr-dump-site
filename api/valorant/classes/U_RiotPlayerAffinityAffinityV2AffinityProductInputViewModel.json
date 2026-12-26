@@ -1,0 +1,1 @@
+{"name":"U_RiotPlayerAffinityAffinityV2AffinityProductInputViewModel","parent":"","size":"0x80","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Product":{"type":"FString","offset":"0x70"}},"functions":{"GetProduct":{"offset":"","flags":""},"SetProduct":{"offset":"","flags":""},"UpdateViewModel":{"offset":"","flags":""}}}

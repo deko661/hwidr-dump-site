@@ -1,0 +1,1 @@
+{"name":"ETexelDensityToolMode","values":{"ApplyToIslands":"0","Normalize":"1","TrimA":"2","ETrimOperation_MAX":"3"},"content":"// Enum /Script/ModelingOperators.ETexelDensityToolMode\nenum class ETexelDensityToolMode : uint8_t\n{\n\tApplyToIslands = 0,\n\tNormalize = 1,\n\tTrimA = 2,\n\tETrimOperation_MAX = 3,\n};"}

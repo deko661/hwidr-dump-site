@@ -1,0 +1,1 @@
+{"name":"UJamOverrides","parent":"UGameStateComponent","size":"0xc8","members":{"JamVolume":{"type":"class AGameplayVolume*","offset":"0xb8"},"JamSessionClass":{"type":"class AActor*","offset":"0xc0"}},"functions":{}}

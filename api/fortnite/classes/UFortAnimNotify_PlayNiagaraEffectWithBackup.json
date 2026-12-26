@@ -1,0 +1,1 @@
+{"name":"UFortAnimNotify_PlayNiagaraEffectWithBackup","parent":"UAnimNotify_PlayNiagaraEffect","size":"0xe0","members":{"pad_c8":{"type":"uint8_t","offset":"0xc8"},"Type":{"type":"enum class EFXType","offset":"0xd0"},"pad_d1":{"type":"uint8_t","offset":"0xd1"},"BackupTemplate":{"type":"class UParticleSystem*","offset":"0xd8"}},"functions":{}}

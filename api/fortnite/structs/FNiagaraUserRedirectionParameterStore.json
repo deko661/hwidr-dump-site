@@ -1,0 +1,1 @@
+{"name":"FNiagaraUserRedirectionParameterStore","parent":"FNiagaraParameterStore","size":"0x98","members":{"pad_60":{"type":"uint8_t","offset":"0x60"},"UserParameterRedirects":{"type":"uint8_t>","offset":"0x88"}},"functions":{}}

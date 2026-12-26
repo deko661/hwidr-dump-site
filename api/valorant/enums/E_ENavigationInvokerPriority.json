@@ -1,0 +1,1 @@
+{"name":"E_ENavigationInvokerPriority","values":{"VeryLow":"1","Low":"2","Default":"3","High":"4","VeryHigh":"5","MAX":"6"},"content":"// Object index 11064\n    enum class E_ENavigationInvokerPriority : std::uint8_t\n    {\n        VeryLow = 1,\n        Low = 2,\n        Default = 3,\n        High = 4,\n        VeryHigh = 5,\n        MAX = 6,\n    };"}

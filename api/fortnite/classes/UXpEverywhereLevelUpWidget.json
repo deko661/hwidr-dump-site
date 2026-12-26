@@ -1,0 +1,1 @@
+{"name":"UXpEverywhereLevelUpWidget","parent":"UCommonUserWidget","size":"0x378","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"PrioritizationData":{"type":"struct FFortPrioritizedWidgetData","offset":"0x370"},"pad_372":{"type":"uint8_t","offset":"0x372"}},"functions":{}}

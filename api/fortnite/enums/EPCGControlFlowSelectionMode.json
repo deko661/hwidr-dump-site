@@ -1,0 +1,1 @@
+{"name":"EPCGControlFlowSelectionMode","values":{"Integer":"0","String":"1","World":"2","LocalComponent":"3"},"content":"// Enum /Script/PCG.EPCGControlFlowSelectionMode\nenum class EPCGControlFlowSelectionMode : uint8_t\n{\n\tInteger = 0,\n\tString = 1,\n\tWorld = 2,\n\tLocalComponent = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EFortCurieNativeFXType","values":{"None":"0","Fire":"1","Max":"2","Invalid":"8","Female":"9"},"content":"// Enum /Script/FortniteGame.EFortCurieNativeFXType\nenum class EFortCurieNativeFXType : uint8_t\n{\n\tNone = 0,\n\tFire = 1,\n\tMax = 2,\n\tInvalid = 8,\n\tFemale = 9,\n};"}

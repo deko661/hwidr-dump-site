@@ -1,0 +1,1 @@
+{"name":"UFortCosmeticProfileLoadoutVariant","parent":"UFortCosmeticVariantBackedByArray","size":"0x90","members":{"pad_79":{"type":"uint8_t","offset":"0x79"},"LoadoutAugmentations":{"type":"struct TArray<struct FLoadoutVariantDef>","offset":"0x80"}},"functions":{}}

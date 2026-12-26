@@ -1,0 +1,1 @@
+{"name":"ELevelSaveCategory","values":{"ActorInstance":"0","ELevelSaveCategory_MAX":"1","Cleanup":"2"},"content":"// Enum /Script/FortniteGame.ELevelSaveCategory\nenum class ELevelSaveCategory : uint8_t\n{\n\tActorInstance = 0,\n\tELevelSaveCategory_MAX = 1,\n\tCleanup = 2,\n};"}

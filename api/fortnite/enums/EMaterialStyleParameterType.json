@@ -1,0 +1,1 @@
+{"name":"EMaterialStyleParameterType","values":{"Scalar":"0","Texture":"1","Idle":"2","None":"3"},"content":"// Enum /Script/FortniteGame.EMaterialStyleParameterType\nenum class EMaterialStyleParameterType : uint8_t\n{\n\tScalar = 0,\n\tTexture = 1,\n\tIdle = 2,\n\tNone = 3,\n};"}

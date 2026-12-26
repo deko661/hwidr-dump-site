@@ -1,0 +1,1 @@
+{"name":"UGameplayBehavior_AnimationBased","parent":"UGameplayBehavior","size":"0x98","members":{"ActivePlayback":{"type":"struct TArray<struct FMontagePlaybackData>","offset":"0x88"}},"functions":{}}

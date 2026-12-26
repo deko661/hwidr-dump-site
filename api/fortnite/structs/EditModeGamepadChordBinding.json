@@ -1,0 +1,1 @@
+{"name":"EditModeGamepadChordBinding","parent":"","size":"0x30","members":{"Key":{"type":"struct FKey","offset":"0x0"},"ActionClass":{"type":"class UContextualAction*","offset":"0x18"},"Direction":{"type":"int32_t","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"},"Trigger":{"type":"class UInputTrigger*","offset":"0x28"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"E_EEvaluatorMode","values":{"EM_Standard":"0","EM_Freeze":"1","EM_DelayedFreeze":"2","EM_MAX":"3"},"content":"// Object index 11229\n    enum class E_EEvaluatorMode : std::uint8_t\n    {\n        EM_Standard = 0,\n        EM_Freeze = 1,\n        EM_DelayedFreeze = 2,\n        EM_MAX = 3,\n    };"}

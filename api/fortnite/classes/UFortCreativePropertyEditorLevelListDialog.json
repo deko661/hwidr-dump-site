@@ -1,0 +1,1 @@
+{"name":"UFortCreativePropertyEditorLevelListDialog","parent":"UFortCreativePropertyEditorDialogBase","size":"0x500","members":{"pad_4d0":{"type":"uint8_t","offset":"0x4d0"},"FilteredTextEntry_Widget":{"type":"class UFortEditableFilteredCountedTextBox*","offset":"0x4f0"},"ListView_Levels":{"type":"class UCommonListView*","offset":"0x4f8"}},"functions":{}}

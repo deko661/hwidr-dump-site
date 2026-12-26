@@ -1,0 +1,1 @@
+{"name":"UFortReplicationGraphNode_AlwaysRelevantForTeam","parent":"UReplicationGraphNode","size":"0x80","members":{"pad_38":{"type":"uint8_t","offset":"0x38"},"FortTeamPrivateInfo":{"type":"class AFortTeamPrivateInfo*","offset":"0x50"},"pad_58":{"type":"uint8_t","offset":"0x58"}},"functions":{}}

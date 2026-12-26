@@ -1,0 +1,1 @@
+{"name":"F_RadiusScaledMesh","parent":"","size":"0x14","members":{"MeshComponent":{"type":"std::uint8_t","offset":"0x0"},"bScaleX":{"type":"std::uint8_t","offset":"0x10"},"bScaleY":{"type":"std::uint8_t","offset":"0x11"},"bScaleZ":{"type":"std::uint8_t","offset":"0x12"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ELevelVisibility","values":{"Visible":"0","ELevelVisibility_MAX":"1","Activate":"2"},"content":"// Enum /Script/MovieSceneTracks.ELevelVisibility\nenum class ELevelVisibility : uint8_t\n{\n\tVisible = 0,\n\tELevelVisibility_MAX = 1,\n\tActivate = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EEnvQueryTrace","values":{"None":"0","GeometryByChannel":"1","NavigationOverLedges":"2","Distance3D":"4","DistanceZ":"5"},"content":"// Enum /Script/AIModule.EEnvQueryTrace\nenum class EEnvQueryTrace : uint8_t\n{\n\tNone = 0,\n\tGeometryByChannel = 1,\n\tNavigationOverLedges = 2,\n\tDistance3D = 4,\n\tDistanceZ = 5,\n};"}

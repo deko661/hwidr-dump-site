@@ -1,0 +1,1 @@
+{"name":"UFortItemEntryComponent","parent":"UActorComponent","size":"0x160","members":{"OnReceivedItemEntry":{"type":"struct FMulticastScriptDelegate","offset":"0xb8"},"OwnedItemEntry":{"type":"struct FFortItemEntry","offset":"0xc8"}},"functions":{}}

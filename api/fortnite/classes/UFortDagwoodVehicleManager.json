@@ -1,0 +1,1 @@
+{"name":"UFortDagwoodVehicleManager","parent":"UGameStateComponent","size":"0xc8","members":{"bHasUpdatedPropReplacement":{"type":"bool","offset":"0xb8"},"pad_b9":{"type":"uint8_t","offset":"0xb9"},"NumVehiclesSpawnedWithTireMod":{"type":"int32_t","offset":"0xbc"},"pad_c0":{"type":"uint8_t","offset":"0xc0"}},"functions":{}}

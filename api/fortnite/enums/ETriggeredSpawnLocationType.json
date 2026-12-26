@@ -1,0 +1,1 @@
+{"name":"ETriggeredSpawnLocationType","values":{"AuthorLocation":"0","NamedSubjectLocation":"1","DoNotForce":"2","ForceAlways":"3"},"content":"// Enum /Script/FortniteGame.ETriggeredSpawnLocationType\nenum class ETriggeredSpawnLocationType : uint8_t\n{\n\tAuthorLocation = 0,\n\tNamedSubjectLocation = 1,\n\tDoNotForce = 2,\n\tForceAlways = 3,\n};"}

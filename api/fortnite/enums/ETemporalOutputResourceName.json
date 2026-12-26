@@ -1,0 +1,1 @@
+{"name":"ETemporalOutputResourceName","values":{"Output":"0","Fixed":"1"},"content":"// Enum /Script/NNEDenoiser.ETemporalOutputResourceName\nenum class ETemporalOutputResourceName : uint8_t\n{\n\tOutput = 0,\n\tFixed = 1,\n};"}

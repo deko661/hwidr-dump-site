@@ -1,0 +1,1 @@
+{"name":"TournamentWeaponKillStat","parent":"","size":"0x48","members":{"TagList":{"type":"struct FGameplayTagContainer","offset":"0x0"},"StatName":{"type":"class FString","offset":"0x20"},"StatDisplayName":{"type":"struct FName","offset":"0x30"},"pad_34":{"type":"uint8_t","offset":"0x34"},"PlayerStats":{"type":"uint8_t>","offset":"0x38"}},"functions":{}}

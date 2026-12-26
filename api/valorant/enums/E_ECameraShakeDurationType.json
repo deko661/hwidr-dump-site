@@ -1,0 +1,1 @@
+{"name":"E_ECameraShakeDurationType","values":{"Fixed":"0","Infinite":"1","Custom":"2","ECameraShakeDurationType_MAX":"3"},"content":"// Object index 11262\n    enum class E_ECameraShakeDurationType : std::uint8_t\n    {\n        Fixed = 0,\n        Infinite = 1,\n        Custom = 2,\n        ECameraShakeDurationType_MAX = 3,\n    };"}

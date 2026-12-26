@@ -1,0 +1,1 @@
+{"name":"EFortSprintSidewaysOverride","values":{"None":"0","Block":"1","Normal":"2","Max_None":"3"},"content":"// Enum /Script/FortniteGame.EFortSprintSidewaysOverride\nenum class EFortSprintSidewaysOverride : uint8_t\n{\n\tNone = 0,\n\tBlock = 1,\n\tNormal = 2,\n\tMax_None = 3,\n};"}

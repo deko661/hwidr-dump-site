@@ -1,0 +1,1 @@
+{"name":"ANavArrow","parent":"AActor","size":"0x280","members":{"DestinationTrackerComponent":{"type":"class UDestinationTrackerPawnComponent*","offset":"0x278"}},"functions":{}}

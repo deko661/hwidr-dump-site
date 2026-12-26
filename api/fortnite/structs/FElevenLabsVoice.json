@@ -1,0 +1,1 @@
+{"name":"FElevenLabsVoice","parent":"FTableRowBase","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"VoiceID":{"type":"class FString","offset":"0x8"},"VoiceSettings":{"type":"struct FElevenLabsVoiceSettings","offset":"0x18"},"PlaybackVolumeMultiplier":{"type":"float","offset":"0x30"},"PlaybackPitch":{"type":"float","offset":"0x34"}},"functions":{}}

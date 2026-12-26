@@ -1,0 +1,1 @@
+{"name":"FFortGameplayAbilityTargetData_SingleTargetHit_Entity","parent":"FFortGameplayAbilityTargetData_SingleTargetHit","size":"0x170","members":{"pad_163":{"type":"uint8_t","offset":"0x163"},"Entity":{"type":"class UBaseEntity*","offset":"0x168"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FCosmeticProperty_MaterialParameters","parent":"FCosmeticPropertyBase","size":"0x18","members":{"pad_4":{"type":"uint8_t","offset":"0x4"},"MaterialSlots":{"type":"struct TArray<struct FCosmeticMaterialSlotParameters>","offset":"0x8"}},"functions":{}}

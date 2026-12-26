@@ -1,0 +1,1 @@
+{"name":"UPCGRemoveActorsFromWorldSettings","parent":"UPCGSettings","size":"0xe0","members":{"pad_a4":{"type":"uint8_t","offset":"0xa4"},"ActorReferenceAttribute":{"type":"struct FPCGAttributePropertyInputSelector","offset":"0xa8"},"bSilenceActorNotFoundWarnings":{"type":"bool","offset":"0xd8"},"pad_d9":{"type":"uint8_t","offset":"0xd9"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"Ray3f","parent":"","size":"0x18","members":{"origin":{"type":"struct FVector3f","offset":"0x0"},"Direction":{"type":"struct FVector3f","offset":"0xc"}},"functions":{}}

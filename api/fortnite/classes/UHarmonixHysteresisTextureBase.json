@@ -1,0 +1,1 @@
+{"name":"UHarmonixHysteresisTextureBase","parent":"UHarmonixTextureBase","size":"0x160","members":{"pad_12a":{"type":"uint8_t","offset":"0x12a"},"TicksPerShift":{"type":"float","offset":"0x138"},"pad_13c":{"type":"uint8_t","offset":"0x13c"},"NumHysteresisSamples":{"type":"int32_t","offset":"0x140"},"pad_144":{"type":"uint8_t","offset":"0x144"}},"functions":{}}

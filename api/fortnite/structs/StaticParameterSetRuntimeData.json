@@ -1,0 +1,1 @@
+{"name":"StaticParameterSetRuntimeData","parent":"","size":"0x48","members":{"StaticSwitchParameters":{"type":"struct TArray<struct FStaticSwitchParameter>","offset":"0x0"},"MaterialLayers":{"type":"struct FMaterialLayersFunctionsRuntimeData","offset":"0x10"},"pad_41":{"type":"uint8_t","offset":"0x41"},"bHasMaterialLayers":{"type":"bool","offset":"0x40"}},"functions":{}}

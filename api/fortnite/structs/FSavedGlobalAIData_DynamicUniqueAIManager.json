@@ -1,0 +1,1 @@
+{"name":"FSavedGlobalAIData_DynamicUniqueAIManager","parent":"FSavedAIData_BaseType","size":"0x10","members":{"AllAIs":{"type":"struct TArray<struct FSavedGlobalAIData_DynamicUniqueAI>","offset":"0x0"}},"functions":{}}

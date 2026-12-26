@@ -1,0 +1,1 @@
+{"name":"CreativeKeyLockItemData","parent":"","size":"0x30","members":{"ItemDefinition":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"ItemVariantGuid":{"type":"struct FGuid","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"AFortAIMobileProxyActor","parent":"AFortAIProxyActor","size":"0x2b8","members":{"pad_2b1":{"type":"uint8_t","offset":"0x2b1"}},"functions":{}}

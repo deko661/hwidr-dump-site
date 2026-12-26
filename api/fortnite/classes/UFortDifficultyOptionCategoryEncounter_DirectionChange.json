@@ -1,0 +1,1 @@
+{"name":"UFortDifficultyOptionCategoryEncounter_DirectionChange","parent":"UFortDifficultyOptionCategoryEncounter","size":"0x40","members":{"pad_2b":{"type":"uint8_t","offset":"0x2b"},"Options":{"type":"struct TArray<class UFortDifficultyOptionEncounter_DirectionChange*>","offset":"0x30"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ELiteImageDownloadState","values":{"NotStarted":"0","Failed":"1","ELiteImageDownloadState_MAX":"2","Top":"4"},"content":"// Enum /Script/LiteUIKit.ELiteImageDownloadState\nenum class ELiteImageDownloadState : uint8_t\n{\n\tNotStarted = 0,\n\tFailed = 1,\n\tELiteImageDownloadState_MAX = 2,\n\tTop = 4,\n};"}

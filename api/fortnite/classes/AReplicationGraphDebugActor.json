@@ -1,0 +1,1 @@
+{"name":"AReplicationGraphDebugActor","parent":"AActor","size":"0x288","members":{"ReplicationGraph":{"type":"class UReplicationGraph*","offset":"0x278"},"ConnectionManager":{"type":"class UNetReplicationGraphConnection*","offset":"0x280"}},"functions":{}}

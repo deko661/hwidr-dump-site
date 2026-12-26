@@ -1,0 +1,1 @@
+{"name":"ELibraryStorageItemType","values":{"BattleRoyale":"0","Sparks":"1","Creative":"2","HighResTexture":"3","ELibraryStorageItemType_MAX":"4"},"content":"// Enum /Script/FortniteGame.ELibraryStorageItemType\nenum class ELibraryStorageItemType : uint8_t\n{\n\tBattleRoyale = 0,\n\tSparks = 1,\n\tCreative = 2,\n\tHighResTexture = 3,\n\tELibraryStorageItemType_MAX = 4,\n};"}

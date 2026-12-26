@@ -1,0 +1,1 @@
+{"name":"EInterchangeCameraProjectionType","values":{"Perspective":"0","EInterchangeCameraProjectionType_MAX":"1","STATIC":"2"},"content":"// Enum /Script/InterchangeNodes.EInterchangeCameraProjectionType\nenum class EInterchangeCameraProjectionType : uint8_t\n{\n\tPerspective = 0,\n\tEInterchangeCameraProjectionType_MAX = 1,\n\tSTATIC = 2,\n};"}

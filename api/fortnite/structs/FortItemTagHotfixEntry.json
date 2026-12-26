@@ -1,0 +1,1 @@
+{"name":"FortItemTagHotfixEntry","parent":"","size":"0x40","members":{"ItemID":{"type":"class FString","offset":"0x0"},"ItemPath":{"type":"class FString","offset":"0x10"},"TagsToAdd":{"type":"struct TArray<struct FGameplayTag>","offset":"0x20"},"TagsToRemove":{"type":"struct TArray<struct FGameplayTag>","offset":"0x30"}},"functions":{}}

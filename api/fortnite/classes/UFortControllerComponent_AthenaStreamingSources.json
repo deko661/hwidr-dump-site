@@ -1,0 +1,1 @@
+{"name":"UFortControllerComponent_AthenaStreamingSources","parent":"UFortControllerComponent_StreamingSources","size":"0x118","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"AlwaysLoadedHLODActors":{"type":"struct TArray<class AWorldPartitionHLOD*>","offset":"0x108"}},"functions":{}}

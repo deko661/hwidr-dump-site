@@ -1,0 +1,1 @@
+{"name":"UControlPointMeshComponent","parent":"UStaticMeshComponent","size":"0x6c0","members":{"pad_690":{"type":"uint8_t","offset":"0x690"},"VirtualTextureMainPassMaxDrawDistance":{"type":"float","offset":"0x6b0"},"pad_6b4":{"type":"uint8_t","offset":"0x6b4"}},"functions":{}}

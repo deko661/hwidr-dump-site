@@ -1,0 +1,1 @@
+{"name":"F_RestrictionClaims","parent":"","size":"0x38","members":{"Type":{"type":"FString","offset":"0x0"},"Scope":{"type":"FString","offset":"0x10"},"Reason":{"type":"FString","offset":"0x20"},"Dat":{"type":"std::uint8_t","offset":"0x30"}},"functions":{}}

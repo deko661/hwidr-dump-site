@@ -1,0 +1,1 @@
+{"name":"TextureAddress","values":{"TA_Wrap":"0","TA_Mirror":"1","TCPTS_FromTextureGroup":"2","TCPTS_DoNotTile":"3"},"content":"// Enum /Script/Engine.TextureAddress\nenum class TextureAddress : uint8_t\n{\n\tTA_Wrap = 0,\n\tTA_Mirror = 1,\n\tTCPTS_FromTextureGroup = 2,\n\tTCPTS_DoNotTile = 3,\n};"}

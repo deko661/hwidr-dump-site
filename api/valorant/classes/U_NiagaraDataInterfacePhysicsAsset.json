@@ -1,0 +1,1 @@
+{"name":"U_NiagaraDataInterfacePhysicsAsset","parent":"","size":"0xB8","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"DefaultSource":{"type":"void*","offset":"0x40"},"SoftSourceActor":{"type":"std::uint8_t","offset":"0x48"},"MeshUserParameter":{"type":"std::uint8_t","offset":"0x78"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

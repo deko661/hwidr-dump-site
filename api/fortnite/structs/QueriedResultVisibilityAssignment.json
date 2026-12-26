@@ -1,0 +1,1 @@
+{"name":"QueriedResultVisibilityAssignment","parent":"","size":"0x18","members":{"VisibilityToAssign":{"type":"enum class ESlateVisibility","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"QueriedVisibilityComponents":{"type":"struct TArray<class UFortMobileButtonBehaviorComponent_Visibility*>","offset":"0x8"}},"functions":{}}

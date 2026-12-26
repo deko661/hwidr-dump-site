@@ -1,0 +1,1 @@
+{"name":"E_EEyeTrackerStatus","values":{"NotConnected":"0","NotTracking":"1","Tracking":"2","EEyeTrackerStatus_MAX":"3"},"content":"// Object index 9487\n    enum class E_EEyeTrackerStatus : std::uint8_t\n    {\n        NotConnected = 0,\n        NotTracking = 1,\n        Tracking = 2,\n        EEyeTrackerStatus_MAX = 3,\n    };\n}\n\n#pragma pack(pop)"}

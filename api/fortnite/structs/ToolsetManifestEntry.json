@@ -1,0 +1,1 @@
+{"name":"ToolsetManifestEntry","parent":"","size":"0x48","members":{"ToolsetClass":{"type":"struct FSoftClassPath","offset":"0x0"},"Description":{"type":"class FString","offset":"0x18"},"JsonSchema":{"type":"struct FToolsetJsonSchemaProperty","offset":"0x28"},"Tools":{"type":"uint8_t>","offset":"0x38"}},"functions":{}}

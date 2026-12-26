@@ -1,0 +1,1 @@
+{"name":"F_MegapacketLoadoutItem","parent":"","size":"0x70","members":{"ID":{"type":"std::uint8_t","offset":"0x0"},"TypeID":{"type":"std::uint8_t","offset":"0x10"},"Sockets":{"type":"std::uint8_t","offset":"0x20"}},"functions":{}}

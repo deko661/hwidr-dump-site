@@ -1,0 +1,1 @@
+{"name":"FIrisFastArraySerializer","parent":"FFastArraySerializer","size":"0x60","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"ChangeMaskStorage":{"type":"uint32_t","offset":"0x50"},"pad_54":{"type":"uint8_t","offset":"0x54"}},"functions":{}}

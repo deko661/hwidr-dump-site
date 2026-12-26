@@ -1,0 +1,1 @@
+{"name":"F_SoundWaveEnvelopeTimeData","parent":"","size":"0x8","members":{"Amplitude":{"type":"float","offset":"0x0"},"TimeSec":{"type":"float","offset":"0x4"}},"functions":{}}

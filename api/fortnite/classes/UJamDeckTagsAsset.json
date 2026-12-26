@@ -1,0 +1,1 @@
+{"name":"UJamDeckTagsAsset","parent":"UObject","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PermitJamDeckTag":{"type":"struct FGameplayTag","offset":"0x28"},"RestrictJamDeckTag":{"type":"struct FGameplayTag","offset":"0x2c"},"AlwaysSpawnDecksTag":{"type":"struct FGameplayTag","offset":"0x30"},"pad_34":{"type":"uint8_t","offset":"0x34"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EMovieSceneBreadcrumbMode","values":{"Sparse":"0","EMovieSceneBreadcrumbMode_MAX":"1","KeepState":"2"},"content":"// Enum /Script/MovieScene.EMovieSceneBreadcrumbMode\nenum class EMovieSceneBreadcrumbMode : uint8_t\n{\n\tSparse = 0,\n\tEMovieSceneBreadcrumbMode_MAX = 1,\n\tKeepState = 2,\n};"}

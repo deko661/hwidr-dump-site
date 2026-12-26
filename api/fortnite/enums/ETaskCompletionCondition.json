@@ -1,0 +1,1 @@
+{"name":"ETaskCompletionCondition","values":{"Succeeds":"0","Completes":"1","Default":"2","Disable":"3"},"content":"// Enum /Script/StateTreeModule.ETaskCompletionCondition\nenum class ETaskCompletionCondition : uint8_t\n{\n\tSucceeds = 0,\n\tCompletes = 1,\n\tDefault = 2,\n\tDisable = 3,\n};"}

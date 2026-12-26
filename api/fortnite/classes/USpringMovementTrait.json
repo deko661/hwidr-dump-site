@@ -1,0 +1,1 @@
+{"name":"USpringMovementTrait","parent":"UMassEntityTraitBase","size":"0x40","members":{"pad_29":{"type":"uint8_t","offset":"0x29"},"SpringSettings":{"type":"struct FSpringMovementSettings","offset":"0x30"},"pad_3c":{"type":"uint8_t","offset":"0x3c"}},"functions":{}}

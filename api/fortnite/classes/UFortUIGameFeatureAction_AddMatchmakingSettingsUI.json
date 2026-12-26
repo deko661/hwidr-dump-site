@@ -1,0 +1,1 @@
+{"name":"UFortUIGameFeatureAction_AddMatchmakingSettingsUI","parent":"UMatchmakingGameFeatureAction","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Settings":{"type":"class UMatchmakingSettingsOverrideUI*","offset":"0x28"},"EnabledFeatureRange":{"type":"struct FFortReleaseVersionRange","offset":"0x30"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EClampType","values":{"Minimum":"0","EClampType_MAX":"1","Unhandled":"2"},"content":"// Enum /Script/FortniteAI.EClampType\nenum class EClampType : uint8_t\n{\n\tMinimum = 0,\n\tEClampType_MAX = 1,\n\tUnhandled = 2,\n};"}

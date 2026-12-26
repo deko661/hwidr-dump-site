@@ -1,0 +1,1 @@
+{"name":"VersePropertyMetadata","parent":"","size":"0x58","members":{"IntConstraints":{"type":"struct FVerseIntConstraints","offset":"0x0"},"DoubleConstraints":{"type":"struct FVerseDoubleConstraints","offset":"0x20"},"AccessSpecifier":{"type":"struct FVerseAccessSpecifier","offset":"0x30"},"AIDescription":{"type":"class FString","offset":"0x48"}},"functions":{}}

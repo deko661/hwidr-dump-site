@@ -1,0 +1,1 @@
+{"name":"UJunoVendorShopData","parent":"UObject","size":"0x70","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"BuyVendorOffers":{"type":"struct FJunoVendorOfferList","offset":"0x30"},"SellVendorOffers":{"type":"struct FJunoVendorOfferList","offset":"0x50"}},"functions":{}}

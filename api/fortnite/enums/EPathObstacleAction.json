@@ -1,0 +1,1 @@
+{"name":"EPathObstacleAction","values":{"Melee":"0","AbortMoveAsFailed":"1","EPathObstacleAction_MAX":"2"},"content":"// Enum /Script/FortniteAI.EPathObstacleAction\nenum class EPathObstacleAction : uint8_t\n{\n\tMelee = 0,\n\tAbortMoveAsFailed = 1,\n\tEPathObstacleAction_MAX = 2,\n};"}

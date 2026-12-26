@@ -1,0 +1,1 @@
+{"name":"FJunoLevelRewardsRow","parent":"FTableRowBase","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"RoleTag":{"type":"struct FGameplayTag","offset":"0x8"},"Level":{"type":"int32_t","offset":"0xc"},"pad_11":{"type":"uint8_t","offset":"0x11"},"SkillPoints":{"type":"int32_t","offset":"0x14"},"bEnabled":{"type":"bool","offset":"0x10"}},"functions":{}}

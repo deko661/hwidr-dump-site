@@ -1,0 +1,1 @@
+{"name":"EAllowedConfrontationalEmoteDisplaySources","values":{"Anyone":"0","LocalOnly":"1","Default":"2","EAllowedToEdit_MAX":"3"},"content":"// Enum /Script/FortniteGame.EAllowedConfrontationalEmoteDisplaySources\nenum class EAllowedConfrontationalEmoteDisplaySources : uint8_t\n{\n\tAnyone = 0,\n\tLocalOnly = 1,\n\tDefault = 2,\n\tEAllowedToEdit_MAX = 3,\n};"}

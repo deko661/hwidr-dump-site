@@ -1,0 +1,1 @@
+{"name":"EGizmoAvailability","values":{"Available":"0","Unavailable":"1","None":"2","ESquadCommsAction_MAX":"3"},"content":"// Enum /Script/EmoteWheelRuntime.EGizmoAvailability\nenum class EGizmoAvailability : uint8_t\n{\n\tAvailable = 0,\n\tUnavailable = 1,\n\tNone = 2,\n\tESquadCommsAction_MAX = 3,\n};"}

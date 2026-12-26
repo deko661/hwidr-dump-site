@@ -1,0 +1,1 @@
+{"name":"UFortEventLevelNavigationBangVisualComponent","parent":"UActorComponent","size":"0xc0","members":{"BangTrackerTag":{"type":"struct FGameplayTag","offset":"0xb8"},"pad_bc":{"type":"uint8_t","offset":"0xbc"}},"functions":{}}

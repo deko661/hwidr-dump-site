@@ -1,0 +1,1 @@
+{"name":"FFortMovementMode_TargetedJumpCreationData","parent":"FFortMovementMode_BaseExtCreationData","size":"0x30","members":{"Destination":{"type":"struct FVector","offset":"0x10"},"Height":{"type":"float","offset":"0x28"},"bCanOverrideZVelocity":{"type":"bool","offset":"0x2c"},"pad_2d":{"type":"uint8_t","offset":"0x2d"}},"functions":{}}

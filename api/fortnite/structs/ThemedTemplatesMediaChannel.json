@@ -1,0 +1,1 @@
+{"name":"ThemedTemplatesMediaChannel","parent":"","size":"0x80","members":{"MediaSource":{"type":"class UFortStreamMediaSource*","offset":"0x0"},"MediaPlayer":{"type":"class UMediaPlayer*","offset":"0x8"},"MediaTexture":{"type":"class UMediaTexture*","offset":"0x10"},"pad_18":{"type":"uint8_t","offset":"0x18"}},"functions":{}}

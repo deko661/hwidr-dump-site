@@ -1,0 +1,1 @@
+{"name":"LocalizedPlaytimeWindow","parent":"","size":"0x28","members":{"StartTime":{"type":"class FText","offset":"0x0"},"EndTime":{"type":"class FText","offset":"0x10"},"bAlreadyStarted":{"type":"bool","offset":"0x20"},"pad_21":{"type":"uint8_t","offset":"0x21"}},"functions":{}}

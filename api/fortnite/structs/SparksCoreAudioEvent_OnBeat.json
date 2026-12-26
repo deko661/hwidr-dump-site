@@ -1,0 +1,1 @@
+{"name":"SparksCoreAudioEvent_OnBeat","parent":"","size":"0x48","members":{"SongPos":{"type":"struct FMidiSongPos","offset":"0x0"}},"functions":{}}

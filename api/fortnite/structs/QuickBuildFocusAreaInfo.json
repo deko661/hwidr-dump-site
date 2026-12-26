@@ -1,0 +1,1 @@
+{"name":"QuickBuildFocusAreaInfo","parent":"","size":"0x18","members":{"QuickBuildTarget":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x0"},"BuildsIds":{"type":"struct TArray<int32_t>","offset":"0x8"}},"functions":{}}

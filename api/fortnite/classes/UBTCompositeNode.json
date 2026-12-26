@@ -1,0 +1,1 @@
+{"name":"UBTCompositeNode","parent":"UBTNode","size":"0x80","members":{"pad_56":{"type":"uint8_t","offset":"0x56"},"Children":{"type":"struct TArray<struct FBTCompositeChild>","offset":"0x58"},"Services":{"type":"struct TArray<class UBTService*>","offset":"0x68"},"pad_79":{"type":"uint8_t","offset":"0x79"},"bApplyDecoratorScope":{"type":"bool","offset":"0x78"}},"functions":{}}

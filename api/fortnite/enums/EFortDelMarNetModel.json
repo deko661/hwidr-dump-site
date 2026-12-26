@@ -1,0 +1,1 @@
+{"name":"EFortDelMarNetModel","values":{"ClientAuthoritative":"0","EFortDelMarNetModel_MAX":"1","ThirtyHz":"2"},"content":"// Enum /Script/FortDelMarCore.EFortDelMarNetModel\nenum class EFortDelMarNetModel : uint8_t\n{\n\tClientAuthoritative = 0,\n\tEFortDelMarNetModel_MAX = 1,\n\tThirtyHz = 2,\n};"}

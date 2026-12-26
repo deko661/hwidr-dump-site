@@ -1,0 +1,1 @@
+{"name":"UAttenuationVolumeComponent","parent":"UAudioGameplayVolumeMutator","size":"0xd8","members":{"pad_c4":{"type":"uint8_t","offset":"0xc4"},"ExteriorVolume":{"type":"float","offset":"0xc8"},"ExteriorTime":{"type":"float","offset":"0xcc"},"InteriorVolume":{"type":"float","offset":"0xd0"},"InteriorTime":{"type":"float","offset":"0xd4"}},"functions":{}}

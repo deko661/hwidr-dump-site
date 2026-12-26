@@ -1,0 +1,1 @@
+{"name":"SocialChatChannelConfig","parent":"","size":"0x38","members":{"SocialUser":{"type":"class USocialUser*","offset":"0x0"},"pad_8":{"type":"uint8_t","offset":"0x8"},"ListenChannels":{"type":"struct TArray<class USocialChatChannel*>","offset":"0x18"},"pad_28":{"type":"uint8_t","offset":"0x28"}},"functions":{}}

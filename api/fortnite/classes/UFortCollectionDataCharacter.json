@@ -1,0 +1,1 @@
+{"name":"UFortCollectionDataCharacter","parent":"UFortCollectionData","size":"0x58","members":{"pad_38":{"type":"uint8_t","offset":"0x38"},"EntriesToHotfix":{"type":"struct TArray<struct FCharacterHotfixData>","offset":"0x48"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EJunoInsertItemType","values":{"Equipped":"0","Any":"1","Invalid":"2","EJunoInventoryMigrationSearchSource_MAX":"3"},"content":"// Enum /Script/JunoGameNative.EJunoInsertItemType\nenum class EJunoInsertItemType : uint8_t\n{\n\tEquipped = 0,\n\tAny = 1,\n\tInvalid = 2,\n\tEJunoInventoryMigrationSearchSource_MAX = 3,\n};"}

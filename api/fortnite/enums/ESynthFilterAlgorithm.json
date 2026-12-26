@@ -1,0 +1,1 @@
+{"name":"ESynthFilterAlgorithm","values":{"OnePole":"0","Ladder":"1","ESynthFilterAlgorithm_MAX":"2","LowPass":"4"},"content":"// Enum /Script/Synthesis.ESynthFilterAlgorithm\nenum class ESynthFilterAlgorithm : uint8_t\n{\n\tOnePole = 0,\n\tLadder = 1,\n\tESynthFilterAlgorithm_MAX = 2,\n\tLowPass = 4,\n};"}

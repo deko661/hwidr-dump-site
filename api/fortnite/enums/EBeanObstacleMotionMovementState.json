@@ -1,0 +1,1 @@
+{"name":"EBeanObstacleMotionMovementState","values":{"Idle":"0","MovingInward":"1","None":"2","ResetToInitial":"3"},"content":"// Enum /Script/BeanstalkDevicesCoreRuntime.EBeanObstacleMotionMovementState\nenum class EBeanObstacleMotionMovementState : uint8_t\n{\n\tIdle = 0,\n\tMovingInward = 1,\n\tNone = 2,\n\tResetToInitial = 3,\n};"}

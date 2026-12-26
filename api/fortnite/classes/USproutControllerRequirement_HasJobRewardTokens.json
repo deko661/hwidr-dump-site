@@ -1,0 +1,1 @@
+{"name":"USproutControllerRequirement_HasJobRewardTokens","parent":"UJunoControllerRequirement","size":"0x38","members":{"pad_29":{"type":"uint8_t","offset":"0x29"},"TokenTag":{"type":"struct FGameplayTag","offset":"0x30"},"RequiredTokenCount":{"type":"int32_t","offset":"0x34"}},"functions":{}}

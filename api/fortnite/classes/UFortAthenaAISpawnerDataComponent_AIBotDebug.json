@@ -1,0 +1,1 @@
+{"name":"UFortAthenaAISpawnerDataComponent_AIBotDebug","parent":"UFortAthenaAISpawnerDataComponent_DebugBase","size":"0x1d0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"DebugMinimapData":{"type":"struct FDebugMinimapData","offset":"0x30"},"EditorConsoleCommands":{"type":"struct TArray<class FString>","offset":"0x1c0"}},"functions":{}}

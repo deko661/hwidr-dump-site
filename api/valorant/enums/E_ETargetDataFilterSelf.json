@@ -1,0 +1,1 @@
+{"name":"E_ETargetDataFilterSelf","values":{"TDFS_Any":"0","TDFS_NoSelf":"1","TDFS_NoOthers":"2","TDFS_MAX":"3"},"content":"// Object index 11636\n    enum class E_ETargetDataFilterSelf : std::uint8_t\n    {\n        TDFS_Any = 0,\n        TDFS_NoSelf = 1,\n        TDFS_NoOthers = 2,\n        TDFS_MAX = 3,\n    };"}

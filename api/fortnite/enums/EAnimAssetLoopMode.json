@@ -1,0 +1,1 @@
+{"name":"EAnimAssetLoopMode","values":{"Auto":"0","ForceNonLoop":"1","NoSynchronization":"2","SynchronizeUsingUniqueGroupName":"3"},"content":"// Enum /Script/UAFAnimGraph.EAnimAssetLoopMode\nenum class EAnimAssetLoopMode : uint8_t\n{\n\tAuto = 0,\n\tForceNonLoop = 1,\n\tNoSynchronization = 2,\n\tSynchronizeUsingUniqueGroupName = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EJunoAwesomeUpgradeStepType","values":{"BuiltObjects":"0","WorldReaction":"1","FocalPoints":"2"},"content":"// Enum /Script/JunoGameNative.EJunoAwesomeUpgradeStepType\nenum class EJunoAwesomeUpgradeStepType : uint8_t\n{\n\tBuiltObjects = 0,\n\tWorldReaction = 1,\n\tFocalPoints = 2,\n};"}

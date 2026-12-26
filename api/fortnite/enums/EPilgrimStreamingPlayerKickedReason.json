@@ -1,0 +1,1 @@
+{"name":"EPilgrimStreamingPlayerKickedReason","values":{"Unknown":"0","ServerPreloadTimeout":"1","Miss":"2","EScoringMistakeType_MAX":"3"},"content":"// Enum /Script/PilgrimCoreRuntime.EPilgrimStreamingPlayerKickedReason\nenum class EPilgrimStreamingPlayerKickedReason : uint8_t\n{\n\tUnknown = 0,\n\tServerPreloadTimeout = 1,\n\tMiss = 2,\n\tEScoringMistakeType_MAX = 3,\n};"}

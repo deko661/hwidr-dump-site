@@ -1,0 +1,1 @@
+{"name":"FChaosVDAABBTreeLeafDataWrapper","parent":"FChaosVDWrapperDataBase","size":"0x58","members":{"pad_9":{"type":"uint8_t","offset":"0x9"},"Elements":{"type":"struct TArray<struct FChaosVDAABBTreePayloadBoundsElement>","offset":"0x10"},"Bounds":{"type":"struct FBox","offset":"0x20"}},"functions":{}}

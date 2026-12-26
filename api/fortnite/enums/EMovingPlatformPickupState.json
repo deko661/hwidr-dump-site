@@ -1,0 +1,1 @@
+{"name":"EMovingPlatformPickupState","values":{"Normal":"0","EMovingPlatformPickupState_MAX":"1","Unset":"2"},"content":"// Enum /Script/FortniteGame.EMovingPlatformPickupState\nenum class EMovingPlatformPickupState : uint8_t\n{\n\tNormal = 0,\n\tEMovingPlatformPickupState_MAX = 1,\n\tUnset = 2,\n};"}

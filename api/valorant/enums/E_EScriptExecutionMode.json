@@ -1,0 +1,1 @@
+{"name":"E_EScriptExecutionMode","values":{"EveryParticle":"0","SpawnedParticles":"1","SingleParticle":"2","EScriptExecutionMode_MAX":"3"},"content":"// Object index 14797\n    enum class E_EScriptExecutionMode : std::uint8_t\n    {\n        EveryParticle = 0,\n        SpawnedParticles = 1,\n        SingleParticle = 2,\n        EScriptExecutionMode_MAX = 3,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"UFortBTContext_SuppressGoalUpdate","parent":"UFortBTService_ContextOverride","size":"0x90","members":{"bUnregisterFromGoalManager":{"type":"bool","offset":"0x88"},"pad_89":{"type":"uint8_t","offset":"0x89"}},"functions":{}}

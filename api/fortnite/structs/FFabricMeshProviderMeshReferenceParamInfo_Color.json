@@ -1,0 +1,1 @@
+{"name":"FFabricMeshProviderMeshReferenceParamInfo_Color","parent":"FFabricMeshProviderMeshReferenceParamInfo","size":"0x1c","members":{"Color":{"type":"struct FLinearColor","offset":"0xc"}},"functions":{}}

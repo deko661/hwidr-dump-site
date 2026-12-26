@@ -1,0 +1,1 @@
+{"name":"EBuildingReplacementType","values":{"BRT_None":"0","BRT_Upgrade":"1","Small":"2","Large":"3"},"content":"// Enum /Script/FortniteGame.EBuildingReplacementType\nenum class EBuildingReplacementType : uint8_t\n{\n\tBRT_None = 0,\n\tBRT_Upgrade = 1,\n\tSmall = 2,\n\tLarge = 3,\n};"}

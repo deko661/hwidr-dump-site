@@ -1,0 +1,1 @@
+{"name":"ReflectedEngineVersion","parent":"","size":"0x20","members":{"Major":{"type":"int32_t","offset":"0x0"},"Minor":{"type":"int32_t","offset":"0x4"},"Patch":{"type":"int32_t","offset":"0x8"},"Changelist":{"type":"int32_t","offset":"0xc"},"Branch":{"type":"class FString","offset":"0x10"}},"functions":{}}

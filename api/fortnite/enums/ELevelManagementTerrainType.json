@@ -1,0 +1,1 @@
+{"name":"ELevelManagementTerrainType","values":{"Level":"0","ELevelManagementTerrainType_MAX":"1","ActorInstance":"2"},"content":"// Enum /Script/FortniteGame.ELevelManagementTerrainType\nenum class ELevelManagementTerrainType : uint8_t\n{\n\tLevel = 0,\n\tELevelManagementTerrainType_MAX = 1,\n\tActorInstance = 2,\n};"}

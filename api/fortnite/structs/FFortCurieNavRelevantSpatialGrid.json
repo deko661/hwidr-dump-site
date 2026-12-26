@@ -1,0 +1,1 @@
+{"name":"FFortCurieNavRelevantSpatialGrid","parent":"FFortSpatialGrid","size":"0x108","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"NavRelevantObjectMap":{"type":"uint8_t>","offset":"0xc8"},"NavRelevantPool":{"type":"struct TArray<class UFortCurieDangerousNavRelevantObject*>","offset":"0xd8"},"pad_e8":{"type":"uint8_t","offset":"0xe8"}},"functions":{}}

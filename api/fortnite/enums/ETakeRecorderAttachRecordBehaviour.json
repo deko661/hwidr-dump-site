@@ -1,0 +1,1 @@
+{"name":"ETakeRecorderAttachRecordBehaviour","values":{"None":"0","Hierarchy":"1","ETakeRecorderAttachRecordBehaviour_MAX":"2","Self":"4"},"content":"// Enum /Script/TakeTrackRecorders.ETakeRecorderAttachRecordBehaviour\nenum class ETakeRecorderAttachRecordBehaviour : uint8_t\n{\n\tNone = 0,\n\tHierarchy = 1,\n\tETakeRecorderAttachRecordBehaviour_MAX = 2,\n\tSelf = 4,\n};"}

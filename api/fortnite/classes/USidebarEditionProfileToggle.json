@@ -1,0 +1,1 @@
+{"name":"USidebarEditionProfileToggle","parent":"UCommonButtonBase","size":"0x1600","members":{"pad_15d0":{"type":"uint8_t","offset":"0x15d0"},"SegmentButtons":{"type":"struct TArray<class UCommonButtonBase*>","offset":"0x15e0"},"Model":{"type":"class USidebarEditionProfileModel*","offset":"0x15f0"},"pad_15f8":{"type":"uint8_t","offset":"0x15f8"}},"functions":{}}

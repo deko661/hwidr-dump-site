@@ -1,0 +1,1 @@
+{"name":"EMotdButtonStyle","values":{"Main":"0","None":"1","impression":"2","EMotdGovernanceEventType_MAX":"3"},"content":"// Enum /Script/FortniteUI.EMotdButtonStyle\nenum class EMotdButtonStyle : uint8_t\n{\n\tMain = 0,\n\tNone = 1,\n\timpression = 2,\n\tEMotdGovernanceEventType_MAX = 3,\n};"}

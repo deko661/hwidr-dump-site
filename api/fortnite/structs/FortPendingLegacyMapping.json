@@ -1,0 +1,1 @@
+{"name":"FortPendingLegacyMapping","parent":"","size":"0x48","members":{"Args":{"type":"struct FMapPlayerKeyArgs","offset":"0x0"},"LegacyInputScale":{"type":"float","offset":"0x40"},"pad_44":{"type":"uint8_t","offset":"0x44"}},"functions":{}}

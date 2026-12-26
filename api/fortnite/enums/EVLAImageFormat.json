@@ -1,0 +1,1 @@
+{"name":"EVLAImageFormat","values":{"JPEG":"0","EVLAImageFormat_MAX":"1","Auto":"2"},"content":"// Enum /Script/VLACaptureRuntime.EVLAImageFormat\nenum class EVLAImageFormat : uint8_t\n{\n\tJPEG = 0,\n\tEVLAImageFormat_MAX = 1,\n\tAuto = 2,\n};"}

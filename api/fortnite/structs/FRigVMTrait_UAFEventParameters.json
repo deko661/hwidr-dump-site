@@ -1,0 +1,1 @@
+{"name":"FRigVMTrait_UAFEventParameters","parent":"FRigVMTrait","size":"0x28","members":{"Parameters":{"type":"struct TArray<struct FUAFEventParameterInfo>","offset":"0x18"}},"functions":{}}

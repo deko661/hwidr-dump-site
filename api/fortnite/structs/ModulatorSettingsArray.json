@@ -1,0 +1,1 @@
+{"name":"ModulatorSettingsArray","parent":"","size":"0x18","members":{"Array":{"type":"struct FModulatorSettings","offset":"0x0"},"pad_c":{"type":"uint8_t","offset":"0xc"}},"functions":{}}

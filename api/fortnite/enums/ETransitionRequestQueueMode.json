@@ -1,0 +1,1 @@
+{"name":"ETransitionRequestQueueMode","values":{"Shared":"0","ETransitionRequestQueueMode_MAX":"1","SortByDistance":"2"},"content":"// Enum /Script/Engine.ETransitionRequestQueueMode\nenum class ETransitionRequestQueueMode : uint8_t\n{\n\tShared = 0,\n\tETransitionRequestQueueMode_MAX = 1,\n\tSortByDistance = 2,\n};"}

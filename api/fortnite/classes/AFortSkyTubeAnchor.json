@@ -1,0 +1,1 @@
+{"name":"AFortSkyTubeAnchor","parent":"ABuildingProp","size":"0xb58","members":{"pad_b49":{"type":"uint8_t","offset":"0xb49"},"bEnabled":{"type":"bool","offset":"0xb50"},"bExemptFromShutdown":{"type":"bool","offset":"0xb51"},"pad_b52":{"type":"uint8_t","offset":"0xb52"}},"functions":{}}

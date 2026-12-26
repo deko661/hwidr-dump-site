@@ -1,0 +1,1 @@
+{"name":"EEnvTestDistance","values":{"Distance3D":"0","DistanceZ":"1","EEnvTestDistance_MAX":"2"},"content":"// Enum /Script/AIModule.EEnvTestDistance\nenum class EEnvTestDistance : uint8_t\n{\n\tDistance3D = 0,\n\tDistanceZ = 1,\n\tEEnvTestDistance_MAX = 2,\n};"}

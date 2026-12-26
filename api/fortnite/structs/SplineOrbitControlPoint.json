@@ -1,0 +1,1 @@
+{"name":"SplineOrbitControlPoint","parent":"","size":"0x50","members":{"LocationOffset":{"type":"struct FVector3d","offset":"0x0"},"TargetOffset":{"type":"struct FVector3d","offset":"0x18"},"RotationOffset":{"type":"struct FRotator3d","offset":"0x30"},"PitchAngle":{"type":"float","offset":"0x48"},"pad_4c":{"type":"uint8_t","offset":"0x4c"}},"functions":{}}

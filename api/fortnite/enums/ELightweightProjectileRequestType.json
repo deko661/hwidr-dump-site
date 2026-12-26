@@ -1,0 +1,1 @@
+{"name":"ELightweightProjectileRequestType","values":{"None":"0","Looping":"1","StartOfArray":"2","ELoadoutVariantInsertType_MAX":"3"},"content":"// Enum /Script/FortniteGame.ELightweightProjectileRequestType\nenum class ELightweightProjectileRequestType : uint8_t\n{\n\tNone = 0,\n\tLooping = 1,\n\tStartOfArray = 2,\n\tELoadoutVariantInsertType_MAX = 3,\n};"}

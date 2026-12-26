@@ -1,0 +1,1 @@
+{"name":"UMediaCMSEvent","parent":"UObject","size":"0xd8","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"EventData":{"type":"struct FMediaCMSEventData","offset":"0x28"}},"functions":{}}

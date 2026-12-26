@@ -1,0 +1,1 @@
+{"name":"UJunoBuildingPropAccountItemDefinition","parent":"UJunoBuildingAccountItemDefBase","size":"0x430","members":{"BuildingActorClassToPreview":{"type":"uint8_t","offset":"0x410"}},"functions":{}}

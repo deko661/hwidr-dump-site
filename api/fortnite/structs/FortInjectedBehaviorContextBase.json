@@ -1,0 +1,1 @@
+{"name":"FortInjectedBehaviorContextBase","parent":"","size":"0x18","members":{"InjectedBehavior":{"type":"class UFortInjectedBehavior*","offset":"0x0"},"InjectionItem":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x8"},"InjectionVehicle":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x10"}},"functions":{}}

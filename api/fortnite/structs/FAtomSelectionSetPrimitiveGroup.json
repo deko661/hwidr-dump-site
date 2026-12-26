@@ -1,0 +1,1 @@
+{"name":"FAtomSelectionSetPrimitiveGroup","parent":"FAtomPrimitiveGroup","size":"0x20","members":{"SelectionSetName":{"type":"struct FName","offset":"0x18"},"pad_1c":{"type":"uint8_t","offset":"0x1c"}},"functions":{}}

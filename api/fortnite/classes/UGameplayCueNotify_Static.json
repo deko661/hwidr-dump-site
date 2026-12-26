@@ -1,0 +1,1 @@
+{"name":"UGameplayCueNotify_Static","parent":"UObject","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"GameplayCueTag":{"type":"struct FGameplayTag","offset":"0x28"},"GameplayCueName":{"type":"struct FName","offset":"0x2c"},"IsOverride":{"type":"bool","offset":"0x30"},"pad_31":{"type":"uint8_t","offset":"0x31"}},"functions":{}}

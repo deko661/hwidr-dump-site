@@ -1,0 +1,1 @@
+{"name":"USeasonPassRequirement_AnyOf","parent":"USeasonPassRequirementBase","size":"0x68","members":{"Requirements":{"type":"struct TArray<class USeasonPassRequirementBase*>","offset":"0x48"},"LockTextOverride":{"type":"class FText","offset":"0x58"}},"functions":{}}

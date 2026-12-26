@@ -1,0 +1,1 @@
+{"name":"EMLDeformerHeatMapMode","values":{"Activations":"0","EMLDeformerHeatMapMode_MAX":"1","Generated":"2"},"content":"// Enum /Script/MLDeformerFramework.EMLDeformerHeatMapMode\nenum class EMLDeformerHeatMapMode : uint8_t\n{\n\tActivations = 0,\n\tEMLDeformerHeatMapMode_MAX = 1,\n\tGenerated = 2,\n};"}

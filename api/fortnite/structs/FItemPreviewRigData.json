@@ -1,0 +1,1 @@
+{"name":"FItemPreviewRigData","parent":"FContextualItemData","size":"0x80","members":{"RigValues":{"type":"struct FItemPreviewRigValues","offset":"0x0"},"RigTransform":{"type":"struct FTransform","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UBudgetCategoryCapacityMultiplier","parent":"UDataDrivenCategoryModuleBase","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CapacityChangedCSVEventName":{"type":"struct FName","offset":"0x4c"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EPoseDriverType","values":{"SwingAndTwist":"0","Translation":"1","Additive":"2","ERBFSolverType_MAX":"3"},"content":"// Enum /Script/AnimGraphRuntime.EPoseDriverType\nenum class EPoseDriverType : uint8_t\n{\n\tSwingAndTwist = 0,\n\tTranslation = 1,\n\tAdditive = 2,\n\tERBFSolverType_MAX = 3,\n};"}

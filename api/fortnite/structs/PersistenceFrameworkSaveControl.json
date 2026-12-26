@@ -1,0 +1,1 @@
+{"name":"PersistenceFrameworkSaveControl","parent":"","size":"0x10","members":{"FilteredList":{"type":"class UPersistenceFrameworkFilteredListContainer*","offset":"0x0"},"SaveTrigger":{"type":"class UPersistenceFrameworkSaveTrigger*","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"PCGInlineConstantState","parent":"","size":"0x30","members":{"DefaultValueMap":{"type":"uint8_t>","offset":"0x0"},"DefaultValues":{"type":"struct FPCGDefaultValueContainer","offset":"0x10"}},"functions":{}}

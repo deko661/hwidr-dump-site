@@ -1,0 +1,1 @@
+{"name":"UMassBehaviorSettings","parent":"UMassModuleSettings","size":"0x58","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"MaxActivationsPerLOD":{"type":"int32_t","offset":"0x28"},"pad_2c":{"type":"uint8_t","offset":"0x2c"},"DynamicStateTreeProcessorClass":{"type":"uint8_t","offset":"0x38"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ULevelOptionObjectWrapper","parent":"UObject","size":"0xe0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"LevelOption":{"type":"struct FPlaylistOptionLevelValue","offset":"0x28"}},"functions":{}}

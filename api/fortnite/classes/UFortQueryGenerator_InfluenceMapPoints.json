@@ -1,0 +1,1 @@
+{"name":"UFortQueryGenerator_InfluenceMapPoints","parent":"UEnvQueryGenerator_ProjectedPoints","size":"0xd8","members":{"Density":{"type":"struct FAIDataProviderIntValue","offset":"0x90"},"pad_c9":{"type":"uint8_t","offset":"0xc9"},"GenerateAround":{"type":"class UEnvQueryContext*","offset":"0xd0"},"bOnlyFlatSurface":{"type":"bool","offset":"0xc8"}},"functions":{}}

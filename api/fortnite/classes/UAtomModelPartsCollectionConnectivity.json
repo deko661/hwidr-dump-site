@@ -1,0 +1,1 @@
+{"name":"UAtomModelPartsCollectionConnectivity","parent":"UObject","size":"0xc0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PartsCollection":{"type":"struct FAtomModelPartsCollection","offset":"0x30"},"pad_b0":{"type":"uint8_t","offset":"0xb0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"CustomizableWidgetId","parent":"","size":"0x70","members":{"DynamicUIWidgetId":{"type":"struct FPersistedDynamicUIWidgetId","offset":"0x0"},"DynamicUIScene":{"type":"struct FPersistedDynamicUISceneId","offset":"0x40"}},"functions":{}}

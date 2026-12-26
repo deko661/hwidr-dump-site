@@ -1,0 +1,1 @@
+{"name":"ESideScrollerCrouch","values":{"Disabled":"2","Movement":"3"},"content":"// Enum /Script/CustomControlsRuntime.ESideScrollerCrouch\nenum class ESideScrollerCrouch : uint8_t\n{\n\tDisabled = 0,\n\tMovement = 1,\n\tDisabled = 2,\n\tMovement = 3,\n};"}

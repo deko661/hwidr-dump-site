@@ -1,0 +1,1 @@
+{"name":"ENDISkelMesh_GpuUniformSamplingFormat","values":{"Full":"0","Limited_23_9":"1","Default":"2","ParameterBindingOnly":"3"},"content":"// Enum /Script/Niagara.ENDISkelMesh_GpuUniformSamplingFormat\nenum class ENDISkelMesh_GpuUniformSamplingFormat : uint8_t\n{\n\tFull = 0,\n\tLimited_23_9 = 1,\n\tDefault = 2,\n\tParameterBindingOnly = 3,\n};"}

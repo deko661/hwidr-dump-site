@@ -1,0 +1,1 @@
+{"name":"FortItemAbilityComponentData","parent":"","size":"0x10","members":{"WeakInventory":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x0"},"WeakAbilitySystemComponent":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x8"}},"functions":{}}

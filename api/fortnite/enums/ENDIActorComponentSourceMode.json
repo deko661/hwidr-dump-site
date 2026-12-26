@@ -1,0 +1,1 @@
+{"name":"ENDIActorComponentSourceMode","values":{"Default":"0","LocalPlayer":"1","Override":"2","Max":"3"},"content":"// Enum /Script/Niagara.ENDIActorComponentSourceMode\nenum class ENDIActorComponentSourceMode : uint8_t\n{\n\tDefault = 0,\n\tLocalPlayer = 1,\n\tOverride = 2,\n\tMax = 3,\n};"}

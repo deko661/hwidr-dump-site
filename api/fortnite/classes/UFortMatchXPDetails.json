@@ -1,0 +1,1 @@
+{"name":"UFortMatchXPDetails","parent":"UCommonActivatableWidget","size":"0x500","members":{"pad_49c":{"type":"uint8_t","offset":"0x49c"},"Section_MatchStats":{"type":"class UFortMatchStatsScreen*","offset":"0x4f8"}},"functions":{}}

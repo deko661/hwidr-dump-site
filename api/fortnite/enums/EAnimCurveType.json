@@ -1,0 +1,1 @@
+{"name":"EAnimCurveType","values":{"AttributeCurve":"0","MorphTargetCurve":"1","EAnimCurveType_MAX":"2","CanBeLeader":"4"},"content":"// Enum /Script/Engine.EAnimCurveType\nenum class EAnimCurveType : uint8_t\n{\n\tAttributeCurve = 0,\n\tMorphTargetCurve = 1,\n\tEAnimCurveType_MAX = 2,\n\tCanBeLeader = 4,\n};"}

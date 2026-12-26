@@ -1,0 +1,1 @@
+{"name":"AFortTrapTool","parent":"AFortDecoTool","size":"0x1c48","members":{"pad_1c3b":{"type":"uint8_t","offset":"0x1c3b"},"bRecalculateTrapPositionOnServer":{"type":"bool","offset":"0x1c40"},"pad_1c41":{"type":"uint8_t","offset":"0x1c41"}},"functions":{}}

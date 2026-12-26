@@ -1,0 +1,1 @@
+{"name":"EPilgrimMultiplayerState","values":{"Solo":"0","Hybrid":"1","EPilgrimMultiplayerState_MAX":"2","None":"4"},"content":"// Enum /Script/PilgrimCoreRuntime.EPilgrimMultiplayerState\nenum class EPilgrimMultiplayerState : uint8_t\n{\n\tSolo = 0,\n\tHybrid = 1,\n\tEPilgrimMultiplayerState_MAX = 2,\n\tNone = 4,\n};"}

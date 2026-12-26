@@ -1,0 +1,1 @@
+{"name":"ENewsExternalURLMode","values":{"PatchNotes":"0","MoreInformation":"1","IDLE":"2","EObjectInteractionModeState_MAX":"3"},"content":"// Enum /Script/FortniteGame.ENewsExternalURLMode\nenum class ENewsExternalURLMode : uint8_t\n{\n\tPatchNotes = 0,\n\tMoreInformation = 1,\n\tIDLE = 2,\n\tEObjectInteractionModeState_MAX = 3,\n};"}

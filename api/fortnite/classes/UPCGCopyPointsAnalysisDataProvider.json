@@ -1,0 +1,1 @@
+{"name":"UPCGCopyPointsAnalysisDataProvider","parent":"UPCGKernelParamsDataProvider","size":"0x98","members":{"pad_60":{"type":"uint8_t","offset":"0x60"}},"functions":{}}

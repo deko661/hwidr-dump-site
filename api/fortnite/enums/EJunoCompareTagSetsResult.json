@@ -1,0 +1,1 @@
+{"name":"EJunoCompareTagSetsResult","values":{"NoMatch":"0","FullMatch":"1","Success":"2","Disabled":"3"},"content":"// Enum /Script/JunoProceduralWorld.EJunoCompareTagSetsResult\nenum class EJunoCompareTagSetsResult : uint8_t\n{\n\tNoMatch = 0,\n\tFullMatch = 1,\n\tSuccess = 2,\n\tDisabled = 3,\n};"}

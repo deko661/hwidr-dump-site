@@ -1,0 +1,1 @@
+{"name":"UMVVMPanelWidgetViewExtension","parent":"UMVVMViewExtension","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"OnItemsChanged":{"type":"struct FMulticastScriptDelegate","offset":"0x28"},"PanelWidget":{"type":"class UPanelWidget*","offset":"0x38"},"ClassExtension":{"type":"class UMVVMViewPanelWidgetClassExtension*","offset":"0x40"}},"functions":{}}

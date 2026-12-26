@@ -1,0 +1,1 @@
+{"name":"EARGeoTrackingState","values":{"Initializing":"0","Localizing":"1","EARGeoTrackingState_MAX":"2","None":"4"},"content":"// Enum /Script/AugmentedReality.EARGeoTrackingState\nenum class EARGeoTrackingState : uint8_t\n{\n\tInitializing = 0,\n\tLocalizing = 1,\n\tEARGeoTrackingState_MAX = 2,\n\tNone = 4,\n};"}

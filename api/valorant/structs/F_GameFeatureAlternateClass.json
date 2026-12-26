@@ -1,0 +1,1 @@
+{"name":"F_GameFeatureAlternateClass","parent":"","size":"0x10","members":{"ToggleName":{"type":"std::uint8_t","offset":"0x0"},"bToggleValue":{"type":"std::uint8_t","offset":"0x1"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Class":{"type":"void*","offset":"0x8"}},"functions":{}}

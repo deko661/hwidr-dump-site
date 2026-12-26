@@ -1,0 +1,1 @@
+{"name":"JunoMinifigLayeringParameters","parent":"","size":"0x14","members":{"Prop1":{"type":"float","offset":"0x0"},"Prop2":{"type":"float","offset":"0x4"},"AddLocomotion":{"type":"float","offset":"0x8"},"AddSecondary":{"type":"float","offset":"0xc"},"MeshSpace":{"type":"float","offset":"0x10"}},"functions":{}}

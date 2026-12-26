@@ -1,0 +1,1 @@
+{"name":"ENiagaraSystemPSOPrecachingPriorityBoost","values":{"Highest":"0","ENiagaraSystemPSOPrecachingPriorityBoost_MAX":"1","Undefined":"2"},"content":"// Enum /Script/Niagara.ENiagaraSystemPSOPrecachingPriorityBoost\nenum class ENiagaraSystemPSOPrecachingPriorityBoost : uint8_t\n{\n\tHighest = 0,\n\tENiagaraSystemPSOPrecachingPriorityBoost_MAX = 1,\n\tUndefined = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EJunoBangVisibility","values":{"Hidden":"0","UnacquiredBang":"1","Bilinear":"2","EGeometryScriptPixelSamplingMethod_MAX":"3"},"content":"// Enum /Script/JunoGameUI.EJunoBangVisibility\nenum class EJunoBangVisibility : uint8_t\n{\n\tHidden = 0,\n\tUnacquiredBang = 1,\n\tBilinear = 2,\n\tEGeometryScriptPixelSamplingMethod_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FSpheresToPointsDataflowNode","parent":"FDataflowNode","size":"0x118","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"Spheres":{"type":"struct TArray<struct FSphere>","offset":"0xe8"},"Points":{"type":"struct TArray<struct FVector>","offset":"0xf8"},"Radii":{"type":"struct TArray<float>","offset":"0x108"}},"functions":{}}

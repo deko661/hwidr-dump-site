@@ -1,0 +1,1 @@
+{"name":"StreamingChannelParams","parent":"","size":"0x14","members":{"StreamIndex":{"type":"int32_t","offset":"0x0"},"Gain":{"type":"float","offset":"0x4"},"Pan":{"type":"struct FPannerDetails","offset":"0x8"}},"functions":{}}

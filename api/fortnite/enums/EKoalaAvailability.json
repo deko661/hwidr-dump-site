@@ -1,0 +1,1 @@
+{"name":"EKoalaAvailability","values":{"Pending":"0","Available":"1","EKoalaAvailability_MAX":"2","Manual":"4"},"content":"// Enum /Script/KoalaUI.EKoalaAvailability\nenum class EKoalaAvailability : uint8_t\n{\n\tPending = 0,\n\tAvailable = 1,\n\tEKoalaAvailability_MAX = 2,\n\tManual = 4,\n};"}

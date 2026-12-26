@@ -1,0 +1,1 @@
+{"name":"EModuleInputValueType","values":{"MBoolean":"0","MAxis2D":"1","MInteger":"2","ManualOverride":"4","RootFirst":"5"},"content":"// Enum /Script/ChaosVehiclesCore.EModuleInputValueType\nenum class EModuleInputValueType : uint8_t\n{\n\tMBoolean = 0,\n\tMAxis2D = 1,\n\tMInteger = 2,\n\tManualOverride = 4,\n\tRootFirst = 5,\n};"}

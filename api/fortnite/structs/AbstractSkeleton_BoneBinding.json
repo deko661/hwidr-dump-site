@@ -1,0 +1,1 @@
+{"name":"AbstractSkeleton_BoneBinding","parent":"","size":"0x14","members":{"SetGuid":{"type":"struct FUAFSetGuid","offset":"0x0"},"BoneName":{"type":"struct FName","offset":"0x10"}},"functions":{}}

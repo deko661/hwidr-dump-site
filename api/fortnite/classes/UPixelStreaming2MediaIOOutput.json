@@ -1,0 +1,1 @@
+{"name":"UPixelStreaming2MediaIOOutput","parent":"UMediaOutput","size":"0x38","members":{"pad_2c":{"type":"uint8_t","offset":"0x2c"},"MediaCapture":{"type":"class UPixelStreaming2MediaIOCapture*","offset":"0x30"}},"functions":{}}

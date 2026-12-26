@@ -1,0 +1,1 @@
+{"name":"FFortAnimNodeLayeringRefSpace","values":{"LocalSpace":"0","FFortAnimNodeLayeringRefSpace_MAX":"1","Default":"2"},"content":"// Enum /Script/FortniteGame.FFortAnimNodeLayeringRefSpace\nenum class FFortAnimNodeLayeringRefSpace : uint8_t\n{\n\tLocalSpace = 0,\n\tFFortAnimNodeLayeringRefSpace_MAX = 1,\n\tDefault = 2,\n};"}

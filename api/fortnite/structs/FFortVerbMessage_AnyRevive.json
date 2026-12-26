@@ -1,0 +1,1 @@
+{"name":"FFortVerbMessage_AnyRevive","parent":"FVerbMessage","size":"0xc0","members":{"pad_60":{"type":"uint8_t","offset":"0x60"},"RevivingPlayer":{"type":"struct FSubjectTagsPair","offset":"0x80"},"ReviveType":{"type":"enum class EFortAnyReviveType","offset":"0xb8"},"RespawnReason":{"type":"struct FGameplayTag","offset":"0xbc"}},"functions":{}}

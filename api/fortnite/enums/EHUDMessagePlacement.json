@@ -1,0 +1,1 @@
+{"name":"EHUDMessagePlacement","values":{"None":"4","TopCenter":"1","EHUDMessagePlacement_MAX":"2"},"content":"// Enum /Script/FortniteGame.EHUDMessagePlacement\nenum class EHUDMessagePlacement : uint8_t\n{\n\tNone = 0,\n\tTopCenter = 1,\n\tEHUDMessagePlacement_MAX = 2,\n\tNone = 4,\n};"}

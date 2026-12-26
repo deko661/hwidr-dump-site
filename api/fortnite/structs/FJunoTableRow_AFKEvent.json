@@ -1,0 +1,1 @@
+{"name":"FJunoTableRow_AFKEvent","parent":"FTableRowBase","size":"0x20","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"EventWeight":{"type":"int32_t","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"},"EventFilters":{"type":"struct TArray<struct FInstancedStruct>","offset":"0x10"}},"functions":{}}

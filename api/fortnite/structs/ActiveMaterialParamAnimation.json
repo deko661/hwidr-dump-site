@@ -1,0 +1,1 @@
+{"name":"ActiveMaterialParamAnimation","parent":"","size":"0x48","members":{"Collection":{"type":"class UMaterialParameterCollection*","offset":"0x0"},"Curve":{"type":"class UCurveFloat*","offset":"0x8"},"pad_10":{"type":"uint8_t","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FCurveRenamedPayload","parent":"FCurvePayload","size":"0x10","members":{"NewIdentifier":{"type":"struct FAnimationCurveIdentifier","offset":"0x8"}},"functions":{}}

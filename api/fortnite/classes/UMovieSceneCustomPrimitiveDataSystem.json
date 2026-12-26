@@ -1,0 +1,1 @@
+{"name":"UMovieSceneCustomPrimitiveDataSystem","parent":"UMovieSceneEntitySystem","size":"0x118","members":{"pad_30":{"type":"uint8_t","offset":"0x30"},"DoubleBlenderSystem":{"type":"class UMovieScenePiecewiseDoubleBlenderSystem*","offset":"0x110"}},"functions":{}}

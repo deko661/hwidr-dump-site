@@ -1,0 +1,1 @@
+{"name":"DelMarProxyMeshMaterialInfo","parent":"","size":"0x10","members":{"MaterialArray":{"type":"struct TArray<class UMaterialInstanceDynamic*>","offset":"0x0"}},"functions":{}}

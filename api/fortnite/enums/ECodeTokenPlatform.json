@@ -1,0 +1,1 @@
+{"name":"ECodeTokenPlatform","values":{"PC":"0","XBOX":"1","IsValid":"2","ECollectionsComponentValidityResult_MAX":"3"},"content":"// Enum /Script/FortniteGame.ECodeTokenPlatform\nenum class ECodeTokenPlatform : uint8_t\n{\n\tPC = 0,\n\tXBOX = 1,\n\tIsValid = 2,\n\tECollectionsComponentValidityResult_MAX = 3,\n};"}

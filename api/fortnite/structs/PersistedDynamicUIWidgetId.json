@@ -1,0 +1,1 @@
+{"name":"PersistedDynamicUIWidgetId","parent":"","size":"0x40","members":{"WidgetClass":{"type":"uint8_t","offset":"0x0"},"UniqueID":{"type":"struct FName","offset":"0x20"},"bHasUniqueID":{"type":"bool","offset":"0x24"},"pad_25":{"type":"uint8_t","offset":"0x25"},"ResolutionGuid":{"type":"struct FGuid","offset":"0x28"},"pad_38":{"type":"uint8_t","offset":"0x38"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FLaserGridOutletEntry","parent":"FFastArraySerializerItem","size":"0x10","members":{"InstanceIndex":{"type":"uint8_t","offset":"0xc"},"State":{"type":"enum class ELaserConnectionState","offset":"0xd"},"pad_e":{"type":"uint8_t","offset":"0xe"}},"functions":{}}

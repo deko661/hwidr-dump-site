@@ -1,0 +1,1 @@
+{"name":"UNavLinkComponent","parent":"UPrimitiveComponent","size":"0x590","members":{"pad_560":{"type":"uint8_t","offset":"0x560"},"Links":{"type":"struct TArray<struct FNavigationLink>","offset":"0x578"},"pad_588":{"type":"uint8_t","offset":"0x588"}},"functions":{}}

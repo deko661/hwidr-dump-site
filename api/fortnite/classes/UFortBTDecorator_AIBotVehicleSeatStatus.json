@@ -1,0 +1,1 @@
+{"name":"UFortBTDecorator_AIBotVehicleSeatStatus","parent":"UBTDecorator","size":"0x70","members":{"pad_65":{"type":"uint8_t","offset":"0x65"},"SeatType":{"type":"uint8_t","offset":"0x68"},"pad_69":{"type":"uint8_t","offset":"0x69"}},"functions":{}}

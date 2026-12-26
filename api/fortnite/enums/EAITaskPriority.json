@@ -1,0 +1,1 @@
+{"name":"EAITaskPriority","values":{"Lowest":"0","AutonomousAI":"64","Ultimate":"127","Equal":"254","Less":"255"},"content":"// Enum /Script/AIModule.EAITaskPriority\nenum class EAITaskPriority : uint8_t\n{\n\tLowest = 0,\n\tAutonomousAI = 64,\n\tUltimate = 127,\n\tEqual = 254,\n\tLess = 255,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EPinBoneRotationMode","values":{"CopyGlobalRotation":"0","EPinBoneRotationMode_MAX":"1","ParentSkeletalMeshComponent":"2"},"content":"// Enum /Script/IKRig.EPinBoneRotationMode\nenum class EPinBoneRotationMode : uint8_t\n{\n\tCopyGlobalRotation = 0,\n\tEPinBoneRotationMode_MAX = 1,\n\tParentSkeletalMeshComponent = 2,\n};"}

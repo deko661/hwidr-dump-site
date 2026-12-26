@@ -1,0 +1,1 @@
+{"name":"EFabricSongSyncPlaybackType","values":{"ControlsTempo":"0","FromStart":"1","UnInitialized":"2","AssignedSequence":"3"},"content":"// Enum /Script/FabricLevelSequencer.EFabricSongSyncPlaybackType\nenum class EFabricSongSyncPlaybackType : uint8_t\n{\n\tControlsTempo = 0,\n\tFromStart = 1,\n\tUnInitialized = 2,\n\tAssignedSequence = 3,\n};"}

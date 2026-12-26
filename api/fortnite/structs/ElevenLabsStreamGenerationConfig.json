@@ -1,0 +1,1 @@
+{"name":"ElevenLabsStreamGenerationConfig","parent":"","size":"0x18","members":{"bAutoMode":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"ChunkLengthSchedule":{"type":"struct TArray<int32_t>","offset":"0x8"}},"functions":{}}

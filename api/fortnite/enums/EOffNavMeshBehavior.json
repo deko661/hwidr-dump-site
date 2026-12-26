@@ -1,0 +1,1 @@
+{"name":"EOffNavMeshBehavior","values":{"SwitchToWalking":"0","DoNotMove":"1","EOffNavMeshBehavior_MAX":"2"},"content":"// Enum /Script/Mover.EOffNavMeshBehavior\nenum class EOffNavMeshBehavior : uint8_t\n{\n\tSwitchToWalking = 0,\n\tDoNotMove = 1,\n\tEOffNavMeshBehavior_MAX = 2,\n};"}

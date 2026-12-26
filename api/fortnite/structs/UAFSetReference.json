@@ -1,0 +1,1 @@
+{"name":"UAFSetReference","parent":"","size":"0x18","members":{"SetCollection":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x0"},"SetGuid":{"type":"struct FUAFSetGuid","offset":"0x8"}},"functions":{}}

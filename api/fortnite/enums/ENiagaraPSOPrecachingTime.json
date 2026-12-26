@@ -1,0 +1,1 @@
+{"name":"ENiagaraPSOPrecachingTime","values":{"None":"0","OnActivated":"1","ENiagaraPSOPrecachingTime_MAX":"2","Disabled":"4"},"content":"// Enum /Script/Niagara.ENiagaraPSOPrecachingTime\nenum class ENiagaraPSOPrecachingTime : uint8_t\n{\n\tNone = 0,\n\tOnActivated = 1,\n\tENiagaraPSOPrecachingTime_MAX = 2,\n\tDisabled = 4,\n};"}

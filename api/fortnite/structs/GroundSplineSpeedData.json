@@ -1,0 +1,1 @@
+{"name":"GroundSplineSpeedData","parent":"","size":"0x18","members":{"Speed":{"type":"float","offset":"0x0"},"Acceleration":{"type":"float","offset":"0x4"},"YawSpeed":{"type":"float","offset":"0x8"},"YawAcceleration":{"type":"float","offset":"0xc"},"SnapToNewSpeedRequestNum":{"type":"int32_t","offset":"0x10"},"Timestamp":{"type":"float","offset":"0x14"}},"functions":{}}

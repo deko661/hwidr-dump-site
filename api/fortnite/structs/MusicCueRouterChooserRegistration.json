@@ -1,0 +1,1 @@
+{"name":"MusicCueRouterChooserRegistration","parent":"","size":"0x50","members":{"ChooserTable":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"ScopeTags":{"type":"struct FGameplayTagContainer","offset":"0x20"},"DebugLabel":{"type":"class FString","offset":"0x40"}},"functions":{}}

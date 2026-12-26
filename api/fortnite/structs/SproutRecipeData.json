@@ -1,0 +1,1 @@
+{"name":"SproutRecipeData","parent":"","size":"0x48","members":{"ResultItem":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"CookTopTag":{"type":"struct FGameplayTag","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"},"IngredientTags":{"type":"struct FGameplayTagContainer","offset":"0x28"}},"functions":{}}

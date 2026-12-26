@@ -1,0 +1,1 @@
+{"name":"EPCGLoadAlembicStandardSetup","values":{"None":"0","EPCGLoadAlembicStandardSetup_MAX":"1","Self":"2"},"content":"// Enum /Script/PCGExternalDataInterop.EPCGLoadAlembicStandardSetup\nenum class EPCGLoadAlembicStandardSetup : uint8_t\n{\n\tNone = 0,\n\tEPCGLoadAlembicStandardSetup_MAX = 1,\n\tSelf = 2,\n};"}

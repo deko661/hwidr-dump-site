@@ -1,0 +1,1 @@
+{"name":"FBindableDouble","parent":"FBindableValueBase","size":"0x18","members":{"ConstantValue":{"type":"double","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ERelativeBodyNodeConstraintType","values":{"Full":"0","InPlane":"1","ERelativeBodyNodeConstraintType_MAX":"2","Sphere":"3"},"content":"// Enum /Script/RelativeBodyAnimInfo.ERelativeBodyNodeConstraintType\nenum class ERelativeBodyNodeConstraintType : uint8_t\n{\n\tFull = 0,\n\tInPlane = 1,\n\tERelativeBodyNodeConstraintType_MAX = 2,\n\tSphere = 3,\n};"}

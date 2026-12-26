@@ -1,0 +1,1 @@
+{"name":"ECustomNavLinkProcessorResult","values":{"Unhandled":"0","Failure":"1","Unknown":"2","MAX":"3"},"content":"// Enum /Script/FortniteAI.ECustomNavLinkProcessorResult\nenum class ECustomNavLinkProcessorResult : uint8_t\n{\n\tUnhandled = 0,\n\tFailure = 1,\n\tUnknown = 2,\n\tMAX = 3,\n};"}

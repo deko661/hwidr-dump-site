@@ -1,0 +1,1 @@
+{"name":"EFortBuildingSoundType","values":{"Construction":"0","PlayerBuiltDestruction":"1","EFortBuildingSoundType_MAX":"2","None":"4"},"content":"// Enum /Script/FortniteGame.EFortBuildingSoundType\nenum class EFortBuildingSoundType : uint8_t\n{\n\tConstruction = 0,\n\tPlayerBuiltDestruction = 1,\n\tEFortBuildingSoundType_MAX = 2,\n\tNone = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UFortSidebarCollectionListEntryEditTags","parent":"UAthenaCollectionListEntry","size":"0x16f0","members":{"pad_1658":{"type":"uint8_t","offset":"0x1658"},"Image_CheckMark":{"type":"class UImage*","offset":"0x16e0"},"pad_16e8":{"type":"uint8_t","offset":"0x16e8"}},"functions":{}}

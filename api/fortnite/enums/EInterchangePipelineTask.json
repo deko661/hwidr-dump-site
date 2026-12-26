@@ -1,0 +1,1 @@
+{"name":"EInterchangePipelineTask","values":{"PostTranslator":"0","PostImport":"1","EInterchangePipelineTask_MAX":"2","Invalid":"4"},"content":"// Enum /Script/InterchangeCore.EInterchangePipelineTask\nenum class EInterchangePipelineTask : uint8_t\n{\n\tPostTranslator = 0,\n\tPostImport = 1,\n\tEInterchangePipelineTask_MAX = 2,\n\tInvalid = 4,\n};"}

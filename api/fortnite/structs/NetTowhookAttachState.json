@@ -1,0 +1,1 @@
+{"name":"NetTowhookAttachState","parent":"","size":"0x38","members":{"Component":{"type":"class UPrimitiveComponent*","offset":"0x0"},"LocalLocation":{"type":"struct FVector_NetQuantize100","offset":"0x8"},"LocalNormal":{"type":"struct FVector_NetQuantize100","offset":"0x20"}},"functions":{}}

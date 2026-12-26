@@ -1,0 +1,1 @@
+{"name":"FJunoNPCVerbReactionTableRow","parent":"FFortNPCVerbReactionTableRow","size":"0xc8","members":{"MoodReactionTag":{"type":"struct FGameplayTag","offset":"0xc0"},"NPCSpeechTypeTag":{"type":"struct FGameplayTag","offset":"0xc4"}},"functions":{}}

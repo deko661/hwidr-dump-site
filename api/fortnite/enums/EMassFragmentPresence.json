@@ -1,0 +1,1 @@
+{"name":"EMassFragmentPresence","values":{"All":"0","None":"1","MAX":"2","AddElement":"4"},"content":"// Enum /Script/MassCore.EMassFragmentPresence\nenum class EMassFragmentPresence : uint8_t\n{\n\tAll = 0,\n\tNone = 1,\n\tMAX = 2,\n\tAddElement = 4,\n};"}

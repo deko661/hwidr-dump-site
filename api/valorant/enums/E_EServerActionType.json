@@ -1,0 +1,1 @@
+{"name":"E_EServerActionType","values":{"Kick":"0","EServerActionType_MAX":"1"},"content":"// Object index 18290\n    enum class E_EServerActionType : std::uint8_t\n    {\n        Kick = 0,\n        EServerActionType_MAX = 1,\n    };"}

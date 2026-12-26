@@ -1,0 +1,1 @@
+{"name":"F_ShapedTextOptions","parent":"","size":"0x3","members":{"bOverride_TextShapingMethod":{"type":"std::uint8_t","offset":"0x0"},"TextShapingMethod":{"type":"std::uint8_t","offset":"0x1"},"TextFlowDirection":{"type":"std::uint8_t","offset":"0x2"}},"functions":{}}

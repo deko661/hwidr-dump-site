@@ -1,0 +1,1 @@
+{"name":"EOratorDialogueAudience","values":{"Everyone":"0","None":"1","Unmoderated":"2","Failed":"3"},"content":"// Enum /Script/OratorRuntime.EOratorDialogueAudience\nenum class EOratorDialogueAudience : uint8_t\n{\n\tEveryone = 0,\n\tNone = 1,\n\tUnmoderated = 2,\n\tFailed = 3,\n};"}

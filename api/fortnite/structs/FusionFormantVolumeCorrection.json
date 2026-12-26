@@ -1,0 +1,1 @@
+{"name":"FusionFormantVolumeCorrection","parent":"","size":"0x14","members":{"DbCorrectionConstant":{"type":"float","offset":"0x0"},"DbCorrectionPerHalfStepUp":{"type":"float","offset":"0x4"},"DbCorrectionPerHalfStepDown":{"type":"float","offset":"0x8"},"DbCorrectionMaxUp":{"type":"float","offset":"0xc"},"DbCorrectionMaxDown":{"type":"float","offset":"0x10"}},"functions":{}}

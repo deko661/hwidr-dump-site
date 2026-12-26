@@ -1,0 +1,1 @@
+{"name":"AnimationCurveData","parent":"","size":"0x20","members":{"FloatCurves":{"type":"struct TArray<struct FFloatCurve>","offset":"0x0"},"TransformCurves":{"type":"struct TArray<struct FTransformCurve>","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FSideEffectExtensionData","parent":"FObjectiveExtensionData","size":"0x10","members":{"SideEffects":{"type":"struct TArray<struct FSideEffectData>","offset":"0x0"}},"functions":{}}

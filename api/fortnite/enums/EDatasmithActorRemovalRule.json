@@ -1,0 +1,1 @@
+{"name":"EDatasmithActorRemovalRule","values":{"RemoveChildren":"0","EDatasmithActorRemovalRule_MAX":"1","Default":"2"},"content":"// Enum /Script/DatasmithCore.EDatasmithActorRemovalRule\nenum class EDatasmithActorRemovalRule : uint8_t\n{\n\tRemoveChildren = 0,\n\tEDatasmithActorRemovalRule_MAX = 1,\n\tDefault = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"JunoWorldMutationsSaveData","parent":"","size":"0x20","members":{"AppliedTileMutationRules":{"type":"struct TSet<uint8_t>","offset":"0x0"},"TileMutationRuleApplicationCounts":{"type":"uint8_t>","offset":"0x10"}},"functions":{}}

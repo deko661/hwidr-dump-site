@@ -1,0 +1,1 @@
+{"name":"HarmonixAudioAnalyzerOutputSettings","parent":"","size":"0x10","members":{"RiseMs":{"type":"float","offset":"0x0"},"FallMs":{"type":"float","offset":"0x4"},"MaxDecibels":{"type":"float","offset":"0x8"},"RangeDecibels":{"type":"float","offset":"0xc"}},"functions":{}}

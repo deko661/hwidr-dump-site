@@ -1,0 +1,1 @@
+{"name":"EGraphAxisStyle","values":{"Lines":"2","Grid":"1","EGraphDataStyle_MAX":"3"},"content":"// Enum /Script/Engine.EGraphAxisStyle\nenum class EGraphAxisStyle : uint8_t\n{\n\tLines = 0,\n\tGrid = 1,\n\tLines = 2,\n\tEGraphDataStyle_MAX = 3,\n};"}

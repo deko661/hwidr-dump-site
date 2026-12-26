@@ -1,0 +1,1 @@
+{"name":"FBattleStageObjectiveFilter_RoundComplete","parent":"FPilgrimObjectiveFilterBase","size":"0x1e0","members":{"pad_1b9":{"type":"uint8_t","offset":"0x1b9"},"RequiredRoundNum":{"type":"struct FInt32Range","offset":"0x1c0"},"RequiredPlayerPosition":{"type":"struct FInt32Range","offset":"0x1d0"}},"functions":{}}

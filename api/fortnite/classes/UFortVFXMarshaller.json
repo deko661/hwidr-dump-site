@@ -1,0 +1,1 @@
+{"name":"UFortVFXMarshaller","parent":"UActorComponent","size":"0x120","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"AuthoredData":{"type":"struct FMarshalledVFXAuthoredData","offset":"0xc0"},"RuntimeData":{"type":"struct FMarshalledVFXRuntimeData","offset":"0xf0"},"pad_118":{"type":"uint8_t","offset":"0x118"}},"functions":{}}

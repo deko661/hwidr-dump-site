@@ -1,0 +1,1 @@
+{"name":"EFortScriptedActionSource","values":{"Quest":"0","Manual":"1","EFortScriptedActionSource_MAX":"2","Idle":"4"},"content":"// Enum /Script/FortniteGame.EFortScriptedActionSource\nenum class EFortScriptedActionSource : uint8_t\n{\n\tQuest = 0,\n\tManual = 1,\n\tEFortScriptedActionSource_MAX = 2,\n\tIdle = 4,\n};"}

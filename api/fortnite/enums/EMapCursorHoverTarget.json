@@ -1,0 +1,1 @@
+{"name":"EMapCursorHoverTarget","values":{"None":"2","SpecialActor":"1","ZoomingOut":"3"},"content":"// Enum /Script/FortniteGame.EMapCursorHoverTarget\nenum class EMapCursorHoverTarget : uint8_t\n{\n\tNone = 0,\n\tSpecialActor = 1,\n\tNone = 2,\n\tZoomingOut = 3,\n};"}

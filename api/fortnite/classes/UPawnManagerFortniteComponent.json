@@ -1,0 +1,1 @@
+{"name":"UPawnManagerFortniteComponent","parent":"UPawnManagerComponent","size":"0x288","members":{"pad_d0":{"type":"uint8_t","offset":"0xd0"},"CreativeFlyingActionBlocker":{"type":"class UInputComponent*","offset":"0x228"},"pad_230":{"type":"uint8_t","offset":"0x230"}},"functions":{}}

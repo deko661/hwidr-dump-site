@@ -1,0 +1,1 @@
+{"name":"EGroundRushState","values":{"WaitingForForceOpen":"0","SkydivingOverride":"1","ReadyToEnd":"2"},"content":"// Enum /Script/GroundRushCode.EGroundRushState\nenum class EGroundRushState : uint8_t\n{\n\tWaitingForForceOpen = 0,\n\tSkydivingOverride = 1,\n\tReadyToEnd = 2,\n};"}

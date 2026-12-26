@@ -1,0 +1,1 @@
+{"name":"UInstancedPropertyUpgradeMapping_Float","parent":"UInstancedPropertyUpgradeMappingBase","size":"0x50","members":{"pad_2c":{"type":"uint8_t","offset":"0x2c"},"LegacyRange":{"type":"struct FVector2D","offset":"0x30"},"Range":{"type":"struct FVector2D","offset":"0x40"}},"functions":{}}

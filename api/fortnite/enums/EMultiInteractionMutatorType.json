@@ -1,0 +1,1 @@
+{"name":"EMultiInteractionMutatorType","values":{"Unset":"0","Off":"1","VoiceA":"2","Max_None":"3"},"content":"// Enum /Script/FortniteGame.EMultiInteractionMutatorType\nenum class EMultiInteractionMutatorType : uint8_t\n{\n\tUnset = 0,\n\tOff = 1,\n\tVoiceA = 2,\n\tMax_None = 3,\n};"}

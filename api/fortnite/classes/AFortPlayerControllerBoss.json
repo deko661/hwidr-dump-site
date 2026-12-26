@@ -1,0 +1,1 @@
+{"name":"AFortPlayerControllerBoss","parent":"AFortPlayerControllerPvE","size":"0x3cd0","members":{"pad_3cb9":{"type":"uint8_t","offset":"0x3cb9"},"LastPossessedPawn":{"type":"struct FName","offset":"0x3cc0"},"pad_3cc4":{"type":"uint8_t","offset":"0x3cc4"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortMovementMode_ELBShieldSprint","parent":"UFortMovementMode_ELTacSprint","size":"0x6c0","members":{"pad_668":{"type":"uint8_t","offset":"0x668"},"GrantedAbility":{"type":"uint8_t","offset":"0x688"},"pad_6a8":{"type":"uint8_t","offset":"0x6a8"}},"functions":{}}

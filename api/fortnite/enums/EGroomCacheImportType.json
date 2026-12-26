@@ -1,0 +1,1 @@
+{"name":"EGroomCacheImportType","values":{"None":"0","Guides":"1","EGroomCacheImportType_MAX":"2"},"content":"// Enum /Script/HairStrandsCore.EGroomCacheImportType\nenum class EGroomCacheImportType : uint8_t\n{\n\tNone = 0,\n\tGuides = 1,\n\tEGroomCacheImportType_MAX = 2,\n};"}

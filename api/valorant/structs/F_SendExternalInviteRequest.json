@@ -1,0 +1,1 @@
+{"name":"F_SendExternalInviteRequest","parent":"","size":"0x30","members":{"TargetSubject":{"type":"FString","offset":"0x0"},"PartyID":{"type":"FString","offset":"0x10"},"SocialPlatform":{"type":"FString","offset":"0x20"}},"functions":{}}

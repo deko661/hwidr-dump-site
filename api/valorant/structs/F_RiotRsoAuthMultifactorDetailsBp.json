@@ -1,0 +1,1 @@
+{"name":"F_RiotRsoAuthMultifactorDetailsBp","parent":"","size":"0x58","members":{"Email":{"type":"FString","offset":"0x0"},"Method":{"type":"std::uint8_t","offset":"0x10"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Methods":{"type":"TArray<FString>","offset":"0x18"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

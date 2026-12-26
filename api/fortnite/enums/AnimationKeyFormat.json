@@ -1,0 +1,1 @@
+{"name":"AnimationKeyFormat","values":{"AKF_ConstantKeyLerp":"0","AKF_PerTrackCompression":"1","DPM_Normal":"2","DPM_Direct":"3"},"content":"// Enum /Script/Engine.AnimationKeyFormat\nenum class AnimationKeyFormat : uint8_t\n{\n\tAKF_ConstantKeyLerp = 0,\n\tAKF_PerTrackCompression = 1,\n\tDPM_Normal = 2,\n\tDPM_Direct = 3,\n};"}

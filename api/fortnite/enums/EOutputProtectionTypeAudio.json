@@ -1,0 +1,1 @@
+{"name":"EOutputProtectionTypeAudio","values":{"CPTA_Default":"0","CPTA_Silence":"1","BLURL":"2","LOCAL":"3"},"content":"// Enum /Script/EpicStreamMediaSource.EOutputProtectionTypeAudio\nenum class EOutputProtectionTypeAudio : uint8_t\n{\n\tCPTA_Default = 0,\n\tCPTA_Silence = 1,\n\tBLURL = 2,\n\tLOCAL = 3,\n};"}

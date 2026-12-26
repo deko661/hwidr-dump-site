@@ -1,0 +1,1 @@
+{"name":"ESeatSelectionRule","values":{"TwoClosest":"0","ClosestToAim":"1","ESeatSelectionRule_MAX":"2","SingleObject":"4"},"content":"// Enum /Script/FortniteGame.ESeatSelectionRule\nenum class ESeatSelectionRule : uint8_t\n{\n\tTwoClosest = 0,\n\tClosestToAim = 1,\n\tESeatSelectionRule_MAX = 2,\n\tSingleObject = 4,\n};"}

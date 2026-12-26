@@ -1,0 +1,1 @@
+{"name":"MatchmakingData","parent":"","size":"0x158","members":{"GroupMemberData":{"type":"struct FFortMatchmakingGroupMemberData","offset":"0x0"},"IslandSelection":{"type":"struct FIslandSelection","offset":"0x50"},"Priority":{"type":"int32_t","offset":"0x150"},"pad_154":{"type":"uint8_t","offset":"0x154"}},"functions":{}}

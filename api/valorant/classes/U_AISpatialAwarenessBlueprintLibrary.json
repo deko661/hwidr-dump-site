@@ -1,0 +1,1 @@
+{"name":"U_AISpatialAwarenessBlueprintLibrary","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"EqualEqual_FInfluenceLayerBlockIDFInfluenceLayerBlockID":{"offset":"","flags":""},"EqualEqual_FInfluenceLayerIDFInfluenceLayerID":{"offset":"","flags":""}}}

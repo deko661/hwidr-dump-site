@@ -1,0 +1,1 @@
+{"name":"EHitTraceRule","values":{"Visibility":"0","None":"1","Single":"2","EHitTraceType_MAX":"3"},"content":"// Enum /Script/FortniteGame.EHitTraceRule\nenum class EHitTraceRule : uint8_t\n{\n\tVisibility = 0,\n\tNone = 1,\n\tSingle = 2,\n\tEHitTraceType_MAX = 3,\n};"}

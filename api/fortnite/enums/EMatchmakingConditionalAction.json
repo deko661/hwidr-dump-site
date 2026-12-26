@@ -1,0 +1,1 @@
+{"name":"EMatchmakingConditionalAction","values":{"None":"0","Disabled":"1","EMatchmakingConditionalAction_MAX":"2","IsEqualTo":"5"},"content":"// Enum /Script/FortniteGame.EMatchmakingConditionalAction\nenum class EMatchmakingConditionalAction : uint8_t\n{\n\tNone = 0,\n\tDisabled = 1,\n\tEMatchmakingConditionalAction_MAX = 2,\n\tIsEqualTo = 5,\n};"}

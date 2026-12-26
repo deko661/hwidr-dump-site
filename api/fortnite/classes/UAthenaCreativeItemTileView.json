@@ -1,0 +1,1 @@
+{"name":"UAthenaCreativeItemTileView","parent":"UFortTileView","size":"0x1090","members":{"pad_1068":{"type":"uint8_t","offset":"0x1068"},"ParentTab":{"type":"class UFortOptionsTab*","offset":"0x1070"},"CurrentlyFocusedItem":{"type":"class UFortItem*","offset":"0x1078"},"pad_1080":{"type":"uint8_t","offset":"0x1080"}},"functions":{}}

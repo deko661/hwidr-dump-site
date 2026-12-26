@@ -1,0 +1,1 @@
+{"name":"EOctArmsSurfaceKind","values":{"Ground":"0","Ceiling":"1","None":"2","JumpPressed":"3"},"content":"// Enum /Script/OctArmsRuntime.EOctArmsSurfaceKind\nenum class EOctArmsSurfaceKind : uint8_t\n{\n\tGround = 0,\n\tCeiling = 1,\n\tNone = 2,\n\tJumpPressed = 3,\n};"}

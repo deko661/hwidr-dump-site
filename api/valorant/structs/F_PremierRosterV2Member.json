@@ -1,0 +1,1 @@
+{"name":"F_PremierRosterV2Member","parent":"","size":"0x30","members":{"Puuid":{"type":"FString","offset":"0x0"},"Role":{"type":"FString","offset":"0x10"},"RoleID":{"type":"std::int64_t","offset":"0x20"},"CreatedAt":{"type":"std::int64_t","offset":"0x28"}},"functions":{}}

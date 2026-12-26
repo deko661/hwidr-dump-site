@@ -1,0 +1,1 @@
+{"name":"MappedJunoActions","parent":"","size":"0x10","members":{"MappedJunoActions":{"type":"struct TArray<class UJunoActionConfig*>","offset":"0x0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FRigUnit_HierarchySetDynamicsParticleMovementType","parent":"FRigUnit_DynamicsBaseMutable","size":"0x20","members":{"DynamicsParticleComponentKey":{"type":"struct FRigComponentKey","offset":"0x10"},"MovementType":{"type":"enum class ERigParticleSimulationMovementType","offset":"0x1c"},"pad_1d":{"type":"uint8_t","offset":"0x1d"}},"functions":{}}

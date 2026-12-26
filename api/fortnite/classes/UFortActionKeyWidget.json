@@ -1,0 +1,1 @@
+{"name":"UFortActionKeyWidget","parent":"UCommonActionWidget","size":"0x460","members":{"pad_430":{"type":"uint8_t","offset":"0x430"},"KeyIndex":{"type":"int32_t","offset":"0x450"},"pad_454":{"type":"uint8_t","offset":"0x454"}},"functions":{}}

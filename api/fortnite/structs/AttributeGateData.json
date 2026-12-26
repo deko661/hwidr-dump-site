@@ -1,0 +1,1 @@
+{"name":"AttributeGateData","parent":"","size":"0x10","members":{"AttributeRules":{"type":"struct TArray<struct FAttributeRangePair>","offset":"0x0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FortAnimInput_StandingPawnAnimAsset","parent":"","size":"0x20","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TargetingPose":{"type":"class UAnimSequence*","offset":"0x8"},"NonTargetingPose":{"type":"class UAnimSequence*","offset":"0x10"},"IdleNoise":{"type":"class UAnimSequence*","offset":"0x18"}},"functions":{}}

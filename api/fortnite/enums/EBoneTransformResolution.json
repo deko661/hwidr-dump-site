@@ -1,0 +1,1 @@
+{"name":"EBoneTransformResolution","values":{"KeepParent":"0","Combine":"1","Lerp":"2","Latest":"3"},"content":"// Enum /Script/LiveLink.EBoneTransformResolution\nenum class EBoneTransformResolution : uint8_t\n{\n\tKeepParent = 0,\n\tCombine = 1,\n\tLerp = 2,\n\tLatest = 3,\n};"}

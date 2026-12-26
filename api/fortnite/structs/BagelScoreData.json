@@ -1,0 +1,1 @@
+{"name":"BagelScoreData","parent":"","size":"0x80","members":{"ActorClass":{"type":"class AActor*","offset":"0x0"},"Tags":{"type":"struct FGameplayTagContainer","offset":"0x8"},"ExclusionTags":{"type":"struct FGameplayTagContainer","offset":"0x28"},"ScoreValue":{"type":"struct FScalableFloat","offset":"0x48"},"ScoreText":{"type":"class FText","offset":"0x70"}},"functions":{}}

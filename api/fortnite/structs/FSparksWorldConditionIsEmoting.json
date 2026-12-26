@@ -1,0 +1,1 @@
+{"name":"FSparksWorldConditionIsEmoting","parent":"FWorldConditionCommonBase","size":"0x18","members":{"pad_e":{"type":"uint8_t","offset":"0xe"},"FortPawnRef":{"type":"struct FWorldConditionContextDataRef","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ANiagaraActor","parent":"AActor","size":"0x288","members":{"NiagaraComponent":{"type":"class UNiagaraComponent*","offset":"0x278"},"pad_281":{"type":"uint8_t","offset":"0x281"},"bDestroyOnSystemFinish":{"type":"bool","offset":"0x280"}},"functions":{}}

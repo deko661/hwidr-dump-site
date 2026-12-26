@@ -1,0 +1,1 @@
+{"name":"EScribbleNodeType","values":{"Invalid":"0","EScribbleNodeType_MAX":"1","FullyVisible":"2"},"content":"// Enum /Script/Scribble.EScribbleNodeType\nenum class EScribbleNodeType : uint8_t\n{\n\tInvalid = 0,\n\tEScribbleNodeType_MAX = 1,\n\tFullyVisible = 2,\n};"}

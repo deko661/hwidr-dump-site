@@ -1,0 +1,1 @@
+{"name":"UFortGameStateComponent_SurfaceCoverageMap","parent":"UFortGameStateComponent_SurfaceOverride","size":"0x128","members":{"pad_b9":{"type":"uint8_t","offset":"0xb9"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"PromptStructDefinition","parent":"","size":"0x28","members":{"DisplayName":{"type":"class FString","offset":"0x0"},"Properties":{"type":"struct TArray<struct FPromptPropertyDefinition>","offset":"0x10"},"Struct":{"type":"class UScriptStruct*","offset":"0x20"}},"functions":{}}

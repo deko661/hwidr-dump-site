@@ -1,0 +1,1 @@
+{"name":"FortShopTileVisibility","parent":"","size":"0x10","members":{"TileIndex":{"type":"int32_t","offset":"0x0"},"HorizontalPercentage":{"type":"float","offset":"0x4"},"VerticalPercentage":{"type":"float","offset":"0x8"},"bMeetsVisibilityThreshold":{"type":"bool","offset":"0xc"},"pad_d":{"type":"uint8_t","offset":"0xd"}},"functions":{}}

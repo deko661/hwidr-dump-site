@@ -1,0 +1,1 @@
+{"name":"PilgrimEvent_PlayerState_SetlistVoteChanged","parent":"","size":"0x18","members":{"ForPlayer":{"type":"class AFortPlayerPawn*","offset":"0x0"},"NewSetlistVote":{"type":"class UPilgrimPremadeSetlist*","offset":"0x8"},"PrevSetlistVote":{"type":"class UPilgrimPremadeSetlist*","offset":"0x10"}},"functions":{}}

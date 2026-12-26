@@ -1,0 +1,1 @@
+{"name":"RigUnit_SpringIK_DebugSettings","parent":"","size":"0x80","members":{"bEnabled":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"Scale":{"type":"float","offset":"0x4"},"Color":{"type":"struct FLinearColor","offset":"0x8"},"pad_18":{"type":"uint8_t","offset":"0x18"},"WorldOffset":{"type":"struct FTransform","offset":"0x20"}},"functions":{}}

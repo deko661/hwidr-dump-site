@@ -1,0 +1,1 @@
+{"name":"EFortPawnComponent_DisguiseRevealReason","values":{"ByDamage":"0","ByProximity":"1","EFortPawnComponent_MAX":"2","None":"4"},"content":"// Enum /Script/FortniteGame.EFortPawnComponent_DisguiseRevealReason\nenum class EFortPawnComponent_DisguiseRevealReason : uint8_t\n{\n\tByDamage = 0,\n\tByProximity = 1,\n\tEFortPawnComponent_MAX = 2,\n\tNone = 4,\n};"}

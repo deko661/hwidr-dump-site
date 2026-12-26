@@ -1,0 +1,1 @@
+{"name":"EPCGSplineSamplingFill","values":{"Fill":"0","EPCGSplineSamplingFill_MAX":"1","Uniform":"2"},"content":"// Enum /Script/PCG.EPCGSplineSamplingFill\nenum class EPCGSplineSamplingFill : uint8_t\n{\n\tFill = 0,\n\tEPCGSplineSamplingFill_MAX = 1,\n\tUniform = 2,\n};"}

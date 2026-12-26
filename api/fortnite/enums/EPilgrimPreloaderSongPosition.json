@@ -1,0 +1,1 @@
+{"name":"EPilgrimPreloaderSongPosition","values":{"Current":"0","EPilgrimPreloaderSongPosition_MAX":"1","AllPlatforms":"2"},"content":"// Enum /Script/PilgrimQuickplayRuntime.EPilgrimPreloaderSongPosition\nenum class EPilgrimPreloaderSongPosition : uint8_t\n{\n\tCurrent = 0,\n\tEPilgrimPreloaderSongPosition_MAX = 1,\n\tAllPlatforms = 2,\n};"}

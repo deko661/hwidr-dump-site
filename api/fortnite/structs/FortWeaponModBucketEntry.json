@@ -1,0 +1,1 @@
+{"name":"FortWeaponModBucketEntry","parent":"","size":"0x10","members":{"ModSet":{"type":"class UFortWeaponModSetData*","offset":"0x0"},"EntryWeight":{"type":"float","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"}},"functions":{}}

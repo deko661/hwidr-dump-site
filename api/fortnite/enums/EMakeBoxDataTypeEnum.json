@@ -1,0 +1,1 @@
+{"name":"EMakeBoxDataTypeEnum","values":{"Dataflow_MakeBox_DataType_MinMax":"0","Dataflow_Max":"1","AsShapeAllows":"2","ExactMirror":"3"},"content":"// Enum /Script/GeometryCollectionNodes.EMakeBoxDataTypeEnum\nenum class EMakeBoxDataTypeEnum : uint8_t\n{\n\tDataflow_MakeBox_DataType_MinMax = 0,\n\tDataflow_Max = 1,\n\tAsShapeAllows = 2,\n\tExactMirror = 3,\n};"}

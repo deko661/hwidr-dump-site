@@ -1,0 +1,1 @@
+{"name":"ESocialProfilePrivacySettingLevel","values":{"Public":"0","Private":"1","Unmoderated":"2","Denied":"3"},"content":"// Enum /Script/OnlineSubsystemMcp.ESocialProfilePrivacySettingLevel\nenum class ESocialProfilePrivacySettingLevel : uint8_t\n{\n\tPublic = 0,\n\tPrivate = 1,\n\tUnmoderated = 2,\n\tDenied = 3,\n};"}

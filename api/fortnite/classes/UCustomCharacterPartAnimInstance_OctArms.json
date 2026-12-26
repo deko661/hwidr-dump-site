@@ -1,0 +1,1 @@
+{"name":"UCustomCharacterPartAnimInstance_OctArms","parent":"UCustomCharacterPartAnimInstance","size":"0x7d0","members":{"pad_658":{"type":"uint8_t","offset":"0x658"},"FirstPersonWeightThreshold":{"type":"float","offset":"0x660"},"LeanCancelStrength":{"type":"float","offset":"0x664"},"pad_668":{"type":"uint8_t","offset":"0x668"}},"functions":{}}

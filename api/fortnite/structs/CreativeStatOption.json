@@ -1,0 +1,1 @@
+{"name":"CreativeStatOption","parent":"","size":"0x98","members":{"StatEventFilter":{"type":"struct FStatEventFilter","offset":"0x0"},"DisplayName":{"type":"class FText","offset":"0x88"}},"functions":{}}

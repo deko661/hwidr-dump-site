@@ -1,0 +1,1 @@
+{"name":"UBeanParticleSystemsComponent","parent":"UActorComponent","size":"0xc8","members":{"VfxParticleSystemsMap":{"type":"uint8_t>","offset":"0xb8"}},"functions":{}}

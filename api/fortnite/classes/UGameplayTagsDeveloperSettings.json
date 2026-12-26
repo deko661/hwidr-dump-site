@@ -1,0 +1,1 @@
+{"name":"UGameplayTagsDeveloperSettings","parent":"UDeveloperSettings","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"DeveloperConfigName":{"type":"class FString","offset":"0x30"},"FavoriteTagSource":{"type":"struct FName","offset":"0x40"},"pad_44":{"type":"uint8_t","offset":"0x44"}},"functions":{}}

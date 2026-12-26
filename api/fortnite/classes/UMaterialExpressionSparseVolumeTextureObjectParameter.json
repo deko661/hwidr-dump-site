@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionSparseVolumeTextureObjectParameter","parent":"UMaterialExpressionSparseVolumeTextureSampleParameter","size":"0x1a8","members":{"pad_1a4":{"type":"uint8_t","offset":"0x1a4"}},"functions":{}}

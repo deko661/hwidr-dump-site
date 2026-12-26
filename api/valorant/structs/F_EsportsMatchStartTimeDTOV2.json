@@ -1,0 +1,1 @@
+{"name":"F_EsportsMatchStartTimeDTOV2","parent":"","size":"0x18","members":{"ID":{"type":"FString","offset":"0x0"},"StartTime":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

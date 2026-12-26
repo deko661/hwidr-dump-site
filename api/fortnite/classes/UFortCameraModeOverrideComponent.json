@@ -1,0 +1,1 @@
+{"name":"UFortCameraModeOverrideComponent","parent":"UActorComponent","size":"0xc0","members":{"CameraModeOverride":{"type":"class UFortCameraMode*","offset":"0xb8"}},"functions":{}}

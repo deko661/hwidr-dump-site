@@ -1,0 +1,1 @@
+{"name":"UNiagaraDataInterfaceArrayNiagaraID","parent":"UNiagaraDataInterfaceArray","size":"0x60","members":{"IntData":{"type":"struct TArray<struct FNiagaraID>","offset":"0x50"}},"functions":{}}

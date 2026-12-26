@@ -1,0 +1,1 @@
+{"name":"UCAD_LogToConsole","parent":"UCosmeticActionDefinition","size":"0x30","members":{"pad_2d":{"type":"uint8_t","offset":"0x2d"}},"functions":{}}

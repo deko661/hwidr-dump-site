@@ -1,0 +1,1 @@
+{"name":"FPointsToCollectionDataflowNode","parent":"FDataflowNode","size":"0x128","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"Collection":{"type":"struct FManagedArrayCollection","offset":"0xe8"},"Points":{"type":"struct TArray<struct FVector>","offset":"0x118"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortInputActionType","values":{"Press":"0","Hold":"1","EFortInputActionType_MAX":"2","Move":"4"},"content":"// Enum /Script/FortniteGame.EFortInputActionType\nenum class EFortInputActionType : uint8_t\n{\n\tPress = 0,\n\tHold = 1,\n\tEFortInputActionType_MAX = 2,\n\tMove = 4,\n};"}

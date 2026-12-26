@@ -1,0 +1,1 @@
+{"name":"SpeedWarpingFootDefinition","parent":"","size":"0x1c","members":{"IKFootBone":{"type":"struct FBoneReference","offset":"0x0"},"FKFootBone":{"type":"struct FBoneReference","offset":"0xc"},"NumBonesInLimb":{"type":"int32_t","offset":"0x18"}},"functions":{}}

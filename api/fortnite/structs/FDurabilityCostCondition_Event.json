@@ -1,0 +1,1 @@
+{"name":"FDurabilityCostCondition_Event","parent":"FDurabilityCostCondition","size":"0x78","members":{"EventTag":{"type":"struct FGameplayTag","offset":"0x70"},"pad_74":{"type":"uint8_t","offset":"0x74"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EDaySequenceModifierUserBlendPolicy","values":{"Ignored":"0","Maximum":"1","EDaySequenceModifierUserBlendPolicy_MAX":"2","Success":"4"},"content":"// Enum /Script/DaySequence.EDaySequenceModifierUserBlendPolicy\nenum class EDaySequenceModifierUserBlendPolicy : uint8_t\n{\n\tIgnored = 0,\n\tMaximum = 1,\n\tEDaySequenceModifierUserBlendPolicy_MAX = 2,\n\tSuccess = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FCosmeticPartDeformerParam_IntArray","parent":"FCosmeticPartDeformerParam","size":"0x20","members":{"pad_c":{"type":"uint8_t","offset":"0xc"},"Value":{"type":"struct TArray<int32_t>","offset":"0x10"}},"functions":{}}

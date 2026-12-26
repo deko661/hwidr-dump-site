@@ -1,0 +1,1 @@
+{"name":"ECosmeticRichCurveSource","values":{"Inline":"0","ECosmeticRichCurveSource_MAX":"1","Multiply":"2"},"content":"// Enum /Script/FortniteGame.ECosmeticRichCurveSource\nenum class ECosmeticRichCurveSource : uint8_t\n{\n\tInline = 0,\n\tECosmeticRichCurveSource_MAX = 1,\n\tMultiply = 2,\n};"}

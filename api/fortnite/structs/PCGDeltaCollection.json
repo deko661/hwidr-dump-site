@@ -1,0 +1,1 @@
+{"name":"PCGDeltaCollection","parent":"","size":"0x28","members":{"Settings":{"type":"struct FPCGDeltaSettings","offset":"0x0"},"Deltas":{"type":"uint8_t>","offset":"0x18"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UNiagaraDataInterfaceRasterizationGrid3D","parent":"UNiagaraDataInterfaceGrid3D","size":"0x80","members":{"NumAttributes":{"type":"int32_t","offset":"0x70"},"Precision":{"type":"float","offset":"0x74"},"ResetValue":{"type":"int32_t","offset":"0x78"},"pad_7c":{"type":"uint8_t","offset":"0x7c"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FPlaylistOptionTintedIconIntValue","parent":"FPlaylistOptionValue","size":"0xb0","members":{"Value":{"type":"struct FLinearColor","offset":"0x90"},"Icon":{"type":"class UTexture2D*","offset":"0xa0"},"SecondaryValue":{"type":"int32_t","offset":"0xa8"},"pad_ac":{"type":"uint8_t","offset":"0xac"}},"functions":{}}

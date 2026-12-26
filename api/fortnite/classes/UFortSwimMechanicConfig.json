@@ -1,0 +1,1 @@
+{"name":"UFortSwimMechanicConfig","parent":"UFortPawnMechanicConfig","size":"0x1a8","members":{"SwimSpeed":{"type":"float","offset":"0x98"},"pad_9c":{"type":"uint8_t","offset":"0x9c"}},"functions":{}}

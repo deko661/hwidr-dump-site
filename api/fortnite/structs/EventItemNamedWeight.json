@@ -1,0 +1,1 @@
+{"name":"EventItemNamedWeight","parent":"","size":"0x30","members":{"WeightName":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"WeightValue":{"type":"struct FScalableFloat","offset":"0x8"}},"functions":{}}

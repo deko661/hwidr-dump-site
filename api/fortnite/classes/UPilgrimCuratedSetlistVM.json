@@ -1,0 +1,1 @@
+{"name":"UPilgrimCuratedSetlistVM","parent":"UPilgrimEventDrivenVM","size":"0xb0","members":{"bIsCuratedSetlist":{"type":"bool","offset":"0x90"},"pad_91":{"type":"uint8_t","offset":"0x91"},"CuratedSetlistName":{"type":"class FText","offset":"0x98"},"SetlistComp":{"type":"class UPilgrimSetlistComponent*","offset":"0xa8"}},"functions":{}}

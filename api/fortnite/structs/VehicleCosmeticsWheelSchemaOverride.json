@@ -1,0 +1,1 @@
+{"name":"VehicleCosmeticsWheelSchemaOverride","parent":"","size":"0x40","members":{"SourceWheelSchema":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"WheelSchema":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x20"}},"functions":{}}

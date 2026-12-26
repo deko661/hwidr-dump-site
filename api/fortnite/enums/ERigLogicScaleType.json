@@ -1,0 +1,1 @@
+{"name":"ERigLogicScaleType","values":{"None":"0","ERigLogicScaleType_MAX":"3","ConnectClosestBones":"4"},"content":"// Enum /Script/RigLogicModule.ERigLogicScaleType\nenum class ERigLogicScaleType : uint8_t\n{\n\tNone = 0,\n\tERigLogicScaleType_MAX = 3,\n\tConnectClosestBones = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UPCGUnionSettings","parent":"UPCGSettingsWithDynamicInputs","size":"0xc0","members":{"Type":{"type":"enum class EPCGUnionType","offset":"0xb8"},"DensityFunction":{"type":"enum class EPCGUnionDensityFunction","offset":"0xb9"},"pad_ba":{"type":"uint8_t","offset":"0xba"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FFortDelMarVehicleOutPersistent","parent":"FFortVehicleOutPersistent","size":"0xa10","members":{"pad_28":{"type":"uint8_t","offset":"0x28"}},"functions":{}}

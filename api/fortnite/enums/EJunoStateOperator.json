@@ -1,0 +1,1 @@
+{"name":"EJunoStateOperator","values":{"GreaterEqualThan":"0","GreaterEqualThanAbs":"1","EJunoStateOperator_MAX":"2","None":"4"},"content":"// Enum /Script/FigureCharacterNativeRuntime.EJunoStateOperator\nenum class EJunoStateOperator : uint8_t\n{\n\tGreaterEqualThan = 0,\n\tGreaterEqualThanAbs = 1,\n\tEJunoStateOperator_MAX = 2,\n\tNone = 4,\n};"}

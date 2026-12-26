@@ -1,0 +1,1 @@
+{"name":"MME_AttributeModifierFloat","parent":"","size":"0x30","members":{"Value":{"type":"struct FScalableFloat","offset":"0x0"},"pad_28":{"type":"uint8_t","offset":"0x28"},"ModifierOp":{"type":"uint8_t","offset":"0x2c"},"pad_2d":{"type":"uint8_t","offset":"0x2d"}},"functions":{}}

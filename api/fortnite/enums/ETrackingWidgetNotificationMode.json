@@ -1,0 +1,1 @@
+{"name":"ETrackingWidgetNotificationMode","values":{"NoBang":"0","RequestsUrgentQuestNotification":"1","Nominal":"2","Critical":"3"},"content":"// Enum /Script/JunoGameUI.ETrackingWidgetNotificationMode\nenum class ETrackingWidgetNotificationMode : uint8_t\n{\n\tNoBang = 0,\n\tRequestsUrgentQuestNotification = 1,\n\tNominal = 2,\n\tCritical = 3,\n};"}

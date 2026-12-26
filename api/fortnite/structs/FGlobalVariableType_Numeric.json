@@ -1,0 +1,1 @@
+{"name":"FGlobalVariableType_Numeric","parent":"FGlobalVariableTypeBase","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"NumericValue":{"type":"double","offset":"0x8"},"pad_10":{"type":"uint8_t","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FortMiniMapIndicatorTextProperties","parent":"","size":"0x78","members":{"DisplayTextFont":{"type":"struct FSlateFontInfo","offset":"0x0"},"DisplayTextColor":{"type":"struct FLinearColor","offset":"0x58"},"DisplayTextOffset":{"type":"struct FVector2D","offset":"0x68"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"SproutEvent_BuildingStopped","parent":"","size":"0x10","members":{"BuilderTool":{"type":"class ABuilderTool*","offset":"0x0"},"Behavior":{"type":"class USproutBuildingBehavior*","offset":"0x8"}},"functions":{}}

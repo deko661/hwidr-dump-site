@@ -1,0 +1,1 @@
+{"name":"UNetworkPhysicsSettingsDataAsset","parent":"UDataAsset","size":"0x158","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Settings":{"type":"struct FNetworkPhysicsSettingsData","offset":"0x30"},"pad_148":{"type":"uint8_t","offset":"0x148"}},"functions":{}}

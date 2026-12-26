@@ -1,0 +1,1 @@
+{"name":"ENiagaraVariantMode","values":{"None":"0","DataInterface":"1","ENiagaraVariantMode_MAX":"2","Plane":"4"},"content":"// Enum /Script/Niagara.ENiagaraVariantMode\nenum class ENiagaraVariantMode : uint8_t\n{\n\tNone = 0,\n\tDataInterface = 1,\n\tENiagaraVariantMode_MAX = 2,\n\tPlane = 4,\n};"}

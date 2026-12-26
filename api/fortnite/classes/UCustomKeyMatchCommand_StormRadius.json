@@ -1,0 +1,1 @@
+{"name":"UCustomKeyMatchCommand_StormRadius","parent":"UCustomKeyMatchCommand_Base","size":"0xe8","members":{"pad_91":{"type":"uint8_t","offset":"0x91"},"StormRadiusInMeters":{"type":"int32_t","offset":"0xe0"},"pad_e4":{"type":"uint8_t","offset":"0xe4"}},"functions":{}}

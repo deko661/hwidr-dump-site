@@ -1,0 +1,1 @@
+{"name":"ADelMarTrackSplineMeshSegment","parent":"ADelMarTrackSegmentBase","size":"0x2b8","members":{"pad_2a4":{"type":"uint8_t","offset":"0x2a4"},"SplineMesh":{"type":"class USplineMeshComponent*","offset":"0x2a8"},"SegmentLengthScaler":{"type":"float","offset":"0x2b0"},"pad_2b4":{"type":"uint8_t","offset":"0x2b4"}},"functions":{}}

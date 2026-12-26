@@ -1,0 +1,1 @@
+{"name":"EOffsetClosedCurvesMethod","values":{"DoNotOffset":"0","OffsetBothSides":"1","Square":"2","Round":"3"},"content":"// Enum /Script/ModelingOperators.EOffsetClosedCurvesMethod\nenum class EOffsetClosedCurvesMethod : uint8_t\n{\n\tDoNotOffset = 0,\n\tOffsetBothSides = 1,\n\tSquare = 2,\n\tRound = 3,\n};"}

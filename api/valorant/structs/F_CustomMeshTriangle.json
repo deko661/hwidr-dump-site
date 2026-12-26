@@ -1,0 +1,1 @@
+{"name":"F_CustomMeshTriangle","parent":"","size":"0x48","members":{"Vertex0":{"type":"std::uint8_t","offset":"0x0"},"Vertex1":{"type":"std::uint8_t","offset":"0x18"},"Vertex2":{"type":"std::uint8_t","offset":"0x30"}},"functions":{}}

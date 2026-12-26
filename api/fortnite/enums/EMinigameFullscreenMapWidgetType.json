@@ -1,0 +1,1 @@
+{"name":"EMinigameFullscreenMapWidgetType","values":{"Last_Opened":"0","Creative_Scoreboard":"1","WinLose":"2","Cooperative":"3"},"content":"// Enum /Script/FortniteGame.EMinigameFullscreenMapWidgetType\nenum class EMinigameFullscreenMapWidgetType : uint8_t\n{\n\tLast_Opened = 0,\n\tCreative_Scoreboard = 1,\n\tWinLose = 2,\n\tCooperative = 3,\n};"}

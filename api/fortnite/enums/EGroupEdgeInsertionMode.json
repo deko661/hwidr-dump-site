@@ -1,0 +1,1 @@
+{"name":"EGroupEdgeInsertionMode","values":{"Retriangulate":"0","EGroupEdgeInsertionMode_MAX":"1","Linear":"2"},"content":"// Enum /Script/MeshModelingTools.EGroupEdgeInsertionMode\nenum class EGroupEdgeInsertionMode : uint8_t\n{\n\tRetriangulate = 0,\n\tEGroupEdgeInsertionMode_MAX = 1,\n\tLinear = 2,\n};"}

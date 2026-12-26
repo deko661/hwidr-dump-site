@@ -1,0 +1,1 @@
+{"name":"EInBoundsState","values":{"NoBounds":"0","InBounds":"1","PerceivedActors_Hostile":"2","DynamicNavEffectorComponents":"3"},"content":"// Enum /Script/FortniteAI.EInBoundsState\nenum class EInBoundsState : uint8_t\n{\n\tNoBounds = 0,\n\tInBounds = 1,\n\tPerceivedActors_Hostile = 2,\n\tDynamicNavEffectorComponents = 3,\n};"}

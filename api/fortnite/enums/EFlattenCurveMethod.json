@@ -1,0 +1,1 @@
+{"name":"EFlattenCurveMethod","values":{"DoNotFlatten":"0","AlongX":"1","AlongZ":"2","TriangleFan":"4","Planar":"5"},"content":"// Enum /Script/ModelingOperators.EFlattenCurveMethod\nenum class EFlattenCurveMethod : uint8_t\n{\n\tDoNotFlatten = 0,\n\tAlongX = 1,\n\tAlongZ = 2,\n\tTriangleFan = 4,\n\tPlanar = 5,\n};"}

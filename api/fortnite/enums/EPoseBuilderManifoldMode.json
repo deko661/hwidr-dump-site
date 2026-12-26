@@ -1,0 +1,1 @@
+{"name":"EPoseBuilderManifoldMode","values":{"SuppressAll":"0","ShowCurrentPoseOnly":"1","Active":"2","Inactive":"3"},"content":"// Enum /Script/PoseBuilder.EPoseBuilderManifoldMode\nenum class EPoseBuilderManifoldMode : uint8_t\n{\n\tSuppressAll = 0,\n\tShowCurrentPoseOnly = 1,\n\tActive = 2,\n\tInactive = 3,\n};"}

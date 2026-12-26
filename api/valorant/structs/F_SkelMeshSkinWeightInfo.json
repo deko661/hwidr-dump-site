@@ -1,0 +1,1 @@
+{"name":"F_SkelMeshSkinWeightInfo","parent":"","size":"0x3C","members":{"Bones":{"type":"std::uint8_t","offset":"0x0"},"Weights":{"type":"std::uint8_t","offset":"0x30"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FSavedAIData_FoundLikes","parent":"FSavedAIData_BaseType","size":"0x10","members":{"DiscoveredRowTags":{"type":"struct TArray<struct FGameplayTag>","offset":"0x0"}},"functions":{}}

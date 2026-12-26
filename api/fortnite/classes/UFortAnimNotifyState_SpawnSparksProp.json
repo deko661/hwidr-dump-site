@@ -1,0 +1,1 @@
+{"name":"UFortAnimNotifyState_SpawnSparksProp","parent":"UFortAnimNotifyState_SpawnProp","size":"0x1d8","members":{"InstrumentType":{"type":"enum class ESparksInstrumentType","offset":"0x1d0"},"ShouldUseLeftHandMesh":{"type":"bool","offset":"0x1d1"},"ShouldUseAuxiliaryMesh":{"type":"bool","offset":"0x1d2"},"pad_1d3":{"type":"uint8_t","offset":"0x1d3"}},"functions":{}}

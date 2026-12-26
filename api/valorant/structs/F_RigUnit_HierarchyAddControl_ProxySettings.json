@@ -1,0 +1,1 @@
+{"name":"F_RigUnit_HierarchyAddControl_ProxySettings","parent":"","size":"0x20","members":{"bIsProxy":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"DrivenControls":{"type":"TArray<void>","offset":"0x8"},"ShapeVisibility":{"type":"std::uint8_t","offset":"0x18"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UDelMarTrackMeshCustomization","parent":"USplineMeshComponent","size":"0x7f0","members":{"pad_7de":{"type":"uint8_t","offset":"0x7de"},"bIsADefaultCustomization":{"type":"bool","offset":"0x7e9"},"pad_7ea":{"type":"uint8_t","offset":"0x7ea"}},"functions":{}}

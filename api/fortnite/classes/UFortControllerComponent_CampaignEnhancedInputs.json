@@ -1,0 +1,1 @@
+{"name":"UFortControllerComponent_CampaignEnhancedInputs","parent":"UFortControllerComponent_EnhancedInputsBase","size":"0x208","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"CampaignInputData":{"type":"struct FFortPlayerControllerEnhancedInputCampaign","offset":"0xc0"}},"functions":{}}

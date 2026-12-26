@@ -1,0 +1,1 @@
+{"name":"UPCGParseStringSettings","parent":"UPCGMetadataSettingsBase","size":"0x140","members":{"InputSource":{"type":"struct FPCGAttributePropertyInputSelector","offset":"0x108"},"TargetType":{"type":"enum class EPCGMetadataTypes","offset":"0x138"},"pad_139":{"type":"uint8_t","offset":"0x139"}},"functions":{}}

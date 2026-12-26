@@ -1,0 +1,1 @@
+{"name":"EGeometryScriptFlareType","values":{"SinMode":"0","TriangleMode":"1","MatchTargetLODSetting":"2","DoNotGenerateLightmapUVs":"3"},"content":"// Enum /Script/GeometryScriptingCore.EGeometryScriptFlareType\nenum class EGeometryScriptFlareType : uint8_t\n{\n\tSinMode = 0,\n\tTriangleMode = 1,\n\tMatchTargetLODSetting = 2,\n\tDoNotGenerateLightmapUVs = 3,\n};"}

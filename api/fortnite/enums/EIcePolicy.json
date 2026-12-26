@@ -1,0 +1,1 @@
+{"name":"EIcePolicy","values":{"All":"0","EIcePolicy_MAX":"1","Any":"2"},"content":"// Enum /Script/PixelStreaming2Settings.EIcePolicy\nenum class EIcePolicy : uint8_t\n{\n\tAll = 0,\n\tEIcePolicy_MAX = 1,\n\tAny = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UNeuralProfile","parent":"UObject","size":"0x80","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Settings":{"type":"struct FNeuralProfileStruct","offset":"0x28"},"Guid":{"type":"struct FGuid","offset":"0x70"}},"functions":{}}

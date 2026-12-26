@@ -1,0 +1,1 @@
+{"name":"APrecomputedVisibilityOverrideVolume","parent":"AVolume","size":"0x2e0","members":{"OverrideVisibleActors":{"type":"struct TArray<class AActor*>","offset":"0x2b0"},"OverrideInvisibleActors":{"type":"struct TArray<class AActor*>","offset":"0x2c0"},"OverrideInvisibleLevels":{"type":"struct TArray<struct FName>","offset":"0x2d0"}},"functions":{}}

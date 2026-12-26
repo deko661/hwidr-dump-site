@@ -1,0 +1,1 @@
+{"name":"PrototypeCraftingIngredient","parent":"","size":"0x10","members":{"Ingredient":{"type":"class UFortWorldItemDefinition*","offset":"0x0"},"Quantity":{"type":"int32_t","offset":"0x8"},"ConsumptionChance":{"type":"float","offset":"0xc"}},"functions":{}}

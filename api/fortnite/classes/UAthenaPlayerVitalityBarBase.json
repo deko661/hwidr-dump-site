@@ -1,0 +1,1 @@
+{"name":"UAthenaPlayerVitalityBarBase","parent":"UUserWidget","size":"0x310","members":{"pad_2f0":{"type":"uint8_t","offset":"0x2f0"},"PlayerVM":{"type":"class UAthenaPlayerViewModel*","offset":"0x308"}},"functions":{}}

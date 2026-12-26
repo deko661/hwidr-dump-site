@@ -1,0 +1,1 @@
+{"name":"UFortSlateHUDIndicator","parent":"UFortIndicator","size":"0xc8","members":{"pad_50":{"type":"uint8_t","offset":"0x50"},"bClampToScreen":{"type":"bool","offset":"0x78"},"bShowClampToScreenArrow":{"type":"bool","offset":"0x79"},"pad_7a":{"type":"uint8_t","offset":"0x7a"}},"functions":{}}

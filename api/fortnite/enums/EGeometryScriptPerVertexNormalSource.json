@@ -1,0 +1,1 @@
+{"name":"EGeometryScriptPerVertexNormalSource","values":{"Computed":"0","EGeometryScriptPerVertexNormalSource_MAX":"1","Level":"2"},"content":"// Enum /Script/GeometryScriptingCore.EGeometryScriptPerVertexNormalSource\nenum class EGeometryScriptPerVertexNormalSource : uint8_t\n{\n\tComputed = 0,\n\tEGeometryScriptPerVertexNormalSource_MAX = 1,\n\tLevel = 2,\n};"}

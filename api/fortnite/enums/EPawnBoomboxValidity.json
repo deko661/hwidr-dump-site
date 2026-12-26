@@ -1,0 +1,1 @@
+{"name":"EPawnBoomboxValidity","values":{"IsValid":"0","EPawnBoomboxValidity_MAX":"1","UserWantsPlayback":"2"},"content":"// Enum /Script/FMPawnBoomboxRuntime.EPawnBoomboxValidity\nenum class EPawnBoomboxValidity : uint8_t\n{\n\tIsValid = 0,\n\tEPawnBoomboxValidity_MAX = 1,\n\tUserWantsPlayback = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"NiagaraScalabilityManager","parent":"","size":"0xa8","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"EffectType":{"type":"class UNiagaraEffectType*","offset":"0x8"},"pad_10":{"type":"uint8_t","offset":"0x10"}},"functions":{}}

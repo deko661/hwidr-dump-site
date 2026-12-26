@@ -1,0 +1,1 @@
+{"name":"UFortMobileButtonBehaviorComponent_AugmentsListIconPicker","parent":"UFortMobileButtonBehaviorComponent_IconPicker","size":"0x68","members":{"pad_51":{"type":"uint8_t","offset":"0x51"},"bCachedIsInInventoryView":{"type":"bool","offset":"0x58"},"pad_59":{"type":"uint8_t","offset":"0x59"},"ListViewSprite":{"type":"class UPaperSprite*","offset":"0x60"}},"functions":{}}

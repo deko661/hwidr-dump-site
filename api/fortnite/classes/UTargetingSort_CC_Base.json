@@ -1,0 +1,1 @@
+{"name":"UTargetingSort_CC_Base","parent":"USimpleTargetingSortTask","size":"0x80","members":{"pad_29":{"type":"uint8_t","offset":"0x29"},"TargetingData":{"type":"struct FCustomControlTargetingData","offset":"0x38"}},"functions":{}}

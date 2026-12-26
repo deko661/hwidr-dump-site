@@ -1,0 +1,1 @@
+{"name":"UFortCorrectiveActionEULAScreen","parent":"UFortCorrectiveActionScreen","size":"0x4f8","members":{"pad_4d0":{"type":"uint8_t","offset":"0x4d0"},"EulaWidget":{"type":"class UFortEulaWidget*","offset":"0x4d8"},"pad_4e0":{"type":"uint8_t","offset":"0x4e0"}},"functions":{}}

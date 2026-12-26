@@ -1,0 +1,1 @@
+{"name":"F_KeyBind","parent":"","size":"0x38","members":{"Key":{"type":"std::uint8_t","offset":"0x0"},"Command":{"type":"FString","offset":"0x20"},"Control":{"type":"std::uint8_t","offset":"0x30"},"bDisabled":{"type":"std::uint8_t","offset":"0x31"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

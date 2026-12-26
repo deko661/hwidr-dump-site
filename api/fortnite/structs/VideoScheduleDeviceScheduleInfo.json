@@ -1,0 +1,1 @@
+{"name":"VideoScheduleDeviceScheduleInfo","parent":"","size":"0x28","members":{"StartTime":{"type":"struct FDateTime","offset":"0x0"},"RelativeStartTime":{"type":"struct FTimespan","offset":"0x8"},"VUID":{"type":"class FString","offset":"0x10"},"Sequence":{"type":"class ULevelSequence*","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"TimelineLinearColorTrack","parent":"","size":"0x38","members":{"LinearColorCurve":{"type":"class UCurveLinearColor*","offset":"0x0"},"InterpFunc":{"type":"struct FScriptDelegate","offset":"0x8"},"TrackName":{"type":"struct FName","offset":"0x14"},"LinearColorPropertyName":{"type":"struct FName","offset":"0x18"},"pad_1c":{"type":"uint8_t","offset":"0x1c"}},"functions":{}}

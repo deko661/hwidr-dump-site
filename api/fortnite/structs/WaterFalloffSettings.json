@@ -1,0 +1,1 @@
+{"name":"WaterFalloffSettings","parent":"","size":"0x14","members":{"FalloffMode":{"type":"enum class EWaterBrushFalloffMode","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"FalloffAngle":{"type":"float","offset":"0x4"},"FalloffWidth":{"type":"float","offset":"0x8"},"EdgeOffset":{"type":"float","offset":"0xc"},"ZOffset":{"type":"float","offset":"0x10"}},"functions":{}}

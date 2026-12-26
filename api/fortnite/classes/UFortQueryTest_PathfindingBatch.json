@@ -1,0 +1,1 @@
+{"name":"UFortQueryTest_PathfindingBatch","parent":"UEnvQueryTest_PathfindingBatch","size":"0x2c8","members":{"NavFilterTag":{"type":"struct FGameplayTag","offset":"0x2c0"},"pad_2c4":{"type":"uint8_t","offset":"0x2c4"}},"functions":{}}

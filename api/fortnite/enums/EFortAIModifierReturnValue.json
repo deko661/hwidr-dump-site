@@ -1,0 +1,1 @@
+{"name":"EFortAIModifierReturnValue","values":{"Ignore":"2","EFortAIModifierReturnValue_MAX":"1"},"content":"// Enum /Script/FortniteAI.EFortAIModifierReturnValue\nenum class EFortAIModifierReturnValue : uint8_t\n{\n\tIgnore = 0,\n\tEFortAIModifierReturnValue_MAX = 1,\n\tIgnore = 2,\n};"}

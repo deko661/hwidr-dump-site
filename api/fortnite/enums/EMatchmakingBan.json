@@ -1,0 +1,1 @@
+{"name":"EMatchmakingBan","values":{"None":"4","Competitive":"1","EMatchmakingBan_MAX":"2"},"content":"// Enum /Script/FortniteGame.EMatchmakingBan\nenum class EMatchmakingBan : uint8_t\n{\n\tNone = 0,\n\tCompetitive = 1,\n\tEMatchmakingBan_MAX = 2,\n\tNone = 4,\n};"}

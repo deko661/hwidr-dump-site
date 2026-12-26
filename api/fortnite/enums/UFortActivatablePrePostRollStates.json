@@ -1,0 +1,1 @@
+{"name":"UFortActivatablePrePostRollStates","values":{"None":"0","PreRollComplete":"1","PostRollComplete":"2","BeginningStepTwo":"3","End":"4"},"content":"// Enum /Script/FortniteUI.UFortActivatablePrePostRollStates\nenum class UFortActivatablePrePostRollStates : uint8_t\n{\n\tNone = 0,\n\tPreRollComplete = 1,\n\tPostRollComplete = 2,\n\tBeginningStepTwo = 3,\n\tEnd = 4,\n};"}

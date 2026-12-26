@@ -1,0 +1,1 @@
+{"name":"UFortMenuFlowStep_TryShowEnterCabinModeScreen","parent":"UFortMenuFlowStep_StartupWidget","size":"0x50","members":{"EnterCabinClass":{"type":"class UFortEnterCabinModal*","offset":"0x48"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ELiveLinkPayloadCompressionType","values":{"None":"0","Always":"1","Standard":"2","ELiveLinkPayloadSerializationMethod_MAX":"3"},"content":"// Enum /Script/LiveLinkMessageBusFramework.ELiveLinkPayloadCompressionType\nenum class ELiveLinkPayloadCompressionType : uint8_t\n{\n\tNone = 0,\n\tAlways = 1,\n\tStandard = 2,\n\tELiveLinkPayloadSerializationMethod_MAX = 3,\n};"}

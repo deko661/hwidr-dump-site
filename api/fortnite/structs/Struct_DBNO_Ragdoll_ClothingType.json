@@ -1,0 +1,1 @@
+{"name":"Struct_DBNO_Ragdoll_ClothingType","parent":"","size":"0x18","members":{"SoundLibraryTag_11_2A36FA054CBAADB349620E9404112081":{"type":"struct FSoundLibraryTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"ClothSounds_7_CDB0F69D49F9C41DFC89308F55FF24F4":{"type":"struct TArray<class USoundWave*>","offset":"0x8"}},"functions":{}}

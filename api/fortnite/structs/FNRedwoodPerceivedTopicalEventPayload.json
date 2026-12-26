@@ -1,0 +1,1 @@
+{"name":"FNRedwoodPerceivedTopicalEventPayload","parent":"","size":"0xc8","members":{"PerceivedTopicalEvent":{"type":"struct FMonologuePerceivedEvent","offset":"0x0"},"TopicalEvent":{"type":"struct FMonologueTopicalEvent","offset":"0x38"},"TopicalEventConversationCueFact":{"type":"struct FMonologueFact","offset":"0x80"}},"functions":{}}

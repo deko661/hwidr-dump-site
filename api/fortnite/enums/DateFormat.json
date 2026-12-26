@@ -1,0 +1,1 @@
+{"name":"DateFormat","values":{"CountdownTextual":"0","CountdownNumUnder12Hours":"1","CountdownNumericDilatable":"2","DateFormat_MAX":"3"},"content":"// Enum /Script/FortniteUI.DateFormat\nenum class DateFormat : uint8_t\n{\n\tCountdownTextual = 0,\n\tCountdownNumUnder12Hours = 1,\n\tCountdownNumericDilatable = 2,\n\tDateFormat_MAX = 3,\n};"}

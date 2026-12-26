@@ -1,0 +1,1 @@
+{"name":"UReplayVideoManager","parent":"UObject","size":"0x1c8","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ActiveTimelineCollector":{"type":"class UPegasusGameEventCollector*","offset":"0x1b0"},"pad_1b8":{"type":"uint8_t","offset":"0x1b8"}},"functions":{}}

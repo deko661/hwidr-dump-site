@@ -1,0 +1,1 @@
+{"name":"EFortAimingTargetType","values":{"None":"0","UpperBody":"1","PlaylistType":"2","All":"3"},"content":"// Enum /Script/FortniteGame.EFortAimingTargetType\nenum class EFortAimingTargetType : uint8_t\n{\n\tNone = 0,\n\tUpperBody = 1,\n\tPlaylistType = 2,\n\tAll = 3,\n};"}

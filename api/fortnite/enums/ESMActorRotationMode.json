@@ -1,0 +1,1 @@
+{"name":"ESMActorRotationMode","values":{"ControlRotation":"0","ESMActorRotationMode_MAX":"1","Any":"2"},"content":"// Enum /Script/StatefulMovementRuntime.ESMActorRotationMode\nenum class ESMActorRotationMode : uint8_t\n{\n\tControlRotation = 0,\n\tESMActorRotationMode_MAX = 1,\n\tAny = 2,\n};"}

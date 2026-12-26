@@ -1,0 +1,1 @@
+{"name":"FFortAbilityCost","parent":"FFortAbilityCostBase","size":"0x48","members":{"pad_31":{"type":"uint8_t","offset":"0x31"},"ItemDefinition":{"type":"class UFortItemDefinition*","offset":"0x38"},"bRequireWeaponInInventory":{"type":"bool","offset":"0x40"},"pad_41":{"type":"uint8_t","offset":"0x41"}},"functions":{}}

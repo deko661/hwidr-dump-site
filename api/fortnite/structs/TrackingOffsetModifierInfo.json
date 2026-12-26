@@ -1,0 +1,1 @@
+{"name":"TrackingOffsetModifierInfo","parent":"","size":"0x1b8","members":{"MinSkill":{"type":"struct FScalableFloat","offset":"0x0"},"MaxSkill":{"type":"struct FScalableFloat","offset":"0x28"},"Modifiers":{"type":"struct FTrackingOffsetModifiers","offset":"0x50"}},"functions":{}}

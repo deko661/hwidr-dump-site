@@ -1,0 +1,1 @@
+{"name":"FStringCurve","parent":"FIndexedCurve","size":"0x48","members":{"DefaultValue":{"type":"class FString","offset":"0x28"},"Keys":{"type":"struct TArray<struct FStringCurveKey>","offset":"0x38"}},"functions":{}}

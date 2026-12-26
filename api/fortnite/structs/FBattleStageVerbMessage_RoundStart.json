@@ -1,0 +1,1 @@
+{"name":"FBattleStageVerbMessage_RoundStart","parent":"FPilgrimVerbMessageBase","size":"0x148","members":{"pad_13c":{"type":"uint8_t","offset":"0x13c"},"RoundNum":{"type":"int32_t","offset":"0x140"},"pad_144":{"type":"uint8_t","offset":"0x144"}},"functions":{}}

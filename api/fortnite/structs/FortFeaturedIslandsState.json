@@ -1,0 +1,1 @@
+{"name":"FortFeaturedIslandsState","parent":"","size":"0x40","members":{"IslandCodes":{"type":"struct TArray<struct FOnlineLinkId>","offset":"0x0"},"PlaylistCuratedContent":{"type":"uint8_t>","offset":"0x10"},"PlaylistCuratedHub":{"type":"uint8_t>","offset":"0x20"},"IslandTemplates":{"type":"struct TArray<struct FOnlineLinkId>","offset":"0x30"}},"functions":{}}

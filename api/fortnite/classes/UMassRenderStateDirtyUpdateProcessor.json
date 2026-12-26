@@ -1,0 +1,1 @@
+{"name":"UMassRenderStateDirtyUpdateProcessor","parent":"UMassSignalProcessorBase","size":"0x1a70","members":{"pad_5e":{"type":"uint8_t","offset":"0x5e"}},"functions":{}}

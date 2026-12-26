@@ -1,0 +1,1 @@
+{"name":"MidiTrack","parent":"","size":"0x28","members":{"Events":{"type":"struct TArray<struct FMidiEvent>","offset":"0x0"},"Sorted":{"type":"bool","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"},"PrimaryMidiChannel":{"type":"int32_t","offset":"0x14"},"Strings":{"type":"struct TArray<class FString>","offset":"0x18"}},"functions":{}}

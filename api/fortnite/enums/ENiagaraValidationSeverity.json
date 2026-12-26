@@ -1,0 +1,1 @@
+{"name":"ENiagaraValidationSeverity","values":{"Info":"0","Error":"1","Success":"2","ENiagartaDataChannelReadResult_MAX":"3"},"content":"// Enum /Script/Niagara.ENiagaraValidationSeverity\nenum class ENiagaraValidationSeverity : uint8_t\n{\n\tInfo = 0,\n\tError = 1,\n\tSuccess = 2,\n\tENiagartaDataChannelReadResult_MAX = 3,\n};"}

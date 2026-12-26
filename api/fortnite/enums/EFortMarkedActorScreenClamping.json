@@ -1,0 +1,1 @@
+{"name":"EFortMarkedActorScreenClamping","values":{"Default":"0","ClampWhileNew":"1","EFortMarkedActorScreenClamping_MAX":"2","None":"4"},"content":"// Enum /Script/FortniteGame.EFortMarkedActorScreenClamping\nenum class EFortMarkedActorScreenClamping : uint8_t\n{\n\tDefault = 0,\n\tClampWhileNew = 1,\n\tEFortMarkedActorScreenClamping_MAX = 2,\n\tNone = 4,\n};"}

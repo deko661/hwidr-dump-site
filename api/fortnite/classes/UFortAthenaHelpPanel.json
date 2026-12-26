@@ -1,0 +1,1 @@
+{"name":"UFortAthenaHelpPanel","parent":"UFortActivatablePanel","size":"0x590","members":{"pad_571":{"type":"uint8_t","offset":"0x571"},"TreeView_Help":{"type":"class UCommonTreeView*","offset":"0x580"},"ScrollBox_HelpEntry":{"type":"class UScrollBox*","offset":"0x588"}},"functions":{}}

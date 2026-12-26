@@ -1,0 +1,1 @@
+{"name":"EGliderTrailAttachmentMode","values":{"GliderMesh":"0","EGliderTrailAttachmentMode_MAX":"1","NotDisplay":"2"},"content":"// Enum /Script/FortniteGame.EGliderTrailAttachmentMode\nenum class EGliderTrailAttachmentMode : uint8_t\n{\n\tGliderMesh = 0,\n\tEGliderTrailAttachmentMode_MAX = 1,\n\tNotDisplay = 2,\n};"}

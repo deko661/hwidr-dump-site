@@ -1,0 +1,1 @@
+{"name":"URenderTargetMediaCapture","parent":"UMediaCapture","size":"0x2f0","members":{"pad_68":{"type":"uint8_t","offset":"0x68"},"RenderTarget":{"type":"class UTextureRenderTarget2D*","offset":"0x2c0"},"pad_2c8":{"type":"uint8_t","offset":"0x2c8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EAssetRegistrySortOrder","values":{"Ascending":"0","EAssetRegistrySortOrder_MAX":"1","Grid":"2"},"content":"// Enum /Script/AssetRegistry.EAssetRegistrySortOrder\nenum class EAssetRegistrySortOrder : uint8_t\n{\n\tAscending = 0,\n\tEAssetRegistrySortOrder_MAX = 1,\n\tGrid = 2,\n};"}

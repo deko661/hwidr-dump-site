@@ -1,0 +1,1 @@
+{"name":"OctArmsScoreWeight","parent":"","size":"0xc0","members":{"Importance":{"type":"struct FFortCachedScalableFloat","offset":"0x0"},"Strictness":{"type":"struct FFortCachedScalableFloat","offset":"0x30"},"UnacceptableBefore":{"type":"struct FFortCachedScalableFloat","offset":"0x60"},"IdealAfter":{"type":"struct FFortCachedScalableFloat","offset":"0x90"}},"functions":{}}

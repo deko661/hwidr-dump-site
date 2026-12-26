@@ -1,0 +1,1 @@
+{"name":"EDataValidationUsecase","values":{"None":"0","Commandlet":"1","PreSubmit":"2","EDataValidationUsecase_MAX":"3"},"content":"// Enum /Script/CoreUObject.EDataValidationUsecase\nenum class EDataValidationUsecase : uint8_t\n{\n\tNone = 0,\n\tCommandlet = 1,\n\tPreSubmit = 2,\n\tEDataValidationUsecase_MAX = 3,\n};"}

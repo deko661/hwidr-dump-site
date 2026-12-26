@@ -1,0 +1,1 @@
+{"name":"RetargetOpOverrides","parent":"","size":"0x28","members":{"OpName":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"PropertyOverrides":{"type":"struct TArray<struct FRetargetOpPropertyOverride>","offset":"0x8"},"ScriptStruct":{"type":"class UScriptStruct*","offset":"0x18"},"pad_20":{"type":"uint8_t","offset":"0x20"}},"functions":{}}

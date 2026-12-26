@@ -1,0 +1,1 @@
+{"name":"PolylineGraphDataRenderSettings","parent":"","size":"0x78","members":{"bHideFilteredElements":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"EdgeFilter":{"type":"struct FPolylineGraphEdgeFilter","offset":"0x8"},"NodeFilter":{"type":"struct FPolylineGraphNodeFilter","offset":"0x68"}},"functions":{}}

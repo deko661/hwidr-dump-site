@@ -1,0 +1,1 @@
+{"name":"ERigMetaDataNameSpace","values":{"None":"0","Parent":"1","Last":"2"},"content":"// Enum /Script/ControlRig.ERigMetaDataNameSpace\nenum class ERigMetaDataNameSpace : uint8_t\n{\n\tNone = 0,\n\tParent = 1,\n\tLast = 2,\n};"}

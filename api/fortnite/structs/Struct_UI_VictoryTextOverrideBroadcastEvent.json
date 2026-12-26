@@ -1,0 +1,1 @@
+{"name":"Struct_UI_VictoryTextOverrideBroadcastEvent","parent":"","size":"0x20","members":{"VictoryRoyaleTopLine_2_172FA0264128699EAF5545B6939803E9":{"type":"class FText","offset":"0x0"},"VictoryRoyaleBottomLine_4_A17DD4B0436EE8904DE16FA6C8E0A79C":{"type":"class FText","offset":"0x10"}},"functions":{}}

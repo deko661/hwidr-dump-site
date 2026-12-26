@@ -1,0 +1,1 @@
+{"name":"EncounterDebugVolumeInfo","parent":"","size":"0x30","members":{"VolumeOrigin":{"type":"struct FVector","offset":"0x0"},"VolumeExtents":{"type":"struct FVector","offset":"0x18"}},"functions":{}}

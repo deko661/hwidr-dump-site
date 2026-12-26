@@ -1,0 +1,1 @@
+{"name":"RigVMBranchInfo","parent":"","size":"0x18","members":{"Index":{"type":"int32_t","offset":"0x0"},"Label":{"type":"struct FName","offset":"0x4"},"InstructionIndex":{"type":"int32_t","offset":"0x8"},"ArgumentIndex":{"type":"int32_t","offset":"0xc"},"FirstInstruction":{"type":"int32_t","offset":"0x10"},"LastInstruction":{"type":"int32_t","offset":"0x14"}},"functions":{}}

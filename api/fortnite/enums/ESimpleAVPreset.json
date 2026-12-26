@@ -1,0 +1,1 @@
+{"name":"ESimpleAVPreset","values":{"Default":"0","LowQuality":"1","Lossless":"2"},"content":"// Enum /Script/AVCodecsCoreRHI.ESimpleAVPreset\nenum class ESimpleAVPreset : uint8_t\n{\n\tDefault = 0,\n\tLowQuality = 1,\n\tLossless = 2,\n};"}

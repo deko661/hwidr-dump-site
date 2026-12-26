@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_ResourceRateOverride","parent":"AFortAthenaMutator","size":"0x308","members":{"pad_2e6":{"type":"uint8_t","offset":"0x2e6"},"ResourceRateOverrideIndex":{"type":"int32_t","offset":"0x2f0"},"pad_2f4":{"type":"uint8_t","offset":"0x2f4"},"ResourceRateOverrides":{"type":"struct TArray<class UCurveTable*>","offset":"0x2f8"}},"functions":{}}

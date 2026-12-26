@@ -1,0 +1,1 @@
+{"name":"PilgrimTrackCaptureTransform","parent":"","size":"0x90","members":{"FirstAxisSkew":{"type":"struct FRotator","offset":"0x0"},"SecondAxisSkew":{"type":"struct FRotator","offset":"0x18"},"Transform":{"type":"struct FTransform","offset":"0x30"}},"functions":{}}

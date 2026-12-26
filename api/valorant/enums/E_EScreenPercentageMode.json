@@ -1,0 +1,1 @@
+{"name":"E_EScreenPercentageMode","values":{"Manual":"0","BasedOnDisplayResolution":"1","BasedOnDPIScale":"2","EScreenPercentageMode_MAX":"3"},"content":"// Object index 11020\n    enum class E_EScreenPercentageMode : std::uint8_t\n    {\n        Manual = 0,\n        BasedOnDisplayResolution = 1,\n        BasedOnDPIScale = 2,\n        EScreenPercentageMode_MAX = 3,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"FortExtractableSpriteHeldUpdated","parent":"","size":"0x21","members":{"SpriteHeldToUpdate_35_084629F54F1D46EE86E25C9949D9341A":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"RemoveSprite__32_9C28D1944E1D7D85A849E48BFD28032F":{"type":"bool","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EGateResetBehavior","values":{"DoesNotReset":"0","ResetObjectiveAndDataOnGateClose":"1","ResetObjectiveAndDataOnGateClose_NoToast":"2"},"content":"// Enum /Script/FortniteGame.EGateResetBehavior\nenum class EGateResetBehavior : uint8_t\n{\n\tDoesNotReset = 0,\n\tResetObjectiveAndDataOnGateClose = 1,\n\tResetObjectiveAndDataOnGateClose_NoToast = 2,\n};"}

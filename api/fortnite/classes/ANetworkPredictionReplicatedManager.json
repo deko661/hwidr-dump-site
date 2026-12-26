@@ -1,0 +1,1 @@
+{"name":"ANetworkPredictionReplicatedManager","parent":"AActor","size":"0x288","members":{"SharedPackageMap":{"type":"struct FSharedPackageMap","offset":"0x278"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EStyleRequestArbitrationPolicy","values":{"ReplaceActive":"0","QueueFront":"1","RequireAll":"2","EStyleRequirementMatchPolicy_MAX":"3"},"content":"// Enum /Script/FortniteGame.EStyleRequestArbitrationPolicy\nenum class EStyleRequestArbitrationPolicy : uint8_t\n{\n\tReplaceActive = 0,\n\tQueueFront = 1,\n\tRequireAll = 2,\n\tEStyleRequirementMatchPolicy_MAX = 3,\n};"}

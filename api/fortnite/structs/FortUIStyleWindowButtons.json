@@ -1,0 +1,1 @@
+{"name":"FortUIStyleWindowButtons","parent":"","size":"0xe40","members":{"Close":{"type":"struct FButtonStyle","offset":"0x0"},"Minimize":{"type":"struct FButtonStyle","offset":"0x390"},"Maximize":{"type":"struct FButtonStyle","offset":"0x720"},"Restore":{"type":"struct FButtonStyle","offset":"0xab0"}},"functions":{}}

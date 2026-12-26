@@ -1,0 +1,1 @@
+{"name":"AIRuntimeParametersSmartObjectActivityCondition","parent":"","size":"0x48","members":{"SmartObjectActivityConditionTagQuery":{"type":"struct FGameplayTagQuery","offset":"0x0"}},"functions":{}}

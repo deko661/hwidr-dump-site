@@ -1,0 +1,1 @@
+{"name":"UDynamicNavEffectorComponent","parent":"UActorComponent","size":"0x108","members":{"Params":{"type":"struct FNavEffectorParams","offset":"0xb8"}},"functions":{}}

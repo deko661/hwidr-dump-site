@@ -1,0 +1,1 @@
+{"name":"PerPlatformSettings","parent":"","size":"0x10","members":{"Settings":{"type":"struct TArray<class UPlatformSettings*>","offset":"0x0"}},"functions":{}}

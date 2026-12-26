@@ -1,0 +1,1 @@
+{"name":"F_ParticleAttachToOwner","parent":"","size":"0x80","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"RelativeTransform":{"type":"std::uint8_t","offset":"0x10"},"bone":{"type":"FName","offset":"0x70"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

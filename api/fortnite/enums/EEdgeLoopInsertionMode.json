@@ -1,0 +1,1 @@
+{"name":"EEdgeLoopInsertionMode","values":{"Retriangulate":"0","EEdgeLoopInsertionMode_MAX":"1","Even":"2"},"content":"// Enum /Script/MeshModelingTools.EEdgeLoopInsertionMode\nenum class EEdgeLoopInsertionMode : uint8_t\n{\n\tRetriangulate = 0,\n\tEEdgeLoopInsertionMode_MAX = 1,\n\tEven = 2,\n};"}

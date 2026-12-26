@@ -1,0 +1,1 @@
+{"name":"UPilgrimKeybindWidget","parent":"UFortKeyBindWidget","size":"0xc00","members":{"pad_bd0":{"type":"uint8_t","offset":"0xbd0"},"MappableKeySlot":{"type":"enum class EPlayerMappableKeySlot","offset":"0xbf0"},"pad_bf1":{"type":"uint8_t","offset":"0xbf1"}},"functions":{}}

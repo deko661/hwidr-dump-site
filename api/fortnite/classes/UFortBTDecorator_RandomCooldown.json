@@ -1,0 +1,1 @@
+{"name":"UFortBTDecorator_RandomCooldown","parent":"UBTDecorator","size":"0x98","members":{"pad_65":{"type":"uint8_t","offset":"0x65"},"MinCoolDownTime":{"type":"struct FValueOrBBKey_Float","offset":"0x68"},"MaxCoolDownTime":{"type":"struct FValueOrBBKey_Float","offset":"0x80"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EDelMarModifierStackingPolicy","values":{"DMSP_Allow":"0","DMSP_ClearOthers":"1","ClientAuthoritative":"2","EDelMarNetModel_MAX":"3"},"content":"// Enum /Script/DelMarCore.EDelMarModifierStackingPolicy\nenum class EDelMarModifierStackingPolicy : uint8_t\n{\n\tDMSP_Allow = 0,\n\tDMSP_ClearOthers = 1,\n\tClientAuthoritative = 2,\n\tEDelMarNetModel_MAX = 3,\n};"}

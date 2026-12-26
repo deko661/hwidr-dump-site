@@ -1,0 +1,1 @@
+{"name":"FFortCheckpointTestQuery_AlwaysFails","parent":"FGameplayQuery","size":"0x10","members":{"pad_9":{"type":"uint8_t","offset":"0x9"}},"functions":{}}

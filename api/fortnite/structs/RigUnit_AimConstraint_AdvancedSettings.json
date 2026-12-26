@@ -1,0 +1,1 @@
+{"name":"RigUnit_AimConstraint_AdvancedSettings","parent":"","size":"0x80","members":{"DebugSettings":{"type":"struct FRigUnit_AimBone_DebugSettings","offset":"0x0"},"RotationOrderForFilter":{"type":"enum class EEulerRotationOrder","offset":"0x70"},"pad_71":{"type":"uint8_t","offset":"0x71"}},"functions":{}}

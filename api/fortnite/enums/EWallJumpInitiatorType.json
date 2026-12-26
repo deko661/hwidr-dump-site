@@ -1,0 +1,1 @@
+{"name":"EWallJumpInitiatorType","values":{"None":"0","WallRunning_Launch":"1","WallStick_Upward":"2","EWallJumpInitiatorType_MAX":"3"},"content":"// Enum /Script/WallJumpCodeRuntime.EWallJumpInitiatorType\nenum class EWallJumpInitiatorType : uint8_t\n{\n\tNone = 0,\n\tWallRunning_Launch = 1,\n\tWallStick_Upward = 2,\n\tEWallJumpInitiatorType_MAX = 3,\n};"}

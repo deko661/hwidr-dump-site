@@ -1,0 +1,1 @@
+{"name":"ERigDynamicsSimulationSpace","values":{"World":"0","SpaceBone":"1","Hard":"2","ERigParticleSimulationConstraintType_MAX":"3"},"content":"// Enum /Script/ControlRigDynamics.ERigDynamicsSimulationSpace\nenum class ERigDynamicsSimulationSpace : uint8_t\n{\n\tWorld = 0,\n\tSpaceBone = 1,\n\tHard = 2,\n\tERigParticleSimulationConstraintType_MAX = 3,\n};"}

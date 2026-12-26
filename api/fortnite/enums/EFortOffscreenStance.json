@@ -1,0 +1,1 @@
+{"name":"EFortOffscreenStance","values":{"Stand":"0","DBNO":"1","NoOptionsGenerated":"2","ExistingOptionsGenerated":"3"},"content":"// Enum /Script/FortniteGame.EFortOffscreenStance\nenum class EFortOffscreenStance : uint8_t\n{\n\tStand = 0,\n\tDBNO = 1,\n\tNoOptionsGenerated = 2,\n\tExistingOptionsGenerated = 3,\n};"}

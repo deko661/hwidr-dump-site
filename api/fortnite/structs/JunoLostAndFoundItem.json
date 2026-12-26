@@ -1,0 +1,1 @@
+{"name":"JunoLostAndFoundItem","parent":"","size":"0xa8","members":{"OwningInventoryActorGuid":{"type":"struct FGuid","offset":"0x0"},"Item":{"type":"struct FFortItemEntry","offset":"0x10"}},"functions":{}}

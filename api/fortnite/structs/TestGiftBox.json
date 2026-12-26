@@ -1,0 +1,1 @@
+{"name":"TestGiftBox","parent":"","size":"0x50","members":{"GiftBoxDefinition":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"Items":{"type":"struct TArray<struct FTestGiftItemEntry>","offset":"0x20"},"FromAccountId":{"type":"class FString","offset":"0x30"},"JsonData":{"type":"class FString","offset":"0x40"}},"functions":{}}

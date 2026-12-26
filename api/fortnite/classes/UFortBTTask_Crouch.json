@@ -1,0 +1,1 @@
+{"name":"UFortBTTask_Crouch","parent":"UBTTaskNode","size":"0x88","members":{"pad_69":{"type":"uint8_t","offset":"0x69"},"ShouldCrouch":{"type":"struct FValueOrBBKey_Bool","offset":"0x70"}},"functions":{}}

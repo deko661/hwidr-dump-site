@@ -1,0 +1,1 @@
+{"name":"USproutInteractionInfoMonitorConversation","parent":"UJunoInteractionInfoMonitorConversation","size":"0x88","members":{"pad_48":{"type":"uint8_t","offset":"0x48"},"SproutInteractionInfoViewModel":{"type":"class USproutInteractionInfoViewModel*","offset":"0x80"}},"functions":{}}

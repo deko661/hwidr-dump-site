@@ -1,0 +1,1 @@
+{"name":"ENarrowFleaObsidianSpinDashChargeLevel","values":{"Low":"0","Full":"1","AnyPawn":"2","FriendliesOnly":"3"},"content":"// Enum /Script/NarrowFleaObsidianRuntime.ENarrowFleaObsidianSpinDashChargeLevel\nenum class ENarrowFleaObsidianSpinDashChargeLevel : uint8_t\n{\n\tLow = 0,\n\tFull = 1,\n\tAnyPawn = 2,\n\tFriendliesOnly = 3,\n};"}

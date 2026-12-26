@@ -1,0 +1,1 @@
+{"name":"ESimulationSpace","values":{"ComponentSpace":"0","BaseBoneSpace":"1","Default":"2","Deferred":"3"},"content":"// Enum /Script/AnimGraphRuntime.ESimulationSpace\nenum class ESimulationSpace : uint8_t\n{\n\tComponentSpace = 0,\n\tBaseBoneSpace = 1,\n\tDefault = 2,\n\tDeferred = 3,\n};"}

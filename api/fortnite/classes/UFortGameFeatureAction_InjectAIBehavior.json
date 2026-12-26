@@ -1,0 +1,1 @@
+{"name":"UFortGameFeatureAction_InjectAIBehavior","parent":"UFortGameInstanceGameFeatureAction","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"InjectedBehaviors":{"type":"struct TArray<struct FFortAISpawnerTagQueryInjectedBehavior>","offset":"0x38"}},"functions":{}}

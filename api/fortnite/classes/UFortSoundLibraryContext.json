@@ -1,0 +1,1 @@
+{"name":"UFortSoundLibraryContext","parent":"USoundLibraryContext","size":"0xc0","members":{"pad_58":{"type":"uint8_t","offset":"0x58"},"PlaybackSettings":{"type":"struct FFortSoundLibraryPlaybackSettings","offset":"0x60"},"bAppendPerspectiveTag":{"type":"bool","offset":"0xb8"},"pad_b9":{"type":"uint8_t","offset":"0xb9"}},"functions":{}}

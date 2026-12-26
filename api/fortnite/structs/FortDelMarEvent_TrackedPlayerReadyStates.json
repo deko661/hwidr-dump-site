@@ -1,0 +1,1 @@
+{"name":"FortDelMarEvent_TrackedPlayerReadyStates","parent":"","size":"0x20","members":{"ReadyPlayers":{"type":"struct TArray<struct TWeakObjectPtr<class UObject>>","offset":"0x0"},"UnreadyPlayers":{"type":"struct TArray<struct TWeakObjectPtr<class UObject>>","offset":"0x10"}},"functions":{}}

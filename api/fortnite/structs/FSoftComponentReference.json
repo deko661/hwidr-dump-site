@@ -1,0 +1,1 @@
+{"name":"FSoftComponentReference","parent":"FBaseComponentReference","size":"0x40","members":{"pad_18":{"type":"uint8_t","offset":"0x18"},"OtherActor":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x20"}},"functions":{}}

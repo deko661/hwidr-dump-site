@@ -1,0 +1,1 @@
+{"name":"EConnectorType","values":{"Primary":"0","EConnectorType_MAX":"1","Average":"2"},"content":"// Enum /Script/ControlRig.EConnectorType\nenum class EConnectorType : uint8_t\n{\n\tPrimary = 0,\n\tEConnectorType_MAX = 1,\n\tAverage = 2,\n};"}

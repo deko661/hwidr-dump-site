@@ -1,0 +1,1 @@
+{"name":"UFortLeaderboardListViewWrapper","parent":"UCommonActivatableWidget","size":"0x4c8","members":{"pad_49c":{"type":"uint8_t","offset":"0x49c"},"ListView_LeaderboardEntries":{"type":"class UListView*","offset":"0x4b0"},"Content_LoadingEntries":{"type":"class UWidget*","offset":"0x4b8"},"pad_4c0":{"type":"uint8_t","offset":"0x4c0"}},"functions":{}}

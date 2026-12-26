@@ -1,0 +1,1 @@
+{"name":"UJunoContextMenu","parent":"UCommonActivatableWidget","size":"0x508","members":{"pad_49c":{"type":"uint8_t","offset":"0x49c"},"MenuActionToDisplayText":{"type":"uint8_t>","offset":"0x4e0"},"Widget_QuantitySelector":{"type":"class UJunoDropSplitModal*","offset":"0x4f0"},"BackAction":{"type":"struct FDataTableRowHandle","offset":"0x4f8"}},"functions":{}}

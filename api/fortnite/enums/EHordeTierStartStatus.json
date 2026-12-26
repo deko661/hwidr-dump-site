@@ -1,0 +1,1 @@
+{"name":"EHordeTierStartStatus","values":{"ReadyToStart":"0","WaitingForDBM":"1","EHordeTierStartStatus_MAX":"2","WaveSuccess":"4"},"content":"// Enum /Script/FortniteGame.EHordeTierStartStatus\nenum class EHordeTierStartStatus : uint8_t\n{\n\tReadyToStart = 0,\n\tWaitingForDBM = 1,\n\tEHordeTierStartStatus_MAX = 2,\n\tWaveSuccess = 4,\n};"}

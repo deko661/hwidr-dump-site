@@ -1,0 +1,1 @@
+{"name":"E_ENiagaraBaseTypes","values":{"Half":"0","Float":"1","Int32":"2","Bool":"3","Max":"4","ENiagaraBaseTypes_MAX":"5"},"content":"// Object index 14730\n    enum class E_ENiagaraBaseTypes : std::uint8_t\n    {\n        Half = 0,\n        Float = 1,\n        Int32 = 2,\n        Bool = 3,\n        Max = 4,\n        ENiagaraBaseTypes_MAX = 5,\n    };"}

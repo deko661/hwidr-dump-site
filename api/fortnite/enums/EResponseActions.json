@@ -1,0 +1,1 @@
+{"name":"EResponseActions","values":{"Seen":"0","LogOut":"1","ContentCleared":"2"},"content":"// Enum /Script/FortniteUI.EResponseActions\nenum class EResponseActions : uint8_t\n{\n\tSeen = 0,\n\tLogOut = 1,\n\tContentCleared = 2,\n};"}

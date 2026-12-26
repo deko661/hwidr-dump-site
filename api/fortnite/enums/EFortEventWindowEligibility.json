@@ -1,0 +1,1 @@
+{"name":"EFortEventWindowEligibility","values":{"Unknown":"0","Private":"1","EFortEventWindowEligibility_MAX":"2","Enabled":"4"},"content":"// Enum /Script/FortniteUI.EFortEventWindowEligibility\nenum class EFortEventWindowEligibility : uint8_t\n{\n\tUnknown = 0,\n\tPrivate = 1,\n\tEFortEventWindowEligibility_MAX = 2,\n\tEnabled = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ETryExitVehicleBehavior","values":{"DoNotForce":"0","ForceAlways":"1","Linear":"2","Custom":"3"},"content":"// Enum /Script/FortniteGame.ETryExitVehicleBehavior\nenum class ETryExitVehicleBehavior : uint8_t\n{\n\tDoNotForce = 0,\n\tForceAlways = 1,\n\tLinear = 2,\n\tCustom = 3,\n};"}

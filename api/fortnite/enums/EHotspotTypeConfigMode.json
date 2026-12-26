@@ -1,0 +1,1 @@
+{"name":"EHotspotTypeConfigMode","values":{"AlwaysAdd":"0","WhenNotValid":"1","NoBounds":"2","InBounds":"3"},"content":"// Enum /Script/FortniteAI.EHotspotTypeConfigMode\nenum class EHotspotTypeConfigMode : uint8_t\n{\n\tAlwaysAdd = 0,\n\tWhenNotValid = 1,\n\tNoBounds = 2,\n\tInBounds = 3,\n};"}

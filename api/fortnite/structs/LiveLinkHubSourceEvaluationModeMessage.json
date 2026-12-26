@@ -1,0 +1,1 @@
+{"name":"LiveLinkHubSourceEvaluationModeMessage","parent":"","size":"0x14","members":{"Mode":{"type":"enum class ELiveLinkSourceMode","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"SourceGuid":{"type":"struct FGuid","offset":"0x4"}},"functions":{}}

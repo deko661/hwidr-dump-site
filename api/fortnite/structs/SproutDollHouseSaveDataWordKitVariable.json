@@ -1,0 +1,1 @@
+{"name":"SproutDollHouseSaveDataWordKitVariable","parent":"","size":"0x18","members":{"Identifier":{"type":"struct FGameplayTag","offset":"0x0"},"PickedIdentifier":{"type":"struct FGameplayTag","offset":"0x4"},"PickedOptions":{"type":"struct TArray<struct FSproutDollHouseSaveDataSingleNPCWordKitOptionsBlock>","offset":"0x8"}},"functions":{}}

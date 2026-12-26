@@ -1,0 +1,1 @@
+{"name":"FPCGJunoWorldEventTile","parent":"FPCGJunoWorldTile","size":"0x1d8","members":{"pad_1cc":{"type":"uint8_t","offset":"0x1cc"},"EventTileName":{"type":"struct FName","offset":"0x1d0"},"pad_1d4":{"type":"uint8_t","offset":"0x1d4"}},"functions":{}}

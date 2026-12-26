@@ -1,0 +1,1 @@
+{"name":"McpChangeAttributesRequest","parent":"","size":"0x30","members":{"ItemID":{"type":"class FString","offset":"0x0"},"Attributes":{"type":"struct FJsonObjectWrapper","offset":"0x10"}},"functions":{}}

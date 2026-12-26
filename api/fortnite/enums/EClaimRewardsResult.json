@@ -1,0 +1,1 @@
+{"name":"EClaimRewardsResult","values":{"Success":"0","AlreadyClaimed":"1","EClaimRewardsResult_MAX":"2"},"content":"// Enum /Script/ProgressionCore.EClaimRewardsResult\nenum class EClaimRewardsResult : uint8_t\n{\n\tSuccess = 0,\n\tAlreadyClaimed = 1,\n\tEClaimRewardsResult_MAX = 2,\n};"}

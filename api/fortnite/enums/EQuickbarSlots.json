@@ -1,0 +1,1 @@
+{"name":"EQuickbarSlots","values":{"HarvestingTool":"0","Weapon2":"1","Consumable":"2","Gadget2":"3","Ability2":"4","EQuickbarSlots_MAX":"5"},"content":"// Enum /Script/FortniteGame.EQuickbarSlots\nenum class EQuickbarSlots : uint8_t\n{\n\tHarvestingTool = 0,\n\tWeapon2 = 1,\n\tConsumable = 2,\n\tGadget2 = 3,\n\tAbility2 = 4,\n\tEQuickbarSlots_MAX = 5,\n};"}

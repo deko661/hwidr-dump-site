@@ -1,0 +1,1 @@
+{"name":"ETextImportTestFlags","values":{"Default":"0","FlagB":"1","FlagD":"2","TestStructDefault":"4"},"content":"// Enum /Script/Engine.ETextImportTestFlags\nenum class ETextImportTestFlags : uint8_t\n{\n\tDefault = 0,\n\tFlagB = 1,\n\tFlagD = 2,\n\tTestStructDefault = 4,\n};"}

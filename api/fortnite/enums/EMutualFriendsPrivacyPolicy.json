@@ -1,0 +1,1 @@
+{"name":"EMutualFriendsPrivacyPolicy","values":{"All":"0","None":"1","EMutualFriendsPrivacyPolicy_MAX":"2","Nobody":"4"},"content":"// Enum /Script/OnlineSubsystemMcp.EMutualFriendsPrivacyPolicy\nenum class EMutualFriendsPrivacyPolicy : uint8_t\n{\n\tAll = 0,\n\tNone = 1,\n\tEMutualFriendsPrivacyPolicy_MAX = 2,\n\tNobody = 4,\n};"}

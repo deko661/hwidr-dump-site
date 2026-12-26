@@ -1,0 +1,1 @@
+{"name":"FBindableByte","parent":"FBindableValueBase","size":"0x18","members":{"ConstantValue":{"type":"uint8_t","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"}},"functions":{}}

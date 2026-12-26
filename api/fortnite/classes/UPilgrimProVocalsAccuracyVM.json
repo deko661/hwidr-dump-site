@@ -1,0 +1,1 @@
+{"name":"UPilgrimProVocalsAccuracyVM","parent":"UPilgrimEventDrivenVM","size":"0xa8","members":{"SectionRatingText":{"type":"class FText","offset":"0x90"},"SectionRatingType":{"type":"enum class EProVocalsSectionRatingType","offset":"0xa0"},"pad_a1":{"type":"uint8_t","offset":"0xa1"}},"functions":{}}

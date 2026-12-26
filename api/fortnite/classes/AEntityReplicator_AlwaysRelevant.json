@@ -1,0 +1,1 @@
+{"name":"AEntityReplicator_AlwaysRelevant","parent":"AEntityReplicator","size":"0x380","members":{"pad_368":{"type":"uint8_t","offset":"0x368"}},"functions":{}}

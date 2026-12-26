@@ -1,0 +1,1 @@
+{"name":"FortReviveDBNOActorStateTreeTaskInstanceData","parent":"","size":"0x10","members":{"Reviver":{"type":"class AActor*","offset":"0x0"},"DownedPlayer":{"type":"class AActor*","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EDelMarRearAlertVerticalHint","values":{"Level":"0","Down":"1","Normal":"2","BonusSpeed":"3"},"content":"// Enum /Script/DelMarUI.EDelMarRearAlertVerticalHint\nenum class EDelMarRearAlertVerticalHint : uint8_t\n{\n\tLevel = 0,\n\tDown = 1,\n\tNormal = 2,\n\tBonusSpeed = 3,\n};"}

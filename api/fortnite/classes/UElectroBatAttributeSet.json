@@ -1,0 +1,1 @@
+{"name":"UElectroBatAttributeSet","parent":"UFortAttributeSet","size":"0x98","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"KnockbackCharge":{"type":"struct FFortGameplayAttributeData","offset":"0x48"},"CurrentChargeStage":{"type":"struct FFortGameplayAttributeData","offset":"0x70"}},"functions":{}}

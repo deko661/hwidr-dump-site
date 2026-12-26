@@ -1,0 +1,1 @@
+{"name":"UPlayspaceComponent_SparksPlayerManager","parent":"UPlayspaceComponent_PlayerManager","size":"0x138","members":{"pad_e8":{"type":"uint8_t","offset":"0xe8"},"Interactors":{"type":"struct TArray<struct FSparksPlayspaceInteractor>","offset":"0x118"},"PlayerPawnCache":{"type":"uint8_t>","offset":"0x128"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"PredictiveStrideWarpingFootDefinition","parent":"","size":"0x28","members":{"IKFootBone":{"type":"struct FBoneReference","offset":"0x0"},"FKFootBone":{"type":"struct FBoneReference","offset":"0xc"},"IKPredictionFootBone":{"type":"struct FBoneReference","offset":"0x18"},"NumBonesInLimb":{"type":"int32_t","offset":"0x24"}},"functions":{}}

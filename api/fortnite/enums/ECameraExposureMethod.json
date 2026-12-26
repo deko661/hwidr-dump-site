@@ -1,0 +1,1 @@
+{"name":"ECameraExposureMethod","values":{"DoNotOverride":"0","MAX":"1","Wireframe":"2"},"content":"// Enum /Script/CinematicCamera.ECameraExposureMethod\nenum class ECameraExposureMethod : uint8_t\n{\n\tDoNotOverride = 0,\n\tMAX = 1,\n\tWireframe = 2,\n};"}

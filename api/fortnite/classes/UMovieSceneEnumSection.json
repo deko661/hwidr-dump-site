@@ -1,0 +1,1 @@
+{"name":"UMovieSceneEnumSection","parent":"UMovieSceneSection","size":"0x218","members":{"pad_123":{"type":"uint8_t","offset":"0x123"},"EnumCurve":{"type":"struct FMovieSceneByteChannel","offset":"0x148"}},"functions":{}}

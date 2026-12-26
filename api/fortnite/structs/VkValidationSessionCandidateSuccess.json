@@ -1,0 +1,1 @@
+{"name":"VkValidationSessionCandidateSuccess","parent":"","size":"0x1a8","members":{"ModuleId":{"type":"struct FVkModuleId","offset":"0x0"},"Doc":{"type":"struct FVkModuleVersionDoc","offset":"0x10"}},"functions":{}}

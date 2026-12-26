@@ -1,0 +1,1 @@
+{"name":"EConditionalTrackingType","values":{"Single":"0","EConditionalTrackingType_MAX":"1","Instant":"2"},"content":"// Enum /Script/FortniteGame.EConditionalTrackingType\nenum class EConditionalTrackingType : uint8_t\n{\n\tSingle = 0,\n\tEConditionalTrackingType_MAX = 1,\n\tInstant = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UIStateAutomationRule","parent":"","size":"0x18","members":{"ContextConditions":{"type":"struct TArray<struct FUIStateChartContextCondition>","offset":"0x0"},"ChildStateReference":{"type":"struct FUIStateConfigurationChildReference","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

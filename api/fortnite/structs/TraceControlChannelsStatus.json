@@ -1,0 +1,1 @@
+{"name":"TraceControlChannelsStatus","parent":"","size":"0x10","members":{"EnabledIds":{"type":"struct TArray<uint32_t>","offset":"0x0"}},"functions":{}}

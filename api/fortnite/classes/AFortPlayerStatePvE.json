@@ -1,0 +1,1 @@
+{"name":"AFortPlayerStatePvE","parent":"AFortPlayerStateZone","size":"0xf40","members":{"pad_ee9":{"type":"uint8_t","offset":"0xee9"},"CampaignBackpackRating":{"type":"float","offset":"0xf38"},"CampaignCommanderLoadoutRating":{"type":"float","offset":"0xf3c"}},"functions":{}}

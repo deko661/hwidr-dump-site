@@ -1,0 +1,1 @@
+{"name":"VehicleCosmeticsAttachmentQueryInfo","parent":"","size":"0x98","members":{"VehicleTagQuery":{"type":"struct FGameplayTagQuery","offset":"0x0"},"AttachmentInfo":{"type":"struct FAssembledMeshAttachmentRules","offset":"0x48"}},"functions":{}}

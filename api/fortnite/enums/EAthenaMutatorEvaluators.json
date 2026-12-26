@@ -1,0 +1,1 @@
+{"name":"EAthenaMutatorEvaluators","values":{"NoOverride":"0","Add":"1","EAthenaMutatorEvaluators_MAX":"2","UseDefaults":"4"},"content":"// Enum /Script/FortniteGame.EAthenaMutatorEvaluators\nenum class EAthenaMutatorEvaluators : uint8_t\n{\n\tNoOverride = 0,\n\tAdd = 1,\n\tEAthenaMutatorEvaluators_MAX = 2,\n\tUseDefaults = 4,\n};"}

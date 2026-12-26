@@ -1,0 +1,1 @@
+{"name":"UFortAICustomTargetingComponent","parent":"UActorComponent","size":"0xd8","members":{"Configurations":{"type":"struct TArray<struct FAICustomTargetConfiguration>","offset":"0xb8"},"pad_c8":{"type":"uint8_t","offset":"0xc8"}},"functions":{}}

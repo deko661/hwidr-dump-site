@@ -1,0 +1,1 @@
+{"name":"FortCompatibilityConfigEntry","parent":"","size":"0x28","members":{"SlotTags":{"type":"struct FGameplayTagContainer","offset":"0x0"},"CompatibilityConfig":{"type":"class UFortLockerCategoryCompatibilityConfig*","offset":"0x20"}},"functions":{}}

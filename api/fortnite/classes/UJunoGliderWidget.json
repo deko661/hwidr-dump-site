@@ -1,0 +1,1 @@
+{"name":"UJunoGliderWidget","parent":"UFortHUDElementWidget","size":"0x388","members":{"MainContent":{"type":"class UWidget*","offset":"0x370"},"Overlay_MainContent":{"type":"class UOverlay*","offset":"0x378"},"pad_380":{"type":"uint8_t","offset":"0x380"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FDataflowVectorAddNode","parent":"FDataflowNode","size":"0x150","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"A":{"type":"struct FDataflowVectorTypes","offset":"0xf0"},"B":{"type":"struct FDataflowVectorTypes","offset":"0x110"},"V":{"type":"struct FDataflowVectorTypes","offset":"0x130"}},"functions":{}}

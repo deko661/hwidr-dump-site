@@ -1,0 +1,1 @@
+{"name":"PlayerWaterDepthEnum","values":{"NewEnumerator5":"0","NewEnumerator3":"1","NewEnumerator1":"2"},"content":"// Enum /Game/Sounds/Fort_Audio_Blueprints/AudioParameterComponent/PlayerWaterDepthEnum.PlayerWaterDepthEnum\nenum class PlayerWaterDepthEnum : uint8_t\n{\n\tNewEnumerator5 = 0,\n\tNewEnumerator3 = 1,\n\tNewEnumerator1 = 2,\n};"}

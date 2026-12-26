@@ -1,0 +1,1 @@
+{"name":"UFortWinterfestTabIcon","parent":"UFortTopBarTabButton","size":"0x1670","members":{"pad_162b":{"type":"uint8_t","offset":"0x162b"},"PresentBang":{"type":"class UOverlay*","offset":"0x1660"},"Text_PresentsToOpen":{"type":"class UCommonTextBlock*","offset":"0x1668"}},"functions":{}}

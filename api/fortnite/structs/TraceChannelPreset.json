@@ -1,0 +1,1 @@
+{"name":"TraceChannelPreset","parent":"","size":"0x28","members":{"Name":{"type":"class FString","offset":"0x0"},"ChannelList":{"type":"class FString","offset":"0x10"},"bIsReadOnly":{"type":"bool","offset":"0x20"},"pad_21":{"type":"uint8_t","offset":"0x21"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"SpriteEarthCreatureTransform","parent":"","size":"0x80","members":{"RootTransform":{"type":"struct FTransform","offset":"0x0"},"TrackedPawnLocation":{"type":"struct FVector","offset":"0x60"},"pad_78":{"type":"uint8_t","offset":"0x78"}},"functions":{}}

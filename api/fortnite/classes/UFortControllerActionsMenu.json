@@ -1,0 +1,1 @@
+{"name":"UFortControllerActionsMenu","parent":"UCommonPopupMenuLegacy","size":"0x588","members":{"pad_574":{"type":"uint8_t","offset":"0x574"},"MenuEntryClass":{"type":"class UFortControllerActionsMenuEntry*","offset":"0x578"},"EntryBox_BindableActions":{"type":"class UDynamicEntryBox*","offset":"0x580"}},"functions":{}}

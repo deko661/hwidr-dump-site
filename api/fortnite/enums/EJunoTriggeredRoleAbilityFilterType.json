@@ -1,0 +1,1 @@
+{"name":"EJunoTriggeredRoleAbilityFilterType","values":{"Primary":"4","Ultimate":"5","Any":"2"},"content":"// Enum /Script/JunoPlayerRoles.EJunoTriggeredRoleAbilityFilterType\nenum class EJunoTriggeredRoleAbilityFilterType : uint8_t\n{\n\tPrimary = 0,\n\tUltimate = 1,\n\tAny = 2,\n\tPrimary = 4,\n\tUltimate = 5,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EJamSessionOverlapPolicy","values":{"NoOverlaps":"0","OverlapOuterCollidersWithInnerColliders":"1","Num":"2"},"content":"// Enum /Script/FMJamSessionRuntime.EJamSessionOverlapPolicy\nenum class EJamSessionOverlapPolicy : uint8_t\n{\n\tNoOverlaps = 0,\n\tOverlapOuterCollidersWithInnerColliders = 1,\n\tNum = 2,\n};"}

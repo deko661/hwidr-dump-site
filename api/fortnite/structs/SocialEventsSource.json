@@ -1,0 +1,1 @@
+{"name":"SocialEventsSource","parent":"","size":"0x40","members":{"_title":{"type":"class FString","offset":"0x0"},"__locale":{"type":"class FString","offset":"0x10"},"LastModified":{"type":"class FString","offset":"0x20"},"SocialEvents":{"type":"struct FSocialEventsJsonObject","offset":"0x30"}},"functions":{}}

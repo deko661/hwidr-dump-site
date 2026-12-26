@@ -1,0 +1,1 @@
+{"name":"EStatMod","values":{"Delta":"0","Maximum":"1","Add":"2","Min":"3"},"content":"// Enum /Script/FortniteGame.EStatMod\nenum class EStatMod : uint8_t\n{\n\tDelta = 0,\n\tMaximum = 1,\n\tAdd = 2,\n\tMin = 3,\n};"}

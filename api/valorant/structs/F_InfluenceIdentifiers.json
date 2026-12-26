@@ -1,0 +1,1 @@
+{"name":"F_InfluenceIdentifiers","parent":"","size":"0x28","members":{"SourceTags":{"type":"TArray<void>","offset":"0x0"},"SourceActor":{"type":"void*","offset":"0x10"},"LayerTag":{"type":"std::uint8_t","offset":"0x18"},"LayerBlockBehavior":{"type":"std::uint8_t","offset":"0x19"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"MtxPurchaseHistory","parent":"","size":"0x20","members":{"Purchases":{"type":"struct TArray<struct FMtxPurchaseHistoryEntry>","offset":"0x0"},"RefundCredits":{"type":"int32_t","offset":"0x10"},"RefundsUsed":{"type":"int32_t","offset":"0x14"},"TokenRefreshReferenceTime":{"type":"struct FDateTime","offset":"0x18"}},"functions":{}}

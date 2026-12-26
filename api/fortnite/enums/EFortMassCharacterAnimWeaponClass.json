@@ -1,0 +1,1 @@
+{"name":"EFortMassCharacterAnimWeaponClass","values":{"Default":"0","EFortMassCharacterAnimWeaponClass_MAX":"1","Relaxed":"2"},"content":"// Enum /Script/FortMassCharacters.EFortMassCharacterAnimWeaponClass\nenum class EFortMassCharacterAnimWeaponClass : uint8_t\n{\n\tDefault = 0,\n\tEFortMassCharacterAnimWeaponClass_MAX = 1,\n\tRelaxed = 2,\n};"}

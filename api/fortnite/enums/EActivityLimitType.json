@@ -1,0 +1,1 @@
+{"name":"EActivityLimitType","values":{"None":"0","ActivityPlay":"1","MAX":"2"},"content":"// Enum /Script/CilantroUI.EActivityLimitType\nenum class EActivityLimitType : uint8_t\n{\n\tNone = 0,\n\tActivityPlay = 1,\n\tMAX = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UFortItemDisplayNameText","parent":"UCommonTextBlock","size":"0x380","members":{"pad_339":{"type":"uint8_t","offset":"0x339"},"ItemToRepresent":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x350"},"pad_358":{"type":"uint8_t","offset":"0x358"}},"functions":{}}

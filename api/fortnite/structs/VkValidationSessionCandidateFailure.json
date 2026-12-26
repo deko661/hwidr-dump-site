@@ -1,0 +1,1 @@
+{"name":"VkValidationSessionCandidateFailure","parent":"","size":"0x40","members":{"ModuleId":{"type":"struct FVkModuleId","offset":"0x0"},"ErrorCode":{"type":"class FString","offset":"0x10"},"ErrorMessage":{"type":"class FString","offset":"0x20"},"TicketId":{"type":"class FString","offset":"0x30"}},"functions":{}}

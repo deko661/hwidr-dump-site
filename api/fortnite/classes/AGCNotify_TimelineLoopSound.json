@@ -1,0 +1,1 @@
+{"name":"AGCNotify_TimelineLoopSound","parent":"AGameplayCueNotify_Looping","size":"0xe78","members":{"pad_e58":{"type":"uint8_t","offset":"0xe58"},"FadeOutDuration":{"type":"float","offset":"0xe60"},"pad_e64":{"type":"uint8_t","offset":"0xe64"},"SpawnedInstances":{"type":"uint8_t>","offset":"0xe68"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"NexusUpsellEntry","parent":"","size":"0x38","members":{"EntryType":{"type":"enum class ENexusUpsellEntryType","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"OverrideName":{"type":"class FText","offset":"0x8"},"OverrideImage":{"type":"struct TArray<struct FMotdImage>","offset":"0x18"},"OverrideImageUrl":{"type":"class FString","offset":"0x28"}},"functions":{}}

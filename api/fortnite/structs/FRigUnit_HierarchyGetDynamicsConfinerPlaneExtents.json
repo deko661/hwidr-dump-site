@@ -1,0 +1,1 @@
+{"name":"FRigUnit_HierarchyGetDynamicsConfinerPlaneExtents","parent":"FRigUnit_DynamicsBase","size":"0x28","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"DynamicsConfinerComponentKey":{"type":"struct FRigComponentKey","offset":"0x8"},"Name":{"type":"struct FName","offset":"0x14"},"Extents":{"type":"struct FVector2D","offset":"0x18"}},"functions":{}}

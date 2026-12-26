@@ -1,0 +1,1 @@
+{"name":"UOptimusNode_ConstantValueGeneratorClass","parent":"UClass","size":"0x1b8","members":{"pad_128":{"type":"uint8_t","offset":"0x128"},"DataType":{"type":"struct FOptimusDataTypeRef","offset":"0x190"}},"functions":{}}

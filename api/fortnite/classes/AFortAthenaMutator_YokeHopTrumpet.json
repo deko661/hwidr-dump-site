@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_YokeHopTrumpet","parent":"AFortAthenaMutator_GameModeBase","size":"0x4a8","members":{"pad_3d0":{"type":"uint8_t","offset":"0x3d0"},"StormSplitConfig":{"type":"struct FStormSplitConfig","offset":"0x420"},"ZonePlayerCountFont":{"type":"struct FSlateFontInfo","offset":"0x450"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"WindSplineTargetEffects","parent":"","size":"0x60","members":{"Filter":{"type":"struct FGameplayTagQuery","offset":"0x0"},"Cue":{"type":"struct FGameplayTag","offset":"0x48"},"pad_4c":{"type":"uint8_t","offset":"0x4c"},"GameplayEffects":{"type":"struct TArray<class UGameplayEffect*>","offset":"0x50"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UCommonActivatableWidgetStack","parent":"UCommonActivatableWidgetContainerBase","size":"0x298","members":{"pad_1f8":{"type":"uint8_t","offset":"0x1f8"},"RootContentWidgetClass":{"type":"class UCommonActivatableWidget*","offset":"0x288"},"RootContentWidget":{"type":"class UCommonActivatableWidget*","offset":"0x290"}},"functions":{}}

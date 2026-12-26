@@ -1,0 +1,1 @@
+{"name":"RigHierarchySettings","parent":"","size":"0x28","members":{"ElementNameDisplayMode":{"type":"enum class EElementNameDisplayMode","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"ProceduralElementLimit":{"type":"int32_t","offset":"0x4"},"PromiseStore":{"type":"struct FRigPromiseStore","offset":"0x8"}},"functions":{}}

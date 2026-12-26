@@ -1,0 +1,1 @@
+{"name":"JunoInputAlternateDisplayText","parent":"","size":"0x20","members":{"InputAction":{"type":"class UInputAction*","offset":"0x0"},"ActionName":{"type":"struct FName","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"},"DisplayText":{"type":"class FText","offset":"0x10"}},"functions":{}}

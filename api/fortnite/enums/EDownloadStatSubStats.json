@@ -1,0 +1,1 @@
+{"name":"EDownloadStatSubStats","values":{"ValueOnly":"0","Mean":"1","Max":"2","All":"4","None":"8","ForceFacingFollowedPlayer":"16","MAX":"31"},"content":"// Enum /Script/FortniteGame.EDownloadStatSubStats\nenum class EDownloadStatSubStats : uint8_t\n{\n\tValueOnly = 0,\n\tMean = 1,\n\tMax = 2,\n\tAll = 4,\n\tNone = 8,\n\tForceFacingFollowedPlayer = 16,\n\tMAX = 31,\n};"}

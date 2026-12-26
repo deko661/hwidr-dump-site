@@ -1,0 +1,1 @@
+{"name":"ENiagaraLegacyTrailWidthMode","values":{"FromCentre":"0","FromSecond":"1","Infinite":"2","Once":"3"},"content":"// Enum /Script/Niagara.ENiagaraLegacyTrailWidthMode\nenum class ENiagaraLegacyTrailWidthMode : uint8_t\n{\n\tFromCentre = 0,\n\tFromSecond = 1,\n\tInfinite = 2,\n\tOnce = 3,\n};"}

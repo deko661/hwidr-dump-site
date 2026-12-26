@@ -1,0 +1,1 @@
+{"name":"UPCGExportToRayTracingDataInterface","parent":"UPCGRawBufferDataInterface","size":"0x98","members":{"pad_89":{"type":"uint8_t","offset":"0x89"},"InputPointsPinLabel":{"type":"struct FName","offset":"0x90"},"pad_94":{"type":"uint8_t","offset":"0x94"}},"functions":{}}

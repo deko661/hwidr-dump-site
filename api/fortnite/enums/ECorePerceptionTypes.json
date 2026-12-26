@@ -1,0 +1,1 @@
+{"name":"ECorePerceptionTypes","values":{"Sight":"4","Damage":"5","Team":"6","MAX":"3"},"content":"// Enum /Script/FortniteAI.ECorePerceptionTypes\nenum class ECorePerceptionTypes : uint8_t\n{\n\tSight = 0,\n\tDamage = 1,\n\tTeam = 2,\n\tMAX = 3,\n\tSight = 4,\n\tDamage = 5,\n\tTeam = 6,\n};"}

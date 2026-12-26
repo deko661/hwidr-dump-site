@@ -1,0 +1,1 @@
+{"name":"ERigControlTransformChannel","values":{"TranslationX":"0","TranslationZ":"1","Yaw":"2","ScaleX":"3","ScaleZ":"4"},"content":"// Enum /Script/ControlRig.ERigControlTransformChannel\nenum class ERigControlTransformChannel : uint8_t\n{\n\tTranslationX = 0,\n\tTranslationZ = 1,\n\tYaw = 2,\n\tScaleX = 3,\n\tScaleZ = 4,\n};"}

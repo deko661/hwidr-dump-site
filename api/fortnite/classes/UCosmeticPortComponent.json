@@ -1,0 +1,1 @@
+{"name":"UCosmeticPortComponent","parent":"UActorComponent","size":"0xd8","members":{"DesiredPorts":{"type":"uint8_t>","offset":"0xb8"},"AppliedPorts":{"type":"uint8_t>","offset":"0xc8"}},"functions":{}}

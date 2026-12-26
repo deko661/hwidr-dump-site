@@ -1,0 +1,1 @@
+{"name":"F_MovieSceneSequenceHierarchyNode","parent":"","size":"0x18","members":{"ParentID":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Children":{"type":"TArray<void>","offset":"0x8"}},"functions":{}}

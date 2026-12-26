@@ -1,0 +1,1 @@
+{"name":"USubmixEffectTapDelayPreset","parent":"USoundEffectSubmixPreset","size":"0xd8","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Settings":{"type":"struct FSubmixEffectTapDelaySettings","offset":"0xa8"},"pad_c0":{"type":"uint8_t","offset":"0xc0"}},"functions":{}}

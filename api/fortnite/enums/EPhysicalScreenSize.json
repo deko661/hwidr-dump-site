@@ -1,0 +1,1 @@
+{"name":"EPhysicalScreenSize","values":{"Small":"0","Large":"1","EPhysicalScreenSize_MAX":"2"},"content":"// Enum /Script/FortniteGame.EPhysicalScreenSize\nenum class EPhysicalScreenSize : uint8_t\n{\n\tSmall = 0,\n\tLarge = 1,\n\tEPhysicalScreenSize_MAX = 2,\n};"}

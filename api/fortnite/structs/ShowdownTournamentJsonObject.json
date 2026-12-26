@@ -1,0 +1,1 @@
+{"name":"ShowdownTournamentJsonObject","parent":"","size":"0x10","members":{"Tournaments":{"type":"struct TArray<struct FShowdownTournamentData>","offset":"0x0"}},"functions":{}}

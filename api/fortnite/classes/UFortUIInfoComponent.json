@@ -1,0 +1,1 @@
+{"name":"UFortUIInfoComponent","parent":"UActorComponent","size":"0xf8","members":{"LabelText":{"type":"class FText","offset":"0xb8"},"DescriptionText":{"type":"class FText","offset":"0xc8"},"TextureSoftPointer":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0xd8"}},"functions":{}}

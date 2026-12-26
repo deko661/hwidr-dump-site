@@ -1,0 +1,1 @@
+{"name":"EFortGenericMapTextScalingMode","values":{"ConstantPixelSize":"0","EFortGenericMapTextScalingMode_MAX":"1","Read":"2"},"content":"// Enum /Script/FortGenericMapUI.EFortGenericMapTextScalingMode\nenum class EFortGenericMapTextScalingMode : uint8_t\n{\n\tConstantPixelSize = 0,\n\tEFortGenericMapTextScalingMode_MAX = 1,\n\tRead = 2,\n};"}

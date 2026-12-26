@@ -1,0 +1,1 @@
+{"name":"ESafeFloatValueType","values":{"Number":"0","MinusInf":"1","ESafeFloatValueType_MAX":"2","Initial":"4"},"content":"// Enum /Script/VerseDevices.ESafeFloatValueType\nenum class ESafeFloatValueType : uint8_t\n{\n\tNumber = 0,\n\tMinusInf = 1,\n\tESafeFloatValueType_MAX = 2,\n\tInitial = 4,\n};"}

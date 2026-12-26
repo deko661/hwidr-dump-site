@@ -1,0 +1,1 @@
+{"name":"UPlaylistUserOptionSoftObjectReference","parent":"UPlaylistUserOptionBase","size":"0x1d8","members":{"OptionValues":{"type":"struct TArray<struct FPlaylistOptionSoftObjectValue>","offset":"0x1b0"},"DefaultValueIndex":{"type":"int32_t","offset":"0x1c0"},"pad_1c4":{"type":"uint8_t","offset":"0x1c4"}},"functions":{}}

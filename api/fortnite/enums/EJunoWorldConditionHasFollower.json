@@ -1,0 +1,1 @@
+{"name":"EJunoWorldConditionHasFollower","values":{"Unset":"0","OneOrMore":"1","None":"2","IsNotValid":"3"},"content":"// Enum /Script/JunoGameNative.EJunoWorldConditionHasFollower\nenum class EJunoWorldConditionHasFollower : uint8_t\n{\n\tUnset = 0,\n\tOneOrMore = 1,\n\tNone = 2,\n\tIsNotValid = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"BuilderToolSelectedActor","parent":"","size":"0x70","members":{"Class":{"type":"class AActor*","offset":"0x0"},"Actor":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x8"},"ToSelection":{"type":"struct FTransform","offset":"0x10"}},"functions":{}}

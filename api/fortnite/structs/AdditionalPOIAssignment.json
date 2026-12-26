@@ -1,0 +1,1 @@
+{"name":"AdditionalPOIAssignment","parent":"","size":"0x300","members":{"POI":{"type":"struct FJunoWorldTileAdditionalPOI","offset":"0x0"},"SlotGuid":{"type":"struct FGuid","offset":"0x2f0"}},"functions":{}}

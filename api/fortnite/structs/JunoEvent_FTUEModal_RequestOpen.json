@@ -1,0 +1,1 @@
+{"name":"JunoEvent_FTUEModal_RequestOpen","parent":"","size":"0x10","members":{"ModalVersion":{"type":"int32_t","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"ModalViewModel":{"type":"class UJunoFTUEModalViewModel*","offset":"0x8"}},"functions":{}}

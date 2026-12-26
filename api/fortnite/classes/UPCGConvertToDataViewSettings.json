@@ -1,0 +1,1 @@
+{"name":"UPCGConvertToDataViewSettings","parent":"UPCGSettings","size":"0xe0","members":{"pad_a4":{"type":"uint8_t","offset":"0xa4"},"bSelectionAsInput":{"type":"bool","offset":"0xa8"},"pad_a9":{"type":"uint8_t","offset":"0xa9"},"SelectionSources":{"type":"class FString","offset":"0xb0"},"Selection":{"type":"struct FPCGDataViewSelection","offset":"0xc0"}},"functions":{}}

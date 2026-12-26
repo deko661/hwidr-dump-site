@@ -1,0 +1,1 @@
+{"name":"F_RGIOPRestrictionData","parent":"","size":"0x8","members":{"ExpirationMillis":{"type":"std::int64_t","offset":"0x0"}},"functions":{}}

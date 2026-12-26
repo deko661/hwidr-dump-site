@@ -1,0 +1,1 @@
+{"name":"UJunoMinifigureItemDefinition","parent":"UAthenaCharacterItemDefinition","size":"0x520","members":{"AuthoredAssembledMeshSchema":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x500"}},"functions":{}}

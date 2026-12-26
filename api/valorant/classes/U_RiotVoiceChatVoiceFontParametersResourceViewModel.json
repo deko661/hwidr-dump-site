@@ -1,0 +1,1 @@
+{"name":"U_RiotVoiceChatVoiceFontParametersResourceViewModel","parent":"","size":"0x80","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Parameters":{"type":"TArray<void*>","offset":"0x70"}},"functions":{"GetParameters":{"offset":"","flags":""},"SetParameters":{"offset":"","flags":""},"UpdateViewModel":{"offset":"","flags":""}}}

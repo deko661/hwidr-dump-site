@@ -1,0 +1,1 @@
+{"name":"UItemPreviewMaterialParamComponent","parent":"UActorComponent","size":"0xc8","members":{"ActiveAnimations":{"type":"struct TArray<struct FActiveMaterialParamAnimation>","offset":"0xb8"}},"functions":{}}

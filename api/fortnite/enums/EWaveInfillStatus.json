@@ -1,0 +1,1 @@
+{"name":"EWaveInfillStatus","values":{"Unknown":"0","Disabled":"1","Clockwise":"2","SnapToCustomDirections":"3"},"content":"// Enum /Script/YokeHopUnkindRuntime.EWaveInfillStatus\nenum class EWaveInfillStatus : uint8_t\n{\n\tUnknown = 0,\n\tDisabled = 1,\n\tClockwise = 2,\n\tSnapToCustomDirections = 3,\n};"}

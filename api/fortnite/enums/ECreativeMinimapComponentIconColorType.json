@@ -1,0 +1,1 @@
+{"name":"ECreativeMinimapComponentIconColorType","values":{"None":"0","Red":"1","Yellow":"2","Teal":"3","Purple":"4"},"content":"// Enum /Script/FortniteGame.ECreativeMinimapComponentIconColorType\nenum class ECreativeMinimapComponentIconColorType : uint8_t\n{\n\tNone = 0,\n\tRed = 1,\n\tYellow = 2,\n\tTeal = 3,\n\tPurple = 4,\n};"}

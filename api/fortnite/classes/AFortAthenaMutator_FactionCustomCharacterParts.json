@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_FactionCustomCharacterParts","parent":"AFortAthenaMutator_CustomCharacterParts","size":"0x348","members":{"pad_340":{"type":"uint8_t","offset":"0x340"}},"functions":{}}

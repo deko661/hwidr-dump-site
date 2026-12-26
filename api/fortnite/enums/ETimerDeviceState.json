@@ -1,0 +1,1 @@
+{"name":"ETimerDeviceState","values":{"Enabled":"0","Paused":"1","Disabled":"2","DefaultBehavior":"4","ForceHide":"5"},"content":"// Enum /Script/FortniteGame.ETimerDeviceState\nenum class ETimerDeviceState : uint8_t\n{\n\tEnabled = 0,\n\tPaused = 1,\n\tDisabled = 2,\n\tDefaultBehavior = 4,\n\tForceHide = 5,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FortPlayerSurveyCMSFrequentlyAskedQuestion","parent":"","size":"0x60","members":{"FrequentlyAskedQuestionID":{"type":"class FString","offset":"0x0"},"Question":{"type":"struct FFortPlayerSurveyCMSQuestion","offset":"0x10"}},"functions":{}}

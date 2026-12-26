@@ -1,0 +1,1 @@
+{"name":"EEvoInstallState","values":{"Installed":"0","NeedsUpdate":"1","EEvoInstallState_MAX":"2","Unknown":"4"},"content":"// Enum /Script/EvoDownload.EEvoInstallState\nenum class EEvoInstallState : uint8_t\n{\n\tInstalled = 0,\n\tNeedsUpdate = 1,\n\tEEvoInstallState_MAX = 2,\n\tUnknown = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EDeviceType","values":{"Bouncer":"0","LaunchPad":"1","CrashPad":"2","PinballFlipper":"3","EDeviceType_MAX":"4"},"content":"// Enum /Script/FortniteGame.EDeviceType\nenum class EDeviceType : uint8_t\n{\n\tBouncer = 0,\n\tLaunchPad = 1,\n\tCrashPad = 2,\n\tPinballFlipper = 3,\n\tEDeviceType_MAX = 4,\n};"}

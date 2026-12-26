@@ -1,0 +1,1 @@
+{"name":"JunoCaveGeneratorTeleporterMarker","parent":"","size":"0x80","members":{"Transform":{"type":"struct FTransform","offset":"0x0"},"Tags":{"type":"struct FGameplayTagContainer","offset":"0x60"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EHUDLayoutToolToasterType","values":{"Success":"0","LocalFailure":"1","EHUDLayoutToolToasterType_MAX":"2"},"content":"// Enum /Script/FortniteUI.EHUDLayoutToolToasterType\nenum class EHUDLayoutToolToasterType : uint8_t\n{\n\tSuccess = 0,\n\tLocalFailure = 1,\n\tEHUDLayoutToolToasterType_MAX = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ADelMarGameplayModifier_VehicleClassOverride","parent":"ADelMarGameplayModifier","size":"0x298","members":{"VehicleClassOverride":{"type":"uint8_t","offset":"0x278"}},"functions":{}}

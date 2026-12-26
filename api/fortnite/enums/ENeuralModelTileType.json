@@ -1,0 +1,1 @@
+{"name":"ENeuralModelTileType","values":{"OneByOne":"0","FourByFour":"1","Auto":"2","FullTitle":"4","EditableTitle":"5"},"content":"// Enum /Script/Engine.ENeuralModelTileType\nenum class ENeuralModelTileType : uint8_t\n{\n\tOneByOne = 0,\n\tFourByFour = 1,\n\tAuto = 2,\n\tFullTitle = 4,\n\tEditableTitle = 5,\n};"}

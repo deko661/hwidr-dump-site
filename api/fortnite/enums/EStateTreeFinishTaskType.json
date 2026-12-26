@@ -1,0 +1,1 @@
+{"name":"EStateTreeFinishTaskType","values":{"Failed":"0","EStateTreeFinishTaskType_MAX":"1","Succeeded":"2"},"content":"// Enum /Script/StateTreeModule.EStateTreeFinishTaskType\nenum class EStateTreeFinishTaskType : uint8_t\n{\n\tFailed = 0,\n\tEStateTreeFinishTaskType_MAX = 1,\n\tSucceeded = 2,\n};"}

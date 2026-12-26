@@ -1,0 +1,1 @@
+{"name":"EFortGameplayAbilityActivation","values":{"Passive":"0","Active":"1","FirstSection":"2","TestedRandomSection":"3"},"content":"// Enum /Script/FortniteGame.EFortGameplayAbilityActivation\nenum class EFortGameplayAbilityActivation : uint8_t\n{\n\tPassive = 0,\n\tActive = 1,\n\tFirstSection = 2,\n\tTestedRandomSection = 3,\n};"}

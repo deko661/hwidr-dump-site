@@ -1,0 +1,1 @@
+{"name":"EShadowMapFlags","values":{"SMF_None":"0","SMF_MAX":"1","ShadowMaps":"2"},"content":"// Enum /Script/Engine.EShadowMapFlags\nenum class EShadowMapFlags : uint8_t\n{\n\tSMF_None = 0,\n\tSMF_MAX = 1,\n\tShadowMaps = 2,\n};"}

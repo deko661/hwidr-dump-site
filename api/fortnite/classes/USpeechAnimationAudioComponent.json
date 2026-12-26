@@ -1,0 +1,1 @@
+{"name":"USpeechAnimationAudioComponent","parent":"USynthComponent","size":"0x660","members":{"pad_5f8":{"type":"uint8_t","offset":"0x5f8"},"LiveLinkSubject":{"type":"struct FLiveLinkSubjectName","offset":"0x620"},"pad_624":{"type":"uint8_t","offset":"0x624"}},"functions":{}}

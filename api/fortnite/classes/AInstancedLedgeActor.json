@@ -1,0 +1,1 @@
+{"name":"AInstancedLedgeActor","parent":"AFortClientOnlyActor","size":"0x298","members":{"pad_278":{"type":"uint8_t","offset":"0x278"},"InstancedStaticMeshComponent":{"type":"class UInstancedStaticMeshComponent*","offset":"0x280"},"pad_288":{"type":"uint8_t","offset":"0x288"}},"functions":{}}

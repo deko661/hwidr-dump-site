@@ -1,0 +1,1 @@
+{"name":"GameplayAbilitySpecHandleAndPredictionKey","parent":"","size":"0x20","members":{"AbilityHandle":{"type":"struct FGameplayAbilitySpecHandle","offset":"0x0"},"PredictionKeyAtCreation":{"type":"int32_t","offset":"0x18"},"pad_1c":{"type":"uint8_t","offset":"0x1c"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EWrapPreviewGridLockerMode","values":{"IgnoreLockerConfiguration":"0","UnsupportedWeaponsOnly":"1","None":"2","LevelUpGrant":"3"},"content":"// Enum /Script/FortniteGame.EWrapPreviewGridLockerMode\nenum class EWrapPreviewGridLockerMode : uint8_t\n{\n\tIgnoreLockerConfiguration = 0,\n\tUnsupportedWeaponsOnly = 1,\n\tNone = 2,\n\tLevelUpGrant = 3,\n};"}

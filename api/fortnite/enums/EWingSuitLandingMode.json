@@ -1,0 +1,1 @@
+{"name":"EWingSuitLandingMode","values":{"None":"0","Crash":"1","Slide":"2"},"content":"// Enum /Script/WingSuitRuntime.EWingSuitLandingMode\nenum class EWingSuitLandingMode : uint8_t\n{\n\tNone = 0,\n\tCrash = 1,\n\tSlide = 2,\n};"}

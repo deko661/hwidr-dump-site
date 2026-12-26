@@ -1,0 +1,1 @@
+{"name":"GameStateInformation","parent":"","size":"0x68","members":{"PlayerInfos":{"type":"struct FGameMemberInfoArray","offset":"0x0"},"bIsTeamBasedGame":{"type":"bool","offset":"0x60"},"pad_61":{"type":"uint8_t","offset":"0x61"}},"functions":{}}

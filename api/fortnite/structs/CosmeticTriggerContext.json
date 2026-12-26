@@ -1,0 +1,1 @@
+{"name":"CosmeticTriggerContext","parent":"","size":"0x18","members":{"TargetActor":{"type":"class AActor*","offset":"0x0"},"ModifierOwner":{"type":"class UCosmeticModifier*","offset":"0x8"},"ModifierProvider":{"type":"class UObject*","offset":"0x10"}},"functions":{}}

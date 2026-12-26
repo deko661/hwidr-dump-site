@@ -1,0 +1,1 @@
+{"name":"FVectorMaterialInput","parent":"FMaterialInput","size":"0x38","members":{"pad_24":{"type":"uint8_t","offset":"0x24"},"pad_29":{"type":"uint8_t","offset":"0x29"},"Constant":{"type":"struct FVector3f","offset":"0x2c"},"UseConstant":{"type":"bool","offset":"0x28"}},"functions":{}}

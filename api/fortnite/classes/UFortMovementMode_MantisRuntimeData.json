@@ -1,0 +1,1 @@
+{"name":"UFortMovementMode_MantisRuntimeData","parent":"UFortMovementMode_GuidedMotionRuntimeData","size":"0x4b0","members":{"pad_260":{"type":"uint8_t","offset":"0x260"}},"functions":{}}

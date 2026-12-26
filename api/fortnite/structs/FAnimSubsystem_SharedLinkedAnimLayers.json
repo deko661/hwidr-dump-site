@@ -1,0 +1,1 @@
+{"name":"FAnimSubsystem_SharedLinkedAnimLayers","parent":"FAnimSubsystemInstance","size":"0x28","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ClassesData":{"type":"struct TArray<struct FLinkedAnimLayerClassData>","offset":"0x8"},"PersistentClasses":{"type":"struct TArray<class UAnimInstance*>","offset":"0x18"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"F_OrbEventInfo","parent":"","size":"0x8","members":{"Stage":{"type":"std::int32_t","offset":"0x0"},"WorldTimeStamp":{"type":"float","offset":"0x4"}},"functions":{}}

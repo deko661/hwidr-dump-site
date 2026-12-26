@@ -1,0 +1,1 @@
+{"name":"F_RiotActivityInviteRequestV1Bp","parent":"","size":"0x80","members":{"ActivityId":{"type":"FString","offset":"0x0"},"ID":{"type":"FString","offset":"0x10"},"Patchline":{"type":"FString","offset":"0x20"},"Product":{"type":"FString","offset":"0x30"},"Requester":{"type":"std::uint8_t","offset":"0x40"},"Type":{"type":"FString","offset":"0x70"}},"functions":{}}

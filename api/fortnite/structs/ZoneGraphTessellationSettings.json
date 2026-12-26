@@ -1,0 +1,1 @@
+{"name":"ZoneGraphTessellationSettings","parent":"","size":"0x10","members":{"LaneFilter":{"type":"struct FZoneGraphTagFilter","offset":"0x0"},"TessellationTolerance":{"type":"float","offset":"0xc"}},"functions":{}}

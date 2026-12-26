@@ -1,0 +1,1 @@
+{"name":"FRigUnit_SetMultiControlFloat","parent":"FRigUnitMutable","size":"0x38","members":{"Entries":{"type":"struct TArray<struct FRigUnit_SetMultiControlFloat_Entry>","offset":"0x10"},"Weight":{"type":"float","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"},"CachedControlIndices":{"type":"struct TArray<struct FCachedRigElement>","offset":"0x28"}},"functions":{}}

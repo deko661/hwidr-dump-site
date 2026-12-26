@@ -1,0 +1,1 @@
+{"name":"MoodReactionRequestConfig","parent":"","size":"0x10","members":{"MoodReactionTag":{"type":"struct FGameplayTag","offset":"0x0"},"Instigator":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x4"},"bLookAtInstigator":{"type":"bool","offset":"0xc"},"bForceInstantReaction":{"type":"bool","offset":"0xd"},"pad_e":{"type":"uint8_t","offset":"0xe"}},"functions":{}}

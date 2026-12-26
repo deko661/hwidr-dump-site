@@ -1,0 +1,1 @@
+{"name":"EVerseEnumFlags","values":{"None":"0","UHTNative":"1","Valid":"2","EVerseNativeCallResult_MAX":"4"},"content":"// Enum /Script/CoreUObject.EVerseEnumFlags\nenum class EVerseEnumFlags : uint8_t\n{\n\tNone = 0,\n\tUHTNative = 1,\n\tValid = 2,\n\tEVerseNativeCallResult_MAX = 4,\n};"}

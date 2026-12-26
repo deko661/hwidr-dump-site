@@ -1,0 +1,1 @@
+{"name":"PlayerPartyData","parent":"","size":"0x30","members":{"PartyLeaderNetId":{"type":"struct FUniqueNetIdRepl","offset":"0x0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UStanceSettings","parent":"UObject","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CrouchingMaxAcceleration":{"type":"float","offset":"0x30"},"CrouchingMaxSpeed":{"type":"float","offset":"0x34"},"CrouchHalfHeight":{"type":"float","offset":"0x38"},"CrouchedEyeHeight":{"type":"float","offset":"0x3c"}},"functions":{}}

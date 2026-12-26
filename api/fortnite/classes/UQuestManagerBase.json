@@ -1,0 +1,1 @@
+{"name":"UQuestManagerBase","parent":"UObject","size":"0x88","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ManagedQuestObjects":{"type":"struct TArray<class UObject*>","offset":"0x60"},"pad_70":{"type":"uint8_t","offset":"0x70"},"Collection":{"type":"class UQuestCollectionBase*","offset":"0x80"}},"functions":{}}

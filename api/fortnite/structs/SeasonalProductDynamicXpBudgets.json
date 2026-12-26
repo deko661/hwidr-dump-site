@@ -1,0 +1,1 @@
+{"name":"SeasonalProductDynamicXpBudgets","parent":"","size":"0x18","members":{"ReleaseVersion":{"type":"struct FFortReleaseVersion","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"ProductXpBudgetTable":{"type":"struct TArray<struct FProductXpBudget>","offset":"0x8"}},"functions":{}}

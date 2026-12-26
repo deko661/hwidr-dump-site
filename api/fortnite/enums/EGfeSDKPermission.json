@@ -1,0 +1,1 @@
+{"name":"EGfeSDKPermission","values":{"Granted":"0","MustAsk":"1","MAX":"2","Success":"4"},"content":"// Enum /Script/NVIDIAGfeSDK.EGfeSDKPermission\nenum class EGfeSDKPermission : uint8_t\n{\n\tGranted = 0,\n\tMustAsk = 1,\n\tMAX = 2,\n\tSuccess = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FFortMediaVolumeChangeDataExt","parent":"FEpicMediaVolumeChangeDataExt","size":"0x28","members":{"pad_18":{"type":"uint8_t","offset":"0x18"}},"functions":{}}

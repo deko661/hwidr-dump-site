@@ -1,0 +1,1 @@
+{"name":"FortDisconnectedPlayerReservation","parent":"","size":"0x50","members":{"SessionName":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"PlayerID":{"type":"struct FUniqueNetIdRepl","offset":"0x8"},"pad_38":{"type":"uint8_t","offset":"0x38"}},"functions":{}}

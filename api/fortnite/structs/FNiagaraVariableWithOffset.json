@@ -1,0 +1,1 @@
+{"name":"FNiagaraVariableWithOffset","parent":"FNiagaraVariableBase","size":"0x28","members":{"Offset":{"type":"int32_t","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"},"StructConverter":{"type":"struct FNiagaraLwcStructConverter","offset":"0x10"}},"functions":{}}

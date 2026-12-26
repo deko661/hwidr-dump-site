@@ -1,0 +1,1 @@
+{"name":"FortTriggeredGameplayMessage","parent":"","size":"0x18","members":{"Sender":{"type":"class UFortGameplayTriggerMessageComponent*","offset":"0x0"},"ChannelId":{"type":"struct FGameplayTag","offset":"0x8"},"TriggerInstigator":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0xc"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

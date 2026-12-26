@@ -1,0 +1,1 @@
+{"name":"EJunoPawnEmotionalState","values":{"Default":"0","Sad":"1","LessOrEqual":"2","EJunoPawnEmotionalStateMappingTest_MAX":"3"},"content":"// Enum /Script/JunoGameNative.EJunoPawnEmotionalState\nenum class EJunoPawnEmotionalState : uint8_t\n{\n\tDefault = 0,\n\tSad = 1,\n\tLessOrEqual = 2,\n\tEJunoPawnEmotionalStateMappingTest_MAX = 3,\n};"}

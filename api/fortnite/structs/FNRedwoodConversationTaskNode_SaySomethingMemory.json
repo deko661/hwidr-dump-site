@@ -1,0 +1,1 @@
+{"name":"FNRedwoodConversationTaskNode_SaySomethingMemory","parent":"","size":"0x170","members":{"RequestData":{"type":"struct FNRedwoodManagerPromptRequestData","offset":"0x0"},"pad_100":{"type":"uint8_t","offset":"0x100"}},"functions":{}}

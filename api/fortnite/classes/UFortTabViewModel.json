@@ -1,0 +1,1 @@
+{"name":"UFortTabViewModel","parent":"UIKitTabGroupButtonViewModel","size":"0x280","members":{"bEnabled":{"type":"bool","offset":"0x90"},"bCollapsed":{"type":"bool","offset":"0x91"},"bHasUnseenNotification":{"type":"bool","offset":"0x92"},"pad_93":{"type":"uint8_t","offset":"0x93"},"TabInfo":{"type":"struct FFortTopBarTabButtonInfo","offset":"0xa0"}},"functions":{}}

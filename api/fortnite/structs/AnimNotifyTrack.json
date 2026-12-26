@@ -1,0 +1,1 @@
+{"name":"AnimNotifyTrack","parent":"","size":"0x38","members":{"TrackName":{"type":"struct FName","offset":"0x0"},"TrackColor":{"type":"struct FLinearColor","offset":"0x4"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

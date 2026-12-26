@@ -1,0 +1,1 @@
+{"name":"FFloatOverrideDataflowNode","parent":"FDataflowNode","size":"0xf8","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"PropertyName":{"type":"struct FName","offset":"0xe8"},"KeyName":{"type":"struct FName","offset":"0xec"},"ValueOut":{"type":"float","offset":"0xf0"},"pad_f4":{"type":"uint8_t","offset":"0xf4"}},"functions":{}}

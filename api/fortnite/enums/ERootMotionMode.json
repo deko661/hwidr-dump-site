@@ -1,0 +1,1 @@
+{"name":"ERootMotionMode","values":{"NoRootMotionExtraction":"0","RootMotionFromEverything":"1","ERootMotionMode_MAX":"2"},"content":"// Enum /Script/Engine.ERootMotionMode\nenum class ERootMotionMode : uint8_t\n{\n\tNoRootMotionExtraction = 0,\n\tRootMotionFromEverything = 1,\n\tERootMotionMode_MAX = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UJunoGameStateComponent_Crafting","parent":"UFortGameStateComponent_Crafting","size":"0x1d0","members":{"pad_128":{"type":"uint8_t","offset":"0x128"},"DirectOutputResults":{"type":"uint8_t>","offset":"0x1b0"},"pad_1c0":{"type":"uint8_t","offset":"0x1c0"}},"functions":{}}

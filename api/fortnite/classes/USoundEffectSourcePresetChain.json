@@ -1,0 +1,1 @@
+{"name":"USoundEffectSourcePresetChain","parent":"UObject","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Chain":{"type":"struct TArray<struct FSourceEffectChainEntry>","offset":"0x28"},"pad_39":{"type":"uint8_t","offset":"0x39"},"bPlayEffectChainTails":{"type":"bool","offset":"0x38"}},"functions":{}}

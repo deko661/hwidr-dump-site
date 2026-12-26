@@ -1,0 +1,1 @@
+{"name":"UFortSquadStatsWidgetBase","parent":"UCommonUserWidget","size":"0x368","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"OverviewStats":{"type":"struct TArray<class UFortAttributeListItem_NUI*>","offset":"0x330"},"DetailedStats":{"type":"class UFortAttributeList_NUI*","offset":"0x340"},"pad_348":{"type":"uint8_t","offset":"0x348"}},"functions":{}}

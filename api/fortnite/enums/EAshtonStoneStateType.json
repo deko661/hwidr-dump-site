@@ -1,0 +1,1 @@
+{"name":"EAshtonStoneStateType","values":{"NotSpawned":"0","Captured":"1","Heroes":"2","Invalid":"3"},"content":"// Enum /Script/FortniteGame.EAshtonStoneStateType\nenum class EAshtonStoneStateType : uint8_t\n{\n\tNotSpawned = 0,\n\tCaptured = 1,\n\tHeroes = 2,\n\tInvalid = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"U_InterchangeTextureLightProfileFactoryNode","parent":"","size":"0x490","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetCustomBrightness":{"offset":"","flags":""},"GetCustomTextureMultiplier":{"offset":"","flags":""},"SetCustomBrightness":{"offset":"","flags":""},"SetCustomTextureMultiplier":{"offset":"","flags":""}}}

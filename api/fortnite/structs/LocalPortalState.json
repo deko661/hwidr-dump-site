@@ -1,0 +1,1 @@
+{"name":"LocalPortalState","parent":"","size":"0x18","members":{"bPortalOpen":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"PortalStatus":{"type":"class FText","offset":"0x8"}},"functions":{}}

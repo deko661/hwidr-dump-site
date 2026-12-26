@@ -1,0 +1,1 @@
+{"name":"EDBNOMutatorType","values":{"Default":"0","Off":"1","EDBNOMutatorType_MAX":"2"},"content":"// Enum /Script/FortniteGame.EDBNOMutatorType\nenum class EDBNOMutatorType : uint8_t\n{\n\tDefault = 0,\n\tOff = 1,\n\tEDBNOMutatorType_MAX = 2,\n};"}

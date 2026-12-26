@@ -1,0 +1,1 @@
+{"name":"EPCGBoundsModifierMode","values":{"Set":"0","Include":"1","Scale":"2"},"content":"// Enum /Script/PCG.EPCGBoundsModifierMode\nenum class EPCGBoundsModifierMode : uint8_t\n{\n\tSet = 0,\n\tInclude = 1,\n\tScale = 2,\n};"}

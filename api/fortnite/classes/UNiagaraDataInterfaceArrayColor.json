@@ -1,0 +1,1 @@
+{"name":"UNiagaraDataInterfaceArrayColor","parent":"UNiagaraDataInterfaceArray","size":"0x60","members":{"ColorData":{"type":"struct TArray<struct FLinearColor>","offset":"0x50"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"USproutControllerComponent_BuildingAnalytics","parent":"UFortControllerComponent","size":"0x1a8","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"DecorationSession":{"type":"struct FSproutDecorationSession","offset":"0xc0"},"pad_188":{"type":"uint8_t","offset":"0x188"}},"functions":{}}

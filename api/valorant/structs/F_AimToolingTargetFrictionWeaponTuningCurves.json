@@ -1,0 +1,1 @@
+{"name":"F_AimToolingTargetFrictionWeaponTuningCurves","parent":"","size":"0x18","members":{"TargetFrictionOverTargetPctCurve":{"type":"void*","offset":"0x0"},"TargetFrictionWorldDistFromTargetCurve":{"type":"void*","offset":"0x8"},"TargetFrictionStickDeflectionCurve":{"type":"void*","offset":"0x10"}},"functions":{}}

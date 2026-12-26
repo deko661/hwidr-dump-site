@@ -1,0 +1,1 @@
+{"name":"UFortPlayerFeedbackModalTab","parent":"UCommonButtonBase","size":"0x15e0","members":{"AssociatedSubscreen":{"type":"class UFortPlayerFeedbackModalSubscreenBase*","offset":"0x15d0"},"TabLabel":{"type":"class UCommonTextBlock*","offset":"0x15d8"}},"functions":{}}

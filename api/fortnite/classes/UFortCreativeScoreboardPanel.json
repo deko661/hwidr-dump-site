@@ -1,0 +1,1 @@
+{"name":"UFortCreativeScoreboardPanel","parent":"UCommonActivatablePanelLegacy","size":"0x578","members":{"pad_4cb":{"type":"uint8_t","offset":"0x4cb"},"MainMenuInputRowHandle":{"type":"struct FDataTableRowHandle","offset":"0x568"}},"functions":{}}

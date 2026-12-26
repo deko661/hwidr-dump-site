@@ -1,0 +1,1 @@
+{"name":"FRigUnit_DrawControlRigSpline","parent":"FRigUnit_ControlRigSplineBaseMutable","size":"0x40","members":{"Spline":{"type":"struct FControlRigSpline","offset":"0x10"},"Color":{"type":"struct FLinearColor","offset":"0x28"},"Thickness":{"type":"float","offset":"0x38"},"Detail":{"type":"int32_t","offset":"0x3c"}},"functions":{}}

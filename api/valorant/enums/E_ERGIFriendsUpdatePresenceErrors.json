@@ -1,0 +1,1 @@
+{"name":"E_ERGIFriendsUpdatePresenceErrors","values":{"NoPlayerPUUID":"0","InternalError":"1","ERGIFriendsUpdatePresenceErrors_MAX":"2"},"content":"// Object index 14507\n    enum class E_ERGIFriendsUpdatePresenceErrors : std::uint8_t\n    {\n        NoPlayerPUUID = 0,\n        InternalError = 1,\n        ERGIFriendsUpdatePresenceErrors_MAX = 2,\n    };"}

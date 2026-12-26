@@ -1,0 +1,1 @@
+{"name":"PieFixupStructWithSoftObjectPath","parent":"","size":"0x38","members":{"Path":{"type":"struct FSoftObjectPath","offset":"0x0"},"TypedPtr":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x18"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UPendingNetGame","parent":"UObject","size":"0xc0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"NetDriver":{"type":"class UNetDriver*","offset":"0x30"},"DemoNetDriver":{"type":"class UDemoNetDriver*","offset":"0x38"},"pad_40":{"type":"uint8_t","offset":"0x40"}},"functions":{}}

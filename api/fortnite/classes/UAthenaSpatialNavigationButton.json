@@ -1,0 +1,1 @@
+{"name":"UAthenaSpatialNavigationButton","parent":"UCommonButtonLegacy","size":"0x1630","members":{"CameraTagToNavigateTo":{"type":"struct FGameplayTag","offset":"0x1620"},"pad_1624":{"type":"uint8_t","offset":"0x1624"}},"functions":{}}

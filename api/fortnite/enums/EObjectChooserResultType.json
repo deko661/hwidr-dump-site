@@ -1,0 +1,1 @@
+{"name":"EObjectChooserResultType","values":{"ObjectResult":"0","NoPrimaryResult":"1","InitialOnly":"2","UpdateAll":"3"},"content":"// Enum /Script/Chooser.EObjectChooserResultType\nenum class EObjectChooserResultType : uint8_t\n{\n\tObjectResult = 0,\n\tNoPrimaryResult = 1,\n\tInitialOnly = 2,\n\tUpdateAll = 3,\n};"}

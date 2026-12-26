@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_PartyRiftEmotes","parent":"AFortAthenaMutator_ExternalEmote","size":"0x320","members":{"ActiveEmoteList":{"type":"struct TArray<struct FExternalEmoteCategory>","offset":"0x310"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortPlayerMannequinRBANMode","values":{"Off":"0","All":"1","Fortnite":"2","EFortPlayerPawnType_MAX":"3"},"content":"// Enum /Script/FortniteGame.EFortPlayerMannequinRBANMode\nenum class EFortPlayerMannequinRBANMode : uint8_t\n{\n\tOff = 0,\n\tAll = 1,\n\tFortnite = 2,\n\tEFortPlayerPawnType_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EOverrideCubemapType","values":{"No":"0","EOverrideCubemapType_MAX":"1","First":"2"},"content":"// Enum /Script/FortniteGame.EOverrideCubemapType\nenum class EOverrideCubemapType : uint8_t\n{\n\tNo = 0,\n\tEOverrideCubemapType_MAX = 1,\n\tFirst = 2,\n};"}

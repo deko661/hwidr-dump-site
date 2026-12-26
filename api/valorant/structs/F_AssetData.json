@@ -1,0 +1,1 @@
+{"name":"F_AssetData","parent":"","size":"0x80","members":{"PackageName":{"type":"FName","offset":"0x0"},"PackagePath":{"type":"FName","offset":"0xC"},"AssetName":{"type":"FName","offset":"0x18"},"AssetClass":{"type":"FName","offset":"0x24"},"AssetClassPath":{"type":"std::uint8_t","offset":"0x30"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

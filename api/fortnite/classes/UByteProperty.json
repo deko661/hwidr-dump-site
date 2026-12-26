@@ -1,0 +1,1 @@
+{"name":"UByteProperty","parent":"UNumericProperty","size":"0x78","members":{"pad_30":{"type":"uint8_t","offset":"0x30"},"Enum":{"type":"class UEnum*","offset":"0x70"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EGameplayAbilityActivationMode","values":{"Authority":"0","Predicting":"1","Rejected":"2","LocalPredicted":"4","ServerInitiated":"5"},"content":"// Enum /Script/GameplayAbilities.EGameplayAbilityActivationMode\nenum class EGameplayAbilityActivationMode : uint8_t\n{\n\tAuthority = 0,\n\tPredicting = 1,\n\tRejected = 2,\n\tLocalPredicted = 4,\n\tServerInitiated = 5,\n};"}

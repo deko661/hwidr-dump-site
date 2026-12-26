@@ -1,0 +1,1 @@
+{"name":"SkinnedMeshInstanceData","parent":"","size":"0x40","members":{"Transform":{"type":"struct FTransform3f","offset":"0x0"},"AnimationIndex":{"type":"uint32_t","offset":"0x30"},"pad_34":{"type":"uint8_t","offset":"0x34"}},"functions":{}}

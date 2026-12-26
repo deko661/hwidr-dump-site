@@ -1,0 +1,1 @@
+{"name":"UFortMobileHudWidgetContentComponent_Active_Visibility","parent":"UObject","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"WidgetComponent":{"type":"class UFortMobileHudWidgetContentComponent_Active*","offset":"0x28"},"TagVisibilities":{"type":"struct TArray<struct FTagVisibility>","offset":"0x30"}},"functions":{}}

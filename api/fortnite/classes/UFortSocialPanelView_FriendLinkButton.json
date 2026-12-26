@@ -1,0 +1,1 @@
+{"name":"UFortSocialPanelView_FriendLinkButton","parent":"UCommonButtonLegacy","size":"0x1630","members":{"Border_ScreenTarget":{"type":"class UCommonBorder*","offset":"0x1620"},"pad_1628":{"type":"uint8_t","offset":"0x1628"}},"functions":{}}

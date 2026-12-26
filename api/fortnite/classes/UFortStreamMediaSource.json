@@ -1,0 +1,1 @@
+{"name":"UFortStreamMediaSource","parent":"UEpicStreamMediaSource","size":"0x6e8","members":{"pad_518":{"type":"uint8_t","offset":"0x518"},"FortDownloadLocalizedOverlays":{"type":"class UFortDownloadLocalizedOverlays*","offset":"0x6b8"},"RegionLock":{"type":"class UFortMediaRegionLockComponent*","offset":"0x6c0"},"pad_6c8":{"type":"uint8_t","offset":"0x6c8"}},"functions":{}}

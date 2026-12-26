@@ -1,0 +1,1 @@
+{"name":"FFortVerbMessage_HealingReceived","parent":"FFortVerbMessage_Healing","size":"0x108","members":{"bHealedByTeammate":{"type":"bool","offset":"0xc8"},"pad_c9":{"type":"uint8_t","offset":"0xc9"},"HealSource":{"type":"struct FSubjectTagsPair","offset":"0xd0"}},"functions":{}}

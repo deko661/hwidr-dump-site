@@ -1,0 +1,1 @@
+{"name":"EGeometryScriptMorphologicalOpType","values":{"Dilate":"0","Close":"1","EGeometryScriptMorphologicalOpType_MAX":"2","All":"4"},"content":"// Enum /Script/GeometryScriptingCore.EGeometryScriptMorphologicalOpType\nenum class EGeometryScriptMorphologicalOpType : uint8_t\n{\n\tDilate = 0,\n\tClose = 1,\n\tEGeometryScriptMorphologicalOpType_MAX = 2,\n\tAll = 4,\n};"}

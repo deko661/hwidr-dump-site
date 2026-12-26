@@ -1,0 +1,1 @@
+{"name":"JunoSavedBuildPreviewManifest","parent":"","size":"0x30","members":{"BuildSaveId":{"type":"struct FGuid","offset":"0x0"},"ActorClasses":{"type":"struct TArray<uint8_t>","offset":"0x10"},"Entries":{"type":"struct TArray<struct FJunoSavedBuildPreviewEntry>","offset":"0x20"}},"functions":{}}

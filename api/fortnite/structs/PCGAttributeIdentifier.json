@@ -1,0 +1,1 @@
+{"name":"PCGAttributeIdentifier","parent":"","size":"0x10","members":{"Name":{"type":"struct FName","offset":"0x0"},"MetadataDomain":{"type":"struct FPCGMetadataDomainID","offset":"0x4"}},"functions":{}}

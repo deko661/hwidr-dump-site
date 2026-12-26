@@ -1,0 +1,1 @@
+{"name":"FFortParticipationScope_NearbyPawns","parent":"FParticipationScope","size":"0xd0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"bCustomPerceptionConfiguration":{"type":"bool","offset":"0x8"},"pad_9":{"type":"uint8_t","offset":"0x9"},"PerceptionConfiguration":{"type":"struct FFortNearbyActorsPerceptionConfiguration","offset":"0x10"}},"functions":{}}

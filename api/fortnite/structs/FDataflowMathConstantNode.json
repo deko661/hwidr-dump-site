@@ -1,0 +1,1 @@
+{"name":"FDataflowMathConstantNode","parent":"FDataflowNode","size":"0xf8","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"Constant":{"type":"enum class EDataflowMathConstantsEnum","offset":"0xe8"},"pad_e9":{"type":"uint8_t","offset":"0xe9"},"Result":{"type":"struct FDataflowNumericTypes","offset":"0xf0"}},"functions":{}}

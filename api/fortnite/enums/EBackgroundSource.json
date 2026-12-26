@@ -1,0 +1,1 @@
+{"name":"EBackgroundSource","values":{"CMS":"0","URL":"1","Scalar":"2","EItemPreviewMaterialParameterType_MAX":"3"},"content":"// Enum /Script/ItemPreview.EBackgroundSource\nenum class EBackgroundSource : uint8_t\n{\n\tCMS = 0,\n\tURL = 1,\n\tScalar = 2,\n\tEItemPreviewMaterialParameterType_MAX = 3,\n};"}

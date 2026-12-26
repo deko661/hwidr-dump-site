@@ -1,0 +1,1 @@
+{"name":"FFortObjectiveFilter_MinigameRoundFinished","parent":"FObjectiveFilter","size":"0xa8","members":{"bUsePlayersWinState":{"type":"bool","offset":"0xa0"},"bPlayerWon":{"type":"bool","offset":"0xa1"},"pad_a2":{"type":"uint8_t","offset":"0xa2"}},"functions":{}}

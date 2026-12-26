@@ -1,0 +1,1 @@
+{"name":"MinimalGameplayCueReplicationProxyForNetSerializer","parent":"","size":"0x20","members":{"Tags":{"type":"struct TArray<struct FGameplayTag>","offset":"0x0"},"Locations":{"type":"struct TArray<struct FVector_NetQuantize>","offset":"0x10"}},"functions":{}}

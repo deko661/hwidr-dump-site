@@ -1,0 +1,1 @@
+{"name":"ECreateMeshObjectSourceMeshType","values":{"MeshDescription":"0","ECreateMeshObjectSourceMeshType_MAX":"1","Vertex":"2"},"content":"// Enum /Script/ModelingComponents.ECreateMeshObjectSourceMeshType\nenum class ECreateMeshObjectSourceMeshType : uint8_t\n{\n\tMeshDescription = 0,\n\tECreateMeshObjectSourceMeshType_MAX = 1,\n\tVertex = 2,\n};"}

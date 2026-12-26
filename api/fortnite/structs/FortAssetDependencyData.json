@@ -1,0 +1,1 @@
+{"name":"FortAssetDependencyData","parent":"","size":"0x30","members":{"AssetNames":{"type":"struct TArray<struct FName>","offset":"0x0"},"AssetSizes":{"type":"struct TArray<int32_t>","offset":"0x10"},"AssetPayloads":{"type":"struct TArray<int32_t>","offset":"0x20"}},"functions":{}}

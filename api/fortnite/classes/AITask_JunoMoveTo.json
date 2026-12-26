@@ -1,0 +1,1 @@
+{"name":"AITask_JunoMoveTo","parent":"AITask_MoveTo","size":"0x158","members":{"pad_f0":{"type":"uint8_t","offset":"0xf0"},"MoveConfig":{"type":"struct FJunoMoveConfig","offset":"0x140"},"BlockedByActor":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x14c"},"pad_154":{"type":"uint8_t","offset":"0x154"}},"functions":{}}

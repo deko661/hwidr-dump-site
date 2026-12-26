@@ -1,0 +1,1 @@
+{"name":"CategoryHeaderDebugData","parent":"","size":"0x80","members":{"bIsGenerated":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"HeaderData":{"type":"struct FQuestCategoryHeaderData","offset":"0x8"},"DebugHeaderGroupData":{"type":"struct TArray<struct FCategoryHeaderGroupDebugData>","offset":"0x70"}},"functions":{}}

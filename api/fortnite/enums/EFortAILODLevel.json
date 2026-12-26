@@ -1,0 +1,1 @@
+{"name":"EFortAILODLevel","values":{"Invalid":"0","Dormant":"0","Lower":"1","BelowNormal":"2","AboveNormal":"3"},"content":"// Enum /Script/FortniteAI.EFortAILODLevel\nenum class EFortAILODLevel : uint8_t\n{\n\tInvalid = 0,\n\tDormant = 0,\n\tLower = 1,\n\tBelowNormal = 2,\n\tAboveNormal = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"URevolverTidalCraneWeaponAnimInstance","parent":"UFortWeaponAnimInstance","size":"0x3b0","members":{"pad_388":{"type":"uint8_t","offset":"0x388"},"RotationXRoll":{"type":"float","offset":"0x390"},"pad_394":{"type":"uint8_t","offset":"0x394"},"InterpSpeed":{"type":"double","offset":"0x398"},"pad_3a0":{"type":"uint8_t","offset":"0x3a0"}},"functions":{}}

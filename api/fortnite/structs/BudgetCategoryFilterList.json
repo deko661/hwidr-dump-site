@@ -1,0 +1,1 @@
+{"name":"BudgetCategoryFilterList","parent":"","size":"0x10","members":{"Filters":{"type":"struct TArray<struct TWeakObjectPtr<class UObject>>","offset":"0x0"}},"functions":{}}

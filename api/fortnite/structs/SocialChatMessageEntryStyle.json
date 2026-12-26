@@ -1,0 +1,1 @@
+{"name":"SocialChatMessageEntryStyle","parent":"","size":"0x138","members":{"SenderNameStyle":{"type":"struct FSocialChatMessageEntryTextStyle","offset":"0x0"},"ChannelNameStyle":{"type":"struct FSocialChatMessageEntryTextStyle","offset":"0x68"},"MessageTextStyle":{"type":"struct FSocialChatMessageEntryTextStyle","offset":"0xd0"}},"functions":{}}

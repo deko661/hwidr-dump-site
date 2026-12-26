@@ -1,0 +1,1 @@
+{"name":"EVLANearbyObjectType","values":{"Unknown":"0","Chest":"1","Building":"2"},"content":"// Enum /Script/VLACaptureRuntime.EVLANearbyObjectType\nenum class EVLANearbyObjectType : uint8_t\n{\n\tUnknown = 0,\n\tChest = 1,\n\tBuilding = 2,\n};"}

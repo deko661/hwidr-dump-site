@@ -1,0 +1,1 @@
+{"name":"UFortSocialProfileActions","parent":"UFortSocialProfileSubPanel","size":"0x3d0","members":{"pad_350":{"type":"uint8_t","offset":"0x350"},"FortSocialInteractionMenu":{"type":"class UFortSidebarSocialInteractionMenu*","offset":"0x380"},"pad_388":{"type":"uint8_t","offset":"0x388"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EContextualAnimCollisionBehavior","values":{"None":"0","IgnoreChannels":"1","EContextualAnimCollisionBehavior_MAX":"2","Bool":"4"},"content":"// Enum /Script/ContextualAnimation.EContextualAnimCollisionBehavior\nenum class EContextualAnimCollisionBehavior : uint8_t\n{\n\tNone = 0,\n\tIgnoreChannels = 1,\n\tEContextualAnimCollisionBehavior_MAX = 2,\n\tBool = 4,\n};"}

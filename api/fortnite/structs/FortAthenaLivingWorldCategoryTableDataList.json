@@ -1,0 +1,1 @@
+{"name":"FortAthenaLivingWorldCategoryTableDataList","parent":"","size":"0x10","members":{"CategoryTableDatas":{"type":"struct TArray<struct FFortAthenaLivingWorldCategoryTableData>","offset":"0x0"}},"functions":{}}

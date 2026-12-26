@@ -1,0 +1,1 @@
+{"name":"EFortMinimapLayer","values":{"EFML_PrePOIText":"0","EFML_PostSpecialActors":"1","EFML_MAX":"2","Invalid":"4"},"content":"// Enum /Script/FortniteGame.EFortMinimapLayer\nenum class EFortMinimapLayer : uint8_t\n{\n\tEFML_PrePOIText = 0,\n\tEFML_PostSpecialActors = 1,\n\tEFML_MAX = 2,\n\tInvalid = 4,\n};"}

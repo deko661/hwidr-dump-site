@@ -1,0 +1,1 @@
+{"name":"EPromptPropertyType","values":{"Logic":"0","Float":"1","EPromptPropertyType_MAX":"2","Body":"4"},"content":"// Enum /Script/AIPrompt.EPromptPropertyType\nenum class EPromptPropertyType : uint8_t\n{\n\tLogic = 0,\n\tFloat = 1,\n\tEPromptPropertyType_MAX = 2,\n\tBody = 4,\n};"}

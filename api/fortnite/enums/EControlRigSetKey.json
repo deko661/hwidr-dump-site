@@ -1,0 +1,1 @@
+{"name":"EControlRigSetKey","values":{"DoNotCare":"0","Never":"1","IndependentRig":"2","ModularRig":"3"},"content":"// Enum /Script/ControlRig.EControlRigSetKey\nenum class EControlRigSetKey : uint8_t\n{\n\tDoNotCare = 0,\n\tNever = 1,\n\tIndependentRig = 2,\n\tModularRig = 3,\n};"}

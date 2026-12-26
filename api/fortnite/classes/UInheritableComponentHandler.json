@@ -1,0 +1,1 @@
+{"name":"UInheritableComponentHandler","parent":"UObject","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Records":{"type":"struct TArray<struct FComponentOverrideRecord>","offset":"0x28"},"UnnecessaryComponents":{"type":"struct TArray<class UActorComponent*>","offset":"0x38"}},"functions":{}}

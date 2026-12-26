@@ -1,0 +1,1 @@
+{"name":"ESproutActionBarShiftDirection","values":{"Next":"0","ESproutActionBarShiftDirection_MAX":"1","StopAtFirstValidJobVolume":"2"},"content":"// Enum /Script/SproutNativeRuntime.ESproutActionBarShiftDirection\nenum class ESproutActionBarShiftDirection : uint8_t\n{\n\tNext = 0,\n\tESproutActionBarShiftDirection_MAX = 1,\n\tStopAtFirstValidJobVolume = 2,\n};"}

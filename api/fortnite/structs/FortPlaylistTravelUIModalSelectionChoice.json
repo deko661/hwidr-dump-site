@@ -1,0 +1,1 @@
+{"name":"FortPlaylistTravelUIModalSelectionChoice","parent":"","size":"0x30","members":{"SelectionTitle":{"type":"class FText","offset":"0x0"},"Action":{"type":"struct FDataTableRowHandle","offset":"0x10"},"SelectionDelegate":{"type":"struct FMulticastScriptDelegate","offset":"0x20"}},"functions":{}}

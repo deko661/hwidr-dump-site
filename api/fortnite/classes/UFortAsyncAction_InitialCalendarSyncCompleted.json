@@ -1,0 +1,1 @@
+{"name":"UFortAsyncAction_InitialCalendarSyncCompleted","parent":"UBlueprintAsyncActionBase","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"OnSyncComplete":{"type":"struct FMulticastScriptDelegate","offset":"0x30"},"MyGameInstance":{"type":"class UFortGameInstance*","offset":"0x40"}},"functions":{}}

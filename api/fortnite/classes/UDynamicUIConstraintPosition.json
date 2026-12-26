@@ -1,0 +1,1 @@
+{"name":"UDynamicUIConstraintPosition","parent":"UDynamicUIConstraintBase","size":"0xa0","members":{"pad_81":{"type":"uint8_t","offset":"0x81"},"Position":{"type":"struct FVector2D","offset":"0x88"},"Anchor":{"type":"enum class EDynamicUIAnchor","offset":"0x98"},"pad_9d":{"type":"uint8_t","offset":"0x9d"},"bUseSafeZone":{"type":"bool","offset":"0x9c"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortToastType","values":{"Default":"0","Impactful":"1","EFortToastType_MAX":"2","Discover":"4"},"content":"// Enum /Script/FortniteUI.EFortToastType\nenum class EFortToastType : uint8_t\n{\n\tDefault = 0,\n\tImpactful = 1,\n\tEFortToastType_MAX = 2,\n\tDiscover = 4,\n};"}

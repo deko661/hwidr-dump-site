@@ -1,0 +1,1 @@
+{"name":"EFortInteractContextInfoType","values":{"Standard":"0","EFortInteractContextInfoType_MAX":"1","World":"2"},"content":"// Enum /Script/FortniteGame.EFortInteractContextInfoType\nenum class EFortInteractContextInfoType : uint8_t\n{\n\tStandard = 0,\n\tEFortInteractContextInfoType_MAX = 1,\n\tWorld = 2,\n};"}

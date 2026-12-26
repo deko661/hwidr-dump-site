@@ -1,0 +1,1 @@
+{"name":"EPoseSearchMode","values":{"BruteForce":"0","VPTree":"1","EPoseSearchMode_MAX":"2","Slerp":"4"},"content":"// Enum /Script/PoseSearch.EPoseSearchMode\nenum class EPoseSearchMode : uint8_t\n{\n\tBruteForce = 0,\n\tVPTree = 1,\n\tEPoseSearchMode_MAX = 2,\n\tSlerp = 4,\n};"}

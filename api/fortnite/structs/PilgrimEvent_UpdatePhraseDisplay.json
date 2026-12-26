@@ -1,0 +1,1 @@
+{"name":"PilgrimEvent_UpdatePhraseDisplay","parent":"","size":"0x10","members":{"CurrentPhraseIndex":{"type":"int32_t","offset":"0x0"},"CurrentLyricIndex":{"type":"int32_t","offset":"0x4"},"LyricProgress":{"type":"float","offset":"0x8"},"PhraseProgress":{"type":"float","offset":"0xc"}},"functions":{}}

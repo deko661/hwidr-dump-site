@@ -1,0 +1,1 @@
+{"name":"EChaosSoftsSimulationSpace","values":{"WorldSpace":"0","ReferenceBoneSpace":"1","Chaos_Volumetric":"2","Chaos_Max":"3"},"content":"// Enum /Script/Chaos.EChaosSoftsSimulationSpace\nenum class EChaosSoftsSimulationSpace : uint8_t\n{\n\tWorldSpace = 0,\n\tReferenceBoneSpace = 1,\n\tChaos_Volumetric = 2,\n\tChaos_Max = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"E_EGoldStarStyle","values":{"Style0":"0","Style1":"1","EGoldStarStyle_MAX":"2"},"content":"// Object index 18097\n    enum class E_EGoldStarStyle : std::uint8_t\n    {\n        Style0 = 0,\n        Style1 = 1,\n        EGoldStarStyle_MAX = 2,\n    };"}

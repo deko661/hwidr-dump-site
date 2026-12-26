@@ -1,0 +1,1 @@
+{"name":"EMetasoundFrontendVertexAccessType","values":{"Reference":"0","Unset":"1","Succeeded":"2","ESetParamResult_MAX":"3"},"content":"// Enum /Script/MetasoundFrontend.EMetasoundFrontendVertexAccessType\nenum class EMetasoundFrontendVertexAccessType : uint8_t\n{\n\tReference = 0,\n\tUnset = 1,\n\tSucceeded = 2,\n\tESetParamResult_MAX = 3,\n};"}

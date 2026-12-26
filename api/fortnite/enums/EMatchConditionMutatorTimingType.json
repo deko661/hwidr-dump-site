@@ -1,0 +1,1 @@
+{"name":"EMatchConditionMutatorTimingType","values":{"Round":"0","MatchImmediate":"1","EMatchConditionMutatorTimingType_MAX":"2"},"content":"// Enum /Script/FortniteGame.EMatchConditionMutatorTimingType\nenum class EMatchConditionMutatorTimingType : uint8_t\n{\n\tRound = 0,\n\tMatchImmediate = 1,\n\tEMatchConditionMutatorTimingType_MAX = 2,\n};"}

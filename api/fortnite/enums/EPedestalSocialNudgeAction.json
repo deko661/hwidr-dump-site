@@ -1,0 +1,1 @@
+{"name":"EPedestalSocialNudgeAction","values":{"None":"0","RequestToJoin":"1","AcceptInvite":"2","AcceptRequestToJoin":"3"},"content":"// Enum /Script/FortniteUI.EPedestalSocialNudgeAction\nenum class EPedestalSocialNudgeAction : uint8_t\n{\n\tNone = 0,\n\tRequestToJoin = 1,\n\tAcceptInvite = 2,\n\tAcceptRequestToJoin = 3,\n};"}

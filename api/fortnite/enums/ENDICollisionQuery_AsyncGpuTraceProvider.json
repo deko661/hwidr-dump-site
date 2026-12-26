@@ -1,0 +1,1 @@
+{"name":"ENDICollisionQuery_AsyncGpuTraceProvider","values":{"Default":"0","GSDF":"1","ENDICollisionQuery_MAX":"2","Override":"4"},"content":"// Enum /Script/Niagara.ENDICollisionQuery_AsyncGpuTraceProvider\nenum class ENDICollisionQuery_AsyncGpuTraceProvider : uint8_t\n{\n\tDefault = 0,\n\tGSDF = 1,\n\tENDICollisionQuery_MAX = 2,\n\tOverride = 4,\n};"}

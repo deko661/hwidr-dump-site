@@ -1,0 +1,1 @@
+{"name":"RigidBodyControlTarget","parent":"","size":"0x30","members":{"TargetPosition":{"type":"struct FVector","offset":"0x0"},"TargetOrientation":{"type":"struct FRotator","offset":"0x18"}},"functions":{}}

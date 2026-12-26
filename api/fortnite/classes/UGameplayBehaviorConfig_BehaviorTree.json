@@ -1,0 +1,1 @@
+{"name":"UGameplayBehaviorConfig_BehaviorTree","parent":"UGameplayBehaviorConfig","size":"0x58","members":{"BehaviorTree":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x30"},"pad_51":{"type":"uint8_t","offset":"0x51"},"bRevertToPreviousBTOnFinish":{"type":"bool","offset":"0x50"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"E_ETransparencyIndicator","values":{"None":"0","Up":"1","Down":"2","ETransparencyIndicator_MAX":"3"},"content":"// Object index 16252\n    enum class E_ETransparencyIndicator : std::uint8_t\n    {\n        None = 0,\n        Up = 1,\n        Down = 2,\n        ETransparencyIndicator_MAX = 3,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"MMSAltDomainRecord","parent":"","size":"0x20","members":{"OriginalDomain":{"type":"class FString","offset":"0x0"},"AltDomain":{"type":"class FString","offset":"0x10"}},"functions":{}}

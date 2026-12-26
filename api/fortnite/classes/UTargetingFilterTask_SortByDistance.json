@@ -1,0 +1,1 @@
+{"name":"UTargetingFilterTask_SortByDistance","parent":"UTargetingSortTask_Base","size":"0x38","members":{"pad_29":{"type":"uint8_t","offset":"0x29"},"bUseDistanceToNearestBlockingCollider":{"type":"bool","offset":"0x30"},"DistanceToCollisionChannel":{"type":"uint8_t","offset":"0x31"},"pad_32":{"type":"uint8_t","offset":"0x32"}},"functions":{}}

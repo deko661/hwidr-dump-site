@@ -1,0 +1,1 @@
+{"name":"FortMoveStickEnergyProgressBar","parent":"","size":"0x18","members":{"Component":{"type":"class UFortMobileHudWidgetContentComponent_GenericProgressBar*","offset":"0x0"},"Widget":{"type":"class UGenericProgressBarUserWidget*","offset":"0x8"},"pad_10":{"type":"uint8_t","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortAnimNotify_CycleCharacterVariants","parent":"UAnimNotify","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TransitionData":{"type":"struct TArray<struct FFortCosmeticVariantSwapData>","offset":"0x38"}},"functions":{}}

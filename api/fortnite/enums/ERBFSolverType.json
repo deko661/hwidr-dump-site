@@ -1,0 +1,1 @@
+{"name":"ERBFSolverType","values":{"Additive":"0","ERBFSolverType_MAX":"1","EIT_LocalSpace":"2"},"content":"// Enum /Script/AnimGraphRuntime.ERBFSolverType\nenum class ERBFSolverType : uint8_t\n{\n\tAdditive = 0,\n\tERBFSolverType_MAX = 1,\n\tEIT_LocalSpace = 2,\n};"}

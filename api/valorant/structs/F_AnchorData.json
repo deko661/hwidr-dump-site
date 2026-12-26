@@ -1,0 +1,1 @@
+{"name":"F_AnchorData","parent":"","size":"0x40","members":{"Offsets":{"type":"std::uint8_t","offset":"0x0"},"Anchors":{"type":"std::uint8_t","offset":"0x10"},"Alignment":{"type":"std::uint8_t","offset":"0x30"}},"functions":{}}

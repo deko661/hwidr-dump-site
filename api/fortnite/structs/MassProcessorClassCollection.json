@@ -1,0 +1,1 @@
+{"name":"MassProcessorClassCollection","parent":"","size":"0x10","members":{"ClassCollection":{"type":"struct TArray<class UMassProcessor*>","offset":"0x0"}},"functions":{}}

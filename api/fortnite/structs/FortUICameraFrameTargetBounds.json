@@ -1,0 +1,1 @@
+{"name":"FortUICameraFrameTargetBounds","parent":"","size":"0x20","members":{"origin":{"type":"struct FVector","offset":"0x0"},"CylinderHalfHeight":{"type":"float","offset":"0x18"},"CylinderRadius":{"type":"float","offset":"0x1c"}},"functions":{}}

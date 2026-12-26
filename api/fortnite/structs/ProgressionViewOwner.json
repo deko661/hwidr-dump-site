@@ -1,0 +1,1 @@
+{"name":"ProgressionViewOwner","parent":"","size":"0x18","members":{"Actor":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x0"},"Label":{"type":"class FString","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ECorePerceptionTypesBitmask","values":{"Sight":"1","Damage":"2","Team":"4","All":"8"},"content":"// Enum /Script/FortniteAI.ECorePerceptionTypesBitmask\nenum class ECorePerceptionTypesBitmask : uint8_t\n{\n\tSight = 1,\n\tDamage = 2,\n\tTeam = 4,\n\tAll = 8,\n};"}

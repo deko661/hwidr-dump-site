@@ -1,0 +1,1 @@
+{"name":"FChaosOutfitAssetGetOrMakeOutfitFromAssetNode","parent":"FDataflowNode","size":"0xf8","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"OutfitAsset":{"type":"class UChaosOutfitAsset*","offset":"0xe8"},"Outfit":{"type":"class UChaosOutfit*","offset":"0xf0"}},"functions":{}}

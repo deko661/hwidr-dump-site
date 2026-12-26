@@ -1,0 +1,1 @@
+{"name":"Int64Rect","parent":"","size":"0x20","members":{"min":{"type":"struct FInt64Point","offset":"0x0"},"max":{"type":"struct FInt64Point","offset":"0x10"}},"functions":{}}

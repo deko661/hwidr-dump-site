@@ -1,0 +1,1 @@
+{"name":"ConstraintAndActiveChannel","parent":"","size":"0xd0","members":{"ActiveChannel":{"type":"struct FMovieSceneConstraintChannel","offset":"0x0"},"ConstraintCopyToSpawn":{"type":"class UTickableConstraint*","offset":"0xc8"}},"functions":{}}

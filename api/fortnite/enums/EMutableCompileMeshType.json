@@ -1,0 +1,1 @@
+{"name":"EMutableCompileMeshType","values":{"Full":"0","LocalAndChildren":"1","AddWorkingSetAndChildren":"2","None":"4","ReusedFile":"5"},"content":"// Enum /Script/CustomizableObject.EMutableCompileMeshType\nenum class EMutableCompileMeshType : uint8_t\n{\n\tFull = 0,\n\tLocalAndChildren = 1,\n\tAddWorkingSetAndChildren = 2,\n\tNone = 4,\n\tReusedFile = 5,\n};"}

@@ -1,0 +1,1 @@
+{"name":"JunoPersistenceAssetTimingEntry","parent":"","size":"0x30","members":{"PackageName":{"type":"class FString","offset":"0x0"},"AssetClassPath":{"type":"class FString","offset":"0x10"},"bIsInCook":{"type":"bool","offset":"0x20"},"pad_21":{"type":"uint8_t","offset":"0x21"},"DumpSeconds":{"type":"double","offset":"0x28"}},"functions":{}}

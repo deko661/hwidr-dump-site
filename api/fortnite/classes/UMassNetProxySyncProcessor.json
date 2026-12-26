@@ -1,0 +1,1 @@
+{"name":"UMassNetProxySyncProcessor","parent":"UMassProcessor","size":"0x770","members":{"pad_5e":{"type":"uint8_t","offset":"0x5e"},"NetSubsystem":{"type":"class UMassNetServerSubsystem*","offset":"0x760"},"pad_768":{"type":"uint8_t","offset":"0x768"}},"functions":{}}

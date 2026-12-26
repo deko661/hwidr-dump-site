@@ -1,0 +1,1 @@
+{"name":"EPCGTexturePatchFalloffMode","values":{"Linear":"0","EPCGTexturePatchFalloffMode_MAX":"1","Absolute":"2"},"content":"// Enum /Script/PCGMeshPartitionInterop.EPCGTexturePatchFalloffMode\nenum class EPCGTexturePatchFalloffMode : uint8_t\n{\n\tLinear = 0,\n\tEPCGTexturePatchFalloffMode_MAX = 1,\n\tAbsolute = 2,\n};"}

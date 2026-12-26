@@ -1,0 +1,1 @@
+{"name":"Quat4f","parent":"","size":"0x10","members":{"X":{"type":"float","offset":"0x0"},"Y":{"type":"float","offset":"0x4"},"Z":{"type":"float","offset":"0x8"},"W":{"type":"float","offset":"0xc"}},"functions":{}}

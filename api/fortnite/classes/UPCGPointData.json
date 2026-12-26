@@ -1,0 +1,1 @@
+{"name":"UPCGPointData","parent":"UPCGBasePointData","size":"0x1a0","members":{"pad_88":{"type":"uint8_t","offset":"0x88"},"Points":{"type":"struct TArray<struct FPCGPoint>","offset":"0xd8"},"pad_e8":{"type":"uint8_t","offset":"0xe8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortMobileHUDLayer","parent":"UPanelWidget","size":"0x230","members":{"pad_180":{"type":"uint8_t","offset":"0x180"},"ActiveHUDWidgets":{"type":"struct TArray<class UFortMobileHUDElement*>","offset":"0x1f0"},"InactiveHUDWidgets":{"type":"struct TArray<class UFortMobileHUDElement*>","offset":"0x200"},"pad_210":{"type":"uint8_t","offset":"0x210"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FFortCheckpointVerbMessage_CheckpointReached","parent":"FFortCheckpointVerbMessageBase","size":"0x110","members":{"pad_c9":{"type":"uint8_t","offset":"0xc9"},"Checkpoint":{"type":"struct FSubjectTagsPair","offset":"0xd0"},"CheckpointIndex":{"type":"int32_t","offset":"0x108"},"Lap":{"type":"int32_t","offset":"0x10c"}},"functions":{}}

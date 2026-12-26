@@ -1,0 +1,1 @@
+{"name":"LotOwnershipInfo","parent":"","size":"0x48","members":{"HouseOwnerID":{"type":"struct FUniqueNetIdRepl","offset":"0x0"},"bIsNeighborhoodOwned":{"type":"bool","offset":"0x30"},"pad_31":{"type":"uint8_t","offset":"0x31"},"NeighborhoodSlotSaveId":{"type":"struct FGuid","offset":"0x34"},"pad_44":{"type":"uint8_t","offset":"0x44"}},"functions":{}}

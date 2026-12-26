@@ -1,0 +1,1 @@
+{"name":"EHudVisibilityState","values":{"FullyVisible":"0","GameOnly":"1","MAX":"2","None":"4"},"content":"// Enum /Script/FortniteGame.EHudVisibilityState\nenum class EHudVisibilityState : uint8_t\n{\n\tFullyVisible = 0,\n\tGameOnly = 1,\n\tMAX = 2,\n\tNone = 4,\n};"}

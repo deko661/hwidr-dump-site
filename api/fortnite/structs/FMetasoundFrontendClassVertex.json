@@ -1,0 +1,1 @@
+{"name":"FMetasoundFrontendClassVertex","parent":"FMetasoundFrontendVertex","size":"0x2c","members":{"NodeId":{"type":"struct FGuid","offset":"0x18"},"AccessType":{"type":"enum class EMetasoundFrontendVertexAccessType","offset":"0x28"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EToolsetJsonAliasedValues","values":{"HiddenEntry":"0","Other":"0","VisibleTwinOfMax":"1","Ground":"2"},"content":"// Enum /Script/ToolsetRegistry.EToolsetJsonAliasedValues\nenum class EToolsetJsonAliasedValues : uint8_t\n{\n\tHiddenEntry = 0,\n\tOther = 0,\n\tVisibleTwinOfMax = 1,\n\tGround = 2,\n};"}

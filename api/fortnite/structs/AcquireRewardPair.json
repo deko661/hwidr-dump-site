@@ -1,0 +1,1 @@
+{"name":"AcquireRewardPair","parent":"","size":"0x28","members":{"ItemTags":{"type":"struct FGameplayTagContainer","offset":"0x0"},"ItemCount":{"type":"int32_t","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EAtomPrimitiveGeometryUncommonPartType","values":{"Unknown":"0","Knob":"1","Pin":"2"},"content":"// Enum /Script/AtomRuntime.EAtomPrimitiveGeometryUncommonPartType\nenum class EAtomPrimitiveGeometryUncommonPartType : uint8_t\n{\n\tUnknown = 0,\n\tKnob = 1,\n\tPin = 2,\n};"}

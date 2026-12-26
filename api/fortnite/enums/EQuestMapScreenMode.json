@@ -1,0 +1,1 @@
+{"name":"EQuestMapScreenMode","values":{"Invalid":"0","Event":"1","Default":"2","EQuestProgressStyle_MAX":"3"},"content":"// Enum /Script/FortniteGame.EQuestMapScreenMode\nenum class EQuestMapScreenMode : uint8_t\n{\n\tInvalid = 0,\n\tEvent = 1,\n\tDefault = 2,\n\tEQuestProgressStyle_MAX = 3,\n};"}

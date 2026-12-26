@@ -1,0 +1,1 @@
+{"name":"E_EAimToolingCurve","values":{"REPLACE_WITH_NEW_ENTRY":"0","Count":"1","Invalid":"254","EAimToolingCurve_MAX":"255"},"content":"// Object index 11408\n    enum class E_EAimToolingCurve : std::uint8_t\n    {\n        REPLACE_WITH_NEW_ENTRY = 0,\n        Count = 1,\n        Invalid = 254,\n        EAimToolingCurve_MAX = 255,\n    };"}

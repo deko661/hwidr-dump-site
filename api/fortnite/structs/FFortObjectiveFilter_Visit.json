@@ -1,0 +1,1 @@
+{"name":"FFortObjectiveFilter_Visit","parent":"FObjectiveFilter","size":"0xf0","members":{"Location":{"type":"struct FObjectiveSubjectTags","offset":"0xa0"},"bIncrementProgressByEveryMatchingLocationTag":{"type":"bool","offset":"0xe8"},"pad_e9":{"type":"uint8_t","offset":"0xe9"}},"functions":{}}

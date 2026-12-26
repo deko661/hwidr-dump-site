@@ -1,0 +1,1 @@
+{"name":"F_PhysicalMaterialInput","parent":"","size":"0x38","members":{"PhysicalMaterial":{"type":"void*","offset":"0x0"},"Input":{"type":"std::uint8_t","offset":"0x8"}},"functions":{}}

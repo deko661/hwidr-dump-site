@@ -1,0 +1,1 @@
+{"name":"UBootstrapSettings","parent":"UDeveloperSettings","size":"0x58","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"BootstrapWidgetClass":{"type":"struct FSoftClassPath","offset":"0x30"},"ValkyrieEditUniverseLinkCode":{"type":"class FString","offset":"0x48"}},"functions":{}}

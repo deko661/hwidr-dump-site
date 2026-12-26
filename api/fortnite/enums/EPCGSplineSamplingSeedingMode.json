@@ -1,0 +1,1 @@
+{"name":"EPCGSplineSamplingSeedingMode","values":{"SeedFromPosition":"0","EPCGSplineSamplingSeedingMode_MAX":"1","X":"2"},"content":"// Enum /Script/PCG.EPCGSplineSamplingSeedingMode\nenum class EPCGSplineSamplingSeedingMode : uint8_t\n{\n\tSeedFromPosition = 0,\n\tEPCGSplineSamplingSeedingMode_MAX = 1,\n\tX = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"SparksCommonCameraShotPlayedEvent","parent":"","size":"0x110","members":{"Shot":{"type":"struct FSparksCameraDirectorEntryRuntimeData","offset":"0x0"}},"functions":{}}

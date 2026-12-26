@@ -1,0 +1,1 @@
+{"name":"EAthenaPickerType","values":{"EditMode":"0","MAX":"1","LastDeath":"2"},"content":"// Enum /Script/FortniteGame.EAthenaPickerType\nenum class EAthenaPickerType : uint8_t\n{\n\tEditMode = 0,\n\tMAX = 1,\n\tLastDeath = 2,\n};"}

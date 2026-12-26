@@ -1,0 +1,1 @@
+{"name":"NiagaraCompilerTag","parent":"","size":"0x28","members":{"Variable":{"type":"struct FNiagaraVariable","offset":"0x0"},"StringValue":{"type":"class FString","offset":"0x18"}},"functions":{}}

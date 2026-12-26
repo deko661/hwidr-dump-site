@@ -1,0 +1,1 @@
+{"name":"UMassAgentSyncTrait","parent":"UMassEntityTraitBase","size":"0x38","members":{"pad_29":{"type":"uint8_t","offset":"0x29"},"SyncDirection":{"type":"enum class EMassTranslationDirection","offset":"0x30"},"pad_31":{"type":"uint8_t","offset":"0x31"}},"functions":{}}

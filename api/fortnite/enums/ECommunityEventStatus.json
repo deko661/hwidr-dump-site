@@ -1,0 +1,1 @@
+{"name":"ECommunityEventStatus","values":{"Unknown":"0","Live":"1","Canceled":"2","Invalid":"4","Success":"5"},"content":"// Enum /Script/FortniteUI.ECommunityEventStatus\nenum class ECommunityEventStatus : uint8_t\n{\n\tUnknown = 0,\n\tLive = 1,\n\tCanceled = 2,\n\tInvalid = 4,\n\tSuccess = 5,\n};"}

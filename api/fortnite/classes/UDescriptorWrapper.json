@@ -1,0 +1,1 @@
+{"name":"UDescriptorWrapper","parent":"UObject","size":"0x108","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Descriptor":{"type":"struct FCustomizableObjectInstanceDescriptor","offset":"0x28"}},"functions":{}}

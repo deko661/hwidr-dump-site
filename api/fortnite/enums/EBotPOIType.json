@@ -1,0 +1,1 @@
+{"name":"EBotPOIType","values":{"Unknown":"0","MidMatchObjective":"1","EBotPOIType_MAX":"2","None":"4"},"content":"// Enum /Script/FortniteAI.EBotPOIType\nenum class EBotPOIType : uint8_t\n{\n\tUnknown = 0,\n\tMidMatchObjective = 1,\n\tEBotPOIType_MAX = 2,\n\tNone = 4,\n};"}

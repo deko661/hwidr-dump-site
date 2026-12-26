@@ -1,0 +1,1 @@
+{"name":"EPowerSlideState","values":{"None":"0","InProgress":"1","EPowerSlideState_MAX":"2","PreAimOffsets":"4"},"content":"// Enum /Script/FortniteGame.EPowerSlideState\nenum class EPowerSlideState : uint8_t\n{\n\tNone = 0,\n\tInProgress = 1,\n\tEPowerSlideState_MAX = 2,\n\tPreAimOffsets = 4,\n};"}

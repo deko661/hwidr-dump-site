@@ -1,0 +1,1 @@
+{"name":"ECompanionVolumeType","values":{"AutoDetect":"0","Box":"1","ECompanionVolumeType_MAX":"2","Inactive":"4"},"content":"// Enum /Script/PlayerCompanionRuntime.ECompanionVolumeType\nenum class ECompanionVolumeType : uint8_t\n{\n\tAutoDetect = 0,\n\tBox = 1,\n\tECompanionVolumeType_MAX = 2,\n\tInactive = 4,\n};"}

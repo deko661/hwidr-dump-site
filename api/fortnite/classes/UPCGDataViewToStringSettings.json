@@ -1,0 +1,1 @@
+{"name":"UPCGDataViewToStringSettings","parent":"UPCGSettings","size":"0xc0","members":{"pad_a4":{"type":"uint8_t","offset":"0xa4"},"ConverterClass":{"type":"class UPCGDataViewConverterBase*","offset":"0xa8"},"ConverterParameters":{"type":"struct FInstancedStruct","offset":"0xb0"}},"functions":{}}

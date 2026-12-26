@@ -1,0 +1,1 @@
+{"name":"UJunoPawnPhysicsRepulsionComponent","parent":"UActorComponent","size":"0xf8","members":{"PushOutMaxDistance":{"type":"float","offset":"0xb8"},"pad_bc":{"type":"uint8_t","offset":"0xbc"}},"functions":{}}

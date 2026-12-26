@@ -1,0 +1,1 @@
+{"name":"SavedSpectatorCameras","parent":"","size":"0x10","members":{"Shots":{"type":"struct TArray<struct FSavedSpectatorCameraShot>","offset":"0x0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"PCGNormalToDensityMode","values":{"Set":"0","Maximum":"1","Subtract":"2","Divide":"3","Perlin2D":"4","Voronoi2D":"5","EdgeMask2D":"6"},"content":"// Enum /Script/PCG.PCGNormalToDensityMode\nenum class PCGNormalToDensityMode : uint8_t\n{\n\tSet = 0,\n\tMaximum = 1,\n\tSubtract = 2,\n\tDivide = 3,\n\tPerlin2D = 4,\n\tVoronoi2D = 5,\n\tEdgeMask2D = 6,\n};"}

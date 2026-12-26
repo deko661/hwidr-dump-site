@@ -1,0 +1,1 @@
+{"name":"FJunoAISinglePointProviderEncounterLWMConfiguration","parent":"FJunoAIGlobalLWMConfiguration","size":"0x3d8","members":{"PointProviderClass":{"type":"class AActor*","offset":"0x3d0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortMovementMode_WallStickState","values":{"None":"0","PushFromWall":"1","EFortMovementMode_MAX":"2"},"content":"// Enum /Script/WallStickCodeRuntime.EFortMovementMode_WallStickState\nenum class EFortMovementMode_WallStickState : uint8_t\n{\n\tNone = 0,\n\tPushFromWall = 1,\n\tEFortMovementMode_MAX = 2,\n};"}

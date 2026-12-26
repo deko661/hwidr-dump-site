@@ -1,0 +1,1 @@
+{"name":"ETimeLimitForReplayCinematic","values":{"OpenTimeLimit":"0","DurationExtraTime":"1","Full":"2","ETimespanUnitDisplayFormat_MAX":"3"},"content":"// Enum /Script/FortniteGame.ETimeLimitForReplayCinematic\nenum class ETimeLimitForReplayCinematic : uint8_t\n{\n\tOpenTimeLimit = 0,\n\tDurationExtraTime = 1,\n\tFull = 2,\n\tETimespanUnitDisplayFormat_MAX = 3,\n};"}

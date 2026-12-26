@@ -1,0 +1,1 @@
+{"name":"EFortDagwoodSimEvent","values":{"EnterLandscape":"0","EnterRoad":"1","Explode":"2","StartBoost":"3","FinishBoost":"4","DriftEnded":"5"},"content":"// Enum /Script/ValetRuntime.EFortDagwoodSimEvent\nenum class EFortDagwoodSimEvent : uint8_t\n{\n\tEnterLandscape = 0,\n\tEnterRoad = 1,\n\tExplode = 2,\n\tStartBoost = 3,\n\tFinishBoost = 4,\n\tDriftEnded = 5,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UBrushComponent","parent":"UPrimitiveComponent","size":"0x580","members":{"pad_560":{"type":"uint8_t","offset":"0x560"},"Brush":{"type":"class UModel*","offset":"0x570"},"BrushBodySetup":{"type":"class UBodySetup*","offset":"0x578"}},"functions":{}}

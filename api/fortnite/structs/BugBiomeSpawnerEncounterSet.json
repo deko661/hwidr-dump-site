@@ -1,0 +1,1 @@
+{"name":"BugBiomeSpawnerEncounterSet","parent":"","size":"0x60","members":{"InitialEncounter":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"SwarmEncounter":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x20"},"BomberEncounter":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x40"}},"functions":{}}

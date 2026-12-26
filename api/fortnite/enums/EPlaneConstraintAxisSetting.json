@@ -1,0 +1,1 @@
+{"name":"EPlaneConstraintAxisSetting","values":{"Custom":"0","Y":"1","UseGlobalPhysicsSetting":"2","PIDT_None":"4","PIDT_Float":"5"},"content":"// Enum /Script/Engine.EPlaneConstraintAxisSetting\nenum class EPlaneConstraintAxisSetting : uint8_t\n{\n\tCustom = 0,\n\tY = 1,\n\tUseGlobalPhysicsSetting = 2,\n\tPIDT_None = 4,\n\tPIDT_Float = 5,\n};"}

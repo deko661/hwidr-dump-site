@@ -1,0 +1,1 @@
+{"name":"EControlRigModifyBoneMode","values":{"OverrideLocal":"0","AdditiveLocal":"1","Max":"2","Live":"4","GroundTruth":"5"},"content":"// Enum /Script/ControlRig.EControlRigModifyBoneMode\nenum class EControlRigModifyBoneMode : uint8_t\n{\n\tOverrideLocal = 0,\n\tAdditiveLocal = 1,\n\tMax = 2,\n\tLive = 4,\n\tGroundTruth = 5,\n};"}

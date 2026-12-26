@@ -1,0 +1,1 @@
+{"name":"UClippingPlanesCameraNode","parent":"UCameraNode","size":"0x68","members":{"pad_31":{"type":"uint8_t","offset":"0x31"},"NearPlane":{"type":"struct FDoubleCameraParameter","offset":"0x38"},"FarPlane":{"type":"struct FDoubleCameraParameter","offset":"0x50"}},"functions":{}}

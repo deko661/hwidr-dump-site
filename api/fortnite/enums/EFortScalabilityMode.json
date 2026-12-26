@@ -1,0 +1,1 @@
+{"name":"EFortScalabilityMode","values":{"LowPower":"0","EFortScalabilityMode_MAX":"1","Landscape":"2"},"content":"// Enum /Script/FortniteGame.EFortScalabilityMode\nenum class EFortScalabilityMode : uint8_t\n{\n\tLowPower = 0,\n\tEFortScalabilityMode_MAX = 1,\n\tLandscape = 2,\n};"}

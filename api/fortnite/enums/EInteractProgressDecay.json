@@ -1,0 +1,1 @@
+{"name":"EInteractProgressDecay","values":{"EInteractDecay_Multi":"0","EInteractDecay_Pause":"1","EInteractDecay_MAX":"2","Indoors":"4"},"content":"// Enum /Script/FortniteGame.EInteractProgressDecay\nenum class EInteractProgressDecay : uint8_t\n{\n\tEInteractDecay_Multi = 0,\n\tEInteractDecay_Pause = 1,\n\tEInteractDecay_MAX = 2,\n\tIndoors = 4,\n};"}

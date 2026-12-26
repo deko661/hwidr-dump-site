@@ -1,0 +1,1 @@
+{"name":"ScreenshotTransformPair","parent":"","size":"0xc0","members":{"Left":{"type":"struct FTransform","offset":"0x0"},"Right":{"type":"struct FTransform","offset":"0x60"}},"functions":{}}

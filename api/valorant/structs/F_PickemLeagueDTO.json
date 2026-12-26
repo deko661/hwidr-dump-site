@@ -1,0 +1,1 @@
+{"name":"F_PickemLeagueDTO","parent":"","size":"0x78","members":{"LeagueID":{"type":"FString","offset":"0x0"},"EldsLeagueID":{"type":"FString","offset":"0x10"},"Tournament":{"type":"std::uint8_t","offset":"0x20"},"Published":{"type":"std::uint8_t","offset":"0x70"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

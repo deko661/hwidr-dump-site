@@ -1,0 +1,1 @@
+{"name":"FBuildingGameplayActorClassData","parent":"FBuildingActorClassData","size":"0x100","members":{"pad_f1":{"type":"uint8_t","offset":"0xf1"},"pad_f9":{"type":"uint8_t","offset":"0xf9"},"bEnablePhysicsUserData":{"type":"bool","offset":"0xf8"}},"functions":{}}

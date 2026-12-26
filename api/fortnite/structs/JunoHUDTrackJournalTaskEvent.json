@@ -1,0 +1,1 @@
+{"name":"JunoHUDTrackJournalTaskEvent","parent":"","size":"0x10","members":{"TaskRowName":{"type":"struct FName","offset":"0x0"},"bWasAutoTracked":{"type":"bool","offset":"0x4"},"pad_5":{"type":"uint8_t","offset":"0x5"},"JournalComponent":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EPCGComponentSelection","values":{"ByTag":"0","Unknown":"1","FlattenLastAndDiscardNested":"2","FlattenLast":"3"},"content":"// Enum /Script/PCG.EPCGComponentSelection\nenum class EPCGComponentSelection : uint8_t\n{\n\tByTag = 0,\n\tUnknown = 1,\n\tFlattenLastAndDiscardNested = 2,\n\tFlattenLast = 3,\n};"}

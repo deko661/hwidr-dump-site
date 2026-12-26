@@ -1,0 +1,1 @@
+{"name":"JunoWorldAnalyticsInfoResult","parent":"","size":"0x38","members":{"TileName":{"type":"class FString","offset":"0x0"},"pad_10":{"type":"uint8_t","offset":"0x10"},"NormalizedTileLocation":{"type":"struct FVector","offset":"0x20"}},"functions":{}}

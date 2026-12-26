@@ -1,0 +1,1 @@
+{"name":"UFortTouchUserWidget","parent":"UFortUserWidget","size":"0x390","members":{"pad_311":{"type":"uint8_t","offset":"0x311"},"ActionNames":{"type":"struct TArray<struct FName>","offset":"0x318"},"bIsClickThrough":{"type":"bool","offset":"0x328"},"pad_329":{"type":"uint8_t","offset":"0x329"}},"functions":{}}

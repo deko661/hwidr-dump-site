@@ -1,0 +1,1 @@
+{"name":"EClassQueryHandling","values":{"AnyRelationship":"0","RequireExactClass":"1","EClassQueryHandling_MAX":"2","NeverClear":"4"},"content":"// Enum /Script/FortniteGame.EClassQueryHandling\nenum class EClassQueryHandling : uint8_t\n{\n\tAnyRelationship = 0,\n\tRequireExactClass = 1,\n\tEClassQueryHandling_MAX = 2,\n\tNeverClear = 4,\n};"}

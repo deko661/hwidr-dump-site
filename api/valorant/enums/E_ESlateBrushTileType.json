@@ -1,0 +1,1 @@
+{"name":"E_ESlateBrushTileType","values":{"NoTile":"0","Horizontal":"1","Vertical":"2","Both":"3","ESlateBrushTileType_MAX":"4"},"content":"// Object index 9356\n    enum class E_ESlateBrushTileType : std::uint8_t\n    {\n        NoTile = 0,\n        Horizontal = 1,\n        Vertical = 2,\n        Both = 3,\n        ESlateBrushTileType_MAX = 4,\n    };"}

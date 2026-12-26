@@ -1,0 +1,1 @@
+{"name":"EFortIslandManagementVMValidityResult","values":{"IsValid":"0","EFortIslandManagementVMValidityResult_MAX":"1","None":"2"},"content":"// Enum /Script/FortniteUI.EFortIslandManagementVMValidityResult\nenum class EFortIslandManagementVMValidityResult : uint8_t\n{\n\tIsValid = 0,\n\tEFortIslandManagementVMValidityResult_MAX = 1,\n\tNone = 2,\n};"}

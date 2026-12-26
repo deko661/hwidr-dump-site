@@ -1,0 +1,1 @@
+{"name":"ENiagaraRibbonAgeOffsetMode","values":{"Scale":"0","ENiagaraRibbonAgeOffsetMode_MAX":"1","FrontToBack":"2"},"content":"// Enum /Script/Niagara.ENiagaraRibbonAgeOffsetMode\nenum class ENiagaraRibbonAgeOffsetMode : uint8_t\n{\n\tScale = 0,\n\tENiagaraRibbonAgeOffsetMode_MAX = 1,\n\tFrontToBack = 2,\n};"}

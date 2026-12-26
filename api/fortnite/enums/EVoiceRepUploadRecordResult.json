@@ -1,0 +1,1 @@
+{"name":"EVoiceRepUploadRecordResult","values":{"Success":"0","NoAudioToUpload":"1","FailedUpload":"2"},"content":"// Enum /Script/FortniteGame.EVoiceRepUploadRecordResult\nenum class EVoiceRepUploadRecordResult : uint8_t\n{\n\tSuccess = 0,\n\tNoAudioToUpload = 1,\n\tFailedUpload = 2,\n};"}

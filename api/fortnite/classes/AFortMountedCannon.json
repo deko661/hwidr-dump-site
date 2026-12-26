@@ -1,0 +1,1 @@
+{"name":"AFortMountedCannon","parent":"AFortMountedTurret","size":"0x2270","members":{"pad_224a":{"type":"uint8_t","offset":"0x224a"}},"functions":{}}

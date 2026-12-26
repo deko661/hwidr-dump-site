@@ -1,0 +1,1 @@
+{"name":"JunoLivingWorldPointProviderEventLimiter","parent":"","size":"0x20","members":{"bCanLimitBasedOnEvent":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"EventData":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x4"},"pad_c":{"type":"uint8_t","offset":"0xc"}},"functions":{}}

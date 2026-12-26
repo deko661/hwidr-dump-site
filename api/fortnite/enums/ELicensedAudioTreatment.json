@@ -1,0 +1,1 @@
+{"name":"ELicensedAudioTreatment","values":{"None":"2","MuteAll":"1","Looping":"3"},"content":"// Enum /Script/FortniteGame.ELicensedAudioTreatment\nenum class ELicensedAudioTreatment : uint8_t\n{\n\tNone = 0,\n\tMuteAll = 1,\n\tNone = 2,\n\tLooping = 3,\n};"}

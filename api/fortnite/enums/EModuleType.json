@@ -1,0 +1,1 @@
+{"name":"EModuleType","values":{"EPMT_General":"0","EPMT_Beam":"1","EPMT_Spawn":"2","EPMT_Event":"3","EPMT_SubUV":"4"},"content":"// Enum /Script/CascadeRuntime.EModuleType\nenum class EModuleType : uint8_t\n{\n\tEPMT_General = 0,\n\tEPMT_Beam = 1,\n\tEPMT_Spawn = 2,\n\tEPMT_Event = 3,\n\tEPMT_SubUV = 4,\n};"}

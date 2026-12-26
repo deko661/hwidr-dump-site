@@ -1,0 +1,1 @@
+{"name":"EConfirmDialogType","values":{"CancelChanges":"0","MarkupWarning":"1","Default":"2","UseApproximationForLODs":"3"},"content":"// Enum /Script/FortniteUI.EConfirmDialogType\nenum class EConfirmDialogType : uint8_t\n{\n\tCancelChanges = 0,\n\tMarkupWarning = 1,\n\tDefault = 2,\n\tUseApproximationForLODs = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ABuildingCorner","parent":"ABuildingAutoNav","size":"0xb28","members":{"pad_b11":{"type":"uint8_t","offset":"0xb11"},"PrimaryWall":{"type":"class ABuildingSMActor*","offset":"0xb18"},"SecondaryWall":{"type":"class ABuildingSMActor*","offset":"0xb20"}},"functions":{}}

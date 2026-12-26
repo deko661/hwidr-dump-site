@@ -1,0 +1,1 @@
+{"name":"EFortCreativeLinearMoverRotationAxis","values":{"EFCLMRA_Roll":"0","EFCLMRA_Yaw":"1","EFCLMRD_Clockwise":"2","EFCLMRD_MAX":"3"},"content":"// Enum /Script/FortniteGame.EFortCreativeLinearMoverRotationAxis\nenum class EFortCreativeLinearMoverRotationAxis : uint8_t\n{\n\tEFCLMRA_Roll = 0,\n\tEFCLMRA_Yaw = 1,\n\tEFCLMRD_Clockwise = 2,\n\tEFCLMRD_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FGameplayAbilityTargetData_SingleTargetHit","parent":"FGameplayAbilityTargetData","size":"0x108","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"HitResult":{"type":"struct FHitResult","offset":"0x8"},"bHitReplaced":{"type":"bool","offset":"0x100"},"pad_101":{"type":"uint8_t","offset":"0x101"}},"functions":{}}

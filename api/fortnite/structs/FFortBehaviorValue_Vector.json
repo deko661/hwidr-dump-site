@@ -1,0 +1,1 @@
+{"name":"FFortBehaviorValue_Vector","parent":"FFortBehaviorValueBase","size":"0x20","members":{"pad_4":{"type":"uint8_t","offset":"0x4"},"DefaultValue":{"type":"struct FVector","offset":"0x8"}},"functions":{}}

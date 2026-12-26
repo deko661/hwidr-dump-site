@@ -1,0 +1,1 @@
+{"name":"FValueOrBBKey_Vector","parent":"FValueOrBlackboardKeyBase","size":"0x28","members":{"pad_c":{"type":"uint8_t","offset":"0xc"},"DefaultValue":{"type":"struct FVector","offset":"0x10"}},"functions":{}}

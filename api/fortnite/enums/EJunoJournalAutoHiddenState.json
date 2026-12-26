@@ -1,0 +1,1 @@
+{"name":"EJunoJournalAutoHiddenState","values":{"None":"0","Complete":"1","AwesomePoints":"2","UpgradeStep":"3"},"content":"// Enum /Script/JunoJournal.EJunoJournalAutoHiddenState\nenum class EJunoJournalAutoHiddenState : uint8_t\n{\n\tNone = 0,\n\tComplete = 1,\n\tAwesomePoints = 2,\n\tUpgradeStep = 3,\n};"}

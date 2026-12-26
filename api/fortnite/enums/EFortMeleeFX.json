@@ -1,0 +1,1 @@
+{"name":"EFortMeleeFX","values":{"Idle":"0","AnimTrail":"1","EFMC_MiniMap":"2","EFMC_MAX":"3"},"content":"// Enum /Script/FortniteGame.EFortMeleeFX\nenum class EFortMeleeFX : uint8_t\n{\n\tIdle = 0,\n\tAnimTrail = 1,\n\tEFMC_MiniMap = 2,\n\tEFMC_MAX = 3,\n};"}

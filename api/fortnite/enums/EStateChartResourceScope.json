@@ -1,0 +1,1 @@
+{"name":"EStateChartResourceScope","values":{"StateChart":"0","Global":"1","None":"2","ViewedSearchResults":"3"},"content":"// Enum /Script/UIChart.EStateChartResourceScope\nenum class EStateChartResourceScope : uint8_t\n{\n\tStateChart = 0,\n\tGlobal = 1,\n\tNone = 2,\n\tViewedSearchResults = 3,\n};"}

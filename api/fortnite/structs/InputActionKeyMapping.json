@@ -1,0 +1,1 @@
+{"name":"InputActionKeyMapping","parent":"","size":"0x20","members":{"ActionName":{"type":"struct FName","offset":"0x0"},"pad_5":{"type":"uint8_t","offset":"0x5"},"Key":{"type":"struct FKey","offset":"0x8"},"bShift":{"type":"bool","offset":"0x4"},"bCtrl":{"type":"bool","offset":"0x4"},"bAlt":{"type":"bool","offset":"0x4"},"bCmd":{"type":"bool","offset":"0x4"}},"functions":{}}

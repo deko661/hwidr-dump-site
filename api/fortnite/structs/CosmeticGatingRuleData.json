@@ -1,0 +1,1 @@
+{"name":"CosmeticGatingRuleData","parent":"","size":"0xc8","members":{"GatingCondition":{"type":"struct FCosmeticGatingCondition","offset":"0x0"},"GatingRule":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0xa8"}},"functions":{}}

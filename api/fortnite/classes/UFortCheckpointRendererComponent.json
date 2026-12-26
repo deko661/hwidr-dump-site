@@ -1,0 +1,1 @@
+{"name":"UFortCheckpointRendererComponent","parent":"UControllerComponent","size":"0x100","members":{"CourseStates":{"type":"uint8_t>","offset":"0xb8"},"pad_c8":{"type":"uint8_t","offset":"0xc8"},"RenderHost":{"type":"class AActor*","offset":"0xe8"},"pad_f0":{"type":"uint8_t","offset":"0xf0"}},"functions":{}}

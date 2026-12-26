@@ -1,0 +1,1 @@
+{"name":"NDIMemoryBufferSimCacheDataFrame","parent":"","size":"0x10","members":{"CpuBufferSize":{"type":"int32_t","offset":"0x0"},"CpuDataOffset":{"type":"int32_t","offset":"0x4"},"GpuBufferSize":{"type":"int32_t","offset":"0x8"},"GpuDataOffset":{"type":"int32_t","offset":"0xc"}},"functions":{}}

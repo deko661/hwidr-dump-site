@@ -1,0 +1,1 @@
+{"name":"F_Int32Interval","parent":"","size":"0x8","members":{"Min":{"type":"std::int32_t","offset":"0x0"},"Max":{"type":"std::int32_t","offset":"0x4"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortMetaSoundAutoInterfaceTypes","values":{"None":"0","Time":"1","RecentCollection":"2","ChildOfRoot":"8","RootInserted":"9"},"content":"// Enum /Script/FortMetasound.EFortMetaSoundAutoInterfaceTypes\nenum class EFortMetaSoundAutoInterfaceTypes : uint8_t\n{\n\tNone = 0,\n\tTime = 1,\n\tRecentCollection = 2,\n\tChildOfRoot = 8,\n\tRootInserted = 9,\n};"}

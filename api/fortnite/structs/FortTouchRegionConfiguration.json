@@ -1,0 +1,1 @@
+{"name":"FortTouchRegionConfiguration","parent":"","size":"0x30","members":{"MovePlayerRegion":{"type":"struct FFortTouchRegionBounds","offset":"0x0"},"RotateCameraRegion":{"type":"struct FFortTouchRegionBounds","offset":"0x10"},"BroadcastDirectionEventsRegion":{"type":"struct FFortTouchRegionBounds","offset":"0x20"}},"functions":{}}

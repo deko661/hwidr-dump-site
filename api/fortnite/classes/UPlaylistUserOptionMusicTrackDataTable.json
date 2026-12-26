@@ -1,0 +1,1 @@
+{"name":"UPlaylistUserOptionMusicTrackDataTable","parent":"UPlaylistUserOptionBase","size":"0x1c8","members":{"DataTable":{"type":"class UDataTable*","offset":"0x1b0"},"DefaultValue":{"type":"class FString","offset":"0x1b8"}},"functions":{}}

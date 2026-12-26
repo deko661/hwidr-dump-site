@@ -1,0 +1,1 @@
+{"name":"EFortPhysicsTickRate","values":{"UseDefault":"0","Thirty":"1","OneTwenty":"2"},"content":"// Enum /Script/FortniteGame.EFortPhysicsTickRate\nenum class EFortPhysicsTickRate : uint8_t\n{\n\tUseDefault = 0,\n\tThirty = 1,\n\tOneTwenty = 2,\n};"}

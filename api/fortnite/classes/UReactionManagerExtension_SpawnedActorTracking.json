@@ -1,0 +1,1 @@
+{"name":"UReactionManagerExtension_SpawnedActorTracking","parent":"UReactionManagerExtensionBase","size":"0xc8","members":{"SpawnGroupMap":{"type":"uint8_t>","offset":"0xb8"}},"functions":{}}

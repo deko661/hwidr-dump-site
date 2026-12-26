@@ -1,0 +1,1 @@
+{"name":"UDAD_CosmeticItemUserOptions","parent":"UDAD_CreativeUserOptions","size":"0x48","members":{"pad_34":{"type":"uint8_t","offset":"0x34"},"CosmeticItemUserOptionsList":{"type":"struct TArray<struct FDAD_CosmeticItemUserOption>","offset":"0x38"}},"functions":{}}

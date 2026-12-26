@@ -1,0 +1,1 @@
+{"name":"GroundSplineLocationData","parent":"","size":"0x18","members":{"DistanceAlongSpline":{"type":"float","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"SplineComponent":{"type":"class USplineComponent*","offset":"0x8"},"TeleportRequestNum":{"type":"int32_t","offset":"0x10"},"Timestamp":{"type":"float","offset":"0x14"}},"functions":{}}

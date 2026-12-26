@@ -1,0 +1,1 @@
+{"name":"F_ConfigData","parent":"","size":"0x20","members":{"ConfigName":{"type":"FName","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"ConfigDefaultValue":{"type":"FString","offset":"0x10"}},"functions":{}}

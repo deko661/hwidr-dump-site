@@ -1,0 +1,1 @@
+{"name":"EJunoTileGenerationType","values":{"Unknown":"0","EJunoTileGenerationType_MAX":"1","NoChange":"2"},"content":"// Enum /Script/JunoProceduralWorld.EJunoTileGenerationType\nenum class EJunoTileGenerationType : uint8_t\n{\n\tUnknown = 0,\n\tEJunoTileGenerationType_MAX = 1,\n\tNoChange = 2,\n};"}

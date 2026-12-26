@@ -1,0 +1,1 @@
+{"name":"InFlightLoadoutValidation","parent":"","size":"0x80","members":{"PendingLoadout":{"type":"struct FCosmeticLoadout","offset":"0x0"},"PendingArchetypes":{"type":"struct TArray<struct FCosmeticLoadoutActiveArchetype>","offset":"0x28"},"pad_38":{"type":"uint8_t","offset":"0x38"}},"functions":{}}

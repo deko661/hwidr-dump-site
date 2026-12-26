@@ -1,0 +1,1 @@
+{"name":"EDataAssetDirectoryUpdateStatus","values":{"Failed":"0","SuccessNoChange":"1","None":"2","ExecuteOnce":"3"},"content":"// Enum /Script/DataAssetDirectory.EDataAssetDirectoryUpdateStatus\nenum class EDataAssetDirectoryUpdateStatus : uint8_t\n{\n\tFailed = 0,\n\tSuccessNoChange = 1,\n\tNone = 2,\n\tExecuteOnce = 3,\n};"}

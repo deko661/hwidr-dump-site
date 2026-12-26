@@ -1,0 +1,1 @@
+{"name":"EFilterType","values":{"All":"0","EFilterType_MAX":"1","MtxCurrency":"2"},"content":"// Enum /Script/GiftingUI.EFilterType\nenum class EFilterType : uint8_t\n{\n\tAll = 0,\n\tEFilterType_MAX = 1,\n\tMtxCurrency = 2,\n};"}

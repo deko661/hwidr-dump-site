@@ -1,0 +1,1 @@
+{"name":"UFortCurieIcePropagationManager","parent":"UFortCurieManagerComponent","size":"0x48","members":{"InternalManagerConfig":{"type":"class UFortCurieIcePropagationManagerConfig*","offset":"0x30"},"pad_38":{"type":"uint8_t","offset":"0x38"}},"functions":{}}

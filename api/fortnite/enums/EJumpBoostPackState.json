@@ -1,0 +1,1 @@
+{"name":"EJumpBoostPackState","values":{"Idle":"0","Hovering":"1","None":"2","PartyJoinability":"4","ShowPlayerSurveys":"5"},"content":"// Enum /Script/FortniteGame.EJumpBoostPackState\nenum class EJumpBoostPackState : uint8_t\n{\n\tIdle = 0,\n\tHovering = 1,\n\tNone = 2,\n\tPartyJoinability = 4,\n\tShowPlayerSurveys = 5,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EPCGPolygonOffsetOperation","values":{"Offset":"0","Close":"1","None":"2","Full":"3"},"content":"// Enum /Script/PCG.EPCGPolygonOffsetOperation\nenum class EPCGPolygonOffsetOperation : uint8_t\n{\n\tOffset = 0,\n\tClose = 1,\n\tNone = 2,\n\tFull = 3,\n};"}

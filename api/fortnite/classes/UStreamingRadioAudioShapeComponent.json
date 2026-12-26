@@ -1,0 +1,1 @@
+{"name":"UStreamingRadioAudioShapeComponent","parent":"UAudioShapeComponent","size":"0x170","members":{"pad_108":{"type":"uint8_t","offset":"0x108"},"Radius":{"type":"float","offset":"0x118"},"RadioPlayer":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x11c"},"pad_124":{"type":"uint8_t","offset":"0x124"}},"functions":{}}

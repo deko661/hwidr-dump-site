@@ -1,0 +1,1 @@
+{"name":"EJunoLifecycleApplyMeshScale","values":{"RelativeToFinalLifecycle":"0","EJunoLifecycleApplyMeshScale_MAX":"1","Added":"2"},"content":"// Enum /Script/JunoProceduralWorld.EJunoLifecycleApplyMeshScale\nenum class EJunoLifecycleApplyMeshScale : uint8_t\n{\n\tRelativeToFinalLifecycle = 0,\n\tEJunoLifecycleApplyMeshScale_MAX = 1,\n\tAdded = 2,\n};"}

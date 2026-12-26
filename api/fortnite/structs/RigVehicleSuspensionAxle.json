@@ -1,0 +1,1 @@
+{"name":"RigVehicleSuspensionAxle","parent":"","size":"0x28","members":{"AxleBone":{"type":"struct FRigElementKey","offset":"0x0"},"WheelBone":{"type":"struct FRigElementKey","offset":"0x8"},"AimAxis":{"type":"struct FVector","offset":"0x10"}},"functions":{}}

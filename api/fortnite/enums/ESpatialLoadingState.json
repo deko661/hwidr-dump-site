@@ -1,0 +1,1 @@
+{"name":"ESpatialLoadingState","values":{"Uninitialized":"0","Initializing":"1","ESpatialLoadingState_MAX":"2","Sphere":"4"},"content":"// Enum /Script/FortniteGame.ESpatialLoadingState\nenum class ESpatialLoadingState : uint8_t\n{\n\tUninitialized = 0,\n\tInitializing = 1,\n\tESpatialLoadingState_MAX = 2,\n\tSphere = 4,\n};"}

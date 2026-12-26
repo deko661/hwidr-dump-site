@@ -1,0 +1,1 @@
+{"name":"EFortGetPlayerPawnExecutions","values":{"ValidFortPlayerPawn":"0","EFortGetPlayerPawnExecutions_MAX":"1","Glider":"2"},"content":"// Enum /Script/FortniteGame.EFortGetPlayerPawnExecutions\nenum class EFortGetPlayerPawnExecutions : uint8_t\n{\n\tValidFortPlayerPawn = 0,\n\tEFortGetPlayerPawnExecutions_MAX = 1,\n\tGlider = 2,\n};"}

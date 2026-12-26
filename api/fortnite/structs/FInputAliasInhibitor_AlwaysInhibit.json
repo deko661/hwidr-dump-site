@@ -1,0 +1,1 @@
+{"name":"FInputAliasInhibitor_AlwaysInhibit","parent":"FInputAliasInhibitor","size":"0x20","members":{"pad_19":{"type":"uint8_t","offset":"0x19"}},"functions":{}}

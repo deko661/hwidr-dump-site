@@ -1,0 +1,1 @@
+{"name":"UJunoPersistenceSaveManager","parent":"UObject","size":"0x68","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SavePeriodInSeconds":{"type":"float","offset":"0x50"},"SavePeriodInSeconds_PIEOverride":{"type":"float","offset":"0x54"},"pad_58":{"type":"uint8_t","offset":"0x58"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EPCGMatchMaxDistanceMode","values":{"NoMaxDistance":"0","AttributeMaxDistance":"1","LocalPosition":"2","EPCGMeshAttribute_MAX":"3"},"content":"// Enum /Script/PCG.EPCGMatchMaxDistanceMode\nenum class EPCGMatchMaxDistanceMode : uint8_t\n{\n\tNoMaxDistance = 0,\n\tAttributeMaxDistance = 1,\n\tLocalPosition = 2,\n\tEPCGMeshAttribute_MAX = 3,\n};"}

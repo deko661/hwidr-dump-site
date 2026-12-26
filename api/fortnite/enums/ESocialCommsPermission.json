@@ -1,0 +1,1 @@
+{"name":"ESocialCommsPermission","values":{"Nobody":"0","FriendsAndTeammates":"1","Everybody":"2","FirstRestrictive":"4","LowRestrictive":"5"},"content":"// Enum /Script/OnlineSubsystemMcp.ESocialCommsPermission\nenum class ESocialCommsPermission : uint8_t\n{\n\tNobody = 0,\n\tFriendsAndTeammates = 1,\n\tEverybody = 2,\n\tFirstRestrictive = 4,\n\tLowRestrictive = 5,\n};"}

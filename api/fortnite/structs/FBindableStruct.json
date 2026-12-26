@@ -1,0 +1,1 @@
+{"name":"FBindableStruct","parent":"FBindableValueBase","size":"0x28","members":{"StructClass":{"type":"class UScriptStruct*","offset":"0x10"},"ConstantValue":{"type":"struct FInstancedStruct","offset":"0x18"}},"functions":{}}

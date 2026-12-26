@@ -1,0 +1,1 @@
+{"name":"UFortPersistenceFrameworkRootAreaPlayer","parent":"UPersistenceFrameworkRootArea","size":"0x160","members":{"pad_8c":{"type":"uint8_t","offset":"0x8c"},"bLogOutDisabled":{"type":"bool","offset":"0xe0"},"bWaitForLogOut":{"type":"bool","offset":"0xe1"},"pad_e2":{"type":"uint8_t","offset":"0xe2"}},"functions":{}}

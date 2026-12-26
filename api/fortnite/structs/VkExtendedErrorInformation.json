@@ -1,0 +1,1 @@
+{"name":"VkExtendedErrorInformation","parent":"","size":"0x30","members":{"ErrorCode":{"type":"class FString","offset":"0x0"},"ErrorMessage":{"type":"class FString","offset":"0x10"},"AdditionalErrors":{"type":"struct TArray<struct FVkExtendedError>","offset":"0x20"}},"functions":{}}

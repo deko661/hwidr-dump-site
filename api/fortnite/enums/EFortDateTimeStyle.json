@@ -1,0 +1,1 @@
+{"name":"EFortDateTimeStyle","values":{"Default":"0","Medium":"1","Full":"2","Utility":"4","Social":"5"},"content":"// Enum /Script/FortniteUI.EFortDateTimeStyle\nenum class EFortDateTimeStyle : uint8_t\n{\n\tDefault = 0,\n\tMedium = 1,\n\tFull = 2,\n\tUtility = 4,\n\tSocial = 5,\n};"}

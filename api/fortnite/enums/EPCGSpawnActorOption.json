@@ -1,0 +1,1 @@
+{"name":"EPCGSpawnActorOption","values":{"CollapseActors":"0","NoMerging":"1","Radial":"2","None":"3"},"content":"// Enum /Script/PCG.EPCGSpawnActorOption\nenum class EPCGSpawnActorOption : uint8_t\n{\n\tCollapseActors = 0,\n\tNoMerging = 1,\n\tRadial = 2,\n\tNone = 3,\n};"}

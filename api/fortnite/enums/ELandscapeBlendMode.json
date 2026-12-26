@@ -1,0 +1,1 @@
+{"name":"ELandscapeBlendMode","values":{"LSBM_AdditiveBlend":"0","LSBM_MAX":"1","Clear_Weightmap":"2"},"content":"// Enum /Script/Landscape.ELandscapeBlendMode\nenum class ELandscapeBlendMode : uint8_t\n{\n\tLSBM_AdditiveBlend = 0,\n\tLSBM_MAX = 1,\n\tClear_Weightmap = 2,\n};"}

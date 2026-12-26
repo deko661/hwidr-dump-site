@@ -1,0 +1,1 @@
+{"name":"UMovieSceneBindingOverrides","parent":"UObject","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"BindingData":{"type":"struct TArray<struct FMovieSceneBindingOverrideData>","offset":"0x28"},"pad_38":{"type":"uint8_t","offset":"0x38"}},"functions":{}}

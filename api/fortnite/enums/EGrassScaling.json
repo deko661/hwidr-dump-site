@@ -1,0 +1,1 @@
+{"name":"EGrassScaling","values":{"Uniform":"0","LockXY":"1","LSBM_AdditiveBlend":"2","LSBM_MAX":"3"},"content":"// Enum /Script/Landscape.EGrassScaling\nenum class EGrassScaling : uint8_t\n{\n\tUniform = 0,\n\tLockXY = 1,\n\tLSBM_AdditiveBlend = 2,\n\tLSBM_MAX = 3,\n};"}

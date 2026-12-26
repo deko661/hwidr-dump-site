@@ -1,0 +1,1 @@
+{"name":"ECompanionBehaviorContinueMode","values":{"MaintainEnterConditions":"0","ECompanionBehaviorContinueMode_MAX":"1","LeaderStopped":"2"},"content":"// Enum /Script/PlayerCompanionRuntime.ECompanionBehaviorContinueMode\nenum class ECompanionBehaviorContinueMode : uint8_t\n{\n\tMaintainEnterConditions = 0,\n\tECompanionBehaviorContinueMode_MAX = 1,\n\tLeaderStopped = 2,\n};"}

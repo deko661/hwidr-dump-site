@@ -1,0 +1,1 @@
+{"name":"GfeSDKRequestPermissionsParams","parent":"","size":"0x10","members":{"Scopes":{"type":"struct TArray<enum class EGfeSDKScope>","offset":"0x0"}},"functions":{}}

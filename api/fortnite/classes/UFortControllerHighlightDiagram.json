@@ -1,0 +1,1 @@
+{"name":"UFortControllerHighlightDiagram","parent":"UCommonActivatableWidget","size":"0x4c0","members":{"pad_49c":{"type":"uint8_t","offset":"0x49c"},"CurrentHighlightedElement":{"type":"class UWidget*","offset":"0x4a0"},"ControllerHighlights":{"type":"uint8_t>","offset":"0x4a8"},"CanvasPanel_Highlights":{"type":"class UCanvasPanel*","offset":"0x4b8"}},"functions":{}}

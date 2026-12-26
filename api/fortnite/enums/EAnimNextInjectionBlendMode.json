@@ -1,0 +1,1 @@
+{"name":"EAnimNextInjectionBlendMode","values":{"Standard":"0","EAnimNextInjectionBlendMode_MAX":"1","Auto":"2"},"content":"// Enum /Script/UAFAnimGraph.EAnimNextInjectionBlendMode\nenum class EAnimNextInjectionBlendMode : uint8_t\n{\n\tStandard = 0,\n\tEAnimNextInjectionBlendMode_MAX = 1,\n\tAuto = 2,\n};"}

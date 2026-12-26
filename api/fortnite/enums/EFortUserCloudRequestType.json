@@ -1,0 +1,1 @@
+{"name":"EFortUserCloudRequestType","values":{"LoadCloudFile":"0","EFortUserCloudRequestType_MAX":"1","Default":"2"},"content":"// Enum /Script/FortniteGame.EFortUserCloudRequestType\nenum class EFortUserCloudRequestType : uint8_t\n{\n\tLoadCloudFile = 0,\n\tEFortUserCloudRequestType_MAX = 1,\n\tDefault = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UFortShowFutureStormCircleBrief","parent":"UFortItemTransactionBrief","size":"0x360","members":{"PurchaseServiceText":{"type":"class FText","offset":"0x348"},"Text_Display":{"type":"class UCommonRichTextBlock*","offset":"0x358"}},"functions":{}}

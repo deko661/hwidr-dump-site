@@ -1,0 +1,1 @@
+{"name":"EFortCombatThresholds","values":{"Low":"0","High":"1","Max_None":"2","EFC_LessThan":"4","EFC_GreaterThan":"5"},"content":"// Enum /Script/FortniteGame.EFortCombatThresholds\nenum class EFortCombatThresholds : uint8_t\n{\n\tLow = 0,\n\tHigh = 1,\n\tMax_None = 2,\n\tEFC_LessThan = 4,\n\tEFC_GreaterThan = 5,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UDataflowContextObject","parent":"UObject","size":"0x88","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SelectedNode":{"type":"class UDataflowEdNode*","offset":"0x38"},"pad_40":{"type":"uint8_t","offset":"0x40"},"DataflowGraph":{"type":"class UDataflow*","offset":"0x68"},"pad_70":{"type":"uint8_t","offset":"0x70"}},"functions":{}}

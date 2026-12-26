@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionSceneTexture","parent":"UMaterialExpression","size":"0xe0","members":{"Coordinates":{"type":"struct FExpressionInput","offset":"0xb0"},"SceneTextureId":{"type":"uint8_t","offset":"0xd8"},"bFiltered":{"type":"bool","offset":"0xd9"},"pad_da":{"type":"uint8_t","offset":"0xda"}},"functions":{}}

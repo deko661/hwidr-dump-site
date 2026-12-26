@@ -1,0 +1,1 @@
+{"name":"GloballyUniqueHandleBase","parent":"","size":"0x10","members":{"HandleValue":{"type":"uint64_t","offset":"0x0"},"GeneratedByServerId":{"type":"struct FRemoteServerId","offset":"0x8"},"pad_d":{"type":"uint8_t","offset":"0xd"},"bIsValid":{"type":"bool","offset":"0xc"}},"functions":{}}

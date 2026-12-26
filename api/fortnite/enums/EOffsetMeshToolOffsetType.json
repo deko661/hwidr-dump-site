@@ -1,0 +1,1 @@
+{"name":"EOffsetMeshToolOffsetType","values":{"Iterative":"0","EOffsetMeshToolOffsetType_MAX":"1","Integer":"2"},"content":"// Enum /Script/MeshModelingTools.EOffsetMeshToolOffsetType\nenum class EOffsetMeshToolOffsetType : uint8_t\n{\n\tIterative = 0,\n\tEOffsetMeshToolOffsetType_MAX = 1,\n\tInteger = 2,\n};"}

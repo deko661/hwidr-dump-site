@@ -1,0 +1,1 @@
+{"name":"GameplayTagActorHasMatchingGameplayTagContainerInstanceData","parent":"","size":"0x28","members":{"Actor":{"type":"class AActor*","offset":"0x0"},"TagContainerToCheck":{"type":"struct FGameplayTagContainer","offset":"0x8"}},"functions":{}}

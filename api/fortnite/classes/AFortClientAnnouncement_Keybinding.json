@@ -1,0 +1,1 @@
+{"name":"AFortClientAnnouncement_Keybinding","parent":"AFortClientAnnouncement","size":"0x400","members":{"pad_2e0":{"type":"uint8_t","offset":"0x2e0"},"KeybindingData":{"type":"struct FFortClientAnnouncementData_Keybinding","offset":"0x2f0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EMaterialAttributePrecision","values":{"Default":"0","Full":"1","Parameter":"2","Global":"3"},"content":"// Enum /Script/Engine.EMaterialAttributePrecision\nenum class EMaterialAttributePrecision : uint8_t\n{\n\tDefault = 0,\n\tFull = 1,\n\tParameter = 2,\n\tGlobal = 3,\n};"}

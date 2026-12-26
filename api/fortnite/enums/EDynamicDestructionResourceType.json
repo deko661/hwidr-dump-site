@@ -1,0 +1,1 @@
+{"name":"EDynamicDestructionResourceType","values":{"Invalid":"0","Stone":"1","Foliage":"2","Unused_6":"3","Unused_8":"4"},"content":"// Enum /Script/FortniteGame.EDynamicDestructionResourceType\nenum class EDynamicDestructionResourceType : uint8_t\n{\n\tInvalid = 0,\n\tStone = 1,\n\tFoliage = 2,\n\tUnused_6 = 3,\n\tUnused_8 = 4,\n};"}

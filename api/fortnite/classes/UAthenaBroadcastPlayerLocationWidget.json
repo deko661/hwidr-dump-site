@@ -1,0 +1,1 @@
+{"name":"UAthenaBroadcastPlayerLocationWidget","parent":"UFortHUDElementWidget","size":"0x378","members":{"PlayerLocationText":{"type":"class UCommonTextBlock*","offset":"0x370"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"SquadDefinition","parent":"","size":"0x68","members":{"SquadName":{"type":"class FString","offset":"0x0"},"SquadMembers":{"type":"struct TArray<struct FSquadMemberEntry>","offset":"0x10"},"PointProviderTagQuery":{"type":"struct FGameplayTagQuery","offset":"0x20"}},"functions":{}}

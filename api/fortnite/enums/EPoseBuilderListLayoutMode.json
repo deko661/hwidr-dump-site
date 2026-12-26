@@ -1,0 +1,1 @@
+{"name":"EPoseBuilderListLayoutMode","values":{"Groups":"0","Priority":"1","SuppressAll":"2","ShowCurrentPoseOnly":"3"},"content":"// Enum /Script/PoseBuilder.EPoseBuilderListLayoutMode\nenum class EPoseBuilderListLayoutMode : uint8_t\n{\n\tGroups = 0,\n\tPriority = 1,\n\tSuppressAll = 2,\n\tShowCurrentPoseOnly = 3,\n};"}

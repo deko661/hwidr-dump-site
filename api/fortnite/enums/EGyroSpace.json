@@ -1,0 +1,1 @@
+{"name":"EGyroSpace","values":{"Local":"0","World":"1","None":"2","Enables":"3"},"content":"// Enum /Script/FortniteGame.EGyroSpace\nenum class EGyroSpace : uint8_t\n{\n\tLocal = 0,\n\tWorld = 1,\n\tNone = 2,\n\tEnables = 3,\n};"}

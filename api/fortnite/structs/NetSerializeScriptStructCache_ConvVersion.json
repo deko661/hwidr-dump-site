@@ -1,0 +1,1 @@
+{"name":"NetSerializeScriptStructCache_ConvVersion","parent":"","size":"0x20","members":{"ScriptStructsToIndex":{"type":"uint8_t>","offset":"0x0"},"IndexToScriptStructs":{"type":"struct TArray<class UScriptStruct*>","offset":"0x10"}},"functions":{}}

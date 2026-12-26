@@ -1,0 +1,1 @@
+{"name":"EMeshSculptStrokeType","values":{"Spacing":"0","Dots":"1","EMeshSculptStrokeType_MAX":"2","Paint":"4"},"content":"// Enum /Script/MeshModelingTools.EMeshSculptStrokeType\nenum class EMeshSculptStrokeType : uint8_t\n{\n\tSpacing = 0,\n\tDots = 1,\n\tEMeshSculptStrokeType_MAX = 2,\n\tPaint = 4,\n};"}

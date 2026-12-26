@@ -1,0 +1,1 @@
+{"name":"EVkProjectApiAccess","values":{"Private":"0","Owner":"1","Unspecified":"2","EVkProjectApiAccess_MAX":"3"},"content":"// Enum /Script/VkEngineTypes.EVkProjectApiAccess\nenum class EVkProjectApiAccess : uint8_t\n{\n\tPrivate = 0,\n\tOwner = 1,\n\tUnspecified = 2,\n\tEVkProjectApiAccess_MAX = 3,\n};"}

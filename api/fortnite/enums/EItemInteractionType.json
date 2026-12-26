@@ -1,0 +1,1 @@
+{"name":"EItemInteractionType","values":{"Search":"0","None":"2","Major":"3"},"content":"// Enum /Script/FortniteGame.EItemInteractionType\nenum class EItemInteractionType : uint8_t\n{\n\tSearch = 0,\n\tNone = 1,\n\tNone = 2,\n\tMajor = 3,\n};"}

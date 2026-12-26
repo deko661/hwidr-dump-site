@@ -1,0 +1,1 @@
+{"name":"E_ERiotSignificantChangeDecisionBp","values":{"Approved":"0","Declined":"1","ERiotSignificantChangeDecisionBp_MAX":"2"},"content":"// Object index 12952\n    enum class E_ERiotSignificantChangeDecisionBp : std::uint8_t\n    {\n        Approved = 0,\n        Declined = 1,\n        ERiotSignificantChangeDecisionBp_MAX = 2,\n    };"}

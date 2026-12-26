@@ -1,0 +1,1 @@
+{"name":"EComboType","values":{"None":"2","Perfect":"1","Golden":"3"},"content":"// Enum /Script/SparksPermanentQuestsRuntime.EComboType\nenum class EComboType : uint8_t\n{\n\tNone = 0,\n\tPerfect = 1,\n\tNone = 2,\n\tGolden = 3,\n};"}

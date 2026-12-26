@@ -1,0 +1,1 @@
+{"name":"EOutputProtectionTypeVideo","values":{"CPTV_Default":"0","CPTV_Blurred":"1","CPTV_Black":"2","DASH":"4","MP4":"5"},"content":"// Enum /Script/EpicStreamMediaSource.EOutputProtectionTypeVideo\nenum class EOutputProtectionTypeVideo : uint8_t\n{\n\tCPTV_Default = 0,\n\tCPTV_Blurred = 1,\n\tCPTV_Black = 2,\n\tDASH = 4,\n\tMP4 = 5,\n};"}

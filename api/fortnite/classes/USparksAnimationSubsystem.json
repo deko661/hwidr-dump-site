@@ -1,0 +1,1 @@
+{"name":"USparksAnimationSubsystem","parent":"UWorldSubsystem","size":"0x158","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Anims_Stationary":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x38"},"Anims_Traversal":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x58"},"pad_78":{"type":"uint8_t","offset":"0x78"}},"functions":{}}

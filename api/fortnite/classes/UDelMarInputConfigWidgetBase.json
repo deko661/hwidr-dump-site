@@ -1,0 +1,1 @@
+{"name":"UDelMarInputConfigWidgetBase","parent":"UCommonActivatableWidget","size":"0x4a8","members":{"pad_49c":{"type":"uint8_t","offset":"0x49c"},"DesiredInputConfig":{"type":"struct FUIInputConfig","offset":"0x4a0"},"bFlushPlayerInputWhenActivating":{"type":"bool","offset":"0x4a6"},"bFlushPlayerInputWhenDeactivating":{"type":"bool","offset":"0x4a7"}},"functions":{}}

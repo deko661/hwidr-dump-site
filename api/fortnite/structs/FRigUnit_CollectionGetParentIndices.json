@@ -1,0 +1,1 @@
+{"name":"FRigUnit_CollectionGetParentIndices","parent":"FRigUnit_CollectionBase","size":"0x28","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Collection":{"type":"struct FRigElementKeyCollection","offset":"0x8"},"ParentIndices":{"type":"struct TArray<int32_t>","offset":"0x18"}},"functions":{}}

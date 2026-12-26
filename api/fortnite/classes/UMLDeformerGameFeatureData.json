@@ -1,0 +1,1 @@
+{"name":"UMLDeformerGameFeatureData","parent":"UFortGameFeatureData","size":"0x430","members":{"bDisableWhenOwnerIsNotViewTarget":{"type":"bool","offset":"0x428"},"bShouldRampUpWeightWhenEnabled":{"type":"bool","offset":"0x429"},"pad_42a":{"type":"uint8_t","offset":"0x42a"},"WeightIncreasePerSecond":{"type":"float","offset":"0x42c"}},"functions":{}}

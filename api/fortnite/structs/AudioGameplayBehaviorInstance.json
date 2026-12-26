@@ -1,0 +1,1 @@
+{"name":"AudioGameplayBehaviorInstance","parent":"","size":"0x10","members":{"Sound":{"type":"class UAudioGameplayBehavior*","offset":"0x0"},"Instance":{"type":"class UAudioGameplayBehavior*","offset":"0x8"}},"functions":{}}

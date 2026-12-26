@@ -1,0 +1,1 @@
+{"name":"PlayerLoot","parent":"","size":"0x10","members":{"Items_3_7B22C0F04A931903C5BBA3835D8CF68B":{"type":"struct TArray<struct FFortItemEntry>","offset":"0x0"}},"functions":{}}

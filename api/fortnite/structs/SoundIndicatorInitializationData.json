@@ -1,0 +1,1 @@
+{"name":"SoundIndicatorInitializationData","parent":"","size":"0x28","members":{"EmitterName":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Offset":{"type":"struct FVector","offset":"0x8"},"Lifetime":{"type":"float","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"}},"functions":{}}

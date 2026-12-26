@@ -1,0 +1,1 @@
+{"name":"EFortShopIntroVideoDisabledReason","values":{"None":"4","DeepLink":"1","EFortShopIntroVideoDisabledReason_MAX":"2"},"content":"// Enum /Script/FortniteUI.EFortShopIntroVideoDisabledReason\nenum class EFortShopIntroVideoDisabledReason : uint8_t\n{\n\tNone = 0,\n\tDeepLink = 1,\n\tEFortShopIntroVideoDisabledReason_MAX = 2,\n\tNone = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"SceneCaptureSubMode","parent":"","size":"0x30","members":{"Name":{"type":"class FString","offset":"0x0"},"DisplayName":{"type":"class FString","offset":"0x10"},"Description":{"type":"class FString","offset":"0x20"}},"functions":{}}

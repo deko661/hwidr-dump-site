@@ -1,0 +1,1 @@
+{"name":"UFortCosmeticStatObject_TotalRoyalRoyales","parent":"UFortCosmeticStatObject","size":"0x68","members":{"VictoryCrownAccountItemDefinition":{"type":"class UFortVictoryCrownAccountItemDefinition*","offset":"0x48"},"pad_50":{"type":"uint8_t","offset":"0x50"}},"functions":{}}

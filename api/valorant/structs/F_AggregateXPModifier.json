@@ -1,0 +1,1 @@
+{"name":"F_AggregateXPModifier","parent":"","size":"0x18","members":{"Value":{"type":"float","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"Modifiers":{"type":"TArray<void>","offset":"0x8"}},"functions":{}}

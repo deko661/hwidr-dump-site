@@ -1,0 +1,1 @@
+{"name":"UAthenaCreativeItemTileButton","parent":"UCommonButtonLegacy","size":"0x16d0","members":{"pad_1620":{"type":"uint8_t","offset":"0x1620"},"ParentView":{"type":"class UAthenaCreativeItemTileView*","offset":"0x1628"},"ItemDefinition":{"type":"class UFortItemDefinition*","offset":"0x1630"},"ItemEntry":{"type":"struct FFortItemEntry","offset":"0x1638"}},"functions":{}}

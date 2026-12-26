@@ -1,0 +1,1 @@
+{"name":"UCustomCharacterHatData","parent":"UCustomCharacterAccessoryData","size":"0x140","members":{"pad_120":{"type":"uint8_t","offset":"0x120"},"HatType":{"type":"uint8_t","offset":"0x130"},"pad_131":{"type":"uint8_t","offset":"0x131"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EPatternToolAxisSpacingMode","values":{"ByCount":"0","Packed":"1","Line":"2","Circle":"3"},"content":"// Enum /Script/MeshModelingToolsExp.EPatternToolAxisSpacingMode\nenum class EPatternToolAxisSpacingMode : uint8_t\n{\n\tByCount = 0,\n\tPacked = 1,\n\tLine = 2,\n\tCircle = 3,\n};"}

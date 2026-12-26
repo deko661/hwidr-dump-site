@@ -1,0 +1,1 @@
+{"name":"EExecutionStatus","values":{"ExecutionError":"0","ExecutionSuccess":"1","ExecutionAllowed":"2","None":"4","Gameplay":"5"},"content":"// Enum /Script/FortniteAI.EExecutionStatus\nenum class EExecutionStatus : uint8_t\n{\n\tExecutionError = 0,\n\tExecutionSuccess = 1,\n\tExecutionAllowed = 2,\n\tNone = 4,\n\tGameplay = 5,\n};"}

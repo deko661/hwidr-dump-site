@@ -1,0 +1,1 @@
+{"name":"EToolMessageLevel","values":{"Internal":"0","UserNotification":"1","UserError":"2"},"content":"// Enum /Script/InteractiveToolsFramework.EToolMessageLevel\nenum class EToolMessageLevel : uint8_t\n{\n\tInternal = 0,\n\tUserNotification = 1,\n\tUserError = 2,\n};"}

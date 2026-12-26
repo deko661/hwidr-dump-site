@@ -1,0 +1,1 @@
+{"name":"AnimPhysSimSpaceType","values":{"Component":"0","World":"1","BoneRelative":"2"},"content":"// Enum /Script/AnimGraphRuntime.AnimPhysSimSpaceType\nenum class AnimPhysSimSpaceType : uint8_t\n{\n\tComponent = 0,\n\tWorld = 1,\n\tBoneRelative = 2,\n};"}

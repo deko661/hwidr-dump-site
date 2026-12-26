@@ -1,0 +1,1 @@
+{"name":"EKeepContainerType","values":{"Base":"0","FirstAid":"1","Workshop":"2","Max":"6","Inactive":"4","Defense":"5"},"content":"// Enum /Script/FortniteGame.EKeepContainerType\nenum class EKeepContainerType : uint8_t\n{\n\tBase = 0,\n\tFirstAid = 1,\n\tWorkshop = 2,\n\tMax = 3,\n\tInactive = 4,\n\tDefense = 5,\n\tMax = 6,\n};"}

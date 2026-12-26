@@ -1,0 +1,1 @@
+{"name":"EFontLoadingPolicy","values":{"LazyLoad":"0","Inline":"1","Keyboard":"2","User":"3"},"content":"// Enum /Script/SlateCore.EFontLoadingPolicy\nenum class EFontLoadingPolicy : uint8_t\n{\n\tLazyLoad = 0,\n\tInline = 1,\n\tKeyboard = 2,\n\tUser = 3,\n};"}

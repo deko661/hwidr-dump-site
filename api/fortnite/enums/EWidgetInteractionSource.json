@@ -1,0 +1,1 @@
+{"name":"EWidgetInteractionSource","values":{"World":"0","CenterScreen":"1","EWidgetInteractionSource_MAX":"2"},"content":"// Enum /Script/UMG.EWidgetInteractionSource\nenum class EWidgetInteractionSource : uint8_t\n{\n\tWorld = 0,\n\tCenterScreen = 1,\n\tEWidgetInteractionSource_MAX = 2,\n};"}

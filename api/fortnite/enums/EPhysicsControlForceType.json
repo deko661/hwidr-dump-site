@@ -1,0 +1,1 @@
+{"name":"EPhysicsControlForceType","values":{"Force":"0","Impulse":"1","EPhysicsControlForceType_MAX":"2","World":"4"},"content":"// Enum /Script/PhysicsControl.EPhysicsControlForceType\nenum class EPhysicsControlForceType : uint8_t\n{\n\tForce = 0,\n\tImpulse = 1,\n\tEPhysicsControlForceType_MAX = 2,\n\tWorld = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EntityTemplateRecord","parent":"","size":"0x18","members":{"TemplateRecordID":{"type":"uint64_t","offset":"0x0"},"EntityObject":{"type":"class UObject*","offset":"0x8"},"LevelRecordSaveVersion":{"type":"int16_t","offset":"0x10"},"pad_12":{"type":"uint8_t","offset":"0x12"}},"functions":{}}

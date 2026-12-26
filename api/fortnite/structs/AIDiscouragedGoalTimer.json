@@ -1,0 +1,1 @@
+{"name":"AIDiscouragedGoalTimer","parent":"","size":"0x38","members":{"DiscouragedGoalInfo":{"type":"struct FFortAIGoalInfo","offset":"0x0"},"ExpirationTime":{"type":"double","offset":"0x28"},"NumberOfTimesMarkedForDiscouragement":{"type":"uint32_t","offset":"0x30"},"pad_34":{"type":"uint8_t","offset":"0x34"}},"functions":{}}

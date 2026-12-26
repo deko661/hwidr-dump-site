@@ -1,0 +1,1 @@
+{"name":"FFortSettingDiscreteOptions_Color","parent":"FFortSettingDiscreteOptions","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"DefaultValue":{"type":"uint8_t","offset":"0x20"},"pad_34":{"type":"uint8_t","offset":"0x34"},"DiscreteOptions":{"type":"uint8_t>","offset":"0x38"}},"functions":{}}

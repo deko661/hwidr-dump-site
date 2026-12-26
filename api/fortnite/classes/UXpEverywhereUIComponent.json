@@ -1,0 +1,1 @@
+{"name":"UXpEverywhereUIComponent","parent":"UActorComponent","size":"0x1a8","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"XpEverywhereHiddenElementTags":{"type":"struct FGameplayTagContainer","offset":"0x178"},"pad_198":{"type":"uint8_t","offset":"0x198"}},"functions":{}}

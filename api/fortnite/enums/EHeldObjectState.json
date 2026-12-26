@@ -1,0 +1,1 @@
+{"name":"EHeldObjectState","values":{"Unheld":"0","Thrown":"1","Dropped":"2","EHeldObjectState_MAX":"3","None":"4","Loot":"5","VehicleMovement":"6"},"content":"// Enum /Script/FortniteGame.EHeldObjectState\nenum class EHeldObjectState : uint8_t\n{\n\tUnheld = 0,\n\tThrown = 1,\n\tDropped = 2,\n\tEHeldObjectState_MAX = 3,\n\tNone = 4,\n\tLoot = 5,\n\tVehicleMovement = 6,\n};"}

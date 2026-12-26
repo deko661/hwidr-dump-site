@@ -1,0 +1,1 @@
+{"name":"EToolsetJsonDisplay","values":{"Ground":"0","Water":"1","Alias":"2","None":"1"},"content":"// Enum /Script/ToolsetRegistry.EToolsetJsonDisplay\nenum class EToolsetJsonDisplay : uint8_t\n{\n\tGround = 0,\n\tWater = 1,\n\tAlias = 2,\n\tNone = 1,\n};"}

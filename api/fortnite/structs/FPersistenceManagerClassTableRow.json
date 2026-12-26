@@ -1,0 +1,1 @@
+{"name":"FPersistenceManagerClassTableRow","parent":"FTableRowBase","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PersistenceManagerClass":{"type":"uint8_t","offset":"0x8"},"ContextTags":{"type":"struct FGameplayTagContainer","offset":"0x28"},"SeasonBaseVersion":{"type":"int32_t","offset":"0x48"},"pad_4c":{"type":"uint8_t","offset":"0x4c"}},"functions":{}}

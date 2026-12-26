@@ -1,0 +1,1 @@
+{"name":"UFortMovementMode_GrindingRuntimeData_Old","parent":"UFortMovementMode_BaseGrindingRuntimeData","size":"0x1e0","members":{"pad_4d":{"type":"uint8_t","offset":"0x4d"}},"functions":{}}

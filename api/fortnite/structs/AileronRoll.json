@@ -1,0 +1,1 @@
+{"name":"AileronRoll","parent":"","size":"0xe0","members":{"Action":{"type":"struct FFortRechargingActionTimer","offset":"0x0"},"Direction":{"type":"enum class EAileronRollDirection","offset":"0xd8"},"pad_d9":{"type":"uint8_t","offset":"0xd9"}},"functions":{}}

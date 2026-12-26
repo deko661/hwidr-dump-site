@@ -1,0 +1,1 @@
+{"name":"FPCGPointDeltaBase","parent":"FPCGDeltaBase","size":"0xb0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"OriginalTransform":{"type":"struct FTransform","offset":"0x10"},"Bounds":{"type":"struct FBox","offset":"0x70"},"pad_a8":{"type":"uint8_t","offset":"0xa8"}},"functions":{}}

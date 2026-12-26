@@ -1,0 +1,1 @@
+{"name":"FFortAthenaLivingWorldGridInjectionManager","parent":"FFastArraySerializer","size":"0x60","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"LivingWorldManager":{"type":"class UFortAthenaLivingWorldManager*","offset":"0x48"},"Items":{"type":"struct TArray<struct FFortAthenaLivingWorldGridInjectionRuntimeData>","offset":"0x50"}},"functions":{}}

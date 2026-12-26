@@ -1,0 +1,1 @@
+{"name":"UFortSidebarSocialInteractionButton","parent":"USocialInteractionButton","size":"0x16a0","members":{"ArrowDirection":{"type":"enum class EFortSidebarSocialInteractionArrow","offset":"0x1690"},"pad_1691":{"type":"uint8_t","offset":"0x1691"},"AlternateInputActionWidget":{"type":"class UCommonActionWidget*","offset":"0x1698"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ScriptedObjectMovement_StaticPathCalendarCheatDefinitionData","parent":"","size":"0x18","members":{"EventName":{"type":"class FString","offset":"0x0"},"DurationTimeSeconds":{"type":"float","offset":"0x10"},"DelayStartTimeSeconds":{"type":"float","offset":"0x14"}},"functions":{}}

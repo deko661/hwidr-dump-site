@@ -1,0 +1,1 @@
+{"name":"EZoneLaneLinkType","values":{"None":"4","Outgoing":"255","Adjacent":"1","NoRightTurn":"256"},"content":"// Enum /script/ZoneGraph.EZoneLaneLinkType\nenum class EZoneLaneLinkType : uint16_t\n{\n\tNone = 0,\n\tOutgoing = 255,\n\tAdjacent = 1,\n\tNone = 4,\n\tNoRightTurn = 256,\n};"}

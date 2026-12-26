@@ -1,0 +1,1 @@
+{"name":"ECubeSurfingBoostActivationMode","values":{"RespectPlayerSetting":"0","Hold":"1","Charge":"2","ECubeSurfingBoostMode_MAX":"3"},"content":"// Enum /Script/CubeSurfingRuntime.ECubeSurfingBoostActivationMode\nenum class ECubeSurfingBoostActivationMode : uint8_t\n{\n\tRespectPlayerSetting = 0,\n\tHold = 1,\n\tCharge = 2,\n\tECubeSurfingBoostMode_MAX = 3,\n};"}

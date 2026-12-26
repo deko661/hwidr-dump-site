@@ -1,0 +1,1 @@
+{"name":"AFortPlayerCameraZone","parent":"AFortPlayerCameraBase","size":"0x3500","members":{"pad_3410":{"type":"uint8_t","offset":"0x3410"}},"functions":{}}

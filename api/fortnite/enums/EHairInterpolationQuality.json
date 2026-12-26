@@ -1,0 +1,1 @@
+{"name":"EHairInterpolationQuality","values":{"Low":"0","High":"1","EHairInterpolationQuality_MAX":"2","Parametric":"4"},"content":"// Enum /Script/HairStrandsCore.EHairInterpolationQuality\nenum class EHairInterpolationQuality : uint8_t\n{\n\tLow = 0,\n\tHigh = 1,\n\tEHairInterpolationQuality_MAX = 2,\n\tParametric = 4,\n};"}

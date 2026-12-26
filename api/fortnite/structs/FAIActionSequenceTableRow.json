@@ -1,0 +1,1 @@
+{"name":"FAIActionSequenceTableRow","parent":"FTableRowBase","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"bEnabled":{"type":"bool","offset":"0x8"},"pad_9":{"type":"uint8_t","offset":"0x9"},"Weight":{"type":"float","offset":"0xc"},"ActionSequence":{"type":"class AIActionSequencer_Sequence*","offset":"0x10"}},"functions":{}}

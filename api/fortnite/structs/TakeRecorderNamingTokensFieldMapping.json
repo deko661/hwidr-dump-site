@@ -1,0 +1,1 @@
+{"name":"TakeRecorderNamingTokensFieldMapping","parent":"","size":"0x20","members":{"FieldName":{"type":"class FString","offset":"0x0"},"UndefinedKeys":{"type":"struct TArray<class FString>","offset":"0x10"}},"functions":{}}

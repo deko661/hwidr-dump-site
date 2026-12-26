@@ -1,0 +1,1 @@
+{"name":"FortAthenaLivingWorldRuntimePointProviderHandler","parent":"","size":"0x20","members":{"LivingWorldManager":{"type":"class UFortAthenaLivingWorldManager*","offset":"0x0"},"RuntimePointProviderMap":{"type":"uint8_t>","offset":"0x8"},"pad_18":{"type":"uint8_t","offset":"0x18"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UPlayerExtractedItemsViewModel","parent":"UFortPerUserViewModel","size":"0x98","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"NewExtractionEvents":{"type":"struct TArray<class UExtractionEventInfoViewModel*>","offset":"0x78"},"DuplicateExtractionEvents":{"type":"struct TArray<class UExtractionEventInfoViewModel*>","offset":"0x88"}},"functions":{}}

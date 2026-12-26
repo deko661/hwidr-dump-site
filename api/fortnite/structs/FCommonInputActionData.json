@@ -1,0 +1,1 @@
+{"name":"FCommonInputActionData","parent":"FCommonInputActionDataBase","size":"0x9b0","members":{"GamepadInputTypeInfoOverrides":{"type":"uint8_t>","offset":"0x310"},"GamepadInputTypeInfos":{"type":"struct FCommonInputTypeInfo","offset":"0x320"},"pad_410":{"type":"uint8_t","offset":"0x410"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EEmitterNormalsMode","values":{"ENM_CameraFacing":"0","ENM_Cylindrical":"1","BONESOCKETSEL_Sequential":"2","BONESOCKETSEL_MAX":"3"},"content":"// Enum /Script/CascadeRuntime.EEmitterNormalsMode\nenum class EEmitterNormalsMode : uint8_t\n{\n\tENM_CameraFacing = 0,\n\tENM_Cylindrical = 1,\n\tBONESOCKETSEL_Sequential = 2,\n\tBONESOCKETSEL_MAX = 3,\n};"}

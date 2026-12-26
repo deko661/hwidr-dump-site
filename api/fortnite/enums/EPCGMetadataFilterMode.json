@@ -1,0 +1,1 @@
+{"name":"EPCGMetadataFilterMode","values":{"ExcludeAttributes":"0","EPCGMetadataFilterMode_MAX":"1","ThreeValues":"2"},"content":"// Enum /Script/PCG.EPCGMetadataFilterMode\nenum class EPCGMetadataFilterMode : uint8_t\n{\n\tExcludeAttributes = 0,\n\tEPCGMetadataFilterMode_MAX = 1,\n\tThreeValues = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ETextChatMessageRestriction","values":{"Unrestricted":"0","PlatformPermission":"1","Off":"2","Lazy":"3"},"content":"// Enum /Script/FortniteGame.ETextChatMessageRestriction\nenum class ETextChatMessageRestriction : uint8_t\n{\n\tUnrestricted = 0,\n\tPlatformPermission = 1,\n\tOff = 2,\n\tLazy = 3,\n};"}

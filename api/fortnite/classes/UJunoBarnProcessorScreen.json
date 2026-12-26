@@ -1,0 +1,1 @@
+{"name":"UJunoBarnProcessorScreen","parent":"UJunoDisassemblingScreen","size":"0x618","members":{"pad_598":{"type":"uint8_t","offset":"0x598"},"JunoCampRecruitmentComponent":{"type":"class UJunoCampRecruitmentComponent*","offset":"0x610"}},"functions":{}}

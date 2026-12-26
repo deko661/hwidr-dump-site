@@ -1,0 +1,1 @@
+{"name":"ESetCVarType","values":{"Numeric":"0","ESetCVarType_MAX":"1","None":"2"},"content":"// Enum /Script/FortniteGame.ESetCVarType\nenum class ESetCVarType : uint8_t\n{\n\tNumeric = 0,\n\tESetCVarType_MAX = 1,\n\tNone = 2,\n};"}

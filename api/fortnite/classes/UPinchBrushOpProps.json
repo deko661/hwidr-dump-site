@@ -1,0 +1,1 @@
+{"name":"UPinchBrushOpProps","parent":"UMeshSculptBrushOpProps","size":"0x80","members":{"pad_69":{"type":"uint8_t","offset":"0x69"},"Strength":{"type":"float","offset":"0x70"},"Falloff":{"type":"float","offset":"0x74"},"Depth":{"type":"float","offset":"0x78"},"bPerpDamping":{"type":"bool","offset":"0x7c"},"pad_7d":{"type":"uint8_t","offset":"0x7d"}},"functions":{}}

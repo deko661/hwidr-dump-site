@@ -1,0 +1,1 @@
+{"name":"UJunoAIOfferingPawnComponent","parent":"UFortPawnComponent","size":"0x120","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"OfferingsConfig":{"type":"struct FSoftDataRegistryOrTable","offset":"0xc0"},"OfferingCooldownHours":{"type":"struct FScalableFloat","offset":"0xf0"},"pad_118":{"type":"uint8_t","offset":"0x118"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortDifficultyOptionEncounter_Time","parent":"UFortDifficultyOptionEncounter","size":"0x50","members":{"pad_40":{"type":"uint8_t","offset":"0x40"},"EncounterTimeSeconds":{"type":"float","offset":"0x48"},"pad_4c":{"type":"uint8_t","offset":"0x4c"}},"functions":{}}

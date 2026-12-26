@@ -1,0 +1,1 @@
+{"name":"FortPlayspaceMatchmakingSettings","parent":"","size":"0x28","members":{"MatchmakingRule":{"type":"enum class EFortPlayspaceMatchmakingRules","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"SpecificPlaylists":{"type":"struct TArray<struct FName>","offset":"0x8"},"ExcludedPlaylists":{"type":"struct TArray<struct FName>","offset":"0x18"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortQueryTest_GoalMarkedByPlayer","parent":"UFortQueryTest_GoalBase","size":"0x2e8","members":{"OwnerTagQuery":{"type":"struct FGameplayTagQuery","offset":"0x268"},"OnlyConverterMarkedTargets":{"type":"struct FAIDataProviderBoolValue","offset":"0x2b0"}},"functions":{}}

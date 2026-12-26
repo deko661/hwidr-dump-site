@@ -1,0 +1,1 @@
+{"name":"EncounterGetKillCountStateTreeTaskInstanceData","parent":"","size":"0x58","members":{"EncounterQuery":{"type":"struct FGameplayTagQuery","offset":"0x0"},"Value":{"type":"int32_t","offset":"0x48"},"pad_4c":{"type":"uint8_t","offset":"0x4c"},"UserActor":{"type":"class AActor*","offset":"0x50"}},"functions":{}}

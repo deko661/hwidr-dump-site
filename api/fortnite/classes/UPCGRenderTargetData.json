@@ -1,0 +1,1 @@
+{"name":"UPCGRenderTargetData","parent":"UPCGTexture2DSingleBaseData","size":"0x260","members":{"pad_248":{"type":"uint8_t","offset":"0x248"},"RenderTarget":{"type":"class UTextureRenderTarget*","offset":"0x250"},"TextureIndex":{"type":"int32_t","offset":"0x258"},"bOwnsRenderTarget":{"type":"bool","offset":"0x25c"},"pad_25d":{"type":"uint8_t","offset":"0x25d"}},"functions":{}}

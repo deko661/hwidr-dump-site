@@ -1,0 +1,1 @@
+{"name":"UModelContextProtocolProjectSettings","parent":"UDeveloperSettings","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Instructions":{"type":"class FString","offset":"0x30"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ELFGSettingsQueryState","values":{"Uninitialized":"0","QuerySucceeded":"1","ELFGSettingsQueryState_MAX":"2","AnyDirection":"4"},"content":"// Enum /Script/FortniteGame.ELFGSettingsQueryState\nenum class ELFGSettingsQueryState : uint8_t\n{\n\tUninitialized = 0,\n\tQuerySucceeded = 1,\n\tELFGSettingsQueryState_MAX = 2,\n\tAnyDirection = 4,\n};"}

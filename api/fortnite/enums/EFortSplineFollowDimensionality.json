@@ -1,0 +1,1 @@
+{"name":"EFortSplineFollowDimensionality","values":{"Dim2D":"0","EFortSplineFollowDimensionality_MAX":"1","Off":"2"},"content":"// Enum /Script/FortniteAI.EFortSplineFollowDimensionality\nenum class EFortSplineFollowDimensionality : uint8_t\n{\n\tDim2D = 0,\n\tEFortSplineFollowDimensionality_MAX = 1,\n\tOff = 2,\n};"}

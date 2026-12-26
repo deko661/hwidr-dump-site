@@ -1,0 +1,1 @@
+{"name":"FTraceControlDiscovery","parent":"FTraceControlStatus","size":"0x88","members":{"pad_61":{"type":"uint8_t","offset":"0x61"},"SessionID":{"type":"struct FGuid","offset":"0x68"},"InstanceID":{"type":"struct FGuid","offset":"0x78"}},"functions":{}}

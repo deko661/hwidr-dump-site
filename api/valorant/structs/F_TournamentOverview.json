@@ -1,0 +1,1 @@
+{"name":"F_TournamentOverview","parent":"","size":"0x100","members":{"Tournament":{"type":"std::uint8_t","offset":"0x0"},"Participants":{"type":"TArray<void>","offset":"0xD0"},"Matchups":{"type":"TArray<void>","offset":"0xE0"},"Rounds":{"type":"TArray<void>","offset":"0xF0"}},"functions":{}}

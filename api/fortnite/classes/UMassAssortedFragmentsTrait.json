@@ -1,0 +1,1 @@
+{"name":"UMassAssortedFragmentsTrait","parent":"UMassEntityTraitBase","size":"0x50","members":{"pad_29":{"type":"uint8_t","offset":"0x29"},"Fragments":{"type":"struct TArray<struct FInstancedStruct>","offset":"0x30"},"Tags":{"type":"struct TArray<struct FInstancedStruct>","offset":"0x40"}},"functions":{}}

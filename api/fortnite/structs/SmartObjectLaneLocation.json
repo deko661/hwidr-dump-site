@@ -1,0 +1,1 @@
+{"name":"SmartObjectLaneLocation","parent":"","size":"0x18","members":{"ObjectHandle":{"type":"struct FSmartObjectHandle","offset":"0x0"},"LaneIndex":{"type":"int32_t","offset":"0x10"},"DistanceAlongLane":{"type":"float","offset":"0x14"}},"functions":{}}

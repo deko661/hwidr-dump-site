@@ -1,0 +1,1 @@
+{"name":"EJunoEnchantmentState","values":{"Empty":"0","Preview":"1","EJunoEnchantmentState_MAX":"2","InventoryScreen":"4"},"content":"// Enum /Script/JunoGameUI.EJunoEnchantmentState\nenum class EJunoEnchantmentState : uint8_t\n{\n\tEmpty = 0,\n\tPreview = 1,\n\tEJunoEnchantmentState_MAX = 2,\n\tInventoryScreen = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"BuildingTextureTiling","parent":"","size":"0x10","members":{"X":{"type":"float","offset":"0x0"},"Y":{"type":"float","offset":"0x4"},"MirrorBlendX":{"type":"float","offset":"0x8"},"MirrorBlendY":{"type":"float","offset":"0xc"}},"functions":{}}

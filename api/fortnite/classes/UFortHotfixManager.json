@@ -1,0 +1,1 @@
+{"name":"UFortHotfixManager","parent":"UOnlineHotfixManager","size":"0x348","members":{"pad_290":{"type":"uint8_t","offset":"0x290"},"bEnableUnloadedPluginHotfixing":{"type":"bool","offset":"0x340"},"pad_341":{"type":"uint8_t","offset":"0x341"}},"functions":{}}

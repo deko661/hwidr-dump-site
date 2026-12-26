@@ -1,0 +1,1 @@
+{"name":"E_EGizmoElementViewDependentType","values":{"None":"0","Axis":"1","Plane":"2","EGizmoElementViewDependentType_MAX":"3"},"content":"// Object index 14564\n    enum class E_EGizmoElementViewDependentType : std::uint8_t\n    {\n        None = 0,\n        Axis = 1,\n        Plane = 2,\n        EGizmoElementViewDependentType_MAX = 3,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"E_EAnimInterpolationType","values":{"Linear":"0","Step":"1","EAnimInterpolationType_MAX":"2"},"content":"// Object index 10919\n    enum class E_EAnimInterpolationType : std::uint8_t\n    {\n        Linear = 0,\n        Step = 1,\n        EAnimInterpolationType_MAX = 2,\n    };"}

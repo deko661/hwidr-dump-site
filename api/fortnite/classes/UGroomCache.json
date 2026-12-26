@@ -1,0 +1,1 @@
+{"name":"UGroomCache","parent":"UObject","size":"0x90","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"AssetUserData":{"type":"struct TArray<class UAssetUserData*>","offset":"0x48"},"GroomCacheInfo":{"type":"struct FGroomCacheInfo","offset":"0x58"},"pad_80":{"type":"uint8_t","offset":"0x80"}},"functions":{}}

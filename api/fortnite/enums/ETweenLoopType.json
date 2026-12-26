@@ -1,0 +1,1 @@
+{"name":"ETweenLoopType","values":{"None":"0","PingPong":"1","Forward":"2","ETweenPlayDirection_MAX":"3"},"content":"// Enum /Script/Tweening.ETweenLoopType\nenum class ETweenLoopType : uint8_t\n{\n\tNone = 0,\n\tPingPong = 1,\n\tForward = 2,\n\tETweenPlayDirection_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UGliderThrustSCTDefaults","parent":"UFortSoundCueTemplateDefaults","size":"0x1e8","members":{"Forward":{"type":"struct FGliderThrustData","offset":"0x88"},"Sideways":{"type":"struct FGliderThrustData","offset":"0xe0"},"Backwards":{"type":"struct FGliderThrustData","offset":"0x138"},"AnyDirection":{"type":"struct FGliderThrustData","offset":"0x190"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EPawnActionMoveMode","values":{"UsePathfinding":"0","EPawnActionMoveMode_MAX":"1","Friendly":"2"},"content":"// Enum /Script/AIModule.EPawnActionMoveMode\nenum class EPawnActionMoveMode : uint8_t\n{\n\tUsePathfinding = 0,\n\tEPawnActionMoveMode_MAX = 1,\n\tFriendly = 2,\n};"}

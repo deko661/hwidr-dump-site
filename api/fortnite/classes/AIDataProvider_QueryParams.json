@@ -1,0 +1,1 @@
+{"name":"AIDataProvider_QueryParams","parent":"AIDataProvider","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ParamName":{"type":"struct FName","offset":"0x28"},"FloatValue":{"type":"float","offset":"0x2c"},"IntValue":{"type":"int32_t","offset":"0x30"},"BoolValue":{"type":"bool","offset":"0x34"},"pad_35":{"type":"uint8_t","offset":"0x35"}},"functions":{}}

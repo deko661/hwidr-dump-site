@@ -1,0 +1,1 @@
+{"name":"FFortWorldConditionPlaylist","parent":"FWorldConditionCommonBase","size":"0x58","members":{"pad_e":{"type":"uint8_t","offset":"0xe"},"PlaylistQuery":{"type":"struct FGameplayTagQuery","offset":"0x10"}},"functions":{}}

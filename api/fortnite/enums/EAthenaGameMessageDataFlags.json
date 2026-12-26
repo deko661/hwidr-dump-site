@@ -1,0 +1,1 @@
+{"name":"EAthenaGameMessageDataFlags","values":{"None":"0","EAthenaGameMessageDataFlags_MAX":"1","AttachToBackpack":"2"},"content":"// Enum /Script/FortniteGame.EAthenaGameMessageDataFlags\nenum class EAthenaGameMessageDataFlags : uint8_t\n{\n\tNone = 0,\n\tEAthenaGameMessageDataFlags_MAX = 1,\n\tAttachToBackpack = 2,\n};"}

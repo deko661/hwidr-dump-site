@@ -1,0 +1,1 @@
+{"name":"MonologueContext","parent":"","size":"0x58","members":{"Description":{"type":"class FText","offset":"0x0"},"CharacterTagQuery":{"type":"struct FGameplayTagQuery","offset":"0x10"}},"functions":{}}

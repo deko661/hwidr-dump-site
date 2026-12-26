@@ -1,0 +1,1 @@
+{"name":"CosmeticsStepSequenceContainer","parent":"","size":"0x60","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"StepCDOsByIndex":{"type":"struct TArray<class UFortCosmeticStep*>","offset":"0x50"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"PerBoneBlendWeights","parent":"","size":"0x10","members":{"BoneBlendWeights":{"type":"struct TArray<struct FPerBoneBlendWeight>","offset":"0x0"}},"functions":{}}

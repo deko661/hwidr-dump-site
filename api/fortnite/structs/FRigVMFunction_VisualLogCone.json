@@ -1,0 +1,1 @@
+{"name":"FRigVMFunction_VisualLogCone","parent":"FRigVMFunction_VisualLogWireframeOptional","size":"0x80","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"origin":{"type":"struct FVector","offset":"0x48"},"Direction":{"type":"struct FVector","offset":"0x60"},"Length":{"type":"float","offset":"0x78"},"Angle":{"type":"float","offset":"0x7c"}},"functions":{}}

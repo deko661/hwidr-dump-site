@@ -1,0 +1,1 @@
+{"name":"ConstructionData","parent":"","size":"0x10","members":{"Component":{"type":"class USceneComponent*","offset":"0x0"},"ConstructionIndex":{"type":"int32_t","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"}},"functions":{}}

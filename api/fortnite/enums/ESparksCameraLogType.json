@@ -1,0 +1,1 @@
+{"name":"ESparksCameraLogType","values":{"ShotGenerator":"0","SectionName":"1","ESparksCameraLogType_MAX":"2","Dynamic":"4"},"content":"// Enum /Script/SparksCameraDirectorRuntime.ESparksCameraLogType\nenum class ESparksCameraLogType : uint8_t\n{\n\tShotGenerator = 0,\n\tSectionName = 1,\n\tESparksCameraLogType_MAX = 2,\n\tDynamic = 4,\n};"}

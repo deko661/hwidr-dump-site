@@ -1,0 +1,1 @@
+{"name":"UDelMarVehicleAction_KickFlip","parent":"UDelMarVehicleAction","size":"0x40","members":{"pad_38":{"type":"uint8_t","offset":"0x38"}},"functions":{}}

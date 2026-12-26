@@ -1,0 +1,1 @@
+{"name":"EPCGDataFromEntityDataSource","values":{"Self":"0","EPCGDataFromEntityDataSource_MAX":"1","Picked":"2"},"content":"// Enum /Script/PCGEntityFrameworkInterop.EPCGDataFromEntityDataSource\nenum class EPCGDataFromEntityDataSource : uint8_t\n{\n\tSelf = 0,\n\tEPCGDataFromEntityDataSource_MAX = 1,\n\tPicked = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UAttachableWheelsComponent","parent":"UActorComponent","size":"0xe0","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"AttachedWheels":{"type":"struct TSet<uint8_t>","offset":"0xc0"},"MaxChassisMassFraction":{"type":"float","offset":"0xd0"},"pad_d4":{"type":"uint8_t","offset":"0xd4"}},"functions":{}}

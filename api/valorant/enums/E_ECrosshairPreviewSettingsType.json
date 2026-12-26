@@ -1,0 +1,1 @@
+{"name":"E_ECrosshairPreviewSettingsType","values":{"Primary":"0","ADS":"1","FocusMode":"2","ECrosshairPreviewSettingsType_MAX":"3"},"content":"// Object index 17979\n    enum class E_ECrosshairPreviewSettingsType : std::uint8_t\n    {\n        Primary = 0,\n        ADS = 1,\n        FocusMode = 2,\n        ECrosshairPreviewSettingsType_MAX = 3,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"ECSGOperation","values":{"DifferenceAB":"0","Intersect":"1","ECSGOperation_MAX":"2","LeaveSeparate":"4"},"content":"// Enum /Script/ModelingOperators.ECSGOperation\nenum class ECSGOperation : uint8_t\n{\n\tDifferenceAB = 0,\n\tIntersect = 1,\n\tECSGOperation_MAX = 2,\n\tLeaveSeparate = 4,\n};"}

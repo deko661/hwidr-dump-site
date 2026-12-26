@@ -1,0 +1,1 @@
+{"name":"FEventMOTD","parent":"FAthenaMOTDBase","size":"0xe8","members":{"pad_8a":{"type":"uint8_t","offset":"0x8a"}},"functions":{}}

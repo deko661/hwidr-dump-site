@@ -1,0 +1,1 @@
+{"name":"UPCGSortTagsSettings","parent":"UPCGSettings","size":"0xb0","members":{"pad_a4":{"type":"uint8_t","offset":"0xa4"},"Tag":{"type":"struct FName","offset":"0xa8"},"SortMethod":{"type":"enum class EPCGSortMethod","offset":"0xac"},"pad_ad":{"type":"uint8_t","offset":"0xad"}},"functions":{}}

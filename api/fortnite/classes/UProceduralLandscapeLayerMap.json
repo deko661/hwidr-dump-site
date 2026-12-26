@@ -1,0 +1,1 @@
+{"name":"UProceduralLandscapeLayerMap","parent":"UProceduralFloatDataMap","size":"0x80","members":{"LandscapeLayerName":{"type":"struct FName","offset":"0x78"},"LandscapeEditLayerName":{"type":"struct FName","offset":"0x7c"}},"functions":{}}

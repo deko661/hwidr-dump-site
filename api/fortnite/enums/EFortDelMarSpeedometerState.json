@@ -1,0 +1,1 @@
+{"name":"EFortDelMarSpeedometerState","values":{"Normal":"0","BonusSpeed":"1","FromBeginning":"2","EFortDelMarTrackPropPlacementPosition_MAX":"3"},"content":"// Enum /Script/FortDelMarUI.EFortDelMarSpeedometerState\nenum class EFortDelMarSpeedometerState : uint8_t\n{\n\tNormal = 0,\n\tBonusSpeed = 1,\n\tFromBeginning = 2,\n\tEFortDelMarTrackPropPlacementPosition_MAX = 3,\n};"}

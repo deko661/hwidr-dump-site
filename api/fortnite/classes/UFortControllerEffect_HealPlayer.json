@@ -1,0 +1,1 @@
+{"name":"UFortControllerEffect_HealPlayer","parent":"UFortControllerEffect_ApplyGameplayEffectBase","size":"0x68","members":{"pad_3c":{"type":"uint8_t","offset":"0x3c"},"HealthRestoreQuantity":{"type":"struct FScalableFloat","offset":"0x40"}},"functions":{}}

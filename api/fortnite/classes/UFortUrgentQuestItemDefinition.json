@@ -1,0 +1,1 @@
+{"name":"UFortUrgentQuestItemDefinition","parent":"UFortQuestItemDefinition_Athena","size":"0x500","members":{"UrgentQuestData":{"type":"struct FUrgentQuestData","offset":"0x328"}},"functions":{}}

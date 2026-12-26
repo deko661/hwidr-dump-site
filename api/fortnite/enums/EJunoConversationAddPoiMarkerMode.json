@@ -1,0 +1,1 @@
+{"name":"EJunoConversationAddPoiMarkerMode","values":{"Nearest":"0","EJunoConversationAddPoiMarkerMode_MAX":"1","None":"2"},"content":"// Enum /Script/JunoGameNative.EJunoConversationAddPoiMarkerMode\nenum class EJunoConversationAddPoiMarkerMode : uint8_t\n{\n\tNearest = 0,\n\tEJunoConversationAddPoiMarkerMode_MAX = 1,\n\tNone = 2,\n};"}

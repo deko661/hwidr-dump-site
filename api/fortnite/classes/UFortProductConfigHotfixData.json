@@ -1,0 +1,1 @@
+{"name":"UFortProductConfigHotfixData","parent":"UObject","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"BlockedProductConfigs":{"type":"struct TArray<struct FGameplayTag>","offset":"0x28"}},"functions":{}}

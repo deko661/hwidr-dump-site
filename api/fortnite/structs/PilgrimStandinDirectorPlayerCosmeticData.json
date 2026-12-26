@@ -1,0 +1,1 @@
+{"name":"PilgrimStandinDirectorPlayerCosmeticData","parent":"","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Loadouts":{"type":"struct TArray<struct FPilgrimStandinCosmeticData>","offset":"0x8"}},"functions":{}}

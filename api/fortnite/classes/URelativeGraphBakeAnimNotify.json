@@ -1,0 +1,1 @@
+{"name":"URelativeGraphBakeAnimNotify","parent":"URelativeBodyAnimNotifyBase","size":"0x90","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"GraphData":{"type":"struct FRelativeBodyGraphData","offset":"0x38"},"SampleTimes":{"type":"struct TArray<float>","offset":"0x70"},"SamplePairs":{"type":"struct TArray<struct FRelativeBodyFrameData>","offset":"0x80"}},"functions":{}}

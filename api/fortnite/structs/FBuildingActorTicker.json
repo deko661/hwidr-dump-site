@@ -1,0 +1,1 @@
+{"name":"FBuildingActorTicker","parent":"FBuildingInstanceTickerBase","size":"0x18","members":{"pad_c":{"type":"uint8_t","offset":"0xc"}},"functions":{}}

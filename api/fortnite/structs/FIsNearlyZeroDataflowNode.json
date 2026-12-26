@@ -1,0 +1,1 @@
+{"name":"FIsNearlyZeroDataflowNode","parent":"FDataflowNode","size":"0xf0","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"float":{"type":"float","offset":"0xe8"},"ReturnValue":{"type":"bool","offset":"0xec"},"pad_ed":{"type":"uint8_t","offset":"0xed"}},"functions":{}}

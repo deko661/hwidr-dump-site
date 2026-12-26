@@ -1,0 +1,1 @@
+{"name":"TireSimulationRuntimeData","parent":"","size":"0x20","members":{"HandlingInfo":{"type":"struct FRuntimeTerrainHandlingInfo","offset":"0x0"},"PoppedTireSpringLength":{"type":"float","offset":"0x14"},"PoppedTireSpringStiff":{"type":"float","offset":"0x18"},"PoppedTireSpringDamp":{"type":"float","offset":"0x1c"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FStateDrivenEvent_WorldStateChanged","parent":"FStateDrivenEvent","size":"0x38","members":{"pad_14":{"type":"uint8_t","offset":"0x14"},"WorldStateQuery":{"type":"struct FStateDrivenTagQuery","offset":"0x18"},"WorldStateChangeHelper":{"type":"class UFortWorldStateChangedHelper*","offset":"0x30"}},"functions":{}}

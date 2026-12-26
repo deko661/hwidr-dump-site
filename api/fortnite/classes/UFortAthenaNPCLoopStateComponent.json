@@ -1,0 +1,1 @@
+{"name":"UFortAthenaNPCLoopStateComponent","parent":"UActorComponent","size":"0xc8","members":{"pad_b9":{"type":"uint8_t","offset":"0xb9"},"RuntimeLoopSettings":{"type":"class UFortAthenaAIRuntimeParameters_AIBotLoopSettings*","offset":"0xc0"},"bSpawnOutsideTheLoop":{"type":"bool","offset":"0xb8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FUAFRunAnimNodeComponent","parent":"FUAFScriptComponent","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Output":{"type":"struct FUAFValueBundle","offset":"0x10"},"WorkData":{"type":"struct FRunAnimNodeWorkData_v2","offset":"0x20"},"pad_40":{"type":"uint8_t","offset":"0x40"}},"functions":{}}

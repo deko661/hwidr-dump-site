@@ -1,0 +1,1 @@
+{"name":"EAtomSnapState","values":{"ValidSnap":"0","NoSnap":"1","DragSnap":"2","DirectSnap":"3"},"content":"// Enum /Script/AtomRuntime.EAtomSnapState\nenum class EAtomSnapState : uint8_t\n{\n\tValidSnap = 0,\n\tNoSnap = 1,\n\tDragSnap = 2,\n\tDirectSnap = 3,\n};"}

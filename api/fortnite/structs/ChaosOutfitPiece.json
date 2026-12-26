@@ -1,0 +1,1 @@
+{"name":"ChaosOutfitPiece","parent":"","size":"0x40","members":{"Name":{"type":"struct FName","offset":"0x0"},"AssetGuid":{"type":"struct FGuid","offset":"0x4"},"pad_14":{"type":"uint8_t","offset":"0x14"},"PhysicsAsset":{"type":"class UPhysicsAsset*","offset":"0x18"},"pad_20":{"type":"uint8_t","offset":"0x20"}},"functions":{}}

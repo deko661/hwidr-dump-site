@@ -1,0 +1,1 @@
+{"name":"USproutPlayerCurrencyViewModel","parent":"UFortPerUserViewModel","size":"0xa8","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CurrencyItemDefinition":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x80"},"CurrentBalance":{"type":"int32_t","offset":"0xa0"},"pad_a4":{"type":"uint8_t","offset":"0xa4"}},"functions":{}}

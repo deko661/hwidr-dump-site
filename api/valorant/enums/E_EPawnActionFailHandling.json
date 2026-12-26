@@ -1,0 +1,1 @@
+{"name":"E_EPawnActionFailHandling","values":{"RequireSuccess":"0","IgnoreFailure":"1","EPawnActionFailHandling_MAX":"2"},"content":"// Object index 11734\n    enum class E_EPawnActionFailHandling : std::uint8_t\n    {\n        RequireSuccess = 0,\n        IgnoreFailure = 1,\n        EPawnActionFailHandling_MAX = 2,\n    };"}

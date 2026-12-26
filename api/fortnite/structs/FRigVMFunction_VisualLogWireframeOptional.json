@@ -1,0 +1,1 @@
+{"name":"FRigVMFunction_VisualLogWireframeOptional","parent":"FRigVMFunction_VisualLogObject","size":"0x48","members":{"bWireframe":{"type":"bool","offset":"0x40"},"pad_41":{"type":"uint8_t","offset":"0x41"}},"functions":{}}

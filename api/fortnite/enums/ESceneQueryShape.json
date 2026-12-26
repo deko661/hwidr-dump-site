@@ -1,0 +1,1 @@
+{"name":"ESceneQueryShape","values":{"Sphere":"0","Capsule":"1","ESceneQueryShape_MAX":"2","Default":"4"},"content":"// Enum /Script/FortniteGame.ESceneQueryShape\nenum class ESceneQueryShape : uint8_t\n{\n\tSphere = 0,\n\tCapsule = 1,\n\tESceneQueryShape_MAX = 2,\n\tDefault = 4,\n};"}

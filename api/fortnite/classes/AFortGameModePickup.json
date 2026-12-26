@@ -1,0 +1,1 @@
+{"name":"AFortGameModePickup","parent":"AFortPickupAthena","size":"0x7c0","members":{"InteractionTime":{"type":"struct FScalableFloat","offset":"0x790"},"bAllowFillContextInfoBPOverride":{"type":"bool","offset":"0x7b8"},"pad_7b9":{"type":"uint8_t","offset":"0x7b9"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortContextualTutorialDefinition_PickedUpItemsEquipped","parent":"UFortContextualTutorialDefinition","size":"0x110","members":{"ItemsTags":{"type":"struct FGameplayTagContainer","offset":"0xf0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"JunoBridgePOISelectorParams","parent":"","size":"0x38","members":{"Guid":{"type":"struct FGuid","offset":"0x0"},"RiverWidth":{"type":"double","offset":"0x10"},"RequiredPOITags":{"type":"struct FGameplayTagContainer","offset":"0x18"}},"functions":{}}

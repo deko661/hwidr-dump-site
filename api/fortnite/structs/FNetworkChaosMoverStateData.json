@@ -1,0 +1,1 @@
+{"name":"FNetworkChaosMoverStateData","parent":"FNetworkPhysicsData","size":"0x128","members":{"pad_c":{"type":"uint8_t","offset":"0xc"},"SyncState":{"type":"struct FMoverSyncState","offset":"0x30"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EPCGKernelLogVerbosity","values":{"Verbose":"0","Error":"1","NoOp":"2","Fail":"3"},"content":"// Enum /Script/PCG.EPCGKernelLogVerbosity\nenum class EPCGKernelLogVerbosity : uint8_t\n{\n\tVerbose = 0,\n\tError = 1,\n\tNoOp = 2,\n\tFail = 3,\n};"}

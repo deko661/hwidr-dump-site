@@ -1,0 +1,1 @@
+{"name":"PCGJunoFractalNoise2DEdgeMode","values":{"Perlin":"0","Brownian":"1","Start":"2","Count":"3"},"content":"// Enum /Script/JunoProceduralWorld.PCGJunoFractalNoise2DEdgeMode\nenum class PCGJunoFractalNoise2DEdgeMode : uint8_t\n{\n\tPerlin = 0,\n\tBrownian = 1,\n\tStart = 2,\n\tCount = 3,\n};"}

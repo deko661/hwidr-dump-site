@@ -1,0 +1,1 @@
+{"name":"EOptimusNodePinDirection","values":{"Unknown":"0","Output":"1","Value":"2","EOptimusNodePinStorageType_MAX":"3"},"content":"// Enum /Script/OptimusCore.EOptimusNodePinDirection\nenum class EOptimusNodePinDirection : uint8_t\n{\n\tUnknown = 0,\n\tOutput = 1,\n\tValue = 2,\n\tEOptimusNodePinStorageType_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"GeometryCollectionSizeSpecificData","parent":"","size":"0x20","members":{"MaxSize":{"type":"float","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"CollisionShapes":{"type":"struct TArray<struct FGeometryCollectionCollisionTypeData>","offset":"0x8"},"DamageThreshold":{"type":"int32_t","offset":"0x18"},"pad_1c":{"type":"uint8_t","offset":"0x1c"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UCustomizableWidgetCatalogWidgetEntry","parent":"UCommonUserWidget","size":"0x340","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"Text_SceneSetName":{"type":"class UCommonTextBlock*","offset":"0x330"},"EntryBox_EntryPreviews":{"type":"class UFortDynamicEntryBox*","offset":"0x338"}},"functions":{}}

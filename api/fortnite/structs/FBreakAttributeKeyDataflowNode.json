@@ -1,0 +1,1 @@
+{"name":"FBreakAttributeKeyDataflowNode","parent":"FDataflowNode","size":"0x128","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"AttributeKeyIn":{"type":"struct FCollectionAttributeKey","offset":"0xe8"},"AttributeOut":{"type":"class FString","offset":"0x108"},"GroupOut":{"type":"class FString","offset":"0x118"}},"functions":{}}

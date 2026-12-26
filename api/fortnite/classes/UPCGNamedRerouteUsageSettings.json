@@ -1,0 +1,1 @@
+{"name":"UPCGNamedRerouteUsageSettings","parent":"UPCGNamedRerouteBaseSettings","size":"0xb0","members":{"pad_a4":{"type":"uint8_t","offset":"0xa4"},"Declaration":{"type":"class UPCGNamedRerouteDeclarationSettings*","offset":"0xa8"}},"functions":{}}

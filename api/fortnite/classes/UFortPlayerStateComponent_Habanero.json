@@ -1,0 +1,1 @@
+{"name":"UFortPlayerStateComponent_Habanero","parent":"UFortPlayerStateComponent","size":"0x138","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"RankedProgress":{"type":"struct FRankedProgressReplicatedData","offset":"0xd0"},"pad_f0":{"type":"uint8_t","offset":"0xf0"}},"functions":{}}

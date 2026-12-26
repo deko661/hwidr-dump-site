@@ -1,0 +1,1 @@
+{"name":"ESubmixFilterAlgorithm","values":{"OnePole":"0","Ladder":"1","ESubmixFilterAlgorithm_MAX":"2","LowPass":"4"},"content":"// Enum /Script/Synthesis.ESubmixFilterAlgorithm\nenum class ESubmixFilterAlgorithm : uint8_t\n{\n\tOnePole = 0,\n\tLadder = 1,\n\tESubmixFilterAlgorithm_MAX = 2,\n\tLowPass = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UCA_SetMaterialParametersOnMeshComponents","parent":"UCosmeticAction","size":"0xa8","members":{"pad_69":{"type":"uint8_t","offset":"0x69"},"ActionDef":{"type":"class UCAD_SetMaterialParametersOnMeshComponents*","offset":"0x90"},"TargetMeshComponents":{"type":"struct TArray<class USkinnedMeshComponent*>","offset":"0x98"}},"functions":{}}

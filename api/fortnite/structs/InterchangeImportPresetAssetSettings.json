@@ -1,0 +1,1 @@
+{"name":"InterchangeImportPresetAssetSettings","parent":"","size":"0x28","members":{"PresetAsset":{"type":"struct FSoftObjectPath","offset":"0x0"},"Timestamp":{"type":"struct FDateTime","offset":"0x18"},"ShowDialogOn":{"type":"enum class EInterchangeImportPreset","offset":"0x20"},"pad_21":{"type":"uint8_t","offset":"0x21"}},"functions":{}}

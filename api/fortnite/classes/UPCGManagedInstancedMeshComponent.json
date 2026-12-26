@@ -1,0 +1,1 @@
+{"name":"UPCGManagedInstancedMeshComponent","parent":"UPCGManagedComponent","size":"0x70","members":{"SettingsCrc":{"type":"struct FPCGCrc","offset":"0x58"},"DataCrc":{"type":"struct FPCGCrc","offset":"0x60"},"CrcReuseCount":{"type":"int32_t","offset":"0x68"},"DataCrcReuseCount":{"type":"int32_t","offset":"0x6c"}},"functions":{}}

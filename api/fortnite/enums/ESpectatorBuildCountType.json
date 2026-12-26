@@ -1,0 +1,1 @@
+{"name":"ESpectatorBuildCountType","values":{"BuildCount":"0","Stone":"1","Gold":"2","ScoreWithEndScore":"4","Time":"5"},"content":"// Enum /Script/FortniteUI.ESpectatorBuildCountType\nenum class ESpectatorBuildCountType : uint8_t\n{\n\tBuildCount = 0,\n\tStone = 1,\n\tGold = 2,\n\tScoreWithEndScore = 4,\n\tTime = 5,\n};"}

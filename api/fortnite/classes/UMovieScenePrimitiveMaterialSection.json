@@ -1,0 +1,1 @@
+{"name":"UMovieScenePrimitiveMaterialSection","parent":"UMovieSceneSection","size":"0x230","members":{"pad_123":{"type":"uint8_t","offset":"0x123"},"MaterialChannel":{"type":"struct FMovieSceneObjectPathChannel","offset":"0x148"}},"functions":{}}

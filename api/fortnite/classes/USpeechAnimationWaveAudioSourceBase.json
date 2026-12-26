@@ -1,0 +1,1 @@
+{"name":"USpeechAnimationWaveAudioSourceBase","parent":"UObject","size":"0x98","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SoundWave":{"type":"class USoundWave*","offset":"0x50"},"pad_58":{"type":"uint8_t","offset":"0x58"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UMassSimulationSubsystem","parent":"UMassSubsystemBase","size":"0xb0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"RuntimePipeline":{"type":"struct FMassRuntimePipeline","offset":"0x90"},"pad_a8":{"type":"uint8_t","offset":"0xa8"}},"functions":{}}

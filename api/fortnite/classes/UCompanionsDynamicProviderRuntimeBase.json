@@ -1,0 +1,1 @@
+{"name":"UCompanionsDynamicProviderRuntimeBase","parent":"UDynamicRuntimeProviderBase","size":"0x60","members":{"CosmeticCompanionInstance":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x50"},"InstanceCount":{"type":"int32_t","offset":"0x58"},"bIsClassEquipped":{"type":"bool","offset":"0x5c"},"pad_5d":{"type":"uint8_t","offset":"0x5d"}},"functions":{}}

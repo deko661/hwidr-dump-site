@@ -1,0 +1,1 @@
+{"name":"FMakeSphereDataflowNode","parent":"FDataflowNode","size":"0x128","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"Center":{"type":"struct FVector","offset":"0xe8"},"Radius":{"type":"float","offset":"0x100"},"pad_104":{"type":"uint8_t","offset":"0x104"},"Sphere":{"type":"struct FSphere","offset":"0x108"}},"functions":{}}

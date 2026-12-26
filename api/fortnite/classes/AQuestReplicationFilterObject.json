@@ -1,0 +1,1 @@
+{"name":"AQuestReplicationFilterObject","parent":"AActor","size":"0x2b0","members":{"QuestUID":{"type":"struct FQuestUID","offset":"0x278"},"View":{"type":"struct FInstancedStruct","offset":"0x288"},"pad_298":{"type":"uint8_t","offset":"0x298"},"TrackedObservers":{"type":"struct TSet<uint8_t>","offset":"0x2a0"}},"functions":{}}

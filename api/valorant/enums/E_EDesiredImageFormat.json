@@ -1,0 +1,1 @@
+{"name":"E_EDesiredImageFormat","values":{"PNG":"0","JPG":"1","BMP":"2","EXR":"3","EDesiredImageFormat_MAX":"4"},"content":"// Object index 9485\n    enum class E_EDesiredImageFormat : std::uint8_t\n    {\n        PNG = 0,\n        JPG = 1,\n        BMP = 2,\n        EXR = 3,\n        EDesiredImageFormat_MAX = 4,\n    };\n}\n\n#pragma pack(pop)"}

@@ -1,0 +1,1 @@
+{"name":"EPCGCollapseComparisonMode","values":{"Position":"0","EPCGCollapseComparisonMode_MAX":"1","PairwiseClosest":"2"},"content":"// Enum /Script/PCG.EPCGCollapseComparisonMode\nenum class EPCGCollapseComparisonMode : uint8_t\n{\n\tPosition = 0,\n\tEPCGCollapseComparisonMode_MAX = 1,\n\tPairwiseClosest = 2,\n};"}

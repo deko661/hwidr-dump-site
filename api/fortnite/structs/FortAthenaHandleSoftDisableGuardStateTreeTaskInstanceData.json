@@ -1,0 +1,1 @@
+{"name":"FortAthenaHandleSoftDisableGuardStateTreeTaskInstanceData","parent":"","size":"0x20","members":{"SoftDisableStateReference":{"type":"struct FStateTreeStructRef","offset":"0x0"},"ActorsToTeleportOnFailure":{"type":"struct TArray<class AActor*>","offset":"0x10"}},"functions":{}}

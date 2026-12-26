@@ -1,0 +1,1 @@
+{"name":"UIStateTreeWidgetCachingTaskInstanceData","parent":"","size":"0x10","members":{"CacheEntries":{"type":"struct TArray<struct FUIStateTreeWidgetCachingEntryInstanceData>","offset":"0x0"}},"functions":{}}

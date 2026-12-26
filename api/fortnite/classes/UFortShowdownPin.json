@@ -1,0 +1,1 @@
+{"name":"UFortShowdownPin","parent":"UFortShowdownDetailView","size":"0x7b0","members":{"pad_725":{"type":"uint8_t","offset":"0x725"},"bTryUsingAlternativeScore":{"type":"bool","offset":"0x7a8"},"bUseAbbreviatedScore":{"type":"bool","offset":"0x7a9"},"pad_7aa":{"type":"uint8_t","offset":"0x7aa"},"LastBestScore":{"type":"int32_t","offset":"0x7ac"}},"functions":{}}

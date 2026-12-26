@@ -1,0 +1,1 @@
+{"name":"EPCGLocalGridPivot","values":{"Global":"0","LocalComponent":"1","NoMaxDistance":"2","AttributeMaxDistance":"3"},"content":"// Enum /Script/PCG.EPCGLocalGridPivot\nenum class EPCGLocalGridPivot : uint8_t\n{\n\tGlobal = 0,\n\tLocalComponent = 1,\n\tNoMaxDistance = 2,\n\tAttributeMaxDistance = 3,\n};"}

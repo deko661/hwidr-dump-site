@@ -1,0 +1,1 @@
+{"name":"CreativeActorMemoryCost","parent":"","size":"0x38","members":{"AssetDependencies":{"type":"struct TArray<struct FCreativeAssetMetaData>","offset":"0x0"},"InstanceMemoryCost":{"type":"int32_t","offset":"0x10"},"AssetMemoryCost":{"type":"int32_t","offset":"0x14"},"ActorID":{"type":"uint8_t","offset":"0x18"}},"functions":{}}

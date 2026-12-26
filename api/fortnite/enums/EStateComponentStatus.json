@@ -1,0 +1,1 @@
+{"name":"EStateComponentStatus","values":{"Inactive":"0","Loading":"1","Operational":"2","Unloading":"3","EStateComponentStatus_MAX":"4"},"content":"// Enum /Script/UIChart.EStateComponentStatus\nenum class EStateComponentStatus : uint8_t\n{\n\tInactive = 0,\n\tLoading = 1,\n\tOperational = 2,\n\tUnloading = 3,\n\tEStateComponentStatus_MAX = 4,\n};"}

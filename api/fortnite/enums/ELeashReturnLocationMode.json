@@ -1,0 +1,1 @@
+{"name":"ELeashReturnLocationMode","values":{"Closest":"0","ReturnToCenter":"1","ELeashReturnLocationMode_MAX":"2","ScanAround":"4"},"content":"// Enum /Script/FortniteAI.ELeashReturnLocationMode\nenum class ELeashReturnLocationMode : uint8_t\n{\n\tClosest = 0,\n\tReturnToCenter = 1,\n\tELeashReturnLocationMode_MAX = 2,\n\tScanAround = 4,\n};"}

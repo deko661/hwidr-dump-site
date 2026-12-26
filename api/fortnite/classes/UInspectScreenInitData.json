@@ -1,0 +1,1 @@
+{"name":"UInspectScreenInitData","parent":"UObject","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"InitParams":{"type":"struct FItemInspectScreenParams","offset":"0x28"},"pad_4c":{"type":"uint8_t","offset":"0x4c"}},"functions":{}}

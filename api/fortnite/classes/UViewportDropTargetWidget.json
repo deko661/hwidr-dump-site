@@ -1,0 +1,1 @@
+{"name":"UViewportDropTargetWidget","parent":"UUserWidget","size":"0x398","members":{"pad_2f0":{"type":"uint8_t","offset":"0x2f0"},"PlacementMappingContext":{"type":"class UInputMappingContext*","offset":"0x360"},"PlacementExitAction":{"type":"class UInputAction*","offset":"0x368"},"pad_370":{"type":"uint8_t","offset":"0x370"}},"functions":{}}

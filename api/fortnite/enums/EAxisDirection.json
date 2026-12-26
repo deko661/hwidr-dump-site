@@ -1,0 +1,1 @@
+{"name":"EAxisDirection","values":{"Disabled":"0","Inverted":"1","RequireAny":"2","RequireNone":"3"},"content":"// Enum /Script/FortniteGame.EAxisDirection\nenum class EAxisDirection : uint8_t\n{\n\tDisabled = 0,\n\tInverted = 1,\n\tRequireAny = 2,\n\tRequireNone = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FCosmeticItemDefinitionData_BaseItemDefinition","parent":"FItemComponentData","size":"0x28","members":{"BaseItemDefinition":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"ItemTypeTag":{"type":"struct FGameplayTag","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"}},"functions":{}}

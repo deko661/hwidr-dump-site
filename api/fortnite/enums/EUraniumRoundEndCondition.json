@@ -1,0 +1,1 @@
+{"name":"EUraniumRoundEndCondition","values":{"RanOutOfTime_Or_CheckpointReached":"0","RanOutOfTime_Or_MAX":"1","Disables":"2"},"content":"// Enum /Script/FortniteGame.EUraniumRoundEndCondition\nenum class EUraniumRoundEndCondition : uint8_t\n{\n\tRanOutOfTime_Or_CheckpointReached = 0,\n\tRanOutOfTime_Or_MAX = 1,\n\tDisables = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UFortMultiProductSeasonItemDefinition","parent":"UFortSeasonItemDefinition","size":"0x168","members":{"CalendarEventName":{"type":"class FString","offset":"0x138"},"CMSPage":{"type":"class FString","offset":"0x148"},"PRMPassId":{"type":"class FString","offset":"0x158"}},"functions":{}}

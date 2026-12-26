@@ -1,0 +1,1 @@
+{"name":"EFortWeaponReduceMeshWorkSetting","values":{"DisableTick":"0","HandledInAnimInstance":"1","Center":"2","Never":"3"},"content":"// Enum /Script/FortniteGame.EFortWeaponReduceMeshWorkSetting\nenum class EFortWeaponReduceMeshWorkSetting : uint8_t\n{\n\tDisableTick = 0,\n\tHandledInAnimInstance = 1,\n\tCenter = 2,\n\tNever = 3,\n};"}

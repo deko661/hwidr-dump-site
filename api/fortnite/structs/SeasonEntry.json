@@ -1,0 +1,1 @@
+{"name":"SeasonEntry","parent":"","size":"0x28","members":{"SeasonDisplayId":{"type":"struct FName","offset":"0x0"},"SeasonTileImage":{"type":"struct FName","offset":"0x4"},"SeasonTileImageURL":{"type":"class FString","offset":"0x8"},"SeasonBackgroundImageURL":{"type":"class FString","offset":"0x18"}},"functions":{}}

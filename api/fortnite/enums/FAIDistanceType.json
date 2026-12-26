@@ -1,0 +1,1 @@
+{"name":"FAIDistanceType","values":{"Distance3D":"0","DistanceZ":"1","Solid":"2","EHeightFieldRenderMode_MAX":"3"},"content":"// Enum /Script/AIModule.FAIDistanceType\nenum class FAIDistanceType : uint8_t\n{\n\tDistance3D = 0,\n\tDistanceZ = 1,\n\tSolid = 2,\n\tEHeightFieldRenderMode_MAX = 3,\n};"}

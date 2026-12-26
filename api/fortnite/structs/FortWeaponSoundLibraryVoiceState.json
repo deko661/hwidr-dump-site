@@ -1,0 +1,1 @@
+{"name":"FortWeaponSoundLibraryVoiceState","parent":"","size":"0x38","members":{"MetaSoundSource":{"type":"class UMetaSoundSource*","offset":"0x0"},"ParameterPack":{"type":"class UMetasoundParameterPack*","offset":"0x8"},"pad_10":{"type":"uint8_t","offset":"0x10"}},"functions":{}}

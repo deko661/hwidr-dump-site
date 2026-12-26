@@ -1,0 +1,1 @@
+{"name":"UVerseRpcMockFixture","parent":"UDataAsset","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ScriptedOutcomes":{"type":"struct TArray<struct FVerseRpcMockFixtureOutcome>","offset":"0x28"},"DefaultDelaySeconds":{"type":"double","offset":"0x38"}},"functions":{}}

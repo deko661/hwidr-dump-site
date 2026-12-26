@@ -1,0 +1,1 @@
+{"name":"EMMSTeamFillOption","values":{"PartyChoice":"0","EMMSTeamFillOption_MAX":"1","OldLobby":"2"},"content":"// Enum /Script/FortniteGame.EMMSTeamFillOption\nenum class EMMSTeamFillOption : uint8_t\n{\n\tPartyChoice = 0,\n\tEMMSTeamFillOption_MAX = 1,\n\tOldLobby = 2,\n};"}

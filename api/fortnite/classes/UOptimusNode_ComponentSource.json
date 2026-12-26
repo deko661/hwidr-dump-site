@@ -1,0 +1,1 @@
+{"name":"UOptimusNode_ComponentSource","parent":"UOptimusNode","size":"0xb0","members":{"pad_71":{"type":"uint8_t","offset":"0x71"},"Binding":{"type":"class UOptimusComponentSourceBinding*","offset":"0x98"},"DuplicationInfo":{"type":"struct FOptimusNode_ComponentSource_DuplicationInfo","offset":"0xa0"}},"functions":{}}

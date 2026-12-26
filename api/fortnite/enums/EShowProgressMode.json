@@ -1,0 +1,1 @@
+{"name":"EShowProgressMode","values":{"Total":"0","Off":"1","MakeIconVisible":"2","ESideEffect_MAX":"3"},"content":"// Enum /Script/FortniteGame.EShowProgressMode\nenum class EShowProgressMode : uint8_t\n{\n\tTotal = 0,\n\tOff = 1,\n\tMakeIconVisible = 2,\n\tESideEffect_MAX = 3,\n};"}

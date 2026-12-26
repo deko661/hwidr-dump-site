@@ -1,0 +1,1 @@
+{"name":"F_AresResolutionInfo","parent":"","size":"0xC","members":{"Width":{"type":"std::int32_t","offset":"0x0"},"Height":{"type":"std::int32_t","offset":"0x4"},"RefreshRate":{"type":"std::int32_t","offset":"0x8"}},"functions":{}}

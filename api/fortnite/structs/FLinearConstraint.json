@@ -1,0 +1,1 @@
+{"name":"FLinearConstraint","parent":"FConstraintBaseParams","size":"0x1c","members":{"pad_11":{"type":"uint8_t","offset":"0x11"},"Limit":{"type":"float","offset":"0x14"},"XMotion":{"type":"uint8_t","offset":"0x18"},"YMotion":{"type":"uint8_t","offset":"0x19"},"ZMotion":{"type":"uint8_t","offset":"0x1a"},"pad_1b":{"type":"uint8_t","offset":"0x1b"}},"functions":{}}

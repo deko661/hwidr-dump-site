@@ -1,0 +1,1 @@
+{"name":"UFortPlayedBeforeSelect","parent":"UCommonActivatableWidget","size":"0x4d0","members":{"pad_49c":{"type":"uint8_t","offset":"0x49c"},"Button_Yes":{"type":"class UCommonButtonLegacy*","offset":"0x4b8"},"Button_No":{"type":"class UCommonButtonLegacy*","offset":"0x4c0"},"BackgroundBlur_PendingSpinner":{"type":"class UBackgroundBlur*","offset":"0x4c8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ECreativeIPGatingType","values":{"None":"2","Gen1":"1","ProgressiveCosmetic":"3"},"content":"// Enum /Script/FortniteUI.ECreativeIPGatingType\nenum class ECreativeIPGatingType : uint8_t\n{\n\tNone = 0,\n\tGen1 = 1,\n\tNone = 2,\n\tProgressiveCosmetic = 3,\n};"}

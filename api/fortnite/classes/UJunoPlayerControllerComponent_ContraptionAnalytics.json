@@ -1,0 +1,1 @@
+{"name":"UJunoPlayerControllerComponent_ContraptionAnalytics","parent":"UControllerComponent","size":"0xf8","members":{"DelayToSendMessage":{"type":"float","offset":"0xb8"},"pad_bc":{"type":"uint8_t","offset":"0xbc"},"ContraptionUseSessionData":{"type":"struct FJunoContraptionUseSessionData","offset":"0xc0"},"pad_e8":{"type":"uint8_t","offset":"0xe8"}},"functions":{}}

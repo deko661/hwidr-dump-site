@@ -1,0 +1,1 @@
+{"name":"EPreviousNextButtonType","values":{"Previous":"0","EPreviousNextButtonType_MAX":"1","FillBar":"2"},"content":"// Enum /Script/FortniteUI.EPreviousNextButtonType\nenum class EPreviousNextButtonType : uint8_t\n{\n\tPrevious = 0,\n\tEPreviousNextButtonType_MAX = 1,\n\tFillBar = 2,\n};"}

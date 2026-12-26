@@ -1,0 +1,1 @@
+{"name":"UFortSocialEventRSVPLocalUserEntry","parent":"UFortLocalUserEntry","size":"0x1680","members":{"BuffetInfo":{"type":"class UFortSocialEventRSVPWidget*","offset":"0x1670"},"pad_1678":{"type":"uint8_t","offset":"0x1678"}},"functions":{}}

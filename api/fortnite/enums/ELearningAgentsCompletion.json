@@ -1,0 +1,1 @@
+{"name":"ELearningAgentsCompletion","values":{"Running":"0","Termination":"1","CPU":"2","ELearningAgentsTrainingDevice_MAX":"3"},"content":"// Enum /Script/LearningAgentsTraining.ELearningAgentsCompletion\nenum class ELearningAgentsCompletion : uint8_t\n{\n\tRunning = 0,\n\tTermination = 1,\n\tCPU = 2,\n\tELearningAgentsTrainingDevice_MAX = 3,\n};"}

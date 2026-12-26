@@ -1,0 +1,1 @@
+{"name":"ECannotMeleeAttackReason","values":{"None":"0","Other":"1","TargetOutsideLeash":"2"},"content":"// Enum /Script/FortniteAIServer.ECannotMeleeAttackReason\nenum class ECannotMeleeAttackReason : uint8_t\n{\n\tNone = 0,\n\tOther = 1,\n\tTargetOutsideLeash = 2,\n};"}

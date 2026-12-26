@@ -1,0 +1,1 @@
+{"name":"ENiagaraSimCacheAttributeCaptureMode","values":{"All":"0","ExplicitAttributes":"1","CPUSim":"2","ENiagaraSimTarget_MAX":"3"},"content":"// Enum /Script/Niagara.ENiagaraSimCacheAttributeCaptureMode\nenum class ENiagaraSimCacheAttributeCaptureMode : uint8_t\n{\n\tAll = 0,\n\tExplicitAttributes = 1,\n\tCPUSim = 2,\n\tENiagaraSimTarget_MAX = 3,\n};"}

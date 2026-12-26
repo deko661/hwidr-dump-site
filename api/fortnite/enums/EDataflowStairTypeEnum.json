@@ -1,0 +1,1 @@
+{"name":"EDataflowStairTypeEnum","values":{"Linear":"0","Curved":"1","EDataflowStairTypeEnum_MAX":"2","Sample1":"4"},"content":"// Enum /Script/DataflowNodes.EDataflowStairTypeEnum\nenum class EDataflowStairTypeEnum : uint8_t\n{\n\tLinear = 0,\n\tCurved = 1,\n\tEDataflowStairTypeEnum_MAX = 2,\n\tSample1 = 4,\n};"}

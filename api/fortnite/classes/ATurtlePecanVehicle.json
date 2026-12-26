@@ -1,0 +1,1 @@
+{"name":"ATurtlePecanVehicle","parent":"AFortDagwoodVehicle","size":"0x2890","members":{"pad_284c":{"type":"uint8_t","offset":"0x284c"},"InstigatorPlayerState":{"type":"class AFortPlayerState*","offset":"0x2850"},"OnTouchingGroundChanged":{"type":"struct FMulticastScriptDelegate","offset":"0x2858"},"pad_2868":{"type":"uint8_t","offset":"0x2868"}},"functions":{}}

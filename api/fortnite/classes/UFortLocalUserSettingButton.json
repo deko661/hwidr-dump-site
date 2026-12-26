@@ -1,0 +1,1 @@
+{"name":"UFortLocalUserSettingButton","parent":"UCommonButtonLegacy","size":"0x1640","members":{"pad_1620":{"type":"uint8_t","offset":"0x1620"},"RichText_DisplayName":{"type":"class UCommonRichTextBlock*","offset":"0x1628"},"Image_CurrentSelectedArrow":{"type":"class UImage*","offset":"0x1630"},"pad_1638":{"type":"uint8_t","offset":"0x1638"}},"functions":{}}

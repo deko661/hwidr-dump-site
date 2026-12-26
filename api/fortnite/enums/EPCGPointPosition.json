@@ -1,0 +1,1 @@
+{"name":"EPCGPointPosition","values":{"CellCenter":"0","EPCGPointPosition_MAX":"1","Square":"2"},"content":"// Enum /Script/PCG.EPCGPointPosition\nenum class EPCGPointPosition : uint8_t\n{\n\tCellCenter = 0,\n\tEPCGPointPosition_MAX = 1,\n\tSquare = 2,\n};"}

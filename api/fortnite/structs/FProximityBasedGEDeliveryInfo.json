@@ -1,0 +1,1 @@
+{"name":"FProximityBasedGEDeliveryInfo","parent":"FProximityBasedGEDeliveryInfoBase","size":"0x148","members":{"pad_131":{"type":"uint8_t","offset":"0x131"},"EffectsToApply":{"type":"struct TArray<struct FGameplayEffectApplicationInfo>","offset":"0x138"}},"functions":{}}

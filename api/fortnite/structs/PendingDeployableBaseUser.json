@@ -1,0 +1,1 @@
+{"name":"PendingDeployableBaseUser","parent":"","size":"0x48","members":{"UserNetId":{"type":"struct FUniqueNetIdRepl","offset":"0x0"},"LoadingCloudRequestHandle":{"type":"struct FFortUserCloudRequestHandle","offset":"0x30"},"BaseRecord":{"type":"class UFortDeployableBaseRecord*","offset":"0x38"},"BasePlot":{"type":"class ADeployableBasePlot*","offset":"0x40"}},"functions":{}}

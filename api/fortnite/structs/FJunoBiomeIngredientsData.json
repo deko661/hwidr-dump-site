@@ -1,0 +1,1 @@
+{"name":"FJunoBiomeIngredientsData","parent":"FTableRowBase","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Biomes":{"type":"struct TArray<enum class EJunoBiome>","offset":"0x8"},"Ingredients":{"type":"struct FGameplayTagContainer","offset":"0x18"}},"functions":{}}

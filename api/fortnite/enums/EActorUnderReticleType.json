@@ -1,0 +1,1 @@
+{"name":"EActorUnderReticleType","values":{"None":"0","Ally":"1","EActorUnderReticleType_MAX":"2","Confirmed":"4"},"content":"// Enum /Script/FortniteUI.EActorUnderReticleType\nenum class EActorUnderReticleType : uint8_t\n{\n\tNone = 0,\n\tAlly = 1,\n\tEActorUnderReticleType_MAX = 2,\n\tConfirmed = 4,\n};"}

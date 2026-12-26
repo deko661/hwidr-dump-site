@@ -1,0 +1,1 @@
+{"name":"TakeRecorderRelevancyRuleSetActorEvaluators","parent":"","size":"0x20","members":{"Evaluators":{"type":"struct TArray<class UTakeRecorderRelevancyEvaluator*>","offset":"0x0"},"SyncStates":{"type":"struct TArray<struct FTakeRecorderRelevancyRuleSetActorSyncState>","offset":"0x10"}},"functions":{}}

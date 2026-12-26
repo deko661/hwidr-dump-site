@@ -1,0 +1,1 @@
+{"name":"EMovieSceneMusicMapMode","values":{"Authored":"0","EMovieSceneMusicMapMode_MAX":"1","None":"2"},"content":"// Enum /Script/MusicalMode.EMovieSceneMusicMapMode\nenum class EMovieSceneMusicMapMode : uint8_t\n{\n\tAuthored = 0,\n\tEMovieSceneMusicMapMode_MAX = 1,\n\tNone = 2,\n};"}

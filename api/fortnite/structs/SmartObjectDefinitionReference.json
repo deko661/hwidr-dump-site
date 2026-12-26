@@ -1,0 +1,1 @@
+{"name":"SmartObjectDefinitionReference","parent":"","size":"0x28","members":{"SmartObjectDefinition":{"type":"class USmartObjectDefinition*","offset":"0x0"},"Parameters":{"type":"struct FInstancedPropertyBag","offset":"0x8"},"PropertyOverrides":{"type":"struct TArray<struct FGuid>","offset":"0x18"}},"functions":{}}

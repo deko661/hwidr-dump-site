@@ -1,0 +1,1 @@
+{"name":"ERecipientPresentationMode","values":{"Loading":"0","AlreadyOwned":"1","ERecipientPresentationMode_MAX":"2","Dataflow_Transfer_Squared":"4"},"content":"// Enum /Script/GiftingUI.ERecipientPresentationMode\nenum class ERecipientPresentationMode : uint8_t\n{\n\tLoading = 0,\n\tAlreadyOwned = 1,\n\tERecipientPresentationMode_MAX = 2,\n\tDataflow_Transfer_Squared = 4,\n};"}

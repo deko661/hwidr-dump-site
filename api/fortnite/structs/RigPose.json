@@ -1,0 +1,1 @@
+{"name":"RigPose","parent":"","size":"0x30","members":{"Elements":{"type":"struct TArray<struct FRigPoseElement>","offset":"0x0"},"HierarchyTopologyVersion":{"type":"int32_t","offset":"0x10"},"PoseHash":{"type":"int32_t","offset":"0x14"},"pad_18":{"type":"uint8_t","offset":"0x18"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ECrewDetailsTag","values":{"SeasonLaunchBenefit":"0","CrewMonthBenefit":"1","MonthlySubscription":"2","ECrewDetailsTag_MAX":"3"},"content":"// Enum /Script/FortniteUI.ECrewDetailsTag\nenum class ECrewDetailsTag : uint8_t\n{\n\tSeasonLaunchBenefit = 0,\n\tCrewMonthBenefit = 1,\n\tMonthlySubscription = 2,\n\tECrewDetailsTag_MAX = 3,\n};"}

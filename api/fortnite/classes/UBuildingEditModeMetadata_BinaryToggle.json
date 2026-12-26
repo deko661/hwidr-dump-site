@@ -1,0 +1,1 @@
+{"name":"UBuildingEditModeMetadata_BinaryToggle","parent":"UBuildingEditModeMetadata","size":"0x118","members":{"TileData":{"type":"struct TArray<uint8_t>","offset":"0x108"}},"functions":{}}

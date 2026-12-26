@@ -1,0 +1,1 @@
+{"name":"AbilityEndedData","parent":"","size":"0x28","members":{"AbilityThatEnded":{"type":"class UGameplayAbility*","offset":"0x0"},"AbilitySpecHandle":{"type":"struct FGameplayAbilitySpecHandle","offset":"0x8"},"bReplicateEndAbility":{"type":"bool","offset":"0x20"},"bWasCancelled":{"type":"bool","offset":"0x21"},"pad_22":{"type":"uint8_t","offset":"0x22"}},"functions":{}}

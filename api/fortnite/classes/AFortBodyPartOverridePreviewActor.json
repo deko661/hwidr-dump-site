@@ -1,0 +1,1 @@
+{"name":"AFortBodyPartOverridePreviewActor","parent":"AActor","size":"0x298","members":{"pad_278":{"type":"uint8_t","offset":"0x278"},"MyCosmeticItem":{"type":"class UAthenaCharacterPartItemDefinition*","offset":"0x280"},"OnSettingsChangedDelegate":{"type":"struct FScriptDelegate","offset":"0x288"},"pad_294":{"type":"uint8_t","offset":"0x294"}},"functions":{}}

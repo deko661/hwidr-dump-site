@@ -1,0 +1,1 @@
+{"name":"GWorld","code":"#pragma once\n\n#include <cstdint>\n\nnamespace SDK::Decrypts\n{\n    inline constexpr std::uint64_t GWorldCipherRva = 0x1BDD0240ull;\n\n    inline std::uint64_t UWorld(std::uint64_t cipher)\n    {\n        return cipher * 0xA1EAD673B74B067Full + 0xA336886803746E49ull;\n    }\n}\n"}

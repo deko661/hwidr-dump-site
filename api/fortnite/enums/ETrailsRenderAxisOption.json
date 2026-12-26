@@ -1,0 +1,1 @@
+{"name":"ETrailsRenderAxisOption","values":{"Trails_CameraUp":"0","Trails_WorldUp":"1","PRS_Disabled":"2","PRS_Replaying":"3"},"content":"// Enum /Script/CascadeRuntime.ETrailsRenderAxisOption\nenum class ETrailsRenderAxisOption : uint8_t\n{\n\tTrails_CameraUp = 0,\n\tTrails_WorldUp = 1,\n\tPRS_Disabled = 2,\n\tPRS_Replaying = 3,\n};"}

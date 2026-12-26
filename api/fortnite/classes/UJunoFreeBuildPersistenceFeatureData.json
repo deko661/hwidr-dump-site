@@ -1,0 +1,1 @@
+{"name":"UJunoFreeBuildPersistenceFeatureData","parent":"UJunoBasePFWPersistenceFeatureData","size":"0x80","members":{"pad_52":{"type":"uint8_t","offset":"0x52"},"FreeBuildSaveData":{"type":"struct FJunoFreeBuildSaveData","offset":"0x78"},"pad_7a":{"type":"uint8_t","offset":"0x7a"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UCustomCharacterPartAnimInstance_AngelBackpack","parent":"UCustomCharacterPartAnimInstance","size":"0x680","members":{"pad_658":{"type":"uint8_t","offset":"0x658"},"FallingAnimDynamicsUpForce":{"type":"struct FVector","offset":"0x660"},"SpeedAlpha":{"type":"float","offset":"0x678"},"WingRigidAlpha":{"type":"float","offset":"0x67c"}},"functions":{}}

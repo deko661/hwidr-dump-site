@@ -1,0 +1,1 @@
+{"name":"ESkeletalAudioBoneSpace","values":{"Relative":"0","ESkeletalAudioBoneSpace_MAX":"1","Cancel":"2"},"content":"// Enum /Script/FortniteGame.ESkeletalAudioBoneSpace\nenum class ESkeletalAudioBoneSpace : uint8_t\n{\n\tRelative = 0,\n\tESkeletalAudioBoneSpace_MAX = 1,\n\tCancel = 2,\n};"}

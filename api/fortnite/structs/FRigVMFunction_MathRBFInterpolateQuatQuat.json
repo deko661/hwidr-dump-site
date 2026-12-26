@@ -1,0 +1,1 @@
+{"name":"FRigVMFunction_MathRBFInterpolateQuatQuat","parent":"FRigVMFunction_MathRBFInterpolateQuatBase","size":"0x110","members":{"Targets":{"type":"struct TArray<struct FMathRBFInterpolateQuatQuat_Target>","offset":"0xe0"},"Output":{"type":"struct FQuat","offset":"0xf0"}},"functions":{}}

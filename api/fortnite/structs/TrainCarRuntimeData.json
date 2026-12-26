@@ -1,0 +1,1 @@
+{"name":"TrainCarRuntimeData","parent":"","size":"0xe0","members":{"Actor":{"type":"class ATrainCar*","offset":"0x0"},"Length":{"type":"float","offset":"0x8"},"ConnectorLength":{"type":"float","offset":"0xc"},"pad_10":{"type":"uint8_t","offset":"0x10"}},"functions":{}}

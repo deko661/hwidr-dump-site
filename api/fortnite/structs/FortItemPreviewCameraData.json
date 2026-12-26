@@ -1,0 +1,1 @@
+{"name":"FortItemPreviewCameraData","parent":"","size":"0x28","members":{"CameraRotation":{"type":"struct FRotator","offset":"0x0"},"CameraDistance":{"type":"float","offset":"0x18"},"FieldOfView":{"type":"float","offset":"0x1c"},"AspectRatio":{"type":"float","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"}},"functions":{}}

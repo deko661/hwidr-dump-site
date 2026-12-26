@@ -1,0 +1,1 @@
+{"name":"EFortDelMarVehicleWheelIndex","values":{"FrontLeft":"0","BackLeft":"1","Num":"2","CeilingAngle":"4","CeilingReleaseInput":"5"},"content":"// Enum /Script/FortDelMarVehicle.EFortDelMarVehicleWheelIndex\nenum class EFortDelMarVehicleWheelIndex : uint8_t\n{\n\tFrontLeft = 0,\n\tBackLeft = 1,\n\tNum = 2,\n\tCeilingAngle = 4,\n\tCeilingReleaseInput = 5,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UFortAthenaAISpawnerDataComponent_PerksBase","parent":"UFortAthenaAISpawnerDataComponent","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PerksContainers":{"type":"struct TArray<struct FPerkAvailabilityContainer>","offset":"0x30"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FUAFBlendProfileTransitionDesc","parent":"FUAFSimpleTransitionDesc","size":"0x68","members":{"BlendProfile":{"type":"class UAFBlendProfile*","offset":"0x60"}},"functions":{}}

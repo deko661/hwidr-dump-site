@@ -1,0 +1,1 @@
+{"name":"JunoHLODMapActorRedirectorsEntry","parent":"","size":"0x18","members":{"MapName":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"ActorRedirectors":{"type":"struct FJunoActorRedirectors","offset":"0x8"}},"functions":{}}

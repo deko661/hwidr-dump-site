@@ -1,0 +1,1 @@
+{"name":"Margin","parent":"","size":"0x10","members":{"Left":{"type":"float","offset":"0x0"},"Top":{"type":"float","offset":"0x4"},"Right":{"type":"float","offset":"0x8"},"Bottom":{"type":"float","offset":"0xc"}},"functions":{}}

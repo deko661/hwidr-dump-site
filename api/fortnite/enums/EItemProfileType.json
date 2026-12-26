@@ -1,0 +1,1 @@
+{"name":"EItemProfileType","values":{"Common":"0","Athena":"1","CmsPageA":"2","CmsPageC":"3"},"content":"// Enum /Script/FortniteGame.EItemProfileType\nenum class EItemProfileType : uint8_t\n{\n\tCommon = 0,\n\tAthena = 1,\n\tCmsPageA = 2,\n\tCmsPageC = 3,\n};"}

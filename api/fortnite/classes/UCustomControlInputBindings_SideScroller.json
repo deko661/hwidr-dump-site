@@ -1,0 +1,1 @@
+{"name":"UCustomControlInputBindings_SideScroller","parent":"UCustomControlInputBindings_InputComponent","size":"0x90","members":{"pad_48":{"type":"uint8_t","offset":"0x48"},"AnalogInputDeadZone":{"type":"float","offset":"0x50"},"pad_54":{"type":"uint8_t","offset":"0x54"}},"functions":{}}

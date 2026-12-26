@@ -1,0 +1,1 @@
+{"name":"FNavigationMethodProximity","parent":"FNavigationMethod","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"AlignmentFactor":{"type":"float","offset":"0x28"},"SearchAngleDegrees":{"type":"float","offset":"0x2c"},"OverlapThreshold":{"type":"float","offset":"0x30"},"pad_34":{"type":"uint8_t","offset":"0x34"}},"functions":{}}

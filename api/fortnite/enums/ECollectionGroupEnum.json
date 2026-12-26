@@ -1,0 +1,1 @@
+{"name":"ECollectionGroupEnum","values":{"Chaos_Traansform":"0","Chaos_Max":"1","Angular":"2"},"content":"// Enum /Script/GeometryCollectionEngine.ECollectionGroupEnum\nenum class ECollectionGroupEnum : uint8_t\n{\n\tChaos_Traansform = 0,\n\tChaos_Max = 1,\n\tAngular = 2,\n};"}

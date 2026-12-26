@@ -1,0 +1,1 @@
+{"name":"ESlateDebuggingStateChangeEvent","values":{"MouseCaptureGained":"0","ESlateDebuggingStateChangeEvent_MAX":"1","ActiveWindow":"2"},"content":"// Enum /Script/SlateCore.ESlateDebuggingStateChangeEvent\nenum class ESlateDebuggingStateChangeEvent : uint8_t\n{\n\tMouseCaptureGained = 0,\n\tESlateDebuggingStateChangeEvent_MAX = 1,\n\tActiveWindow = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UBeanCameraModeOverrideComponent","parent":"UFortCameraModeOverrideComponent","size":"0xd0","members":{"BeanCurrentCameraMode":{"type":"class UFortCameraMode*","offset":"0xc0"},"CharacterConfig":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0xc8"}},"functions":{}}

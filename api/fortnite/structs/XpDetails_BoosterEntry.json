@@ -1,0 +1,1 @@
+{"name":"XpDetails_BoosterEntry","parent":"","size":"0x38","members":{"ItemID":{"type":"class FString","offset":"0x0"},"TemplateId":{"type":"class FString","offset":"0x10"},"BoostedBonusXp":{"type":"int32_t","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"},"SourceAccountId":{"type":"class FString","offset":"0x28"}},"functions":{}}

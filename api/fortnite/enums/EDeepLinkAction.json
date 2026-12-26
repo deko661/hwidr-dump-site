@@ -1,0 +1,1 @@
+{"name":"EDeepLinkAction","values":{"OpenLinkCodeDetails":"0","SetInitialIsland":"1","UILink":"2","MarkedForDelete":"3","EDeepLinkAction_MAX":"4"},"content":"// Enum /Script/FortniteGame.EDeepLinkAction\nenum class EDeepLinkAction : uint8_t\n{\n\tOpenLinkCodeDetails = 0,\n\tSetInitialIsland = 1,\n\tUILink = 2,\n\tMarkedForDelete = 3,\n\tEDeepLinkAction_MAX = 4,\n};"}

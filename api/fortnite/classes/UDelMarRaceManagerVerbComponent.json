@@ -1,0 +1,1 @@
+{"name":"UDelMarRaceManagerVerbComponent","parent":"UDelMarRaceManagerComponent","size":"0xd8","members":{"CachedRaceManager":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0xb8"},"PositionalTracker":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0xc0"},"PrevRacePositions":{"type":"struct TArray<class AFortPlayerState*>","offset":"0xc8"}},"functions":{}}

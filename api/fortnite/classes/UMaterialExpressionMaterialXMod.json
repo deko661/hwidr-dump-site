@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionMaterialXMod","parent":"UMaterialExpression","size":"0x108","members":{"A":{"type":"struct FExpressionInput","offset":"0xb0"},"B":{"type":"struct FExpressionInput","offset":"0xd8"},"ConstB":{"type":"float","offset":"0x100"},"pad_104":{"type":"uint8_t","offset":"0x104"}},"functions":{}}

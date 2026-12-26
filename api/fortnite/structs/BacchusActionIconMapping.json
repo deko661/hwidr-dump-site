@@ -1,0 +1,1 @@
+{"name":"BacchusActionIconMapping","parent":"","size":"0x10","members":{"Action":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Sprite":{"type":"class UPaperSprite*","offset":"0x8"}},"functions":{}}

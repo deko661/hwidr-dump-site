@@ -1,0 +1,1 @@
+{"name":"JunoInventoryGroupConfig","parent":"","size":"0x20","members":{"GroupType":{"type":"struct FGameplayTag","offset":"0x0"},"NumItemRows":{"type":"uint32_t","offset":"0x4"},"NumItemColumns":{"type":"uint32_t","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"},"SlotTagMap":{"type":"uint8_t>","offset":"0x10"}},"functions":{}}

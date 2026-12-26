@@ -1,0 +1,1 @@
+{"name":"FDataflowBoolArrayTypes","parent":"FDataflowAnyType","size":"0x10","members":{"Value":{"type":"struct TArray<bool>","offset":"0x0"}},"functions":{}}

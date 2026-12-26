@@ -1,0 +1,1 @@
+{"name":"E_EKawaiiPhysicsAccessExternalForceResult","values":{"Valid":"0","NotValid":"1","EKawaiiPhysicsAccessExternalForceResult_MAX":"2"},"content":"// Object index 18693\n    enum class E_EKawaiiPhysicsAccessExternalForceResult : std::uint8_t\n    {\n        Valid = 0,\n        NotValid = 1,\n        EKawaiiPhysicsAccessExternalForceResult_MAX = 2,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"EVersePackageScope","values":{"PublicAPI":"0","PublicUser":"1","EVersePackageScope_MAX":"2","VNI":"4"},"content":"// Enum /Script/CoreUObject.EVersePackageScope\nenum class EVersePackageScope : uint8_t\n{\n\tPublicAPI = 0,\n\tPublicUser = 1,\n\tEVersePackageScope_MAX = 2,\n\tVNI = 4,\n};"}

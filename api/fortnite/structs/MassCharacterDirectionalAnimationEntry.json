@@ -1,0 +1,1 @@
+{"name":"MassCharacterDirectionalAnimationEntry","parent":"","size":"0x20","members":{"MinAngle":{"type":"float","offset":"0x0"},"MaxAngle":{"type":"float","offset":"0x4"},"AutoPlayData":{"type":"struct FAnimSequenceTrackAutoPlayData","offset":"0x8"},"CenterAngle":{"type":"float","offset":"0x1c"}},"functions":{}}

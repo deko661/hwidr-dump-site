@@ -1,0 +1,1 @@
+{"name":"FRigUnit_ConnectorExecution","parent":"FRigUnit","size":"0x250","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ExecuteContext":{"type":"struct FControlRigExecuteContext","offset":"0x10"}},"functions":{}}

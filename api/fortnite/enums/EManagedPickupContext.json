@@ -1,0 +1,1 @@
+{"name":"EManagedPickupContext","values":{"Unknown":"0","Overflow":"1","EManagedPickupContext_MAX":"2","Normal":"4"},"content":"// Enum /Script/FortniteGame.EManagedPickupContext\nenum class EManagedPickupContext : uint8_t\n{\n\tUnknown = 0,\n\tOverflow = 1,\n\tEManagedPickupContext_MAX = 2,\n\tNormal = 4,\n};"}

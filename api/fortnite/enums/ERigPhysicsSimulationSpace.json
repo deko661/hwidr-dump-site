@@ -1,0 +1,1 @@
+{"name":"ERigPhysicsSimulationSpace","values":{"World":"0","SpaceBone":"1","BSpline":"2","Max":"3"},"content":"// Enum /Script/ControlRigPhysics.ERigPhysicsSimulationSpace\nenum class ERigPhysicsSimulationSpace : uint8_t\n{\n\tWorld = 0,\n\tSpaceBone = 1,\n\tBSpline = 2,\n\tMax = 3,\n};"}

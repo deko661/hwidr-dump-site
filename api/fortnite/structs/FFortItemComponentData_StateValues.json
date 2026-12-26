@@ -1,0 +1,1 @@
+{"name":"FFortItemComponentData_StateValues","parent":"FFortItemComponentData","size":"0x20","members":{"StateValues":{"type":"struct TArray<struct FFortItemEntryStateValue>","offset":"0x0"},"StateValuesConstObject":{"type":"struct TArray<struct FFortItemEntryStateValueConstObject>","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"CustomizationInfoData","parent":"","size":"0x30","members":{"VariantTagString":{"type":"class FString","offset":"0x0"},"VariantChannelTagString":{"type":"class FString","offset":"0x10"},"ColorValue":{"type":"struct FLinearColor","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FortHBMenuWarmUpConfig","parent":"","size":"0x28","members":{"Assets":{"type":"struct TArray<struct FSoftObjectPath>","offset":"0x0"},"bRoutedScreens":{"type":"bool","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"},"ProfileItemTypes":{"type":"struct TArray<enum class EFortItemType>","offset":"0x18"}},"functions":{}}

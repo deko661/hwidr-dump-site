@@ -1,0 +1,1 @@
+{"name":"ENiagaraDefaultGpuTranslucentLatency","values":{"Immediate":"0","ENiagaraDefaultGpuTranslucentLatency_MAX":"1","Precise":"2"},"content":"// Enum /Script/Niagara.ENiagaraDefaultGpuTranslucentLatency\nenum class ENiagaraDefaultGpuTranslucentLatency : uint8_t\n{\n\tImmediate = 0,\n\tENiagaraDefaultGpuTranslucentLatency_MAX = 1,\n\tPrecise = 2,\n};"}

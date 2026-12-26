@@ -1,0 +1,1 @@
+{"name":"EVkTeamMembershipStatus","values":{"Pending":"0","EVkTeamMembershipStatus_MAX":"1","EnteredWaterBody":"2"},"content":"// Enum /Script/VkEngineTypes.EVkTeamMembershipStatus\nenum class EVkTeamMembershipStatus : uint8_t\n{\n\tPending = 0,\n\tEVkTeamMembershipStatus_MAX = 1,\n\tEnteredWaterBody = 2,\n};"}

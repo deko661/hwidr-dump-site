@@ -1,0 +1,1 @@
+{"name":"UPickaxeSCTDefaults","parent":"UFortSoundCueTemplateDefaults","size":"0xa8","members":{"CloseAttenuation":{"type":"class USoundAttenuation*","offset":"0x88"},"DistantAttenuation":{"type":"class USoundAttenuation*","offset":"0x90"},"DistantVariations":{"type":"struct TArray<class USoundWave*>","offset":"0x98"}},"functions":{}}

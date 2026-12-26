@@ -1,0 +1,1 @@
+{"name":"F_PatchlineMetadata","parent":"","size":"0x60","members":{"Product":{"type":"FString","offset":"0x0"},"Channel":{"type":"FString","offset":"0x10"},"ID":{"type":"FString","offset":"0x20"},"PublishedAt":{"type":"FString","offset":"0x30"},"ReleaseID":{"type":"FString","offset":"0x40"},"DeployedAt":{"type":"FString","offset":"0x50"}},"functions":{}}

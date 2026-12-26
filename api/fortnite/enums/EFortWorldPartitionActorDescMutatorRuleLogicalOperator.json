@@ -1,0 +1,1 @@
+{"name":"EFortWorldPartitionActorDescMutatorRuleLogicalOperator","values":{"Or":"0","Not":"1","Self":"2","Squad":"3"},"content":"// Enum /Script/FortniteGame.EFortWorldPartitionActorDescMutatorRuleLogicalOperator\nenum class EFortWorldPartitionActorDescMutatorRuleLogicalOperator : uint8_t\n{\n\tOr = 0,\n\tNot = 1,\n\tSelf = 2,\n\tSquad = 3,\n};"}

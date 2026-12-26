@@ -1,0 +1,1 @@
+{"name":"FFortItemComponentData_VariantInfo","parent":"FFortItemComponentData","size":"0x18","members":{"ItemVariantGuid":{"type":"struct FGuid","offset":"0x0"},"PickupVariantIndex":{"type":"int32_t","offset":"0x10"},"ItemVariantDataMappingIndex":{"type":"int32_t","offset":"0x14"}},"functions":{}}

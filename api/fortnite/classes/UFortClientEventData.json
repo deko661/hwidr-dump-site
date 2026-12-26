@@ -1,0 +1,1 @@
+{"name":"UFortClientEventData","parent":"UDataAsset","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ClientEventNames":{"type":"struct TArray<struct FFortClientEventName>","offset":"0x28"}},"functions":{}}

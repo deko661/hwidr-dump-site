@@ -1,0 +1,1 @@
+{"name":"U_WrapperUserAction","parent":"","size":"0x70","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"UserAction":{"type":"std::uint8_t","offset":"0x60"}},"functions":{"GetUserAction":{"offset":"","flags":""},"HandleActionDisplayInfoChanged":{"offset":"","flags":""},"HandleActionStateChanged":{"offset":"","flags":""}}}

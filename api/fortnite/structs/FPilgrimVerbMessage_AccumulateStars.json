@@ -1,0 +1,1 @@
+{"name":"FPilgrimVerbMessage_AccumulateStars","parent":"FPilgrimVerbMessageBase","size":"0x148","members":{"pad_13c":{"type":"uint8_t","offset":"0x13c"},"TotalStars":{"type":"uint8_t","offset":"0x140"},"DeltaStars":{"type":"uint8_t","offset":"0x141"},"bIsBandStar":{"type":"bool","offset":"0x142"},"pad_143":{"type":"uint8_t","offset":"0x143"}},"functions":{}}

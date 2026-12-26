@@ -1,0 +1,1 @@
+{"name":"EGroomGuideType","values":{"Imported":"0","Rigged":"1","Default":"2","Auto":"3"},"content":"// Enum /Script/HairStrandsCore.EGroomGuideType\nenum class EGroomGuideType : uint8_t\n{\n\tImported = 0,\n\tRigged = 1,\n\tDefault = 2,\n\tAuto = 3,\n};"}

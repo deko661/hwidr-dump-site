@@ -1,0 +1,1 @@
+{"name":"FSoundGeneratorPlayerNodeConfiguration","parent":"FMetaSoundFrontendNodeConfiguration","size":"0x10","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ChannelCount":{"type":"enum class ESoundGeneratorPlayerChannelCount","offset":"0x8"},"pad_9":{"type":"uint8_t","offset":"0x9"}},"functions":{}}

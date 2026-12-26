@@ -1,0 +1,1 @@
+{"name":"FortHighlightColorsContainer","parent":"","size":"0x64","members":{"ValidHighlight":{"type":"struct FFortHighlightColors","offset":"0x0"},"InvalidHighlight":{"type":"struct FFortHighlightColors","offset":"0x30"},"ParamProfileName":{"type":"struct FName","offset":"0x60"}},"functions":{}}

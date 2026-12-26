@@ -1,0 +1,1 @@
+{"name":"UJunoWorldPersistenceManager","parent":"UObject","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"WorldPersistenceSettings":{"type":"class UJunoWorldPersistenceSettings*","offset":"0x28"},"WorldPersistenceModel":{"type":"class UJunoWorldPersistenceModel*","offset":"0x30"}},"functions":{}}

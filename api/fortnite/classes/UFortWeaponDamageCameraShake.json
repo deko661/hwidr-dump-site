@@ -1,0 +1,1 @@
+{"name":"UFortWeaponDamageCameraShake","parent":"ULegacyCameraShake","size":"0x210","members":{"pad_1e8":{"type":"uint8_t","offset":"0x1e8"},"pad_201":{"type":"uint8_t","offset":"0x201"},"DamageCameraShakeCurve":{"type":"class UCurveFloat*","offset":"0x208"},"bCriticalHitsOnly":{"type":"bool","offset":"0x200"},"bScaleWithDamage":{"type":"bool","offset":"0x200"}},"functions":{}}

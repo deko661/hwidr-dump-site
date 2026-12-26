@@ -1,0 +1,1 @@
+{"name":"ESidebarExitActions","values":{"None":"4","AthenaLeaveAction":"1","QuitGame":"2","ButtonYesSelection":"5"},"content":"// Enum /Script/FortniteUI.ESidebarExitActions\nenum class ESidebarExitActions : uint8_t\n{\n\tNone = 0,\n\tAthenaLeaveAction = 1,\n\tQuitGame = 2,\n\tNone = 4,\n\tButtonYesSelection = 5,\n};"}

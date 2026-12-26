@@ -1,0 +1,1 @@
+{"name":"ENiagaraCollisionMode","values":{"None":"0","DepthBuffer":"1","ENiagaraCollisionMode_MAX":"2","Ignore":"4"},"content":"// Enum /Script/Niagara.ENiagaraCollisionMode\nenum class ENiagaraCollisionMode : uint8_t\n{\n\tNone = 0,\n\tDepthBuffer = 1,\n\tENiagaraCollisionMode_MAX = 2,\n\tIgnore = 4,\n};"}

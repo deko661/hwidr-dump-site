@@ -1,0 +1,1 @@
+{"name":"EMobilePortraitTrackLayout","values":{"LowAngle":"0","EMobilePortraitTrackLayout_MAX":"1","Scrolling":"2"},"content":"// Enum /Script/PilgrimSettingsRuntime.EMobilePortraitTrackLayout\nenum class EMobilePortraitTrackLayout : uint8_t\n{\n\tLowAngle = 0,\n\tEMobilePortraitTrackLayout_MAX = 1,\n\tScrolling = 2,\n};"}

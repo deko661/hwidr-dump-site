@@ -1,0 +1,1 @@
+{"name":"ALodeSwan_FootDive_Telegraph","parent":"AActor","size":"0x298","members":{"TraceObjectTypes":{"type":"struct TArray<uint8_t>","offset":"0x278"},"TraceDistance":{"type":"float","offset":"0x288"},"InterpolateSpeed":{"type":"float","offset":"0x28c"},"bTelegraphIsOnWater":{"type":"bool","offset":"0x290"},"pad_291":{"type":"uint8_t","offset":"0x291"}},"functions":{}}

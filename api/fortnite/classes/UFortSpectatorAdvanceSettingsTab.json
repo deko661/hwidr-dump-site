@@ -1,0 +1,1 @@
+{"name":"UFortSpectatorAdvanceSettingsTab","parent":"UFortReplayViewSettingsTabBase","size":"0x588","members":{"DroneDirectMovement":{"type":"class UCommonUserWidget*","offset":"0x580"}},"functions":{}}

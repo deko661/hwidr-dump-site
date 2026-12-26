@@ -1,0 +1,1 @@
+{"name":"ESoundContainerType","values":{"Concatenate":"0","Mix":"1","ViewModes":"2","Buffer":"3"},"content":"// Enum /Script/SoundCueTemplates.ESoundContainerType\nenum class ESoundContainerType : uint8_t\n{\n\tConcatenate = 0,\n\tMix = 1,\n\tViewModes = 2,\n\tBuffer = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FBranchIntDataflowNode","parent":"FDataflowNode","size":"0xf8","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"A":{"type":"int32_t","offset":"0xe8"},"B":{"type":"int32_t","offset":"0xec"},"bCondition":{"type":"bool","offset":"0xf0"},"pad_f1":{"type":"uint8_t","offset":"0xf1"},"ReturnValue":{"type":"int32_t","offset":"0xf4"}},"functions":{}}

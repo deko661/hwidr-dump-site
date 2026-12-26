@@ -1,0 +1,1 @@
+{"name":"UVariantTypeSocketTransforms","parent":"UVariantTypeBase","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"VariantSocketTransforms":{"type":"struct TArray<struct FSocketTransformVariant>","offset":"0x28"}},"functions":{}}

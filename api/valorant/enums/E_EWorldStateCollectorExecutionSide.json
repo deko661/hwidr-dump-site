@@ -1,0 +1,1 @@
+{"name":"E_EWorldStateCollectorExecutionSide","values":{"Server":"0","Client":"1","Both":"2","EWorldStateCollectorExecutionSide_MAX":"3"},"content":"// Object index 18489\n    enum class E_EWorldStateCollectorExecutionSide : std::uint8_t\n    {\n        Server = 0,\n        Client = 1,\n        Both = 2,\n        EWorldStateCollectorExecutionSide_MAX = 3,\n    };"}

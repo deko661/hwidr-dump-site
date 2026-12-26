@@ -1,0 +1,1 @@
+{"name":"SproutActorComponent_ActivityStateConfigurationCategoryRuntime","parent":"","size":"0x10","members":{"AllActiveStatesByCategory":{"type":"struct TArray<struct FSproutActorComponent_ActivityStateConfigurationRuntime>","offset":"0x0"}},"functions":{}}

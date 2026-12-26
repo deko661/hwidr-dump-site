@@ -1,0 +1,1 @@
+{"name":"UFortMinigameCurieComponent","parent":"UFortMinigameLogicComponent","size":"0x1a0","members":{"pad_170":{"type":"uint8_t","offset":"0x170"},"FireVolumeArray":{"type":"struct TArray<struct FFireVolumesForMinigame>","offset":"0x180"},"BuildingsWithCurieFXToDestroy":{"type":"struct TArray<class AActor*>","offset":"0x190"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FFortItemComponentData_PurchaseLimit","parent":"FFortItemComponentData","size":"0x28","members":{"PurchaseLimit":{"type":"struct FScalableFloat","offset":"0x0"}},"functions":{}}

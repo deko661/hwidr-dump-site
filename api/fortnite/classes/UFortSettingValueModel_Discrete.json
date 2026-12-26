@@ -1,0 +1,1 @@
+{"name":"UFortSettingValueModel_Discrete","parent":"UFortSettingDynamicValueModel","size":"0xb0","members":{"DiscreteOptions":{"type":"struct FInstancedStruct","offset":"0x98"},"bUseCache":{"type":"bool","offset":"0xa8"},"pad_a9":{"type":"uint8_t","offset":"0xa9"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UNaliSnapQuickbarWidgetBase","parent":"UUserWidget","size":"0x368","members":{"pad_2f0":{"type":"uint8_t","offset":"0x2f0"},"ViewModel":{"type":"class UNaliSnapQuickbarViewModel*","offset":"0x308"},"ShortcutInput":{"type":"class UNaliSnapShortcutInputOwner*","offset":"0x310"},"pad_318":{"type":"uint8_t","offset":"0x318"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FChaosWaterResultData","parent":"FMoverDataStructBase","size":"0x1f0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"WaterResult":{"type":"struct FWaterCheckResult","offset":"0x8"}},"functions":{}}

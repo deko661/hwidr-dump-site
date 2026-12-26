@@ -1,0 +1,1 @@
+{"name":"Box3d","parent":"","size":"0x38","members":{"min":{"type":"struct FVector3d","offset":"0x0"},"max":{"type":"struct FVector3d","offset":"0x18"},"IsValid":{"type":"bool","offset":"0x30"},"pad_31":{"type":"uint8_t","offset":"0x31"}},"functions":{}}

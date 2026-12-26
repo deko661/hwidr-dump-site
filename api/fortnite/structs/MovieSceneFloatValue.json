@@ -1,0 +1,1 @@
+{"name":"MovieSceneFloatValue","parent":"","size":"0x1c","members":{"Value":{"type":"float","offset":"0x0"},"Tangent":{"type":"struct FMovieSceneTangentData","offset":"0x4"},"InterpMode":{"type":"uint8_t","offset":"0x18"},"TangentMode":{"type":"uint8_t","offset":"0x19"},"PaddingByte":{"type":"uint8_t","offset":"0x1a"},"pad_1b":{"type":"uint8_t","offset":"0x1b"}},"functions":{}}

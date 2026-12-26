@@ -1,0 +1,1 @@
+{"name":"UQuestUIMap","parent":"UAthenaFullScreenMapBase","size":"0x680","members":{"pad_5d1":{"type":"uint8_t","offset":"0x5d1"},"CachedQuestView":{"type":"struct FCachedQuestViewHandle","offset":"0x5f8"},"pad_608":{"type":"uint8_t","offset":"0x608"},"CustomMapIcons":{"type":"uint8_t>","offset":"0x628"},"pad_638":{"type":"uint8_t","offset":"0x638"}},"functions":{}}

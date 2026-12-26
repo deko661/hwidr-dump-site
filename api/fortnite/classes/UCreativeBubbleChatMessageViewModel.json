@@ -1,0 +1,1 @@
+{"name":"UCreativeBubbleChatMessageViewModel","parent":"UFortTextChatMessageVM","size":"0x1b8","members":{"pad_1ad":{"type":"uint8_t","offset":"0x1ad"},"IsWhisper":{"type":"bool","offset":"0x1b0"},"IsSocialParty":{"type":"bool","offset":"0x1b1"},"IsFriend":{"type":"bool","offset":"0x1b2"},"pad_1b3":{"type":"uint8_t","offset":"0x1b3"}},"functions":{}}

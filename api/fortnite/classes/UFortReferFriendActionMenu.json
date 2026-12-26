@@ -1,0 +1,1 @@
+{"name":"UFortReferFriendActionMenu","parent":"USocialActionMenu","size":"0x4e8","members":{"pad_49c":{"type":"uint8_t","offset":"0x49c"},"Button_Hide":{"type":"class UCommonButtonBase*","offset":"0x4e0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FHotfixComponentTagVolumePlacement","parent":"FHotfixVolumePlacement","size":"0x98","members":{"pad_81":{"type":"uint8_t","offset":"0x81"},"ComponentTags":{"type":"struct TArray<struct FName>","offset":"0x88"}},"functions":{}}

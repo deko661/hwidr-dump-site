@@ -1,0 +1,1 @@
+{"name":"ESupplyDropSpawnType","values":{"SafeZoneDriven":"0","MutatorManaged":"1","None":"2","MatchBonePosition":"3"},"content":"// Enum /Script/FortniteGame.ESupplyDropSpawnType\nenum class ESupplyDropSpawnType : uint8_t\n{\n\tSafeZoneDriven = 0,\n\tMutatorManaged = 1,\n\tNone = 2,\n\tMatchBonePosition = 3,\n};"}

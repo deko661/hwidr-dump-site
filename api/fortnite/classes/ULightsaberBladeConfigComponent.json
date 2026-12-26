@@ -1,0 +1,1 @@
+{"name":"ULightsaberBladeConfigComponent","parent":"UActorComponent","size":"0x108","members":{"MaterialParamsChanged":{"type":"struct FMulticastScriptDelegate","offset":"0xb8"},"MaterialParams":{"type":"struct FLightsaberMaterialParams","offset":"0xc8"},"pad_f0":{"type":"uint8_t","offset":"0xf0"}},"functions":{}}

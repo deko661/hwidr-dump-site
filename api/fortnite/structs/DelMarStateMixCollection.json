@@ -1,0 +1,1 @@
+{"name":"DelMarStateMixCollection","parent":"","size":"0x18","members":{"Group":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Mixes":{"type":"struct TArray<struct FDelMarStateMix>","offset":"0x8"}},"functions":{}}

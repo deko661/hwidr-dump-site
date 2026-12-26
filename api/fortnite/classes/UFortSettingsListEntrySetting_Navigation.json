@@ -1,0 +1,1 @@
+{"name":"UFortSettingsListEntrySetting_Navigation","parent":"UFortSettingsListEntry_Setting","size":"0x378","members":{"CollectionSetting":{"type":"class UFortSettingCollectionPage*","offset":"0x368"},"Button_Navigate":{"type":"class UCommonButtonLegacy*","offset":"0x370"}},"functions":{}}

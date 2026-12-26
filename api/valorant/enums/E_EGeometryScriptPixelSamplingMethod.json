@@ -1,0 +1,1 @@
+{"name":"E_EGeometryScriptPixelSamplingMethod","values":{"Bilinear":"0","Nearest":"1","EGeometryScriptPixelSamplingMethod_MAX":"2"},"content":"// Object index 14690\n    enum class E_EGeometryScriptPixelSamplingMethod : std::uint8_t\n    {\n        Bilinear = 0,\n        Nearest = 1,\n        EGeometryScriptPixelSamplingMethod_MAX = 2,\n    };\n}\n\n#pragma pack(pop)"}

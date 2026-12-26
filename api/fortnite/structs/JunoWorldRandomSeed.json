@@ -1,0 +1,1 @@
+{"name":"JunoWorldRandomSeed","parent":"","size":"0x14","members":{"RootSeed":{"type":"int32_t","offset":"0x0"},"Version":{"type":"struct FGuid","offset":"0x4"}},"functions":{}}

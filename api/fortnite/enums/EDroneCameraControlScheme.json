@@ -1,0 +1,1 @@
+{"name":"EDroneCameraControlScheme","values":{"Default":"0","TriggerDutch":"1","NotFacingLocation":"2","TrackingPoint":"3"},"content":"// Enum /Script/FortniteGame.EDroneCameraControlScheme\nenum class EDroneCameraControlScheme : uint8_t\n{\n\tDefault = 0,\n\tTriggerDutch = 1,\n\tNotFacingLocation = 2,\n\tTrackingPoint = 3,\n};"}

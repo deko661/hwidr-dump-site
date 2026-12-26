@@ -1,0 +1,1 @@
+{"name":"UDataflowSubGraph","parent":"UEdGraph","size":"0x78","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"SubGraphGuid":{"type":"struct FGuid","offset":"0x60"},"bIsForEach":{"type":"bool","offset":"0x70"},"pad_71":{"type":"uint8_t","offset":"0x71"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ECameraContextDataType","values":{"Name":"0","Enum":"1","Object":"2","Count":"3","CameraPose":"4","OwningContext":"5","Pawn":"6"},"content":"// Enum /Script/GameplayCameras.ECameraContextDataType\nenum class ECameraContextDataType : uint8_t\n{\n\tName = 0,\n\tEnum = 1,\n\tObject = 2,\n\tCount = 3,\n\tCameraPose = 4,\n\tOwningContext = 5,\n\tPawn = 6,\n};"}

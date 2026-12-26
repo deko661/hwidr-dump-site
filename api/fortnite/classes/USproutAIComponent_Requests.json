@@ -1,0 +1,1 @@
+{"name":"USproutAIComponent_Requests","parent":"USproutActorComponent_AutomaticRequests","size":"0x420","members":{"pad_3a4":{"type":"uint8_t","offset":"0x3a4"},"RequiredTagsOnPawn":{"type":"struct FGameplayTagQuery","offset":"0x3d0"},"pad_418":{"type":"uint8_t","offset":"0x418"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UDynamicUIExcludePilgrimSetting","parent":"UDynamicUIExcludeBase","size":"0x78","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SettingGetterName":{"type":"struct FName","offset":"0x28"},"pad_2c":{"type":"uint8_t","offset":"0x2c"},"ExclusionValue":{"type":"class FString","offset":"0x30"},"pad_40":{"type":"uint8_t","offset":"0x40"}},"functions":{}}

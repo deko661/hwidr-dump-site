@@ -1,0 +1,1 @@
+{"name":"UGameStateComponent_SproutFeedback","parent":"UGameStateComponent_PlayerFeedback","size":"0x128","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"ReportedHouseItemDef":{"type":"class USproutHousingItemDefinition*","offset":"0x120"}},"functions":{}}

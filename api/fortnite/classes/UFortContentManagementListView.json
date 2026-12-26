@@ -1,0 +1,1 @@
+{"name":"UFortContentManagementListView","parent":"UCommonListView","size":"0x1040","members":{"pad_102c":{"type":"uint8_t","offset":"0x102c"},"LabelWidget":{"type":"class UFortContentManagementLabelWidget*","offset":"0x1030"},"pad_1038":{"type":"uint8_t","offset":"0x1038"}},"functions":{}}

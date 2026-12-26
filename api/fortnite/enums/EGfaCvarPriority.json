@@ -1,0 +1,1 @@
+{"name":"EGfaCvarPriority","values":{"PluginLowPriority":"0","PluginHighPriority":"1","EGfaCvarPriority_MAX":"2"},"content":"// Enum /Script/FortniteGame.EGfaCvarPriority\nenum class EGfaCvarPriority : uint8_t\n{\n\tPluginLowPriority = 0,\n\tPluginHighPriority = 1,\n\tEGfaCvarPriority_MAX = 2,\n};"}

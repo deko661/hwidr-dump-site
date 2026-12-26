@@ -1,0 +1,1 @@
+{"name":"ESpawnRequestStatus","values":{"None":"0","Processing":"1","Failed":"2","ESpawnRequestStatus_MAX":"3"},"content":"// Enum /Script/MassActors.ESpawnRequestStatus\nenum class ESpawnRequestStatus : uint8_t\n{\n\tNone = 0,\n\tProcessing = 1,\n\tFailed = 2,\n\tESpawnRequestStatus_MAX = 3,\n};"}

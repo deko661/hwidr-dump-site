@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_LedgeLaunch","parent":"AFortAthenaMutator","size":"0x3f0","members":{"pad_2e6":{"type":"uint8_t","offset":"0x2e6"},"CurrentWalls":{"type":"struct TArray<struct TWeakObjectPtr<class UObject>>","offset":"0x3d0"},"bShouldSpawnLedge":{"type":"bool","offset":"0x3e0"},"pad_3e1":{"type":"uint8_t","offset":"0x3e1"}},"functions":{}}

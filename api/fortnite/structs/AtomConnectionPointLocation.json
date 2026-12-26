@@ -1,0 +1,1 @@
+{"name":"AtomConnectionPointLocation","parent":"","size":"0x38","members":{"RelativeConnectionPointLocation":{"type":"struct FVector","offset":"0x0"},"Actor":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x18"}},"functions":{}}

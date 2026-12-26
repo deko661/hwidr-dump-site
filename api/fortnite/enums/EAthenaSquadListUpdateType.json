@@ -1,0 +1,1 @@
+{"name":"EAthenaSquadListUpdateType","values":{"None":"0","FindResurrectChip":"1","FromTier":"2","EAthenaTierDisplayMode_MAX":"3"},"content":"// Enum /Script/FortniteUI.EAthenaSquadListUpdateType\nenum class EAthenaSquadListUpdateType : uint8_t\n{\n\tNone = 0,\n\tFindResurrectChip = 1,\n\tFromTier = 2,\n\tEAthenaTierDisplayMode_MAX = 3,\n};"}

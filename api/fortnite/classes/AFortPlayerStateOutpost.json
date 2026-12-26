@@ -1,0 +1,1 @@
+{"name":"AFortPlayerStateOutpost","parent":"AFortPlayerStatePvE","size":"0xf48","members":{"bHasPermissionToEditOutpost":{"type":"bool","offset":"0xf40"},"pad_f41":{"type":"uint8_t","offset":"0xf41"}},"functions":{}}

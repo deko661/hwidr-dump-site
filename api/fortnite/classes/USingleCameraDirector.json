@@ -1,0 +1,1 @@
+{"name":"USingleCameraDirector","parent":"UCameraDirector","size":"0x50","members":{"CameraRig":{"type":"class UCameraRigAsset*","offset":"0x48"}},"functions":{}}

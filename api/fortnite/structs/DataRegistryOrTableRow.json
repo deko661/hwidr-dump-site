@@ -1,0 +1,1 @@
+{"name":"DataRegistryOrTableRow","parent":"","size":"0x20","members":{"bUseDataRegistryId":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"DataTableRow":{"type":"struct FDataTableRowHandle","offset":"0x8"},"DataRegistryId":{"type":"struct FDataRegistryId","offset":"0x18"}},"functions":{}}

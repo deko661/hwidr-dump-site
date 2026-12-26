@@ -1,0 +1,1 @@
+{"name":"UFortActivityHabaneroButton","parent":"UCommonButtonBase","size":"0x1610","members":{"bCommitSelectionOnClick":{"type":"bool","offset":"0x15d0"},"pad_15d1":{"type":"uint8_t","offset":"0x15d1"},"HabaneroWidget":{"type":"class UFortHabaneroTierWidget*","offset":"0x15d8"},"pad_15e0":{"type":"uint8_t","offset":"0x15e0"}},"functions":{}}

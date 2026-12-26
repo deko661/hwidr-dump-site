@@ -1,0 +1,1 @@
+{"name":"UOratorDialogueStructDescriptor","parent":"UObject","size":"0xb8","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"DialogueStructType":{"type":"class UScriptStruct*","offset":"0x28"},"DialogueStructSchema":{"type":"struct FChatCompletionStructuredResponseDataSchema","offset":"0x30"}},"functions":{}}

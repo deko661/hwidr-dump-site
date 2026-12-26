@@ -1,0 +1,1 @@
+{"name":"UDelMarPlayerAttachmentComponent","parent":"UDelMarPlayerStateComponent","size":"0xc0","members":{"AttachedPlayer":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0xb8"}},"functions":{}}

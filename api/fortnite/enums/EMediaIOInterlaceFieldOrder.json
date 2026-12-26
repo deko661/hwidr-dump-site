@@ -1,0 +1,1 @@
+{"name":"EMediaIOInterlaceFieldOrder","values":{"TopFieldFirst":"0","EMediaIOInterlaceFieldOrder_MAX":"1","X":"2"},"content":"// Enum /Script/MediaIOCore.EMediaIOInterlaceFieldOrder\nenum class EMediaIOInterlaceFieldOrder : uint8_t\n{\n\tTopFieldFirst = 0,\n\tEMediaIOInterlaceFieldOrder_MAX = 1,\n\tX = 2,\n};"}

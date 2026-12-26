@@ -1,0 +1,1 @@
+{"name":"ScriptedBehavior","parent":"","size":"0x20","members":{"ScriptName":{"type":"class FString","offset":"0x0"},"Actions":{"type":"struct TArray<struct FScriptedAction>","offset":"0x10"}},"functions":{}}

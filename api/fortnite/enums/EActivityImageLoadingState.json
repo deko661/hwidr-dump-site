@@ -1,0 +1,1 @@
+{"name":"EActivityImageLoadingState","values":{"Unset":"0","Loaded":"1","Max":"2","None":"4","Ally":"5"},"content":"// Enum /Script/FortniteUI.EActivityImageLoadingState\nenum class EActivityImageLoadingState : uint8_t\n{\n\tUnset = 0,\n\tLoaded = 1,\n\tMax = 2,\n\tNone = 4,\n\tAlly = 5,\n};"}

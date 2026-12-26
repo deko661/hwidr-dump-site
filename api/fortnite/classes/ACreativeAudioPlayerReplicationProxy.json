@@ -1,0 +1,1 @@
+{"name":"ACreativeAudioPlayerReplicationProxy","parent":"ACreativePlayerReplicationProxy","size":"0x2c8","members":{"InstigatorData":{"type":"struct FCreativeAudioPlayerData","offset":"0x288"}},"functions":{}}

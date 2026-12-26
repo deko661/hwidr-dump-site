@@ -1,0 +1,1 @@
+{"name":"UFortDeployableBaseCloudSaveItem","parent":"UFortCloudSaveItem","size":"0x108","members":{"tier_progression":{"type":"struct FFortTierProgression","offset":"0xf8"}},"functions":{}}

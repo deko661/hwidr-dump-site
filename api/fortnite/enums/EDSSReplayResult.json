@@ -1,0 +1,1 @@
+{"name":"EDSSReplayResult","values":{"Success":"0","DataUnavailable":"1","CompressionFailed":"2","Unknown":"3"},"content":"// Enum /Script/DSSNetworkReplayStreamer.EDSSReplayResult\nenum class EDSSReplayResult : uint8_t\n{\n\tSuccess = 0,\n\tDataUnavailable = 1,\n\tCompressionFailed = 2,\n\tUnknown = 3,\n};"}

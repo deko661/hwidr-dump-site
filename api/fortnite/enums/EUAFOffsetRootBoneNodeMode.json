@@ -1,0 +1,1 @@
+{"name":"EUAFOffsetRootBoneNodeMode","values":{"Accumulate":"0","Release":"1","SkipAnimOp":"2","EUAFOverlayDisabledMode_MAX":"3"},"content":"// Enum /Script/UAFAnimNode.EUAFOffsetRootBoneNodeMode\nenum class EUAFOffsetRootBoneNodeMode : uint8_t\n{\n\tAccumulate = 0,\n\tRelease = 1,\n\tSkipAnimOp = 2,\n\tEUAFOverlayDisabledMode_MAX = 3,\n};"}

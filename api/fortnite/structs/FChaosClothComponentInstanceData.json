@@ -1,0 +1,1 @@
+{"name":"FChaosClothComponentInstanceData","parent":"FSceneComponentInstanceData","size":"0x88","members":{"Asset":{"type":"class UChaosClothAssetBase*","offset":"0x78"},"pad_80":{"type":"uint8_t","offset":"0x80"}},"functions":{}}

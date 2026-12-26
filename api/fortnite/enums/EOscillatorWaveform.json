@@ -1,0 +1,1 @@
+{"name":"EOscillatorWaveform","values":{"SineWave":"0","EOscillatorWaveform_MAX":"1","NoRestedXp":"2"},"content":"// Enum /Script/EngineCameras.EOscillatorWaveform\nenum class EOscillatorWaveform : uint8_t\n{\n\tSineWave = 0,\n\tEOscillatorWaveform_MAX = 1,\n\tNoRestedXp = 2,\n};"}

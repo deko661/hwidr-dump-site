@@ -1,0 +1,1 @@
+{"name":"UBTTaskNode","parent":"UBTNode","size":"0x70","members":{"pad_56":{"type":"uint8_t","offset":"0x56"},"Services":{"type":"struct TArray<class UBTService*>","offset":"0x58"},"pad_69":{"type":"uint8_t","offset":"0x69"},"bIgnoreRestartSelf":{"type":"bool","offset":"0x68"}},"functions":{}}

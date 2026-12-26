@@ -1,0 +1,1 @@
+{"name":"EPCGAttributeSelectOperation","values":{"Min":"0","Median":"1","Constant":"2","Gaussian":"3"},"content":"// Enum /Script/PCG.EPCGAttributeSelectOperation\nenum class EPCGAttributeSelectOperation : uint8_t\n{\n\tMin = 0,\n\tMedian = 1,\n\tConstant = 2,\n\tGaussian = 3,\n};"}

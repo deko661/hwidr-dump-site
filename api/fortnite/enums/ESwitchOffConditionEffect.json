@@ -1,0 +1,1 @@
+{"name":"ESwitchOffConditionEffect","values":{"CancelFollow":"0","PauseWarping":"1","ESwitchOffConditionEffect_MAX":"2","TargetsForwardVector":"4"},"content":"// Enum /Script/MotionWarping.ESwitchOffConditionEffect\nenum class ESwitchOffConditionEffect : uint8_t\n{\n\tCancelFollow = 0,\n\tPauseWarping = 1,\n\tESwitchOffConditionEffect_MAX = 2,\n\tTargetsForwardVector = 4,\n};"}

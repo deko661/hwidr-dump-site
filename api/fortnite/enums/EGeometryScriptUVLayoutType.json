@@ -1,0 +1,1 @@
+{"name":"EGeometryScriptUVLayoutType","values":{"Transform":"0","Repack":"1","EGeometryScriptUVLayoutType_MAX":"2","VectorToClosestPoint":"4"},"content":"// Enum /Script/GeometryScriptingCore.EGeometryScriptUVLayoutType\nenum class EGeometryScriptUVLayoutType : uint8_t\n{\n\tTransform = 0,\n\tRepack = 1,\n\tEGeometryScriptUVLayoutType_MAX = 2,\n\tVectorToClosestPoint = 4,\n};"}

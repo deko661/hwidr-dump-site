@@ -1,0 +1,1 @@
+{"name":"ERigVMClampSpatialMode","values":{"Plane":"0","Sphere":"1","ERigVMClampSpatialMode_MAX":"2"},"content":"// Enum /Script/RigVM.ERigVMClampSpatialMode\nenum class ERigVMClampSpatialMode : uint8_t\n{\n\tPlane = 0,\n\tSphere = 1,\n\tERigVMClampSpatialMode_MAX = 2,\n};"}

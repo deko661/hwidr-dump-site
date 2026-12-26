@@ -1,0 +1,1 @@
+{"name":"FDataflowTexture2DTerminalNode","parent":"FDataflowTerminalNode","size":"0x128","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"Image":{"type":"struct FDataflowImage","offset":"0xe8"},"AssetPath":{"type":"class FString","offset":"0x110"},"TextureAsset":{"type":"class UTexture2D*","offset":"0x120"}},"functions":{}}

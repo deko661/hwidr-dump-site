@@ -1,0 +1,1 @@
+{"name":"ERigLogicFloatingPointModel","values":{"Precise":"0","ERigLogicFloatingPointModel_MAX":"1","Float":"2"},"content":"// Enum /Script/RigLogicModule.ERigLogicFloatingPointModel\nenum class ERigLogicFloatingPointModel : uint8_t\n{\n\tPrecise = 0,\n\tERigLogicFloatingPointModel_MAX = 1,\n\tFloat = 2,\n};"}

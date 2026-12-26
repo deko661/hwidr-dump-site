@@ -1,0 +1,1 @@
+{"name":"ChatCompletionSettings","parent":"","size":"0x68","members":{"GenerationSettings":{"type":"struct FChatCompletionGenerationSettings","offset":"0x0"},"pad_34":{"type":"uint8_t","offset":"0x34"},"SafetySettings":{"type":"struct FChatCompletionSafetySettings","offset":"0x38"},"RetrySettings":{"type":"struct FChatCompletionRetrySettings","offset":"0x48"}},"functions":{}}

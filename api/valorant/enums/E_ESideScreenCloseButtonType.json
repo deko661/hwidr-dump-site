@@ -1,0 +1,1 @@
+{"name":"E_ESideScreenCloseButtonType","values":{"CornerButton":"0","BottomButton":"1","ESideScreenCloseButtonType_MAX":"2"},"content":"// Object index 18391\n    enum class E_ESideScreenCloseButtonType : std::uint8_t\n    {\n        CornerButton = 0,\n        BottomButton = 1,\n        ESideScreenCloseButtonType_MAX = 2,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"GameplayTagResponseTableEntry","parent":"","size":"0x50","members":{"Positive":{"type":"struct FGameplayTagReponsePair","offset":"0x0"},"Negative":{"type":"struct FGameplayTagReponsePair","offset":"0x28"}},"functions":{}}

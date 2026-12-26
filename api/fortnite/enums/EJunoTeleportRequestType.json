@@ -1,0 +1,1 @@
+{"name":"EJunoTeleportRequestType","values":{"Unknown":"0","POI":"1","Checkpoint":"2","StaticLocation":"3","EJunoTeleportRequestType_MAX":"4"},"content":"// Enum /Script/JunoGameNative.EJunoTeleportRequestType\nenum class EJunoTeleportRequestType : uint8_t\n{\n\tUnknown = 0,\n\tPOI = 1,\n\tCheckpoint = 2,\n\tStaticLocation = 3,\n\tEJunoTeleportRequestType_MAX = 4,\n};"}

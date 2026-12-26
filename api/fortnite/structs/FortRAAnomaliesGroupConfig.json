@@ -1,0 +1,1 @@
+{"name":"FortRAAnomaliesGroupConfig","parent":"","size":"0x20","members":{"WeightsForQuantityOfAnomaliesInAMatch":{"type":"struct TArray<int32_t>","offset":"0x0"},"RASafeZonesConfig":{"type":"uint8_t>","offset":"0x10"}},"functions":{}}

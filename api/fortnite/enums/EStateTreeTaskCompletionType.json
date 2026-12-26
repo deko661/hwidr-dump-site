@@ -1,0 +1,1 @@
+{"name":"EStateTreeTaskCompletionType","values":{"All":"0","EStateTreeTaskCompletionType_MAX":"1","Started":"2"},"content":"// Enum /Script/StateTreeModule.EStateTreeTaskCompletionType\nenum class EStateTreeTaskCompletionType : uint8_t\n{\n\tAll = 0,\n\tEStateTreeTaskCompletionType_MAX = 1,\n\tStarted = 2,\n};"}

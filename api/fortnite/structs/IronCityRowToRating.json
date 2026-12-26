@@ -1,0 +1,1 @@
+{"name":"IronCityRowToRating","parent":"","size":"0x10","members":{"Difficulty":{"type":"int32_t","offset":"0x0"},"RecommendedRating":{"type":"int32_t","offset":"0x4"},"MinRating":{"type":"int32_t","offset":"0x8"},"MaxRating":{"type":"int32_t","offset":"0xc"}},"functions":{}}

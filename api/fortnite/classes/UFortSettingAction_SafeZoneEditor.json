@@ -1,0 +1,1 @@
+{"name":"UFortSettingAction_SafeZoneEditor","parent":"UFortSettingAction","size":"0x250","members":{"pad_218":{"type":"uint8_t","offset":"0x218"},"SafeZoneValueSetting":{"type":"class UFortSettingValueScalarDynamic_SafeZoneValue*","offset":"0x248"}},"functions":{}}

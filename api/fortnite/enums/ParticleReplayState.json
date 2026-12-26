@@ -1,0 +1,1 @@
+{"name":"ParticleReplayState","values":{"PRS_Disabled":"0","PRS_Replaying":"1","CRP_None":"2","CRP_StableIDs":"3"},"content":"// Enum /Script/CascadeRuntime.ParticleReplayState\nenum class ParticleReplayState : uint8_t\n{\n\tPRS_Disabled = 0,\n\tPRS_Replaying = 1,\n\tCRP_None = 2,\n\tCRP_StableIDs = 3,\n};"}

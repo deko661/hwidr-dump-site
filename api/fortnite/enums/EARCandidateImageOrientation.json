@@ -1,0 +1,1 @@
+{"name":"EARCandidateImageOrientation","values":{"Landscape":"0","EARCandidateImageOrientation_MAX":"1","Unkown":"2"},"content":"// Enum /Script/AugmentedReality.EARCandidateImageOrientation\nenum class EARCandidateImageOrientation : uint8_t\n{\n\tLandscape = 0,\n\tEARCandidateImageOrientation_MAX = 1,\n\tUnkown = 2,\n};"}

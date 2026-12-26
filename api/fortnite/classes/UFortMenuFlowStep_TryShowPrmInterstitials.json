@@ -1,0 +1,1 @@
+{"name":"UFortMenuFlowStep_TryShowPrmInterstitials","parent":"UFortMenuFlowStep_TryShowPolarisInterstitialsLegacy","size":"0x118","members":{"pad_b0":{"type":"uint8_t","offset":"0xb0"},"AthenaLocationDependency":{"type":"class UPolarisAthenaLocationDependency*","offset":"0xd8"},"pad_e0":{"type":"uint8_t","offset":"0xe0"}},"functions":{}}

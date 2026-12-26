@@ -1,0 +1,1 @@
+{"name":"JunoNPCConditionalPawnStats","parent":"","size":"0x38","members":{"Condition":{"type":"struct FWorldConditionQueryDefinition","offset":"0x0"},"PawnStats":{"type":"struct FDataTableRowHandle","offset":"0x28"}},"functions":{}}

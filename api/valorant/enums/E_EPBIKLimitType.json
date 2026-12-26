@@ -1,0 +1,1 @@
+{"name":"E_EPBIKLimitType","values":{"Free":"0","Limited":"1","Locked":"2","EPBIKLimitType_MAX":"3"},"content":"// Object index 18711\n    enum class E_EPBIKLimitType : std::uint8_t\n    {\n        Free = 0,\n        Limited = 1,\n        Locked = 2,\n        EPBIKLimitType_MAX = 3,\n    };"}

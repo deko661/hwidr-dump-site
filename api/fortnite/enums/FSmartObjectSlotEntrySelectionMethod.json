@@ -1,0 +1,1 @@
+{"name":"FSmartObjectSlotEntrySelectionMethod","values":{"First":"0","FSmartObjectSlotEntrySelectionMethod_MAX":"1","Dynamic":"2"},"content":"// Enum /Script/SmartObjectsModule.FSmartObjectSlotEntrySelectionMethod\nenum class FSmartObjectSlotEntrySelectionMethod : uint8_t\n{\n\tFirst = 0,\n\tFSmartObjectSlotEntrySelectionMethod_MAX = 1,\n\tDynamic = 2,\n};"}

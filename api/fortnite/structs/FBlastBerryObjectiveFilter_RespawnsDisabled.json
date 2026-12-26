@@ -1,0 +1,1 @@
+{"name":"FBlastBerryObjectiveFilter_RespawnsDisabled","parent":"FObjectiveFilter","size":"0xb0","members":{"TeamLivesRemaining":{"type":"struct FInt32Range","offset":"0xa0"}},"functions":{}}

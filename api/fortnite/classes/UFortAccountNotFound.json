@@ -1,0 +1,1 @@
+{"name":"UFortAccountNotFound","parent":"UCommonActivatablePanelLegacy","size":"0x588","members":{"pad_4cb":{"type":"uint8_t","offset":"0x4cb"},"Text_Desc":{"type":"class URichTextBlock*","offset":"0x570"},"Button_Back":{"type":"class UCommonButtonLegacy*","offset":"0x578"},"Button_Web":{"type":"class UCommonButtonLegacy*","offset":"0x580"}},"functions":{}}

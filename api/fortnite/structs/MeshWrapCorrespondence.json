@@ -1,0 +1,1 @@
+{"name":"MeshWrapCorrespondence","parent":"","size":"0x18","members":{"Identifier":{"type":"class FString","offset":"0x0"},"SourceVertexIndex":{"type":"int32_t","offset":"0x10"},"TargetVertexIndex":{"type":"int32_t","offset":"0x14"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FortDelMarPhysicalMaterialAttributes_X","parent":"","size":"0x10","members":{"Attributes":{"type":"struct TArray<class UFortDelMarPhysMatAttribute*>","offset":"0x0"}},"functions":{}}

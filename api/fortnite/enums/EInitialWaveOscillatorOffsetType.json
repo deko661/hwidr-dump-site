@@ -1,0 +1,1 @@
+{"name":"EInitialWaveOscillatorOffsetType","values":{"Random":"0","EInitialWaveOscillatorOffsetType_MAX":"1","SineWave":"2"},"content":"// Enum /Script/EngineCameras.EInitialWaveOscillatorOffsetType\nenum class EInitialWaveOscillatorOffsetType : uint8_t\n{\n\tRandom = 0,\n\tEInitialWaveOscillatorOffsetType_MAX = 1,\n\tSineWave = 2,\n};"}

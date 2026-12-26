@@ -1,0 +1,1 @@
+{"name":"EInterchangeAutoExposureMethod","values":{"Histogram":"0","Manual":"1","Perspective":"2","EInterchangeCameraProjectionType_MAX":"3"},"content":"// Enum /Script/InterchangeNodes.EInterchangeAutoExposureMethod\nenum class EInterchangeAutoExposureMethod : uint8_t\n{\n\tHistogram = 0,\n\tManual = 1,\n\tPerspective = 2,\n\tEInterchangeCameraProjectionType_MAX = 3,\n};"}

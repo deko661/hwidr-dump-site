@@ -1,0 +1,1 @@
+{"name":"RichCurves","parent":"","size":"0x10","members":{"RichCurves":{"type":"struct TArray<struct FRichCurve>","offset":"0x0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ModerationObjectInfo","parent":"","size":"0x38","members":{"ObjectName":{"type":"class FString","offset":"0x0"},"ObjectLocation":{"type":"struct FVector","offset":"0x10"},"TextStrings":{"type":"struct TArray<class FString>","offset":"0x28"}},"functions":{}}

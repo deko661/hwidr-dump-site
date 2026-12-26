@@ -1,0 +1,1 @@
+{"name":"UFortLibraryStorageDeviceViewModel","parent":"UMVVMViewModelBase","size":"0x90","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TotalSpaceSize":{"type":"int64_t","offset":"0x68"},"FreeSpaceSize":{"type":"int64_t","offset":"0x70"},"FortniteSpaceSize":{"type":"int64_t","offset":"0x78"},"pad_80":{"type":"uint8_t","offset":"0x80"}},"functions":{}}

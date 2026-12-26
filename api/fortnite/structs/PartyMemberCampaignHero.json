@@ -1,0 +1,1 @@
+{"name":"PartyMemberCampaignHero","parent":"","size":"0x30","members":{"HeroItemInstanceId":{"type":"class FString","offset":"0x0"},"HeroType":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EPCGContainerType","values":{"Element":"0","Array":"0","Set":"1","KeepFirst":"3","Merge":"4"},"content":"// Enum /Script/PCG.EPCGContainerType\nenum class EPCGContainerType : uint8_t\n{\n\tElement = 0,\n\tArray = 0,\n\tSet = 1,\n\tKeepFirst = 3,\n\tMerge = 4,\n};"}

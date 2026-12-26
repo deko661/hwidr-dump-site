@@ -1,0 +1,1 @@
+{"name":"EVoiceIndicatorOnNameplateDisplayMode","values":{"Default":"0","Hostiles":"1","Disable":"2","Success":"4","NoAudioToUpload":"5"},"content":"// Enum /Script/FortniteGame.EVoiceIndicatorOnNameplateDisplayMode\nenum class EVoiceIndicatorOnNameplateDisplayMode : uint8_t\n{\n\tDefault = 0,\n\tHostiles = 1,\n\tDisable = 2,\n\tSuccess = 4,\n\tNoAudioToUpload = 5,\n};"}

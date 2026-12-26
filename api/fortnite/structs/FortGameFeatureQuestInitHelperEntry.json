@@ -1,0 +1,1 @@
+{"name":"FortGameFeatureQuestInitHelperEntry","parent":"","size":"0x28","members":{"Helper":{"type":"uint8_t","offset":"0x0"},"pad_21":{"type":"uint8_t","offset":"0x21"},"bClientHelper":{"type":"bool","offset":"0x20"},"bServerHelper":{"type":"bool","offset":"0x20"}},"functions":{}}

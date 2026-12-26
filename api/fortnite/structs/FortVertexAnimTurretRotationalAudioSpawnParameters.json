@@ -1,0 +1,1 @@
+{"name":"FortVertexAnimTurretRotationalAudioSpawnParameters","parent":"","size":"0x10","members":{"YawMagnitudeInterfaceName":{"type":"struct FName","offset":"0x0"},"PitchMagnitudeInterfaceName":{"type":"struct FName","offset":"0x4"},"OnEndTriggerName":{"type":"struct FName","offset":"0x8"},"AttachPointName":{"type":"struct FName","offset":"0xc"}},"functions":{}}

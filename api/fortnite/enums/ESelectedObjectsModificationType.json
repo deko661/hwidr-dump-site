@@ -1,0 +1,1 @@
+{"name":"ESelectedObjectsModificationType","values":{"Replace":"0","Remove":"1","ESelectedObjectsModificationType_MAX":"2","NoGizmo":"4"},"content":"// Enum /Script/InteractiveToolsFramework.ESelectedObjectsModificationType\nenum class ESelectedObjectsModificationType : uint8_t\n{\n\tReplace = 0,\n\tRemove = 1,\n\tESelectedObjectsModificationType_MAX = 2,\n\tNoGizmo = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UDelMarSelectionListViewModel","parent":"UDelMarListViewModel","size":"0x98","members":{"SelectedIndex":{"type":"int32_t","offset":"0x78"},"pad_7c":{"type":"uint8_t","offset":"0x7c"}},"functions":{}}

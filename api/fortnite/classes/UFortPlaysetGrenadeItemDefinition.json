@@ -1,0 +1,1 @@
+{"name":"UFortPlaysetGrenadeItemDefinition","parent":"UFortWeaponRangedItemDefinition","size":"0x5e8","members":{"pad_5ba":{"type":"uint8_t","offset":"0x5ba"},"PlaysetToSpawn":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x5c8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"USquadCommsEmoteWheelItemVM_STW","parent":"UEmoteWheelItemVM","size":"0x1c0","members":{"pad_a8":{"type":"uint8_t","offset":"0xa8"},"Entry":{"type":"struct FFortSquadCommEntry_STW","offset":"0xb0"},"QuickChatActiveEntry":{"type":"struct FAthenaQuickChatActiveEntry","offset":"0x190"},"pad_1b8":{"type":"uint8_t","offset":"0x1b8"}},"functions":{}}

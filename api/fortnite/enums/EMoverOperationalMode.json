@@ -1,0 +1,1 @@
+{"name":"EMoverOperationalMode","values":{"Active":"0","LocalOnly":"1","EMoverOperationalMode_MAX":"2"},"content":"// Enum /Script/Mover.EMoverOperationalMode\nenum class EMoverOperationalMode : uint8_t\n{\n\tActive = 0,\n\tLocalOnly = 1,\n\tEMoverOperationalMode_MAX = 2,\n};"}

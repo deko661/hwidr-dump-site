@@ -1,0 +1,1 @@
+{"name":"JunoActiveMissionLocationInfo","parent":"","size":"0x10","members":{"ReleaseVersion":{"type":"struct FFortReleaseVersion","offset":"0x0"},"MissionLocationTag":{"type":"struct FGameplayTag","offset":"0x4"},"MissionName":{"type":"struct FName","offset":"0x8"},"Difficulty":{"type":"struct FGameplayTag","offset":"0xc"}},"functions":{}}

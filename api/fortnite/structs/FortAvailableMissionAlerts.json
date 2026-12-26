@@ -1,0 +1,1 @@
+{"name":"FortAvailableMissionAlerts","parent":"","size":"0x28","members":{"TheaterId":{"type":"class FString","offset":"0x0"},"AvailableMissionAlerts":{"type":"struct TArray<struct FFortAvailableMissionAlertData>","offset":"0x10"},"NextRefresh":{"type":"struct FDateTime","offset":"0x20"}},"functions":{}}

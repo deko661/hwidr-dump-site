@@ -1,0 +1,1 @@
+{"name":"UBrightCalmFrontendExperienceFlow","parent":"UObject","size":"0xb0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SaveRunModal":{"type":"uint8_t","offset":"0x30"},"FTUEModal":{"type":"uint8_t","offset":"0x50"},"pad_70":{"type":"uint8_t","offset":"0x70"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FChatCompletionResponseMessage","parent":"FChatCompletionResponseMessageBase","size":"0x98","members":{"Content":{"type":"class FString","offset":"0x88"}},"functions":{}}

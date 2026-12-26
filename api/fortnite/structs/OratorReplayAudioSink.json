@@ -1,0 +1,1 @@
+{"name":"OratorReplayAudioSink","parent":"","size":"0x38","members":{"AudioComponent":{"type":"class UAudioComponent*","offset":"0x0"},"SoundStream":{"type":"class UOpusSoundStream*","offset":"0x8"},"pad_10":{"type":"uint8_t","offset":"0x10"}},"functions":{}}

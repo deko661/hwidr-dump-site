@@ -1,0 +1,1 @@
+{"name":"EBudgetClassLimitsFor","values":{"Creative":"0","EBudgetClassLimitsFor_MAX":"1","Never":"2"},"content":"// Enum /Script/FortniteGame.EBudgetClassLimitsFor\nenum class EBudgetClassLimitsFor : uint8_t\n{\n\tCreative = 0,\n\tEBudgetClassLimitsFor_MAX = 1,\n\tNever = 2,\n};"}

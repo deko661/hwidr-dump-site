@@ -1,0 +1,1 @@
+{"name":"ECustomizableObjectProjectorType","values":{"Planar":"0","Wrapping":"1","None":"2","HighQuality":"3"},"content":"// Enum /Script/CustomizableObject.ECustomizableObjectProjectorType\nenum class ECustomizableObjectProjectorType : uint8_t\n{\n\tPlanar = 0,\n\tWrapping = 1,\n\tNone = 2,\n\tHighQuality = 3,\n};"}

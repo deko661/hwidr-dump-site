@@ -1,0 +1,1 @@
+{"name":"EFortPartVisibility","values":{"Visible":"0","HiddenCastShadow":"1","VisibleFirstPerson":"2","Open":"4","Connected":"5"},"content":"// Enum /Script/FortniteGame.EFortPartVisibility\nenum class EFortPartVisibility : uint8_t\n{\n\tVisible = 0,\n\tHiddenCastShadow = 1,\n\tVisibleFirstPerson = 2,\n\tOpen = 4,\n\tConnected = 5,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UAFLabelBinding","parent":"","size":"0x20","members":{"LabelReference":{"type":"struct FUAFLabelReference","offset":"0x0"},"LabelRequiredType":{"type":"class UScriptStruct*","offset":"0x18"}},"functions":{}}

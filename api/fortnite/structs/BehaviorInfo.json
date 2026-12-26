@@ -1,0 +1,1 @@
+{"name":"BehaviorInfo","parent":"","size":"0x20","members":{"Behavior":{"type":"class UInputBehavior*","offset":"0x0"},"pad_8":{"type":"uint8_t","offset":"0x8"}},"functions":{}}

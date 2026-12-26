@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionNamedRerouteUsage","parent":"UMaterialExpressionNamedRerouteBase","size":"0xc8","members":{"Declaration":{"type":"class UMaterialExpressionNamedRerouteDeclaration*","offset":"0xb0"},"DeclarationGuid":{"type":"struct FGuid","offset":"0xb8"}},"functions":{}}

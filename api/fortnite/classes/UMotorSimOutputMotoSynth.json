@@ -1,0 +1,1 @@
+{"name":"UMotorSimOutputMotoSynth","parent":"USynthComponentMoto","size":"0x7d0","members":{"pad_62c":{"type":"uint8_t","offset":"0x62c"}},"functions":{}}

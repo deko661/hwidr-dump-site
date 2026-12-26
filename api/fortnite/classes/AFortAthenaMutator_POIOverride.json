@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_POIOverride","parent":"AFortAthenaMutator","size":"0x2f8","members":{"pad_2e6":{"type":"uint8_t","offset":"0x2e6"},"MapLocations":{"type":"struct TArray<struct FMapLocation>","offset":"0x2e8"}},"functions":{}}

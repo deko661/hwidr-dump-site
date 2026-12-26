@@ -1,0 +1,1 @@
+{"name":"ECadenceVDResimKind","values":{"Forward":"0","Replay":"1","Server":"2","Editor":"3"},"content":"// Enum /Script/Cadence.ECadenceVDResimKind\nenum class ECadenceVDResimKind : uint8_t\n{\n\tForward = 0,\n\tReplay = 1,\n\tServer = 2,\n\tEditor = 3,\n};"}

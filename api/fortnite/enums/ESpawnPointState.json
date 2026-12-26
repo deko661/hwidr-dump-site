@@ -1,0 +1,1 @@
+{"name":"ESpawnPointState","values":{"Inactive":"0","Active_CarryObjectOutOfRange":"1","IntelDownloaded":"2"},"content":"// Enum /Script/FortniteGame.ESpawnPointState\nenum class ESpawnPointState : uint8_t\n{\n\tInactive = 0,\n\tActive_CarryObjectOutOfRange = 1,\n\tIntelDownloaded = 2,\n};"}

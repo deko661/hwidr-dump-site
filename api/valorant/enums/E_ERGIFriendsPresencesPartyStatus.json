@@ -1,0 +1,1 @@
+{"name":"E_ERGIFriendsPresencesPartyStatus","values":{"Unknown":"0","Open":"1","Closed":"2","ERGIFriendsPresencesPartyStatus_MAX":"3"},"content":"// Object index 14514\n    enum class E_ERGIFriendsPresencesPartyStatus : std::uint8_t\n    {\n        Unknown = 0,\n        Open = 1,\n        Closed = 2,\n        ERGIFriendsPresencesPartyStatus_MAX = 3,\n    };"}

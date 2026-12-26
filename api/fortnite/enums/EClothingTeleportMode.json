@@ -1,0 +1,1 @@
+{"name":"EClothingTeleportMode","values":{"None":"0","TeleportAndReset":"1","EClothingTeleportMode_MAX":"2","CTF_UseDefault":"4"},"content":"// Enum /Script/ClothingSystemRuntimeInterface.EClothingTeleportMode\nenum class EClothingTeleportMode : uint8_t\n{\n\tNone = 0,\n\tTeleportAndReset = 1,\n\tEClothingTeleportMode_MAX = 2,\n\tCTF_UseDefault = 4,\n};"}

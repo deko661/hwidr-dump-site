@@ -1,0 +1,1 @@
+{"name":"NamingTokenValueData","parent":"","size":"0x38","members":{"TokenKey":{"type":"class FString","offset":"0x0"},"TokenNamespace":{"type":"class FString","offset":"0x10"},"TokenValue":{"type":"class FText","offset":"0x20"},"bWasEvaluated":{"type":"bool","offset":"0x30"},"pad_31":{"type":"uint8_t","offset":"0x31"}},"functions":{}}

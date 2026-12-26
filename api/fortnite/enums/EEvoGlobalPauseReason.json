@@ -1,0 +1,1 @@
+{"name":"EEvoGlobalPauseReason","values":{"None":"0","NoInternetConnection":"1","SystemPolicy":"2","Installed":"8","NeedsUpdate":"9"},"content":"// Enum /Script/EvoDownload.EEvoGlobalPauseReason\nenum class EEvoGlobalPauseReason : uint8_t\n{\n\tNone = 0,\n\tNoInternetConnection = 1,\n\tSystemPolicy = 2,\n\tInstalled = 8,\n\tNeedsUpdate = 9,\n};"}

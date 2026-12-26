@@ -1,0 +1,1 @@
+{"name":"RigVMNodeLayout","parent":"","size":"0x30","members":{"Categories":{"type":"struct TArray<struct FRigVMPinCategory>","offset":"0x0"},"PinIndexInCategory":{"type":"uint8_t>","offset":"0x10"},"DisplayNames":{"type":"uint8_t>","offset":"0x20"}},"functions":{}}

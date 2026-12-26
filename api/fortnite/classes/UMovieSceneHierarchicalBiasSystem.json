@@ -1,0 +1,1 @@
+{"name":"UMovieSceneHierarchicalBiasSystem","parent":"UMovieSceneEntityInstantiatorSystem","size":"0x48","members":{"pad_30":{"type":"uint8_t","offset":"0x30"},"GroupingSystem":{"type":"class UMovieSceneEntityGroupingSystem*","offset":"0x40"}},"functions":{}}

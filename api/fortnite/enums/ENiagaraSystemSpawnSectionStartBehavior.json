@@ -1,0 +1,1 @@
+{"name":"ENiagaraSystemSpawnSectionStartBehavior","values":{"Activate":"0"},"content":"// Enum /Script/Niagara.ENiagaraSystemSpawnSectionStartBehavior\nenum class ENiagaraSystemSpawnSectionStartBehavior : uint8_t\n{\n\tActivate = 0,\n};"}

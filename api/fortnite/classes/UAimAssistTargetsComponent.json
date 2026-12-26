@@ -1,0 +1,1 @@
+{"name":"UAimAssistTargetsComponent","parent":"UActorComponent","size":"0xf0","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"AimTargets":{"type":"struct TArray<struct FAimAssistTarget>","offset":"0xc0"},"pad_d0":{"type":"uint8_t","offset":"0xd0"}},"functions":{}}

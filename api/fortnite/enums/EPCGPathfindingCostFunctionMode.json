@@ -1,0 +1,1 @@
+{"name":"EPCGPathfindingCostFunctionMode","values":{"Distance":"0","CostMultiplier":"1","EachStartToNearestGoal":"2","EachStartToPairwiseGoal":"3"},"content":"// Enum /Script/PCG.EPCGPathfindingCostFunctionMode\nenum class EPCGPathfindingCostFunctionMode : uint8_t\n{\n\tDistance = 0,\n\tCostMultiplier = 1,\n\tEachStartToNearestGoal = 2,\n\tEachStartToPairwiseGoal = 3,\n};"}

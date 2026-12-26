@@ -1,0 +1,1 @@
+{"name":"ActionBindingVisibility","parent":"","size":"0x18","members":{"ActionNames":{"type":"struct TArray<struct FName>","offset":"0x0"},"ComparisonType":{"type":"enum class EActionBindingComparisonType","offset":"0x10"},"Visibility":{"type":"enum class ESlateVisibility","offset":"0x11"},"pad_12":{"type":"uint8_t","offset":"0x12"}},"functions":{}}

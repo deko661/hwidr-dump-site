@@ -1,0 +1,1 @@
+{"name":"EAlignObjectsBoxPoint","values":{"Center":"0","Top":"1","Right":"2","Back":"3","Max":"4"},"content":"// Enum /Script/MeshModelingToolsExp.EAlignObjectsBoxPoint\nenum class EAlignObjectsBoxPoint : uint8_t\n{\n\tCenter = 0,\n\tTop = 1,\n\tRight = 2,\n\tBack = 3,\n\tMax = 4,\n};"}

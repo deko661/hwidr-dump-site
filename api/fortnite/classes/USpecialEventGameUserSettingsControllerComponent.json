@@ -1,0 +1,1 @@
+{"name":"USpecialEventGameUserSettingsControllerComponent","parent":"UActorComponent","size":"0x108","members":{"OnLoaded":{"type":"struct FMulticastScriptDelegate","offset":"0xb8"},"Version":{"type":"class FString","offset":"0xc8"},"MinTimeBetweenSaves":{"type":"float","offset":"0xd8"},"pad_dc":{"type":"uint8_t","offset":"0xdc"}},"functions":{}}

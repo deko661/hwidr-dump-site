@@ -1,0 +1,1 @@
+{"name":"ModularVehicleInputs","parent":"","size":"0x18","members":{"Reverse":{"type":"bool","offset":"0x0"},"KeepAwake":{"type":"bool","offset":"0x1"},"pad_2":{"type":"uint8_t","offset":"0x2"},"Container":{"type":"struct FModuleInputContainer","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EAIHotSpotAssignmentFilter","values":{"All":"2","WaitingList":"1","UnavailableOnly":"3"},"content":"// Enum /Script/FortniteAI.EAIHotSpotAssignmentFilter\nenum class EAIHotSpotAssignmentFilter : uint8_t\n{\n\tAll = 0,\n\tWaitingList = 1,\n\tAll = 2,\n\tUnavailableOnly = 3,\n};"}

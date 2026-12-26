@@ -1,0 +1,1 @@
+{"name":"E_EEffectPerspective","values":{"FirstPerson":"0","ThirdPerson":"1","EEffectPerspective_MAX":"2"},"content":"// Object index 18014\n    enum class E_EEffectPerspective : std::uint8_t\n    {\n        FirstPerson = 0,\n        ThirdPerson = 1,\n        EEffectPerspective_MAX = 2,\n    };"}

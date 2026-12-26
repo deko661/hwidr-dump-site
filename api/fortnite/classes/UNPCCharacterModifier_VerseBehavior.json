@@ -1,0 +1,1 @@
+{"name":"UNPCCharacterModifier_VerseBehavior","parent":"UNPCCharacterModifier_Behavior","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"NPCBehaviorScript":{"type":"class UNPCBehaviorScript*","offset":"0x28"}},"functions":{}}

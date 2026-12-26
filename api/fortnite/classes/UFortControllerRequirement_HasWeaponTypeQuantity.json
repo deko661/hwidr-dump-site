@@ -1,0 +1,1 @@
+{"name":"UFortControllerRequirement_HasWeaponTypeQuantity","parent":"UFortControllerRequirement","size":"0x68","members":{"pad_29":{"type":"uint8_t","offset":"0x29"},"ThresholdTestConfig":{"type":"struct FThresholdTestConfig","offset":"0x30"},"WeaponTypeFilter":{"type":"enum class EFortWeaponType","offset":"0x60"},"pad_61":{"type":"uint8_t","offset":"0x61"}},"functions":{}}

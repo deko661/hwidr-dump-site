@@ -1,0 +1,1 @@
+{"name":"UOwnedByLocalHestiaPlayerComponent","parent":"UActorComponent","size":"0xd0","members":{"OnLocalHestiaPlayerControllerFoundDelegate":{"type":"struct FMulticastScriptDelegate","offset":"0xb8"},"HestiaLocalPlayerController":{"type":"class AFortPlayerController*","offset":"0xc8"}},"functions":{}}

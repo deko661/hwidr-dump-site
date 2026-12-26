@@ -1,0 +1,1 @@
+{"name":"PilgrimEvent_QuickplayState_Base","parent":"","size":"0x10","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"StateId":{"type":"enum class EPilgrimQuickplayState","offset":"0x8"},"pad_9":{"type":"uint8_t","offset":"0x9"}},"functions":{}}

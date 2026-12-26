@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_LevelInstanceDevice","parent":"AFortAthenaMutator","size":"0x300","members":{"pad_2e6":{"type":"uint8_t","offset":"0x2e6"},"CachedGameplayVolume":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x2f8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UCurveFloat","parent":"UCurveBase","size":"0x78","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"FloatCurve":{"type":"struct FRichCurve","offset":"0x30"},"bIsEventCurve":{"type":"bool","offset":"0x70"},"pad_71":{"type":"uint8_t","offset":"0x71"}},"functions":{}}

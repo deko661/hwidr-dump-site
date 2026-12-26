@@ -1,0 +1,1 @@
+{"name":"UDaySequenceCameraModifier","parent":"UCameraModifier","size":"0x800","members":{"pad_44":{"type":"uint8_t","offset":"0x44"},"Settings":{"type":"struct FPostProcessSettings","offset":"0x50"}},"functions":{}}

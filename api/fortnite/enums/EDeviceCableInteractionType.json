@@ -1,0 +1,1 @@
+{"name":"EDeviceCableInteractionType","values":{"Free":"0","EDeviceCableInteractionType_MAX":"1","Loadable":"2"},"content":"// Enum /Script/FMDeviceCablesRuntime.EDeviceCableInteractionType\nenum class EDeviceCableInteractionType : uint8_t\n{\n\tFree = 0,\n\tEDeviceCableInteractionType_MAX = 1,\n\tLoadable = 2,\n};"}

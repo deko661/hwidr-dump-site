@@ -1,0 +1,1 @@
+{"name":"EFortQuickbarKeybindingLayout","values":{"Bottom":"0","Left":"1","EFortQuickbarKeybindingLayout_MAX":"2","None":"4"},"content":"// Enum /Script/FortniteGame.EFortQuickbarKeybindingLayout\nenum class EFortQuickbarKeybindingLayout : uint8_t\n{\n\tBottom = 0,\n\tLeft = 1,\n\tEFortQuickbarKeybindingLayout_MAX = 2,\n\tNone = 4,\n};"}

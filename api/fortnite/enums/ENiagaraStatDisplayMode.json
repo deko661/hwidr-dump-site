@@ -1,0 +1,1 @@
+{"name":"ENiagaraStatDisplayMode","values":{"Percent":"0","ENiagaraStatDisplayMode_MAX":"1","Average":"2"},"content":"// Enum /Script/Niagara.ENiagaraStatDisplayMode\nenum class ENiagaraStatDisplayMode : uint8_t\n{\n\tPercent = 0,\n\tENiagaraStatDisplayMode_MAX = 1,\n\tAverage = 2,\n};"}

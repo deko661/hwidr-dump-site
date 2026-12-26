@@ -1,0 +1,1 @@
+{"name":"FTraceControlSend","parent":"FTraceControlStartCommon","size":"0x28","members":{"pad_11":{"type":"uint8_t","offset":"0x11"},"Host":{"type":"class FString","offset":"0x18"}},"functions":{}}

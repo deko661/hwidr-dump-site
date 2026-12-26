@@ -1,0 +1,1 @@
+{"name":"EJunoAIGrantNPCDirectRewardCondition","values":{"NPCTags":"0","EJunoAIGrantNPCDirectRewardCondition_MAX":"1","Unset":"2"},"content":"// Enum /Script/JunoGameNative.EJunoAIGrantNPCDirectRewardCondition\nenum class EJunoAIGrantNPCDirectRewardCondition : uint8_t\n{\n\tNPCTags = 0,\n\tEJunoAIGrantNPCDirectRewardCondition_MAX = 1,\n\tUnset = 2,\n};"}

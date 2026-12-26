@@ -1,0 +1,1 @@
+{"name":"ECameraAnimationEasingType","values":{"Linear":"0","Quadratic":"1","Quartic":"2","Exponential":"3","ECameraAnimationEasingType_MAX":"4"},"content":"// Enum /Script/EngineCameras.ECameraAnimationEasingType\nenum class ECameraAnimationEasingType : uint8_t\n{\n\tLinear = 0,\n\tQuadratic = 1,\n\tQuartic = 2,\n\tExponential = 3,\n\tECameraAnimationEasingType_MAX = 4,\n};"}

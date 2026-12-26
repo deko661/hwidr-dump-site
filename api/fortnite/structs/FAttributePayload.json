@@ -1,0 +1,1 @@
+{"name":"FAttributePayload","parent":"FEmptyPayload","size":"0x30","members":{"Identifier":{"type":"struct FAnimationAttributeIdentifier","offset":"0x0"}},"functions":{}}

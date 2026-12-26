@@ -1,0 +1,1 @@
+{"name":"EquippedItemTagAssociationData","parent":"","size":"0x40","members":{"ItemTagQuery":{"type":"struct FValueOrBBKey_Struct","offset":"0x0"},"TokenSystemTagQuery":{"type":"struct FValueOrBBKey_Struct","offset":"0x20"}},"functions":{}}

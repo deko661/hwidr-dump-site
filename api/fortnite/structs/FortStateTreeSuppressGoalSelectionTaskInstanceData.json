@@ -1,0 +1,1 @@
+{"name":"FortStateTreeSuppressGoalSelectionTaskInstanceData","parent":"","size":"0x18","members":{"Actor":{"type":"class AActor*","offset":"0x0"},"bClearGoalInfo":{"type":"bool","offset":"0x8"},"pad_9":{"type":"uint8_t","offset":"0x9"}},"functions":{}}

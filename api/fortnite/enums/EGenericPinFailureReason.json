@@ -1,0 +1,1 @@
+{"name":"EGenericPinFailureReason","values":{"InvalidPin":"0","UnknownError":"1","NotSet":"2","LoginFlow":"3"},"content":"// Enum /Script/FortniteGame.EGenericPinFailureReason\nenum class EGenericPinFailureReason : uint8_t\n{\n\tInvalidPin = 0,\n\tUnknownError = 1,\n\tNotSet = 2,\n\tLoginFlow = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EInputResourceName","values":{"Color":"0","Normal":"1","EInputResourceName_MAX":"2"},"content":"// Enum /Script/NNEDenoiser.EInputResourceName\nenum class EInputResourceName : uint8_t\n{\n\tColor = 0,\n\tNormal = 1,\n\tEInputResourceName_MAX = 2,\n};"}

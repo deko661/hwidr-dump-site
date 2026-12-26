@@ -1,0 +1,1 @@
+{"name":"FortEquippedWeaponModSlot","parent":"","size":"0x40","members":{"EquippedAbilitySetHandle":{"type":"struct FFortAbilitySetHandle","offset":"0x0"},"EquippedWeaponMod":{"type":"class UFortWeaponModItemDefinition*","offset":"0x38"}},"functions":{}}

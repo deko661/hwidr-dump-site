@@ -1,0 +1,1 @@
+{"name":"FortMissionInfoOption","parent":"","size":"0x48","members":{"MissionInfo":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"ScenarioSpawningVolumeClass":{"type":"uint8_t","offset":"0x20"},"MinDifficultyLevel":{"type":"float","offset":"0x40"},"pad_44":{"type":"uint8_t","offset":"0x44"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_InventoryOverride_TeamBucket","parent":"AFortAthenaMutator_InventoryOverride","size":"0x580","members":{"pad_530":{"type":"uint8_t","offset":"0x530"},"TeamBuckets":{"type":"struct TArray<struct FTeamBucketDefinition>","offset":"0x550"},"pad_560":{"type":"uint8_t","offset":"0x560"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EJunoGetMatchingPOIsFromDataRegistryResult","values":{"Success":"2","EJunoGetMatchingPOIsFromDataRegistryResult_MAX":"1"},"content":"// Enum /Script/JunoProceduralWorld.EJunoGetMatchingPOIsFromDataRegistryResult\nenum class EJunoGetMatchingPOIsFromDataRegistryResult : uint8_t\n{\n\tSuccess = 0,\n\tEJunoGetMatchingPOIsFromDataRegistryResult_MAX = 1,\n\tSuccess = 2,\n};"}

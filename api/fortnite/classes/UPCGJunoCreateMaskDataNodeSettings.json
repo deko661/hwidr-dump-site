@@ -1,0 +1,1 @@
+{"name":"UPCGJunoCreateMaskDataNodeSettings","parent":"UPCGSettings","size":"0xb0","members":{"pad_a4":{"type":"uint8_t","offset":"0xa4"},"bIs2D":{"type":"bool","offset":"0xa8"},"pad_a9":{"type":"uint8_t","offset":"0xa9"},"Resolution":{"type":"int32_t","offset":"0xac"}},"functions":{}}

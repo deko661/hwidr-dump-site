@@ -1,0 +1,1 @@
+{"name":"FVolumePlayerStateInfo","parent":"FFastArraySerializerItem","size":"0x48","members":{"pad_c":{"type":"uint8_t","offset":"0xc"},"UniquePlayerId":{"type":"struct FUniqueNetIdRepl","offset":"0x10"},"Volume":{"type":"class AFortVolume*","offset":"0x40"}},"functions":{}}

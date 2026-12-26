@@ -1,0 +1,1 @@
+{"name":"UFortUIGameFeatureAction_AddFrontendTab","parent":"UFortUIGameFeatureAction","size":"0x250","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TabParameters":{"type":"struct FExternalDynamicTabParams","offset":"0x30"},"pad_240":{"type":"uint8_t","offset":"0x240"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FFortVerbMessage_CompletedNPCConversation","parent":"FVerbMessage","size":"0xd8","members":{"pad_60":{"type":"uint8_t","offset":"0x60"},"ConversingNPC":{"type":"struct FSubjectTagsPair","offset":"0x80"},"ServiceProviderTags":{"type":"struct FGameplayTagContainer","offset":"0xb8"}},"functions":{}}

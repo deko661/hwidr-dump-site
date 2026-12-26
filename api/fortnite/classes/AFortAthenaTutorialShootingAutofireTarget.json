@@ -1,0 +1,1 @@
+{"name":"AFortAthenaTutorialShootingAutofireTarget","parent":"AFortStaticMeshActor","size":"0x320","members":{"pad_301":{"type":"uint8_t","offset":"0x301"},"bIsAimAssistingTarget":{"type":"bool","offset":"0x318"},"pad_319":{"type":"uint8_t","offset":"0x319"}},"functions":{}}

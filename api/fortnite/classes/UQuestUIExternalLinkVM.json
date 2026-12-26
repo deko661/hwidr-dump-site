@@ -1,0 +1,1 @@
+{"name":"UQuestUIExternalLinkVM","parent":"UQuestUIBaseContentVM","size":"0xd0","members":{"pad_a9":{"type":"uint8_t","offset":"0xa9"},"bIsLinkAvailable":{"type":"bool","offset":"0xb0"},"pad_b1":{"type":"uint8_t","offset":"0xb1"},"InputAction":{"type":"struct FDataTableRowHandle","offset":"0xb8"},"pad_c8":{"type":"uint8_t","offset":"0xc8"}},"functions":{}}

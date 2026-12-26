@@ -1,0 +1,1 @@
+{"name":"UDLSSMode","values":{"Off":"0","DLAA":"1","Quality":"2","Performance":"3","UDLSSMode_MAX":"4"},"content":"// Enum /Script/DLSSBlueprint.UDLSSMode\nenum class UDLSSMode : uint8_t\n{\n\tOff = 0,\n\tDLAA = 1,\n\tQuality = 2,\n\tPerformance = 3,\n\tUDLSSMode_MAX = 4,\n};"}

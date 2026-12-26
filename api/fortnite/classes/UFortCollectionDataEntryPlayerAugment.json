@@ -1,0 +1,1 @@
+{"name":"UFortCollectionDataEntryPlayerAugment","parent":"UFortCollectionDataEntry","size":"0x48","members":{"pad_2a":{"type":"uint8_t","offset":"0x2a"},"PlayerAugmentItemDefinition":{"type":"class UFortPlayerAugmentItemDefinition*","offset":"0x30"},"AdditionalDescription":{"type":"class FText","offset":"0x38"}},"functions":{}}

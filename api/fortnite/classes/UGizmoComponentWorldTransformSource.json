@@ -1,0 +1,1 @@
+{"name":"UGizmoComponentWorldTransformSource","parent":"UGizmoBaseTransformSource","size":"0x58","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Component":{"type":"class USceneComponent*","offset":"0x48"},"bModifyComponentOnTransform":{"type":"bool","offset":"0x50"},"pad_51":{"type":"uint8_t","offset":"0x51"}},"functions":{}}

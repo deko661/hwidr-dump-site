@@ -1,0 +1,1 @@
+{"name":"AFortDelMarSpeedUpDevice","parent":"AFortCreativeDeviceProp","size":"0xb60","members":{"pad_b5c":{"type":"uint8_t","offset":"0xb5c"}},"functions":{}}

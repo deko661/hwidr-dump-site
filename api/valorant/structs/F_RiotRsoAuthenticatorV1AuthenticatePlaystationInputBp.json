@@ -1,0 +1,1 @@
+{"name":"F_RiotRsoAuthenticatorV1AuthenticatePlaystationInputBp","parent":"","size":"0x70","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Language":{"type":"FString","offset":"0x30"},"Playstation":{"type":"std::uint8_t","offset":"0x40"},"bRemember":{"type":"std::uint8_t","offset":"0x68"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

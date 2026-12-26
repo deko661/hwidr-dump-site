@@ -1,0 +1,1 @@
+{"name":"EFrontendLobbyLocationOrigin","values":{"Pedestal":"0"},"content":"// Enum /Script/FortniteUI.EFrontendLobbyLocationOrigin\nenum class EFrontendLobbyLocationOrigin : uint8_t\n{\n\tPedestal = 0,\n};"}

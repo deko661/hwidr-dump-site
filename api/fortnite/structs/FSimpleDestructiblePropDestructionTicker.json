@@ -1,0 +1,1 @@
+{"name":"FSimpleDestructiblePropDestructionTicker","parent":"FSimpleDestructiblePropTickerBase","size":"0x40","members":{"pad_c":{"type":"uint8_t","offset":"0xc"}},"functions":{}}

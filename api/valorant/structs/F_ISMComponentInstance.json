@@ -1,0 +1,1 @@
+{"name":"F_ISMComponentInstance","parent":"","size":"0xC","members":{"ClientIndex":{"type":"std::int32_t","offset":"0x0"},"InstanceIndex":{"type":"std::int32_t","offset":"0x4"},"InstanceSubIndex":{"type":"std::int32_t","offset":"0x8"}},"functions":{}}

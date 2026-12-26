@@ -1,0 +1,1 @@
+{"name":"HapticFeedbackDetails_Curve","parent":"","size":"0x90","members":{"Frequency":{"type":"struct FRuntimeFloatCurve","offset":"0x0"},"Amplitude":{"type":"struct FRuntimeFloatCurve","offset":"0x48"}},"functions":{}}

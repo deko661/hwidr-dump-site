@@ -1,0 +1,1 @@
+{"name":"JunoCraftingComponentIngredients","parent":"","size":"0x10","members":{"Ingredients":{"type":"struct TArray<struct FItemAndCount>","offset":"0x0"}},"functions":{}}

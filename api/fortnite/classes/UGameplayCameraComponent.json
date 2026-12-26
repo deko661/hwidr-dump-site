@@ -1,0 +1,1 @@
+{"name":"UGameplayCameraComponent","parent":"UGameplayCameraComponentBase","size":"0x2e0","members":{"pad_269":{"type":"uint8_t","offset":"0x269"},"CameraReference":{"type":"struct FCameraAssetReference","offset":"0x290"},"CachedParameterOverrides":{"type":"struct FInstancedPropertyBag","offset":"0x2c8"},"Camera":{"type":"class UCameraAsset*","offset":"0x2d8"}},"functions":{}}

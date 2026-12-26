@@ -1,0 +1,1 @@
+{"name":"UFabricMetaSoundWetDryPatchWrapper","parent":"UFabricMetaSoundPatchWrapper","size":"0x548","members":{"pad_480":{"type":"uint8_t","offset":"0x480"},"WetDryOutputBinding":{"type":"struct FFabricMetaSoundPatchWrapperWetDryOutputBinding","offset":"0x498"},"OnWetDryOutputSignalUpdate":{"type":"struct FMulticastScriptDelegate","offset":"0x538"}},"functions":{}}

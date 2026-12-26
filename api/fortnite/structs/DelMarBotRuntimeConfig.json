@@ -1,0 +1,1 @@
+{"name":"DelMarBotRuntimeConfig","parent":"","size":"0x28","members":{"BotTargetSpeedPenaltyCurve":{"type":"struct FDelMarCurveFloat","offset":"0x0"},"BotTargetSpeedMMRPenalty":{"type":"struct TArray<struct FDelMarBotMMRPenaltyConfig>","offset":"0x10"},"NumPlayersAheadForNoBotPenalty":{"type":"int32_t","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"}},"functions":{}}

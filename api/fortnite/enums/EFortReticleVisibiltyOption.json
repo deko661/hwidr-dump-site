@@ -1,0 +1,1 @@
+{"name":"EFortReticleVisibiltyOption","values":{"DoNotOverride":"0","ShowPickaxeOnly":"1","HideAlways":"2","General":"4","MissionSecondary":"5"},"content":"// Enum /Script/FortniteGame.EFortReticleVisibiltyOption\nenum class EFortReticleVisibiltyOption : uint8_t\n{\n\tDoNotOverride = 0,\n\tShowPickaxeOnly = 1,\n\tHideAlways = 2,\n\tGeneral = 4,\n\tMissionSecondary = 5,\n};"}

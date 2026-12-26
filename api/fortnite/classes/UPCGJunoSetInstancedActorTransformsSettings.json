@@ -1,0 +1,1 @@
+{"name":"UPCGJunoSetInstancedActorTransformsSettings","parent":"UPCGSettings","size":"0xd0","members":{"pad_a4":{"type":"uint8_t","offset":"0xa4"},"Manager":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0xa8"},"ManagerAttributeName":{"type":"struct FName","offset":"0xc8"},"InstanceHandleAttributeName":{"type":"struct FName","offset":"0xcc"}},"functions":{}}

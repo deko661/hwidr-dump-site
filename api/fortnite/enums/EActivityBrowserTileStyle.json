@@ -1,0 +1,1 @@
+{"name":"EActivityBrowserTileStyle","values":{"Default":"0","Detailed":"1","OwningView":"2","TabsScreenDeactivated":"3"},"content":"// Enum /Script/DiscoveryBrowserUI.EActivityBrowserTileStyle\nenum class EActivityBrowserTileStyle : uint8_t\n{\n\tDefault = 0,\n\tDetailed = 1,\n\tOwningView = 2,\n\tTabsScreenDeactivated = 3,\n};"}

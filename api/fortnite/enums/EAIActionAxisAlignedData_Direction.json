@@ -1,0 +1,1 @@
+{"name":"EAIActionAxisAlignedData_Direction","values":{"Front":"0","Right":"1","EAIActionAxisAlignedData_MAX":"2","Wall":"4"},"content":"// Enum /Script/FortniteAIServer.EAIActionAxisAlignedData_Direction\nenum class EAIActionAxisAlignedData_Direction : uint8_t\n{\n\tFront = 0,\n\tRight = 1,\n\tEAIActionAxisAlignedData_MAX = 2,\n\tWall = 4,\n};"}

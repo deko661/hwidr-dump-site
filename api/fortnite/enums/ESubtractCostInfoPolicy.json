@@ -1,0 +1,1 @@
+{"name":"ESubtractCostInfoPolicy","values":{"ClampResultToZero":"0","ESubtractCostInfoPolicy_MAX":"1","None":"2"},"content":"// Enum /Script/CosmeticsFrameworkBudgeting.ESubtractCostInfoPolicy\nenum class ESubtractCostInfoPolicy : uint8_t\n{\n\tClampResultToZero = 0,\n\tESubtractCostInfoPolicy_MAX = 1,\n\tNone = 2,\n};"}

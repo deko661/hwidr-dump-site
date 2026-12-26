@@ -1,0 +1,1 @@
+{"name":"UFortAIInjectedStateTreeSchema","parent":"UFortAIStateTreeSchema","size":"0x50","members":{"InjectedItemClass":{"type":"class UFortWorldItem*","offset":"0x48"}},"functions":{}}

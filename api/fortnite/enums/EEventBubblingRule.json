@@ -1,0 +1,1 @@
+{"name":"EEventBubblingRule","values":{"None":"3","Up":"1","Play":"2"},"content":"// Enum /Script/GameplayEventRouter.EEventBubblingRule\nenum class EEventBubblingRule : uint8_t\n{\n\tNone = 0,\n\tUp = 1,\n\tPlay = 2,\n\tNone = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FUIFrameworkCanvasBoxSlotList","parent":"FFastArraySerializer","size":"0x60","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"Slots":{"type":"struct TArray<struct FUIFrameworkCanvasBoxSlot>","offset":"0x48"},"Owner":{"type":"class UIFrameworkCanvasBox*","offset":"0x58"}},"functions":{}}

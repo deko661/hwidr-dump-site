@@ -1,0 +1,1 @@
+{"name":"FortRootViewportLayoutInfo","parent":"","size":"0x18","members":{"LocalPlayer":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x0"},"RootLayout":{"type":"class UUserWidget*","offset":"0x8"},"pad_10":{"type":"uint8_t","offset":"0x10"}},"functions":{}}

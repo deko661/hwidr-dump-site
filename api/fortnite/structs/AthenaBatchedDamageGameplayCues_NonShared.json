@@ -1,0 +1,1 @@
+{"name":"AthenaBatchedDamageGameplayCues_NonShared","parent":"","size":"0x20","members":{"HitActor":{"type":"class AActor*","offset":"0x0"},"NonPlayerHitActor":{"type":"class AActor*","offset":"0x8"},"HitComponent":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x10"},"SourceWeapon":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x18"}},"functions":{}}

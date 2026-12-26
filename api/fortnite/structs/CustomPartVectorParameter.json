@@ -1,0 +1,1 @@
+{"name":"CustomPartVectorParameter","parent":"","size":"0x18","members":{"MaterialIndexForVectorParameter":{"type":"int32_t","offset":"0x0"},"VectorParameterNameForMaterial":{"type":"struct FName","offset":"0x4"},"VectorOverride":{"type":"struct FLinearColor","offset":"0x8"}},"functions":{}}

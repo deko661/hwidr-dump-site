@@ -1,0 +1,1 @@
+{"name":"FItemEntryList","parent":"FFastArraySerializer","size":"0x168","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"ItemList":{"type":"struct TArray<struct FItemEntry>","offset":"0x48"},"pad_58":{"type":"uint8_t","offset":"0x58"}},"functions":{}}

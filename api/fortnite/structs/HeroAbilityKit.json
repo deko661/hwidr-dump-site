@@ -1,0 +1,1 @@
+{"name":"HeroAbilityKit","parent":"","size":"0x48","members":{"InherentAbilityKit":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"RequiredGPTags":{"type":"struct FGameplayTagContainer","offset":"0x20"},"bShowInAbilityScreen":{"type":"bool","offset":"0x40"},"pad_41":{"type":"uint8_t","offset":"0x41"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EBotNamingMode","values":{"RealName":"0","Anonymous":"1","CharacterDataDisplayName":"2","EBotNamingMode_MAX":"3"},"content":"// Enum /Script/FortniteAI.EBotNamingMode\nenum class EBotNamingMode : uint8_t\n{\n\tRealName = 0,\n\tAnonymous = 1,\n\tCharacterDataDisplayName = 2,\n\tEBotNamingMode_MAX = 3,\n};"}

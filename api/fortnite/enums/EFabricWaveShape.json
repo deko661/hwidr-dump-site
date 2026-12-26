@@ -1,0 +1,1 @@
+{"name":"EFabricWaveShape","values":{"Sine":"0","Saw":"1","RandomStepped":"2","EFabricWaveShape_MAX":"3","Boolean":"4","Float":"5","Enum":"6"},"content":"// Enum /Script/FabricRuntime.EFabricWaveShape\nenum class EFabricWaveShape : uint8_t\n{\n\tSine = 0,\n\tSaw = 1,\n\tRandomStepped = 2,\n\tEFabricWaveShape_MAX = 3,\n\tBoolean = 4,\n\tFloat = 5,\n\tEnum = 6,\n};"}

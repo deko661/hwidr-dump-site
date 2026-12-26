@@ -1,0 +1,1 @@
+{"name":"ERandomCharcterPartApplicationType","values":{"Random":"0","All":"1","HandlesReaction":"2","BlocksReactionGrant":"3"},"content":"// Enum /Script/FortniteGame.ERandomCharcterPartApplicationType\nenum class ERandomCharcterPartApplicationType : uint8_t\n{\n\tRandom = 0,\n\tAll = 1,\n\tHandlesReaction = 2,\n\tBlocksReactionGrant = 3,\n};"}

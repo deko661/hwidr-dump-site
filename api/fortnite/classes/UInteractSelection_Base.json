@@ -1,0 +1,1 @@
+{"name":"UInteractSelection_Base","parent":"UObject","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"InteractableActorsCache":{"type":"struct TArray<struct TWeakObjectPtr<class UObject>>","offset":"0x38"}},"functions":{}}

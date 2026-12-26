@@ -1,0 +1,1 @@
+{"name":"EFortKeyframedMovementDeltaScaleMode","values":{"EFKMDSM_Multiplicative":"0","EFKMDSM_MAX":"1","EFKMMM_OneShot":"2"},"content":"// Enum /Script/FortniteGame.EFortKeyframedMovementDeltaScaleMode\nenum class EFortKeyframedMovementDeltaScaleMode : uint8_t\n{\n\tEFKMDSM_Multiplicative = 0,\n\tEFKMDSM_MAX = 1,\n\tEFKMMM_OneShot = 2,\n};"}

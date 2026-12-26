@@ -1,0 +1,1 @@
+{"name":"UPCGGetAttributesSettings","parent":"UPCGSettings","size":"0xb0","members":{"pad_a4":{"type":"uint8_t","offset":"0xa4"},"bGetType":{"type":"bool","offset":"0xa8"},"bGetDefaultValue":{"type":"bool","offset":"0xa9"},"pad_aa":{"type":"uint8_t","offset":"0xaa"}},"functions":{}}

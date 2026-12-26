@@ -1,0 +1,1 @@
+{"name":"F_RemoteControlTestStructOuter","parent":"","size":"0x78","members":{"Int8Value":{"type":"std::int8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"StructInnerSet":{"type":"std::uint8_t","offset":"0x8"},"Int32Value":{"type":"std::int32_t","offset":"0x58"},"RemoteControlTestStructInner":{"type":"std::uint8_t","offset":"0x5C"}},"functions":{}}

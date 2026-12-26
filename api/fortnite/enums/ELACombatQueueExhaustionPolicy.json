@@ -1,0 +1,1 @@
+{"name":"ELACombatQueueExhaustionPolicy","values":{"HoldLastAction":"0","ELACombatQueueExhaustionPolicy_MAX":"1","A":"2"},"content":"// Enum /Script/LACombatInferenceRuntime.ELACombatQueueExhaustionPolicy\nenum class ELACombatQueueExhaustionPolicy : uint8_t\n{\n\tHoldLastAction = 0,\n\tELACombatQueueExhaustionPolicy_MAX = 1,\n\tA = 2,\n};"}

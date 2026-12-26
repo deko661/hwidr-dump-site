@@ -1,0 +1,1 @@
+{"name":"UFortLockerFilterItemByTypeConfig","parent":"UFortLockerCategoryFilterConfig","size":"0x130","members":{"pad_114":{"type":"uint8_t","offset":"0x114"},"AssetType":{"type":"struct FPrimaryAssetType","offset":"0x120"},"pad_124":{"type":"uint8_t","offset":"0x124"}},"functions":{}}

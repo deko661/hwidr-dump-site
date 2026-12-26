@@ -1,0 +1,1 @@
+{"name":"FFortWorldConditionAreCalendarEventsActive","parent":"FWorldConditionCommonBase","size":"0x30","members":{"pad_e":{"type":"uint8_t","offset":"0xe"},"ActiveCalendarEvents":{"type":"struct TArray<class FString>","offset":"0x10"},"InactiveCalendarEvents":{"type":"struct TArray<class FString>","offset":"0x20"}},"functions":{}}

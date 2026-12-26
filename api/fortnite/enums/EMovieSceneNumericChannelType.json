@@ -1,0 +1,1 @@
+{"name":"EMovieSceneNumericChannelType","values":{"Float":"0","EMovieSceneNumericChannelType_MAX":"1","DisplayRate":"2"},"content":"// Enum /Script/SequencerScripting.EMovieSceneNumericChannelType\nenum class EMovieSceneNumericChannelType : uint8_t\n{\n\tFloat = 0,\n\tEMovieSceneNumericChannelType_MAX = 1,\n\tDisplayRate = 2,\n};"}

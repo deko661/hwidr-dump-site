@@ -1,0 +1,1 @@
+{"name":"E_ETileDisplayMode","values":{"Normal":"0","NoScrollBar":"1","Restricted":"2","ETileDisplayMode_MAX":"3"},"content":"// Object index 17794\n    enum class E_ETileDisplayMode : std::uint8_t\n    {\n        Normal = 0,\n        NoScrollBar = 1,\n        Restricted = 2,\n        ETileDisplayMode_MAX = 3,\n    };"}

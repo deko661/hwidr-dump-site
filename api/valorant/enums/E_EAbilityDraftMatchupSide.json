@@ -1,0 +1,1 @@
+{"name":"E_EAbilityDraftMatchupSide","values":{"Attacker":"0","Defender":"1","EAbilityDraftMatchupSide_MAX":"2"},"content":"// Object index 17760\n    enum class E_EAbilityDraftMatchupSide : std::uint8_t\n    {\n        Attacker = 0,\n        Defender = 1,\n        EAbilityDraftMatchupSide_MAX = 2,\n    };"}

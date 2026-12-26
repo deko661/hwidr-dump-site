@@ -1,0 +1,1 @@
+{"name":"UFortSettingsListEntry_Setting","parent":"UFortSettingsListEntryBase","size":"0x368","members":{"Text_SettingName":{"type":"class UCommonTextBlock*","offset":"0x360"}},"functions":{}}

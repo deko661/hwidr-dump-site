@@ -1,0 +1,1 @@
+{"name":"JunoChangeInventoryEventEntry","parent":"","size":"0x30","members":{"ItemTagQuery":{"type":"struct FStateDrivenTagQuery","offset":"0x0"},"ItemCount":{"type":"struct FStateDrivenFloat","offset":"0x18"}},"functions":{}}

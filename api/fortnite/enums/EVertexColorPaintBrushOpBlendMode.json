@@ -1,0 +1,1 @@
+{"name":"EVertexColorPaintBrushOpBlendMode","values":{"Lerp":"0","Multiply":"1","None":"2","OnFullMesh":"3"},"content":"// Enum /Script/MeshModelingTools.EVertexColorPaintBrushOpBlendMode\nenum class EVertexColorPaintBrushOpBlendMode : uint8_t\n{\n\tLerp = 0,\n\tMultiply = 1,\n\tNone = 2,\n\tOnFullMesh = 3,\n};"}

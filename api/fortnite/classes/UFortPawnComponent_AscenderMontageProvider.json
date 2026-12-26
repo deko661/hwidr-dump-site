@@ -1,0 +1,1 @@
+{"name":"UFortPawnComponent_AscenderMontageProvider","parent":"UPawnComponent","size":"0xd8","members":{"M_Ascending":{"type":"class UAnimMontage*","offset":"0xb8"},"M_Descending":{"type":"class UAnimMontage*","offset":"0xc0"},"F_Ascending":{"type":"class UAnimMontage*","offset":"0xc8"},"F_Descending":{"type":"class UAnimMontage*","offset":"0xd0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EDynamicUIZOrder","values":{"Back":"1000","Front":"2000","CustomMin":"3000","Loading":"2500","EDynamicUIZOrder_MAX":"0"},"content":"// Enum /Script/DynamicUI.EDynamicUIZOrder\nenum class EDynamicUIZOrder : uint16_t\n{\n\tBack = 1000,\n\tFront = 2000,\n\tCustomMin = 3000,\n\tLoading = 2500,\n\tEDynamicUIZOrder_MAX = 0,\n};"}

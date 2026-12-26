@@ -1,0 +1,1 @@
+{"name":"FortRuntimeLandscapeMaterialCacheKeyBase","parent":"","size":"0x18","members":{"OrderedLayers":{"type":"struct TArray<struct FName>","offset":"0x0"},"KeyHash":{"type":"uint32_t","offset":"0x10"},"bIsTextureSorted":{"type":"bool","offset":"0x14"},"pad_15":{"type":"uint8_t","offset":"0x15"}},"functions":{}}

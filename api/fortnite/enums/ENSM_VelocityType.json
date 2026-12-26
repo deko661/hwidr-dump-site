@@ -1,0 +1,1 @@
+{"name":"ENSM_VelocityType","values":{"Linear":"0","InCone":"1","TickDeltaTime":"2","DesiredAgeNoSeek":"3"},"content":"// Enum /Script/Niagara.ENSM_VelocityType\nenum class ENSM_VelocityType : uint8_t\n{\n\tLinear = 0,\n\tInCone = 1,\n\tTickDeltaTime = 2,\n\tDesiredAgeNoSeek = 3,\n};"}

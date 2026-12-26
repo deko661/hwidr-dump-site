@@ -1,0 +1,1 @@
+{"name":"UFortGameStateComponent_Quests","parent":"UFortGameStateComponent","size":"0x148","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"PlayersReceivingStatEvents":{"type":"struct TArray<class AFortPlayerController*>","offset":"0x138"}},"functions":{}}

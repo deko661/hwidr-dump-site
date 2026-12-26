@@ -1,0 +1,1 @@
+{"name":"FOverlapTrackingGatherer_Parent","parent":"FOverlapTrackingGatherer_Base","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"VolumeQuery":{"type":"struct FGameplayTagQuery","offset":"0x8"}},"functions":{}}

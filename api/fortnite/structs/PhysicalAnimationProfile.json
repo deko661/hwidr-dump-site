@@ -1,0 +1,1 @@
+{"name":"PhysicalAnimationProfile","parent":"","size":"0x24","members":{"ProfileName":{"type":"struct FName","offset":"0x0"},"PhysicalAnimationData":{"type":"struct FPhysicalAnimationData","offset":"0x4"}},"functions":{}}

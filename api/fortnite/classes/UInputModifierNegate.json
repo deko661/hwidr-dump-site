@@ -1,0 +1,1 @@
+{"name":"UInputModifierNegate","parent":"UInputModifier","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"bX":{"type":"bool","offset":"0x28"},"bY":{"type":"bool","offset":"0x29"},"bZ":{"type":"bool","offset":"0x2a"},"pad_2b":{"type":"uint8_t","offset":"0x2b"}},"functions":{}}

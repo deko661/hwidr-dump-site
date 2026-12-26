@@ -1,0 +1,1 @@
+{"name":"TransformTrajectorySample","parent":"","size":"0x40","members":{"Facing":{"type":"struct FQuat","offset":"0x0"},"Position":{"type":"struct FVector","offset":"0x20"},"TimeInSeconds":{"type":"float","offset":"0x38"},"pad_3c":{"type":"uint8_t","offset":"0x3c"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"PickupTagConvertInfo","parent":"","size":"0x48","members":{"PickupTags":{"type":"struct FGameplayTagContainer","offset":"0x0"},"ConvertDamage":{"type":"struct FScalableFloat","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UMotionWarpingMontageTrajectoryAdapter","parent":"UMotionWarpingBaseAdapter","size":"0x140","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CachedWarpState":{"type":"struct FMotionWarpingSwapState","offset":"0x38"},"Montage":{"type":"class UAnimMontage*","offset":"0x78"},"pad_80":{"type":"uint8_t","offset":"0x80"}},"functions":{}}

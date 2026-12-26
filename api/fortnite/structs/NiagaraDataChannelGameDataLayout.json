@@ -1,0 +1,1 @@
+{"name":"NiagaraDataChannelGameDataLayout","parent":"","size":"0x20","members":{"VariableIndices":{"type":"uint8_t>","offset":"0x0"},"LwcConverters":{"type":"struct TArray<struct FNiagaraLwcStructConverter>","offset":"0x10"}},"functions":{}}

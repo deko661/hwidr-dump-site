@@ -1,0 +1,1 @@
+{"name":"ULakeCollisionComponent","parent":"UPrimitiveComponent","size":"0x590","members":{"pad_560":{"type":"uint8_t","offset":"0x560"},"CachedBodySetup":{"type":"class UBodySetup*","offset":"0x570"},"BoxExtent":{"type":"struct FVector","offset":"0x578"}},"functions":{}}

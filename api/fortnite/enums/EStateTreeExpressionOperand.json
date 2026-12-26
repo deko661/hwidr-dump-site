@@ -1,0 +1,1 @@
+{"name":"EStateTreeExpressionOperand","values":{"Copy":"0","Or":"1","EStateTreeExpressionOperand_MAX":"2","Invalid":"4"},"content":"// Enum /Script/StateTreeModule.EStateTreeExpressionOperand\nenum class EStateTreeExpressionOperand : uint8_t\n{\n\tCopy = 0,\n\tOr = 1,\n\tEStateTreeExpressionOperand_MAX = 2,\n\tInvalid = 4,\n};"}

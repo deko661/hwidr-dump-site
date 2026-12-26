@@ -1,0 +1,1 @@
+{"name":"AssetBundleData","parent":"","size":"0x10","members":{"Bundles":{"type":"struct TArray<struct FAssetBundleEntry>","offset":"0x0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UBuilderToolPlayerComponent","parent":"UFortControllerComponent","size":"0x110","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"BuilderToolWeaponItemDefinition":{"type":"class UFortWeaponItemDefinition*","offset":"0xc0"},"pad_c8":{"type":"uint8_t","offset":"0xc8"}},"functions":{}}

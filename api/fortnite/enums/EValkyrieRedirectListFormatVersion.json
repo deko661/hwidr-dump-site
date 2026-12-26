@@ -1,0 +1,1 @@
+{"name":"EValkyrieRedirectListFormatVersion","values":{"Initial":"1","EValkyrieRedirectListFormatVersion_MAX":"1","Pending":"2"},"content":"// Enum /Script/VkEngineTypes.EValkyrieRedirectListFormatVersion\nenum class EValkyrieRedirectListFormatVersion : uint8_t\n{\n\tInitial = 1,\n\tEValkyrieRedirectListFormatVersion_MAX = 1,\n\tPending = 2,\n};"}

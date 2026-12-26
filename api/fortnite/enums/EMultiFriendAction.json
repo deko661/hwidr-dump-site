@@ -1,0 +1,1 @@
+{"name":"EMultiFriendAction","values":{"AcceptFriendRequest":"0"},"content":"// Enum /Script/FortniteUI.EMultiFriendAction\nenum class EMultiFriendAction : uint8_t\n{\n\tAcceptFriendRequest = 0,\n};"}

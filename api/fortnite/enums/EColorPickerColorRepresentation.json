@@ -1,0 +1,1 @@
+{"name":"EColorPickerColorRepresentation","values":{"HSV":"0","Max_NONE":"1","Swatches":"2","Both":"3"},"content":"// Enum /Script/FortniteUI.EColorPickerColorRepresentation\nenum class EColorPickerColorRepresentation : uint8_t\n{\n\tHSV = 0,\n\tMax_NONE = 1,\n\tSwatches = 2,\n\tBoth = 3,\n};"}

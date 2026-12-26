@@ -1,0 +1,1 @@
+{"name":"ValkyrieTemplateCategoryExtension","parent":"","size":"0x10","members":{"AdditionalSections":{"type":"struct TArray<struct FValkyrieTemplateSection>","offset":"0x0"}},"functions":{}}

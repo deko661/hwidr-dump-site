@@ -1,0 +1,1 @@
+{"name":"EDoorOpenStyle","values":{"Open":"0","SmashOpen":"1","SlamClose":"2","CeilingAngle":"4","CeilingReleaseInput":"5"},"content":"// Enum /Script/FortniteGame.EDoorOpenStyle\nenum class EDoorOpenStyle : uint8_t\n{\n\tOpen = 0,\n\tSmashOpen = 1,\n\tSlamClose = 2,\n\tCeilingAngle = 4,\n\tCeilingReleaseInput = 5,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UMovieSceneNiagaraCacheSection","parent":"UMovieSceneBaseCacheSection","size":"0x1d8","members":{"pad_123":{"type":"uint8_t","offset":"0x123"},"Params":{"type":"struct FMovieSceneNiagaraCacheParams","offset":"0x148"},"bCacheOutOfDate":{"type":"bool","offset":"0x1d0"},"pad_1d1":{"type":"uint8_t","offset":"0x1d1"}},"functions":{}}

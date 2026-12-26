@@ -1,0 +1,1 @@
+{"name":"UFortCosmeticStatSubsystem","parent":"UGameInstanceSubsystem","size":"0x98","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CosmeticStatObjects":{"type":"struct TArray<class UFortCosmeticStatObject*>","offset":"0x88"}},"functions":{}}

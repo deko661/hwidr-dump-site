@@ -1,0 +1,1 @@
+{"name":"UFortGameplayTriggerMessageComponent","parent":"UFortGameplayMessageComponentBase","size":"0x218","members":{"pad_1c8":{"type":"uint8_t","offset":"0x1c8"},"EventDescriptor":{"type":"struct FFortGameplayTriggerEventDescriptor","offset":"0x1e0"},"pad_210":{"type":"uint8_t","offset":"0x210"}},"functions":{}}

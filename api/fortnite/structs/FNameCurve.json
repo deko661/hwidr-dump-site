@@ -1,0 +1,1 @@
+{"name":"FNameCurve","parent":"FIndexedCurve","size":"0x38","members":{"Keys":{"type":"struct TArray<struct FNameCurveKey>","offset":"0x28"}},"functions":{}}

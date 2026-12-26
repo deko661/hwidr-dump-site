@@ -1,0 +1,1 @@
+{"name":"UBudgetLockObservedPawn","parent":"UBudgetLockProvider","size":"0x68","members":{"pad_2c":{"type":"uint8_t","offset":"0x2c"},"GracePeriodSeconds":{"type":"struct FDynamicallySourcedValue","offset":"0x30"},"pad_60":{"type":"uint8_t","offset":"0x60"}},"functions":{}}

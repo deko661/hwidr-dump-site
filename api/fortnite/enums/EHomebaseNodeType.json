@@ -1,0 +1,1 @@
+{"name":"EHomebaseNodeType","values":{"Gadget":"0","Hidden":"1","Default":"2","EHudVisibilityToggleMode_MAX":"3"},"content":"// Enum /Script/FortniteGame.EHomebaseNodeType\nenum class EHomebaseNodeType : uint8_t\n{\n\tGadget = 0,\n\tHidden = 1,\n\tDefault = 2,\n\tEHudVisibilityToggleMode_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EPathUndermineEvent","values":{"Predicted":"0","Finished":"1","BackAndForth":"2","StopAtEnd":"3"},"content":"// Enum /Script/FortniteAI.EPathUndermineEvent\nenum class EPathUndermineEvent : uint8_t\n{\n\tPredicted = 0,\n\tFinished = 1,\n\tBackAndForth = 2,\n\tStopAtEnd = 3,\n};"}

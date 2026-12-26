@@ -1,0 +1,1 @@
+{"name":"UFortUIStateWidget_STW","parent":"UFortUIStateWidgetBase","size":"0x570","members":{"pad_520":{"type":"uint8_t","offset":"0x520"},"SideMenu_STW":{"type":"class UFortDualBladeMenu*","offset":"0x540"},"OnSideMenuOpenSound":{"type":"class USoundBase*","offset":"0x548"},"pad_550":{"type":"uint8_t","offset":"0x550"}},"functions":{}}

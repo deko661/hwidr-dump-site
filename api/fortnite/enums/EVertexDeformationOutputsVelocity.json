@@ -1,0 +1,1 @@
+{"name":"EVertexDeformationOutputsVelocity","values":{"Off":"0","Auto":"1","X":"2","Z":"3"},"content":"// Enum /Script/Engine.EVertexDeformationOutputsVelocity\nenum class EVertexDeformationOutputsVelocity : uint8_t\n{\n\tOff = 0,\n\tAuto = 1,\n\tX = 2,\n\tZ = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EJunoJournalPrereqTownbuilderType","values":{"AwesomePoints":"0","UpgradeStep":"1","Hidden":"2","Complete":"3"},"content":"// Enum /Script/JunoJournal.EJunoJournalPrereqTownbuilderType\nenum class EJunoJournalPrereqTownbuilderType : uint8_t\n{\n\tAwesomePoints = 0,\n\tUpgradeStep = 1,\n\tHidden = 2,\n\tComplete = 3,\n};"}

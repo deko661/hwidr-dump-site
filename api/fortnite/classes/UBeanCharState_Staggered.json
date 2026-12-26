@@ -1,0 +1,1 @@
+{"name":"UBeanCharState_Staggered","parent":"UBeanCharStateBase","size":"0x1a8","members":{"pad_198":{"type":"uint8_t","offset":"0x198"},"CurrentMontage":{"type":"class UAnimMontage*","offset":"0x1a0"}},"functions":{}}

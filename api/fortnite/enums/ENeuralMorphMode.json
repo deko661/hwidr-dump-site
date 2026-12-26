@@ -1,0 +1,1 @@
+{"name":"ENeuralMorphMode","values":{"Local":"0","ENeuralMorphMode_MAX":"1","Activations":"2"},"content":"// Enum /Script/NeuralMorphModel.ENeuralMorphMode\nenum class ENeuralMorphMode : uint8_t\n{\n\tLocal = 0,\n\tENeuralMorphMode_MAX = 1,\n\tActivations = 2,\n};"}

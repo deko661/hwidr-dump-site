@@ -1,0 +1,1 @@
+{"name":"FortEventBookmarks","parent":"","size":"0x20","members":{"EventId":{"type":"class FString","offset":"0x0"},"EventWindows":{"type":"struct TArray<struct FFortEventWindowBookmark>","offset":"0x10"}},"functions":{}}

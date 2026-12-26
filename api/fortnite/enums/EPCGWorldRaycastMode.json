@@ -1,0 +1,1 @@
+{"name":"EPCGWorldRaycastMode","values":{"Infinite":"0","NormalizedWithLength":"1","EPCGWorldRaycastMode_MAX":"2","Set":"4"},"content":"// Enum /Script/PCG.EPCGWorldRaycastMode\nenum class EPCGWorldRaycastMode : uint8_t\n{\n\tInfinite = 0,\n\tNormalizedWithLength = 1,\n\tEPCGWorldRaycastMode_MAX = 2,\n\tSet = 4,\n};"}

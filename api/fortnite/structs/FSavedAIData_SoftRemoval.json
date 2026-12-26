@@ -1,0 +1,1 @@
+{"name":"FSavedAIData_SoftRemoval","parent":"FSavedAIData_BaseType","size":"0x30","members":{"SoftRemovedReasons":{"type":"struct FGameplayTagContainer","offset":"0x0"},"SoftRemovedElapsedJunoGameTime":{"type":"int64_t","offset":"0x20"},"NoInteractionsElapsedJunoGameTime":{"type":"int64_t","offset":"0x28"}},"functions":{}}

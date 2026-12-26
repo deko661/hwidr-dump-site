@@ -1,0 +1,1 @@
+{"name":"F_BehaviorScoreTrackerTelemetryEvent","parent":"","size":"0x30","members":{"MatchId":{"type":"FString","offset":"0x0"},"Subject":{"type":"FString","offset":"0x10"},"MouseMovementTelemetry":{"type":"std::uint8_t","offset":"0x20"}},"functions":{}}

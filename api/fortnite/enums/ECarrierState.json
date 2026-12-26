@@ -1,0 +1,1 @@
+{"name":"ECarrierState","values":{"None":"0","Dormant":"1","Deactivated":"2"},"content":"// Enum /Script/PiggybackRuntime.ECarrierState\nenum class ECarrierState : uint8_t\n{\n\tNone = 0,\n\tDormant = 1,\n\tDeactivated = 2,\n};"}

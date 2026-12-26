@@ -1,0 +1,1 @@
+{"name":"UFortGameFeatureAction_AddWorldSubsystemForPlaylists","parent":"UFortGameFeatureAction_AddSubsystemBase","size":"0x98","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SubsystemToAdd":{"type":"uint8_t","offset":"0x28"},"PlaylistQuery":{"type":"struct FGameplayTagQuery","offset":"0x48"},"pad_90":{"type":"uint8_t","offset":"0x90"}},"functions":{}}

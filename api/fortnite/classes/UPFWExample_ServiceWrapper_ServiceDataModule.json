@@ -1,0 +1,1 @@
+{"name":"UPFWExample_ServiceWrapper_ServiceDataModule","parent":"UPersistenceFrameworkServiceDataModule","size":"0x70","members":{"pad_60":{"type":"uint8_t","offset":"0x60"}},"functions":{}}

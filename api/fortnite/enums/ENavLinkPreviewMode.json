@@ -1,0 +1,1 @@
+{"name":"ENavLinkPreviewMode","values":{"None":"0","Cache":"1","Unknown":"2","NavigationDisabled":"3"},"content":"// Enum /Script/FortniteGame.ENavLinkPreviewMode\nenum class ENavLinkPreviewMode : uint8_t\n{\n\tNone = 0,\n\tCache = 1,\n\tUnknown = 2,\n\tNavigationDisabled = 3,\n};"}

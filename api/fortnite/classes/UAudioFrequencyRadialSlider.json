@@ -1,0 +1,1 @@
+{"name":"UAudioFrequencyRadialSlider","parent":"UAudioRadialSlider","size":"0x380","members":{"pad_228":{"type":"uint8_t","offset":"0x228"}},"functions":{}}

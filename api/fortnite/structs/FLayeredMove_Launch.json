@@ -1,0 +1,1 @@
+{"name":"FLayeredMove_Launch","parent":"FLayeredMoveBase","size":"0x58","members":{"LaunchVelocity":{"type":"struct FVector","offset":"0x38"},"ForceMovementMode":{"type":"struct FName","offset":"0x50"},"pad_54":{"type":"uint8_t","offset":"0x54"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"PlayerAugmentGameplayEffectHandlesStackEntry","parent":"","size":"0x10","members":{"GEHandles":{"type":"struct TArray<struct FActiveGameplayEffectHandle>","offset":"0x0"}},"functions":{}}

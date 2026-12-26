@@ -1,0 +1,1 @@
+{"name":"AFortTowHookAttachableProjectile","parent":"AFortAttachableProjectileDeprecated","size":"0xc48","members":{"RopeAttachSocketName":{"type":"struct FName","offset":"0xc38"},"CollisionProfileNameOverride":{"type":"struct FName","offset":"0xc3c"},"OwningTowHook":{"type":"class AFortPhysicsTowHook*","offset":"0xc40"}},"functions":{}}

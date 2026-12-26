@@ -1,0 +1,1 @@
+{"name":"UFortReplicationGraphNode_AlwaysRelevantHealthForTeam","parent":"UReplicationGraphNode","size":"0x78","members":{"pad_38":{"type":"uint8_t","offset":"0x38"},"FortTeamHealthInfo":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x50"},"pad_58":{"type":"uint8_t","offset":"0x58"}},"functions":{}}

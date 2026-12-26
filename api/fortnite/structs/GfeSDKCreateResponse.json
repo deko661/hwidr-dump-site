@@ -1,0 +1,1 @@
+{"name":"GfeSDKCreateResponse","parent":"","size":"0x28","members":{"VersionMajor":{"type":"uint16_t","offset":"0x0"},"VersionMinor":{"type":"uint16_t","offset":"0x2"},"pad_4":{"type":"uint8_t","offset":"0x4"},"NVIDIAGfeVersion":{"type":"class FString","offset":"0x8"},"ScopePermissions":{"type":"uint8_t>","offset":"0x18"}},"functions":{}}

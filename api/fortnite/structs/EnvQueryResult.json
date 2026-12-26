@@ -1,0 +1,1 @@
+{"name":"EnvQueryResult","parent":"","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ItemType":{"type":"class UEnvQueryItemType*","offset":"0x10"},"pad_18":{"type":"uint8_t","offset":"0x18"},"OptionIndex":{"type":"int32_t","offset":"0x2c"},"QueryID":{"type":"int32_t","offset":"0x30"},"pad_34":{"type":"uint8_t","offset":"0x34"}},"functions":{}}

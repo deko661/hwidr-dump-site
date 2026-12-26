@@ -1,0 +1,1 @@
+{"name":"EFreelookMode","values":{"None":"0","Analog":"1","EFreelookMode_MAX":"2","ItemDefinition":"4"},"content":"// Enum /Script/FortniteGame.EFreelookMode\nenum class EFreelookMode : uint8_t\n{\n\tNone = 0,\n\tAnalog = 1,\n\tEFreelookMode_MAX = 2,\n\tItemDefinition = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FScriptScreenLogMessage","parent":"FScriptDiagnosticMessage","size":"0x58","members":{"ScreenColor":{"type":"struct FColor","offset":"0x50"},"DisplayDuration":{"type":"float","offset":"0x54"}},"functions":{}}

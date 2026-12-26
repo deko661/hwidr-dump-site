@@ -1,0 +1,1 @@
+{"name":"FPhaseDataLayerEntry","parent":"FPhaseLevelEntryBase","size":"0x80","members":{"pad_50":{"type":"uint8_t","offset":"0x50"},"DataLayerAsset":{"type":"class UDataLayerAsset*","offset":"0x60"},"pad_68":{"type":"uint8_t","offset":"0x68"},"bIsRecursive":{"type":"bool","offset":"0x69"},"pad_6a":{"type":"uint8_t","offset":"0x6a"}},"functions":{}}

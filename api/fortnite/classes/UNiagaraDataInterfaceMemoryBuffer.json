@@ -1,0 +1,1 @@
+{"name":"UNiagaraDataInterfaceMemoryBuffer","parent":"UNiagaraDataInterface","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"DefaultNumElements":{"type":"int32_t","offset":"0x40"},"GpuSyncMode":{"type":"enum class ENiagaraGpuSyncMode","offset":"0x44"},"pad_45":{"type":"uint8_t","offset":"0x45"}},"functions":{}}

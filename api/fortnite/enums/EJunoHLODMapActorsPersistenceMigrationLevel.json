@@ -1,0 +1,1 @@
+{"name":"EJunoHLODMapActorsPersistenceMigrationLevel","values":{"None":"0","HLOD":"1","Disabled":"2","CellInjection":"3"},"content":"// Enum /Script/JunoProceduralWorld.EJunoHLODMapActorsPersistenceMigrationLevel\nenum class EJunoHLODMapActorsPersistenceMigrationLevel : uint8_t\n{\n\tNone = 0,\n\tHLOD = 1,\n\tDisabled = 2,\n\tCellInjection = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UNPCCharacterModifier_Sequencer","parent":"UNPCCharacterModifier","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"UniqueIdentifier":{"type":"class FString","offset":"0x28"},"HashedUniqueIdentifier":{"type":"uint32_t","offset":"0x38"},"pad_3c":{"type":"uint8_t","offset":"0x3c"}},"functions":{}}

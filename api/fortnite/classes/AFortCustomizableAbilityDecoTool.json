@@ -1,0 +1,1 @@
+{"name":"AFortCustomizableAbilityDecoTool","parent":"AFortAbilityDecoTool","size":"0x1c88","members":{"bExecuteToolAbilityOnPress":{"type":"bool","offset":"0x1c80"},"pad_1c81":{"type":"uint8_t","offset":"0x1c81"}},"functions":{}}

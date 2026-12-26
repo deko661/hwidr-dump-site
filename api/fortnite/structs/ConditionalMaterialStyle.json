@@ -1,0 +1,1 @@
+{"name":"ConditionalMaterialStyle","parent":"","size":"0x20","members":{"Style":{"type":"class UFortMaterialStyle*","offset":"0x0"},"RequirementMatchPolicy":{"type":"enum class EStyleRequirementMatchPolicy","offset":"0x8"},"pad_9":{"type":"uint8_t","offset":"0x9"},"Requirements":{"type":"struct TArray<class UFortControllerRequirement*>","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EDefensivePlayerStyleSource","values":{"Unknown":"0","MAX":"1","Relevancy":"2"},"content":"// Enum /Script/FortniteAI.EDefensivePlayerStyleSource\nenum class EDefensivePlayerStyleSource : uint8_t\n{\n\tUnknown = 0,\n\tMAX = 1,\n\tRelevancy = 2,\n};"}

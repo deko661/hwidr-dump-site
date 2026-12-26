@@ -1,0 +1,1 @@
+{"name":"CameraAssetAllocationInfo","parent":"","size":"0x20","members":{"VariableTableInfo":{"type":"struct FCameraVariableTableAllocationInfo","offset":"0x0"},"ContextDataTableInfo":{"type":"struct FCameraContextDataTableAllocationInfo","offset":"0x10"}},"functions":{}}

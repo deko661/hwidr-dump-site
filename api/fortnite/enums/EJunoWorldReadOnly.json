@@ -1,0 +1,1 @@
+{"name":"EJunoWorldReadOnly","values":{"No":"0","EJunoWorldReadOnly_MAX":"1","Added":"2"},"content":"// Enum /Script/JunoPersistence.EJunoWorldReadOnly\nenum class EJunoWorldReadOnly : uint8_t\n{\n\tNo = 0,\n\tEJunoWorldReadOnly_MAX = 1,\n\tAdded = 2,\n};"}

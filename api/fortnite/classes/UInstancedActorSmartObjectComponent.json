@@ -1,0 +1,1 @@
+{"name":"UInstancedActorSmartObjectComponent","parent":"UInstancedActorsComponent","size":"0xd8","members":{"pad_c4":{"type":"uint8_t","offset":"0xc4"},"ComponentClass":{"type":"class USmartObjectComponent*","offset":"0xc8"},"DefinitionAsset":{"type":"class USmartObjectDefinition*","offset":"0xd0"}},"functions":{}}

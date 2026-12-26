@@ -1,0 +1,1 @@
+{"name":"ESpeedPlantBlendMethod","values":{"Spring":"0","ESpeedPlantBlendMethod_MAX":"1","None":"2"},"content":"// Enum /Script/IKRig.ESpeedPlantBlendMethod\nenum class ESpeedPlantBlendMethod : uint8_t\n{\n\tSpring = 0,\n\tESpeedPlantBlendMethod_MAX = 1,\n\tNone = 2,\n};"}

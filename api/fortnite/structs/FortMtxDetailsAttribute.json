@@ -1,0 +1,1 @@
+{"name":"FortMtxDetailsAttribute","parent":"","size":"0x20","members":{"Name":{"type":"class FText","offset":"0x0"},"Value":{"type":"class FText","offset":"0x10"}},"functions":{}}

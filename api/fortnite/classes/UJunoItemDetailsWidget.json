@@ -1,0 +1,1 @@
+{"name":"UJunoItemDetailsWidget","parent":"UCommonUserWidget","size":"0x340","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"NamedSlot_AlterationInformation":{"type":"class UNamedSlot*","offset":"0x330"},"AlterationInformationWidgetTag":{"type":"struct FGameplayTag","offset":"0x338"},"pad_33c":{"type":"uint8_t","offset":"0x33c"}},"functions":{}}

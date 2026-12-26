@@ -1,0 +1,1 @@
+{"name":"EMinigameStatToSave","values":{"None":"0","Career":"1","EMinigameStatToSave_MAX":"2","Legacy":"4"},"content":"// Enum /Script/FortniteGame.EMinigameStatToSave\nenum class EMinigameStatToSave : uint8_t\n{\n\tNone = 0,\n\tCareer = 1,\n\tEMinigameStatToSave_MAX = 2,\n\tLegacy = 4,\n};"}

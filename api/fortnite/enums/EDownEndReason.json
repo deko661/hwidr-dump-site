@@ -1,0 +1,1 @@
+{"name":"EDownEndReason","values":{"None":"0","SelfRevived":"1","BledOut":"2","EliminatedWhileDBNO":"3","ManualElim":"4","SwappedTeams":"5"},"content":"// Enum /Script/FortniteGame.EDownEndReason\nenum class EDownEndReason : uint8_t\n{\n\tNone = 0,\n\tSelfRevived = 1,\n\tBledOut = 2,\n\tEliminatedWhileDBNO = 3,\n\tManualElim = 4,\n\tSwappedTeams = 5,\n};"}

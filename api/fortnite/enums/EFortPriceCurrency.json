@@ -1,0 +1,1 @@
+{"name":"EFortPriceCurrency","values":{"Mtx":"0","EFortPriceCurrency_MAX":"1","QueueBehind":"2"},"content":"// Enum /Script/FortniteUI.EFortPriceCurrency\nenum class EFortPriceCurrency : uint8_t\n{\n\tMtx = 0,\n\tEFortPriceCurrency_MAX = 1,\n\tQueueBehind = 2,\n};"}

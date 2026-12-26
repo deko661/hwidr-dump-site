@@ -1,0 +1,1 @@
+{"name":"FChaosMovementBasis","parent":"FMoverDataStructBase","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"BasisLocation":{"type":"struct FVector","offset":"0x8"},"BasisRotation":{"type":"struct FQuat","offset":"0x20"}},"functions":{}}

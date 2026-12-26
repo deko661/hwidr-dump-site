@@ -1,0 +1,1 @@
+{"name":"UPropertyBinding","parent":"UObject","size":"0x70","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SourceObject":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x28"},"SourcePath":{"type":"struct FDynamicPropertyPath","offset":"0x30"},"DestinationProperty":{"type":"struct FName","offset":"0x68"},"pad_6c":{"type":"uint8_t","offset":"0x6c"}},"functions":{}}

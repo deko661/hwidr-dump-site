@@ -1,0 +1,1 @@
+{"name":"ATokenHintPosition","parent":"AActor","size":"0x288","members":{"SnapOnSurfaceComp":{"type":"class UFortSnapOnSurfaceComponent*","offset":"0x278"},"TrackableAIComp":{"type":"class UFortAthenaTrackableAIObjectComponent*","offset":"0x280"}},"functions":{}}

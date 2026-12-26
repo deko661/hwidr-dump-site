@@ -1,0 +1,1 @@
+{"name":"UFortWeaponTraceIgnoreActorsComponent","parent":"UActorComponent","size":"0xe8","members":{"AdditionalIgnoreActors":{"type":"struct TArray<class AActor*>","offset":"0xb8"},"DefaultAdditionalIgnoreActorClasses":{"type":"struct TArray<class AActor*>","offset":"0xc8"},"AdditionalIgnoreActorClasses":{"type":"struct TArray<class AActor*>","offset":"0xd8"}},"functions":{}}

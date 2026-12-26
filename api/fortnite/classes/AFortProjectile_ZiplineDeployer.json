@@ -1,0 +1,1 @@
+{"name":"AFortProjectile_ZiplineDeployer","parent":"AFortProjectileBase","size":"0xb48","members":{"EndingZiplineDeployHeightZ":{"type":"struct FScalableFloat","offset":"0xaf8"},"pad_b20":{"type":"uint8_t","offset":"0xb20"}},"functions":{}}

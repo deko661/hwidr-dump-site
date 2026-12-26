@@ -1,0 +1,1 @@
+{"name":"EMovementType","values":{"SweepPhysics":"0","ResetPhysics":"1","PublicAndEpicInternal":"2","EVerseDigestVariant_MAX":"3"},"content":"// Enum /Script/EntityCore.EMovementType\nenum class EMovementType : uint8_t\n{\n\tSweepPhysics = 0,\n\tResetPhysics = 1,\n\tPublicAndEpicInternal = 2,\n\tEVerseDigestVariant_MAX = 3,\n};"}

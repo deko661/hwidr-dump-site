@@ -1,0 +1,1 @@
+{"name":"EContextRequirementMatchPolicy","values":{"RequireAll":"0","EContextRequirementMatchPolicy_MAX":"1","None":"2"},"content":"// Enum /Script/FortniteGame.EContextRequirementMatchPolicy\nenum class EContextRequirementMatchPolicy : uint8_t\n{\n\tRequireAll = 0,\n\tEContextRequirementMatchPolicy_MAX = 1,\n\tNone = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ELandscapeToolTargetType","values":{"Heightmap":"0","Visibility":"1","Count":"2"},"content":"// Enum /Script/Landscape.ELandscapeToolTargetType\nenum class ELandscapeToolTargetType : uint8_t\n{\n\tHeightmap = 0,\n\tVisibility = 1,\n\tCount = 2,\n};"}

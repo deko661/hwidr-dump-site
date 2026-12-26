@@ -1,0 +1,1 @@
+{"name":"EFortAnalyticsEventDenylistPlaylistKey","values":{"PlaylistType":"0","All":"1","FullFromSourceWhileActive":"2","Blended":"3"},"content":"// Enum /Script/FortniteGame.EFortAnalyticsEventDenylistPlaylistKey\nenum class EFortAnalyticsEventDenylistPlaylistKey : uint8_t\n{\n\tPlaylistType = 0,\n\tAll = 1,\n\tFullFromSourceWhileActive = 2,\n\tBlended = 3,\n};"}

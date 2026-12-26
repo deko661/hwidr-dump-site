@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_CreativeMaxItemSlots","parent":"AFortAthenaMutator_MaxItemSlots","size":"0x2f0","members":{"pad_2ec":{"type":"uint8_t","offset":"0x2ec"}},"functions":{}}

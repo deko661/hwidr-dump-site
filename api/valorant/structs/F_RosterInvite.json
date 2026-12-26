@@ -1,0 +1,1 @@
+{"name":"F_RosterInvite","parent":"","size":"0x58","members":{"RosterID":{"type":"FString","offset":"0x0"},"RosterName":{"type":"FString","offset":"0x10"},"RosterTag":{"type":"FString","offset":"0x20"},"Puuid":{"type":"FString","offset":"0x30"},"SenderPuuid":{"type":"FString","offset":"0x40"},"CreatedAt":{"type":"std::int64_t","offset":"0x50"}},"functions":{}}

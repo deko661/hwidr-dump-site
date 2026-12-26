@@ -1,0 +1,1 @@
+{"name":"EModUseDependantActorReplication","values":{"Always":"0","IrisOnly":"1","EModUseDependantActorReplication_MAX":"2","Min":"4"},"content":"// Enum /Script/FortniteGame.EModUseDependantActorReplication\nenum class EModUseDependantActorReplication : uint8_t\n{\n\tAlways = 0,\n\tIrisOnly = 1,\n\tEModUseDependantActorReplication_MAX = 2,\n\tMin = 4,\n};"}

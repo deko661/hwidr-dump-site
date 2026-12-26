@@ -1,0 +1,1 @@
+{"name":"AthenaMessageEntry","parent":"","size":"0x50","members":{"Title":{"type":"class FString","offset":"0x0"},"Body":{"type":"class FString","offset":"0x10"},"Image":{"type":"class FString","offset":"0x20"},"Type":{"type":"class FString","offset":"0x30"},"AdSpace":{"type":"class FString","offset":"0x40"}},"functions":{}}

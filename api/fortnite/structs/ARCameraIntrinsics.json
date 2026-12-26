@@ -1,0 +1,1 @@
+{"name":"ARCameraIntrinsics","parent":"","size":"0x28","members":{"ImageResolution":{"type":"struct FIntPoint","offset":"0x0"},"FocalLength":{"type":"struct FVector2D","offset":"0x8"},"PrincipalPoint":{"type":"struct FVector2D","offset":"0x18"}},"functions":{}}

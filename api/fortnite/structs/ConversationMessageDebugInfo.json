@@ -1,0 +1,1 @@
+{"name":"ConversationMessageDebugInfo","parent":"","size":"0x58","members":{"NodeName":{"type":"class FText","offset":"0x0"},"CollectionName":{"type":"class FString","offset":"0x10"},"DataCache":{"type":"struct FJunoConversationHistorySpeechNodeDataCache","offset":"0x20"},"DebugString":{"type":"class FString","offset":"0x48"}},"functions":{}}

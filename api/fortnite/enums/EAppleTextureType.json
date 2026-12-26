@@ -1,0 +1,1 @@
+{"name":"EAppleTextureType","values":{"Unknown":"0","PixelBuffer":"1","MetalTexture":"2","TranslationX":"4","TranslationZ":"5"},"content":"// Enum /Script/AppleImageUtils.EAppleTextureType\nenum class EAppleTextureType : uint8_t\n{\n\tUnknown = 0,\n\tPixelBuffer = 1,\n\tMetalTexture = 2,\n\tTranslationX = 4,\n\tTranslationZ = 5,\n};"}

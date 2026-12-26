@@ -1,0 +1,1 @@
+{"name":"ETransformSpaceMode","values":{"LocalSpace":"0","BaseSpace":"1","Max":"2","Number":"4","Seconds":"5"},"content":"// Enum /Script/ControlRig.ETransformSpaceMode\nenum class ETransformSpaceMode : uint8_t\n{\n\tLocalSpace = 0,\n\tBaseSpace = 1,\n\tMax = 2,\n\tNumber = 4,\n\tSeconds = 5,\n};"}

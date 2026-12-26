@@ -1,0 +1,1 @@
+{"name":"UGameplayTagTransitionCondition","parent":"UCameraRigTransitionCondition","size":"0xc0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PreviousGameplayTagQuery":{"type":"struct FGameplayTagQuery","offset":"0x30"},"NextGameplayTagQuery":{"type":"struct FGameplayTagQuery","offset":"0x78"}},"functions":{}}

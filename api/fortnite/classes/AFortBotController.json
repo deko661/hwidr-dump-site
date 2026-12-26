@@ -1,0 +1,1 @@
+{"name":"AFortBotController","parent":"AFortAIController","size":"0x5c0","members":{"CurrentMissionLogic":{"type":"class UFortBotMissionLogic*","offset":"0x5b8"}},"functions":{}}

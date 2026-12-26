@@ -1,0 +1,1 @@
+{"name":"EFortQuestMapNodeType","values":{"MandatoryQuest":"0","EFortQuestMapNodeType_MAX":"1","BasicRewards":"2"},"content":"// Enum /Script/FortniteGame.EFortQuestMapNodeType\nenum class EFortQuestMapNodeType : uint8_t\n{\n\tMandatoryQuest = 0,\n\tEFortQuestMapNodeType_MAX = 1,\n\tBasicRewards = 2,\n};"}

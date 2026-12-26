@@ -1,0 +1,1 @@
+{"name":"UFortGameSettingRegistryExtension","parent":"UFortGameSettingRegistryExtensionBase","size":"0x40","members":{"pad_30":{"type":"uint8_t","offset":"0x30"}},"functions":{}}

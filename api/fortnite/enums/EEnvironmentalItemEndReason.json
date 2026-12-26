@@ -1,0 +1,1 @@
+{"name":"EEnvironmentalItemEndReason","values":{"None":"0","PlayerDeath":"1","EEnvironmentalItemEndReason_MAX":"2","OneShotEvent":"4"},"content":"// Enum /Script/FortniteGame.EEnvironmentalItemEndReason\nenum class EEnvironmentalItemEndReason : uint8_t\n{\n\tNone = 0,\n\tPlayerDeath = 1,\n\tEEnvironmentalItemEndReason_MAX = 2,\n\tOneShotEvent = 4,\n};"}

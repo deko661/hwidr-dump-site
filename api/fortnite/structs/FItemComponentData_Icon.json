@@ -1,0 +1,1 @@
+{"name":"FItemComponentData_Icon","parent":"FItemComponentData","size":"0x20","members":{"Icon":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"}},"functions":{}}

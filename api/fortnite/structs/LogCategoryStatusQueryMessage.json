@@ -1,0 +1,1 @@
+{"name":"LogCategoryStatusQueryMessage","parent":"","size":"0x10","members":{"Categories":{"type":"struct TArray<struct FLogCategoryVerbosity>","offset":"0x0"}},"functions":{}}

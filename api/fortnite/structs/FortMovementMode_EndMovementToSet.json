@@ -1,0 +1,1 @@
+{"name":"FortMovementMode_EndMovementToSet","parent":"","size":"0x108","members":{"MovementMode":{"type":"uint8_t","offset":"0x0"},"CustomMovementMode":{"type":"uint8_t","offset":"0x1"},"bTriggerPlayerLanded":{"type":"bool","offset":"0x2"},"pad_3":{"type":"uint8_t","offset":"0x3"},"LandedHitResult":{"type":"uint8_t","offset":"0x8"}},"functions":{}}

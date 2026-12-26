@@ -1,0 +1,1 @@
+{"name":"ETempestState","values":{"Unformed":"0","Active":"1","Complete":"2","Default":"4","Ascending":"5"},"content":"// Enum /Script/TempestRuntime.ETempestState\nenum class ETempestState : uint8_t\n{\n\tUnformed = 0,\n\tActive = 1,\n\tComplete = 2,\n\tDefault = 4,\n\tAscending = 5,\n};"}

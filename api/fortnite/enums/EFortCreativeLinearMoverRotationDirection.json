@@ -1,0 +1,1 @@
+{"name":"EFortCreativeLinearMoverRotationDirection","values":{"EFCLMRD_Clockwise":"0","EFCLMRD_MAX":"1","EFCLMRPP_ObjectPivot":"2"},"content":"// Enum /Script/FortniteGame.EFortCreativeLinearMoverRotationDirection\nenum class EFortCreativeLinearMoverRotationDirection : uint8_t\n{\n\tEFCLMRD_Clockwise = 0,\n\tEFCLMRD_MAX = 1,\n\tEFCLMRPP_ObjectPivot = 2,\n};"}

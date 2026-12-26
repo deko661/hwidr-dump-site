@@ -1,0 +1,1 @@
+{"name":"URewardClaimQuestExtension","parent":"UQuestExtensionBase","size":"0x80","members":{"pad_40":{"type":"uint8_t","offset":"0x40"}},"functions":{}}

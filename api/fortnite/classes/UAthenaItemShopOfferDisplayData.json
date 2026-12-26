@@ -1,0 +1,1 @@
+{"name":"UAthenaItemShopOfferDisplayData","parent":"UPrimaryDataAsset","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ContextualPresentations":{"type":"struct TArray<struct FContextualPresentation>","offset":"0x30"},"OverridePreviews":{"type":"struct TArray<struct F_3DPreviewOverrideData>","offset":"0x40"}},"functions":{}}

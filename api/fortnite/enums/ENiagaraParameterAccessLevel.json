@@ -1,0 +1,1 @@
+{"name":"ENiagaraParameterAccessLevel","values":{"Private":"0","ENiagaraParameterAccessLevel_MAX":"1","Register":"2"},"content":"// Enum /Script/NiagaraCore.ENiagaraParameterAccessLevel\nenum class ENiagaraParameterAccessLevel : uint8_t\n{\n\tPrivate = 0,\n\tENiagaraParameterAccessLevel_MAX = 1,\n\tRegister = 2,\n};"}

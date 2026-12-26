@@ -1,0 +1,1 @@
+{"name":"UFortHUDPointCounter","parent":"UCommonUserWidget","size":"0x378","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"Text_ScoreValue":{"type":"class UCommonTextBlock*","offset":"0x340"},"Text_DebugId":{"type":"class UTextBlock*","offset":"0x348"},"pad_350":{"type":"uint8_t","offset":"0x350"}},"functions":{}}

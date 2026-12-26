@@ -1,0 +1,1 @@
+{"name":"EInterchangeGroomCacheImportType","values":{"None":"0","Guides":"1","EInterchangeGroomCacheImportType_MAX":"2","Never":"4"},"content":"// Enum /Script/InterchangeFactoryNodes.EInterchangeGroomCacheImportType\nenum class EInterchangeGroomCacheImportType : uint8_t\n{\n\tNone = 0,\n\tGuides = 1,\n\tEInterchangeGroomCacheImportType_MAX = 2,\n\tNever = 4,\n};"}

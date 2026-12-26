@@ -1,0 +1,1 @@
+{"name":"EToolsetJsonSignedFlags","values":{"None":"0","TopBit":"1","Normal":"2","BonusSpeed":"2"},"content":"// Enum /Script/ToolsetRegistry.EToolsetJsonSignedFlags\nenum class EToolsetJsonSignedFlags : uint8_t\n{\n\tNone = 0,\n\tTopBit = 1,\n\tNormal = 2,\n\tBonusSpeed = 2,\n};"}

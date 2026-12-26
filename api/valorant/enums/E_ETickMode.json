@@ -1,0 +1,1 @@
+{"name":"E_ETickMode","values":{"Disabled":"0","Enabled":"1","Automatic":"2","ETickMode_MAX":"3"},"content":"// Object index 10845\n    enum class E_ETickMode : std::uint8_t\n    {\n        Disabled = 0,\n        Enabled = 1,\n        Automatic = 2,\n        ETickMode_MAX = 3,\n    };"}

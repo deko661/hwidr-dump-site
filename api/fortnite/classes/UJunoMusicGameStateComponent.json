@@ -1,0 +1,1 @@
+{"name":"UJunoMusicGameStateComponent","parent":"UGameStateComponent","size":"0xd8","members":{"MusicStates":{"type":"struct TArray<struct FGameplayTag>","offset":"0xb8"},"ClientMusicStates":{"type":"struct TArray<struct FGameplayTag>","offset":"0xc8"}},"functions":{}}

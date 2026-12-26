@@ -1,0 +1,1 @@
+{"name":"MusicTimeNetSyncServerSongPosition","parent":"","size":"0x18","members":{"Timestamp":{"type":"struct FMusicTimestamp","offset":"0x0"},"SecondsIncludingCountIn":{"type":"float","offset":"0x8"},"BeatsIncludingCountIn":{"type":"float","offset":"0xc"},"Tempo":{"type":"float","offset":"0x10"},"NetServerTimeWhenSent":{"type":"float","offset":"0x14"}},"functions":{}}

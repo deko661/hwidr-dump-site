@@ -1,0 +1,1 @@
+{"name":"ELiveLinkHubAutoConnectMode","values":{"Disabled":"0","LocalOnly":"1","Reset":"2","Timecode":"3"},"content":"// Enum /Script/LiveLinkHubMessaging.ELiveLinkHubAutoConnectMode\nenum class ELiveLinkHubAutoConnectMode : uint8_t\n{\n\tDisabled = 0,\n\tLocalOnly = 1,\n\tReset = 2,\n\tTimecode = 3,\n};"}

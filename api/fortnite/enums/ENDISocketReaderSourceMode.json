@@ -1,0 +1,1 @@
+{"name":"ENDISocketReaderSourceMode","values":{"Default":"4","AttachedParentOnly":"1","ENDISocketReaderSourceMode_MAX":"2"},"content":"// Enum /Script/Niagara.ENDISocketReaderSourceMode\nenum class ENDISocketReaderSourceMode : uint8_t\n{\n\tDefault = 0,\n\tAttachedParentOnly = 1,\n\tENDISocketReaderSourceMode_MAX = 2,\n\tDefault = 4,\n};"}

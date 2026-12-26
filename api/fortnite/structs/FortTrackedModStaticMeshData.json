@@ -1,0 +1,1 @@
+{"name":"FortTrackedModStaticMeshData","parent":"","size":"0x38","members":{"ModStaticMeshComp":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x0"},"pad_8":{"type":"uint8_t","offset":"0x8"}},"functions":{}}

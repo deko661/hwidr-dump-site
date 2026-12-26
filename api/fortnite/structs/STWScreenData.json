@@ -1,0 +1,1 @@
+{"name":"STWScreenData","parent":"","size":"0x28","members":{"Screen":{"type":"uint8_t","offset":"0x0"},"OwningScreen":{"type":"enum class ESaveTheWorldScreen","offset":"0x20"},"BackgroundCamera":{"type":"enum class EFrontEndCamera","offset":"0x21"},"pad_22":{"type":"uint8_t","offset":"0x22"}},"functions":{}}

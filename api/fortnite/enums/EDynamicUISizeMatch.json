@@ -1,0 +1,1 @@
+{"name":"EDynamicUISizeMatch","values":{"Both":"0","Height":"1","Hide":"2","Destroy":"3"},"content":"// Enum /Script/DynamicUI.EDynamicUISizeMatch\nenum class EDynamicUISizeMatch : uint8_t\n{\n\tBoth = 0,\n\tHeight = 1,\n\tHide = 2,\n\tDestroy = 3,\n};"}

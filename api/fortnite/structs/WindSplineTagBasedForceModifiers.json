@@ -1,0 +1,1 @@
+{"name":"WindSplineTagBasedForceModifiers","parent":"","size":"0xe8","members":{"Query":{"type":"struct FGameplayTagQuery","offset":"0x0"},"modifier":{"type":"struct FWindSplineForceModifiers","offset":"0x48"}},"functions":{}}

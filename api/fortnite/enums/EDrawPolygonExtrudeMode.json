@@ -1,0 +1,1 @@
+{"name":"EDrawPolygonExtrudeMode","values":{"Flat":"0","Interactive":"1","Retriangulate":"2","EEdgeLoopInsertionMode_MAX":"3"},"content":"// Enum /Script/MeshModelingTools.EDrawPolygonExtrudeMode\nenum class EDrawPolygonExtrudeMode : uint8_t\n{\n\tFlat = 0,\n\tInteractive = 1,\n\tRetriangulate = 2,\n\tEEdgeLoopInsertionMode_MAX = 3,\n};"}

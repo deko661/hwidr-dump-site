@@ -1,0 +1,1 @@
+{"name":"UCustomDebugCommandFavoriteWidget","parent":"UCommonUserWidget","size":"0x380","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"CommandName":{"type":"class FString","offset":"0x368"},"Button_Favorite":{"type":"class Ubutton*","offset":"0x378"}},"functions":{}}

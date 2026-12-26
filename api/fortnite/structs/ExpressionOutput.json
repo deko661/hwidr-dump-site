@@ -1,0 +1,1 @@
+{"name":"ExpressionOutput","parent":"","size":"0x18","members":{"OutputName":{"type":"struct FName","offset":"0x0"},"Mask":{"type":"int32_t","offset":"0x4"},"MaskR":{"type":"int32_t","offset":"0x8"},"MaskG":{"type":"int32_t","offset":"0xc"},"MaskB":{"type":"int32_t","offset":"0x10"},"MaskA":{"type":"int32_t","offset":"0x14"}},"functions":{}}

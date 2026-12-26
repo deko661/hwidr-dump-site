@@ -1,0 +1,1 @@
+{"name":"F_InfluenceMapNode","parent":"","size":"0x38","members":{"NodeLocation":{"type":"std::uint8_t","offset":"0x0"},"LayerValueMap":{"type":"TArray<void>","offset":"0x18"},"NodeConnectionInfo":{"type":"TArray<void>","offset":"0x28"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"VehiclePIDController","parent":"","size":"0x78","members":{"KP":{"type":"struct FScalableFloat","offset":"0x0"},"KI":{"type":"struct FScalableFloat","offset":"0x28"},"KD":{"type":"struct FScalableFloat","offset":"0x50"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EMeshFacesColorMode","values":{"None":"4","ByMaterialID":"1","EMeshFacesColorMode_MAX":"2"},"content":"// Enum /Script/MeshModelingToolsExp.EMeshFacesColorMode\nenum class EMeshFacesColorMode : uint8_t\n{\n\tNone = 0,\n\tByMaterialID = 1,\n\tEMeshFacesColorMode_MAX = 2,\n\tNone = 4,\n};"}

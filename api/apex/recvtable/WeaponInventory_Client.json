@@ -1,0 +1,1 @@
+{"name":"WeaponInventory_Client","fields":[{"name":"activeWeapons","offset":"0x58"},{"name":"weapons","offset":"0x8"}]}

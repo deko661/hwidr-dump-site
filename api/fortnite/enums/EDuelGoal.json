@@ -1,0 +1,1 @@
+{"name":"EDuelGoal","values":{"DefeatTarget":"0","EDuelGoal_MAX":"1","DefaultDuel":"2"},"content":"// Enum /Script/HazelnutSpreadRuntime.EDuelGoal\nenum class EDuelGoal : uint8_t\n{\n\tDefeatTarget = 0,\n\tEDuelGoal_MAX = 1,\n\tDefaultDuel = 2,\n};"}

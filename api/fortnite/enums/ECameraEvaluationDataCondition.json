@@ -1,0 +1,1 @@
+{"name":"ECameraEvaluationDataCondition","values":{"ActiveCameraRig":"0","AAC":"1"},"content":"// Enum /Script/GameplayCameras.ECameraEvaluationDataCondition\nenum class ECameraEvaluationDataCondition : uint8_t\n{\n\tActiveCameraRig = 0,\n\tAAC = 1,\n};"}

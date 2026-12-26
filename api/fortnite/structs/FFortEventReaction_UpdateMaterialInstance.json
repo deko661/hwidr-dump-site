@@ -1,0 +1,1 @@
+{"name":"FFortEventReaction_UpdateMaterialInstance","parent":"FEventReaction_WithTargetQuery","size":"0x68","members":{"MaterialInstances":{"type":"struct TArray<struct FEventReactionData_MaterialPerSlot>","offset":"0x50"},"RequiredComponentTag":{"type":"struct FName","offset":"0x60"},"pad_64":{"type":"uint8_t","offset":"0x64"}},"functions":{}}

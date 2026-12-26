@@ -1,0 +1,1 @@
+{"name":"EProjectModifierBlendMode","values":{"Max":"0","Set":"1","VertexColor":"2","EProjectModifierChannelSourceMode_MAX":"3"},"content":"// Enum /Script/MeshPartition.EProjectModifierBlendMode\nenum class EProjectModifierBlendMode : uint8_t\n{\n\tMax = 0,\n\tSet = 1,\n\tVertexColor = 2,\n\tEProjectModifierChannelSourceMode_MAX = 3,\n};"}

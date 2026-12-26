@@ -1,0 +1,1 @@
+{"name":"FTieredWaveCollectionLootSet","parent":"FTableRowBase","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"LootSetData":{"type":"struct TArray<struct FTieredWaveCollectionLootSetData>","offset":"0x8"}},"functions":{}}

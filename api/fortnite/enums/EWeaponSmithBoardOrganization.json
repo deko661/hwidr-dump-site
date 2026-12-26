@@ -1,0 +1,1 @@
+{"name":"EWeaponSmithBoardOrganization","values":{"Power":"0","FavoriteThenPower":"1","Default":"2","SoftExit":"3"},"content":"// Enum /Script/FortniteGame.EWeaponSmithBoardOrganization\nenum class EWeaponSmithBoardOrganization : uint8_t\n{\n\tPower = 0,\n\tFavoriteThenPower = 1,\n\tDefault = 2,\n\tSoftExit = 3,\n};"}

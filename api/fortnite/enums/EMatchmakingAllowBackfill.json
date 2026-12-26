@@ -1,0 +1,1 @@
+{"name":"EMatchmakingAllowBackfill","values":{"AllowedAtGameStart":"0","EMatchmakingAllowBackfill_MAX":"1","Allow":"2"},"content":"// Enum /Script/FortniteGame.EMatchmakingAllowBackfill\nenum class EMatchmakingAllowBackfill : uint8_t\n{\n\tAllowedAtGameStart = 0,\n\tEMatchmakingAllowBackfill_MAX = 1,\n\tAllow = 2,\n};"}

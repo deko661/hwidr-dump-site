@@ -1,0 +1,1 @@
+{"name":"FakeKillRelevancyPhaseData","parent":"","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Reason":{"type":"struct FGameplayTag","offset":"0x10"},"NumWavesExpected":{"type":"int32_t","offset":"0x14"},"WaveNum":{"type":"int32_t","offset":"0x18"},"RelevancyDelay":{"type":"float","offset":"0x1c"},"pad_20":{"type":"uint8_t","offset":"0x20"}},"functions":{}}

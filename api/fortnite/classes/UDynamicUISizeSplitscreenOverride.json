@@ -1,0 +1,1 @@
+{"name":"UDynamicUISizeSplitscreenOverride","parent":"UDynamicUISizeOverrideBase","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SplitscreenSizeModifier":{"type":"class UDynamicUISizeBase*","offset":"0x28"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortDifficultyOptionEncounter_SpawnLimitPawns","parent":"UFortDifficultyOptionEncounter","size":"0x50","members":{"pad_40":{"type":"uint8_t","offset":"0x40"},"PawnNumberLimit":{"type":"int32_t","offset":"0x48"},"pad_4c":{"type":"uint8_t","offset":"0x4c"}},"functions":{}}

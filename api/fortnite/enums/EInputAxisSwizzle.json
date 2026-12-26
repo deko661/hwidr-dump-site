@@ -1,0 +1,1 @@
+{"name":"EInputAxisSwizzle","values":{"YXZ":"0","XZY":"1","ZXY":"2","NoIssue":"4","HidesExistingMapping":"5"},"content":"// Enum /Script/EnhancedInput.EInputAxisSwizzle\nenum class EInputAxisSwizzle : uint8_t\n{\n\tYXZ = 0,\n\tXZY = 1,\n\tZXY = 2,\n\tNoIssue = 4,\n\tHidesExistingMapping = 5,\n};"}

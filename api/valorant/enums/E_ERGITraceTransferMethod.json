@@ -1,0 +1,1 @@
+{"name":"E_ERGITraceTransferMethod","values":{"Http":"0","ERGITraceTransferMethod_MAX":"1"},"content":"// Object index 14541\n    enum class E_ERGITraceTransferMethod : std::uint8_t\n    {\n        Http = 0,\n        ERGITraceTransferMethod_MAX = 1,\n    };\n}\n\n#pragma pack(pop)"}

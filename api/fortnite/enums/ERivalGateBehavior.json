@@ -1,0 +1,1 @@
+{"name":"ERivalGateBehavior","values":{"Target":"0","ERivalGateBehavior_MAX":"1","Standard":"2"},"content":"// Enum /Script/HazelnutSpread_RivalsCoreRuntime.ERivalGateBehavior\nenum class ERivalGateBehavior : uint8_t\n{\n\tTarget = 0,\n\tERivalGateBehavior_MAX = 1,\n\tStandard = 2,\n};"}

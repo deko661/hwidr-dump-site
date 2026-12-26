@@ -1,0 +1,1 @@
+{"name":"EPoseSearchBoneFlags","values":{"Velocity":"1","Rotation":"2","EPoseSearchBoneFlags_MAX":"4","None":"9"},"content":"// Enum /Script/PoseSearch.EPoseSearchBoneFlags\nenum class EPoseSearchBoneFlags : uint8_t\n{\n\tVelocity = 1,\n\tRotation = 2,\n\tEPoseSearchBoneFlags_MAX = 4,\n\tNone = 9,\n};"}

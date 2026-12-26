@@ -1,0 +1,1 @@
+{"name":"EDatasmithColorSpace","values":{"Default":"0","Linear":"1","KeepState":"2","ProjectDefault":"3"},"content":"// Enum /Script/DatasmithCore.EDatasmithColorSpace\nenum class EDatasmithColorSpace : uint8_t\n{\n\tDefault = 0,\n\tLinear = 1,\n\tKeepState = 2,\n\tProjectDefault = 3,\n};"}

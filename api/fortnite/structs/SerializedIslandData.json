@@ -1,0 +1,1 @@
+{"name":"SerializedIslandData","parent":"","size":"0x10","members":{"Vertices":{"type":"struct TArray<struct FGraphVertexHandle>","offset":"0x0"}},"functions":{}}

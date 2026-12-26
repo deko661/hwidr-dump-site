@@ -1,0 +1,1 @@
+{"name":"UFortGameFeatureAction_AddFallbackCompatibilityConfig","parent":"UFortEditorFriendlyGameFeatureAction","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CompatibilityConfig":{"type":"class UFortLockerCategoryCompatibilityConfig*","offset":"0x28"}},"functions":{}}

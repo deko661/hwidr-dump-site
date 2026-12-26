@@ -1,0 +1,1 @@
+{"name":"ESyncControlRotationMode","values":{"None":"2","MatchBonePosition":"1","MaxHealth":"3"},"content":"// Enum /Script/FortniteGame.ESyncControlRotationMode\nenum class ESyncControlRotationMode : uint8_t\n{\n\tNone = 0,\n\tMatchBonePosition = 1,\n\tNone = 2,\n\tMaxHealth = 3,\n};"}

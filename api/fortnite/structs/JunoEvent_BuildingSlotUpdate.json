@@ -1,0 +1,1 @@
+{"name":"JunoEvent_BuildingSlotUpdate","parent":"","size":"0x10","members":{"BuildingComp":{"type":"class UJunoPlayerBuildingComponent*","offset":"0x0"},"BuildModeType":{"type":"enum class EJunoBuildModeType","offset":"0x8"},"pad_9":{"type":"uint8_t","offset":"0x9"},"UpdatedSlot":{"type":"int32_t","offset":"0xc"}},"functions":{}}

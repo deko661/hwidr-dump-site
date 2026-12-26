@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_CreativeAllowSpectateOtherTeams","parent":"AFortAthenaMutator_AllowSpectateOtherTeams","size":"0x300","members":{"pad_2f1":{"type":"uint8_t","offset":"0x2f1"},"AllowSpectateOtherTeams":{"type":"enum class ECreativeAllowSpectateOtherTeams","offset":"0x2f8"},"pad_2f9":{"type":"uint8_t","offset":"0x2f9"}},"functions":{}}

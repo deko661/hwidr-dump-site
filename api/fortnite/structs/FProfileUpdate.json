@@ -1,0 +1,1 @@
+{"name":"FProfileUpdate","parent":"FProfileUpdateSingle","size":"0x78","members":{"ResponseVersion":{"type":"int32_t","offset":"0x58"},"pad_5c":{"type":"uint8_t","offset":"0x5c"},"ServerTime":{"type":"struct FDateTime","offset":"0x60"},"MultiUpdate":{"type":"struct TArray<struct FProfileUpdateSingle>","offset":"0x68"}},"functions":{}}

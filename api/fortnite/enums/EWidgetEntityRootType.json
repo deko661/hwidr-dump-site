@@ -1,0 +1,1 @@
+{"name":"EWidgetEntityRootType","values":{"Viewport":"0","EWidgetEntityRootType_MAX":"1","FullBody":"2"},"content":"// Enum /Script/VerseUISceneGraph.EWidgetEntityRootType\nenum class EWidgetEntityRootType : uint8_t\n{\n\tViewport = 0,\n\tEWidgetEntityRootType_MAX = 1,\n\tFullBody = 2,\n};"}

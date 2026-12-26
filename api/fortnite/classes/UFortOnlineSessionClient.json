@@ -1,0 +1,1 @@
+{"name":"UFortOnlineSessionClient","parent":"UOnlineSessionClient","size":"0x370","members":{"pad_15a":{"type":"uint8_t","offset":"0x15a"}},"functions":{}}

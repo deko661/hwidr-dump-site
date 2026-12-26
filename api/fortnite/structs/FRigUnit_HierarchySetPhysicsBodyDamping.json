@@ -1,0 +1,1 @@
+{"name":"FRigUnit_HierarchySetPhysicsBodyDamping","parent":"FRigUnit_PhysicsBaseMutable","size":"0x28","members":{"PhysicsBodyComponentKey":{"type":"struct FRigComponentKey","offset":"0x10"},"LinearDamping":{"type":"float","offset":"0x1c"},"AngularDamping":{"type":"float","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"}},"functions":{}}

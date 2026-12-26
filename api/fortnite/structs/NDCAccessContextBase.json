@@ -1,0 +1,1 @@
+{"name":"NDCAccessContextBase","parent":"","size":"0x10","members":{"OwningComponent":{"type":"class USceneComponent*","offset":"0x0"},"pad_9":{"type":"uint8_t","offset":"0x9"},"bIsAutoLinkingSystem":{"type":"bool","offset":"0x8"}},"functions":{}}

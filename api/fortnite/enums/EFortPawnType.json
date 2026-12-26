@@ -1,0 +1,1 @@
+{"name":"EFortPawnType","values":{"None":"0","AIBot":"1","EFortPawnType_MAX":"2","Distance3D":"5"},"content":"// Enum /Script/FortniteAI.EFortPawnType\nenum class EFortPawnType : uint8_t\n{\n\tNone = 0,\n\tAIBot = 1,\n\tEFortPawnType_MAX = 2,\n\tDistance3D = 5,\n};"}

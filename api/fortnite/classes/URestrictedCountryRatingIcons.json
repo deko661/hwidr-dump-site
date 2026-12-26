@@ -1,0 +1,1 @@
+{"name":"URestrictedCountryRatingIcons","parent":"UCommonUserWidget","size":"0x340","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"IconSize":{"type":"float","offset":"0x330"},"pad_334":{"type":"uint8_t","offset":"0x334"},"HBox_RatingIcons":{"type":"class UHorizontalBox*","offset":"0x338"}},"functions":{}}

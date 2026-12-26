@@ -1,0 +1,1 @@
+{"name":"MassManualLayerData","parent":"","size":"0x18","members":{"LayerIndex":{"type":"uint8_t","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"Data":{"type":"struct FAnimSequenceTrackManualData","offset":"0x4"},"LayerWeight":{"type":"uint8_t","offset":"0x14"},"pad_15":{"type":"uint8_t","offset":"0x15"}},"functions":{}}

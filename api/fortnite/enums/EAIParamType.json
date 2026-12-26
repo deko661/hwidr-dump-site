@@ -1,0 +1,1 @@
+{"name":"EAIParamType","values":{"Float":"0","Bool":"1","OnEveryPerception":"2","EAISenseNotifyType_MAX":"3"},"content":"// Enum /Script/AIModule.EAIParamType\nenum class EAIParamType : uint8_t\n{\n\tFloat = 0,\n\tBool = 1,\n\tOnEveryPerception = 2,\n\tEAISenseNotifyType_MAX = 3,\n};"}

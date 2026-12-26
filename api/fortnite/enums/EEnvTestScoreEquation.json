@@ -1,0 +1,1 @@
+{"name":"EEnvTestScoreEquation","values":{"Linear":"0","InverseLinear":"1","Constant":"2","AverageScore":"4","MaxScore":"5"},"content":"// Enum /Script/AIModule.EEnvTestScoreEquation\nenum class EEnvTestScoreEquation : uint8_t\n{\n\tLinear = 0,\n\tInverseLinear = 1,\n\tConstant = 2,\n\tAverageScore = 4,\n\tMaxScore = 5,\n};"}

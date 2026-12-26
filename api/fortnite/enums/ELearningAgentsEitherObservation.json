@@ -1,0 +1,1 @@
+{"name":"ELearningAgentsEitherObservation","values":{"A":"0","ELearningAgentsEitherObservation_MAX":"1","NoMemoryCell":"2"},"content":"// Enum /Script/LearningAgents.ELearningAgentsEitherObservation\nenum class ELearningAgentsEitherObservation : uint8_t\n{\n\tA = 0,\n\tELearningAgentsEitherObservation_MAX = 1,\n\tNoMemoryCell = 2,\n};"}

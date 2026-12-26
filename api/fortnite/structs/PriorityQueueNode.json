@@ -1,0 +1,1 @@
+{"name":"PriorityQueueNode","parent":"","size":"0x10","members":{"WidgetVM":{"type":"class UJunoAnnouncementBaseViewModel*","offset":"0x0"},"Priority":{"type":"enum class EMessagePriority","offset":"0x8"},"pad_9":{"type":"uint8_t","offset":"0x9"}},"functions":{}}

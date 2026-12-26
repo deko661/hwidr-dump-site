@@ -1,0 +1,1 @@
+{"name":"UPlayAsVillainHUDPortraitVM","parent":"UFortPerUserViewModel","size":"0xc0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PortraitTexture":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x78"},"WeakPlayerState":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x98"},"pad_a0":{"type":"uint8_t","offset":"0xa0"}},"functions":{}}

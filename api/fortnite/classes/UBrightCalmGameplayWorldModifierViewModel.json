@@ -1,0 +1,1 @@
+{"name":"UBrightCalmGameplayWorldModifierViewModel","parent":"UBrightCalmWorldModifierViewModel","size":"0x88","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"LoadedItemDefinitions":{"type":"struct TArray<class UFortItemDefinition*>","offset":"0x78"}},"functions":{}}

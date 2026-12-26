@@ -1,0 +1,1 @@
+{"name":"UEntitySceneComponent","parent":"UPrimitiveComponent","size":"0x580","members":{"pad_560":{"type":"uint8_t","offset":"0x560"},"LevelEntity":{"type":"class ALevelEntity*","offset":"0x570"},"bIgnoreAttachmentUponPaste":{"type":"bool","offset":"0x578"},"pad_579":{"type":"uint8_t","offset":"0x579"}},"functions":{}}

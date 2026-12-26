@@ -1,0 +1,1 @@
+{"name":"UFortOstrichSet","parent":"UFortAttributeSet","size":"0x98","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"WalkSpeed":{"type":"struct FFortGameplayAttributeData","offset":"0x48"},"SprintSpeed":{"type":"struct FFortGameplayAttributeData","offset":"0x70"}},"functions":{}}

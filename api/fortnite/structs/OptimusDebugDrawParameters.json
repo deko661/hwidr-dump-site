@@ -1,0 +1,1 @@
+{"name":"OptimusDebugDrawParameters","parent":"","size":"0x14","members":{"bForceEnable":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"MaxLineCount":{"type":"int32_t","offset":"0x4"},"MaxTriangleCount":{"type":"int32_t","offset":"0x8"},"MaxCharacterCount":{"type":"int32_t","offset":"0xc"},"FontSize":{"type":"int32_t","offset":"0x10"}},"functions":{}}

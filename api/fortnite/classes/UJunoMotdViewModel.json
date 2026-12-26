@@ -1,0 +1,1 @@
+{"name":"UJunoMotdViewModel","parent":"UFortPerUserViewModel","size":"0x148","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"OwningChannel":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x78"},"pad_80":{"type":"uint8_t","offset":"0x80"},"Actions":{"type":"struct TArray<class UJunoMotdActionViewModel*>","offset":"0x138"}},"functions":{}}

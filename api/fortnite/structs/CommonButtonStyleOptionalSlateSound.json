@@ -1,0 +1,1 @@
+{"name":"CommonButtonStyleOptionalSlateSound","parent":"","size":"0x20","members":{"bHasSound":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"Sound":{"type":"struct FSlateSound","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"MovieSceneDecorationContainer","parent":"","size":"0x10","members":{"Decorations":{"type":"struct TArray<struct FMovieSceneDecorationEntry>","offset":"0x0"}},"functions":{}}

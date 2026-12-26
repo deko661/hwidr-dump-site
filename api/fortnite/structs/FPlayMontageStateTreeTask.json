@@ -1,0 +1,1 @@
+{"name":"FPlayMontageStateTreeTask","parent":"FGameplayInteractionStateTreeTask","size":"0x30","members":{"pad_23":{"type":"uint8_t","offset":"0x23"},"Montage":{"type":"class UAnimMontage*","offset":"0x28"}},"functions":{}}

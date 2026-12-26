@@ -1,0 +1,1 @@
+{"name":"ESubmixEffectConvolutionReverbBlockSize","values":{"BlockSize256":"0","BlockSize1024":"1","Medium":"2","Count":"3"},"content":"// Enum /Script/Synthesis.ESubmixEffectConvolutionReverbBlockSize\nenum class ESubmixEffectConvolutionReverbBlockSize : uint8_t\n{\n\tBlockSize256 = 0,\n\tBlockSize1024 = 1,\n\tMedium = 2,\n\tCount = 3,\n};"}

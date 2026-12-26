@@ -1,0 +1,1 @@
+{"name":"FUpdateAction","parent":"FDeltaAction","size":"0x30","members":{"pad_1c":{"type":"uint8_t","offset":"0x1c"},"JsonStringObjectForPropertyData":{"type":"class FString","offset":"0x20"}},"functions":{}}

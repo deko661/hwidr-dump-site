@@ -1,0 +1,1 @@
+{"name":"FQuestDebugSequentialNode","parent":"FQuestDebugObjectiveNode","size":"0x50","members":{"CurrentStage":{"type":"int32_t","offset":"0x48"},"TotalStages":{"type":"int32_t","offset":"0x4c"}},"functions":{}}

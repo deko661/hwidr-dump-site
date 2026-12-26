@@ -1,0 +1,1 @@
+{"name":"EInputDeviceTriggerMask","values":{"None":"0","Right":"1","EInputDeviceTriggerMask_MAX":"2","CIM_Linear":"4"},"content":"// Enum /Script/CoreUObject.EInputDeviceTriggerMask\nenum class EInputDeviceTriggerMask : uint8_t\n{\n\tNone = 0,\n\tRight = 1,\n\tEInputDeviceTriggerMask_MAX = 2,\n\tCIM_Linear = 4,\n};"}

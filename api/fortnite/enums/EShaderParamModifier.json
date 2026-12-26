@@ -1,0 +1,1 @@
+{"name":"EShaderParamModifier","values":{"None":"0","Out":"1","EShaderParamModifier_MAX":"2"},"content":"// Enum /Script/ComputeFramework.EShaderParamModifier\nenum class EShaderParamModifier : uint8_t\n{\n\tNone = 0,\n\tOut = 1,\n\tEShaderParamModifier_MAX = 2,\n};"}

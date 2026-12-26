@@ -1,0 +1,1 @@
+{"name":"FRigUnit_TrackInputPose","parent":"FRigUnit_PhysicsBaseMutable","size":"0x28","members":{"PhysicsSolverComponentKey":{"type":"struct FRigComponentKey","offset":"0x10"},"NumberOfFrames":{"type":"int32_t","offset":"0x1c"},"bForceNumberOfFrames":{"type":"bool","offset":"0x20"},"pad_21":{"type":"uint8_t","offset":"0x21"}},"functions":{}}

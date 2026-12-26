@@ -1,0 +1,1 @@
+{"name":"UJamSettingRotator","parent":"UFortSettingsRotator","size":"0x1660","members":{"pad_1641":{"type":"uint8_t","offset":"0x1641"},"Button_OptionValue":{"type":"class UFortCTAButton*","offset":"0x1650"},"pad_1658":{"type":"uint8_t","offset":"0x1658"}},"functions":{}}

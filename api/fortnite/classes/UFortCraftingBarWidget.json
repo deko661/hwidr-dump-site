@@ -1,0 +1,1 @@
+{"name":"UFortCraftingBarWidget","parent":"UFortHUDElementWidget","size":"0x3a0","members":{"CraftingText":{"type":"class UCommonTextBlock*","offset":"0x370"},"CraftingProgressBar":{"type":"class UProgressBar*","offset":"0x378"},"CompletedRemainVisibleTime":{"type":"float","offset":"0x380"},"pad_384":{"type":"uint8_t","offset":"0x384"}},"functions":{}}

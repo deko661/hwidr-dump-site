@@ -1,0 +1,1 @@
+{"name":"F_CAPProgressionConfigRewards","parent":"","size":"0x40","members":{"EntitlementRewards":{"type":"TArray<void>","offset":"0x0"},"CurrencyRewards":{"type":"TArray<void>","offset":"0x10"},"DeltaRewards":{"type":"TArray<void>","offset":"0x20"},"LifetimeStatDeltaRewards":{"type":"TArray<void>","offset":"0x30"}},"functions":{}}

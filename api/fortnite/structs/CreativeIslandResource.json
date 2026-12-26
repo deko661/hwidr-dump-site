@@ -1,0 +1,1 @@
+{"name":"CreativeIslandResource","parent":"","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"WorldRadius":{"type":"float","offset":"0x20"},"Tag":{"type":"struct FName","offset":"0x24"},"MaxCount":{"type":"int32_t","offset":"0x28"},"pad_2c":{"type":"uint8_t","offset":"0x2c"}},"functions":{}}

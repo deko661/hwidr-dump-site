@@ -1,0 +1,1 @@
+{"name":"EButtonAction","values":{"NextTile":"0","Close":"1","Unknown":"2"},"content":"// Enum /Script/FortniteUI.EButtonAction\nenum class EButtonAction : uint8_t\n{\n\tNextTile = 0,\n\tClose = 1,\n\tUnknown = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EOverrideOptions","values":{"NoChange":"0","Remove":"1","EOverrideOptions_MAX":"2"},"content":"// Enum /Script/FortniteGame.EOverrideOptions\nenum class EOverrideOptions : uint8_t\n{\n\tNoChange = 0,\n\tRemove = 1,\n\tEOverrideOptions_MAX = 2,\n};"}

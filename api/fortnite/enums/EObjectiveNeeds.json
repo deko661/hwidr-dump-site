@@ -1,0 +1,1 @@
+{"name":"EObjectiveNeeds","values":{"None":"2","ObjectiveUpdateWithContext":"1","MuteAll":"3"},"content":"// Enum /Script/FortniteGame.EObjectiveNeeds\nenum class EObjectiveNeeds : uint8_t\n{\n\tNone = 0,\n\tObjectiveUpdateWithContext = 1,\n\tNone = 2,\n\tMuteAll = 3,\n};"}

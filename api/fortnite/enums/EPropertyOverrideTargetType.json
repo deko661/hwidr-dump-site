@@ -1,0 +1,1 @@
+{"name":"EPropertyOverrideTargetType","values":{"None":"0","ImmutableTarget":"1","Default":"2","EQuestDisplaySource_MAX":"3"},"content":"// Enum /Script/FortniteGame.EPropertyOverrideTargetType\nenum class EPropertyOverrideTargetType : uint8_t\n{\n\tNone = 0,\n\tImmutableTarget = 1,\n\tDefault = 2,\n\tEQuestDisplaySource_MAX = 3,\n};"}

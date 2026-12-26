@@ -1,0 +1,1 @@
+{"name":"UCustomCharacterPartAnimInstance_SlurpLegendsBase","parent":"UHeadPartAnimInstance","size":"0x700","members":{"pad_6e8":{"type":"uint8_t","offset":"0x6e8"},"MorphBlendAlpha":{"type":"float","offset":"0x6f0"},"pad_6f4":{"type":"uint8_t","offset":"0x6f4"},"PartMID":{"type":"class UMaterialInstanceDynamic*","offset":"0x6f8"}},"functions":{}}

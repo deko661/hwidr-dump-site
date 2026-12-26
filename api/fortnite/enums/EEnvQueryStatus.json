@@ -1,0 +1,1 @@
+{"name":"EEnvQueryStatus","values":{"Processing":"0","Failed":"1","OwnerLost":"2","EEnvQueryStatus_MAX":"3"},"content":"// Enum /Script/AIModule.EEnvQueryStatus\nenum class EEnvQueryStatus : uint8_t\n{\n\tProcessing = 0,\n\tFailed = 1,\n\tOwnerLost = 2,\n\tEEnvQueryStatus_MAX = 3,\n};"}

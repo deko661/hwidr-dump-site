@@ -1,0 +1,1 @@
+{"name":"FAnimNextSubGraphHostTraitSharedData","parent":"FAnimNextTraitSharedData","size":"0x10","members":{"AnimationGraph":{"type":"class UAFAnimGraph*","offset":"0x0"},"ReferencePoseChild":{"type":"struct FAnimNextTraitHandle","offset":"0x8"},"EntryPoint":{"type":"struct FName","offset":"0xc"}},"functions":{}}

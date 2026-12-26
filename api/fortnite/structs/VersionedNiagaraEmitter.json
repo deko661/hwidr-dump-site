@@ -1,0 +1,1 @@
+{"name":"VersionedNiagaraEmitter","parent":"","size":"0x18","members":{"Emitter":{"type":"class UNiagaraEmitter*","offset":"0x0"},"Version":{"type":"struct FGuid","offset":"0x8"}},"functions":{}}

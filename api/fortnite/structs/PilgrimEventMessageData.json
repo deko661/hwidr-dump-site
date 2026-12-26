@@ -1,0 +1,1 @@
+{"name":"PilgrimEventMessageData","parent":"","size":"0x88","members":{"EventMessage":{"type":"struct FGameplayTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Challenger":{"type":"struct FPilgrimDuelInfo","offset":"0x8"},"Challenged":{"type":"struct FPilgrimDuelInfo","offset":"0x48"}},"functions":{}}

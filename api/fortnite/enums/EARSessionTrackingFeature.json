@@ -1,0 +1,1 @@
+{"name":"EARSessionTrackingFeature","values":{"None":"0","PersonSegmentation":"1","SceneDepth":"2","EARSessionTrackingFeature_MAX":"3"},"content":"// Enum /Script/AugmentedReality.EARSessionTrackingFeature\nenum class EARSessionTrackingFeature : uint8_t\n{\n\tNone = 0,\n\tPersonSegmentation = 1,\n\tSceneDepth = 2,\n\tEARSessionTrackingFeature_MAX = 3,\n};"}

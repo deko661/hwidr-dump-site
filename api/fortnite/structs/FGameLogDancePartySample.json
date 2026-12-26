@@ -1,0 +1,1 @@
+{"name":"FGameLogDancePartySample","parent":"FGameLogPlayerSampleBase","size":"0x80","members":{"TheSample":{"type":"struct FPlayerDancePartySample","offset":"0x30"}},"functions":{}}

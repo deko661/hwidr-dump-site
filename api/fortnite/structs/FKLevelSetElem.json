@@ -1,0 +1,1 @@
+{"name":"FKLevelSetElem","parent":"FKShapeElem","size":"0xa0","members":{"pad_16":{"type":"uint8_t","offset":"0x16"},"Transform":{"type":"struct FTransform","offset":"0x30"},"pad_90":{"type":"uint8_t","offset":"0x90"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"F_MaterialRemapIndex","parent":"","size":"0x18","members":{"ImportVersionKey":{"type":"std::uint32_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"MaterialRemap":{"type":"TArray<std::int32_t>","offset":"0x8"}},"functions":{}}

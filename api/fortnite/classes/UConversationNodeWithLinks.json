@@ -1,0 +1,1 @@
+{"name":"UConversationNodeWithLinks","parent":"UConversationNode","size":"0x68","members":{"OutputConnections":{"type":"struct TArray<struct FGuid>","offset":"0x58"}},"functions":{}}

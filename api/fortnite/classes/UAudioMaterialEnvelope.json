@@ -1,0 +1,1 @@
+{"name":"UAudioMaterialEnvelope","parent":"UWidget","size":"0x1e8","members":{"pad_148":{"type":"uint8_t","offset":"0x148"},"WidgetStyle":{"type":"struct FAudioMaterialEnvelopeStyle","offset":"0x168"},"EnvelopeSettings":{"type":"struct FAudioMaterialEnvelopeSettings","offset":"0x1b0"},"pad_1d4":{"type":"uint8_t","offset":"0x1d4"}},"functions":{}}

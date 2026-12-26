@@ -1,0 +1,1 @@
+{"name":"LACombatMovementScales","parent":"","size":"0x10","members":{"MovementXActionScale":{"type":"float","offset":"0x0"},"MovementXActionBias":{"type":"float","offset":"0x4"},"MovementYActionScale":{"type":"float","offset":"0x8"},"MovementYActionBias":{"type":"float","offset":"0xc"}},"functions":{}}

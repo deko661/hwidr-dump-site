@@ -1,0 +1,1 @@
+{"name":"ESocialOverlayTab","values":{"None":"0","Chats":"1","ESocialOverlayTab_MAX":"2","GameModes":"4"},"content":"// Enum /Script/FortniteUI.ESocialOverlayTab\nenum class ESocialOverlayTab : uint8_t\n{\n\tNone = 0,\n\tChats = 1,\n\tESocialOverlayTab_MAX = 2,\n\tGameModes = 4,\n};"}

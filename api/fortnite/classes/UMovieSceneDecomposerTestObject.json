@@ -1,0 +1,1 @@
+{"name":"UMovieSceneDecomposerTestObject","parent":"UObject","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"FloatProperty":{"type":"float","offset":"0x28"},"pad_2c":{"type":"uint8_t","offset":"0x2c"}},"functions":{}}

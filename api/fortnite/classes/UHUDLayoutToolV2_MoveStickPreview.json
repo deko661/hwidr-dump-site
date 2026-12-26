@@ -1,0 +1,1 @@
+{"name":"UHUDLayoutToolV2_MoveStickPreview","parent":"UHUDLayoutToolV2_WidgetPreview","size":"0x388","members":{"Overlay_ImprovedMoveStick":{"type":"class UOverlay*","offset":"0x378"},"Overlay_OriginalMoveStick":{"type":"class UOverlay*","offset":"0x380"}},"functions":{}}

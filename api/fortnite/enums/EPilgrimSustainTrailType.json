@@ -1,0 +1,1 @@
+{"name":"EPilgrimSustainTrailType","values":{"Normal":"0","DeployOverdrive":"1","EPilgrimSustainTrailType_MAX":"2","Main":"4"},"content":"// Enum /Script/SparksCoreRuntime.EPilgrimSustainTrailType\nenum class EPilgrimSustainTrailType : uint8_t\n{\n\tNormal = 0,\n\tDeployOverdrive = 1,\n\tEPilgrimSustainTrailType_MAX = 2,\n\tMain = 4,\n};"}

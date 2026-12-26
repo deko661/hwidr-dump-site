@@ -1,0 +1,1 @@
+{"name":"UFortTournamentBookmarksVM","parent":"UMVVMViewModelBase","size":"0xa8","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"UpcomingTournaments":{"type":"struct TArray<struct FFortUpcomingTournamentData>","offset":"0x68"},"bIsTournamentLobby":{"type":"bool","offset":"0x78"},"pad_79":{"type":"uint8_t","offset":"0x79"}},"functions":{}}

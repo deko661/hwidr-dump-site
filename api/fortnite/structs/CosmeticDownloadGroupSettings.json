@@ -1,0 +1,1 @@
+{"name":"CosmeticDownloadGroupSettings","parent":"","size":"0x270","members":{"Types":{"type":"struct FGameplayTagContainer","offset":"0x0"},"RequiredCVarName":{"type":"struct FName","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"},"GroupSubstitutionSettings":{"type":"struct FCosmeticDownloadSubstitutionSettings","offset":"0x28"}},"functions":{}}

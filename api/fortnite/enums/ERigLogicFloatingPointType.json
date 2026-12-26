@@ -1,0 +1,1 @@
+{"name":"ERigLogicFloatingPointType","values":{"Float":"0","Auto":"1","Initialize":"2","ERigLogicInitPolicy_MAX":"3"},"content":"// Enum /Script/RigLogicModule.ERigLogicFloatingPointType\nenum class ERigLogicFloatingPointType : uint8_t\n{\n\tFloat = 0,\n\tAuto = 1,\n\tInitialize = 2,\n\tERigLogicInitPolicy_MAX = 3,\n};"}

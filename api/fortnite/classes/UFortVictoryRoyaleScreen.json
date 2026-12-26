@@ -1,0 +1,1 @@
+{"name":"UFortVictoryRoyaleScreen","parent":"UFortPostGameScreen","size":"0x560","members":{"pad_4ab":{"type":"uint8_t","offset":"0x4ab"},"ScreenDuration":{"type":"float","offset":"0x540"},"AllowOverrideScreenDuration":{"type":"bool","offset":"0x544"},"pad_545":{"type":"uint8_t","offset":"0x545"}},"functions":{}}

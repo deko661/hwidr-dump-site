@@ -1,0 +1,1 @@
+{"name":"ESystemGetResult","values":{"Valid":"0","ESystemGetResult_MAX":"1","Primary":"2"},"content":"// Enum /Script/FMCoreRuntime.ESystemGetResult\nenum class ESystemGetResult : uint8_t\n{\n\tValid = 0,\n\tESystemGetResult_MAX = 1,\n\tPrimary = 2,\n};"}

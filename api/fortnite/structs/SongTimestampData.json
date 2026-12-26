@@ -1,0 +1,1 @@
+{"name":"SongTimestampData","parent":"","size":"0x50","members":{"ServerWorldTime":{"type":"float","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"ServerSongPosition":{"type":"struct FMidiSongPos","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ECraftingObjectState","values":{"Invalid":"0","Crafting":"1","CraftingPausedDecaying":"2","OverCrafting":"3","TotalStates":"4"},"content":"// Enum /Script/CraftingRuntime.ECraftingObjectState\nenum class ECraftingObjectState : uint8_t\n{\n\tInvalid = 0,\n\tCrafting = 1,\n\tCraftingPausedDecaying = 2,\n\tOverCrafting = 3,\n\tTotalStates = 4,\n};"}

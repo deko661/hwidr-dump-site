@@ -1,0 +1,1 @@
+{"name":"ERadioSource","values":{"Invalid":"0","ERadioSource_MAX":"1","On":"2"},"content":"// Enum /Script/SrirachaRanch.ERadioSource\nenum class ERadioSource : uint8_t\n{\n\tInvalid = 0,\n\tERadioSource_MAX = 1,\n\tOn = 2,\n};"}

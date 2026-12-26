@@ -1,0 +1,1 @@
+{"name":"ENiagaraMipMapGeneration","values":{"Disabled":"0","PostSimulate":"1","SameScript":"2","ENiagaraModuleDependencyScriptConstraint_MAX":"3"},"content":"// Enum /Script/Niagara.ENiagaraMipMapGeneration\nenum class ENiagaraMipMapGeneration : uint8_t\n{\n\tDisabled = 0,\n\tPostSimulate = 1,\n\tSameScript = 2,\n\tENiagaraModuleDependencyScriptConstraint_MAX = 3,\n};"}

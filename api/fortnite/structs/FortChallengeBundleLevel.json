@@ -1,0 +1,1 @@
+{"name":"FortChallengeBundleLevel","parent":"","size":"0x10","members":{"BundleLevelRewardEntries":{"type":"struct TArray<struct FFortChallengeBundleLevelReward>","offset":"0x0"}},"functions":{}}

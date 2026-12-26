@@ -1,0 +1,1 @@
+{"name":"ESmartObjectSlotShape","values":{"Circle":"0","ESmartObjectSlotShape_MAX":"1","NoFilter":"2"},"content":"// Enum /Script/SmartObjectsModule.ESmartObjectSlotShape\nenum class ESmartObjectSlotShape : uint8_t\n{\n\tCircle = 0,\n\tESmartObjectSlotShape_MAX = 1,\n\tNoFilter = 2,\n};"}

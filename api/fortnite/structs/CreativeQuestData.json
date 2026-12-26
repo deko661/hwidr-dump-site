@@ -1,0 +1,1 @@
+{"name":"CreativeQuestData","parent":"","size":"0x10","members":{"PlayerState":{"type":"class AFortPlayerState*","offset":"0x0"},"Progress":{"type":"int32_t","offset":"0x8"},"bActive":{"type":"bool","offset":"0xc"},"pad_d":{"type":"uint8_t","offset":"0xd"}},"functions":{}}

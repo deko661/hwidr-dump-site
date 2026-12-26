@@ -1,0 +1,1 @@
+{"name":"UFabricTextureModifierBase","parent":"UFabricModulatable","size":"0x100","members":{"pad_88":{"type":"uint8_t","offset":"0x88"},"OnSourceTexturesChanged":{"type":"struct FMulticastScriptDelegate","offset":"0xe8"},"ModifiedTexture":{"type":"class UTexture*","offset":"0xf8"}},"functions":{}}

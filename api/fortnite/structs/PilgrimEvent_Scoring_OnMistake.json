@@ -1,0 +1,1 @@
+{"name":"PilgrimEvent_Scoring_OnMistake","parent":"","size":"0x10","members":{"MistakeType":{"type":"enum class EScoringMistakeType","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"player":{"type":"class AFortPlayerState*","offset":"0x8"}},"functions":{}}

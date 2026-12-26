@@ -1,0 +1,1 @@
+{"name":"FortTheaterMapMissionAlertData","parent":"","size":"0x10","members":{"AvailabilityDataPerRegion":{"type":"struct TArray<struct FFortMissionAlertRegionData>","offset":"0x0"}},"functions":{}}

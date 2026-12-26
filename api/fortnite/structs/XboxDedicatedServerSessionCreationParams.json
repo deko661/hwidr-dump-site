@@ -1,0 +1,1 @@
+{"name":"XboxDedicatedServerSessionCreationParams","parent":"","size":"0x30","members":{"TitleId":{"type":"class FString","offset":"0x0"},"SandboxId":{"type":"class FString","offset":"0x10"},"XboxUserIds":{"type":"struct TArray<class FString>","offset":"0x20"}},"functions":{}}

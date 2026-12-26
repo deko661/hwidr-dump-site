@@ -1,0 +1,1 @@
+{"name":"ETrackQuestOperationType","values":{"Insert":"0","Remove":"1","TrackExactTagHierarchyMatches":"2","ETrackedTagType_MAX":"3"},"content":"// Enum /Script/FortniteGame.ETrackQuestOperationType\nenum class ETrackQuestOperationType : uint8_t\n{\n\tInsert = 0,\n\tRemove = 1,\n\tTrackExactTagHierarchyMatches = 2,\n\tETrackedTagType_MAX = 3,\n};"}

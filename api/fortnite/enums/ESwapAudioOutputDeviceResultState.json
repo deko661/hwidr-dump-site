@@ -1,0 +1,1 @@
+{"name":"ESwapAudioOutputDeviceResultState","values":{"Failure":"0","None":"1","Mono":"2","Surround":"3"},"content":"// Enum /Script/AudioMixer.ESwapAudioOutputDeviceResultState\nenum class ESwapAudioOutputDeviceResultState : uint8_t\n{\n\tFailure = 0,\n\tNone = 1,\n\tMono = 2,\n\tSurround = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FortLinkedQuest","parent":"","size":"0x18","members":{"QuestDefinition":{"type":"class UFortQuestItemDefinition*","offset":"0x0"},"ObjectiveStatHandle":{"type":"struct FDataTableRowHandle","offset":"0x8"}},"functions":{}}

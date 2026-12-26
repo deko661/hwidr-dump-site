@@ -1,0 +1,1 @@
+{"name":"USocialPrivateMessageChannel","parent":"USocialChatChannel","size":"0xe8","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TargetUser":{"type":"class USocialUser*","offset":"0xe0"}},"functions":{}}

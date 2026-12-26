@@ -1,0 +1,1 @@
+{"name":"EXpBaseGrantType","values":{"None":"0","LevelUpGrant":"1","Unset":"2","Backward":"3"},"content":"// Enum /Script/FortniteGame.EXpBaseGrantType\nenum class EXpBaseGrantType : uint8_t\n{\n\tNone = 0,\n\tLevelUpGrant = 1,\n\tUnset = 2,\n\tBackward = 3,\n};"}

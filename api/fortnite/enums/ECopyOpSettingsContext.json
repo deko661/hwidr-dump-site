@@ -1,0 +1,1 @@
+{"name":"ECopyOpSettingsContext","values":{"PreInitialize":"0","ECopyOpSettingsContext_MAX":"1","Component":"2"},"content":"// Enum /Script/IKRig.ECopyOpSettingsContext\nenum class ECopyOpSettingsContext : uint8_t\n{\n\tPreInitialize = 0,\n\tECopyOpSettingsContext_MAX = 1,\n\tComponent = 2,\n};"}

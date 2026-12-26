@@ -1,0 +1,1 @@
+{"name":"FIKRetargetPelvisMotionOp","parent":"FIKRetargetOpBase","size":"0x2c0","members":{"pad_11":{"type":"uint8_t","offset":"0x11"},"Settings":{"type":"struct FIKRetargetPelvisMotionOpSettings","offset":"0x18"},"pad_190":{"type":"uint8_t","offset":"0x190"}},"functions":{}}

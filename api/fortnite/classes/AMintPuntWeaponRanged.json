@@ -1,0 +1,1 @@
+{"name":"AMintPuntWeaponRanged","parent":"AFortWeaponRanged","size":"0x2db0","members":{"pad_2d80":{"type":"uint8_t","offset":"0x2d80"}},"functions":{}}

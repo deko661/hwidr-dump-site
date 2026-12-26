@@ -1,0 +1,1 @@
+{"name":"EARTrackingQuality","values":{"NotTracking":"0","OrientationAndPosition":"1","Gravity":"2","Camera":"3"},"content":"// Enum /Script/AugmentedReality.EARTrackingQuality\nenum class EARTrackingQuality : uint8_t\n{\n\tNotTracking = 0,\n\tOrientationAndPosition = 1,\n\tGravity = 2,\n\tCamera = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ScriptedObjectMovement_StaticPathSplineInputKeyData","parent":"","size":"0x28","members":{"bLockGeneratedData":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"CalendarEvent":{"type":"class FString","offset":"0x8"},"PauseCalendarEvent":{"type":"class FString","offset":"0x18"}},"functions":{}}

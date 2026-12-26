@@ -1,0 +1,1 @@
+{"name":"EFortSawBladeSpinningDirection","values":{"Clockwise":"0","SnapToCustomDirections":"1","Absolute":"2","Additive":"3"},"content":"// Enum /Script/BladeHazardRuntime.EFortSawBladeSpinningDirection\nenum class EFortSawBladeSpinningDirection : uint8_t\n{\n\tClockwise = 0,\n\tSnapToCustomDirections = 1,\n\tAbsolute = 2,\n\tAdditive = 3,\n};"}

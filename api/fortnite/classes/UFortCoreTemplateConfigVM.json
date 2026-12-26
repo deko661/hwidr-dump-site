@@ -1,0 +1,1 @@
+{"name":"UFortCoreTemplateConfigVM","parent":"UFortPerUserViewModel","size":"0x80","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CoreTemplateConfig":{"type":"class UFortCoreTemplateConfig*","offset":"0x78"}},"functions":{}}

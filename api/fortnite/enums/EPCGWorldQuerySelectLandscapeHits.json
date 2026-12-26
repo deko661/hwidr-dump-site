@@ -1,0 +1,1 @@
+{"name":"EPCGWorldQuerySelectLandscapeHits","values":{"Exclude":"0","Require":"1","SphereBounds":"2","Center":"3"},"content":"// Enum /Script/PCG.EPCGWorldQuerySelectLandscapeHits\nenum class EPCGWorldQuerySelectLandscapeHits : uint8_t\n{\n\tExclude = 0,\n\tRequire = 1,\n\tSphereBounds = 2,\n\tCenter = 3,\n};"}

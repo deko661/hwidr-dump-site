@@ -1,0 +1,1 @@
+{"name":"EVLASessionMode","values":{"Auto":"0","ReplaySpectate":"1","SessionNotReady":"2","EVKEditReadyUpErrors_MAX":"3"},"content":"// Enum /Script/VLACaptureRuntime.EVLASessionMode\nenum class EVLASessionMode : uint8_t\n{\n\tAuto = 0,\n\tReplaySpectate = 1,\n\tSessionNotReady = 2,\n\tEVKEditReadyUpErrors_MAX = 3,\n};"}

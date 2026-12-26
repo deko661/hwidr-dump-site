@@ -1,0 +1,1 @@
+{"name":"ProxyStructOutput","parent":"","size":"0x50","members":{"Binding":{"type":"struct FChooserStructPropertyBinding","offset":"0x0"},"OutputBinding":{"type":"struct FInstancedStruct","offset":"0x30"},"Value":{"type":"struct FInstancedStruct","offset":"0x40"}},"functions":{}}

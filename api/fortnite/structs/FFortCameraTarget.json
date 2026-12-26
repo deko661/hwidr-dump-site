@@ -1,0 +1,1 @@
+{"name":"FFortCameraTarget","parent":"FFortCameraSimpleTarget","size":"0x78","members":{"pad_48":{"type":"uint8_t","offset":"0x48"},"bAutoSize":{"type":"bool","offset":"0x70"},"pad_71":{"type":"uint8_t","offset":"0x71"},"BoundingRadius":{"type":"float","offset":"0x74"}},"functions":{}}

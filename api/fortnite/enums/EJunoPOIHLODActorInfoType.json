@@ -1,0 +1,1 @@
+{"name":"EJunoPOIHLODActorInfoType","values":{"ActorClass":"0","EJunoPOIHLODActorInfoType_MAX":"1","AssignAndSetName":"2"},"content":"// Enum /Script/JunoEncountersPOIRuntime.EJunoPOIHLODActorInfoType\nenum class EJunoPOIHLODActorInfoType : uint8_t\n{\n\tActorClass = 0,\n\tEJunoPOIHLODActorInfoType_MAX = 1,\n\tAssignAndSetName = 2,\n};"}

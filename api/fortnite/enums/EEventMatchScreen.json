@@ -1,0 +1,1 @@
+{"name":"EEventMatchScreen","values":{"None":"0","Scoreboard":"1","Invite":"2","EEventTokenType_MAX":"3"},"content":"// Enum /Script/FortniteGame.EEventMatchScreen\nenum class EEventMatchScreen : uint8_t\n{\n\tNone = 0,\n\tScoreboard = 1,\n\tInvite = 2,\n\tEEventTokenType_MAX = 3,\n};"}

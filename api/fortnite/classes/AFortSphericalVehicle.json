@@ -1,0 +1,1 @@
+{"name":"AFortSphericalVehicle","parent":"AFortAthenaSKVehicle","size":"0x22d0","members":{"BaseSphericalDriveParams":{"type":"struct FSphericalDriveParams","offset":"0x20e0"},"pad_2128":{"type":"uint8_t","offset":"0x2128"}},"functions":{}}

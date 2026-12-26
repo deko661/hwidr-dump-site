@@ -1,0 +1,1 @@
+{"name":"ERmtClientTrigger","values":{"TriggerCountry":"0","VertexColorMaterial":"1"},"content":"// Enum /Script/GameSubCatalog.ERmtClientTrigger\nenum class ERmtClientTrigger : uint8_t\n{\n\tTriggerCountry = 0,\n\tVertexColorMaterial = 1,\n};"}

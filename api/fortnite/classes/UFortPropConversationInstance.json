@@ -1,0 +1,1 @@
+{"name":"UFortPropConversationInstance","parent":"UFortConversationInstance","size":"0x1e0","members":{"pad_68":{"type":"uint8_t","offset":"0x68"}},"functions":{}}

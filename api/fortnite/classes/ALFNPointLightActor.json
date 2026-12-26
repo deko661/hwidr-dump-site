@@ -1,0 +1,1 @@
+{"name":"ALFNPointLightActor","parent":"AActor","size":"0x288","members":{"PointLightComponent":{"type":"class ULFNPointLightComponent*","offset":"0x278"},"ScalabilityComponent":{"type":"class ULFNScalabilityComponent*","offset":"0x280"}},"functions":{}}

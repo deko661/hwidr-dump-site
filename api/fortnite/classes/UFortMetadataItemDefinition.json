@@ -1,0 +1,1 @@
+{"name":"UFortMetadataItemDefinition","parent":"UFortItemDefinition","size":"0xa0","members":{"pad_9b":{"type":"uint8_t","offset":"0x9b"}},"functions":{}}

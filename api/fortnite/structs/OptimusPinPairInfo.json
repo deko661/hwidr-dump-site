@@ -1,0 +1,1 @@
+{"name":"OptimusPinPairInfo","parent":"","size":"0x20","members":{"InputPinPath":{"type":"struct TArray<struct FName>","offset":"0x0"},"OutputPinPath":{"type":"struct TArray<struct FName>","offset":"0x10"}},"functions":{}}

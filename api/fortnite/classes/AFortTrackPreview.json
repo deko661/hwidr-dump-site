@@ -1,0 +1,1 @@
+{"name":"AFortTrackPreview","parent":"AFortDecoPreview","size":"0x3f8","members":{"TrackPieceMeshesByType":{"type":"class UStaticMesh*","offset":"0x3c0"},"pad_3c8":{"type":"uint8_t","offset":"0x3c8"},"CellSize":{"type":"float","offset":"0x3e8"},"pad_3ec":{"type":"uint8_t","offset":"0x3ec"},"TrackMeshComp":{"type":"class UStaticMeshComponent*","offset":"0x3f0"}},"functions":{}}

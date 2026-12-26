@@ -1,0 +1,1 @@
+{"name":"AFortMission_VehicleSpawn","parent":"AFortMission","size":"0x5e8","members":{"pad_558":{"type":"uint8_t","offset":"0x558"},"SpawnSets":{"type":"struct TArray<struct FMissionVehicleSpawnSet>","offset":"0x5a0"},"SpawnLocationQuery":{"type":"class UEnvQuery*","offset":"0x5b0"},"pad_5b8":{"type":"uint8_t","offset":"0x5b8"}},"functions":{}}

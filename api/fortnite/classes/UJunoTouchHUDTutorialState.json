@@ -1,0 +1,1 @@
+{"name":"UJunoTouchHUDTutorialState","parent":"UGameplayState","size":"0x88","members":{"TutorialDynamicScene":{"type":"class UDynamicUIScene*","offset":"0x78"},"bCanMarkAsSeen":{"type":"bool","offset":"0x80"},"pad_81":{"type":"uint8_t","offset":"0x81"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UDownloadOnDemandProjectDescriptor","parent":"UObject","size":"0x80","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Image":{"type":"class UDownloadOnDemandProjectImage*","offset":"0x70"},"pad_78":{"type":"uint8_t","offset":"0x78"}},"functions":{}}

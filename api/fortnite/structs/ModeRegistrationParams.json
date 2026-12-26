@@ -1,0 +1,1 @@
+{"name":"ModeRegistrationParams","parent":"","size":"0x18","members":{"ModeName":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"ModeObject":{"type":"class UBaseMovementMode*","offset":"0x8"},"bIsTheDefaultMode":{"type":"bool","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"}},"functions":{}}

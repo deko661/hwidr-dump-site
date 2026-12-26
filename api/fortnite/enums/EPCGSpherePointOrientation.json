@@ -1,0 +1,1 @@
+{"name":"EPCGSpherePointOrientation","values":{"Radial":"0","None":"1","SplineTransform":"2","Length":"3"},"content":"// Enum /Script/PCG.EPCGSpherePointOrientation\nenum class EPCGSpherePointOrientation : uint8_t\n{\n\tRadial = 0,\n\tNone = 1,\n\tSplineTransform = 2,\n\tLength = 3,\n};"}

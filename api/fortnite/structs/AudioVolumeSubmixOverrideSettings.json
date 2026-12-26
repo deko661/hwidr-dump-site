@@ -1,0 +1,1 @@
+{"name":"AudioVolumeSubmixOverrideSettings","parent":"","size":"0x20","members":{"Submix":{"type":"class USoundSubmix*","offset":"0x0"},"SubmixEffectChain":{"type":"struct TArray<class USoundEffectSubmixPreset*>","offset":"0x8"},"CrossfadeTime":{"type":"float","offset":"0x18"},"pad_1c":{"type":"uint8_t","offset":"0x1c"}},"functions":{}}

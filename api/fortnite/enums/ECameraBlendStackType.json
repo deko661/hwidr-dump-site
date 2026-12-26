@@ -1,0 +1,1 @@
+{"name":"ECameraBlendStackType","values":{"IsolatedTransient":"0","ECameraBlendStackType_MAX":"1","None":"2"},"content":"// Enum /Script/GameplayCameras.ECameraBlendStackType\nenum class ECameraBlendStackType : uint8_t\n{\n\tIsolatedTransient = 0,\n\tECameraBlendStackType_MAX = 1,\n\tNone = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ELayeredBoneBlendMode","values":{"BranchFilter":"0","ELayeredBoneBlendMode_MAX":"1","StandardBlend":"2"},"content":"// Enum /Script/AnimGraphRuntime.ELayeredBoneBlendMode\nenum class ELayeredBoneBlendMode : uint8_t\n{\n\tBranchFilter = 0,\n\tELayeredBoneBlendMode_MAX = 1,\n\tStandardBlend = 2,\n};"}

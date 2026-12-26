@@ -1,0 +1,1 @@
+{"name":"EncryptedCustomMatchPayloadRequest","parent":"","size":"0x20","members":{"PartyId":{"type":"class FString","offset":"0x0"},"MatchKey":{"type":"class FString","offset":"0x10"}},"functions":{}}

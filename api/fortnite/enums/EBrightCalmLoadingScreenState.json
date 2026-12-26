@@ -1,0 +1,1 @@
+{"name":"EBrightCalmLoadingScreenState","values":{"Idle":"0","Waiting":"1","EBrightCalmLoadingScreenState_MAX":"2","Undecided":"4"},"content":"// Enum /Script/BrightCalmRuntime.EBrightCalmLoadingScreenState\nenum class EBrightCalmLoadingScreenState : uint8_t\n{\n\tIdle = 0,\n\tWaiting = 1,\n\tEBrightCalmLoadingScreenState_MAX = 2,\n\tUndecided = 4,\n};"}

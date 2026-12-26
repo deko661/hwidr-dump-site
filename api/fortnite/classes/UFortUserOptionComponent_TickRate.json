@@ -1,0 +1,1 @@
+{"name":"UFortUserOptionComponent_TickRate","parent":"UFortUserOptionContainerComponent","size":"0x188","members":{"DesiredTickRate":{"type":"enum class EFortServerTickRate","offset":"0x170"},"DesiredPhysicsTickRate":{"type":"enum class EFortPhysicsTickRate","offset":"0x171"},"pad_172":{"type":"uint8_t","offset":"0x172"}},"functions":{}}

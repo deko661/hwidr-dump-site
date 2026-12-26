@@ -1,0 +1,1 @@
+{"name":"UPCGWorldQuerySettings","parent":"UPCGSettings","size":"0x128","members":{"pad_a4":{"type":"uint8_t","offset":"0xa4"},"QueryParams":{"type":"struct FPCGWorldVolumetricQueryParams","offset":"0xa8"}},"functions":{}}

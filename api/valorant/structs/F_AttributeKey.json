@@ -1,0 +1,1 @@
+{"name":"F_AttributeKey","parent":"","size":"0x18","members":{"Time":{"type":"float","offset":"0x0"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

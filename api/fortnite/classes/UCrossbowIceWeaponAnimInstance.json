@@ -1,0 +1,1 @@
+{"name":"UCrossbowIceWeaponAnimInstance","parent":"UFortWeaponAnimInstance","size":"0x3c0","members":{"pad_388":{"type":"uint8_t","offset":"0x388"},"ShardAlpha":{"type":"double","offset":"0x390"},"AdditiveAlpha":{"type":"double","offset":"0x398"},"FiringAdditiveAlpha":{"type":"double","offset":"0x3a0"},"pad_3a8":{"type":"uint8_t","offset":"0x3a8"}},"functions":{}}

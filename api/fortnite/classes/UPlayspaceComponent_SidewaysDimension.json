@@ -1,0 +1,1 @@
+{"name":"UPlayspaceComponent_SidewaysDimension","parent":"UFortPlayspaceComponent","size":"0x1f0","members":{"pad_109":{"type":"uint8_t","offset":"0x109"},"CachedAIServiceLoot":{"type":"class UAthenaAIServiceLoot*","offset":"0x1e8"}},"functions":{}}

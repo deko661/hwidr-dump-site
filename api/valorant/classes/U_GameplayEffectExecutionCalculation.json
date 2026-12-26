@@ -1,0 +1,1 @@
+{"name":"U_GameplayEffectExecutionCalculation","parent":"","size":"0x48","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"RelevantAttributesToCapture":{"type":"TArray<void>","offset":"0x30"},"bRequiresPassedInTags":{"type":"std::uint8_t","offset":"0x40"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"Execute":{"offset":"","flags":""}}}

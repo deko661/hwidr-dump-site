@@ -1,0 +1,1 @@
+{"name":"UMassSignalProcessorBase","parent":"UMassProcessor","size":"0x7e0","members":{"pad_5e":{"type":"uint8_t","offset":"0x5e"}},"functions":{}}

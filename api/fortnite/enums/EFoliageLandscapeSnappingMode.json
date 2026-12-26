@@ -1,0 +1,1 @@
+{"name":"EFoliageLandscapeSnappingMode","values":{"DontSnap":"0","SnapEverywhere":"1","Uniform":"2","LockXY":"3"},"content":"// Enum /Script/Landscape.EFoliageLandscapeSnappingMode\nenum class EFoliageLandscapeSnappingMode : uint8_t\n{\n\tDontSnap = 0,\n\tSnapEverywhere = 1,\n\tUniform = 2,\n\tLockXY = 3,\n};"}

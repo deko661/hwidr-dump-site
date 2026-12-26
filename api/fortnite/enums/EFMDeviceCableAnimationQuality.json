@@ -1,0 +1,1 @@
+{"name":"EFMDeviceCableAnimationQuality","values":{"High":"0","Low":"1","NoPreference":"2","ForceSingle":"3"},"content":"// Enum /Script/FMDeviceCablesRuntime.EFMDeviceCableAnimationQuality\nenum class EFMDeviceCableAnimationQuality : uint8_t\n{\n\tHigh = 0,\n\tLow = 1,\n\tNoPreference = 2,\n\tForceSingle = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ESpectatorScreenMode","values":{"Disabled":"0","Undistorted":"1","SingleEye":"2","Texture":"3","ESpectatorScreenMode_MAX":"4"},"content":"// Enum /Script/HeadMountedDisplay.ESpectatorScreenMode\nenum class ESpectatorScreenMode : uint8_t\n{\n\tDisabled = 0,\n\tUndistorted = 1,\n\tSingleEye = 2,\n\tTexture = 3,\n\tESpectatorScreenMode_MAX = 4,\n};"}

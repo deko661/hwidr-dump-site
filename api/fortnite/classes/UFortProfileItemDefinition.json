@@ -1,0 +1,1 @@
+{"name":"UFortProfileItemDefinition","parent":"UFortPersistableItemDefinition","size":"0xb8","members":{"pad_9b":{"type":"uint8_t","offset":"0x9b"},"pad_a1":{"type":"uint8_t","offset":"0xa1"},"GrantToProfileType":{"type":"class FString","offset":"0xa8"},"bCanBeFavorite":{"type":"bool","offset":"0xa0"},"bCanBeMarkedSeen":{"type":"bool","offset":"0xa0"}},"functions":{}}

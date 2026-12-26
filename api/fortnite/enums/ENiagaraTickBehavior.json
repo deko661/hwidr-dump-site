@@ -1,0 +1,1 @@
+{"name":"ENiagaraTickBehavior","values":{"UsePrereqs":"0","ForceTickFirst":"1","ENiagaraTickBehavior_MAX":"2","None":"4"},"content":"// Enum /Script/Niagara.ENiagaraTickBehavior\nenum class ENiagaraTickBehavior : uint8_t\n{\n\tUsePrereqs = 0,\n\tForceTickFirst = 1,\n\tENiagaraTickBehavior_MAX = 2,\n\tNone = 4,\n};"}

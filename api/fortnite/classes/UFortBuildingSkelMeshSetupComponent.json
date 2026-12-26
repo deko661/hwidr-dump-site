@@ -1,0 +1,1 @@
+{"name":"UFortBuildingSkelMeshSetupComponent","parent":"UGameFrameworkComponent","size":"0xc0","members":{"SkeletalMesh":{"type":"class USkeletalMesh*","offset":"0xb8"}},"functions":{}}

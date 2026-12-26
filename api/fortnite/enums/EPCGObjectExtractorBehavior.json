@@ -1,0 +1,1 @@
+{"name":"EPCGObjectExtractorBehavior","values":{"NoExtract":"0","EPCGObjectExtractorBehavior_MAX":"1","Distance":"2"},"content":"// Enum /Script/PCG.EPCGObjectExtractorBehavior\nenum class EPCGObjectExtractorBehavior : uint8_t\n{\n\tNoExtract = 0,\n\tEPCGObjectExtractorBehavior_MAX = 1,\n\tDistance = 2,\n};"}

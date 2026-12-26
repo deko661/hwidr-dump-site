@@ -1,0 +1,1 @@
+{"name":"ZoneShapeComponentBuildData","parent":"","size":"0x18","members":{"ZoneIndex":{"type":"int32_t","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Lanes":{"type":"struct TArray<struct FZoneGraphLaneHandle>","offset":"0x8"}},"functions":{}}

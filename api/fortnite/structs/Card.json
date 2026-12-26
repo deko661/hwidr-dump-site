@@ -1,0 +1,1 @@
+{"name":"Card","parent":"","size":"0x18","members":{"QuantityReceived":{"type":"int32_t","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Item":{"type":"class UFortItem*","offset":"0x8"},"PauseType":{"type":"enum class EPauseType","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"}},"functions":{}}

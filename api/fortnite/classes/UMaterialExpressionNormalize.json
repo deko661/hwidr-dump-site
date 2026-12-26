@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionNormalize","parent":"UMaterialExpression","size":"0xd8","members":{"VectorInput":{"type":"struct FExpressionInput","offset":"0xb0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortBTDecorator_GameplayAbility_CompareDistance","parent":"UFortBTDecorator_QueryGameplayAbility","size":"0x190","members":{"DistanceComparisons":{"type":"struct TArray<struct FDistanceToTargetComparison>","offset":"0x180"}},"functions":{}}

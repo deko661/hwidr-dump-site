@@ -1,0 +1,1 @@
+{"name":"USubsonicEventCollectionExecutor","parent":"UObject","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Collection":{"type":"class USubsonicEventCollection*","offset":"0x28"},"pad_30":{"type":"uint8_t","offset":"0x30"}},"functions":{}}

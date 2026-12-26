@@ -1,0 +1,1 @@
+{"name":"FAnimNode_SequencePlayer","parent":"FAnimNode_SequencePlayerBase","size":"0x50","members":{"Sequence":{"type":"class UAnimSequenceBase*","offset":"0x48"}},"functions":{}}

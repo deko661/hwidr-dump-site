@@ -1,0 +1,1 @@
+{"name":"F_PremierRestrictionEffect","parent":"","size":"0x30","members":{"RestrictionType":{"type":"FString","offset":"0x0"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

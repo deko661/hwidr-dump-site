@@ -1,0 +1,1 @@
+{"name":"ECoreOnlineDummy","values":{"Dummy":"0"},"content":"// Enum /Script/CoreOnline.ECoreOnlineDummy\nenum class ECoreOnlineDummy : uint8_t\n{\n\tDummy = 0,\n};"}

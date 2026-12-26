@@ -1,0 +1,1 @@
+{"name":"FFortVerbMessage_Nurse","parent":"FVerbMessage","size":"0xe8","members":{"pad_60":{"type":"uint8_t","offset":"0x60"},"Target":{"type":"struct FSubjectTagsPair","offset":"0x80"},"OptionalObjects":{"type":"struct TArray<struct FSubjectTagsPair>","offset":"0xb8"},"ExtraTags":{"type":"struct FGameplayTagContainer","offset":"0xc8"}},"functions":{}}

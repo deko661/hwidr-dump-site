@@ -1,0 +1,1 @@
+{"name":"ToolsetLibraryTestStruct","parent":"","size":"0x20","members":{"Name":{"type":"class FString","offset":"0x0"},"Items":{"type":"struct TArray<int32_t>","offset":"0x10"}},"functions":{}}

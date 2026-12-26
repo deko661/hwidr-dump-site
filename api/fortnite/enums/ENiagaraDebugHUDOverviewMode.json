@@ -1,0 +1,1 @@
+{"name":"ENiagaraDebugHUDOverviewMode","values":{"Overview":"0","Performance":"1","GpuComputePerformance":"2","Value":"4","Custom":"5"},"content":"// Enum /Script/Niagara.ENiagaraDebugHUDOverviewMode\nenum class ENiagaraDebugHUDOverviewMode : uint8_t\n{\n\tOverview = 0,\n\tPerformance = 1,\n\tGpuComputePerformance = 2,\n\tValue = 4,\n\tCustom = 5,\n};"}

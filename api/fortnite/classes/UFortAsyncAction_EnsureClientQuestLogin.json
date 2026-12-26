@@ -1,0 +1,1 @@
+{"name":"UFortAsyncAction_EnsureClientQuestLogin","parent":"UBlueprintAsyncActionBase","size":"0x58","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"OnSuccess":{"type":"struct FMulticastScriptDelegate","offset":"0x30"},"OnFailure":{"type":"struct FMulticastScriptDelegate","offset":"0x40"},"QuestManager":{"type":"class UFortQuestManager*","offset":"0x50"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EBooleanOperator","values":{"And":"0","EBooleanOperator_MAX":"1","NoButtonSelected":"2"},"content":"// Enum /Script/FortniteUI.EBooleanOperator\nenum class EBooleanOperator : uint8_t\n{\n\tAnd = 0,\n\tEBooleanOperator_MAX = 1,\n\tNoButtonSelected = 2,\n};"}

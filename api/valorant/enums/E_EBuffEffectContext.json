@@ -1,0 +1,1 @@
+{"name":"E_EBuffEffectContext","values":{"Instigator":"0","Causer":"1","BuffEffectContext_Count":"2","EBuffEffectContext_MAX":"3"},"content":"// Object index 17821\n    enum class E_EBuffEffectContext : std::uint8_t\n    {\n        Instigator = 0,\n        Causer = 1,\n        BuffEffectContext_Count = 2,\n        EBuffEffectContext_MAX = 3,\n    };"}

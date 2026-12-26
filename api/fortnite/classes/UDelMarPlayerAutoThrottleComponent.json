@@ -1,0 +1,1 @@
+{"name":"UDelMarPlayerAutoThrottleComponent","parent":"UDelMarPlayerStateComponent","size":"0xd8","members":{"DelayAutoThrottle":{"type":"float","offset":"0xb8"},"pad_bc":{"type":"uint8_t","offset":"0xbc"}},"functions":{}}

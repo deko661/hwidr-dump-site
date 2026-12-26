@@ -1,0 +1,1 @@
+{"name":"F_RigUnit_RotationConstraint_AdvancedSettings","parent":"","size":"0x2","members":{"InterpolationType":{"type":"std::uint8_t","offset":"0x0"},"RotationOrderForFilter":{"type":"std::uint8_t","offset":"0x1"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"USeasonPassCustomizableItemRewardExtension","parent":"USeasonPassRewardTileExtension","size":"0x80","members":{"Label":{"type":"class FText","offset":"0x50"},"ItemDefinitionOverride":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x60"}},"functions":{}}

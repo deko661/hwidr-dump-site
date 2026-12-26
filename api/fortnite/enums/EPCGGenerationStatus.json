@@ -1,0 +1,1 @@
+{"name":"EPCGGenerationStatus","values":{"Completed":"0","EPCGGenerationStatus_MAX":"1","Allow":"2"},"content":"// Enum /Script/PCG.EPCGGenerationStatus\nenum class EPCGGenerationStatus : uint8_t\n{\n\tCompleted = 0,\n\tEPCGGenerationStatus_MAX = 1,\n\tAllow = 2,\n};"}

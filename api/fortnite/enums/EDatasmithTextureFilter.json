@@ -1,0 +1,1 @@
+{"name":"EDatasmithTextureFilter","values":{"Nearest":"0","Trilinear":"1","EDatasmithTextureFilter_MAX":"2"},"content":"// Enum /Script/DatasmithCore.EDatasmithTextureFilter\nenum class EDatasmithTextureFilter : uint8_t\n{\n\tNearest = 0,\n\tTrilinear = 1,\n\tEDatasmithTextureFilter_MAX = 2,\n};"}

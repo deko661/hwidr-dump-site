@@ -1,0 +1,1 @@
+{"name":"EVerseDigestVariant","values":{"PublicAndEpicInternal":"0","EVerseDigestVariant_MAX":"1","AimAtTarget":"2"},"content":"// Enum /Script/Solaris.EVerseDigestVariant\nenum class EVerseDigestVariant : uint8_t\n{\n\tPublicAndEpicInternal = 0,\n\tEVerseDigestVariant_MAX = 1,\n\tAimAtTarget = 2,\n};"}

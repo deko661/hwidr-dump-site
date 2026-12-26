@@ -1,0 +1,1 @@
+{"name":"FortCompeteFrontendNotificationData","parent":"","size":"0x30","members":{"EventId":{"type":"class FString","offset":"0x0"},"EventWindowId":{"type":"class FString","offset":"0x10"},"pad_20":{"type":"uint8_t","offset":"0x20"}},"functions":{}}

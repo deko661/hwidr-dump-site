@@ -1,0 +1,1 @@
+{"name":"TrackedClass","parent":"","size":"0x18","members":{"Class":{"type":"class UObject*","offset":"0x0"},"InstanceCount":{"type":"int32_t","offset":"0x8"},"max":{"type":"int32_t","offset":"0xc"},"min":{"type":"int32_t","offset":"0x10"},"DebugColor":{"type":"struct FColor","offset":"0x14"}},"functions":{}}

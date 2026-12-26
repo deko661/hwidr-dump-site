@@ -1,0 +1,1 @@
+{"name":"EGatingCosmeticStage","values":{"None":"0","PartLevel":"1","EGatingCosmeticStage_MAX":"2","NoGatingRun":"5"},"content":"// Enum /Script/FortniteGame.EGatingCosmeticStage\nenum class EGatingCosmeticStage : uint8_t\n{\n\tNone = 0,\n\tPartLevel = 1,\n\tEGatingCosmeticStage_MAX = 2,\n\tNoGatingRun = 5,\n};"}

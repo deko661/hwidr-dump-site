@@ -1,0 +1,1 @@
+{"name":"EPolyEditCutPlaneOrientation","values":{"FaceNormals":"0","EPolyEditCutPlaneOrientation_MAX":"1","ClickInViewport":"2"},"content":"// Enum /Script/MeshModelingTools.EPolyEditCutPlaneOrientation\nenum class EPolyEditCutPlaneOrientation : uint8_t\n{\n\tFaceNormals = 0,\n\tEPolyEditCutPlaneOrientation_MAX = 1,\n\tClickInViewport = 2,\n};"}

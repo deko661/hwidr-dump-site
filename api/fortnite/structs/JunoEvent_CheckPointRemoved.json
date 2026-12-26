@@ -1,0 +1,1 @@
+{"name":"JunoEvent_CheckPointRemoved","parent":"","size":"0x10","members":{"CheckpointGUID":{"type":"struct FGuid","offset":"0x0"}},"functions":{}}

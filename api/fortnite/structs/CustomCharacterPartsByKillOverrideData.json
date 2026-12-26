@@ -1,0 +1,1 @@
+{"name":"CustomCharacterPartsByKillOverrideData","parent":"","size":"0x60","members":{"KillThreshold":{"type":"struct FScalableFloat","offset":"0x0"},"Weight":{"type":"struct FScalableFloat","offset":"0x28"},"PartOverrideData":{"type":"struct TArray<struct FPartOverrideData>","offset":"0x50"}},"functions":{}}

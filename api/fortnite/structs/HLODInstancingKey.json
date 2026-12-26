@@ -1,0 +1,1 @@
+{"name":"HLODInstancingKey","parent":"","size":"0x10","members":{"StaticMesh":{"type":"class UStaticMesh*","offset":"0x0"},"Material":{"type":"class UMaterialInterface*","offset":"0x8"}},"functions":{}}

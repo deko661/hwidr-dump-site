@@ -1,0 +1,1 @@
+{"name":"CosmeticOverrideData","parent":"","size":"0x10","members":{"SlotTag":{"type":"struct FGameplayTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"CosmeticItem":{"type":"class UFortItemDefinition*","offset":"0x8"}},"functions":{}}

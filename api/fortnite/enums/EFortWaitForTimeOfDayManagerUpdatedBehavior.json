@@ -1,0 +1,1 @@
+{"name":"EFortWaitForTimeOfDayManagerUpdatedBehavior","values":{"ContextAware":"0","LocalOnly":"1","IgnoreCue":"2","OverrideCue":"3"},"content":"// Enum /Script/FortniteGame.EFortWaitForTimeOfDayManagerUpdatedBehavior\nenum class EFortWaitForTimeOfDayManagerUpdatedBehavior : uint8_t\n{\n\tContextAware = 0,\n\tLocalOnly = 1,\n\tIgnoreCue = 2,\n\tOverrideCue = 3,\n};"}

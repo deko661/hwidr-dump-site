@@ -1,0 +1,1 @@
+{"name":"FFortVerbMessage_MissionTimeElapsed","parent":"FVerbMessage","size":"0xa0","members":{"pad_60":{"type":"uint8_t","offset":"0x60"},"MissionTags":{"type":"struct FGameplayTagContainer","offset":"0x80"}},"functions":{}}

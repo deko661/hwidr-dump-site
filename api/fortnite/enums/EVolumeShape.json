@@ -1,0 +1,1 @@
+{"name":"EVolumeShape","values":{"Sphere":"0","EVolumeShape_MAX":"1","Valid":"2"},"content":"// Enum /Script/FortniteGame.EVolumeShape\nenum class EVolumeShape : uint8_t\n{\n\tSphere = 0,\n\tEVolumeShape_MAX = 1,\n\tValid = 2,\n};"}

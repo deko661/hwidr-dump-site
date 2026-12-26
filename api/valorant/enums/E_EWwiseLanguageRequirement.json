@@ -1,0 +1,1 @@
+{"name":"E_EWwiseLanguageRequirement","values":{"IsDefault":"0","IsOptional":"1","SFX":"2","EWwiseLanguageRequirement_MAX":"3"},"content":"// Object index 14375\n    enum class E_EWwiseLanguageRequirement : std::uint8_t\n    {\n        IsDefault = 0,\n        IsOptional = 1,\n        SFX = 2,\n        EWwiseLanguageRequirement_MAX = 3,\n    };"}

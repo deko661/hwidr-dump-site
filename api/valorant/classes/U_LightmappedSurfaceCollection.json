@@ -1,0 +1,1 @@
+{"name":"U_LightmappedSurfaceCollection","parent":"","size":"0x48","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"SourceModel":{"type":"void*","offset":"0x30"},"Surfaces":{"type":"TArray<std::int32_t>","offset":"0x38"}},"functions":{}}

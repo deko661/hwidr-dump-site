@@ -1,0 +1,1 @@
+{"name":"UFortDeferredItemGrantDefinition","parent":"UFortAccountItemDefinition","size":"0x130","members":{"pad_110":{"type":"uint8_t","offset":"0x110"},"ProfileType":{"type":"enum class EItemProfileType","offset":"0x128"},"pad_129":{"type":"uint8_t","offset":"0x129"}},"functions":{}}

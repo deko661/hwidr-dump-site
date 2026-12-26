@@ -1,0 +1,1 @@
+{"name":"UMeshStatisticsProperties","parent":"UInteractiveToolPropertySet","size":"0x98","members":{"pad_49":{"type":"uint8_t","offset":"0x49"},"Mesh":{"type":"class FString","offset":"0x68"},"UV":{"type":"class FString","offset":"0x78"},"Attributes":{"type":"class FString","offset":"0x88"}},"functions":{}}

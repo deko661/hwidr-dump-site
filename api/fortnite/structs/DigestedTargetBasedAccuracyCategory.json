@@ -1,0 +1,1 @@
+{"name":"DigestedTargetBasedAccuracyCategory","parent":"","size":"0x40","members":{"Tags":{"type":"struct FGameplayTagContainer","offset":"0x0"},"TargetBasedAccuracy":{"type":"struct FDigestedTargetBasedAccuracy","offset":"0x20"},"pad_3c":{"type":"uint8_t","offset":"0x3c"}},"functions":{}}

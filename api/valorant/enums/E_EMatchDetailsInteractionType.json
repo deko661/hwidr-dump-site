@@ -1,0 +1,1 @@
+{"name":"E_EMatchDetailsInteractionType","values":{"Invalid":"0","Kill":"1","Death":"2","Assist":"3","EMatchDetailsInteractionType_MAX":"4"},"content":"// Object index 18136\n    enum class E_EMatchDetailsInteractionType : std::uint8_t\n    {\n        Invalid = 0,\n        Kill = 1,\n        Death = 2,\n        Assist = 3,\n        EMatchDetailsInteractionType_MAX = 4,\n    };"}

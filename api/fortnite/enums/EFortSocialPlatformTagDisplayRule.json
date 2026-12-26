@@ -1,0 +1,1 @@
+{"name":"EFortSocialPlatformTagDisplayRule","values":{"Never":"0","Always":"1","ClearAllPings":"2","EFortSquadComsQuickChatAction_MAX":"3"},"content":"// Enum /Script/FortniteUI.EFortSocialPlatformTagDisplayRule\nenum class EFortSocialPlatformTagDisplayRule : uint8_t\n{\n\tNever = 0,\n\tAlways = 1,\n\tClearAllPings = 2,\n\tEFortSquadComsQuickChatAction_MAX = 3,\n};"}

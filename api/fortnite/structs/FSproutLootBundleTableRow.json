@@ -1,0 +1,1 @@
+{"name":"FSproutLootBundleTableRow","parent":"FTableRowBase","size":"0x78","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"LootBundleIdentifier":{"type":"struct FGameplayTag","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"},"LootBundle":{"type":"struct FSproutLootBundle","offset":"0x10"}},"functions":{}}

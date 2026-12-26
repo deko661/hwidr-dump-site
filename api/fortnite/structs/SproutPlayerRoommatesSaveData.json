@@ -1,0 +1,1 @@
+{"name":"SproutPlayerRoommatesSaveData","parent":"","size":"0x10","members":{"Roommates":{"type":"struct TArray<int32_t>","offset":"0x0"}},"functions":{}}

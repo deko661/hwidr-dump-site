@@ -1,0 +1,1 @@
+{"name":"UCustomizableProperty_QuickbarLocks","parent":"UCustomizableProperty_Int","size":"0xa0","members":{"pad_8c":{"type":"uint8_t","offset":"0x8c"},"DefaultValue":{"type":"int32_t","offset":"0x90"},"CurrentValue":{"type":"int32_t","offset":"0x94"},"MaximumDisplayedOptions":{"type":"int32_t","offset":"0x98"},"pad_9c":{"type":"uint8_t","offset":"0x9c"}},"functions":{}}

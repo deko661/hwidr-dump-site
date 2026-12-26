@@ -1,0 +1,1 @@
+{"name":"EPlayerCompanionRepVisibility","values":{"Owner":"0","Everyone":"1","Pass":"2","ECombatZoneLeashFallbackResult_MAX":"3"},"content":"// Enum /Script/PlayerCompanionRuntime.EPlayerCompanionRepVisibility\nenum class EPlayerCompanionRepVisibility : uint8_t\n{\n\tOwner = 0,\n\tEveryone = 1,\n\tPass = 2,\n\tECombatZoneLeashFallbackResult_MAX = 3,\n};"}

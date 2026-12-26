@@ -1,0 +1,1 @@
+{"name":"UTransferMeshTool","parent":"UMultiSelectionMeshEditingTool","size":"0xe0","members":{"pad_d0":{"type":"uint8_t","offset":"0xd0"},"BasicProperties":{"type":"class UTransferMeshToolProperties*","offset":"0xd8"}},"functions":{}}

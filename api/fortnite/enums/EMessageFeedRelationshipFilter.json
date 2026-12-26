@@ -1,0 +1,1 @@
+{"name":"EMessageFeedRelationshipFilter","values":{"Anyone":"0","SquadMembersOnly":"1","EMessageFeedRelationshipFilter_MAX":"2"},"content":"// Enum /Script/FortniteGame.EMessageFeedRelationshipFilter\nenum class EMessageFeedRelationshipFilter : uint8_t\n{\n\tAnyone = 0,\n\tSquadMembersOnly = 1,\n\tEMessageFeedRelationshipFilter_MAX = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EEnvTraceShape","values":{"Line":"0","Sphere":"1","EEnvTraceShape_MAX":"2"},"content":"// Enum /Script/AIModule.EEnvTraceShape\nenum class EEnvTraceShape : uint8_t\n{\n\tLine = 0,\n\tSphere = 1,\n\tEEnvTraceShape_MAX = 2,\n};"}

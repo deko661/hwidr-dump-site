@@ -1,0 +1,1 @@
+{"name":"FRewardBadgesCollectionProgressionData","parent":"FTieredCollectionProgressionDataBase","size":"0x18","members":{"pad_1":{"type":"uint8_t","offset":"0x1"},"BadgeCollections":{"type":"struct TArray<struct FRewardBadgesProgression>","offset":"0x8"}},"functions":{}}

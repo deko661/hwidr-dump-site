@@ -1,0 +1,1 @@
+{"name":"EUsdLoadPolicy","values":{"UsdLoadWithDescendants":"0","EUsdLoadPolicy_MAX":"1","NoAdditionalRootMotion":"2"},"content":"// Enum /Script/UnrealUSDWrapper.EUsdLoadPolicy\nenum class EUsdLoadPolicy : uint8_t\n{\n\tUsdLoadWithDescendants = 0,\n\tEUsdLoadPolicy_MAX = 1,\n\tNoAdditionalRootMotion = 2,\n};"}

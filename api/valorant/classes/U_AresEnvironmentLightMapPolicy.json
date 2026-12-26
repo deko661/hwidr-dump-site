@@ -1,0 +1,1 @@
+{"name":"U_AresEnvironmentLightMapPolicy","parent":"","size":"0x90","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"ShouldCompileWithVertexFactory":{"type":"TArray<FString>","offset":"0x30"},"CompilationEnvironment":{"type":"std::uint8_t","offset":"0x40"}},"functions":{}}

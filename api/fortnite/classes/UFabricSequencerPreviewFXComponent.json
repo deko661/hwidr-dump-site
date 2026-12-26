@@ -1,0 +1,1 @@
+{"name":"UFabricSequencerPreviewFXComponent","parent":"UFabricSteppedPreviewFXComponent","size":"0xaf0","members":{"pad_ac8":{"type":"uint8_t","offset":"0xac8"},"StepSequencer":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0xae0"},"StepSequencerGrid":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0xae8"}},"functions":{}}

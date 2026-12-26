@@ -1,0 +1,1 @@
+{"name":"JunoBuildingSnapEntryContext","parent":"","size":"0x80","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"State":{"type":"enum class EJunoBuildingSnapEntryState","offset":"0x8"},"pad_9":{"type":"uint8_t","offset":"0x9"},"ToWorld":{"type":"struct FTransform","offset":"0x10"},"pad_70":{"type":"uint8_t","offset":"0x70"}},"functions":{}}

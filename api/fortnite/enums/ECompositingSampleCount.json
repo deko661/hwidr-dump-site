@@ -1,0 +1,1 @@
+{"name":"ECompositingSampleCount","values":{"One":"1","Four":"2","ECompositingSampleCount_MAX":"4","Unregistered":"9"},"content":"// Enum /Script/Engine.ECompositingSampleCount\nenum class ECompositingSampleCount : uint8_t\n{\n\tOne = 1,\n\tFour = 2,\n\tECompositingSampleCount_MAX = 4,\n\tUnregistered = 9,\n};"}

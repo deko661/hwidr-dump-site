@@ -1,0 +1,1 @@
+{"name":"EItemActivationType","values":{"None":"0","Secondary":"1","Always":"2","OnlyWhenOutside":"3"},"content":"// Enum /Script/FortniteAIServer.EItemActivationType\nenum class EItemActivationType : uint8_t\n{\n\tNone = 0,\n\tSecondary = 1,\n\tAlways = 2,\n\tOnlyWhenOutside = 3,\n};"}

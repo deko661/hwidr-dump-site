@@ -1,0 +1,1 @@
+{"name":"NiagaraScriptHighlight","parent":"","size":"0x20","members":{"Color":{"type":"struct FLinearColor","offset":"0x0"},"DisplayName":{"type":"class FText","offset":"0x10"}},"functions":{}}

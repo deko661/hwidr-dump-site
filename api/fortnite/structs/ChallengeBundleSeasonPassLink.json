@@ -1,0 +1,1 @@
+{"name":"ChallengeBundleSeasonPassLink","parent":"","size":"0x30","members":{"SeasonPassAsset":{"type":"struct FPrimaryAssetId","offset":"0x0"},"ItemAsset":{"type":"struct FPrimaryAssetId","offset":"0x8"},"PassUnownedDisplayText":{"type":"class FText","offset":"0x10"},"PassOwnedDisplayText":{"type":"class FText","offset":"0x20"}},"functions":{}}

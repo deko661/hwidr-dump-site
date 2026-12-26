@@ -1,0 +1,1 @@
+{"name":"USproutInteractionInfoViewModel","parent":"UJunoInteractionInfoViewModel","size":"0x120","members":{"PurchaseInteractionInfo":{"type":"struct FPurchaseInteractionInfo","offset":"0xc0"},"JobIcon":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x100"}},"functions":{}}

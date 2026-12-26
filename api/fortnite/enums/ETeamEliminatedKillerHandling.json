@@ -1,0 +1,1 @@
+{"name":"ETeamEliminatedKillerHandling","values":{"Ignored":"0","Prohibited":"1","Inside":"2","OnEdge":"3"},"content":"// Enum /Script/BlastBerryRuntime.ETeamEliminatedKillerHandling\nenum class ETeamEliminatedKillerHandling : uint8_t\n{\n\tIgnored = 0,\n\tProhibited = 1,\n\tInside = 2,\n\tOnEdge = 3,\n};"}

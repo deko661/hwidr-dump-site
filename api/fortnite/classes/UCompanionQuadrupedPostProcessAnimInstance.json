@@ -1,0 +1,1 @@
+{"name":"UCompanionQuadrupedPostProcessAnimInstance","parent":"UCompanionPostProcessAnimInstance","size":"0x3e0","members":{"pad_3cd":{"type":"uint8_t","offset":"0x3cd"},"ChonkyAdditiveWeight":{"type":"float","offset":"0x3d0"},"bHasChonkyAdditivePose":{"type":"bool","offset":"0x3d4"},"pad_3d5":{"type":"uint8_t","offset":"0x3d5"}},"functions":{}}

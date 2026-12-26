@@ -1,0 +1,1 @@
+{"name":"RigDynamicsInertialForceSettings","parent":"","size":"0x14","members":{"Amount":{"type":"float","offset":"0x0"},"LinearEulerAmount":{"type":"float","offset":"0x4"},"AngularEulerAmount":{"type":"float","offset":"0x8"},"CentrifugalAmount":{"type":"float","offset":"0xc"},"CoriolisAmount":{"type":"float","offset":"0x10"}},"functions":{}}

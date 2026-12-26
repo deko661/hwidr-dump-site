@@ -1,0 +1,1 @@
+{"name":"ESpecialEventInputActionBindType","values":{"Consume":"0","None":"1","Linear":"2","ESpectateBlendEasing_MAX":"3"},"content":"// Enum /Script/FortniteGame.ESpecialEventInputActionBindType\nenum class ESpecialEventInputActionBindType : uint8_t\n{\n\tConsume = 0,\n\tNone = 1,\n\tLinear = 2,\n\tESpectateBlendEasing_MAX = 3,\n};"}

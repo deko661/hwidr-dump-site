@@ -1,0 +1,1 @@
+{"name":"E_EConvexHullSimplifyMethod","values":{"MeshQSlim":"0","AngleTolerance":"1","EConvexHullSimplifyMethod_MAX":"2"},"content":"// Object index 18732\n    enum class E_EConvexHullSimplifyMethod : std::uint8_t\n    {\n        MeshQSlim = 0,\n        AngleTolerance = 1,\n        EConvexHullSimplifyMethod_MAX = 2,\n    };\n}\n\n#pragma pack(pop)"}

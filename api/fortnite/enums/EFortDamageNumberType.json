@@ -1,0 +1,1 @@
+{"name":"EFortDamageNumberType","values":{"None":"0","Building":"1","Shield":"2","DBNO":"3","EFortDamageNumberType_MAX":"4"},"content":"// Enum /Script/FortniteGame.EFortDamageNumberType\nenum class EFortDamageNumberType : uint8_t\n{\n\tNone = 0,\n\tBuilding = 1,\n\tShield = 2,\n\tDBNO = 3,\n\tEFortDamageNumberType_MAX = 4,\n};"}

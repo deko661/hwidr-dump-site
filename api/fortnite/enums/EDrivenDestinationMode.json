@@ -1,0 +1,1 @@
+{"name":"EDrivenDestinationMode","values":{"Bone":"0","MaterialParameter":"1","BranchFilter":"2","ELayeredBoneBlendMode_MAX":"3"},"content":"// Enum /Script/AnimGraphRuntime.EDrivenDestinationMode\nenum class EDrivenDestinationMode : uint8_t\n{\n\tBone = 0,\n\tMaterialParameter = 1,\n\tBranchFilter = 2,\n\tELayeredBoneBlendMode_MAX = 3,\n};"}

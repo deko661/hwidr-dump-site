@@ -1,0 +1,1 @@
+{"name":"URPGWeaponAnimInstance","parent":"UFortWeaponAnimInstance","size":"0x3a0","members":{"pad_388":{"type":"uint8_t","offset":"0x388"},"RocketAlpha":{"type":"double","offset":"0x390"},"pad_398":{"type":"uint8_t","offset":"0x398"}},"functions":{}}

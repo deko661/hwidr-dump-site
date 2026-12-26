@@ -1,0 +1,1 @@
+{"name":"UMonologueCharacterDefinition","parent":"UDataAsset","size":"0x68","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Name":{"type":"class FText","offset":"0x28"},"Backstory":{"type":"class FText","offset":"0x38"},"GameplayTags":{"type":"struct FGameplayTagContainer","offset":"0x48"}},"functions":{}}

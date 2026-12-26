@@ -1,0 +1,1 @@
+{"name":"RelativeNodeSettingEntry","parent":"","size":"0x30","members":{"SourceBone":{"type":"struct FBoneReference","offset":"0x0"},"pad_c":{"type":"uint8_t","offset":"0xc"},"Weight":{"type":"double","offset":"0x10"},"PushOutWeight":{"type":"double","offset":"0x18"},"NodeEdges":{"type":"struct TArray<struct FRelativeNodeEdgeSettingEntry>","offset":"0x20"}},"functions":{}}

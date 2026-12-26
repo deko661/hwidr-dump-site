@@ -1,0 +1,1 @@
+{"name":"GridSampleGrassPerPlatformRings","parent":"","size":"0x80","members":{"Default":{"type":"struct FGridSampleGrassRingSet","offset":"0x0"},"PerPlatform":{"type":"uint8_t>","offset":"0x70"}},"functions":{}}

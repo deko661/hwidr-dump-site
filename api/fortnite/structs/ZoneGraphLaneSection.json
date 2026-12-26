@@ -1,0 +1,1 @@
+{"name":"ZoneGraphLaneSection","parent":"","size":"0x10","members":{"LaneHandle":{"type":"struct FZoneGraphLaneHandle","offset":"0x0"},"StartDistanceAlongLane":{"type":"float","offset":"0x8"},"EndDistanceAlongLane":{"type":"float","offset":"0xc"}},"functions":{}}

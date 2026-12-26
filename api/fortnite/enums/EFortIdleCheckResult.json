@@ -1,0 +1,1 @@
+{"name":"EFortIdleCheckResult","values":{"Invalid":"0","Idle":"1","EFortIdleCheckResult_MAX":"2","Disabled":"4"},"content":"// Enum /Script/FortniteGame.EFortIdleCheckResult\nenum class EFortIdleCheckResult : uint8_t\n{\n\tInvalid = 0,\n\tIdle = 1,\n\tEFortIdleCheckResult_MAX = 2,\n\tDisabled = 4,\n};"}

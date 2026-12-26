@@ -1,0 +1,1 @@
+{"name":"EAlignObjectsAlignToOptions","values":{"FirstSelected":"0","Combined":"1","Pivots":"2","EAlignObjectsAlignTypes_MAX":"3"},"content":"// Enum /Script/MeshModelingToolsExp.EAlignObjectsAlignToOptions\nenum class EAlignObjectsAlignToOptions : uint8_t\n{\n\tFirstSelected = 0,\n\tCombined = 1,\n\tPivots = 2,\n\tEAlignObjectsAlignTypes_MAX = 3,\n};"}

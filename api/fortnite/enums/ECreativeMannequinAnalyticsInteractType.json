@@ -1,0 +1,1 @@
+{"name":"ECreativeMannequinAnalyticsInteractType","values":{"Equip":"0","ECreativeMannequinAnalyticsInteractType_MAX":"1","AlwaysOn":"2"},"content":"// Enum /Script/MannequinRuntime.ECreativeMannequinAnalyticsInteractType\nenum class ECreativeMannequinAnalyticsInteractType : uint8_t\n{\n\tEquip = 0,\n\tECreativeMannequinAnalyticsInteractType_MAX = 1,\n\tAlwaysOn = 2,\n};"}

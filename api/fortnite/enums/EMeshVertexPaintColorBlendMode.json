@@ -1,0 +1,1 @@
+{"name":"EMeshVertexPaintColorBlendMode","values":{"Lerp":"0","Multiply":"1","LitVertexColor":"2","OriginalMaterial":"3"},"content":"// Enum /Script/MeshModelingTools.EMeshVertexPaintColorBlendMode\nenum class EMeshVertexPaintColorBlendMode : uint8_t\n{\n\tLerp = 0,\n\tMultiply = 1,\n\tLitVertexColor = 2,\n\tOriginalMaterial = 3,\n};"}

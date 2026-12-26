@@ -1,0 +1,1 @@
+{"name":"EVelocityOutputPass","values":{"DepthPass":"0","AfterBasePass":"1","Off":"2","Auto":"3"},"content":"// Enum /Script/Engine.EVelocityOutputPass\nenum class EVelocityOutputPass : uint8_t\n{\n\tDepthPass = 0,\n\tAfterBasePass = 1,\n\tOff = 2,\n\tAuto = 3,\n};"}

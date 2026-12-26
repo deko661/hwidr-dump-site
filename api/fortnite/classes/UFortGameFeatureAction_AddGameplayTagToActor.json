@@ -1,0 +1,1 @@
+{"name":"UFortGameFeatureAction_AddGameplayTagToActor","parent":"UGameFeatureAction","size":"0x70","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ActorClass":{"type":"class AActor*","offset":"0x28"},"TagsToAdd":{"type":"struct FGameplayTagContainer","offset":"0x30"},"pad_50":{"type":"uint8_t","offset":"0x50"}},"functions":{}}

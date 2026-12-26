@@ -1,0 +1,1 @@
+{"name":"PilgrimEvent_PilgrimGame_BroadcastGameplayEventMap","parent":"","size":"0x10","members":{"EventMap":{"type":"class UStageShowGameplayEventMap*","offset":"0x0"},"ColorPalettes":{"type":"class UStageManagerGameplayColorPalettes*","offset":"0x8"}},"functions":{}}

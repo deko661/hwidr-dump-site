@@ -1,0 +1,1 @@
+{"name":"AlterationOption","parent":"","size":"0x30","members":{"AlterationDef":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"Costs":{"type":"struct TArray<struct FFortItemQuantityPair>","offset":"0x20"}},"functions":{}}

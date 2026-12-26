@@ -1,0 +1,1 @@
+{"name":"QosDatacenterInfo","parent":"","size":"0x38","members":{"ID":{"type":"class FString","offset":"0x0"},"RegionId":{"type":"class FString","offset":"0x10"},"bEnabled":{"type":"bool","offset":"0x20"},"pad_21":{"type":"uint8_t","offset":"0x21"},"Servers":{"type":"struct TArray<struct FQosPingServerInfo>","offset":"0x28"}},"functions":{}}

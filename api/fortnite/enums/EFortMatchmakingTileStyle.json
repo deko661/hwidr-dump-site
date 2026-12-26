@@ -1,0 +1,1 @@
+{"name":"EFortMatchmakingTileStyle","values":{"None":"0","HighStakes":"1","EFortMatchmakingTileStyle_MAX":"2","Gathering":"4"},"content":"// Enum /Script/FortniteGame.EFortMatchmakingTileStyle\nenum class EFortMatchmakingTileStyle : uint8_t\n{\n\tNone = 0,\n\tHighStakes = 1,\n\tEFortMatchmakingTileStyle_MAX = 2,\n\tGathering = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EPCGExtraProperties","values":{"Index":"0","EPCGExtraProperties_MAX":"1","FilterByExistence":"2"},"content":"// Enum /Script/PCG.EPCGExtraProperties\nenum class EPCGExtraProperties : uint8_t\n{\n\tIndex = 0,\n\tEPCGExtraProperties_MAX = 1,\n\tFilterByExistence = 2,\n};"}

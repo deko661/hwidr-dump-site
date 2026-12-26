@@ -1,0 +1,1 @@
+{"name":"FIKRetargetStretchChainOpSettings","parent":"FIKRetargetOpSettingsBase","size":"0x40","members":{"pad_19":{"type":"uint8_t","offset":"0x19"},"IKRigAsset":{"type":"class UIKRigDefinition*","offset":"0x28"},"ChainsToStretch":{"type":"struct TArray<struct FRetargetStretchChainSettings>","offset":"0x30"}},"functions":{}}

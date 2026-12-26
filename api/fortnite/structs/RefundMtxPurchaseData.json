@@ -1,0 +1,1 @@
+{"name":"RefundMtxPurchaseData","parent":"","size":"0x28","members":{"PurchaseID":{"type":"class FString","offset":"0x0"},"bQuickReturn":{"type":"bool","offset":"0x10"},"bIsValid":{"type":"bool","offset":"0x11"},"pad_12":{"type":"uint8_t","offset":"0x12"},"ClientRequestId":{"type":"class FString","offset":"0x18"}},"functions":{}}

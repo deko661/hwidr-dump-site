@@ -1,0 +1,1 @@
+{"name":"EQuestPanelDebugBackendEnvironment","values":{"Unknown":"0","GameDev":"1","Prod":"2","NotTimeBased":"4","AnchorUnknown":"5"},"content":"// Enum /Script/QuestUI.EQuestPanelDebugBackendEnvironment\nenum class EQuestPanelDebugBackendEnvironment : uint8_t\n{\n\tUnknown = 0,\n\tGameDev = 1,\n\tProd = 2,\n\tNotTimeBased = 4,\n\tAnchorUnknown = 5,\n};"}

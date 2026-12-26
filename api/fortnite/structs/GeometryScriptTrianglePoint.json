@@ -1,0 +1,1 @@
+{"name":"GeometryScriptTrianglePoint","parent":"","size":"0x38","members":{"bValid":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"TriangleID":{"type":"int32_t","offset":"0x4"},"Position":{"type":"struct FVector","offset":"0x8"},"BaryCoords":{"type":"struct FVector","offset":"0x20"}},"functions":{}}

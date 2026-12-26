@@ -1,0 +1,1 @@
+{"name":"F_SimpleMemberReference","parent":"","size":"0x28","members":{"MemberParent":{"type":"void*","offset":"0x0"},"MemberName":{"type":"FName","offset":"0x8"},"MemberGuid":{"type":"std::uint8_t","offset":"0x14"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

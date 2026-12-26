@@ -1,0 +1,1 @@
+{"name":"EAccessSpecifier","values":{"Public":"0","Protected":"1","Scoped":"2","EAccessSpecifier_MAX":"3"},"content":"// Enum /Script/VerseTypeEditorRuntime.EAccessSpecifier\nenum class EAccessSpecifier : uint8_t\n{\n\tPublic = 0,\n\tProtected = 1,\n\tScoped = 2,\n\tEAccessSpecifier_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UFortToyFoxMovementComponent","parent":"UFortBikeKidMovementComponent","size":"0x1070","members":{"pad_1038":{"type":"uint8_t","offset":"0x1038"},"OverlapIgnoredActors":{"type":"struct TArray<struct FIgnoreCollisionActor>","offset":"0x1050"},"pad_1060":{"type":"uint8_t","offset":"0x1060"}},"functions":{}}

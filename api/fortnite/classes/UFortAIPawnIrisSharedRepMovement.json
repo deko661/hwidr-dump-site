@@ -1,0 +1,1 @@
+{"name":"UFortAIPawnIrisSharedRepMovement","parent":"UObject","size":"0x140","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"AISharedRepMovement":{"type":"struct FFortAISharedRepMovement","offset":"0x28"},"pad_130":{"type":"uint8_t","offset":"0x130"}},"functions":{}}

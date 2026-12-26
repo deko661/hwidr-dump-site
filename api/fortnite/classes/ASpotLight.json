@@ -1,0 +1,1 @@
+{"name":"ASpotLight","parent":"ALight","size":"0x290","members":{"pad_281":{"type":"uint8_t","offset":"0x281"},"SpotLightComponent":{"type":"class USpotLightComponent*","offset":"0x288"}},"functions":{}}

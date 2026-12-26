@@ -1,0 +1,1 @@
+{"name":"FCosmeticPartData_VFX","parent":"FCosmeticPartData","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"EffectParameters":{"type":"struct TArray<struct FCosmeticPartVFXParameters>","offset":"0x8"}},"functions":{}}

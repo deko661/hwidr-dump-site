@@ -1,0 +1,1 @@
+{"name":"FBindableInt64","parent":"FBindableValueBase","size":"0x18","members":{"ConstantValue":{"type":"int64_t","offset":"0x10"}},"functions":{}}

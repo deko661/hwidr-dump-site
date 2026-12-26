@@ -1,0 +1,1 @@
+{"name":"EJunoClockRotatorAxis","values":{"None":"0","Y":"1","NegX":"2","NegZ":"3","NoConstraint":"4","PitchLocked":"5","YawOnly":"6"},"content":"// Enum /Script/FigureCharacterNativeRuntime.EJunoClockRotatorAxis\nenum class EJunoClockRotatorAxis : uint8_t\n{\n\tNone = 0,\n\tY = 1,\n\tNegX = 2,\n\tNegZ = 3,\n\tNoConstraint = 4,\n\tPitchLocked = 5,\n\tYawOnly = 6,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EPCGPolygonJoinType","values":{"Square":"0","Miter":"1","Offset":"2","Close":"3"},"content":"// Enum /Script/PCG.EPCGPolygonJoinType\nenum class EPCGPolygonJoinType : uint8_t\n{\n\tSquare = 0,\n\tMiter = 1,\n\tOffset = 2,\n\tClose = 3,\n};"}

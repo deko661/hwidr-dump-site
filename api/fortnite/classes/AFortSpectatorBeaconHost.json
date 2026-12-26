@@ -1,0 +1,1 @@
+{"name":"AFortSpectatorBeaconHost","parent":"ASpectatorBeaconHost","size":"0x348","members":{"pad_31c":{"type":"uint8_t","offset":"0x31c"}},"functions":{}}

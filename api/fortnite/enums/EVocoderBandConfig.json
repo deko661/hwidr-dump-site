@@ -1,0 +1,1 @@
+{"name":"EVocoderBandConfig","values":{"k4":"0","k16":"1","k64":"2","k256":"3","None":"4","Sine":"6","SawUp":"7","Triangle":"8","Num":"9"},"content":"// Enum /Script/HarmonixDsp.EVocoderBandConfig\nenum class EVocoderBandConfig : uint8_t\n{\n\tk4 = 0,\n\tk16 = 1,\n\tk64 = 2,\n\tk256 = 3,\n\tNone = 4,\n\tSine = 6,\n\tSawUp = 7,\n\tTriangle = 8,\n\tNum = 9,\n};"}

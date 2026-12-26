@@ -1,0 +1,1 @@
+{"name":"WorldCheckpointResult","parent":"","size":"0x18","members":{"bRestoreInProgress":{"type":"bool","offset":"0x0"},"bMarkedAsPreserved":{"type":"bool","offset":"0x1"},"pad_2":{"type":"uint8_t","offset":"0x2"},"Version":{"type":"class FString","offset":"0x8"}},"functions":{}}

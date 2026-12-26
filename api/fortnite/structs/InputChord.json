@@ -1,0 +1,1 @@
+{"name":"InputChord","parent":"","size":"0x20","members":{"Key":{"type":"struct FKey","offset":"0x0"},"pad_19":{"type":"uint8_t","offset":"0x19"},"bShift":{"type":"bool","offset":"0x18"},"bCtrl":{"type":"bool","offset":"0x18"},"bAlt":{"type":"bool","offset":"0x18"},"bCmd":{"type":"bool","offset":"0x18"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EGraphIslandConnectivityChange","values":{"VertexAdd":"0","SplitTo":"1","EGraphIslandConnectivityChange_MAX":"2","None":"4"},"content":"// Enum /Script/GameplayGraph.EGraphIslandConnectivityChange\nenum class EGraphIslandConnectivityChange : uint8_t\n{\n\tVertexAdd = 0,\n\tSplitTo = 1,\n\tEGraphIslandConnectivityChange_MAX = 2,\n\tNone = 4,\n};"}

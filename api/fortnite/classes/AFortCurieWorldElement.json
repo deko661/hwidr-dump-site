@@ -1,0 +1,1 @@
+{"name":"AFortCurieWorldElement","parent":"ABuildingGameplayActor","size":"0x948","members":{"ElementContainerParamsGenerator":{"type":"class UFortCurieElementContainerParamsGenerator*","offset":"0x940"}},"functions":{}}

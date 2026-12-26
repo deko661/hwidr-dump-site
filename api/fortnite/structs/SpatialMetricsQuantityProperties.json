@@ -1,0 +1,1 @@
+{"name":"SpatialMetricsQuantityProperties","parent":"","size":"0x10","members":{"MinValue":{"type":"int32_t","offset":"0x0"},"MaxValue":{"type":"int32_t","offset":"0x4"},"ThresholdValue":{"type":"int32_t","offset":"0x8"},"ValuePreference":{"type":"enum class ESpatialMetricsQuantityValuePreference","offset":"0xc"},"pad_d":{"type":"uint8_t","offset":"0xd"}},"functions":{}}

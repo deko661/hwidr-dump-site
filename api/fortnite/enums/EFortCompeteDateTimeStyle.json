@@ -1,0 +1,1 @@
+{"name":"EFortCompeteDateTimeStyle","values":{"Default":"0","Medium":"1","Full":"2","Unknown":"4","Private":"5"},"content":"// Enum /Script/CompeteUI.EFortCompeteDateTimeStyle\nenum class EFortCompeteDateTimeStyle : uint8_t\n{\n\tDefault = 0,\n\tMedium = 1,\n\tFull = 2,\n\tUnknown = 4,\n\tPrivate = 5,\n};"}

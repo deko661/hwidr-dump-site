@@ -1,0 +1,1 @@
+{"name":"EStageShowRotationMode","values":{"PingPong":"0","EStageShowRotationMode_MAX":"1","None":"2"},"content":"// Enum /Script/SparksStageShowRuntime.EStageShowRotationMode\nenum class EStageShowRotationMode : uint8_t\n{\n\tPingPong = 0,\n\tEStageShowRotationMode_MAX = 1,\n\tNone = 2,\n};"}

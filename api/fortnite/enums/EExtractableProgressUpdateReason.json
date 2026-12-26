@@ -1,0 +1,1 @@
+{"name":"EExtractableProgressUpdateReason","values":{"None":"0","EnemyElimination":"1","Vertex":"2","EAnimToTextureMode_MAX":"3"},"content":"// Enum /Script/ExtractionCoreRuntime.EExtractableProgressUpdateReason\nenum class EExtractableProgressUpdateReason : uint8_t\n{\n\tNone = 0,\n\tEnemyElimination = 1,\n\tVertex = 2,\n\tEAnimToTextureMode_MAX = 3,\n};"}

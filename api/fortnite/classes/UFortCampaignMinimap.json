@@ -1,0 +1,1 @@
+{"name":"UFortCampaignMinimap","parent":"UWidget","size":"0x178","members":{"pad_148":{"type":"uint8_t","offset":"0x148"},"DesiredSize":{"type":"struct FVector2D","offset":"0x168"}},"functions":{}}

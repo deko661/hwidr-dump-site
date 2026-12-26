@@ -1,0 +1,1 @@
+{"name":"ESpecialEventPhaseComponentNetModeType","values":{"ClientControlled":"0","DedicatedServer":"1","Stop":"2","Rewind":"3"},"content":"// Enum /Script/SpecialEventGameplayRuntime.ESpecialEventPhaseComponentNetModeType\nenum class ESpecialEventPhaseComponentNetModeType : uint8_t\n{\n\tClientControlled = 0,\n\tDedicatedServer = 1,\n\tStop = 2,\n\tRewind = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UFortPlayerGliderAnimSet","parent":"UDataAsset","size":"0x2a0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"AnimAsset":{"type":"struct FFortAnimInput_PlayerGliderAnimAsset","offset":"0x28"},"OverrideAnimAssets":{"type":"struct TArray<struct FFortTagToGliderAnimSetPair>","offset":"0x290"}},"functions":{}}

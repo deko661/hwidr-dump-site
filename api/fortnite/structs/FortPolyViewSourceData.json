@@ -1,0 +1,1 @@
+{"name":"FortPolyViewSourceData","parent":"","size":"0x20","members":{"SourceIndex":{"type":"int32_t","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Items":{"type":"struct TArray<class UObject*>","offset":"0x8"},"SourceContext":{"type":"class UObject*","offset":"0x18"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"RigUnit_SetMultiControlRotator_Entry","parent":"","size":"0x28","members":{"Control":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Rotator":{"type":"struct FRotator","offset":"0x8"},"Space":{"type":"enum class ERigVMTransformSpace","offset":"0x20"},"pad_21":{"type":"uint8_t","offset":"0x21"}},"functions":{}}

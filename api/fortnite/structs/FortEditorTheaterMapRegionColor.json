@@ -1,0 +1,1 @@
+{"name":"FortEditorTheaterMapRegionColor","parent":"","size":"0x18","members":{"Region":{"type":"class UFortRegionInfo*","offset":"0x0"},"RegionColor":{"type":"struct FLinearColor","offset":"0x8"}},"functions":{}}

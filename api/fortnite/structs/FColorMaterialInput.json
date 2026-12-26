@@ -1,0 +1,1 @@
+{"name":"FColorMaterialInput","parent":"FMaterialInput","size":"0x40","members":{"pad_24":{"type":"uint8_t","offset":"0x24"},"pad_29":{"type":"uint8_t","offset":"0x29"},"Constant":{"type":"struct FLinearColor","offset":"0x2c"},"pad_3c":{"type":"uint8_t","offset":"0x3c"},"UseConstant":{"type":"bool","offset":"0x28"}},"functions":{}}

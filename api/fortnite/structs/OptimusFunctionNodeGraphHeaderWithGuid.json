@@ -1,0 +1,1 @@
+{"name":"OptimusFunctionNodeGraphHeaderWithGuid","parent":"","size":"0x18","members":{"FunctionGraphGuid":{"type":"struct FGuid","offset":"0x0"},"FunctionName":{"type":"struct FName","offset":"0x10"},"Category":{"type":"struct FName","offset":"0x14"}},"functions":{}}

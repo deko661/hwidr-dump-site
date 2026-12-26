@@ -1,0 +1,1 @@
+{"name":"EPCGAttributePropertySelection","values":{"Attribute":"0","ExtraProperty":"1","EPCGAttributePropertySelection_MAX":"2","Average":"4"},"content":"// Enum /Script/PCG.EPCGAttributePropertySelection\nenum class EPCGAttributePropertySelection : uint8_t\n{\n\tAttribute = 0,\n\tExtraProperty = 1,\n\tEPCGAttributePropertySelection_MAX = 2,\n\tAverage = 4,\n};"}

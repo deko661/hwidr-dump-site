@@ -1,0 +1,1 @@
+{"name":"EPCGAttributeFilterOperation","values":{"KeepSelectedAttributes":"0","EPCGAttributeFilterOperation_MAX":"1","None":"2"},"content":"// Enum /Script/PCG.EPCGAttributeFilterOperation\nenum class EPCGAttributeFilterOperation : uint8_t\n{\n\tKeepSelectedAttributes = 0,\n\tEPCGAttributeFilterOperation_MAX = 1,\n\tNone = 2,\n};"}

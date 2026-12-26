@@ -1,0 +1,1 @@
+{"name":"BoneAnimationTrack","parent":"","size":"0x38","members":{"InternalTrackData":{"type":"struct FRawAnimSequenceTrack","offset":"0x0"},"BoneTreeIndex":{"type":"int32_t","offset":"0x30"},"Name":{"type":"struct FName","offset":"0x34"}},"functions":{}}

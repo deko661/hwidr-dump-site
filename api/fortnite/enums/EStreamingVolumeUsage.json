@@ -1,0 +1,1 @@
+{"name":"EStreamingVolumeUsage","values":{"SVB_Loading":"0","SVB_VisibilityBlockingOnLoad":"1","SVB_LoadingNotVisible":"2"},"content":"// Enum /Script/Engine.EStreamingVolumeUsage\nenum class EStreamingVolumeUsage : uint8_t\n{\n\tSVB_Loading = 0,\n\tSVB_VisibilityBlockingOnLoad = 1,\n\tSVB_LoadingNotVisible = 2,\n};"}

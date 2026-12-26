@@ -1,0 +1,1 @@
+{"name":"AFortLobbyBeaconClientRM","parent":"AFortLobbyBeaconClient","size":"0x3d8","members":{"pad_33a":{"type":"uint8_t","offset":"0x33a"},"LocalReadiedUpStatusChanged":{"type":"struct FMulticastScriptDelegate","offset":"0x3b0"},"OnUpdateLobbyPlayerPadTop":{"type":"struct FMulticastScriptDelegate","offset":"0x3c0"},"pad_3d0":{"type":"uint8_t","offset":"0x3d0"}},"functions":{}}

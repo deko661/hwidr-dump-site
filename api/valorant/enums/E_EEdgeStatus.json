@@ -1,0 +1,1 @@
+{"name":"E_EEdgeStatus","values":{"OutsidePatch":"0","InsidePatch":"1","EdgeOfPatch":"2","Count":"3","EEdgeStatus_MAX":"4"},"content":"// Object index 17950\n    enum class E_EEdgeStatus : std::uint8_t\n    {\n        OutsidePatch = 0,\n        InsidePatch = 1,\n        EdgeOfPatch = 2,\n        Count = 3,\n        EEdgeStatus_MAX = 4,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"ECameraTargetShape","values":{"Point":"0","ManualBounds":"1","Push":"2","EGameplayCameraComponentActivationMode_MAX":"3"},"content":"// Enum /Script/GameplayCameras.ECameraTargetShape\nenum class ECameraTargetShape : uint8_t\n{\n\tPoint = 0,\n\tManualBounds = 1,\n\tPush = 2,\n\tEGameplayCameraComponentActivationMode_MAX = 3,\n};"}

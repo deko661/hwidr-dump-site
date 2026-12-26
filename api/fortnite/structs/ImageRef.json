@@ -1,0 +1,1 @@
+{"name":"ImageRef","parent":"","size":"0x18","members":{"Width":{"type":"int32_t","offset":"0x0"},"Height":{"type":"int32_t","offset":"0x4"},"Url":{"type":"class FString","offset":"0x8"}},"functions":{}}

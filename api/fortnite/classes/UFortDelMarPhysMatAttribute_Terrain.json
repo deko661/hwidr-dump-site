@@ -1,0 +1,1 @@
+{"name":"UFortDelMarPhysMatAttribute_Terrain","parent":"UFortDelMarPhysMatAttribute","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TerrainData":{"type":"struct FFortDelMarTerrainData","offset":"0x28"},"bDriveableSurface":{"type":"bool","offset":"0x40"},"pad_41":{"type":"uint8_t","offset":"0x41"}},"functions":{}}

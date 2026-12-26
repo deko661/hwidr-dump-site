@@ -1,0 +1,1 @@
+{"name":"EMovieSceneScalabilityConditionOperator","values":{"LessThan":"0","EqualTo":"1","GreaterThan":"2"},"content":"// Enum /Script/MovieSceneTracks.EMovieSceneScalabilityConditionOperator\nenum class EMovieSceneScalabilityConditionOperator : uint8_t\n{\n\tLessThan = 0,\n\tEqualTo = 1,\n\tGreaterThan = 2,\n};"}

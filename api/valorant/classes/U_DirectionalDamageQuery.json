@@ -1,0 +1,1 @@
+{"name":"U_DirectionalDamageQuery","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetDamagedBone":{"offset":"","flags":""},"GetDamagedComponent":{"offset":"","flags":""},"GetDamageDirection":{"offset":"","flags":""},"GetDamageImpactLocation":{"offset":"","flags":""},"GetDamageImpactNormal":{"offset":"","flags":""}}}

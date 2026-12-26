@@ -1,0 +1,1 @@
+{"name":"UCustomDebugCommand_Teleport","parent":"UCustomDebugCommand_Base","size":"0xe0","members":{"pad_91":{"type":"uint8_t","offset":"0x91"}},"functions":{}}

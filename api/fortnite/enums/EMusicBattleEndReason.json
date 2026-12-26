@@ -1,0 +1,1 @@
+{"name":"EMusicBattleEndReason","values":{"NoReason":"0","HardStopAndSkipPostGame":"1","RestartingSong":"2","None":"4","MultiplayerVs":"5"},"content":"// Enum /Script/SparksCoreRuntime.EMusicBattleEndReason\nenum class EMusicBattleEndReason : uint8_t\n{\n\tNoReason = 0,\n\tHardStopAndSkipPostGame = 1,\n\tRestartingSong = 2,\n\tNone = 4,\n\tMultiplayerVs = 5,\n};"}

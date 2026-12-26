@@ -1,0 +1,1 @@
+{"name":"UFortVisibilityBasedAnimTickOptionServerOverrideMetaData","parent":"UFortAnimMetaData","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"VisibilityBasedAnimTickOptionOverride":{"type":"enum class EVisibilityBasedAnimTickOption","offset":"0x28"},"pad_29":{"type":"uint8_t","offset":"0x29"}},"functions":{}}

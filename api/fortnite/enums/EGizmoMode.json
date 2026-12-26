@@ -1,0 +1,1 @@
+{"name":"EGizmoMode","values":{"None":"0","Translate":"1","Scale":"2","EGizmoMode_MAX":"4","Left":"8","Top":"15","ENaliSnapDockEdge_MAX":"16"},"content":"// Enum /Script/NaliSnap.EGizmoMode\nenum class EGizmoMode : uint8_t\n{\n\tNone = 0,\n\tTranslate = 1,\n\tScale = 2,\n\tEGizmoMode_MAX = 4,\n\tLeft = 8,\n\tTop = 15,\n\tENaliSnapDockEdge_MAX = 16,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ETimecodeBoneMode","values":{"All":"0","UserDefined":"1","EnvQuery":"2","ETempestMovementMode_MAX":"3"},"content":"// Enum /Script/SequenceRuntimeRecorder.ETimecodeBoneMode\nenum class ETimecodeBoneMode : uint8_t\n{\n\tAll = 0,\n\tUserDefined = 1,\n\tEnvQuery = 2,\n\tETempestMovementMode_MAX = 3,\n};"}

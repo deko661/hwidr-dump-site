@@ -1,0 +1,1 @@
+{"name":"UAthenaItemTierWidget","parent":"UAthenaItemElementWidgetBase","size":"0x348","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"TierDisplayMode":{"type":"enum class EAthenaTierDisplayMode","offset":"0x338"},"pad_339":{"type":"uint8_t","offset":"0x339"},"EntryBox_TierPips":{"type":"class UDynamicEntryBox*","offset":"0x340"}},"functions":{}}

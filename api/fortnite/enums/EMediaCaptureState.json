@@ -1,0 +1,1 @@
+{"name":"EMediaCaptureState","values":{"Error":"0","Preparing":"1","Stopped":"2","None":"4","VITC":"5"},"content":"// Enum /Script/MediaIOCore.EMediaCaptureState\nenum class EMediaCaptureState : uint8_t\n{\n\tError = 0,\n\tPreparing = 1,\n\tStopped = 2,\n\tNone = 4,\n\tVITC = 5,\n};"}

@@ -1,0 +1,1 @@
+{"name":"PilgrimEvent_Scoring_ProVocalSectionComplete","parent":"","size":"0x48","members":{"PlayerState":{"type":"class APlayerState*","offset":"0x0"},"SectionScore":{"type":"struct FPilgrimProVocalSectionScore","offset":"0x8"},"CurrentMultiplier":{"type":"int32_t","offset":"0x40"},"CurrentNoteStreak":{"type":"int32_t","offset":"0x44"}},"functions":{}}

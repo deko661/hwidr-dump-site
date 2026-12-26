@@ -1,0 +1,1 @@
+{"name":"EUserOptionDefinitionGenerationFlags","values":{"None":"0","Inherited":"1","Assets":"2","InstancePayload":"3"},"content":"// Enum /Script/FortniteGame.EUserOptionDefinitionGenerationFlags\nenum class EUserOptionDefinitionGenerationFlags : uint8_t\n{\n\tNone = 0,\n\tInherited = 1,\n\tAssets = 2,\n\tInstancePayload = 3,\n};"}

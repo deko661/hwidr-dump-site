@@ -1,0 +1,1 @@
+{"name":"UCreativeLowMemoryFallbackWorldSubsystem","parent":"UWorldSubsystem","size":"0x78","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CurrentThresholds":{"type":"struct FCreativeLowMemoryFallbackFreeMemoryThresholds","offset":"0x38"},"pad_44":{"type":"uint8_t","offset":"0x44"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ELastAuthority","values":{"Unset":"0","SplineCurves":"1","Outside":"2","ELegendPosition_MAX":"3"},"content":"// Enum /Script/Engine.ELastAuthority\nenum class ELastAuthority : uint8_t\n{\n\tUnset = 0,\n\tSplineCurves = 1,\n\tOutside = 2,\n\tELegendPosition_MAX = 3,\n};"}

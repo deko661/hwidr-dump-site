@@ -1,0 +1,1 @@
+{"name":"EJunoLnFContinueConversationMode","values":{"StopOnDrop":"0","OnDropAll":"1","EJunoLnFContinueConversationMode_MAX":"2","Value":"4"},"content":"// Enum /Script/JunoGameNative.EJunoLnFContinueConversationMode\nenum class EJunoLnFContinueConversationMode : uint8_t\n{\n\tStopOnDrop = 0,\n\tOnDropAll = 1,\n\tEJunoLnFContinueConversationMode_MAX = 2,\n\tValue = 4,\n};"}

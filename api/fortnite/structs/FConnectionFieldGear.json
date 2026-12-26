@@ -1,0 +1,1 @@
+{"name":"FConnectionFieldGear","parent":"FConnectionFieldLine","size":"0x60","members":{"pad_4a":{"type":"uint8_t","offset":"0x4a"},"Radius":{"type":"double","offset":"0x50"},"ToothCount":{"type":"uint32_t","offset":"0x58"},"pad_5c":{"type":"uint8_t","offset":"0x5c"}},"functions":{}}

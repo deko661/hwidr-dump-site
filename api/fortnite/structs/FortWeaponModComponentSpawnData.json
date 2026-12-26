@@ -1,0 +1,1 @@
+{"name":"FortWeaponModComponentSpawnData","parent":"","size":"0x28","members":{"ComponentClass":{"type":"uint8_t","offset":"0x0"},"bSpawnOnServer":{"type":"bool","offset":"0x20"},"bSpawnOnClient":{"type":"bool","offset":"0x21"},"pad_22":{"type":"uint8_t","offset":"0x22"}},"functions":{}}

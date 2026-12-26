@@ -1,0 +1,1 @@
+{"name":"EFortContrailsState","values":{"NotActive":"0","AwaitingLoad":"1","EFortContrailsState_MAX":"2","ProportionalLine":"4"},"content":"// Enum /Script/FortniteGame.EFortContrailsState\nenum class EFortContrailsState : uint8_t\n{\n\tNotActive = 0,\n\tAwaitingLoad = 1,\n\tEFortContrailsState_MAX = 2,\n\tProportionalLine = 4,\n};"}

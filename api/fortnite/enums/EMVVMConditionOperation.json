@@ -1,0 +1,1 @@
+{"name":"EMVVMConditionOperation","values":{"Equal":"0","MoreThan":"1","LessThan":"2","BetweenInclusive":"3","EMVVMConditionOperation_MAX":"4"},"content":"// Enum /Script/ModelViewViewModel.EMVVMConditionOperation\nenum class EMVVMConditionOperation : uint8_t\n{\n\tEqual = 0,\n\tMoreThan = 1,\n\tLessThan = 2,\n\tBetweenInclusive = 3,\n\tEMVVMConditionOperation_MAX = 4,\n};"}

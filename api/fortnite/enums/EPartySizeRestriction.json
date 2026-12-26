@@ -1,0 +1,1 @@
+{"name":"EPartySizeRestriction","values":{"None":"2","EPartySizeRestriction_MAX":"1"},"content":"// Enum /Script/FortniteGame.EPartySizeRestriction\nenum class EPartySizeRestriction : uint8_t\n{\n\tNone = 0,\n\tEPartySizeRestriction_MAX = 1,\n\tNone = 2,\n};"}

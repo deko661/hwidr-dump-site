@@ -1,0 +1,1 @@
+{"name":"WeightmapLayerAllocationInfo","parent":"","size":"0x10","members":{"LayerInfo":{"type":"class ULandscapeLayerInfoObject*","offset":"0x0"},"WeightmapTextureIndex":{"type":"uint8_t","offset":"0x8"},"WeightmapTextureChannel":{"type":"uint8_t","offset":"0x9"},"pad_a":{"type":"uint8_t","offset":"0xa"}},"functions":{}}

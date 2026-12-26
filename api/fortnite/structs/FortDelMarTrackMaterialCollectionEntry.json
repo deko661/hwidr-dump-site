@@ -1,0 +1,1 @@
+{"name":"FortDelMarTrackMaterialCollectionEntry","parent":"","size":"0x10","members":{"MICs":{"type":"struct TArray<class UMaterialInstanceConstant*>","offset":"0x0"}},"functions":{}}

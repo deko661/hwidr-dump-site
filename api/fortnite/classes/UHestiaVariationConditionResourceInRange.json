@@ -1,0 +1,1 @@
+{"name":"UHestiaVariationConditionResourceInRange","parent":"UHestiaConditionResourceBased","size":"0x78","members":{"min":{"type":"int32_t","offset":"0x70"},"max":{"type":"int32_t","offset":"0x74"}},"functions":{}}

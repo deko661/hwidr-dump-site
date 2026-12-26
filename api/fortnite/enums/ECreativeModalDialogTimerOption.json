@@ -1,0 +1,1 @@
+{"name":"ECreativeModalDialogTimerOption","values":{"None":"0","ECreativeModalDialogTimerOption_MAX":"1","Equip":"2"},"content":"// Enum /Script/CRD_ModalDialogRuntime.ECreativeModalDialogTimerOption\nenum class ECreativeModalDialogTimerOption : uint8_t\n{\n\tNone = 0,\n\tECreativeModalDialogTimerOption_MAX = 1,\n\tEquip = 2,\n};"}

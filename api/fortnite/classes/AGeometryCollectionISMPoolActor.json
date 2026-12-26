@@ -1,0 +1,1 @@
+{"name":"AGeometryCollectionISMPoolActor","parent":"AActor","size":"0x288","members":{"ISMPoolComp":{"type":"class UGeometryCollectionISMPoolComponent*","offset":"0x278"},"ISMPoolDebugDrawComp":{"type":"class UGeometryCollectionISMPoolDebugDrawComponent*","offset":"0x280"}},"functions":{}}

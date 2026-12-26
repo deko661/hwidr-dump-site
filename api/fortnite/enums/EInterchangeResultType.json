@@ -1,0 +1,1 @@
+{"name":"EInterchangeResultType","values":{"Success":"0","Error":"1","ApplyNoProperties":"2","ApplyEditorChangedProperties":"3"},"content":"// Enum /Script/InterchangeCore.EInterchangeResultType\nenum class EInterchangeResultType : uint8_t\n{\n\tSuccess = 0,\n\tError = 1,\n\tApplyNoProperties = 2,\n\tApplyEditorChangedProperties = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UIKitButtonViewModel","parent":"UMVVMViewModelBase","size":"0x80","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Label":{"type":"class FText","offset":"0x68"},"IconMaterial":{"type":"class UMaterialInstance*","offset":"0x78"}},"functions":{}}

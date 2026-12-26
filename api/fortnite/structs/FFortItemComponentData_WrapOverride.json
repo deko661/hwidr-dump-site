@@ -1,0 +1,1 @@
+{"name":"FFortItemComponentData_WrapOverride","parent":"FFortItemComponentData","size":"0x20","members":{"WrapOverride":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"}},"functions":{}}

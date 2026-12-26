@@ -1,0 +1,1 @@
+{"name":"UPCGVirtualTextureData","parent":"UPCGSurfaceData","size":"0x190","members":{"pad_178":{"type":"uint8_t","offset":"0x178"},"RuntimeVirtualTexture":{"type":"class URuntimeVirtualTexture*","offset":"0x180"},"pad_188":{"type":"uint8_t","offset":"0x188"}},"functions":{}}

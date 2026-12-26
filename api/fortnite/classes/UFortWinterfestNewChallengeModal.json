@@ -1,0 +1,1 @@
+{"name":"UFortWinterfestNewChallengeModal","parent":"UCommonActivatableWidget","size":"0x4b8","members":{"pad_49c":{"type":"uint8_t","offset":"0x49c"},"ScrollBox_Quests":{"type":"class UScrollBox*","offset":"0x4a0"},"EntryBox_Quests":{"type":"class UDynamicEntryBox*","offset":"0x4a8"},"Button_CloseModal":{"type":"class UCommonButtonLegacy*","offset":"0x4b0"}},"functions":{}}

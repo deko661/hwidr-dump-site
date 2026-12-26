@@ -1,0 +1,1 @@
+{"name":"EPCGProjectionColorBlendMode","values":{"SourceValue":"0","Add":"1","Multiply":"2","LargeToSmall":"4","AllEqual":"5"},"content":"// Enum /Script/PCG.EPCGProjectionColorBlendMode\nenum class EPCGProjectionColorBlendMode : uint8_t\n{\n\tSourceValue = 0,\n\tAdd = 1,\n\tMultiply = 2,\n\tLargeToSmall = 4,\n\tAllEqual = 5,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EFortHabaneroRankGroup","values":{"Invalid":"0","Bronze":"1","Gold":"2","Diamond":"3","Champion":"4","EFortHabaneroRankGroup_MAX":"5"},"content":"// Enum /Script/FortniteGame.EFortHabaneroRankGroup\nenum class EFortHabaneroRankGroup : uint8_t\n{\n\tInvalid = 0,\n\tBronze = 1,\n\tGold = 2,\n\tDiamond = 3,\n\tChampion = 4,\n\tEFortHabaneroRankGroup_MAX = 5,\n};"}

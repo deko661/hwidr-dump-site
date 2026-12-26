@@ -1,0 +1,1 @@
+{"name":"UFortLightweightProjectileHomingStepper","parent":"UFortLightweightProjectileStepper","size":"0x188","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"HomingSettings":{"type":"struct FFortLightweightProjectileHomingSettings","offset":"0x28"},"pad_168":{"type":"uint8_t","offset":"0x168"}},"functions":{}}

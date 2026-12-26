@@ -1,0 +1,1 @@
+{"name":"EUraniumGameEndedReason","values":{"GameIsStillInProgress":"0","EarlyGameEnd_BlowOut":"1","EUraniumGameEndedReason_MAX":"2","Success":"4"},"content":"// Enum /Script/FortniteGame.EUraniumGameEndedReason\nenum class EUraniumGameEndedReason : uint8_t\n{\n\tGameIsStillInProgress = 0,\n\tEarlyGameEnd_BlowOut = 1,\n\tEUraniumGameEndedReason_MAX = 2,\n\tSuccess = 4,\n};"}

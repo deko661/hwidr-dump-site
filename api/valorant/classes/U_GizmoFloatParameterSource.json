@@ -1,0 +1,1 @@
+{"name":"U_GizmoFloatParameterSource","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"BeginModify":{"offset":"","flags":""},"EndModify":{"offset":"","flags":""},"GetParameter":{"offset":"","flags":""},"SetParameter":{"offset":"","flags":""}}}

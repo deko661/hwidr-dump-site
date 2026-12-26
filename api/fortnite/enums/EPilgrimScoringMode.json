@@ -1,0 +1,1 @@
+{"name":"EPilgrimScoringMode","values":{"IncludeModifiers":"0","EPilgrimScoringMode_MAX":"1","NotActive":"2"},"content":"// Enum /Script/PilgrimCoreRuntime.EPilgrimScoringMode\nenum class EPilgrimScoringMode : uint8_t\n{\n\tIncludeModifiers = 0,\n\tEPilgrimScoringMode_MAX = 1,\n\tNotActive = 2,\n};"}

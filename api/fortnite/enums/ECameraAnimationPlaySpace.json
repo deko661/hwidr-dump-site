@@ -1,0 +1,1 @@
+{"name":"ECameraAnimationPlaySpace","values":{"CameraLocal":"0","UserDefined":"1","EOO_OffsetRandom":"2","EOO_MAX":"3"},"content":"// Enum /Script/EngineCameras.ECameraAnimationPlaySpace\nenum class ECameraAnimationPlaySpace : uint8_t\n{\n\tCameraLocal = 0,\n\tUserDefined = 1,\n\tEOO_OffsetRandom = 2,\n\tEOO_MAX = 3,\n};"}

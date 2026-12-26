@@ -1,0 +1,1 @@
+{"name":"JunoAIPersistenceFeatureData_InGameClass_PersistentInfo","parent":"","size":"0xe8","members":{"SavedAIData":{"type":"struct FSavedAIDataManager","offset":"0x0"}},"functions":{}}

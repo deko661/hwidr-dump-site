@@ -1,0 +1,1 @@
+{"name":"ECameraObjectInterfaceParameterType","values":{"Blendable":"0","ECameraObjectInterfaceParameterType_MAX":"1","Inline":"2"},"content":"// Enum /Script/GameplayCameras.ECameraObjectInterfaceParameterType\nenum class ECameraObjectInterfaceParameterType : uint8_t\n{\n\tBlendable = 0,\n\tECameraObjectInterfaceParameterType_MAX = 1,\n\tInline = 2,\n};"}

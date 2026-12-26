@@ -1,0 +1,1 @@
+{"name":"TransformCommitRequest","parent":"","size":"0x80","members":{"Object":{"type":"class UObject*","offset":"0x0"},"pad_8":{"type":"uint8_t","offset":"0x8"},"Transform":{"type":"struct FTransform","offset":"0x10"},"MirrorIntent":{"type":"enum class EEditModeMirrorIntent","offset":"0x70"},"pad_71":{"type":"uint8_t","offset":"0x71"}},"functions":{}}

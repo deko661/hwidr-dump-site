@@ -1,0 +1,1 @@
+{"name":"EFortPickupTossState","values":{"NotTossed":"0","AtRest":"1","Asynchronous":"2","EFortPlayerMannequinLoadingMode_MAX":"3"},"content":"// Enum /Script/FortniteGame.EFortPickupTossState\nenum class EFortPickupTossState : uint8_t\n{\n\tNotTossed = 0,\n\tAtRest = 1,\n\tAsynchronous = 2,\n\tEFortPlayerMannequinLoadingMode_MAX = 3,\n};"}

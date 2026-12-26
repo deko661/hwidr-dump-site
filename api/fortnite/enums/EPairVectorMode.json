@@ -1,0 +1,1 @@
+{"name":"EPairVectorMode","values":{"Local":"0","EPairVectorMode_MAX":"1","SourceRelativePosition":"2"},"content":"// Enum /Script/ProximityIKOp.EPairVectorMode\nenum class EPairVectorMode : uint8_t\n{\n\tLocal = 0,\n\tEPairVectorMode_MAX = 1,\n\tSourceRelativePosition = 2,\n};"}

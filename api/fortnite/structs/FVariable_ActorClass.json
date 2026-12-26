@@ -1,0 +1,1 @@
+{"name":"FVariable_ActorClass","parent":"FVariable","size":"0x20","members":{"pad_c":{"type":"uint8_t","offset":"0xc"},"RowValue":{"type":"struct FDataTableRowHandle","offset":"0x10"}},"functions":{}}

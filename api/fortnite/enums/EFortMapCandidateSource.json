@@ -1,0 +1,1 @@
+{"name":"EFortMapCandidateSource","values":{"None":"4","Texture":"1","EFortMapCandidateSource_MAX":"2"},"content":"// Enum /Script/FortniteGame.EFortMapCandidateSource\nenum class EFortMapCandidateSource : uint8_t\n{\n\tNone = 0,\n\tTexture = 1,\n\tEFortMapCandidateSource_MAX = 2,\n\tNone = 4,\n};"}

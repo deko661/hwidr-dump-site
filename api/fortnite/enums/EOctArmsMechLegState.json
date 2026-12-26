@@ -1,0 +1,1 @@
+{"name":"EOctArmsMechLegState","values":{"Disabled":"0","Planted":"1","Ground":"2","Ceiling":"3"},"content":"// Enum /Script/OctArmsRuntime.EOctArmsMechLegState\nenum class EOctArmsMechLegState : uint8_t\n{\n\tDisabled = 0,\n\tPlanted = 1,\n\tGround = 2,\n\tCeiling = 3,\n};"}

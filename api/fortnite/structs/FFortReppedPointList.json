@@ -1,0 +1,1 @@
+{"name":"FFortReppedPointList","parent":"FFastArraySerializer","size":"0x60","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"FortReppedPoints":{"type":"struct TArray<struct FFortReppedPoint>","offset":"0x48"},"FortSplineGroundPath":{"type":"class AFortSplineGroundPath*","offset":"0x58"}},"functions":{}}

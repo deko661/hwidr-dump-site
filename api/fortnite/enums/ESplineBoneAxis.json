@@ -1,0 +1,1 @@
+{"name":"ESplineBoneAxis","values":{"None":"0","Y":"1","ESplineBoneAxis_MAX":"2"},"content":"// Enum /Script/AnimGraphRuntime.ESplineBoneAxis\nenum class ESplineBoneAxis : uint8_t\n{\n\tNone = 0,\n\tY = 1,\n\tESplineBoneAxis_MAX = 2,\n};"}

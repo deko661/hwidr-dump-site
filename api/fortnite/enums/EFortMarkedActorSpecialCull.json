@@ -1,0 +1,1 @@
+{"name":"EFortMarkedActorSpecialCull","values":{"None":"0","ReverseDistance":"1","Single":"2","StackSize":"3"},"content":"// Enum /Script/FortniteGame.EFortMarkedActorSpecialCull\nenum class EFortMarkedActorSpecialCull : uint8_t\n{\n\tNone = 0,\n\tReverseDistance = 1,\n\tSingle = 2,\n\tStackSize = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UConditionalProxyCapacityProvider","parent":"UBudgetCategoryCapacityProvider","size":"0x68","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ConditionalCapacityProviders":{"type":"struct TArray<struct FConditionalCapacityProviderEntry>","offset":"0x50"},"ResolvedCapacityProvider":{"type":"class UBudgetCategoryCapacityProvider*","offset":"0x60"}},"functions":{}}

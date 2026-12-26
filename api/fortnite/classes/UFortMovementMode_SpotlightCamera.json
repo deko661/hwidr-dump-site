@@ -1,0 +1,1 @@
+{"name":"UFortMovementMode_SpotlightCamera","parent":"UFortMovementMode_BaseExtLogic","size":"0x248","members":{"pad_20c":{"type":"uint8_t","offset":"0x20c"}},"functions":{}}

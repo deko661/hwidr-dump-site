@@ -1,0 +1,1 @@
+{"name":"URotateAimedObjectToCameraRayUpdateFunction","parent":"UFirstPersonUpdateFunction","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"RotationRatios":{"type":"struct FRotator","offset":"0x28"}},"functions":{}}

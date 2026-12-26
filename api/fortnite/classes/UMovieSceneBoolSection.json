@@ -1,0 +1,1 @@
+{"name":"UMovieSceneBoolSection","parent":"UMovieSceneSection","size":"0x210","members":{"pad_123":{"type":"uint8_t","offset":"0x123"},"DefaultValue":{"type":"bool","offset":"0x140"},"pad_141":{"type":"uint8_t","offset":"0x141"},"BoolCurve":{"type":"struct FMovieSceneBoolChannel","offset":"0x148"}},"functions":{}}

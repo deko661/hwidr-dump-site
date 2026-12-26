@@ -1,0 +1,1 @@
+{"name":"FortAthenaLivingWorldEventRuntime","parent":"","size":"0x48","members":{"EventDataRuntimes":{"type":"struct TArray<struct FFortAthenaLivingWorldEventDataRuntime>","offset":"0x0"},"RuntimeSpawnDatas":{"type":"struct TArray<struct FFortAthenaLivingWorldEventRuntimeSpawnData>","offset":"0x10"},"pad_20":{"type":"uint8_t","offset":"0x20"}},"functions":{}}

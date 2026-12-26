@@ -1,0 +1,1 @@
+{"name":"ESparksAnimatableState","values":{"None":"0","Animatable":"1","ESparksAnimatableState_MAX":"2","Main":"4"},"content":"// Enum /Script/SparksCharacterCommonRuntime.ESparksAnimatableState\nenum class ESparksAnimatableState : uint8_t\n{\n\tNone = 0,\n\tAnimatable = 1,\n\tESparksAnimatableState_MAX = 2,\n\tMain = 4,\n};"}

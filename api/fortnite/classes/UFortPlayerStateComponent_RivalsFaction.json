@@ -1,0 +1,1 @@
+{"name":"UFortPlayerStateComponent_RivalsFaction","parent":"UFortPlayerStateComponent","size":"0xc0","members":{"PlayerFaction":{"type":"struct FName","offset":"0xb8"},"pad_bc":{"type":"uint8_t","offset":"0xbc"}},"functions":{}}

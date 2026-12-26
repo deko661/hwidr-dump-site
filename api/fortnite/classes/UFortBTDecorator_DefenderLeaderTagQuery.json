@@ -1,0 +1,1 @@
+{"name":"UFortBTDecorator_DefenderLeaderTagQuery","parent":"UBTDecorator","size":"0xb0","members":{"pad_65":{"type":"uint8_t","offset":"0x65"},"LeaderTagQuery":{"type":"struct FGameplayTagQuery","offset":"0x68"}},"functions":{}}

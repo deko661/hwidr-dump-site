@@ -1,0 +1,1 @@
+{"name":"FRigUnit_GetSlotLocalWeight","parent":"FRigUnit_AnimNextBase","size":"0x10","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SlotNodeName":{"type":"struct FName","offset":"0x8"},"LocalWeight":{"type":"float","offset":"0xc"}},"functions":{}}

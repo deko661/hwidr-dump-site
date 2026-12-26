@@ -1,0 +1,1 @@
+{"name":"UAthenaInventoryGroupMinorMedallion","parent":"UAthenaInventoryGroupMedallion","size":"0x420","members":{"pad_3b8":{"type":"uint8_t","offset":"0x3b8"}},"functions":{}}

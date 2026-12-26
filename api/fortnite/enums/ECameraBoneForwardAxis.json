@@ -1,0 +1,1 @@
+{"name":"ECameraBoneForwardAxis","values":{"XForward":"0","ECameraBoneForwardAxis_MAX":"1","ViewTargetTransform":"2"},"content":"// Enum /Script/FortniteGame.ECameraBoneForwardAxis\nenum class ECameraBoneForwardAxis : uint8_t\n{\n\tXForward = 0,\n\tECameraBoneForwardAxis_MAX = 1,\n\tViewTargetTransform = 2,\n};"}

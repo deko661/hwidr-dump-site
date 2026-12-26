@@ -1,0 +1,1 @@
+{"name":"PairedWeightContainer","parent":"","size":"0x10","members":{"Weights":{"type":"struct TArray<struct FPairedWeightEntry>","offset":"0x0"}},"functions":{}}

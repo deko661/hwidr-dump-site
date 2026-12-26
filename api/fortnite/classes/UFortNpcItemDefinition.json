@@ -1,0 +1,1 @@
+{"name":"UFortNpcItemDefinition","parent":"UFortWorldItemDefinition","size":"0xb8","members":{"pad_9b":{"type":"uint8_t","offset":"0x9b"},"ChallengeBundles":{"type":"struct TArray<struct TSoftObjectPtr<class UObject>>","offset":"0xa8"}},"functions":{}}

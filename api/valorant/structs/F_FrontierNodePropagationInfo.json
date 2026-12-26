@@ -1,0 +1,1 @@
+{"name":"F_FrontierNodePropagationInfo","parent":"","size":"0x8","members":{"NodeIndex":{"type":"std::int32_t","offset":"0x0"},"PropagatedToTimestamp":{"type":"float","offset":"0x4"}},"functions":{}}

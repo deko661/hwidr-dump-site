@@ -1,0 +1,1 @@
+{"name":"FFortTrackedData_Tags","parent":"FFortTrackedDataType","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Tags":{"type":"struct FGameplayTagContainer","offset":"0x8"},"TagTrackingType":{"type":"enum class ETrackedTagType","offset":"0x28"},"pad_29":{"type":"uint8_t","offset":"0x29"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"StateTreeBreakTransformPropertyFunctionInstanceData","parent":"","size":"0xa0","members":{"InTransform":{"type":"struct FTransform","offset":"0x0"},"OutTranslation":{"type":"struct FVector","offset":"0x60"},"pad_78":{"type":"uint8_t","offset":"0x78"},"OutRotation":{"type":"struct FQuat","offset":"0x80"}},"functions":{}}

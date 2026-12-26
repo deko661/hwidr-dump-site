@@ -1,0 +1,1 @@
+{"name":"E_EMontageNotifyTickType","values":{"Queued":"0","BranchingPoint":"1","EMontageNotifyTickType_MAX":"2"},"content":"// Object index 10915\n    enum class E_EMontageNotifyTickType : std::uint8_t\n    {\n        Queued = 0,\n        BranchingPoint = 1,\n        EMontageNotifyTickType_MAX = 2,\n    };"}

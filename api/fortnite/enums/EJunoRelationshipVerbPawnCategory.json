@@ -1,0 +1,1 @@
+{"name":"EJunoRelationshipVerbPawnCategory","values":{"None":"0","Players":"1","Manual":"2","EJunoSafeZoneActivationPolicy_MAX":"3"},"content":"// Enum /Script/JunoGameNative.EJunoRelationshipVerbPawnCategory\nenum class EJunoRelationshipVerbPawnCategory : uint8_t\n{\n\tNone = 0,\n\tPlayers = 1,\n\tManual = 2,\n\tEJunoSafeZoneActivationPolicy_MAX = 3,\n};"}

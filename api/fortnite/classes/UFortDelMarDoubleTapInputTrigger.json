@@ -1,0 +1,1 @@
+{"name":"UFortDelMarDoubleTapInputTrigger","parent":"UInputTrigger","size":"0x60","members":{"Delay":{"type":"float","offset":"0x50"},"pad_54":{"type":"uint8_t","offset":"0x54"}},"functions":{}}

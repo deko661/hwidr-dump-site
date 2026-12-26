@@ -1,0 +1,1 @@
+{"name":"UJunoDeltasSaveHandler","parent":"UObject","size":"0x118","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SaveHandler":{"type":"class UDeltaFileSaveHandler*","offset":"0x110"}},"functions":{}}

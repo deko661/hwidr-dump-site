@@ -1,0 +1,1 @@
+{"name":"F_GeometryCollectionAutoInstanceMesh","parent":"","size":"0x30","members":{"Mesh":{"type":"void*","offset":"0x0"},"Materials":{"type":"TArray<void*>","offset":"0x8"},"NumInstances":{"type":"std::int32_t","offset":"0x18"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"CustomData":{"type":"TArray<float>","offset":"0x20"}},"functions":{}}

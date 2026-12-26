@@ -1,0 +1,1 @@
+{"name":"FAIEscalateReasonCondition_TooClose","parent":"FAIEscalateReasonCondition","size":"0xd8","members":{"pad_5c":{"type":"uint8_t","offset":"0x5c"},"TooCloseDistance":{"type":"struct FScalableFloat","offset":"0x60"},"StopConditionDistance":{"type":"struct FScalableFloat","offset":"0x88"},"DoPathTest":{"type":"struct FScalableFloat","offset":"0xb0"}},"functions":{}}

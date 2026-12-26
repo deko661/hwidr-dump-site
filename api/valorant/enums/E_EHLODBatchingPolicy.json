@@ -1,0 +1,1 @@
+{"name":"E_EHLODBatchingPolicy","values":{"None":"0","MeshSection":"1","Instancing":"2","EHLODBatchingPolicy_MAX":"3"},"content":"// Object index 10370\n    enum class E_EHLODBatchingPolicy : std::uint8_t\n    {\n        None = 0,\n        MeshSection = 1,\n        Instancing = 2,\n        EHLODBatchingPolicy_MAX = 3,\n    };"}

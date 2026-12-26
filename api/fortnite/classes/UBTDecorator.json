@@ -1,0 +1,1 @@
+{"name":"UBTDecorator","parent":"UBTAuxiliaryNode","size":"0x68","members":{"pad_56":{"type":"uint8_t","offset":"0x56"},"pad_61":{"type":"uint8_t","offset":"0x61"},"FlowAbortMode":{"type":"uint8_t","offset":"0x64"},"pad_65":{"type":"uint8_t","offset":"0x65"},"bInverseCondition":{"type":"bool","offset":"0x60"}},"functions":{}}

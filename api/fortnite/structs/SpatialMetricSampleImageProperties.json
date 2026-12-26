@@ -1,0 +1,1 @@
+{"name":"SpatialMetricSampleImageProperties","parent":"","size":"0x10","members":{"ImageSize":{"type":"int32_t","offset":"0x0"},"MinWorldUnitsPerPixel":{"type":"int32_t","offset":"0x4"},"WorldColorSaturation":{"type":"float","offset":"0x8"},"SpatialValueAlpha":{"type":"float","offset":"0xc"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortNetworkScope","values":{"Neither":"0","Server":"1","EFortNetworkScope_MAX":"2","Vote":"4"},"content":"// Enum /Script/FortniteGame.EFortNetworkScope\nenum class EFortNetworkScope : uint8_t\n{\n\tNeither = 0,\n\tServer = 1,\n\tEFortNetworkScope_MAX = 2,\n\tVote = 4,\n};"}

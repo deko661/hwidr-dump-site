@@ -1,0 +1,1 @@
+{"name":"UActorComponent_SpotlightCamera","parent":"UActorComponent","size":"0xe8","members":{"TagsThatBlockSpotlightCamera":{"type":"struct FGameplayTagContainer","offset":"0xb8"},"MovementModeRuntimeData":{"type":"class UFortMovementMode_BaseExtRuntimeData*","offset":"0xd8"},"MovementMode":{"type":"class UFortMovementMode_SpotlightCamera*","offset":"0xe0"}},"functions":{}}

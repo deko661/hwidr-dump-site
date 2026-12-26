@@ -1,0 +1,1 @@
+{"name":"UFortMovementMode_ExtLogicFlyingBarnTowel","parent":"UFortMovementMode_ExtLogicFlyingJetpack","size":"0x2a40","members":{"pad_2768":{"type":"uint8_t","offset":"0x2768"}},"functions":{}}

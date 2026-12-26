@@ -1,0 +1,1 @@
+{"name":"FSproutOverflowInventoryFastArray","parent":"FFastArraySerializer","size":"0x60","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"Entries":{"type":"struct TArray<struct FSproutOverflowFastArrayEntry>","offset":"0x48"},"InventoryOverflowComponent":{"type":"class USproutControllerComponent_InventoryOverflow*","offset":"0x58"}},"functions":{}}

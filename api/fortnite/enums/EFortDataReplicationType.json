@@ -1,0 +1,1 @@
+{"name":"EFortDataReplicationType","values":{"None":"0","Custom":"1","Found":"2","EFortDataStoreQueryResult_MAX":"3"},"content":"// Enum /Script/FortniteGame.EFortDataReplicationType\nenum class EFortDataReplicationType : uint8_t\n{\n\tNone = 0,\n\tCustom = 1,\n\tFound = 2,\n\tEFortDataStoreQueryResult_MAX = 3,\n};"}

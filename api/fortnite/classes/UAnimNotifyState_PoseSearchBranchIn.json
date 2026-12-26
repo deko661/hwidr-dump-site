@@ -1,0 +1,1 @@
+{"name":"UAnimNotifyState_PoseSearchBranchIn","parent":"UAnimNotifyState_PoseSearchBase","size":"0x38","members":{"pad_2a":{"type":"uint8_t","offset":"0x2a"},"Database":{"type":"class UPoseSearchDatabase*","offset":"0x30"}},"functions":{}}

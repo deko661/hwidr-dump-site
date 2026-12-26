@@ -1,0 +1,1 @@
+{"name":"EFortServerStatus","values":{"Launching":"0","StartingMode":"1","ServerTravel":"2","Restarting":"3","EFortServerStatus_MAX":"4"},"content":"// Enum /Script/FortniteGame.EFortServerStatus\nenum class EFortServerStatus : uint8_t\n{\n\tLaunching = 0,\n\tStartingMode = 1,\n\tServerTravel = 2,\n\tRestarting = 3,\n\tEFortServerStatus_MAX = 4,\n};"}

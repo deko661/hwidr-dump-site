@@ -1,0 +1,1 @@
+{"name":"EFortSquadComsQuickChatAction","values":{"ClearAllPings":"0","EFortSquadComsQuickChatAction_MAX":"1","MtxCurrency":"2"},"content":"// Enum /Script/FortniteUI.EFortSquadComsQuickChatAction\nenum class EFortSquadComsQuickChatAction : uint8_t\n{\n\tClearAllPings = 0,\n\tEFortSquadComsQuickChatAction_MAX = 1,\n\tMtxCurrency = 2,\n};"}

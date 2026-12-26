@@ -1,0 +1,1 @@
+{"name":"EFMJamSongCatalogSortDirection","values":{"Ascending":"0","Num":"1","Failed":"2","SuccessCached":"3"},"content":"// Enum /Script/FMJamCatalogRuntime.EFMJamSongCatalogSortDirection\nenum class EFMJamSongCatalogSortDirection : uint8_t\n{\n\tAscending = 0,\n\tNum = 1,\n\tFailed = 2,\n\tSuccessCached = 3,\n};"}

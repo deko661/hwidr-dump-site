@@ -1,0 +1,1 @@
+{"name":"StatColorMapping","parent":"","size":"0x28","members":{"StatName":{"type":"class FString","offset":"0x0"},"ColorMap":{"type":"struct TArray<struct FStatColorMapEntry>","offset":"0x10"},"pad_21":{"type":"uint8_t","offset":"0x21"},"DisableBlend":{"type":"bool","offset":"0x20"}},"functions":{}}

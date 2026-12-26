@@ -1,0 +1,1 @@
+{"name":"UThresholdScrollBox","parent":"UScrollBox","size":"0xbe0","members":{"pad_bb0":{"type":"uint8_t","offset":"0xbb0"},"ScrollThreshold":{"type":"float","offset":"0xbd0"},"pad_bd4":{"type":"uint8_t","offset":"0xbd4"}},"functions":{}}

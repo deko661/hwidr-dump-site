@@ -1,0 +1,1 @@
+{"name":"EAspectRatioAxisConstraint","values":{"AspectRatio_MaintainYFOV":"0","AspectRatio_MajorAxisFOV":"1","KeepRelative":"2","SnapToTarget":"3"},"content":"// Enum /Script/Engine.EAspectRatioAxisConstraint\nenum class EAspectRatioAxisConstraint : uint8_t\n{\n\tAspectRatio_MaintainYFOV = 0,\n\tAspectRatio_MajorAxisFOV = 1,\n\tKeepRelative = 2,\n\tSnapToTarget = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ContextualAnimSet","parent":"","size":"0x28","members":{"Tracks":{"type":"struct TArray<struct FContextualAnimTrack>","offset":"0x0"},"WarpPoints":{"type":"uint8_t>","offset":"0x10"},"Name":{"type":"struct FName","offset":"0x20"},"RandomWeight":{"type":"float","offset":"0x24"}},"functions":{}}

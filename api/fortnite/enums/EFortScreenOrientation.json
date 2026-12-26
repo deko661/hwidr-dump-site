@@ -1,0 +1,1 @@
+{"name":"EFortScreenOrientation","values":{"Landscape":"0","EFortScreenOrientation_MAX":"1","Allowed":"2"},"content":"// Enum /Script/FortniteGame.EFortScreenOrientation\nenum class EFortScreenOrientation : uint8_t\n{\n\tLandscape = 0,\n\tEFortScreenOrientation_MAX = 1,\n\tAllowed = 2,\n};"}

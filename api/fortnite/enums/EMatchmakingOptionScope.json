@@ -1,0 +1,1 @@
+{"name":"EMatchmakingOptionScope","values":{"Match":"0","Squad":"1","EMatchmakingOptionScope_MAX":"2","None":"4"},"content":"// Enum /Script/FortniteGame.EMatchmakingOptionScope\nenum class EMatchmakingOptionScope : uint8_t\n{\n\tMatch = 0,\n\tSquad = 1,\n\tEMatchmakingOptionScope_MAX = 2,\n\tNone = 4,\n};"}

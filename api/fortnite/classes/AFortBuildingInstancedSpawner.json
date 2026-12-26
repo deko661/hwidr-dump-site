@@ -1,0 +1,1 @@
+{"name":"AFortBuildingInstancedSpawner","parent":"ABuildingSMActor","size":"0xb18","members":{"pad_b0b":{"type":"uint8_t","offset":"0xb0b"},"BuildingToInstance":{"type":"class ABuildingSMActor*","offset":"0xb10"}},"functions":{}}

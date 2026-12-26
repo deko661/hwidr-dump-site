@@ -1,0 +1,1 @@
+{"name":"UEnvQueryTest_PathfindingBatch","parent":"UEnvQueryTest_Pathfinding","size":"0x2c0","members":{"ScanRangeMultiplier":{"type":"struct FAIDataProviderFloatValue","offset":"0x288"}},"functions":{}}

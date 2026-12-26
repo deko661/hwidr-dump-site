@@ -1,0 +1,1 @@
+{"name":"UDelMarCosmeticItemDefinition","parent":"UFortAccountItemDefinition","size":"0x140","members":{"pad_110":{"type":"uint8_t","offset":"0x110"},"Slot":{"type":"struct FGameplayTag","offset":"0x128"},"pad_12c":{"type":"uint8_t","offset":"0x12c"},"CosmeticActorClasses":{"type":"struct TArray<uint8_t>","offset":"0x130"}},"functions":{}}

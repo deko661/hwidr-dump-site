@@ -1,0 +1,1 @@
+{"name":"FZoneGraphTagFilterCondition","parent":"FMassStateTreeConditionBase","size":"0x38","members":{"pad_23":{"type":"uint8_t","offset":"0x23"},"Filter":{"type":"struct FZoneGraphTagFilter","offset":"0x28"},"bInvert":{"type":"bool","offset":"0x34"},"pad_35":{"type":"uint8_t","offset":"0x35"}},"functions":{}}

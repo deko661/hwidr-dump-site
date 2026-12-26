@@ -1,0 +1,1 @@
+{"name":"JunoAdditionalPOIPersistentData","parent":"","size":"0x18","members":{"RegistryID":{"type":"struct FDataRegistryId","offset":"0x0"},"SlotGuid":{"type":"struct FGuid","offset":"0x8"}},"functions":{}}

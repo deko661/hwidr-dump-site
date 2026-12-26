@@ -1,0 +1,1 @@
+{"name":"ECrossplayPreference","values":{"NoSelection":"0","OptedOut":"1","ECrossplayPreference_MAX":"2"},"content":"// Enum /Script/Party.ECrossplayPreference\nenum class ECrossplayPreference : uint8_t\n{\n\tNoSelection = 0,\n\tOptedOut = 1,\n\tECrossplayPreference_MAX = 2,\n};"}

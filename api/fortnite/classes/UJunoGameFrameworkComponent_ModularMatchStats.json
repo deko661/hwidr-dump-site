@@ -1,0 +1,1 @@
+{"name":"UJunoGameFrameworkComponent_ModularMatchStats","parent":"UGameFrameworkComponent","size":"0x138","members":{"OnMatchStatsUpdated":{"type":"struct FMulticastScriptDelegate","offset":"0xb8"},"ReplicatedMatchStats":{"type":"struct FJunoModularMatchStatFastArray","offset":"0xc8"},"pad_128":{"type":"uint8_t","offset":"0x128"}},"functions":{}}

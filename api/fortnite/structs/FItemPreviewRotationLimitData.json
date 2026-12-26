@@ -1,0 +1,1 @@
+{"name":"FItemPreviewRotationLimitData","parent":"FContextualItemData","size":"0x20","members":{"RotationAngleRange":{"type":"struct FFloatRange","offset":"0x0"},"RotationAngleRangeOverrides":{"type":"uint8_t>","offset":"0x10"}},"functions":{}}

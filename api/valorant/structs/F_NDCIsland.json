@@ -1,0 +1,1 @@
+{"name":"F_NDCIsland","parent":"","size":"0x70","members":{"Owner":{"type":"void*","offset":"0x0"},"Bounds":{"type":"std::uint8_t","offset":"0x8"},"NiagaraSystems":{"type":"TArray<void*>","offset":"0x40"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

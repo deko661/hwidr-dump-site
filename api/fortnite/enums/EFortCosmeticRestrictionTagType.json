@@ -1,0 +1,1 @@
+{"name":"EFortCosmeticRestrictionTagType","values":{"ItemTags":"0","Both":"1","PawnLoadout":"2","PawnLoadoutComponent":"3"},"content":"// Enum /Script/FortniteGame.EFortCosmeticRestrictionTagType\nenum class EFortCosmeticRestrictionTagType : uint8_t\n{\n\tItemTags = 0,\n\tBoth = 1,\n\tPawnLoadout = 2,\n\tPawnLoadoutComponent = 3,\n};"}

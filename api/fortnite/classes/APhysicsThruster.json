@@ -1,0 +1,1 @@
+{"name":"APhysicsThruster","parent":"ARigidBodyBase","size":"0x280","members":{"ThrusterComponent":{"type":"class UPhysicsThrusterComponent*","offset":"0x278"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"QuickbarProxySlotIconContainer","parent":"","size":"0x10","members":{"SlotIcons":{"type":"struct TArray<class UPaperSprite*>","offset":"0x0"}},"functions":{}}

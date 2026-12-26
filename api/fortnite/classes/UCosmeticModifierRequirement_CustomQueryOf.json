@@ -1,0 +1,1 @@
+{"name":"UCosmeticModifierRequirement_CustomQueryOf","parent":"UCosmeticModifierRequirement","size":"0x88","members":{"pad_29":{"type":"uint8_t","offset":"0x29"},"TagQueryIdentifierToRequirement":{"type":"uint8_t>","offset":"0x30"},"TagQuery":{"type":"struct FGameplayTagQuery","offset":"0x40"}},"functions":{}}

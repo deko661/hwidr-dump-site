@@ -1,0 +1,1 @@
+{"name":"FortLootGroupWeightData","parent":"","size":"0x30","members":{"Weight":{"type":"struct FScalableFloat","offset":"0x0"},"LootRowRequiredTag":{"type":"struct FGameplayTag","offset":"0x28"},"pad_2c":{"type":"uint8_t","offset":"0x2c"}},"functions":{}}

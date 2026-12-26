@@ -1,0 +1,1 @@
+{"name":"UFortAthenaTutorialScreenData","parent":"UDataAsset","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TutorialSteps":{"type":"struct TArray<struct FFortAthenaTutorialStepInfo>","offset":"0x28"},"StandaloneTutorialSteps":{"type":"struct TArray<struct FFortAthenaTutorialStandaloneStepInfo>","offset":"0x38"}},"functions":{}}

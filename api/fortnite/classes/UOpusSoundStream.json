@@ -1,0 +1,1 @@
+{"name":"UOpusSoundStream","parent":"USoundWave","size":"0x380","members":{"pad_260":{"type":"uint8_t","offset":"0x260"}},"functions":{}}

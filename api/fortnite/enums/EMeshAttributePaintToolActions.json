@@ -1,0 +1,1 @@
+{"name":"EMeshAttributePaintToolActions","values":{"NoAction":"0","Output":"1"},"content":"// Enum /Script/MeshModelingTools.EMeshAttributePaintToolActions\nenum class EMeshAttributePaintToolActions : uint8_t\n{\n\tNoAction = 0,\n\tOutput = 1,\n};"}

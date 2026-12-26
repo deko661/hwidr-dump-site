@@ -1,0 +1,1 @@
+{"name":"EPilgrimMicrophoneIssueType","values":{"CheckMicInput":"0","Unknown":"1","Solo":"2","EPilgrimQuickplayLeaderboardActivity_MAX":"3"},"content":"// Enum /Script/PilgrimQuickplayUI.EPilgrimMicrophoneIssueType\nenum class EPilgrimMicrophoneIssueType : uint8_t\n{\n\tCheckMicInput = 0,\n\tUnknown = 1,\n\tSolo = 2,\n\tEPilgrimQuickplayLeaderboardActivity_MAX = 3,\n};"}

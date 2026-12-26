@@ -1,0 +1,1 @@
+{"name":"EBuoyancyEventFlags","values":{"None":"0","Continue":"1","EBuoyancyEventFlags_MAX":"2"},"content":"// Enum /Script/Buoyancy.EBuoyancyEventFlags\nenum class EBuoyancyEventFlags : uint8_t\n{\n\tNone = 0,\n\tContinue = 1,\n\tEBuoyancyEventFlags_MAX = 2,\n};"}

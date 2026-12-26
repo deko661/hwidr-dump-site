@@ -1,0 +1,1 @@
+{"name":"ReplayDataActorPosition","parent":"","size":"0x18","members":{"Position":{"type":"struct FVector_NetQuantize","offset":"0x0"}},"functions":{}}

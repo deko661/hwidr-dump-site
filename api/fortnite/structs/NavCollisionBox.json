@@ -1,0 +1,1 @@
+{"name":"NavCollisionBox","parent":"","size":"0x30","members":{"Offset":{"type":"struct FVector","offset":"0x0"},"Extent":{"type":"struct FVector","offset":"0x18"}},"functions":{}}

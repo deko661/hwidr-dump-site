@@ -1,0 +1,1 @@
+{"name":"UImageSequenceProtocol_EXR","parent":"UImageSequenceProtocol","size":"0xa8","members":{"pad_51":{"type":"uint8_t","offset":"0x51"},"bCompressed":{"type":"bool","offset":"0x98"},"CaptureGamut":{"type":"uint8_t","offset":"0x99"},"pad_9a":{"type":"uint8_t","offset":"0x9a"}},"functions":{}}

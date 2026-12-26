@@ -1,0 +1,1 @@
+{"name":"UFortDelilahShopTokenType","parent":"UFortTokenType","size":"0x198","members":{"DurationDays":{"type":"int32_t","offset":"0x180"},"pad_184":{"type":"uint8_t","offset":"0x184"},"StartDate":{"type":"struct FDateTime","offset":"0x188"},"EndDate":{"type":"struct FDateTime","offset":"0x190"}},"functions":{}}

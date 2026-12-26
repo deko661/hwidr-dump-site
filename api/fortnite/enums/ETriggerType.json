@@ -1,0 +1,1 @@
+{"name":"ETriggerType","values":{"Explicit":"0","Blocker":"1","BothWait":"2","OnlyClientWait":"3"},"content":"// Enum /Script/EnhancedInput.ETriggerType\nenum class ETriggerType : uint8_t\n{\n\tExplicit = 0,\n\tBlocker = 1,\n\tBothWait = 2,\n\tOnlyClientWait = 3,\n};"}

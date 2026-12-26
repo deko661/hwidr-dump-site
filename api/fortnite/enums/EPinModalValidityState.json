@@ -1,0 +1,1 @@
+{"name":"EPinModalValidityState","values":{"None":"0","Success":"1","EPinModalValidityState_MAX":"2","CounterClockwise":"4"},"content":"// Enum /Script/FortniteGame.EPinModalValidityState\nenum class EPinModalValidityState : uint8_t\n{\n\tNone = 0,\n\tSuccess = 1,\n\tEPinModalValidityState_MAX = 2,\n\tCounterClockwise = 4,\n};"}

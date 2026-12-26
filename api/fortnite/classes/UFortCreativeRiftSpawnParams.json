@@ -1,0 +1,1 @@
+{"name":"UFortCreativeRiftSpawnParams","parent":"UFortMissionEventParams","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"RiftSpawn":{"type":"class ABuildingRift*","offset":"0x28"},"pad_30":{"type":"uint8_t","offset":"0x30"},"bResumeRift":{"type":"bool","offset":"0x38"},"pad_39":{"type":"uint8_t","offset":"0x39"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ETouchButtonState","values":{"Released":"0","ToggledOn":"1","Count":"2","Low":"4","High":"5"},"content":"// Enum /Script/FortniteUI.ETouchButtonState\nenum class ETouchButtonState : uint8_t\n{\n\tReleased = 0,\n\tToggledOn = 1,\n\tCount = 2,\n\tLow = 4,\n\tHigh = 5,\n};"}

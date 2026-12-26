@@ -1,0 +1,1 @@
+{"name":"EJunoWorldSettingOptions_BuildMode","values":{"Survival":"0","Hardcore":"1","EJunoWorldSettingOptions_MAX":"2","Owner":"4"},"content":"// Enum /Script/JunoWorldManagement.EJunoWorldSettingOptions_BuildMode\nenum class EJunoWorldSettingOptions_BuildMode : uint8_t\n{\n\tSurvival = 0,\n\tHardcore = 1,\n\tEJunoWorldSettingOptions_MAX = 2,\n\tOwner = 4,\n};"}

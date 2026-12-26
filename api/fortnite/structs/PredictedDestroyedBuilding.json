@@ -1,0 +1,1 @@
+{"name":"PredictedDestroyedBuilding","parent":"","size":"0x20","members":{"Building":{"type":"struct TScriptInterface<class UObject>","offset":"0x0"},"HitComponent":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x10"},"HitIndex":{"type":"int32_t","offset":"0x18"},"time":{"type":"float","offset":"0x1c"}},"functions":{}}

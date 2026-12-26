@@ -1,0 +1,1 @@
+{"name":"FActiveGameplayCueContainer","parent":"FFastArraySerializer","size":"0x68","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"GameplayCues":{"type":"struct TArray<struct FActiveGameplayCue>","offset":"0x48"},"pad_58":{"type":"uint8_t","offset":"0x58"},"Owner":{"type":"class UAbilitySystemComponent*","offset":"0x60"}},"functions":{}}

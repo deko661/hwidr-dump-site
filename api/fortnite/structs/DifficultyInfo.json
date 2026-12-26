@@ -1,0 +1,1 @@
+{"name":"DifficultyInfo","parent":"","size":"0x10","members":{"GemsInProgress":{"type":"struct TArray<struct FTrackItemInfo>","offset":"0x0"}},"functions":{}}

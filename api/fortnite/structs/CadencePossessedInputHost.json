@@ -1,0 +1,1 @@
+{"name":"CadencePossessedInputHost","parent":"","size":"0x28","members":{"Host":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x0"},"Events":{"type":"uint8_t>","offset":"0x8"},"Receiver":{"type":"class UCadencePossessedInputReceiver*","offset":"0x18"},"pad_20":{"type":"uint8_t","offset":"0x20"}},"functions":{}}

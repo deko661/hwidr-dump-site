@@ -1,0 +1,1 @@
+{"name":"FRigUnit_QuaternionToAxisAndAngle","parent":"FRigUnit","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Argument":{"type":"struct FQuat","offset":"0x10"},"Axis":{"type":"struct FVector","offset":"0x30"},"Angle":{"type":"float","offset":"0x48"},"pad_4c":{"type":"uint8_t","offset":"0x4c"}},"functions":{}}

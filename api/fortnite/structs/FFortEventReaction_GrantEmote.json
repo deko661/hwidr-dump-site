@@ -1,0 +1,1 @@
+{"name":"FFortEventReaction_GrantEmote","parent":"FEventReactionBase","size":"0x78","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"EmoteToGrant":{"type":"struct FExternalEmoteCategory","offset":"0x8"}},"functions":{}}

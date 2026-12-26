@@ -1,0 +1,1 @@
+{"name":"UNPCCharacterModifier_Bots","parent":"UNPCCharacterModifier","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"bGenerateRandomName":{"type":"bool","offset":"0x28"},"bUseFixedName":{"type":"bool","offset":"0x29"},"pad_2a":{"type":"uint8_t","offset":"0x2a"},"FixedBotName":{"type":"class FString","offset":"0x30"}},"functions":{}}

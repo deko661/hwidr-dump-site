@@ -1,0 +1,1 @@
+{"name":"S_UI_Art_Utilities_Material_Parameters","parent":"","size":"0x1c","members":{"Widget_2_32CC6B6C41CD75203EC6C38BE017D6E2":{"type":"class UWidget*","offset":"0x0"},"SourceValue_7_C2C139B34828522DFDBA03957F34C8D4":{"type":"class FString","offset":"0x8"},"TargetParameter_8_AB1F32FF467CF02BA6394FAAEF1D02C4":{"type":"struct FName","offset":"0x18"}},"functions":{}}

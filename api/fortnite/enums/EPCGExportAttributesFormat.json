@@ -1,0 +1,1 @@
+{"name":"EPCGExportAttributesFormat","values":{"Binary":"0","EPCGExportAttributesFormat_MAX":"1","ByElement":"2"},"content":"// Enum /Script/PCG.EPCGExportAttributesFormat\nenum class EPCGExportAttributesFormat : uint8_t\n{\n\tBinary = 0,\n\tEPCGExportAttributesFormat_MAX = 1,\n\tByElement = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ENDIDataChannelSpawnScaleMode","values":{"Override":"0","Max":"1","FixedSize":"2","ENDIExport_MAX":"3"},"content":"// Enum /Script/Niagara.ENDIDataChannelSpawnScaleMode\nenum class ENDIDataChannelSpawnScaleMode : uint8_t\n{\n\tOverride = 0,\n\tMax = 1,\n\tFixedSize = 2,\n\tENDIExport_MAX = 3,\n};"}

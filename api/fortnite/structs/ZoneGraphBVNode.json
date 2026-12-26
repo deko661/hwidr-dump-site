@@ -1,0 +1,1 @@
+{"name":"ZoneGraphBVNode","parent":"","size":"0x10","members":{"MinX":{"type":"uint16_t","offset":"0x0"},"MinY":{"type":"uint16_t","offset":"0x2"},"MinZ":{"type":"uint16_t","offset":"0x4"},"MaxX":{"type":"uint16_t","offset":"0x6"},"MaxY":{"type":"uint16_t","offset":"0x8"},"MaxZ":{"type":"uint16_t","offset":"0xa"},"Index":{"type":"int32_t","offset":"0xc"}},"functions":{}}

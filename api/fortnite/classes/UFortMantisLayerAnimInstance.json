@@ -1,0 +1,1 @@
+{"name":"UFortMantisLayerAnimInstance","parent":"UFortPlayerAnimInstanceProxy","size":"0x11c0","members":{"pad_11a2":{"type":"uint8_t","offset":"0x11a2"},"MantisAnimInstanceInfo":{"type":"struct FFortMantisReplicatedAnimInstanceInfo","offset":"0x11b0"}},"functions":{}}

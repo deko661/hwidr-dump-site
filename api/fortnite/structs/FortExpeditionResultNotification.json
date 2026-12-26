@@ -1,0 +1,1 @@
+{"name":"FortExpeditionResultNotification","parent":"","size":"0x18","members":{"bExpeditionSucceeded":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"ExpeditionRewards":{"type":"struct TArray<struct FMcpLootEntry>","offset":"0x8"}},"functions":{}}

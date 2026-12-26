@@ -1,0 +1,1 @@
+{"name":"DeployedCoverSpawnInfo","parent":"","size":"0x20","members":{"bIsValid":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"OverlappingActors":{"type":"struct TArray<class AActor*>","offset":"0x8"},"BaseActor":{"type":"class AActor*","offset":"0x18"}},"functions":{}}

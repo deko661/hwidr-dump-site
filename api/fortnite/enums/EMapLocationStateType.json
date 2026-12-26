@@ -1,0 +1,1 @@
+{"name":"EMapLocationStateType","values":{"Normal":"0","Undiscovered":"1","EMapLocationStateType_MAX":"2"},"content":"// Enum /Script/FortniteGame.EMapLocationStateType\nenum class EMapLocationStateType : uint8_t\n{\n\tNormal = 0,\n\tUndiscovered = 1,\n\tEMapLocationStateType_MAX = 2,\n};"}

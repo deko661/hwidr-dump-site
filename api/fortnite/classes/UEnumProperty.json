@@ -1,0 +1,1 @@
+{"name":"UEnumProperty","parent":"UProperty","size":"0x80","members":{"pad_30":{"type":"uint8_t","offset":"0x30"},"UnderlyingProp":{"type":"class UNumericProperty*","offset":"0x70"},"Enum":{"type":"class UEnum*","offset":"0x78"}},"functions":{}}

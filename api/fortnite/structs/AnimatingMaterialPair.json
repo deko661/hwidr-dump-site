@@ -1,0 +1,1 @@
+{"name":"AnimatingMaterialPair","parent":"","size":"0x10","members":{"Original":{"type":"class UMaterialInterface*","offset":"0x0"},"Override":{"type":"class UMaterialInterface*","offset":"0x8"}},"functions":{}}

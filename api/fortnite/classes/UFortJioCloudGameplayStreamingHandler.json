@@ -1,0 +1,1 @@
+{"name":"UFortJioCloudGameplayStreamingHandler","parent":"UJioCloudGameplayStreamingHandler","size":"0x88","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"FortLocalPlayerAccountHelper":{"type":"class UFortLocalPlayerAccountHelper*","offset":"0x50"},"pad_58":{"type":"uint8_t","offset":"0x58"}},"functions":{}}

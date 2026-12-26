@@ -1,0 +1,1 @@
+{"name":"F_RiotRsoAuthenticatorV1SessionInfoRequestBp","parent":"","size":"0x30","members":{"Geolocation":{"type":"std::uint8_t","offset":"0x0"},"TimeStamp":{"type":"FString","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"F_MovieSceneFieldEntry_EvaluationTrack","parent":"","size":"0xC","members":{"TrackPtr":{"type":"std::uint8_t","offset":"0x0"},"NumChildren":{"type":"std::uint16_t","offset":"0x8"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

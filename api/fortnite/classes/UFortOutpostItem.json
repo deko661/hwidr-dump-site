@@ -1,0 +1,1 @@
+{"name":"UFortOutpostItem","parent":"UFortCloudSaveItem","size":"0x120","members":{"outpost_core_info":{"type":"struct FFortOutpostCoreInfo","offset":"0xf8"}},"functions":{}}

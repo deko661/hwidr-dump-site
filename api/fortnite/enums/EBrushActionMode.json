@@ -1,0 +1,1 @@
+{"name":"EBrushActionMode","values":{"Paint":"0","Erase":"1","EBrushActionMode_MAX":"2","Red":"4"},"content":"// Enum /Script/MeshModelingTools.EBrushActionMode\nenum class EBrushActionMode : uint8_t\n{\n\tPaint = 0,\n\tErase = 1,\n\tEBrushActionMode_MAX = 2,\n\tRed = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FMovieSceneNiagaraParameterSectionTemplate","parent":"FMovieSceneEvalTemplate","size":"0x38","members":{"pad_1c":{"type":"uint8_t","offset":"0x1c"},"Parameter":{"type":"struct FNiagaraVariable","offset":"0x20"}},"functions":{}}

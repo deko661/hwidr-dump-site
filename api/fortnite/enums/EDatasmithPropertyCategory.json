@@ -1,0 +1,1 @@
+{"name":"EDatasmithPropertyCategory","values":{"Undefined":"0","RelativeLocation":"1","RelativeScale3D":"2","Material":"4","Option":"8"},"content":"// Enum /Script/DatasmithCore.EDatasmithPropertyCategory\nenum class EDatasmithPropertyCategory : uint8_t\n{\n\tUndefined = 0,\n\tRelativeLocation = 1,\n\tRelativeScale3D = 2,\n\tMaterial = 4,\n\tOption = 8,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ECreativeQuickbarSlots","values":{"Phone":"0","Slot2":"1","Slot4":"2","Slot6":"3","Slot8":"4","ECreativeQuickbarSlots_MAX":"5"},"content":"// Enum /Script/FortniteGame.ECreativeQuickbarSlots\nenum class ECreativeQuickbarSlots : uint8_t\n{\n\tPhone = 0,\n\tSlot2 = 1,\n\tSlot4 = 2,\n\tSlot6 = 3,\n\tSlot8 = 4,\n\tECreativeQuickbarSlots_MAX = 5,\n};"}

@@ -1,0 +1,1 @@
+{"name":"F_RSOUserInfo","parent":"","size":"0x48","members":{"GameName":{"type":"FString","offset":"0x0"},"TagLine":{"type":"FString","offset":"0x10"},"Subject":{"type":"FString","offset":"0x20"},"Country":{"type":"FString","offset":"0x30"},"AccountVerified":{"type":"std::uint8_t","offset":"0x40"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

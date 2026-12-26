@@ -1,0 +1,1 @@
+{"name":"FNRedwoodReaction_MonologueTopicalEvent","parent":"FEventReactionBase","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"EventDescription":{"type":"class FText","offset":"0x8"},"ConversationCue":{"type":"class FText","offset":"0x18"},"Significance":{"type":"float","offset":"0x28"},"RollChance":{"type":"int32_t","offset":"0x2c"}},"functions":{}}

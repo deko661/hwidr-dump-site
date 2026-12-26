@@ -1,0 +1,1 @@
+{"name":"UVoxelBlendMeshesTool","parent":"UBaseVoxelTool","size":"0x140","members":{"pad_128":{"type":"uint8_t","offset":"0x128"},"BlendProperties":{"type":"class UVoxelBlendMeshesToolProperties*","offset":"0x138"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"JunoLostAndFoundInventoryFeature_InGameClass_PersistentInfo","parent":"","size":"0x20","members":{"LostAndFoundInventory":{"type":"struct FJunoLostAndFoundInventorySaveData","offset":"0x0"}},"functions":{}}

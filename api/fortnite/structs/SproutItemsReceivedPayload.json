@@ -1,0 +1,1 @@
+{"name":"SproutItemsReceivedPayload","parent":"","size":"0x18","members":{"ItemsReceived":{"type":"struct TArray<class UFortItem*>","offset":"0x0"},"Interactor":{"type":"class AActor*","offset":"0x10"}},"functions":{}}

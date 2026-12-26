@@ -1,0 +1,1 @@
+{"name":"UInitialActiveSoundParams","parent":"UObject","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"AudioParams":{"type":"struct TArray<struct FAudioParameter>","offset":"0x28"}},"functions":{}}

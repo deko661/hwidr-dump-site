@@ -1,0 +1,1 @@
+{"name":"OctoArms_FootstepsResult_Struct","parent":"","size":"0x18","members":{"Volume_15_F65BE77F447E92D55FF8E7968D759F72":{"type":"double","offset":"0x0"},"WaveArrays_14_F5066A3F44FF83EE5684BC892B06AD32":{"type":"struct TArray<class USoundBase*>","offset":"0x8"}},"functions":{}}

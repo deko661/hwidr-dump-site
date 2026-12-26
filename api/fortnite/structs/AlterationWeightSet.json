@@ -1,0 +1,1 @@
+{"name":"AlterationWeightSet","parent":"","size":"0x10","members":{"WeightData":{"type":"struct TArray<struct FAlterationWeightData>","offset":"0x0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UCustomizableSkeletalComponentPrivate","parent":"UObject","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"InstanceUsage":{"type":"class UCustomizableObjectInstanceUsage*","offset":"0x28"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EAxisSign","values":{"Positive":"0","EAxisSign_MAX":"1","KeepParent":"2"},"content":"// Enum /Script/LiveLink.EAxisSign\nenum class EAxisSign : uint8_t\n{\n\tPositive = 0,\n\tEAxisSign_MAX = 1,\n\tKeepParent = 2,\n};"}

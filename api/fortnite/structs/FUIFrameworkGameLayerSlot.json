@@ -1,0 +1,1 @@
+{"name":"FUIFrameworkGameLayerSlot","parent":"FUIFrameworkSlotBase","size":"0x30","members":{"ZOrder":{"type":"int32_t","offset":"0x28"},"InputMode":{"type":"enum class EUIFrameworkInputMode","offset":"0x2c"},"Type":{"type":"enum class EUIFrameworkGameLayerType","offset":"0x2d"},"pad_2e":{"type":"uint8_t","offset":"0x2e"}},"functions":{}}

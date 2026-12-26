@@ -1,0 +1,1 @@
+{"name":"AJunoAdventurePlayspaceBase","parent":"AFortPlayspace","size":"0x698","members":{"pad_660":{"type":"uint8_t","offset":"0x660"},"bShouldPersist":{"type":"bool","offset":"0x670"},"pad_671":{"type":"uint8_t","offset":"0x671"},"AdventureTags":{"type":"struct FGameplayTagContainer","offset":"0x678"}},"functions":{}}

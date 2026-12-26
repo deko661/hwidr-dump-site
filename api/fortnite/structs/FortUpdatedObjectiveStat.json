@@ -1,0 +1,1 @@
+{"name":"FortUpdatedObjectiveStat","parent":"","size":"0x18","members":{"Quest":{"type":"class UFortQuestItemDefinition*","offset":"0x0"},"BackendName":{"type":"struct FName","offset":"0x8"},"StatValue":{"type":"int32_t","offset":"0xc"},"ShadowStatValue":{"type":"int32_t","offset":"0x10"},"StatDelta":{"type":"int32_t","offset":"0x14"}},"functions":{}}

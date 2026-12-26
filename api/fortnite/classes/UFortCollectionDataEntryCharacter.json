@@ -1,0 +1,1 @@
+{"name":"UFortCollectionDataEntryCharacter","parent":"UFortCollectionDataEntry","size":"0x50","members":{"pad_2a":{"type":"uint8_t","offset":"0x2a"},"CharacterData":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x30"}},"functions":{}}

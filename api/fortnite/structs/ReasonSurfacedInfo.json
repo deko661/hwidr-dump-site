@@ -1,0 +1,1 @@
+{"name":"ReasonSurfacedInfo","parent":"","size":"0x20","members":{"Title":{"type":"class FText","offset":"0x0"},"Info":{"type":"class FText","offset":"0x10"}},"functions":{}}

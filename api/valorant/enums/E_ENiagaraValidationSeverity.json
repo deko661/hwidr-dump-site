@@ -1,0 +1,1 @@
+{"name":"E_ENiagaraValidationSeverity","values":{"Info":"0","Warning":"1","Error":"2","ENiagaraValidationSeverity_MAX":"3"},"content":"// Object index 14837\n    enum class E_ENiagaraValidationSeverity : std::uint8_t\n    {\n        Info = 0,\n        Warning = 1,\n        Error = 2,\n        ENiagaraValidationSeverity_MAX = 3,\n    };"}

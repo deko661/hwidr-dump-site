@@ -1,0 +1,1 @@
+{"name":"FFortItemComponentData_RequiredEquipTags","parent":"FFortItemComponentData","size":"0x20","members":{"RequiredEquipTags":{"type":"struct FGameplayTagContainer","offset":"0x0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortBladeMenu_SocialPanel","parent":"UFortBladeMenu","size":"0x4c8","members":{"pad_49c":{"type":"uint8_t","offset":"0x49c"},"SocialPanel_UserLists":{"type":"class UFortSocialPanelView_UserLists*","offset":"0x4c0"}},"functions":{}}

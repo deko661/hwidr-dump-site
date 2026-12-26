@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionExternalCodeBase","parent":"UMaterialExpression","size":"0xc0","members":{"ExternalCodeIdentifiers":{"type":"struct TArray<struct FName>","offset":"0xb0"}},"functions":{}}

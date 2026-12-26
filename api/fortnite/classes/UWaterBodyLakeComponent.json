@@ -1,0 +1,1 @@
+{"name":"UWaterBodyLakeComponent","parent":"UWaterBodyComponent","size":"0x16f0","members":{"pad_16d9":{"type":"uint8_t","offset":"0x16d9"},"LakeMeshComp":{"type":"class UStaticMeshComponent*","offset":"0x16e0"},"LakeCollision":{"type":"class ULakeCollisionComponent*","offset":"0x16e8"}},"functions":{}}

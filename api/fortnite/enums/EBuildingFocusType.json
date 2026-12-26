@@ -1,0 +1,1 @@
+{"name":"EBuildingFocusType","values":{"Contextual":"0","Normal":"1","EBuildingFocusType_MAX":"2"},"content":"// Enum /Script/FortniteUI.EBuildingFocusType\nenum class EBuildingFocusType : uint8_t\n{\n\tContextual = 0,\n\tNormal = 1,\n\tEBuildingFocusType_MAX = 2,\n};"}

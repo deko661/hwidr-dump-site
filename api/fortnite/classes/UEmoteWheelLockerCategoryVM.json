@@ -1,0 +1,1 @@
+{"name":"UEmoteWheelLockerCategoryVM","parent":"UEmoteWheelCategoryVM","size":"0xb8","members":{"pad_a8":{"type":"uint8_t","offset":"0xa8"},"LockerCategoryVM":{"type":"class UFortLockerCategoryVM*","offset":"0xb0"}},"functions":{}}

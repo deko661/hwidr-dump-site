@@ -1,0 +1,1 @@
+{"name":"FRigVMFunction_MathRayTransform","parent":"FRigVMFunction_MathRayBase","size":"0xd0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Ray":{"type":"struct FRay","offset":"0x8"},"pad_38":{"type":"uint8_t","offset":"0x38"},"Transform":{"type":"struct FTransform","offset":"0x40"},"Result":{"type":"struct FRay","offset":"0xa0"}},"functions":{}}

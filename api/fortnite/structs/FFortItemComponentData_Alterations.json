@@ -1,0 +1,1 @@
+{"name":"FFortItemComponentData_Alterations","parent":"FFortItemComponentData","size":"0x20","members":{"AlterationDefinitions":{"type":"struct TArray<class FString>","offset":"0x0"},"AlterationInstances":{"type":"struct TArray<class UFortAlterationItemDefinition*>","offset":"0x10"}},"functions":{}}

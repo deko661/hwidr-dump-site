@@ -1,0 +1,1 @@
+{"name":"EBeanDebugForceCorrectionMode","values":{"Disabled":"0","Once":"1","Ascending":"2","None":"3"},"content":"// Enum /Script/BeanstalkRuntime.EBeanDebugForceCorrectionMode\nenum class EBeanDebugForceCorrectionMode : uint8_t\n{\n\tDisabled = 0,\n\tOnce = 1,\n\tAscending = 2,\n\tNone = 3,\n};"}

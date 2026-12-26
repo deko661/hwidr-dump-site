@@ -1,0 +1,1 @@
+{"name":"EWallJumpState","values":{"Launching":"0","EWallJumpState_MAX":"1","NotDetermined":"2"},"content":"// Enum /Script/WallJumpCodeRuntime.EWallJumpState\nenum class EWallJumpState : uint8_t\n{\n\tLaunching = 0,\n\tEWallJumpState_MAX = 1,\n\tNotDetermined = 2,\n};"}

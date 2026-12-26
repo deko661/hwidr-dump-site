@@ -1,0 +1,1 @@
+{"name":"UMassEnvQueryTest_MassEntityTags","parent":"UMassEnvQueryTest","size":"0x238","members":{"pad_1f1":{"type":"uint8_t","offset":"0x1f1"},"TagTestMode":{"type":"enum class EMassEntityTagsTestMode","offset":"0x220"},"pad_221":{"type":"uint8_t","offset":"0x221"},"Tags":{"type":"struct TArray<struct FInstancedStruct>","offset":"0x228"}},"functions":{}}

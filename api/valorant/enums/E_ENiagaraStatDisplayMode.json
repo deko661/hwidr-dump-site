@@ -1,0 +1,1 @@
+{"name":"E_ENiagaraStatDisplayMode","values":{"Percent":"0","Absolute":"1","ENiagaraStatDisplayMode_MAX":"2"},"content":"// Object index 14740\n    enum class E_ENiagaraStatDisplayMode : std::uint8_t\n    {\n        Percent = 0,\n        Absolute = 1,\n        ENiagaraStatDisplayMode_MAX = 2,\n    };"}

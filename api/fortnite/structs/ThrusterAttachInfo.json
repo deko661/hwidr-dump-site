@@ -1,0 +1,1 @@
+{"name":"ThrusterAttachInfo","parent":"","size":"0xc0","members":{"ThrusterAttachOverride":{"type":"struct FAttachOverrideInfo","offset":"0x0"},"ThrusterMeshInfo":{"type":"struct FThrusterMeshInfo","offset":"0x70"}},"functions":{}}

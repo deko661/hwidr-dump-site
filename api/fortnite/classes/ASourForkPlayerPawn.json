@@ -1,0 +1,1 @@
+{"name":"ASourForkPlayerPawn","parent":"AFortGiantPlayerPawn","size":"0x6400","members":{"CurrentBeamRotation":{"type":"struct FRotator","offset":"0x63e0"},"bIsBeaming":{"type":"bool","offset":"0x63f8"},"bIsIntroAnimStateExit":{"type":"bool","offset":"0x63f9"},"pad_63fa":{"type":"uint8_t","offset":"0x63fa"}},"functions":{}}

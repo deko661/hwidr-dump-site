@@ -1,0 +1,1 @@
+{"name":"EEnvQueryResultNormalizationOption","values":{"Default":"0","Unaltered":"1","None":"2","FilterThreshold":"3"},"content":"// Enum /Script/AIModule.EEnvQueryResultNormalizationOption\nenum class EEnvQueryResultNormalizationOption : uint8_t\n{\n\tDefault = 0,\n\tUnaltered = 1,\n\tNone = 2,\n\tFilterThreshold = 3,\n};"}

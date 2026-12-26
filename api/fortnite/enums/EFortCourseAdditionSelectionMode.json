@@ -1,0 +1,1 @@
+{"name":"EFortCourseAdditionSelectionMode","values":{"Specific":"0","AnyType":"1","OncePerLap":"2","Repeatable":"3"},"content":"// Enum /Script/CheckpointFrameworkRuntime.EFortCourseAdditionSelectionMode\nenum class EFortCourseAdditionSelectionMode : uint8_t\n{\n\tSpecific = 0,\n\tAnyType = 1,\n\tOncePerLap = 2,\n\tRepeatable = 3,\n};"}

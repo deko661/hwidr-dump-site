@@ -1,0 +1,1 @@
+{"name":"ENiagaraDataInterfaceEmitterBindingMode","values":{"Self":"0","ENiagaraDataInterfaceEmitterBindingMode_MAX":"1","ParticleData":"2"},"content":"// Enum /Script/Niagara.ENiagaraDataInterfaceEmitterBindingMode\nenum class ENiagaraDataInterfaceEmitterBindingMode : uint8_t\n{\n\tSelf = 0,\n\tENiagaraDataInterfaceEmitterBindingMode_MAX = 1,\n\tParticleData = 2,\n};"}

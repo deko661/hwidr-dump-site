@@ -1,0 +1,1 @@
+{"name":"PCGGrammarSelection","parent":"","size":"0x48","members":{"bGrammarAsAttribute":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"GrammarString":{"type":"class FString","offset":"0x8"},"GrammarAttribute":{"type":"struct FPCGAttributePropertyInputSelector","offset":"0x18"}},"functions":{}}

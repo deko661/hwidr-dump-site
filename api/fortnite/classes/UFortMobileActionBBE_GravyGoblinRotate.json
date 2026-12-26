@@ -1,0 +1,1 @@
+{"name":"UFortMobileActionBBE_GravyGoblinRotate","parent":"UFortMobileActionButtonBehaviorExtension","size":"0xb8","members":{"GravyGoblinTag":{"type":"struct FGameplayTag","offset":"0x90"},"pad_94":{"type":"uint8_t","offset":"0x94"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EPingAverageType","values":{"None":"0","PlayerStateAvg":"1","PDOM_Legacy":"2","PDOM_MAX":"3"},"content":"// Enum /Script/Engine.EPingAverageType\nenum class EPingAverageType : uint8_t\n{\n\tNone = 0,\n\tPlayerStateAvg = 1,\n\tPDOM_Legacy = 2,\n\tPDOM_MAX = 3,\n};"}

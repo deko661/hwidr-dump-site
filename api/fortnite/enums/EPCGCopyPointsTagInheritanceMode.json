@@ -1,0 +1,1 @@
+{"name":"EPCGCopyPointsTagInheritanceMode","values":{"Both":"0","Target":"1","OnlyForDegenerateCases":"2","Always":"3"},"content":"// Enum /Script/PCG.EPCGCopyPointsTagInheritanceMode\nenum class EPCGCopyPointsTagInheritanceMode : uint8_t\n{\n\tBoth = 0,\n\tTarget = 1,\n\tOnlyForDegenerateCases = 2,\n\tAlways = 3,\n};"}

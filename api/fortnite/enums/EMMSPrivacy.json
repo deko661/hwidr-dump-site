@@ -1,0 +1,1 @@
+{"name":"EMMSPrivacy","values":{"Public":"0","EMMSPrivacy_MAX":"1","RespectParties":"2"},"content":"// Enum /Script/FortniteGame.EMMSPrivacy\nenum class EMMSPrivacy : uint8_t\n{\n\tPublic = 0,\n\tEMMSPrivacy_MAX = 1,\n\tRespectParties = 2,\n};"}

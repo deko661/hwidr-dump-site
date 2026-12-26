@@ -1,0 +1,1 @@
+{"name":"ELivingWorldCalendarEventConditionRatioBehavior","values":{"Less":"0","Greater":"1","InBetween":"2","A":"4","C":"5"},"content":"// Enum /Script/LagerRuntime.ELivingWorldCalendarEventConditionRatioBehavior\nenum class ELivingWorldCalendarEventConditionRatioBehavior : uint8_t\n{\n\tLess = 0,\n\tGreater = 1,\n\tInBetween = 2,\n\tA = 4,\n\tC = 5,\n};"}

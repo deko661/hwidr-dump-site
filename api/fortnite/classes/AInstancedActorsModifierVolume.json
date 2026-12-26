@@ -1,0 +1,1 @@
+{"name":"AInstancedActorsModifierVolume","parent":"AActor","size":"0x280","members":{"ModifierVolumeComponent":{"type":"class UInstancedActorsModifierVolumeComponent*","offset":"0x278"}},"functions":{}}

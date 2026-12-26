@@ -1,0 +1,1 @@
+{"name":"RecordedGunshot","parent":"","size":"0x30","members":{"Weapon":{"type":"class AFortWeapon*","offset":"0x0"},"InstigatingFortPawn":{"type":"class AFortPawn*","offset":"0x8"},"WorldLocation":{"type":"struct FVector","offset":"0x10"},"Strength":{"type":"float","offset":"0x28"},"time":{"type":"float","offset":"0x2c"}},"functions":{}}

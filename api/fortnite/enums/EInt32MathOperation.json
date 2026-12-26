@@ -1,0 +1,1 @@
+{"name":"EInt32MathOperation","values":{"Multiply":"0","Modulo":"1","FirstInteraction":"2","AllInteraction":"3"},"content":"// Enum /Script/FortniteGame.EInt32MathOperation\nenum class EInt32MathOperation : uint8_t\n{\n\tMultiply = 0,\n\tModulo = 1,\n\tFirstInteraction = 2,\n\tAllInteraction = 3,\n};"}

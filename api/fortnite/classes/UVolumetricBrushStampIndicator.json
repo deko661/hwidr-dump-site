@@ -1,0 +1,1 @@
+{"name":"UVolumetricBrushStampIndicator","parent":"UBrushStampIndicator","size":"0xe0","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"SphereMesh":{"type":"class UPreviewMesh*","offset":"0xd8"}},"functions":{}}

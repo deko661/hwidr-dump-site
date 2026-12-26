@@ -1,0 +1,1 @@
+{"name":"MetasoundFrontendEdgeStyleLiteralColorPair","parent":"","size":"0x68","members":{"Value":{"type":"struct FMetasoundFrontendLiteral","offset":"0x0"},"Color":{"type":"struct FLinearColor","offset":"0x58"}},"functions":{}}

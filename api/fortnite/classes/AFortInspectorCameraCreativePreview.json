@@ -1,0 +1,1 @@
+{"name":"AFortInspectorCameraCreativePreview","parent":"AFortInspectorCameraCreative","size":"0xa90","members":{"pad_a58":{"type":"uint8_t","offset":"0xa58"},"SavedActorGuid":{"type":"struct FGuid","offset":"0xa68"},"pad_a78":{"type":"uint8_t","offset":"0xa78"}},"functions":{}}

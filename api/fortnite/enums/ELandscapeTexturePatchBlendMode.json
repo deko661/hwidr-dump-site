@@ -1,0 +1,1 @@
+{"name":"ELandscapeTexturePatchBlendMode","values":{"AlphaBlend":"0","Min":"1","ELandscapeTexturePatchBlendMode_MAX":"2","None":"4"},"content":"// Enum /Script/LandscapePatch.ELandscapeTexturePatchBlendMode\nenum class ELandscapeTexturePatchBlendMode : uint8_t\n{\n\tAlphaBlend = 0,\n\tMin = 1,\n\tELandscapeTexturePatchBlendMode_MAX = 2,\n\tNone = 4,\n};"}

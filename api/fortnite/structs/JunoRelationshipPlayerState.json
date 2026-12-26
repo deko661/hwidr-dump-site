@@ -1,0 +1,1 @@
+{"name":"JunoRelationshipPlayerState","parent":"","size":"0x48","members":{"PlayerNetId":{"type":"struct FUniqueNetIdRepl","offset":"0x0"},"CurrentLevel":{"type":"struct FGameplayTag","offset":"0x30"},"ActiveQuestIndex":{"type":"int32_t","offset":"0x34"},"CurrentGateConditions":{"type":"struct TArray<struct FJunoRelationshipConditionState>","offset":"0x38"}},"functions":{}}

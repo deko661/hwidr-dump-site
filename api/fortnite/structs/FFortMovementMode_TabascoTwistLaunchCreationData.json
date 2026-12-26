@@ -1,0 +1,1 @@
+{"name":"FFortMovementMode_TabascoTwistLaunchCreationData","parent":"FFortMovementMode_BaseExtCreationData","size":"0x30","members":{"PendingLaunchVelocity":{"type":"struct FVector","offset":"0x10"},"TimeUntilLaunch":{"type":"float","offset":"0x28"},"pad_2c":{"type":"uint8_t","offset":"0x2c"}},"functions":{}}

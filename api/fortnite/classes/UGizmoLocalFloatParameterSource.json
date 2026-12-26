@@ -1,0 +1,1 @@
+{"name":"UGizmoLocalFloatParameterSource","parent":"UGizmoBaseFloatParameterSource","size":"0x58","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Value":{"type":"float","offset":"0x48"},"LastChange":{"type":"struct FGizmoFloatParameterChange","offset":"0x4c"},"pad_54":{"type":"uint8_t","offset":"0x54"}},"functions":{}}

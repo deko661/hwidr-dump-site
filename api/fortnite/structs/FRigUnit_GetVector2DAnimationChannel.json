@@ -1,0 +1,1 @@
+{"name":"FRigUnit_GetVector2DAnimationChannel","parent":"FRigUnit_GetAnimationChannelBase","size":"0x30","members":{"Value":{"type":"struct FVector2D","offset":"0x20"}},"functions":{}}

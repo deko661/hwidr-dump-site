@@ -1,0 +1,1 @@
+{"name":"AStageShowManagerBase","parent":"AActor","size":"0x290","members":{"bIsSimulate":{"type":"bool","offset":"0x278"},"pad_279":{"type":"uint8_t","offset":"0x279"},"CachedEventRouter":{"type":"class UGameplayEventRouterComponent*","offset":"0x280"},"pad_288":{"type":"uint8_t","offset":"0x288"}},"functions":{}}

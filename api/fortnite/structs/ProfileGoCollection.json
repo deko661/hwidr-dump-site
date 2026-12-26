@@ -1,0 +1,1 @@
+{"name":"ProfileGoCollection","parent":"","size":"0x20","members":{"Name":{"type":"class FString","offset":"0x0"},"Scenarios":{"type":"class FString","offset":"0x10"}},"functions":{}}

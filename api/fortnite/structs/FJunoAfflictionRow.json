@@ -1,0 +1,1 @@
+{"name":"FJunoAfflictionRow","parent":"FTableRowBase","size":"0x88","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"EffectSourceQuery":{"type":"struct FGameplayTagQuery","offset":"0x8"},"AfflictionAttribute":{"type":"struct FGameplayAttribute","offset":"0x50"}},"functions":{}}

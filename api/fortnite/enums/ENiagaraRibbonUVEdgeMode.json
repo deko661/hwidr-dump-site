@@ -1,0 +1,1 @@
+{"name":"ENiagaraRibbonUVEdgeMode","values":{"SmoothTransition":"0","ENiagaraRibbonUVEdgeMode_MAX":"1","System":"2"},"content":"// Enum /Script/Niagara.ENiagaraRibbonUVEdgeMode\nenum class ENiagaraRibbonUVEdgeMode : uint8_t\n{\n\tSmoothTransition = 0,\n\tENiagaraRibbonUVEdgeMode_MAX = 1,\n\tSystem = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EPilgrimLeaderboardRequestPriority","values":{"Critical":"0","Low":"1","AllScores":"2","LowerScores":"3"},"content":"// Enum /Script/PilgrimCoreRuntime.EPilgrimLeaderboardRequestPriority\nenum class EPilgrimLeaderboardRequestPriority : uint8_t\n{\n\tCritical = 0,\n\tLow = 1,\n\tAllScores = 2,\n\tLowerScores = 3,\n};"}

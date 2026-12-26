@@ -1,0 +1,1 @@
+{"name":"EBuildingAttachmentSide","values":{"Front":"0","Any":"1","None":"2","Side2":"3"},"content":"// Enum /Script/FortniteGame.EBuildingAttachmentSide\nenum class EBuildingAttachmentSide : uint8_t\n{\n\tFront = 0,\n\tAny = 1,\n\tNone = 2,\n\tSide2 = 3,\n};"}

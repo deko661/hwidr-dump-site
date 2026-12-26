@@ -1,0 +1,1 @@
+{"name":"EObjectValidPins","values":{"Valid":"0","EObjectValidPins_MAX":"1","None":"2"},"content":"// Enum /Script/FortniteGame.EObjectValidPins\nenum class EObjectValidPins : uint8_t\n{\n\tValid = 0,\n\tEObjectValidPins_MAX = 1,\n\tNone = 2,\n};"}

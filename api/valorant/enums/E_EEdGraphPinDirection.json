@@ -1,0 +1,1 @@
+{"name":"E_EEdGraphPinDirection","values":{"EGPD_Input":"0","EGPD_Output":"1","EGPD_MAX":"2"},"content":"// Object index 10948\n    enum class E_EEdGraphPinDirection : std::uint8_t\n    {\n        EGPD_Input = 0,\n        EGPD_Output = 1,\n        EGPD_MAX = 2,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"UDaySequenceDirector","parent":"UObject","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"player":{"type":"class UDaySequencePlayer*","offset":"0x28"},"SubSequenceID":{"type":"int32_t","offset":"0x30"},"MovieScenePlayerIndex":{"type":"int32_t","offset":"0x34"}},"functions":{}}

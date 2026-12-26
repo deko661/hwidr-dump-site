@@ -1,0 +1,1 @@
+{"name":"SproutSavedInventoryItem","parent":"","size":"0x58","members":{"ItemID":{"type":"struct FPrimaryAssetId","offset":"0x0"},"ItemCount":{"type":"int32_t","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"},"ItemData":{"type":"struct FItemComponentDataList","offset":"0x10"}},"functions":{}}

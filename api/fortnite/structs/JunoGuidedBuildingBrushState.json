@@ -1,0 +1,1 @@
+{"name":"JunoGuidedBuildingBrushState","parent":"","size":"0x18","members":{"bIsGuidedBuildSelected":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"Comps":{"type":"struct TArray<class UPrimitiveComponent*>","offset":"0x8"}},"functions":{}}

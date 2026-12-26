@@ -1,0 +1,1 @@
+{"name":"UTowHookWeaponAnimInstance","parent":"UAnimInstance","size":"0x2a0","members":{"pad_178":{"type":"uint8_t","offset":"0x178"},"bHasAmmo":{"type":"bool","offset":"0x270"},"pad_271":{"type":"uint8_t","offset":"0x271"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FDeleteAction","parent":"FDeltaAction","size":"0x90","members":{"pad_1c":{"type":"uint8_t","offset":"0x1c"},"ActorName":{"type":"class FString","offset":"0x20"},"Transform":{"type":"struct FTransform","offset":"0x30"}},"functions":{}}

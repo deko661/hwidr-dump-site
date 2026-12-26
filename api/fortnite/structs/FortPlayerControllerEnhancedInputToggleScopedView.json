@@ -1,0 +1,1 @@
+{"name":"FortPlayerControllerEnhancedInputToggleScopedView","parent":"","size":"0x68","members":{"InputActionToggleScopedView":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"InputMappingData":{"type":"struct FFortEnhancedInputScalableData","offset":"0x20"}},"functions":{}}

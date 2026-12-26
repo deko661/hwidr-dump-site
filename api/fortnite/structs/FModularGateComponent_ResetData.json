@@ -1,0 +1,1 @@
+{"name":"FModularGateComponent_ResetData","parent":"FModularGateComponent","size":"0x10","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ResetLevel":{"type":"enum class EResetLevel","offset":"0x8"},"pad_a":{"type":"uint8_t","offset":"0xa"},"bShouldResetTrackedData":{"type":"bool","offset":"0x9"}},"functions":{}}

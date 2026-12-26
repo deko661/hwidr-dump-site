@@ -1,0 +1,1 @@
+{"name":"VehicleDriverNavigationData","parent":"","size":"0x38","members":{"NavAgentProperties":{"type":"struct FNavAgentProperties","offset":"0x0"},"DefaultLandMovementMode":{"type":"uint8_t","offset":"0x30"},"pad_31":{"type":"uint8_t","offset":"0x31"}},"functions":{}}

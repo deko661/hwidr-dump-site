@@ -1,0 +1,1 @@
+{"name":"EAlignObjectsAlignTypes","values":{"Pivots":"0","EAlignObjectsAlignTypes_MAX":"1","None":"2"},"content":"// Enum /Script/MeshModelingToolsExp.EAlignObjectsAlignTypes\nenum class EAlignObjectsAlignTypes : uint8_t\n{\n\tPivots = 0,\n\tEAlignObjectsAlignTypes_MAX = 1,\n\tNone = 2,\n};"}

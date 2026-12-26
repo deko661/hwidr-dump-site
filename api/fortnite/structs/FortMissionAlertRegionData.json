@@ -1,0 +1,1 @@
+{"name":"FortMissionAlertRegionData","parent":"","size":"0x20","members":{"RegionUniqueIds":{"type":"struct TArray<class FString>","offset":"0x0"},"AvailabilityDataPerCategory":{"type":"struct TArray<struct FFortMissionAlertAvailableData>","offset":"0x10"}},"functions":{}}

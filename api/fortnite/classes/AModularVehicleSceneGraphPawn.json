@@ -1,0 +1,1 @@
+{"name":"AModularVehicleSceneGraphPawn","parent":"APawn","size":"0x318","members":{"EntityPtr":{"type":"class UObject*","offset":"0x2f8"},"EntityOwnerPtr":{"type":"class UObject*","offset":"0x300"},"StaticMeshComponent":{"type":"class UStaticMeshComponent*","offset":"0x308"},"VehicleSimComponent":{"type":"class UModularVehicleGraphComponent*","offset":"0x310"}},"functions":{}}

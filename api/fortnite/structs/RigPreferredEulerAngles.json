@@ -1,0 +1,1 @@
+{"name":"RigPreferredEulerAngles","parent":"","size":"0x38","members":{"RotationOrder":{"type":"enum class EEulerRotationOrder","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"Current":{"type":"struct FVector","offset":"0x8"},"Initial":{"type":"struct FVector","offset":"0x20"}},"functions":{}}

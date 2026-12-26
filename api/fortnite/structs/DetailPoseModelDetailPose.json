@@ -1,0 +1,1 @@
+{"name":"DetailPoseModelDetailPose","parent":"","size":"0x10","members":{"PoseValues":{"type":"struct TArray<float>","offset":"0x0"}},"functions":{}}

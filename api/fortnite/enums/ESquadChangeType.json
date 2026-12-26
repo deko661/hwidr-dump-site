@@ -1,0 +1,1 @@
+{"name":"ESquadChangeType","values":{"JoinSquad":"0","UnbenchSelf":"1","None":"2"},"content":"// Enum /Script/FortniteGame.ESquadChangeType\nenum class ESquadChangeType : uint8_t\n{\n\tJoinSquad = 0,\n\tUnbenchSelf = 1,\n\tNone = 2,\n};"}

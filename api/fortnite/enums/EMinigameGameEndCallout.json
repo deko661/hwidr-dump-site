@@ -1,0 +1,1 @@
+{"name":"EMinigameGameEndCallout","values":{"WinLose":"0","Cooperative":"1","Off":"2","Verbose":"3"},"content":"// Enum /Script/FortniteGame.EMinigameGameEndCallout\nenum class EMinigameGameEndCallout : uint8_t\n{\n\tWinLose = 0,\n\tCooperative = 1,\n\tOff = 2,\n\tVerbose = 3,\n};"}

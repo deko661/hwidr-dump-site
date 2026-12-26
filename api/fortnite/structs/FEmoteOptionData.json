@@ -1,0 +1,1 @@
+{"name":"FEmoteOptionData","parent":"FRadialOptionData","size":"0xf0","members":{"EmoteCommand":{"type":"struct FName","offset":"0xe0"},"pad_e4":{"type":"uint8_t","offset":"0xe4"}},"functions":{}}

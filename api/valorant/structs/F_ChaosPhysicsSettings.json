@@ -1,0 +1,1 @@
+{"name":"F_ChaosPhysicsSettings","parent":"","size":"0x3","members":{"DefaultThreadingModel":{"type":"std::uint8_t","offset":"0x0"},"DedicatedThreadTickMode":{"type":"std::uint8_t","offset":"0x1"},"DedicatedThreadBufferMode":{"type":"std::uint8_t","offset":"0x2"}},"functions":{}}

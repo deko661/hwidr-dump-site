@@ -1,0 +1,1 @@
+{"name":"ProceduralRiverShapeRules","parent":"","size":"0x120","members":{"DepthCurve":{"type":"struct FRuntimeFloatCurve","offset":"0x0"},"WidthCurve":{"type":"struct FRuntimeFloatCurve","offset":"0x48"},"VelocityCurve":{"type":"struct FRuntimeFloatCurve","offset":"0x90"},"VelocityBySlope":{"type":"struct FRuntimeFloatCurve","offset":"0xd8"}},"functions":{}}

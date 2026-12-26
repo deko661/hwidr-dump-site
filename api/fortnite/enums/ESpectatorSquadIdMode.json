@@ -1,0 +1,1 @@
+{"name":"ESpectatorSquadIdMode","values":{"AlwaysOff":"0","HoldToDisplay":"1","None":"2","Outwards":"3"},"content":"// Enum /Script/FortniteGame.ESpectatorSquadIdMode\nenum class ESpectatorSquadIdMode : uint8_t\n{\n\tAlwaysOff = 0,\n\tHoldToDisplay = 1,\n\tNone = 2,\n\tOutwards = 3,\n};"}

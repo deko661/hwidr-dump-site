@@ -1,0 +1,1 @@
+{"name":"EFortActivityViewModelDownloadState","values":{"Unknown":"0","Paused":"1","Max_NONE":"2"},"content":"// Enum /Script/FortniteUI.EFortActivityViewModelDownloadState\nenum class EFortActivityViewModelDownloadState : uint8_t\n{\n\tUnknown = 0,\n\tPaused = 1,\n\tMax_NONE = 2,\n};"}

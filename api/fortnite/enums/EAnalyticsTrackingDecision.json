@@ -1,0 +1,1 @@
+{"name":"EAnalyticsTrackingDecision","values":{"Undecided":"0","Disabled":"1","None":"2","EAnimInstanceClassSwapType_MAX":"3"},"content":"// Enum /Script/FortniteGame.EAnalyticsTrackingDecision\nenum class EAnalyticsTrackingDecision : uint8_t\n{\n\tUndecided = 0,\n\tDisabled = 1,\n\tNone = 2,\n\tEAnimInstanceClassSwapType_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"CameraRotatorCurve","parent":"","size":"0xc0","members":{"Curves":{"type":"struct FRichCurve","offset":"0x0"},"pad_40":{"type":"uint8_t","offset":"0x40"}},"functions":{}}

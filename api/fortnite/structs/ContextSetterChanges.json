@@ -1,0 +1,1 @@
+{"name":"ContextSetterChanges","parent":"","size":"0x20","members":{"ValuesToSet":{"type":"struct TArray<struct FContextSetterSetEntry>","offset":"0x0"},"ValuesToClear":{"type":"struct TArray<struct FContextSetterClearEntry>","offset":"0x10"}},"functions":{}}

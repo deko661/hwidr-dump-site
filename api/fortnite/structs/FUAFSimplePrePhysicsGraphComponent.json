@@ -1,0 +1,1 @@
+{"name":"FUAFSimplePrePhysicsGraphComponent","parent":"FUAFScriptComponent","size":"0x68","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Output":{"type":"struct FUAFValueBundle","offset":"0x10"},"WorkData":{"type":"struct FUAFRunAssetWorkData","offset":"0x20"},"pad_60":{"type":"uint8_t","offset":"0x60"}},"functions":{}}

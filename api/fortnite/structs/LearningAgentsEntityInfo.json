@@ -1,0 +1,1 @@
+{"name":"LearningAgentsEntityInfo","parent":"","size":"0x18","members":{"EntityClass":{"type":"class AActor*","offset":"0x0"},"EntitySpawnZOffset":{"type":"float","offset":"0x8"},"EpisodeEntitySpawnCountMin":{"type":"int32_t","offset":"0xc"},"EpisodeEntitySpawnCountMax":{"type":"int32_t","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

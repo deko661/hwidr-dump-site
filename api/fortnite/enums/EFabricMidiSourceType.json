@@ -1,0 +1,1 @@
+{"name":"EFabricMidiSourceType","values":{"MidiFile":"0","EFabricMidiSourceType_MAX":"1","Playing":"2"},"content":"// Enum /Script/FabricLevelSequencer.EFabricMidiSourceType\nenum class EFabricMidiSourceType : uint8_t\n{\n\tMidiFile = 0,\n\tEFabricMidiSourceType_MAX = 1,\n\tPlaying = 2,\n};"}

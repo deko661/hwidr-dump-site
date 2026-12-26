@@ -1,0 +1,1 @@
+{"name":"UFortAnimNotify_PlayNiagaraEffectVariant","parent":"UAnimNotify_PlayNiagaraEffect","size":"0xe0","members":{"pad_c8":{"type":"uint8_t","offset":"0xc8"},"CosmeticDefContainingVariants":{"type":"class UAthenaCosmeticItemDefinition*","offset":"0xd0"},"bAddToPawnHighlightSet":{"type":"bool","offset":"0xd8"},"pad_d9":{"type":"uint8_t","offset":"0xd9"}},"functions":{}}

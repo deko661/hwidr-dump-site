@@ -1,0 +1,1 @@
+{"name":"EPCGTexturePatchChannelType","values":{"Height":"0","EPCGTexturePatchChannelType_MAX":"1","Linear":"2"},"content":"// Enum /Script/PCGMeshPartitionInterop.EPCGTexturePatchChannelType\nenum class EPCGTexturePatchChannelType : uint8_t\n{\n\tHeight = 0,\n\tEPCGTexturePatchChannelType_MAX = 1,\n\tLinear = 2,\n};"}

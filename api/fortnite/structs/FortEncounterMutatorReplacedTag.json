@@ -1,0 +1,1 @@
+{"name":"FortEncounterMutatorReplacedTag","parent":"","size":"0x40","members":{"TagsToRemove":{"type":"struct FGameplayTagContainer","offset":"0x0"},"TagsToAdd":{"type":"struct FGameplayTagContainer","offset":"0x20"}},"functions":{}}

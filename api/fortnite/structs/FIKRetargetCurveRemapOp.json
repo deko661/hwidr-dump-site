@@ -1,0 +1,1 @@
+{"name":"FIKRetargetCurveRemapOp","parent":"FIKRetargetCurvesOpBase","size":"0x80","members":{"pad_39":{"type":"uint8_t","offset":"0x39"},"Settings":{"type":"struct FIKRetargetCurveRemapOpSettings","offset":"0x40"}},"functions":{}}

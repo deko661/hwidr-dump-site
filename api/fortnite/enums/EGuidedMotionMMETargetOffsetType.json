@@ -1,0 +1,1 @@
+{"name":"EGuidedMotionMMETargetOffsetType","values":{"AlignFromTargetToSource":"0","AlignToWorldSpace":"1","None":"2","All":"3"},"content":"// Enum /Script/FortniteGame.EGuidedMotionMMETargetOffsetType\nenum class EGuidedMotionMMETargetOffsetType : uint8_t\n{\n\tAlignFromTargetToSource = 0,\n\tAlignToWorldSpace = 1,\n\tNone = 2,\n\tAll = 3,\n};"}

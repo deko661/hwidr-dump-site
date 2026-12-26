@@ -1,0 +1,1 @@
+{"name":"EPCGCreatePolygonDefaultNormalBehavior","values":{"OnlyForDegenerateCases":"0","Always":"1","Automatic":"2","ForceClosed":"3"},"content":"// Enum /Script/PCG.EPCGCreatePolygonDefaultNormalBehavior\nenum class EPCGCreatePolygonDefaultNormalBehavior : uint8_t\n{\n\tOnlyForDegenerateCases = 0,\n\tAlways = 1,\n\tAutomatic = 2,\n\tForceClosed = 3,\n};"}

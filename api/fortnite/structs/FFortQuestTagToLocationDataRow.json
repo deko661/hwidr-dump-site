@@ -1,0 +1,1 @@
+{"name":"FFortQuestTagToLocationDataRow","parent":"FTableRowBase","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"WorldLocation":{"type":"struct FVector","offset":"0x8"},"EventsWorldLocation":{"type":"uint8_t>","offset":"0x20"},"NPCIdentityTagName":{"type":"struct FName","offset":"0x30"},"pad_34":{"type":"uint8_t","offset":"0x34"}},"functions":{}}

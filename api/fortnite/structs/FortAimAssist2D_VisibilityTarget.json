@@ -1,0 +1,1 @@
+{"name":"FortAimAssist2D_VisibilityTarget","parent":"","size":"0x58","members":{"Actor":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x0"},"Shape":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x8"},"pad_10":{"type":"uint8_t","offset":"0x10"}},"functions":{}}

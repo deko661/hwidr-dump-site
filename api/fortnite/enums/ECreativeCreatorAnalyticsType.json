@@ -1,0 +1,1 @@
+{"name":"ECreativeCreatorAnalyticsType","values":{"MatchEnd":"0","ECreativeCreatorAnalyticsType_MAX":"1","LOCKED":"2"},"content":"// Enum /Script/FortniteGame.ECreativeCreatorAnalyticsType\nenum class ECreativeCreatorAnalyticsType : uint8_t\n{\n\tMatchEnd = 0,\n\tECreativeCreatorAnalyticsType_MAX = 1,\n\tLOCKED = 2,\n};"}

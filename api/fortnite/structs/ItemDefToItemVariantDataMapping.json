@@ -1,0 +1,1 @@
+{"name":"ItemDefToItemVariantDataMapping","parent":"","size":"0x30","members":{"ItemDefinitionTags":{"type":"struct FGameplayTagContainer","offset":"0x0"},"ItemVariantData":{"type":"class UFortItemVariantData*","offset":"0x20"},"ItemVariantTag":{"type":"struct FGameplayTag","offset":"0x28"},"pad_2c":{"type":"uint8_t","offset":"0x2c"}},"functions":{}}

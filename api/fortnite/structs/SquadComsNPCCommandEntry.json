@@ -1,0 +1,1 @@
+{"name":"SquadComsNPCCommandEntry","parent":"","size":"0xd0","members":{"Label":{"type":"class FText","offset":"0x0"},"Brush":{"type":"struct FSlateBrush","offset":"0x10"},"CommandType":{"type":"enum class PingCommandType","offset":"0xc0"},"pad_c1":{"type":"uint8_t","offset":"0xc1"},"ConfirmSound":{"type":"class USoundBase*","offset":"0xc8"}},"functions":{}}

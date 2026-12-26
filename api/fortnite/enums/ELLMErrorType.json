@@ -1,0 +1,1 @@
+{"name":"ELLMErrorType","values":{"Unknown":"0","Throttled":"1","Schema":"2","CharacterLimit":"3","StructFieldDescriptionLimit":"4"},"content":"// Enum /Script/AIPrompt.ELLMErrorType\nenum class ELLMErrorType : uint8_t\n{\n\tUnknown = 0,\n\tThrottled = 1,\n\tSchema = 2,\n\tCharacterLimit = 3,\n\tStructFieldDescriptionLimit = 4,\n};"}

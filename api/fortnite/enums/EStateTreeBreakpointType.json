@@ -1,0 +1,1 @@
+{"name":"EStateTreeBreakpointType","values":{"Unset":"0","OnExit":"1","EStateTreeBreakpointType_MAX":"2","Copy":"4"},"content":"// Enum /Script/StateTreeModule.EStateTreeBreakpointType\nenum class EStateTreeBreakpointType : uint8_t\n{\n\tUnset = 0,\n\tOnExit = 1,\n\tEStateTreeBreakpointType_MAX = 2,\n\tCopy = 4,\n};"}

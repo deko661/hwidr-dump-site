@@ -1,0 +1,1 @@
+{"name":"FNetworkPhysicsData","parent":"FNetworkPhysicsPayload","size":"0x30","members":{"pad_c":{"type":"uint8_t","offset":"0xc"}},"functions":{}}

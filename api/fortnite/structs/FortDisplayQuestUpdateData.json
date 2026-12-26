@@ -1,0 +1,1 @@
+{"name":"FortDisplayQuestUpdateData","parent":"","size":"0x28","members":{"ObjectiveUpdated":{"type":"struct FFortUpdatedObjectiveStat","offset":"0x0"},"QuestOwner":{"type":"class AFortPlayerState*","offset":"0x18"},"AssistingPlayer":{"type":"class AFortPlayerState*","offset":"0x20"}},"functions":{}}

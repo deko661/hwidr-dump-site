@@ -1,0 +1,1 @@
+{"name":"ExternalDynamicTabParams","parent":"","size":"0x210","members":{"TabScreenClass":{"type":"uint8_t","offset":"0x0"},"TabButtonInfo":{"type":"struct FFortTopBarTabButtonInfo","offset":"0x20"},"bIsMobileOverride":{"type":"bool","offset":"0x200"},"bLandOnTabAfterLogin":{"type":"bool","offset":"0x201"},"pad_202":{"type":"uint8_t","offset":"0x202"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UPCGSpawnJunoBiomeSettings","parent":"UPCGSettings","size":"0xe0","members":{"pad_a4":{"type":"uint8_t","offset":"0xa4"},"DefaultBiome":{"type":"struct FPCGJunoBiomeEntry","offset":"0xa8"},"Biomes":{"type":"struct TArray<struct FPCGJunoBiomeEntry>","offset":"0xd0"}},"functions":{}}

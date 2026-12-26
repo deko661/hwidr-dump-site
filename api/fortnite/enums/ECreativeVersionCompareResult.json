@@ -1,0 +1,1 @@
+{"name":"ECreativeVersionCompareResult","values":{"OlderVersion":"0","NewerVersion":"1","Enabled":"2","ECreatorManagedTeams_MAX":"3"},"content":"// Enum /Script/FortniteGame.ECreativeVersionCompareResult\nenum class ECreativeVersionCompareResult : uint8_t\n{\n\tOlderVersion = 0,\n\tNewerVersion = 1,\n\tEnabled = 2,\n\tECreatorManagedTeams_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ColorSchemeParamaterValues","parent":"","size":"0x28","members":{"AlternateMaterialCollection":{"type":"class UMaterialParameterCollection*","offset":"0x0"},"ScalarParameterValues":{"type":"uint8_t>","offset":"0x8"},"VectorParameterValues":{"type":"uint8_t>","offset":"0x18"}},"functions":{}}

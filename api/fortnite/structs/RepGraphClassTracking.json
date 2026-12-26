@@ -1,0 +1,1 @@
+{"name":"RepGraphClassTracking","parent":"","size":"0x28","members":{"ClassName":{"type":"class FString","offset":"0x0"},"CSVStatNamePrefix":{"type":"class FString","offset":"0x10"},"bIncludeFastPath":{"type":"bool","offset":"0x20"},"pad_21":{"type":"uint8_t","offset":"0x21"}},"functions":{}}

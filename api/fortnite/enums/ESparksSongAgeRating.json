@@ -1,0 +1,1 @@
+{"name":"ESparksSongAgeRating","values":{"None":"0","E10p":"1","ESparksSongAgeRating_MAX":"2","String":"4"},"content":"// Enum /Script/SparksCMS.ESparksSongAgeRating\nenum class ESparksSongAgeRating : uint8_t\n{\n\tNone = 0,\n\tE10p = 1,\n\tESparksSongAgeRating_MAX = 2,\n\tString = 4,\n};"}

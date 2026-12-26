@@ -1,0 +1,1 @@
+{"name":"FLineStripScribbleNode","parent":"FScribbleNode","size":"0x90","members":{"pad_38":{"type":"uint8_t","offset":"0x38"},"LineStrips":{"type":"struct TArray<struct FScribbleLineStrip>","offset":"0x80"}},"functions":{}}

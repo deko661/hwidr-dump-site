@@ -1,0 +1,1 @@
+{"name":"EBuildingHighlightType","values":{"Primary":"0","WillBeDestroyed":"1","AuxiliaryInterestPoint":"2","EBuildingHighlightType_MAX":"3"},"content":"// Enum /Script/FortniteGame.EBuildingHighlightType\nenum class EBuildingHighlightType : uint8_t\n{\n\tPrimary = 0,\n\tWillBeDestroyed = 1,\n\tAuxiliaryInterestPoint = 2,\n\tEBuildingHighlightType_MAX = 3,\n};"}

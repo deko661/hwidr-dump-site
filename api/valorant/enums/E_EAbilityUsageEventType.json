@@ -1,0 +1,1 @@
+{"name":"E_EAbilityUsageEventType","values":{"CombatReport":"0","Telemetry":"1","Count":"2","EAbilityUsageEventType_MAX":"3"},"content":"// Object index 18293\n    enum class E_EAbilityUsageEventType : std::uint8_t\n    {\n        CombatReport = 0,\n        Telemetry = 1,\n        Count = 2,\n        EAbilityUsageEventType_MAX = 3,\n    };"}

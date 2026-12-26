@@ -1,0 +1,1 @@
+{"name":"EARSceneReconstruction","values":{"None":"0","MeshWithClassification":"1","Granted":"2","EARServicePermissionRequestResult_MAX":"3"},"content":"// Enum /Script/AugmentedReality.EARSceneReconstruction\nenum class EARSceneReconstruction : uint8_t\n{\n\tNone = 0,\n\tMeshWithClassification = 1,\n\tGranted = 2,\n\tEARServicePermissionRequestResult_MAX = 3,\n};"}

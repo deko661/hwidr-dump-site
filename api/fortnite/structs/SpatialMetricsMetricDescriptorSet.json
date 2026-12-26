@@ -1,0 +1,1 @@
+{"name":"SpatialMetricsMetricDescriptorSet","parent":"","size":"0x20","members":{"LocationDescriptors":{"type":"struct TArray<struct FSpatialMetricsGridLocationMetricDescriptor>","offset":"0x0"},"QuantityDescriptors":{"type":"struct TArray<struct FSpatialMetricsQuantityMetricDescriptor>","offset":"0x10"}},"functions":{}}

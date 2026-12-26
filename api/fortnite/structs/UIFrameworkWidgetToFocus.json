@@ -1,0 +1,1 @@
+{"name":"UIFrameworkWidgetToFocus","parent":"","size":"0x10","members":{"ID":{"type":"struct FUIFrameworkWidgetId","offset":"0x0"},"ReplicationCounter":{"type":"int32_t","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"}},"functions":{}}

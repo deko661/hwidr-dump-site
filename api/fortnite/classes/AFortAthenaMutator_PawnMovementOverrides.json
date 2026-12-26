@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_PawnMovementOverrides","parent":"AFortAthenaMutator","size":"0x3a0","members":{"pad_2e6":{"type":"uint8_t","offset":"0x2e6"},"OverrideStack":{"type":"struct FGlobalMovementOverrideDataStack","offset":"0x308"}},"functions":{}}

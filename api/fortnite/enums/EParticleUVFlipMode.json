@@ -1,0 +1,1 @@
+{"name":"EParticleUVFlipMode","values":{"None":"0","FlipUOnly":"1","RandomFlipUV":"2","RandomFlipVOnly":"3","EParticleUVFlipMode_MAX":"4"},"content":"// Enum /Script/CascadeRuntime.EParticleUVFlipMode\nenum class EParticleUVFlipMode : uint8_t\n{\n\tNone = 0,\n\tFlipUOnly = 1,\n\tRandomFlipUV = 2,\n\tRandomFlipVOnly = 3,\n\tEParticleUVFlipMode_MAX = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UPlayerControllerComponent_QuestParticipant","parent":"UControllerComponent","size":"0xd0","members":{"QuestParticipantClass":{"type":"class UObject*","offset":"0xb8"},"Participant":{"type":"struct TScriptInterface<class UObject>","offset":"0xc0"}},"functions":{}}

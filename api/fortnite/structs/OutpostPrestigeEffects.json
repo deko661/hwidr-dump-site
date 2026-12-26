@@ -1,0 +1,1 @@
+{"name":"OutpostPrestigeEffects","parent":"","size":"0x10","members":{"EnemyPrestigeEffect":{"type":"struct TArray<class UGameplayEffect*>","offset":"0x0"}},"functions":{}}

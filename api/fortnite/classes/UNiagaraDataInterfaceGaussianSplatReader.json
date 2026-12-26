@@ -1,0 +1,1 @@
+{"name":"UNiagaraDataInterfaceGaussianSplatReader","parent":"UNiagaraDataInterface","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"GaussianSplat":{"type":"class UGaussianSplat*","offset":"0x38"},"MaxSHDegree":{"type":"uint8_t","offset":"0x40"}},"functions":{}}

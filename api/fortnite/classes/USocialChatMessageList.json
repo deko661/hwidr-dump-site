@@ -1,0 +1,1 @@
+{"name":"USocialChatMessageList","parent":"UListViewBase","size":"0x4e0","members":{"pad_268":{"type":"uint8_t","offset":"0x268"},"bIsFocusable":{"type":"bool","offset":"0x4b0"},"pad_4b1":{"type":"uint8_t","offset":"0x4b1"},"ActiveChannel":{"type":"class USocialChatChannel*","offset":"0x4b8"},"pad_4c0":{"type":"uint8_t","offset":"0x4c0"}},"functions":{}}

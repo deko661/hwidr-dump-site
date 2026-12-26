@@ -1,0 +1,1 @@
+{"name":"EDelMarSplineMovementType","values":{"OneShot":"0","PingPong":"1","CountUp":"2","EDelMarTimerDirection_MAX":"3"},"content":"// Enum /Script/DelMarCore.EDelMarSplineMovementType\nenum class EDelMarSplineMovementType : uint8_t\n{\n\tOneShot = 0,\n\tPingPong = 1,\n\tCountUp = 2,\n\tEDelMarTimerDirection_MAX = 3,\n};"}

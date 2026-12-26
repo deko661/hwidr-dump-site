@@ -1,0 +1,1 @@
+{"name":"EStreamMediaContainerType","values":{"DASH":"0","MP4":"1","EStreamMediaContainerType_MAX":"2"},"content":"// Enum /Script/EpicStreamMediaSource.EStreamMediaContainerType\nenum class EStreamMediaContainerType : uint8_t\n{\n\tDASH = 0,\n\tMP4 = 1,\n\tEStreamMediaContainerType_MAX = 2,\n};"}

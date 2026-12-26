@@ -1,0 +1,1 @@
+{"name":"ENavLinkBuilderFlags","values":{"CreateCenterPointLink":"1","ENavLinkBuilderFlags_MAX":"2","Override":"3"},"content":"// Enum /Script/NavigationSystem.ENavLinkBuilderFlags\nenum class ENavLinkBuilderFlags : uint8_t\n{\n\tCreateCenterPointLink = 1,\n\tENavLinkBuilderFlags_MAX = 2,\n\tOverride = 3,\n};"}

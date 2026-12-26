@@ -1,0 +1,1 @@
+{"name":"EUsdEditInInstanceBehavior","values":{"Ignore":"0","ShowPrompt":"1","Cross":"2","FromTexture":"3"},"content":"// Enum /Script/USDClasses.EUsdEditInInstanceBehavior\nenum class EUsdEditInInstanceBehavior : uint8_t\n{\n\tIgnore = 0,\n\tShowPrompt = 1,\n\tCross = 2,\n\tFromTexture = 3,\n};"}

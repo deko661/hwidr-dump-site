@@ -1,0 +1,1 @@
+{"name":"FortRAConfig","parent":"","size":"0x20","members":{"DefaultWeightIfNoSafeZoneIsSet":{"type":"int32_t","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"RAWeightPerSafeZoneArray":{"type":"struct TArray<int32_t>","offset":"0x8"},"SelectionWeight":{"type":"int32_t","offset":"0x18"},"pad_1c":{"type":"uint8_t","offset":"0x1c"}},"functions":{}}

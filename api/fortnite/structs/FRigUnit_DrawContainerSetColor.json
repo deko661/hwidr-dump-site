@@ -1,0 +1,1 @@
+{"name":"FRigUnit_DrawContainerSetColor","parent":"FRigUnitMutable","size":"0x28","members":{"InstructionName":{"type":"struct FName","offset":"0x10"},"Color":{"type":"struct FLinearColor","offset":"0x14"},"pad_24":{"type":"uint8_t","offset":"0x24"}},"functions":{}}

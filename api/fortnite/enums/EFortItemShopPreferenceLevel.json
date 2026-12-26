@@ -1,0 +1,1 @@
+{"name":"EFortItemShopPreferenceLevel","values":{"None":"0","Positive":"1","EFortItemShopPreferenceLevel_MAX":"2","Always":"4"},"content":"// Enum /Script/FortniteUI.EFortItemShopPreferenceLevel\nenum class EFortItemShopPreferenceLevel : uint8_t\n{\n\tNone = 0,\n\tPositive = 1,\n\tEFortItemShopPreferenceLevel_MAX = 2,\n\tAlways = 4,\n};"}

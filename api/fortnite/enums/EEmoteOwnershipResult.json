@@ -1,0 +1,1 @@
+{"name":"EEmoteOwnershipResult","values":{"Owned":"0","EEmoteOwnershipResult_MAX":"1","Rejected":"2"},"content":"// Enum /Script/FortniteGame.EEmoteOwnershipResult\nenum class EEmoteOwnershipResult : uint8_t\n{\n\tOwned = 0,\n\tEEmoteOwnershipResult_MAX = 1,\n\tRejected = 2,\n};"}

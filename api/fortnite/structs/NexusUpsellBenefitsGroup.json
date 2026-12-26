@@ -1,0 +1,1 @@
+{"name":"NexusUpsellBenefitsGroup","parent":"","size":"0x20","members":{"Label":{"type":"class FText","offset":"0x0"},"Benefits":{"type":"struct TArray<struct FNexusSimpleBenefit>","offset":"0x10"}},"functions":{}}

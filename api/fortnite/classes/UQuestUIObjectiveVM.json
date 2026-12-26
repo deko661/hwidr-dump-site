@@ -1,0 +1,1 @@
+{"name":"UQuestUIObjectiveVM","parent":"UFortPerUserViewModel","size":"0xa8","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"AchievedCount":{"type":"int32_t","offset":"0x78"},"pad_7c":{"type":"uint8_t","offset":"0x7c"},"CachedQuestView":{"type":"struct FCachedQuestViewHandle","offset":"0x80"},"pad_90":{"type":"uint8_t","offset":"0x90"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"AJunoMapManager","parent":"AActor","size":"0x280","members":{"TileSize":{"type":"float","offset":"0x278"},"pad_27c":{"type":"uint8_t","offset":"0x27c"}},"functions":{}}

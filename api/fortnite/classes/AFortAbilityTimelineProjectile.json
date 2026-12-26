@@ -1,0 +1,1 @@
+{"name":"AFortAbilityTimelineProjectile","parent":"AFortProjectileBase","size":"0xb08","members":{"pad_af8":{"type":"uint8_t","offset":"0xaf8"}},"functions":{}}

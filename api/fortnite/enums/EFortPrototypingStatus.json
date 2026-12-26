@@ -1,0 +1,1 @@
+{"name":"EFortPrototypingStatus","values":{"Unknown":"0","Enabled":"1","All":"2","EFortProximityChatConditionMatchPolicy_MAX":"3"},"content":"// Enum /Script/FortniteGame.EFortPrototypingStatus\nenum class EFortPrototypingStatus : uint8_t\n{\n\tUnknown = 0,\n\tEnabled = 1,\n\tAll = 2,\n\tEFortProximityChatConditionMatchPolicy_MAX = 3,\n};"}

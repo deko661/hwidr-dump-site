@@ -1,0 +1,1 @@
+{"name":"UMovieSceneDataLayerTrack","parent":"UMovieSceneNameableTrack","size":"0x108","members":{"Sections":{"type":"struct TArray<class UMovieSceneSection*>","offset":"0xf8"}},"functions":{}}

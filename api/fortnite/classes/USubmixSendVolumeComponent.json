@@ -1,0 +1,1 @@
+{"name":"USubmixSendVolumeComponent","parent":"UAudioGameplayVolumeMutator","size":"0xd8","members":{"pad_c4":{"type":"uint8_t","offset":"0xc4"},"SubmixSendSettings":{"type":"struct TArray<struct FAudioVolumeSubmixSendSettings>","offset":"0xc8"}},"functions":{}}

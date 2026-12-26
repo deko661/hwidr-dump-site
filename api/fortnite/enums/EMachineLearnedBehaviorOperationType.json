@@ -1,0 +1,1 @@
+{"name":"EMachineLearnedBehaviorOperationType","values":{"Unspecified":"0","Scatter":"1","Average":"2","Scalar":"4","AVX":"5"},"content":"// Enum /Script/RigLogicModule.EMachineLearnedBehaviorOperationType\nenum class EMachineLearnedBehaviorOperationType : uint8_t\n{\n\tUnspecified = 0,\n\tScatter = 1,\n\tAverage = 2,\n\tScalar = 4,\n\tAVX = 5,\n};"}

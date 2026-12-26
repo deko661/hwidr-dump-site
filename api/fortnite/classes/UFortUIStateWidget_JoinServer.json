@@ -1,0 +1,1 @@
+{"name":"UFortUIStateWidget_JoinServer","parent":"UFortUIStateWidget_NUI","size":"0x5d8","members":{"Stack_MainContent":{"type":"class UCommonWidgetStackLegacy*","offset":"0x5c0"},"RejoinWindowClass":{"type":"class UFortRejoinWindowBase*","offset":"0x5c8"},"pad_5d0":{"type":"uint8_t","offset":"0x5d0"}},"functions":{}}

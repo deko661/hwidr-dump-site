@@ -1,0 +1,1 @@
+{"name":"EMediaIOStandardType","values":{"Progressive":"0","ProgressiveSegmentedFrame":"1","None":"2","VITC":"3"},"content":"// Enum /Script/MediaIOCore.EMediaIOStandardType\nenum class EMediaIOStandardType : uint8_t\n{\n\tProgressive = 0,\n\tProgressiveSegmentedFrame = 1,\n\tNone = 2,\n\tVITC = 3,\n};"}

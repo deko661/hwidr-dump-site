@@ -1,0 +1,1 @@
+{"name":"UPhotoFrameAsset","parent":"UDataAsset","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Tag":{"type":"struct FGameplayTag","offset":"0x28"},"pad_2c":{"type":"uint8_t","offset":"0x2c"},"FrameWidget":{"type":"class UUserWidget*","offset":"0x30"},"Thumbnail":{"type":"class UTexture2D*","offset":"0x38"}},"functions":{}}

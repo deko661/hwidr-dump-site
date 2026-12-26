@@ -1,0 +1,1 @@
+{"name":"EVKEditReadyUpErrors","values":{"SessionNotReady":"0","EVKEditReadyUpErrors_MAX":"1","NotDetached":"2"},"content":"// Enum /Script/VKEditReadyUpErrors.EVKEditReadyUpErrors\nenum class EVKEditReadyUpErrors : uint8_t\n{\n\tSessionNotReady = 0,\n\tEVKEditReadyUpErrors_MAX = 1,\n\tNotDetached = 2,\n};"}

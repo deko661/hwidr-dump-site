@@ -1,0 +1,1 @@
+{"name":"EFortLockerCMSStringAction","values":{"Add":"0","EFortLockerCMSStringAction_MAX":"1","Previous":"2"},"content":"// Enum /Script/FortniteUI.EFortLockerCMSStringAction\nenum class EFortLockerCMSStringAction : uint8_t\n{\n\tAdd = 0,\n\tEFortLockerCMSStringAction_MAX = 1,\n\tPrevious = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"AJunoTouchCommonUIDirector","parent":"ADynamicBacchusHUDDirector","size":"0x448","members":{"JunoDynamicUIDirector":{"type":"class AJunoDynamicUIDirector*","offset":"0x438"},"pad_440":{"type":"uint8_t","offset":"0x440"}},"functions":{}}

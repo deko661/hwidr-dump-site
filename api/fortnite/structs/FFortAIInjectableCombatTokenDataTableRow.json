@@ -1,0 +1,1 @@
+{"name":"FFortAIInjectableCombatTokenDataTableRow","parent":"FTableRowBase","size":"0x60","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SpawnerTagsQuery":{"type":"struct FGameplayTagQuery","offset":"0x8"},"InjectableTokenConfigs":{"type":"struct TArray<struct FTokenType>","offset":"0x50"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ActiveVoice","parent":"","size":"0x18","members":{"Sound":{"type":"class USoundBase*","offset":"0x0"},"Component":{"type":"class UAudioComponent*","offset":"0x8"},"ID":{"type":"struct FPlayingId","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

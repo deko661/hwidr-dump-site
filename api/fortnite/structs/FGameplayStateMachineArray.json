@@ -1,0 +1,1 @@
+{"name":"FGameplayStateMachineArray","parent":"FFastArraySerializer","size":"0x60","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"StateMachineManager":{"type":"class UGameplayStateMachineManager*","offset":"0x48"},"StateMachineItems":{"type":"struct TArray<struct FGameplayStateMachineItem>","offset":"0x50"}},"functions":{}}

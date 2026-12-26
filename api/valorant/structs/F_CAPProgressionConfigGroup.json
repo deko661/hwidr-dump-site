@@ -1,0 +1,1 @@
+{"name":"F_CAPProgressionConfigGroup","parent":"","size":"0x40","members":{"ID":{"type":"std::uint8_t","offset":"0x0"},"Name":{"type":"FString","offset":"0x10"},"Counters":{"type":"TArray<void>","offset":"0x20"},"Milestones":{"type":"TArray<void>","offset":"0x30"}},"functions":{}}

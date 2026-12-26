@@ -1,0 +1,1 @@
+{"name":"ESmartObjectTagMergingPolicy","values":{"Combine":"0","ESmartObjectTagMergingPolicy_MAX":"1","ByChannel":"2"},"content":"// Enum /Script/SmartObjectsModule.ESmartObjectTagMergingPolicy\nenum class ESmartObjectTagMergingPolicy : uint8_t\n{\n\tCombine = 0,\n\tESmartObjectTagMergingPolicy_MAX = 1,\n\tByChannel = 2,\n};"}

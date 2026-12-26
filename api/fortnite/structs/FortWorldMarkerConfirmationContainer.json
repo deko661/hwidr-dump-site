@@ -1,0 +1,1 @@
+{"name":"FortWorldMarkerConfirmationContainer","parent":"","size":"0x10","members":{"Confirmations":{"type":"struct TArray<struct FFortWorldMarkerConfirmation>","offset":"0x0"}},"functions":{}}

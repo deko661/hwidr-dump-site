@@ -1,0 +1,1 @@
+{"name":"EFortAIWeaponUsage","values":{"NoWeaponUsage":"0","UsesMeleeWeapon":"1","ReplicateToServer":"2","EFortAbilityTargetDataPolicy_MAX":"3"},"content":"// Enum /Script/FortniteGame.EFortAIWeaponUsage\nenum class EFortAIWeaponUsage : uint8_t\n{\n\tNoWeaponUsage = 0,\n\tUsesMeleeWeapon = 1,\n\tReplicateToServer = 2,\n\tEFortAbilityTargetDataPolicy_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"AssembledMeshAttachmentRules","parent":"","size":"0x50","members":{"AttachSocketName":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"AttachOffset":{"type":"struct FVector","offset":"0x8"},"AttachRotation":{"type":"struct FRotator","offset":"0x20"},"AttachScale":{"type":"struct FVector","offset":"0x38"}},"functions":{}}

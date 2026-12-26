@@ -1,0 +1,1 @@
+{"name":"UAthenaKillFeedWidget","parent":"UAthenaCommonPrioritizedWidget","size":"0x3c8","members":{"pad_3b3":{"type":"uint8_t","offset":"0x3b3"},"EntryBox_KillFeedList":{"type":"class UDynamicEntryBox*","offset":"0x3b8"},"MaxDisplayTimeInSeconds":{"type":"float","offset":"0x3c0"},"MaxKillFeedEntries":{"type":"int32_t","offset":"0x3c4"}},"functions":{}}

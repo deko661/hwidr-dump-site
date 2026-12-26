@@ -1,0 +1,1 @@
+{"name":"DirectLinkMsg_OpenStreamAnswer","parent":"","size":"0x20","members":{"RecipientStreamPort":{"type":"int32_t","offset":"0x0"},"bAccepted":{"type":"bool","offset":"0x4"},"pad_5":{"type":"uint8_t","offset":"0x5"},"Error":{"type":"class FString","offset":"0x8"},"OpenedStreamPort":{"type":"int32_t","offset":"0x18"},"pad_1c":{"type":"uint8_t","offset":"0x1c"}},"functions":{}}

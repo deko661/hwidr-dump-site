@@ -1,0 +1,1 @@
+{"name":"AtomPrimitivePhysicsAttributes","parent":"","size":"0xa0","members":{"InertiaTensor":{"type":"struct FMatrix","offset":"0x0"},"CenterOfMass":{"type":"struct FVector","offset":"0x80"},"Mass":{"type":"float","offset":"0x98"},"pad_9c":{"type":"uint8_t","offset":"0x9c"}},"functions":{}}

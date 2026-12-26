@@ -1,0 +1,1 @@
+{"name":"FLLMVoicePreviewMapping","parent":"FTableRowBase","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"VoiceID":{"type":"struct FName","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"},"VoicePreviewSound":{"type":"class USoundBase*","offset":"0x10"}},"functions":{}}

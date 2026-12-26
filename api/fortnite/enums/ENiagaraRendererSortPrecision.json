@@ -1,0 +1,1 @@
+{"name":"ENiagaraRendererSortPrecision","values":{"Default":"0","High":"1","Particles":"2","ENiagaraRendererSourceDataMode_MAX":"3"},"content":"// Enum /Script/Niagara.ENiagaraRendererSortPrecision\nenum class ENiagaraRendererSortPrecision : uint8_t\n{\n\tDefault = 0,\n\tHigh = 1,\n\tParticles = 2,\n\tENiagaraRendererSourceDataMode_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"VkRevisionControlLocation","parent":"","size":"0x50","members":{"Type":{"type":"class FString","offset":"0x0"},"BaseUrl":{"type":"class FString","offset":"0x10"},"Path":{"type":"class FString","offset":"0x20"},"Revision":{"type":"class FString","offset":"0x30"},"Branch":{"type":"uint8_t","offset":"0x40"}},"functions":{}}

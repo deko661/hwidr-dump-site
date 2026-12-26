@@ -1,0 +1,1 @@
+{"name":"CaptureAreaTeamInfo","parent":"","size":"0x18","members":{"Players":{"type":"struct TArray<class AFortPlayerController*>","offset":"0x0"},"InsideTeamIndex":{"type":"uint8_t","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"}},"functions":{}}

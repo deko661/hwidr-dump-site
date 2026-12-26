@@ -1,0 +1,1 @@
+{"name":"FSetVertexColorFromVertexSelectionDataflowNode","parent":"FDataflowNode","size":"0x150","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"Collection":{"type":"struct FManagedArrayCollection","offset":"0xe8"},"VertexSelection":{"type":"struct FDataflowVertexSelection","offset":"0x118"},"SelectedColor":{"type":"struct FLinearColor","offset":"0x140"}},"functions":{}}

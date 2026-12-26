@@ -1,0 +1,1 @@
+{"name":"AFeralCorgiTeamStart","parent":"AFortSquadStart","size":"0x2b0","members":{"StartType":{"type":"enum class EFeralCorgiStartType","offset":"0x2a8"},"pad_2a9":{"type":"uint8_t","offset":"0x2a9"}},"functions":{}}

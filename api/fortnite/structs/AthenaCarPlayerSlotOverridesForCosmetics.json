@@ -1,0 +1,1 @@
+{"name":"AthenaCarPlayerSlotOverridesForCosmetics","parent":"","size":"0xa0","members":{"CosmeticsTagQuery":{"type":"struct FGameplayTagQuery","offset":"0x0"},"PlayerSlotOverridesData":{"type":"struct FAthenaCarPlayerSlotOverridesData","offset":"0x48"}},"functions":{}}

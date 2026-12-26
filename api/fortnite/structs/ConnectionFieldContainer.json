@@ -1,0 +1,1 @@
+{"name":"ConnectionFieldContainer","parent":"","size":"0x30","members":{"PlanarFields":{"type":"struct TArray<struct FConnectionFieldPlanar>","offset":"0x0"},"LineFields":{"type":"struct TArray<struct FInstancedStruct>","offset":"0x10"},"PointFields":{"type":"struct TArray<struct FInstancedStruct>","offset":"0x20"}},"functions":{}}

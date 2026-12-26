@@ -1,0 +1,1 @@
+{"name":"EMusicEventResolutionRule","values":{"NewestWins":"0","ClosestWins":"1","Round":"2","EInventoryLifetime_MAX":"3"},"content":"// Enum /Script/MusicEventSystem.EMusicEventResolutionRule\nenum class EMusicEventResolutionRule : uint8_t\n{\n\tNewestWins = 0,\n\tClosestWins = 1,\n\tRound = 2,\n\tEInventoryLifetime_MAX = 3,\n};"}

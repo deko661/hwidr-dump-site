@@ -1,0 +1,1 @@
+{"name":"FNetworkMetricsMutatorPercent","parent":"FNetworkMetricsMutator","size":"0x58","members":{"pad_c":{"type":"uint8_t","offset":"0xc"},"NumeratorName":{"type":"struct FName","offset":"0x48"},"DenominatorName":{"type":"struct FName","offset":"0x4c"},"pad_50":{"type":"uint8_t","offset":"0x50"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"DollHouseSpawnerSaveData","parent":"","size":"0x40","members":{"bIsLoaded":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"PlayerNetId":{"type":"struct FUniqueNetIdRepl","offset":"0x8"},"UniqueNPCTag":{"type":"struct FGameplayTag","offset":"0x38"},"pad_3c":{"type":"uint8_t","offset":"0x3c"}},"functions":{}}

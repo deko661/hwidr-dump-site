@@ -1,0 +1,1 @@
+{"name":"FLayeredMove_AnimRootMotionConsumer","parent":"FLayeredMove_MontageStateProvider","size":"0xe0","members":{"MontageState":{"type":"struct FMoverAnimMontageState","offset":"0x38"},"pad_58":{"type":"uint8_t","offset":"0x58"}},"functions":{}}

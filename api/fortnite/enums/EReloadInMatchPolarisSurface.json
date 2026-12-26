@@ -1,0 +1,1 @@
+{"name":"EReloadInMatchPolarisSurface","values":{"BusSplash":"0","StarterBriefing":"1","Ignored":"2","Prohibited":"3"},"content":"// Enum /Script/BlastBerryUIRuntime.EReloadInMatchPolarisSurface\nenum class EReloadInMatchPolarisSurface : uint8_t\n{\n\tBusSplash = 0,\n\tStarterBriefing = 1,\n\tIgnored = 2,\n\tProhibited = 3,\n};"}

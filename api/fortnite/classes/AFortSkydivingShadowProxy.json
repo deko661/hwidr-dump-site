@@ -1,0 +1,1 @@
+{"name":"AFortSkydivingShadowProxy","parent":"AActor","size":"0x2a0","members":{"SkydivingHeightThreshold":{"type":"float","offset":"0x278"},"SkydivingHeightCheckInterval":{"type":"float","offset":"0x27c"},"bDestroyOnHide":{"type":"bool","offset":"0x280"},"pad_281":{"type":"uint8_t","offset":"0x281"}},"functions":{}}

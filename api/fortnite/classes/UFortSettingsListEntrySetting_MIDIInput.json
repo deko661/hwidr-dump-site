@@ -1,0 +1,1 @@
+{"name":"UFortSettingsListEntrySetting_MIDIInput","parent":"UFortSettingsListEntry_Setting","size":"0x380","members":{"PressMIDIInputPanelClass":{"type":"class UFortSettingsPressMIDIInput*","offset":"0x368"},"MIDIInputSetting":{"type":"class UFortMIDIInputSetting*","offset":"0x370"},"PromptPanel":{"type":"class UFortActivatablePanel*","offset":"0x378"}},"functions":{}}

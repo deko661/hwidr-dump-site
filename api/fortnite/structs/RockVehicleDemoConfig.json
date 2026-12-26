@@ -1,0 +1,1 @@
+{"name":"RockVehicleDemoConfig","parent":"","size":"0x28","members":{"VehiclesThatCanBeDemolished":{"type":"struct FGameplayTagContainer","offset":"0x0"},"DemolishAngleYaw":{"type":"float","offset":"0x20"},"DemolishAnglePitch":{"type":"float","offset":"0x24"}},"functions":{}}

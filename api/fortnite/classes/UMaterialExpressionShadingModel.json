@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionShadingModel","parent":"UMaterialExpression","size":"0xb8","members":{"ShadingModel":{"type":"uint8_t","offset":"0xb0"},"pad_b1":{"type":"uint8_t","offset":"0xb1"}},"functions":{}}

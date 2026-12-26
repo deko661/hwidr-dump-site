@@ -1,0 +1,1 @@
+{"name":"FModularInteractionBeginLongDetails","parent":"FModularInteractionActiveDetails","size":"0x68","members":{"pad_5c":{"type":"uint8_t","offset":"0x5c"},"InteractBeginTimestamp":{"type":"double","offset":"0x60"}},"functions":{}}

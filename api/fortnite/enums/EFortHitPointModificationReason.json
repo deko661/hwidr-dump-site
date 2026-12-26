@@ -1,0 +1,1 @@
+{"name":"EFortHitPointModificationReason","values":{"Invalid":"0","AutoRegen":"1","DamageOverTime":"2","EFortHitPointModificationReason_MAX":"3"},"content":"// Enum /Script/FortniteUI.EFortHitPointModificationReason\nenum class EFortHitPointModificationReason : uint8_t\n{\n\tInvalid = 0,\n\tAutoRegen = 1,\n\tDamageOverTime = 2,\n\tEFortHitPointModificationReason_MAX = 3,\n};"}

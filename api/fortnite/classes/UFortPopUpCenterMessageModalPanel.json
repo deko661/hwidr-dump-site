@@ -1,0 +1,1 @@
+{"name":"UFortPopUpCenterMessageModalPanel","parent":"UFortActivatablePanel","size":"0x588","members":{"pad_571":{"type":"uint8_t","offset":"0x571"},"Button_Leave":{"type":"class UCommonUserWidget*","offset":"0x580"}},"functions":{}}

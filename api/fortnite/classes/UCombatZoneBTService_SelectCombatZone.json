@@ -1,0 +1,1 @@
+{"name":"UCombatZoneBTService_SelectCombatZone","parent":"UBTService","size":"0xb8","members":{"pad_69":{"type":"uint8_t","offset":"0x69"},"EQSRequest":{"type":"struct FEQSParametrizedQueryExecutionRequest","offset":"0x70"}},"functions":{}}

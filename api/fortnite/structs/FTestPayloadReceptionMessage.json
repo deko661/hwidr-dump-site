@@ -1,0 +1,1 @@
+{"name":"FTestPayloadReceptionMessage","parent":"FTesterBaseMessage","size":"0x2c","members":{"TestPlanIndex":{"type":"int32_t","offset":"0x20"},"PayloadId":{"type":"int32_t","offset":"0x24"},"ReceivedPayloadSize":{"type":"int32_t","offset":"0x28"}},"functions":{}}

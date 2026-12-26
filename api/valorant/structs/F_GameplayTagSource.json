@@ -1,0 +1,1 @@
+{"name":"F_GameplayTagSource","parent":"","size":"0x20","members":{"SourceName":{"type":"FName","offset":"0x0"},"SourceType":{"type":"std::uint8_t","offset":"0xC"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"SourceTagList":{"type":"void*","offset":"0x10"},"SourceRestrictedTagList":{"type":"void*","offset":"0x18"}},"functions":{}}

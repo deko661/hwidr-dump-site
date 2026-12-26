@@ -1,0 +1,1 @@
+{"name":"FortEmoteMapping","parent":"","size":"0x28","members":{"BodyType":{"type":"uint8_t","offset":"0x0"},"Gender":{"type":"uint8_t","offset":"0x1"},"pad_2":{"type":"uint8_t","offset":"0x2"},"EmoteMontage":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x8"}},"functions":{}}

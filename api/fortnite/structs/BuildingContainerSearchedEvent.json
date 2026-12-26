@@ -1,0 +1,1 @@
+{"name":"BuildingContainerSearchedEvent","parent":"","size":"0x10","members":{"SearchedContainer":{"type":"class ABuildingContainer*","offset":"0x0"},"SearcherPawn":{"type":"class AFortPawn*","offset":"0x8"}},"functions":{}}

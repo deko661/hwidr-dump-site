@@ -1,0 +1,1 @@
+{"name":"RigModuleDescription","parent":"","size":"0x90","members":{"Path":{"type":"struct FSoftObjectPath","offset":"0x0"},"Settings":{"type":"struct FRigModuleSettings","offset":"0x18"}},"functions":{}}

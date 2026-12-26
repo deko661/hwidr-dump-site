@@ -1,0 +1,1 @@
+{"name":"UDelMarDebugPointWidget","parent":"UDelMarUserWidget","size":"0x3c8","members":{"PlayerPointsString":{"type":"class FString","offset":"0x3a8"},"pad_3b8":{"type":"uint8_t","offset":"0x3b8"}},"functions":{}}

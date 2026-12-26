@@ -1,0 +1,1 @@
+{"name":"U_IKRetargetGlobalSettings","parent":"","size":"0x58","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Settings":{"type":"std::uint8_t","offset":"0x30"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

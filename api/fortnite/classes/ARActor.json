@@ -1,0 +1,1 @@
+{"name":"ARActor","parent":"AActor","size":"0x278","members":{},"functions":{"AddARComponent":{"offset":"0x604a798","flags":"Final | Static | RequiredAPI | Native | BlueprintCallable"}}}

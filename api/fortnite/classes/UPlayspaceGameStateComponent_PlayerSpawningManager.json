@@ -1,0 +1,1 @@
+{"name":"UPlayspaceGameStateComponent_PlayerSpawningManager","parent":"UPlayspaceGameStateComponent","size":"0x118","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"SpawningUsersArray":{"type":"struct TArray<struct FPlayspaceSpawningInfo>","offset":"0x100"},"pad_110":{"type":"uint8_t","offset":"0x110"}},"functions":{}}

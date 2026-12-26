@@ -1,0 +1,1 @@
+{"name":"EStateTreeReactionGrantType","values":{"GrantToParticipants":"0","EStateTreeReactionGrantType_MAX":"1","OneTime":"2"},"content":"// Enum /Script/EncountersRuntime.EStateTreeReactionGrantType\nenum class EStateTreeReactionGrantType : uint8_t\n{\n\tGrantToParticipants = 0,\n\tEStateTreeReactionGrantType_MAX = 1,\n\tOneTime = 2,\n};"}

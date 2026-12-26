@@ -1,0 +1,1 @@
+{"name":"EDistanceFieldComputeMode","values":{"NarrowBand":"0","EDistanceFieldComputeMode_MAX":"1","NumberOfVoxels":"2"},"content":"// Enum /Script/GeometryScriptingCore.EDistanceFieldComputeMode\nenum class EDistanceFieldComputeMode : uint8_t\n{\n\tNarrowBand = 0,\n\tEDistanceFieldComputeMode_MAX = 1,\n\tNumberOfVoxels = 2,\n};"}

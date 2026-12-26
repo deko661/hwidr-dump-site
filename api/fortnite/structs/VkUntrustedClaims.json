@@ -1,0 +1,1 @@
+{"name":"VkUntrustedClaims","parent":"","size":"0x20","members":{"MutatorsV1":{"type":"uint8_t","offset":"0x0"},"MutatorsV2":{"type":"uint8_t","offset":"0x10"}},"functions":{}}

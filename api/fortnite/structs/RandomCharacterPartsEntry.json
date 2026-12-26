@@ -1,0 +1,1 @@
+{"name":"RandomCharacterPartsEntry","parent":"","size":"0x18","members":{"RandomCharacterParts":{"type":"struct TArray<struct TSoftObjectPtr<class UObject>>","offset":"0x0"},"NumPartsToApply":{"type":"int32_t","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

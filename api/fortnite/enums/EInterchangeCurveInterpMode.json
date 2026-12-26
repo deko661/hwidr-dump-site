@@ -1,0 +1,1 @@
+{"name":"EInterchangeCurveInterpMode","values":{"Linear":"0","Cubic":"1","EInterchangeCurveInterpMode_MAX":"2","Auto":"4"},"content":"// Enum /Script/InterchangeCommonParser.EInterchangeCurveInterpMode\nenum class EInterchangeCurveInterpMode : uint8_t\n{\n\tLinear = 0,\n\tCubic = 1,\n\tEInterchangeCurveInterpMode_MAX = 2,\n\tAuto = 4,\n};"}

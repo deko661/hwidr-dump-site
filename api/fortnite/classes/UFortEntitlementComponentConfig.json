@@ -1,0 +1,1 @@
+{"name":"UFortEntitlementComponentConfig","parent":"UObject","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Entitlements":{"type":"struct TArray<struct FFortEntitlementConfig>","offset":"0x28"},"ForceOnInPIE":{"type":"struct TArray<struct FFortEntitlementNameAndTag>","offset":"0x38"}},"functions":{}}

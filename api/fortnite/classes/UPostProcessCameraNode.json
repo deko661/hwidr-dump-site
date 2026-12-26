@@ -1,0 +1,1 @@
+{"name":"UPostProcessCameraNode","parent":"UCameraNode","size":"0x800","members":{"pad_31":{"type":"uint8_t","offset":"0x31"},"PostProcessSettings":{"type":"struct FPostProcessSettings","offset":"0x40"},"PostProcessSettingsDataID":{"type":"struct FCameraContextDataID","offset":"0x7f0"},"pad_7f4":{"type":"uint8_t","offset":"0x7f4"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"E_EPartyType","values":{"Public":"0","FriendsOnly":"1","Private":"2","EPartyType_MAX":"3"},"content":"// Object index 18506\n    enum class E_EPartyType : std::uint8_t\n    {\n        Public = 0,\n        FriendsOnly = 1,\n        Private = 2,\n        EPartyType_MAX = 3,\n    };"}

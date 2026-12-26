@@ -1,0 +1,1 @@
+{"name":"UCPTypes","values":{"UCPAudio":"0","UCPBoth":"1","UCPTypes_MAX":"2","Daily":"4"},"content":"// Enum /Script/EpicStreamMediaSource.UCPTypes\nenum class UCPTypes : uint8_t\n{\n\tUCPAudio = 0,\n\tUCPBoth = 1,\n\tUCPTypes_MAX = 2,\n\tDaily = 4,\n};"}

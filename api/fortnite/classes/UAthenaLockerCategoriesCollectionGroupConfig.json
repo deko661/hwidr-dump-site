@@ -1,0 +1,1 @@
+{"name":"UAthenaLockerCategoriesCollectionGroupConfig","parent":"UAthenaLockerCollectionGroupConfig","size":"0x48","members":{"FilterConfigs":{"type":"struct TArray<class UFortLockerCategoryFilterConfig*>","offset":"0x38"}},"functions":{}}

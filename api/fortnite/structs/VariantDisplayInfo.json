@@ -1,0 +1,1 @@
+{"name":"VariantDisplayInfo","parent":"","size":"0x38","members":{"Texture":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"TintColor":{"type":"struct FSlateColor","offset":"0x20"},"pad_35":{"type":"uint8_t","offset":"0x35"},"bApplyTexture":{"type":"bool","offset":"0x34"},"bApplyTint":{"type":"bool","offset":"0x34"}},"functions":{}}

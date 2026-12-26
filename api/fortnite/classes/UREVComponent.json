@@ -1,0 +1,1 @@
+{"name":"UREVComponent","parent":"USynthComponent","size":"0x650","members":{"pad_5f8":{"type":"uint8_t","offset":"0x5f8"},"Model":{"type":"class UREVModel*","offset":"0x628"},"SimSettings":{"type":"class URevSettings*","offset":"0x630"},"PitchMultiplier":{"type":"float","offset":"0x638"},"pad_63c":{"type":"uint8_t","offset":"0x63c"}},"functions":{}}

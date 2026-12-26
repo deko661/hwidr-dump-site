@@ -1,0 +1,1 @@
+{"name":"EGameplayEffectVersion","values":{"Monolithic":"0","AbilitiesComponent53":"1","EGameplayEffectVersion_MAX":"2","None":"3"},"content":"// Enum /Script/GameplayAbilities.EGameplayEffectVersion\nenum class EGameplayEffectVersion : uint8_t\n{\n\tMonolithic = 0,\n\tAbilitiesComponent53 = 1,\n\tEGameplayEffectVersion_MAX = 2,\n\tNone = 3,\n};"}

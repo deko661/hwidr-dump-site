@@ -1,0 +1,1 @@
+{"name":"UFortControllerComponent_GatedItemGranter","parent":"UFortControllerComponent","size":"0x108","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"ItemGrantsRegistry":{"type":"struct FSoftDataRegistryOrTable","offset":"0xc0"},"pad_f0":{"type":"uint8_t","offset":"0xf0"},"CachedObjects":{"type":"struct TArray<class UObject*>","offset":"0xf8"}},"functions":{}}

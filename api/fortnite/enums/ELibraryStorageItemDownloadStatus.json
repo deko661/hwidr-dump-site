@@ -1,0 +1,1 @@
+{"name":"ELibraryStorageItemDownloadStatus","values":{"NotDownloaded":"0","Downloading":"1","Updating":"2","Paused":"3","Removing":"4"},"content":"// Enum /Script/FortniteGame.ELibraryStorageItemDownloadStatus\nenum class ELibraryStorageItemDownloadStatus : uint8_t\n{\n\tNotDownloaded = 0,\n\tDownloading = 1,\n\tUpdating = 2,\n\tPaused = 3,\n\tRemoving = 4,\n};"}

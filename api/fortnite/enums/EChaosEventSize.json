@@ -1,0 +1,1 @@
+{"name":"EChaosEventSize","values":{"Single":"0","Medium":"1","Default":"2","None":"1","Verb":"4"},"content":"// Enum /Script/JunoGameNative.EChaosEventSize\nenum class EChaosEventSize : uint8_t\n{\n\tSingle = 0,\n\tMedium = 1,\n\tDefault = 2,\n\tNone = 1,\n\tVerb = 4,\n};"}

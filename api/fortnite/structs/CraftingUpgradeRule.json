@@ -1,0 +1,1 @@
+{"name":"CraftingUpgradeRule","parent":"","size":"0x118","members":{"SourceItemTags":{"type":"struct FGameplayTagRequirements","offset":"0x0"},"TargetItemTags":{"type":"struct FGameplayTagRequirements","offset":"0x88"},"UpgradeFlags":{"type":"uint8_t","offset":"0x110"},"pad_111":{"type":"uint8_t","offset":"0x111"}},"functions":{}}

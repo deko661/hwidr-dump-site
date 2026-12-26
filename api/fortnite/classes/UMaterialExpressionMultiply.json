@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionMultiply","parent":"UMaterialExpression","size":"0x108","members":{"A":{"type":"struct FExpressionInput","offset":"0xb0"},"B":{"type":"struct FExpressionInput","offset":"0xd8"},"ConstA":{"type":"float","offset":"0x100"},"ConstB":{"type":"float","offset":"0x104"}},"functions":{}}

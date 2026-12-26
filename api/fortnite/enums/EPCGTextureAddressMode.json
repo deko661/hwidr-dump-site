@@ -1,0 +1,1 @@
+{"name":"EPCGTextureAddressMode","values":{"Clamp":"0","EPCGTextureAddressMode_MAX":"1","Ignore":"2"},"content":"// Enum /Script/PCG.EPCGTextureAddressMode\nenum class EPCGTextureAddressMode : uint8_t\n{\n\tClamp = 0,\n\tEPCGTextureAddressMode_MAX = 1,\n\tIgnore = 2,\n};"}

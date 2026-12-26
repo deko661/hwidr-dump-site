@@ -1,0 +1,1 @@
+{"name":"EFabricSongSyncControlTempoState","values":{"Disabled":"0","Active":"1","EFabricSongSyncControlTempoState_MAX":"2","BoxVolume":"4"},"content":"// Enum /Script/FabricUI.EFabricSongSyncControlTempoState\nenum class EFabricSongSyncControlTempoState : uint8_t\n{\n\tDisabled = 0,\n\tActive = 1,\n\tEFabricSongSyncControlTempoState_MAX = 2,\n\tBoxVolume = 4,\n};"}

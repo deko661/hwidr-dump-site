@@ -1,0 +1,1 @@
+{"name":"AFortSportbikeVehicle","parent":"AFortMotorcycleVehicle","size":"0x25e0","members":{"pad_25b8":{"type":"uint8_t","offset":"0x25b8"}},"functions":{}}

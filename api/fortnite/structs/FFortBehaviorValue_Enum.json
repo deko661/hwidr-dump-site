@@ -1,0 +1,1 @@
+{"name":"FFortBehaviorValue_Enum","parent":"FFortBehaviorValueBase","size":"0x28","members":{"pad_4":{"type":"uint8_t","offset":"0x4"},"DefaultValue":{"type":"uint8_t","offset":"0x8"},"pad_9":{"type":"uint8_t","offset":"0x9"},"EnumType":{"type":"class UEnum*","offset":"0x10"},"NativeEnumTypeName":{"type":"class FString","offset":"0x18"}},"functions":{}}

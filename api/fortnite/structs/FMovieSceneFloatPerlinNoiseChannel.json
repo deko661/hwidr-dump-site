@@ -1,0 +1,1 @@
+{"name":"FMovieSceneFloatPerlinNoiseChannel","parent":"FMovieSceneChannel","size":"0x68","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PerlinNoiseParams":{"type":"struct FPerlinNoiseParams","offset":"0x50"}},"functions":{}}

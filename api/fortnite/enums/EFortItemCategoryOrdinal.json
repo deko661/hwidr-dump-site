@@ -1,0 +1,1 @@
+{"name":"EFortItemCategoryOrdinal","values":{"Primary":"0","Tertiary":"1","FirstToGoal":"2","EFortItemCollectorBehavior_MAX":"3"},"content":"// Enum /Script/FortniteGame.EFortItemCategoryOrdinal\nenum class EFortItemCategoryOrdinal : uint8_t\n{\n\tPrimary = 0,\n\tTertiary = 1,\n\tFirstToGoal = 2,\n\tEFortItemCollectorBehavior_MAX = 3,\n};"}

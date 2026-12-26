@@ -1,0 +1,1 @@
+{"name":"ELandscapeTextureStorageFormat","values":{"HeightsWithEdgeNormals":"0","ELandscapeTextureStorageFormat_MAX":"1","Unknown":"2"},"content":"// Enum /Script/Landscape.ELandscapeTextureStorageFormat\nenum class ELandscapeTextureStorageFormat : uint8_t\n{\n\tHeightsWithEdgeNormals = 0,\n\tELandscapeTextureStorageFormat_MAX = 1,\n\tUnknown = 2,\n};"}

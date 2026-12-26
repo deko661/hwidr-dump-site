@@ -1,0 +1,1 @@
+{"name":"USproutPlayspaceItemTransactionComponent","parent":"UItemTransactionComponent","size":"0x128","members":{"ShoppingAppData":{"type":"struct FSoftDataRegistryOrTable","offset":"0xf8"}},"functions":{}}

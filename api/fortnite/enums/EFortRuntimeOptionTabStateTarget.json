@@ -1,0 +1,1 @@
+{"name":"EFortRuntimeOptionTabStateTarget","values":{"All":"0","Secondary":"1","Public":"2","Private":"3"},"content":"// Enum /Script/FortniteGame.EFortRuntimeOptionTabStateTarget\nenum class EFortRuntimeOptionTabStateTarget : uint8_t\n{\n\tAll = 0,\n\tSecondary = 1,\n\tPublic = 2,\n\tPrivate = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EAileronRollDirection","values":{"None":"0","Left":"1","HasSightOrScope":"2","EAimedObjectType_MAX":"3"},"content":"// Enum /Script/FortniteGame.EAileronRollDirection\nenum class EAileronRollDirection : uint8_t\n{\n\tNone = 0,\n\tLeft = 1,\n\tHasSightOrScope = 2,\n\tEAimedObjectType_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"DelMarMapSet","parent":"","size":"0x18","members":{"bShouldConsiderValid":{"type":"bool","offset":"0x0"},"bPlayLevelsRandomly":{"type":"bool","offset":"0x1"},"bShouldRepeat":{"type":"bool","offset":"0x2"},"pad_3":{"type":"uint8_t","offset":"0x3"},"Levels":{"type":"struct TArray<struct FDelMarMapStatus>","offset":"0x8"}},"functions":{}}

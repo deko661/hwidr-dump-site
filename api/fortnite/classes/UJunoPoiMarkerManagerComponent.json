@@ -1,0 +1,1 @@
+{"name":"UJunoPoiMarkerManagerComponent","parent":"UGameFrameworkComponent","size":"0xf0","members":{"PoiMarkerRegistry":{"type":"struct FDataRegistryType","offset":"0xb8"},"pad_bc":{"type":"uint8_t","offset":"0xbc"},"WaitForPlayspaceAction":{"type":"class UJunoAsyncAction_WaitForRootPlayspace*","offset":"0xe0"},"pad_e8":{"type":"uint8_t","offset":"0xe8"}},"functions":{}}

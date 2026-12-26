@@ -1,0 +1,1 @@
+{"name":"AFortProjectileAnnoyedMop","parent":"AFortProjectileBase","size":"0xb28","members":{"CurrentScale":{"type":"float","offset":"0xaf8"},"pad_afc":{"type":"uint8_t","offset":"0xafc"}},"functions":{}}

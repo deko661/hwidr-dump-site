@@ -1,0 +1,1 @@
+{"name":"UPersistenceFrameworkServiceDataContainer","parent":"UPersistenceFrameworkServiceData","size":"0x60","members":{"Container":{"type":"class UPersistenceFrameworkContainer*","offset":"0x58"}},"functions":{}}

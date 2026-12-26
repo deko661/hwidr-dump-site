@@ -1,0 +1,1 @@
+{"name":"F_GroundVolumeExteriorLineSegment","parent":"","size":"0x2","members":{"Begin":{"type":"std::uint8_t","offset":"0x0"},"End":{"type":"std::uint8_t","offset":"0x1"}},"functions":{}}

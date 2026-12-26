@@ -1,0 +1,1 @@
+{"name":"AFortProjectile_MOBATurret","parent":"AFortProjectileBase","size":"0xb08","members":{"ForcedHitResults":{"type":"struct TArray<struct FHitResult>","offset":"0xaf8"}},"functions":{}}

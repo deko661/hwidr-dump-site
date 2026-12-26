@@ -1,0 +1,1 @@
+{"name":"EGroomInterpolationQuality","values":{"Low":"0","High":"1","EGroomInterpolationQuality_MAX":"2","None":"4"},"content":"// Enum /Script/HairStrandsCore.EGroomInterpolationQuality\nenum class EGroomInterpolationQuality : uint8_t\n{\n\tLow = 0,\n\tHigh = 1,\n\tEGroomInterpolationQuality_MAX = 2,\n\tNone = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FortMobileHUDPresetExtension","parent":"","size":"0x28","members":{"HUDPresetToExtend":{"type":"struct FGameplayTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"HUDPresetExtensionSave":{"type":"struct FFortMobileHUDLayoutProfileSave","offset":"0x8"}},"functions":{}}

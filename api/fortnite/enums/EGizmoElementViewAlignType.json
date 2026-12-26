@@ -1,0 +1,1 @@
+{"name":"EGizmoElementViewAlignType","values":{"None":"4","PointEye":"1","Axial":"2","Right":"5"},"content":"// Enum /Script/InteractiveToolsFramework.EGizmoElementViewAlignType\nenum class EGizmoElementViewAlignType : uint8_t\n{\n\tNone = 0,\n\tPointEye = 1,\n\tAxial = 2,\n\tNone = 4,\n\tRight = 5,\n};"}

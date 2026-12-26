@@ -1,0 +1,1 @@
+{"name":"U_AresCommonTabListEntryBase","parent":"","size":"0x58","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"TabNameID":{"type":"FName","offset":"0x30"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"ButtonClass":{"type":"void*","offset":"0x40"},"TabTelemetryTarget":{"type":"FString","offset":"0x48"}},"functions":{}}

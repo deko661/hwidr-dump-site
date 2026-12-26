@@ -1,0 +1,1 @@
+{"name":"FObjectiveFilter","parent":"FVerbFilter","size":"0xa0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Author":{"type":"struct FObjectiveSubjectTags_Progressible","offset":"0x8"},"Context":{"type":"struct FObjectiveSubjectTags","offset":"0x58"}},"functions":{}}

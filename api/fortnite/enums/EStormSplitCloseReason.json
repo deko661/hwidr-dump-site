@@ -1,0 +1,1 @@
+{"name":"EStormSplitCloseReason","values":{"Other":"0","Empty":"1","Current":"2","EStormSplitSafeZoneSlot_MAX":"3"},"content":"// Enum /Script/YokeHopTrumpetRuntime.EStormSplitCloseReason\nenum class EStormSplitCloseReason : uint8_t\n{\n\tOther = 0,\n\tEmpty = 1,\n\tCurrent = 2,\n\tEStormSplitSafeZoneSlot_MAX = 3,\n};"}

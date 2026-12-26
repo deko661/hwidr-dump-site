@@ -1,0 +1,1 @@
+{"name":"MathRBFInterpolateQuatXform_Target","parent":"","size":"0x80","members":{"Target":{"type":"struct FQuat","offset":"0x0"},"Value":{"type":"struct FTransform","offset":"0x20"}},"functions":{}}

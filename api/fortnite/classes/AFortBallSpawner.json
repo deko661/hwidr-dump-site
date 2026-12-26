@@ -1,0 +1,1 @@
+{"name":"AFortBallSpawner","parent":"AActor","size":"0x298","members":{"pad_278":{"type":"uint8_t","offset":"0x278"},"BallToSpawn":{"type":"class ABuildingGameplayActor*","offset":"0x280"},"SphereComp":{"type":"class USphereComponent*","offset":"0x288"},"pad_290":{"type":"uint8_t","offset":"0x290"}},"functions":{}}

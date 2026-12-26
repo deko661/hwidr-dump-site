@@ -1,0 +1,1 @@
+{"name":"U_GameplayCamerasFunctionLibrary","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"Conv_CameraAnimationCameraModifier":{"offset":"","flags":""},"Conv_CameraAnimationPlaySpace":{"offset":"","flags":""},"Conv_CameraShakePlaySpace":{"offset":"","flags":""}}}

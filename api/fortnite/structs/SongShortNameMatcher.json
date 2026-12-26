@@ -1,0 +1,1 @@
+{"name":"SongShortNameMatcher","parent":"","size":"0x18","members":{"SongShortNames":{"type":"struct TArray<struct FName>","offset":"0x0"},"MatchType":{"type":"enum class ESongShortNameMatchType","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"}},"functions":{}}

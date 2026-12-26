@@ -1,0 +1,1 @@
+{"name":"FNormalizeDataflowNode","parent":"FDataflowNode","size":"0x120","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"VectorA":{"type":"struct FVector","offset":"0xe8"},"Tolerance":{"type":"float","offset":"0x100"},"pad_104":{"type":"uint8_t","offset":"0x104"},"ReturnValue":{"type":"struct FVector","offset":"0x108"}},"functions":{}}

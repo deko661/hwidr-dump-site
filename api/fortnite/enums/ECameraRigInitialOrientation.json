@@ -1,0 +1,1 @@
+{"name":"ECameraRigInitialOrientation","values":{"None":"0","PreviousYawPitch":"1","PreviousRelativeTarget":"2"},"content":"// Enum /Script/GameplayCameras.ECameraRigInitialOrientation\nenum class ECameraRigInitialOrientation : uint8_t\n{\n\tNone = 0,\n\tPreviousYawPitch = 1,\n\tPreviousRelativeTarget = 2,\n};"}

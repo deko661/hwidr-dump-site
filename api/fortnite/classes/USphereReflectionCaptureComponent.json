@@ -1,0 +1,1 @@
+{"name":"USphereReflectionCaptureComponent","parent":"UReflectionCaptureComponent","size":"0x2c0","members":{"pad_288":{"type":"uint8_t","offset":"0x288"},"InfluenceRadius":{"type":"float","offset":"0x2b0"},"CaptureDistanceScale":{"type":"float","offset":"0x2b4"},"PreviewInfluenceRadius":{"type":"class UDrawSphereComponent*","offset":"0x2b8"}},"functions":{}}

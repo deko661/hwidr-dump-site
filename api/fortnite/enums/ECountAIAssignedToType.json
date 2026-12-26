@@ -1,0 +1,1 @@
+{"name":"ECountAIAssignedToType","values":{"Goal":"0","Assignment":"1","TargetInterest":"2","EDisengagementReason_MAX":"3"},"content":"// Enum /Script/FortniteAIServer.ECountAIAssignedToType\nenum class ECountAIAssignedToType : uint8_t\n{\n\tGoal = 0,\n\tAssignment = 1,\n\tTargetInterest = 2,\n\tEDisengagementReason_MAX = 3,\n};"}

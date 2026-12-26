@@ -1,0 +1,1 @@
+{"name":"EFortReportDayPhase","values":{"Dawn":"0","ZoneFinished":"1","EFortReportDayPhase_MAX":"2","Wood":"4"},"content":"// Enum /Script/FortniteGame.EFortReportDayPhase\nenum class EFortReportDayPhase : uint8_t\n{\n\tDawn = 0,\n\tZoneFinished = 1,\n\tEFortReportDayPhase_MAX = 2,\n\tWood = 4,\n};"}

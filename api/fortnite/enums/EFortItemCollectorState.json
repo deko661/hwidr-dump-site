@@ -1,0 +1,1 @@
+{"name":"EFortItemCollectorState","values":{"CanInteract":"0","Inactive":"1","Invalid":"2","Overview":"4","View":"5"},"content":"// Enum /Script/FortniteGame.EFortItemCollectorState\nenum class EFortItemCollectorState : uint8_t\n{\n\tCanInteract = 0,\n\tInactive = 1,\n\tInvalid = 2,\n\tOverview = 4,\n\tView = 5,\n};"}

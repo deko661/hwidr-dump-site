@@ -1,0 +1,1 @@
+{"name":"EGLTFMaterialBakeMode","values":{"Disabled":"0","UseMeshData":"3","None":"2"},"content":"// Enum /Script/GLTFExporter.EGLTFMaterialBakeMode\nenum class EGLTFMaterialBakeMode : uint8_t\n{\n\tDisabled = 0,\n\tUseMeshData = 1,\n\tNone = 2,\n\tUseMeshData = 3,\n};"}

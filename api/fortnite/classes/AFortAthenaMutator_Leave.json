@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_Leave","parent":"AFortAthenaMutator_GameModeBase","size":"0x450","members":{"pad_3d0":{"type":"uint8_t","offset":"0x3d0"},"CustomDBNOWidget":{"type":"uint8_t","offset":"0x410"},"CustomReviveIndicator":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x430"}},"functions":{}}

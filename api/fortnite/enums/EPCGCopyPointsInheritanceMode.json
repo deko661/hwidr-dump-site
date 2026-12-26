@@ -1,0 +1,1 @@
+{"name":"EPCGCopyPointsInheritanceMode","values":{"Relative":"0","Target":"3","Both":"2"},"content":"// Enum /Script/PCG.EPCGCopyPointsInheritanceMode\nenum class EPCGCopyPointsInheritanceMode : uint8_t\n{\n\tRelative = 0,\n\tTarget = 1,\n\tBoth = 2,\n\tTarget = 3,\n};"}

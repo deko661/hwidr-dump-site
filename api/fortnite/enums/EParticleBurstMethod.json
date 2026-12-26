@@ -1,0 +1,1 @@
+{"name":"EParticleBurstMethod","values":{"EPBM_Instant":"0","EPBM_MAX":"1","EPCOUM_DirectSet":"2"},"content":"// Enum /Script/CascadeRuntime.EParticleBurstMethod\nenum class EParticleBurstMethod : uint8_t\n{\n\tEPBM_Instant = 0,\n\tEPBM_MAX = 1,\n\tEPCOUM_DirectSet = 2,\n};"}

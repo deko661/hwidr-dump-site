@@ -1,0 +1,1 @@
+{"name":"AFortMeshBeaconHost","parent":"AMeshBeaconHost","size":"0x310","members":{"pad_30c":{"type":"uint8_t","offset":"0x30c"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EJobProgressionThresholdsCheck","values":{"Ignore":"0","EJobProgressionThresholdsCheck_MAX":"1","CurrentJobVolumeTags":"2"},"content":"// Enum /Script/SproutNativeRuntime.EJobProgressionThresholdsCheck\nenum class EJobProgressionThresholdsCheck : uint8_t\n{\n\tIgnore = 0,\n\tEJobProgressionThresholdsCheck_MAX = 1,\n\tCurrentJobVolumeTags = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"JunoTexturesByItemDefinition","parent":"","size":"0x30","members":{"DefaultTexture":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"Map":{"type":"uint8_t>","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"AJunoBiomeTagVolume","parent":"AActor","size":"0x2a8","members":{"BoundsEvaluationType":{"type":"enum class EWithinBoundsEvaluationType","offset":"0x278"},"pad_279":{"type":"uint8_t","offset":"0x279"},"VolumeTags":{"type":"struct FGameplayTagContainer","offset":"0x280"},"BoundsComponent":{"type":"class UOverlapComponent*","offset":"0x2a0"}},"functions":{}}

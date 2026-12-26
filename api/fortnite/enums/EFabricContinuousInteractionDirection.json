@@ -1,0 +1,1 @@
+{"name":"EFabricContinuousInteractionDirection","values":{"Vertical":"0","EFabricContinuousInteractionDirection_MAX":"1","Continuous":"2"},"content":"// Enum /Script/FabricRuntime.EFabricContinuousInteractionDirection\nenum class EFabricContinuousInteractionDirection : uint8_t\n{\n\tVertical = 0,\n\tEFabricContinuousInteractionDirection_MAX = 1,\n\tContinuous = 2,\n};"}

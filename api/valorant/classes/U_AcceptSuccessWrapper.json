@@ -1,0 +1,1 @@
+{"name":"U_AcceptSuccessWrapper","parent":"","size":"0x48","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Notification":{"type":"void*","offset":"0x30"},"NotificationManager":{"type":"void*","offset":"0x38"},"Parent":{"type":"void*","offset":"0x40"}},"functions":{"OnAcceptSuccess":{"offset":"","flags":""}}}

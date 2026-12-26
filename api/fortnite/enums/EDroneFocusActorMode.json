@@ -1,0 +1,1 @@
+{"name":"EDroneFocusActorMode","values":{"NoActor":"0","TrackingActor":"1","LEFT":"2","MAX":"3"},"content":"// Enum /Script/FortniteGame.EDroneFocusActorMode\nenum class EDroneFocusActorMode : uint8_t\n{\n\tNoActor = 0,\n\tTrackingActor = 1,\n\tLEFT = 2,\n\tMAX = 3,\n};"}

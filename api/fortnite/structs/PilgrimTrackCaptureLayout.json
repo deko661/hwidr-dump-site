@@ -1,0 +1,1 @@
+{"name":"PilgrimTrackCaptureLayout","parent":"","size":"0x120","members":{"AdjustView":{"type":"struct FPilgrimTrackCaptureTransform","offset":"0x0"},"AdjustProjection":{"type":"struct FPilgrimTrackCaptureTransform","offset":"0x90"}},"functions":{}}

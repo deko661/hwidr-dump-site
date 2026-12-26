@@ -1,0 +1,1 @@
+{"name":"FabricUserOptionSaveData","parent":"","size":"0x10","members":{"SavedUserOptions":{"type":"struct TArray<struct FFabricUserOptionSavedValue>","offset":"0x0"}},"functions":{}}

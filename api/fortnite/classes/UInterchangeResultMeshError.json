@@ -1,0 +1,1 @@
+{"name":"UInterchangeResultMeshError","parent":"UInterchangeResultError","size":"0x80","members":{"MeshName":{"type":"class FString","offset":"0x70"}},"functions":{}}

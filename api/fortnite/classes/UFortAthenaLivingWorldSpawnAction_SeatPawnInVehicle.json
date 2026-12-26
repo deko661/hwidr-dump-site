@@ -1,0 +1,1 @@
+{"name":"UFortAthenaLivingWorldSpawnAction_SeatPawnInVehicle","parent":"UFortAthenaLivingWorldSpawnAction","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SeatMappings":{"type":"struct TArray<struct FFortAthenaLivingWorldTagQueryToSeatMapping>","offset":"0x28"}},"functions":{}}

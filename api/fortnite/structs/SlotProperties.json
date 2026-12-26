@@ -1,0 +1,1 @@
+{"name":"SlotProperties","parent":"","size":"0x20","members":{"ImageSize":{"type":"struct FVector2D","offset":"0x0"},"Padding":{"type":"struct FMargin","offset":"0x10"}},"functions":{}}

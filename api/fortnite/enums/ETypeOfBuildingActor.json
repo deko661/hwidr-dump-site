@@ -1,0 +1,1 @@
+{"name":"ETypeOfBuildingActor","values":{"Anything":"0","NonPlayerBuilt":"1","None":"2","MAX":"3"},"content":"// Enum /Script/FortniteGame.ETypeOfBuildingActor\nenum class ETypeOfBuildingActor : uint8_t\n{\n\tAnything = 0,\n\tNonPlayerBuilt = 1,\n\tNone = 2,\n\tMAX = 3,\n};"}

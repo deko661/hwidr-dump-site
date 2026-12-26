@@ -1,0 +1,1 @@
+{"name":"FTargetedReactionType_TargetFromConditionalData","parent":"FTargetedReactionType_TargetFromExtraData","size":"0x20","members":{"TargetObject":{"type":"struct FName","offset":"0x18"},"pad_1c":{"type":"uint8_t","offset":"0x1c"}},"functions":{}}

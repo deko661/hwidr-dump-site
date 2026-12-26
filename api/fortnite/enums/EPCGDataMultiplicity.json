@@ -1,0 +1,1 @@
+{"name":"EPCGDataMultiplicity","values":{"Pairwise":"0","EPCGDataMultiplicity_MAX":"1","None":"2"},"content":"// Enum /Script/PCG.EPCGDataMultiplicity\nenum class EPCGDataMultiplicity : uint8_t\n{\n\tPairwise = 0,\n\tEPCGDataMultiplicity_MAX = 1,\n\tNone = 2,\n};"}

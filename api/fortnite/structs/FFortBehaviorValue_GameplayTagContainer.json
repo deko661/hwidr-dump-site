@@ -1,0 +1,1 @@
+{"name":"FFortBehaviorValue_GameplayTagContainer","parent":"FFortBehaviorValueBase","size":"0x28","members":{"pad_4":{"type":"uint8_t","offset":"0x4"},"DefaultValue":{"type":"struct FGameplayTagContainer","offset":"0x8"}},"functions":{}}

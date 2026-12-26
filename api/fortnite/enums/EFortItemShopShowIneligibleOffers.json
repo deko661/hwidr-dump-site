@@ -1,0 +1,1 @@
+{"name":"EFortItemShopShowIneligibleOffers","values":{"Always":"0","Never":"1","EFortItemShopShowIneligibleOffers_MAX":"2","Rename":"4"},"content":"// Enum /Script/FortniteUI.EFortItemShopShowIneligibleOffers\nenum class EFortItemShopShowIneligibleOffers : uint8_t\n{\n\tAlways = 0,\n\tNever = 1,\n\tEFortItemShopShowIneligibleOffers_MAX = 2,\n\tRename = 4,\n};"}

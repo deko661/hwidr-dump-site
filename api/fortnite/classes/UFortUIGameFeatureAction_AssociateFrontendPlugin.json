@@ -1,0 +1,1 @@
+{"name":"UFortUIGameFeatureAction_AssociateFrontendPlugin","parent":"UFortUIGameFeatureAction","size":"0x58","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PluginName":{"type":"class FString","offset":"0x28"},"AssociatedMnemonics":{"type":"struct TArray<class FString>","offset":"0x38"},"pad_48":{"type":"uint8_t","offset":"0x48"}},"functions":{}}

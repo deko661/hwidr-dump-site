@@ -1,0 +1,1 @@
+{"name":"ESynthLFOMode","values":{"Sync":"0","Free":"1","ESynthLFOMode_MAX":"2"},"content":"// Enum /Script/Synthesis.ESynthLFOMode\nenum class ESynthLFOMode : uint8_t\n{\n\tSync = 0,\n\tFree = 1,\n\tESynthLFOMode_MAX = 2,\n};"}

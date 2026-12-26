@@ -1,0 +1,1 @@
+{"name":"FortStateTreeGetMoveDestinationTaskInstanceData","parent":"","size":"0x20","members":{"AIController":{"type":"class AIController*","offset":"0x0"},"MoveDestination":{"type":"struct FVector","offset":"0x8"}},"functions":{}}

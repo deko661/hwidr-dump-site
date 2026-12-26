@@ -1,0 +1,1 @@
+{"name":"EFortBaseWeaponDamage","values":{"Combat":"0","EFortBaseWeaponDamage_MAX":"1","Hit":"2"},"content":"// Enum /Script/FortniteGame.EFortBaseWeaponDamage\nenum class EFortBaseWeaponDamage : uint8_t\n{\n\tCombat = 0,\n\tEFortBaseWeaponDamage_MAX = 1,\n\tHit = 2,\n};"}

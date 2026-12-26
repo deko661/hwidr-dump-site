@@ -1,0 +1,1 @@
+{"name":"StemConfigurationAudioBus","parent":"","size":"0x10","members":{"StemName":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"AudioBus":{"type":"class UAudioBus*","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"VerbListenerBase","parent":"","size":"0x20","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Participants":{"type":"struct TSet<uint8_t>","offset":"0x8"},"pad_18":{"type":"uint8_t","offset":"0x18"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EEnvTestScoreOperator","values":{"AverageScore":"0","MaxScore":"1","EEnvTestScoreOperator_MAX":"2","None":"4"},"content":"// Enum /Script/AIModule.EEnvTestScoreOperator\nenum class EEnvTestScoreOperator : uint8_t\n{\n\tAverageScore = 0,\n\tMaxScore = 1,\n\tEEnvTestScoreOperator_MAX = 2,\n\tNone = 4,\n};"}

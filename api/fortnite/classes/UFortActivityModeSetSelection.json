@@ -1,0 +1,1 @@
+{"name":"UFortActivityModeSetSelection","parent":"UCommonListView","size":"0x1040","members":{"pad_102c":{"type":"uint8_t","offset":"0x102c"},"CachedGameActivity":{"type":"class UFortGameActivity*","offset":"0x1030"},"SavedActivity":{"type":"class UFortGameActivity*","offset":"0x1038"}},"functions":{}}

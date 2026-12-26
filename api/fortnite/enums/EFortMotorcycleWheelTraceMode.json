@@ -1,0 +1,1 @@
+{"name":"EFortMotorcycleWheelTraceMode","values":{"None":"0","LineTrace":"1","Off":"2","Always":"3"},"content":"// Enum /Script/MotorcycleRuntime.EFortMotorcycleWheelTraceMode\nenum class EFortMotorcycleWheelTraceMode : uint8_t\n{\n\tNone = 0,\n\tLineTrace = 1,\n\tOff = 2,\n\tAlways = 3,\n};"}

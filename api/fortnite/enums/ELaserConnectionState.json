@@ -1,0 +1,1 @@
+{"name":"ELaserConnectionState","values":{"Off":"0","On":"1","ELaserConnectionState_MAX":"2","None":"4"},"content":"// Enum /Script/LaserGameplayRuntime.ELaserConnectionState\nenum class ELaserConnectionState : uint8_t\n{\n\tOff = 0,\n\tOn = 1,\n\tELaserConnectionState_MAX = 2,\n\tNone = 4,\n};"}

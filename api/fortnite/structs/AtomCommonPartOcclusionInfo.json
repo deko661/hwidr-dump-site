@@ -1,0 +1,1 @@
+{"name":"AtomCommonPartOcclusionInfo","parent":"","size":"0x10","members":{"InstancesOccluded":{"type":"struct TArray<bool>","offset":"0x0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EDisplaceMeshToolTriangleSelectionType","values":{"None":"0","EDisplaceMeshToolTriangleSelectionType_MAX":"1","Flat":"2"},"content":"// Enum /Script/MeshModelingTools.EDisplaceMeshToolTriangleSelectionType\nenum class EDisplaceMeshToolTriangleSelectionType : uint8_t\n{\n\tNone = 0,\n\tEDisplaceMeshToolTriangleSelectionType_MAX = 1,\n\tFlat = 2,\n};"}

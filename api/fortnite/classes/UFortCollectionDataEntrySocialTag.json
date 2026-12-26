@@ -1,0 +1,1 @@
+{"name":"UFortCollectionDataEntrySocialTag","parent":"UFortCollectionDataEntry","size":"0x58","members":{"pad_2a":{"type":"uint8_t","offset":"0x2a"},"EntryName":{"type":"class FText","offset":"0x30"},"TagCategory":{"type":"enum class ESocialTagCategory","offset":"0x40"},"pad_41":{"type":"uint8_t","offset":"0x41"}},"functions":{}}

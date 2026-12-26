@@ -1,0 +1,1 @@
+{"name":"Strut_AudioSurface","parent":"","size":"0x10","members":{"SurfaceSound_20_3E44CDD0474889E1A614BCB499703B5A":{"type":"struct TArray<class USoundBase*>","offset":"0x0"}},"functions":{}}

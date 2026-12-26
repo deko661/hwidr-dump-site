@@ -1,0 +1,1 @@
+{"name":"FFortItemComponentData_WeaponMaterialOverrides","parent":"FFortItemComponentData","size":"0x10","members":{"WeaponMaterialOverrides":{"type":"struct TArray<struct TSoftObjectPtr<class UObject>>","offset":"0x0"}},"functions":{}}

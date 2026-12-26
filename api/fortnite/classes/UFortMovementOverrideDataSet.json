@@ -1,0 +1,1 @@
+{"name":"UFortMovementOverrideDataSet","parent":"UPrimaryDataAsset","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"AvailableMovementSets":{"type":"uint8_t>","offset":"0x28"},"PlaylistTagsToMovementSetTags":{"type":"struct TArray<struct FPlaylistTagToMovementSetTag>","offset":"0x38"}},"functions":{}}

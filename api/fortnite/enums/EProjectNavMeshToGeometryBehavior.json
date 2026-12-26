@@ -1,0 +1,1 @@
+{"name":"EProjectNavMeshToGeometryBehavior","values":{"UseClosestGeometry":"0","EProjectNavMeshToGeometryBehavior_MAX":"1","Invalid":"2"},"content":"// Enum /Script/Mover.EProjectNavMeshToGeometryBehavior\nenum class EProjectNavMeshToGeometryBehavior : uint8_t\n{\n\tUseClosestGeometry = 0,\n\tEProjectNavMeshToGeometryBehavior_MAX = 1,\n\tInvalid = 2,\n};"}

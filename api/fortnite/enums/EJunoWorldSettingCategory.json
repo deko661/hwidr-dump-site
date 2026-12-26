@@ -1,0 +1,1 @@
+{"name":"EJunoWorldSettingCategory","values":{"None":"0","Advanced":"1","DoNothing":"2","RespawnAtTargetCheckpoint":"3"},"content":"// Enum /Script/LegoWorldManagement.EJunoWorldSettingCategory\nenum class EJunoWorldSettingCategory : uint8_t\n{\n\tNone = 0,\n\tAdvanced = 1,\n\tDoNothing = 2,\n\tRespawnAtTargetCheckpoint = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"E_EAllowConvexMergeMethod","values":{"ByProximity":"0","Any":"1","EAllowConvexMergeMethod_MAX":"2"},"content":"// Object index 9409\n    enum class E_EAllowConvexMergeMethod : std::uint8_t\n    {\n        ByProximity = 0,\n        Any = 1,\n        EAllowConvexMergeMethod_MAX = 2,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"LFNActorRecord","parent":"","size":"0x50","members":{"ActorTemplates":{"type":"struct TArray<struct FLFNActorTemplateRecord>","offset":"0x0"},"InstanceRecords":{"type":"struct TArray<struct FLFNActorInstanceRecord>","offset":"0x10"},"AnchorLocation":{"type":"struct FVector","offset":"0x20"},"AnchorRotation":{"type":"struct FRotator","offset":"0x38"}},"functions":{}}

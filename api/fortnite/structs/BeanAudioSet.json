@@ -1,0 +1,1 @@
+{"name":"BeanAudioSet","parent":"","size":"0x20","members":{"SoundClips2D":{"type":"struct TArray<class USoundBase*>","offset":"0x0"},"SoundClips3D":{"type":"struct TArray<class USoundBase*>","offset":"0x10"}},"functions":{}}

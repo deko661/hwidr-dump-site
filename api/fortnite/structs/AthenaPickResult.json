@@ -1,0 +1,1 @@
+{"name":"AthenaPickResult","parent":"","size":"0x18","members":{"PickType":{"type":"enum class EAthenaPickerType","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"FoundBuildingActor":{"type":"class ABuildingActor*","offset":"0x8"},"FoundPlayer":{"type":"class AFortPlayerPawnAthena*","offset":"0x10"}},"functions":{}}

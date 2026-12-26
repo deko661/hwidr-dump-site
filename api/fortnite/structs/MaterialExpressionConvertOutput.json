@@ -1,0 +1,1 @@
+{"name":"MaterialExpressionConvertOutput","parent":"","size":"0x14","members":{"Type":{"type":"enum class EMaterialExpressionConvertType","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"DefaultValue":{"type":"struct FLinearColor","offset":"0x4"}},"functions":{}}

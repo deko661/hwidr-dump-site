@@ -1,0 +1,1 @@
+{"name":"UFortProximityChatPriorityListProviderBase","parent":"UControllerComponent","size":"0xe0","members":{"PriorityListUpdateFrequencyInSeconds":{"type":"float","offset":"0xb8"},"pad_bc":{"type":"uint8_t","offset":"0xbc"}},"functions":{}}

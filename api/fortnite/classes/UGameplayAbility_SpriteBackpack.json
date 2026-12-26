@@ -1,0 +1,1 @@
+{"name":"UGameplayAbility_SpriteBackpack","parent":"UFortGameplayAbility","size":"0xb78","members":{"EquippedTag":{"type":"struct FGameplayTag","offset":"0xb40"},"pad_b44":{"type":"uint8_t","offset":"0xb44"}},"functions":{}}

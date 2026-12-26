@@ -1,0 +1,1 @@
+{"name":"UFortPatchedGFPLoader","parent":"UEngineSubsystem","size":"0xd0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PatchRegistry":{"type":"uint8_t>","offset":"0x38"},"pad_48":{"type":"uint8_t","offset":"0x48"}},"functions":{}}

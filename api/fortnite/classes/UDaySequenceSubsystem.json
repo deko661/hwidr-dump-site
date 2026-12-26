@@ -1,0 +1,1 @@
+{"name":"UDaySequenceSubsystem","parent":"UWorldSubsystem","size":"0x70","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"OnDaySequenceActorSet":{"type":"struct FMulticastScriptDelegate","offset":"0x38"},"pad_48":{"type":"uint8_t","offset":"0x48"}},"functions":{}}

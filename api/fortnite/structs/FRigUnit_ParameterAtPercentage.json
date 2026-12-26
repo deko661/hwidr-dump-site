@@ -1,0 +1,1 @@
+{"name":"FRigUnit_ParameterAtPercentage","parent":"FRigUnit_ControlRigSplineBase","size":"0x28","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Spline":{"type":"struct FControlRigSpline","offset":"0x8"},"Percentage":{"type":"float","offset":"0x20"},"U":{"type":"float","offset":"0x24"}},"functions":{}}

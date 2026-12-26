@@ -1,0 +1,1 @@
+{"name":"USynthSound","parent":"USoundWaveProcedural","size":"0x310","members":{"pad_260":{"type":"uint8_t","offset":"0x260"},"OwningSynthComponent":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x2f0"},"pad_2f8":{"type":"uint8_t","offset":"0x2f8"}},"functions":{}}

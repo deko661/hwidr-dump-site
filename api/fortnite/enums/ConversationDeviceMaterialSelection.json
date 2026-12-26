@@ -1,0 +1,1 @@
+{"name":"ConversationDeviceMaterialSelection","values":{"Art01":"0","ConversationDeviceMaterialSelection_MAX":"1","ServerOnly":"2"},"content":"// Enum /Script/FortniteGame.ConversationDeviceMaterialSelection\nenum class ConversationDeviceMaterialSelection : uint8_t\n{\n\tArt01 = 0,\n\tConversationDeviceMaterialSelection_MAX = 1,\n\tServerOnly = 2,\n};"}

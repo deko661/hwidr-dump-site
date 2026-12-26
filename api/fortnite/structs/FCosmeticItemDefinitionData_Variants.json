@@ -1,0 +1,1 @@
+{"name":"FCosmeticItemDefinitionData_Variants","parent":"FItemComponentData","size":"0x10","members":{"ItemVariants":{"type":"struct TArray<class UCosmeticVariantBase*>","offset":"0x0"}},"functions":{}}

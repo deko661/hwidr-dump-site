@@ -1,0 +1,1 @@
+{"name":"FFortObjectiveFilter_TurnInQuest","parent":"FObjectiveFilter","size":"0xf0","members":{"NPC":{"type":"struct FObjectiveSubjectTags_Progressible","offset":"0xa0"}},"functions":{}}

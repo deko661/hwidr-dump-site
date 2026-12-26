@@ -1,0 +1,1 @@
+{"name":"FGameplayAbilityTargetData_ActorArray","parent":"FGameplayAbilityTargetData","size":"0xb0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SourceLocation":{"type":"struct FGameplayAbilityTargetingLocationInfo","offset":"0x10"},"TargetActorArray":{"type":"struct TArray<struct TWeakObjectPtr<class UObject>>","offset":"0xa0"}},"functions":{}}

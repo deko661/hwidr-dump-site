@@ -1,0 +1,1 @@
+{"name":"EFortAnnouncementChannel","values":{"Primary":"0","Tutorial":"1","EFortAnnouncementChannel_MAX":"2","Disallow":"4"},"content":"// Enum /Script/FortniteGame.EFortAnnouncementChannel\nenum class EFortAnnouncementChannel : uint8_t\n{\n\tPrimary = 0,\n\tTutorial = 1,\n\tEFortAnnouncementChannel_MAX = 2,\n\tDisallow = 4,\n};"}

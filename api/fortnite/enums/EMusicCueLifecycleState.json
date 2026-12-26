@@ -1,0 +1,1 @@
+{"name":"EMusicCueLifecycleState","values":{"NotScheduled":"0","Playing":"1","EMusicCueLifecycleState_MAX":"2","None":"4"},"content":"// Enum /Script/MusicCueRouter.EMusicCueLifecycleState\nenum class EMusicCueLifecycleState : uint8_t\n{\n\tNotScheduled = 0,\n\tPlaying = 1,\n\tEMusicCueLifecycleState_MAX = 2,\n\tNone = 4,\n};"}

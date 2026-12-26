@@ -1,0 +1,1 @@
+{"name":"EFortShopViolatorType","values":{"None":"0","Authored":"1","PercentOff":"2","Unknown":"4","Duos":"5"},"content":"// Enum /Script/FortniteUI.EFortShopViolatorType\nenum class EFortShopViolatorType : uint8_t\n{\n\tNone = 0,\n\tAuthored = 1,\n\tPercentOff = 2,\n\tUnknown = 4,\n\tDuos = 5,\n};"}

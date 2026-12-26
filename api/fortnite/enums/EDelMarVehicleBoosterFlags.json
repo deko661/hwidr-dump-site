@@ -1,0 +1,1 @@
+{"name":"EDelMarVehicleBoosterFlags","values":{"None":"0","Down":"2","Back":"4","Right":"8","EDelMarVehicleBoosterFlags_MAX":"16"},"content":"// Enum /Script/DelMarCosmetics.EDelMarVehicleBoosterFlags\nenum class EDelMarVehicleBoosterFlags : uint8_t\n{\n\tNone = 0,\n\tDown = 2,\n\tBack = 4,\n\tRight = 8,\n\tEDelMarVehicleBoosterFlags_MAX = 16,\n};"}

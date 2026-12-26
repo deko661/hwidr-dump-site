@@ -1,0 +1,1 @@
+{"name":"UVehicleCosmeticsWheelAnimInstance","parent":"UVehicleCosmeticsAnimInstance","size":"0x9c0","members":{"pad_928":{"type":"uint8_t","offset":"0x928"},"SpinnerSpin":{"type":"struct FRotator","offset":"0x950"},"pad_968":{"type":"uint8_t","offset":"0x968"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FortFirstPersonCompanionBone","parent":"","size":"0x14","members":{"bone":{"type":"struct FName","offset":"0x0"},"Driver":{"type":"struct FName","offset":"0x4"},"bAttempt":{"type":"bool","offset":"0x8"},"pad_9":{"type":"uint8_t","offset":"0x9"},"FitErrorCm":{"type":"float","offset":"0xc"},"FitErrorDeg":{"type":"float","offset":"0x10"}},"functions":{}}

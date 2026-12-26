@@ -1,0 +1,1 @@
+{"name":"DelMarSegmentActorCollection","parent":"","size":"0x28","members":{"Segments":{"type":"struct TArray<class ADelMarTrackSegmentBase*>","offset":"0x0"},"Track":{"type":"class ADelMarTrackBase*","offset":"0x10"},"PropComponents":{"type":"struct TArray<class UActorComponent*>","offset":"0x18"}},"functions":{}}

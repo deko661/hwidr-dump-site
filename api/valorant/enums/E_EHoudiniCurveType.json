@@ -1,0 +1,1 @@
+{"name":"E_EHoudiniCurveType","values":{"Invalid":"-1","Polygon":"0","Nurbs":"1","Bezier":"2","Points":"3","EHoudiniCurveType_MAX":"4"},"content":"// Object index 18540\n    enum class E_EHoudiniCurveType : std::int64_t\n    {\n        Invalid = -1,\n        Polygon = 0,\n        Nurbs = 1,\n        Bezier = 2,\n        Points = 3,\n        EHoudiniCurveType_MAX = 4,\n    };"}

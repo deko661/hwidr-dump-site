@@ -1,0 +1,1 @@
+{"name":"VkPublishToForkItem","parent":"","size":"0x88","members":{"Root":{"type":"struct FVKModuleVersion","offset":"0x0"},"pad_14":{"type":"uint8_t","offset":"0x14"},"Publishing":{"type":"struct FVkPublishInfo","offset":"0x18"},"CommitMessage":{"type":"class FString","offset":"0x68"},"SystemComment":{"type":"class FString","offset":"0x78"}},"functions":{}}

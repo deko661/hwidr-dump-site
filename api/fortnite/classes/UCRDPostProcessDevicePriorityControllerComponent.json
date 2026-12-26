@@ -1,0 +1,1 @@
+{"name":"UCRDPostProcessDevicePriorityControllerComponent","parent":"UActorComponent","size":"0xc8","members":{"CachedAppliedEffects":{"type":"struct TArray<class UCRDPostProcessDeviceComponent*>","offset":"0xb8"}},"functions":{}}

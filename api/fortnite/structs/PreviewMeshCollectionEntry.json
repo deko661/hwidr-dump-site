@@ -1,0 +1,1 @@
+{"name":"PreviewMeshCollectionEntry","parent":"","size":"0x40","members":{"SkeletalMesh":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"AnimBlueprint":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x20"}},"functions":{}}

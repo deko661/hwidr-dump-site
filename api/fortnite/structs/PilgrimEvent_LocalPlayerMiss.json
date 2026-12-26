@@ -1,0 +1,1 @@
+{"name":"PilgrimEvent_LocalPlayerMiss","parent":"","size":"0x10","members":{"PlayerState":{"type":"class APlayerState*","offset":"0x0"},"CurrentTrackType":{"type":"enum class EPilgrimTrackType","offset":"0x8"},"Lanes":{"type":"enum class EPilgrimTrackLane","offset":"0x9"},"pad_a":{"type":"uint8_t","offset":"0xa"}},"functions":{}}

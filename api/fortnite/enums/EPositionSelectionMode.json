@@ -1,0 +1,1 @@
+{"name":"EPositionSelectionMode","values":{"Reserved":"0","All":"1","Ignore":"2","NumCategories":"3"},"content":"// Enum /Script/FortniteAI.EPositionSelectionMode\nenum class EPositionSelectionMode : uint8_t\n{\n\tReserved = 0,\n\tAll = 1,\n\tIgnore = 2,\n\tNumCategories = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UFortGameFeatureAction_RegisterHeroTypeMapFactory","parent":"UFortGameFeatureAction_RegisterHeroTypeFactory","size":"0x88","members":{"RequiredContextTag":{"type":"struct FGameplayTag","offset":"0x70"},"pad_74":{"type":"uint8_t","offset":"0x74"},"HeroTypes":{"type":"uint8_t>","offset":"0x78"}},"functions":{}}

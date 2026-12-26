@@ -1,0 +1,1 @@
+{"name":"EEnvQueryParam","values":{"Float":"0","Bool":"1","BySpaceBetween":"2","EEnvQueryPointSpacingMethod_MAX":"3"},"content":"// Enum /Script/AIModule.EEnvQueryParam\nenum class EEnvQueryParam : uint8_t\n{\n\tFloat = 0,\n\tBool = 1,\n\tBySpaceBetween = 2,\n\tEEnvQueryPointSpacingMethod_MAX = 3,\n};"}

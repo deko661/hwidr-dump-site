@@ -1,0 +1,1 @@
+{"name":"EFortPhysicsObjectAwakeState","values":{"Invalid":"0","Asleep":"1","NotTossed":"2","AtRest":"3"},"content":"// Enum /Script/FortniteGame.EFortPhysicsObjectAwakeState\nenum class EFortPhysicsObjectAwakeState : uint8_t\n{\n\tInvalid = 0,\n\tAsleep = 1,\n\tNotTossed = 2,\n\tAtRest = 3,\n};"}
