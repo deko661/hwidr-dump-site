@@ -1,0 +1,1 @@
+{"name":"EFNEPlayerJoinProcessingStatus","values":{"CatchingUp":"0","StateEnded":"1"},"content":"// Enum /Script/FortniteGame.EFNEPlayerJoinProcessingStatus\nenum class EFNEPlayerJoinProcessingStatus : uint8_t\n{\n\tCatchingUp = 0,\n\tStateEnded = 1,\n};"}

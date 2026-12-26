@@ -1,0 +1,1 @@
+{"name":"UAthenaEventMatchPlayerWidgetBase","parent":"UCommonButtonLegacy","size":"0x1630","members":{"pad_1620":{"type":"uint8_t","offset":"0x1620"},"PlayerData":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x1628"}},"functions":{}}

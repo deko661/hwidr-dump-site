@@ -1,0 +1,1 @@
+{"name":"DaySequenceBindingReference","parent":"","size":"0x38","members":{"ExternalObjectPath":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"ObjectPath":{"type":"class FString","offset":"0x20"},"Specialization":{"type":"enum class EDaySequenceBindingReferenceSpecialization","offset":"0x30"},"pad_34":{"type":"uint8_t","offset":"0x34"}},"functions":{}}

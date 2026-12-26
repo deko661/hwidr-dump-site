@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionDoubleVectorParameter","parent":"UMaterialExpressionParameter","size":"0xf0","members":{"pad_cc":{"type":"uint8_t","offset":"0xcc"},"DefaultValue":{"type":"struct FVector4d","offset":"0xd0"}},"functions":{}}

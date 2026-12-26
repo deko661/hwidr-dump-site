@@ -1,0 +1,1 @@
+{"name":"EPoseBuilderCurveMathOpType","values":{"Multiply":"0","Subtract":"1","Remap":"2","Abs":"3","Greater":"4","GreaterEqual":"5","Equal":"6"},"content":"// Enum /Script/PoseBuilder.EPoseBuilderCurveMathOpType\nenum class EPoseBuilderCurveMathOpType : uint8_t\n{\n\tMultiply = 0,\n\tSubtract = 1,\n\tRemap = 2,\n\tAbs = 3,\n\tGreater = 4,\n\tGreaterEqual = 5,\n\tEqual = 6,\n};"}

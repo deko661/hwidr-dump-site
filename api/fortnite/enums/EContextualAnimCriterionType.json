@@ -1,0 +1,1 @@
+{"name":"EContextualAnimCriterionType","values":{"Spatial":"0","EContextualAnimCriterionType_MAX":"1","AnimNotifyState":"2"},"content":"// Enum /Script/ContextualAnimation.EContextualAnimCriterionType\nenum class EContextualAnimCriterionType : uint8_t\n{\n\tSpatial = 0,\n\tEContextualAnimCriterionType_MAX = 1,\n\tAnimNotifyState = 2,\n};"}

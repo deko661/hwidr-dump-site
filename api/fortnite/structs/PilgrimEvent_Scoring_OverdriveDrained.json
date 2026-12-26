@@ -1,0 +1,1 @@
+{"name":"PilgrimEvent_Scoring_OverdriveDrained","parent":"","size":"0x10","members":{"OwningPlayerState":{"type":"class AFortPlayerState*","offset":"0x0"},"PreviousOverdrive":{"type":"float","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UAthenaBannerItemVM","parent":"UFortItemVM","size":"0xe8","members":{"pad_d7":{"type":"uint8_t","offset":"0xd7"},"IconId":{"type":"struct FName","offset":"0xe0"},"ColorId":{"type":"struct FName","offset":"0xe4"}},"functions":{}}

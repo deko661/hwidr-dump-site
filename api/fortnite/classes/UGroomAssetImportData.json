@@ -1,0 +1,1 @@
+{"name":"UGroomAssetImportData","parent":"UAssetImportData","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ImportOptions":{"type":"class UGroomImportOptions*","offset":"0x28"},"HairStrandsTexturesOptions":{"type":"class UGroomCreateStrandsTexturesOptions*","offset":"0x30"}},"functions":{}}

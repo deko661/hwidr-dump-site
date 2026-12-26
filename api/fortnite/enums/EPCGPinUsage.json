@@ -1,0 +1,1 @@
+{"name":"EPCGPinUsage","values":{"Normal":"0","Feedback":"1","EPCGPinUsage_MAX":"2","Set":"4"},"content":"// Enum /Script/PCG.EPCGPinUsage\nenum class EPCGPinUsage : uint8_t\n{\n\tNormal = 0,\n\tFeedback = 1,\n\tEPCGPinUsage_MAX = 2,\n\tSet = 4,\n};"}

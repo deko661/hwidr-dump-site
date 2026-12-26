@@ -1,0 +1,1 @@
+{"name":"EToolShutdownType","values":{"Completed":"0","Cancel":"1","Left":"2","Right":"3"},"content":"// Enum /Script/InteractiveToolsFramework.EToolShutdownType\nenum class EToolShutdownType : uint8_t\n{\n\tCompleted = 0,\n\tCancel = 1,\n\tLeft = 2,\n\tRight = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EAudioVolumeLocationState","values":{"InsideTheVolume":"0","EAudioVolumeLocationState_MAX":"1","AEM_Histogram":"2"},"content":"// Enum /Script/Engine.EAudioVolumeLocationState\nenum class EAudioVolumeLocationState : uint8_t\n{\n\tInsideTheVolume = 0,\n\tEAudioVolumeLocationState_MAX = 1,\n\tAEM_Histogram = 2,\n};"}

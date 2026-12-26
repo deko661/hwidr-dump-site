@@ -1,0 +1,1 @@
+{"name":"ENiagaraLoopDurationMode","values":{"Fixed":"0","ENiagaraLoopDurationMode_MAX":"1","ResetSimulation":"2"},"content":"// Enum /Script/Niagara.ENiagaraLoopDurationMode\nenum class ENiagaraLoopDurationMode : uint8_t\n{\n\tFixed = 0,\n\tENiagaraLoopDurationMode_MAX = 1,\n\tResetSimulation = 2,\n};"}

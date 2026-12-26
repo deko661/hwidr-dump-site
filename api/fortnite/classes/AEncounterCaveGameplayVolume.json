@@ -1,0 +1,1 @@
+{"name":"AEncounterCaveGameplayVolume","parent":"AEncounterGameplayVolume","size":"0x518","members":{"bUseAllLinkedShellVolumes":{"type":"bool","offset":"0x510"},"pad_511":{"type":"uint8_t","offset":"0x511"}},"functions":{}}

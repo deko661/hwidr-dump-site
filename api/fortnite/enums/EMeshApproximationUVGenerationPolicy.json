@@ -1,0 +1,1 @@
+{"name":"EMeshApproximationUVGenerationPolicy","values":{"PreferUVAtlas":"0","PreferPatchBuilder":"1","Default":"2","EMeshBufferAccess_MAX":"3"},"content":"// Enum /Script/Engine.EMeshApproximationUVGenerationPolicy\nenum class EMeshApproximationUVGenerationPolicy : uint8_t\n{\n\tPreferUVAtlas = 0,\n\tPreferPatchBuilder = 1,\n\tDefault = 2,\n\tEMeshBufferAccess_MAX = 3,\n};"}

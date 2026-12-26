@@ -1,0 +1,1 @@
+{"name":"UFortHuskMiniMapIndicator","parent":"UFortSimpleMiniMapIndicator","size":"0x310","members":{"pad_2d0":{"type":"uint8_t","offset":"0x2d0"},"SleepComponent":{"type":"class UFortPawnComponent_Sleep*","offset":"0x300"},"pad_308":{"type":"uint8_t","offset":"0x308"}},"functions":{}}

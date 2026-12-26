@@ -1,0 +1,1 @@
+{"name":"ELandscapeTextureHeightPatchEncoding","values":{"ZeroToOne":"0","NativePackedHeight":"1","PatchZ":"2","WorldZero":"3"},"content":"// Enum /Script/LandscapePatch.ELandscapeTextureHeightPatchEncoding\nenum class ELandscapeTextureHeightPatchEncoding : uint8_t\n{\n\tZeroToOne = 0,\n\tNativePackedHeight = 1,\n\tPatchZ = 2,\n\tWorldZero = 3,\n};"}

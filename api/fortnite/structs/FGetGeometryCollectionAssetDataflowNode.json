@@ -1,0 +1,1 @@
+{"name":"FGetGeometryCollectionAssetDataflowNode","parent":"FDataflowNode","size":"0xf0","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"Asset":{"type":"class UGeometryCollection*","offset":"0xe8"}},"functions":{}}

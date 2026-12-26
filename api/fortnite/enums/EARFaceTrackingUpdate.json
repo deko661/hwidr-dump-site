@@ -1,0 +1,1 @@
+{"name":"EARFaceTrackingUpdate","values":{"CurvesAndGeo":"0","EARFaceTrackingUpdate_MAX":"1","SyncTickWithCameraImage":"2"},"content":"// Enum /Script/AugmentedReality.EARFaceTrackingUpdate\nenum class EARFaceTrackingUpdate : uint8_t\n{\n\tCurvesAndGeo = 0,\n\tEARFaceTrackingUpdate_MAX = 1,\n\tSyncTickWithCameraImage = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FMovieSceneVector2fKeyStruct","parent":"FMovieSceneFloatVectorKeyStructBase","size":"0x30","members":{"pad_c":{"type":"uint8_t","offset":"0xc"},"Vector":{"type":"struct FVector2f","offset":"0x28"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"MoverSchedulingInfo","parent":"","size":"0x28","members":{"ServerIssuanceTime":{"type":"struct FMoverTime","offset":"0x0"},"ServerExecutionTime":{"type":"struct FMoverTime","offset":"0x10"},"bIsFixedDt":{"type":"bool","offset":"0x20"},"pad_21":{"type":"uint8_t","offset":"0x21"}},"functions":{}}

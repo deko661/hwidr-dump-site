@@ -1,0 +1,1 @@
+{"name":"UFortDelMarRaceMusicPlaylist","parent":"UPrimaryDataAsset","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Tracks":{"type":"struct TArray<struct FFortDelMarMusicTrack>","offset":"0x28"}},"functions":{}}

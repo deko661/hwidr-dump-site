@@ -1,0 +1,1 @@
+{"name":"E_EAresAudioPriorityRules","values":{"NewestWins":"0","OldestWins":"1","EAresAudioPriorityRules_MAX":"2"},"content":"// Object index 17786\n    enum class E_EAresAudioPriorityRules : std::uint8_t\n    {\n        NewestWins = 0,\n        OldestWins = 1,\n        EAresAudioPriorityRules_MAX = 2,\n    };"}

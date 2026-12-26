@@ -1,0 +1,1 @@
+{"name":"ESelfDamageTargetPreset","values":{"NonPlayers":"0","All":"1","UNINITIALIZED":"2","READY_FOR_PLAYERS":"3"},"content":"// Enum /Script/FortniteGame.ESelfDamageTargetPreset\nenum class ESelfDamageTargetPreset : uint8_t\n{\n\tNonPlayers = 0,\n\tAll = 1,\n\tUNINITIALIZED = 2,\n\tREADY_FOR_PLAYERS = 3,\n};"}

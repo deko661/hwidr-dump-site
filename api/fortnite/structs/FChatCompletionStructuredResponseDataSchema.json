@@ -1,0 +1,1 @@
+{"name":"FChatCompletionStructuredResponseDataSchema","parent":"FChatCompletionStructuredDataSchema","size":"0x88","members":{"Name":{"type":"struct FName","offset":"0x80"},"pad_84":{"type":"uint8_t","offset":"0x84"}},"functions":{}}

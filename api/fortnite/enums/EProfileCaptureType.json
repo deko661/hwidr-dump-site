@@ -1,0 +1,1 @@
+{"name":"EProfileCaptureType","values":{"FramePro":"0","Network":"1","EProfileCaptureType_MAX":"2"},"content":"// Enum /Script/FortniteGame.EProfileCaptureType\nenum class EProfileCaptureType : uint8_t\n{\n\tFramePro = 0,\n\tNetwork = 1,\n\tEProfileCaptureType_MAX = 2,\n};"}

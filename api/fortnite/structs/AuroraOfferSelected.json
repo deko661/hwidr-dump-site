@@ -1,0 +1,1 @@
+{"name":"AuroraOfferSelected","parent":"","size":"0x10","members":{"OfferInstanceId":{"type":"struct FGuid","offset":"0x0"}},"functions":{}}

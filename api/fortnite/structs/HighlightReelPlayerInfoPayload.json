@@ -1,0 +1,1 @@
+{"name":"HighlightReelPlayerInfoPayload","parent":"","size":"0x10","members":{"UCRN_CosmeticInfo":{"type":"struct FCosmeticLoadoutPayload","offset":"0x0"}},"functions":{}}

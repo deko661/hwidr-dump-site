@@ -1,0 +1,1 @@
+{"name":"UIStateTreeBacktrackRegistry","parent":"UObject","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"BacktrackPaths":{"type":"uint8_t>","offset":"0x28"},"CachedSourceState":{"type":"struct FStateTreeStateHandle","offset":"0x38"},"pad_3a":{"type":"uint8_t","offset":"0x3a"},"Manager":{"type":"class UIStateTreeManager*","offset":"0x40"}},"functions":{}}

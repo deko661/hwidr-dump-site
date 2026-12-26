@@ -1,0 +1,1 @@
+{"name":"EUVProjectionMethod","values":{"Box":"0","Plane":"1","EUVProjectionMethod_MAX":"2","HDR_F16":"4"},"content":"// Enum /Script/ModelingOperators.EUVProjectionMethod\nenum class EUVProjectionMethod : uint8_t\n{\n\tBox = 0,\n\tPlane = 1,\n\tEUVProjectionMethod_MAX = 2,\n\tHDR_F16 = 4,\n};"}

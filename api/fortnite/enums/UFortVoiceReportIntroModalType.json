@@ -1,0 +1,1 @@
+{"name":"UFortVoiceReportIntroModalType","values":{"IsFreshAccount":"0","Over18VoiceChatEnabled":"1","UFortVoiceReportIntroModalType_MAX":"2"},"content":"// Enum /Script/VoiceRep.UFortVoiceReportIntroModalType\nenum class UFortVoiceReportIntroModalType : uint8_t\n{\n\tIsFreshAccount = 0,\n\tOver18VoiceChatEnabled = 1,\n\tUFortVoiceReportIntroModalType_MAX = 2,\n};"}

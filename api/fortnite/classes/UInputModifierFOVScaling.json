@@ -1,0 +1,1 @@
+{"name":"UInputModifierFOVScaling","parent":"UInputModifier","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"FOVScale":{"type":"float","offset":"0x28"},"FOVScalingType":{"type":"enum class EFOVScalingType","offset":"0x2c"},"pad_2d":{"type":"uint8_t","offset":"0x2d"}},"functions":{}}

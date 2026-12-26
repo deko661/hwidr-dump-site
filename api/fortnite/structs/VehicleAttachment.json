@@ -1,0 +1,1 @@
+{"name":"VehicleAttachment","parent":"","size":"0x10","members":{"ModName":{"type":"struct FName","offset":"0x0"},"SocketName":{"type":"struct FName","offset":"0x4"},"SkeletalMesh":{"type":"class USkeletalMesh*","offset":"0x8"}},"functions":{}}

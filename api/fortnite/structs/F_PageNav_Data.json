@@ -1,0 +1,1 @@
+{"name":"F_PageNav_Data","parent":"","size":"0x21","members":{"Title_5_6E7703CD48B36377E64169A6ABBA2A58":{"type":"class FText","offset":"0x0"},"Description_7_D53678EB493C134E17C5189641E0EF2C":{"type":"class FText","offset":"0x10"},"ChevronPosition_2_96FA46F3442E1174D3D572B0D298AAF3":{"type":"uint8_t","offset":"0x20"}},"functions":{}}

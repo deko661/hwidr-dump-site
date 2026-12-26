@@ -1,0 +1,1 @@
+{"name":"UEditionProfileModel","parent":"UObject","size":"0x68","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"EditionProfiles":{"type":"struct TArray<class UEditionProfile*>","offset":"0x50"},"ActiveEditionProfile":{"type":"class UEditionProfile*","offset":"0x60"}},"functions":{}}

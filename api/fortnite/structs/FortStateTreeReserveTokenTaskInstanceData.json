@@ -1,0 +1,1 @@
+{"name":"FortStateTreeReserveTokenTaskInstanceData","parent":"","size":"0x60","members":{"Pawn":{"type":"class APawn*","offset":"0x0"},"Target":{"type":"class AActor*","offset":"0x8"},"TokenTagQuery":{"type":"struct FGameplayTagQuery","offset":"0x10"},"GrantedToken":{"type":"struct FTokenHandle","offset":"0x58"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"SeasonVideoIDs","parent":"","size":"0x50","members":{"SeasonTrailer":{"type":"class FString","offset":"0x0"},"BattlePassTrailer":{"type":"class FString","offset":"0x10"},"Combo":{"type":"class FString","offset":"0x20"},"BattlePassHowto":{"type":"class FString","offset":"0x30"},"EcosystemTrailer":{"type":"class FString","offset":"0x40"}},"functions":{}}

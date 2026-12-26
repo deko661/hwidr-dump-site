@@ -1,0 +1,1 @@
+{"name":"EInteriorAudioRoomSize","values":{"Small":"0","Large":"1","EInteriorAudioRoomSize_MAX":"2","None":"4"},"content":"// Enum /Script/FortniteGame.EInteriorAudioRoomSize\nenum class EInteriorAudioRoomSize : uint8_t\n{\n\tSmall = 0,\n\tLarge = 1,\n\tEInteriorAudioRoomSize_MAX = 2,\n\tNone = 4,\n};"}

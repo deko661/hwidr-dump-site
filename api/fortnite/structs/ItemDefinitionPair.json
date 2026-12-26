@@ -1,0 +1,1 @@
+{"name":"ItemDefinitionPair","parent":"","size":"0x18","members":{"AugmentItemDefinition":{"type":"class UFortPlayerAugmentItemDefinition*","offset":"0x0"},"ItemGuid":{"type":"struct FGuid","offset":"0x8"}},"functions":{}}

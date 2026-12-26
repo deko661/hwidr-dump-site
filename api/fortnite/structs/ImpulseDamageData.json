@@ -1,0 +1,1 @@
+{"name":"ImpulseDamageData","parent":"","size":"0x50","members":{"MinValueForDamage":{"type":"struct FScalableFloat","offset":"0x0"},"PercentageOfDamage":{"type":"struct FScalableFloat","offset":"0x28"}},"functions":{}}

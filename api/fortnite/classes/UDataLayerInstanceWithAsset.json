@@ -1,0 +1,1 @@
+{"name":"UDataLayerInstanceWithAsset","parent":"UDataLayerInstance","size":"0x50","members":{"DataLayerAsset":{"type":"class UDataLayerAsset*","offset":"0x48"}},"functions":{}}

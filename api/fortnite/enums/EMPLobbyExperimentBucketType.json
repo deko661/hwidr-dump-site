@@ -1,0 +1,1 @@
+{"name":"EMPLobbyExperimentBucketType","values":{"OldLobby":"0","MultiproductLobbyWithSearch":"1","None":"2","StaticCapture":"3"},"content":"// Enum /Script/FortniteGame.EMPLobbyExperimentBucketType\nenum class EMPLobbyExperimentBucketType : uint8_t\n{\n\tOldLobby = 0,\n\tMultiproductLobbyWithSearch = 1,\n\tNone = 2,\n\tStaticCapture = 3,\n};"}

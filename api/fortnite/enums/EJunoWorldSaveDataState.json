@@ -1,0 +1,1 @@
+{"name":"EJunoWorldSaveDataState","values":{"Uninitialized":"0","Loaded":"1","CheckedIn":"2","Survival":"4","Hardcore":"5"},"content":"// Enum /Script/JunoPersistence.EJunoWorldSaveDataState\nenum class EJunoWorldSaveDataState : uint8_t\n{\n\tUninitialized = 0,\n\tLoaded = 1,\n\tCheckedIn = 2,\n\tSurvival = 4,\n\tHardcore = 5,\n};"}

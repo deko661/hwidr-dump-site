@@ -1,0 +1,1 @@
+{"name":"EFortRigUnitTraceType","values":{"SingleTrace":"0","EFortRigUnitTraceType_MAX":"1","Found":"2"},"content":"// Enum /Script/FortControlRigUnits.EFortRigUnitTraceType\nenum class EFortRigUnitTraceType : uint8_t\n{\n\tSingleTrace = 0,\n\tEFortRigUnitTraceType_MAX = 1,\n\tFound = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UConversationNode","parent":"UObject","size":"0x58","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"EvalWorldContextObj":{"type":"class UObject*","offset":"0x28"},"NodeName":{"type":"class FString","offset":"0x30"},"Compiled_NodeGUID":{"type":"struct FGuid","offset":"0x40"},"ParentNode":{"type":"class UConversationNode*","offset":"0x50"}},"functions":{}}

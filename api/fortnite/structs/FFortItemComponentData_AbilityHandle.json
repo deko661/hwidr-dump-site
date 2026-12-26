@@ -1,0 +1,1 @@
+{"name":"FFortItemComponentData_AbilityHandle","parent":"FFortItemComponentData","size":"0x18","members":{"GameplayAbilitySpecHandle":{"type":"struct FGameplayAbilitySpecHandle","offset":"0x0"}},"functions":{}}

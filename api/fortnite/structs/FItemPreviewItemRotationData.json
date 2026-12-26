@@ -1,0 +1,1 @@
+{"name":"FItemPreviewItemRotationData","parent":"FContextualItemData","size":"0x18","members":{"Rotation":{"type":"struct FRotator","offset":"0x0"}},"functions":{}}

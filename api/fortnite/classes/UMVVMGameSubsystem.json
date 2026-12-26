@@ -1,0 +1,1 @@
+{"name":"UMVVMGameSubsystem","parent":"UGameInstanceSubsystem","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ViewModelCollection":{"type":"class UMVVMViewModelCollectionObject*","offset":"0x30"}},"functions":{}}

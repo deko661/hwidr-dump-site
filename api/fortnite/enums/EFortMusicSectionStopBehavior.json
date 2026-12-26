@@ -1,0 +1,1 @@
+{"name":"EFortMusicSectionStopBehavior","values":{"Crossfade":"0","EFortMusicSectionStopBehavior_MAX":"1","Ignore":"2"},"content":"// Enum /Script/FortniteGame.EFortMusicSectionStopBehavior\nenum class EFortMusicSectionStopBehavior : uint8_t\n{\n\tCrossfade = 0,\n\tEFortMusicSectionStopBehavior_MAX = 1,\n\tIgnore = 2,\n};"}

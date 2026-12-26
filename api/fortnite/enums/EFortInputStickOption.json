@@ -1,0 +1,1 @@
+{"name":"EFortInputStickOption","values":{"Move":"0","MAX":"1","Allowed":"2"},"content":"// Enum /Script/FortniteGame.EFortInputStickOption\nenum class EFortInputStickOption : uint8_t\n{\n\tMove = 0,\n\tMAX = 1,\n\tAllowed = 2,\n};"}

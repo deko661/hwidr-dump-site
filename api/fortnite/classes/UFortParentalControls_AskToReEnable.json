@@ -1,0 +1,1 @@
+{"name":"UFortParentalControls_AskToReEnable","parent":"UFortParentalControlsSubScreen","size":"0x4d0","members":{"pad_49c":{"type":"uint8_t","offset":"0x49c"},"Button_AskToReEnable":{"type":"class UCommonButtonLegacy*","offset":"0x4c8"}},"functions":{}}

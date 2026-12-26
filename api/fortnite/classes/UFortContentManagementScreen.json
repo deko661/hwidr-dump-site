@@ -1,0 +1,1 @@
+{"name":"UFortContentManagementScreen","parent":"UFortPinScreen","size":"0x580","members":{"pad_4cb":{"type":"uint8_t","offset":"0x4cb"},"ContentManagementList":{"type":"class UFortContentManagementList*","offset":"0x570"},"ContentManagementDetails":{"type":"class UFortContentManagementDetails*","offset":"0x578"}},"functions":{}}

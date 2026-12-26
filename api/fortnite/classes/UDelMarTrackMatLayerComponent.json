@@ -1,0 +1,1 @@
+{"name":"UDelMarTrackMatLayerComponent","parent":"UActorComponent","size":"0xd0","members":{"RoadMesh":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0xb8"},"Track":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0xc0"},"MaterialCollection":{"type":"class UDelMarTrackMaterialCollection*","offset":"0xc8"}},"functions":{}}

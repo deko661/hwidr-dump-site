@@ -1,0 +1,1 @@
+{"name":"FortCosmeticLockerSlots","parent":"","size":"0x20","members":{"Items":{"type":"struct TArray<class FString>","offset":"0x0"},"ActiveVariants":{"type":"struct TArray<struct FFortCosmeticLockerSlotsActiveVariants>","offset":"0x10"}},"functions":{}}

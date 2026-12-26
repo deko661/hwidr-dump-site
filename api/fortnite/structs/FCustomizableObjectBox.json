@@ -1,0 +1,1 @@
+{"name":"FCustomizableObjectBox","parent":"FCustomizableObjectPrimitive","size":"0x24","members":{"Position":{"type":"struct FVector3f","offset":"0x0"},"Rotation":{"type":"struct FRotator3f","offset":"0xc"},"Radius":{"type":"struct FVector3f","offset":"0x18"}},"functions":{}}

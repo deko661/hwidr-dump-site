@@ -1,0 +1,1 @@
+{"name":"EDanceBeatSyncMode","values":{"Off":"0","Music":"1","Movement":"2","Fixed":"3"},"content":"// Enum /Script/DanceVolume.EDanceBeatSyncMode\nenum class EDanceBeatSyncMode : uint8_t\n{\n\tOff = 0,\n\tMusic = 1,\n\tMovement = 2,\n\tFixed = 3,\n};"}

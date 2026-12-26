@@ -1,0 +1,1 @@
+{"name":"UFortControllerComponent_VirtualPointer","parent":"UFortControllerComponent","size":"0x120","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"VirtualPointerStasisInstigator":{"type":"class AActor*","offset":"0xd8"},"pad_e0":{"type":"uint8_t","offset":"0xe0"}},"functions":{}}

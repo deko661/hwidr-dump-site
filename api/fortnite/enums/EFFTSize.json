@@ -1,0 +1,1 @@
+{"name":"EFFTSize","values":{"DefaultSize":"0","Small":"1","Large":"2","Max":"3"},"content":"// Enum /Script/Engine.EFFTSize\nenum class EFFTSize : uint8_t\n{\n\tDefaultSize = 0,\n\tSmall = 1,\n\tLarge = 2,\n\tMax = 3,\n};"}

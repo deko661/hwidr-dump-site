@@ -1,0 +1,1 @@
+{"name":"JunoPOIPreselectorMovedCaveEntrance","parent":"","size":"0xe0","members":{"OldSlot":{"type":"struct FJunoPOIManagerSlot","offset":"0x0"},"NewSlot":{"type":"struct FJunoPOIManagerSlot","offset":"0x70"}},"functions":{}}

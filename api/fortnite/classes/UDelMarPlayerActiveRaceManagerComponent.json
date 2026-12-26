@@ -1,0 +1,1 @@
+{"name":"UDelMarPlayerActiveRaceManagerComponent","parent":"UDelMarPlayerStateComponent","size":"0xd8","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"ActiveRaceManager":{"type":"class ADelMarRaceManager*","offset":"0xd0"}},"functions":{}}

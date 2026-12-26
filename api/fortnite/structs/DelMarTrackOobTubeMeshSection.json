@@ -1,0 +1,1 @@
+{"name":"DelMarTrackOobTubeMeshSection","parent":"","size":"0x18","members":{"TubeMesh":{"type":"class USplineMeshComponent*","offset":"0x0"},"PointIndex":{"type":"int32_t","offset":"0x8"},"StartDistanceAlongSpline":{"type":"float","offset":"0xc"},"EndDistanceAlongSpline":{"type":"float","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

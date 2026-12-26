@@ -1,0 +1,1 @@
+{"name":"EFMVehicleRadioVisualState","values":{"Off":"0","Playing":"1","IsValid":"2","EPawnBoomboxValidity_MAX":"3"},"content":"// Enum /Script/FMVehicleRadioUI.EFMVehicleRadioVisualState\nenum class EFMVehicleRadioVisualState : uint8_t\n{\n\tOff = 0,\n\tPlaying = 1,\n\tIsValid = 2,\n\tEPawnBoomboxValidity_MAX = 3,\n};"}

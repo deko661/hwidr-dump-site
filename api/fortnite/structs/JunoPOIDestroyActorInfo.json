@@ -1,0 +1,1 @@
+{"name":"JunoPOIDestroyActorInfo","parent":"","size":"0x58","members":{"DestroyActorQuery":{"type":"struct FGameplayTagQuery","offset":"0x0"},"RetainmentEntries":{"type":"struct TArray<struct FJunoPOIDestroyActorRetainmentEntry>","offset":"0x48"}},"functions":{}}

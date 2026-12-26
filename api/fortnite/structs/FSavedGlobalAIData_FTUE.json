@@ -1,0 +1,1 @@
+{"name":"FSavedGlobalAIData_FTUE","parent":"FSavedAIData_BaseType","size":"0x28","members":{"PickedFTUENPC":{"type":"struct FGameplayTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"FTUEStartLocation":{"type":"struct FVector","offset":"0x8"},"bFTUEWasEverCompleted":{"type":"bool","offset":"0x20"},"pad_21":{"type":"uint8_t","offset":"0x21"}},"functions":{}}

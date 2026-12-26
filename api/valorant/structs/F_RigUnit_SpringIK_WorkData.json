@@ -1,0 +1,1 @@
+{"name":"F_RigUnit_SpringIK_WorkData","parent":"","size":"0xB8","members":{"CachedBones":{"type":"TArray<void>","offset":"0x0"},"CachedPoleVector":{"type":"std::uint8_t","offset":"0x10"},"Transforms":{"type":"TArray<void>","offset":"0x30"},"Simulation":{"type":"std::uint8_t","offset":"0x40"}},"functions":{}}

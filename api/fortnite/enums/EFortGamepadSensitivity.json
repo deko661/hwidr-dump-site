@@ -1,0 +1,1 @@
+{"name":"EFortGamepadSensitivity","values":{"Invalid":"0","SlowPlus":"1","Normal":"2","NormalPlusPlus":"3","FastPlus":"4","Insane":"5"},"content":"// Enum /Script/FortniteGame.EFortGamepadSensitivity\nenum class EFortGamepadSensitivity : uint8_t\n{\n\tInvalid = 0,\n\tSlowPlus = 1,\n\tNormal = 2,\n\tNormalPlusPlus = 3,\n\tFastPlus = 4,\n\tInsane = 5,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FabricMetaSoundNodePool","parent":"","size":"0x20","members":{"NumberAdded":{"type":"int32_t","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"FreeNodes":{"type":"struct TArray<struct FFabricMetaSoundNodeInfo>","offset":"0x8"},"PatchSpawnedFrom":{"type":"class UMetaSoundPatch*","offset":"0x18"}},"functions":{}}

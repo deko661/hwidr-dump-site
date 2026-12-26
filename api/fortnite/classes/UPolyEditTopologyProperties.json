@@ -1,0 +1,1 @@
+{"name":"UPolyEditTopologyProperties","parent":"UEditMeshPolygonsToolActionPropertySet","size":"0x80","members":{"pad_49":{"type":"uint8_t","offset":"0x49"},"bAddExtraCorners":{"type":"bool","offset":"0x70"},"pad_71":{"type":"uint8_t","offset":"0x71"},"ExtraCornerAngleThresholdDegrees":{"type":"double","offset":"0x78"}},"functions":{}}

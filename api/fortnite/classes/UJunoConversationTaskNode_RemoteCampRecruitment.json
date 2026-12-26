@@ -1,0 +1,1 @@
+{"name":"UJunoConversationTaskNode_RemoteCampRecruitment","parent":"UFortConversationTaskNode_Service","size":"0x1a0","members":{"pad_189":{"type":"uint8_t","offset":"0x189"},"JoinCampTextFormat":{"type":"class FText","offset":"0x190"}},"functions":{}}

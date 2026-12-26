@@ -1,0 +1,1 @@
+{"name":"EEvaluationMethod","values":{"Static":"0","EEvaluationMethod_MAX":"1","Sparse":"2"},"content":"// Enum /Script/MovieScene.EEvaluationMethod\nenum class EEvaluationMethod : uint8_t\n{\n\tStatic = 0,\n\tEEvaluationMethod_MAX = 1,\n\tSparse = 2,\n};"}

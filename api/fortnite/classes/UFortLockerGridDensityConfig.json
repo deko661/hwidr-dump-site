@@ -1,0 +1,1 @@
+{"name":"UFortLockerGridDensityConfig","parent":"UDataAsset","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Compact":{"type":"struct FFortLockerGridDensityLevel","offset":"0x28"},"standard":{"type":"struct FFortLockerGridDensityLevel","offset":"0x30"},"Expanded":{"type":"struct FFortLockerGridDensityLevel","offset":"0x38"}},"functions":{}}

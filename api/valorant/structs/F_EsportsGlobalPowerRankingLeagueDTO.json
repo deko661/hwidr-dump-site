@@ -1,0 +1,1 @@
+{"name":"F_EsportsGlobalPowerRankingLeagueDTO","parent":"","size":"0x38","members":{"ID":{"type":"FString","offset":"0x0"},"DateCalculated":{"type":"FString","offset":"0x10"},"LeagueElo":{"type":"std::int32_t","offset":"0x20"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"LeagueID":{"type":"FString","offset":"0x28"}},"functions":{}}

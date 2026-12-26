@@ -1,0 +1,1 @@
+{"name":"EPCGDataFromEntityMode","values":{"PointPerEntity":"0","EntityReference":"1","EPCGDataFromEntityMode_MAX":"2","None":"4"},"content":"// Enum /Script/PCGEntityFrameworkInterop.EPCGDataFromEntityMode\nenum class EPCGDataFromEntityMode : uint8_t\n{\n\tPointPerEntity = 0,\n\tEntityReference = 1,\n\tEPCGDataFromEntityMode_MAX = 2,\n\tNone = 4,\n};"}

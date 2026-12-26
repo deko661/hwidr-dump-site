@@ -1,0 +1,1 @@
+{"name":"FFortObjectiveFilter_PlayerEliminationBase","parent":"FObjectiveFilter","size":"0xf0","members":{"KilledFortPawn":{"type":"struct FObjectiveSubjectTags_Progressible","offset":"0xa0"}},"functions":{}}

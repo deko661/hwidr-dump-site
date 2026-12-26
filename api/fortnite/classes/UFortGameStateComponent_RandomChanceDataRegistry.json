@@ -1,0 +1,1 @@
+{"name":"UFortGameStateComponent_RandomChanceDataRegistry","parent":"UFortGameStateComponent","size":"0xf8","members":{"Chance":{"type":"struct FScalableFloat","offset":"0xb8"},"SourcesToAdd":{"type":"struct TArray<struct FDataRegistrySourceToAdd>","offset":"0xe0"},"bRandomChancePassed":{"type":"bool","offset":"0xf0"},"pad_f1":{"type":"uint8_t","offset":"0xf1"}},"functions":{}}

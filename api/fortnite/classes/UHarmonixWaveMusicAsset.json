@@ -1,0 +1,1 @@
+{"name":"UHarmonixWaveMusicAsset","parent":"UHarmonixMusicAsset","size":"0x48","members":{"WaveFile":{"type":"class USoundWave*","offset":"0x38"},"CachedMetasound":{"type":"class UMetaSoundSource*","offset":"0x40"}},"functions":{}}

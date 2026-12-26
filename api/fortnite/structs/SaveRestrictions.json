@@ -1,0 +1,1 @@
+{"name":"SaveRestrictions","parent":"","size":"0x30","members":{"StatsToSave":{"type":"struct TArray<class UFortMinigameStatFilter*>","offset":"0x0"},"StatsAllowedToSavePostDeath":{"type":"struct TArray<class UFortMinigameStatFilter*>","offset":"0x10"},"ItemClassesNotToSave":{"type":"struct TArray<class UFortItemDefinition*>","offset":"0x20"}},"functions":{}}

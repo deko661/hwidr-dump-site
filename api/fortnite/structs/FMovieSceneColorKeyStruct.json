@@ -1,0 +1,1 @@
+{"name":"FMovieSceneColorKeyStruct","parent":"FMovieSceneKeyStruct","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Color":{"type":"struct FLinearColor","offset":"0x8"},"time":{"type":"struct FFrameNumber","offset":"0x18"},"pad_1c":{"type":"uint8_t","offset":"0x1c"}},"functions":{}}

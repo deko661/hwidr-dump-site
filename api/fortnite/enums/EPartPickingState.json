@@ -1,0 +1,1 @@
+{"name":"EPartPickingState","values":{"None":"0","PickingInstrument":"1","EPartPickingState_MAX":"2","AllPlayersReady":"4"},"content":"// Enum /Script/PilgrimCoreRuntime.EPartPickingState\nenum class EPartPickingState : uint8_t\n{\n\tNone = 0,\n\tPickingInstrument = 1,\n\tEPartPickingState_MAX = 2,\n\tAllPlayersReady = 4,\n};"}

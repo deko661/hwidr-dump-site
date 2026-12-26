@@ -1,0 +1,1 @@
+{"name":"EJunoAwesomeUpgradeRecruitmentRequirementType","values":{"Villager":"0","Any":"1","Processing":"2","Undefined":"3"},"content":"// Enum /Script/JunoGameNative.EJunoAwesomeUpgradeRecruitmentRequirementType\nenum class EJunoAwesomeUpgradeRecruitmentRequirementType : uint8_t\n{\n\tVillager = 0,\n\tAny = 1,\n\tProcessing = 2,\n\tUndefined = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ECompositeTextureMode","values":{"CTM_Disabled":"0","CTM_NormalRoughnessToGreen":"1","CTM_NormalRoughnessToAlpha":"2","One":"4","Four":"5"},"content":"// Enum /Script/Engine.ECompositeTextureMode\nenum class ECompositeTextureMode : uint8_t\n{\n\tCTM_Disabled = 0,\n\tCTM_NormalRoughnessToGreen = 1,\n\tCTM_NormalRoughnessToAlpha = 2,\n\tOne = 4,\n\tFour = 5,\n};"}

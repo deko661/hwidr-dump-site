@@ -1,0 +1,1 @@
+{"name":"ETargetedBeamType","values":{"SinglePoint":"0","BoxOverlap":"1","CustomOverlap":"2","None":"4","D3D12Supported":"5"},"content":"// Enum /Script/TargetedBeamRuntime.ETargetedBeamType\nenum class ETargetedBeamType : uint8_t\n{\n\tSinglePoint = 0,\n\tBoxOverlap = 1,\n\tCustomOverlap = 2,\n\tNone = 4,\n\tD3D12Supported = 5,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EFriendChestTimePeriod","values":{"Daily":"0","EFriendChestTimePeriod_MAX":"1","Off":"2"},"content":"// Enum /Script/FortniteGame.EFriendChestTimePeriod\nenum class EFriendChestTimePeriod : uint8_t\n{\n\tDaily = 0,\n\tEFriendChestTimePeriod_MAX = 1,\n\tOff = 2,\n};"}

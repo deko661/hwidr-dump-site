@@ -1,0 +1,1 @@
+{"name":"F_PremierCustomizationCatalogData","parent":"","size":"0x20","members":{"PremierIcons":{"type":"TArray<void>","offset":"0x0"},"PremierCustomizationColors":{"type":"TArray<void>","offset":"0x10"}},"functions":{}}

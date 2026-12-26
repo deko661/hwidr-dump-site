@@ -1,0 +1,1 @@
+{"name":"NiagaraRibbonShape","parent":"","size":"0x18","members":{"pad_1":{"type":"uint8_t","offset":"0x1"},"Points":{"type":"struct TArray<struct FNiagaraRibbonShapePoint>","offset":"0x8"},"bClosedShape":{"type":"bool","offset":"0x0"},"bUseMaterialBackfaceCulling":{"type":"bool","offset":"0x0"},"bEnableAccurateGeometry":{"type":"bool","offset":"0x0"}},"functions":{}}

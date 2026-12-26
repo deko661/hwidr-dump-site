@@ -1,0 +1,1 @@
+{"name":"UCurieManagerComponentConfig","parent":"UPrimaryDataAsset","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ConfigName":{"type":"struct FName","offset":"0x30"},"ConfigTag":{"type":"struct FGameplayTag","offset":"0x34"}},"functions":{}}

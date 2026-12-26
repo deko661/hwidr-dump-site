@@ -1,0 +1,1 @@
+{"name":"JunoSavedBuildingInventory","parent":"","size":"0x10","members":{"SavedSlottedInventory":{"type":"struct FJunoSavedSlottedInventory","offset":"0x0"}},"functions":{}}

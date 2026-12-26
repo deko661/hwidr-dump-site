@@ -1,0 +1,1 @@
+{"name":"HotfixableBlacklistLiteralLocations","parent":"","size":"0x18","members":{"Position":{"type":"struct FVector2D","offset":"0x0"},"Radius":{"type":"float","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

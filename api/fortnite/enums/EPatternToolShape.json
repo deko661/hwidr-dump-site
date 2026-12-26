@@ -1,0 +1,1 @@
+{"name":"EPatternToolShape","values":{"Line":"0","Circle":"1","XAxis":"2","ZAxis":"3"},"content":"// Enum /Script/MeshModelingToolsExp.EPatternToolShape\nenum class EPatternToolShape : uint8_t\n{\n\tLine = 0,\n\tCircle = 1,\n\tXAxis = 2,\n\tZAxis = 3,\n};"}

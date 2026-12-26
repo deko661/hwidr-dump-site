@@ -1,0 +1,1 @@
+{"name":"PlaylistV1V2Mapping","parent":"","size":"0x50","members":{"V1Playlist":{"type":"class FString","offset":"0x0"},"V2Mnemonic":{"type":"class FString","offset":"0x10"},"TeamSize":{"type":"class FString","offset":"0x20"},"BuildMode":{"type":"class FString","offset":"0x30"},"Ranked":{"type":"class FString","offset":"0x40"}},"functions":{}}

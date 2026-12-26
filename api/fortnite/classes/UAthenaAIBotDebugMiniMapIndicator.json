@@ -1,0 +1,1 @@
+{"name":"UAthenaAIBotDebugMiniMapIndicator","parent":"UFortMiniMapIndicator","size":"0x250","members":{"pad_50":{"type":"uint8_t","offset":"0x50"},"BotDebugInfoList":{"type":"struct TArray<struct FBotDebugInfo>","offset":"0x170"},"DebugMinimapIconBrush":{"type":"struct FSlateBrush","offset":"0x180"},"pad_230":{"type":"uint8_t","offset":"0x230"}},"functions":{}}

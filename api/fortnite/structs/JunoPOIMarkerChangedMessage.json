@@ -1,0 +1,1 @@
+{"name":"JunoPOIMarkerChangedMessage","parent":"","size":"0x18","members":{"CampActor":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x0"},"MarkerIcon":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x8"},"MarkerColor":{"type":"struct FColor","offset":"0x10"},"MarkerSettingsName":{"type":"struct FName","offset":"0x14"}},"functions":{}}

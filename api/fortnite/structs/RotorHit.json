@@ -1,0 +1,1 @@
+{"name":"RotorHit","parent":"","size":"0x28","members":{"HitObjectHandle":{"type":"struct FActorInstanceHandle","offset":"0x0"},"LastHitTimer":{"type":"float","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"}},"functions":{}}

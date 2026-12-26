@@ -1,0 +1,1 @@
+{"name":"NetworkPhysicsRewindDataProxy","parent":"","size":"0x20","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Owner":{"type":"class UNetworkPhysicsComponent*","offset":"0x10"},"pad_18":{"type":"uint8_t","offset":"0x18"}},"functions":{}}

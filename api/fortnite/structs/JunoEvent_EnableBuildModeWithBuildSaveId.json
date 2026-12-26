@@ -1,0 +1,1 @@
+{"name":"JunoEvent_EnableBuildModeWithBuildSaveId","parent":"","size":"0x38","members":{"BuildModeType":{"type":"enum class EJunoBuildModeType","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"BuildSaveId":{"type":"struct FGuid","offset":"0x4"},"pad_14":{"type":"uint8_t","offset":"0x14"},"Tags":{"type":"struct FGameplayTagContainer","offset":"0x18"}},"functions":{}}

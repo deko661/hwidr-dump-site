@@ -1,0 +1,1 @@
+{"name":"EPCGGraphUsage","values":{"Standard":"0","Level":"1","Global":"2","LocalComponent":"3"},"content":"// Enum /Script/PCG.EPCGGraphUsage\nenum class EPCGGraphUsage : uint8_t\n{\n\tStandard = 0,\n\tLevel = 1,\n\tGlobal = 2,\n\tLocalComponent = 3,\n};"}

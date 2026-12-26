@@ -1,0 +1,1 @@
+{"name":"ESpecialRelevancyMode","values":{"NormalRelevancy":"0","SquadRelevancy":"1","Custom":"2","Tier1":"4","Tier3":"5"},"content":"// Enum /Script/FortniteGame.ESpecialRelevancyMode\nenum class ESpecialRelevancyMode : uint8_t\n{\n\tNormalRelevancy = 0,\n\tSquadRelevancy = 1,\n\tCustom = 2,\n\tTier1 = 4,\n\tTier3 = 5,\n};"}

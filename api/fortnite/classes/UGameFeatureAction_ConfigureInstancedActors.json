@@ -1,0 +1,1 @@
+{"name":"UGameFeatureAction_ConfigureInstancedActors","parent":"UGameFeatureAction","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ConfigOverride":{"type":"struct FInstancedActorsConfig","offset":"0x28"}},"functions":{}}

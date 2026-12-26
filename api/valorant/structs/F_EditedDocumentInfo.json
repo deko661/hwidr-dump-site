@@ -1,0 +1,1 @@
+{"name":"F_EditedDocumentInfo","parent":"","size":"0x48","members":{"EditedObjectPath":{"type":"std::uint8_t","offset":"0x0"},"SavedViewOffset":{"type":"std::uint8_t","offset":"0x28"},"SavedZoomAmount":{"type":"float","offset":"0x38"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"EditedObject":{"type":"void*","offset":"0x40"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ELoudnessNRTCurveTypeEnum","values":{"A":"0","C":"1","K":"2","ELoudnessNRTCurveTypeEnum_MAX":"3"},"content":"// Enum /Script/AudioSynesthesia.ELoudnessNRTCurveTypeEnum\nenum class ELoudnessNRTCurveTypeEnum : uint8_t\n{\n\tA = 0,\n\tC = 1,\n\tK = 2,\n\tELoudnessNRTCurveTypeEnum_MAX = 3,\n};"}

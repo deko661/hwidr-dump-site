@@ -1,0 +1,1 @@
+{"name":"StateTreeActiveStates","parent":"","size":"0x34","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"States":{"type":"struct FStateTreeStateHandle","offset":"0x20"},"pad_22":{"type":"uint8_t","offset":"0x22"},"NumStates":{"type":"uint8_t","offset":"0x30"},"pad_31":{"type":"uint8_t","offset":"0x31"}},"functions":{}}

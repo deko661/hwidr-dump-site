@@ -1,0 +1,1 @@
+{"name":"LinkedSequence","parent":"","size":"0x20","members":{"LevelSequence":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"}},"functions":{}}

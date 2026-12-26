@@ -1,0 +1,1 @@
+{"name":"EARTextureType","values":{"Unknown":"0","CameraDepth":"1","PersonSegmentationImage":"2","SceneDepthMap":"3","EARTextureType_MAX":"4"},"content":"// Enum /Script/AugmentedReality.EARTextureType\nenum class EARTextureType : uint8_t\n{\n\tUnknown = 0,\n\tCameraDepth = 1,\n\tPersonSegmentationImage = 2,\n\tSceneDepthMap = 3,\n\tEARTextureType_MAX = 4,\n};"}

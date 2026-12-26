@@ -1,0 +1,1 @@
+{"name":"EFortAccoladeType","values":{"Acknowledgement":"0","Medal":"1","None":"2","EFortActivityContextFeedbackReason_MAX":"3"},"content":"// Enum /Script/FortniteGame.EFortAccoladeType\nenum class EFortAccoladeType : uint8_t\n{\n\tAcknowledgement = 0,\n\tMedal = 1,\n\tNone = 2,\n\tEFortActivityContextFeedbackReason_MAX = 3,\n};"}

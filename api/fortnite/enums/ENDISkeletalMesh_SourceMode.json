@@ -1,0 +1,1 @@
+{"name":"ENDISkeletalMesh_SourceMode","values":{"Default":"4","AttachParent":"1","ChildrenOnly":"2","AttachedParentOnly":"5"},"content":"// Enum /Script/Niagara.ENDISkeletalMesh_SourceMode\nenum class ENDISkeletalMesh_SourceMode : uint8_t\n{\n\tDefault = 0,\n\tAttachParent = 1,\n\tChildrenOnly = 2,\n\tDefault = 4,\n\tAttachedParentOnly = 5,\n};"}

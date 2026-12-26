@@ -1,0 +1,1 @@
+{"name":"ETweenResetDestination","values":{"Beginning":"0","ETweenResetDestination_MAX":"1","NoAlignment":"2"},"content":"// Enum /Script/Tweening.ETweenResetDestination\nenum class ETweenResetDestination : uint8_t\n{\n\tBeginning = 0,\n\tETweenResetDestination_MAX = 1,\n\tNoAlignment = 2,\n};"}

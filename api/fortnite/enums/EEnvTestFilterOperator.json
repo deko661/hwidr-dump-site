@@ -1,0 +1,1 @@
+{"name":"EEnvTestFilterOperator","values":{"AllPass":"0","EEnvTestFilterOperator_MAX":"1","PathExist":"2"},"content":"// Enum /Script/AIModule.EEnvTestFilterOperator\nenum class EEnvTestFilterOperator : uint8_t\n{\n\tAllPass = 0,\n\tEEnvTestFilterOperator_MAX = 1,\n\tPathExist = 2,\n};"}

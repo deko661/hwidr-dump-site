@@ -1,0 +1,1 @@
+{"name":"PrimaryAssetRulesOverride","parent":"","size":"0x14","members":{"PrimaryAssetId":{"type":"struct FPrimaryAssetId","offset":"0x0"},"Rules":{"type":"struct FPrimaryAssetRules","offset":"0x8"}},"functions":{}}

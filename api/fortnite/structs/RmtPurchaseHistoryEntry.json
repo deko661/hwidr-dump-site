@@ -1,0 +1,1 @@
+{"name":"RmtPurchaseHistoryEntry","parent":"","size":"0x30","members":{"FulfillmentId":{"type":"class FString","offset":"0x0"},"PurchaseDate":{"type":"struct FDateTime","offset":"0x10"},"LootResult":{"type":"struct TArray<struct FMcpLootEntry>","offset":"0x18"},"ExpirationDate":{"type":"struct FDateTime","offset":"0x28"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ELandscapeClearMode","values":{"Clear_Weightmap":"1","Clear_All":"2","Auto":"3","InLandscapeModeAndUserTriggeredChanges":"4"},"content":"// Enum /Script/Landscape.ELandscapeClearMode\nenum class ELandscapeClearMode : uint8_t\n{\n\tClear_Weightmap = 1,\n\tClear_All = 2,\n\tAuto = 3,\n\tInLandscapeModeAndUserTriggeredChanges = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UCreativePropertyEditWidgetLevelListBase","parent":"UCreativePropertyEditWidgetUserOptionBase","size":"0x660","members":{"LevelOptionObjects":{"type":"struct TArray<class ULevelOptionObjectWrapper*>","offset":"0x650"}},"functions":{}}

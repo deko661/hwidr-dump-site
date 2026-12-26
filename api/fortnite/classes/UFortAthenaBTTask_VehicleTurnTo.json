@@ -1,0 +1,1 @@
+{"name":"UFortAthenaBTTask_VehicleTurnTo","parent":"UBTTask_BlackboardBase","size":"0xa0","members":{"Precision":{"type":"float","offset":"0x98"},"pad_9c":{"type":"uint8_t","offset":"0x9c"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"MovieSceneInverseNestedSequenceTransform","parent":"","size":"0x10","members":{"timescale":{"type":"struct FMovieSceneTimeWarpVariant","offset":"0x0"},"Offset":{"type":"struct FFrameTime","offset":"0x8"}},"functions":{}}

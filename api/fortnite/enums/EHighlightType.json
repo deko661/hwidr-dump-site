@@ -1,0 +1,1 @@
+{"name":"EHighlightType","values":{"ESquareHighlight":"0","ECircleHighlight_Small":"1","HasAny":"2","EInteractionComparisonType_MAX":"3"},"content":"// Enum /Script/FortniteUI.EHighlightType\nenum class EHighlightType : uint8_t\n{\n\tESquareHighlight = 0,\n\tECircleHighlight_Small = 1,\n\tHasAny = 2,\n\tEInteractionComparisonType_MAX = 3,\n};"}

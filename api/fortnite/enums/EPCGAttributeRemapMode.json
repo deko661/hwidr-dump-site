@@ -1,0 +1,1 @@
+{"name":"EPCGAttributeRemapMode","values":{"Ranges":"0","EPCGAttributeRemapMode_MAX":"1","Min":"2"},"content":"// Enum /Script/PCG.EPCGAttributeRemapMode\nenum class EPCGAttributeRemapMode : uint8_t\n{\n\tRanges = 0,\n\tEPCGAttributeRemapMode_MAX = 1,\n\tMin = 2,\n};"}

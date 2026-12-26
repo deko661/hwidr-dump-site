@@ -1,0 +1,1 @@
+{"name":"RecordBucketMap","parent":"","size":"0x20","members":{"PositionToRecord":{"type":"uint8_t>","offset":"0x0"},"DuplicateRecords":{"type":"struct TArray<int32_t>","offset":"0x10"}},"functions":{}}

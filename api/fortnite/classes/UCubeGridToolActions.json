@@ -1,0 +1,1 @@
+{"name":"UCubeGridToolActions","parent":"UInteractiveToolPropertySet","size":"0x78","members":{"pad_49":{"type":"uint8_t","offset":"0x49"},"GridSourceActor":{"type":"class AActor*","offset":"0x70"}},"functions":{}}

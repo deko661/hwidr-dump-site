@@ -1,0 +1,1 @@
+{"name":"EGeometryCacheImport","values":{"Never":"0","OnSave":"1","LoadAll":"2","EUsdInitialLoadSet_MAX":"3"},"content":"// Enum /Script/UnrealUSDWrapper.EGeometryCacheImport\nenum class EGeometryCacheImport : uint8_t\n{\n\tNever = 0,\n\tOnSave = 1,\n\tLoadAll = 2,\n\tEUsdInitialLoadSet_MAX = 3,\n};"}

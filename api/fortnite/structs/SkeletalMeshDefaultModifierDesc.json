@@ -1,0 +1,1 @@
+{"name":"SkeletalMeshDefaultModifierDesc","parent":"","size":"0x30","members":{"ModifierClass":{"type":"struct FSoftClassPath","offset":"0x0"},"AnimationAsset":{"type":"struct FSoftObjectPath","offset":"0x18"}},"functions":{}}

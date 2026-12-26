@@ -1,0 +1,1 @@
+{"name":"EResourceName","values":{"Color":"4","Normal":"5","Output":"2"},"content":"// Enum /Script/NNEDenoiser.EResourceName\nenum class EResourceName : uint8_t\n{\n\tColor = 0,\n\tNormal = 1,\n\tOutput = 2,\n\tColor = 4,\n\tNormal = 5,\n};"}

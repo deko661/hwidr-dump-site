@@ -1,0 +1,1 @@
+{"name":"ERigVMSaveOnCompile","values":{"Never":"0","Always":"1","Verlet":"2","ERigVMSimPointIntegrateType_MAX":"3"},"content":"// Enum /Script/RigVM.ERigVMSaveOnCompile\nenum class ERigVMSaveOnCompile : uint8_t\n{\n\tNever = 0,\n\tAlways = 1,\n\tVerlet = 2,\n\tERigVMSimPointIntegrateType_MAX = 3,\n};"}

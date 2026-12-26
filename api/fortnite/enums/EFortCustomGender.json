@@ -1,0 +1,1 @@
+{"name":"EFortCustomGender","values":{"Invalid":"0","Female":"1","EFortCustomGender_MAX":"2","PickedUp":"4"},"content":"// Enum /Script/FortniteGame.EFortCustomGender\nenum class EFortCustomGender : uint8_t\n{\n\tInvalid = 0,\n\tFemale = 1,\n\tEFortCustomGender_MAX = 2,\n\tPickedUp = 4,\n};"}

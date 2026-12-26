@@ -1,0 +1,1 @@
+{"name":"UTickableRotationConstraint","parent":"UTickableTransformConstraint","size":"0x100","members":{"pad_bb":{"type":"uint8_t","offset":"0xbb"},"OffsetRotation":{"type":"struct FQuat","offset":"0xd0"},"AxisFilter":{"type":"struct FFilterOptionPerAxis","offset":"0xf0"},"pad_f3":{"type":"uint8_t","offset":"0xf3"}},"functions":{}}

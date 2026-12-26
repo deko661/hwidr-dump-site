@@ -1,0 +1,1 @@
+{"name":"UAudioShapeCylinderComponent","parent":"UAudioShapePrimitiveComponent","size":"0x1f0","members":{"pad_158":{"type":"uint8_t","offset":"0x158"},"HalfHeight":{"type":"float","offset":"0x1e0"},"Radius":{"type":"float","offset":"0x1e4"},"pad_1e8":{"type":"uint8_t","offset":"0x1e8"}},"functions":{}}

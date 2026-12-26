@@ -1,0 +1,1 @@
+{"name":"ContextualAnimWarpTarget","parent":"","size":"0x40","members":{"Role":{"type":"struct FName","offset":"0x0"},"TargetName":{"type":"struct FName","offset":"0x4"},"TargetLocation":{"type":"struct FVector","offset":"0x8"},"TargetRotation":{"type":"struct FQuat","offset":"0x20"}},"functions":{}}

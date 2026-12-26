@@ -1,0 +1,1 @@
+{"name":"UFortChaosStasisMode","parent":"UChaosCharacterMovementMode","size":"0xe8","members":{"pad_c9":{"type":"uint8_t","offset":"0xc9"}},"functions":{}}

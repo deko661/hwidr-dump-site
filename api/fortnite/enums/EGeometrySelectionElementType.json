@@ -1,0 +1,1 @@
+{"name":"EGeometrySelectionElementType","values":{"Vertex":"1","Face":"2","Triangle":"4","EGeometrySelectionTopologyType_MAX":"5"},"content":"// Enum /Script/ModelingComponents.EGeometrySelectionElementType\nenum class EGeometrySelectionElementType : uint8_t\n{\n\tVertex = 1,\n\tFace = 2,\n\tTriangle = 4,\n\tEGeometrySelectionTopologyType_MAX = 5,\n};"}

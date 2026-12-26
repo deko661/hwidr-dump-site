@@ -1,0 +1,1 @@
+{"name":"NPCSpeechGlobalSetup","parent":"","size":"0x10","members":{"MinCooldownPerPlayer":{"type":"float","offset":"0x0"},"MaxCooldownPerPlayer":{"type":"float","offset":"0x4"},"MinCooldown":{"type":"float","offset":"0x8"},"MaxCooldown":{"type":"float","offset":"0xc"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortMenuFlowStep_TryShowMobileGuidedTutorial","parent":"UFortMenuFlowStep_StartupWidget","size":"0x60","members":{"GuidedTutorialFakeLoadingScreenClass":{"type":"class UGuidedTutorialLoadingScreen*","offset":"0x48"},"GuidedTutorialPlaylistId":{"type":"struct FPrimaryAssetId","offset":"0x50"},"pad_58":{"type":"uint8_t","offset":"0x58"}},"functions":{}}

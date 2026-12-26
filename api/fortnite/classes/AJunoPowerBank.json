@@ -1,0 +1,1 @@
+{"name":"AJunoPowerBank","parent":"AJunoBuildingActor","size":"0xcd0","members":{"pad_cb2":{"type":"uint8_t","offset":"0xcb2"},"InventoryComponent":{"type":"class UJunoInventoryComponent*","offset":"0xcc0"},"PowerManager":{"type":"class UJunoPowerManagerComponent*","offset":"0xcc8"}},"functions":{}}

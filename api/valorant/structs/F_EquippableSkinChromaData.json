@@ -1,0 +1,1 @@
+{"name":"F_EquippableSkinChromaData","parent":"","size":"0x30","members":{"EquippableSkinChromaId":{"type":"std::uint8_t","offset":"0x0"},"ParentSkinId":{"type":"std::uint8_t","offset":"0x18"},"DataAsset":{"type":"void*","offset":"0x28"}},"functions":{}}

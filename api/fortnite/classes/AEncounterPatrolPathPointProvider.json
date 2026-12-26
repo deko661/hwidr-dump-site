@@ -1,0 +1,1 @@
+{"name":"AEncounterPatrolPathPointProvider","parent":"AFortAthenaPatrolPathPointProvider","size":"0x3c0","members":{"pad_340":{"type":"uint8_t","offset":"0x340"},"MarkupRadius":{"type":"struct FScalableFloat","offset":"0x390"},"SphereCollision":{"type":"class USphereComponent*","offset":"0x3b8"}},"functions":{}}

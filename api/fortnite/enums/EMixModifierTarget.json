@@ -1,0 +1,1 @@
+{"name":"EMixModifierTarget","values":{"Volume":"0","LowpassFrequency":"1","Up":"2","ETrackSide_MAX":"3"},"content":"// Enum /Script/DelMarCore.EMixModifierTarget\nenum class EMixModifierTarget : uint8_t\n{\n\tVolume = 0,\n\tLowpassFrequency = 1,\n\tUp = 2,\n\tETrackSide_MAX = 3,\n};"}

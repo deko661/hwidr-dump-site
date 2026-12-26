@@ -1,0 +1,1 @@
+{"name":"EFortDelayedQuickBarAction","values":{"Add":"0","Replace":"1","EFortDelayedQuickBarAction_MAX":"2","None":"4"},"content":"// Enum /Script/FortniteGame.EFortDelayedQuickBarAction\nenum class EFortDelayedQuickBarAction : uint8_t\n{\n\tAdd = 0,\n\tReplace = 1,\n\tEFortDelayedQuickBarAction_MAX = 2,\n\tNone = 4,\n};"}

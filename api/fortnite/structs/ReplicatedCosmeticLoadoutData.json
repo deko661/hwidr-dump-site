@@ -1,0 +1,1 @@
+{"name":"ReplicatedCosmeticLoadoutData","parent":"","size":"0x30","members":{"CosmeticLoadout":{"type":"struct FCosmeticLoadout","offset":"0x0"},"PrimaryArchetype":{"type":"struct FGameplayTag","offset":"0x28"},"pad_2c":{"type":"uint8_t","offset":"0x2c"}},"functions":{}}

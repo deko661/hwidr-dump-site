@@ -1,0 +1,1 @@
+{"name":"EFortCreativeServerPrivacySetting","values":{"Unknown":"0","Public":"1","Invalid":"2","Weapon":"3"},"content":"// Enum /Script/FortniteUI.EFortCreativeServerPrivacySetting\nenum class EFortCreativeServerPrivacySetting : uint8_t\n{\n\tUnknown = 0,\n\tPublic = 1,\n\tInvalid = 2,\n\tWeapon = 3,\n};"}

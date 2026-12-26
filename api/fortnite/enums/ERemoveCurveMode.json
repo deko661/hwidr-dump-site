@@ -1,0 +1,1 @@
+{"name":"ERemoveCurveMode","values":{"RemoveSpecifiedCurves":"0","ERemoveCurveMode_MAX":"1","FixedDefaultLengthValue":"2"},"content":"// Enum /Script/AnimGraphRuntime.ERemoveCurveMode\nenum class ERemoveCurveMode : uint8_t\n{\n\tRemoveSpecifiedCurves = 0,\n\tERemoveCurveMode_MAX = 1,\n\tFixedDefaultLengthValue = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"F_AudioVolumeSubmixOverrideSettings","parent":"","size":"0x20","members":{"Submix":{"type":"void*","offset":"0x0"},"SubmixEffectChain":{"type":"TArray<void*>","offset":"0x8"},"CrossfadeTime":{"type":"float","offset":"0x18"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

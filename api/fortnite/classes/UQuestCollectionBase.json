@@ -1,0 +1,1 @@
+{"name":"UQuestCollectionBase","parent":"UObject","size":"0xd8","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Memberships":{"type":"struct TArray<struct FInstancedStruct>","offset":"0xa8"},"pad_b8":{"type":"uint8_t","offset":"0xb8"}},"functions":{}}

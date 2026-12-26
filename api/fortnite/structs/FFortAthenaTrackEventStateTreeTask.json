@@ -1,0 +1,1 @@
+{"name":"FFortAthenaTrackEventStateTreeTask","parent":"FStateTreeTaskCommonBase","size":"0x78","members":{"pad_23":{"type":"uint8_t","offset":"0x23"},"EventTagQuery":{"type":"struct FGameplayTagQuery","offset":"0x28"},"StateTreeEventTag":{"type":"struct FGameplayTag","offset":"0x70"},"pad_74":{"type":"uint8_t","offset":"0x74"}},"functions":{}}

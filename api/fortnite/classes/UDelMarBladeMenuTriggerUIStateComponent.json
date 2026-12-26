@@ -1,0 +1,1 @@
+{"name":"UDelMarBladeMenuTriggerUIStateComponent","parent":"UIStateComponent","size":"0x58","members":{"Configuration":{"type":"class UDelMarBladeMenuTriggerUIStateComponentConfiguration*","offset":"0x48"},"HUDContext":{"type":"class UFortHUDContext*","offset":"0x50"}},"functions":{}}

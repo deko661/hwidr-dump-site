@@ -1,0 +1,1 @@
+{"name":"MassSpawnedEntityType","parent":"","size":"0x30","members":{"EntityConfig":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"Proportion":{"type":"float","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"},"EntityConfigPtr":{"type":"class UMassEntityConfigAsset*","offset":"0x28"}},"functions":{}}

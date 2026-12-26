@@ -1,0 +1,1 @@
+{"name":"FFortAccoladeCollectionDataArray","parent":"FFastArraySerializer","size":"0x60","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"AccoladeCollectionData":{"type":"struct TArray<struct FFortAccoladeCollectionDataItem>","offset":"0x50"}},"functions":{}}

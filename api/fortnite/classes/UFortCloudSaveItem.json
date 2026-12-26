@@ -1,0 +1,1 @@
+{"name":"UFortCloudSaveItem","parent":"UFortMetadataItem","size":"0xf8","members":{"cloud_save_info":{"type":"struct FFortCloudSaveInfo","offset":"0xe0"}},"functions":{}}

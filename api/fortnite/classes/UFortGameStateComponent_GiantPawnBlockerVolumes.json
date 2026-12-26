@@ -1,0 +1,1 @@
+{"name":"UFortGameStateComponent_GiantPawnBlockerVolumes","parent":"UFortGameStateComponent","size":"0xc8","members":{"BlockerVolumeClass":{"type":"class AActor*","offset":"0xb8"},"BlockerVolumeTable":{"type":"class UDataTable*","offset":"0xc0"}},"functions":{}}

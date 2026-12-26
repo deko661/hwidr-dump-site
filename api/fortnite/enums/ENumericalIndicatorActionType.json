@@ -1,0 +1,1 @@
+{"name":"ENumericalIndicatorActionType","values":{"Adding":"0","Nothing":"1","None":"2","AcceptFriendRequest":"3"},"content":"// Enum /Script/FortniteUI.ENumericalIndicatorActionType\nenum class ENumericalIndicatorActionType : uint8_t\n{\n\tAdding = 0,\n\tNothing = 1,\n\tNone = 2,\n\tAcceptFriendRequest = 3,\n};"}

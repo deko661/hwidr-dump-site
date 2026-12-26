@@ -1,0 +1,1 @@
+{"name":"USafeZoneShapeProviderSet","parent":"UObject","size":"0x88","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"MinPhase":{"type":"struct FScalableFloat","offset":"0x28"},"MaxPhase":{"type":"struct FScalableFloat","offset":"0x50"},"PhaseData_Providers":{"type":"struct TArray<class USafeZoneShapeProvider*>","offset":"0x78"}},"functions":{}}

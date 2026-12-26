@@ -1,0 +1,1 @@
+{"name":"EFortDelMarPhysicsRate","values":{"ThirtyHz":"0","OneHundredTwentyHz":"1","PerSplinePoint":"2","EFortDelMarSplineGenerationMode_MAX":"3"},"content":"// Enum /Script/FortDelMarCore.EFortDelMarPhysicsRate\nenum class EFortDelMarPhysicsRate : uint8_t\n{\n\tThirtyHz = 0,\n\tOneHundredTwentyHz = 1,\n\tPerSplinePoint = 2,\n\tEFortDelMarSplineGenerationMode_MAX = 3,\n};"}

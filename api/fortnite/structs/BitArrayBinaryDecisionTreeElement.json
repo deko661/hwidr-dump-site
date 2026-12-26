@@ -1,0 +1,1 @@
+{"name":"BitArrayBinaryDecisionTreeElement","parent":"","size":"0x48","members":{"Value":{"type":"int32_t","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"BitArrayMask":{"type":"struct FBitArrayWrapper","offset":"0x8"},"BitArraySet":{"type":"struct FBitArrayWrapper","offset":"0x28"}},"functions":{}}

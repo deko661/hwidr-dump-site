@@ -1,0 +1,1 @@
+{"name":"BeanCharGetupRollConfig","parent":"","size":"0x10","members":{"duration":{"type":"float","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"MotionTimeCurve":{"type":"class UCurveFloat*","offset":"0x8"}},"functions":{}}

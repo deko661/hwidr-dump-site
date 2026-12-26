@@ -1,0 +1,1 @@
+{"name":"FInteger32CameraRigParameterOverride","parent":"FCameraRigParameterOverrideBase","size":"0x48","members":{"pad_31":{"type":"uint8_t","offset":"0x31"},"Value":{"type":"struct FInteger32CameraParameter","offset":"0x38"}},"functions":{}}

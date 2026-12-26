@@ -1,0 +1,1 @@
+{"name":"EBeatNumber","values":{"TheOneBeat":"0","TheThreeBeat":"1","EBeatNumber_MAX":"2"},"content":"// Enum /Script/BeatSyncedAnimMetaData.EBeatNumber\nenum class EBeatNumber : uint8_t\n{\n\tTheOneBeat = 0,\n\tTheThreeBeat = 1,\n\tEBeatNumber_MAX = 2,\n};"}

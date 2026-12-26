@@ -1,0 +1,1 @@
+{"name":"ERigLogicInitPolicy","values":{"Initialize":"0","ERigLogicInitPolicy_MAX":"1","None":"2"},"content":"// Enum /Script/RigLogicModule.ERigLogicInitPolicy\nenum class ERigLogicInitPolicy : uint8_t\n{\n\tInitialize = 0,\n\tERigLogicInitPolicy_MAX = 1,\n\tNone = 2,\n};"}

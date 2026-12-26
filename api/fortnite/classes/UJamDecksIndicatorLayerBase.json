@@ -1,0 +1,1 @@
+{"name":"UJamDecksIndicatorLayerBase","parent":"UFortHUDElementWidget","size":"0x378","members":{"DeckIndicators":{"type":"class UFortActorCanvas*","offset":"0x370"}},"functions":{}}

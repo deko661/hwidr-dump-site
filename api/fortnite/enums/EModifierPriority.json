@@ -1,0 +1,1 @@
+{"name":"EModifierPriority","values":{"Min":"0","Low":"1","High":"2","Max":"3","None":"4","Console":"5","All":"6"},"content":"// Enum /Script/FortniteGame.EModifierPriority\nenum class EModifierPriority : uint8_t\n{\n\tMin = 0,\n\tLow = 1,\n\tHigh = 2,\n\tMax = 3,\n\tNone = 4,\n\tConsole = 5,\n\tAll = 6,\n};"}

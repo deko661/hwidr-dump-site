@@ -1,0 +1,1 @@
+{"name":"UJunoAbility_GliderBase","parent":"UFortGameplayAbility","size":"0xcc0","members":{"pad_b40":{"type":"uint8_t","offset":"0xb40"},"bIsGliderEnabled":{"type":"bool","offset":"0xcb0"},"pad_cb1":{"type":"uint8_t","offset":"0xcb1"},"InGliderDefinitionOverride":{"type":"class UAthenaGliderItemDefinition*","offset":"0xcb8"}},"functions":{}}

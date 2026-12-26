@@ -1,0 +1,1 @@
+{"name":"UFortPersistenceFrameworkInventoryServiceDataRootArea","parent":"UPersistenceFrameworkServiceDataRootArea","size":"0xb0","members":{"pad_61":{"type":"uint8_t","offset":"0x61"},"Persistence":{"type":"class UVkPersistence*","offset":"0xa8"}},"functions":{}}

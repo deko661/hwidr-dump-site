@@ -1,0 +1,1 @@
+{"name":"UPCGHiGenGridSizeSettings","parent":"UPCGSettings","size":"0xb0","members":{"pad_a4":{"type":"uint8_t","offset":"0xa4"},"HiGenGridSize":{"type":"enum class EPCGHiGenGrid","offset":"0xa8"},"bShowInputPin":{"type":"bool","offset":"0xac"},"pad_ad":{"type":"uint8_t","offset":"0xad"}},"functions":{}}

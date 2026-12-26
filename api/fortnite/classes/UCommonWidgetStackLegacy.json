@@ -1,0 +1,1 @@
+{"name":"UCommonWidgetStackLegacy","parent":"UCommonVisibilitySwitcher","size":"0x200","members":{"pad_1d2":{"type":"uint8_t","offset":"0x1d2"},"OnActiveWidgetChangedLegacyEvent":{"type":"struct FMulticastScriptDelegate","offset":"0x1f0"}},"functions":{}}

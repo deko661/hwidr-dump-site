@@ -1,0 +1,1 @@
+{"name":"CommonRegisteredTabInfo","parent":"","size":"0x20","members":{"TabIndex":{"type":"int32_t","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"TabButtonClass":{"type":"class UCommonButtonBase*","offset":"0x8"},"TabButton":{"type":"class UCommonButtonBase*","offset":"0x10"},"ContentInstance":{"type":"class UWidget*","offset":"0x18"}},"functions":{}}

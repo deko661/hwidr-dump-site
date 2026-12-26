@@ -1,0 +1,1 @@
+{"name":"EBTServiceSetAIFocusPriority","values":{"Default":"0","Gameplay":"1","Invert":"2","Keep":"3"},"content":"// Enum /Script/FortniteAIServer.EBTServiceSetAIFocusPriority\nenum class EBTServiceSetAIFocusPriority : uint8_t\n{\n\tDefault = 0,\n\tGameplay = 1,\n\tInvert = 2,\n\tKeep = 3,\n};"}

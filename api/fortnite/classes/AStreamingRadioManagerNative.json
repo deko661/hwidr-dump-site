@@ -1,0 +1,1 @@
+{"name":"AStreamingRadioManagerNative","parent":"AActor","size":"0x288","members":{"StreamMediaSource":{"type":"class UFortStreamMediaSource*","offset":"0x278"},"MediaPlayer":{"type":"class UMediaPlayer*","offset":"0x280"}},"functions":{}}

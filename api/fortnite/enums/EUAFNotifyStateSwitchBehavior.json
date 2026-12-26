@@ -1,0 +1,1 @@
+{"name":"EUAFNotifyStateSwitchBehavior","values":{"Continue":"0","EUAFNotifyStateSwitchBehavior_MAX":"1","WriteToSkeletalMeshComponentPose":"2"},"content":"// Enum /Script/UAF.EUAFNotifyStateSwitchBehavior\nenum class EUAFNotifyStateSwitchBehavior : uint8_t\n{\n\tContinue = 0,\n\tEUAFNotifyStateSwitchBehavior_MAX = 1,\n\tWriteToSkeletalMeshComponentPose = 2,\n};"}

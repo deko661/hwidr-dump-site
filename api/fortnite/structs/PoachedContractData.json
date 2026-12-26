@@ -1,0 +1,1 @@
+{"name":"PoachedContractData","parent":"","size":"0x30","members":{"DuelID":{"type":"struct FGuid","offset":"0x0"},"DuelEndTime":{"type":"float","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"},"DuelTarget":{"type":"class AFortPlayerStateAthena*","offset":"0x18"},"DuelSquad":{"type":"struct TArray<class AFortPlayerStateAthena*>","offset":"0x20"}},"functions":{}}

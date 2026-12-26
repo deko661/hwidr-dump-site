@@ -1,0 +1,1 @@
+{"name":"UMassVisualizationLODProcessor","parent":"UMassProcessor","size":"0x1a10","members":{"pad_5e":{"type":"uint8_t","offset":"0x5e"},"FilterTag":{"type":"class UScriptStruct*","offset":"0x19f8"},"bDoAdjustmentFromCount":{"type":"bool","offset":"0x1a00"},"pad_1a01":{"type":"uint8_t","offset":"0x1a01"}},"functions":{}}

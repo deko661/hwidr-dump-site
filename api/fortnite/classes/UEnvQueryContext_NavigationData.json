@@ -1,0 +1,1 @@
+{"name":"UEnvQueryContext_NavigationData","parent":"UEnvQueryContext","size":"0x58","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"NavAgentProperties":{"type":"struct FNavAgentProperties","offset":"0x28"}},"functions":{}}

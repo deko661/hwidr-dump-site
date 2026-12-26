@@ -1,0 +1,1 @@
+{"name":"ESkyCapState","values":{"Hidden":"0","ESkyCapState_MAX":"1","BothWays":"2"},"content":"// Enum /Script/FortniteGame.ESkyCapState\nenum class ESkyCapState : uint8_t\n{\n\tHidden = 0,\n\tESkyCapState_MAX = 1,\n\tBothWays = 2,\n};"}

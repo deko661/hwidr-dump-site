@@ -1,0 +1,1 @@
+{"name":"FSpatialMetricsSampleMetricsMinimalResponse","parent":"FSpatialMetricsConnectorResponse","size":"0xc8","members":{"Sample":{"type":"struct FSpatialMetricsMinimalSampleSet","offset":"0x38"},"PlayerViewPoint":{"type":"uint8_t","offset":"0x88"},"bThrottled":{"type":"bool","offset":"0xc0"},"pad_c1":{"type":"uint8_t","offset":"0xc1"}},"functions":{}}

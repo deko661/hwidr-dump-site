@@ -1,0 +1,1 @@
+{"name":"EGameplayTagReplicationState","values":{"None":"0","TagOnly":"1","TagAndCountToAll":"2","Instant":"4","Custom":"5"},"content":"// Enum /Script/GameplayAbilities.EGameplayTagReplicationState\nenum class EGameplayTagReplicationState : uint8_t\n{\n\tNone = 0,\n\tTagOnly = 1,\n\tTagAndCountToAll = 2,\n\tInstant = 4,\n\tCustom = 5,\n};"}

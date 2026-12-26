@@ -1,0 +1,1 @@
+{"name":"EFaceCullStrategy","values":{"AllVerticesCulled":"0","EFaceCullStrategy_MAX":"1","None":"2"},"content":"// Enum /Script/MutableRuntime.EFaceCullStrategy\nenum class EFaceCullStrategy : uint8_t\n{\n\tAllVerticesCulled = 0,\n\tEFaceCullStrategy_MAX = 1,\n\tNone = 2,\n};"}

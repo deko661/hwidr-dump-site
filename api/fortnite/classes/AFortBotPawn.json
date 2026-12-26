@@ -1,0 +1,1 @@
+{"name":"AFortBotPawn","parent":"AFortAIPawn","size":"0x3a80","members":{"pad_3a59":{"type":"uint8_t","offset":"0x3a59"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ESproutJobSource","values":{"Invalid":"0","WorldObject":"1","Automatic":"2","Dormant":"4","Failed":"5"},"content":"// Enum /Script/SproutNativeRuntime.ESproutJobSource\nenum class ESproutJobSource : uint8_t\n{\n\tInvalid = 0,\n\tWorldObject = 1,\n\tAutomatic = 2,\n\tDormant = 4,\n\tFailed = 5,\n};"}

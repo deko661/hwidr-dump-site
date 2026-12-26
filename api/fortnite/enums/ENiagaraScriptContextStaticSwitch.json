@@ -1,0 +1,1 @@
+{"name":"ENiagaraScriptContextStaticSwitch","values":{"System":"0","Particle":"1","None":"2","Behavior":"3"},"content":"// Enum /Script/Niagara.ENiagaraScriptContextStaticSwitch\nenum class ENiagaraScriptContextStaticSwitch : uint8_t\n{\n\tSystem = 0,\n\tParticle = 1,\n\tNone = 2,\n\tBehavior = 3,\n};"}

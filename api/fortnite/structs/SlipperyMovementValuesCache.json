@@ -1,0 +1,1 @@
+{"name":"SlipperyMovementValuesCache","parent":"","size":"0x1c","members":{"GroundFriction":{"type":"float","offset":"0x0"},"BrakingFrictionFactor":{"type":"float","offset":"0x4"},"BrakingDecelerationWalking":{"type":"float","offset":"0x8"},"MaxAcceleration":{"type":"float","offset":"0xc"},"pad_10":{"type":"uint8_t","offset":"0x10"}},"functions":{}}

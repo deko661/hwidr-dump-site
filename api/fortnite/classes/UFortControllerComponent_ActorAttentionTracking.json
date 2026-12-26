@@ -1,0 +1,1 @@
+{"name":"UFortControllerComponent_ActorAttentionTracking","parent":"UFortControllerComponent","size":"0xe0","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"AimedAtRanges":{"type":"struct TArray<struct FActorAimedAtThreshold>","offset":"0xc0"},"AttentionTrackingList":{"type":"struct TArray<struct FActorAttentionData>","offset":"0xd0"}},"functions":{}}

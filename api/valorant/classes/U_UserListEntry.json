@@ -1,0 +1,1 @@
+{"name":"U_UserListEntry","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"BP_OnEntryReleased":{"offset":"","flags":""},"BP_OnItemExpansionChanged":{"offset":"","flags":""},"BP_OnItemSelectionChanged":{"offset":"","flags":""}}}

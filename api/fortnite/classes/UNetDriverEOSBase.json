@@ -1,0 +1,1 @@
+{"name":"UNetDriverEOSBase","parent":"UNetDriverEOS","size":"0x780","members":{"pad_772":{"type":"uint8_t","offset":"0x772"}},"functions":{}}

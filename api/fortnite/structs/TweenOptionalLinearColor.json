@@ -1,0 +1,1 @@
+{"name":"TweenOptionalLinearColor","parent":"","size":"0x14","members":{"Value":{"type":"struct FLinearColor","offset":"0x0"},"bUseSpecificValue":{"type":"bool","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"}},"functions":{}}

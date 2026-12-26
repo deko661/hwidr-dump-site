@@ -1,0 +1,1 @@
+{"name":"UFortAccoladeItem","parent":"UFortAccountItem","size":"0x110","members":{"pad_106":{"type":"uint8_t","offset":"0x106"},"last_earned_day":{"type":"int32_t","offset":"0x108"},"earned_count":{"type":"int32_t","offset":"0x10c"}},"functions":{}}

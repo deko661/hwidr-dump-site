@@ -1,0 +1,1 @@
+{"name":"F_NiagaraWidgetNamedIntegerInputValue","parent":"","size":"0x30","members":{"DisplayName":{"type":"std::uint8_t","offset":"0x0"},"ToolTip":{"type":"std::uint8_t","offset":"0x18"}},"functions":{}}

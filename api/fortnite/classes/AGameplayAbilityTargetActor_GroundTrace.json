@@ -1,0 +1,1 @@
+{"name":"AGameplayAbilityTargetActor_GroundTrace","parent":"AGameplayAbilityTargetActor_Trace","size":"0x3f0","members":{"pad_3b9":{"type":"uint8_t","offset":"0x3b9"},"CollisionRadius":{"type":"float","offset":"0x3d0"},"CollisionHeight":{"type":"float","offset":"0x3d4"},"pad_3d8":{"type":"uint8_t","offset":"0x3d8"}},"functions":{}}

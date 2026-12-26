@@ -1,0 +1,1 @@
+{"name":"Matrix","parent":"","size":"0x80","members":{"XPlane":{"type":"struct FPlane","offset":"0x0"},"YPlane":{"type":"struct FPlane","offset":"0x20"},"ZPlane":{"type":"struct FPlane","offset":"0x40"},"WPlane":{"type":"struct FPlane","offset":"0x60"}},"functions":{}}

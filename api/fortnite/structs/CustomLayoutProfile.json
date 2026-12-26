@@ -1,0 +1,1 @@
+{"name":"CustomLayoutProfile","parent":"","size":"0x60","members":{"ModificationsContainer":{"type":"struct FCustomUIModificationsContainer","offset":"0x0"},"BaseLayoutPreset":{"type":"struct FLayoutPresetId","offset":"0x10"},"LayoutProfileId":{"type":"struct FGuid","offset":"0x40"},"Name":{"type":"class FString","offset":"0x50"}},"functions":{}}

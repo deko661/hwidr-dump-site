@@ -1,0 +1,1 @@
+{"name":"SmartObjectActorOwnerData","parent":"","size":"0x20","members":{"Handle":{"type":"struct FActorInstanceHandle","offset":"0x0"}},"functions":{}}

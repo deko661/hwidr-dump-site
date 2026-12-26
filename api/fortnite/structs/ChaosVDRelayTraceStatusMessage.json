@@ -1,0 +1,1 @@
+{"name":"ChaosVDRelayTraceStatusMessage","parent":"","size":"0x20","members":{"InstanceID":{"type":"struct FGuid","offset":"0x0"},"QueuedDataBytesNum":{"type":"int64_t","offset":"0x10"},"ThrottlingState":{"type":"enum class ERelayThrottlingState","offset":"0x18"},"pad_19":{"type":"uint8_t","offset":"0x19"}},"functions":{}}

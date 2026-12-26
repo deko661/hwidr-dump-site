@@ -1,0 +1,1 @@
+{"name":"UFortGameplayAbility_Reload","parent":"UFortGameplayAbility","size":"0xb80","members":{"NumTimesReloaded":{"type":"int32_t","offset":"0xb40"},"pad_b44":{"type":"uint8_t","offset":"0xb44"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"CrewItemShopTileEntry","parent":"","size":"0x58","members":{"TileType":{"type":"enum class ECrewItemShopTileType","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"TileData":{"type":"struct FCrewItemShopTileData","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ACameraShakeSourceActor","parent":"AActor","size":"0x280","members":{"CameraShakeSourceComponent":{"type":"class UCameraShakeSourceComponent*","offset":"0x278"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"F_WeaponStatDamageUIData","parent":"","size":"0x14","members":{"RangeStartMeters":{"type":"float","offset":"0x0"},"RangeEndMeters":{"type":"float","offset":"0x4"},"HeadDamage":{"type":"float","offset":"0x8"},"BodyDamage":{"type":"float","offset":"0xC"},"LegDamage":{"type":"float","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"F_ErrorValues","parent":"","size":"0x8","members":{"FiringError":{"type":"float","offset":"0x0"},"MovementError":{"type":"float","offset":"0x4"}},"functions":{}}

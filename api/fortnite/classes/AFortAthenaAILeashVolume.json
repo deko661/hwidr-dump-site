@@ -1,0 +1,1 @@
+{"name":"AFortAthenaAILeashVolume","parent":"AVolume","size":"0x2d0","members":{"ProjectExtent":{"type":"struct FVector","offset":"0x2b0"},"IsInsideTolerance":{"type":"float","offset":"0x2c8"},"pad_2cc":{"type":"uint8_t","offset":"0x2cc"}},"functions":{}}

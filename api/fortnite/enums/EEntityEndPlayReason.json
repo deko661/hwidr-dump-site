@@ -1,0 +1,1 @@
+{"name":"EEntityEndPlayReason","values":{"RemoveFromWorld":"0","Destroy":"1","PostReinstancing":"2","EEntityTedsRowReinstanceDestroyStrategy_MAX":"3"},"content":"// Enum /Script/Entity.EEntityEndPlayReason\nenum class EEntityEndPlayReason : uint8_t\n{\n\tRemoveFromWorld = 0,\n\tDestroy = 1,\n\tPostReinstancing = 2,\n\tEEntityTedsRowReinstanceDestroyStrategy_MAX = 3,\n};"}

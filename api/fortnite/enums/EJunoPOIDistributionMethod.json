@@ -1,0 +1,1 @@
+{"name":"EJunoPOIDistributionMethod","values":{"Random":"0","CaveGeneratorRule":"1","EJunoPOIDistributionMethod_MAX":"2","Disabled":"4"},"content":"// Enum /Script/JunoProceduralWorld.EJunoPOIDistributionMethod\nenum class EJunoPOIDistributionMethod : uint8_t\n{\n\tRandom = 0,\n\tCaveGeneratorRule = 1,\n\tEJunoPOIDistributionMethod_MAX = 2,\n\tDisabled = 4,\n};"}

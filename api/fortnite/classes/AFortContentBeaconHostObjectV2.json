@@ -1,0 +1,1 @@
+{"name":"AFortContentBeaconHostObjectV2","parent":"AContentBeaconHostObjectV2","size":"0x670","members":{"pad_2a4":{"type":"uint8_t","offset":"0x2a4"}},"functions":{}}

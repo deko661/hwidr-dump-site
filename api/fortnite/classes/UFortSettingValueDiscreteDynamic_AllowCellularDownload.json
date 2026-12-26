@@ -1,0 +1,1 @@
+{"name":"UFortSettingValueDiscreteDynamic_AllowCellularDownload","parent":"UFortSettingValueDiscreteDynamic_Bool","size":"0x288","members":{"pad_178":{"type":"uint8_t","offset":"0x178"}},"functions":{}}

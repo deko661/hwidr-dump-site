@@ -1,0 +1,1 @@
+{"name":"UJunoIndicatorLayerManagerWidget","parent":"UJunoBaseIndicatorLayerManagerWidget","size":"0x4d0","members":{"pad_454":{"type":"uint8_t","offset":"0x454"},"BuildingHealthWidgetClass":{"type":"class UJunoNPCStatusWidgetBase*","offset":"0x4c0"},"BuildingHealthIndicatorWidget":{"type":"class UFortActorIndicatorWidget*","offset":"0x4c8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EAttachLocation","values":{"KeepRelativeOffset":"0","SnapToTarget":"1","EAttachLocation_MAX":"2"},"content":"// Enum /Script/Engine.EAttachLocation\nenum class EAttachLocation : uint8_t\n{\n\tKeepRelativeOffset = 0,\n\tSnapToTarget = 1,\n\tEAttachLocation_MAX = 2,\n};"}

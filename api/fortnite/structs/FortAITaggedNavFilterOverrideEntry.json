@@ -1,0 +1,1 @@
+{"name":"FortAITaggedNavFilterOverrideEntry","parent":"","size":"0x58","members":{"OwnerRequiredTagQuery":{"type":"struct FGameplayTagQuery","offset":"0x0"},"NavFilters":{"type":"uint8_t>","offset":"0x48"}},"functions":{}}

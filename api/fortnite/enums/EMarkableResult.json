@@ -1,0 +1,1 @@
+{"name":"EMarkableResult","values":{"Markable":"0","Continue":"1","EMarkableResult_MAX":"2","None":"4"},"content":"// Enum /Script/FortniteGame.EMarkableResult\nenum class EMarkableResult : uint8_t\n{\n\tMarkable = 0,\n\tContinue = 1,\n\tEMarkableResult_MAX = 2,\n\tNone = 4,\n};"}

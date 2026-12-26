@@ -1,0 +1,1 @@
+{"name":"EAttenuationDistanceModel","values":{"Linear":"0","Inverse":"1","NaturalSound":"2","Count":"6","Sphere":"4","Box":"5"},"content":"// Enum /Script/Engine.EAttenuationDistanceModel\nenum class EAttenuationDistanceModel : uint8_t\n{\n\tLinear = 0,\n\tInverse = 1,\n\tNaturalSound = 2,\n\tCount = 3,\n\tSphere = 4,\n\tBox = 5,\n\tCount = 6,\n};"}

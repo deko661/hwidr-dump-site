@@ -1,0 +1,1 @@
+{"name":"ECreativeDynamicUILayoutConstraintType","values":{"None":"2","ECreativeDynamicUILayoutConstraintType_MAX":"1"},"content":"// Enum /Script/CreativeDynamicUIRuntime.ECreativeDynamicUILayoutConstraintType\nenum class ECreativeDynamicUILayoutConstraintType : uint8_t\n{\n\tNone = 0,\n\tECreativeDynamicUILayoutConstraintType_MAX = 1,\n\tNone = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UTransform3dCameraVariable","parent":"UCameraVariableAsset","size":"0xa0","members":{"pad_3c":{"type":"uint8_t","offset":"0x3c"},"DefaultValue":{"type":"struct FTransform3d","offset":"0x40"}},"functions":{}}

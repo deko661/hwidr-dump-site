@@ -1,0 +1,1 @@
+{"name":"FFortFoleySoundLibraryEventData","parent":"FSoundLibraryBaseEventData","size":"0x28","members":{"WaveAssetChooser":{"type":"class UChooserTable*","offset":"0x20"}},"functions":{}}

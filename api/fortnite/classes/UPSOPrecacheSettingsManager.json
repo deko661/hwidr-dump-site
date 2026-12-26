@@ -1,0 +1,1 @@
+{"name":"UPSOPrecacheSettingsManager","parent":"UObject","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Settings":{"type":"struct TArray<struct FPSOPrecacheSettings>","offset":"0x28"}},"functions":{}}

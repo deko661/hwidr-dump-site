@@ -1,0 +1,1 @@
+{"name":"UFortCheatManager_Heist","parent":"UFortCheatManager_Coupled","size":"0x40","members":{"CachedMutator":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x38"}},"functions":{}}

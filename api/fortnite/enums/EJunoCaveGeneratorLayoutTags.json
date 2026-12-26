@@ -1,0 +1,1 @@
+{"name":"EJunoCaveGeneratorLayoutTags","values":{"OroMine":"0","TryShowCinematicTrailer":"1"},"content":"// Enum /Script/JunoProceduralWorld.EJunoCaveGeneratorLayoutTags\nenum class EJunoCaveGeneratorLayoutTags : uint8_t\n{\n\tOroMine = 0,\n\tTryShowCinematicTrailer = 1,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FortSafeZoneData","parent":"","size":"0x48","members":{"PreviousCenter":{"type":"struct FVector","offset":"0x0"},"PreviousRadius":{"type":"double","offset":"0x18"},"NextCenter":{"type":"struct FVector","offset":"0x20"},"NextRadius":{"type":"double","offset":"0x38"},"StartTime":{"type":"float","offset":"0x40"},"duration":{"type":"float","offset":"0x44"}},"functions":{}}

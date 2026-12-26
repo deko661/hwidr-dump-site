@@ -1,0 +1,1 @@
+{"name":"ADelMarPlayerStart","parent":"AFortPlayerStart","size":"0x300","members":{"pad_2e0":{"type":"uint8_t","offset":"0x2e0"},"StartlinePriority":{"type":"int32_t","offset":"0x2f0"},"IsClaimedZDistanceCheck":{"type":"float","offset":"0x2f4"},"DelMarRaceManager":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x2f8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UMediaCapture","parent":"UObject","size":"0x2c0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"OnStateChanged":{"type":"struct FMulticastScriptDelegate","offset":"0x28"},"pad_38":{"type":"uint8_t","offset":"0x38"},"MediaOutput":{"type":"class UMediaOutput*","offset":"0x60"},"pad_68":{"type":"uint8_t","offset":"0x68"}},"functions":{}}

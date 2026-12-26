@@ -1,0 +1,1 @@
+{"name":"PFWExample_ServiceWrapper_ContainerLocation","parent":"","size":"0x20","members":{"Version":{"type":"struct FPersistenceFrameworkSaveData_ContainerVersion","offset":"0x0"},"Root":{"type":"class FString","offset":"0x10"}},"functions":{}}

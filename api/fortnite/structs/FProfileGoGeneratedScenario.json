@@ -1,0 +1,1 @@
+{"name":"FProfileGoGeneratedScenario","parent":"FProfileGoScenario","size":"0xc0","members":{"pad_8c":{"type":"uint8_t","offset":"0x8c"},"ScenarioCommand":{"type":"class FString","offset":"0x90"},"Arguments":{"type":"class FString","offset":"0xa0"},"CopyLocation":{"type":"class FString","offset":"0xb0"}},"functions":{}}

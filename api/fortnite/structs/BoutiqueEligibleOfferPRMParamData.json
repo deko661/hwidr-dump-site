@@ -1,0 +1,1 @@
+{"name":"BoutiqueEligibleOfferPRMParamData","parent":"","size":"0x10","members":{"Options":{"type":"struct TArray<struct FBoutiqueEligibleOfferPRMParamOption>","offset":"0x0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EInterstitialButtonType","values":{"Close":"0","Unknown":"1","HighLevel":"2","CanSlotInCollectionBook":"3"},"content":"// Enum /Script/FortniteUI.EInterstitialButtonType\nenum class EInterstitialButtonType : uint8_t\n{\n\tClose = 0,\n\tUnknown = 1,\n\tHighLevel = 2,\n\tCanSlotInCollectionBook = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UMgmtTabsScreen_STW","parent":"UCommonActivatableWidget","size":"0x4b8","members":{"pad_49c":{"type":"uint8_t","offset":"0x49c"},"BP_OnMgmtTabsScreenDestroyed":{"type":"struct FMulticastScriptDelegate","offset":"0x4a8"}},"functions":{}}

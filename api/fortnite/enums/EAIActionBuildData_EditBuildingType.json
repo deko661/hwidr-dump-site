@@ -1,0 +1,1 @@
+{"name":"EAIActionBuildData_EditBuildingType","values":{"Wall":"0","EAIActionBuildData_MAX":"1","Revert":"2"},"content":"// Enum /Script/FortniteAIServer.EAIActionBuildData_EditBuildingType\nenum class EAIActionBuildData_EditBuildingType : uint8_t\n{\n\tWall = 0,\n\tEAIActionBuildData_MAX = 1,\n\tRevert = 2,\n};"}

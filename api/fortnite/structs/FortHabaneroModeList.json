@@ -1,0 +1,1 @@
+{"name":"FortHabaneroModeList","parent":"","size":"0x130","members":{"TierList":{"type":"struct TArray<struct FFortHabaneroTier>","offset":"0x0"},"pad_11":{"type":"uint8_t","offset":"0x11"},"TopTierTopLeaderboardPositions":{"type":"struct FFortHabaneroTier","offset":"0x18"},"bShowTopLeaderboardIcon":{"type":"bool","offset":"0x10"}},"functions":{}}

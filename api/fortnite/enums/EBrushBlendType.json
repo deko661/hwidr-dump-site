@@ -1,0 +1,1 @@
+{"name":"EBrushBlendType","values":{"AlphaBlend":"0","Max":"1","EBrushBlendType_MAX":"2"},"content":"// Enum /Script/Landmass.EBrushBlendType\nenum class EBrushBlendType : uint8_t\n{\n\tAlphaBlend = 0,\n\tMax = 1,\n\tEBrushBlendType_MAX = 2,\n};"}

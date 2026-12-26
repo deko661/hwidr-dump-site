@@ -1,0 +1,1 @@
+{"name":"FJunoGameEventsFastArrayEntry","parent":"FFastArraySerializerItem","size":"0x50","members":{"pad_c":{"type":"uint8_t","offset":"0xc"},"GameEventMessage":{"type":"struct FJunoEvent_GameEventMessage","offset":"0x10"}},"functions":{}}

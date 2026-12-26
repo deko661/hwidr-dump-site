@@ -1,0 +1,1 @@
+{"name":"UFortUIDeepLinking","parent":"UFortLocalPlayerSubsystem","size":"0xa0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ActiveAction":{"type":"class UFortFrontendNavActionBase*","offset":"0x38"},"TimeoutSeconds":{"type":"float","offset":"0x40"},"FlowSuppressionSeconds":{"type":"float","offset":"0x44"},"pad_48":{"type":"uint8_t","offset":"0x48"}},"functions":{}}

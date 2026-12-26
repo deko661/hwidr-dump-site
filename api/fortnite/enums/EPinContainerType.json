@@ -1,0 +1,1 @@
+{"name":"EPinContainerType","values":{"None":"0","Set":"1","EPinContainerType_MAX":"2","NeverAsPin":"4"},"content":"// Enum /Script/Engine.EPinContainerType\nenum class EPinContainerType : uint8_t\n{\n\tNone = 0,\n\tSet = 1,\n\tEPinContainerType_MAX = 2,\n\tNeverAsPin = 4,\n};"}

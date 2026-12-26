@@ -1,0 +1,1 @@
+{"name":"EDenoiserRuntimeType","values":{"CPU":"0","RDG":"1","LatestStart":"2","EMovieSceneConductorPriority_MAX":"3"},"content":"// Enum /Script/NNEDenoiser.EDenoiserRuntimeType\nenum class EDenoiserRuntimeType : uint8_t\n{\n\tCPU = 0,\n\tRDG = 1,\n\tLatestStart = 2,\n\tEMovieSceneConductorPriority_MAX = 3,\n};"}

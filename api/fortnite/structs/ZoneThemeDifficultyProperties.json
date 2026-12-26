@@ -1,0 +1,1 @@
+{"name":"ZoneThemeDifficultyProperties","parent":"","size":"0x68","members":{"ValidDifficulties":{"type":"struct TArray<struct FDataTableRowHandle>","offset":"0x0"},"TimeOfDayTheme":{"type":"struct FFortTimeOfDayTheme","offset":"0x10"},"GlobalWindInfo":{"type":"struct FFortGlobalWindInfo","offset":"0x50"}},"functions":{}}

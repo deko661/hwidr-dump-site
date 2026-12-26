@@ -1,0 +1,1 @@
+{"name":"FObjectiveUpdateGate_Attribute","parent":"FGateType_ObjectiveUpdate_Base","size":"0x20","members":{"pad_c":{"type":"uint8_t","offset":"0xc"},"AttributeRequirements":{"type":"uint8_t>","offset":"0x10"}},"functions":{}}

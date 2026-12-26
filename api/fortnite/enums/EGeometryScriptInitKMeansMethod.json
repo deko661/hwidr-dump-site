@@ -1,0 +1,1 @@
+{"name":"EGeometryScriptInitKMeansMethod","values":{"Random":"0","EGeometryScriptInitKMeansMethod_MAX":"1","FixedDirection":"2"},"content":"// Enum /Script/GeometryScriptingCore.EGeometryScriptInitKMeansMethod\nenum class EGeometryScriptInitKMeansMethod : uint8_t\n{\n\tRandom = 0,\n\tEGeometryScriptInitKMeansMethod_MAX = 1,\n\tFixedDirection = 2,\n};"}

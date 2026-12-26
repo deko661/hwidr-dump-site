@@ -1,0 +1,1 @@
+{"name":"EPCGMetadataStringDelimiterMode","values":{"WholeString":"0","EPCGMetadataStringDelimiterMode_MAX":"1","Compose":"2"},"content":"// Enum /Script/PCG.EPCGMetadataStringDelimiterMode\nenum class EPCGMetadataStringDelimiterMode : uint8_t\n{\n\tWholeString = 0,\n\tEPCGMetadataStringDelimiterMode_MAX = 1,\n\tCompose = 2,\n};"}

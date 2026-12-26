@@ -1,0 +1,1 @@
+{"name":"UCreativeProxyManagerComponent","parent":"UActorComponent","size":"0xe0","members":{"OnProxyDataChangedDelegate":{"type":"struct FMulticastScriptDelegate","offset":"0xb8"},"ProxyClass":{"type":"class ACreativePlayerReplicationProxy*","offset":"0xc8"},"ProxiesMap":{"type":"uint8_t>","offset":"0xd0"}},"functions":{}}

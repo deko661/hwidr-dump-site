@@ -1,0 +1,1 @@
+{"name":"EDeviceTrackingSortingType","values":{"Undefined":"0","Alphabetical":"1","Favorites":"2","LeastBindingsToMost":"3"},"content":"// Enum /Script/FortniteGame.EDeviceTrackingSortingType\nenum class EDeviceTrackingSortingType : uint8_t\n{\n\tUndefined = 0,\n\tAlphabetical = 1,\n\tFavorites = 2,\n\tLeastBindingsToMost = 3,\n};"}

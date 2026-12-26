@@ -1,0 +1,1 @@
+{"name":"ERaSpatializationMethod","values":{"STEREO_PANNING":"0","ERaSpatializationMethod_MAX":"1","MatchSource":"2"},"content":"// Enum /Script/ResonanceAudio.ERaSpatializationMethod\nenum class ERaSpatializationMethod : uint8_t\n{\n\tSTEREO_PANNING = 0,\n\tERaSpatializationMethod_MAX = 1,\n\tMatchSource = 2,\n};"}

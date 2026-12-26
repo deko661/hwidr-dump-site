@@ -1,0 +1,1 @@
+{"name":"UFortRootViewportLayout_STW","parent":"UFortRootViewportLayout","size":"0x600","members":{"pad_5e8":{"type":"uint8_t","offset":"0x5e8"},"TalkingHead":{"type":"class UTalkingHead*","offset":"0x5f0"},"pad_5f8":{"type":"uint8_t","offset":"0x5f8"}},"functions":{}}

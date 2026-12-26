@@ -1,0 +1,1 @@
+{"name":"EDataflowSphereCoveringColorMethod","values":{"Single":"0","Random":"1","Construction":"2","EDataflowType_MAX":"3"},"content":"// Enum /Script/DataflowEngine.EDataflowSphereCoveringColorMethod\nenum class EDataflowSphereCoveringColorMethod : uint8_t\n{\n\tSingle = 0,\n\tRandom = 1,\n\tConstruction = 2,\n\tEDataflowType_MAX = 3,\n};"}

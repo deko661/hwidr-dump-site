@@ -1,0 +1,1 @@
+{"name":"EHudVisibilityToggleMode","values":{"Default":"0","EHudVisibilityToggleMode_MAX":"1","None":"2"},"content":"// Enum /Script/FortniteGame.EHudVisibilityToggleMode\nenum class EHudVisibilityToggleMode : uint8_t\n{\n\tDefault = 0,\n\tEHudVisibilityToggleMode_MAX = 1,\n\tNone = 2,\n};"}

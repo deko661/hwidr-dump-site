@@ -1,0 +1,1 @@
+{"name":"FabricUserOptionPreset","parent":"","size":"0x20","members":{"UserOption":{"type":"class FString","offset":"0x0"},"UserOptionValue":{"type":"struct FInstancedStruct","offset":"0x10"}},"functions":{}}

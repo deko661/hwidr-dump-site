@@ -1,0 +1,1 @@
+{"name":"UDelMarEmotePickerTriggerUIStateComponentConfiguration","parent":"UIStateComponentConfiguration","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"EmotePickerOpenTriggerTag":{"type":"struct FGameplayTag","offset":"0x28"},"pad_2c":{"type":"uint8_t","offset":"0x2c"},"PickerData":{"type":"class UFortPickerData*","offset":"0x30"}},"functions":{}}

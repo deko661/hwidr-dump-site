@@ -1,0 +1,1 @@
+{"name":"EFortContentBrowserQuickbarState","values":{"Disabled":"0","Primary":"1","EFortContentBrowserQuickbarState_MAX":"2","None":"4"},"content":"// Enum /Script/FortniteUI.EFortContentBrowserQuickbarState\nenum class EFortContentBrowserQuickbarState : uint8_t\n{\n\tDisabled = 0,\n\tPrimary = 1,\n\tEFortContentBrowserQuickbarState_MAX = 2,\n\tNone = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UJunoQuestGiverComponent","parent":"UGameFrameworkComponent","size":"0xe8","members":{"GrantableQuestID":{"type":"class FString","offset":"0xb8"},"GrantableQuestTags":{"type":"struct FGameplayTagContainer","offset":"0xc8"}},"functions":{}}

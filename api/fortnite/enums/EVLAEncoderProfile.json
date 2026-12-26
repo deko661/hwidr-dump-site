@@ -1,0 +1,1 @@
+{"name":"EVLAEncoderProfile","values":{"Baseline":"0","High":"1","CAVLC":"2","EVLAEntropyCoding_MAX":"3"},"content":"// Enum /Script/VLACaptureRuntime.EVLAEncoderProfile\nenum class EVLAEncoderProfile : uint8_t\n{\n\tBaseline = 0,\n\tHigh = 1,\n\tCAVLC = 2,\n\tEVLAEntropyCoding_MAX = 3,\n};"}

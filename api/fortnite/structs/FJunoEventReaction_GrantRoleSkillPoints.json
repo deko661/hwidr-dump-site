@@ -1,0 +1,1 @@
+{"name":"FJunoEventReaction_GrantRoleSkillPoints","parent":"FJunoEventReaction_GrantRoleBase","size":"0x18","members":{"pad_c":{"type":"uint8_t","offset":"0xc"},"SkillPointsToGrant":{"type":"int32_t","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UJunoClusterUnionCustomRepNode","parent":"UFortReplicationGraphNode_Custom","size":"0x70","members":{"pad_38":{"type":"uint8_t","offset":"0x38"},"AllClusterUnions":{"type":"struct TArray<class AJunoClusterUnionActor*>","offset":"0x50"},"pad_60":{"type":"uint8_t","offset":"0x60"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FortItemCardTextStylesDataSTW","parent":"","size":"0x80","members":{"ItemName":{"type":"uint8_t","offset":"0x0"},"RarityName":{"type":"uint8_t","offset":"0x20"},"TypeName":{"type":"uint8_t","offset":"0x40"},"StackCount":{"type":"uint8_t","offset":"0x60"}},"functions":{}}

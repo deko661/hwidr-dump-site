@@ -1,0 +1,1 @@
+{"name":"EInteractionRange","values":{"Preview":"0","EInteractionRange_MAX":"1","Persona":"2"},"content":"// Enum /Script/FortniteConversationRuntime.EInteractionRange\nenum class EInteractionRange : uint8_t\n{\n\tPreview = 0,\n\tEInteractionRange_MAX = 1,\n\tPersona = 2,\n};"}

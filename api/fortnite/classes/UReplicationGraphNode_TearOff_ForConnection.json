@@ -1,0 +1,1 @@
+{"name":"UReplicationGraphNode_TearOff_ForConnection","parent":"UReplicationGraphNode","size":"0x70","members":{"pad_38":{"type":"uint8_t","offset":"0x38"},"TearOffActors":{"type":"struct TArray<struct FTearOffActorInfo>","offset":"0x50"},"pad_60":{"type":"uint8_t","offset":"0x60"}},"functions":{}}

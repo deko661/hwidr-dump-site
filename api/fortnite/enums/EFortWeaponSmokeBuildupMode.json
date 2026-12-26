@@ -1,0 +1,1 @@
+{"name":"EFortWeaponSmokeBuildupMode","values":{"None":"0","Continuous":"1","Stop":"2","FinishNaturally":"3"},"content":"// Enum /Script/FortniteGame.EFortWeaponSmokeBuildupMode\nenum class EFortWeaponSmokeBuildupMode : uint8_t\n{\n\tNone = 0,\n\tContinuous = 1,\n\tStop = 2,\n\tFinishNaturally = 3,\n};"}

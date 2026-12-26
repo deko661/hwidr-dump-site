@@ -1,0 +1,1 @@
+{"name":"FRigUnit_SetBoolAnimationChannelFromItem","parent":"FRigUnit_SetAnimationChannelBaseFromItem","size":"0x28","members":{"Value":{"type":"bool","offset":"0x20"},"pad_21":{"type":"uint8_t","offset":"0x21"}},"functions":{}}

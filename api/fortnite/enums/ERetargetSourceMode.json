@@ -1,0 +1,1 @@
+{"name":"ERetargetSourceMode","values":{"ParentSkeletalMeshComponent":"0","SourcePosePin":"1","Source":"2","ERetargetSourceOrTarget_MAX":"3"},"content":"// Enum /Script/IKRig.ERetargetSourceMode\nenum class ERetargetSourceMode : uint8_t\n{\n\tParentSkeletalMeshComponent = 0,\n\tSourcePosePin = 1,\n\tSource = 2,\n\tERetargetSourceOrTarget_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EPCGExecutionPhase","values":{"NotExecuted":"0","Execute":"1","Done":"2"},"content":"// Enum /Script/PCG.EPCGExecutionPhase\nenum class EPCGExecutionPhase : uint8_t\n{\n\tNotExecuted = 0,\n\tExecute = 1,\n\tDone = 2,\n};"}

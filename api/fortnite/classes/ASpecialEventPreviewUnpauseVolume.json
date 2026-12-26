@@ -1,0 +1,1 @@
+{"name":"ASpecialEventPreviewUnpauseVolume","parent":"ATriggerVolume","size":"0x2b8","members":{"ClapperBillboard":{"type":"class UMaterialBillboardComponent*","offset":"0x2b0"}},"functions":{}}

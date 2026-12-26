@@ -1,0 +1,1 @@
+{"name":"NiagaraMatrix","parent":"","size":"0x40","members":{"Row0":{"type":"struct FVector4f","offset":"0x0"},"Row1":{"type":"struct FVector4f","offset":"0x10"},"Row2":{"type":"struct FVector4f","offset":"0x20"},"Row3":{"type":"struct FVector4f","offset":"0x30"}},"functions":{}}

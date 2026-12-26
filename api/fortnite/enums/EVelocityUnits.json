@@ -1,0 +1,1 @@
+{"name":"EVelocityUnits","values":{"CentimetersPerSecond":"0","EVelocityUnits_MAX":"1","EliminationExtraction":"2"},"content":"// Enum /Script/FortniteGame.EVelocityUnits\nenum class EVelocityUnits : uint8_t\n{\n\tCentimetersPerSecond = 0,\n\tEVelocityUnits_MAX = 1,\n\tEliminationExtraction = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ESpriteCollisionMode","values":{"None":"0","Use3DPhysics":"1","Box":"2","Polygon":"3"},"content":"// Enum /Script/Paper2D.ESpriteCollisionMode\nenum class ESpriteCollisionMode : uint8_t\n{\n\tNone = 0,\n\tUse3DPhysics = 1,\n\tBox = 2,\n\tPolygon = 3,\n};"}

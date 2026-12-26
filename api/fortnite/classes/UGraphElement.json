@@ -1,0 +1,1 @@
+{"name":"UGraphElement","parent":"UObject","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ElementType":{"type":"enum class EGraphElementType","offset":"0x28"},"UniqueIndex":{"type":"struct FGraphUniqueIndex","offset":"0x2c"},"ParentGraph":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x40"}},"functions":{}}

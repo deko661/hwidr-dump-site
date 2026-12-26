@@ -1,0 +1,1 @@
+{"name":"EFortHitNotifyAudioPerspective","values":{"Invalid":"0","Receive":"1","EFortHitNotifyAudioPerspective_MAX":"2","AttributeSquad":"4"},"content":"// Enum /Script/FortniteGame.EFortHitNotifyAudioPerspective\nenum class EFortHitNotifyAudioPerspective : uint8_t\n{\n\tInvalid = 0,\n\tReceive = 1,\n\tEFortHitNotifyAudioPerspective_MAX = 2,\n\tAttributeSquad = 4,\n};"}

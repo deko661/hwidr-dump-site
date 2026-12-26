@@ -1,0 +1,1 @@
+{"name":"UBrightCalmChampionRewardData","parent":"UDataAsset","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"XpBonus":{"type":"struct FScalableFloat","offset":"0x28"}},"functions":{}}

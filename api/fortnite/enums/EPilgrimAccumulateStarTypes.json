@@ -1,0 +1,1 @@
+{"name":"EPilgrimAccumulateStarTypes","values":{"None":"0","Golden":"1","BandStars":"2","Count":"3"},"content":"// Enum /Script/SparksPermanentQuestsRuntime.EPilgrimAccumulateStarTypes\nenum class EPilgrimAccumulateStarTypes : uint8_t\n{\n\tNone = 0,\n\tGolden = 1,\n\tBandStars = 2,\n\tCount = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"MaterialCacheFieldMomentsRecord","parent":"","size":"0x10","members":{"Moments":{"type":"uint32_t","offset":"0x0"},"Boundary":{"type":"uint32_t","offset":"0x4"},"Frame":{"type":"uint32_t","offset":"0x8"},"Pad":{"type":"uint32_t","offset":"0xc"}},"functions":{}}

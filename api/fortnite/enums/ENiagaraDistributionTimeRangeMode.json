@@ -1,0 +1,1 @@
+{"name":"ENiagaraDistributionTimeRangeMode","values":{"Direct":"0","Custom":"1","Once":"2","PingPong":"3"},"content":"// Enum /Script/Niagara.ENiagaraDistributionTimeRangeMode\nenum class ENiagaraDistributionTimeRangeMode : uint8_t\n{\n\tDirect = 0,\n\tCustom = 1,\n\tOnce = 2,\n\tPingPong = 3,\n};"}

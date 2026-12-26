@@ -1,0 +1,1 @@
+{"name":"ANavSystemConfigOverride","parent":"AActor","size":"0x288","members":{"NavigationSystemConfig":{"type":"class UNavigationSystemConfig*","offset":"0x278"},"OverridePolicy":{"type":"enum class ENavSystemOverridePolicy","offset":"0x280"},"pad_282":{"type":"uint8_t","offset":"0x282"},"bLoadOnClient":{"type":"bool","offset":"0x281"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UClusterUnionVehicleComponent","parent":"UClusterUnionComponent","size":"0x6f0","members":{"pad_67a":{"type":"uint8_t","offset":"0x67a"},"Sockets":{"type":"struct TArray<struct FModularVehicleSocket>","offset":"0x6e0"}},"functions":{}}

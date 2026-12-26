@@ -1,0 +1,1 @@
+{"name":"UCurieGlobals","parent":"UObject","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"bEnableCurie":{"type":"bool","offset":"0x28"},"pad_29":{"type":"uint8_t","offset":"0x29"},"CurieGlobalsClassName":{"type":"struct FSoftClassPath","offset":"0x30"},"RegisteredCurieManager":{"type":"class UCurieManager*","offset":"0x48"}},"functions":{}}

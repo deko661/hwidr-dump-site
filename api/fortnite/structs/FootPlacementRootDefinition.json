@@ -1,0 +1,1 @@
+{"name":"FootPlacementRootDefinition","parent":"","size":"0x18","members":{"PelvisBone":{"type":"struct FBoneReference","offset":"0x0"},"IKRootBone":{"type":"struct FBoneReference","offset":"0xc"}},"functions":{}}

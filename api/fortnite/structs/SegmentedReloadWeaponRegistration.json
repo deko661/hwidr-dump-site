@@ -1,0 +1,1 @@
+{"name":"SegmentedReloadWeaponRegistration","parent":"","size":"0x30","members":{"Source":{"type":"class UGameFeatureAction_RegisterSegmentedReloadWeapons*","offset":"0x0"},"Setup":{"type":"struct FSegmentedReloadWeaponSetup","offset":"0x8"}},"functions":{}}

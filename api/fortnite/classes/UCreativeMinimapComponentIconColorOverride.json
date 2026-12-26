@@ -1,0 +1,1 @@
+{"name":"UCreativeMinimapComponentIconColorOverride","parent":"UDataAsset","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ParameterName":{"type":"struct FName","offset":"0x28"},"pad_2c":{"type":"uint8_t","offset":"0x2c"},"Colors":{"type":"uint8_t>","offset":"0x30"}},"functions":{}}

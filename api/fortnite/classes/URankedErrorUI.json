@@ -1,0 +1,1 @@
+{"name":"URankedErrorUI","parent":"UReadyUpErrorUI","size":"0xf0","members":{"pad_79":{"type":"uint8_t","offset":"0x79"},"Ranks":{"type":"class UFortHabaneroDisplayData*","offset":"0xe8"}},"functions":{}}

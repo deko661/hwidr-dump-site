@@ -1,0 +1,1 @@
+{"name":"EDBNOInteractionsType","values":{"Improved":"0","EDBNOInteractionsType_MAX":"1","On":"2"},"content":"// Enum /Script/FortniteGame.EDBNOInteractionsType\nenum class EDBNOInteractionsType : uint8_t\n{\n\tImproved = 0,\n\tEDBNOInteractionsType_MAX = 1,\n\tOn = 2,\n};"}

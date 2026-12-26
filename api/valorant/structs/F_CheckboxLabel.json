@@ -1,0 +1,1 @@
+{"name":"F_CheckboxLabel","parent":"","size":"0x58","members":{"CheckboxText":{"type":"std::uint8_t","offset":"0x0"},"HyperlinkLabel":{"type":"std::uint8_t","offset":"0x18"},"UrlConfigName":{"type":"FName","offset":"0x30"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"UrlDefaultValue":{"type":"std::uint8_t","offset":"0x40"}},"functions":{}}

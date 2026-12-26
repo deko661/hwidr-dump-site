@@ -1,0 +1,1 @@
+{"name":"BlueprintEditorPromotionSettings","parent":"","size":"0x30","members":{"FirstMeshPath":{"type":"struct FFilePath","offset":"0x0"},"SecondMeshPath":{"type":"struct FFilePath","offset":"0x10"},"DefaultNiagaraSystemAsset":{"type":"struct FFilePath","offset":"0x20"}},"functions":{}}

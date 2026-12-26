@@ -1,0 +1,1 @@
+{"name":"SoundIndicatorTypePicker","parent":"","size":"0x28","members":{"Tags":{"type":"struct FGameplayTagContainer","offset":"0x0"},"SoundIndicatorType":{"type":"enum class EFortSoundIndicatorTypes","offset":"0x20"},"pad_21":{"type":"uint8_t","offset":"0x21"}},"functions":{}}

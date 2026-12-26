@@ -1,0 +1,1 @@
+{"name":"BuildingFoundationLODActorData","parent":"","size":"0x28","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"VisibilityMaterial":{"type":"class UMaterialInstanceDynamic*","offset":"0x18"},"VisibilityTexture":{"type":"class UTexture2DDynamic*","offset":"0x20"}},"functions":{}}

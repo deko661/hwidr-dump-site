@@ -1,0 +1,1 @@
+{"name":"EUsdInterpolationType","values":{"Held":"0","EUsdInterpolationType_MAX":"1","UsdLoadWithDescendants":"2"},"content":"// Enum /Script/UnrealUSDWrapper.EUsdInterpolationType\nenum class EUsdInterpolationType : uint8_t\n{\n\tHeld = 0,\n\tEUsdInterpolationType_MAX = 1,\n\tUsdLoadWithDescendants = 2,\n};"}

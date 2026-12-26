@@ -1,0 +1,1 @@
+{"name":"UFortUserOptionComponent_LimeEvade","parent":"UFortUserOptionContainerComponent","size":"0x1b0","members":{"bAllowEvade":{"type":"bool","offset":"0x170"},"pad_171":{"type":"uint8_t","offset":"0x171"},"AllowEvade_DataRegistry":{"type":"struct FScalableFloat","offset":"0x178"},"pad_1a0":{"type":"uint8_t","offset":"0x1a0"}},"functions":{}}

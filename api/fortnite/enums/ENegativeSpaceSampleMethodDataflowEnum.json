@@ -1,0 +1,1 @@
+{"name":"ENegativeSpaceSampleMethodDataflowEnum","values":{"Uniform":"0","NavigableVoxelSearch":"1","Sphere":"2","Capsule":"3"},"content":"// Enum /Script/GeometryCollectionNodes.ENegativeSpaceSampleMethodDataflowEnum\nenum class ENegativeSpaceSampleMethodDataflowEnum : uint8_t\n{\n\tUniform = 0,\n\tNavigableVoxelSearch = 1,\n\tSphere = 2,\n\tCapsule = 3,\n};"}

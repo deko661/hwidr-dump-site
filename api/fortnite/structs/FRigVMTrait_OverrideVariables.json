@@ -1,0 +1,1 @@
+{"name":"FRigVMTrait_OverrideVariables","parent":"FRigVMTrait","size":"0x28","members":{"Overrides":{"type":"struct TArray<struct FAnimNextVariableOverrideInfo>","offset":"0x18"}},"functions":{}}

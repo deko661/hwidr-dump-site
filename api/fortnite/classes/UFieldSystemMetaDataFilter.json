@@ -1,0 +1,1 @@
+{"name":"UFieldSystemMetaDataFilter","parent":"UFieldSystemMetaData","size":"0xc0","members":{"FilterType":{"type":"uint8_t","offset":"0xb8"},"ObjectType":{"type":"uint8_t","offset":"0xb9"},"PositionType":{"type":"uint8_t","offset":"0xba"},"pad_bb":{"type":"uint8_t","offset":"0xbb"}},"functions":{}}

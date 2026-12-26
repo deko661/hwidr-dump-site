@@ -1,0 +1,1 @@
+{"name":"EDroneFacingLocationMode","values":{"NotFacingLocation":"0","TrackingPoint":"1","NoActor":"2","TrackingActor":"3"},"content":"// Enum /Script/FortniteGame.EDroneFacingLocationMode\nenum class EDroneFacingLocationMode : uint8_t\n{\n\tNotFacingLocation = 0,\n\tTrackingPoint = 1,\n\tNoActor = 2,\n\tTrackingActor = 3,\n};"}

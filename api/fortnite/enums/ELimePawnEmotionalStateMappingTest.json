@@ -1,0 +1,1 @@
+{"name":"ELimePawnEmotionalStateMappingTest","values":{"LessOrEqual":"0","ELimePawnEmotionalStateMappingTest_MAX":"1","AcquireHighest":"2"},"content":"// Enum /Script/LimeNative.ELimePawnEmotionalStateMappingTest\nenum class ELimePawnEmotionalStateMappingTest : uint8_t\n{\n\tLessOrEqual = 0,\n\tELimePawnEmotionalStateMappingTest_MAX = 1,\n\tAcquireHighest = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EProceduralSphereType","values":{"LatLong":"0","EProceduralSphereType_MAX":"1","AxisTranslation":"2"},"content":"// Enum /Script/MeshModelingTools.EProceduralSphereType\nenum class EProceduralSphereType : uint8_t\n{\n\tLatLong = 0,\n\tEProceduralSphereType_MAX = 1,\n\tAxisTranslation = 2,\n};"}

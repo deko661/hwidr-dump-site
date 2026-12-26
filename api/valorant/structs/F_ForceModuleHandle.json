@@ -1,0 +1,1 @@
+{"name":"F_ForceModuleHandle","parent":"","size":"0x8","members":{"HandleNumber":{"type":"std::uint32_t","offset":"0x0"},"ModuleType":{"type":"std::uint8_t","offset":"0x4"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

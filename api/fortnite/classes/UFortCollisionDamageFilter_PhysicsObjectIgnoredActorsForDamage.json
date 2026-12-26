@@ -1,0 +1,1 @@
+{"name":"UFortCollisionDamageFilter_PhysicsObjectIgnoredActorsForDamage","parent":"UFortPhysicsCollisionDamageFilter","size":"0x30","members":{"pad_29":{"type":"uint8_t","offset":"0x29"}},"functions":{}}

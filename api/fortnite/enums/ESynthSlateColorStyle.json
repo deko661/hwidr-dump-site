@@ -1,0 +1,1 @@
+{"name":"ESynthSlateColorStyle","values":{"Light":"0","Count":"1","SendToChannel":"2","Disabled":"3"},"content":"// Enum /Script/Synthesis.ESynthSlateColorStyle\nenum class ESynthSlateColorStyle : uint8_t\n{\n\tLight = 0,\n\tCount = 1,\n\tSendToChannel = 2,\n\tDisabled = 3,\n};"}

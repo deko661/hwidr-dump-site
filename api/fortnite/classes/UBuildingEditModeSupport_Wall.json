@@ -1,0 +1,1 @@
+{"name":"UBuildingEditModeSupport_Wall","parent":"UBuildingEditModeSupport_BinaryToggle","size":"0x2c8","members":{"pad_2c4":{"type":"uint8_t","offset":"0x2c4"}},"functions":{}}

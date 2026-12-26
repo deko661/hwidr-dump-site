@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionSphericalParticleOpacity","parent":"UMaterialExpressionExternalCodeBase","size":"0xf0","members":{"Density":{"type":"struct FExpressionInput","offset":"0xc0"},"ConstantDensity":{"type":"float","offset":"0xe8"},"pad_ec":{"type":"uint8_t","offset":"0xec"}},"functions":{}}

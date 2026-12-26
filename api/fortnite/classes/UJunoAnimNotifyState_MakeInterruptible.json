@@ -1,0 +1,1 @@
+{"name":"UJunoAnimNotifyState_MakeInterruptible","parent":"UAnimNotifyState","size":"0x70","members":{"pad_2a":{"type":"uint8_t","offset":"0x2a"},"AbilityTagsToRemove":{"type":"struct FGameplayTagContainer","offset":"0x30"},"AbilityTagsToAdd":{"type":"struct FGameplayTagContainer","offset":"0x50"}},"functions":{}}

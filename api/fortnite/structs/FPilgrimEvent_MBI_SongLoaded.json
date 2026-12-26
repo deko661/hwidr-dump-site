@@ -1,0 +1,1 @@
+{"name":"FPilgrimEvent_MBI_SongLoaded","parent":"FPilgrimEvent_MBI_EventBase","size":"0x14","members":{"LoadedSong":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x8"},"PlayMethod":{"type":"enum class EPilgrimSongPlayMethod","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"}},"functions":{}}

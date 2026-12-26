@@ -1,0 +1,1 @@
+{"name":"EpicMediaVolumeChangeDataExt","parent":"","size":"0x28","members":{"Frame":{"type":"double","offset":"0x0"},"Level":{"type":"double","offset":"0x8"},"Lerp":{"type":"double","offset":"0x10"},"pad_18":{"type":"uint8_t","offset":"0x18"}},"functions":{}}

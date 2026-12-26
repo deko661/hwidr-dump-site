@@ -1,0 +1,1 @@
+{"name":"EMLDeformerVizMode","values":{"TrainingData":"0","EMLDeformerVizMode_MAX":"1","ControlRotation":"2"},"content":"// Enum /Script/MLDeformerFramework.EMLDeformerVizMode\nenum class EMLDeformerVizMode : uint8_t\n{\n\tTrainingData = 0,\n\tEMLDeformerVizMode_MAX = 1,\n\tControlRotation = 2,\n};"}

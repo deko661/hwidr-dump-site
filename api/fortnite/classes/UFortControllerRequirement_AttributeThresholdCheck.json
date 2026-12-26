@@ -1,0 +1,1 @@
+{"name":"UFortControllerRequirement_AttributeThresholdCheck","parent":"UFortControllerRequirement","size":"0x98","members":{"pad_29":{"type":"uint8_t","offset":"0x29"},"QueryAttribute":{"type":"struct FGameplayAttribute","offset":"0x30"},"ThresholdTestConfig":{"type":"struct FThresholdTestConfig","offset":"0x68"}},"functions":{}}

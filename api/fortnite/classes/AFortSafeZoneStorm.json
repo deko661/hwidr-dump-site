@@ -1,0 +1,1 @@
+{"name":"AFortSafeZoneStorm","parent":"AActor","size":"0x2a0","members":{"StormEffectsMeshRef":{"type":"struct FComponentReference","offset":"0x278"}},"functions":{}}

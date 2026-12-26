@@ -1,0 +1,1 @@
+{"name":"FortPlaylistTravelEvent_TravelInfoChange","parent":"","size":"0x80","members":{"CurrentGameTravelInfo":{"type":"struct FFortPlaylistTravelInfo","offset":"0x0"}},"functions":{}}

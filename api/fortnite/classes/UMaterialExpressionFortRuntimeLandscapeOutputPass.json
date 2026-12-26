@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionFortRuntimeLandscapeOutputPass","parent":"UMaterialExpressionCustomOutput","size":"0x108","members":{"GrassMaterialExpression":{"type":"class UMaterialExpressionCustomOutput*","offset":"0xb0"},"PhysicsMaterialExpression":{"type":"class UMaterialExpressionCustomOutput*","offset":"0xb8"},"pad_c0":{"type":"uint8_t","offset":"0xc0"}},"functions":{}}

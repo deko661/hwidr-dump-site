@@ -1,0 +1,1 @@
+{"name":"EDelMarPostMatchFlows","values":{"PlayNowFlow":"0","PlayTrackFlow":"1","EDelMarPostMatchFlows_MAX":"2"},"content":"// Enum /Script/DelMarCore.EDelMarPostMatchFlows\nenum class EDelMarPostMatchFlows : uint8_t\n{\n\tPlayNowFlow = 0,\n\tPlayTrackFlow = 1,\n\tEDelMarPostMatchFlows_MAX = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"PropertyPathSegment","parent":"","size":"0x18","members":{"Name":{"type":"struct FName","offset":"0x0"},"ArrayIndex":{"type":"int32_t","offset":"0x4"},"Struct":{"type":"class UStruct*","offset":"0x8"},"pad_10":{"type":"uint8_t","offset":"0x10"}},"functions":{}}

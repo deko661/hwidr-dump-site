@@ -1,0 +1,1 @@
+{"name":"URotatingMovementComponent","parent":"UMovementComponent","size":"0x158","members":{"pad_11c":{"type":"uint8_t","offset":"0x11c"},"RotationRate":{"type":"struct FRotator","offset":"0x120"},"PivotTranslation":{"type":"struct FVector","offset":"0x138"},"pad_151":{"type":"uint8_t","offset":"0x151"},"bRotationInLocalSpace":{"type":"bool","offset":"0x150"}},"functions":{}}

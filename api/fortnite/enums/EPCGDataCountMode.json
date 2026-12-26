@@ -1,0 +1,1 @@
+{"name":"EPCGDataCountMode","values":{"FromInputData":"0","EPCGDataCountMode_MAX":"1","Self":"2"},"content":"// Enum /Script/PCG.EPCGDataCountMode\nenum class EPCGDataCountMode : uint8_t\n{\n\tFromInputData = 0,\n\tEPCGDataCountMode_MAX = 1,\n\tSelf = 2,\n};"}

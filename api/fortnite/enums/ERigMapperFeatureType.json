@@ -1,0 +1,1 @@
+{"name":"ERigMapperFeatureType","values":{"Input":"0","SDK":"1","MathOp":"2","NullOutput":"3","ERigMapperFeatureType_MAX":"4"},"content":"// Enum /Script/RigMapper.ERigMapperFeatureType\nenum class ERigMapperFeatureType : uint8_t\n{\n\tInput = 0,\n\tSDK = 1,\n\tMathOp = 2,\n\tNullOutput = 3,\n\tERigMapperFeatureType_MAX = 4,\n};"}

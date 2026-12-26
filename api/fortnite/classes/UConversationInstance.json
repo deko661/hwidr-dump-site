@@ -1,0 +1,1 @@
+{"name":"UConversationInstance","parent":"UObject","size":"0x1a0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Participants":{"type":"struct FConversationParticipants","offset":"0x50"},"ActiveConversationGraph":{"type":"class UConversationDatabase*","offset":"0x60"},"pad_68":{"type":"uint8_t","offset":"0x68"}},"functions":{}}

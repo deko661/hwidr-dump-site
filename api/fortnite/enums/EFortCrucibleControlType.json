@@ -1,0 +1,1 @@
+{"name":"EFortCrucibleControlType","values":{"Gamepad":"0","Touch":"1","EFortCrucibleControlType_MAX":"2","Disabled":"4"},"content":"// Enum /Script/FortniteGame.EFortCrucibleControlType\nenum class EFortCrucibleControlType : uint8_t\n{\n\tGamepad = 0,\n\tTouch = 1,\n\tEFortCrucibleControlType_MAX = 2,\n\tDisabled = 4,\n};"}

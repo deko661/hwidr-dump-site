@@ -1,0 +1,1 @@
+{"name":"ETeamOption","values":{"Index":"0","Neutral":"1","None":"2","EVerseFieldSubtype_MAX":"3"},"content":"// Enum /Script/VerseFortniteAI.ETeamOption\nenum class ETeamOption : uint8_t\n{\n\tIndex = 0,\n\tNeutral = 1,\n\tNone = 2,\n\tEVerseFieldSubtype_MAX = 3,\n};"}

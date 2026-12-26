@@ -1,0 +1,1 @@
+{"name":"QuestMembershipSnapshot","parent":"","size":"0x18","members":{"ParticipantKey":{"type":"class FString","offset":"0x0"},"bContributes":{"type":"bool","offset":"0x10"},"bObserves":{"type":"bool","offset":"0x11"},"bReceives":{"type":"bool","offset":"0x12"},"pad_13":{"type":"uint8_t","offset":"0x13"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UPCGBlueprintSettings","parent":"UPCGSettings","size":"0xb8","members":{"pad_a4":{"type":"uint8_t","offset":"0xa4"},"BlueprintElementType":{"type":"class UPCGBlueprintBaseElement*","offset":"0xa8"},"BlueprintElementInstance":{"type":"class UPCGBlueprintBaseElement*","offset":"0xb0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"E_EDestructionType","values":{"AreaDestruct":"0","BoxHazard":"1","EDestructionType_MAX":"2"},"content":"// Object index 15742\n    enum class E_EDestructionType : std::uint8_t\n    {\n        AreaDestruct = 0,\n        BoxHazard = 1,\n        EDestructionType_MAX = 2,\n    };"}

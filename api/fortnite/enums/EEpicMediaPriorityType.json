@@ -1,0 +1,1 @@
+{"name":"EEpicMediaPriorityType","values":{"Primary":"0","Music":"1","CPTA_Default":"2","CPTA_Silence":"3"},"content":"// Enum /Script/EpicMediaBasePlayer.EEpicMediaPriorityType\nenum class EEpicMediaPriorityType : uint8_t\n{\n\tPrimary = 0,\n\tMusic = 1,\n\tCPTA_Default = 2,\n\tCPTA_Silence = 3,\n};"}

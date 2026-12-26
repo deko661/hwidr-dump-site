@@ -1,0 +1,1 @@
+{"name":"ConvertedComponentInfo","parent":"","size":"0x18","members":{"ConvertedType":{"type":"enum class EConvertedType","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"ConvertedComponentList":{"type":"struct TArray<struct TWeakObjectPtr<class UObject>>","offset":"0x8"}},"functions":{}}

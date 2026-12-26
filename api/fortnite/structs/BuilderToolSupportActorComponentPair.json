@@ -1,0 +1,1 @@
+{"name":"BuilderToolSupportActorComponentPair","parent":"","size":"0x10","members":{"Actor":{"type":"class AActor*","offset":"0x0"},"Component":{"type":"class UPrimitiveComponent*","offset":"0x8"}},"functions":{}}

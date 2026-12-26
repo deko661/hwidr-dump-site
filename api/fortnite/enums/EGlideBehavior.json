@@ -1,0 +1,1 @@
+{"name":"EGlideBehavior","values":{"GlideFocusOnDestination":"0","EGlideBehavior_MAX":"1","None":"2"},"content":"// Enum /Script/FortniteAIServer.EGlideBehavior\nenum class EGlideBehavior : uint8_t\n{\n\tGlideFocusOnDestination = 0,\n\tEGlideBehavior_MAX = 1,\n\tNone = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EFortContentEncryptionGroupType","values":{"Root":"0","EFortContentEncryptionGroupType_MAX":"1","AES_ECB":"2"},"content":"// Enum /Script/FortniteGame.EFortContentEncryptionGroupType\nenum class EFortContentEncryptionGroupType : uint8_t\n{\n\tRoot = 0,\n\tEFortContentEncryptionGroupType_MAX = 1,\n\tAES_ECB = 2,\n};"}

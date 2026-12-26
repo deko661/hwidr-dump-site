@@ -1,0 +1,1 @@
+{"name":"EGeometryScriptPrimitiveOriginMode","values":{"Center":"0","EGeometryScriptPrimitiveOriginMode_MAX":"1","SingleGroup":"2"},"content":"// Enum /Script/GeometryScriptingCore.EGeometryScriptPrimitiveOriginMode\nenum class EGeometryScriptPrimitiveOriginMode : uint8_t\n{\n\tCenter = 0,\n\tEGeometryScriptPrimitiveOriginMode_MAX = 1,\n\tSingleGroup = 2,\n};"}

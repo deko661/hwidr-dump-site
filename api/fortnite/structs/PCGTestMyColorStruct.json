@@ -1,0 +1,1 @@
+{"name":"PCGTestMyColorStruct","parent":"","size":"0x20","members":{"B":{"type":"double","offset":"0x0"},"G":{"type":"double","offset":"0x8"},"R":{"type":"double","offset":"0x10"},"A":{"type":"double","offset":"0x18"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ECompanionLeaderMovementCondition","values":{"LeaderStopped":"0","ECompanionLeaderMovementCondition_MAX":"1","World":"2"},"content":"// Enum /Script/PlayerCompanionRuntime.ECompanionLeaderMovementCondition\nenum class ECompanionLeaderMovementCondition : uint8_t\n{\n\tLeaderStopped = 0,\n\tECompanionLeaderMovementCondition_MAX = 1,\n\tWorld = 2,\n};"}

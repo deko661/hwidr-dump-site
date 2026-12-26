@@ -1,0 +1,1 @@
+{"name":"FRootMotionSource_DashForce","parent":"FRootMotionSource_MoveToForce","size":"0x110","members":{"HeightAboveGround":{"type":"float","offset":"0x100"},"pad_104":{"type":"uint8_t","offset":"0x104"}},"functions":{}}

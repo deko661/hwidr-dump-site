@@ -1,0 +1,1 @@
+{"name":"EFortSidebarModeratorModeState","values":{"Enable":"0","Enabling":"1","EFortSidebarModeratorModeState_MAX":"2","None":"4"},"content":"// Enum /Script/FortniteUI.EFortSidebarModeratorModeState\nenum class EFortSidebarModeratorModeState : uint8_t\n{\n\tEnable = 0,\n\tEnabling = 1,\n\tEFortSidebarModeratorModeState_MAX = 2,\n\tNone = 4,\n};"}

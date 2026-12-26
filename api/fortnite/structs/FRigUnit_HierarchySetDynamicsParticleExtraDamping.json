@@ -1,0 +1,1 @@
+{"name":"FRigUnit_HierarchySetDynamicsParticleExtraDamping","parent":"FRigUnit_DynamicsBaseMutable","size":"0x20","members":{"DynamicsParticleComponentKey":{"type":"struct FRigComponentKey","offset":"0x10"},"ExtraDamping":{"type":"float","offset":"0x1c"}},"functions":{}}

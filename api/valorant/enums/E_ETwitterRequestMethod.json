@@ -1,0 +1,1 @@
+{"name":"E_ETwitterRequestMethod","values":{"TRM_Get":"0","TRM_Post":"1","TRM_Delete":"2","TRM_MAX":"3"},"content":"// Object index 11189\n    enum class E_ETwitterRequestMethod : std::uint8_t\n    {\n        TRM_Get = 0,\n        TRM_Post = 1,\n        TRM_Delete = 2,\n        TRM_MAX = 3,\n    };"}

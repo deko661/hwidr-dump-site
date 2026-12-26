@@ -1,0 +1,1 @@
+{"name":"PerDifficultyMissionGenerationInfo","parent":"","size":"0x30","members":{"MinDifficulty":{"type":"struct FDataTableRowHandle","offset":"0x0"},"MaxDifficulty":{"type":"struct FDataTableRowHandle","offset":"0x10"},"MissionGenerationInfos":{"type":"struct TArray<struct FMissionGenerationInfo>","offset":"0x20"}},"functions":{}}

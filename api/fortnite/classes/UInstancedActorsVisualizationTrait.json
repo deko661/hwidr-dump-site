@@ -1,0 +1,1 @@
+{"name":"UInstancedActorsVisualizationTrait","parent":"UMassStationaryDistanceVisualizationTrait","size":"0x130","members":{"pad_119":{"type":"uint8_t","offset":"0x119"},"InstanceData":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x120"},"pad_128":{"type":"uint8_t","offset":"0x128"}},"functions":{}}

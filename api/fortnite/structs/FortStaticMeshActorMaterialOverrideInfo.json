@@ -1,0 +1,1 @@
+{"name":"FortStaticMeshActorMaterialOverrideInfo","parent":"","size":"0x10","members":{"MaterialOverride":{"type":"class UMaterialInterface*","offset":"0x0"},"MaterialIndex":{"type":"int32_t","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"}},"functions":{}}

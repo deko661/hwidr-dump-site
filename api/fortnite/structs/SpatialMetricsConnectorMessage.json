@@ -1,0 +1,1 @@
+{"name":"SpatialMetricsConnectorMessage","parent":"","size":"0x10","members":{"MessageId":{"type":"struct FGuid","offset":"0x0"}},"functions":{}}

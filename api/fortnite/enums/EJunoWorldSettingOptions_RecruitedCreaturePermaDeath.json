@@ -1,0 +1,1 @@
+{"name":"EJunoWorldSettingOptions_RecruitedCreaturePermaDeath","values":{"On":"2","EJunoWorldSettingOptions_MAX":"1"},"content":"// Enum /Script/JunoWorldManagement.EJunoWorldSettingOptions_RecruitedCreaturePermaDeath\nenum class EJunoWorldSettingOptions_RecruitedCreaturePermaDeath : uint8_t\n{\n\tOn = 0,\n\tEJunoWorldSettingOptions_MAX = 1,\n\tOn = 2,\n};"}

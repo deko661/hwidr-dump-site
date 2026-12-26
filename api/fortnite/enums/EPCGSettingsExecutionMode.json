@@ -1,0 +1,1 @@
+{"name":"EPCGSettingsExecutionMode","values":{"Enabled":"0","Isolated":"1","EPCGSettingsExecutionMode_MAX":"2"},"content":"// Enum /Script/PCG.EPCGSettingsExecutionMode\nenum class EPCGSettingsExecutionMode : uint8_t\n{\n\tEnabled = 0,\n\tIsolated = 1,\n\tEPCGSettingsExecutionMode_MAX = 2,\n};"}

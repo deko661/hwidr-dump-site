@@ -1,0 +1,1 @@
+{"name":"FortAILoadoutInfo","parent":"","size":"0x18","members":{"LoadoutTable":{"type":"class UDataTable*","offset":"0x0"},"Loadouts":{"type":"struct TArray<struct FFortAILoadoutEntry>","offset":"0x8"}},"functions":{}}

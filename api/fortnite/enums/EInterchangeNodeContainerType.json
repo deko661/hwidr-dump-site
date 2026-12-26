@@ -1,0 +1,1 @@
+{"name":"EInterchangeNodeContainerType","values":{"None":"0","TranslatedAsset":"1","EInterchangeNodeContainerType_MAX":"2","PostTranslator":"4"},"content":"// Enum /Script/InterchangeCore.EInterchangeNodeContainerType\nenum class EInterchangeNodeContainerType : uint8_t\n{\n\tNone = 0,\n\tTranslatedAsset = 1,\n\tEInterchangeNodeContainerType_MAX = 2,\n\tPostTranslator = 4,\n};"}

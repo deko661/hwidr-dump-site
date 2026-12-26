@@ -1,0 +1,1 @@
+{"name":"UFortCorrectiveActionDisplayNameScreen","parent":"UFortCorrectiveActionScreen","size":"0x4e0","members":{"pad_4d0":{"type":"uint8_t","offset":"0x4d0"},"Text_DisplayName":{"type":"class UCommonTextBlock*","offset":"0x4d8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EBehaviorTrackingType","values":{"Cue":"0","HoldInputAction":"1","COUNT":"2"},"content":"// Enum /Script/FortniteUI.EBehaviorTrackingType\nenum class EBehaviorTrackingType : uint8_t\n{\n\tCue = 0,\n\tHoldInputAction = 1,\n\tCOUNT = 2,\n};"}

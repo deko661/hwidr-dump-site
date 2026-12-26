@@ -1,0 +1,1 @@
+{"name":"JunoCaveStateSaveData","parent":"","size":"0x30","members":{"StateTags":{"type":"struct FGameplayTagContainer","offset":"0x0"},"pad_20":{"type":"uint8_t","offset":"0x20"}},"functions":{}}

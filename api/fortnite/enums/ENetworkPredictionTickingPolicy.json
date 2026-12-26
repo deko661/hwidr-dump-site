@@ -1,0 +1,1 @@
+{"name":"ENetworkPredictionTickingPolicy","values":{"Independent":"1","All":"2","None":"3","Record":"4"},"content":"// Enum /Script/NetworkPrediction.ENetworkPredictionTickingPolicy\nenum class ENetworkPredictionTickingPolicy : uint8_t\n{\n\tIndependent = 1,\n\tAll = 2,\n\tNone = 3,\n\tRecord = 4,\n};"}

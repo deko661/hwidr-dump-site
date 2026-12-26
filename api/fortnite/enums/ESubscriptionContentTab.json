@@ -1,0 +1,1 @@
+{"name":"ESubscriptionContentTab","values":{"SubscriptionManagementScreen":"0","TemporaryItemsScreen":"1","Pixels":"2","ESwipeLenghtUnit_MAX":"3"},"content":"// Enum /Script/FortniteUI.ESubscriptionContentTab\nenum class ESubscriptionContentTab : uint8_t\n{\n\tSubscriptionManagementScreen = 0,\n\tTemporaryItemsScreen = 1,\n\tPixels = 2,\n\tESwipeLenghtUnit_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"JunoPersitentTypeSchema","parent":"","size":"0x18","members":{"Name":{"type":"struct FName","offset":"0x0"},"ParentType":{"type":"struct FName","offset":"0x4"},"PersistentProperties":{"type":"struct TArray<struct FJunoPersistentProperty>","offset":"0x8"}},"functions":{}}

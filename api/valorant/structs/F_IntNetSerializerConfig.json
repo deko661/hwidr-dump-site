@@ -1,0 +1,1 @@
+{"name":"F_IntNetSerializerConfig","parent":"","size":"0x18","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"BitCount":{"type":"std::uint8_t","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

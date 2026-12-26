@@ -1,0 +1,1 @@
+{"name":"UNamedSettingAction_PushModalWidget","parent":"UNamedSettingAction","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ModalWidgetClass":{"type":"uint8_t","offset":"0x28"},"bSuspendUntilComplete":{"type":"bool","offset":"0x48"},"pad_49":{"type":"uint8_t","offset":"0x49"}},"functions":{}}

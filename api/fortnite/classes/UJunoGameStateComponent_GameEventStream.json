@@ -1,0 +1,1 @@
+{"name":"UJunoGameStateComponent_GameEventStream","parent":"UGameStateComponent","size":"0x148","members":{"MaxGameEventEntries":{"type":"int32_t","offset":"0xb8"},"pad_bc":{"type":"uint8_t","offset":"0xbc"},"GameEventEntries":{"type":"struct FJunoGameEventsFastArray","offset":"0xc0"}},"functions":{}}

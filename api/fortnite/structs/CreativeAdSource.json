@@ -1,0 +1,1 @@
+{"name":"CreativeAdSource","parent":"","size":"0x30","members":{"_title":{"type":"class FString","offset":"0x0"},"__locale":{"type":"class FString","offset":"0x10"},"Ad_Info":{"type":"struct FCreativeAdJsonObject","offset":"0x20"}},"functions":{}}

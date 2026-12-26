@@ -1,0 +1,1 @@
+{"name":"USproutConversationTaskNode_ConsumeJobRewardTokens","parent":"UFortConversationTaskNode","size":"0x180","members":{"JobRewardTokensToConsume":{"type":"uint8_t>","offset":"0x170"}},"functions":{}}

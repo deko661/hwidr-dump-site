@@ -1,0 +1,1 @@
+{"name":"ESparksGenre","values":{"None":"0","RnB":"1","Rock":"2","Country":"3","Other":"4","ESparksGenre_MAX":"5"},"content":"// Enum /Script/SparksCMS.ESparksGenre\nenum class ESparksGenre : uint8_t\n{\n\tNone = 0,\n\tRnB = 1,\n\tRock = 2,\n\tCountry = 3,\n\tOther = 4,\n\tESparksGenre_MAX = 5,\n};"}

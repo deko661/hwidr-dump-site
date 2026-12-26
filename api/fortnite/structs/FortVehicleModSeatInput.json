@@ -1,0 +1,1 @@
+{"name":"FortVehicleModSeatInput","parent":"","size":"0x48","members":{"InputMappingContexts":{"type":"struct TArray<struct FSeatInputMappingContextData>","offset":"0x0"},"InputActions":{"type":"struct TArray<struct FVehicleModNativeInputActionData>","offset":"0x10"},"InputComponentPriorityInteger":{"type":"struct FScalableFloat","offset":"0x20"}},"functions":{}}

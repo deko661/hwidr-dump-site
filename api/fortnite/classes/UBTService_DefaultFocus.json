@@ -1,0 +1,1 @@
+{"name":"UBTService_DefaultFocus","parent":"UBTService_BlackboardBase","size":"0xa0","members":{"FocusPriority":{"type":"uint8_t","offset":"0x98"},"pad_99":{"type":"uint8_t","offset":"0x99"}},"functions":{}}

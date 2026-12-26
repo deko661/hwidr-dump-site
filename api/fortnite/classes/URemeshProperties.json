@@ -1,0 +1,1 @@
+{"name":"URemeshProperties","parent":"UMeshConstraintProperties","size":"0x78","members":{"pad_6e":{"type":"uint8_t","offset":"0x6e"},"SmoothingStrength":{"type":"float","offset":"0x70"},"bFlips":{"type":"bool","offset":"0x74"},"bSplits":{"type":"bool","offset":"0x75"},"bCollapses":{"type":"bool","offset":"0x76"},"pad_77":{"type":"uint8_t","offset":"0x77"}},"functions":{}}

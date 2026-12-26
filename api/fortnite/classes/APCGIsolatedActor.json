@@ -1,0 +1,1 @@
+{"name":"APCGIsolatedActor","parent":"AActor","size":"0x2c8","members":{"Data":{"type":"struct FPCGDataCollection","offset":"0x278"},"origin":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x2a8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"E_ESplineType","values":{"BSpline":"0","Hermite":"1","Max":"2","ESplineType_MAX":"3"},"content":"// Object index 18710\n    enum class E_ESplineType : std::uint8_t\n    {\n        BSpline = 0,\n        Hermite = 1,\n        Max = 2,\n        ESplineType_MAX = 3,\n    };\n}\n\n#pragma pack(pop)"}

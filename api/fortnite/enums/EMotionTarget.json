@@ -1,0 +1,1 @@
+{"name":"EMotionTarget","values":{"Camera":"0","Count":"1","RequireConfirm":"2","Immediate":"3"},"content":"// Enum /Script/FortniteGame.EMotionTarget\nenum class EMotionTarget : uint8_t\n{\n\tCamera = 0,\n\tCount = 1,\n\tRequireConfirm = 2,\n\tImmediate = 3,\n};"}

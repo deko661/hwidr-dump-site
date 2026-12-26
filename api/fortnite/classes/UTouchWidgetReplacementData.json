@@ -1,0 +1,1 @@
+{"name":"UTouchWidgetReplacementData","parent":"UDataAsset","size":"0x88","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"HUDWidgetClass":{"type":"uint8_t","offset":"0x28"},"HUDWidgetProxyClass":{"type":"uint8_t","offset":"0x48"},"HUDWidgetPreviewClass":{"type":"uint8_t","offset":"0x68"}},"functions":{}}

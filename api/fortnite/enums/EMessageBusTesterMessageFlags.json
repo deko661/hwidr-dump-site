@@ -1,0 +1,1 @@
+{"name":"EMessageBusTesterMessageFlags","values":{"None":"0","EMessageBusTesterMessageFlags_MAX":"1","Active":"2"},"content":"// Enum /Script/MessageBusTester.EMessageBusTesterMessageFlags\nenum class EMessageBusTesterMessageFlags : uint8_t\n{\n\tNone = 0,\n\tEMessageBusTesterMessageFlags_MAX = 1,\n\tActive = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FortAIEncounterQueryData","parent":"","size":"0x20","members":{"QueryLocations":{"type":"struct TArray<struct FVector>","offset":"0x0"},"QueryActors":{"type":"struct TArray<class AActor*>","offset":"0x10"}},"functions":{}}

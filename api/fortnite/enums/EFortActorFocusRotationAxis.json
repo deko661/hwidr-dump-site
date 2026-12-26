@@ -1,0 +1,1 @@
+{"name":"EFortActorFocusRotationAxis","values":{"None":"0","Yaw":"1","EFortActorFocusRotationAxis_MAX":"2","Default":"5"},"content":"// Enum /Script/FortniteAI.EFortActorFocusRotationAxis\nenum class EFortActorFocusRotationAxis : uint8_t\n{\n\tNone = 0,\n\tYaw = 1,\n\tEFortActorFocusRotationAxis_MAX = 2,\n\tDefault = 5,\n};"}

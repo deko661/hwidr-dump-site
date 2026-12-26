@@ -1,0 +1,1 @@
+{"name":"Sphere3d","parent":"","size":"0x20","members":{"Center":{"type":"struct FVector3d","offset":"0x0"},"W":{"type":"double","offset":"0x18"}},"functions":{}}

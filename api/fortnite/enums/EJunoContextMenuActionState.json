@@ -1,0 +1,1 @@
+{"name":"EJunoContextMenuActionState","values":{"Shown":"0","Hidden":"1","MultiplayerBan":"2","None":"3"},"content":"// Enum /Script/JunoCoreUI.EJunoContextMenuActionState\nenum class EJunoContextMenuActionState : uint8_t\n{\n\tShown = 0,\n\tHidden = 1,\n\tMultiplayerBan = 2,\n\tNone = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UJunoResourceComponent","parent":"UGameFrameworkComponent","size":"0xd0","members":{"BuildingTagDataTable":{"type":"class UDataTable*","offset":"0xb8"},"ResourceDataTable":{"type":"class UDataTable*","offset":"0xc0"},"pad_c8":{"type":"uint8_t","offset":"0xc8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EmoteMeshCompData","parent":"","size":"0x10","members":{"MeshComp":{"type":"class UMeshComponent*","offset":"0x0"},"PropExclusionTag":{"type":"struct FGameplayTag","offset":"0x8"},"bTickEvenWhenNotRendered":{"type":"bool","offset":"0xc"},"pad_d":{"type":"uint8_t","offset":"0xd"}},"functions":{}}

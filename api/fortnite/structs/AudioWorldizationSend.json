@@ -1,0 +1,1 @@
+{"name":"AudioWorldizationSend","parent":"","size":"0x40","members":{"Submix":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"VolumeModulators":{"type":"struct TSet<uint8_t>","offset":"0x20"},"EffectChain":{"type":"struct TArray<struct TSoftObjectPtr<class UObject>>","offset":"0x30"}},"functions":{}}

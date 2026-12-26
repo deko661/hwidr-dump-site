@@ -1,0 +1,1 @@
+{"name":"ERawCurveTrackTypes","values":{"RCT_Float":"0","RCT_Transform":"1","Disabled":"2","Area_shadows":"3"},"content":"// Enum /Script/Engine.ERawCurveTrackTypes\nenum class ERawCurveTrackTypes : uint8_t\n{\n\tRCT_Float = 0,\n\tRCT_Transform = 1,\n\tDisabled = 2,\n\tArea_shadows = 3,\n};"}

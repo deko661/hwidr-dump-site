@@ -1,0 +1,1 @@
+{"name":"FProgressionRewardRecipientView","parent":"FProgressionView","size":"0x50","members":{"ReceivedGrantCount":{"type":"int32_t","offset":"0x38"},"pad_3c":{"type":"uint8_t","offset":"0x3c"},"LastReceivedAtUnixSeconds":{"type":"int64_t","offset":"0x40"},"UnrecordedGrantCount":{"type":"int32_t","offset":"0x48"},"pad_4c":{"type":"uint8_t","offset":"0x4c"}},"functions":{}}

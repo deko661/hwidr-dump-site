@@ -1,0 +1,1 @@
+{"name":"FortHighlightColors","parent":"","size":"0x30","members":{"OutlineColor":{"type":"struct FLinearColor","offset":"0x0"},"SceneModulationColor1":{"type":"struct FLinearColor","offset":"0x10"},"SceneModulationColor2":{"type":"struct FLinearColor","offset":"0x20"}},"functions":{}}

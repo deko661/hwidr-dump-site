@@ -1,0 +1,1 @@
+{"name":"EPatternToolSingleAxis","values":{"XAxis":"0","ZAxis":"1","XYPlane":"2","YZPlane":"3"},"content":"// Enum /Script/MeshModelingToolsExp.EPatternToolSingleAxis\nenum class EPatternToolSingleAxis : uint8_t\n{\n\tXAxis = 0,\n\tZAxis = 1,\n\tXYPlane = 2,\n\tYZPlane = 3,\n};"}

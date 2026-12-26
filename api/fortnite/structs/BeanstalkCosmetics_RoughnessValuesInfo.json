@@ -1,0 +1,1 @@
+{"name":"BeanstalkCosmetics_RoughnessValuesInfo","parent":"","size":"0x10","members":{"Name_5_2545F8D141FCEFF4E1C26E95718DB478":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Roughness_10_EF64094F4DFFACDF1F733FA3C3858409":{"type":"double","offset":"0x8"}},"functions":{}}

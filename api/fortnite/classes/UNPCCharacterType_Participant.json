@@ -1,0 +1,1 @@
+{"name":"UNPCCharacterType_Participant","parent":"UNPCCharacterType","size":"0x70","members":{"SpawnerData":{"type":"uint8_t","offset":"0x30"},"CharacterDefinitionThumbnail":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x50"}},"functions":{}}

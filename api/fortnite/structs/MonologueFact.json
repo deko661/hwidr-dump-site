@@ -1,0 +1,1 @@
+{"name":"MonologueFact","parent":"","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Type":{"type":"enum class EMonologueFactType","offset":"0x30"},"pad_31":{"type":"uint8_t","offset":"0x31"},"ValueString":{"type":"class FString","offset":"0x38"}},"functions":{}}

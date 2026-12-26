@@ -1,0 +1,1 @@
+{"name":"EAVPreset","values":{"UltraLowQuality":"0","Default":"1","Lossless":"2"},"content":"// Enum /Script/AVCodecsCore.EAVPreset\nenum class EAVPreset : uint8_t\n{\n\tUltraLowQuality = 0,\n\tDefault = 1,\n\tLossless = 2,\n};"}

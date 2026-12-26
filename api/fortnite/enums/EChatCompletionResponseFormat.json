@@ -1,0 +1,1 @@
+{"name":"EChatCompletionResponseFormat","values":{"Text":"0","EChatCompletionResponseFormat_MAX":"1","Off":"2"},"content":"// Enum /Script/ChatCompletion.EChatCompletionResponseFormat\nenum class EChatCompletionResponseFormat : uint8_t\n{\n\tText = 0,\n\tEChatCompletionResponseFormat_MAX = 1,\n\tOff = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"JunoCampPersistenceFeatureData_InGameClass_PersistentInfo","parent":"","size":"0x10","members":{"SavedAllCamps":{"type":"struct FJunoAllCampsSaveData","offset":"0x0"}},"functions":{}}

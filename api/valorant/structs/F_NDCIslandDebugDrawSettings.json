@@ -1,0 +1,1 @@
+{"name":"F_NDCIslandDebugDrawSettings","parent":"","size":"0x4","members":{"bEnabled":{"type":"std::uint8_t","offset":"0x0"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

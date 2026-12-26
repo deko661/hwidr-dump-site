@@ -1,0 +1,1 @@
+{"name":"UStarsoapTargetPlayerViewModel","parent":"UFortPerUserViewModel","size":"0xe8","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CachedAvatar":{"type":"class UTexture2D*","offset":"0x90"},"bIsTargetActive":{"type":"bool","offset":"0x98"},"pad_99":{"type":"uint8_t","offset":"0x99"}},"functions":{}}

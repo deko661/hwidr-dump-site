@@ -1,0 +1,1 @@
+{"name":"EMeshAttributePaintMaterialMode","values":{"Shaded":"0","ExistingMaterial":"1","Fixed":"2","Free":"3"},"content":"// Enum /Script/MeshModelingTools.EMeshAttributePaintMaterialMode\nenum class EMeshAttributePaintMaterialMode : uint8_t\n{\n\tShaded = 0,\n\tExistingMaterial = 1,\n\tFixed = 2,\n\tFree = 3,\n};"}

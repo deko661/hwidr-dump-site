@@ -1,0 +1,1 @@
+{"name":"ParticleCurvePair","parent":"","size":"0x18","members":{"CurveName":{"type":"class FString","offset":"0x0"},"CurveObject":{"type":"class UObject*","offset":"0x10"}},"functions":{}}

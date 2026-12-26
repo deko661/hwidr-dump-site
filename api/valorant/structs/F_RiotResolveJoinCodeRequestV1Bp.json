@@ -1,0 +1,1 @@
+{"name":"F_RiotResolveJoinCodeRequestV1Bp","parent":"","size":"0x28","members":{"JoinCode":{"type":"FString","offset":"0x0"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortMobileActionBBE_AugmentShoot","parent":"UFortMobileActionButtonBehaviorExtension","size":"0xa0","members":{"IconOverrideSprite":{"type":"class UPaperSprite*","offset":"0x90"},"IconOverrideTag":{"type":"struct FGameplayTag","offset":"0x98"},"pad_9c":{"type":"uint8_t","offset":"0x9c"}},"functions":{}}

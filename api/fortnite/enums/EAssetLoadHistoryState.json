@@ -1,0 +1,1 @@
+{"name":"EAssetLoadHistoryState","values":{"None":"4","Cancelled":"1","Removed":"2","BusCanExit":"5"},"content":"// Enum /Script/FortniteGame.EAssetLoadHistoryState\nenum class EAssetLoadHistoryState : uint8_t\n{\n\tNone = 0,\n\tCancelled = 1,\n\tRemoved = 2,\n\tNone = 4,\n\tBusCanExit = 5,\n};"}

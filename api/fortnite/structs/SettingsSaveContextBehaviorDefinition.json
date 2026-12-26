@@ -1,0 +1,1 @@
+{"name":"SettingsSaveContextBehaviorDefinition","parent":"","size":"0x18","members":{"Name":{"type":"class FString","offset":"0x0"},"bAllowRequestSave":{"type":"bool","offset":"0x10"},"bSendAnalytics":{"type":"bool","offset":"0x11"},"pad_12":{"type":"uint8_t","offset":"0x12"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UMassEnvQueryGenerator_MassEntityHandles","parent":"UMassEnvQueryGenerator","size":"0xb8","members":{"pad_4d":{"type":"uint8_t","offset":"0x4d"},"SearchRadius":{"type":"struct FAIDataProviderFloatValue","offset":"0x78"},"SearchCenter":{"type":"class UEnvQueryContext*","offset":"0xb0"}},"functions":{}}

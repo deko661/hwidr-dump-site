@@ -1,0 +1,1 @@
+{"name":"ChaosRemovalEventRequestSettings","parent":"","size":"0x10","members":{"MaxNumberOfResults":{"type":"int32_t","offset":"0x0"},"MinMass":{"type":"float","offset":"0x4"},"MaxDistance":{"type":"float","offset":"0x8"},"SortMethod":{"type":"enum class EChaosRemovalSortMethod","offset":"0xc"},"pad_d":{"type":"uint8_t","offset":"0xd"}},"functions":{}}

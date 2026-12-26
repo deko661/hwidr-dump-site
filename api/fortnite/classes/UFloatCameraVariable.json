@@ -1,0 +1,1 @@
+{"name":"UFloatCameraVariable","parent":"UCameraVariableAsset","size":"0x48","members":{"pad_3c":{"type":"uint8_t","offset":"0x3c"},"DefaultValue":{"type":"float","offset":"0x40"},"pad_44":{"type":"uint8_t","offset":"0x44"}},"functions":{}}

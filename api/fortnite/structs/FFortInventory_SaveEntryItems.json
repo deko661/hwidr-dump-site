@@ -1,0 +1,1 @@
+{"name":"FFortInventory_SaveEntryItems","parent":"FFortInventory_SaveEntryAttributeBase","size":"0x28","members":{"pad_1":{"type":"uint8_t","offset":"0x1"},"FortItemEntries":{"type":"struct TArray<struct FFortItemEntry>","offset":"0x8"},"StackedItems":{"type":"struct TArray<struct FFortInventory_SaveEntryItemStacked>","offset":"0x18"}},"functions":{}}

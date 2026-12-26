@@ -1,0 +1,1 @@
+{"name":"UParticleModulePivotOffset","parent":"UParticleModuleLocationBase","size":"0x40","members":{"pad_2b":{"type":"uint8_t","offset":"0x2b"},"PivotOffset":{"type":"struct FVector2D","offset":"0x30"}},"functions":{}}

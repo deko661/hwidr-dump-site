@@ -1,0 +1,1 @@
+{"name":"UPCGWorldRayHitSettings","parent":"UPCGSettings","size":"0x1b8","members":{"pad_a4":{"type":"uint8_t","offset":"0xa4"},"CollisionShape":{"type":"struct FPCGCollisionShape","offset":"0xa8"},"QueryParams":{"type":"struct FPCGWorldRayHitQueryParams","offset":"0xf0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"URockVehicleAbility_Physics","parent":"URockVehicleAbility","size":"0x120","members":{"bShouldStayActive":{"type":"bool","offset":"0xc8"},"pad_c9":{"type":"uint8_t","offset":"0xc9"},"InputState":{"type":"struct FFortAthenaVehicleInputState","offset":"0xd0"},"pad_110":{"type":"uint8_t","offset":"0x110"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"F_RGIOPRestrictionClaim","parent":"","size":"0x38","members":{"Type":{"type":"FString","offset":"0x0"},"Scope":{"type":"FString","offset":"0x10"},"Reason":{"type":"FString","offset":"0x20"},"Data":{"type":"std::uint8_t","offset":"0x30"}},"functions":{}}

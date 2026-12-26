@@ -1,0 +1,1 @@
+{"name":"WaterBodyStaticMeshSettings","parent":"","size":"0x10","members":{"bEnableWaterBodyStaticMesh":{"type":"bool","offset":"0x0"},"bSectionWaterBodyStaticMesh":{"type":"bool","offset":"0x1"},"pad_2":{"type":"uint8_t","offset":"0x2"},"SectionSize":{"type":"double","offset":"0x8"}},"functions":{}}

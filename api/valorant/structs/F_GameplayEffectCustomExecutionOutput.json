@@ -1,0 +1,1 @@
+{"name":"F_GameplayEffectCustomExecutionOutput","parent":"","size":"0x18","members":{"OutputModifiers":{"type":"TArray<void>","offset":"0x0"},"bTriggerConditionalGameplayEffects":{"type":"std::uint8_t","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

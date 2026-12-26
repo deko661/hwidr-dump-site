@@ -1,0 +1,1 @@
+{"name":"EGyroActiveBuildMode","values":{"None":"0","All":"1","Always":"2","Never":"3"},"content":"// Enum /Script/FortniteGame.EGyroActiveBuildMode\nenum class EGyroActiveBuildMode : uint8_t\n{\n\tNone = 0,\n\tAll = 1,\n\tAlways = 2,\n\tNever = 3,\n};"}

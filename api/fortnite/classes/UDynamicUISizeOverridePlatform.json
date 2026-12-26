@@ -1,0 +1,1 @@
+{"name":"UDynamicUISizeOverridePlatform","parent":"UDynamicUISizeOverrideBase","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PlatformOverrides":{"type":"uint8_t>","offset":"0x28"},"InputTypeOverrides":{"type":"uint8_t>","offset":"0x38"},"pad_48":{"type":"uint8_t","offset":"0x48"}},"functions":{}}

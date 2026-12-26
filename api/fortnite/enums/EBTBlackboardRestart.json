@@ -1,0 +1,1 @@
+{"name":"EBTBlackboardRestart","values":{"ValueChange":"0","EBTBlackboardRestart_MAX":"1","FirstNode":"2"},"content":"// Enum /Script/AIModule.EBTBlackboardRestart\nenum class EBTBlackboardRestart : uint8_t\n{\n\tValueChange = 0,\n\tEBTBlackboardRestart_MAX = 1,\n\tFirstNode = 2,\n};"}

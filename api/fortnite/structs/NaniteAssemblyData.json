@@ -1,0 +1,1 @@
+{"name":"NaniteAssemblyData","parent":"","size":"0x20","members":{"Parts":{"type":"struct TArray<struct FNaniteAssemblyPart>","offset":"0x0"},"Nodes":{"type":"struct TArray<struct FNaniteAssemblyNode>","offset":"0x10"}},"functions":{}}

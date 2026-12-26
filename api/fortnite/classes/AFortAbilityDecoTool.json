@@ -1,0 +1,1 @@
+{"name":"AFortAbilityDecoTool","parent":"AFortDecoTool","size":"0x1c80","members":{"pad_1c3b":{"type":"uint8_t","offset":"0x1c3b"},"CachedSpawnParameters":{"type":"struct FAbilityToolSpawnParameters","offset":"0x1c40"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UGranularSynth","parent":"USynthComponent","size":"0xc90","members":{"pad_5f8":{"type":"uint8_t","offset":"0x5f8"},"GranulatedSoundWave":{"type":"class USoundWave*","offset":"0x620"},"pad_628":{"type":"uint8_t","offset":"0x628"}},"functions":{}}

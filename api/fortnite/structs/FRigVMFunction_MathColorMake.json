@@ -1,0 +1,1 @@
+{"name":"FRigVMFunction_MathColorMake","parent":"FRigVMFunction_MathColorBase","size":"0x28","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"R":{"type":"float","offset":"0x8"},"G":{"type":"float","offset":"0xc"},"B":{"type":"float","offset":"0x10"},"A":{"type":"float","offset":"0x14"},"Result":{"type":"struct FLinearColor","offset":"0x18"}},"functions":{}}

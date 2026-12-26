@@ -1,0 +1,1 @@
+{"name":"EControlRigReplayPlaybackMode","values":{"Live":"0","GroundTruth":"1","EControlRigReplayPlaybackMode_MAX":"2"},"content":"// Enum /Script/ControlRig.EControlRigReplayPlaybackMode\nenum class EControlRigReplayPlaybackMode : uint8_t\n{\n\tLive = 0,\n\tGroundTruth = 1,\n\tEControlRigReplayPlaybackMode_MAX = 2,\n};"}

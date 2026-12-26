@@ -1,0 +1,1 @@
+{"name":"FFortEventReaction_AnalyticsEntry","parent":"FEventReactionBase","size":"0x10","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"AnalyticsTag":{"type":"struct FGameplayTag","offset":"0x8"},"Amount":{"type":"int32_t","offset":"0xc"}},"functions":{}}

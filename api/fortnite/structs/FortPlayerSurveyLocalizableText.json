@@ -1,0 +1,1 @@
+{"name":"FortPlayerSurveyLocalizableText","parent":"","size":"0x20","members":{"TextID":{"type":"class FString","offset":"0x0"},"LocalizedText":{"type":"class FString","offset":"0x10"}},"functions":{}}

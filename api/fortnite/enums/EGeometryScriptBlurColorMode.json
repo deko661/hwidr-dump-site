@@ -1,0 +1,1 @@
+{"name":"EGeometryScriptBlurColorMode","values":{"Uniform":"0","CotanWeights":"1","DoNothing":"2","CreateNewReferenceSkeleton":"3"},"content":"// Enum /Script/GeometryScriptingCore.EGeometryScriptBlurColorMode\nenum class EGeometryScriptBlurColorMode : uint8_t\n{\n\tUniform = 0,\n\tCotanWeights = 1,\n\tDoNothing = 2,\n\tCreateNewReferenceSkeleton = 3,\n};"}

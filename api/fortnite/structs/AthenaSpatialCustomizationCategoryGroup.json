@@ -1,0 +1,1 @@
+{"name":"AthenaSpatialCustomizationCategoryGroup","parent":"","size":"0x10","members":{"CategoryEntryList":{"type":"struct TArray<class UAthenaSpatialCustomizationCategoryEntry*>","offset":"0x0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortAthenaSurvivorTierBadgeSize","values":{"Small":"0","Count":"1","AutoRun":"2","EFortAutorunLockZoneKind_MAX":"3"},"content":"// Enum /Script/FortniteUI.EFortAthenaSurvivorTierBadgeSize\nenum class EFortAthenaSurvivorTierBadgeSize : uint8_t\n{\n\tSmall = 0,\n\tCount = 1,\n\tAutoRun = 2,\n\tEFortAutorunLockZoneKind_MAX = 3,\n};"}

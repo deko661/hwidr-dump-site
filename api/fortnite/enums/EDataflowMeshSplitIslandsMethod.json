@@ -1,0 +1,1 @@
+{"name":"EDataflowMeshSplitIslandsMethod","values":{"NoSplit":"0","ByVertexOverlap":"1","Random":"2","ByBoundingBox":"3"},"content":"// Enum /Script/GeometryCollectionNodes.EDataflowMeshSplitIslandsMethod\nenum class EDataflowMeshSplitIslandsMethod : uint8_t\n{\n\tNoSplit = 0,\n\tByVertexOverlap = 1,\n\tRandom = 2,\n\tByBoundingBox = 3,\n};"}

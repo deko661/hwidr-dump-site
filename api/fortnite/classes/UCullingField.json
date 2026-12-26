@@ -1,0 +1,1 @@
+{"name":"UCullingField","parent":"UFieldNodeBase","size":"0xd0","members":{"Culling":{"type":"class UFieldNodeBase*","offset":"0xb8"},"Field":{"type":"class UFieldNodeBase*","offset":"0xc0"},"Operation":{"type":"uint8_t","offset":"0xc8"},"pad_c9":{"type":"uint8_t","offset":"0xc9"}},"functions":{}}

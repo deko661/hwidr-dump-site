@@ -1,0 +1,1 @@
+{"name":"UFortAthenaAIBotEvaluator_VehicleLeaveSeat","parent":"UFortAthenaAIBotEvaluator","size":"0xb0","members":{"LeaveSeatStatusKeyName":{"type":"struct FName","offset":"0xa8"},"pad_ac":{"type":"uint8_t","offset":"0xac"},"bLeaveSeatWhenPlayerInVehicle":{"type":"bool","offset":"0xae"},"bLeaveSeatWhenConverterLeave":{"type":"bool","offset":"0xaf"}},"functions":{}}

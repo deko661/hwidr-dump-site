@@ -1,0 +1,1 @@
+{"name":"EDrawPolyPathExtrudeMode","values":{"Flat":"0","Interactive":"1","RampInteractive":"2","None":"4","ByMaterialID":"5"},"content":"// Enum /Script/MeshModelingToolsExp.EDrawPolyPathExtrudeMode\nenum class EDrawPolyPathExtrudeMode : uint8_t\n{\n\tFlat = 0,\n\tInteractive = 1,\n\tRampInteractive = 2,\n\tNone = 4,\n\tByMaterialID = 5,\n};"}

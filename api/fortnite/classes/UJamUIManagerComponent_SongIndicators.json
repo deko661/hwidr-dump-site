@@ -1,0 +1,1 @@
+{"name":"UJamUIManagerComponent_SongIndicators","parent":"UFortControllerComponent","size":"0x110","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"JamSongIndicatorClass":{"type":"class UJamSongIndicator*","offset":"0xc0"},"IndicatorPool":{"type":"struct FUserWidgetPool","offset":"0xc8"}},"functions":{}}

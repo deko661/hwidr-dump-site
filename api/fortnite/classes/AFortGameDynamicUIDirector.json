@@ -1,0 +1,1 @@
+{"name":"AFortGameDynamicUIDirector","parent":"AFortDynamicUIDirector","size":"0x308","members":{"pad_2b4":{"type":"uint8_t","offset":"0x2b4"},"PlaylistReadyAction":{"type":"class UFortAsyncAction_CurrentPlaylistReady*","offset":"0x2f8"},"pad_300":{"type":"uint8_t","offset":"0x300"}},"functions":{}}

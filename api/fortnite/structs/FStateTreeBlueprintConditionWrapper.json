@@ -1,0 +1,1 @@
+{"name":"FStateTreeBlueprintConditionWrapper","parent":"FStateTreeConditionBase","size":"0x30","members":{"pad_23":{"type":"uint8_t","offset":"0x23"},"ConditionClass":{"type":"class UStateTreeConditionBlueprintBase*","offset":"0x28"}},"functions":{}}

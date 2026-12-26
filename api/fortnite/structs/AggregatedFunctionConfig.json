@@ -1,0 +1,1 @@
+{"name":"AggregatedFunctionConfig","parent":"","size":"0x20","members":{"AggregationTimeout":{"type":"double","offset":"0x0"},"bAggregationEnabled":{"type":"bool","offset":"0x8"},"pad_9":{"type":"uint8_t","offset":"0x9"},"NoAggregationParameters":{"type":"struct TSet<uint8_t>","offset":"0x10"}},"functions":{}}

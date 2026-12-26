@@ -1,0 +1,1 @@
+{"name":"VehicleCosmeticsPreviewActorOverrideInfo","parent":"","size":"0x68","members":{"CosmeticTagQuery":{"type":"struct FGameplayTagQuery","offset":"0x0"},"OverridenPreviewActor":{"type":"uint8_t","offset":"0x48"}},"functions":{}}

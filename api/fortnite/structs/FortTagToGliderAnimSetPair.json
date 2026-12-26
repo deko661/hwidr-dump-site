@@ -1,0 +1,1 @@
+{"name":"FortTagToGliderAnimSetPair","parent":"","size":"0x270","members":{"MatchingTag":{"type":"struct FGameplayTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"OverrideAnimAsset":{"type":"struct FFortAnimInput_PlayerGliderAnimAsset","offset":"0x8"}},"functions":{}}

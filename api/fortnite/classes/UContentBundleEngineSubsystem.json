@@ -1,0 +1,1 @@
+{"name":"UContentBundleEngineSubsystem","parent":"UEngineSubsystem","size":"0xc8","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ContentBundleTypeFactoryClass":{"type":"uint8_t","offset":"0xa0"},"ContentBundleTypeFactory":{"type":"class UContentBundleTypeFactory*","offset":"0xc0"}},"functions":{}}

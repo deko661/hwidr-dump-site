@@ -1,0 +1,1 @@
+{"name":"GameFeaturePluginStateMachineProperties","parent":"","size":"0xe8","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"GameFeatureData":{"type":"class UGameFeatureData*","offset":"0xb0"},"pad_b8":{"type":"uint8_t","offset":"0xb8"}},"functions":{}}

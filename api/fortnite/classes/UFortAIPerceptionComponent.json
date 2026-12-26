@@ -1,0 +1,1 @@
+{"name":"UFortAIPerceptionComponent","parent":"AIPerceptionComponent","size":"0x198","members":{"LosingSightRadiusBump":{"type":"float","offset":"0x188"},"pad_18c":{"type":"uint8_t","offset":"0x18c"}},"functions":{}}

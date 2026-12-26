@@ -1,0 +1,1 @@
+{"name":"UFortCampaignLoadoutItemDefinition","parent":"UFortAccountItemDefinition","size":"0x140","members":{"pad_110":{"type":"uint8_t","offset":"0x110"},"CrewSlots":{"type":"struct TArray<struct FFortCrewSlotInformation>","offset":"0x128"},"SlotUnlockSquadName":{"type":"struct FName","offset":"0x138"},"pad_13c":{"type":"uint8_t","offset":"0x13c"}},"functions":{}}

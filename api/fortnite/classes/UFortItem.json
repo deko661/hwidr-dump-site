@@ -1,0 +1,1 @@
+{"name":"UFortItem","parent":"UObject","size":"0xa8","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"OnItemChanged":{"type":"struct FMulticastScriptDelegate","offset":"0x48"},"pad_58":{"type":"uint8_t","offset":"0x58"},"OnItemDestroyed":{"type":"struct FMulticastScriptDelegate","offset":"0x70"},"pad_80":{"type":"uint8_t","offset":"0x80"}},"functions":{}}

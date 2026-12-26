@@ -1,0 +1,1 @@
+{"name":"UFortQueryContext_Box","parent":"UEnvQueryContext","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"BoxCenterContext":{"type":"class UEnvQueryContext*","offset":"0x28"},"BoxExtent":{"type":"struct FVector","offset":"0x30"}},"functions":{}}

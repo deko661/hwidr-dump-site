@@ -1,0 +1,1 @@
+{"name":"JunoEvent_OpenBarnAssignmentMenuMessage","parent":"","size":"0x10","members":{"DEPRECATED_BarnActor":{"type":"class AActor*","offset":"0x0"},"BarnAssignmentMenuInitData":{"type":"class UJunoBarnAssignmentMenuInitData*","offset":"0x8"}},"functions":{}}

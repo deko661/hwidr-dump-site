@@ -1,0 +1,1 @@
+{"name":"ENiagaraSpriteCutoutMode","values":{"None":"0","Material":"1","ENiagaraSpriteCutoutMode_MAX":"2","FaceCamera":"4"},"content":"// Enum /Script/Niagara.ENiagaraSpriteCutoutMode\nenum class ENiagaraSpriteCutoutMode : uint8_t\n{\n\tNone = 0,\n\tMaterial = 1,\n\tENiagaraSpriteCutoutMode_MAX = 2,\n\tFaceCamera = 4,\n};"}

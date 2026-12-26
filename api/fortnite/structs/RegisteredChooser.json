@@ -1,0 +1,1 @@
+{"name":"RegisteredChooser","parent":"","size":"0x60","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ResolvedTable":{"type":"class UChooserTable*","offset":"0x58"}},"functions":{}}

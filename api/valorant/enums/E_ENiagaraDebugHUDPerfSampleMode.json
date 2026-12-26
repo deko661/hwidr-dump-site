@@ -1,0 +1,1 @@
+{"name":"E_ENiagaraDebugHUDPerfSampleMode","values":{"FrameTotal":"0","PerInstanceAverage":"1","ENiagaraDebugHUDPerfSampleMode_MAX":"2"},"content":"// Object index 14792\n    enum class E_ENiagaraDebugHUDPerfSampleMode : std::uint8_t\n    {\n        FrameTotal = 0,\n        PerInstanceAverage = 1,\n        ENiagaraDebugHUDPerfSampleMode_MAX = 2,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"SpecialActorSpawnData","parent":"","size":"0x80","members":{"ActorClass":{"type":"class AActor*","offset":"0x0"},"pad_8":{"type":"uint8_t","offset":"0x8"},"Transform":{"type":"struct FTransform","offset":"0x10"},"Owner":{"type":"class AActor*","offset":"0x70"},"pad_78":{"type":"uint8_t","offset":"0x78"}},"functions":{}}

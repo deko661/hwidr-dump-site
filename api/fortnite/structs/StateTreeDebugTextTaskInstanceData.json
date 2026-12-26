@@ -1,0 +1,1 @@
+{"name":"StateTreeDebugTextTaskInstanceData","parent":"","size":"0x20","members":{"bEnabled":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"ReferenceActor":{"type":"class AActor*","offset":"0x8"},"BindableText":{"type":"class FString","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FontRenderInfo","parent":"","size":"0x40","members":{"pad_1":{"type":"uint8_t","offset":"0x1"},"GlowInfo":{"type":"struct FDepthFieldGlowInfo","offset":"0x8"},"bClipText":{"type":"bool","offset":"0x0"},"bEnableShadow":{"type":"bool","offset":"0x0"}},"functions":{}}

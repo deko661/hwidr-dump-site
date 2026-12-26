@@ -1,0 +1,1 @@
+{"name":"UJunoConversationTaskNode_CampFollowerAssignment","parent":"UFortConversationTaskNode_Service","size":"0x198","members":{"pad_189":{"type":"uint8_t","offset":"0x189"},"bEnableFollower":{"type":"bool","offset":"0x190"},"bCampRecruitment":{"type":"bool","offset":"0x191"},"pad_192":{"type":"uint8_t","offset":"0x192"}},"functions":{}}

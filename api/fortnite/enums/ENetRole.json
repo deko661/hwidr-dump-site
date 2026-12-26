@@ -1,0 +1,1 @@
+{"name":"ENetRole","values":{"ROLE_None":"0","ROLE_AutonomousProxy":"1","ROLE_MAX":"2","EnableForAllReplication":"4"},"content":"// Enum /Script/Engine.ENetRole\nenum class ENetRole : uint8_t\n{\n\tROLE_None = 0,\n\tROLE_AutonomousProxy = 1,\n\tROLE_MAX = 2,\n\tEnableForAllReplication = 4,\n};"}

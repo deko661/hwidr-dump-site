@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_LightPawn","parent":"AFortAthenaMutator","size":"0x328","members":{"pad_2e6":{"type":"uint8_t","offset":"0x2e6"},"OverridePawnClass":{"type":"uint8_t","offset":"0x2e8"},"HUDElementsToHideForLightPawn":{"type":"struct FGameplayTagContainer","offset":"0x308"}},"functions":{}}

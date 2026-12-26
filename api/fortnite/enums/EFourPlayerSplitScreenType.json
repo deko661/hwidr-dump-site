@@ -1,0 +1,1 @@
+{"name":"EFourPlayerSplitScreenType","values":{"Grid":"0","Horizontal":"1","ExactClass":"2","ESubLevelStripMode_MAX":"3"},"content":"// Enum /Script/EngineSettings.EFourPlayerSplitScreenType\nenum class EFourPlayerSplitScreenType : uint8_t\n{\n\tGrid = 0,\n\tHorizontal = 1,\n\tExactClass = 2,\n\tESubLevelStripMode_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"U_ContractDataAssetV2ContentEventPass","parent":"","size":"0x70","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Event":{"type":"std::uint8_t","offset":"0x30"},"Chapters":{"type":"TArray<void>","offset":"0x60"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_SkinChangeOnWin","parent":"AFortAthenaMutator","size":"0x318","members":{"pad_2e6":{"type":"uint8_t","offset":"0x2e6"},"CosmeticLoadoutToApplyOnWin":{"type":"struct FCosmeticLoadout","offset":"0x2e8"},"GameplayCueTagToApplyOnWin":{"type":"struct FGameplayTag","offset":"0x310"},"pad_314":{"type":"uint8_t","offset":"0x314"}},"functions":{}}

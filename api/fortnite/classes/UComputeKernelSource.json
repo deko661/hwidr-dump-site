@@ -1,0 +1,1 @@
+{"name":"UComputeKernelSource","parent":"UObject","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"EntryPoint":{"type":"class FString","offset":"0x28"},"GroupSize":{"type":"struct FIntVector","offset":"0x38"},"pad_44":{"type":"uint8_t","offset":"0x44"}},"functions":{}}

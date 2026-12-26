@@ -1,0 +1,1 @@
+{"name":"EGoalCardProgressDisplayMode","values":{"NotDisplay":"0","DisplayCurrentStage":"1","XZ":"2","ZX":"3"},"content":"// Enum /Script/FortniteGame.EGoalCardProgressDisplayMode\nenum class EGoalCardProgressDisplayMode : uint8_t\n{\n\tNotDisplay = 0,\n\tDisplayCurrentStage = 1,\n\tXZ = 2,\n\tZX = 3,\n};"}

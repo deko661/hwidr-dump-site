@@ -1,0 +1,1 @@
+{"name":"E_EBlueprintCompileMode","values":{"Default":"0","Development":"1","FinalRelease":"2","EBlueprintCompileMode_MAX":"3"},"content":"// Object index 10930\n    enum class E_EBlueprintCompileMode : std::uint8_t\n    {\n        Default = 0,\n        Development = 1,\n        FinalRelease = 2,\n        EBlueprintCompileMode_MAX = 3,\n    };"}

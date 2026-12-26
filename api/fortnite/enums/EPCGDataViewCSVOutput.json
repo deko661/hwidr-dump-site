@@ -1,0 +1,1 @@
+{"name":"EPCGDataViewCSVOutput","values":{"Name":"0","Both":"1","Relative":"2","Extents":"3"},"content":"// Enum /Script/PCG.EPCGDataViewCSVOutput\nenum class EPCGDataViewCSVOutput : uint8_t\n{\n\tName = 0,\n\tBoth = 1,\n\tRelative = 2,\n\tExtents = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EActionReactivationPolicy","values":{"Reset":"0","EActionReactivationPolicy_MAX":"1","Equal":"2"},"content":"// Enum /Script/CosmeticsFrameworkReactivity.EActionReactivationPolicy\nenum class EActionReactivationPolicy : uint8_t\n{\n\tReset = 0,\n\tEActionReactivationPolicy_MAX = 1,\n\tEqual = 2,\n};"}

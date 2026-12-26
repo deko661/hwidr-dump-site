@@ -1,0 +1,1 @@
+{"name":"ELobbyMissionGeneratorDetailsRequirement","values":{"Unknown":"0","Required":"1","INVALID":"2","LOCKED":"3"},"content":"// Enum /Script/FortniteGame.ELobbyMissionGeneratorDetailsRequirement\nenum class ELobbyMissionGeneratorDetailsRequirement : uint8_t\n{\n\tUnknown = 0,\n\tRequired = 1,\n\tINVALID = 2,\n\tLOCKED = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"QueryableTagContainer","parent":"","size":"0x10","members":{"Entries":{"type":"struct TArray<struct FQueryableTagContainerEntry>","offset":"0x0"}},"functions":{}}

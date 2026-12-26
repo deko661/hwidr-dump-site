@@ -1,0 +1,1 @@
+{"name":"EMassLightType","values":{"Point":"0","Rect":"1","LocalSpace":"2","RootSpace":"3"},"content":"// Enum /Script/MassEngine.EMassLightType\nenum class EMassLightType : uint8_t\n{\n\tPoint = 0,\n\tRect = 1,\n\tLocalSpace = 2,\n\tRootSpace = 3,\n};"}

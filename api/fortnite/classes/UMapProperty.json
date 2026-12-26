@@ -1,0 +1,1 @@
+{"name":"UMapProperty","parent":"UProperty","size":"0x90","members":{"pad_30":{"type":"uint8_t","offset":"0x30"},"KeyProp":{"type":"class UProperty*","offset":"0x70"},"ValueProp":{"type":"class UProperty*","offset":"0x78"},"pad_80":{"type":"uint8_t","offset":"0x80"}},"functions":{}}

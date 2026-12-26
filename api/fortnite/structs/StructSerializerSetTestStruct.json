@@ -1,0 +1,1 @@
+{"name":"StructSerializerSetTestStruct","parent":"","size":"0x40","members":{"StrSet":{"type":"struct TSet<uint8_t>","offset":"0x0"},"IntSet":{"type":"struct TSet<uint8_t>","offset":"0x10"},"NameSet":{"type":"struct TSet<uint8_t>","offset":"0x20"},"StructSet":{"type":"struct TSet<uint8_t>","offset":"0x30"}},"functions":{}}

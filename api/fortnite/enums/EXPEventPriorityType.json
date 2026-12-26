@@ -1,0 +1,1 @@
+{"name":"EXPEventPriorityType","values":{"NearReticle":"0","TopCenter":"1","EXPEventPriorityType_MAX":"2","Active":"4"},"content":"// Enum /Script/FortniteGame.EXPEventPriorityType\nenum class EXPEventPriorityType : uint8_t\n{\n\tNearReticle = 0,\n\tTopCenter = 1,\n\tEXPEventPriorityType_MAX = 2,\n\tActive = 4,\n};"}

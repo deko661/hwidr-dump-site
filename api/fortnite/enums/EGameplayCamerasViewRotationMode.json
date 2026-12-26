@@ -1,0 +1,1 @@
+{"name":"EGameplayCamerasViewRotationMode","values":{"None":"0","EGameplayCamerasViewRotationMode_MAX":"1","SmoothStep":"2"},"content":"// Enum /Script/GameplayCameras.EGameplayCamerasViewRotationMode\nenum class EGameplayCamerasViewRotationMode : uint8_t\n{\n\tNone = 0,\n\tEGameplayCamerasViewRotationMode_MAX = 1,\n\tSmoothStep = 2,\n};"}

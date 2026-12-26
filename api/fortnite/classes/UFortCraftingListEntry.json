@@ -1,0 +1,1 @@
+{"name":"UFortCraftingListEntry","parent":"UCommonButtonLegacy","size":"0x1640","members":{"pad_1620":{"type":"uint8_t","offset":"0x1620"},"ItemIcon":{"type":"class UAthenaItemIcon*","offset":"0x1628"},"bCanCraftItem":{"type":"bool","offset":"0x1630"},"pad_1631":{"type":"uint8_t","offset":"0x1631"}},"functions":{}}

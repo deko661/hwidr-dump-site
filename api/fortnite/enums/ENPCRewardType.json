@@ -1,0 +1,1 @@
+{"name":"ENPCRewardType","values":{"LootTier":"0","ENPCRewardType_MAX":"1","Exclude":"2"},"content":"// Enum /Script/JunoGameNative.ENPCRewardType\nenum class ENPCRewardType : uint8_t\n{\n\tLootTier = 0,\n\tENPCRewardType_MAX = 1,\n\tExclude = 2,\n};"}

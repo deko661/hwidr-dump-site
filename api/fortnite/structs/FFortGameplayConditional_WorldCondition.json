@@ -1,0 +1,1 @@
+{"name":"FFortGameplayConditional_WorldCondition","parent":"FGameplayConditionalBase","size":"0x90","members":{"WorldConditions":{"type":"struct FWorldConditionQueryDefinition","offset":"0x18"},"WorldConditionPollTime":{"type":"struct FScalableFloat","offset":"0x40"},"WorldConditionResetTime":{"type":"struct FScalableFloat","offset":"0x68"}},"functions":{}}

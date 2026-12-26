@@ -1,0 +1,1 @@
+{"name":"FortUpgradeItemRarityNotification","parent":"","size":"0x10","members":{"ItemsGranted":{"type":"struct TArray<struct FMcpLootEntry>","offset":"0x0"}},"functions":{}}

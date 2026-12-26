@@ -1,0 +1,1 @@
+{"name":"VkOrganizationInfo","parent":"","size":"0x20","members":{"ID":{"type":"struct FVkOrganizationId","offset":"0x0"},"Name":{"type":"class FString","offset":"0x10"}},"functions":{}}

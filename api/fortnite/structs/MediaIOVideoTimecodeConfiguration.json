@@ -1,0 +1,1 @@
+{"name":"MediaIOVideoTimecodeConfiguration","parent":"","size":"0x38","members":{"MediaConfiguration":{"type":"struct FMediaIOConfiguration","offset":"0x0"},"TimecodeFormat":{"type":"enum class EMediaIOAutoDetectableTimecodeFormat","offset":"0x34"},"pad_35":{"type":"uint8_t","offset":"0x35"}},"functions":{}}

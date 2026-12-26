@@ -1,0 +1,1 @@
+{"name":"FAddUVChannelDataflowNode","parent":"FDataflowNode","size":"0x128","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"Collection":{"type":"struct FManagedArrayCollection","offset":"0xe8"},"UVChannel":{"type":"int32_t","offset":"0x118"},"DefaultValue":{"type":"struct FVector2f","offset":"0x11c"},"pad_124":{"type":"uint8_t","offset":"0x124"}},"functions":{}}

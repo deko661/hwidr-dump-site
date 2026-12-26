@@ -1,0 +1,1 @@
+{"name":"UExtractableItem_DataComponent","parent":"UActorComponent","size":"0x180","members":{"ItemEntry":{"type":"struct FFortItemEntry","offset":"0xb8"},"pad_150":{"type":"uint8_t","offset":"0x150"}},"functions":{}}

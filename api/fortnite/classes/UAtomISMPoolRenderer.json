@@ -1,0 +1,1 @@
+{"name":"UAtomISMPoolRenderer","parent":"UObject","size":"0x100","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CachedISMPoolComponent":{"type":"class UISMPoolComponent*","offset":"0x38"},"LocalISMPoolComponent":{"type":"class UISMPoolComponent*","offset":"0x40"},"pad_48":{"type":"uint8_t","offset":"0x48"}},"functions":{}}

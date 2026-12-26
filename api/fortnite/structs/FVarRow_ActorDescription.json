@@ -1,0 +1,1 @@
+{"name":"FVarRow_ActorDescription","parent":"FVarRow","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Value":{"type":"struct TArray<struct FFortAthenaLivingWorldEventDataActorSpawnDescription>","offset":"0x8"}},"functions":{}}

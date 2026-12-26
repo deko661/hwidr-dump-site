@@ -1,0 +1,1 @@
+{"name":"UFortChaosCharacterJumpCheck","parent":"UChaosCharacterJumpCheck","size":"0x60","members":{"pad_54":{"type":"uint8_t","offset":"0x54"},"MinJumpVerticalSpeed":{"type":"float","offset":"0x58"},"MinJumpImmersionDepth":{"type":"float","offset":"0x5c"}},"functions":{}}

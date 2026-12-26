@@ -1,0 +1,1 @@
+{"name":"E_ERatingRefundReason","values":{"Cheating":"0","Count":"1","Invalid":"2","ERatingRefundReason_MAX":"3"},"content":"// Object index 18146\n    enum class E_ERatingRefundReason : std::uint8_t\n    {\n        Cheating = 0,\n        Count = 1,\n        Invalid = 2,\n        ERatingRefundReason_MAX = 3,\n    };"}

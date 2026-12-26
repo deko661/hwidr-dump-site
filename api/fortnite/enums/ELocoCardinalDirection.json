@@ -1,0 +1,1 @@
+{"name":"ELocoCardinalDirection","values":{"North":"0","East":"1","ELocoCardinalDirection_MAX":"2","LPass":"4"},"content":"// Enum /Script/ToyFoxGameplayRuntime.ELocoCardinalDirection\nenum class ELocoCardinalDirection : uint8_t\n{\n\tNorth = 0,\n\tEast = 1,\n\tELocoCardinalDirection_MAX = 2,\n\tLPass = 4,\n};"}

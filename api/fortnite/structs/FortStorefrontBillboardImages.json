@@ -1,0 +1,1 @@
+{"name":"FortStorefrontBillboardImages","parent":"","size":"0x30","members":{"Foreground":{"type":"class FString","offset":"0x0"},"Background":{"type":"class FString","offset":"0x10"},"TitleImage":{"type":"class FString","offset":"0x20"}},"functions":{}}

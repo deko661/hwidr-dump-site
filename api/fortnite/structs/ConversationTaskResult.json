@@ -1,0 +1,1 @@
+{"name":"ConversationTaskResult","parent":"","size":"0x70","members":{"Type":{"type":"enum class EConversationTaskResultType","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"AdvanceToChoice":{"type":"struct FAdvanceConversationRequest","offset":"0x8"},"Message":{"type":"struct FClientConversationMessage","offset":"0x38"}},"functions":{}}

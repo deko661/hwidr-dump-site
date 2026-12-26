@@ -1,0 +1,1 @@
+{"name":"FLinearVelocityMoveActivationParams","parent":"FLayeredMoveActivationParams","size":"0x28","members":{"Velocity":{"type":"struct FVector","offset":"0x8"},"SettingsFlags":{"type":"uint8_t","offset":"0x20"},"pad_21":{"type":"uint8_t","offset":"0x21"}},"functions":{}}

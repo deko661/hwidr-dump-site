@@ -1,0 +1,1 @@
+{"name":"TeamBucketLoadout","parent":"","size":"0xf0","members":{"CosmeticLoadout":{"type":"struct FTeamBucketCosmeticLoadoutContainer","offset":"0x0"},"ItemLoadout":{"type":"struct FItemLoadoutContainer","offset":"0xa8"}},"functions":{}}

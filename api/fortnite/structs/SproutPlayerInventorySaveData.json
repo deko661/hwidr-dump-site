@@ -1,0 +1,1 @@
+{"name":"SproutPlayerInventorySaveData","parent":"","size":"0x10","members":{"SavedInventoryItems":{"type":"struct TArray<struct FSproutSavedInventoryPairs>","offset":"0x0"}},"functions":{}}

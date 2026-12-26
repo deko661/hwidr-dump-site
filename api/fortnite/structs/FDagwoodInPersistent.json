@@ -1,0 +1,1 @@
+{"name":"FDagwoodInPersistent","parent":"FFortVehicleInPersistent","size":"0x280","members":{"FortDagwoodVehicleConfigs":{"type":"class UFortDagwoodVehicleConfigs*","offset":"0x1c0"},"DagwoodRuntimeModifiedProperties":{"type":"struct FDagwoodRuntimeModifiers","offset":"0x1c8"},"pad_238":{"type":"uint8_t","offset":"0x238"}},"functions":{}}

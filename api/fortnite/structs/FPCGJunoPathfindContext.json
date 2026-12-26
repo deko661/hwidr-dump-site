@@ -1,0 +1,1 @@
+{"name":"FPCGJunoPathfindContext","parent":"FPCGContext","size":"0x1a8","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"LandmassProceduralRoute":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x198"},"pad_1a0":{"type":"uint8_t","offset":"0x1a0"}},"functions":{}}

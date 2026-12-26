@@ -1,0 +1,1 @@
+{"name":"FFortIntensityCurveSequenceInstanceInfo","parent":"FFortCurveSequenceInstanceInfo","size":"0x10","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"IntensityCurveSequence":{"type":"class UFortIntensityCurveSequence*","offset":"0x8"}},"functions":{}}

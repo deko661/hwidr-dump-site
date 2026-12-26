@@ -1,0 +1,1 @@
+{"name":"EFortDelMarPreviewCameraType","values":{"None":"0","ZoomOut":"1","All":"2","SkinningWeights":"3"},"content":"// Enum /Script/FortDelMarCosmetics.EFortDelMarPreviewCameraType\nenum class EFortDelMarPreviewCameraType : uint8_t\n{\n\tNone = 0,\n\tZoomOut = 1,\n\tAll = 2,\n\tSkinningWeights = 3,\n};"}

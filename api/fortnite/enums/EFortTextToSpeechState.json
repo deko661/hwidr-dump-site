@@ -1,0 +1,1 @@
+{"name":"EFortTextToSpeechState","values":{"None":"0","Playing":"1","MAX_NUM":"2","Primary":"4","Tertiary":"5"},"content":"// Enum /Script/FortniteGame.EFortTextToSpeechState\nenum class EFortTextToSpeechState : uint8_t\n{\n\tNone = 0,\n\tPlaying = 1,\n\tMAX_NUM = 2,\n\tPrimary = 4,\n\tTertiary = 5,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EPilgrimSongPlayMethod","values":{"Invalid":"0","LocalMetasounds":"1","Ascending":"2","EPilgrimSongSortDirection_MAX":"3"},"content":"// Enum /Script/PilgrimCoreRuntime.EPilgrimSongPlayMethod\nenum class EPilgrimSongPlayMethod : uint8_t\n{\n\tInvalid = 0,\n\tLocalMetasounds = 1,\n\tAscending = 2,\n\tEPilgrimSongSortDirection_MAX = 3,\n};"}

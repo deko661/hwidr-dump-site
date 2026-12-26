@@ -1,0 +1,1 @@
+{"name":"E_EEsportsSectionPickCorrectness","values":{"Imperfect":"0","Perfect":"1","Invalid":"2","EEsportsSectionPickCorrectness_MAX":"3"},"content":"// Object index 18051\n    enum class E_EEsportsSectionPickCorrectness : std::uint8_t\n    {\n        Imperfect = 0,\n        Perfect = 1,\n        Invalid = 2,\n        EEsportsSectionPickCorrectness_MAX = 3,\n    };"}

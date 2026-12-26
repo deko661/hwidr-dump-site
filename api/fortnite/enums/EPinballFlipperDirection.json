@@ -1,0 +1,1 @@
+{"name":"EPinballFlipperDirection","values":{"CounterClockwise":"0","Clockwise":"1","Same":"2","EPinballFlipperDirection_MAX":"3"},"content":"// Enum /Script/FortniteGame.EPinballFlipperDirection\nenum class EPinballFlipperDirection : uint8_t\n{\n\tCounterClockwise = 0,\n\tClockwise = 1,\n\tSame = 2,\n\tEPinballFlipperDirection_MAX = 3,\n};"}

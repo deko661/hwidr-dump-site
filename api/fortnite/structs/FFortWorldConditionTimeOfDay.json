@@ -1,0 +1,1 @@
+{"name":"FFortWorldConditionTimeOfDay","parent":"FWorldConditionCommonBase","size":"0x20","members":{"pad_e":{"type":"uint8_t","offset":"0xe"},"ActorContextRef":{"type":"struct FWorldConditionContextDataRef","offset":"0x10"},"ValidTimesOfDay":{"type":"int32_t","offset":"0x18"},"pad_1c":{"type":"uint8_t","offset":"0x1c"}},"functions":{}}

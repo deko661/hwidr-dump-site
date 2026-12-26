@@ -1,0 +1,1 @@
+{"name":"EOptimusDeformerStatus","values":{"Compiled":"0","Modified":"1","EOptimusDeformerStatus_MAX":"2","None":"4"},"content":"// Enum /Script/OptimusCore.EOptimusDeformerStatus\nenum class EOptimusDeformerStatus : uint8_t\n{\n\tCompiled = 0,\n\tModified = 1,\n\tEOptimusDeformerStatus_MAX = 2,\n\tNone = 4,\n};"}

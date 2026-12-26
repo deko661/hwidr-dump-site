@@ -1,0 +1,1 @@
+{"name":"ClothAssetControllerClothAssetData","parent":"","size":"0x80","members":{"DefaultParameters":{"type":"struct FClothAssetControllerParameters","offset":"0x0"},"SimulationSpaces":{"type":"struct FClothAssetControllerSimulationSpaces","offset":"0x70"},"pad_7c":{"type":"uint8_t","offset":"0x7c"}},"functions":{}}

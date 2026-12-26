@@ -1,0 +1,1 @@
+{"name":"AFabricZoneSystem","parent":"AActor","size":"0x290","members":{"bAllowRandomization":{"type":"bool","offset":"0x278"},"pad_279":{"type":"uint8_t","offset":"0x279"},"OwnerZoneComponent":{"type":"class UFabricZoneComponent*","offset":"0x280"},"MusicRandomizer":{"type":"class AFabricMusicRandomizer*","offset":"0x288"}},"functions":{}}

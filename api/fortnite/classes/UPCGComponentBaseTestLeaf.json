@@ -1,0 +1,1 @@
+{"name":"UPCGComponentBaseTestLeaf","parent":"UPCGComponentBase","size":"0x248","members":{"pad_1c0":{"type":"uint8_t","offset":"0x1c0"},"ExecutionSubsystem":{"type":"class UPCGComponentBaseTestSubsystem*","offset":"0x208"},"pad_210":{"type":"uint8_t","offset":"0x210"}},"functions":{}}

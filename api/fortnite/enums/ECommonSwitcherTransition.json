@@ -1,0 +1,1 @@
+{"name":"ECommonSwitcherTransition","values":{"FadeOnly":"0","Vertical":"1","ECommonSwitcherTransition_MAX":"2","None":"4"},"content":"// Enum /Script/CommonUI.ECommonSwitcherTransition\nenum class ECommonSwitcherTransition : uint8_t\n{\n\tFadeOnly = 0,\n\tVertical = 1,\n\tECommonSwitcherTransition_MAX = 2,\n\tNone = 4,\n};"}

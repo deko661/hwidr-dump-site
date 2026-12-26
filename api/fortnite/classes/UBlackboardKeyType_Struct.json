@@ -1,0 +1,1 @@
+{"name":"UBlackboardKeyType_Struct","parent":"UBlackboardKeyType","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"DefaultValue":{"type":"struct FInstancedStruct","offset":"0x30"},"Value":{"type":"struct FInstancedStruct","offset":"0x40"}},"functions":{}}

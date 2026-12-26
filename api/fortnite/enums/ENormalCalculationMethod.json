@@ -1,0 +1,1 @@
+{"name":"ENormalCalculationMethod","values":{"AreaWeighted":"0","AreaAngleWeighting":"1","DoNotOffset":"2","OffsetBothSides":"3"},"content":"// Enum /Script/ModelingOperators.ENormalCalculationMethod\nenum class ENormalCalculationMethod : uint8_t\n{\n\tAreaWeighted = 0,\n\tAreaAngleWeighting = 1,\n\tDoNotOffset = 2,\n\tOffsetBothSides = 3,\n};"}

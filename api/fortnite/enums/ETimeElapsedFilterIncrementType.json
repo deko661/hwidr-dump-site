@@ -1,0 +1,1 @@
+{"name":"ETimeElapsedFilterIncrementType","values":{"Single":"0","ETimeElapsedFilterIncrementType_MAX":"1","OpenTimeLimit":"2"},"content":"// Enum /Script/FortniteGame.ETimeElapsedFilterIncrementType\nenum class ETimeElapsedFilterIncrementType : uint8_t\n{\n\tSingle = 0,\n\tETimeElapsedFilterIncrementType_MAX = 1,\n\tOpenTimeLimit = 2,\n};"}

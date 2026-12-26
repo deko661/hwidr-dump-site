@@ -1,0 +1,1 @@
+{"name":"F_MontageStartTime","parent":"","size":"0x10","members":{"AnimMontage":{"type":"void*","offset":"0x0"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

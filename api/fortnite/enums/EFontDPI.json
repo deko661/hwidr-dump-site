@@ -1,0 +1,1 @@
+{"name":"EFontDPI","values":{"Standard":"0","Custom":"1","FontICS_Default":"2","FontICS_Symbol":"3"},"content":"// Enum /Script/Engine.EFontDPI\nenum class EFontDPI : uint8_t\n{\n\tStandard = 0,\n\tCustom = 1,\n\tFontICS_Default = 2,\n\tFontICS_Symbol = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FBindableEnum","parent":"FBindableValueBase","size":"0x20","members":{"EnumClass":{"type":"class UEnum*","offset":"0x10"},"ConstantValue":{"type":"int32_t","offset":"0x18"},"pad_1c":{"type":"uint8_t","offset":"0x1c"}},"functions":{}}

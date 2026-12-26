@@ -1,0 +1,1 @@
+{"name":"MaxSettings","parent":"","size":"0x14","members":{"MaxAttrValue":{"type":"float","offset":"0x0"},"MaxColor":{"type":"struct FLinearColor","offset":"0x4"}},"functions":{}}

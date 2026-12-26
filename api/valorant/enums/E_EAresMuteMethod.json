@@ -1,0 +1,1 @@
+{"name":"E_EAresMuteMethod","values":{"Unknown":"0","Toggle":"1","Volume":"2","ReportModal":"3","EAresMuteMethod_MAX":"4"},"content":"// Object index 17963\n    enum class E_EAresMuteMethod : std::uint8_t\n    {\n        Unknown = 0,\n        Toggle = 1,\n        Volume = 2,\n        ReportModal = 3,\n        EAresMuteMethod_MAX = 4,\n    };"}

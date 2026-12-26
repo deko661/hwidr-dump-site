@@ -1,0 +1,1 @@
+{"name":"JunoWeatherSaveData","parent":"","size":"0x10","members":{"SavedWeathers":{"type":"struct TArray<struct FSavedWeather>","offset":"0x0"}},"functions":{}}

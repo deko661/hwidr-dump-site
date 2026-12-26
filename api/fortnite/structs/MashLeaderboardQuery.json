@@ -1,0 +1,1 @@
+{"name":"MashLeaderboardQuery","parent":"","size":"0x50","members":{"RequestingId":{"type":"struct FUniqueNetIdRepl","offset":"0x0"},"pad_30":{"type":"uint8_t","offset":"0x30"}},"functions":{}}

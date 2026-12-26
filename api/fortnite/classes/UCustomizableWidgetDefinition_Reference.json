@@ -1,0 +1,1 @@
+{"name":"UCustomizableWidgetDefinition_Reference","parent":"UCustomizableWidgetDefinition_Config","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CustomizableWidgetDefinition":{"type":"class UCustomizableWidgetDefinition*","offset":"0x28"}},"functions":{}}

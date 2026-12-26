@@ -1,0 +1,1 @@
+{"name":"UFortUpgradeDetailsBase","parent":"UCommonUserWidget","size":"0x378","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"VideoPlayer":{"type":"class UMediaPlayer*","offset":"0x330"},"UpgradeInfo":{"type":"class UFortUpgradeInfo*","offset":"0x338"},"pad_340":{"type":"uint8_t","offset":"0x340"}},"functions":{}}

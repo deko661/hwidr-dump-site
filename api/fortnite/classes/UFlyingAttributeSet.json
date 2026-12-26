@@ -1,0 +1,1 @@
+{"name":"UFlyingAttributeSet","parent":"UFortAttributeSet","size":"0xc8","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"MaxFuel":{"type":"struct FFortGameplayAttributeData","offset":"0x50"},"FuelUsageRate":{"type":"struct FFortGameplayAttributeData","offset":"0x78"},"LocalFuel":{"type":"struct FFortGameplayAttributeData","offset":"0xa0"}},"functions":{}}

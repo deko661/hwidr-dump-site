@@ -1,0 +1,1 @@
+{"name":"EClamberingActivationMode","values":{"ClientPreference":"0","ForceManualClambering":"1","Left":"2","Center":"3"},"content":"// Enum /Script/ClamberingCodeRuntime.EClamberingActivationMode\nenum class EClamberingActivationMode : uint8_t\n{\n\tClientPreference = 0,\n\tForceManualClambering = 1,\n\tLeft = 2,\n\tCenter = 3,\n};"}

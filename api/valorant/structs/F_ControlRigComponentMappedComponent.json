@@ -1,0 +1,1 @@
+{"name":"F_ControlRigComponentMappedComponent","parent":"","size":"0x18","members":{"Component":{"type":"void*","offset":"0x0"},"ElementName":{"type":"FName","offset":"0x8"},"ElementType":{"type":"std::uint8_t","offset":"0x14"},"Direction":{"type":"std::uint8_t","offset":"0x15"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

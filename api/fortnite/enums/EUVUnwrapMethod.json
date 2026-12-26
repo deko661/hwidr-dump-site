@@ -1,0 +1,1 @@
+{"name":"EUVUnwrapMethod","values":{"ExponentialMap":"0","SpectralConformal":"1","FirstSelected":"2","Combined":"3"},"content":"// Enum /Script/MeshResizingDataflowNodes.EUVUnwrapMethod\nenum class EUVUnwrapMethod : uint8_t\n{\n\tExponentialMap = 0,\n\tSpectralConformal = 1,\n\tFirstSelected = 2,\n\tCombined = 3,\n};"}

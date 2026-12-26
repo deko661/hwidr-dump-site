@@ -1,0 +1,1 @@
+{"name":"UPCGDynamicMeshTransformSettings","parent":"UPCGDynamicMeshBaseSettings","size":"0x110","members":{"pad_a4":{"type":"uint8_t","offset":"0xa4"},"Transform":{"type":"struct FTransform","offset":"0xb0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UTargetingSelectionTask_Trace_FromCamera","parent":"UTargetingSelectionTask_Trace","size":"0x178","members":{"pad_169":{"type":"uint8_t","offset":"0x169"},"bCheckForObstacle":{"type":"bool","offset":"0x170"},"pad_171":{"type":"uint8_t","offset":"0x171"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UAnimCompress_LeastDestructive","parent":"UAnimCompress_BitwiseCompressOnly","size":"0x40","members":{"pad_3f":{"type":"uint8_t","offset":"0x3f"}},"functions":{}}

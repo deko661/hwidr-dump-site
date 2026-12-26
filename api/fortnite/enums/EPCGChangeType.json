@@ -1,0 +1,1 @@
+{"name":"EPCGChangeType","values":{"None":"0","Settings":"1","Edge":"2","Structural":"4","ShaderSource":"8","ExternalModification":"16"},"content":"// Enum /Script/PCG.EPCGChangeType\nenum class EPCGChangeType : uint8_t\n{\n\tNone = 0,\n\tSettings = 1,\n\tEdge = 2,\n\tStructural = 4,\n\tShaderSource = 8,\n\tExternalModification = 16,\n};"}

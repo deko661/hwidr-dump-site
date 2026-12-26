@@ -1,0 +1,1 @@
+{"name":"EDataflowDebugDrawRenderType","values":{"Wireframe":"0","EDataflowDebugDrawRenderType_MAX":"1","Anywhere":"2"},"content":"// Enum /Script/DataflowEngine.EDataflowDebugDrawRenderType\nenum class EDataflowDebugDrawRenderType : uint8_t\n{\n\tWireframe = 0,\n\tEDataflowDebugDrawRenderType_MAX = 1,\n\tAnywhere = 2,\n};"}

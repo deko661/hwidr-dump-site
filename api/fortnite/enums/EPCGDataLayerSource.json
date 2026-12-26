@@ -1,0 +1,1 @@
+{"name":"EPCGDataLayerSource","values":{"Self":"0","EPCGDataLayerSource_MAX":"1","Pairwise":"2"},"content":"// Enum /Script/PCG.EPCGDataLayerSource\nenum class EPCGDataLayerSource : uint8_t\n{\n\tSelf = 0,\n\tEPCGDataLayerSource_MAX = 1,\n\tPairwise = 2,\n};"}

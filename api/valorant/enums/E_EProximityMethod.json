@@ -1,0 +1,1 @@
+{"name":"E_EProximityMethod","values":{"Precise":"0","ConvexHull":"1","EProximityMethod_MAX":"2"},"content":"// Object index 9410\n    enum class E_EProximityMethod : std::uint8_t\n    {\n        Precise = 0,\n        ConvexHull = 1,\n        EProximityMethod_MAX = 2,\n    };"}

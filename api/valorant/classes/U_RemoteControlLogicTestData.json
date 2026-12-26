@@ -1,0 +1,1 @@
+{"name":"U_RemoteControlLogicTestData","parent":"","size":"0x38","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Color":{"type":"std::uint8_t","offset":"0x30"},"TestInt":{"type":"std::int32_t","offset":"0x34"}},"functions":{"TestIntFunction":{"offset":"","flags":""}}}

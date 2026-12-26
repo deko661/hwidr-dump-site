@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionLandscapeLayerSample","parent":"UMaterialExpression","size":"0xb8","members":{"ParameterName":{"type":"struct FName","offset":"0xb0"},"PreviewWeight":{"type":"float","offset":"0xb4"}},"functions":{}}

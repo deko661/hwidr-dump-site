@@ -1,0 +1,1 @@
+{"name":"EAREnvironmentCaptureProbeType","values":{"None":"0","Automatic":"1"},"content":"// Enum /Script/AugmentedReality.EAREnvironmentCaptureProbeType\nenum class EAREnvironmentCaptureProbeType : uint8_t\n{\n\tNone = 0,\n\tAutomatic = 1,\n};"}

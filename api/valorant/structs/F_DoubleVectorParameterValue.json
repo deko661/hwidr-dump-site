@@ -1,0 +1,1 @@
+{"name":"F_DoubleVectorParameterValue","parent":"","size":"0x50","members":{"ParameterInfo":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"ParameterValue":{"type":"std::uint8_t","offset":"0x20"},"ExpressionGUID":{"type":"std::uint8_t","offset":"0x40"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FortActorFocusComponentUpdateStrategyInstanceData","parent":"","size":"0x28","members":{"Actor":{"type":"class AActor*","offset":"0x0"},"NewStrategy":{"type":"struct FInstancedStruct","offset":"0x8"},"PreviousStrategy":{"type":"struct FInstancedStruct","offset":"0x18"}},"functions":{}}

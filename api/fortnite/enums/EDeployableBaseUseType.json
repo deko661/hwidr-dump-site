@@ -1,0 +1,1 @@
+{"name":"EDeployableBaseUseType","values":{"Neighborhood":"0","EDeployableBaseUseType_MAX":"1","Default":"2"},"content":"// Enum /Script/FortniteGame.EDeployableBaseUseType\nenum class EDeployableBaseUseType : uint8_t\n{\n\tNeighborhood = 0,\n\tEDeployableBaseUseType_MAX = 1,\n\tDefault = 2,\n};"}

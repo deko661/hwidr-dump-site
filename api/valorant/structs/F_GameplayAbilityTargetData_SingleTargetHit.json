@@ -1,0 +1,1 @@
+{"name":"F_GameplayAbilityTargetData_SingleTargetHit","parent":"","size":"0x100","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"HitResult":{"type":"std::uint8_t","offset":"0x8"},"bHitReplaced":{"type":"std::uint8_t","offset":"0xF8"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

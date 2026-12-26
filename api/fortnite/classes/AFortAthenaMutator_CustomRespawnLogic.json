@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_CustomRespawnLogic","parent":"AFortAthenaMutator","size":"0x4c8","members":{"pad_2e6":{"type":"uint8_t","offset":"0x2e6"},"RespawnSettings":{"type":"struct FFortRespawnLogicData_Teams","offset":"0x2e8"}},"functions":{}}

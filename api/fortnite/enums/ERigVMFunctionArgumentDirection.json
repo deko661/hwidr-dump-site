@@ -1,0 +1,1 @@
+{"name":"ERigVMFunctionArgumentDirection","values":{"Input":"2","Invalid":"3"},"content":"// Enum /Script/RigVM.ERigVMFunctionArgumentDirection\nenum class ERigVMFunctionArgumentDirection : uint8_t\n{\n\tInput = 0,\n\tInvalid = 1,\n\tInput = 2,\n\tInvalid = 3,\n};"}

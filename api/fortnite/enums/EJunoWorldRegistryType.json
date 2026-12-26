@@ -1,0 +1,1 @@
+{"name":"EJunoWorldRegistryType","values":{"Invalid":"0","Enemy":"1","NoFixup":"2","Count":"3"},"content":"// Enum /Script/JunoProceduralWorld.EJunoWorldRegistryType\nenum class EJunoWorldRegistryType : uint8_t\n{\n\tInvalid = 0,\n\tEnemy = 1,\n\tNoFixup = 2,\n\tCount = 3,\n};"}

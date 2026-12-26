@@ -1,0 +1,1 @@
+{"name":"UFortHitNotifySoundLibraryComponent","parent":"UFortSoundLibraryComponent","size":"0x1a0","members":{"ValidLimbBones":{"type":"struct TArray<struct FName>","offset":"0x188"},"pad_198":{"type":"uint8_t","offset":"0x198"}},"functions":{}}

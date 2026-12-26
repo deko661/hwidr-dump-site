@@ -1,0 +1,1 @@
+{"name":"EPartyMemberFrontendMimosaAnimType","values":{"None":"0","Interact":"1","Active":"2","Uninitialized":"3"},"content":"// Enum /Script/FortniteGame.EPartyMemberFrontendMimosaAnimType\nenum class EPartyMemberFrontendMimosaAnimType : uint8_t\n{\n\tNone = 0,\n\tInteract = 1,\n\tActive = 2,\n\tUninitialized = 3,\n};"}

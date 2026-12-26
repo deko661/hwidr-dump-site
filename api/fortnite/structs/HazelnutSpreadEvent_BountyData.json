@@ -1,0 +1,1 @@
+{"name":"HazelnutSpreadEvent_BountyData","parent":"","size":"0x10","members":{"PrimaryHunterPlayerState":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x0"},"TargetPlayerState":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x8"}},"functions":{}}

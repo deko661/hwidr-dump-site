@@ -1,0 +1,1 @@
+{"name":"UFortAthenaVehicleSoundComponent_Boost","parent":"UFortAthenaVehicleSoundComponent","size":"0x120","members":{"Context":{"type":"struct FFortVehicleSoundComponent_BoostContext","offset":"0xe0"},"VehicleAudioComponentGroup":{"type":"class UAudioComponentGroup*","offset":"0x110"},"PlayingComponent":{"type":"class UAudioComponent*","offset":"0x118"}},"functions":{}}

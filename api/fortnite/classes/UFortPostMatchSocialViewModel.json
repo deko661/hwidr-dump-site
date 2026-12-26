@@ -1,0 +1,1 @@
+{"name":"UFortPostMatchSocialViewModel","parent":"UMVVMViewModelBase","size":"0x98","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"FriendsText":{"type":"class FText","offset":"0x68"},"bHasFriendsOnline":{"type":"bool","offset":"0x78"},"pad_79":{"type":"uint8_t","offset":"0x79"}},"functions":{}}

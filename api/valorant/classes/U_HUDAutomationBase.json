@@ -1,0 +1,1 @@
+{"name":"U_HUDAutomationBase","parent":"","size":"0x38","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"HUD":{"type":"void*","offset":"0x30"}},"functions":{}}

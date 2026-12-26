@@ -1,0 +1,1 @@
+{"name":"UCompositeObjective","parent":"UObjectiveInstance","size":"0xd0","members":{"pad_98":{"type":"uint8_t","offset":"0x98"},"Objectives":{"type":"struct TArray<struct TScriptInterface<class UObject>>","offset":"0xa8"},"pad_b8":{"type":"uint8_t","offset":"0xb8"}},"functions":{}}

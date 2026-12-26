@@ -1,0 +1,1 @@
+{"name":"ENormalMode","values":{"NM_PreserveSmoothingGroups":"0","NM_RecalculateNormalsSmooth":"1","TEMP_BROKEN":"2","OSM_Alpha":"4","OSM_RedChannel":"5"},"content":"// Enum /Script/Engine.ENormalMode\nenum class ENormalMode : uint8_t\n{\n\tNM_PreserveSmoothingGroups = 0,\n\tNM_RecalculateNormalsSmooth = 1,\n\tTEMP_BROKEN = 2,\n\tOSM_Alpha = 4,\n\tOSM_RedChannel = 5,\n};"}

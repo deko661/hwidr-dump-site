@@ -1,0 +1,1 @@
+{"name":"EAnimNextInjectionLifetimeType","values":{"Auto":"0","EAnimNextInjectionLifetimeType_MAX":"1","InjectObject":"2"},"content":"// Enum /Script/UAFAnimGraph.EAnimNextInjectionLifetimeType\nenum class EAnimNextInjectionLifetimeType : uint8_t\n{\n\tAuto = 0,\n\tEAnimNextInjectionLifetimeType_MAX = 1,\n\tInjectObject = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UFortActorComponent_KillfeedKillerExtension","parent":"UActorComponent","size":"0xc0","members":{"KillerExtensionConfig":{"type":"class UFortKillfeedKillerExtensionConfig*","offset":"0xb8"}},"functions":{}}

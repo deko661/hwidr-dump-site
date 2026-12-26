@@ -1,0 +1,1 @@
+{"name":"UCreativeAssetCostDirectory","parent":"UDataAsset","size":"0x1c0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CostDirectory":{"type":"struct FFortCreativeAssetCostData","offset":"0x28"},"ComponentSimulationCostDirectory":{"type":"uint8_t>","offset":"0x198"},"AssetFilter":{"type":"struct FCreativeAssetCostFilter","offset":"0x1a8"}},"functions":{}}

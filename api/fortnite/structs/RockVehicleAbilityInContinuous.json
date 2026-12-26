@@ -1,0 +1,1 @@
+{"name":"RockVehicleAbilityInContinuous","parent":"","size":"0x40","members":{"InputState":{"type":"struct FFortAthenaVehicleInputState","offset":"0x0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ERigLogicCalculationType","values":{"Scalar":"0","AVX":"1","NEON":"2","ERigLogicCalculationType_MAX":"5","XYZ":"3","YXZ":"4","ZXY":"6"},"content":"// Enum /Script/RigLogicModule.ERigLogicCalculationType\nenum class ERigLogicCalculationType : uint8_t\n{\n\tScalar = 0,\n\tAVX = 1,\n\tNEON = 2,\n\tERigLogicCalculationType_MAX = 5,\n\tXYZ = 3,\n\tYXZ = 4,\n\tZXY = 6,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FCustomizableObjectStateValue","parent":"FCustomizableObjectValueBase","size":"0x20","members":{"NewState":{"type":"class FString","offset":"0x10"}},"functions":{}}

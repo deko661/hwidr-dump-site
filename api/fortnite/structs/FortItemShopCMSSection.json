@@ -1,0 +1,1 @@
+{"name":"FortItemShopCMSSection","parent":"","size":"0xb0","members":{"SectionId":{"type":"class FString","offset":"0x0"},"DisplayName":{"type":"class FString","offset":"0x10"},"Subtitle":{"type":"class FString","offset":"0x20"},"Category":{"type":"class FString","offset":"0x30"},"MetaData":{"type":"struct FFortItemShopCMSSectionMetadata","offset":"0x40"}},"functions":{}}

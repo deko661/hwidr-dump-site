@@ -1,0 +1,1 @@
+{"name":"UPlateHawkMovementComponent","parent":"UFortMovementComp_CharacterAthena","size":"0x6330","members":{"pad_60ee":{"type":"uint8_t","offset":"0x60ee"},"WalkingBackwardsMaxSpeed":{"type":"float","offset":"0x6320"},"pad_6324":{"type":"uint8_t","offset":"0x6324"}},"functions":{}}

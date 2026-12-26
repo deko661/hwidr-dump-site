@@ -1,0 +1,1 @@
+{"name":"LACombatTargetDistanceScales","parent":"","size":"0x10","members":{"TargetDistanceScale":{"type":"float","offset":"0x0"},"TargetDistanceBias":{"type":"float","offset":"0x4"},"TargetDistanceFromPawnScale":{"type":"float","offset":"0x8"},"TargetDistanceFromPawnBias":{"type":"float","offset":"0xc"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ETireSurfaces","values":{"Road":"0","Grass":"1","Water":"2","FailedMoveCombiningDisabled":"4","FailedMovementModeChanged":"5"},"content":"// Enum /Script/FortniteGame.ETireSurfaces\nenum class ETireSurfaces : uint8_t\n{\n\tRoad = 0,\n\tGrass = 1,\n\tWater = 2,\n\tFailedMoveCombiningDisabled = 4,\n\tFailedMovementModeChanged = 5,\n};"}

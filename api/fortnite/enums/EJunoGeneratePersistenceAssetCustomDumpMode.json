@@ -1,0 +1,1 @@
+{"name":"EJunoGeneratePersistenceAssetCustomDumpMode","values":{"None":"0","All":"1","Uninitialized":"2","RestoreSuccess":"3"},"content":"// Enum /Script/JunoPersistence.EJunoGeneratePersistenceAssetCustomDumpMode\nenum class EJunoGeneratePersistenceAssetCustomDumpMode : uint8_t\n{\n\tNone = 0,\n\tAll = 1,\n\tUninitialized = 2,\n\tRestoreSuccess = 3,\n};"}

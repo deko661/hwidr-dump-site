@@ -1,0 +1,1 @@
+{"name":"UDownloadOnDemandStatusFeed","parent":"UUserWidget","size":"0x318","members":{"pad_2f0":{"type":"uint8_t","offset":"0x2f0"},"bOverrideOldStatusWithNewStatus":{"type":"bool","offset":"0x308"},"pad_309":{"type":"uint8_t","offset":"0x309"},"EntryBox_DownloadStatusContainer":{"type":"class UFortDynamicEntryBox*","offset":"0x310"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FRigVMFunction_MathTransformMakeAbsolute","parent":"FRigVMFunction_MathTransformBase","size":"0x130","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Local":{"type":"struct FTransform","offset":"0x10"},"Parent":{"type":"struct FTransform","offset":"0x70"},"Global":{"type":"struct FTransform","offset":"0xd0"}},"functions":{}}

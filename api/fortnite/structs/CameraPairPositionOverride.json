@@ -1,0 +1,1 @@
+{"name":"CameraPairPositionOverride","parent":"","size":"0x38","members":{"Type":{"type":"enum class EFrontEndCamera","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"Location":{"type":"struct FVector","offset":"0x8"},"Rotation":{"type":"struct FRotator","offset":"0x20"}},"functions":{}}

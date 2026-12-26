@@ -1,0 +1,1 @@
+{"name":"UCustomizableProperty_Bool","parent":"UCustomizableProperty","size":"0x98","members":{"pad_8c":{"type":"uint8_t","offset":"0x8c"},"DefaultValue":{"type":"bool","offset":"0x90"},"CurrentValue":{"type":"bool","offset":"0x91"},"pad_92":{"type":"uint8_t","offset":"0x92"}},"functions":{}}

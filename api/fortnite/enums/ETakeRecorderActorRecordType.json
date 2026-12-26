@@ -1,0 +1,1 @@
+{"name":"ETakeRecorderActorRecordType","values":{"Possessable":"0","ProjectDefault":"1"},"content":"// Enum /Script/TakeRecorderSources.ETakeRecorderActorRecordType\nenum class ETakeRecorderActorRecordType : uint8_t\n{\n\tPossessable = 0,\n\tProjectDefault = 1,\n};"}

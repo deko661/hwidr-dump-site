@@ -1,0 +1,1 @@
+{"name":"EJoinInProgressBehavior","values":{"SpawnDuringNewRound":"0","WatchOnly":"1","Left":"2","EJoyConMotionSelection_MAX":"3"},"content":"// Enum /Script/FortniteGame.EJoinInProgressBehavior\nenum class EJoinInProgressBehavior : uint8_t\n{\n\tSpawnDuringNewRound = 0,\n\tWatchOnly = 1,\n\tLeft = 2,\n\tEJoyConMotionSelection_MAX = 3,\n};"}

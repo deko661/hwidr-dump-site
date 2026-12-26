@@ -1,0 +1,1 @@
+{"name":"UFortEmporiumItemDefinition","parent":"UFortItemDefinition","size":"0x1a8","members":{"pad_9b":{"type":"uint8_t","offset":"0x9b"},"OnItemThumbnailDownloaded":{"type":"struct FMulticastScriptDelegate","offset":"0xa8"},"pad_b8":{"type":"uint8_t","offset":"0xb8"}},"functions":{}}

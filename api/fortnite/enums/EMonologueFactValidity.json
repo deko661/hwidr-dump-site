@@ -1,0 +1,1 @@
+{"name":"EMonologueFactValidity","values":{"Valid":"0","EMonologueFactValidity_MAX":"1","FirstPerson":"2"},"content":"// Enum /Script/Monologue.EMonologueFactValidity\nenum class EMonologueFactValidity : uint8_t\n{\n\tValid = 0,\n\tEMonologueFactValidity_MAX = 1,\n\tFirstPerson = 2,\n};"}

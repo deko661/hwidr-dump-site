@@ -1,0 +1,1 @@
+{"name":"FRigVMFunction_MathDoubleRound","parent":"FRigVMFunction_MathDoubleBase","size":"0x20","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Value":{"type":"double","offset":"0x8"},"Result":{"type":"double","offset":"0x10"},"Int":{"type":"int32_t","offset":"0x18"},"pad_1c":{"type":"uint8_t","offset":"0x1c"}},"functions":{}}

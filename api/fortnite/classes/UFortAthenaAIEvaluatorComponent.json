@@ -1,0 +1,1 @@
+{"name":"UFortAthenaAIEvaluatorComponent","parent":"UActorComponent","size":"0xc8","members":{"AIEvaluators":{"type":"struct TArray<class UFortAthenaAIEvaluator*>","offset":"0xb8"}},"functions":{}}

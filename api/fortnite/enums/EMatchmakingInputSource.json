@@ -1,0 +1,1 @@
+{"name":"EMatchmakingInputSource","values":{"Local":"0","Pool":"1","NotCaptured":"2","EMinigameCaptureObjectiveIconState_MAX":"3"},"content":"// Enum /Script/FortniteUI.EMatchmakingInputSource\nenum class EMatchmakingInputSource : uint8_t\n{\n\tLocal = 0,\n\tPool = 1,\n\tNotCaptured = 2,\n\tEMinigameCaptureObjectiveIconState_MAX = 3,\n};"}

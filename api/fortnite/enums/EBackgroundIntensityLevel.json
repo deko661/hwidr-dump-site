@@ -1,0 +1,1 @@
+{"name":"EBackgroundIntensityLevel","values":{"None":"0","HighIntensity":"1","Ready":"2","OnCooldown":"3"},"content":"// Enum /Script/FortniteGame.EBackgroundIntensityLevel\nenum class EBackgroundIntensityLevel : uint8_t\n{\n\tNone = 0,\n\tHighIntensity = 1,\n\tReady = 2,\n\tOnCooldown = 3,\n};"}

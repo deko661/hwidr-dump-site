@@ -1,0 +1,1 @@
+{"name":"EItemListViewDisplayType","values":{"World":"0","Account":"1","Max":"2","WeaponWrap":"4","VehicleWrap_Masked":"5"},"content":"// Enum /Script/FortniteGame.EItemListViewDisplayType\nenum class EItemListViewDisplayType : uint8_t\n{\n\tWorld = 0,\n\tAccount = 1,\n\tMax = 2,\n\tWeaponWrap = 4,\n\tVehicleWrap_Masked = 5,\n};"}

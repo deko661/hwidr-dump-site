@@ -1,0 +1,1 @@
+{"name":"AFortPlayspaceGameState","parent":"AFortGameStateAthena","size":"0x2fe0","members":{"pad_2f80":{"type":"uint8_t","offset":"0x2f80"},"OverriddenAllPlayspacesVehicleCullDistance":{"type":"float","offset":"0x2fd4"},"pad_2fd8":{"type":"uint8_t","offset":"0x2fd8"}},"functions":{}}

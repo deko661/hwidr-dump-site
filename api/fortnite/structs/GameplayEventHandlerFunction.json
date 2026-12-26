@@ -1,0 +1,1 @@
+{"name":"GameplayEventHandlerFunction","parent":"","size":"0x40","members":{"EventHandlerFunction":{"type":"struct FMemberReference","offset":"0x0"},"EventHandlerFunctionDefaultValues":{"type":"uint8_t>","offset":"0x30"}},"functions":{}}

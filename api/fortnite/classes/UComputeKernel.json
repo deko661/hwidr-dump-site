@@ -1,0 +1,1 @@
+{"name":"UComputeKernel","parent":"UObject","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"KernelSource":{"type":"class UComputeKernelSource*","offset":"0x28"},"KernelFlags":{"type":"int32_t","offset":"0x30"},"pad_34":{"type":"uint8_t","offset":"0x34"}},"functions":{}}

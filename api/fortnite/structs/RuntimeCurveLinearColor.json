@@ -1,0 +1,1 @@
+{"name":"RuntimeCurveLinearColor","parent":"","size":"0x108","members":{"ColorCurves":{"type":"struct FRichCurve","offset":"0x0"},"pad_40":{"type":"uint8_t","offset":"0x40"},"ExternalCurve":{"type":"class UCurveLinearColor*","offset":"0x100"}},"functions":{}}

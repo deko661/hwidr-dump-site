@@ -1,0 +1,1 @@
+{"name":"E_ERigVMDrawSettings","values":{"Points":"0","Lines":"1","LineStrip":"2","DynamicMesh":"3","ERigVMDrawSettings_MAX":"4"},"content":"// Object index 18576\n    enum class E_ERigVMDrawSettings : std::uint8_t\n    {\n        Points = 0,\n        Lines = 1,\n        LineStrip = 2,\n        DynamicMesh = 3,\n        ERigVMDrawSettings_MAX = 4,\n    };"}

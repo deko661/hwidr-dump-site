@@ -1,0 +1,1 @@
+{"name":"OratorElevenLabsVoiceModifiers","parent":"","size":"0x18","members":{"PlaybackVolumeMultiplierOverride":{"type":"uint8_t","offset":"0x0"},"PlaybackPitchOverride":{"type":"uint8_t","offset":"0x8"},"SpeedOverride":{"type":"uint8_t","offset":"0x10"}},"functions":{}}

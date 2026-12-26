@@ -1,0 +1,1 @@
+{"name":"EGyroActiveMode","values":{"None":"0","ScopeADS":"1","ScopeADSHarvestingFiring":"2","EGyroActiveMode_MAX":"3"},"content":"// Enum /Script/FortniteGame.EGyroActiveMode\nenum class EGyroActiveMode : uint8_t\n{\n\tNone = 0,\n\tScopeADS = 1,\n\tScopeADSHarvestingFiring = 2,\n\tEGyroActiveMode_MAX = 3,\n};"}

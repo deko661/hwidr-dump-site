@@ -1,0 +1,1 @@
+{"name":"FNiagaraScriptExecutionParameterStore","parent":"FNiagaraParameterStore","size":"0x90","members":{"pad_60":{"type":"uint8_t","offset":"0x60"},"ParameterSize":{"type":"int32_t","offset":"0x88"},"pad_8d":{"type":"uint8_t","offset":"0x8d"},"bInitialized":{"type":"bool","offset":"0x8c"}},"functions":{}}

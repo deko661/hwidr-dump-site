@@ -1,0 +1,1 @@
+{"name":"MotdBackground","parent":"","size":"0x48","members":{"Images":{"type":"struct TArray<struct FMotdImage>","offset":"0x0"},"Video":{"type":"struct FMotdVideo","offset":"0x10"}},"functions":{}}

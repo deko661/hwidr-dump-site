@@ -1,0 +1,1 @@
+{"name":"UFortDifficultyOptionEncounter_PawnNumberCap","parent":"UFortDifficultyOptionEncounter","size":"0x60","members":{"pad_40":{"type":"uint8_t","offset":"0x40"},"PawnCapsPerPlayerCount":{"type":"struct FFortEncounterPawnNumberCaps","offset":"0x48"}},"functions":{}}

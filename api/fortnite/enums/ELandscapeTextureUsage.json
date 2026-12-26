@@ -1,0 +1,1 @@
+{"name":"ELandscapeTextureUsage","values":{"Unknown":"0","FinalData":"1","LSMO_XUp":"2","LSMO_MAX":"3"},"content":"// Enum /Script/Landscape.ELandscapeTextureUsage\nenum class ELandscapeTextureUsage : uint8_t\n{\n\tUnknown = 0,\n\tFinalData = 1,\n\tLSMO_XUp = 2,\n\tLSMO_MAX = 3,\n};"}

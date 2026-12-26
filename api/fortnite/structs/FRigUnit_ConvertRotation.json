@@ -1,0 +1,1 @@
+{"name":"FRigUnit_ConvertRotation","parent":"FRigUnit","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Input":{"type":"struct FRotator","offset":"0x8"},"Result":{"type":"struct FQuat","offset":"0x20"}},"functions":{}}

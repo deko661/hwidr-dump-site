@@ -1,0 +1,1 @@
+{"name":"FortDelMarEvent_MusicPlaylistUpdated","parent":"","size":"0x1c","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PreRaceMusic":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x8"},"PostRaceMusic":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x10"},"pad_18":{"type":"uint8_t","offset":"0x18"}},"functions":{}}

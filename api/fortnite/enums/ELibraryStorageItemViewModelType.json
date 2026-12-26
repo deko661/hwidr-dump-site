@@ -1,0 +1,1 @@
+{"name":"ELibraryStorageItemViewModelType","values":{"StorageItemId":"0","CurrentDownload":"1","UNSET":"2","UNLINKED":"3"},"content":"// Enum /Script/FortniteUI.ELibraryStorageItemViewModelType\nenum class ELibraryStorageItemViewModelType : uint8_t\n{\n\tStorageItemId = 0,\n\tCurrentDownload = 1,\n\tUNSET = 2,\n\tUNLINKED = 3,\n};"}

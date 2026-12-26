@@ -1,0 +1,1 @@
+{"name":"FPlayerAttributeClampRow","parent":"FTableRowBase","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Attribute":{"type":"struct FGameplayAttribute","offset":"0x8"},"ClampType":{"type":"enum class EPlayerAttributeClampType","offset":"0x40"},"pad_41":{"type":"uint8_t","offset":"0x41"},"ClampValue":{"type":"float","offset":"0x44"}},"functions":{}}

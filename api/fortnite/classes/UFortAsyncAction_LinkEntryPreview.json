@@ -1,0 +1,1 @@
+{"name":"UFortAsyncAction_LinkEntryPreview","parent":"UBlueprintAsyncActionBase","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"OnLinkPreviewUpdated":{"type":"struct FMulticastScriptDelegate","offset":"0x30"},"PreviewGameActivity":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x40"},"pad_48":{"type":"uint8_t","offset":"0x48"}},"functions":{}}

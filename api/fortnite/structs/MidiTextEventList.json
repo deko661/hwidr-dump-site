@@ -1,0 +1,1 @@
+{"name":"MidiTextEventList","parent":"","size":"0x10","members":{"Events":{"type":"struct TArray<struct FParsedMidiTextEvent>","offset":"0x0"}},"functions":{}}

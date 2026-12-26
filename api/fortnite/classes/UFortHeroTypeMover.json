@@ -1,0 +1,1 @@
+{"name":"UFortHeroTypeMover","parent":"UFortHeroType","size":"0x328","members":{"pad_2b1":{"type":"uint8_t","offset":"0x2b1"},"OverridePawnClassWithMover":{"type":"uint8_t","offset":"0x308"}},"functions":{}}

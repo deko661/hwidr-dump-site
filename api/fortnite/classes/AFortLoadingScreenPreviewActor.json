@@ -1,0 +1,1 @@
+{"name":"AFortLoadingScreenPreviewActor","parent":"AActor","size":"0x298","members":{"pad_278":{"type":"uint8_t","offset":"0x278"},"FullScreenPreviewWidget":{"type":"class UAthenaLoadingScreenPreviewPanel*","offset":"0x288"},"DisplayedLoadingScreen":{"type":"class UAthenaLoadingScreenItemDefinition*","offset":"0x290"}},"functions":{}}

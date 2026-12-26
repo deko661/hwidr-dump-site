@@ -1,0 +1,1 @@
+{"name":"FBoolParameterNameAndCurve","parent":"FBaseParameterNameAndValue","size":"0xd0","members":{"pad_4":{"type":"uint8_t","offset":"0x4"},"ParameterCurve":{"type":"struct FMovieSceneBoolChannel","offset":"0x8"}},"functions":{}}

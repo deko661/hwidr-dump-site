@@ -1,0 +1,1 @@
+{"name":"F_RiotProductSessionSessionHeartbeatBp","parent":"","size":"0x10","members":{"Phase":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"SessionTTL":{"type":"std::int64_t","offset":"0x8"}},"functions":{}}

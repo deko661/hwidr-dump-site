@@ -1,0 +1,1 @@
+{"name":"WorldConditionQueryDefinition","parent":"","size":"0x28","members":{"SharedDefinition":{"type":"struct FSharedStruct","offset":"0x0"},"SchemaClass":{"type":"class UWorldConditionSchema*","offset":"0x10"},"EditableConditions":{"type":"struct TArray<struct FWorldConditionEditable>","offset":"0x18"}},"functions":{}}

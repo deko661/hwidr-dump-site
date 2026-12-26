@@ -1,0 +1,1 @@
+{"name":"FMassReplicationSharedFragment","parent":"FMassSharedFragment","size":"0x2070","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"BubbleInfos":{"type":"struct TArray<class AMassClientBubbleInfoBase*>","offset":"0x20"},"pad_30":{"type":"uint8_t","offset":"0x30"},"CachedReplicator":{"type":"class UMassReplicatorBase*","offset":"0x2068"}},"functions":{}}

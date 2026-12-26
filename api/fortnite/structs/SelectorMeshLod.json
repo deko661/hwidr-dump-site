@@ -1,0 +1,1 @@
+{"name":"SelectorMeshLod","parent":"","size":"0x10","members":{"MinLOD":{"type":"uint8_t","offset":"0x0"},"MaxLOD":{"type":"uint8_t","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UVoiceRepPanel_Reporting","parent":"UCommonActivatableWidget","size":"0x4b0","members":{"pad_49c":{"type":"uint8_t","offset":"0x49c"},"EntryBox_ChannelPortraits":{"type":"class UDynamicEntryBox*","offset":"0x4a0"},"AthenaScrollBox_Content":{"type":"class UAthenaScrollBox*","offset":"0x4a8"}},"functions":{}}

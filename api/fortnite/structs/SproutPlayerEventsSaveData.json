@@ -1,0 +1,1 @@
+{"name":"SproutPlayerEventsSaveData","parent":"","size":"0x50","members":{"BoolEvents":{"type":"uint8_t>","offset":"0x0"},"IntegerEvents":{"type":"uint8_t>","offset":"0x10"},"StringEvents":{"type":"uint8_t>","offset":"0x20"},"TimeEvents":{"type":"uint8_t>","offset":"0x30"},"GuidEvents":{"type":"uint8_t>","offset":"0x40"}},"functions":{}}

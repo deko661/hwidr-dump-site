@@ -1,0 +1,1 @@
+{"name":"EFirstPersonBehavior","values":{"Default":"0","EFirstPersonBehavior_MAX":"1","Auto":"2"},"content":"// Enum /Script/FortniteGame.EFirstPersonBehavior\nenum class EFirstPersonBehavior : uint8_t\n{\n\tDefault = 0,\n\tEFirstPersonBehavior_MAX = 1,\n\tAuto = 2,\n};"}

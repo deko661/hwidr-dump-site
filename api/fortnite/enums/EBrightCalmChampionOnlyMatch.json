@@ -1,0 +1,1 @@
+{"name":"EBrightCalmChampionOnlyMatch","values":{"Undetermined":"0","ChampionOnly":"1","Unknown":"2","Loss":"3"},"content":"// Enum /Script/BrightCalmRuntime.EBrightCalmChampionOnlyMatch\nenum class EBrightCalmChampionOnlyMatch : uint8_t\n{\n\tUndetermined = 0,\n\tChampionOnly = 1,\n\tUnknown = 2,\n\tLoss = 3,\n};"}

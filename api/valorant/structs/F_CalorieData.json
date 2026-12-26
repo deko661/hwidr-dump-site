@@ -1,0 +1,1 @@
+{"name":"F_CalorieData","parent":"","size":"0x28","members":{"ID":{"type":"std::uint8_t","offset":"0x0"},"calories":{"type":"std::int64_t","offset":"0x10"},"Dishes":{"type":"TArray<void>","offset":"0x18"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UJunoCosmeticAlterationComponent","parent":"UActorComponent","size":"0xf0","members":{"BaseAlteration":{"type":"class UFortAlterationItemDefinition*","offset":"0xb8"},"ActiveAlterations":{"type":"struct TArray<class UFortAlterationItemDefinition*>","offset":"0xc0"},"pad_d0":{"type":"uint8_t","offset":"0xd0"}},"functions":{}}

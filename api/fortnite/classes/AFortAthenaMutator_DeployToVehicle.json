@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_DeployToVehicle","parent":"AFortAthenaMutator","size":"0x310","members":{"pad_2e6":{"type":"uint8_t","offset":"0x2e6"},"VehicleClass":{"type":"class AFortAthenaVehicle*","offset":"0x2f0"},"VehicleDisplayName":{"type":"class FText","offset":"0x2f8"},"GameplayEffectToApplyOnDeploy":{"type":"class UGameplayEffect*","offset":"0x308"}},"functions":{}}

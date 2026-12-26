@@ -1,0 +1,1 @@
+{"name":"EPilgrimTrackLane","values":{"TrackLaneNone":"0","TrackLane1":"1","TrackLane3":"2","TrackLane5":"4","EPilgrimTrackLane_MAX":"8"},"content":"// Enum /Script/SparksCoreRuntime.EPilgrimTrackLane\nenum class EPilgrimTrackLane : uint8_t\n{\n\tTrackLaneNone = 0,\n\tTrackLane1 = 1,\n\tTrackLane3 = 2,\n\tTrackLane5 = 4,\n\tEPilgrimTrackLane_MAX = 8,\n};"}

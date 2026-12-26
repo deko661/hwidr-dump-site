@@ -1,0 +1,1 @@
+{"name":"EFortItemInspectionMode","values":{"Overview":"0","View":"1","Upgrade":"2","Promotion":"3"},"content":"// Enum /Script/FortniteGame.EFortItemInspectionMode\nenum class EFortItemInspectionMode : uint8_t\n{\n\tOverview = 0,\n\tView = 1,\n\tUpgrade = 2,\n\tPromotion = 3,\n};"}

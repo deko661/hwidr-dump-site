@@ -1,0 +1,1 @@
+{"name":"EXRVisualType","values":{"Controller":"0","EXRVisualType_MAX":"1","Normal":"2"},"content":"// Enum /Script/HeadMountedDisplay.EXRVisualType\nenum class EXRVisualType : uint8_t\n{\n\tController = 0,\n\tEXRVisualType_MAX = 1,\n\tNormal = 2,\n};"}

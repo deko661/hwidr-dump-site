@@ -1,0 +1,1 @@
+{"name":"EMediaCaptureSourceType","values":{"RENDER_TARGET":"0","RHI_RESOURCE":"1","EMediaCaptureSourceType_MAX":"2","Error":"4"},"content":"// Enum /Script/MediaIOCore.EMediaCaptureSourceType\nenum class EMediaCaptureSourceType : uint8_t\n{\n\tRENDER_TARGET = 0,\n\tRHI_RESOURCE = 1,\n\tEMediaCaptureSourceType_MAX = 2,\n\tError = 4,\n};"}

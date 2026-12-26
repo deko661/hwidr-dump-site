@@ -1,0 +1,1 @@
+{"name":"USproutPlayerInventoryComponent","parent":"UJunoPlayerInventoryComponent","size":"0x3a0","members":{"pad_338":{"type":"uint8_t","offset":"0x338"},"FirstTimeInventoryRegistryType":{"type":"struct FDataRegistryType","offset":"0x398"},"pad_39c":{"type":"uint8_t","offset":"0x39c"}},"functions":{}}

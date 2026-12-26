@@ -1,0 +1,1 @@
+{"name":"UFortRewardPhoenixLevelUpData","parent":"UFortRewardNotificationData","size":"0x48","members":{"pad_29":{"type":"uint8_t","offset":"0x29"},"PhoenixLevel":{"type":"int32_t","offset":"0x30"},"pad_34":{"type":"uint8_t","offset":"0x34"},"Rewards":{"type":"struct TArray<struct FFortItemInstanceQuantityPair>","offset":"0x38"}},"functions":{}}

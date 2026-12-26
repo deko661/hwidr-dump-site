@@ -1,0 +1,1 @@
+{"name":"U_StreamMediaSource","parent":"","size":"0xA8","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"PlayerName":{"type":"FName","offset":"0x88"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"StreamUrl":{"type":"FString","offset":"0x98"}},"functions":{}}

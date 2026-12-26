@@ -1,0 +1,1 @@
+{"name":"CadenceApplyContext","parent":"","size":"0x18","members":{"SourcePlayerId":{"type":"int32_t","offset":"0x0"},"BoundPawn":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x4"},"pad_c":{"type":"uint8_t","offset":"0xc"},"InputComponent":{"type":"class UEnhancedInputComponent*","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FJunoComponentCraftingTraitUIDataRow","parent":"FTableRowBase","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"DisplayName":{"type":"class FText","offset":"0x8"},"Icon":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x18"}},"functions":{}}

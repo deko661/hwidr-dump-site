@@ -1,0 +1,1 @@
+{"name":"F_PartyMemberJoinInProgressResponse","parent":"","size":"0x48","members":{"Requester":{"type":"std::uint8_t","offset":"0x0"},"RequestTime":{"type":"std::int64_t","offset":"0x30"},"ResponseTime":{"type":"std::int64_t","offset":"0x38"},"DenialReason":{"type":"std::uint8_t","offset":"0x40"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

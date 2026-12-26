@@ -1,0 +1,1 @@
+{"name":"EPCGCollisionShapeType","values":{"Line":"0","Sphere":"1","EPCGCollisionShapeType_MAX":"2","None":"4"},"content":"// Enum /Script/PCG.EPCGCollisionShapeType\nenum class EPCGCollisionShapeType : uint8_t\n{\n\tLine = 0,\n\tSphere = 1,\n\tEPCGCollisionShapeType_MAX = 2,\n\tNone = 4,\n};"}

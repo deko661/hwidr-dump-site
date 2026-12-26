@@ -1,0 +1,1 @@
+{"name":"UFortContextualTutorialDefinition_NearChest","parent":"UFortContextualTutorialDefinition","size":"0x108","members":{"ContainerTag":{"type":"struct FGameplayTag","offset":"0xf0"},"ChestCheckRayCastDistance":{"type":"float","offset":"0xf4"},"MarkerText":{"type":"class FText","offset":"0xf8"}},"functions":{}}

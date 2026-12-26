@@ -1,0 +1,1 @@
+{"name":"UFortSortFilterSelectionBaseVM","parent":"UMVVMViewModelBase","size":"0x78","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ActiveItemCount":{"type":"int32_t","offset":"0x68"},"pad_6c":{"type":"uint8_t","offset":"0x6c"},"SortFilterVM":{"type":"class UFortSortFilterVM*","offset":"0x70"}},"functions":{}}

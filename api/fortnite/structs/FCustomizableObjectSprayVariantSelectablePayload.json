@@ -1,0 +1,1 @@
+{"name":"FCustomizableObjectSprayVariantSelectablePayload","parent":"FBaseVariantDef","size":"0xb8","members":{"TextureSource":{"type":"struct FPrimaryAssetId","offset":"0xa0"},"Saturation":{"type":"float","offset":"0xa8"},"Wear":{"type":"float","offset":"0xac"},"Scale":{"type":"float","offset":"0xb0"},"pad_b4":{"type":"uint8_t","offset":"0xb4"}},"functions":{}}

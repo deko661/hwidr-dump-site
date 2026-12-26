@@ -1,0 +1,1 @@
+{"name":"EFortPartialPathUsage","values":{"Always":"0","Never":"1","Dim2D":"2","EFortSplineFollowDimensionality_MAX":"3"},"content":"// Enum /Script/FortniteAI.EFortPartialPathUsage\nenum class EFortPartialPathUsage : uint8_t\n{\n\tAlways = 0,\n\tNever = 1,\n\tDim2D = 2,\n\tEFortSplineFollowDimensionality_MAX = 3,\n};"}

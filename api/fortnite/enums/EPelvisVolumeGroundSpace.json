@@ -1,0 +1,1 @@
+{"name":"EPelvisVolumeGroundSpace","values":{"ComponentSpace":"0","EPelvisVolumeGroundSpace_MAX":"1","Box":"2"},"content":"// Enum /Script/PelvisVolumeOp.EPelvisVolumeGroundSpace\nenum class EPelvisVolumeGroundSpace : uint8_t\n{\n\tComponentSpace = 0,\n\tEPelvisVolumeGroundSpace_MAX = 1,\n\tBox = 2,\n};"}

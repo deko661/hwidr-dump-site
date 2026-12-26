@@ -1,0 +1,1 @@
+{"name":"E_EPartyManagerInviteAction","values":{"Accepted":"0","Declined":"1","Count":"2","EPartyManagerInviteAction_MAX":"3"},"content":"// Object index 17233\n    enum class E_EPartyManagerInviteAction : std::uint8_t\n    {\n        Accepted = 0,\n        Declined = 1,\n        Count = 2,\n        EPartyManagerInviteAction_MAX = 3,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"UCombatTokenInjectionAIService","parent":"UAthenaAIService","size":"0xc0","members":{"pad_80":{"type":"uint8_t","offset":"0x80"},"InjectableCombatTokenRegistry":{"type":"class UDataRegistry*","offset":"0x98"},"pad_a0":{"type":"uint8_t","offset":"0xa0"}},"functions":{}}

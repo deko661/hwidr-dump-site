@@ -1,0 +1,1 @@
+{"name":"LatentActionInfo","parent":"","size":"0x18","members":{"Linkage":{"type":"int32_t","offset":"0x0"},"Uuid":{"type":"int32_t","offset":"0x4"},"ExecutionFunction":{"type":"struct FName","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"},"CallbackTarget":{"type":"class UObject*","offset":"0x10"}},"functions":{}}

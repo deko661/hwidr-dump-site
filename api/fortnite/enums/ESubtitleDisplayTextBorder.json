@@ -1,0 +1,1 @@
+{"name":"ESubtitleDisplayTextBorder","values":{"None":"0","DropShadow":"1","White":"2","ESubtitleDisplayTextColor_MAX":"3"},"content":"// Enum /Script/SubtitlesWidgets.ESubtitleDisplayTextBorder\nenum class ESubtitleDisplayTextBorder : uint8_t\n{\n\tNone = 0,\n\tDropShadow = 1,\n\tWhite = 2,\n\tESubtitleDisplayTextColor_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"PersistenceFrameworkDataTableRowHandle","parent":"","size":"0x28","members":{"DataTablePtr":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"RowName":{"type":"struct FName","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"}},"functions":{}}

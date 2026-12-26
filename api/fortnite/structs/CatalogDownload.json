@@ -1,0 +1,1 @@
+{"name":"CatalogDownload","parent":"","size":"0x20","members":{"RefreshIntervalHrs":{"type":"int32_t","offset":"0x0"},"DailyPurchaseHrs":{"type":"int32_t","offset":"0x4"},"Expiration":{"type":"struct FDateTime","offset":"0x8"},"Storefronts":{"type":"struct TArray<struct FStoreFront>","offset":"0x10"}},"functions":{}}

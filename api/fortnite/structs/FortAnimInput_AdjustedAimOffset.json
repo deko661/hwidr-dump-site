@@ -1,0 +1,1 @@
+{"name":"FortAnimInput_AdjustedAimOffset","parent":"","size":"0x10","members":{"YawOffset":{"type":"float","offset":"0x0"},"PitchOffset":{"type":"float","offset":"0x4"},"TargetingYawOffset":{"type":"float","offset":"0x8"},"TargetingPitchOffset":{"type":"float","offset":"0xc"}},"functions":{}}

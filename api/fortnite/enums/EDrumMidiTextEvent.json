@@ -1,0 +1,1 @@
+{"name":"EDrumMidiTextEvent","values":{"None":"0","PlayingStandard":"1","IdleRhythmMellow":"2","IdleRhythmIntense":"3","Pickup":"4"},"content":"// Enum /Script/SparksCoreRuntime.EDrumMidiTextEvent\nenum class EDrumMidiTextEvent : uint8_t\n{\n\tNone = 0,\n\tPlayingStandard = 1,\n\tIdleRhythmMellow = 2,\n\tIdleRhythmIntense = 3,\n\tPickup = 4,\n};"}

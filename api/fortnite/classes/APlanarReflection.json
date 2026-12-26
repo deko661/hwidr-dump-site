@@ -1,0 +1,1 @@
+{"name":"APlanarReflection","parent":"ASceneCapture","size":"0x298","members":{"PlanarReflectionComponent":{"type":"class UPlanarReflectionComponent*","offset":"0x288"},"bShowPreviewPlane":{"type":"bool","offset":"0x290"},"pad_291":{"type":"uint8_t","offset":"0x291"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FGlobalVariableModifier_LogicalOperation","parent":"FGlobalVariableModifierBase","size":"0x20","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Operation":{"type":"enum class EBoolLogicalOperation","offset":"0x8"},"pad_9":{"type":"uint8_t","offset":"0x9"},"OperandQuery":{"type":"struct FInstancedStruct","offset":"0x10"}},"functions":{}}

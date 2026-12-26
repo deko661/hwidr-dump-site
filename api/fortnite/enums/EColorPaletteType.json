@@ -1,0 +1,1 @@
+{"name":"EColorPaletteType","values":{"Midi":"0","EColorPaletteType_MAX":"1","AllAtOnce":"2"},"content":"// Enum /Script/SparksStageShowRuntime.EColorPaletteType\nenum class EColorPaletteType : uint8_t\n{\n\tMidi = 0,\n\tEColorPaletteType_MAX = 1,\n\tAllAtOnce = 2,\n};"}

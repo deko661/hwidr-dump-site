@@ -1,0 +1,1 @@
+{"name":"EPCGSubgraphDepthMode","values":{"Depth":"0","EPCGSubgraphDepthMode_MAX":"1","KeepOnlySelectedTags":"2"},"content":"// Enum /Script/PCG.EPCGSubgraphDepthMode\nenum class EPCGSubgraphDepthMode : uint8_t\n{\n\tDepth = 0,\n\tEPCGSubgraphDepthMode_MAX = 1,\n\tKeepOnlySelectedTags = 2,\n};"}

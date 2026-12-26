@@ -1,0 +1,1 @@
+{"name":"EJunoMapContentDrawPreference","values":{"LocalPlayer":"0","CustomMarkers":"1","World":"2","EJunoMapElementSizeType_MAX":"3"},"content":"// Enum /Script/JunoGameUI.EJunoMapContentDrawPreference\nenum class EJunoMapContentDrawPreference : uint8_t\n{\n\tLocalPlayer = 0,\n\tCustomMarkers = 1,\n\tWorld = 2,\n\tEJunoMapElementSizeType_MAX = 3,\n};"}

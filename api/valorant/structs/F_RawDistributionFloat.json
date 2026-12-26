@@ -1,0 +1,1 @@
+{"name":"F_RawDistributionFloat","parent":"","size":"0x30","members":{"Table":{"type":"std::uint8_t","offset":"0x0"},"MinValue":{"type":"float","offset":"0x20"},"MaxValue":{"type":"float","offset":"0x24"},"Distribution":{"type":"void*","offset":"0x28"}},"functions":{}}

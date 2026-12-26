@@ -1,0 +1,1 @@
+{"name":"UFoundationDMRMythicWPNAnimInstance","parent":"UAnimInstance","size":"0x280","members":{"pad_178":{"type":"uint8_t","offset":"0x178"},"bOnChargeEnd":{"type":"bool","offset":"0x270"},"bOnChargeStart":{"type":"bool","offset":"0x271"},"pad_272":{"type":"uint8_t","offset":"0x272"}},"functions":{}}

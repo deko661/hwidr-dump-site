@@ -1,0 +1,1 @@
+{"name":"StateTreeEventQueue","parent":"","size":"0x18","members":{"SharedEvents":{"type":"struct TArray<struct FStateTreeSharedEvent>","offset":"0x0"},"pad_10":{"type":"uint8_t","offset":"0x10"}},"functions":{}}

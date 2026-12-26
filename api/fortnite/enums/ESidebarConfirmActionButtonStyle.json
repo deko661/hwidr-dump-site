@@ -1,0 +1,1 @@
+{"name":"ESidebarConfirmActionButtonStyle","values":{"Default":"0","ESidebarConfirmActionButtonStyle_MAX":"1","RuntimeComponent":"2"},"content":"// Enum /Script/SidebarUI.ESidebarConfirmActionButtonStyle\nenum class ESidebarConfirmActionButtonStyle : uint8_t\n{\n\tDefault = 0,\n\tESidebarConfirmActionButtonStyle_MAX = 1,\n\tRuntimeComponent = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"F_AresProgressBarStageInfo","parent":"","size":"0x8","members":{"SegmentIndex":{"type":"std::int32_t","offset":"0x0"},"bCompleted":{"type":"std::uint8_t","offset":"0x4"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

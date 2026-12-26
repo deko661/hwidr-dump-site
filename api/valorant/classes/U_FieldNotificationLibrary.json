@@ -1,0 +1,1 @@
+{"name":"U_FieldNotificationLibrary","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"BroadcastFieldsValueChanged":{"offset":"","flags":""},"BroadcastFieldValueChanged":{"offset":"","flags":""},"SetPropertyValueAndBroadcast":{"offset":"","flags":""},"SetPropertyValueAndBroadcastFields":{"offset":"","flags":""}}}

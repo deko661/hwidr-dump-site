@@ -1,0 +1,1 @@
+{"name":"F_XRDeviceId","parent":"","size":"0x10","members":{"SystemName":{"type":"FName","offset":"0x0"},"DeviceID":{"type":"std::int32_t","offset":"0xC"}},"functions":{}}

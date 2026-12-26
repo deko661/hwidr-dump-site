@@ -1,0 +1,1 @@
+{"name":"AutomationExecutionEntry","parent":"","size":"0x58","members":{"Event":{"type":"struct FAutomationEvent","offset":"0x0"},"Filename":{"type":"class FString","offset":"0x38"},"LineNumber":{"type":"int32_t","offset":"0x48"},"pad_4c":{"type":"uint8_t","offset":"0x4c"},"Timestamp":{"type":"struct FDateTime","offset":"0x50"}},"functions":{}}

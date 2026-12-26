@@ -1,0 +1,1 @@
+{"name":"UFortSkeletalAudioAssetBank","parent":"UDataAsset","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"BoneConfigs":{"type":"struct TArray<struct FSkeletalAudioBoneConfig>","offset":"0x28"}},"functions":{}}

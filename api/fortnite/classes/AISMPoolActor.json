@@ -1,0 +1,1 @@
+{"name":"AISMPoolActor","parent":"AActor","size":"0x280","members":{"ISMPoolComp":{"type":"class UISMPoolComponent*","offset":"0x278"}},"functions":{}}

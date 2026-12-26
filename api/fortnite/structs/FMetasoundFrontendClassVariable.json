@@ -1,0 +1,1 @@
+{"name":"FMetasoundFrontendClassVariable","parent":"FMetasoundFrontendClassVertex","size":"0x88","members":{"pad_2c":{"type":"uint8_t","offset":"0x2c"},"DefaultLiteral":{"type":"struct FMetasoundFrontendLiteral","offset":"0x30"}},"functions":{}}

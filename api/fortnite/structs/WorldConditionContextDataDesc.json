@@ -1,0 +1,1 @@
+{"name":"WorldConditionContextDataDesc","parent":"","size":"0x10","members":{"Struct":{"type":"class UStruct*","offset":"0x0"},"Name":{"type":"struct FName","offset":"0x8"},"Type":{"type":"enum class EWorldConditionContextDataType","offset":"0xc"},"pad_d":{"type":"uint8_t","offset":"0xd"}},"functions":{}}

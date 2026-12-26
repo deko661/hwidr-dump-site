@@ -1,0 +1,1 @@
+{"name":"ERetargetTranslationMode","values":{"None":"0","Absolute":"1","StretchBoneLengthNonUniformly":"2"},"content":"// Enum /Script/IKRig.ERetargetTranslationMode\nenum class ERetargetTranslationMode : uint8_t\n{\n\tNone = 0,\n\tAbsolute = 1,\n\tStretchBoneLengthNonUniformly = 2,\n};"}

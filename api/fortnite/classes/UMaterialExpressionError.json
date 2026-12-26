@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionError","parent":"UMaterialExpression","size":"0xc8","members":{"Message":{"type":"class FString","offset":"0xb0"},"Type":{"type":"enum class EMaterialExpressionErrorType","offset":"0xc0"},"pad_c1":{"type":"uint8_t","offset":"0xc1"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ELocationBoneSocketSelectionMethod","values":{"BONESOCKETSEL_Sequential":"0","BONESOCKETSEL_MAX":"1","BONESOCKETSOURCE_Bones":"2"},"content":"// Enum /Script/CascadeRuntime.ELocationBoneSocketSelectionMethod\nenum class ELocationBoneSocketSelectionMethod : uint8_t\n{\n\tBONESOCKETSEL_Sequential = 0,\n\tBONESOCKETSEL_MAX = 1,\n\tBONESOCKETSOURCE_Bones = 2,\n};"}

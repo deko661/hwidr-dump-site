@@ -1,0 +1,1 @@
+{"name":"EAnimSequenceRootMotionMode","values":{"RefPose":"0","EAnimSequenceRootMotionMode_MAX":"1","Loop":"2"},"content":"// Enum /Script/Engine.EAnimSequenceRootMotionMode\nenum class EAnimSequenceRootMotionMode : uint8_t\n{\n\tRefPose = 0,\n\tEAnimSequenceRootMotionMode_MAX = 1,\n\tLoop = 2,\n};"}

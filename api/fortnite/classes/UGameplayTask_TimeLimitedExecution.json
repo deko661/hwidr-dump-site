@@ -1,0 +1,1 @@
+{"name":"UGameplayTask_TimeLimitedExecution","parent":"UGameplayTask","size":"0x98","members":{"OnFinished":{"type":"struct FMulticastScriptDelegate","offset":"0x60"},"OnTimeExpired":{"type":"struct FMulticastScriptDelegate","offset":"0x70"},"pad_80":{"type":"uint8_t","offset":"0x80"}},"functions":{}}

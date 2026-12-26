@@ -1,0 +1,1 @@
+{"name":"SlateIMSpinBoxFloatParams","parent":"","size":"0x10","members":{"min":{"type":"uint8_t","offset":"0x0"},"max":{"type":"uint8_t","offset":"0x8"}},"functions":{}}

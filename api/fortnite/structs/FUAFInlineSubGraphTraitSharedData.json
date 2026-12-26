@@ -1,0 +1,1 @@
+{"name":"FUAFInlineSubGraphTraitSharedData","parent":"FAnimNextTraitSharedData","size":"0x20","members":{"Graph":{"type":"class UAFAnimGraph*","offset":"0x0"},"ReferencePoseChild":{"type":"struct FAnimNextTraitHandle","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"},"Inputs":{"type":"struct TArray<struct FUAFInlineSubGraphInputBinding>","offset":"0x10"}},"functions":{}}

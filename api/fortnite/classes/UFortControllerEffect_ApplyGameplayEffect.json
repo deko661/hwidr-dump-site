@@ -1,0 +1,1 @@
+{"name":"UFortControllerEffect_ApplyGameplayEffect","parent":"UFortControllerEffect_ApplyGameplayEffectBase","size":"0x78","members":{"pad_3c":{"type":"uint8_t","offset":"0x3c"},"ParameterQuantity":{"type":"struct FScalableFloat","offset":"0x40"},"AnalyticsEventAttributeName":{"type":"class FString","offset":"0x68"}},"functions":{}}

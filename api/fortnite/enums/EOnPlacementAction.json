@@ -1,0 +1,1 @@
+{"name":"EOnPlacementAction","values":{"IgnoreOnly":"0","EOnPlacementAction_MAX":"1","InvalidToBuild":"2"},"content":"// Enum /Script/JunoGameNative.EOnPlacementAction\nenum class EOnPlacementAction : uint8_t\n{\n\tIgnoreOnly = 0,\n\tEOnPlacementAction_MAX = 1,\n\tInvalidToBuild = 2,\n};"}

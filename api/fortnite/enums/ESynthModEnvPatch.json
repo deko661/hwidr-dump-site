@@ -1,0 +1,1 @@
+{"name":"ESynthModEnvPatch","values":{"PatchToNone":"0","PatchToFilterFreq":"1","PatchToLFO1Gain":"2","PatchToLFO1Freq":"3","Count":"4"},"content":"// Enum /Script/Synthesis.ESynthModEnvPatch\nenum class ESynthModEnvPatch : uint8_t\n{\n\tPatchToNone = 0,\n\tPatchToFilterFreq = 1,\n\tPatchToLFO1Gain = 2,\n\tPatchToLFO1Freq = 3,\n\tCount = 4,\n};"}

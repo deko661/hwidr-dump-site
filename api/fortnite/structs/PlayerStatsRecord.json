@@ -1,0 +1,1 @@
+{"name":"PlayerStatsRecord","parent":"","size":"0x8c","members":{"Stats":{"type":"int32_t","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"}},"functions":{}}

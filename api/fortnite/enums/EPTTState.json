@@ -1,0 +1,1 @@
+{"name":"EPTTState","values":{"Enabled":"0","EPTTState_MAX":"1","LocalPawn":"2"},"content":"// Enum /Script/FortniteGame.EPTTState\nenum class EPTTState : uint8_t\n{\n\tEnabled = 0,\n\tEPTTState_MAX = 1,\n\tLocalPawn = 2,\n};"}

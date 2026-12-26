@@ -1,0 +1,1 @@
+{"name":"EPilgrimStreamEndReason","values":{"Finished":"0","Errored":"1","EPilgrimStreamEndReason_MAX":"2","None":"4"},"content":"// Enum /Script/PilgrimQuickplayRuntime.EPilgrimStreamEndReason\nenum class EPilgrimStreamEndReason : uint8_t\n{\n\tFinished = 0,\n\tErrored = 1,\n\tEPilgrimStreamEndReason_MAX = 2,\n\tNone = 4,\n};"}

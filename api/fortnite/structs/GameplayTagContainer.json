@@ -1,0 +1,1 @@
+{"name":"GameplayTagContainer","parent":"","size":"0x20","members":{"GameplayTags":{"type":"struct TArray<struct FGameplayTag>","offset":"0x0"},"ParentTags":{"type":"struct TArray<struct FGameplayTag>","offset":"0x10"}},"functions":{}}

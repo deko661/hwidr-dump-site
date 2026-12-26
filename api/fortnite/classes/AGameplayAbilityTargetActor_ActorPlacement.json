@@ -1,0 +1,1 @@
+{"name":"AGameplayAbilityTargetActor_ActorPlacement","parent":"AGameplayAbilityTargetActor_GroundTrace","size":"0x410","members":{"pad_3d8":{"type":"uint8_t","offset":"0x3d8"},"PlacedActorClass":{"type":"class UObject*","offset":"0x3f0"},"PlacedActorMaterial":{"type":"class UMaterialInterface*","offset":"0x3f8"},"pad_400":{"type":"uint8_t","offset":"0x400"}},"functions":{}}

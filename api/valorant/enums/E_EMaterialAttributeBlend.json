@@ -1,0 +1,1 @@
+{"name":"E_EMaterialAttributeBlend","values":{"Blend":"0","UseA":"1","UseB":"2","EMaterialAttributeBlend_MAX":"3"},"content":"// Object index 11029\n    enum class E_EMaterialAttributeBlend : std::uint8_t\n    {\n        Blend = 0,\n        UseA = 1,\n        UseB = 2,\n        EMaterialAttributeBlend_MAX = 3,\n    };"}

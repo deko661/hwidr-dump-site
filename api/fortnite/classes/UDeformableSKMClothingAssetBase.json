@@ -1,0 +1,1 @@
+{"name":"UDeformableSKMClothingAssetBase","parent":"UClothingAssetBase","size":"0x48","members":{"AssetModels":{"type":"struct TArray<struct FDeformableSKMClothingAssetModel>","offset":"0x38"}},"functions":{}}

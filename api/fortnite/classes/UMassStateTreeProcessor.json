@@ -1,0 +1,1 @@
+{"name":"UMassStateTreeProcessor","parent":"UMassSignalProcessorBase","size":"0xb00","members":{"pad_5e":{"type":"uint8_t","offset":"0x5e"},"HandledStateTrees":{"type":"struct TArray<class UStateTree*>","offset":"0xae8"},"bProcessEntitiesInParallel":{"type":"bool","offset":"0xaf8"},"pad_af9":{"type":"uint8_t","offset":"0xaf9"}},"functions":{}}

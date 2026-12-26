@@ -1,0 +1,1 @@
+{"name":"ESourceEffectFilterParam","values":{"FilterFrequency":"0","Count":"3","SerialMode":"2"},"content":"// Enum /Script/Synthesis.ESourceEffectFilterParam\nenum class ESourceEffectFilterParam : uint8_t\n{\n\tFilterFrequency = 0,\n\tCount = 1,\n\tSerialMode = 2,\n\tCount = 3,\n};"}

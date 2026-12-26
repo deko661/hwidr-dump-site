@@ -1,0 +1,1 @@
+{"name":"UNaliSnapQuickbarViewModel","parent":"UMVVMViewModelBase","size":"0xb0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Slots":{"type":"struct TArray<class UNaliSnapQuickbarSlotViewModel*>","offset":"0x98"},"FocusedSlotIndex":{"type":"int32_t","offset":"0xa8"},"pad_ac":{"type":"uint8_t","offset":"0xac"}},"functions":{}}

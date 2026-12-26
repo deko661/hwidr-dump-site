@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_DestroyActorsAndComponents","parent":"AFortAthenaMutator","size":"0x318","members":{"pad_2e6":{"type":"uint8_t","offset":"0x2e6"},"ActorDefinitions":{"type":"struct TArray<struct FDestroyActorsAndComponentsMutator_ActorDefinition>","offset":"0x2e8"},"pad_2f8":{"type":"uint8_t","offset":"0x2f8"}},"functions":{}}

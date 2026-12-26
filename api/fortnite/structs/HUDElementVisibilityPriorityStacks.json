@@ -1,0 +1,1 @@
+{"name":"HUDElementVisibilityPriorityStacks","parent":"","size":"0x10","members":{"HUDElementVisbilityStacksByPriority":{"type":"struct TArray<struct FHUDElementVisibilityModSourceStack>","offset":"0x0"}},"functions":{}}

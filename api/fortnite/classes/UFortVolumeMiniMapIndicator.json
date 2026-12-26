@@ -1,0 +1,1 @@
+{"name":"UFortVolumeMiniMapIndicator","parent":"UFortMiniMapIndicator","size":"0x320","members":{"pad_50":{"type":"uint8_t","offset":"0x50"},"PerimeterBrush":{"type":"struct FSlateBrush","offset":"0x170"},"OnRadarBrush":{"type":"struct FSlateBrush","offset":"0x220"},"pad_2d0":{"type":"uint8_t","offset":"0x2d0"}},"functions":{}}

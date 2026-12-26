@@ -1,0 +1,1 @@
+{"name":"EJunoCampUpgradeRewardFilters","values":{"None":"0","BiomeSpecific":"1","CampSpecific":"2","EJunoCampUpgradeRewardFilters_MAX":"4"},"content":"// Enum /Script/JunoGameNative.EJunoCampUpgradeRewardFilters\nenum class EJunoCampUpgradeRewardFilters : uint8_t\n{\n\tNone = 0,\n\tBiomeSpecific = 1,\n\tCampSpecific = 2,\n\tEJunoCampUpgradeRewardFilters_MAX = 4,\n};"}

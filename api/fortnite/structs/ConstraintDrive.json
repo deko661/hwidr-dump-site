@@ -1,0 +1,1 @@
+{"name":"ConstraintDrive","parent":"","size":"0x10","members":{"Stiffness":{"type":"float","offset":"0x0"},"Damping":{"type":"float","offset":"0x4"},"MaxForce":{"type":"float","offset":"0x8"},"pad_d":{"type":"uint8_t","offset":"0xd"},"bEnablePositionDrive":{"type":"bool","offset":"0xc"},"bEnableVelocityDrive":{"type":"bool","offset":"0xc"}},"functions":{}}

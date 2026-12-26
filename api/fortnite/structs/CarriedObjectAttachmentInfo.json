@@ -1,0 +1,1 @@
+{"name":"CarriedObjectAttachmentInfo","parent":"","size":"0x40","members":{"AttachParent":{"type":"class AActor*","offset":"0x0"},"SocketName":{"type":"struct FName","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"},"RelativeTranslation":{"type":"struct FVector","offset":"0x10"},"RelativeRotation":{"type":"struct FRotator","offset":"0x28"}},"functions":{}}

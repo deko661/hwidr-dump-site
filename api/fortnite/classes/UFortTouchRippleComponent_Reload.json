@@ -1,0 +1,1 @@
+{"name":"UFortTouchRippleComponent_Reload","parent":"UFortTouchRippleComponent","size":"0x78","members":{"pad_48":{"type":"uint8_t","offset":"0x48"},"RippleRepeatTime":{"type":"float","offset":"0x50"},"CurrentWeapon":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x54"},"pad_5c":{"type":"uint8_t","offset":"0x5c"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"InterchangeCurve","parent":"","size":"0x20","members":{"Keys":{"type":"struct TArray<struct FInterchangeCurveKey>","offset":"0x0"},"ChannelName":{"type":"class FString","offset":"0x10"}},"functions":{}}

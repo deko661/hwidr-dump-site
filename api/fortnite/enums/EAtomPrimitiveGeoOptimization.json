@@ -1,0 +1,1 @@
+{"name":"EAtomPrimitiveGeoOptimization","values":{"Default":"0","UseApproximationForLODs":"1","SmashThrough":"2","EBloomingPledgeRumor_MAX":"3"},"content":"// Enum /Script/AtomRuntime.EAtomPrimitiveGeoOptimization\nenum class EAtomPrimitiveGeoOptimization : uint8_t\n{\n\tDefault = 0,\n\tUseApproximationForLODs = 1,\n\tSmashThrough = 2,\n\tEBloomingPledgeRumor_MAX = 3,\n};"}

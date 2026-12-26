@@ -1,0 +1,1 @@
+{"name":"F_Box3f","parent":"","size":"0x1C","members":{"Min":{"type":"std::uint8_t","offset":"0x0"},"Max":{"type":"std::uint8_t","offset":"0xC"},"IsValid":{"type":"std::uint8_t","offset":"0x18"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

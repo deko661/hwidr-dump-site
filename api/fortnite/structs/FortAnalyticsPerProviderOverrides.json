@@ -1,0 +1,1 @@
+{"name":"FortAnalyticsPerProviderOverrides","parent":"","size":"0x50","members":{"ProviderType":{"type":"class FString","offset":"0x0"},"Environment":{"type":"class FString","offset":"0x10"},"Domain":{"type":"class FString","offset":"0x20"},"Path":{"type":"class FString","offset":"0x30"},"AltDomains":{"type":"struct TArray<class FString>","offset":"0x40"}},"functions":{}}

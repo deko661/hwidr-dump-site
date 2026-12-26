@@ -1,0 +1,1 @@
+{"name":"EARPlaneOrientation","values":{"Horizontal":"0","Diagonal":"1","None":"2","MeshWithClassification":"3"},"content":"// Enum /Script/AugmentedReality.EARPlaneOrientation\nenum class EARPlaneOrientation : uint8_t\n{\n\tHorizontal = 0,\n\tDiagonal = 1,\n\tNone = 2,\n\tMeshWithClassification = 3,\n};"}

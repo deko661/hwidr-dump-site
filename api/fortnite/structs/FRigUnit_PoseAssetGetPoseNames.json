@@ -1,0 +1,1 @@
+{"name":"FRigUnit_PoseAssetGetPoseNames","parent":"FRigUnit_PoseAssetBase","size":"0x20","members":{"PoseNames":{"type":"struct TArray<struct FName>","offset":"0x10"}},"functions":{}}

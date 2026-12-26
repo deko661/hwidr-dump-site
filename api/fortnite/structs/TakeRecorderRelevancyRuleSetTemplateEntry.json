@@ -1,0 +1,1 @@
+{"name":"TakeRecorderRelevancyRuleSetTemplateEntry","parent":"","size":"0x40","members":{"ID":{"type":"struct FGuid","offset":"0x0"},"Evaluator":{"type":"struct FTakeRecorderRelevancyEvaluatorDefinition","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FMetaSoundDynamicInterfaceNodeConfiguration","parent":"FMetaSoundFrontendNodeConfiguration","size":"0x28","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SubInterfaceCounts":{"type":"uint8_t>","offset":"0x8"},"VariantSelections":{"type":"uint8_t>","offset":"0x18"}},"functions":{}}

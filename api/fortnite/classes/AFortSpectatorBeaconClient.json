@@ -1,0 +1,1 @@
+{"name":"AFortSpectatorBeaconClient","parent":"ASpectatorBeaconClient","size":"0x478","members":{"pad_3f3":{"type":"uint8_t","offset":"0x3f3"},"ReconnectionInitialTimeout":{"type":"float","offset":"0x468"},"ReconnectionTimeout":{"type":"float","offset":"0x46c"},"bHasReconnected":{"type":"bool","offset":"0x470"},"pad_471":{"type":"uint8_t","offset":"0x471"}},"functions":{}}

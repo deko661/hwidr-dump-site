@@ -1,0 +1,1 @@
+{"name":"FortRuntimeLandscapeLocalComponentReference","parent":"","size":"0x18","members":{"CachedComponent":{"type":"class UPrimitiveComponent*","offset":"0x0"},"OverrideComponent":{"type":"class UPrimitiveComponent*","offset":"0x8"},"ComponentName":{"type":"struct FName","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

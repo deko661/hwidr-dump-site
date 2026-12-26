@@ -1,0 +1,1 @@
+{"name":"UPawnBoomboxUIManager","parent":"UControllerComponent","size":"0xd8","members":{"SceneToAdd":{"type":"class UDynamicUIScene*","offset":"0xb8"},"pad_c0":{"type":"uint8_t","offset":"0xc0"},"BoomboxPlayingTag":{"type":"struct FGameplayTag","offset":"0xc4"},"pad_c8":{"type":"uint8_t","offset":"0xc8"}},"functions":{}}

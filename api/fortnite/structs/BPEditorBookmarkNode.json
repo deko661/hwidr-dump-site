@@ -1,0 +1,1 @@
+{"name":"BPEditorBookmarkNode","parent":"","size":"0x30","members":{"NodeGUID":{"type":"struct FGuid","offset":"0x0"},"ParentGuid":{"type":"struct FGuid","offset":"0x10"},"DisplayName":{"type":"class FText","offset":"0x20"}},"functions":{}}

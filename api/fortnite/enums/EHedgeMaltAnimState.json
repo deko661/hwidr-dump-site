@@ -1,0 +1,1 @@
+{"name":"EHedgeMaltAnimState","values":{"Died":"0","Running":"1","Dying":"2","AdditiveHitReact":"3","Falling":"4","RangedAttack":"5"},"content":"// Enum /Script/JunoEnemiesHedgeMaltRuntime.EHedgeMaltAnimState\nenum class EHedgeMaltAnimState : uint8_t\n{\n\tDied = 0,\n\tRunning = 1,\n\tDying = 2,\n\tAdditiveHitReact = 3,\n\tFalling = 4,\n\tRangedAttack = 5,\n};"}

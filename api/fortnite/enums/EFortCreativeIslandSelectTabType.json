@@ -1,0 +1,1 @@
+{"name":"EFortCreativeIslandSelectTabType","values":{"IslandCode":"0","EFortCreativeIslandSelectTabType_MAX":"1","Unknown":"2"},"content":"// Enum /Script/FortniteUI.EFortCreativeIslandSelectTabType\nenum class EFortCreativeIslandSelectTabType : uint8_t\n{\n\tIslandCode = 0,\n\tEFortCreativeIslandSelectTabType_MAX = 1,\n\tUnknown = 2,\n};"}

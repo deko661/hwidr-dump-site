@@ -1,0 +1,1 @@
+{"name":"JunoKnowledgeRecipeServerState","parent":"","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ResultItem":{"type":"class UItemDefinitionBase*","offset":"0x40"},"pad_48":{"type":"uint8_t","offset":"0x48"}},"functions":{}}

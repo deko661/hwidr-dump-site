@@ -1,0 +1,1 @@
+{"name":"UGlobalViewModelUIStateComponent","parent":"UIStateComponent","size":"0x68","members":{"Configuration":{"type":"class UGlobalViewModelUIStateComponentConfiguration*","offset":"0x48"},"ConditionContextKeys":{"type":"struct TSet<uint8_t>","offset":"0x50"},"pad_60":{"type":"uint8_t","offset":"0x60"}},"functions":{}}

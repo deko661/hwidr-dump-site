@@ -1,0 +1,1 @@
+{"name":"UFortGameFeatureAction_AddSettingRegistry","parent":"UGameFeatureAction","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"RegistryManifests":{"type":"struct TArray<struct FSettingRegistryManifest>","offset":"0x28"}},"functions":{}}

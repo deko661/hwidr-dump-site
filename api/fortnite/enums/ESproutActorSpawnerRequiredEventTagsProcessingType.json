@@ -1,0 +1,1 @@
+{"name":"ESproutActorSpawnerRequiredEventTagsProcessingType","values":{"ContainAll":"0","Count":"1","NewItem":"2","Unchanged":"3"},"content":"// Enum /Script/SproutNativeRuntime.ESproutActorSpawnerRequiredEventTagsProcessingType\nenum class ESproutActorSpawnerRequiredEventTagsProcessingType : uint8_t\n{\n\tContainAll = 0,\n\tCount = 1,\n\tNewItem = 2,\n\tUnchanged = 3,\n};"}

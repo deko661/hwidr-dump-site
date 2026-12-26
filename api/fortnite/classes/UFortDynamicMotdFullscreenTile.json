@@ -1,0 +1,1 @@
+{"name":"UFortDynamicMotdFullscreenTile","parent":"UCommonActivatableWidget","size":"0x4b0","members":{"pad_49c":{"type":"uint8_t","offset":"0x49c"},"Motd":{"type":"class UMotdViewModel*","offset":"0x4a0"},"MediaPlayer":{"type":"class UFortDynamicMotdMediaPlayer*","offset":"0x4a8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortCameraMode_SpecialEventFocalPoint","parent":"UFortCameraMode_FocalPoint","size":"0x20b0","members":{"pad_2098":{"type":"uint8_t","offset":"0x2098"},"OverrideTransitionTime":{"type":"float","offset":"0x20a0"},"pad_20a4":{"type":"uint8_t","offset":"0x20a4"}},"functions":{}}

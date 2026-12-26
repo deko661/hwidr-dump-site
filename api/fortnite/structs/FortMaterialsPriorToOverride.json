@@ -1,0 +1,1 @@
+{"name":"FortMaterialsPriorToOverride","parent":"","size":"0x10","members":{"OwnedMaterials_AssumeExternalOrder":{"type":"struct TArray<class UMaterialInterface*>","offset":"0x0"}},"functions":{}}

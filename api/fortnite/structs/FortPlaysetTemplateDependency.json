@@ -1,0 +1,1 @@
+{"name":"FortPlaysetTemplateDependency","parent":"","size":"0x20","members":{"Indices":{"type":"struct TArray<int32_t>","offset":"0x0"},"Instances":{"type":"struct TArray<int32_t>","offset":"0x10"}},"functions":{}}

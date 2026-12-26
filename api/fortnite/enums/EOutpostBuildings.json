@@ -1,0 +1,1 @@
+{"name":"EOutpostBuildings","values":{"StormShield":"0","StorageVault":"1","EOutpostBuildings_MAX":"2","NoChange":"4"},"content":"// Enum /Script/FortniteGame.EOutpostBuildings\nenum class EOutpostBuildings : uint8_t\n{\n\tStormShield = 0,\n\tStorageVault = 1,\n\tEOutpostBuildings_MAX = 2,\n\tNoChange = 4,\n};"}

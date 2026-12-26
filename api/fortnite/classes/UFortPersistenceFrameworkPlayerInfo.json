@@ -1,0 +1,1 @@
+{"name":"UFortPersistenceFrameworkPlayerInfo","parent":"UPersistenceFrameworkFilteredListContainer","size":"0x150","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SaveControl":{"type":"struct FPersistenceFrameworkSaveControl","offset":"0x118"},"pad_128":{"type":"uint8_t","offset":"0x128"}},"functions":{}}

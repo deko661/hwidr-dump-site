@@ -1,0 +1,1 @@
+{"name":"EExtractableActorNavDirection","values":{"Left":"0","EExtractableActorNavDirection_MAX":"1","Inactive":"2"},"content":"// Enum /Script/SpriteExtractionFrontendUI.EExtractableActorNavDirection\nenum class EExtractableActorNavDirection : uint8_t\n{\n\tLeft = 0,\n\tEExtractableActorNavDirection_MAX = 1,\n\tInactive = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FAnimNode_ControlRigInputPose","parent":"FAnimNode_Base","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"InputPose":{"type":"struct FPoseLink","offset":"0x10"},"pad_20":{"type":"uint8_t","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"E_EMediaTextureVisibleMipsTiles","values":{"None":"0","Plane":"1","Sphere":"2","EMediaTextureVisibleMipsTiles_MAX":"3"},"content":"// Object index 10889\n    enum class E_EMediaTextureVisibleMipsTiles : std::uint8_t\n    {\n        None = 0,\n        Plane = 1,\n        Sphere = 2,\n        EMediaTextureVisibleMipsTiles_MAX = 3,\n    };"}

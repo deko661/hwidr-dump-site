@@ -1,0 +1,1 @@
+{"name":"F_WidgetCarouselNavigationButtonStyle","parent":"","size":"0x5B0","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"InnerButtonStyle":{"type":"std::uint8_t","offset":"0x10"},"NavigationButtonLeftImage":{"type":"std::uint8_t","offset":"0x410"},"NavigationButtonRightImage":{"type":"std::uint8_t","offset":"0x4E0"}},"functions":{}}

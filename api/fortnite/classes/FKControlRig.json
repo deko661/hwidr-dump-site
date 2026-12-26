@@ -1,0 +1,1 @@
+{"name":"FKControlRig","parent":"UControlRig","size":"0x970","members":{"pad_890":{"type":"uint8_t","offset":"0x890"},"IsControlActive":{"type":"struct TArray<bool>","offset":"0x930"},"ApplyMode":{"type":"enum class EControlRigFKRigExecuteMode","offset":"0x940"},"pad_941":{"type":"uint8_t","offset":"0x941"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"CosmeticModifierMaterialParamEvaluationContext","parent":"","size":"0x18","members":{"WorldContext":{"type":"class UWorld*","offset":"0x0"},"Owner":{"type":"class UObject*","offset":"0x8"},"TimeSinceActivation":{"type":"float","offset":"0x10"},"ActionDuration":{"type":"float","offset":"0x14"}},"functions":{}}

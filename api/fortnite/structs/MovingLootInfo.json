@@ -1,0 +1,1 @@
+{"name":"MovingLootInfo","parent":"","size":"0x18","members":{"LastLocationInOctree":{"type":"struct FVector","offset":"0x0"}},"functions":{}}

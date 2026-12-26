@@ -1,0 +1,1 @@
+{"name":"AISenseConfig_Touch","parent":"AISenseConfig","size":"0x50","members":{"pad_31":{"type":"uint8_t","offset":"0x31"},"DetectionByAffiliation":{"type":"struct FAISenseAffiliationFilter","offset":"0x48"},"pad_4c":{"type":"uint8_t","offset":"0x4c"}},"functions":{}}

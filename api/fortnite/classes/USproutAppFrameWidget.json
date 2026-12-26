@@ -1,0 +1,1 @@
+{"name":"USproutAppFrameWidget","parent":"UCommonUserWidget","size":"0x358","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"AppViewModel":{"type":"class USproutAppViewModel*","offset":"0x330"},"CloseAction":{"type":"struct FDataTableRowHandle","offset":"0x338"},"BackAction":{"type":"struct FDataTableRowHandle","offset":"0x348"}},"functions":{}}

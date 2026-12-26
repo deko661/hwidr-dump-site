@@ -1,0 +1,1 @@
+{"name":"UVerseModuleClass","parent":"UClass","size":"0x198","members":{"pad_128":{"type":"uint8_t","offset":"0x128"},"bHasPersistentMaps":{"type":"bool","offset":"0x190"},"pad_191":{"type":"uint8_t","offset":"0x191"}},"functions":{}}

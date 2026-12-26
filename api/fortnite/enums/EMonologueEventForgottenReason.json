@@ -1,0 +1,1 @@
+{"name":"EMonologueEventForgottenReason","values":{"Removed":"0","Moderation":"1","EMonologueEventForgottenReason_MAX":"2","Request":"4"},"content":"// Enum /Script/Monologue.EMonologueEventForgottenReason\nenum class EMonologueEventForgottenReason : uint8_t\n{\n\tRemoved = 0,\n\tModeration = 1,\n\tEMonologueEventForgottenReason_MAX = 2,\n\tRequest = 4,\n};"}

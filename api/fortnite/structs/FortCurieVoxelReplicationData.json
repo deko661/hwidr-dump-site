@@ -1,0 +1,1 @@
+{"name":"FortCurieVoxelReplicationData","parent":"","size":"0x18","members":{"LastUpdateTime":{"type":"float","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"ReplicationBits":{"type":"struct FFortBitArray","offset":"0x8"}},"functions":{}}

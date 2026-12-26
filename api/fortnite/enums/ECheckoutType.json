@@ -1,0 +1,1 @@
+{"name":"ECheckoutType","values":{"None":"2","Receiptless":"1","RMTPurchase":"3"},"content":"// Enum /Script/GameSubCatalog.ECheckoutType\nenum class ECheckoutType : uint8_t\n{\n\tNone = 0,\n\tReceiptless = 1,\n\tNone = 2,\n\tRMTPurchase = 3,\n};"}

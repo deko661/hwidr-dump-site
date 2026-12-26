@@ -1,0 +1,1 @@
+{"name":"FortBudgetGridCellMemoryStats","parent":"","size":"0x10","members":{"MemoryValue":{"type":"int32_t","offset":"0x0"},"PreviewValue":{"type":"int32_t","offset":"0x4"},"CellIndex":{"type":"struct FIntPoint","offset":"0x8"}},"functions":{}}

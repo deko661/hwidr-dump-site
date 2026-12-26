@@ -1,0 +1,1 @@
+{"name":"FortCreativeAssetCostData","parent":"","size":"0x170","members":{"NameMetaDataMap":{"type":"uint8_t>","offset":"0x0"},"ActorMetadata_Legacy":{"type":"struct FFortActorMetadata","offset":"0x10"},"ActorMetadata":{"type":"struct FFortActorMetadata","offset":"0xc0"}},"functions":{}}

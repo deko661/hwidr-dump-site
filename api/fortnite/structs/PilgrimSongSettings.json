@@ -1,0 +1,1 @@
+{"name":"PilgrimSongSettings","parent":"","size":"0x10","members":{"Song":{"type":"class UPilgrimSongMetadata*","offset":"0x0"},"SongShortName":{"type":"struct FName","offset":"0x8"},"Difficulty":{"type":"enum class EPilgrimSongDifficulty","offset":"0xc"},"TrackType":{"type":"enum class EPilgrimTrackType","offset":"0xd"},"pad_e":{"type":"uint8_t","offset":"0xe"}},"functions":{}}

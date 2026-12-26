@@ -1,0 +1,1 @@
+{"name":"UPersistenceFrameworkServiceDataRootArea","parent":"UPersistenceFrameworkServiceData","size":"0x68","members":{"RootArea":{"type":"class UPersistenceFrameworkRootArea*","offset":"0x58"},"bLoggedOut":{"type":"bool","offset":"0x60"},"pad_61":{"type":"uint8_t","offset":"0x61"}},"functions":{}}

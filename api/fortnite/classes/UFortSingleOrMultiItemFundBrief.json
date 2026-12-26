@@ -1,0 +1,1 @@
+{"name":"UFortSingleOrMultiItemFundBrief","parent":"UFortConversationOptionBrief","size":"0x380","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"SingleItemBrief":{"type":"uint8_t","offset":"0x338"},"MultiItemsBrief":{"type":"uint8_t","offset":"0x358"},"Overlay_Brief":{"type":"class UOverlay*","offset":"0x378"}},"functions":{}}

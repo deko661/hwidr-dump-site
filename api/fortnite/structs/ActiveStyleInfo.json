@@ -1,0 +1,1 @@
+{"name":"ActiveStyleInfo","parent":"","size":"0x40","members":{"PreviousStyle":{"type":"class UFortMaterialStyle*","offset":"0x0"},"CurrentStyle":{"type":"class UFortMaterialStyle*","offset":"0x8"},"CurrentStyleRequest":{"type":"struct FRequestStyleParams","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UAFNotifyDispatchEntry","parent":"","size":"0x48","members":{"Ref":{"type":"struct FAnimNotifyEventReference","offset":"0x0"},"Weight":{"type":"float","offset":"0x38"},"bIsBlendingOut":{"type":"bool","offset":"0x3c"},"pad_3d":{"type":"uint8_t","offset":"0x3d"},"SourceAnim":{"type":"class UAnimSequenceBase*","offset":"0x40"}},"functions":{}}

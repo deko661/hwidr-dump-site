@@ -1,0 +1,1 @@
+{"name":"UJunoBuildingGroupViewModel","parent":"UMVVMViewModelBase","size":"0xd0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"DisplayName":{"type":"class FText","offset":"0x68"},"pad_78":{"type":"uint8_t","offset":"0x78"},"Categories":{"type":"struct TArray<class UJunoBuildingCategoryViewModel*>","offset":"0xc0"}},"functions":{}}

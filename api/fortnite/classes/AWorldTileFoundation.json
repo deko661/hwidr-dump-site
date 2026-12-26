@@ -1,0 +1,1 @@
+{"name":"AWorldTileFoundation","parent":"ABuildingFoundation","size":"0xf80","members":{"pad_f5c":{"type":"uint8_t","offset":"0xf5c"},"NumRotations":{"type":"uint8_t","offset":"0xf60"},"pad_f61":{"type":"uint8_t","offset":"0xf61"}},"functions":{}}

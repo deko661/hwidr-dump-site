@@ -1,0 +1,1 @@
+{"name":"SproutHousingEditPermissions","parent":"","size":"0x18","members":{"PermissionFlags":{"type":"int32_t","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"PersistedEditors":{"type":"struct TArray<struct FUniqueNetIdRepl>","offset":"0x8"}},"functions":{}}

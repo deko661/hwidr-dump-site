@@ -1,0 +1,1 @@
+{"name":"E_EStreamingSourceTargetBehavior","values":{"Include":"0","Exclude":"1","EStreamingSourceTargetBehavior_MAX":"2"},"content":"// Object index 11398\n    enum class E_EStreamingSourceTargetBehavior : std::uint8_t\n    {\n        Include = 0,\n        Exclude = 1,\n        EStreamingSourceTargetBehavior_MAX = 2,\n    };"}

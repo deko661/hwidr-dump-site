@@ -1,0 +1,1 @@
+{"name":"E_ETextFlowDirection","values":{"Auto":"0","LeftToRight":"1","RightToLeft":"2","Culture":"3","ETextFlowDirection_MAX":"4"},"content":"// Object index 9381\n    enum class E_ETextFlowDirection : std::uint8_t\n    {\n        Auto = 0,\n        LeftToRight = 1,\n        RightToLeft = 2,\n        Culture = 3,\n        ETextFlowDirection_MAX = 4,\n    };"}

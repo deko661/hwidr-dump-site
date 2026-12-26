@@ -1,0 +1,1 @@
+{"name":"EBakeCurvatureColorMode","values":{"Grayscale":"0","RedGreenBlue":"1","Absolute":"2","EBakeHeightRangeMode_MAX":"3"},"content":"// Enum /Script/MeshModelingToolsExp.EBakeCurvatureColorMode\nenum class EBakeCurvatureColorMode : uint8_t\n{\n\tGrayscale = 0,\n\tRedGreenBlue = 1,\n\tAbsolute = 2,\n\tEBakeHeightRangeMode_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ENSM_SurfaceExpansionMode","values":{"Inner":"0","Outside":"1","Linear":"2","InCone":"3"},"content":"// Enum /Script/Niagara.ENSM_SurfaceExpansionMode\nenum class ENSM_SurfaceExpansionMode : uint8_t\n{\n\tInner = 0,\n\tOutside = 1,\n\tLinear = 2,\n\tInCone = 3,\n};"}

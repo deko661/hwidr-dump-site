@@ -1,0 +1,1 @@
+{"name":"JunoPOISelectorCacheSizeBucket","parent":"","size":"0x20","members":{"Items":{"type":"struct TArray<struct FJunoPOIRegistryItem>","offset":"0x0"},"Sizes":{"type":"struct TSet<uint8_t>","offset":"0x10"}},"functions":{}}

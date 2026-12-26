@@ -1,0 +1,1 @@
+{"name":"EFortMatchmakingType","values":{"Gathering":"0","QuickPlay":"1","Session":"2","None":"4","HighStakes":"5"},"content":"// Enum /Script/FortniteGame.EFortMatchmakingType\nenum class EFortMatchmakingType : uint8_t\n{\n\tGathering = 0,\n\tQuickPlay = 1,\n\tSession = 2,\n\tNone = 4,\n\tHighStakes = 5,\n};"}

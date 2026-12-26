@@ -1,0 +1,1 @@
+{"name":"EFortPlayerCompanionReactionPriority","values":{"VeryLow":"0","Medium":"1","VeryHigh":"2","Switch":"4","Analog":"5"},"content":"// Enum /Script/PlayerCompanionRuntime.EFortPlayerCompanionReactionPriority\nenum class EFortPlayerCompanionReactionPriority : uint8_t\n{\n\tVeryLow = 0,\n\tMedium = 1,\n\tVeryHigh = 2,\n\tSwitch = 4,\n\tAnalog = 5,\n};"}

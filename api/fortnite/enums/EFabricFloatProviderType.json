@@ -1,0 +1,1 @@
+{"name":"EFabricFloatProviderType","values":{"Continuous":"0","EFabricFloatProviderType_MAX":"1","Cables":"2"},"content":"// Enum /Script/FabricRuntime.EFabricFloatProviderType\nenum class EFabricFloatProviderType : uint8_t\n{\n\tContinuous = 0,\n\tEFabricFloatProviderType_MAX = 1,\n\tCables = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UJunoActorAttributeOverrideComponent","parent":"UFortBuildingActorTagComponent","size":"0xd0","members":{"AttributeOverrideDataRegistry":{"type":"struct FDataRegistryType","offset":"0xb8"},"pad_bc":{"type":"uint8_t","offset":"0xbc"}},"functions":{}}

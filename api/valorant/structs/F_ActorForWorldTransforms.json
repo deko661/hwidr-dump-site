@@ -1,0 +1,1 @@
+{"name":"F_ActorForWorldTransforms","parent":"","size":"0x1C","members":{"Actor":{"type":"std::uint8_t","offset":"0x0"},"Component":{"type":"std::uint8_t","offset":"0x8"},"SocketName":{"type":"FName","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ESproutPlayerHouseSanctionType","values":{"ContentLock":"0","ESproutPlayerHouseSanctionType_MAX":"1","ItemAndCount":"2"},"content":"// Enum /Script/SproutNativeRuntime.ESproutPlayerHouseSanctionType\nenum class ESproutPlayerHouseSanctionType : uint8_t\n{\n\tContentLock = 0,\n\tESproutPlayerHouseSanctionType_MAX = 1,\n\tItemAndCount = 2,\n};"}

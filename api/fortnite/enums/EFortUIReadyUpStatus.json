@@ -1,0 +1,1 @@
+{"name":"EFortUIReadyUpStatus","values":{"Invalid":"0","Play":"1","Join":"2","Watch":"3"},"content":"// Enum /Script/FortniteUI.EFortUIReadyUpStatus\nenum class EFortUIReadyUpStatus : uint8_t\n{\n\tInvalid = 0,\n\tPlay = 1,\n\tJoin = 2,\n\tWatch = 3,\n};"}

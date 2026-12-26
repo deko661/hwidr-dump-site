@@ -1,0 +1,1 @@
+{"name":"UExtractableItemPreviewWidget","parent":"UFortItemPreviewWidget","size":"0x910","members":{"pad_894":{"type":"uint8_t","offset":"0x894"},"AdditionalItemVMs":{"type":"struct TArray<class UFortItemVM*>","offset":"0x8f8"},"pad_908":{"type":"uint8_t","offset":"0x908"}},"functions":{}}

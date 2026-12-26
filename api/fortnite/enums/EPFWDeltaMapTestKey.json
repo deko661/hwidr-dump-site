@@ -1,0 +1,1 @@
+{"name":"EPFWDeltaMapTestKey","values":{"First":"0","Third":"1","Enabled":"2","EPTTState_MAX":"3"},"content":"// Enum /Script/FortniteGame.EPFWDeltaMapTestKey\nenum class EPFWDeltaMapTestKey : uint8_t\n{\n\tFirst = 0,\n\tThird = 1,\n\tEnabled = 2,\n\tEPTTState_MAX = 3,\n};"}

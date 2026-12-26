@@ -1,0 +1,1 @@
+{"name":"ESpecificJobConditionPick","values":{"CurrentJobVolumeTags":"0","ProvidedJobTags":"1","Enabled":"2","Disabled":"3"},"content":"// Enum /Script/SproutNativeRuntime.ESpecificJobConditionPick\nenum class ESpecificJobConditionPick : uint8_t\n{\n\tCurrentJobVolumeTags = 0,\n\tProvidedJobTags = 1,\n\tEnabled = 2,\n\tDisabled = 3,\n};"}

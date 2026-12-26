@@ -1,0 +1,1 @@
+{"name":"SeasonPassUpsellBenefits","parent":"","size":"0x10","members":{"BenefitsByType":{"type":"struct TArray<struct FSeasonPassBenefitData>","offset":"0x0"}},"functions":{}}

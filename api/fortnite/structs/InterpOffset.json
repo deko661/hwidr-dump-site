@@ -1,0 +1,1 @@
+{"name":"InterpOffset","parent":"","size":"0x38","members":{"SamplePoints":{"type":"struct TArray<struct FInterpOffsetData>","offset":"0x0"},"SamplePointsScalar":{"type":"struct FScalableFloat","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ItemVariantHandle","parent":"","size":"0x20","members":{"Item":{"type":"class UItemDefinitionBase*","offset":"0x0"},"ItemVariantGuid":{"type":"struct FGuid","offset":"0x8"},"pad_18":{"type":"uint8_t","offset":"0x18"}},"functions":{}}

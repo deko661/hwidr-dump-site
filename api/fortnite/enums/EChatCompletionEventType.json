@@ -1,0 +1,1 @@
+{"name":"EChatCompletionEventType","values":{"Authentication":"0","Response":"1","Error":"2","ValueSet":"4","ArrayRemove":"5"},"content":"// Enum /Script/ChatCompletion.EChatCompletionEventType\nenum class EChatCompletionEventType : uint8_t\n{\n\tAuthentication = 0,\n\tResponse = 1,\n\tError = 2,\n\tValueSet = 4,\n\tArrayRemove = 5,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UOstrichAlertWidgetBase","parent":"UFortHUDElementWidget","size":"0x380","members":{"pad_370":{"type":"uint8_t","offset":"0x370"},"OwningOstrichVehicle":{"type":"class AFortCharacterVehicle_Ostrich*","offset":"0x378"}},"functions":{}}

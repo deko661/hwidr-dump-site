@@ -1,0 +1,1 @@
+{"name":"InteractionInfoViewModelMonitorPair","parent":"","size":"0x10","members":{"InteractionInfoViewModel":{"type":"class UJunoInteractionInfoViewModel*","offset":"0x0"},"InteractionInfoMonitor":{"type":"class UJunoInteractionInfoMonitorBase*","offset":"0x8"}},"functions":{}}

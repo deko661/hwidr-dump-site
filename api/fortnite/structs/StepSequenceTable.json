@@ -1,0 +1,1 @@
+{"name":"StepSequenceTable","parent":"","size":"0x28","members":{"Pages":{"type":"struct TArray<struct FStepSequencePage>","offset":"0x0"},"Notes":{"type":"struct TArray<struct FStepSequenceNote>","offset":"0x10"},"StepSkipIndex":{"type":"int32_t","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"}},"functions":{}}

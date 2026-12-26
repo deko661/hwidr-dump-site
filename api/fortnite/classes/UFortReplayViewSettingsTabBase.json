@@ -1,0 +1,1 @@
+{"name":"UFortReplayViewSettingsTabBase","parent":"UCommonActivatablePanelLegacy","size":"0x580","members":{"pad_4cb":{"type":"uint8_t","offset":"0x4cb"},"DisplayName":{"type":"class FText","offset":"0x560"},"TabNameId":{"type":"struct FName","offset":"0x570"},"pad_574":{"type":"uint8_t","offset":"0x574"},"Image":{"type":"class UTexture2D*","offset":"0x578"}},"functions":{}}

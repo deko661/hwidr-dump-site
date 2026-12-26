@@ -1,0 +1,1 @@
+{"name":"UAsyncAction_ListenToOnlinePoll","parent":"UBlueprintAsyncActionBase","size":"0x58","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"OnlinePollUpdated":{"type":"struct FMulticastScriptDelegate","offset":"0x30"},"TargetPollId":{"type":"struct FGameplayTag","offset":"0x40"},"pad_44":{"type":"uint8_t","offset":"0x44"}},"functions":{}}

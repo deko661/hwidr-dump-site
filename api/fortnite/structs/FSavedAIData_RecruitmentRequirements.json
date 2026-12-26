@@ -1,0 +1,1 @@
+{"name":"FSavedAIData_RecruitmentRequirements","parent":"FSavedAIData_BaseType","size":"0x10","members":{"Entries":{"type":"struct TArray<struct FSavedAIData_RecruitmentRequirementsPlayerEntry>","offset":"0x0"}},"functions":{}}

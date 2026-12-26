@@ -1,0 +1,1 @@
+{"name":"EUMGItemDropZone","values":{"AboveItem":"0","BelowItem":"1","EUMGItemDropZone_MAX":"2","Constructed":"4"},"content":"// Enum /Script/UMG.EUMGItemDropZone\nenum class EUMGItemDropZone : uint8_t\n{\n\tAboveItem = 0,\n\tBelowItem = 1,\n\tEUMGItemDropZone_MAX = 2,\n\tConstructed = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"URichTextBlockActionDecorator","parent":"URichTextBlockDecorator","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"OwnerWidget":{"type":"class URichTextBlock*","offset":"0x28"},"InputActionTable":{"type":"class UDataTable*","offset":"0x30"}},"functions":{}}

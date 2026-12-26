@@ -1,0 +1,1 @@
+{"name":"USrirachaRanchComponentTemplateWrapper","parent":"UDataAsset","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"MediaSoundPlayerTemplate":{"type":"class UMediaSoundComponent*","offset":"0x28"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortLockerSeasonalFilterRemoteStyleVM","parent":"UFortPerUserViewModel","size":"0xc8","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Icon":{"type":"struct FFortImageReference","offset":"0x88"},"Tint":{"type":"struct FColor","offset":"0xc0"},"pad_c4":{"type":"uint8_t","offset":"0xc4"}},"functions":{}}

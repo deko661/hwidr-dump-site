@@ -1,0 +1,1 @@
+{"name":"EMontageNotifyTickType","values":{"Queued":"0","EMontageNotifyTickType_MAX":"1","MontageLength":"2"},"content":"// Enum /Script/Engine.EMontageNotifyTickType\nenum class EMontageNotifyTickType : uint8_t\n{\n\tQueued = 0,\n\tEMontageNotifyTickType_MAX = 1,\n\tMontageLength = 2,\n};"}

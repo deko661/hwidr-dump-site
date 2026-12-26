@@ -1,0 +1,1 @@
+{"name":"UFortGameplayAbility_RideLightningTrail","parent":"UFortGameplayAbility","size":"0xb58","members":{"MovementExtensionClass":{"type":"class UFortMovementMode_ExtScubaBondOak*","offset":"0xb40"},"TrailClassToSpawn":{"type":"class AFortScubaBondOak_LightningTrail*","offset":"0xb48"},"pad_b50":{"type":"uint8_t","offset":"0xb50"}},"functions":{}}

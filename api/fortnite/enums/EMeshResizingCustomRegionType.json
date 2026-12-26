@@ -1,0 +1,1 @@
+{"name":"EMeshResizingCustomRegionType","values":{"TrilinearInterpolation":"0"},"content":"// Enum /Script/MeshResizingCore.EMeshResizingCustomRegionType\nenum class EMeshResizingCustomRegionType : uint8_t\n{\n\tTrilinearInterpolation = 0,\n};"}

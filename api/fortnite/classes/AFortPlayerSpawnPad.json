@@ -1,0 +1,1 @@
+{"name":"AFortPlayerSpawnPad","parent":"ABuildingSMActor","size":"0xb30","members":{"pad_b0b":{"type":"uint8_t","offset":"0xb0b"},"Chests":{"type":"struct TArray<class UStaticMeshComponent*>","offset":"0xb10"},"pad_b20":{"type":"uint8_t","offset":"0xb20"}},"functions":{}}

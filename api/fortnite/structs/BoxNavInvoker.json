@@ -1,0 +1,1 @@
+{"name":"BoxNavInvoker","parent":"","size":"0x20","members":{"Invoker":{"type":"class AAthenaNavInvokerBox*","offset":"0x0"},"pad_8":{"type":"uint8_t","offset":"0x8"}},"functions":{}}

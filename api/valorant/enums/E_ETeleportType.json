@@ -1,0 +1,1 @@
+{"name":"E_ETeleportType","values":{"None":"0","TeleportPhysics":"1","ResetPhysics":"2","ETeleportType_MAX":"3"},"content":"// Object index 9759\n    enum class E_ETeleportType : std::uint8_t\n    {\n        None = 0,\n        TeleportPhysics = 1,\n        ResetPhysics = 2,\n        ETeleportType_MAX = 3,\n    };"}

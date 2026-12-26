@@ -1,0 +1,1 @@
+{"name":"AtomLUCTRemappedColorTable","parent":"","size":"0x10","members":{"Entries":{"type":"struct TArray<struct FAtomLUCTRemappedColorEntry>","offset":"0x0"}},"functions":{}}

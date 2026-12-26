@@ -1,0 +1,1 @@
+{"name":"FFortVerbMessage_MovementModeChanged","parent":"FVerbMessage","size":"0x88","members":{"pad_60":{"type":"uint8_t","offset":"0x60"},"NewMovementMode":{"type":"enum class EDistanceTravelMode","offset":"0x80"},"PreviousMovementMode":{"type":"enum class EDistanceTravelMode","offset":"0x81"},"pad_82":{"type":"uint8_t","offset":"0x82"}},"functions":{}}

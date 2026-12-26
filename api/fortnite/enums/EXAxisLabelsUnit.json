@@ -1,0 +1,1 @@
+{"name":"EXAxisLabelsUnit","values":{"Samples":"0","EXAxisLabelsUnit_MAX":"1","Linear":"2"},"content":"// Enum /Script/AudioWidgets.EXAxisLabelsUnit\nenum class EXAxisLabelsUnit : uint8_t\n{\n\tSamples = 0,\n\tEXAxisLabelsUnit_MAX = 1,\n\tLinear = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EAudioSpectrogramFrequencyAxisScale","values":{"Linear":"0","EAudioSpectrogramFrequencyAxisScale_MAX":"1","Analog":"2"},"content":"// Enum /Script/AudioWidgets.EAudioSpectrogramFrequencyAxisScale\nenum class EAudioSpectrogramFrequencyAxisScale : uint8_t\n{\n\tLinear = 0,\n\tEAudioSpectrogramFrequencyAxisScale_MAX = 1,\n\tAnalog = 2,\n};"}

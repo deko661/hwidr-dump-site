@@ -1,0 +1,1 @@
+{"name":"USoundNodeDelay","parent":"USoundNode","size":"0x50","members":{"pad_38":{"type":"uint8_t","offset":"0x38"},"DelayMin":{"type":"float","offset":"0x48"},"DelayMax":{"type":"float","offset":"0x4c"}},"functions":{}}

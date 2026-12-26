@@ -1,0 +1,1 @@
+{"name":"EGameplayTagMatchDirection","values":{"RowValueInInput":"0","EGameplayTagMatchDirection_MAX":"1","PrimaryActor":"2"},"content":"// Enum /Script/Chooser.EGameplayTagMatchDirection\nenum class EGameplayTagMatchDirection : uint8_t\n{\n\tRowValueInInput = 0,\n\tEGameplayTagMatchDirection_MAX = 1,\n\tPrimaryActor = 2,\n};"}

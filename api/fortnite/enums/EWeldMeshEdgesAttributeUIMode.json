@@ -1,0 +1,1 @@
+{"name":"EWeldMeshEdgesAttributeUIMode","values":{"None":"0","OnFullMesh":"1","DisplaySprayTexture":"2","SwitchTextures":"3"},"content":"// Enum /Script/MeshModelingTools.EWeldMeshEdgesAttributeUIMode\nenum class EWeldMeshEdgesAttributeUIMode : uint8_t\n{\n\tNone = 0,\n\tOnFullMesh = 1,\n\tDisplaySprayTexture = 2,\n\tSwitchTextures = 3,\n};"}

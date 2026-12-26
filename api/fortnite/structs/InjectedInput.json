@@ -1,0 +1,1 @@
+{"name":"InjectedInput","parent":"","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Triggers":{"type":"struct TArray<class UInputTrigger*>","offset":"0x20"},"Modifiers":{"type":"struct TArray<class UInputModifier*>","offset":"0x30"}},"functions":{}}

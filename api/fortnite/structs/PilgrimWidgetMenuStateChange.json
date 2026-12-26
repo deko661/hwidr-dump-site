@@ -1,0 +1,1 @@
+{"name":"PilgrimWidgetMenuStateChange","parent":"","size":"0x20","members":{"WidgetClassPath":{"type":"struct FSoftClassPath","offset":"0x0"},"ReplayTime":{"type":"float","offset":"0x18"},"bMenuOpen":{"type":"bool","offset":"0x1c"},"pad_1d":{"type":"uint8_t","offset":"0x1d"}},"functions":{}}

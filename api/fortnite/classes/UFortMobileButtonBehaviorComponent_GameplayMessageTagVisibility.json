@@ -1,0 +1,1 @@
+{"name":"UFortMobileButtonBehaviorComponent_GameplayMessageTagVisibility","parent":"UFortMobileButtonBehaviorComponent_Visibility","size":"0x80","members":{"pad_51":{"type":"uint8_t","offset":"0x51"},"GameplayMessageVisibilities":{"type":"struct TArray<struct FGameplayMessageVisibility>","offset":"0x58"},"pad_68":{"type":"uint8_t","offset":"0x68"}},"functions":{}}

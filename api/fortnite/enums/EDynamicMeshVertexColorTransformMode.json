@@ -1,0 +1,1 @@
+{"name":"EDynamicMeshVertexColorTransformMode","values":{"NoTransform":"0","SRGBToLinear":"1","None":"2","PartialViewDependent":"3"},"content":"// Enum /Script/GeometryFramework.EDynamicMeshVertexColorTransformMode\nenum class EDynamicMeshVertexColorTransformMode : uint8_t\n{\n\tNoTransform = 0,\n\tSRGBToLinear = 1,\n\tNone = 2,\n\tPartialViewDependent = 3,\n};"}

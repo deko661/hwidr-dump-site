@@ -1,0 +1,1 @@
+{"name":"F_HardwareCursorReference","parent":"","size":"0x20","members":{"CursorPath":{"type":"FName","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"HotSpot":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

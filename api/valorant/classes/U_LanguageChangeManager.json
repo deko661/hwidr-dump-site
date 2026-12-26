@@ -1,0 +1,1 @@
+{"name":"U_LanguageChangeManager","parent":"","size":"0x90","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"OnChunkInstallHandler":{"offset":"","flags":""},"OnModalCancelled":{"offset":"","flags":""},"OnModalClosed":{"offset":"","flags":""},"OnModalConfirmed":{"offset":"","flags":""},"TryOpenSoftResetModal":{"offset":"","flags":""}}}

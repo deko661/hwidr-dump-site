@@ -1,0 +1,1 @@
+{"name":"ELayeredAudioInterpolationType","values":{"None":"0","Linear":"1","Forward":"2","ELayeredAudioTriggerDir_MAX":"3"},"content":"// Enum /Script/FortniteGame.ELayeredAudioInterpolationType\nenum class ELayeredAudioInterpolationType : uint8_t\n{\n\tNone = 0,\n\tLinear = 1,\n\tForward = 2,\n\tELayeredAudioTriggerDir_MAX = 3,\n};"}

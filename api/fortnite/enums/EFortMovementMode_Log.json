@@ -1,0 +1,1 @@
+{"name":"EFortMovementMode_Log","values":{"DebugLog":"0","Warning":"1","EFortMovementMode_MAX":"2","None":"4"},"content":"// Enum /Script/FortniteGame.EFortMovementMode_Log\nenum class EFortMovementMode_Log : uint8_t\n{\n\tDebugLog = 0,\n\tWarning = 1,\n\tEFortMovementMode_MAX = 2,\n\tNone = 4,\n};"}

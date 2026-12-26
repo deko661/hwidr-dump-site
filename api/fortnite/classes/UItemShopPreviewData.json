@@ -1,0 +1,1 @@
+{"name":"UItemShopPreviewData","parent":"UObject","size":"0x78","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ItemVM":{"type":"class UFortItemVM*","offset":"0x28"},"pad_30":{"type":"uint8_t","offset":"0x30"},"LoadoutOverrideItems":{"type":"struct TArray<class UAthenaCosmeticItemDefinition*>","offset":"0x68"}},"functions":{}}

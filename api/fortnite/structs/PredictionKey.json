@@ -1,0 +1,1 @@
+{"name":"PredictionKey","parent":"","size":"0x10","members":{"Current":{"type":"int16_t","offset":"0x0"},"base":{"type":"int16_t","offset":"0x2"},"bIsServerInitiated":{"type":"bool","offset":"0x4"},"pad_5":{"type":"uint8_t","offset":"0x5"}},"functions":{}}

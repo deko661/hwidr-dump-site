@@ -1,0 +1,1 @@
+{"name":"JunoQuickBuildSlotData","parent":"","size":"0x30","members":{"Icon":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"DisplayName":{"type":"class FText","offset":"0x20"}},"functions":{}}

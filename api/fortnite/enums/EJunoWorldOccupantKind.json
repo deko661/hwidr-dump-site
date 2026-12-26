@@ -1,0 +1,1 @@
+{"name":"EJunoWorldOccupantKind","values":{"Owner":"0","Guest":"1","EJunoWorldOccupantKind_MAX":"2","Incompatible":"4"},"content":"// Enum /Script/LegoWorldManagement.EJunoWorldOccupantKind\nenum class EJunoWorldOccupantKind : uint8_t\n{\n\tOwner = 0,\n\tGuest = 1,\n\tEJunoWorldOccupantKind_MAX = 2,\n\tIncompatible = 4,\n};"}

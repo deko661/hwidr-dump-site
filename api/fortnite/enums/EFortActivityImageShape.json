@@ -1,0 +1,1 @@
+{"name":"EFortActivityImageShape","values":{"Landscape":"0","Portrait":"1","EFortActivityImageShape_MAX":"2","Unknown":"4"},"content":"// Enum /Script/FortniteUI.EFortActivityImageShape\nenum class EFortActivityImageShape : uint8_t\n{\n\tLandscape = 0,\n\tPortrait = 1,\n\tEFortActivityImageShape_MAX = 2,\n\tUnknown = 4,\n};"}

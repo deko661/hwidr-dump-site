@@ -1,0 +1,1 @@
+{"name":"UFortProximityChatPriorityListProvider_Default","parent":"UFortProximityChatPriorityListProviderBase","size":"0xe8","members":{"pad_bc":{"type":"uint8_t","offset":"0xbc"},"bAlwaysPerformOcclusionTest":{"type":"bool","offset":"0xe0"},"pad_e1":{"type":"uint8_t","offset":"0xe1"},"MaximumOcclusionTestScoreMultiplier":{"type":"float","offset":"0xe4"}},"functions":{}}

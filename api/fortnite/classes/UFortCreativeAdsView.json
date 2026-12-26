@@ -1,0 +1,1 @@
+{"name":"UFortCreativeAdsView","parent":"UUserWidget","size":"0x318","members":{"pad_2f0":{"type":"uint8_t","offset":"0x2f0"},"CreativeAdList":{"type":"struct TArray<struct FCreativeAdData>","offset":"0x308"}},"functions":{}}

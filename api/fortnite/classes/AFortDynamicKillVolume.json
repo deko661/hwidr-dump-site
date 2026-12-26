@@ -1,0 +1,1 @@
+{"name":"AFortDynamicKillVolume","parent":"AActor","size":"0x2e0","members":{"KillBoxComponent":{"type":"class UBoxComponent*","offset":"0x278"},"HotfixOffSafeZoneState":{"type":"struct FScalableFloat","offset":"0x280"},"HotfixOffSafeZonePhaseIndex":{"type":"struct FScalableFloat","offset":"0x2a8"},"pad_2d0":{"type":"uint8_t","offset":"0x2d0"}},"functions":{}}

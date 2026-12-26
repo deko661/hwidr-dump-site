@@ -1,0 +1,1 @@
+{"name":"ERigControlAnimationType","values":{"AnimationControl":"0","ProxyControl":"1","ERigControlAnimationType_MAX":"2"},"content":"// Enum /Script/ControlRig.ERigControlAnimationType\nenum class ERigControlAnimationType : uint8_t\n{\n\tAnimationControl = 0,\n\tProxyControl = 1,\n\tERigControlAnimationType_MAX = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UHUDLayoutToolV2_KillfeedProxy","parent":"UFortMobileHUDElementProxy","size":"0x470","members":{"NumberOfKillfeedLinesTag":{"type":"struct FGameplayTag","offset":"0x460"},"pad_464":{"type":"uint8_t","offset":"0x464"},"EntryBox_KillFeedText":{"type":"class UFortDynamicEntryBox*","offset":"0x468"}},"functions":{}}

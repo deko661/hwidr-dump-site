@@ -1,0 +1,1 @@
+{"name":"EJunoWorldSettingOptions_WorldSwitch","values":{"On":"0","EJunoWorldSettingOptions_MAX":"1","None":"2"},"content":"// Enum /Script/JunoWorldManagement.EJunoWorldSettingOptions_WorldSwitch\nenum class EJunoWorldSettingOptions_WorldSwitch : uint8_t\n{\n\tOn = 0,\n\tEJunoWorldSettingOptions_MAX = 1,\n\tNone = 2,\n};"}

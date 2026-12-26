@@ -1,0 +1,1 @@
+{"name":"EJunoBattleBusMapWidgetState","values":{"PickDestination":"0","AlreadyQueued":"1","EJunoBattleBusMapWidgetState_MAX":"2","Left":"4"},"content":"// Enum /Script/JunoBattleBusUI.EJunoBattleBusMapWidgetState\nenum class EJunoBattleBusMapWidgetState : uint8_t\n{\n\tPickDestination = 0,\n\tAlreadyQueued = 1,\n\tEJunoBattleBusMapWidgetState_MAX = 2,\n\tLeft = 4,\n};"}

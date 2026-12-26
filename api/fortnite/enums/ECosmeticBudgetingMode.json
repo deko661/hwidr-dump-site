@@ -1,0 +1,1 @@
+{"name":"ECosmeticBudgetingMode","values":{"Direct":"0","ECosmeticBudgetingMode_MAX":"1","Off":"2"},"content":"// Enum /Script/FortniteGame.ECosmeticBudgetingMode\nenum class ECosmeticBudgetingMode : uint8_t\n{\n\tDirect = 0,\n\tECosmeticBudgetingMode_MAX = 1,\n\tOff = 2,\n};"}

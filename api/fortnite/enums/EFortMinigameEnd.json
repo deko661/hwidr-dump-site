@@ -1,0 +1,1 @@
+{"name":"EFortMinigameEnd","values":{"Teardown":"0","EndGame":"1","Replacement":"2","SpawnPads":"4","Preplaced":"5"},"content":"// Enum /Script/FortniteGame.EFortMinigameEnd\nenum class EFortMinigameEnd : uint8_t\n{\n\tTeardown = 0,\n\tEndGame = 1,\n\tReplacement = 2,\n\tSpawnPads = 4,\n\tPreplaced = 5,\n};"}

@@ -1,0 +1,1 @@
+{"name":"RigCurrentAndInitialTransform","parent":"","size":"0x10","members":{"Current":{"type":"struct FRigLocalAndGlobalTransform","offset":"0x0"},"Initial":{"type":"struct FRigLocalAndGlobalTransform","offset":"0x8"}},"functions":{}}

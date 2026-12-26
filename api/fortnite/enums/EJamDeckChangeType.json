@@ -1,0 +1,1 @@
+{"name":"EJamDeckChangeType","values":{"Start":"0","Stop":"1","EJamDeckChangeType_MAX":"2","Disabled":"4"},"content":"// Enum /Script/FMJamDecksRuntime.EJamDeckChangeType\nenum class EJamDeckChangeType : uint8_t\n{\n\tStart = 0,\n\tStop = 1,\n\tEJamDeckChangeType_MAX = 2,\n\tDisabled = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ESeasonPassPurchaseContext","values":{"None":"0","Subscription":"1","NonPlayers":"2","All":"3"},"content":"// Enum /Script/FortniteGame.ESeasonPassPurchaseContext\nenum class ESeasonPassPurchaseContext : uint8_t\n{\n\tNone = 0,\n\tSubscription = 1,\n\tNonPlayers = 2,\n\tAll = 3,\n};"}

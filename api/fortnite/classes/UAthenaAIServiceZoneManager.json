@@ -1,0 +1,1 @@
+{"name":"UAthenaAIServiceZoneManager","parent":"UAthenaAIService","size":"0xa8","members":{"pad_80":{"type":"uint8_t","offset":"0x80"},"TrackedZones":{"type":"struct TArray<struct FAthenaAITrackedZone>","offset":"0x98"}},"functions":{}}

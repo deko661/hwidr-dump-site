@@ -1,0 +1,1 @@
+{"name":"AFortPlayerAttributesProxyActor","parent":"AActor","size":"0x2e0","members":{"pad_278":{"type":"uint8_t","offset":"0x278"},"AttributeSets":{"type":"struct FFortPlayerAttributeSets","offset":"0x280"},"AbilitySystemComponent":{"type":"class UFortAbilitySystemComponent*","offset":"0x2d8"}},"functions":{}}

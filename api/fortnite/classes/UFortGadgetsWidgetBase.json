@@ -1,0 +1,1 @@
+{"name":"UFortGadgetsWidgetBase","parent":"UCommonUserWidget","size":"0x350","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"GadgetIcon1":{"type":"class UFortLazyImage*","offset":"0x330"},"GadgetIcon2":{"type":"class UFortLazyImage*","offset":"0x338"},"Gadgets":{"type":"struct TArray<class UFortLazyImage*>","offset":"0x340"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"SqueegeeStyleParams","parent":"","size":"0x30","members":{"IconSize":{"type":"struct FVector2D","offset":"0x0"},"IconSkewSize":{"type":"struct FVector2D","offset":"0x10"},"FontSize":{"type":"int32_t","offset":"0x20"},"PaddingSize":{"type":"float","offset":"0x24"},"bShowDetails":{"type":"bool","offset":"0x28"},"pad_29":{"type":"uint8_t","offset":"0x29"}},"functions":{}}

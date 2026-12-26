@@ -1,0 +1,1 @@
+{"name":"ENiagaraBakerViewMode","values":{"Perspective":"0","OrthoBack":"1","OrthoRight":"2","OrthoBottom":"3","ENiagaraBakerViewMode_MAX":"4"},"content":"// Enum /Script/Niagara.ENiagaraBakerViewMode\nenum class ENiagaraBakerViewMode : uint8_t\n{\n\tPerspective = 0,\n\tOrthoBack = 1,\n\tOrthoRight = 2,\n\tOrthoBottom = 3,\n\tENiagaraBakerViewMode_MAX = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FortControllerAIBotComponentTelemetryData_LearningAgent","parent":"","size":"0x20","members":{"bIsLearningAgentActive":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"LearningAgentActiveDuration":{"type":"float","offset":"0x4"},"LastActivationTimeSeconds":{"type":"float","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UPilgrimProVocalsSectionsWidget","parent":"UWidget","size":"0x250","members":{"pad_148":{"type":"uint8_t","offset":"0x148"},"SectionLineBrush":{"type":"struct FSlateBrush","offset":"0x170"},"pad_220":{"type":"uint8_t","offset":"0x220"},"SongData":{"type":"class UPilgrimSongData*","offset":"0x230"},"pad_238":{"type":"uint8_t","offset":"0x238"}},"functions":{}}

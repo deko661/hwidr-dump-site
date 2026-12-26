@@ -1,0 +1,1 @@
+{"name":"EPushFrontierResult","values":{"Continue":"0","Fail":"1","NoNewFrontierCreated":"2","ReachedMaxSteps":"3","NoValidResult":"4"},"content":"// Enum /Script/JunoProceduralWorld.EPushFrontierResult\nenum class EPushFrontierResult : uint8_t\n{\n\tContinue = 0,\n\tFail = 1,\n\tNoNewFrontierCreated = 2,\n\tReachedMaxSteps = 3,\n\tNoValidResult = 4,\n};"}

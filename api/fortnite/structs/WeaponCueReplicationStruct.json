@@ -1,0 +1,1 @@
+{"name":"WeaponCueReplicationStruct","parent":"","size":"0xd8","members":{"RepCounter":{"type":"uint32_t","offset":"0x0"},"CueEventType":{"type":"uint8_t","offset":"0x4"},"pad_5":{"type":"uint8_t","offset":"0x5"},"Parameters":{"type":"struct FGameplayCueParameters","offset":"0x8"}},"functions":{}}

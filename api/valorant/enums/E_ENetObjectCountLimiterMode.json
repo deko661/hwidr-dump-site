@@ -1,0 +1,1 @@
+{"name":"E_ENetObjectCountLimiterMode","values":{"RoundRobin":"0","Fill":"1","ENetObjectCountLimiterMode_MAX":"2"},"content":"// Object index 9482\n    enum class E_ENetObjectCountLimiterMode : std::uint8_t\n    {\n        RoundRobin = 0,\n        Fill = 1,\n        ENetObjectCountLimiterMode_MAX = 2,\n    };"}

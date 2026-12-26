@@ -1,0 +1,1 @@
+{"name":"FJunoGuidedBuildingSectionEditorData","parent":"FJunoGuidedBuildingSectionData","size":"0x48","members":{"ZSortValue":{"type":"double","offset":"0x30"},"EditorStages":{"type":"struct TArray<struct FJunoGuidedBuildingStageEditorData>","offset":"0x38"}},"functions":{}}

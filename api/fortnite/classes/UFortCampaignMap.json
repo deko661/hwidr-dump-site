@@ -1,0 +1,1 @@
+{"name":"UFortCampaignMap","parent":"UCommonUserWidget","size":"0x3d8","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"SwipeDetector":{"type":"struct FFortSwipeDetector","offset":"0x330"}},"functions":{}}

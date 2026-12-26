@@ -1,0 +1,1 @@
+{"name":"UMonologueSettings","parent":"UDeveloperSettings","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"DefaultChatCompletionClass":{"type":"struct FSoftClassPath","offset":"0x30"},"DefaultFactsDataRegistryType":{"type":"struct FDataRegistryType","offset":"0x48"},"pad_4c":{"type":"uint8_t","offset":"0x4c"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UJunoBasePersistenceContainerGeneric","parent":"UJunoBasePFWContainer","size":"0x170","members":{"pad_100":{"type":"uint8_t","offset":"0x100"},"SaveFrameworkResourceId":{"type":"class FString","offset":"0x148"},"pad_158":{"type":"uint8_t","offset":"0x158"}},"functions":{}}

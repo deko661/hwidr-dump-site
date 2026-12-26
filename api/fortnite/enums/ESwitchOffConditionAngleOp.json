@@ -1,0 +1,1 @@
+{"name":"ESwitchOffConditionAngleOp","values":{"LessThan":"0","ESwitchOffConditionAngleOp_MAX":"1","Or":"2"},"content":"// Enum /Script/MotionWarping.ESwitchOffConditionAngleOp\nenum class ESwitchOffConditionAngleOp : uint8_t\n{\n\tLessThan = 0,\n\tESwitchOffConditionAngleOp_MAX = 1,\n\tOr = 2,\n};"}

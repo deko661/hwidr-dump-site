@@ -1,0 +1,1 @@
+{"name":"EDelMarPreviewCameraType","values":{"None":"0","ZoomOut":"1","Spin":"2","Contact":"3"},"content":"// Enum /Script/DelMarCosmetics.EDelMarPreviewCameraType\nenum class EDelMarPreviewCameraType : uint8_t\n{\n\tNone = 0,\n\tZoomOut = 1,\n\tSpin = 2,\n\tContact = 3,\n};"}

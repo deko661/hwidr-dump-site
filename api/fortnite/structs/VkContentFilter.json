@@ -1,0 +1,1 @@
+{"name":"VkContentFilter","parent":"","size":"0x30","members":{"Platform":{"type":"class FString","offset":"0x0"},"BuildVersion":{"type":"class FString","offset":"0x10"},"ShaderFormat":{"type":"class FString","offset":"0x20"}},"functions":{}}

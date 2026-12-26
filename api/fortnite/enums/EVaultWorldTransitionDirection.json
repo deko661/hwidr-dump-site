@@ -1,0 +1,1 @@
+{"name":"EVaultWorldTransitionDirection","values":{"Forward":"0","None":"1","VectorCurve_X":"2","VectorCurve_Z":"3"},"content":"// Enum /Script/FortniteGame.EVaultWorldTransitionDirection\nenum class EVaultWorldTransitionDirection : uint8_t\n{\n\tForward = 0,\n\tNone = 1,\n\tVectorCurve_X = 2,\n\tVectorCurve_Z = 3,\n};"}

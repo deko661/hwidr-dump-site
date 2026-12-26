@@ -1,0 +1,1 @@
+{"name":"UBTDecorator_BlackboardBase","parent":"UBTDecorator","size":"0x90","members":{"pad_65":{"type":"uint8_t","offset":"0x65"},"BlackboardKey":{"type":"struct FBlackboardKeySelector","offset":"0x68"}},"functions":{}}

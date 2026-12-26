@@ -1,0 +1,1 @@
+{"name":"EBinaryToggleValues","values":{"BTV_Active":"0","BTV_Either":"1","FirstPlayer":"2","AllPlayers":"3"},"content":"// Enum /Script/FortniteGame.EBinaryToggleValues\nenum class EBinaryToggleValues : uint8_t\n{\n\tBTV_Active = 0,\n\tBTV_Either = 1,\n\tFirstPlayer = 2,\n\tAllPlayers = 3,\n};"}

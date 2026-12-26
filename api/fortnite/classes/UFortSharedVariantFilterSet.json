@@ -1,0 +1,1 @@
+{"name":"UFortSharedVariantFilterSet","parent":"UDataAsset","size":"0x60","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"FilterSet":{"type":"struct FFortVariantFilterSet","offset":"0x28"},"VariantQueries":{"type":"uint8_t>","offset":"0x40"},"VariantPropertyFilterQueries":{"type":"uint8_t>","offset":"0x50"}},"functions":{}}

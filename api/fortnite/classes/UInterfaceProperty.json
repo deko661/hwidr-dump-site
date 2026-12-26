@@ -1,0 +1,1 @@
+{"name":"UInterfaceProperty","parent":"UProperty","size":"0x78","members":{"pad_30":{"type":"uint8_t","offset":"0x30"},"InterfaceClass":{"type":"class UObject*","offset":"0x70"}},"functions":{}}

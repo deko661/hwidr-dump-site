@@ -1,0 +1,1 @@
+{"name":"UVoiceRepModal","parent":"UCommonActivatablePanelLegacy","size":"0x580","members":{"pad_4cb":{"type":"uint8_t","offset":"0x4cb"},"WBP_StepWizard_Base":{"type":"class UVoiceRepModalPanelContainer*","offset":"0x560"},"pad_568":{"type":"uint8_t","offset":"0x568"}},"functions":{}}

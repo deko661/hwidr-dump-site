@@ -1,0 +1,1 @@
+{"name":"F_PushModelValidationFailedEvent","parent":"","size":"0x28","members":{"MatchId":{"type":"FString","offset":"0x0"},"RoundNumber":{"type":"std::int32_t","offset":"0x10"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"PushModelValidationInfo":{"type":"TArray<void>","offset":"0x18"}},"functions":{}}

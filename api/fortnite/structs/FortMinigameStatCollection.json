@@ -1,0 +1,1 @@
+{"name":"FortMinigameStatCollection","parent":"","size":"0x30","members":{"GroupStats":{"type":"struct FFortMinigameGroupStats","offset":"0x0"},"PlayerStats":{"type":"struct TArray<struct FFortMinigamePlayerStats>","offset":"0x10"},"PlayerBucketStats":{"type":"struct TArray<struct FFortMinigamePlayerBucketStats>","offset":"0x20"}},"functions":{}}

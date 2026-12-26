@@ -1,0 +1,1 @@
+{"name":"EPawnLaunchGameplayEffectMode","values":{"LaunchOnly":"0","GameplayEffectOnly":"1","Add":"2","EPawnLaunchMinVelocityApply_MAX":"3"},"content":"// Enum /Script/FortniteGame.EPawnLaunchGameplayEffectMode\nenum class EPawnLaunchGameplayEffectMode : uint8_t\n{\n\tLaunchOnly = 0,\n\tGameplayEffectOnly = 1,\n\tAdd = 2,\n\tEPawnLaunchMinVelocityApply_MAX = 3,\n};"}

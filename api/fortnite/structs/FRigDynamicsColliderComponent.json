@@ -1,0 +1,1 @@
+{"name":"FRigDynamicsColliderComponent","parent":"FRigBaseComponent","size":"0x78","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Shapes":{"type":"struct FRigDynamicsShapeCollection","offset":"0x38"}},"functions":{}}

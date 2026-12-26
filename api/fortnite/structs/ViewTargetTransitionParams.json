@@ -1,0 +1,1 @@
+{"name":"ViewTargetTransitionParams","parent":"","size":"0x10","members":{"BlendTime":{"type":"float","offset":"0x0"},"BlendFunction":{"type":"uint8_t","offset":"0x4"},"pad_5":{"type":"uint8_t","offset":"0x5"},"BlendExp":{"type":"float","offset":"0x8"},"pad_d":{"type":"uint8_t","offset":"0xd"},"bLockOutgoing":{"type":"bool","offset":"0xc"}},"functions":{}}

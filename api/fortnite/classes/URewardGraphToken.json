@@ -1,0 +1,1 @@
+{"name":"URewardGraphToken","parent":"UFortTokenType","size":"0x1b0","members":{"PrimaryCosmeticItem":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x180"},"ItemVariantPreviews":{"type":"struct TArray<struct FFortCosmeticVariantPreview>","offset":"0x1a0"}},"functions":{}}

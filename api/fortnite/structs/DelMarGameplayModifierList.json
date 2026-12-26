@@ -1,0 +1,1 @@
+{"name":"DelMarGameplayModifierList","parent":"","size":"0x10","members":{"Modifiers":{"type":"struct TArray<class ADelMarGameplayModifier*>","offset":"0x0"}},"functions":{}}

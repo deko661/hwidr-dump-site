@@ -1,0 +1,1 @@
+{"name":"UAuroraPlayerControllerComponent","parent":"UControllerComponent","size":"0x1e8","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"PurchaseImplementationClass":{"type":"class UObject*","offset":"0x130"},"OwnedEntitlementQuantities":{"type":"struct FAuroraEntitlementQuantities","offset":"0x138"},"pad_1b8":{"type":"uint8_t","offset":"0x1b8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"GuidedMotionOptionalValues","parent":"","size":"0x20","members":{"OptionalBools":{"type":"struct TArray<bool>","offset":"0x0"},"OptionalFloats":{"type":"struct TArray<float>","offset":"0x10"}},"functions":{}}

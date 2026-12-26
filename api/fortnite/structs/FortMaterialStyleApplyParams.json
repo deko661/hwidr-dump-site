@@ -1,0 +1,1 @@
+{"name":"FortMaterialStyleApplyParams","parent":"","size":"0x18","members":{"MaterialInstanceDynamic":{"type":"class UMaterialInstanceDynamic*","offset":"0x0"},"TargetActor":{"type":"class AActor*","offset":"0x8"},"TargetMaterialStyleComponent":{"type":"class UFortMaterialStyleComponent*","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"PerceivedTargetUpdateInfo","parent":"","size":"0x60","members":{"Target":{"type":"struct FPerceptionTarget","offset":"0x0"},"pad_c":{"type":"uint8_t","offset":"0xc"},"Stimulus":{"type":"struct FAIStimulus","offset":"0x10"}},"functions":{}}

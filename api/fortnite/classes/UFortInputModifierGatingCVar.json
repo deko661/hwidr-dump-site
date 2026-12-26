@@ -1,0 +1,1 @@
+{"name":"UFortInputModifierGatingCVar","parent":"UInputModifier","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"GatingCVarString":{"type":"class FString","offset":"0x28"},"InputModifierTrue":{"type":"class UInputModifier*","offset":"0x38"},"InputModifierFalse":{"type":"class UInputModifier*","offset":"0x40"}},"functions":{}}

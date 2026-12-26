@@ -1,0 +1,1 @@
+{"name":"EFortCombatEncounterVitalityState","values":{"Alive":"0","Dead":"1","ClientPreference":"2","ForceManualClambering":"3"},"content":"// Enum /Script/CombatEncounterAnalyticsRuntime.EFortCombatEncounterVitalityState\nenum class EFortCombatEncounterVitalityState : uint8_t\n{\n\tAlive = 0,\n\tDead = 1,\n\tClientPreference = 2,\n\tForceManualClambering = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UGameFeatureAction_SetupFNRedwoodAnalytics","parent":"UGameFeatureAction","size":"0x68","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"AnalyticsAppId":{"type":"class FString","offset":"0x28"},"AnalyticsEventNamespace":{"type":"class FString","offset":"0x38"},"pad_48":{"type":"uint8_t","offset":"0x48"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortGameFeatureAction_AddFortSignificanceOptions","parent":"UGameFeatureAction","size":"0x88","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"FortSignificanceOptions":{"type":"class UFortSignificanceOptions*","offset":"0x28"},"PlaylistQuery":{"type":"struct FGameplayTagQuery","offset":"0x30"},"pad_78":{"type":"uint8_t","offset":"0x78"}},"functions":{}}

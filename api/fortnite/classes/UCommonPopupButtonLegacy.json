@@ -1,0 +1,1 @@
+{"name":"UCommonPopupButtonLegacy","parent":"UCommonButtonLegacy","size":"0x1630","members":{"PopupMenuAnchor":{"type":"class UMenuAnchor*","offset":"0x1620"},"PopupMenu":{"type":"class UCommonPopupMenuLegacy*","offset":"0x1628"}},"functions":{}}

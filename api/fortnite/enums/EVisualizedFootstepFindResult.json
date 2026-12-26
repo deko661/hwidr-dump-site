@@ -1,0 +1,1 @@
+{"name":"EVisualizedFootstepFindResult","values":{"Found":"0","EVisualizedFootstepFindResult_MAX":"1","NoConstraint":"2"},"content":"// Enum /Script/FootstepVisualizationRuntime.EVisualizedFootstepFindResult\nenum class EVisualizedFootstepFindResult : uint8_t\n{\n\tFound = 0,\n\tEVisualizedFootstepFindResult_MAX = 1,\n\tNoConstraint = 2,\n};"}

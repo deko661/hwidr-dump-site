@@ -1,0 +1,1 @@
+{"name":"UDynamicBacchusHUDDirectorComponent","parent":"UActorComponent","size":"0xd8","members":{"OnPlayerPawnRevived":{"type":"struct FMulticastScriptDelegate","offset":"0xb8"},"OnPlayerPawnRespawned":{"type":"struct FMulticastScriptDelegate","offset":"0xc8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortInventoryContext","values":{"Game":"0","FrontEnd":"1","EFortInventoryContext_MAX":"2","Uninitialized":"4"},"content":"// Enum /Script/FortniteUI.EFortInventoryContext\nenum class EFortInventoryContext : uint8_t\n{\n\tGame = 0,\n\tFrontEnd = 1,\n\tEFortInventoryContext_MAX = 2,\n\tUninitialized = 4,\n};"}

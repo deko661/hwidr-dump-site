@@ -1,0 +1,1 @@
+{"name":"EWheelAbilities","values":{"Forwards":"0","Left":"1","Brake":"2","Yes":"4","PlayerIsAlreadyTeleporting":"5"},"content":"// Enum /Script/JunoWheelsDemoRuntime.EWheelAbilities\nenum class EWheelAbilities : uint8_t\n{\n\tForwards = 0,\n\tLeft = 1,\n\tBrake = 2,\n\tYes = 4,\n\tPlayerIsAlreadyTeleporting = 5,\n};"}

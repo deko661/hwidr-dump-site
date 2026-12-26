@@ -1,0 +1,1 @@
+{"name":"UQuestBackendSession","parent":"UObject","size":"0x1b0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SyncHandler":{"type":"class UQuestStateSyncHandler*","offset":"0xc8"},"pad_d0":{"type":"uint8_t","offset":"0xd0"}},"functions":{}}

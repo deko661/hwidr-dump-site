@@ -1,0 +1,1 @@
+{"name":"PoseDriverTransform","parent":"","size":"0x30","members":{"TargetTranslation":{"type":"struct FVector","offset":"0x0"},"TargetRotation":{"type":"struct FRotator","offset":"0x18"}},"functions":{}}

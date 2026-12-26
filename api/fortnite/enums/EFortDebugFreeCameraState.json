@@ -1,0 +1,1 @@
+{"name":"EFortDebugFreeCameraState","values":{"Inactive":"0","Frozen":"1","All":"2","NonPlayerBuildable":"3"},"content":"// Enum /Script/FortniteGame.EFortDebugFreeCameraState\nenum class EFortDebugFreeCameraState : uint8_t\n{\n\tInactive = 0,\n\tFrozen = 1,\n\tAll = 2,\n\tNonPlayerBuildable = 3,\n};"}

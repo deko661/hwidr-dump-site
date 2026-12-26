@@ -1,0 +1,1 @@
+{"name":"EPlaylistAdvertisementType","values":{"None":"0","Updated":"1","CustomOffsetFromCorner":"2","EPlaysetOffsetType_MAX":"3"},"content":"// Enum /Script/FortniteGame.EPlaylistAdvertisementType\nenum class EPlaylistAdvertisementType : uint8_t\n{\n\tNone = 0,\n\tUpdated = 1,\n\tCustomOffsetFromCorner = 2,\n\tEPlaysetOffsetType_MAX = 3,\n};"}

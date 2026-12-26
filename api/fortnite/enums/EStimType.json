@@ -1,0 +1,1 @@
+{"name":"EStimType","values":{"Seeing":"0","MightHaveSeen":"1","Heard":"2","Enemy":"3","Unknown":"4","EStimType_MAX":"5"},"content":"// Enum /Script/FortniteAI.EStimType\nenum class EStimType : uint8_t\n{\n\tSeeing = 0,\n\tMightHaveSeen = 1,\n\tHeard = 2,\n\tEnemy = 3,\n\tUnknown = 4,\n\tEStimType_MAX = 5,\n};"}

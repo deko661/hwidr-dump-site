@@ -1,0 +1,1 @@
+{"name":"UPocketItemSlotMobileHUDElement","parent":"UFortMobileHUDElement","size":"0x3f0","members":{"SlotSize":{"type":"float","offset":"0x3e8"},"pad_3ec":{"type":"uint8_t","offset":"0x3ec"}},"functions":{}}

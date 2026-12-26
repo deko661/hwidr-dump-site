@@ -1,0 +1,1 @@
+{"name":"UInterchangeGLTFPipeline","parent":"UInterchangePipelineBase","size":"0xc0","members":{"pad_98":{"type":"uint8_t","offset":"0x98"},"PipelineDisplayName":{"type":"class FString","offset":"0xa8"},"pad_b8":{"type":"uint8_t","offset":"0xb8"}},"functions":{}}

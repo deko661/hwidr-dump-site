@@ -1,0 +1,1 @@
+{"name":"UPCGCustomHLSLDataProvider","parent":"UPCGKernelParamsDataProvider","size":"0x90","members":{"pad_60":{"type":"uint8_t","offset":"0x60"}},"functions":{}}

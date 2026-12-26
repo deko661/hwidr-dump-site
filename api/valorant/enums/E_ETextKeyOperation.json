@@ -1,0 +1,1 @@
+{"name":"E_ETextKeyOperation","values":{"Equal":"0","NotEqual":"1","Contain":"2","NotContain":"3","ETextKeyOperation_MAX":"4"},"content":"// Object index 11715\n    enum class E_ETextKeyOperation : std::uint8_t\n    {\n        Equal = 0,\n        NotEqual = 1,\n        Contain = 2,\n        NotContain = 3,\n        ETextKeyOperation_MAX = 4,\n    };"}

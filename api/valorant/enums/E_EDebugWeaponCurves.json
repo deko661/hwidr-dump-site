@@ -1,0 +1,1 @@
+{"name":"E_EDebugWeaponCurves","values":{"None":"0","WeaponError":"1","WeaponPitchAndYaw":"2","Count":"3","EDebugWeaponCurves_MAX":"4"},"content":"// Object index 17987\n    enum class E_EDebugWeaponCurves : std::uint8_t\n    {\n        None = 0,\n        WeaponError = 1,\n        WeaponPitchAndYaw = 2,\n        Count = 3,\n        EDebugWeaponCurves_MAX = 4,\n    };"}

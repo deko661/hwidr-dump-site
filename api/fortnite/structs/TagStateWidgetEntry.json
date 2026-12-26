@@ -1,0 +1,1 @@
+{"name":"TagStateWidgetEntry","parent":"","size":"0x28","members":{"Class":{"type":"uint8_t","offset":"0x0"},"Bundle":{"type":"enum class EFortNamedBundle","offset":"0x20"},"pad_21":{"type":"uint8_t","offset":"0x21"}},"functions":{}}

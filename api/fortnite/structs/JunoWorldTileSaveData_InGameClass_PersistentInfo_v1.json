@@ -1,0 +1,1 @@
+{"name":"JunoWorldTileSaveData_InGameClass_PersistentInfo_v1","parent":"","size":"0x90","members":{"SaveData":{"type":"struct FJunoWorldTileSaveData","offset":"0x0"},"Caves":{"type":"struct TArray<struct FJunoWorldTileSaveData_Cave_PersistentInfo>","offset":"0x70"},"POIs":{"type":"struct TArray<struct FJunoWorldTileSaveData_POI_PersistentInfo>","offset":"0x80"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FortUISmartObjectUIPayload","parent":"","size":"0x20","members":{"Type":{"type":"struct FGameplayTag","offset":"0x0"},"Result":{"type":"struct FGameplayTag","offset":"0x4"},"Trait":{"type":"struct FGameplayTag","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"},"DisplayName":{"type":"class FText","offset":"0x10"}},"functions":{}}

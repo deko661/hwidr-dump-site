@@ -1,0 +1,1 @@
+{"name":"SessionPing","parent":"","size":"0x10","members":{"ControllerInstanceId":{"type":"struct FGuid","offset":"0x0"}},"functions":{}}

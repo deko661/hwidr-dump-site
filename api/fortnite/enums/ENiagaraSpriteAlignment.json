@@ -1,0 +1,1 @@
+{"name":"ENiagaraSpriteAlignment","values":{"Unaligned":"0","CustomAlignment":"1","ENiagaraSpriteAlignment_MAX":"2","None":"4"},"content":"// Enum /Script/Niagara.ENiagaraSpriteAlignment\nenum class ENiagaraSpriteAlignment : uint8_t\n{\n\tUnaligned = 0,\n\tCustomAlignment = 1,\n\tENiagaraSpriteAlignment_MAX = 2,\n\tNone = 4,\n};"}

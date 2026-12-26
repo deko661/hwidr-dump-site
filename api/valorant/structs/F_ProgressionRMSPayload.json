@@ -1,0 +1,1 @@
+{"name":"F_ProgressionRMSPayload","parent":"","size":"0x10","members":{"updatedGroups":{"type":"TArray<FString>","offset":"0x0"}},"functions":{}}

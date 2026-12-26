@@ -1,0 +1,1 @@
+{"name":"TakeRecorderHitchProtectionParameters","parent":"","size":"0x30","members":{"bEnableHitchProtection":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"RegressionBufferSizeInSeconds":{"type":"float","offset":"0x4"},"CustomTimestep":{"type":"uint8_t","offset":"0x8"},"MaxCatchupSeconds":{"type":"double","offset":"0x28"}},"functions":{}}

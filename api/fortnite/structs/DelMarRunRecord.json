@@ -1,0 +1,1 @@
+{"name":"DelMarRunRecord","parent":"","size":"0x20","members":{"RunDuration":{"type":"double","offset":"0x0"},"RunStartTimestamp":{"type":"double","offset":"0x8"},"LapRecords":{"type":"struct TArray<struct FDelMarLapRecord>","offset":"0x10"}},"functions":{}}

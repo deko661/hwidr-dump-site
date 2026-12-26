@@ -1,0 +1,1 @@
+{"name":"EFortDefenderInteractionError","values":{"None":"0","NoEditPermission":"1","EFortDefenderInteractionError_MAX":"2","AssaultRifle":"4"},"content":"// Enum /Script/FortniteGame.EFortDefenderInteractionError\nenum class EFortDefenderInteractionError : uint8_t\n{\n\tNone = 0,\n\tNoEditPermission = 1,\n\tEFortDefenderInteractionError_MAX = 2,\n\tAssaultRifle = 4,\n};"}

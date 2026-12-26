@@ -1,0 +1,1 @@
+{"name":"UFortAthenaLivingWorldRuntimePointProviderComponent","parent":"UActorComponent","size":"0xc8","members":{"OnPointProviderCreated":{"type":"struct FMulticastScriptDelegate","offset":"0xb8"}},"functions":{}}

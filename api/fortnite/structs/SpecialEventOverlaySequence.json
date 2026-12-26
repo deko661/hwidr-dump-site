@@ -1,0 +1,1 @@
+{"name":"SpecialEventOverlaySequence","parent":"","size":"0x30","members":{"ReplicatedLevelSequenceActorClass":{"type":"uint8_t","offset":"0x0"},"StartTime":{"type":"float","offset":"0x20"},"EndTime":{"type":"float","offset":"0x24"},"PreloadLeadSeconds":{"type":"float","offset":"0x28"},"pad_2c":{"type":"uint8_t","offset":"0x2c"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FAnimNode_AssetPlayerBase","parent":"FAnimNode_AssetPlayerRelevancyBase","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"BlendWeight":{"type":"float","offset":"0x28"},"InternalTimeAccumulator":{"type":"float","offset":"0x2c"},"pad_30":{"type":"uint8_t","offset":"0x30"}},"functions":{}}

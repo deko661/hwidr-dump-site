@@ -1,0 +1,1 @@
+{"name":"URebootRallyTimerBase","parent":"UUserWidget","size":"0x318","members":{"pad_2f0":{"type":"uint8_t","offset":"0x2f0"},"RemainingTimeForRebootRallyEnd":{"type":"class FText","offset":"0x308"}},"functions":{}}

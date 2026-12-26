@@ -1,0 +1,1 @@
+{"name":"EToolsetJsonAutoMaxFlags","values":{"Red":"1","EToolsetJsonAutoMaxFlags_MAX":"2","None":"4","Execute":"8"},"content":"// Enum /Script/ToolsetRegistry.EToolsetJsonAutoMaxFlags\nenum class EToolsetJsonAutoMaxFlags : uint8_t\n{\n\tRed = 1,\n\tEToolsetJsonAutoMaxFlags_MAX = 2,\n\tNone = 4,\n\tExecute = 8,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EPCGGraphConnectionResult","values":{"Success":"0","InvalidPin":"1","RequiresFilter":"2","CycleDetected":"3"},"content":"// Enum /Script/PCG.EPCGGraphConnectionResult\nenum class EPCGGraphConnectionResult : uint8_t\n{\n\tSuccess = 0,\n\tInvalidPin = 1,\n\tRequiresFilter = 2,\n\tCycleDetected = 3,\n};"}

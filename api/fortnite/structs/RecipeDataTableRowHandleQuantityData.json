@@ -1,0 +1,1 @@
+{"name":"RecipeDataTableRowHandleQuantityData","parent":"","size":"0x18","members":{"DataTableRowHandle":{"type":"struct FDataTableRowHandle","offset":"0x0"},"Quantity":{"type":"int32_t","offset":"0x10"},"ConvertRemainderUp":{"type":"bool","offset":"0x14"},"pad_15":{"type":"uint8_t","offset":"0x15"}},"functions":{}}

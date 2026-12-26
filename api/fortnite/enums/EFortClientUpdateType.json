@@ -1,0 +1,1 @@
+{"name":"EFortClientUpdateType","values":{"Client":"0","EFortClientUpdateType_MAX":"1","Active":"2"},"content":"// Enum /Script/FortniteGame.EFortClientUpdateType\nenum class EFortClientUpdateType : uint8_t\n{\n\tClient = 0,\n\tEFortClientUpdateType_MAX = 1,\n\tActive = 2,\n};"}

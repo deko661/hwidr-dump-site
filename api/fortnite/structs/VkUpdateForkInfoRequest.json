@@ -1,0 +1,1 @@
+{"name":"VkUpdateForkInfoRequest","parent":"","size":"0x20","members":{"Name":{"type":"uint8_t","offset":"0x0"},"Notes":{"type":"uint8_t","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UPredictsDebugWidget","parent":"UUserWidget","size":"0x320","members":{"pad_2f0":{"type":"uint8_t","offset":"0x2f0"},"PredictsStatusUI":{"type":"class UCommonTextBlock*","offset":"0x308"},"pad_310":{"type":"uint8_t","offset":"0x310"}},"functions":{}}

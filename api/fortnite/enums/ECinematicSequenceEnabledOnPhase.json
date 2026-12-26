@@ -1,0 +1,1 @@
+{"name":"ECinematicSequenceEnabledOnPhase","values":{"Always":"0","GameplayOnly":"1","ECinematicSequenceEnabledOnPhase_MAX":"2","None":"4"},"content":"// Enum /Script/CRD_CinematicSequence.ECinematicSequenceEnabledOnPhase\nenum class ECinematicSequenceEnabledOnPhase : uint8_t\n{\n\tAlways = 0,\n\tGameplayOnly = 1,\n\tECinematicSequenceEnabledOnPhase_MAX = 2,\n\tNone = 4,\n};"}

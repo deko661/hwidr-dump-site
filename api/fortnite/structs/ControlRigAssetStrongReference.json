@@ -1,0 +1,1 @@
+{"name":"ControlRigAssetStrongReference","parent":"","size":"0x10","members":{"BlueprintRigClass":{"type":"class UControlRig*","offset":"0x0"},"ControlRigAsset":{"type":"class UControlRigRuntimeAsset*","offset":"0x8"}},"functions":{}}

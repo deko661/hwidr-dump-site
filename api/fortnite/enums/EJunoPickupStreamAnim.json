@@ -1,0 +1,1 @@
+{"name":"EJunoPickupStreamAnim","values":{"None":"0","Update":"1","RealSlot":"2","EJunoSlotViewModelType_MAX":"3"},"content":"// Enum /Script/JunoGameUI.EJunoPickupStreamAnim\nenum class EJunoPickupStreamAnim : uint8_t\n{\n\tNone = 0,\n\tUpdate = 1,\n\tRealSlot = 2,\n\tEJunoSlotViewModelType_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"E_ERiotAppCommandAuthStatusStateBp","values":{"Unknown":"0","Succeeded":"1","Failed":"2","ERiotAppCommandAuthStatusStateBp_MAX":"3"},"content":"// Object index 11858\n    enum class E_ERiotAppCommandAuthStatusStateBp : std::uint8_t\n    {\n        Unknown = 0,\n        Succeeded = 1,\n        Failed = 2,\n        ERiotAppCommandAuthStatusStateBp_MAX = 3,\n    };"}

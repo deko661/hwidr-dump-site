@@ -1,0 +1,1 @@
+{"name":"UBrightCalmPlayButtonOverrideProvider","parent":"UMatchmakingPlayButtonOverrideProvider","size":"0x60","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ContinueRunText":{"type":"class FText","offset":"0x50"}},"functions":{}}

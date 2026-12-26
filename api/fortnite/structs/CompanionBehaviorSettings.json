@@ -1,0 +1,1 @@
+{"name":"CompanionBehaviorSettings","parent":"","size":"0x28","members":{"BehaviorTable":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"MinTimeBetweenEvaluations":{"type":"float","offset":"0x20"},"MaxTimeBetweenEvaluations":{"type":"float","offset":"0x24"}},"functions":{}}

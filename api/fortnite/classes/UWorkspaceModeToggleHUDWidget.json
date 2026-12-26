@@ -1,0 +1,1 @@
+{"name":"UWorkspaceModeToggleHUDWidget","parent":"UFortHUDElementWidget","size":"0x3a8","members":{"EditPreviewShortcutHintBox":{"type":"class UWidget*","offset":"0x370"},"EditPreviewShortcutKeybindWidget":{"type":"class UFortKeyBindWidget*","offset":"0x378"},"pad_380":{"type":"uint8_t","offset":"0x380"}},"functions":{}}

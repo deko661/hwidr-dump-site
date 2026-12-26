@@ -1,0 +1,1 @@
+{"name":"VectorParameterValue","parent":"","size":"0x2c","members":{"ParameterInfo":{"type":"struct FMaterialParameterInfo","offset":"0x0"},"ParameterValue":{"type":"struct FLinearColor","offset":"0xc"},"ExpressionGUID":{"type":"struct FGuid","offset":"0x1c"}},"functions":{}}

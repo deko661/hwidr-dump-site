@@ -1,0 +1,1 @@
+{"name":"ESproutJobTaskProgressionState","values":{"Dormant":"0","Failed":"1","Canceled":"2","Invalid":"4","Interim":"5"},"content":"// Enum /Script/SproutNativeRuntime.ESproutJobTaskProgressionState\nenum class ESproutJobTaskProgressionState : uint8_t\n{\n\tDormant = 0,\n\tFailed = 1,\n\tCanceled = 2,\n\tInvalid = 4,\n\tInterim = 5,\n};"}

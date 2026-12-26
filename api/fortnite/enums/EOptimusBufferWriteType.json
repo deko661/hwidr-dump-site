@@ -1,0 +1,1 @@
+{"name":"EOptimusBufferWriteType","values":{"Write":"0","WriteAtomicMin":"1","Count":"2","Compiled":"4","Modified":"5"},"content":"// Enum /Script/OptimusCore.EOptimusBufferWriteType\nenum class EOptimusBufferWriteType : uint8_t\n{\n\tWrite = 0,\n\tWriteAtomicMin = 1,\n\tCount = 2,\n\tCompiled = 4,\n\tModified = 5,\n};"}

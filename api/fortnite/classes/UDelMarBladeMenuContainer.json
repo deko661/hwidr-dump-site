@@ -1,0 +1,1 @@
+{"name":"UDelMarBladeMenuContainer","parent":"UDelMarScreenBase","size":"0x530","members":{"DualBladeMenu":{"type":"class UFortDualBladeMenu*","offset":"0x520"},"CloseBladeMenuTriggerTag":{"type":"struct FGameplayTag","offset":"0x528"},"pad_52c":{"type":"uint8_t","offset":"0x52c"}},"functions":{}}

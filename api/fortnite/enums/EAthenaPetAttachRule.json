@@ -1,0 +1,1 @@
+{"name":"EAthenaPetAttachRule","values":{"AttachToBackpack":"0","EAthenaPetAttachRule_MAX":"1","EditMode":"2"},"content":"// Enum /Script/FortniteGame.EAthenaPetAttachRule\nenum class EAthenaPetAttachRule : uint8_t\n{\n\tAttachToBackpack = 0,\n\tEAthenaPetAttachRule_MAX = 1,\n\tEditMode = 2,\n};"}

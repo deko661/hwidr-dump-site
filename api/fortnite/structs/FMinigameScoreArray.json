@@ -1,0 +1,1 @@
+{"name":"FMinigameScoreArray","parent":"FFastArraySerializer","size":"0x70","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"Scores":{"type":"struct TArray<struct FMinigameScoreEntry>","offset":"0x48"},"HighScores":{"type":"struct TArray<struct FMinigameScoreEntry>","offset":"0x58"},"Owner":{"type":"class AActor*","offset":"0x68"}},"functions":{}}

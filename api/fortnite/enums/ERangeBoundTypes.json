@@ -1,0 +1,1 @@
+{"name":"ERangeBoundTypes","values":{"Exclusive":"0","Open":"1","CaseSensitive":"2","ESearchCase_MAX":"3"},"content":"// Enum /Script/CoreUObject.ERangeBoundTypes\nenum class ERangeBoundTypes : uint8_t\n{\n\tExclusive = 0,\n\tOpen = 1,\n\tCaseSensitive = 2,\n\tESearchCase_MAX = 3,\n};"}

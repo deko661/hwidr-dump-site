@@ -1,0 +1,1 @@
+{"name":"EGoalCardOrientation","values":{"Vertical":"0","Horizontal_Nonsequential":"1","EGoalCardOrientation_MAX":"2","Invalid":"4"},"content":"// Enum /Script/FortniteGame.EGoalCardOrientation\nenum class EGoalCardOrientation : uint8_t\n{\n\tVertical = 0,\n\tHorizontal_Nonsequential = 1,\n\tEGoalCardOrientation_MAX = 2,\n\tInvalid = 4,\n};"}

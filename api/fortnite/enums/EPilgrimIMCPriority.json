@@ -1,0 +1,1 @@
+{"name":"EPilgrimIMCPriority","values":{"Low":"0","High":"31","EPilgrimIMCPriority_MAX":"32","Solo":"34"},"content":"// Enum /Script/PilgrimCoreRuntime.EPilgrimIMCPriority\nenum class EPilgrimIMCPriority : uint8_t\n{\n\tLow = 0,\n\tHigh = 31,\n\tEPilgrimIMCPriority_MAX = 32,\n\tSolo = 34,\n};"}

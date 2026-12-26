@@ -1,0 +1,1 @@
+{"name":"PreCustomizationsInfo","parent":"","size":"0x10","members":{"VariantOverrides":{"type":"struct TArray<struct FMcpVariantChannelInfo>","offset":"0x0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EBakeVertexChannel","values":{"R":"0","B":"1","RGBA":"2","Default":"4","UseSimpleAsComplex":"5"},"content":"// Enum /Script/MeshModelingToolsExp.EBakeVertexChannel\nenum class EBakeVertexChannel : uint8_t\n{\n\tR = 0,\n\tB = 1,\n\tRGBA = 2,\n\tDefault = 4,\n\tUseSimpleAsComplex = 5,\n};"}

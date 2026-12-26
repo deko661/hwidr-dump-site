@@ -1,0 +1,1 @@
+{"name":"FRigUnit_HierarchyGetDynamicsSolverDragExternalLinearVelocity","parent":"FRigUnit_DynamicsBase","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"DynamicsSolverComponentKey":{"type":"struct FRigComponentKey","offset":"0x8"},"pad_14":{"type":"uint8_t","offset":"0x14"},"ExternalLinearVelocity":{"type":"struct FVector","offset":"0x18"}},"functions":{}}

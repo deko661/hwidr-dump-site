@@ -1,0 +1,1 @@
+{"name":"DelMarLeaderboardConfig","parent":"","size":"0x20","members":{"EventId":{"type":"class FString","offset":"0x0"},"WindowId":{"type":"class FString","offset":"0x10"}},"functions":{}}

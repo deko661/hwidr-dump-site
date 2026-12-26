@@ -1,0 +1,1 @@
+{"name":"FFortItemComponentData_LargeIcon","parent":"FFortItemComponentData_IconParent","size":"0x20","members":{"LargeIcon":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"}},"functions":{}}

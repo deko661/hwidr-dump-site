@@ -1,0 +1,1 @@
+{"name":"UNiagaraBakerOutputSimCache","parent":"UNiagaraBakerOutput","size":"0xa0","members":{"SimCacheAssetPathFormat":{"type":"class FString","offset":"0x38"},"CreateParameters":{"type":"struct FNiagaraSimCacheCreateParameters","offset":"0x48"}},"functions":{}}

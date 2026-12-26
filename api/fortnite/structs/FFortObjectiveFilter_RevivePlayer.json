@@ -1,0 +1,1 @@
+{"name":"FFortObjectiveFilter_RevivePlayer","parent":"FObjectiveFilter","size":"0xf8","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"RevivedPlayer":{"type":"struct FObjectiveSubjectTags_Progressible","offset":"0xa8"},"bAllowSelfRevives":{"type":"bool","offset":"0xa0"},"bRequireSquadMemberRevived":{"type":"bool","offset":"0xa0"}},"functions":{}}

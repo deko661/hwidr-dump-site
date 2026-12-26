@@ -1,0 +1,1 @@
+{"name":"UFortGameDataSubsystem","parent":"UGameInstanceSubsystem","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TagsToMessageTableCache":{"type":"struct TArray<struct FFortUnableToPerformData>","offset":"0x30"}},"functions":{}}

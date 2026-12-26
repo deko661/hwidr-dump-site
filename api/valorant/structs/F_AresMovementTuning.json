@@ -1,0 +1,1 @@
+{"name":"F_AresMovementTuning","parent":"","size":"0x148","members":{"BaseValues":{"type":"std::uint8_t","offset":"0x0"},"DefaultStateMultipliers":{"type":"std::uint8_t","offset":"0x28"},"MinimumAboveMaxSpeedDecayRate":{"type":"float","offset":"0x140"},"JumpLandSlowMaxSpeedDecayRate":{"type":"float","offset":"0x144"}},"functions":{}}

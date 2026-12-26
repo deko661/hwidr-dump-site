@@ -1,0 +1,1 @@
+{"name":"EDrivenBoneModificationMode","values":{"AddToInput":"0","AddToRefPose":"1","Bone":"2","MaterialParameter":"3"},"content":"// Enum /Script/AnimGraphRuntime.EDrivenBoneModificationMode\nenum class EDrivenBoneModificationMode : uint8_t\n{\n\tAddToInput = 0,\n\tAddToRefPose = 1,\n\tBone = 2,\n\tMaterialParameter = 3,\n};"}

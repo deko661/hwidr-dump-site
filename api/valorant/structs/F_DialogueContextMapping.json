@@ -1,0 +1,1 @@
+{"name":"F_DialogueContextMapping","parent":"","size":"0x38","members":{"Context":{"type":"std::uint8_t","offset":"0x0"},"SoundWave":{"type":"void*","offset":"0x18"},"LocalizationKeyFormat":{"type":"FString","offset":"0x20"},"Proxy":{"type":"void*","offset":"0x30"}},"functions":{}}

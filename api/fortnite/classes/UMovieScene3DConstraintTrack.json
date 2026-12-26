@@ -1,0 +1,1 @@
+{"name":"UMovieScene3DConstraintTrack","parent":"UMovieSceneTrack","size":"0x108","members":{"ConstraintSections":{"type":"struct TArray<class UMovieSceneSection*>","offset":"0xf8"}},"functions":{}}

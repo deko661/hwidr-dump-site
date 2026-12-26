@@ -1,0 +1,1 @@
+{"name":"FAnimationHierarchy","parent":"FNodeHierarchyWithUserData","size":"0x48","members":{"UserData":{"type":"struct TArray<struct FConstraintNodeData>","offset":"0x38"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FTimedObjectiveView","parent":"FObjectiveView","size":"0xa0","members":{"TimeRemaining":{"type":"double","offset":"0x80"},"TimeLimit":{"type":"double","offset":"0x88"},"InnerObjectiveView":{"type":"struct FInstancedStruct","offset":"0x90"}},"functions":{}}

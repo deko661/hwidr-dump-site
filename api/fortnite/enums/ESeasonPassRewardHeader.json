@@ -1,0 +1,1 @@
+{"name":"ESeasonPassRewardHeader","values":{"None":"0","SeasonPassRequired":"1","ReachLevel":"2"},"content":"// Enum /Script/SeasonPass.ESeasonPassRewardHeader\nenum class ESeasonPassRewardHeader : uint8_t\n{\n\tNone = 0,\n\tSeasonPassRequired = 1,\n\tReachLevel = 2,\n};"}

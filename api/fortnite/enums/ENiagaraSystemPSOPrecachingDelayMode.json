@@ -1,0 +1,1 @@
+{"name":"ENiagaraSystemPSOPrecachingDelayMode","values":{"DelayRendering":"0","ENiagaraSystemPSOPrecachingDelayMode_MAX":"1","Highest":"2"},"content":"// Enum /Script/Niagara.ENiagaraSystemPSOPrecachingDelayMode\nenum class ENiagaraSystemPSOPrecachingDelayMode : uint8_t\n{\n\tDelayRendering = 0,\n\tENiagaraSystemPSOPrecachingDelayMode_MAX = 1,\n\tHighest = 2,\n};"}

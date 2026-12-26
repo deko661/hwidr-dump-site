@@ -1,0 +1,1 @@
+{"name":"E_EThrottleOutputPins","values":{"Allowed":"0","Throttled":"1","EThrottleOutputPins_MAX":"2"},"content":"// Object index 18309\n    enum class E_EThrottleOutputPins : std::uint8_t\n    {\n        Allowed = 0,\n        Throttled = 1,\n        EThrottleOutputPins_MAX = 2,\n    };"}

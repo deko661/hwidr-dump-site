@@ -1,0 +1,1 @@
+{"name":"USproutPhoneWidget","parent":"UCommonActivatableWidget","size":"0x4c0","members":{"pad_49c":{"type":"uint8_t","offset":"0x49c"},"CloseAction":{"type":"struct FDataTableRowHandle","offset":"0x4a0"},"BackAction":{"type":"struct FDataTableRowHandle","offset":"0x4b0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EInteractionOrigin","values":{"Camera":"0","Character":"1","OnGameFeatureActivation":"2","EInterfaceWithGameInstanceSubsystemStage_MAX":"3"},"content":"// Enum /Script/FortniteGame.EInteractionOrigin\nenum class EInteractionOrigin : uint8_t\n{\n\tCamera = 0,\n\tCharacter = 1,\n\tOnGameFeatureActivation = 2,\n\tEInterfaceWithGameInstanceSubsystemStage_MAX = 3,\n};"}

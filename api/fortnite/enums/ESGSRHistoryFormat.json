@@ -1,0 +1,1 @@
+{"name":"ESGSRHistoryFormat","values":{"FloatRGBA":"0","ESGSRHistoryFormat_MAX":"1","SU":"2"},"content":"// Enum /Script/SGSRTUModule.ESGSRHistoryFormat\nenum class ESGSRHistoryFormat : uint8_t\n{\n\tFloatRGBA = 0,\n\tESGSRHistoryFormat_MAX = 1,\n\tSU = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UMeshUVChannelProperties","parent":"UInteractiveToolPropertySet","size":"0x88","members":{"pad_49":{"type":"uint8_t","offset":"0x49"},"UVChannel":{"type":"class FString","offset":"0x68"},"UVChannelNamesList":{"type":"struct TArray<class FString>","offset":"0x78"}},"functions":{}}

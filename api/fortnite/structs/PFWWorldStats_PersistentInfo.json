@@ -1,0 +1,1 @@
+{"name":"PFWWorldStats_PersistentInfo","parent":"","size":"0x10","members":{"PersistentInfoData":{"type":"struct TArray<struct FPFWWorldStats_PersistentInfoData>","offset":"0x0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"BakeMultiMeshDetailProperties","parent":"","size":"0x18","members":{"SourceMesh":{"type":"class UStaticMesh*","offset":"0x0"},"SourceTexture":{"type":"class UTexture2D*","offset":"0x8"},"SourceTextureUVLayer":{"type":"int32_t","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"LiveTraceDiscovery","parent":"","size":"0x58","members":{"SessionID":{"type":"struct FGuid","offset":"0x0"},"InstanceID":{"type":"struct FGuid","offset":"0x10"},"UserNetId":{"type":"struct FUniqueNetIdRepl","offset":"0x20"},"bIsServer":{"type":"bool","offset":"0x50"},"pad_51":{"type":"uint8_t","offset":"0x51"}},"functions":{}}

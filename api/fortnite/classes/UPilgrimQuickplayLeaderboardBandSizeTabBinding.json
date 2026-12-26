@@ -1,0 +1,1 @@
+{"name":"UPilgrimQuickplayLeaderboardBandSizeTabBinding","parent":"UPilgrimQuickplayLeaderboardTabBinding","size":"0x50","members":{"pad_40":{"type":"uint8_t","offset":"0x40"},"BandSizeFilter":{"type":"class UPilgrimQuickplayLeaderboardBandSizeFilterVM*","offset":"0x48"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ULiveLinkBlueprintVirtualSubject","parent":"ULiveLinkVirtualSubject","size":"0x1a0","members":{"pad_61":{"type":"uint8_t","offset":"0x61"}},"functions":{}}

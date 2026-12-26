@@ -1,0 +1,1 @@
+{"name":"Beam2SourceTargetTangentMethod","values":{"PEB2STTM_Direct":"0","PEB2STTM_Distribution":"1","PEB2STTM_MAX":"2"},"content":"// Enum /Script/CascadeRuntime.Beam2SourceTargetTangentMethod\nenum class Beam2SourceTargetTangentMethod : uint8_t\n{\n\tPEB2STTM_Direct = 0,\n\tPEB2STTM_Distribution = 1,\n\tPEB2STTM_MAX = 2,\n};"}

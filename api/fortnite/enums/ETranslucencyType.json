@@ -1,0 +1,1 @@
+{"name":"ETranslucencyType","values":{"Raster":"0","RayTracing":"1","ETranslucencyType_MAX":"1"},"content":"// Enum /Script/Engine.ETranslucencyType\nenum class ETranslucencyType : uint8_t\n{\n\tRaster = 0,\n\tRayTracing = 1,\n\tETranslucencyType_MAX = 1,\n};"}

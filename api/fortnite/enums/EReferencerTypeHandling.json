@@ -1,0 +1,1 @@
+{"name":"EReferencerTypeHandling","values":{"Ignore":"0","ClearReferencerType":"1","EReferencerTypeHandling_MAX":"2"},"content":"// Enum /Script/USDClasses.EReferencerTypeHandling\nenum class EReferencerTypeHandling : uint8_t\n{\n\tIgnore = 0,\n\tClearReferencerType = 1,\n\tEReferencerTypeHandling_MAX = 2,\n};"}

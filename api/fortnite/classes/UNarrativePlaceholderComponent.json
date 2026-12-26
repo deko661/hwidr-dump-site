@@ -1,0 +1,1 @@
+{"name":"UNarrativePlaceholderComponent","parent":"UActorComponent","size":"0xc8","members":{"bIsStatic":{"type":"bool","offset":"0xb8"},"pad_b9":{"type":"uint8_t","offset":"0xb9"}},"functions":{}}

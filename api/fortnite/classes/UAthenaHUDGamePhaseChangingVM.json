@@ -1,0 +1,1 @@
+{"name":"UAthenaHUDGamePhaseChangingVM","parent":"UFortPerUserViewModel","size":"0xb0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PhaseStepSecondsRemaining":{"type":"float","offset":"0x78"},"GamePhaseStep":{"type":"enum class EAthenaGamePhaseStep","offset":"0x7c"},"pad_7d":{"type":"uint8_t","offset":"0x7d"}},"functions":{}}

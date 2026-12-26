@@ -1,0 +1,1 @@
+{"name":"AnimGroupInfo","parent":"","size":"0x14","members":{"Name":{"type":"struct FName","offset":"0x0"},"Color":{"type":"struct FLinearColor","offset":"0x4"}},"functions":{}}

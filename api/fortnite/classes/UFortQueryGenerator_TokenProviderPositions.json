@@ -1,0 +1,1 @@
+{"name":"UFortQueryGenerator_TokenProviderPositions","parent":"UEnvQueryGenerator","size":"0xa0","members":{"pad_4d":{"type":"uint8_t","offset":"0x4d"},"TokenProviderContext":{"type":"class UEnvQueryContext*","offset":"0x50"},"GameplayTagQuery":{"type":"struct FGameplayTagQuery","offset":"0x58"}},"functions":{}}

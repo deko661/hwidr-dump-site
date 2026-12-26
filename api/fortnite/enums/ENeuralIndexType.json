@@ -1,0 +1,1 @@
+{"name":"ENeuralIndexType","values":{"NIT_TextureIndex":"0","NIT_MAX":"1","Type32":"2"},"content":"// Enum /Script/Engine.ENeuralIndexType\nenum class ENeuralIndexType : uint8_t\n{\n\tNIT_TextureIndex = 0,\n\tNIT_MAX = 1,\n\tType32 = 2,\n};"}

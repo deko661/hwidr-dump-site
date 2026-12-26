@@ -1,0 +1,1 @@
+{"name":"E_ERiotRsoAuthPermissionMetadataContextTypeBp","values":{"Enum":"0","Limit":"1","ERiotRsoAuthPermissionMetadataContextTypeBp_MAX":"2"},"content":"// Object index 12907\n    enum class E_ERiotRsoAuthPermissionMetadataContextTypeBp : std::uint8_t\n    {\n        Enum = 0,\n        Limit = 1,\n        ERiotRsoAuthPermissionMetadataContextTypeBp_MAX = 2,\n    };"}

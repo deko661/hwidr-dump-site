@@ -1,0 +1,1 @@
+{"name":"ESubdivideEdgeRadiusReference","values":{"Larger":"0","Average":"1","Dataflow_VisibilityOptions_Visible":"2","Dataflow_Max":"3"},"content":"// Enum /Script/GeometryCollectionNodes.ESubdivideEdgeRadiusReference\nenum class ESubdivideEdgeRadiusReference : uint8_t\n{\n\tLarger = 0,\n\tAverage = 1,\n\tDataflow_VisibilityOptions_Visible = 2,\n\tDataflow_Max = 3,\n};"}

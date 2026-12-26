@@ -1,0 +1,1 @@
+{"name":"EChatterTextMessageAudience","values":{"Everyone":"0","EChatterTextMessageAudience_MAX":"1","SEQUENTIAL":"2"},"content":"// Enum /Script/NPCChatter.EChatterTextMessageAudience\nenum class EChatterTextMessageAudience : uint8_t\n{\n\tEveryone = 0,\n\tEChatterTextMessageAudience_MAX = 1,\n\tSEQUENTIAL = 2,\n};"}

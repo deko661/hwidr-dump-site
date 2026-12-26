@@ -1,0 +1,1 @@
+{"name":"JunoAIHappinessConditionalRange","parent":"","size":"0x30","members":{"Condition":{"type":"struct FWorldConditionQueryDefinition","offset":"0x0"},"MinHappiness":{"type":"float","offset":"0x28"},"MaxHappiness":{"type":"float","offset":"0x2c"}},"functions":{}}

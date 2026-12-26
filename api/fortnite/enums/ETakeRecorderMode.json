@@ -1,0 +1,1 @@
+{"name":"ETakeRecorderMode","values":{"RecordNewSequence":"0","ETakeRecorderMode_MAX":"1","TransformToTransform":"2"},"content":"// Enum /Script/TakeRecorder.ETakeRecorderMode\nenum class ETakeRecorderMode : uint8_t\n{\n\tRecordNewSequence = 0,\n\tETakeRecorderMode_MAX = 1,\n\tTransformToTransform = 2,\n};"}

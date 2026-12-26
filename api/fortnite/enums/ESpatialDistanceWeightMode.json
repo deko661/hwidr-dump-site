@@ -1,0 +1,1 @@
+{"name":"ESpatialDistanceWeightMode","values":{"Linear":"4","Cubic":"1","ESpatialDistanceWeightMode_MAX":"2"},"content":"// Enum /Script/SpatialRetargetUtils.ESpatialDistanceWeightMode\nenum class ESpatialDistanceWeightMode : uint8_t\n{\n\tLinear = 0,\n\tCubic = 1,\n\tESpatialDistanceWeightMode_MAX = 2,\n\tLinear = 4,\n};"}

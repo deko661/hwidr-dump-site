@@ -1,0 +1,1 @@
+{"name":"FAddRootProxyMeshToArrayDataflowNode","parent":"FDataflowNode","size":"0x180","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"RootProxyMeshes":{"type":"struct TArray<struct FDataflowRootProxyMesh>","offset":"0xe8"},"pad_f8":{"type":"uint8_t","offset":"0xf8"},"RootProxyMesh":{"type":"struct FDataflowRootProxyMesh","offset":"0x100"}},"functions":{}}

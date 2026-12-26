@@ -1,0 +1,1 @@
+{"name":"ESchemaModificationType","values":{"AddOrModify":"0","Count":"1","Pending":"2","Completed":"3"},"content":"// Enum /Script/FortniteGame.ESchemaModificationType\nenum class ESchemaModificationType : uint8_t\n{\n\tAddOrModify = 0,\n\tCount = 1,\n\tPending = 2,\n\tCompleted = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FAtomPrimitiveCollisionVolumeCylinder","parent":"FAtomPrimitiveCollisionVolumeBase","size":"0x40","members":{"pad_1a":{"type":"uint8_t","offset":"0x1a"},"Rotation":{"type":"struct FRotator","offset":"0x20"},"Radius":{"type":"float","offset":"0x38"},"HalfLength":{"type":"float","offset":"0x3c"}},"functions":{}}

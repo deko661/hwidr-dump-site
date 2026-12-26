@@ -1,0 +1,1 @@
+{"name":"ECannotBuyReason","values":{"CannotAfford":"0","ECannotBuyReason_MAX":"1","Pawn":"2"},"content":"// Enum /Script/FortniteConversationUI.ECannotBuyReason\nenum class ECannotBuyReason : uint8_t\n{\n\tCannotAfford = 0,\n\tECannotBuyReason_MAX = 1,\n\tPawn = 2,\n};"}

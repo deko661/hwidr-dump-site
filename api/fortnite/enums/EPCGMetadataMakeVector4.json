@@ -1,0 +1,1 @@
+{"name":"EPCGMetadataMakeVector4","values":{"FourValues":"0","TwoVector2":"1","EPCGMetadataMakeVector4_MAX":"2"},"content":"// Enum /Script/PCG.EPCGMetadataMakeVector4\nenum class EPCGMetadataMakeVector4 : uint8_t\n{\n\tFourValues = 0,\n\tTwoVector2 = 1,\n\tEPCGMetadataMakeVector4_MAX = 2,\n};"}

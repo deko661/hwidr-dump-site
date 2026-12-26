@@ -1,0 +1,1 @@
+{"name":"ULaunchMoveLogic","parent":"ULayeredMoveLogic","size":"0x90","members":{"pad_60":{"type":"uint8_t","offset":"0x60"},"LaunchVelocity":{"type":"struct FVector","offset":"0x70"},"ForceMovementMode":{"type":"struct FName","offset":"0x88"},"pad_8c":{"type":"uint8_t","offset":"0x8c"}},"functions":{}}

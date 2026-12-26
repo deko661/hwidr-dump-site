@@ -1,0 +1,1 @@
+{"name":"FFortEventReaction_UpdateMatchStat","parent":"FEventReactionBase","size":"0x20","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"MatchStatTag":{"type":"struct FGameplayTag","offset":"0x8"},"pad_d":{"type":"uint8_t","offset":"0xd"},"NumericalMultiplier":{"type":"struct FInstancedStruct","offset":"0x10"},"bUseMultiplier":{"type":"bool","offset":"0xc"}},"functions":{}}

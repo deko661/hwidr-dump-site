@@ -1,0 +1,1 @@
+{"name":"EFabricTrackInfoState","values":{"Empty":"0","Populated":"1","Never":"2","Always":"3"},"content":"// Enum /Script/FabricUI.EFabricTrackInfoState\nenum class EFabricTrackInfoState : uint8_t\n{\n\tEmpty = 0,\n\tPopulated = 1,\n\tNever = 2,\n\tAlways = 3,\n};"}

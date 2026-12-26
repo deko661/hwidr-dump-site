@@ -1,0 +1,1 @@
+{"name":"UAthenaBroadcastSquadStatusWidget","parent":"UAthenaEventMatchSquadWidgetBase","size":"0x3a8","members":{"FollowedPlayerUID":{"type":"struct FUniqueNetIdRepl","offset":"0x378"}},"functions":{}}

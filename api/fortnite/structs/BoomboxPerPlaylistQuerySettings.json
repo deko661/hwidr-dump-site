@@ -1,0 +1,1 @@
+{"name":"BoomboxPerPlaylistQuerySettings","parent":"","size":"0x58","members":{"PlaylistQuery":{"type":"struct FGameplayTagQuery","offset":"0x0"},"SettingsToUse":{"type":"struct FBoomboxPerPlaylistSettings","offset":"0x48"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"SeatStatusType","values":{"Driver":"0","Gunner":"1","SeatStatusType_MAX":"2"},"content":"// Enum /Script/FortniteAIServer.SeatStatusType\nenum class SeatStatusType : uint8_t\n{\n\tDriver = 0,\n\tGunner = 1,\n\tSeatStatusType_MAX = 2,\n};"}

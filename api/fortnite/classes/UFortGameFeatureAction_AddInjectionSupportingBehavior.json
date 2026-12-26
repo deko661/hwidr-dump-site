@@ -1,0 +1,1 @@
+{"name":"UFortGameFeatureAction_AddInjectionSupportingBehavior","parent":"UFortGameInstanceGameFeatureAction","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"InjectionSupportingBehaviors":{"type":"struct TArray<struct TSoftObjectPtr<class UObject>>","offset":"0x38"}},"functions":{}}

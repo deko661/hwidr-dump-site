@@ -1,0 +1,1 @@
+{"name":"QuestCompletionPath","parent":"","size":"0x38","members":{"CompletionSegments":{"type":"struct TArray<struct FQuestCompletionSegment>","offset":"0x0"},"bPathCommitment":{"type":"bool","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"},"Context":{"type":"struct FGameplayTagContainer","offset":"0x18"}},"functions":{}}

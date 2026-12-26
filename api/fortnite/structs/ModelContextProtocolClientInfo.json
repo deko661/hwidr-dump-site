@@ -1,0 +1,1 @@
+{"name":"ModelContextProtocolClientInfo","parent":"","size":"0x30","members":{"Name":{"type":"class FString","offset":"0x0"},"Title":{"type":"class FString","offset":"0x10"},"Version":{"type":"class FString","offset":"0x20"}},"functions":{}}

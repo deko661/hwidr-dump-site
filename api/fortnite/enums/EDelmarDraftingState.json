@@ -1,0 +1,1 @@
+{"name":"EDelmarDraftingState","values":{"NotActive":"0","GainingSpeed":"1","LosingSpeed":"2"},"content":"// Enum /Script/DelMarCore.EDelmarDraftingState\nenum class EDelmarDraftingState : uint8_t\n{\n\tNotActive = 0,\n\tGainingSpeed = 1,\n\tLosingSpeed = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EFabricSongSyncTimingType","values":{"Immediate":"0","NextBar":"1","Unknown":"2","PassiveListening":"3"},"content":"// Enum /Script/FabricLevelSequencer.EFabricSongSyncTimingType\nenum class EFabricSongSyncTimingType : uint8_t\n{\n\tImmediate = 0,\n\tNextBar = 1,\n\tUnknown = 2,\n\tPassiveListening = 3,\n};"}

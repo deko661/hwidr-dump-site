@@ -1,0 +1,1 @@
+{"name":"U_DistributionVector","parent":"","size":"0x40","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"bCanBeBaked":{"type":"std::uint8_t","offset":"0x38"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

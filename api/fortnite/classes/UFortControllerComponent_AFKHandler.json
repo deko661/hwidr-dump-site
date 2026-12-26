@@ -1,0 +1,1 @@
+{"name":"UFortControllerComponent_AFKHandler","parent":"UControllerComponent","size":"0xf0","members":{"AFKTableRowEntry":{"type":"struct FDataTableRowHandle","offset":"0xb8"},"pad_c8":{"type":"uint8_t","offset":"0xc8"}},"functions":{}}

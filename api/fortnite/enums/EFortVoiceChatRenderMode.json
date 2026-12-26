@@ -1,0 +1,1 @@
+{"name":"EFortVoiceChatRenderMode","values":{"EOSDefault":"0","UEAudioBus":"1","Invalid":"2","Unanimous":"3"},"content":"// Enum /Script/FortniteGame.EFortVoiceChatRenderMode\nenum class EFortVoiceChatRenderMode : uint8_t\n{\n\tEOSDefault = 0,\n\tUEAudioBus = 1,\n\tInvalid = 2,\n\tUnanimous = 3,\n};"}

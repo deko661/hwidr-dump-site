@@ -1,0 +1,1 @@
+{"name":"EBootstrapFlowPhase","values":{"None":"0","PressStart":"1","Spinner":"2","Download":"3","EBootstrapFlowPhase_MAX":"4"},"content":"// Enum /Script/FortniteGame.EBootstrapFlowPhase\nenum class EBootstrapFlowPhase : uint8_t\n{\n\tNone = 0,\n\tPressStart = 1,\n\tSpinner = 2,\n\tDownload = 3,\n\tEBootstrapFlowPhase_MAX = 4,\n};"}

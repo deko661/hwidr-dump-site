@@ -1,0 +1,1 @@
+{"name":"ELerpInterpolationMode","values":{"QuatInterp":"0","DualQuatInterp":"1","LevelInstance":"2","ELevelInstanceCreationType_MAX":"3"},"content":"// Enum /Script/Engine.ELerpInterpolationMode\nenum class ELerpInterpolationMode : uint8_t\n{\n\tQuatInterp = 0,\n\tDualQuatInterp = 1,\n\tLevelInstance = 2,\n\tELevelInstanceCreationType_MAX = 3,\n};"}

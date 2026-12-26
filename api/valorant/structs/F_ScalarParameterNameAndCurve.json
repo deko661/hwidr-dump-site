@@ -1,0 +1,1 @@
+{"name":"F_ScalarParameterNameAndCurve","parent":"","size":"0x120","members":{"ParameterName":{"type":"FName","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"ParameterCurve":{"type":"std::uint8_t","offset":"0x10"}},"functions":{}}

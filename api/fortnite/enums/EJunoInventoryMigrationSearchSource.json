@@ -1,0 +1,1 @@
+{"name":"EJunoInventoryMigrationSearchSource","values":{"Invalid":"0","EJunoInventoryMigrationSearchSource_MAX":"1","Hidden":"2"},"content":"// Enum /Script/JunoGameNative.EJunoInventoryMigrationSearchSource\nenum class EJunoInventoryMigrationSearchSource : uint8_t\n{\n\tInvalid = 0,\n\tEJunoInventoryMigrationSearchSource_MAX = 1,\n\tHidden = 2,\n};"}

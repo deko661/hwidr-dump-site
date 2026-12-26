@@ -1,0 +1,1 @@
+{"name":"AJunoSurvivalRootPlayspace","parent":"AJunoRootPlayspace","size":"0x988","members":{"pad_88c":{"type":"uint8_t","offset":"0x88c"},"MetadataForReplication":{"type":"struct FJunoReplicatedWorldMetadata","offset":"0x8a8"}},"functions":{}}

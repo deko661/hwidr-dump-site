@@ -1,0 +1,1 @@
+{"name":"F_AnimPunchTuning","parent":"","size":"0x10","members":{"Punch":{"type":"float","offset":"0x0"},"Height":{"type":"float","offset":"0x4"},"Rotation":{"type":"float","offset":"0x8"},"ADSPunch":{"type":"float","offset":"0xC"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"NotificationAction","parent":"","size":"0x20","members":{"InputAction":{"type":"class UInputAction*","offset":"0x0"},"Label":{"type":"class FText","offset":"0x8"},"bPrimary":{"type":"bool","offset":"0x18"},"bRequiresHold":{"type":"bool","offset":"0x19"},"pad_1a":{"type":"uint8_t","offset":"0x1a"},"HoldTime":{"type":"float","offset":"0x1c"}},"functions":{}}

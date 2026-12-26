@@ -1,0 +1,1 @@
+{"name":"JunoMutationActivationCondition","parent":"","size":"0x18","members":{"Condition":{"type":"enum class EJunoMutationActivationCondition","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"CalendarEventName":{"type":"class FString","offset":"0x8"}},"functions":{}}

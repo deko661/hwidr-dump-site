@@ -1,0 +1,1 @@
+{"name":"EFortNavLinkPattern","values":{"Floor":"0","Roof":"1","EFortNavLinkPattern_MAX":"2"},"content":"// Enum /Script/FortniteAI.EFortNavLinkPattern\nenum class EFortNavLinkPattern : uint8_t\n{\n\tFloor = 0,\n\tRoof = 1,\n\tEFortNavLinkPattern_MAX = 2,\n};"}

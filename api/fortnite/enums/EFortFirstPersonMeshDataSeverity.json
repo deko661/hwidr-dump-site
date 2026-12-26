@@ -1,0 +1,1 @@
+{"name":"EFortFirstPersonMeshDataSeverity","values":{"Info":"0","Error":"1","FuelMeter":"2","Invalid":"3"},"content":"// Enum /Script/FortniteGame.EFortFirstPersonMeshDataSeverity\nenum class EFortFirstPersonMeshDataSeverity : uint8_t\n{\n\tInfo = 0,\n\tError = 1,\n\tFuelMeter = 2,\n\tInvalid = 3,\n};"}

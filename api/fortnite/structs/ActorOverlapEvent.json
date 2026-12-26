@@ -1,0 +1,1 @@
+{"name":"ActorOverlapEvent","parent":"","size":"0x10","members":{"PlayerState":{"type":"class APlayerState*","offset":"0x0"},"Volume":{"type":"class AGameplayVolume*","offset":"0x8"}},"functions":{}}

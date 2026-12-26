@@ -1,0 +1,1 @@
+{"name":"ULimeCameraMode_OrbitCam","parent":"UFortCameraMode_ThirdPerson","size":"0x2090","members":{"pad_2080":{"type":"uint8_t","offset":"0x2080"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FGetColorFromPaletteDataflowNode","parent":"FDataflowNode","size":"0x110","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"ColorPalette":{"type":"struct TArray<struct FLinearColor>","offset":"0xe8"},"Index":{"type":"int32_t","offset":"0xf8"},"LinearColor":{"type":"struct FLinearColor","offset":"0xfc"},"pad_10c":{"type":"uint8_t","offset":"0x10c"}},"functions":{}}

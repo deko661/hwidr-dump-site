@@ -1,0 +1,1 @@
+{"name":"EInputQueryPose","values":{"UseCharacterPose":"0","EInputQueryPose_MAX":"1","UseSampleTime":"2"},"content":"// Enum /Script/PoseSearch.EInputQueryPose\nenum class EInputQueryPose : uint8_t\n{\n\tUseCharacterPose = 0,\n\tEInputQueryPose_MAX = 1,\n\tUseSampleTime = 2,\n};"}

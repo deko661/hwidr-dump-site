@@ -1,0 +1,1 @@
+{"name":"EJunoHudMenuTabStyle","values":{"TextOnly":"0","TextAndIcon":"1","BasicInteraction":"2","EJunoInteractDecoratorPosition_MAX":"3"},"content":"// Enum /Script/JunoGameUI.EJunoHudMenuTabStyle\nenum class EJunoHudMenuTabStyle : uint8_t\n{\n\tTextOnly = 0,\n\tTextAndIcon = 1,\n\tBasicInteraction = 2,\n\tEJunoInteractDecoratorPosition_MAX = 3,\n};"}

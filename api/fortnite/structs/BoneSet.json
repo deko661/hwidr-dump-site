@@ -1,0 +1,1 @@
+{"name":"BoneSet","parent":"","size":"0x20","members":{"BoneList":{"type":"struct TArray<struct FBoneToHide>","offset":"0x0"},"Sockets":{"type":"struct TArray<struct FName>","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ECampaignCustomizationCategory","values":{"None":"0","ECampaignCustomizationCategory_MAX":"1","Unset":"2"},"content":"// Enum /Script/FortniteGame.ECampaignCustomizationCategory\nenum class ECampaignCustomizationCategory : uint8_t\n{\n\tNone = 0,\n\tECampaignCustomizationCategory_MAX = 1,\n\tUnset = 2,\n};"}

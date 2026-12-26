@@ -1,0 +1,1 @@
+{"name":"FFortObjectiveFilter_MovementModeChanged","parent":"FObjectiveFilter","size":"0xc0","members":{"AllowedNewMovementModes":{"type":"struct TSet<uint8_t>","offset":"0xa0"},"AllowedPreviousMovementModes":{"type":"struct TSet<uint8_t>","offset":"0xb0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UAnimNotifyState_MotionWarping","parent":"UAnimNotifyState","size":"0x38","members":{"pad_2a":{"type":"uint8_t","offset":"0x2a"},"RootMotionModifier":{"type":"class URootMotionModifier*","offset":"0x30"}},"functions":{}}

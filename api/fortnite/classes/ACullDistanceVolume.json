@@ -1,0 +1,1 @@
+{"name":"ACullDistanceVolume","parent":"AVolume","size":"0x2c8","members":{"CullDistances":{"type":"struct TArray<struct FCullDistanceSizePair>","offset":"0x2b0"},"pad_2c1":{"type":"uint8_t","offset":"0x2c1"},"bEnabled":{"type":"bool","offset":"0x2c0"}},"functions":{}}

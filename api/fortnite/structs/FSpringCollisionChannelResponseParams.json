@@ -1,0 +1,1 @@
+{"name":"FSpringCollisionChannelResponseParams","parent":"FCollisionChannelData","size":"0x40","members":{"CollisionResponse":{"type":"struct FCollisionResponseContainer","offset":"0x0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ESkydivingMovementState","values":{"Passive":"0","Custom":"1","Success":"2","EAugmentExecResult_MAX":"3"},"content":"// Enum /Script/SkyDivingCode.ESkydivingMovementState\nenum class ESkydivingMovementState : uint8_t\n{\n\tPassive = 0,\n\tCustom = 1,\n\tSuccess = 2,\n\tEAugmentExecResult_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"JamSessionPMC_SpawnedComponentEntry","parent":"","size":"0x10","members":{"ActorSpawnedFor":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x0"},"ComponentSpawned":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x8"}},"functions":{}}

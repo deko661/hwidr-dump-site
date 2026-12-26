@@ -1,0 +1,1 @@
+{"name":"ELandscapeDirtyingMode","values":{"Auto":"0","InLandscapeModeAndUserTriggeredChanges":"1","None":"2","Texel":"3"},"content":"// Enum /Script/Landscape.ELandscapeDirtyingMode\nenum class ELandscapeDirtyingMode : uint8_t\n{\n\tAuto = 0,\n\tInLandscapeModeAndUserTriggeredChanges = 1,\n\tNone = 2,\n\tTexel = 3,\n};"}

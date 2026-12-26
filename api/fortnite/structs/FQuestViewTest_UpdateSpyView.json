@@ -1,0 +1,1 @@
+{"name":"FQuestViewTest_UpdateSpyView","parent":"FBasicQuestView","size":"0x98","members":{"UpdateQuestViewCallCount":{"type":"int32_t","offset":"0x90"},"pad_94":{"type":"uint8_t","offset":"0x94"}},"functions":{}}

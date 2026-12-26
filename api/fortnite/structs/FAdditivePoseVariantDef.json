@@ -1,0 +1,1 @@
+{"name":"FAdditivePoseVariantDef","parent":"FBaseVariantDef","size":"0xc0","members":{"AdditivePoseAnim":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0xa0"}},"functions":{}}

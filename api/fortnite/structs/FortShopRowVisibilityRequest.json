@@ -1,0 +1,1 @@
+{"name":"FortShopRowVisibilityRequest","parent":"","size":"0x28","members":{"RowIndex":{"type":"int32_t","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"RowWidget":{"type":"class UWidget*","offset":"0x8"},"HorizontalClipper":{"type":"class UWidget*","offset":"0x10"},"Tiles":{"type":"struct TArray<class UWidget*>","offset":"0x18"}},"functions":{}}

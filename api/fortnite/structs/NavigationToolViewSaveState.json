@@ -1,0 +1,1 @@
+{"name":"NavigationToolViewSaveState","parent":"","size":"0x30","members":{"ViewItemFlags":{"type":"uint8_t>","offset":"0x0"},"ColumnsState":{"type":"uint8_t>","offset":"0x10"},"ActiveItemFilters":{"type":"struct TSet<uint8_t>","offset":"0x20"}},"functions":{}}

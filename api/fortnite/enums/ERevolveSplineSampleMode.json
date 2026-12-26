@@ -1,0 +1,1 @@
+{"name":"ERevolveSplineSampleMode","values":{"ControlPointsOnly":"0","UniformSpacingAlongCurve":"1","ClickPoint":"2","LastValue":"3"},"content":"// Enum /Script/MeshModelingToolsExp.ERevolveSplineSampleMode\nenum class ERevolveSplineSampleMode : uint8_t\n{\n\tControlPointsOnly = 0,\n\tUniformSpacingAlongCurve = 1,\n\tClickPoint = 2,\n\tLastValue = 3,\n};"}

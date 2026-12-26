@@ -1,0 +1,1 @@
+{"name":"AFrontEndSettings","parent":"AActor","size":"0x298","members":{"Cameras":{"type":"struct TArray<struct FCameraPair>","offset":"0x278"},"LevelStreamingLocations":{"type":"struct TArray<class AVolume*>","offset":"0x288"}},"functions":{}}

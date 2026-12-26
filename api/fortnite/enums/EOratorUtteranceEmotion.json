@@ -1,0 +1,1 @@
+{"name":"EOratorUtteranceEmotion","values":{"Neutral":"0","Sad":"1","Angry":"2","Fear":"3","EOratorUtteranceEmotion_MAX":"4","None":"8"},"content":"// Enum /Script/OratorRuntime.EOratorUtteranceEmotion\nenum class EOratorUtteranceEmotion : uint8_t\n{\n\tNeutral = 0,\n\tSad = 1,\n\tAngry = 2,\n\tFear = 3,\n\tEOratorUtteranceEmotion_MAX = 4,\n\tNone = 8,\n};"}

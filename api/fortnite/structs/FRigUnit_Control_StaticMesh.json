@@ -1,0 +1,1 @@
+{"name":"FRigUnit_Control_StaticMesh","parent":"FRigUnit_Control","size":"0x1e0","members":{"pad_17a":{"type":"uint8_t","offset":"0x17a"},"MeshTransform":{"type":"struct FTransform","offset":"0x180"}},"functions":{}}

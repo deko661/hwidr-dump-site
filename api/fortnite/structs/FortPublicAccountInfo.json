@@ -1,0 +1,1 @@
+{"name":"FortPublicAccountInfo","parent":"","size":"0x2c","members":{"Level":{"type":"int32_t","offset":"0x0"},"MaxLevel":{"type":"int32_t","offset":"0x4"},"LevelXp":{"type":"int32_t","offset":"0x8"},"LevelXpForLevel":{"type":"int32_t","offset":"0xc"},"BattleRoyaleLevel":{"type":"struct FAthenaLevelInfo","offset":"0x10"}},"functions":{}}

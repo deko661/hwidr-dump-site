@@ -1,0 +1,1 @@
+{"name":"FortItemOwnerPoseModifierComponentData","parent":"","size":"0x30","members":{"bIsEquipped":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"EquippedProxyTable":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x8"},"WeakWeapon":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x28"}},"functions":{}}

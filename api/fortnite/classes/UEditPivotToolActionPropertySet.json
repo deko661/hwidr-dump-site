@@ -1,0 +1,1 @@
+{"name":"UEditPivotToolActionPropertySet","parent":"UInteractiveToolPropertySet","size":"0x78","members":{"pad_49":{"type":"uint8_t","offset":"0x49"},"bUseWorldBox":{"type":"bool","offset":"0x70"},"pad_71":{"type":"uint8_t","offset":"0x71"}},"functions":{}}

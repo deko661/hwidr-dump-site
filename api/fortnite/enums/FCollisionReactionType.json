@@ -1,0 +1,1 @@
+{"name":"FCollisionReactionType","values":{"Nothing":"0","Vehicle":"1","BuildingActor":"2","DoNothing":"4","Destroy":"5"},"content":"// Enum /Script/FortniteGame.FCollisionReactionType\nenum class FCollisionReactionType : uint8_t\n{\n\tNothing = 0,\n\tVehicle = 1,\n\tBuildingActor = 2,\n\tDoNothing = 4,\n\tDestroy = 5,\n};"}

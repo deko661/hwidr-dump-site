@@ -1,0 +1,1 @@
+{"name":"MovingComponentSet","parent":"","size":"0x18","members":{"UpdatedComponent":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x0"},"UpdatedPrimitive":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x8"},"MoverComponent":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x10"}},"functions":{}}

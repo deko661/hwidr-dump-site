@@ -1,0 +1,1 @@
+{"name":"DelMarBotMMRPenaltyConfig","parent":"","size":"0x28","members":{"MinMMR":{"type":"float","offset":"0x0"},"MaxMMR":{"type":"float","offset":"0x4"},"TargetSpeedPenaltyCurve":{"type":"struct FDelMarCurveFloat","offset":"0x8"},"TargetTurboChancesCurve":{"type":"struct FDelMarCurveFloat","offset":"0x18"}},"functions":{}}

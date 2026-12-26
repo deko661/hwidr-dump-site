@@ -1,0 +1,1 @@
+{"name":"EAssignmentType","values":{"Invalid":"4","World":"1","NumAssignmentTypes":"2","MoveDone":"5"},"content":"// Enum /Script/FortniteAI.EAssignmentType\nenum class EAssignmentType : uint8_t\n{\n\tInvalid = 0,\n\tWorld = 1,\n\tNumAssignmentTypes = 2,\n\tInvalid = 4,\n\tMoveDone = 5,\n};"}

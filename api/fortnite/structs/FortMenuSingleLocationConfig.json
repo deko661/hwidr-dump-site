@@ -1,0 +1,1 @@
+{"name":"FortMenuSingleLocationConfig","parent":"","size":"0x48","members":{"Location":{"type":"struct FConfigurableSoftPtrRoot","offset":"0x0"}},"functions":{}}

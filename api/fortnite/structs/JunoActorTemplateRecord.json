@@ -1,0 +1,1 @@
+{"name":"JunoActorTemplateRecord","parent":"","size":"0x40","members":{"ActorClass":{"type":"uint8_t","offset":"0x0"},"SavedProperties":{"type":"uint8_t>","offset":"0x20"},"ComponentRecords":{"type":"struct TArray<struct FJunoActorComponentRecord>","offset":"0x30"}},"functions":{}}

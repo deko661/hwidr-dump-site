@@ -1,0 +1,1 @@
+{"name":"ABuildingGameplayActorNitroBarrel","parent":"ABuildingGameplayActor","size":"0x958","members":{"pad_940":{"type":"uint8_t","offset":"0x940"},"OnContactWithVehicleDelegate":{"type":"struct FMulticastScriptDelegate","offset":"0x948"}},"functions":{}}

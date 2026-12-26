@@ -1,0 +1,1 @@
+{"name":"UNiagaraDataInterfaceVector2DCurve","parent":"UNiagaraDataInterfaceCurveBase","size":"0xf0","members":{"XCurve":{"type":"struct FRichCurve","offset":"0x70"},"YCurve":{"type":"struct FRichCurve","offset":"0xb0"}},"functions":{}}

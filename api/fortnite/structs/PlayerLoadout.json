@@ -1,0 +1,1 @@
+{"name":"PlayerLoadout","parent":"","size":"0x48","members":{"AlwaysGrantedLoadoutItems":{"type":"struct TArray<struct FPlayerLoudoutEntry>","offset":"0x0"},"RandomlyGrantedLoadoutItems":{"type":"struct TArray<struct FRandomItemEntries>","offset":"0x10"},"LoadoutDuration":{"type":"struct FScalableFloat","offset":"0x20"}},"functions":{}}

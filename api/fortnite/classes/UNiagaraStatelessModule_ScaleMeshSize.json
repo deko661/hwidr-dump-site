@@ -1,0 +1,1 @@
+{"name":"UNiagaraStatelessModule_ScaleMeshSize","parent":"UNiagaraStatelessModule","size":"0x88","members":{"pad_29":{"type":"uint8_t","offset":"0x29"},"ScaleDistribution":{"type":"struct FNiagaraDistributionVector3","offset":"0x30"},"ScaleCurveRange":{"type":"struct FNiagaraParameterBindingWithValue","offset":"0x70"}},"functions":{}}

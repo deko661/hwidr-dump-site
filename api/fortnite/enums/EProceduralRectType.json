@@ -1,0 +1,1 @@
+{"name":"EProceduralRectType","values":{"Rectangle":"0","EProceduralRectType_MAX":"1","LatLong":"2"},"content":"// Enum /Script/MeshModelingTools.EProceduralRectType\nenum class EProceduralRectType : uint8_t\n{\n\tRectangle = 0,\n\tEProceduralRectType_MAX = 1,\n\tLatLong = 2,\n};"}

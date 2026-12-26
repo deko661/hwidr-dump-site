@@ -1,0 +1,1 @@
+{"name":"E_ERigControlValueType","values":{"Initial":"0","Current":"1","Minimum":"2","Maximum":"3","ERigControlValueType_MAX":"4"},"content":"// Object index 18673\n    enum class E_ERigControlValueType : std::uint8_t\n    {\n        Initial = 0,\n        Current = 1,\n        Minimum = 2,\n        Maximum = 3,\n        ERigControlValueType_MAX = 4,\n    };"}

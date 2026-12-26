@@ -1,0 +1,1 @@
+{"name":"SolverTrailingFilterSettings","parent":"","size":"0x10","members":{"FilterEnabled":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"MinMass":{"type":"float","offset":"0x4"},"MinSpeed":{"type":"float","offset":"0x8"},"MinVolume":{"type":"float","offset":"0xc"}},"functions":{}}

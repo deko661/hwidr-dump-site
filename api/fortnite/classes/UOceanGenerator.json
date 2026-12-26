@@ -1,0 +1,1 @@
+{"name":"UOceanGenerator","parent":"UWaterBodyGenerator","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CollisionBoxes":{"type":"struct TArray<class UOceanBoxCollisionComponent*>","offset":"0x28"},"CollisionHullSets":{"type":"struct TArray<class UOceanCollisionComponent*>","offset":"0x38"}},"functions":{}}

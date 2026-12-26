@@ -1,0 +1,1 @@
+{"name":"UFortDefenderItemTileView","parent":"UFortItemTileView","size":"0x1250","members":{"pad_1228":{"type":"uint8_t","offset":"0x1228"},"DefenderConfigPanel":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x1240"},"pad_1248":{"type":"uint8_t","offset":"0x1248"}},"functions":{}}

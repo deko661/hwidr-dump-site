@@ -1,0 +1,1 @@
+{"name":"ThemedTemplatesMediaEntry","parent":"","size":"0x20","members":{"VideoVUID":{"type":"class FString","offset":"0x0"},"PosterImageURL":{"type":"class FString","offset":"0x10"}},"functions":{}}

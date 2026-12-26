@@ -1,0 +1,1 @@
+{"name":"NiagaraDetailsLevelScaleOverrides","parent":"","size":"0x14","members":{"Low":{"type":"float","offset":"0x0"},"Medium":{"type":"float","offset":"0x4"},"High":{"type":"float","offset":"0x8"},"Epic":{"type":"float","offset":"0xc"},"Cine":{"type":"float","offset":"0x10"}},"functions":{}}

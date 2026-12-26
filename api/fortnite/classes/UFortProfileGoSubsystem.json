@@ -1,0 +1,1 @@
+{"name":"UFortProfileGoSubsystem","parent":"UTickableWorldSubsystem","size":"0xc8","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ProfileGo":{"type":"class UFortProfileGo*","offset":"0x48"},"pad_50":{"type":"uint8_t","offset":"0x50"}},"functions":{}}

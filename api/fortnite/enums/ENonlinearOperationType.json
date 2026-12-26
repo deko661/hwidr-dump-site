@@ -1,0 +1,1 @@
+{"name":"ENonlinearOperationType","values":{"Bend":"0","Twist":"1","Remove":"2","EOccludedAction_MAX":"3"},"content":"// Enum /Script/MeshModelingTools.ENonlinearOperationType\nenum class ENonlinearOperationType : uint8_t\n{\n\tBend = 0,\n\tTwist = 1,\n\tRemove = 2,\n\tEOccludedAction_MAX = 3,\n};"}

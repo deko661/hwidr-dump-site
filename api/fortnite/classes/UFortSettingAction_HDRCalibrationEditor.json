@@ -1,0 +1,1 @@
+{"name":"UFortSettingAction_HDRCalibrationEditor","parent":"UFortSettingAction","size":"0x258","members":{"pad_218":{"type":"uint8_t","offset":"0x218"},"PeakBrightnessSetting":{"type":"class UFortSettingValueScalarDynamic*","offset":"0x248"},"pad_250":{"type":"uint8_t","offset":"0x250"}},"functions":{}}

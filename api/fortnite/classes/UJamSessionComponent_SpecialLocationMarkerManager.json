@@ -1,0 +1,1 @@
+{"name":"UJamSessionComponent_SpecialLocationMarkerManager","parent":"UActorComponent","size":"0xd8","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"LocationMarkers":{"type":"struct TArray<struct FComponentReference>","offset":"0xc8"}},"functions":{}}

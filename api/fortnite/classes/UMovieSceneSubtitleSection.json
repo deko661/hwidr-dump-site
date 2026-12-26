@@ -1,0 +1,1 @@
+{"name":"UMovieSceneSubtitleSection","parent":"UMovieSceneSection","size":"0x150","members":{"pad_123":{"type":"uint8_t","offset":"0x123"},"SubtitleAsset":{"type":"class USubtitleAsset*","offset":"0x148"}},"functions":{}}

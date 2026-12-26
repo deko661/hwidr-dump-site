@@ -1,0 +1,1 @@
+{"name":"AHUDPrototypeUIDirector","parent":"ADynamicUIDirectorBase","size":"0x2b8","members":{"PrototypeScenes":{"type":"struct TArray<class UDynamicUIScene*>","offset":"0x2a8"}},"functions":{}}

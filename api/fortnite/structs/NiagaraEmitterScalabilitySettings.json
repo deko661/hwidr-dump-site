@@ -1,0 +1,1 @@
+{"name":"NiagaraEmitterScalabilitySettings","parent":"","size":"0x38","members":{"Platforms":{"type":"struct FNiagaraPlatformSet","offset":"0x0"},"pad_31":{"type":"uint8_t","offset":"0x31"},"SpawnCountScale":{"type":"float","offset":"0x34"},"bScaleSpawnCount":{"type":"bool","offset":"0x30"}},"functions":{}}

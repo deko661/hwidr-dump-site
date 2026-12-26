@@ -1,0 +1,1 @@
+{"name":"ChildDebugInfoCollectorSection","parent":"","size":"0x30","members":{"Header":{"type":"class FString","offset":"0x0"},"KeyValueInfo":{"type":"struct TArray<struct FFortDebugInfoKeyValue>","offset":"0x10"},"KeyObjectPathInfo":{"type":"struct TArray<struct FFortDebugInfoKeyObjectPath>","offset":"0x20"}},"functions":{}}

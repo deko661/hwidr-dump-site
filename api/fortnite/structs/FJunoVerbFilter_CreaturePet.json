@@ -1,0 +1,1 @@
+{"name":"FJunoVerbFilter_CreaturePet","parent":"FObjectiveFilter","size":"0xf0","members":{"Creature":{"type":"struct FObjectiveSubjectTags_Progressible","offset":"0xa0"}},"functions":{}}

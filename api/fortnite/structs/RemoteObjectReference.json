@@ -1,0 +1,1 @@
+{"name":"RemoteObjectReference","parent":"","size":"0x10","members":{"ObjectID":{"type":"struct FRemoteObjectId","offset":"0x0"},"ServerID":{"type":"struct FRemoteServerId","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"}},"functions":{}}

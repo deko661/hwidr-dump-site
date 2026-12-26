@@ -1,0 +1,1 @@
+{"name":"ESimulationOverlap","values":{"CollisionOverlap":"0","None":"1","DontSnap":"2","SnapEverywhere":"3"},"content":"// Enum /Script/Foliage.ESimulationOverlap\nenum class ESimulationOverlap : uint8_t\n{\n\tCollisionOverlap = 0,\n\tNone = 1,\n\tDontSnap = 2,\n\tSnapEverywhere = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UTickableLookAtConstraint","parent":"UTickableTransformConstraint","size":"0xd8","members":{"pad_bb":{"type":"uint8_t","offset":"0xbb"},"Axis":{"type":"struct FVector","offset":"0xc0"}},"functions":{}}

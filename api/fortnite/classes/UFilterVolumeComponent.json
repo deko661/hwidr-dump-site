@@ -1,0 +1,1 @@
+{"name":"UFilterVolumeComponent","parent":"UAudioGameplayVolumeMutator","size":"0xd8","members":{"pad_c4":{"type":"uint8_t","offset":"0xc4"},"ExteriorLPF":{"type":"float","offset":"0xc8"},"ExteriorLPFTime":{"type":"float","offset":"0xcc"},"InteriorLPF":{"type":"float","offset":"0xd0"},"InteriorLPFTime":{"type":"float","offset":"0xd4"}},"functions":{}}

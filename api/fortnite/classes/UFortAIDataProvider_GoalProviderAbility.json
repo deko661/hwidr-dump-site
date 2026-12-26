@@ -1,0 +1,1 @@
+{"name":"UFortAIDataProvider_GoalProviderAbility","parent":"UFortAIDataProvider_Ability","size":"0x80","members":{"pad_7c":{"type":"uint8_t","offset":"0x7c"}},"functions":{}}

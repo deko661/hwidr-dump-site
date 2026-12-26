@@ -1,0 +1,1 @@
+{"name":"UFortItemShopOfferInspectionScreenOverride","parent":"UFortItemShopOfferInspectionScreenWidgetOverrideBase","size":"0x58","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"OfferId":{"type":"class FString","offset":"0x28"},"OfferInspectionScreenOverrideClass":{"type":"uint8_t","offset":"0x38"}},"functions":{}}

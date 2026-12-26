@@ -1,0 +1,1 @@
+{"name":"FItemFlags","values":{"None":"0","AllowedInOverflow":"1","FItemFlags_MAX":"2"},"content":"// Enum /Script/ItemizationCoreRuntime.FItemFlags\nenum class FItemFlags : uint8_t\n{\n\tNone = 0,\n\tAllowedInOverflow = 1,\n\tFItemFlags_MAX = 2,\n};"}

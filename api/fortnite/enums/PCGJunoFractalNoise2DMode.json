@@ -1,0 +1,1 @@
+{"name":"PCGJunoFractalNoise2DMode","values":{"Perlin":"0","Voronoi":"1","Brownian":"2","PCGJunoFractalNoise2DMode_MAX":"3"},"content":"// Enum /Script/JunoProceduralWorld.PCGJunoFractalNoise2DMode\nenum class PCGJunoFractalNoise2DMode : uint8_t\n{\n\tPerlin = 0,\n\tVoronoi = 1,\n\tBrownian = 2,\n\tPCGJunoFractalNoise2DMode_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"PoseSearchColumnRow","parent":"","size":"0x18","members":{"Data":{"type":"struct FPoseSearchDatabaseAnimationAsset","offset":"0x0"},"Database":{"type":"class UPoseSearchDatabase*","offset":"0x10"}},"functions":{}}

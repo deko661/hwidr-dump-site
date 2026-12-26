@@ -1,0 +1,1 @@
+{"name":"JunoTestRarePOIScatterResults","parent":"","size":"0x20","members":{"CellAssignment":{"type":"uint8_t>","offset":"0x0"},"SkippedRarePOIs":{"type":"struct TArray<struct FName>","offset":"0x10"}},"functions":{}}

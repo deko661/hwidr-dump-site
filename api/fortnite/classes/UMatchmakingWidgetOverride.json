@@ -1,0 +1,1 @@
+{"name":"UMatchmakingWidgetOverride","parent":"UGameFeatureAction","size":"0x58","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"MatchmakingWidgetClass":{"type":"uint8_t","offset":"0x28"},"pad_48":{"type":"uint8_t","offset":"0x48"}},"functions":{}}

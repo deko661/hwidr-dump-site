@@ -1,0 +1,1 @@
+{"name":"EConvexDecompositionMethod","values":{"NavigationDriven":"0","EConvexDecompositionMethod_MAX":"1","Fixed":"2"},"content":"// Enum /Script/MeshModelingToolsExp.EConvexDecompositionMethod\nenum class EConvexDecompositionMethod : uint8_t\n{\n\tNavigationDriven = 0,\n\tEConvexDecompositionMethod_MAX = 1,\n\tFixed = 2,\n};"}

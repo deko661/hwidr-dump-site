@@ -1,0 +1,1 @@
+{"name":"EFortCreativeDiscoveryPanelOrdering","values":{"Locked":"0","EFortCreativeDiscoveryPanelOrdering_MAX":"1","None":"2"},"content":"// Enum /Script/FortniteGame.EFortCreativeDiscoveryPanelOrdering\nenum class EFortCreativeDiscoveryPanelOrdering : uint8_t\n{\n\tLocked = 0,\n\tEFortCreativeDiscoveryPanelOrdering_MAX = 1,\n\tNone = 2,\n};"}

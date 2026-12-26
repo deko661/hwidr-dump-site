@@ -1,0 +1,1 @@
+{"name":"UFusionPatch","parent":"UObject","size":"0x600","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"FusionPatchData":{"type":"struct FFusionPatchData","offset":"0x30"},"pad_5e8":{"type":"uint8_t","offset":"0x5e8"}},"functions":{}}

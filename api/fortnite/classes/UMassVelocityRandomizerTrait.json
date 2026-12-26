@@ -1,0 +1,1 @@
+{"name":"UMassVelocityRandomizerTrait","parent":"UMassEntityTraitBase","size":"0x40","members":{"pad_29":{"type":"uint8_t","offset":"0x29"},"MinSpeed":{"type":"float","offset":"0x30"},"MaxSpeed":{"type":"float","offset":"0x34"},"bSetZComponent":{"type":"bool","offset":"0x38"},"pad_39":{"type":"uint8_t","offset":"0x39"}},"functions":{}}

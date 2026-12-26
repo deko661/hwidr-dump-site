@@ -1,0 +1,1 @@
+{"name":"RigVMUserDefinedTypesInfo","parent":"","size":"0x30","members":{"StructGuidToPathName":{"type":"uint8_t>","offset":"0x0"},"EnumToPathName":{"type":"uint8_t>","offset":"0x10"},"TypesInUse":{"type":"struct TSet<uint8_t>","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFrontendRequirement","values":{"None":"0","RequireNotFrontend":"1","NeverReset":"2","ResetOnQueryFailed":"3"},"content":"// Enum /Script/FortniteGame.EFrontendRequirement\nenum class EFrontendRequirement : uint8_t\n{\n\tNone = 0,\n\tRequireNotFrontend = 1,\n\tNeverReset = 2,\n\tResetOnQueryFailed = 3,\n};"}

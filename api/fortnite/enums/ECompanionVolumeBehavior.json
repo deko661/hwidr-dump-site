@@ -1,0 +1,1 @@
+{"name":"ECompanionVolumeBehavior","values":{"WaitingSpots":"0","HideCompanion":"1","Normal":"2","ForcedSpark":"3"},"content":"// Enum /Script/PlayerCompanionRuntime.ECompanionVolumeBehavior\nenum class ECompanionVolumeBehavior : uint8_t\n{\n\tWaitingSpots = 0,\n\tHideCompanion = 1,\n\tNormal = 2,\n\tForcedSpark = 3,\n};"}

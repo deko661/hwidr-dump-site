@@ -1,0 +1,1 @@
+{"name":"UPlayerStateComponent_Quests","parent":"UPlayerStateComponent","size":"0x210","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"QuestParticipationViewData":{"type":"struct FQuestParticipationViewDataArray","offset":"0x1a8"}},"functions":{}}

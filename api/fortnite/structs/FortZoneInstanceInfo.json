@@ -1,0 +1,1 @@
+{"name":"FortZoneInstanceInfo","parent":"","size":"0x60","members":{"WorldId":{"type":"class FString","offset":"0x0"},"TheaterId":{"type":"class FString","offset":"0x10"},"TheaterMissionId":{"type":"class FString","offset":"0x20"},"TheaterMissionAlertId":{"type":"class FString","offset":"0x30"},"ZoneThemeClass":{"type":"uint8_t","offset":"0x40"}},"functions":{}}

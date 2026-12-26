@@ -1,0 +1,1 @@
+{"name":"E_EGameplayCuePayloadType","values":{"CueParameters":"0","FromSpec":"1","EGameplayCuePayloadType_MAX":"2"},"content":"// Object index 11634\n    enum class E_EGameplayCuePayloadType : std::uint8_t\n    {\n        CueParameters = 0,\n        FromSpec = 1,\n        EGameplayCuePayloadType_MAX = 2,\n    };"}

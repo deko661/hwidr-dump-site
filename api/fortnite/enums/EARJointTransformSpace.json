@@ -1,0 +1,1 @@
+{"name":"EARJointTransformSpace","values":{"Model":"0","EARJointTransformSpace_MAX":"1","None":"2"},"content":"// Enum /Script/AugmentedReality.EARJointTransformSpace\nenum class EARJointTransformSpace : uint8_t\n{\n\tModel = 0,\n\tEARJointTransformSpace_MAX = 1,\n\tNone = 2,\n};"}

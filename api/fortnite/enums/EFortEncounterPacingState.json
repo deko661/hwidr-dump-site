@@ -1,0 +1,1 @@
+{"name":"EFortEncounterPacingState","values":{"Ramp":"0","Fade":"1","Max_None":"2","Uninitialized":"4","InitializingRiftManager":"5"},"content":"// Enum /Script/FortniteAI.EFortEncounterPacingState\nenum class EFortEncounterPacingState : uint8_t\n{\n\tRamp = 0,\n\tFade = 1,\n\tMax_None = 2,\n\tUninitialized = 4,\n\tInitializingRiftManager = 5,\n};"}

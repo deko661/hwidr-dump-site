@@ -1,0 +1,1 @@
+{"name":"EAthenaAerialPhase","values":{"None":"0","BusCanExit":"1","Skydiving":"2","Falling":"3","Elimination":"4","FallDamage":"5","DBNO":"6"},"content":"// Enum /Script/FortniteGame.EAthenaAerialPhase\nenum class EAthenaAerialPhase : uint8_t\n{\n\tNone = 0,\n\tBusCanExit = 1,\n\tSkydiving = 2,\n\tFalling = 3,\n\tElimination = 4,\n\tFallDamage = 5,\n\tDBNO = 6,\n};"}

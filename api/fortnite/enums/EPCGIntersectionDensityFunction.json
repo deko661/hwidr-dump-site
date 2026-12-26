@@ -1,0 +1,1 @@
+{"name":"EPCGIntersectionDensityFunction","values":{"Multiply":"0","EPCGIntersectionDensityFunction_MAX":"1","Ignore":"2"},"content":"// Enum /Script/PCG.EPCGIntersectionDensityFunction\nenum class EPCGIntersectionDensityFunction : uint8_t\n{\n\tMultiply = 0,\n\tEPCGIntersectionDensityFunction_MAX = 1,\n\tIgnore = 2,\n};"}

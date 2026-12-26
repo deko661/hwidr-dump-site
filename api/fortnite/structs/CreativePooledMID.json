@@ -1,0 +1,1 @@
+{"name":"CreativePooledMID","parent":"","size":"0x10","members":{"MID":{"type":"class UMaterialInstanceDynamic*","offset":"0x0"},"OriginalMaterial":{"type":"class UMaterialInterface*","offset":"0x8"}},"functions":{}}

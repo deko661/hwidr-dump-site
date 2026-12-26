@@ -1,0 +1,1 @@
+{"name":"UKinematicActorSimulation","parent":"UMoverSimulation","size":"0x2a8","members":{"pad_38":{"type":"uint8_t","offset":"0x38"},"ModeFSM":{"type":"class UMovementModeStateMachine*","offset":"0x158"},"MoverComp":{"type":"class UMoverComponent*","offset":"0x160"},"pad_168":{"type":"uint8_t","offset":"0x168"}},"functions":{}}

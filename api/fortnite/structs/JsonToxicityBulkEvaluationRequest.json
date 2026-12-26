@@ -1,0 +1,1 @@
+{"name":"JsonToxicityBulkEvaluationRequest","parent":"","size":"0x10","members":{"Names":{"type":"struct TArray<class FString>","offset":"0x0"}},"functions":{}}

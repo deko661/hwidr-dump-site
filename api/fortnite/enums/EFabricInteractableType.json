@@ -1,0 +1,1 @@
+{"name":"EFabricInteractableType","values":{"Momentary":"0","Cable":"1","EFabricInteractableType_MAX":"2","FullIsland":"4"},"content":"// Enum /Script/FabricRuntime.EFabricInteractableType\nenum class EFabricInteractableType : uint8_t\n{\n\tMomentary = 0,\n\tCable = 1,\n\tEFabricInteractableType_MAX = 2,\n\tFullIsland = 4,\n};"}

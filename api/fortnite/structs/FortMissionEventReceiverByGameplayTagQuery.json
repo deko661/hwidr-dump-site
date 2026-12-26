@@ -1,0 +1,1 @@
+{"name":"FortMissionEventReceiverByGameplayTagQuery","parent":"","size":"0x50","members":{"TagQueryEventDiscriminator":{"type":"struct FGameplayTagQuery","offset":"0x0"},"DelegateHolder":{"type":"class UFortMissionEventDelegateHolder*","offset":"0x48"}},"functions":{}}

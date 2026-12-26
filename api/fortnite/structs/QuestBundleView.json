@@ -1,0 +1,1 @@
+{"name":"QuestBundleView","parent":"","size":"0x28","members":{"BundleUID":{"type":"struct FQuestBundleUID","offset":"0x0"},"BundledQuestUIDs":{"type":"struct TArray<struct FQuestUID>","offset":"0x10"},"CompletedQuestCount":{"type":"int32_t","offset":"0x20"},"bIsComplete":{"type":"bool","offset":"0x24"},"pad_25":{"type":"uint8_t","offset":"0x25"}},"functions":{}}

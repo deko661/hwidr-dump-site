@@ -1,0 +1,1 @@
+{"name":"PerPlayerActivityLockedReason","parent":"","size":"0x10","members":{"LockedFor":{"type":"class AFortPlayerController*","offset":"0x0"},"Reason":{"type":"enum class EFortActivityIsLockedReason","offset":"0x8"},"pad_9":{"type":"uint8_t","offset":"0x9"}},"functions":{}}

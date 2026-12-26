@@ -1,0 +1,1 @@
+{"name":"FDegreesToRadiansDataflowNode","parent":"FDataflowNode","size":"0xf0","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"Degrees":{"type":"float","offset":"0xe8"},"Radians":{"type":"float","offset":"0xec"}},"functions":{}}

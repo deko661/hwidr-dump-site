@@ -1,0 +1,1 @@
+{"name":"ETagContainerModifyOperation","values":{"Add":"0","Set":"1","ETagContainerModifyOperation_MAX":"2","NotCreated":"4"},"content":"// Enum /Script/FortniteGame.ETagContainerModifyOperation\nenum class ETagContainerModifyOperation : uint8_t\n{\n\tAdd = 0,\n\tSet = 1,\n\tETagContainerModifyOperation_MAX = 2,\n\tNotCreated = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"GameplayEffectReactionGrant","parent":"","size":"0x28","members":{"GameplayEffectsToGrant":{"type":"uint8_t","offset":"0x0"},"EffectLevel":{"type":"int32_t","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"}},"functions":{}}

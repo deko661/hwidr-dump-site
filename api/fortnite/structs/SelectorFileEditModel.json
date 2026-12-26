@@ -1,0 +1,1 @@
+{"name":"SelectorFileEditModel","parent":"","size":"0x18","members":{"Version":{"type":"int32_t","offset":"0x0"},"AllowEnginePaths":{"type":"uint8_t","offset":"0x4"},"pad_6":{"type":"uint8_t","offset":"0x6"},"Policies":{"type":"struct TArray<struct FSelectorPolicy>","offset":"0x8"}},"functions":{}}

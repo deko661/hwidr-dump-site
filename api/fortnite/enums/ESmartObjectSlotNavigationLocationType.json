@@ -1,0 +1,1 @@
+{"name":"ESmartObjectSlotNavigationLocationType","values":{"Entry":"0","ESmartObjectSlotNavigationLocationType_MAX":"1","Circle":"2"},"content":"// Enum /Script/SmartObjectsModule.ESmartObjectSlotNavigationLocationType\nenum class ESmartObjectSlotNavigationLocationType : uint8_t\n{\n\tEntry = 0,\n\tESmartObjectSlotNavigationLocationType_MAX = 1,\n\tCircle = 2,\n};"}

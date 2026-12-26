@@ -1,0 +1,1 @@
+{"name":"FJunoBarterPricingData","parent":"FTableRowBase","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"WantItemDefinition":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x8"},"SaleItemDatas":{"type":"struct TArray<struct FJunoBarterSaleItemData>","offset":"0x28"}},"functions":{}}

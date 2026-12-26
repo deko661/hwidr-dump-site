@@ -1,0 +1,1 @@
+{"name":"ENiagaraSimCacheSectionPlayMode","values":{"SimWithoutCache":"0","ENiagaraSimCacheSectionPlayMode_MAX":"1","Repeat":"2"},"content":"// Enum /Script/NiagaraSimCaching.ENiagaraSimCacheSectionPlayMode\nenum class ENiagaraSimCacheSectionPlayMode : uint8_t\n{\n\tSimWithoutCache = 0,\n\tENiagaraSimCacheSectionPlayMode_MAX = 1,\n\tRepeat = 2,\n};"}

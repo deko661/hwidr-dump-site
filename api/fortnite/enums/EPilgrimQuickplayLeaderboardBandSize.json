@@ -1,0 +1,1 @@
+{"name":"EPilgrimQuickplayLeaderboardBandSize","values":{"Duo":"0","Quad":"1","Future":"2","Passed":"3"},"content":"// Enum /Script/PilgrimQuickplayUI.EPilgrimQuickplayLeaderboardBandSize\nenum class EPilgrimQuickplayLeaderboardBandSize : uint8_t\n{\n\tDuo = 0,\n\tQuad = 1,\n\tFuture = 2,\n\tPassed = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"E_ENiagaraDebugHudFont","values":{"Small":"0","Normal":"1","ENiagaraDebugHudFont_MAX":"2"},"content":"// Object index 14788\n    enum class E_ENiagaraDebugHudFont : std::uint8_t\n    {\n        Small = 0,\n        Normal = 1,\n        ENiagaraDebugHudFont_MAX = 2,\n    };"}

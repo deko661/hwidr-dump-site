@@ -1,0 +1,1 @@
+{"name":"UAudioWorldizationSendsVolumeComponent","parent":"UAudioGameplayVolumeComponentBase","size":"0xe0","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"Identifier":{"type":"struct FName","offset":"0xc8"},"pad_cc":{"type":"uint8_t","offset":"0xcc"},"Sends":{"type":"struct TArray<struct FAudioWorldizationSend>","offset":"0xd0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EToolSide","values":{"Left":"1","Right":"1","Nonrefundable":"2","UserRefundable":"3"},"content":"// Enum /Script/InteractiveToolsFramework.EToolSide\nenum class EToolSide : uint8_t\n{\n\tLeft = 1,\n\tRight = 1,\n\tNonrefundable = 2,\n\tUserRefundable = 3,\n};"}

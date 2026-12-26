@@ -1,0 +1,1 @@
+{"name":"ESidebarVoiceChannelType","values":{"None":"0","Game":"3","ESidebarVoiceChannelType_MAX":"1"},"content":"// Enum /Script/FortniteUI.ESidebarVoiceChannelType\nenum class ESidebarVoiceChannelType : uint8_t\n{\n\tNone = 0,\n\tGame = 3,\n\tESidebarVoiceChannelType_MAX = 1,\n};"}

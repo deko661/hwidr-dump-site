@@ -1,0 +1,1 @@
+{"name":"JunoVillagerLootReward","parent":"","size":"0x28","members":{"Item":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"CountRange":{"type":"struct FInt32Interval","offset":"0x20"}},"functions":{}}

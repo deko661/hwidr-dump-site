@@ -1,0 +1,1 @@
+{"name":"EObjectInteractionModeState","values":{"IDLE":"0","EObjectInteractionModeState_MAX":"1","Valid":"2"},"content":"// Enum /Script/FortniteGame.EObjectInteractionModeState\nenum class EObjectInteractionModeState : uint8_t\n{\n\tIDLE = 0,\n\tEObjectInteractionModeState_MAX = 1,\n\tValid = 2,\n};"}

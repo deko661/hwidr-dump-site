@@ -1,0 +1,1 @@
+{"name":"HairSimulationForces","parent":"","size":"0x38","members":{"GravityVector":{"type":"struct FVector","offset":"0x0"},"AirDrag":{"type":"float","offset":"0x18"},"pad_1c":{"type":"uint8_t","offset":"0x1c"},"AirVelocity":{"type":"struct FVector","offset":"0x20"}},"functions":{}}

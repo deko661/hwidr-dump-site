@@ -1,0 +1,1 @@
+{"name":"ELandscapeTextureType","values":{"Unknown":"2","Weightmap":"1","FinalData":"3"},"content":"// Enum /Script/Landscape.ELandscapeTextureType\nenum class ELandscapeTextureType : uint8_t\n{\n\tUnknown = 0,\n\tWeightmap = 1,\n\tUnknown = 2,\n\tFinalData = 3,\n};"}

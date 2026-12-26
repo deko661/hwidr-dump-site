@@ -1,0 +1,1 @@
+{"name":"UJunoItemCosmeticAlterationComponent","parent":"UJunoCosmeticAlterationComponent","size":"0x188","members":{"pad_d0":{"type":"uint8_t","offset":"0xd0"},"ItemEntry":{"type":"struct FFortItemEntry","offset":"0xf0"}},"functions":{}}

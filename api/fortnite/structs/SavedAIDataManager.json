@@ -1,0 +1,1 @@
+{"name":"SavedAIDataManager","parent":"","size":"0xe8","members":{"SavedAIDataPerUniqueAIIdentifier":{"type":"uint8_t>","offset":"0x0"},"SavedCreatureDataPerUniqueAIIdentifier":{"type":"uint8_t>","offset":"0x10"},"SavedGlobalAIData":{"type":"struct FSavedGlobalAIData","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UEFNNavSystemConfigOverride","parent":"AAthenaNavSystemConfigOverride","size":"0x288","members":{"pad_282":{"type":"uint8_t","offset":"0x282"}},"functions":{}}

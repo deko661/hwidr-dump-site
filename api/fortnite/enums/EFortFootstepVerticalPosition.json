@@ -1,0 +1,1 @@
+{"name":"EFortFootstepVerticalPosition","values":{"Parallel":"0","Below":"1","EFortFootstepVerticalPosition_MAX":"2","None":"4"},"content":"// Enum /Script/FortniteGame.EFortFootstepVerticalPosition\nenum class EFortFootstepVerticalPosition : uint8_t\n{\n\tParallel = 0,\n\tBelow = 1,\n\tEFortFootstepVerticalPosition_MAX = 2,\n\tNone = 4,\n};"}

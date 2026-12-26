@@ -1,0 +1,1 @@
+{"name":"ECameraContextDataContainerType","values":{"None":"0","ECameraContextDataContainerType_MAX":"1","Blendable":"2"},"content":"// Enum /Script/GameplayCameras.ECameraContextDataContainerType\nenum class ECameraContextDataContainerType : uint8_t\n{\n\tNone = 0,\n\tECameraContextDataContainerType_MAX = 1,\n\tBlendable = 2,\n};"}

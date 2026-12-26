@@ -1,0 +1,1 @@
+{"name":"UPolarisMotdVideoBackgroundVM","parent":"UPolarisMotdBackgroundVM","size":"0xe0","members":{"OnVideoBackgroundsAllowedChanged":{"type":"struct FMulticastScriptDelegate","offset":"0x80"},"pad_90":{"type":"uint8_t","offset":"0x90"}},"functions":{}}

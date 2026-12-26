@@ -1,0 +1,1 @@
+{"name":"EParticleDetailMode","values":{"PDM_Low":"0","PDM_High":"1","PDM_MAX":"2","EPET_Any":"4"},"content":"// Enum /Script/CascadeRuntime.EParticleDetailMode\nenum class EParticleDetailMode : uint8_t\n{\n\tPDM_Low = 0,\n\tPDM_High = 1,\n\tPDM_MAX = 2,\n\tEPET_Any = 4,\n};"}

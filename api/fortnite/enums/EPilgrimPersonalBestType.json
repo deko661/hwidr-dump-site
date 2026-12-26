@@ -1,0 +1,1 @@
+{"name":"EPilgrimPersonalBestType","values":{"None":"0","BandScore":"2","AlltimeScore":"4","NewestScore":"16","HighestScore":"17"},"content":"// Enum /Script/PilgrimCoreRuntime.EPilgrimPersonalBestType\nenum class EPilgrimPersonalBestType : uint8_t\n{\n\tNone = 0,\n\tBandScore = 2,\n\tAlltimeScore = 4,\n\tNewestScore = 16,\n\tHighestScore = 17,\n};"}

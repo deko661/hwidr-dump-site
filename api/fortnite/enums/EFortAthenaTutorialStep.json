@@ -1,0 +1,1 @@
+{"name":"EFortAthenaTutorialStep","values":{"Look":"0","Harvest":"1","Pickup":"2","Ambush":"3","Build":"4","Scoping":"5","Count":"6"},"content":"// Enum /Script/FortniteUI.EFortAthenaTutorialStep\nenum class EFortAthenaTutorialStep : uint8_t\n{\n\tLook = 0,\n\tHarvest = 1,\n\tPickup = 2,\n\tAmbush = 3,\n\tBuild = 4,\n\tScoping = 5,\n\tCount = 6,\n};"}

@@ -1,0 +1,1 @@
+{"name":"MoverEventContext","parent":"","size":"0x10","members":{"EventTimeMs":{"type":"double","offset":"0x0"},"ServerFrame":{"type":"int32_t","offset":"0x8"},"pad_d":{"type":"uint8_t","offset":"0xd"},"bIsDuringResimulation":{"type":"bool","offset":"0xc"},"bIsCausedByRollback":{"type":"bool","offset":"0xc"}},"functions":{}}

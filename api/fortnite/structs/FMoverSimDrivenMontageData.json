@@ -1,0 +1,1 @@
+{"name":"FMoverSimDrivenMontageData","parent":"FMoverDataStructBase","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"MontageStates":{"type":"struct TArray<struct FMoverSimDrivenMontageEntry>","offset":"0x8"}},"functions":{}}

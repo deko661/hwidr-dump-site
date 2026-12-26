@@ -1,0 +1,1 @@
+{"name":"SpecialEventEnemyGuardAimAnimInfoStruct","parent":"","size":"0x18","members":{"AimYaw":{"type":"float","offset":"0x0"},"AimPitch":{"type":"float","offset":"0x4"},"RootYaw":{"type":"float","offset":"0x8"},"TargetAimYaw":{"type":"float","offset":"0xc"},"TargetAimPitch":{"type":"float","offset":"0x10"},"TargetRootYaw":{"type":"float","offset":"0x14"}},"functions":{}}

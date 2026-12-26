@@ -1,0 +1,1 @@
+{"name":"ShellMeshAssetResources","parent":"","size":"0x28","members":{"MeshDeformer":{"type":"class UMeshDeformer*","offset":"0x0"},"ShellMaterials":{"type":"struct TArray<class UMaterialInterface*>","offset":"0x8"},"BaseLayerMaterialOverrides":{"type":"struct TArray<class UMaterialInterface*>","offset":"0x18"}},"functions":{}}

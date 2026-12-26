@@ -1,0 +1,1 @@
+{"name":"EBrightCalmRunLockStatus","values":{"Unknown":"0","Locked":"1","ContinueRun":"2","EBrightCalmQueueEntryPoint_MAX":"3"},"content":"// Enum /Script/BrightCalmPersistenceFrontend.EBrightCalmRunLockStatus\nenum class EBrightCalmRunLockStatus : uint8_t\n{\n\tUnknown = 0,\n\tLocked = 1,\n\tContinueRun = 2,\n\tEBrightCalmQueueEntryPoint_MAX = 3,\n};"}

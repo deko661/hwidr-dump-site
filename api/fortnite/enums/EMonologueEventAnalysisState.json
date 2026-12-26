@@ -1,0 +1,1 @@
+{"name":"EMonologueEventAnalysisState","values":{"AwaitingEvents":"0","EMonologueEventAnalysisState_MAX":"1","Valid":"2"},"content":"// Enum /Script/Monologue.EMonologueEventAnalysisState\nenum class EMonologueEventAnalysisState : uint8_t\n{\n\tAwaitingEvents = 0,\n\tEMonologueEventAnalysisState_MAX = 1,\n\tValid = 2,\n};"}

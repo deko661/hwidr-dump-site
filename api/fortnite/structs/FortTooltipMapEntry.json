@@ -1,0 +1,1 @@
+{"name":"FortTooltipMapEntry","parent":"","size":"0x18","members":{"ObjectClass":{"type":"class UObject*","offset":"0x0"},"SecondaryObjectClass":{"type":"class UObject*","offset":"0x8"},"TooltipClass":{"type":"class UFortTooltip*","offset":"0x10"}},"functions":{}}

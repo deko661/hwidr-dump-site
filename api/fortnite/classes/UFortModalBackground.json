@@ -1,0 +1,1 @@
+{"name":"UFortModalBackground","parent":"UCommonActivatableWidget","size":"0x4d8","members":{"pad_49c":{"type":"uint8_t","offset":"0x49c"},"Button_Back":{"type":"class UCommonButtonBase*","offset":"0x4c0"},"Button_BackBoard":{"type":"class UCommonButtonBase*","offset":"0x4c8"},"Button_CloseTouch":{"type":"class UCommonButtonBase*","offset":"0x4d0"}},"functions":{}}

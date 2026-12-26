@@ -1,0 +1,1 @@
+{"name":"EForcedLeanRPCFlag","values":{"RESETLEANSTATE":"0","HASTRIEDTOFIRE":"1","DisplayRatingBasedOnDifficulty":"2","DontDisplayRating":"3"},"content":"// Enum /Script/FortniteGame.EForcedLeanRPCFlag\nenum class EForcedLeanRPCFlag : uint8_t\n{\n\tRESETLEANSTATE = 0,\n\tHASTRIEDTOFIRE = 1,\n\tDisplayRatingBasedOnDifficulty = 2,\n\tDontDisplayRating = 3,\n};"}

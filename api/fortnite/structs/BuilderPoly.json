@@ -1,0 +1,1 @@
+{"name":"BuilderPoly","parent":"","size":"0x20","members":{"VertexIndices":{"type":"struct TArray<int32_t>","offset":"0x0"},"Direction":{"type":"int32_t","offset":"0x10"},"ItemName":{"type":"struct FName","offset":"0x14"},"PolyFlags":{"type":"int32_t","offset":"0x18"},"pad_1c":{"type":"uint8_t","offset":"0x1c"}},"functions":{}}

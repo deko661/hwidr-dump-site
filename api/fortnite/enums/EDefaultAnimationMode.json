@@ -1,0 +1,1 @@
+{"name":"EDefaultAnimationMode","values":{"UseAnimationBlueprint":"0","UseCustomMode":"1","CameraLocal":"2","UserDefined":"3"},"content":"// Enum /Script/EntityActor.EDefaultAnimationMode\nenum class EDefaultAnimationMode : uint8_t\n{\n\tUseAnimationBlueprint = 0,\n\tUseCustomMode = 1,\n\tCameraLocal = 2,\n\tUserDefined = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"RigControlElementCustomization","parent":"","size":"0x20","members":{"AvailableSpaces":{"type":"struct TArray<struct FRigElementKeyWithLabel>","offset":"0x0"},"RemovedSpaces":{"type":"struct TArray<struct FRigElementKey>","offset":"0x10"}},"functions":{}}

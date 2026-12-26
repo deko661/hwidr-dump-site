@@ -1,0 +1,1 @@
+{"name":"NetRootObjectFactoryExtensionConfig","parent":"","size":"0x28","members":{"ObjectClassName":{"type":"class FString","offset":"0x0"},"InterfaceClassName":{"type":"class FString","offset":"0x10"},"bCacheSubclasses":{"type":"bool","offset":"0x20"},"pad_21":{"type":"uint8_t","offset":"0x21"}},"functions":{}}

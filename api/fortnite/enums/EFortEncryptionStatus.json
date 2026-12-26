@@ -1,0 +1,1 @@
+{"name":"EFortEncryptionStatus","values":{"ENCRYPTED":"0","EFortEncryptionStatus_MAX":"1","Started":"2"},"content":"// Enum /Script/FortniteGame.EFortEncryptionStatus\nenum class EFortEncryptionStatus : uint8_t\n{\n\tENCRYPTED = 0,\n\tEFortEncryptionStatus_MAX = 1,\n\tStarted = 2,\n};"}

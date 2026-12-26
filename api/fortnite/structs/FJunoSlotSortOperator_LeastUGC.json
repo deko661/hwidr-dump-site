@@ -1,0 +1,1 @@
+{"name":"FJunoSlotSortOperator_LeastUGC","parent":"FJunoSlotSortOperator","size":"0x10","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ReferencePieceCount":{"type":"float","offset":"0x8"},"bPlayerBuiltOnly":{"type":"bool","offset":"0xc"},"bMostBuiltFirst":{"type":"bool","offset":"0xd"},"pad_e":{"type":"uint8_t","offset":"0xe"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"SafeZoneGuaranteeLocationCandidate","parent":"","size":"0x20","members":{"Location":{"type":"struct FVector","offset":"0x0"},"Radius":{"type":"float","offset":"0x18"},"pad_1c":{"type":"uint8_t","offset":"0x1c"}},"functions":{}}

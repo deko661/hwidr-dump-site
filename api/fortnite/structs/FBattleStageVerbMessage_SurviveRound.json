@@ -1,0 +1,1 @@
+{"name":"FBattleStageVerbMessage_SurviveRound","parent":"FPilgrimVerbMessageBase","size":"0x148","members":{"pad_13c":{"type":"uint8_t","offset":"0x13c"},"SurvivedRoundNum":{"type":"int32_t","offset":"0x140"},"bIsPrivateMatch":{"type":"bool","offset":"0x144"},"pad_145":{"type":"uint8_t","offset":"0x145"}},"functions":{}}

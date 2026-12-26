@@ -1,0 +1,1 @@
+{"name":"UPCGMeshSpawnerAnalysisDataInterface","parent":"UPCGCountUniqueAttributeValuesDataInterface","size":"0x90","members":{"pad_86":{"type":"uint8_t","offset":"0x86"},"BucketingCellExtent":{"type":"int32_t","offset":"0x88"},"MeshAttributeName":{"type":"struct FName","offset":"0x8c"}},"functions":{}}

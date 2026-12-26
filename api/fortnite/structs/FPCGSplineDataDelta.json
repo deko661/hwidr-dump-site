@@ -1,0 +1,1 @@
+{"name":"FPCGSplineDataDelta","parent":"FPCGDeltaBase","size":"0x80","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"OriginalStartTransform":{"type":"struct FTransform","offset":"0x10"},"SplineOverride":{"type":"class UPCGSplineData*","offset":"0x70"},"pad_78":{"type":"uint8_t","offset":"0x78"}},"functions":{}}

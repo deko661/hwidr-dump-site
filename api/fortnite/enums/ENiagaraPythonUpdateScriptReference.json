@@ -1,0 +1,1 @@
+{"name":"ENiagaraPythonUpdateScriptReference","values":{"None":"0","DirectTextEntry":"1","ProjectDefault":"2","Latent":"3"},"content":"// Enum /Script/Niagara.ENiagaraPythonUpdateScriptReference\nenum class ENiagaraPythonUpdateScriptReference : uint8_t\n{\n\tNone = 0,\n\tDirectTextEntry = 1,\n\tProjectDefault = 2,\n\tLatent = 3,\n};"}

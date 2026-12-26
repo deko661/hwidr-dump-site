@@ -1,0 +1,1 @@
+{"name":"UHestiaConditionCanPurchaseStoreOffer","parent":"UHestiaConditionResourceBased","size":"0x98","members":{"StorefrontNames":{"type":"struct TArray<class FString>","offset":"0x70"},"pad_80":{"type":"uint8_t","offset":"0x80"}},"functions":{}}

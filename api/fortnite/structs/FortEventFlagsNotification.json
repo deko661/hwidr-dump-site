@@ -1,0 +1,1 @@
+{"name":"FortEventFlagsNotification","parent":"","size":"0x18","members":{"EventFlags":{"type":"struct TArray<class FString>","offset":"0x0"},"RefreshTime":{"type":"struct FDateTime","offset":"0x10"}},"functions":{}}

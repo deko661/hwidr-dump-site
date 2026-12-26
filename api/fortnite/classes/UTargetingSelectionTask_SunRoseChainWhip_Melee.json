@@ -1,0 +1,1 @@
+{"name":"UTargetingSelectionTask_SunRoseChainWhip_Melee","parent":"UTargetingSelectionTask_SunRoseChainWhip","size":"0x190","members":{"pad_169":{"type":"uint8_t","offset":"0x169"},"YawOffsetDegrees":{"type":"float","offset":"0x170"},"pad_174":{"type":"uint8_t","offset":"0x174"},"SourceLocationRelativeOffset":{"type":"struct FVector","offset":"0x178"}},"functions":{}}

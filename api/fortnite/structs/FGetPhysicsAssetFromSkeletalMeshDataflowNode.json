@@ -1,0 +1,1 @@
+{"name":"FGetPhysicsAssetFromSkeletalMeshDataflowNode","parent":"FDataflowNode","size":"0xf8","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"SkeletalMesh":{"type":"class USkeletalMesh*","offset":"0xe8"},"PhysicsAsset":{"type":"class UPhysicsAsset*","offset":"0xf0"}},"functions":{}}

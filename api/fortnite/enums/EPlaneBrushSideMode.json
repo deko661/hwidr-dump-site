@@ -1,0 +1,1 @@
+{"name":"EPlaneBrushSideMode","values":{"BothSides":"0","PullTowards":"1","FaceNormals":"2","EPolyEditCutPlaneOrientation_MAX":"3"},"content":"// Enum /Script/MeshModelingTools.EPlaneBrushSideMode\nenum class EPlaneBrushSideMode : uint8_t\n{\n\tBothSides = 0,\n\tPullTowards = 1,\n\tFaceNormals = 2,\n\tEPolyEditCutPlaneOrientation_MAX = 3,\n};"}

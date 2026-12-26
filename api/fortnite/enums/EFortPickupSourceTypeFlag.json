@@ -1,0 +1,1 @@
+{"name":"EFortPickupSourceTypeFlag","values":{"Other":"0","Destruction":"1","AI":"2","FloorLoot":"4","NPCService":"8"},"content":"// Enum /Script/FortniteGame.EFortPickupSourceTypeFlag\nenum class EFortPickupSourceTypeFlag : uint8_t\n{\n\tOther = 0,\n\tDestruction = 1,\n\tAI = 2,\n\tFloorLoot = 4,\n\tNPCService = 8,\n};"}

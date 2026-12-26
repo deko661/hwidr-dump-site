@@ -1,0 +1,1 @@
+{"name":"EFortCompare","values":{"EFC_LessThan":"0","EFC_GreaterThan":"1","EFC_Equals":"2","Unknown":"4","Duos":"5"},"content":"// Enum /Script/FortniteGame.EFortCompare\nenum class EFortCompare : uint8_t\n{\n\tEFC_LessThan = 0,\n\tEFC_GreaterThan = 1,\n\tEFC_Equals = 2,\n\tUnknown = 4,\n\tDuos = 5,\n};"}

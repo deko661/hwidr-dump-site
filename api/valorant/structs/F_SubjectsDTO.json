@@ -1,0 +1,1 @@
+{"name":"F_SubjectsDTO","parent":"","size":"0x10","members":{"Subjects":{"type":"TArray<FString>","offset":"0x0"}},"functions":{}}

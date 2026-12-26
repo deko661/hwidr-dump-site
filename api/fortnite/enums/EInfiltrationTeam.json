@@ -1,0 +1,1 @@
+{"name":"EInfiltrationTeam","values":{"Attacking":"0","NumOfTeams":"1","Target":"2","Context":"3"},"content":"// Enum /Script/FortniteGame.EInfiltrationTeam\nenum class EInfiltrationTeam : uint8_t\n{\n\tAttacking = 0,\n\tNumOfTeams = 1,\n\tTarget = 2,\n\tContext = 3,\n};"}

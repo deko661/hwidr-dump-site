@@ -1,0 +1,1 @@
+{"name":"UCreativePropertyEditWidgetIconBase","parent":"UCreativePropertyEditWidgetUserOptionBase","size":"0x660","members":{"IconOptionObjects":{"type":"struct TArray<class UIconOptionObjectWrapper*>","offset":"0x650"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EJunoUIDeathType","values":{"Standard":"0","EJunoUIDeathType_MAX":"1","None":"2"},"content":"// Enum /Script/JunoGameNative.EJunoUIDeathType\nenum class EJunoUIDeathType : uint8_t\n{\n\tStandard = 0,\n\tEJunoUIDeathType_MAX = 1,\n\tNone = 2,\n};"}

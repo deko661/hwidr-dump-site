@@ -1,0 +1,1 @@
+{"name":"AFortClientAnnouncement_Tutorial","parent":"AFortClientAnnouncement","size":"0x470","members":{"pad_2e0":{"type":"uint8_t","offset":"0x2e0"},"TutorialData":{"type":"struct FFortClientAnnouncementData_Tutorial","offset":"0x300"},"AutoContinueDelay":{"type":"float","offset":"0x440"},"pad_444":{"type":"uint8_t","offset":"0x444"}},"functions":{}}

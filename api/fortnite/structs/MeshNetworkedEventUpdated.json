@@ -1,0 +1,1 @@
+{"name":"MeshNetworkedEventUpdated","parent":"","size":"0x18","members":{"EventId":{"type":"struct FGameplayTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"AchievedValue":{"type":"double","offset":"0x8"},"RequiredValue":{"type":"double","offset":"0x10"}},"functions":{}}

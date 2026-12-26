@@ -1,0 +1,1 @@
+{"name":"UAthenaSeasonItemEntryOfferBase","parent":"UAthenaSeasonItemEntryBase","size":"0x170","members":{"BattlePassOffer":{"type":"struct FAthenaBattlePassOffer","offset":"0xe0"},"bTreatOwnedAsClaimed":{"type":"bool","offset":"0x168"},"pad_169":{"type":"uint8_t","offset":"0x169"}},"functions":{}}

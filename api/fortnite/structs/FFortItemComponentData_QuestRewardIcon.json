@@ -1,0 +1,1 @@
+{"name":"FFortItemComponentData_QuestRewardIcon","parent":"FFortItemComponentData_IconParent","size":"0x40","members":{"SmallRewardIcon":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"LargeRewardIcon":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x20"}},"functions":{}}

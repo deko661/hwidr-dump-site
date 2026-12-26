@@ -1,0 +1,1 @@
+{"name":"EZoneLaneDirection","values":{"None":"0","Backward":"1","Any":"2","Not":"3"},"content":"// Enum /script/ZoneGraph.EZoneLaneDirection\nenum class EZoneLaneDirection : uint8_t\n{\n\tNone = 0,\n\tBackward = 1,\n\tAny = 2,\n\tNot = 3,\n};"}

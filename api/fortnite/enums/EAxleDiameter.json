@@ -1,0 +1,1 @@
+{"name":"EAxleDiameter","values":{"Tiny":"0","Large":"1","Receptor":"2","Any":"3"},"content":"// Enum /Script/AtomRuntime.EAxleDiameter\nenum class EAxleDiameter : uint8_t\n{\n\tTiny = 0,\n\tLarge = 1,\n\tReceptor = 2,\n\tAny = 3,\n};"}

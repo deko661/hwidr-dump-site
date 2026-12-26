@@ -1,0 +1,1 @@
+{"name":"MassTargetLocation","parent":"","size":"0x60","members":{"EndOfPathPosition":{"type":"uint8_t","offset":"0x0"},"EndOfPathRotation":{"type":"uint8_t","offset":"0x20"},"EndOfPathIntent":{"type":"enum class EMassMovementAction","offset":"0x50"},"pad_51":{"type":"uint8_t","offset":"0x51"}},"functions":{}}

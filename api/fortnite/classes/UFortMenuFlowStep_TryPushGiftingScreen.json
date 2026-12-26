@@ -1,0 +1,1 @@
+{"name":"UFortMenuFlowStep_TryPushGiftingScreen","parent":"UFortMenuFlowStep_GiftboxInventoryWatcher","size":"0xb0","members":{"pad_48":{"type":"uint8_t","offset":"0x48"},"GiftboxTypes":{"type":"struct FGameplayTagContainer","offset":"0x78"},"pad_98":{"type":"uint8_t","offset":"0x98"}},"functions":{}}

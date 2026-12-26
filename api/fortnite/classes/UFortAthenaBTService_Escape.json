@@ -1,0 +1,1 @@
+{"name":"UFortAthenaBTService_Escape","parent":"UBTService","size":"0x80","members":{"pad_69":{"type":"uint8_t","offset":"0x69"},"EscapeKeyName":{"type":"struct FName","offset":"0x70"},"pad_74":{"type":"uint8_t","offset":"0x74"},"EscapeFromStormKeyName":{"type":"struct FName","offset":"0x78"},"pad_7c":{"type":"uint8_t","offset":"0x7c"}},"functions":{}}

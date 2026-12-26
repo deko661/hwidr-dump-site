@@ -1,0 +1,1 @@
+{"name":"EBoolLogicalOperation","values":{"AND":"0","XOR":"1","Vertical":"2","Invalid":"3"},"content":"// Enum /Script/FortniteGame.EBoolLogicalOperation\nenum class EBoolLogicalOperation : uint8_t\n{\n\tAND = 0,\n\tXOR = 1,\n\tVertical = 2,\n\tInvalid = 3,\n};"}

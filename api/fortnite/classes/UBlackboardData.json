@@ -1,0 +1,1 @@
+{"name":"UBlackboardData","parent":"UDataAsset","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Parent":{"type":"class UBlackboardData*","offset":"0x28"},"Keys":{"type":"struct TArray<struct FBlackboardEntry>","offset":"0x30"},"pad_41":{"type":"uint8_t","offset":"0x41"},"bHasSynchronizedKeys":{"type":"bool","offset":"0x40"}},"functions":{}}

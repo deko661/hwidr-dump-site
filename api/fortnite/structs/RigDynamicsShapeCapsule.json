@@ -1,0 +1,1 @@
+{"name":"RigDynamicsShapeCapsule","parent":"","size":"0x80","members":{"Name":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"TM":{"type":"struct FTransform","offset":"0x10"},"Radius":{"type":"float","offset":"0x70"},"Length":{"type":"float","offset":"0x74"},"pad_78":{"type":"uint8_t","offset":"0x78"}},"functions":{}}

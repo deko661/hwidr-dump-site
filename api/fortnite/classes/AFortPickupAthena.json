@@ -1,0 +1,1 @@
+{"name":"AFortPickupAthena","parent":"AFortPickup","size":"0x790","members":{"pad_70c":{"type":"uint8_t","offset":"0x70c"},"StaticGameplayTags":{"type":"struct FGameplayTagContainer","offset":"0x770"}},"functions":{}}

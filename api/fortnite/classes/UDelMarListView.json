@@ -1,0 +1,1 @@
+{"name":"UDelMarListView","parent":"UCommonListView","size":"0x1050","members":{"pad_102c":{"type":"uint8_t","offset":"0x102c"},"bTreatNavigationAsScrolling":{"type":"bool","offset":"0x1040"},"pad_1041":{"type":"uint8_t","offset":"0x1041"}},"functions":{}}

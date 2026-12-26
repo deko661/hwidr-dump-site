@@ -1,0 +1,1 @@
+{"name":"FSoftQuestDefinitionFilterType_Rule_Any_QuestDefinition","parent":"FSoftQuestDefinitionFilterType","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"QuestItemDefinitions":{"type":"struct TArray<struct TSoftObjectPtr<class UObject>>","offset":"0x8"}},"functions":{}}

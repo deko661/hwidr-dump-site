@@ -1,0 +1,1 @@
+{"name":"ERecoilLayerInputType","values":{"NoInput":"0","Direction":"1","ERecoilLayerInputType_MAX":"2"},"content":"// Enum /Script/FortniteGame.ERecoilLayerInputType\nenum class ERecoilLayerInputType : uint8_t\n{\n\tNoInput = 0,\n\tDirection = 1,\n\tERecoilLayerInputType_MAX = 2,\n};"}

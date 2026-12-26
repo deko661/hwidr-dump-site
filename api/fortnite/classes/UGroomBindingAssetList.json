@@ -1,0 +1,1 @@
+{"name":"UGroomBindingAssetList","parent":"UObject","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Bindings":{"type":"struct TArray<class UGroomBindingAsset*>","offset":"0x28"}},"functions":{}}

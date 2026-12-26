@@ -1,0 +1,1 @@
+{"name":"E_EToolContextCoordinateSystem","values":{"World":"0","Local":"1","EToolContextCoordinateSystem_MAX":"2"},"content":"// Object index 14568\n    enum class E_EToolContextCoordinateSystem : std::uint8_t\n    {\n        World = 0,\n        Local = 1,\n        EToolContextCoordinateSystem_MAX = 2,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"UCommonActivatableWidgetSwitcher","parent":"UCommonAnimatedSwitcher","size":"0x268","members":{"pad_219":{"type":"uint8_t","offset":"0x219"},"bClearFocusRestorationTargetOfDeactivatedWidgets":{"type":"bool","offset":"0x258"},"pad_259":{"type":"uint8_t","offset":"0x259"}},"functions":{}}

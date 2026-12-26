@@ -1,0 +1,1 @@
+{"name":"FortMobileHUDWidgetLayoutSave","parent":"","size":"0x50","members":{"LayoutData":{"type":"struct FAnchorData","offset":"0x0"},"CustomProperties":{"type":"struct TArray<struct FFortMobileHUDWidgetCustomPropertySave>","offset":"0x40"}},"functions":{}}

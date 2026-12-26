@@ -1,0 +1,1 @@
+{"name":"FFortCompletedAccoladeData","parent":"FFastArraySerializerItem","size":"0x18","members":{"AccoladeRowName":{"type":"struct FName","offset":"0xc"},"XPAwarded":{"type":"uint32_t","offset":"0x10"},"AccoladeType":{"type":"enum class EFortAccoladeType","offset":"0x14"},"pad_15":{"type":"uint8_t","offset":"0x15"}},"functions":{}}

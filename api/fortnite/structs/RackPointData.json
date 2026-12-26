@@ -1,0 +1,1 @@
+{"name":"RackPointData","parent":"","size":"0x38","members":{"PlayerID":{"type":"struct FUniqueNetIdRepl","offset":"0x0"},"Distance":{"type":"float","offset":"0x30"},"BoneName":{"type":"struct FName","offset":"0x34"}},"functions":{}}

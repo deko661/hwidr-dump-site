@@ -1,0 +1,1 @@
+{"name":"FortPickerTemporaryWheel","parent":"","size":"0x28","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Items":{"type":"struct TArray<struct FFortPickerTemporaryWheelItem>","offset":"0x18"}},"functions":{}}

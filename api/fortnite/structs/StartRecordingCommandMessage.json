@@ -1,0 +1,1 @@
+{"name":"StartRecordingCommandMessage","parent":"","size":"0x28","members":{"InstanceID":{"type":"struct FGuid","offset":"0x0"},"Target":{"type":"class FString","offset":"0x10"},"RecordingMode":{"type":"enum class ERecordingMode","offset":"0x20"},"TransportMode":{"type":"enum class ETraceTransportMode","offset":"0x21"},"pad_22":{"type":"uint8_t","offset":"0x22"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"F_LifeChangeEvent","parent":"","size":"0x18","members":{"ChangedComponent":{"type":"void*","offset":"0x0"},"LifeResult":{"type":"float","offset":"0x8"},"DeltaLife":{"type":"float","offset":"0xC"},"bAliveAfterChange":{"type":"std::uint8_t","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

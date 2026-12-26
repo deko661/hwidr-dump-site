@@ -1,0 +1,1 @@
+{"name":"DT_VehicleNonDriverExclusive","fields":[{"name":"m_cellX","offset":"0x0"},{"name":"m_cellY","offset":"0x8"},{"name":"m_cellZ","offset":"0x10"},{"name":"m_localOrigin","offset":"0x18"},{"name":"m_localOrigin.z","offset":"0x18"}]}

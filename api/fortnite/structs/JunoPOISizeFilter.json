@@ -1,0 +1,1 @@
+{"name":"JunoPOISizeFilter","parent":"","size":"0x18","members":{"Mode":{"type":"enum class EJunoPOISizeFilterMode","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"SizeList":{"type":"struct TArray<enum class EJunoPOISize>","offset":"0x8"}},"functions":{}}

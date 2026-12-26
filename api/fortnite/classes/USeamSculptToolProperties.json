@@ -1,0 +1,1 @@
+{"name":"USeamSculptToolProperties","parent":"UInteractiveToolPropertySet","size":"0x78","members":{"pad_49":{"type":"uint8_t","offset":"0x49"},"bShowWireframe":{"type":"bool","offset":"0x68"},"bHitBackFaces":{"type":"bool","offset":"0x69"},"pad_6a":{"type":"uint8_t","offset":"0x6a"},"PathSimilarityWeight":{"type":"double","offset":"0x70"}},"functions":{}}

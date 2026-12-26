@@ -1,0 +1,1 @@
+{"name":"EEditModeGizmoStyle","values":{"Contextual3D":"0","EEditModeGizmoStyle_MAX":"1","PivotCompose":"2"},"content":"// Enum /Script/NaliSnap.EEditModeGizmoStyle\nenum class EEditModeGizmoStyle : uint8_t\n{\n\tContextual3D = 0,\n\tEEditModeGizmoStyle_MAX = 1,\n\tPivotCompose = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UFortPropertyOverrideReplComponent","parent":"UActorComponent","size":"0x130","members":{"PendingReplOverrides":{"type":"struct FPropertyOverrideDataRepl","offset":"0xb8"},"ReplOverrideData":{"type":"class AFortPropertyOverrideReplShared*","offset":"0x128"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UUsdMeshAssetImportData","parent":"UUsdAssetImportData","size":"0x50","members":{"MaterialSlotToPrimPaths":{"type":"uint8_t>","offset":"0x40"}},"functions":{}}

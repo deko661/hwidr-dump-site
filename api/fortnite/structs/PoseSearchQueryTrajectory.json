@@ -1,0 +1,1 @@
+{"name":"PoseSearchQueryTrajectory","parent":"","size":"0x10","members":{"Samples":{"type":"struct TArray<struct FPoseSearchQueryTrajectorySample>","offset":"0x0"}},"functions":{}}

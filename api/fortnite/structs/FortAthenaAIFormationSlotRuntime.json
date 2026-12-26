@@ -1,0 +1,1 @@
+{"name":"FortAthenaAIFormationSlotRuntime","parent":"","size":"0x20","members":{"LocalLocation":{"type":"struct FVector","offset":"0x0"},"UserPawn":{"type":"class AFortPawn*","offset":"0x18"}},"functions":{}}

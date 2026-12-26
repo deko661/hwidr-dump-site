@@ -1,0 +1,1 @@
+{"name":"PlayerExitSpatialActorContextLegacyMinigame","parent":"","size":"0x10","members":{"SpatialGameplayInterfaceActor":{"type":"class AActor*","offset":"0x0"},"ExitingPlayerState":{"type":"class APlayerState*","offset":"0x8"}},"functions":{}}

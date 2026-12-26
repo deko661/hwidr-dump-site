@@ -1,0 +1,1 @@
+{"name":"FFortUISmartObjectUIPayloadOptions","parent":"FTableRowBase","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Options":{"type":"struct TArray<struct FFortUISmartObjectUIPayloadOption>","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortPlaylistUIExtensionSlot","parent":"UDynamicEntryBox","size":"0x270","members":{"ExtensionSlots":{"type":"struct TArray<enum class EUIExtensionSlot>","offset":"0x248"},"PlaylistUIExtensionLoader":{"type":"class UFortPlaylistUIExtensionLoader*","offset":"0x258"},"ExtensionWidgets":{"type":"struct TArray<class UUserWidget*>","offset":"0x260"}},"functions":{}}

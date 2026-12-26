@@ -1,0 +1,1 @@
+{"name":"EOptimusGroomExecDomain","values":{"None":"0","Curve":"1","StrandsObjects":"2","GuidesCurves":"3","GuidesObjects":"4"},"content":"// Enum /Script/HairStrandsDeformer.EOptimusGroomExecDomain\nenum class EOptimusGroomExecDomain : uint8_t\n{\n\tNone = 0,\n\tCurve = 1,\n\tStrandsObjects = 2,\n\tGuidesCurves = 3,\n\tGuidesObjects = 4,\n};"}

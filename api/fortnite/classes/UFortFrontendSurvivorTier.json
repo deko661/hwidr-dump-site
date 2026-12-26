@@ -1,0 +1,1 @@
+{"name":"UFortFrontendSurvivorTier","parent":"UUserWidget","size":"0x318","members":{"pad_2f0":{"type":"uint8_t","offset":"0x2f0"},"AssociatedQuestCategory":{"type":"struct FGameplayTag","offset":"0x308"},"pad_30c":{"type":"uint8_t","offset":"0x30c"},"Button_GoToQuests":{"type":"class UCommonButtonBase*","offset":"0x310"}},"functions":{}}

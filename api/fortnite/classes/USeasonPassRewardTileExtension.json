@@ -1,0 +1,1 @@
+{"name":"USeasonPassRewardTileExtension","parent":"USeasonPassPageDataExtension","size":"0x50","members":{"TrackIndex":{"type":"int32_t","offset":"0x48"},"RewardIndex":{"type":"int32_t","offset":"0x4c"}},"functions":{}}

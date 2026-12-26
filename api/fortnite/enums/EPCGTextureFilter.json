@@ -1,0 +1,1 @@
+{"name":"EPCGTextureFilter","values":{"Point":"0","EPCGTextureFilter_MAX":"1","Planar":"2"},"content":"// Enum /Script/PCG.EPCGTextureFilter\nenum class EPCGTextureFilter : uint8_t\n{\n\tPoint = 0,\n\tEPCGTextureFilter_MAX = 1,\n\tPlanar = 2,\n};"}

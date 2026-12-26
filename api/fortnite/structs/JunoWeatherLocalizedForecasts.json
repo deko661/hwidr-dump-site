@@ -1,0 +1,1 @@
+{"name":"JunoWeatherLocalizedForecasts","parent":"","size":"0x78","members":{"Location":{"type":"struct FJunoWeatherLocation","offset":"0x0"},"WeatherTypes":{"type":"struct TArray<struct FJunoWeatherPhaseForecast>","offset":"0x68"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UPilgrimInstrumentVM","parent":"UPilgrimEventDrivenVM","size":"0x98","members":{"InstrumentForNextSong":{"type":"enum class EPilgrimTrackType","offset":"0x90"},"pad_91":{"type":"uint8_t","offset":"0x91"}},"functions":{}}

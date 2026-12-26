@@ -1,0 +1,1 @@
+{"name":"UFortSpawnPointsPercentageCurveSequence","parent":"UDataAsset","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SpawnPointsPercentageCurves":{"type":"struct TArray<struct FDataTableRowHandle>","offset":"0x28"},"SequenceType":{"type":"uint8_t","offset":"0x38"},"pad_39":{"type":"uint8_t","offset":"0x39"}},"functions":{}}

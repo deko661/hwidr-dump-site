@@ -1,0 +1,1 @@
+{"name":"EFortQueryTest_Altitude_Mode","values":{"Absolute":"0","RelativeToContext":"1","Distance3D":"2","DistanceZ":"3"},"content":"// Enum /Script/FortniteAIServer.EFortQueryTest_Altitude_Mode\nenum class EFortQueryTest_Altitude_Mode : uint8_t\n{\n\tAbsolute = 0,\n\tRelativeToContext = 1,\n\tDistance3D = 2,\n\tDistanceZ = 3,\n};"}

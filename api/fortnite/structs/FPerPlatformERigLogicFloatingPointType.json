@@ -1,0 +1,1 @@
+{"name":"FPerPlatformERigLogicFloatingPointType","parent":"FPerPlatformInt","size":"0x18","members":{"pad_4":{"type":"uint8_t","offset":"0x4"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFontFacesLoadingPaintPolicy","values":{"DoNotPaint":"0","EFontFacesLoadingPaintPolicy_MAX":"1","Primary":"2"},"content":"// Enum /Script/Slate.EFontFacesLoadingPaintPolicy\nenum class EFontFacesLoadingPaintPolicy : uint8_t\n{\n\tDoNotPaint = 0,\n\tEFontFacesLoadingPaintPolicy_MAX = 1,\n\tPrimary = 2,\n};"}

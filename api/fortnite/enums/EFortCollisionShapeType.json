@@ -1,0 +1,1 @@
+{"name":"EFortCollisionShapeType","values":{"Line":"0","Sphere":"1","EFortCollisionShapeType_MAX":"2","Linear":"4"},"content":"// Enum /Script/FortniteGame.EFortCollisionShapeType\nenum class EFortCollisionShapeType : uint8_t\n{\n\tLine = 0,\n\tSphere = 1,\n\tEFortCollisionShapeType_MAX = 2,\n\tLinear = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UFortLobbyQueuedNotificationWidget","parent":"UUserWidget","size":"0x320","members":{"pad_2f0":{"type":"uint8_t","offset":"0x2f0"},"bUseLobbyNotificationQueue":{"type":"bool","offset":"0x308"},"pad_309":{"type":"uint8_t","offset":"0x309"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FTirePopUsingBoneInfo","parent":"FTirePopInfo","size":"0xa0","members":{"WheelSkeletonReference":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"WheelBone":{"type":"struct FBoneSocketTarget","offset":"0x20"}},"functions":{}}

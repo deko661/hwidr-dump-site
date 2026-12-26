@@ -1,0 +1,1 @@
+{"name":"PremiumRewardInfo","parent":"","size":"0x38","members":{"Rewards":{"type":"struct TArray<struct FFortItemQuantityPair>","offset":"0x0"},"RequiredToken":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x10"},"RequiredTokenId":{"type":"struct FPrimaryAssetId","offset":"0x30"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UJetPackGadgetAnimInstance","parent":"UFortBaseAnimInstance","size":"0x390","members":{"pad_334":{"type":"uint8_t","offset":"0x334"},"bIsCooldown":{"type":"bool","offset":"0x360"},"pad_361":{"type":"uint8_t","offset":"0x361"},"CooldownTagName":{"type":"struct FGameplayTag","offset":"0x364"},"pad_368":{"type":"uint8_t","offset":"0x368"}},"functions":{}}

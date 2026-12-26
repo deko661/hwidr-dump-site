@@ -1,0 +1,1 @@
+{"name":"PooledCameraShakes","parent":"","size":"0x10","members":{"PooledShakes":{"type":"struct TArray<class UCameraShakeBase*>","offset":"0x0"}},"functions":{}}

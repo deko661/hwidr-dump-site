@@ -1,0 +1,1 @@
+{"name":"ESlotEnvironmentExposure","values":{"Unknown":"0","Protected":"1","SecondaryWall":"2","BoxBridge":"3"},"content":"// Enum /Script/FortniteGame.ESlotEnvironmentExposure\nenum class ESlotEnvironmentExposure : uint8_t\n{\n\tUnknown = 0,\n\tProtected = 1,\n\tSecondaryWall = 2,\n\tBoxBridge = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UIStateChartContextCondition","parent":"","size":"0x18","members":{"Key":{"type":"struct FGameplayTag","offset":"0x0"},"ConditionType":{"type":"enum class EUIStateChartContextConditionType","offset":"0x4"},"ComparisonConstant":{"type":"class FString","offset":"0x8"}},"functions":{}}

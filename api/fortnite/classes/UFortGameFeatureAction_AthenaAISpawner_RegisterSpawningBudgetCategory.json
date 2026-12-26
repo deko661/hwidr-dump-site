@@ -1,0 +1,1 @@
+{"name":"UFortGameFeatureAction_AthenaAISpawner_RegisterSpawningBudgetCategory","parent":"UFortGameInstanceGameFeatureAction","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SpawningBudgetCategory":{"type":"struct FGameplayTag","offset":"0x38"},"MaxSpawningCountPerFrame":{"type":"int32_t","offset":"0x3c"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"U_RiotReferenceEchoResponseViewModel","parent":"","size":"0x80","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Echo":{"type":"FString","offset":"0x70"}},"functions":{"GetEcho":{"offset":"","flags":""},"SetEcho":{"offset":"","flags":""},"UpdateViewModel":{"offset":"","flags":""}}}

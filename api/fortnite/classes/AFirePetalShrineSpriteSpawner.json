@@ -1,0 +1,1 @@
+{"name":"AFirePetalShrineSpriteSpawner","parent":"AFortAthenaLivingWorldVolume","size":"0x588","members":{"pad_428":{"type":"uint8_t","offset":"0x428"},"OnFinishedSpawning":{"type":"struct FMulticastScriptDelegate","offset":"0x568"},"SpawnedActors":{"type":"struct TArray<struct TWeakObjectPtr<class UObject>>","offset":"0x578"}},"functions":{}}

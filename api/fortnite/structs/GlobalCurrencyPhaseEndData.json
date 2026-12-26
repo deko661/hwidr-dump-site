@@ -1,0 +1,1 @@
+{"name":"GlobalCurrencyPhaseEndData","parent":"","size":"0x20","members":{"PlayerPosition":{"type":"struct FVector","offset":"0x0"},"ServerMatchTime":{"type":"float","offset":"0x18"},"CurrencyBalance":{"type":"int32_t","offset":"0x1c"}},"functions":{}}

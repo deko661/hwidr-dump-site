@@ -1,0 +1,1 @@
+{"name":"F_PremierPlayerCrests","parent":"","size":"0x68","members":{"Puuid":{"type":"FString","offset":"0x0"},"ContenderEligibilityExpiry":{"type":"std::uint8_t","offset":"0x10"},"Seasons":{"type":"std::uint8_t","offset":"0x18"}},"functions":{}}

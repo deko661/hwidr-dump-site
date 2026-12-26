@@ -1,0 +1,1 @@
+{"name":"MeshPartAssetPhysicsShapeAssociation","parent":"","size":"0x10","members":{"BodyName":{"type":"struct FName","offset":"0x0"},"ShapeName":{"type":"struct FName","offset":"0x4"},"BodyIndex":{"type":"int32_t","offset":"0x8"},"ShapeIndex":{"type":"int32_t","offset":"0xc"}},"functions":{}}

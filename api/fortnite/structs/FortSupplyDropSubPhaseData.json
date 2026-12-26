@@ -1,0 +1,1 @@
+{"name":"FortSupplyDropSubPhaseData","parent":"","size":"0x78","members":{"SupplyDropMinCount":{"type":"struct FScalableFloat","offset":"0x0"},"SupplyDropMaxCount":{"type":"struct FScalableFloat","offset":"0x28"},"SupplyDropCap":{"type":"struct FScalableFloat","offset":"0x50"}},"functions":{}}

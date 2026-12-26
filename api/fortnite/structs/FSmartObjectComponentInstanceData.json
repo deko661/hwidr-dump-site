@@ -1,0 +1,1 @@
+{"name":"FSmartObjectComponentInstanceData","parent":"FActorComponentInstanceData","size":"0xa0","members":{"SmartObjectDefinitionRef":{"type":"struct FSmartObjectDefinitionReference","offset":"0x68"},"OriginalGuid":{"type":"struct FGuid","offset":"0x90"}},"functions":{}}

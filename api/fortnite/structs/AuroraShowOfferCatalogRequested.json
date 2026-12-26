@@ -1,0 +1,1 @@
+{"name":"AuroraShowOfferCatalogRequested","parent":"","size":"0x40","members":{"CatalogId":{"type":"struct FGuid","offset":"0x0"},"Offers":{"type":"struct TArray<struct FInstancedStruct>","offset":"0x10"},"Title":{"type":"class FText","offset":"0x20"},"OwnedProductQuantities":{"type":"uint8_t>","offset":"0x30"}},"functions":{}}

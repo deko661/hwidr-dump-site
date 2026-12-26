@@ -1,0 +1,1 @@
+{"name":"EJunoAwesomeLevelIncrementType","values":{"LevelDelta":"0","EJunoAwesomeLevelIncrementType_MAX":"1","ItemDefinition":"2"},"content":"// Enum /Script/JunoGameNative.EJunoAwesomeLevelIncrementType\nenum class EJunoAwesomeLevelIncrementType : uint8_t\n{\n\tLevelDelta = 0,\n\tEJunoAwesomeLevelIncrementType_MAX = 1,\n\tItemDefinition = 2,\n};"}

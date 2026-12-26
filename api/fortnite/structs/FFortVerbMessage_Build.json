@@ -1,0 +1,1 @@
+{"name":"FFortVerbMessage_Build","parent":"FVerbMessage","size":"0xc0","members":{"pad_60":{"type":"uint8_t","offset":"0x60"},"ResourcesSpent":{"type":"int32_t","offset":"0x80"},"pad_84":{"type":"uint8_t","offset":"0x84"},"Building":{"type":"struct FSubjectTagsPair","offset":"0x88"}},"functions":{}}

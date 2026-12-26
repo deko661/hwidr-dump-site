@@ -1,0 +1,1 @@
+{"name":"FNiagaraDistributionRangeVector4","parent":"FNiagaraDistributionBase","size":"0x50","members":{"pad_28":{"type":"uint8_t","offset":"0x28"},"min":{"type":"struct FVector4f","offset":"0x30"},"max":{"type":"struct FVector4f","offset":"0x40"}},"functions":{}}

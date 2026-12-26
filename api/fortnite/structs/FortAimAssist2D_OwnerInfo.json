@@ -1,0 +1,1 @@
+{"name":"FortAimAssist2D_OwnerInfo","parent":"","size":"0x330","members":{"FortPC":{"type":"class AFortPlayerController*","offset":"0x0"},"FortPI":{"type":"class UFortPlayerInput*","offset":"0x8"},"FortPawn":{"type":"class AFortPlayerPawn*","offset":"0x10"},"pad_18":{"type":"uint8_t","offset":"0x18"}},"functions":{}}

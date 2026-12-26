@@ -1,0 +1,1 @@
+{"name":"JunoCaveFloorChain","parent":"","size":"0x18","members":{"SelectionWeight":{"type":"int32_t","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Floors":{"type":"struct TArray<struct FJunoCaveFloor>","offset":"0x8"}},"functions":{}}

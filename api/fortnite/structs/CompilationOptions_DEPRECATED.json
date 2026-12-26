@@ -1,0 +1,1 @@
+{"name":"CompilationOptions_DEPRECATED","parent":"","size":"0x10","members":{"TextureCompression":{"type":"enum class ECustomizableObjectTextureCompression","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"OptimizationLevel":{"type":"int32_t","offset":"0x4"},"EmbeddedDataBytesLimit":{"type":"uint64_t","offset":"0x8"}},"functions":{}}

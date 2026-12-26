@@ -1,0 +1,1 @@
+{"name":"AProceduralFoliageBlockingVolume","parent":"AVolume","size":"0x308","members":{"ProceduralFoliageVolume":{"type":"class AProceduralFoliageVolume*","offset":"0x2b0"},"DensityFalloff":{"type":"struct FFoliageDensityFalloff","offset":"0x2b8"}},"functions":{}}

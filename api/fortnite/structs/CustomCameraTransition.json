@@ -1,0 +1,1 @@
+{"name":"CustomCameraTransition","parent":"","size":"0x18","members":{"Priority":{"type":"float","offset":"0x0"},"TransitionParams":{"type":"struct FViewTargetTransitionParams","offset":"0x4"},"FadeHoldTime":{"type":"float","offset":"0x14"}},"functions":{}}

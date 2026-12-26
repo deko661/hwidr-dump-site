@@ -1,0 +1,1 @@
+{"name":"CopyBoneDeltaMode","values":{"Accumulate":"0","CopyBoneDeltaMode_MAX":"1","Default":"2"},"content":"// Enum /Script/AnimGraphRuntime.CopyBoneDeltaMode\nenum class CopyBoneDeltaMode : uint8_t\n{\n\tAccumulate = 0,\n\tCopyBoneDeltaMode_MAX = 1,\n\tDefault = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"AthenaFortAIBotWeightedBuildingList","parent":"","size":"0x38","members":{"Weight":{"type":"struct FScalableFloat","offset":"0x0"},"BuildDescriptors":{"type":"struct TArray<struct FFortAthenaAIBotBuildDescriptor>","offset":"0x28"}},"functions":{}}

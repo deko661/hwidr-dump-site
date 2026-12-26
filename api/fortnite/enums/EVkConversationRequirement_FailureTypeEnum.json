@@ -1,0 +1,1 @@
+{"name":"EVkConversationRequirement_FailureTypeEnum","values":{"Hide":"0","EVkConversationRequirement_MAX":"1","Instigator":"2"},"content":"// Enum /Script/FortniteGame.EVkConversationRequirement_FailureTypeEnum\nenum class EVkConversationRequirement_FailureTypeEnum : uint8_t\n{\n\tHide = 0,\n\tEVkConversationRequirement_MAX = 1,\n\tInstigator = 2,\n};"}

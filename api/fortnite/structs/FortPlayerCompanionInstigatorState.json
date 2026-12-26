@@ -1,0 +1,1 @@
+{"name":"FortPlayerCompanionInstigatorState","parent":"","size":"0x288","members":{"Pawn":{"type":"class AFortPlayerPawn*","offset":"0x0"},"CharacterMovementComponent":{"type":"class UCharacterMovementComponent*","offset":"0x8"},"CompanionComponent":{"type":"class UFortPlayerCompanionComponent*","offset":"0x10"},"pad_18":{"type":"uint8_t","offset":"0x18"}},"functions":{}}

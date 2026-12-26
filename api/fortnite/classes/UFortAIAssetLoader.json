@@ -1,0 +1,1 @@
+{"name":"UFortAIAssetLoader","parent":"UObject","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PendingRequests":{"type":"struct TArray<struct FPendingRequestManager>","offset":"0x28"},"AssetsLoaded":{"type":"struct TArray<class UObject*>","offset":"0x38"},"pad_48":{"type":"uint8_t","offset":"0x48"}},"functions":{}}

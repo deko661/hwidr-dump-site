@@ -1,0 +1,1 @@
+{"name":"UFortSkydiveSoundLibraryComponent","parent":"UFortSoundLibraryComponent","size":"0x1a0","members":{"SoundIndicatorComponent":{"type":"class UFortSoundIndicatorComponent*","offset":"0x188"},"PlayerPawn":{"type":"class AFortPlayerPawn*","offset":"0x190"},"pad_198":{"type":"uint8_t","offset":"0x198"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortSpectatorCameraSettingsState","values":{"Started":"0","Paused":"1","EFortSpectatorCameraSettingsState_MAX":"2","Available":"4"},"content":"// Enum /Script/FortniteGame.EFortSpectatorCameraSettingsState\nenum class EFortSpectatorCameraSettingsState : uint8_t\n{\n\tStarted = 0,\n\tPaused = 1,\n\tEFortSpectatorCameraSettingsState_MAX = 2,\n\tAvailable = 4,\n};"}

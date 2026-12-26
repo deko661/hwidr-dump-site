@@ -1,0 +1,1 @@
+{"name":"RuntimeOptionReviewPromptCriteria","parent":"","size":"0x14","members":{"MinutesPlayed":{"type":"int32_t","offset":"0x0"},"GamesPlayed":{"type":"int32_t","offset":"0x4"},"BestResult":{"type":"int32_t","offset":"0x8"},"KillCount":{"type":"int32_t","offset":"0xc"},"RequireAll":{"type":"bool","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"}},"functions":{}}

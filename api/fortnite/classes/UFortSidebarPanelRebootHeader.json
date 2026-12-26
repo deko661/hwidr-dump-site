@@ -1,0 +1,1 @@
+{"name":"UFortSidebarPanelRebootHeader","parent":"UUserWidget","size":"0x328","members":{"pad_2f0":{"type":"uint8_t","offset":"0x2f0"},"RebootButtonDisabledProducts":{"type":"struct FGameplayTagContainer","offset":"0x308"}},"functions":{}}

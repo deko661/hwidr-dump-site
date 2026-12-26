@@ -1,0 +1,1 @@
+{"name":"EDatasmithTextureAddress","values":{"Wrap":"0","Mirror":"1","PNG":"2","EDatasmithTextureFormat_MAX":"3"},"content":"// Enum /Script/DatasmithCore.EDatasmithTextureAddress\nenum class EDatasmithTextureAddress : uint8_t\n{\n\tWrap = 0,\n\tMirror = 1,\n\tPNG = 2,\n\tEDatasmithTextureFormat_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"OnVerseRuntimeErrorMessage","parent":"","size":"0x18","members":{"Timestamp":{"type":"struct FDateTime","offset":"0x0"},"MessageStr":{"type":"class FText","offset":"0x8"}},"functions":{}}

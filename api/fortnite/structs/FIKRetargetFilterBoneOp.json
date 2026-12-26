@@ -1,0 +1,1 @@
+{"name":"FIKRetargetFilterBoneOp","parent":"FIKRetargetOpBase","size":"0x80","members":{"pad_11":{"type":"uint8_t","offset":"0x11"},"Settings":{"type":"struct FIKRetargetFilterBoneOpSettings","offset":"0x18"},"pad_78":{"type":"uint8_t","offset":"0x78"}},"functions":{}}

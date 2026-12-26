@@ -1,0 +1,1 @@
+{"name":"EStereoLayerType","values":{"SLT_WorldLocked":"0","SLT_FaceLocked":"1","RBAN":"2","EPhysicsAssetSolverType_MAX":"3"},"content":"// Enum /Script/Engine.EStereoLayerType\nenum class EStereoLayerType : uint8_t\n{\n\tSLT_WorldLocked = 0,\n\tSLT_FaceLocked = 1,\n\tRBAN = 2,\n\tEPhysicsAssetSolverType_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FRigUnit_AddAvailableSpaces","parent":"FRigUnit_DynamicHierarchyBaseMutable","size":"0x28","members":{"Control":{"type":"struct FRigElementKey","offset":"0x10"},"Spaces":{"type":"struct TArray<struct FRigElementKeyWithLabel>","offset":"0x18"}},"functions":{}}

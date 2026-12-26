@@ -1,0 +1,1 @@
+{"name":"FortBotTargetHandler","parent":"","size":"0xa0","members":{"Targets":{"type":"struct TArray<struct FFortBotTargetInfo>","offset":"0x0"},"pad_10":{"type":"uint8_t","offset":"0x10"}},"functions":{}}

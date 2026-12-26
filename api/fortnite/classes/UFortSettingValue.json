@@ -1,0 +1,1 @@
+{"name":"UFortSettingValue","parent":"UFortSetting","size":"0x1f0","members":{"pad_178":{"type":"uint8_t","offset":"0x178"}},"functions":{}}

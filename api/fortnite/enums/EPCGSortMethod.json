@@ -1,0 +1,1 @@
+{"name":"EPCGSortMethod","values":{"Ascending":"0","EPCGSortMethod_MAX":"1","Position":"2"},"content":"// Enum /Script/PCG.EPCGSortMethod\nenum class EPCGSortMethod : uint8_t\n{\n\tAscending = 0,\n\tEPCGSortMethod_MAX = 1,\n\tPosition = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EScrollBarPosition","values":{"ScrollBar_After":"0","ScrollBar_MAX":"1","Scroll_Down":"2"},"content":"// Enum /Script/SlateCore.EScrollBarPosition\nenum class EScrollBarPosition : uint8_t\n{\n\tScrollBar_After = 0,\n\tScrollBar_MAX = 1,\n\tScroll_Down = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"PCGJunoStoreDataPin","parent":"","size":"0x10","members":{"Name":{"type":"struct FName","offset":"0x0"},"Features":{"type":"struct FJunoPCGVolumePointDataFeatures","offset":"0x4"}},"functions":{}}

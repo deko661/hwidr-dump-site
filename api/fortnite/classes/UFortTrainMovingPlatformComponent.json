@@ -1,0 +1,1 @@
+{"name":"UFortTrainMovingPlatformComponent","parent":"UFortMovingPlatformComponent","size":"0x228","members":{"pad_1d0":{"type":"uint8_t","offset":"0x1d0"},"PickupPushCurve":{"type":"class UCurveVector*","offset":"0x1f0"},"PickupTeleportDistance":{"type":"struct FScalableFloat","offset":"0x1f8"},"pad_220":{"type":"uint8_t","offset":"0x220"}},"functions":{}}

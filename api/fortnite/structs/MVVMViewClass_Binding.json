@@ -1,0 +1,1 @@
+{"name":"MVVMViewClass_Binding","parent":"","size":"0x18","members":{"Binding":{"type":"struct FMVVMVCompiledBinding","offset":"0x0"},"Flags":{"type":"uint8_t","offset":"0xe"},"ExecutionMode":{"type":"enum class EMVVMExecutionMode","offset":"0xf"},"SourceBitField":{"type":"uint64_t","offset":"0x10"}},"functions":{}}

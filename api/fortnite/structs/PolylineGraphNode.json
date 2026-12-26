@@ -1,0 +1,1 @@
+{"name":"PolylineGraphNode","parent":"","size":"0x10","members":{"Connections":{"type":"struct TArray<struct FPolylineGraphEdgeExtremity>","offset":"0x0"}},"functions":{}}

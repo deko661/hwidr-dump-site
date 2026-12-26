@@ -1,0 +1,1 @@
+{"name":"EFortIndicatorState","values":{"Hidden":"0","Visible":"1","SumAllParticipants":"2","EFortInitialProgress_MAX":"3"},"content":"// Enum /Script/FortniteGame.EFortIndicatorState\nenum class EFortIndicatorState : uint8_t\n{\n\tHidden = 0,\n\tVisible = 1,\n\tSumAllParticipants = 2,\n\tEFortInitialProgress_MAX = 3,\n};"}

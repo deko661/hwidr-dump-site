@@ -1,0 +1,1 @@
+{"name":"JunoVendorOfferList","parent":"","size":"0x20","members":{"VendorKey":{"type":"struct FGameplayTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"NextRestockTime":{"type":"struct FDateTime","offset":"0x8"},"OfferList":{"type":"struct TArray<struct FJunoVendorOffer>","offset":"0x10"}},"functions":{}}

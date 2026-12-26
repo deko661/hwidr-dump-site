@@ -1,0 +1,1 @@
+{"name":"U_ProxyLODMeshSimplificationSettings","parent":"","size":"0x58","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"ProxyLODMeshReductionModuleName":{"type":"FName","offset":"0x48"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

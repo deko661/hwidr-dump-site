@@ -1,0 +1,1 @@
+{"name":"UAthenaLockerCategorySortItemsByRelevanceConfig","parent":"UAthenaLockerCategorySortConfig","size":"0x110","members":{"ActiveCategorySortConfig":{"type":"class UFortLockerCategorySortConfig*","offset":"0x100"},"SearchTextVM":{"type":"class UFortSortFilterSearchTextVM*","offset":"0x108"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EProjectileWaterHitBehavior","values":{"Overlap":"0","StopOnOverlap":"1","None":"2","ImmutableTarget":"3"},"content":"// Enum /Script/FortniteGame.EProjectileWaterHitBehavior\nenum class EProjectileWaterHitBehavior : uint8_t\n{\n\tOverlap = 0,\n\tStopOnOverlap = 1,\n\tNone = 2,\n\tImmutableTarget = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EChallengeScheduleUnlockType","values":{"Manually":"0","DaysSinceEventStart":"1","EChallengeScheduleUnlockType_MAX":"2","Left":"4"},"content":"// Enum /Script/FortniteGame.EChallengeScheduleUnlockType\nenum class EChallengeScheduleUnlockType : uint8_t\n{\n\tManually = 0,\n\tDaysSinceEventStart = 1,\n\tEChallengeScheduleUnlockType_MAX = 2,\n\tLeft = 4,\n};"}

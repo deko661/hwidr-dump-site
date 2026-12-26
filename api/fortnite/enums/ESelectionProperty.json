@@ -1,0 +1,1 @@
+{"name":"ESelectionProperty","values":{"SingleObject":"0","MultipleObjects":"1","None":"2","PickaxeOnly":"4","RangedOnly":"5"},"content":"// Enum /Script/FortniteGame.ESelectionProperty\nenum class ESelectionProperty : uint8_t\n{\n\tSingleObject = 0,\n\tMultipleObjects = 1,\n\tNone = 2,\n\tPickaxeOnly = 4,\n\tRangedOnly = 5,\n};"}

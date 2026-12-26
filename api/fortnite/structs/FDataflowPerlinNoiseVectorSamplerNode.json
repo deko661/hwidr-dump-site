@@ -1,0 +1,1 @@
+{"name":"FDataflowPerlinNoiseVectorSamplerNode","parent":"FDataflowNode","size":"0x160","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"Sampler":{"type":"struct FDataflowVectorSampler","offset":"0xe8"},"PerlinNoiseSampler":{"type":"struct FDataflowPerlinNoiseVectorSampler","offset":"0x100"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UserOptionDefinitionIntValueEntry","parent":"","size":"0x38","members":{"Value":{"type":"int32_t","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"DisplayName":{"type":"class FText","offset":"0x8"},"GrantedContextTags":{"type":"struct FGameplayTagContainer","offset":"0x18"}},"functions":{}}

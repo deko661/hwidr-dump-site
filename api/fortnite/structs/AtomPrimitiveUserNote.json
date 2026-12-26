@@ -1,0 +1,1 @@
+{"name":"AtomPrimitiveUserNote","parent":"","size":"0x20","members":{"Text":{"type":"class FString","offset":"0x0"},"PartRevision":{"type":"class FString","offset":"0x10"}},"functions":{}}

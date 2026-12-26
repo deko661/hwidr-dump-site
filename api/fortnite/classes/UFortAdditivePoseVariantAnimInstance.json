@@ -1,0 +1,1 @@
+{"name":"UFortAdditivePoseVariantAnimInstance","parent":"UFortBaseAnimInstance","size":"0x370","members":{"pad_334":{"type":"uint8_t","offset":"0x334"},"AdditivePoseAnim":{"type":"class UAnimSequence*","offset":"0x360"},"pad_368":{"type":"uint8_t","offset":"0x368"}},"functions":{}}

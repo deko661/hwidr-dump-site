@@ -1,0 +1,1 @@
+{"name":"POIEncounterDataForCamps","parent":"","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Bounds":{"type":"struct FBox","offset":"0x8"}},"functions":{}}

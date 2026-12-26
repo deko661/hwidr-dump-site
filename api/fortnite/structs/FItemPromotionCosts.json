@@ -1,0 +1,1 @@
+{"name":"FItemPromotionCosts","parent":"FTableRowBase","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PromotionCosts":{"type":"struct TArray<struct FFortItemQuantityPair>","offset":"0x8"}},"functions":{}}

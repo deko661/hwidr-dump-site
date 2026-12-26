@@ -1,0 +1,1 @@
+{"name":"GameplayMessageReceiverHandle","parent":"","size":"0x18","members":{"Subsystem":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x0"},"Channel":{"type":"struct FEventMessageTag","offset":"0x8"},"ID":{"type":"int32_t","offset":"0xc"},"pad_10":{"type":"uint8_t","offset":"0x10"}},"functions":{}}

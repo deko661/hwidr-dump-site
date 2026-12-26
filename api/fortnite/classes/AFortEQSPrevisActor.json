@@ -1,0 +1,1 @@
+{"name":"AFortEQSPrevisActor","parent":"AActor","size":"0x2b0","members":{"pad_278":{"type":"uint8_t","offset":"0x278"},"SceneRoot":{"type":"class USceneComponent*","offset":"0x288"},"GameplayTags":{"type":"struct FGameplayTagContainer","offset":"0x290"}},"functions":{}}

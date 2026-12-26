@@ -1,0 +1,1 @@
+{"name":"TempoTimeSignatureMarker","parent":"","size":"0x38","members":{"TimeSigPoint":{"type":"uint8_t","offset":"0x0"},"TempoPoint":{"type":"uint8_t","offset":"0x20"},"Seconds":{"type":"float","offset":"0x30"},"pad_34":{"type":"uint8_t","offset":"0x34"}},"functions":{}}

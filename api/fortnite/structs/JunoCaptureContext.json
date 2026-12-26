@@ -1,0 +1,1 @@
+{"name":"JunoCaptureContext","parent":"","size":"0x20","members":{"Type":{"type":"struct FGameplayTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"BoundingActorsData":{"type":"struct TArray<struct FBoundingActorData>","offset":"0x8"},"bWasWholeBuildingGrab":{"type":"bool","offset":"0x18"},"pad_19":{"type":"uint8_t","offset":"0x19"}},"functions":{}}

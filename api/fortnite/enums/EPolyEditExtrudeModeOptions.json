@@ -1,0 +1,1 @@
+{"name":"EPolyEditExtrudeModeOptions","values":{"SingleDirection":"3","SelectedTriangleNormalsEven":"4","VertexNormals":"1"},"content":"// Enum /Script/MeshModelingTools.EPolyEditExtrudeModeOptions\nenum class EPolyEditExtrudeModeOptions : uint8_t\n{\n\tSingleDirection = 3,\n\tSelectedTriangleNormalsEven = 0,\n\tVertexNormals = 1,\n\tSelectedTriangleNormalsEven = 4,\n};"}

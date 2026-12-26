@@ -1,0 +1,1 @@
+{"name":"WorldMetadata","parent":"","size":"0x58","members":{"ID":{"type":"class FString","offset":"0x0"},"OwnerID":{"type":"struct FUniqueNetIdRepl","offset":"0x10"},"Name":{"type":"class FText","offset":"0x40"},"bIsJoinable":{"type":"bool","offset":"0x50"},"pad_51":{"type":"uint8_t","offset":"0x51"}},"functions":{}}

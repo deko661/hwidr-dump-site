@@ -1,0 +1,1 @@
+{"name":"ParticleSystemDynamicState","parent":"","size":"0x20","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Transform":{"type":"struct FTransformHandle","offset":"0x8"},"SystemAsset":{"type":"class FXSystemAsset*","offset":"0x18"}},"functions":{}}

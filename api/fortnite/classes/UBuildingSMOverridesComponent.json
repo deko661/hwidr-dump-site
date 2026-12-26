@@ -1,0 +1,1 @@
+{"name":"UBuildingSMOverridesComponent","parent":"UGameFrameworkComponent","size":"0xe0","members":{"OverrideMeshMaterials":{"type":"struct TArray<class UMaterialInterface*>","offset":"0xb8"},"OwnerBuilding":{"type":"class ABuildingSMActor*","offset":"0xc8"},"MaterialsPendingLoad":{"type":"struct TArray<struct TWeakObjectPtr<class UObject>>","offset":"0xd0"}},"functions":{}}

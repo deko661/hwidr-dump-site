@@ -1,0 +1,1 @@
+{"name":"FortTouchRegionBounds","parent":"","size":"0x10","members":{"MinX":{"type":"float","offset":"0x0"},"MaxX":{"type":"float","offset":"0x4"},"MinY":{"type":"float","offset":"0x8"},"MaxY":{"type":"float","offset":"0xc"}},"functions":{}}

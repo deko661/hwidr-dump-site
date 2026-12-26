@@ -1,0 +1,1 @@
+{"name":"ETakeRecorderProximityType","values":{"Self":"0","Actor":"1","LocalPlayerPawn":"2","Invalid":"4","Opened":"5"},"content":"// Enum /Script/TakesCore.ETakeRecorderProximityType\nenum class ETakeRecorderProximityType : uint8_t\n{\n\tSelf = 0,\n\tActor = 1,\n\tLocalPlayerPawn = 2,\n\tInvalid = 4,\n\tOpened = 5,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EFortPawnOptionPhysicsAvailability","values":{"NonPhysicsOnly":"0","Always":"1","Visible":"2","Unresolved":"3"},"content":"// Enum /Script/FortniteGame.EFortPawnOptionPhysicsAvailability\nenum class EFortPawnOptionPhysicsAvailability : uint8_t\n{\n\tNonPhysicsOnly = 0,\n\tAlways = 1,\n\tVisible = 2,\n\tUnresolved = 3,\n};"}

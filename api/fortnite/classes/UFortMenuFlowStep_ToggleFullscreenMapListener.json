@@ -1,0 +1,1 @@
+{"name":"UFortMenuFlowStep_ToggleFullscreenMapListener","parent":"UFortMenuFlowStep","size":"0x60","members":{"MiniMapManagerClass":{"type":"class AFortFrontEndMiniMapManager*","offset":"0x48"},"MapScreenContainerClass":{"type":"class UAthenaMapScreenContainer*","offset":"0x50"},"MapScreen":{"type":"class UAthenaMapScreenContainer*","offset":"0x58"}},"functions":{}}

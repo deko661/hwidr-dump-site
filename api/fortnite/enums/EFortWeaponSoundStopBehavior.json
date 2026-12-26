@@ -1,0 +1,1 @@
+{"name":"EFortWeaponSoundStopBehavior","values":{"Stop":"0","FinishNaturally":"1","Relaxed":"2","Targeting":"3"},"content":"// Enum /Script/FortniteGame.EFortWeaponSoundStopBehavior\nenum class EFortWeaponSoundStopBehavior : uint8_t\n{\n\tStop = 0,\n\tFinishNaturally = 1,\n\tRelaxed = 2,\n\tTargeting = 3,\n};"}

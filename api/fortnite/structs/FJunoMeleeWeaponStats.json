@@ -1,0 +1,1 @@
+{"name":"FJunoMeleeWeaponStats","parent":"FFortMeleeWeaponStats","size":"0x280","members":{"ArmorPenetration":{"type":"float","offset":"0x270"},"AfflictionMultiplier":{"type":"float","offset":"0x274"},"ChargeAmount":{"type":"float","offset":"0x278"},"pad_27c":{"type":"uint8_t","offset":"0x27c"}},"functions":{}}

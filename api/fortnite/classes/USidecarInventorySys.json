@@ -1,0 +1,1 @@
+{"name":"USidecarInventorySys","parent":"UObject","size":"0xa0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"InventoryDownloadUrl":{"type":"class FString","offset":"0x30"},"InventoryLockUrl":{"type":"class FString","offset":"0x40"},"ItemUpdateUrl":{"type":"class FString","offset":"0x50"},"pad_60":{"type":"uint8_t","offset":"0x60"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EConditionalGrantType","values":{"GrantAllThatPass":"0","GrantRandomFromPassingConditions":"1","OwningActor":"2","ConditionalInstigator":"3"},"content":"// Enum /Script/FortniteQuest.EConditionalGrantType\nenum class EConditionalGrantType : uint8_t\n{\n\tGrantAllThatPass = 0,\n\tGrantRandomFromPassingConditions = 1,\n\tOwningActor = 2,\n\tConditionalInstigator = 3,\n};"}

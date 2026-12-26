@@ -1,0 +1,1 @@
+{"name":"PrimitiveCrosstalkNameArray","parent":"","size":"0x10","members":{"SupportedFunctions":{"type":"struct TArray<struct FName>","offset":"0x0"}},"functions":{}}

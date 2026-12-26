@@ -1,0 +1,1 @@
+{"name":"UFortActorUnderReticleVM","parent":"UFortPerUserViewModel","size":"0x88","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ActorUnderReticleType":{"type":"enum class EActorUnderReticleType","offset":"0x78"},"pad_79":{"type":"uint8_t","offset":"0x79"},"DistanceToActor":{"type":"float","offset":"0x7c"},"pad_80":{"type":"uint8_t","offset":"0x80"}},"functions":{}}

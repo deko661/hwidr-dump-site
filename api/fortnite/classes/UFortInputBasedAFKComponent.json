@@ -1,0 +1,1 @@
+{"name":"UFortInputBasedAFKComponent","parent":"UFortAFKComponent","size":"0x1d0","members":{"pad_110":{"type":"uint8_t","offset":"0x110"},"AFKInputComponent":{"type":"class UInputComponent*","offset":"0x188"},"pad_190":{"type":"uint8_t","offset":"0x190"},"InputChangeCounter":{"type":"uint32_t","offset":"0x1c0"},"pad_1c4":{"type":"uint8_t","offset":"0x1c4"}},"functions":{}}

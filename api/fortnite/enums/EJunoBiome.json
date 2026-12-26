@@ -1,0 +1,1 @@
+{"name":"EJunoBiome","values":{"Unknown":"0","DarkForest":"1","Tropical":"2","Water":"3","Mountain":"4","Max":"5"},"content":"// Enum /Script/JunoGameNative.EJunoBiome\nenum class EJunoBiome : uint8_t\n{\n\tUnknown = 0,\n\tDarkForest = 1,\n\tTropical = 2,\n\tWater = 3,\n\tMountain = 4,\n\tMax = 5,\n};"}

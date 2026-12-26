@@ -1,0 +1,1 @@
+{"name":"UVerseDevicesFeatureAction_RegisterWrapperClasses","parent":"UGameFeatureAction","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"DeviceToWrapperClassMapAsset":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x28"},"pad_48":{"type":"uint8_t","offset":"0x48"}},"functions":{}}

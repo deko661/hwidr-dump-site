@@ -1,0 +1,1 @@
+{"name":"FortMissionAlertClaimData","parent":"","size":"0x20","members":{"MissionAlertId":{"type":"class FString","offset":"0x0"},"RedemptionDateUtc":{"type":"struct FDateTime","offset":"0x10"},"EvictClaimDataAfterUtc":{"type":"struct FDateTime","offset":"0x18"}},"functions":{}}

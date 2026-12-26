@@ -1,0 +1,1 @@
+{"name":"StateTreeMakeTransformPropertyFunctionInstanceData","parent":"","size":"0xa0","members":{"InTranslation":{"type":"struct FVector","offset":"0x0"},"pad_18":{"type":"uint8_t","offset":"0x18"},"InRotation":{"type":"struct FQuat","offset":"0x20"},"OutTransform":{"type":"struct FTransform","offset":"0x40"}},"functions":{}}

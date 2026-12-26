@@ -1,0 +1,1 @@
+{"name":"DelMarSectionData","parent":"","size":"0x18","members":{"SectionIndex":{"type":"int32_t","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"LapDurationAtSection":{"type":"double","offset":"0x8"},"DeltaTime":{"type":"double","offset":"0x10"}},"functions":{}}

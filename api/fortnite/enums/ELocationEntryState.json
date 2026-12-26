@@ -1,0 +1,1 @@
+{"name":"ELocationEntryState","values":{"Found":"0","Unused":"1","Local":"2","Pool":"3"},"content":"// Enum /Script/FortniteUI.ELocationEntryState\nenum class ELocationEntryState : uint8_t\n{\n\tFound = 0,\n\tUnused = 1,\n\tLocal = 2,\n\tPool = 3,\n};"}

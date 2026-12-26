@@ -1,0 +1,1 @@
+{"name":"ESpecializationType","values":{"Tier1":"0","Tier3":"1","NumTiers":"2"},"content":"// Enum /Script/FortniteGame.ESpecializationType\nenum class ESpecializationType : uint8_t\n{\n\tTier1 = 0,\n\tTier3 = 1,\n\tNumTiers = 2,\n};"}

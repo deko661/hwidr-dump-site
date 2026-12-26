@@ -1,0 +1,1 @@
+{"name":"UDoubleClickInputBehavior","parent":"USingleClickInputBehavior","size":"0xf0","members":{"pad_b1":{"type":"uint8_t","offset":"0xb1"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UJunoVillageRewardEntry","parent":"UCommonButtonBase","size":"0x18c0","members":{"pad_15d0":{"type":"uint8_t","offset":"0x15d0"},"VillageRewardEntryInfo":{"type":"struct FJunoVillageRewardEntryInfo","offset":"0x15d8"},"ParentVillageUIData":{"type":"struct FJunoVillageUIData","offset":"0x1690"},"pad_18b8":{"type":"uint8_t","offset":"0x18b8"}},"functions":{}}

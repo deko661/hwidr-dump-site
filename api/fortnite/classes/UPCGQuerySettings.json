@@ -1,0 +1,1 @@
+{"name":"UPCGQuerySettings","parent":"UPCGSettings","size":"0x130","members":{"pad_a4":{"type":"uint8_t","offset":"0xa4"},"QueryParams":{"type":"struct FPCGQueryParams","offset":"0xa8"}},"functions":{}}

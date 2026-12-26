@@ -1,0 +1,1 @@
+{"name":"UFortCameraPOITrackingComponent","parent":"UActorComponent","size":"0xc8","members":{"POITrackingData":{"type":"struct FFortCameraPOITrackingData","offset":"0xb8"}},"functions":{}}

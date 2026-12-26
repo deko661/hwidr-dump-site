@@ -1,0 +1,1 @@
+{"name":"FortHipRotationCorrectionRange","parent":"","size":"0x10","members":{"Amount":{"type":"float","offset":"0x0"},"From":{"type":"float","offset":"0x4"},"To":{"type":"float","offset":"0x8"},"BlendRange":{"type":"float","offset":"0xc"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ERigControlLayeredCombineMode","values":{"Default":"0","ERigControlLayeredCombineMode_MAX":"1","UserDefined":"2"},"content":"// Enum /Script/ControlRig.ERigControlLayeredCombineMode\nenum class ERigControlLayeredCombineMode : uint8_t\n{\n\tDefault = 0,\n\tERigControlLayeredCombineMode_MAX = 1,\n\tUserDefined = 2,\n};"}

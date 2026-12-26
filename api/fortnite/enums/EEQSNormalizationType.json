@@ -1,0 +1,1 @@
+{"name":"EEQSNormalizationType","values":{"Absolute":"0","EEQSNormalizationType_MAX":"1","TwoPoints":"2"},"content":"// Enum /Script/AIModule.EEQSNormalizationType\nenum class EEQSNormalizationType : uint8_t\n{\n\tAbsolute = 0,\n\tEEQSNormalizationType_MAX = 1,\n\tTwoPoints = 2,\n};"}

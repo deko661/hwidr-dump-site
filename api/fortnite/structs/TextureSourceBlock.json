@@ -1,0 +1,1 @@
+{"name":"TextureSourceBlock","parent":"","size":"0x18","members":{"BlockX":{"type":"int32_t","offset":"0x0"},"BlockY":{"type":"int32_t","offset":"0x4"},"SizeX":{"type":"int32_t","offset":"0x8"},"SizeY":{"type":"int32_t","offset":"0xc"},"NumSlices":{"type":"int32_t","offset":"0x10"},"NumMips":{"type":"int32_t","offset":"0x14"}},"functions":{}}

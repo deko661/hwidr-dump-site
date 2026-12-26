@@ -1,0 +1,1 @@
+{"name":"UMassEntityVIPPrioritizerConfig","parent":"USphereNetObjectPrioritizerConfig","size":"0x40","members":{"pad_3c":{"type":"uint8_t","offset":"0x3c"}},"functions":{}}

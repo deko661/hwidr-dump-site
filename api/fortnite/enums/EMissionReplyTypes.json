@@ -1,0 +1,1 @@
+{"name":"EMissionReplyTypes","values":{"Handled":"0","EMissionReplyTypes_MAX":"1","IDLE":"2"},"content":"// Enum /Script/FortniteGame.EMissionReplyTypes\nenum class EMissionReplyTypes : uint8_t\n{\n\tHandled = 0,\n\tEMissionReplyTypes_MAX = 1,\n\tIDLE = 2,\n};"}

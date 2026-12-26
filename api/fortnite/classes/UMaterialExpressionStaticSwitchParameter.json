@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionStaticSwitchParameter","parent":"UMaterialExpressionStaticBoolParameter","size":"0x148","members":{"A":{"type":"struct FExpressionInput","offset":"0xf8"},"B":{"type":"struct FExpressionInput","offset":"0x120"}},"functions":{}}

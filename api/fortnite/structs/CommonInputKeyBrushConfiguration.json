@@ -1,0 +1,1 @@
+{"name":"CommonInputKeyBrushConfiguration","parent":"","size":"0xd0","members":{"Key":{"type":"struct FKey","offset":"0x0"},"pad_18":{"type":"uint8_t","offset":"0x18"},"KeyBrush":{"type":"struct FSlateBrush","offset":"0x20"}},"functions":{}}

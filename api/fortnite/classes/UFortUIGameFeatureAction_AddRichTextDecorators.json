@@ -1,0 +1,1 @@
+{"name":"UFortUIGameFeatureAction_AddRichTextDecorators","parent":"UFortUIGameFeatureAction","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"AdditionalRichTextDecorators":{"type":"struct TArray<struct FFortRichTextDecoratorExtension>","offset":"0x28"}},"functions":{}}

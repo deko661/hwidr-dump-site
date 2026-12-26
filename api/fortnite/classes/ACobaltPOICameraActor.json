@@ -1,0 +1,1 @@
+{"name":"ACobaltPOICameraActor","parent":"AFortPOICameraActor","size":"0xa70","members":{"pad_a54":{"type":"uint8_t","offset":"0xa54"},"TranslationSceneComponent":{"type":"class USceneComponent*","offset":"0xa60"},"pad_a68":{"type":"uint8_t","offset":"0xa68"}},"functions":{}}

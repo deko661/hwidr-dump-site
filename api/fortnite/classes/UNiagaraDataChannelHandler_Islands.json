@@ -1,0 +1,1 @@
+{"name":"UNiagaraDataChannelHandler_Islands","parent":"UNiagaraDataChannelHandler","size":"0xd8","members":{"pad_48":{"type":"uint8_t","offset":"0x48"},"ActiveIslands":{"type":"struct TArray<int32_t>","offset":"0xa8"},"FreeIslands":{"type":"struct TArray<int32_t>","offset":"0xb8"},"IslandPool":{"type":"struct TArray<struct FNDCIsland>","offset":"0xc8"}},"functions":{}}

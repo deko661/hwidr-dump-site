@@ -1,0 +1,1 @@
+{"name":"ESamplerSourceMode","values":{"SSM_FromTextureAsset":"0","SSM_Clamp_WorldGroupSettings":"1","SSM_MAX":"2"},"content":"// Enum /Script/Engine.ESamplerSourceMode\nenum class ESamplerSourceMode : uint8_t\n{\n\tSSM_FromTextureAsset = 0,\n\tSSM_Clamp_WorldGroupSettings = 1,\n\tSSM_MAX = 2,\n};"}

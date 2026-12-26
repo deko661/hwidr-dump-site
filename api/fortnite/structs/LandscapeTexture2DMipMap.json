@@ -1,0 +1,1 @@
+{"name":"LandscapeTexture2DMipMap","parent":"","size":"0x38","members":{"SizeX":{"type":"int32_t","offset":"0x0"},"SizeY":{"type":"int32_t","offset":"0x4"},"bCompressed":{"type":"bool","offset":"0x8"},"StorageFormat":{"type":"enum class ELandscapeTextureStorageFormat","offset":"0x9"},"pad_a":{"type":"uint8_t","offset":"0xa"}},"functions":{}}

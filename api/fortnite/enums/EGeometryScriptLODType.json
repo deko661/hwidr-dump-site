@@ -1,0 +1,1 @@
+{"name":"EGeometryScriptLODType","values":{"MaxAvailable":"0","SourceModel":"1","EGeometryScriptLODType_MAX":"2","TriangleArea":"4"},"content":"// Enum /Script/GeometryScriptingCore.EGeometryScriptLODType\nenum class EGeometryScriptLODType : uint8_t\n{\n\tMaxAvailable = 0,\n\tSourceModel = 1,\n\tEGeometryScriptLODType_MAX = 2,\n\tTriangleArea = 4,\n};"}

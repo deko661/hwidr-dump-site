@@ -1,0 +1,1 @@
+{"name":"ACreativePlayerReplicationProxy","parent":"AInfo","size":"0x288","members":{"ProxyManagerOwnerComponent":{"type":"class UCreativeProxyManagerComponent*","offset":"0x278"},"ProxyManagerOwnerComponentWeakPtr":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x280"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"VehicleCosmeticsBodyReactiveQueryInfo","parent":"","size":"0x58","members":{"VehicleTagQuery":{"type":"struct FGameplayTagQuery","offset":"0x0"},"ReactiveMaterialInfos":{"type":"struct TArray<struct FVehicleCosmeticsReactiveMaterialInfo>","offset":"0x48"}},"functions":{}}

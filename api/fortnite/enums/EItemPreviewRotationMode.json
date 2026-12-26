@@ -1,0 +1,1 @@
+{"name":"EItemPreviewRotationMode","values":{"None":"0","RotateItem":"1","NoTransition":"2","CounterClockwise":"3"},"content":"// Enum /Script/ItemPreview.EItemPreviewRotationMode\nenum class EItemPreviewRotationMode : uint8_t\n{\n\tNone = 0,\n\tRotateItem = 1,\n\tNoTransition = 2,\n\tCounterClockwise = 3,\n};"}

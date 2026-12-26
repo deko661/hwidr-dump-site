@@ -1,0 +1,1 @@
+{"name":"ESamplePlayerSeekType","values":{"FromBeginning":"0","FromEnd":"1","ESamplePlayerSeekType_MAX":"2","MeanSquared":"4"},"content":"// Enum /Script/Synthesis.ESamplePlayerSeekType\nenum class ESamplePlayerSeekType : uint8_t\n{\n\tFromBeginning = 0,\n\tFromEnd = 1,\n\tESamplePlayerSeekType_MAX = 2,\n\tMeanSquared = 4,\n};"}

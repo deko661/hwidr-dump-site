@@ -1,0 +1,1 @@
+{"name":"UFortTracerNDCOverrideComponent","parent":"UActorComponent","size":"0x228","members":{"OverrideInfo":{"type":"struct FFortNDCTracerInfo","offset":"0xb8"},"ActivationTag":{"type":"struct FGameplayTag","offset":"0x220"},"pad_224":{"type":"uint8_t","offset":"0x224"}},"functions":{}}

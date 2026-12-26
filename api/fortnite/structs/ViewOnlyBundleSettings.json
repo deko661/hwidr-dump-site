@@ -1,0 +1,1 @@
+{"name":"ViewOnlyBundleSettings","parent":"","size":"0x14","members":{"BundleId":{"type":"struct FPrimaryAssetId","offset":"0x0"},"ProgressAmount":{"type":"int32_t","offset":"0x8"},"pad_d":{"type":"uint8_t","offset":"0xd"},"CompleteProgressAmount":{"type":"int32_t","offset":"0x10"},"bRetainOnComplete":{"type":"bool","offset":"0xc"}},"functions":{}}

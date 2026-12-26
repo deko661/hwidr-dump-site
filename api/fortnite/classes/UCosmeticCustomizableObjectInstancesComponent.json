@@ -1,0 +1,1 @@
+{"name":"UCosmeticCustomizableObjectInstancesComponent","parent":"UActorComponent","size":"0xd0","members":{"Instances":{"type":"struct TSet<uint8_t>","offset":"0xb8"},"pad_c8":{"type":"uint8_t","offset":"0xc8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"AFortAIBotDebugActor","parent":"AActor","size":"0x280","members":{"BotDebugMiniMapIndicator":{"type":"class UAthenaAIBotDebugMiniMapIndicator*","offset":"0x278"}},"functions":{}}

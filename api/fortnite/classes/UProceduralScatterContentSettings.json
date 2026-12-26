@@ -1,0 +1,1 @@
+{"name":"UProceduralScatterContentSettings","parent":"UObject","size":"0x68","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SetActorTags":{"type":"struct TArray<struct FName>","offset":"0x28"},"Variations":{"type":"struct TArray<class UProceduralScatterContentVariation*>","offset":"0x38"},"pad_48":{"type":"uint8_t","offset":"0x48"}},"functions":{}}

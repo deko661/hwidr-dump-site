@@ -1,0 +1,1 @@
+{"name":"FortWeaponAimAssistSettings","parent":"","size":"0x10","members":{"AutoAimRangeHip":{"type":"float","offset":"0x0"},"AutoAimRangeADS":{"type":"float","offset":"0x4"},"AutoAimAngleHip":{"type":"float","offset":"0x8"},"AutoAimAngleADS":{"type":"float","offset":"0xc"}},"functions":{}}

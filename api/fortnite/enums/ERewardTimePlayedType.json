@@ -1,0 +1,1 @@
+{"name":"ERewardTimePlayedType","values":{"Default":"0","FlatValue":"1","Disabled":"2","Cluster":"3"},"content":"// Enum /Script/FortniteGame.ERewardTimePlayedType\nenum class ERewardTimePlayedType : uint8_t\n{\n\tDefault = 0,\n\tFlatValue = 1,\n\tDisabled = 2,\n\tCluster = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"AParticleAccelerator_TunnelSpline","parent":"ABuildingGameplayActor","size":"0x948","members":{"OwnedSplineComponent":{"type":"class USplineComponent*","offset":"0x940"}},"functions":{}}

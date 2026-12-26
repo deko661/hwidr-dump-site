@@ -1,0 +1,1 @@
+{"name":"FFortItemComponentData_WeaponImpactSounds","parent":"FFortItemComponentData","size":"0x10","members":{"ImpactPhysicalSurfaceSoundsMap":{"type":"uint8_t>","offset":"0x0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"AFortNavigationActor_BattlePassInfo","parent":"AFortEventLevelNavigationActor","size":"0x468","members":{"pad_3e8":{"type":"uint8_t","offset":"0x3e8"}},"functions":{}}

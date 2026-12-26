@@ -1,0 +1,1 @@
+{"name":"EJunoWorldConditionNPCSlotsLimit","values":{"Unset":"0","CanIncrease":"1","Any":"2","Off":"3"},"content":"// Enum /Script/JunoGameNative.EJunoWorldConditionNPCSlotsLimit\nenum class EJunoWorldConditionNPCSlotsLimit : uint8_t\n{\n\tUnset = 0,\n\tCanIncrease = 1,\n\tAny = 2,\n\tOff = 3,\n};"}

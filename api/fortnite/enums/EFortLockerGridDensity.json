@@ -1,0 +1,1 @@
+{"name":"EFortLockerGridDensity","values":{"Unset":"0","Standard":"1","EFortLockerGridDensity_MAX":"2","None":"4"},"content":"// Enum /Script/FortniteGame.EFortLockerGridDensity\nenum class EFortLockerGridDensity : uint8_t\n{\n\tUnset = 0,\n\tStandard = 1,\n\tEFortLockerGridDensity_MAX = 2,\n\tNone = 4,\n};"}

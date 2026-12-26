@@ -1,0 +1,1 @@
+{"name":"PartyMemberCampaignInfo","parent":"","size":"0x20","members":{"MatchmakingLevel":{"type":"int32_t","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"ZoneInstanceId":{"type":"class FString","offset":"0x8"},"HomeBaseVersion":{"type":"int64_t","offset":"0x18"}},"functions":{}}

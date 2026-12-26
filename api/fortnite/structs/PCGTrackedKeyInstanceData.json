@@ -1,0 +1,1 @@
+{"name":"PCGTrackedKeyInstanceData","parent":"","size":"0x98","members":{"SelectionKey":{"type":"struct FPCGSelectionKey","offset":"0x0"},"Settings":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x70"},"bValue":{"type":"bool","offset":"0x90"},"pad_91":{"type":"uint8_t","offset":"0x91"}},"functions":{}}

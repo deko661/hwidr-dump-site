@@ -1,0 +1,1 @@
+{"name":"UFortExpeditionV2Item","parent":"UFortAccountItem","size":"0x140","members":{"pad_106":{"type":"uint8_t","offset":"0x106"}},"functions":{}}

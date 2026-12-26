@@ -1,0 +1,1 @@
+{"name":"FortBotHealingItemsList","parent":"","size":"0x10","members":{"HealthItems":{"type":"struct TArray<struct FFortBotHealingItems>","offset":"0x0"}},"functions":{}}

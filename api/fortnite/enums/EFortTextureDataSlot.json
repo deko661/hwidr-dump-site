@@ -1,0 +1,1 @@
+{"name":"EFortTextureDataSlot","values":{"Primary":"0","Tertiary":"1","NumSlots":"2","NotApplicable":"4","WillStream":"5"},"content":"// Enum /Script/FortniteGame.EFortTextureDataSlot\nenum class EFortTextureDataSlot : uint8_t\n{\n\tPrimary = 0,\n\tTertiary = 1,\n\tNumSlots = 2,\n\tNotApplicable = 4,\n\tWillStream = 5,\n};"}

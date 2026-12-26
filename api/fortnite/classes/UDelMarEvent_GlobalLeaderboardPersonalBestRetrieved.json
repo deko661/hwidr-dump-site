@@ -1,0 +1,1 @@
+{"name":"UDelMarEvent_GlobalLeaderboardPersonalBestRetrieved","parent":"UObject","size":"0x68","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PersonalBest":{"type":"struct FDelMarGlobalLeaderboardEntry","offset":"0x28"}},"functions":{}}

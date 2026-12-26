@@ -1,0 +1,1 @@
+{"name":"EJunoStormSessionEndType","values":{"None":"0","PlayerDied":"1","EnteredDungeon":"2","Sequential":"4","Random":"5"},"content":"// Enum /Script/JunoNeptuneGameplayRuntime.EJunoStormSessionEndType\nenum class EJunoStormSessionEndType : uint8_t\n{\n\tNone = 0,\n\tPlayerDied = 1,\n\tEnteredDungeon = 2,\n\tSequential = 4,\n\tRandom = 5,\n};"}

@@ -1,0 +1,1 @@
+{"name":"F_AbilityTriggerData","parent":"","size":"0x10","members":{"TriggerTag":{"type":"std::uint8_t","offset":"0x0"},"TriggerSource":{"type":"std::uint8_t","offset":"0xC"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

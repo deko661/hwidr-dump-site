@@ -1,0 +1,1 @@
+{"name":"AthenaCosmeticMaterialOverride","parent":"","size":"0x28","members":{"ComponentName":{"type":"struct FName","offset":"0x0"},"MaterialOverrideIndex":{"type":"int32_t","offset":"0x4"},"OverrideMaterial":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x8"}},"functions":{}}

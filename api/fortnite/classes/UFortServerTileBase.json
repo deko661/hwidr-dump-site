@@ -1,0 +1,1 @@
+{"name":"UFortServerTileBase","parent":"UCommonButtonLegacy","size":"0x1670","members":{"pad_1620":{"type":"uint8_t","offset":"0x1620"},"Text_ServerWarning":{"type":"class UCommonTextBlock*","offset":"0x1658"},"Button_Launch":{"type":"class UCommonButtonLegacy*","offset":"0x1660"},"pad_1668":{"type":"uint8_t","offset":"0x1668"}},"functions":{}}

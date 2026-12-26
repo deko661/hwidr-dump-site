@@ -1,0 +1,1 @@
+{"name":"EMeshNetworkNodeType","values":{"Root":"0","Edge":"1","Unknown":"4","ConnectionFailed":"5"},"content":"// Enum /Script/MeshNetwork.EMeshNetworkNodeType\nenum class EMeshNetworkNodeType : uint8_t\n{\n\tRoot = 0,\n\tEdge = 1,\n\tUnknown = 2,\n\tUnknown = 4,\n\tConnectionFailed = 5,\n};"}

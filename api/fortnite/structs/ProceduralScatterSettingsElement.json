@@ -1,0 +1,1 @@
+{"name":"ProceduralScatterSettingsElement","parent":"","size":"0x18","members":{"bEnabled":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"ScatterSettings":{"type":"class UProceduralScatterSettings*","offset":"0x8"},"MaxPoints":{"type":"int32_t","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

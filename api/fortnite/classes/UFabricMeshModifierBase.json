@@ -1,0 +1,1 @@
+{"name":"UFabricMeshModifierBase","parent":"UFabricModulatable","size":"0xf0","members":{"pad_88":{"type":"uint8_t","offset":"0x88"},"CloneBehavior":{"type":"enum class EFabricCloneTransformBehavior","offset":"0xe8"},"pad_e9":{"type":"uint8_t","offset":"0xe9"}},"functions":{}}

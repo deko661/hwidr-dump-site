@@ -1,0 +1,1 @@
+{"name":"ESparksInstrumentType","values":{"Guitar":"0","Vocals":"1","Keyboard":"2","NumInstrumentTypes":"3"},"content":"// Enum /Script/SparksCoreRuntime.ESparksInstrumentType\nenum class ESparksInstrumentType : uint8_t\n{\n\tGuitar = 0,\n\tVocals = 1,\n\tKeyboard = 2,\n\tNumInstrumentTypes = 3,\n};"}

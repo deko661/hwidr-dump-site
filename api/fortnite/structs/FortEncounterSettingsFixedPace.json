@@ -1,0 +1,1 @@
+{"name":"FortEncounterSettingsFixedPace","parent":"","size":"0x14","members":{"RiftSpawnInterval":{"type":"float","offset":"0x0"},"RiftSpawnCount":{"type":"int32_t","offset":"0x4"},"AIMaxCount":{"type":"int32_t","offset":"0x8"},"SpawnAIIntervalTime":{"type":"float","offset":"0xc"},"SpawnAIIntervalCount":{"type":"int32_t","offset":"0x10"}},"functions":{}}

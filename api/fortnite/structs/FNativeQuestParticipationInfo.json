@@ -1,0 +1,1 @@
+{"name":"FNativeQuestParticipationInfo","parent":"FQuestParticipationInfo","size":"0x10","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"bContributes":{"type":"bool","offset":"0x8"},"bObserves":{"type":"bool","offset":"0x9"},"bReceives":{"type":"bool","offset":"0xa"},"pad_b":{"type":"uint8_t","offset":"0xb"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UBTDecorator_GameplayTagQuery","parent":"UBTDecorator","size":"0xe8","members":{"pad_65":{"type":"uint8_t","offset":"0x65"},"ActorForGameplayTagQuery":{"type":"struct FBlackboardKeySelector","offset":"0x68"},"GameplayTagQuery":{"type":"struct FGameplayTagQuery","offset":"0x90"},"QueryTags":{"type":"struct TArray<struct FGameplayTag>","offset":"0xd8"}},"functions":{}}

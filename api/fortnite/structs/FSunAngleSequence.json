@@ -1,0 +1,1 @@
+{"name":"FSunAngleSequence","parent":"FProceduralDaySequence","size":"0x28","members":{"pad_18":{"type":"uint8_t","offset":"0x18"},"SunComponentName":{"type":"struct FName","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"MtxBreakdown","parent":"","size":"0x10","members":{"AvailableTotalMtx":{"type":"int32_t","offset":"0x0"},"AvailablePremiumMtx":{"type":"int32_t","offset":"0x4"},"UnavailableTotalMtx":{"type":"int32_t","offset":"0x8"},"UnavailablePremiumMtx":{"type":"int32_t","offset":"0xc"}},"functions":{}}

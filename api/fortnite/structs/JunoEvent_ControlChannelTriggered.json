@@ -1,0 +1,1 @@
+{"name":"JunoEvent_ControlChannelTriggered","parent":"","size":"0x28","members":{"TriggeredInputAction":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"bTriggered":{"type":"bool","offset":"0x20"},"bCompleted":{"type":"bool","offset":"0x21"},"pad_22":{"type":"uint8_t","offset":"0x22"}},"functions":{}}

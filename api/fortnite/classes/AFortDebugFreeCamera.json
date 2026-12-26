@@ -1,0 +1,1 @@
+{"name":"AFortDebugFreeCamera","parent":"AActor","size":"0x290","members":{"CameraComponent":{"type":"class UCameraComponent*","offset":"0x278"},"OwningPC":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x280"},"CameraModifier":{"type":"class UDebugFreeCameraModifier*","offset":"0x288"}},"functions":{}}

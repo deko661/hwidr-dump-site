@@ -1,0 +1,1 @@
+{"name":"EUpgradeInfoImageSize","values":{"Small":"0","EUpgradeInfoImageSize_MAX":"1","Previous":"2"},"content":"// Enum /Script/SaveTheWorldUI.EUpgradeInfoImageSize\nenum class EUpgradeInfoImageSize : uint8_t\n{\n\tSmall = 0,\n\tEUpgradeInfoImageSize_MAX = 1,\n\tPrevious = 2,\n};"}

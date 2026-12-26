@@ -1,0 +1,1 @@
+{"name":"EPostGameClickCatcherMode","values":{"Catch_None":"0","Catch_MouseOnly":"1","Catch_MAX":"2","None":"4"},"content":"// Enum /Script/FortniteUI.EPostGameClickCatcherMode\nenum class EPostGameClickCatcherMode : uint8_t\n{\n\tCatch_None = 0,\n\tCatch_MouseOnly = 1,\n\tCatch_MAX = 2,\n\tNone = 4,\n};"}

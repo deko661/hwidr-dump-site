@@ -1,0 +1,1 @@
+{"name":"FPropertyOverrideRepl","parent":"FFastArraySerializerItem","size":"0x48","members":{"pad_c":{"type":"uint8_t","offset":"0xc"},"PropertyId":{"type":"struct FPropertyOverrideId","offset":"0x10"},"PropertyScopedName":{"type":"class FString","offset":"0x18"},"PropertyData":{"type":"class FString","offset":"0x28"},"pad_38":{"type":"uint8_t","offset":"0x38"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EMeterPeakType","values":{"MeanSquared":"0","Peak":"1","Count":"2","None":"4","Pin":"5"},"content":"// Enum /Script/AudioSynesthesia.EMeterPeakType\nenum class EMeterPeakType : uint8_t\n{\n\tMeanSquared = 0,\n\tPeak = 1,\n\tCount = 2,\n\tNone = 4,\n\tPin = 5,\n};"}

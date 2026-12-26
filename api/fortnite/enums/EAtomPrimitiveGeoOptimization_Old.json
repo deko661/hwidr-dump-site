@@ -1,0 +1,1 @@
+{"name":"EAtomPrimitiveGeoOptimization_Old","values":{"Default":"0","UseApproximationForLODs":"1","ValidSnap":"2","NoSnap":"3"},"content":"// Enum /Script/AtomRuntime.EAtomPrimitiveGeoOptimization_Old\nenum class EAtomPrimitiveGeoOptimization_Old : uint8_t\n{\n\tDefault = 0,\n\tUseApproximationForLODs = 1,\n\tValidSnap = 2,\n\tNoSnap = 3,\n};"}

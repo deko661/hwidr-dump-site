@@ -1,0 +1,1 @@
+{"name":"UCustomizableWidgetDefinition","parent":"UDataAsset","size":"0xa0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CustomizableWidgetDefinitionData":{"type":"struct FCustomizableWidgetDefinitionData","offset":"0x28"}},"functions":{}}

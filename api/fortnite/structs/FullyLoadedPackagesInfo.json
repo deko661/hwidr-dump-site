@@ -1,0 +1,1 @@
+{"name":"FullyLoadedPackagesInfo","parent":"","size":"0x38","members":{"FullyLoadType":{"type":"uint8_t","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"Tag":{"type":"class FString","offset":"0x8"},"PackagesToLoad":{"type":"struct TArray<struct FName>","offset":"0x18"},"LoadedObjects":{"type":"struct TArray<class UObject*>","offset":"0x28"}},"functions":{}}

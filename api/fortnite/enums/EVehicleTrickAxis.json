@@ -1,0 +1,1 @@
+{"name":"EVehicleTrickAxis","values":{"X":"0","Y":"1","Z":"2","Count":"3","FrontRight":"4","BackRight":"5","MiddleRight":"6","Max":"7"},"content":"// Enum /Script/FortniteGame.EVehicleTrickAxis\nenum class EVehicleTrickAxis : uint8_t\n{\n\tX = 0,\n\tY = 1,\n\tZ = 2,\n\tCount = 3,\n\tFrontRight = 4,\n\tBackRight = 5,\n\tMiddleRight = 6,\n\tMax = 7,\n};"}

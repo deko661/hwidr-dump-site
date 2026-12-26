@@ -1,0 +1,1 @@
+{"name":"UMoverNetworkPredictionLiaisonComponent","parent":"UNetworkPredictionComponent","size":"0xe80","members":{"pad_e48":{"type":"uint8_t","offset":"0xe48"},"Simulation":{"type":"class UKinematicActorSimulation*","offset":"0xe78"}},"functions":{}}

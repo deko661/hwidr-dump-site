@@ -1,0 +1,1 @@
+{"name":"UPCGProxyForGPUData","parent":"UPCGData","size":"0x60","members":{"pad_40":{"type":"uint8_t","offset":"0x40"},"DataIndexInCollection":{"type":"int32_t","offset":"0x48"},"pad_4c":{"type":"uint8_t","offset":"0x4c"}},"functions":{}}

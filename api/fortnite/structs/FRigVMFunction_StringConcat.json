@@ -1,0 +1,1 @@
+{"name":"FRigVMFunction_StringConcat","parent":"FRigVMFunction_StringBase","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"A":{"type":"class FString","offset":"0x8"},"B":{"type":"class FString","offset":"0x18"},"Result":{"type":"class FString","offset":"0x28"}},"functions":{}}

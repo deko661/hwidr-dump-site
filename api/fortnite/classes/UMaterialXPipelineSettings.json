@@ -1,0 +1,1 @@
+{"name":"UMaterialXPipelineSettings","parent":"UDeveloperSettings","size":"0x70","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PredefinedSurfaceShaders":{"type":"uint8_t>","offset":"0x30"},"PredefinedBSDF":{"type":"uint8_t>","offset":"0x40"},"PredefinedEDF":{"type":"uint8_t>","offset":"0x50"},"PredefinedVDF":{"type":"uint8_t>","offset":"0x60"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EIslandQueuePrivacy","values":{"Unrestricted":"0","Private":"1","Interrupted":"2","TimedOut":"3"},"content":"// Enum /Script/FortniteGame.EIslandQueuePrivacy\nenum class EIslandQueuePrivacy : uint8_t\n{\n\tUnrestricted = 0,\n\tPrivate = 1,\n\tInterrupted = 2,\n\tTimedOut = 3,\n};"}

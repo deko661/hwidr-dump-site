@@ -1,0 +1,1 @@
+{"name":"CameraContextDataTableAllocationInfo","parent":"","size":"0x10","members":{"DataDefinitions":{"type":"struct TArray<struct FCameraContextDataDefinition>","offset":"0x0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FFortVerbMessage_SlayWildlife","parent":"FVerbMessage","size":"0xb8","members":{"pad_60":{"type":"uint8_t","offset":"0x60"},"SlainWildlife":{"type":"struct FSubjectTagsPair","offset":"0x80"}},"functions":{}}

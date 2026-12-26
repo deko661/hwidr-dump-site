@@ -1,0 +1,1 @@
+{"name":"EFortBadMatchTriggerType","values":{"Unspecified":"0","LargeTeam":"1","EFortBadMatchTriggerType_MAX":"2"},"content":"// Enum /Script/FortniteGame.EFortBadMatchTriggerType\nenum class EFortBadMatchTriggerType : uint8_t\n{\n\tUnspecified = 0,\n\tLargeTeam = 1,\n\tEFortBadMatchTriggerType_MAX = 2,\n};"}

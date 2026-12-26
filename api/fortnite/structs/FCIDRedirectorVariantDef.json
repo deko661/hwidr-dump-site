@@ -1,0 +1,1 @@
+{"name":"FCIDRedirectorVariantDef","parent":"FBaseVariantDef","size":"0xa8","members":{"CharacterItem":{"type":"class UAthenaCharacterItemDefinition*","offset":"0xa0"}},"functions":{}}

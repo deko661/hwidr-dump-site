@@ -1,0 +1,1 @@
+{"name":"ECustomLootSelection","values":{"Default":"0","ECustomLootSelection_MAX":"1","Improved":"2"},"content":"// Enum /Script/FortniteGame.ECustomLootSelection\nenum class ECustomLootSelection : uint8_t\n{\n\tDefault = 0,\n\tECustomLootSelection_MAX = 1,\n\tImproved = 2,\n};"}

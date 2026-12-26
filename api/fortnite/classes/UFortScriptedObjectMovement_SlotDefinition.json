@@ -1,0 +1,1 @@
+{"name":"UFortScriptedObjectMovement_SlotDefinition","parent":"UPrimaryDataAsset","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ScriptedObjectClass":{"type":"class AFortScriptedObjectMovement_MovableObjectBase*","offset":"0x28"},"ObjectScale":{"type":"float","offset":"0x30"},"pad_34":{"type":"uint8_t","offset":"0x34"}},"functions":{}}

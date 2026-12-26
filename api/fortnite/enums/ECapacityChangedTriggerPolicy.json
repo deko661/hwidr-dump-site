@@ -1,0 +1,1 @@
+{"name":"ECapacityChangedTriggerPolicy","values":{"All":"0","OnCapacityDecreased":"1","Live":"2","ECostProviderEvaluationContext_MAX":"3"},"content":"// Enum /Script/CosmeticsFrameworkBudgeting.ECapacityChangedTriggerPolicy\nenum class ECapacityChangedTriggerPolicy : uint8_t\n{\n\tAll = 0,\n\tOnCapacityDecreased = 1,\n\tLive = 2,\n\tECostProviderEvaluationContext_MAX = 3,\n};"}

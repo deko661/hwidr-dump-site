@@ -1,0 +1,1 @@
+{"name":"FortPlayerCompanionRunningReaction","parent":"","size":"0x18","members":{"Reaction":{"type":"struct FFortPlayerCompanionReactionRequest","offset":"0x0"},"ReactionTimestamp":{"type":"float","offset":"0xc"},"LookAtTarget":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x10"}},"functions":{}}

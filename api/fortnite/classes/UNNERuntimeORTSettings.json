@@ -1,0 +1,1 @@
+{"name":"UNNERuntimeORTSettings","parent":"UDeveloperSettings","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"EditorThreadingOptions":{"type":"struct FThreadingOptions","offset":"0x30"},"GameThreadingOptions":{"type":"struct FThreadingOptions","offset":"0x40"}},"functions":{}}

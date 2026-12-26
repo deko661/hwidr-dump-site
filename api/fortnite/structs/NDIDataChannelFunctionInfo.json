@@ -1,0 +1,1 @@
+{"name":"NDIDataChannelFunctionInfo","parent":"","size":"0x28","members":{"FunctionName":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Inputs":{"type":"struct TArray<struct FNiagaraVariableBase>","offset":"0x8"},"Outputs":{"type":"struct TArray<struct FNiagaraVariableBase>","offset":"0x18"}},"functions":{}}

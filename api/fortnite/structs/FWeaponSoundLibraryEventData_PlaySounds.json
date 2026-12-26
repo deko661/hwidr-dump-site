@@ -1,0 +1,1 @@
+{"name":"FWeaponSoundLibraryEventData_PlaySounds","parent":"FSoundLibraryBaseEventData","size":"0x30","members":{"Sounds":{"type":"struct TArray<struct FFortWeaponSoundEntry>","offset":"0x20"}},"functions":{}}

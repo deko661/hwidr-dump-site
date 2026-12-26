@@ -1,0 +1,1 @@
+{"name":"E_EAresPlatformType_NEW","values":{"None":"0","Playstation":"1","Xbox":"2","All":"3","EAresPlatformType_MAX":"4"},"content":"// Object index 17863\n    enum class E_EAresPlatformType_NEW : std::uint8_t\n    {\n        None = 0,\n        Playstation = 1,\n        Xbox = 2,\n        All = 3,\n        EAresPlatformType_MAX = 4,\n    };"}

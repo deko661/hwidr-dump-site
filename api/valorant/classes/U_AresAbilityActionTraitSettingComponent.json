@@ -1,0 +1,1 @@
+{"name":"U_AresAbilityActionTraitSettingComponent","parent":"","size":"0x38","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"CharacterAbilitySlot":{"type":"std::uint8_t","offset":"0x30"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

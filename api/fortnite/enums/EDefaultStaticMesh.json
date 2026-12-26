@@ -1,0 +1,1 @@
+{"name":"EDefaultStaticMesh","values":{"Cube":"0","Cylinder":"1","Plane":"2","AutoReplication":"4","ReplicateAlways":"5"},"content":"// Enum /Script/EntityActor.EDefaultStaticMesh\nenum class EDefaultStaticMesh : uint8_t\n{\n\tCube = 0,\n\tCylinder = 1,\n\tPlane = 2,\n\tAutoReplication = 4,\n\tReplicateAlways = 5,\n};"}

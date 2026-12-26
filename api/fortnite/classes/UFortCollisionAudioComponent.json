@@ -1,0 +1,1 @@
+{"name":"UFortCollisionAudioComponent","parent":"UActorComponent","size":"0xf0","members":{"CollisionSounds":{"type":"struct TArray<struct FFortCollisionAudioTriggerData>","offset":"0xb8"},"CheckCollisionLeashInterval":{"type":"float","offset":"0xc8"},"pad_cc":{"type":"uint8_t","offset":"0xcc"}},"functions":{}}

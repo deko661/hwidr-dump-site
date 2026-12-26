@@ -1,0 +1,1 @@
+{"name":"UFixedTestCameraDirector","parent":"UCameraDirector","size":"0x68","members":{"CameraRigs":{"type":"struct TArray<class UCameraRigAsset*>","offset":"0x48"},"CameraRigNames":{"type":"struct TArray<struct FName>","offset":"0x58"}},"functions":{}}

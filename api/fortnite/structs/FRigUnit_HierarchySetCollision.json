@@ -1,0 +1,1 @@
+{"name":"FRigUnit_HierarchySetCollision","parent":"FRigUnit_PhysicsBaseMutable","size":"0x70","members":{"PhysicsBodyComponentKey":{"type":"struct FRigComponentKey","offset":"0x10"},"pad_1c":{"type":"uint8_t","offset":"0x1c"},"Collision":{"type":"struct FRigPhysicsCollision","offset":"0x20"}},"functions":{}}

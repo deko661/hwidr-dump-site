@@ -1,0 +1,1 @@
+{"name":"UEvoMapTravel","parent":"UObject","size":"0x120","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"LoadingScreen":{"type":"struct TScriptInterface<class UObject>","offset":"0xb8"},"PendingLoadingScreenTexture":{"type":"class UTexture2D*","offset":"0xc8"},"pad_d0":{"type":"uint8_t","offset":"0xd0"}},"functions":{}}

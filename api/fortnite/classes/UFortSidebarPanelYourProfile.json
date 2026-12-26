@@ -1,0 +1,1 @@
+{"name":"UFortSidebarPanelYourProfile","parent":"UFortSocialProfilePanel","size":"0x5a8","members":{"pad_540":{"type":"uint8_t","offset":"0x540"},"Registry":{"type":"class UFortSocialProfileSettingRegistry*","offset":"0x578"},"ListView_Settings":{"type":"class UFortSettingsListView*","offset":"0x580"},"pad_588":{"type":"uint8_t","offset":"0x588"}},"functions":{}}

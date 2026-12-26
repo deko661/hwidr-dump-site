@@ -1,0 +1,1 @@
+{"name":"FRPCDoSStateConfig","parent":"FRPCDoSState","size":"0x78","members":{"pad_22":{"type":"uint8_t","offset":"0x22"}},"functions":{}}

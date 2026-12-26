@@ -1,0 +1,1 @@
+{"name":"EFortSourDropperColorType","values":{"None":"0","MidBright":"1","Dark":"2","Started":"4","Paused":"5"},"content":"// Enum /Script/FortniteGame.EFortSourDropperColorType\nenum class EFortSourDropperColorType : uint8_t\n{\n\tNone = 0,\n\tMidBright = 1,\n\tDark = 2,\n\tStarted = 4,\n\tPaused = 5,\n};"}

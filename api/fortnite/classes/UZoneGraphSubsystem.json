@@ -1,0 +1,1 @@
+{"name":"UZoneGraphSubsystem","parent":"UTickableWorldSubsystem","size":"0x98","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"RegisteredZoneGraphData":{"type":"struct TArray<struct FRegisteredZoneGraphData>","offset":"0x70"},"pad_80":{"type":"uint8_t","offset":"0x80"}},"functions":{}}

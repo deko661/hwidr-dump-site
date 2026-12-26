@@ -1,0 +1,1 @@
+{"name":"MovieSceneActorReferenceKey","parent":"","size":"0x20","members":{"Object":{"type":"struct FMovieSceneObjectBindingID","offset":"0x0"},"ComponentName":{"type":"struct FName","offset":"0x18"},"SocketName":{"type":"struct FName","offset":"0x1c"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortDelMarCosmeticsDatabase","parent":"UPrimaryDataAsset","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Items":{"type":"struct TArray<class UFortDelMarCosmeticItemDefinition*>","offset":"0x28"},"SlotInfos":{"type":"struct TArray<struct FFortDelMarCosmeticSlotInfo>","offset":"0x38"}},"functions":{}}

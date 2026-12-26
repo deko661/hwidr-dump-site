@@ -1,0 +1,1 @@
+{"name":"UFortCampaignTeamMemberBanner","parent":"UFortCampaignTeamMemberEntry","size":"0x1670","members":{"pad_1655":{"type":"uint8_t","offset":"0x1655"},"Banner_MemberBanner":{"type":"class UFortPlayerBanner*","offset":"0x1660"},"Image_LeaderIcon":{"type":"class UImage*","offset":"0x1668"}},"functions":{}}

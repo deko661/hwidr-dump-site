@@ -1,0 +1,1 @@
+{"name":"UJunoLivingWorldCaveSpawnLimiterComponent","parent":"UActorComponent","size":"0x130","members":{"SpawnLimitData":{"type":"struct FCaveShellSpawnLimitData","offset":"0xb8"}},"functions":{}}

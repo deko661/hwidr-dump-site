@@ -1,0 +1,1 @@
+{"name":"EDelMarSpeedometerState","values":{"Normal":"0","BonusSpeed":"1","NOT_TRACKING":"2","TRACKING_WITHOUT_INJECTION":"3"},"content":"// Enum /Script/DelMarUI.EDelMarSpeedometerState\nenum class EDelMarSpeedometerState : uint8_t\n{\n\tNormal = 0,\n\tBonusSpeed = 1,\n\tNOT_TRACKING = 2,\n\tTRACKING_WITHOUT_INJECTION = 3,\n};"}

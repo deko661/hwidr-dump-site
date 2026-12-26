@@ -1,0 +1,1 @@
+{"name":"EWarpPointAnimProvider","values":{"None":"0","Bone":"1","MatchFalse":"2","MatchAny":"3"},"content":"// Enum /Script/MotionWarping.EWarpPointAnimProvider\nenum class EWarpPointAnimProvider : uint8_t\n{\n\tNone = 0,\n\tBone = 1,\n\tMatchFalse = 2,\n\tMatchAny = 3,\n};"}

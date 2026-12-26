@@ -1,0 +1,1 @@
+{"name":"EJunoSafeZoneActivationPolicy","values":{"Manual":"0","EJunoSafeZoneActivationPolicy_MAX":"1","PointInside":"2"},"content":"// Enum /Script/JunoGameNative.EJunoSafeZoneActivationPolicy\nenum class EJunoSafeZoneActivationPolicy : uint8_t\n{\n\tManual = 0,\n\tEJunoSafeZoneActivationPolicy_MAX = 1,\n\tPointInside = 2,\n};"}

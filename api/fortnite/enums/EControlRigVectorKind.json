@@ -1,0 +1,1 @@
+{"name":"EControlRigVectorKind","values":{"Direction":"0","EControlRigVectorKind_MAX":"1","Success":"2"},"content":"// Enum /Script/ControlRig.EControlRigVectorKind\nenum class EControlRigVectorKind : uint8_t\n{\n\tDirection = 0,\n\tEControlRigVectorKind_MAX = 1,\n\tSuccess = 2,\n};"}

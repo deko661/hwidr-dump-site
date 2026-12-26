@@ -1,0 +1,1 @@
+{"name":"FSavedAIData_Tokens","parent":"FSavedAIData_BaseType","size":"0x20","members":{"SavedTokens":{"type":"struct FGameplayTagContainer","offset":"0x0"}},"functions":{}}

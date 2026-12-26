@@ -1,0 +1,1 @@
+{"name":"UJunoQuickbarMobileContainer","parent":"UFortMobileHUDElement","size":"0x3f8","members":{"JunoOffhandWidget":{"type":"class UJunoOffhandWidget*","offset":"0x3e8"},"JunoQuickbar":{"type":"class UJunoQuickbar*","offset":"0x3f0"}},"functions":{}}

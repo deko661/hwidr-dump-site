@@ -1,0 +1,1 @@
+{"name":"UTrapWheelCategoryVM_STW","parent":"UEmoteWheelCategoryVM","size":"0xd8","members":{"pad_a8":{"type":"uint8_t","offset":"0xa8"},"SlotItemVMs":{"type":"struct TArray<class UTrapWheelItemVM_STW*>","offset":"0xb0"},"pad_c0":{"type":"uint8_t","offset":"0xc0"}},"functions":{}}

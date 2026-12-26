@@ -1,0 +1,1 @@
+{"name":"FCatSoundfieldDataSchema","parent":"FCatDataTypeSchema","size":"0x30","members":{"pad_22":{"type":"uint8_t","offset":"0x22"},"NumOrders":{"type":"int32_t","offset":"0x28"},"pad_2c":{"type":"uint8_t","offset":"0x2c"}},"functions":{}}

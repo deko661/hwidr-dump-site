@@ -1,0 +1,1 @@
+{"name":"EScaleChainInitialLength","values":{"FixedDefaultLengthValue":"0","ChainLength":"1","NoReset":"2","ExplicitTime":"3"},"content":"// Enum /Script/AnimGraphRuntime.EScaleChainInitialLength\nenum class EScaleChainInitialLength : uint8_t\n{\n\tFixedDefaultLengthValue = 0,\n\tChainLength = 1,\n\tNoReset = 2,\n\tExplicitTime = 3,\n};"}

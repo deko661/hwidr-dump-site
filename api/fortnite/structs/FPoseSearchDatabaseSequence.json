@@ -1,0 +1,1 @@
+{"name":"FPoseSearchDatabaseSequence","parent":"FPoseSearchDatabaseAnimationAssetBase","size":"0x10","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Sequence":{"type":"class UAnimSequence*","offset":"0x8"}},"functions":{}}

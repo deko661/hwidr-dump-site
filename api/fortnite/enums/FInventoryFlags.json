@@ -1,0 +1,1 @@
+{"name":"FInventoryFlags","values":{"None":"0","UsesClientAuthHotbarFocus":"1","FInventoryFlags_MAX":"2"},"content":"// Enum /Script/ItemizationCoreRuntime.FInventoryFlags\nenum class FInventoryFlags : uint8_t\n{\n\tNone = 0,\n\tUsesClientAuthHotbarFocus = 1,\n\tFInventoryFlags_MAX = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UJunoAIBotEvaluator_RelationshipCelebration","parent":"UFortAthenaAIBotEvaluator_Movement","size":"0x218","members":{"pad_1b8":{"type":"uint8_t","offset":"0x1b8"},"MaxSeekDistance":{"type":"struct FScalableFloat","offset":"0x1c8"},"RetryCooldownSeconds":{"type":"struct FScalableFloat","offset":"0x1f0"}},"functions":{}}

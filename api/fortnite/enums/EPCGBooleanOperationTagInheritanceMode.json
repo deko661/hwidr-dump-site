@@ -1,0 +1,1 @@
+{"name":"EPCGBooleanOperationTagInheritanceMode","values":{"Both":"0","B":"1","OnePointPerTriangle":"2","PoissonSampling":"3"},"content":"// Enum /Script/PCGGeometryScriptInterop.EPCGBooleanOperationTagInheritanceMode\nenum class EPCGBooleanOperationTagInheritanceMode : uint8_t\n{\n\tBoth = 0,\n\tB = 1,\n\tOnePointPerTriangle = 2,\n\tPoissonSampling = 3,\n};"}

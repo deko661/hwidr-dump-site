@@ -1,0 +1,1 @@
+{"name":"ESmoothMeshToolSmoothType","values":{"Iterative":"0","Diffusion":"1","Lerp":"2","Multiply":"3"},"content":"// Enum /Script/MeshModelingTools.ESmoothMeshToolSmoothType\nenum class ESmoothMeshToolSmoothType : uint8_t\n{\n\tIterative = 0,\n\tDiffusion = 1,\n\tLerp = 2,\n\tMultiply = 3,\n};"}

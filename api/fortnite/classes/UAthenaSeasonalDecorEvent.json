@@ -1,0 +1,1 @@
+{"name":"UAthenaSeasonalDecorEvent","parent":"UFortEventItemDefinitionBase","size":"0x1d0","members":{"SupplyDropOverride":{"type":"uint8_t","offset":"0x180"},"VehicleOverrides":{"type":"struct TArray<struct FAthenaVehicleOverride>","offset":"0x1a0"},"BattleBusOverride":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x1b0"}},"functions":{}}

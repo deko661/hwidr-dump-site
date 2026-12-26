@@ -1,0 +1,1 @@
+{"name":"FItemComponentData_Attach","parent":"FItemComponentData","size":"0x10","members":{"Attachments":{"type":"struct TArray<class UItemAttachmentDefinition*>","offset":"0x0"}},"functions":{}}

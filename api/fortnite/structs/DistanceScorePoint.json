@@ -1,0 +1,1 @@
+{"name":"DistanceScorePoint","parent":"","size":"0x60","members":{"Distance":{"type":"struct FDynamicallySourcedValue","offset":"0x0"},"ScoreAtDistance":{"type":"struct FDynamicallySourcedValue","offset":"0x30"}},"functions":{}}

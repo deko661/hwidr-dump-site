@@ -1,0 +1,1 @@
+{"name":"EGroomCacheAttributes","values":{"None":"0","Width":"1","PositionWidth":"2","WidthColor":"4","EGroomCacheAttributes_MAX":"3"},"content":"// Enum /Script/HairStrandsCore.EGroomCacheAttributes\nenum class EGroomCacheAttributes : uint8_t\n{\n\tNone = 0,\n\tWidth = 1,\n\tPositionWidth = 2,\n\tWidthColor = 4,\n\tEGroomCacheAttributes_MAX = 3,\n};"}

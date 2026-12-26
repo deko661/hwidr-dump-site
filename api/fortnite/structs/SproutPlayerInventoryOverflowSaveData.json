@@ -1,0 +1,1 @@
+{"name":"SproutPlayerInventoryOverflowSaveData","parent":"","size":"0x20","members":{"OverflowArray":{"type":"struct TArray<struct FSproutOverflowEntry>","offset":"0x0"},"OneTimeMailEvents":{"type":"struct TArray<struct FName>","offset":"0x10"}},"functions":{}}

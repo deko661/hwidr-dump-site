@@ -1,0 +1,1 @@
+{"name":"JunoCodexItemTagOrder","parent":"","size":"0x10","members":{"ItemTags":{"type":"struct TArray<struct FGameplayTag>","offset":"0x0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortTODMPostProcess","values":{"Morning":"0","Evening":"1","Classic":"2","EFortTODMPostProcess_MAX":"3"},"content":"// Enum /Script/FortniteGame.EFortTODMPostProcess\nenum class EFortTODMPostProcess : uint8_t\n{\n\tMorning = 0,\n\tEvening = 1,\n\tClassic = 2,\n\tEFortTODMPostProcess_MAX = 3,\n};"}

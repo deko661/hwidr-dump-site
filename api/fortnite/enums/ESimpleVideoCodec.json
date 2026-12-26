@@ -1,0 +1,1 @@
+{"name":"ESimpleVideoCodec","values":{"H264":"0","ESimpleVideoCodec_MAX":"1","UltraLowLatency":"2"},"content":"// Enum /Script/AVCodecsCoreRHI.ESimpleVideoCodec\nenum class ESimpleVideoCodec : uint8_t\n{\n\tH264 = 0,\n\tESimpleVideoCodec_MAX = 1,\n\tUltraLowLatency = 2,\n};"}

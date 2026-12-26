@@ -1,0 +1,1 @@
+{"name":"OnItemDestroyedByDurabilityEvent","parent":"","size":"0x20","members":{"DestroyedItemGuid":{"type":"struct FGuid","offset":"0x0"},"DestroyedItemDisplayName":{"type":"class FText","offset":"0x10"}},"functions":{}}

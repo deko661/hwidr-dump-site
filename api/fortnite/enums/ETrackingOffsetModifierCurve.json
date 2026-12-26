@@ -1,0 +1,1 @@
+{"name":"ETrackingOffsetModifierCurve","values":{"Default":"0","TargetLowHealth":"1","AllPass":"2","EFortBlackboardConditionPassMode_MAX":"3"},"content":"// Enum /Script/FortniteAI.ETrackingOffsetModifierCurve\nenum class ETrackingOffsetModifierCurve : uint8_t\n{\n\tDefault = 0,\n\tTargetLowHealth = 1,\n\tAllPass = 2,\n\tEFortBlackboardConditionPassMode_MAX = 3,\n};"}

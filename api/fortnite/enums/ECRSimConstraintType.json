@@ -1,0 +1,1 @@
+{"name":"ECRSimConstraintType","values":{"Distance":"0","DistanceFromB":"1","ECRSimConstraintType_MAX":"2"},"content":"// Enum /Script/ControlRig.ECRSimConstraintType\nenum class ECRSimConstraintType : uint8_t\n{\n\tDistance = 0,\n\tDistanceFromB = 1,\n\tECRSimConstraintType_MAX = 2,\n};"}

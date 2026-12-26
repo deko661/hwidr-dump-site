@@ -1,0 +1,1 @@
+{"name":"EFortEarnedSubRewardType","values":{"XP":"0","Custom":"1","Android":"2","EFortFortMobileShareButtonOS_MAX":"3"},"content":"// Enum /Script/FortniteUI.EFortEarnedSubRewardType\nenum class EFortEarnedSubRewardType : uint8_t\n{\n\tXP = 0,\n\tCustom = 1,\n\tAndroid = 2,\n\tEFortFortMobileShareButtonOS_MAX = 3,\n};"}

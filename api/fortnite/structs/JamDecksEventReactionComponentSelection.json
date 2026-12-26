@@ -1,0 +1,1 @@
+{"name":"JamDecksEventReactionComponentSelection","parent":"","size":"0x10","members":{"ComponentTagsToInclude":{"type":"struct TArray<struct FName>","offset":"0x0"}},"functions":{}}

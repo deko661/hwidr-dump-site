@@ -1,0 +1,1 @@
+{"name":"ESequencerType","values":{"MultiTrack":"0","ESequencerType_MAX":"1","Linear":"2"},"content":"// Enum /Script/FabricRuntime.ESequencerType\nenum class ESequencerType : uint8_t\n{\n\tMultiTrack = 0,\n\tESequencerType_MAX = 1,\n\tLinear = 2,\n};"}

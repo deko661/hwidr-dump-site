@@ -1,0 +1,1 @@
+{"name":"PelvisVolumeShape","parent":"","size":"0x50","members":{"LocalCenterOffset":{"type":"struct FVector","offset":"0x0"},"HalfExtents":{"type":"struct FVector","offset":"0x18"},"LocalRotationOffset":{"type":"struct FRotator","offset":"0x30"},"Padding":{"type":"double","offset":"0x48"}},"functions":{}}

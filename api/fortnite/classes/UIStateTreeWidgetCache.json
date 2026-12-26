@@ -1,0 +1,1 @@
+{"name":"UIStateTreeWidgetCache","parent":"UObject","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CacheEntries":{"type":"uint8_t>","offset":"0x28"},"Context":{"type":"class UIStateTreeContext*","offset":"0x38"}},"functions":{}}

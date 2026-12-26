@@ -1,0 +1,1 @@
+{"name":"EFortNamedBundle","values":{"Menu":"0","MenuAthena":"1","ZoneCampaign":"2","Client":"3","ClientAthena":"4"},"content":"// Enum /Script/FortniteUI.EFortNamedBundle\nenum class EFortNamedBundle : uint8_t\n{\n\tMenu = 0,\n\tMenuAthena = 1,\n\tZoneCampaign = 2,\n\tClient = 3,\n\tClientAthena = 4,\n};"}

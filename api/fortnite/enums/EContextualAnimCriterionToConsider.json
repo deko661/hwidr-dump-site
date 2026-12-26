@@ -1,0 +1,1 @@
+{"name":"EContextualAnimCriterionToConsider","values":{"All":"0","Other":"1","Spatial":"2","EContextualAnimCriterionType_MAX":"3"},"content":"// Enum /Script/ContextualAnimation.EContextualAnimCriterionToConsider\nenum class EContextualAnimCriterionToConsider : uint8_t\n{\n\tAll = 0,\n\tOther = 1,\n\tSpatial = 2,\n\tEContextualAnimCriterionType_MAX = 3,\n};"}

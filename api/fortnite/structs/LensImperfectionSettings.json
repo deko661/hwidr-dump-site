@@ -1,0 +1,1 @@
+{"name":"LensImperfectionSettings","parent":"","size":"0x20","members":{"DirtMask":{"type":"class UTexture*","offset":"0x0"},"DirtMaskIntensity":{"type":"float","offset":"0x8"},"DirtMaskTint":{"type":"struct FLinearColor","offset":"0xc"},"pad_1c":{"type":"uint8_t","offset":"0x1c"}},"functions":{}}

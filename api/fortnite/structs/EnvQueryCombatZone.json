@@ -1,0 +1,1 @@
+{"name":"EnvQueryCombatZone","parent":"","size":"0x18","members":{"CombatZone":{"type":"class AFortCombatZone*","offset":"0x0"},"NavData":{"type":"class ANavigationData*","offset":"0x8"},"NavFilter":{"type":"class UNavigationQueryFilter*","offset":"0x10"}},"functions":{}}

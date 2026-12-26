@@ -1,0 +1,1 @@
+{"name":"EpicMediaImageDataExt","parent":"","size":"0x30","members":{"Url":{"type":"class FString","offset":"0x0"},"FullUrl":{"type":"class FString","offset":"0x10"},"Width":{"type":"int32_t","offset":"0x20"},"Height":{"type":"int32_t","offset":"0x24"},"AspectRatio":{"type":"float","offset":"0x28"},"pad_2c":{"type":"uint8_t","offset":"0x2c"}},"functions":{}}

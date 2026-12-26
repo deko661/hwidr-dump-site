@@ -1,0 +1,1 @@
+{"name":"EInteriorAudioBuildingType","values":{"None":"4","Floor":"1","EInteriorAudioBuildingType_MAX":"2"},"content":"// Enum /Script/FortniteGame.EInteriorAudioBuildingType\nenum class EInteriorAudioBuildingType : uint8_t\n{\n\tNone = 0,\n\tFloor = 1,\n\tEInteriorAudioBuildingType_MAX = 2,\n\tNone = 4,\n};"}

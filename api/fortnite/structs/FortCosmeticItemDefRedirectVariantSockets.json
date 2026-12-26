@@ -1,0 +1,1 @@
+{"name":"FortCosmeticItemDefRedirectVariantSockets","parent":"","size":"0x60","members":{"VariantRequirements":{"type":"struct TArray<struct FCosmeticVariantQuery>","offset":"0x0"},"NonVariantTagRequirements":{"type":"struct FGameplayTagQuery","offset":"0x10"},"SocketName":{"type":"struct FName","offset":"0x58"},"pad_5c":{"type":"uint8_t","offset":"0x5c"}},"functions":{}}

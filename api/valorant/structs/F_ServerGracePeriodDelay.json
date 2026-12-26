@@ -1,0 +1,1 @@
+{"name":"F_ServerGracePeriodDelay","parent":"","size":"0x20","members":{"GracePeriodDelay":{"type":"double","offset":"0x0"},"PlayerCount":{"type":"std::int32_t","offset":"0x8"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"MatchId":{"type":"FString","offset":"0x10"}},"functions":{}}

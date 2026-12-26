@@ -1,0 +1,1 @@
+{"name":"EPlaylistVisibilityState","values":{"Enabled":"1","EnabledButInvisible":"2","EPlaylistVisibilityState_MAX":"3","Prefab":"5"},"content":"// Enum /Script/FortniteGame.EPlaylistVisibilityState\nenum class EPlaylistVisibilityState : uint8_t\n{\n\tEnabled = 1,\n\tEnabledButInvisible = 2,\n\tEPlaylistVisibilityState_MAX = 3,\n\tPrefab = 5,\n};"}

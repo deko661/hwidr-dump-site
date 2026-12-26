@@ -1,0 +1,1 @@
+{"name":"FortStateTreeWaitUntilAbilityFinishedTaskInstanceData","parent":"","size":"0x28","members":{"Pawn":{"type":"class AFortPawn*","offset":"0x0"},"Weapon":{"type":"class AFortWeapon*","offset":"0x8"},"ability":{"type":"class UGameplayAbility*","offset":"0x10"},"pad_18":{"type":"uint8_t","offset":"0x18"}},"functions":{}}

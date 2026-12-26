@@ -1,0 +1,1 @@
+{"name":"CacheSpawnableTemplate","parent":"","size":"0xd0","members":{"DuplicatedTemplate":{"type":"class UObject*","offset":"0x0"},"pad_8":{"type":"uint8_t","offset":"0x8"},"InitialTransform":{"type":"struct FTransform","offset":"0x10"},"ComponentTransform":{"type":"struct FTransform","offset":"0x70"}},"functions":{}}

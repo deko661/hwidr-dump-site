@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionHairAttributes","parent":"UMaterialExpression","size":"0xb8","members":{"pad_b1":{"type":"uint8_t","offset":"0xb1"},"bUseTangentSpace":{"type":"bool","offset":"0xb0"}},"functions":{}}

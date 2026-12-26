@@ -1,0 +1,1 @@
+{"name":"UExtractablePlayerWishlistViewModel","parent":"UMVVMViewModelBase","size":"0xd0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"AvatarViewModel":{"type":"class UFortPlayerAvatarViewModel*","offset":"0x68"},"WishlistedItems":{"type":"struct TArray<class UExtractableItemViewModel*>","offset":"0x70"},"pad_80":{"type":"uint8_t","offset":"0x80"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortKeyframedMovementMovementMode","values":{"EFKMMM_OneShot":"0","EFKMMM_PingPong":"1","EFKMNC_PlayFrom":"2","EFKMNC_MAX":"3"},"content":"// Enum /Script/FortniteGame.EFortKeyframedMovementMovementMode\nenum class EFortKeyframedMovementMovementMode : uint8_t\n{\n\tEFKMMM_OneShot = 0,\n\tEFKMMM_PingPong = 1,\n\tEFKMNC_PlayFrom = 2,\n\tEFKMNC_MAX = 3,\n};"}

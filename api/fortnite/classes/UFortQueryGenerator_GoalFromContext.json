@@ -1,0 +1,1 @@
+{"name":"UFortQueryGenerator_GoalFromContext","parent":"UEnvQueryGenerator","size":"0x60","members":{"pad_4d":{"type":"uint8_t","offset":"0x4d"},"Context":{"type":"class UEnvQueryContext*","offset":"0x50"},"bActorAlwaysPerceived":{"type":"bool","offset":"0x58"},"pad_59":{"type":"uint8_t","offset":"0x59"}},"functions":{}}

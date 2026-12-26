@@ -1,0 +1,1 @@
+{"name":"EFortMontageMotionNotifyWindow","values":{"Invalid":"0","EFortMontageMotionNotifyWindow_MAX":"1","None":"2"},"content":"// Enum /Script/MontageMotionCodeRuntime.EFortMontageMotionNotifyWindow\nenum class EFortMontageMotionNotifyWindow : uint8_t\n{\n\tInvalid = 0,\n\tEFortMontageMotionNotifyWindow_MAX = 1,\n\tNone = 2,\n};"}

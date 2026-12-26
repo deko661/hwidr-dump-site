@@ -1,0 +1,1 @@
+{"name":"FTraceControlFile","parent":"FTraceControlStartCommon","size":"0x30","members":{"pad_11":{"type":"uint8_t","offset":"0x11"},"File":{"type":"class FString","offset":"0x18"},"bTruncateFile":{"type":"bool","offset":"0x28"},"pad_29":{"type":"uint8_t","offset":"0x29"}},"functions":{}}

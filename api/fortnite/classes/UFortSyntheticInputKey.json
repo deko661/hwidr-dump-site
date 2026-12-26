@@ -1,0 +1,1 @@
+{"name":"UFortSyntheticInputKey","parent":"UObject","size":"0x90","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"InputActionDataList":{"type":"struct TArray<struct FSyntheticKeyInputActionData>","offset":"0x50"},"ShadowMappingContexts":{"type":"uint8_t>","offset":"0x60"},"pad_70":{"type":"uint8_t","offset":"0x70"}},"functions":{}}

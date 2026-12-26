@@ -1,0 +1,1 @@
+{"name":"EFabricMetasoundPlayPriority","values":{"Normal":"0","Highest":"1","Delayed":"2","EFabricMetasoundPlayStrategy_MAX":"3"},"content":"// Enum /Script/FabricRuntime.EFabricMetasoundPlayPriority\nenum class EFabricMetasoundPlayPriority : uint8_t\n{\n\tNormal = 0,\n\tHighest = 1,\n\tDelayed = 2,\n\tEFabricMetasoundPlayStrategy_MAX = 3,\n};"}

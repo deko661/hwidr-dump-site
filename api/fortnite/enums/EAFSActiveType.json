@@ -1,0 +1,1 @@
+{"name":"EAFSActiveType","values":{"None":"4","NetworkOnly":"1","EAFSActiveType_MAX":"2"},"content":"// Enum /Script/AndroidFileServer.EAFSActiveType\nenum class EAFSActiveType : uint8_t\n{\n\tNone = 0,\n\tNetworkOnly = 1,\n\tEAFSActiveType_MAX = 2,\n\tNone = 4,\n};"}

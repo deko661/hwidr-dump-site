@@ -1,0 +1,1 @@
+{"name":"UFortUIGameFeatureAction_SetCraftMenuWidget","parent":"UFortUIGameFeatureAction","size":"0x58","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CraftingObject":{"type":"class ACraftingObjectBGA*","offset":"0x28"},"CraftingMenuWidget":{"type":"uint8_t","offset":"0x30"},"pad_50":{"type":"uint8_t","offset":"0x50"}},"functions":{}}

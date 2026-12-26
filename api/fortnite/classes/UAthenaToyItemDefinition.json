@@ -1,0 +1,1 @@
+{"name":"UAthenaToyItemDefinition","parent":"UAthenaDanceItemDefinition","size":"0x690","members":{"ToySpawnAbility":{"type":"uint8_t","offset":"0x630"},"ToyActorClass":{"type":"uint8_t","offset":"0x650"},"FrontEndPreviewActor":{"type":"uint8_t","offset":"0x670"}},"functions":{}}

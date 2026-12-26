@@ -1,0 +1,1 @@
+{"name":"UChaosCharacterJumpCheck","parent":"UChaosMovementModeTransition","size":"0x58","members":{"pad_39":{"type":"uint8_t","offset":"0x39"},"JumpUpwardsSpeed":{"type":"float","offset":"0x48"},"FractionalGroundReactionImpulse":{"type":"float","offset":"0x4c"},"TransitionToMode":{"type":"struct FName","offset":"0x50"},"pad_54":{"type":"uint8_t","offset":"0x54"}},"functions":{}}

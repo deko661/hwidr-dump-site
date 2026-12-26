@@ -1,0 +1,1 @@
+{"name":"FBranchingPoint","parent":"FAnimLinkableElement","size":"0x38","members":{"EventName":{"type":"struct FName","offset":"0x30"},"TriggerTimeOffset":{"type":"float","offset":"0x34"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFeralCorgiStartType","values":{"PreMatchSpawn":"0","EFeralCorgiStartType_MAX":"1","TeamOne":"2"},"content":"// Enum /Script/FeralCorgiGameplayRuntime.EFeralCorgiStartType\nenum class EFeralCorgiStartType : uint8_t\n{\n\tPreMatchSpawn = 0,\n\tEFeralCorgiStartType_MAX = 1,\n\tTeamOne = 2,\n};"}

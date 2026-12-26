@@ -1,0 +1,1 @@
+{"name":"UNPCCharacterModifier_Emotes","parent":"UNPCCharacterModifier","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Emotes":{"type":"struct TArray<struct FCharacterModifierEmote>","offset":"0x28"}},"functions":{}}

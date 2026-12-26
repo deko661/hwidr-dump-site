@@ -1,0 +1,1 @@
+{"name":"UraniumPOIData","parent":"","size":"0x14","members":{"POITag":{"type":"struct FGameplayTag","offset":"0x0"},"SplineActor":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x4"},"CameraActor":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0xc"}},"functions":{}}

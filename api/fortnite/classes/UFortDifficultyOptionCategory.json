@@ -1,0 +1,1 @@
+{"name":"UFortDifficultyOptionCategory","parent":"UDataAsset","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"bIsRequired":{"type":"bool","offset":"0x28"},"bIsStatic":{"type":"bool","offset":"0x29"},"bHasValueRange":{"type":"bool","offset":"0x2a"},"pad_2b":{"type":"uint8_t","offset":"0x2b"}},"functions":{}}

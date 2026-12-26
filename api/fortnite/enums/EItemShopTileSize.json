@@ -1,0 +1,1 @@
+{"name":"EItemShopTileSize","values":{"Size_1_x_1":"0","Size_3_x_1":"1","Size_5_x_1":"2","Size_2_x_2":"3","Size_4_x_2":"4","Max":"5"},"content":"// Enum /Script/FortniteUI.EItemShopTileSize\nenum class EItemShopTileSize : uint8_t\n{\n\tSize_1_x_1 = 0,\n\tSize_3_x_1 = 1,\n\tSize_5_x_1 = 2,\n\tSize_2_x_2 = 3,\n\tSize_4_x_2 = 4,\n\tMax = 5,\n};"}

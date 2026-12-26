@@ -1,0 +1,1 @@
+{"name":"EComboSlotType","values":{"Primary":"0","Combo":"1","COUNT":"2","Unknown":"4","Live":"5"},"content":"// Enum /Script/FortniteUI.EComboSlotType\nenum class EComboSlotType : uint8_t\n{\n\tPrimary = 0,\n\tCombo = 1,\n\tCOUNT = 2,\n\tUnknown = 4,\n\tLive = 5,\n};"}

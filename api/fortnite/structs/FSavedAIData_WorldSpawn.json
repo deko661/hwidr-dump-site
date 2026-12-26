@@ -1,0 +1,1 @@
+{"name":"FSavedAIData_WorldSpawn","parent":"FSavedAIData_BaseType","size":"0x28","members":{"PointProviderGuid":{"type":"struct FGuid","offset":"0x0"},"AssignationEndInGameRealTime":{"type":"double","offset":"0x10"},"EventDataPath":{"type":"class FString","offset":"0x18"}},"functions":{}}

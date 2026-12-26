@@ -1,0 +1,1 @@
+{"name":"U_RiotFacebookAccountApiBp","parent":"","size":"0x50","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"DeleteV1Authorization":{"offset":"","flags":""},"GetV1Authorization":{"offset":"","flags":""},"PostV1Authorization":{"offset":"","flags":""},"SubscribeToV1Authorization":{"offset":"","flags":""}}}

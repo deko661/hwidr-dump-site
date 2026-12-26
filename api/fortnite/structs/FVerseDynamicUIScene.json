@@ -1,0 +1,1 @@
+{"name":"FVerseDynamicUIScene","parent":"FFastArraySerializerItem","size":"0x40","members":{"pad_c":{"type":"uint8_t","offset":"0xc"},"Allowed":{"type":"struct TArray<struct FVerseDynamicUIAllowed>","offset":"0x10"},"Unallowed":{"type":"struct TArray<struct FVerseDynamicUIUnallowed>","offset":"0x20"},"ID":{"type":"struct FGuid","offset":"0x30"}},"functions":{}}

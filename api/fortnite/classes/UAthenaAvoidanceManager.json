@@ -1,0 +1,1 @@
+{"name":"UAthenaAvoidanceManager","parent":"UAvoidanceManager","size":"0xa8","members":{"pad_4c":{"type":"uint8_t","offset":"0x4c"}},"functions":{}}

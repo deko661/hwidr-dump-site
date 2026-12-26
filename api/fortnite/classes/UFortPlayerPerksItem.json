@@ -1,0 +1,1 @@
+{"name":"UFortPlayerPerksItem","parent":"UFortAccountItem","size":"0x110","members":{"pad_106":{"type":"uint8_t","offset":"0x106"},"earned_xp":{"type":"int32_t","offset":"0x108"},"previous_level":{"type":"int32_t","offset":"0x10c"}},"functions":{}}

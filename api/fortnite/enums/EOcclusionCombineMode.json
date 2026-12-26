@@ -1,0 +1,1 @@
+{"name":"EOcclusionCombineMode","values":{"OCM_Minimum":"0","OCM_MAX":"1","OT_NumOfTriangles":"2"},"content":"// Enum /Script/Engine.EOcclusionCombineMode\nenum class EOcclusionCombineMode : uint8_t\n{\n\tOCM_Minimum = 0,\n\tOCM_MAX = 1,\n\tOT_NumOfTriangles = 2,\n};"}

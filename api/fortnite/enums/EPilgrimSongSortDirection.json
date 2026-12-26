@@ -1,0 +1,1 @@
+{"name":"EPilgrimSongSortDirection","values":{"Ascending":"0","EPilgrimSongSortDirection_MAX":"1","Artist":"2"},"content":"// Enum /Script/PilgrimCoreRuntime.EPilgrimSongSortDirection\nenum class EPilgrimSongSortDirection : uint8_t\n{\n\tAscending = 0,\n\tEPilgrimSongSortDirection_MAX = 1,\n\tArtist = 2,\n};"}

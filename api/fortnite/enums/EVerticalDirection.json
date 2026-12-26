@@ -1,0 +1,1 @@
+{"name":"EVerticalDirection","values":{"Both":"0","UpwardOnly":"1","All":"2","POI_Priority":"3"},"content":"// Enum /Script/JunoProceduralWorld.EVerticalDirection\nenum class EVerticalDirection : uint8_t\n{\n\tBoth = 0,\n\tUpwardOnly = 1,\n\tAll = 2,\n\tPOI_Priority = 3,\n};"}

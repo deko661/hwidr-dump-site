@@ -1,0 +1,1 @@
+{"name":"UFortButtonBehaviorComponentOverride","parent":"UObject","size":"0x98","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TargetComponentToFilter":{"type":"class UFortHUDWidgetBehaviorComponent*","offset":"0x28"},"TagFilterOverride":{"type":"struct FTagFilterOverride","offset":"0x30"}},"functions":{}}

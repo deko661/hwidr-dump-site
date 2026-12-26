@@ -1,0 +1,1 @@
+{"name":"UAthenaSpecialEventEntryIcon","parent":"UUserWidget","size":"0x320","members":{"pad_2f0":{"type":"uint8_t","offset":"0x2f0"},"Text_UrgentIcon":{"type":"class UCommonTextBlock*","offset":"0x308"},"Image_UrgentIcon":{"type":"class UImage*","offset":"0x310"},"Image_AlertBackground":{"type":"class UImage*","offset":"0x318"}},"functions":{}}

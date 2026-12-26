@@ -1,0 +1,1 @@
+{"name":"EFortAutorunLockZoneKind","values":{"AutoRun":"0","EFortAutorunLockZoneKind_MAX":"1","NoChange":"2"},"content":"// Enum /Script/FortniteUI.EFortAutorunLockZoneKind\nenum class EFortAutorunLockZoneKind : uint8_t\n{\n\tAutoRun = 0,\n\tEFortAutorunLockZoneKind_MAX = 1,\n\tNoChange = 2,\n};"}

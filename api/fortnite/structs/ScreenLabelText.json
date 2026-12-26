@@ -1,0 +1,1 @@
+{"name":"ScreenLabelText","parent":"","size":"0x20","members":{"NormalText":{"type":"class FText","offset":"0x0"},"RichText":{"type":"class FText","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"JunoPhysicsToysAbilityList","parent":"","size":"0x40","members":{"ID":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Name":{"type":"class FText","offset":"0x8"},"Channels":{"type":"struct FGameplayTagContainer","offset":"0x18"},"AbilityValue":{"type":"int32_t","offset":"0x38"},"pad_3c":{"type":"uint8_t","offset":"0x3c"}},"functions":{}}

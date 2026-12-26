@@ -1,0 +1,1 @@
+{"name":"FFortVerbMessage_Land","parent":"FVerbMessage","size":"0x88","members":{"pad_60":{"type":"uint8_t","offset":"0x60"},"AllowedSurfaces":{"type":"uint8_t","offset":"0x80"},"pad_81":{"type":"uint8_t","offset":"0x81"}},"functions":{}}

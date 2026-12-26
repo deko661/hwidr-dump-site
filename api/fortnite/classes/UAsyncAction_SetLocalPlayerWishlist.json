@@ -1,0 +1,1 @@
+{"name":"UAsyncAction_SetLocalPlayerWishlist","parent":"UAsyncAction_WriteLocalPlayerWishlistBase","size":"0xa0","members":{"pad_90":{"type":"uint8_t","offset":"0x90"}},"functions":{}}

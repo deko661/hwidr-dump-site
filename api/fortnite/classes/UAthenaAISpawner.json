@@ -1,0 +1,1 @@
+{"name":"UAthenaAISpawner","parent":"AISubsystem","size":"0xd8","members":{"OnPawnPreFinishSpawningEvent":{"type":"struct FMulticastScriptDelegate","offset":"0x38"},"OnPawnSpawnedEvent":{"type":"struct FMulticastScriptDelegate","offset":"0x48"},"pad_58":{"type":"uint8_t","offset":"0x58"}},"functions":{}}

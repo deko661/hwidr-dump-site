@@ -1,0 +1,1 @@
+{"name":"EPolyEditExtrudeDistanceMode","values":{"ClickInViewport":"0","EPolyEditExtrudeDistanceMode_MAX":"1","LocalExtrudeFrames":"2"},"content":"// Enum /Script/MeshModelingTools.EPolyEditExtrudeDistanceMode\nenum class EPolyEditExtrudeDistanceMode : uint8_t\n{\n\tClickInViewport = 0,\n\tEPolyEditExtrudeDistanceMode_MAX = 1,\n\tLocalExtrudeFrames = 2,\n};"}

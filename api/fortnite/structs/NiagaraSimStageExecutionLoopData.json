@@ -1,0 +1,1 @@
+{"name":"NiagaraSimStageExecutionLoopData","parent":"","size":"0x10","members":{"NumLoopsBinding":{"type":"struct FName","offset":"0x0"},"NumLoops":{"type":"int32_t","offset":"0x4"},"StartStageIndex":{"type":"int32_t","offset":"0x8"},"EndStageIndex":{"type":"int32_t","offset":"0xc"}},"functions":{}}

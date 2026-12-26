@@ -1,0 +1,1 @@
+{"name":"EUserWidgetPropertyType","values":{"None":"0","Float":"1","Message":"2","Object":"3","EUserWidgetPropertyType_MAX":"4"},"content":"// Enum /Script/VerseUI.EUserWidgetPropertyType\nenum class EUserWidgetPropertyType : uint8_t\n{\n\tNone = 0,\n\tFloat = 1,\n\tMessage = 2,\n\tObject = 3,\n\tEUserWidgetPropertyType_MAX = 4,\n};"}

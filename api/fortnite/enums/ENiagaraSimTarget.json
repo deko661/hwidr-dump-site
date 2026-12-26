@@ -1,0 +1,1 @@
+{"name":"ENiagaraSimTarget","values":{"CPUSim":"0","ENiagaraSimTarget_MAX":"1","Percent":"2"},"content":"// Enum /Script/Niagara.ENiagaraSimTarget\nenum class ENiagaraSimTarget : uint8_t\n{\n\tCPUSim = 0,\n\tENiagaraSimTarget_MAX = 1,\n\tPercent = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"LocationLerpData","parent":"","size":"0x70","members":{"PositionLerp_Start":{"type":"struct FVector","offset":"0x0"},"PositionLerp_End":{"type":"struct FVector","offset":"0x18"},"PositionLerp_Target":{"type":"struct FVector","offset":"0x30"},"TotalLerpTime":{"type":"float","offset":"0x48"},"pad_4c":{"type":"uint8_t","offset":"0x4c"}},"functions":{}}

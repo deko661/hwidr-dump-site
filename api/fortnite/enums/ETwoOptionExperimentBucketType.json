@@ -1,0 +1,1 @@
+{"name":"ETwoOptionExperimentBucketType","values":{"Option1":"0","ETwoOptionExperimentBucketType_MAX":"1","Anything":"2"},"content":"// Enum /Script/FortniteGame.ETwoOptionExperimentBucketType\nenum class ETwoOptionExperimentBucketType : uint8_t\n{\n\tOption1 = 0,\n\tETwoOptionExperimentBucketType_MAX = 1,\n\tAnything = 2,\n};"}

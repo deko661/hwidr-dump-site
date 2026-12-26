@@ -1,0 +1,1 @@
+{"name":"EIKRigGoalTransformSource","values":{"Manual":"0","ActorComponent":"1","CopyGlobalRotation":"2","EPinBoneRotationMode_MAX":"3"},"content":"// Enum /Script/IKRig.EIKRigGoalTransformSource\nenum class EIKRigGoalTransformSource : uint8_t\n{\n\tManual = 0,\n\tActorComponent = 1,\n\tCopyGlobalRotation = 2,\n\tEPinBoneRotationMode_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UFortAlterableItem","parent":"UFortAccountItem","size":"0x130","members":{"pad_106":{"type":"uint8_t","offset":"0x106"},"Alterations":{"type":"struct TArray<class FString>","offset":"0x108"},"AlterationInstances":{"type":"struct TArray<class UFortAlterationItemDefinition*>","offset":"0x118"},"pad_128":{"type":"uint8_t","offset":"0x128"}},"functions":{}}

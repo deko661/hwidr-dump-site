@@ -1,0 +1,1 @@
+{"name":"EDualWeaponHand","values":{"LEFT":"0","MAX":"1","Started":"2"},"content":"// Enum /Script/FortniteGame.EDualWeaponHand\nenum class EDualWeaponHand : uint8_t\n{\n\tLEFT = 0,\n\tMAX = 1,\n\tStarted = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FortAthenaAddGameplayTagsStateTreeTaskInstanceData","parent":"","size":"0x28","members":{"Actor":{"type":"class AActor*","offset":"0x0"},"Tags":{"type":"struct FGameplayTagContainer","offset":"0x8"}},"functions":{}}

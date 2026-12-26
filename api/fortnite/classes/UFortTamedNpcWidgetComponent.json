@@ -1,0 +1,1 @@
+{"name":"UFortTamedNpcWidgetComponent","parent":"UFortWidgetComponent","size":"0x810","members":{"pad_7f0":{"type":"uint8_t","offset":"0x7f0"},"VerticalOffsetToHealthBar":{"type":"float","offset":"0x800"},"pad_804":{"type":"uint8_t","offset":"0x804"}},"functions":{}}

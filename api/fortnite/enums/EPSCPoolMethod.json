@@ -1,0 +1,1 @@
+{"name":"EPSCPoolMethod","values":{"None":"0","ManualRelease":"1","FreeInPool":"2"},"content":"// Enum /Script/Engine.EPSCPoolMethod\nenum class EPSCPoolMethod : uint8_t\n{\n\tNone = 0,\n\tManualRelease = 1,\n\tFreeInPool = 2,\n};"}

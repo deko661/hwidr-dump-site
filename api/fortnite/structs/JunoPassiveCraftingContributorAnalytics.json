@@ -1,0 +1,1 @@
+{"name":"JunoPassiveCraftingContributorAnalytics","parent":"","size":"0x28","members":{"AccountID":{"type":"class FString","offset":"0x0"},"SessionID":{"type":"class FString","offset":"0x10"},"SessionTime":{"type":"double","offset":"0x20"}},"functions":{}}

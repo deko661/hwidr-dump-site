@@ -1,0 +1,1 @@
+{"name":"USingleSelectionMeshEditingTool","parent":"USingleSelectionTool","size":"0xc8","members":{"TargetWorld":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0xc0"}},"functions":{}}

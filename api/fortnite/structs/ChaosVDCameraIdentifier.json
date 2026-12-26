@@ -1,0 +1,1 @@
+{"name":"ChaosVDCameraIdentifier","parent":"","size":"0x18","members":{"CameraName":{"type":"struct FName","offset":"0x0"},"ActorName":{"type":"struct FName","offset":"0x4"},"ActorAssetPath":{"type":"struct FTopLevelAssetPath","offset":"0x8"},"MapAssetPath":{"type":"struct FTopLevelAssetPath","offset":"0x10"}},"functions":{}}

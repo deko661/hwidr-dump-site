@@ -1,0 +1,1 @@
+{"name":"UGizmoElementSphere","parent":"UGizmoElementBase","size":"0x1e0","members":{"pad_1b1":{"type":"uint8_t","offset":"0x1b1"},"Center":{"type":"struct FVector","offset":"0x1c0"},"Radius":{"type":"float","offset":"0x1d8"},"NumSides":{"type":"int32_t","offset":"0x1dc"}},"functions":{}}

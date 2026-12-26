@@ -1,0 +1,1 @@
+{"name":"E_EIncrementType","values":{"Increment":"0","Decrement":"1","None":"2","EIncrementType_MAX":"3"},"content":"// Object index 18470\n    enum class E_EIncrementType : std::uint8_t\n    {\n        Increment = 0,\n        Decrement = 1,\n        None = 2,\n        EIncrementType_MAX = 3,\n    };"}

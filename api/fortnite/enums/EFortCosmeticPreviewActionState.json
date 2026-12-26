@@ -1,0 +1,1 @@
+{"name":"EFortCosmeticPreviewActionState","values":{"CurrentActionState":"0","EFortCosmeticPreviewActionState_MAX":"1","IslandCode":"2"},"content":"// Enum /Script/FortniteUI.EFortCosmeticPreviewActionState\nenum class EFortCosmeticPreviewActionState : uint8_t\n{\n\tCurrentActionState = 0,\n\tEFortCosmeticPreviewActionState_MAX = 1,\n\tIslandCode = 2,\n};"}

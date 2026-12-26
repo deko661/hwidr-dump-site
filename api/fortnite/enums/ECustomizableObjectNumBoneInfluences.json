@@ -1,0 +1,1 @@
+{"name":"ECustomizableObjectNumBoneInfluences","values":{"Four":"4","Twelve":"8","Planar":"12","Wrapping":"13"},"content":"// Enum /Script/CustomizableObject.ECustomizableObjectNumBoneInfluences\nenum class ECustomizableObjectNumBoneInfluences : uint8_t\n{\n\tFour = 4,\n\tTwelve = 8,\n\tPlanar = 12,\n\tWrapping = 13,\n};"}

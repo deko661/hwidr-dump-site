@@ -1,0 +1,1 @@
+{"name":"UJunoConversationTaskNode_DiscoverBusStop","parent":"UFortConversationTaskNode","size":"0x178","members":{"MaximumBusStopDistance":{"type":"double","offset":"0x170"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortPawnStasisMode","values":{"None":"0","NoMovementOrTurning":"1","NoMovement_EmotesEnabled":"2","NoMovementOrFalling_EmotesEnabled":"3"},"content":"// Enum /Script/FortniteGame.EFortPawnStasisMode\nenum class EFortPawnStasisMode : uint8_t\n{\n\tNone = 0,\n\tNoMovementOrTurning = 1,\n\tNoMovement_EmotesEnabled = 2,\n\tNoMovementOrFalling_EmotesEnabled = 3,\n};"}

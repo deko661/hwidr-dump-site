@@ -1,0 +1,1 @@
+{"name":"JunoChestTransactionTelemetry","parent":"","size":"0x30","members":{"AddedItems":{"type":"struct TArray<class UFortWorldItem*>","offset":"0x0"},"RemovedItems":{"type":"struct TArray<class UFortWorldItem*>","offset":"0x10"},"ChangedItems":{"type":"struct TArray<class UFortWorldItem*>","offset":"0x20"}},"functions":{}}

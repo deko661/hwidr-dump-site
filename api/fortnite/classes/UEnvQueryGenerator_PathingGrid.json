@@ -1,0 +1,1 @@
+{"name":"UEnvQueryGenerator_PathingGrid","parent":"UEnvQueryGenerator_SimpleGrid","size":"0x180","members":{"PathToItem":{"type":"struct FAIDataProviderBoolValue","offset":"0x108"},"NavigationFilter":{"type":"class UNavigationQueryFilter*","offset":"0x140"},"ScanRangeMultiplier":{"type":"struct FAIDataProviderFloatValue","offset":"0x148"}},"functions":{}}

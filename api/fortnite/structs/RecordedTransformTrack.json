@@ -1,0 +1,1 @@
+{"name":"RecordedTransformTrack","parent":"","size":"0x10","members":{"Records":{"type":"struct TArray<struct FRecordedFrame>","offset":"0x0"}},"functions":{}}

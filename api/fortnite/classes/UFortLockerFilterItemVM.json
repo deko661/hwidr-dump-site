@@ -1,0 +1,1 @@
+{"name":"UFortLockerFilterItemVM","parent":"UFortFilterItemVM","size":"0x88","members":{"Config":{"type":"class UFortLockerCategoryFilterConfig*","offset":"0x80"}},"functions":{}}

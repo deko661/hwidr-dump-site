@@ -1,0 +1,1 @@
+{"name":"EInterchangeGroomPayLoadType","values":{"STATIC":"0","EInterchangeGroomPayLoadType_MAX":"1","NoMotionVectors":"2"},"content":"// Enum /Script/InterchangeNodes.EInterchangeGroomPayLoadType\nenum class EInterchangeGroomPayLoadType : uint8_t\n{\n\tSTATIC = 0,\n\tEInterchangeGroomPayLoadType_MAX = 1,\n\tNoMotionVectors = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UDownlinkBandwidthAllocatorConfig","parent":"UObject","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"MinimumGameplayReservedBandwidthInKbps":{"type":"int32_t","offset":"0x28"},"pad_2c":{"type":"uint8_t","offset":"0x2c"},"ConfigPresets":{"type":"struct TArray<struct FBandwidthAllocatorConfigPreset>","offset":"0x30"}},"functions":{}}

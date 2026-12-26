@@ -1,0 +1,1 @@
+{"name":"AlphaBlendArgs","parent":"","size":"0x10","members":{"CustomCurve":{"type":"class UCurveFloat*","offset":"0x0"},"BlendTime":{"type":"float","offset":"0x8"},"BlendOption":{"type":"enum class EAlphaBlendOption","offset":"0xc"},"pad_d":{"type":"uint8_t","offset":"0xd"}},"functions":{}}

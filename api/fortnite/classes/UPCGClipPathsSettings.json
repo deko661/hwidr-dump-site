@@ -1,0 +1,1 @@
+{"name":"UPCGClipPathsSettings","parent":"UPCGSettings","size":"0xb8","members":{"pad_a4":{"type":"uint8_t","offset":"0xa4"},"Operation":{"type":"enum class EPCGClipPathOperation","offset":"0xa8"},"pad_a9":{"type":"uint8_t","offset":"0xa9"},"SplineMaxDiscretizationError":{"type":"double","offset":"0xb0"}},"functions":{}}

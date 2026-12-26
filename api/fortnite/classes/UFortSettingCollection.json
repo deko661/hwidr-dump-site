@@ -1,0 +1,1 @@
+{"name":"UFortSettingCollection","parent":"UFortSetting","size":"0x220","members":{"pad_178":{"type":"uint8_t","offset":"0x178"},"Settings":{"type":"struct TArray<class UFortSetting*>","offset":"0x1f0"},"OrphanedSettingsMap":{"type":"uint8_t>","offset":"0x200"},"pad_210":{"type":"uint8_t","offset":"0x210"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UTwinStretchCornWeaponAnimInstance","parent":"UFortWeaponAnimInstance","size":"0x3a0","members":{"pad_388":{"type":"uint8_t","offset":"0x388"},"bIsBlocking":{"type":"bool","offset":"0x390"},"pad_391":{"type":"uint8_t","offset":"0x391"},"BlockingTagName":{"type":"struct FGameplayTag","offset":"0x394"},"pad_398":{"type":"uint8_t","offset":"0x398"}},"functions":{}}

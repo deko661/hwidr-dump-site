@@ -1,0 +1,1 @@
+{"name":"EFortFootstepPosition","values":{"Parallel":"0","Below":"1","Max_None":"2","Walk":"4","Sprint":"5"},"content":"// Enum /Script/FortniteGame.EFortFootstepPosition\nenum class EFortFootstepPosition : uint8_t\n{\n\tParallel = 0,\n\tBelow = 1,\n\tMax_None = 2,\n\tWalk = 4,\n\tSprint = 5,\n};"}

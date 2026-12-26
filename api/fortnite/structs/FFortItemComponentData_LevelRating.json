@@ -1,0 +1,1 @@
+{"name":"FFortItemComponentData_LevelRating","parent":"FFortItemComponentData","size":"0x10","members":{"RatingLookup":{"type":"struct FCurveTableRowHandle","offset":"0x0"}},"functions":{}}

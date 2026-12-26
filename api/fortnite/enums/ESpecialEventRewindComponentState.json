@@ -1,0 +1,1 @@
+{"name":"ESpecialEventRewindComponentState","values":{"Stop":"0","Rewind":"1","Timeline":"2","SetRange":"3"},"content":"// Enum /Script/SpecialEventGameplayRuntime.ESpecialEventRewindComponentState\nenum class ESpecialEventRewindComponentState : uint8_t\n{\n\tStop = 0,\n\tRewind = 1,\n\tTimeline = 2,\n\tSetRange = 3,\n};"}

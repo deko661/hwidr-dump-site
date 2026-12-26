@@ -1,0 +1,1 @@
+{"name":"EFortQuickBars","values":{"Primary":"0","Creative":"1","EFortQuickBars_MAX":"2","None":"4"},"content":"// Enum /Script/FortniteGame.EFortQuickBars\nenum class EFortQuickBars : uint8_t\n{\n\tPrimary = 0,\n\tCreative = 1,\n\tEFortQuickBars_MAX = 2,\n\tNone = 4,\n};"}

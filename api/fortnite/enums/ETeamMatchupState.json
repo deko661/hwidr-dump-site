@@ -1,0 +1,1 @@
+{"name":"ETeamMatchupState","values":{"Pending":"0","Finished":"1","ETeamMatchupState_MAX":"2","Center":"4"},"content":"// Enum /Script/TeamMatchupsGameplayRuntime.ETeamMatchupState\nenum class ETeamMatchupState : uint8_t\n{\n\tPending = 0,\n\tFinished = 1,\n\tETeamMatchupState_MAX = 2,\n\tCenter = 4,\n};"}

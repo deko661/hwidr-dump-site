@@ -1,0 +1,1 @@
+{"name":"UPawnManagerComponent","parent":"UActorComponent","size":"0x180","members":{"EditorCameraComponent":{"type":"class UCameraComponent*","offset":"0xb8"},"SuppressedPawnCameras":{"type":"struct TArray<class UCameraComponent*>","offset":"0xc0"},"pad_d0":{"type":"uint8_t","offset":"0xd0"}},"functions":{}}

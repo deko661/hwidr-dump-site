@@ -1,0 +1,1 @@
+{"name":"TakeRecorderPropertyTrackSettings","parent":"","size":"0x20","members":{"ComponentPath":{"type":"class FString","offset":"0x0"},"PropertyPath":{"type":"class FString","offset":"0x10"}},"functions":{}}

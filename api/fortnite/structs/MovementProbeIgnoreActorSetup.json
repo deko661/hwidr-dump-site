@@ -1,0 +1,1 @@
+{"name":"MovementProbeIgnoreActorSetup","parent":"","size":"0x38","members":{"ActorClass":{"type":"class AActor*","offset":"0x0"},"bRequirePreconditions":{"type":"bool","offset":"0x8"},"pad_9":{"type":"uint8_t","offset":"0x9"},"Preconditions":{"type":"struct FWorldConditionQueryDefinition","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EditModeState","parent":"","size":"0x10","members":{"EditClass":{"type":"class ABuildingSMActor*","offset":"0x0"},"RotationIterations":{"type":"int32_t","offset":"0x8"},"bMirrored":{"type":"bool","offset":"0xc"},"bCurrentlyValid":{"type":"bool","offset":"0xd"},"pad_e":{"type":"uint8_t","offset":"0xe"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FortBotNavLinkTimeoutInfo","parent":"","size":"0x30","members":{"Position":{"type":"struct FVector","offset":"0x0"},"LinkId":{"type":"uint32_t","offset":"0x18"},"pad_1c":{"type":"uint8_t","offset":"0x1c"},"NavAreaName":{"type":"class FString","offset":"0x20"}},"functions":{}}

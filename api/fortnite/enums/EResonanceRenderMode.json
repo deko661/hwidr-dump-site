@@ -1,0 +1,1 @@
+{"name":"EResonanceRenderMode","values":{"StereoPanning":"0","BinauralMediumQuality":"1","RoomEffectsOnly":"2"},"content":"// Enum /Script/ResonanceAudio.EResonanceRenderMode\nenum class EResonanceRenderMode : uint8_t\n{\n\tStereoPanning = 0,\n\tBinauralMediumQuality = 1,\n\tRoomEffectsOnly = 2,\n};"}

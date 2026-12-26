@@ -1,0 +1,1 @@
+{"name":"UFortQuestObjectiveEntry","parent":"UCommonUserWidget","size":"0x360","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"OnFinishedDisplaying":{"type":"struct FMulticastScriptDelegate","offset":"0x338"},"MyObjectiveInfo":{"type":"class UFortQuestObjectiveInfo*","offset":"0x348"},"pad_350":{"type":"uint8_t","offset":"0x350"}},"functions":{}}

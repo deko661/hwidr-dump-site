@@ -1,0 +1,1 @@
+{"name":"FortTournamentSeriesContainerVMFakeData","parent":"","size":"0x10","members":{"TournamentSeriesCache":{"type":"struct TArray<class UFortTournamentSeriesVM*>","offset":"0x0"}},"functions":{}}

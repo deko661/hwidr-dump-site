@@ -1,0 +1,1 @@
+{"name":"JunoAICampManagementVisitorsConfigurationDigested","parent":"","size":"0x18","members":{"PossibleVisitors":{"type":"struct TArray<struct FJunoAICampManagementVisitorConfigurationRuntime>","offset":"0x0"},"pad_10":{"type":"uint8_t","offset":"0x10"}},"functions":{}}

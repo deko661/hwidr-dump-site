@@ -1,0 +1,1 @@
+{"name":"FortTagUIData","parent":"","size":"0x450","members":{"Tag":{"type":"struct FGameplayTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Icon":{"type":"struct FFortMultiSizeBrush","offset":"0x10"},"DisplayName":{"type":"class FText","offset":"0x430"},"Description":{"type":"class FText","offset":"0x440"}},"functions":{}}

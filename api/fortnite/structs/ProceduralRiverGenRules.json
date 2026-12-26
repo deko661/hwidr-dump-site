@@ -1,0 +1,1 @@
+{"name":"ProceduralRiverGenRules","parent":"","size":"0x3b0","members":{"AnchorConnectionRules":{"type":"struct FProceduralRiverAnchorConnectionRules","offset":"0x0"},"ProceduralRiverShapeRules":{"type":"struct FProceduralRiverShapeRules","offset":"0x1e8"},"PathfinderRules":{"type":"struct FLandmassPathfinderRules","offset":"0x308"}},"functions":{}}

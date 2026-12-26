@@ -1,0 +1,1 @@
+{"name":"VkSnapshotSaveRequest","parent":"","size":"0x78","members":{"Content":{"type":"struct FVkResolvedContent","offset":"0x0"},"MapPath":{"type":"class FString","offset":"0x38"},"MatchmakingConfig":{"type":"struct FJsonObjectWrapper","offset":"0x48"},"ForkId":{"type":"struct FVkForkId","offset":"0x68"}},"functions":{}}

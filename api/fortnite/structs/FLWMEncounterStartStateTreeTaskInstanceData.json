@@ -1,0 +1,1 @@
+{"name":"FLWMEncounterStartStateTreeTaskInstanceData","parent":"FLWMEncounterStartSharedStateTreeTaskInstanceData","size":"0x198","members":{"LWMEncounter":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x170"},"EncounterInstance":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x190"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FSmartObjectDefinitionPropertyBinding","parent":"FPropertyBindingBinding","size":"0x30","members":{"SourceDataHandle":{"type":"struct FSmartObjectDefinitionDataHandle","offset":"0x28"},"TargetDataHandle":{"type":"struct FSmartObjectDefinitionDataHandle","offset":"0x2c"}},"functions":{}}

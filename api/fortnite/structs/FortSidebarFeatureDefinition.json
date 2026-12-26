@@ -1,0 +1,1 @@
+{"name":"FortSidebarFeatureDefinition","parent":"","size":"0x50","members":{"FeatureId":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"TabButtonInfo":{"type":"struct FFortSidebarFeatureTabButtonInfo","offset":"0x8"},"NavigationTag":{"type":"struct FGameplayTag","offset":"0x48"},"pad_4c":{"type":"uint8_t","offset":"0x4c"}},"functions":{}}

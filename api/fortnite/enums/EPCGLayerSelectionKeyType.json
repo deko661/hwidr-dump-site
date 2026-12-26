@@ -1,0 +1,1 @@
+{"name":"EPCGLayerSelectionKeyType","values":{"Listener":"0","EPCGLayerSelectionKeyType_MAX":"1","AlwaysOne":"2"},"content":"// Enum /Script/PCGMeshPartitionInterop.EPCGLayerSelectionKeyType\nenum class EPCGLayerSelectionKeyType : uint8_t\n{\n\tListener = 0,\n\tEPCGLayerSelectionKeyType_MAX = 1,\n\tAlwaysOne = 2,\n};"}

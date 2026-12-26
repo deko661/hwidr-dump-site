@@ -1,0 +1,1 @@
+{"name":"ELayeredAudioTriggerDir","values":{"Forward":"0","ELayeredAudioTriggerDir_MAX":"1","Inactive_Invisible":"2"},"content":"// Enum /Script/FortniteGame.ELayeredAudioTriggerDir\nenum class ELayeredAudioTriggerDir : uint8_t\n{\n\tForward = 0,\n\tELayeredAudioTriggerDir_MAX = 1,\n\tInactive_Invisible = 2,\n};"}

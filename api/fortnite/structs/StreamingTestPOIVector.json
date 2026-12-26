@@ -1,0 +1,1 @@
+{"name":"StreamingTestPOIVector","parent":"","size":"0x28","members":{"POI":{"type":"class FString","offset":"0x0"},"Location":{"type":"struct FVector","offset":"0x10"}},"functions":{}}

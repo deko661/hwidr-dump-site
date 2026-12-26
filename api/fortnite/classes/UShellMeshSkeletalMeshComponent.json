@@ -1,0 +1,1 @@
+{"name":"UShellMeshSkeletalMeshComponent","parent":"USkeletalMeshComponentBudgeted","size":"0xf80","members":{"pad_f51":{"type":"uint8_t","offset":"0xf51"},"ShellMeshAsset":{"type":"class UShellMeshAsset*","offset":"0xf60"},"pad_f68":{"type":"uint8_t","offset":"0xf68"}},"functions":{}}

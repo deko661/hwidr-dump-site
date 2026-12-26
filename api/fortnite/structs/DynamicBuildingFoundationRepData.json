@@ -1,0 +1,1 @@
+{"name":"DynamicBuildingFoundationRepData","parent":"","size":"0x38","members":{"Rotation":{"type":"struct FRotator","offset":"0x0"},"Translation":{"type":"struct FVector","offset":"0x18"},"EnabledState":{"type":"enum class EDynamicFoundationEnabledState","offset":"0x30"},"pad_31":{"type":"uint8_t","offset":"0x31"}},"functions":{}}

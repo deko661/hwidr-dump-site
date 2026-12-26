@@ -1,0 +1,1 @@
+{"name":"PerkAccoladeInfo","parent":"","size":"0x18","members":{"Index":{"type":"int32_t","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"AccoladeDef":{"type":"class UFortAccoladeItemDefinition*","offset":"0x8"},"PipCount":{"type":"int32_t","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

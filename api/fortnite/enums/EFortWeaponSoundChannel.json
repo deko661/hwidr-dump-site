@@ -1,0 +1,1 @@
+{"name":"EFortWeaponSoundChannel","values":{"NormalA":"0","LowAmmo":"1","Max_None":"2","Normal":"4","Degraded":"5"},"content":"// Enum /Script/FortniteGame.EFortWeaponSoundChannel\nenum class EFortWeaponSoundChannel : uint8_t\n{\n\tNormalA = 0,\n\tLowAmmo = 1,\n\tMax_None = 2,\n\tNormal = 4,\n\tDegraded = 5,\n};"}

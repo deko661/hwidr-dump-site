@@ -1,0 +1,1 @@
+{"name":"UJunoSmartObjectComponent","parent":"UFortSmartObjectComponent","size":"0x390","members":{"pad_373":{"type":"uint8_t","offset":"0x373"},"LootTierPercentageToSlotPickingModifier":{"type":"class UCurveFloat*","offset":"0x388"}},"functions":{}}

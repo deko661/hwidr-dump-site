@@ -1,0 +1,1 @@
+{"name":"UFortControllerComponent_PlayerAIPet","parent":"UFortControllerComponent","size":"0xc8","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"CurrentPet":{"type":"class AFortAIPawn*","offset":"0xc0"}},"functions":{}}

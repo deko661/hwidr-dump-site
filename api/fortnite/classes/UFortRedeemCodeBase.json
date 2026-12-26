@@ -1,0 +1,1 @@
+{"name":"UFortRedeemCodeBase","parent":"UFortActivatablePanel","size":"0x588","members":{"pad_571":{"type":"uint8_t","offset":"0x571"},"EditableText_FriendCodeEntry":{"type":"class UEditableText*","offset":"0x580"}},"functions":{}}

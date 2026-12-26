@@ -1,0 +1,1 @@
+{"name":"ERecoilType","values":{"Fixed":"0","RandomZeroToOne":"1","ERecoilType_MAX":"2","Off":"4"},"content":"// Enum /Script/FortniteGame.ERecoilType\nenum class ERecoilType : uint8_t\n{\n\tFixed = 0,\n\tRandomZeroToOne = 1,\n\tERecoilType_MAX = 2,\n\tOff = 4,\n};"}

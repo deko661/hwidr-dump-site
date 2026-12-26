@@ -1,0 +1,1 @@
+{"name":"F_NiagaraUObjectPropertyReaderRemap","parent":"","size":"0x18","members":{"GraphName":{"type":"FName","offset":"0x0"},"RemapName":{"type":"FName","offset":"0xC"}},"functions":{}}

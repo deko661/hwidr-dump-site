@@ -1,0 +1,1 @@
+{"name":"FSproutConversationTaskNode_SellOrGiftHandheld_MappingRow","parent":"FTableRowBase","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Conditions":{"type":"struct FWorldConditionQueryDefinition","offset":"0x8"},"PossibleItems":{"type":"struct TArray<struct FSproutConversationTaskNode_SellOrGiftHandheld_SingleElement>","offset":"0x30"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ERankBonusTier","values":{"None":"0","MiddleTier":"1","ERankBonusTier_MAX":"2"},"content":"// Enum /Script/FortniteGame.ERankBonusTier\nenum class ERankBonusTier : uint8_t\n{\n\tNone = 0,\n\tMiddleTier = 1,\n\tERankBonusTier_MAX = 2,\n};"}

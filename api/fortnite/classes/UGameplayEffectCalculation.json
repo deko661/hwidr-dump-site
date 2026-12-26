@@ -1,0 +1,1 @@
+{"name":"UGameplayEffectCalculation","parent":"UObject","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"RelevantAttributesToCapture":{"type":"struct TArray<struct FGameplayEffectAttributeCaptureDefinition>","offset":"0x28"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"JunoCave","parent":"","size":"0x50","members":{"Shells":{"type":"struct TArray<struct FPersistenceFrameworkLevelSaveSpawnablePtr>","offset":"0x0"},"Bounds":{"type":"struct FBox","offset":"0x10"},"Variation":{"type":"int32_t","offset":"0x48"},"bNeedsFixupReset":{"type":"bool","offset":"0x4c"},"pad_4d":{"type":"uint8_t","offset":"0x4d"}},"functions":{}}

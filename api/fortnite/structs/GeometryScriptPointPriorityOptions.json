@@ -1,0 +1,1 @@
+{"name":"GeometryScriptPointPriorityOptions","parent":"","size":"0x18","members":{"OptionalPriorityWeights":{"type":"struct TArray<float>","offset":"0x0"},"bUniformSpacing":{"type":"bool","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"}},"functions":{}}

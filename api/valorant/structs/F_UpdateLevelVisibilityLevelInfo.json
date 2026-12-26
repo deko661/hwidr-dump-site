@@ -1,0 +1,1 @@
+{"name":"F_UpdateLevelVisibilityLevelInfo","parent":"","size":"0x20","members":{"PackageName":{"type":"FName","offset":"0x0"},"Filename":{"type":"FName","offset":"0xC"},"VisibilityRequestId":{"type":"std::uint8_t","offset":"0x18"},"bIsVisible":{"type":"std::uint8_t","offset":"0x1C"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

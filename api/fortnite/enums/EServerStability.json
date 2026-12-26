@@ -1,0 +1,1 @@
+{"name":"EServerStability","values":{"Stable":"0","HighUnstability":"1","EServerStability_MAX":"2"},"content":"// Enum /Script/FortniteGame.EServerStability\nenum class EServerStability : uint8_t\n{\n\tStable = 0,\n\tHighUnstability = 1,\n\tEServerStability_MAX = 2,\n};"}

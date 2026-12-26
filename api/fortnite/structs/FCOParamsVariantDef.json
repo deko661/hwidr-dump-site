@@ -1,0 +1,1 @@
+{"name":"FCOParamsVariantDef","parent":"FBaseVariantDef","size":"0xc0","members":{"COParamsDataAsset":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0xa0"}},"functions":{}}

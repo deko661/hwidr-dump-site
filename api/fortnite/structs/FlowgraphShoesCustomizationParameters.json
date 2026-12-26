@@ -1,0 +1,1 @@
+{"name":"FlowgraphShoesCustomizationParameters","parent":"","size":"0x18","members":{"ShoesItemDef":{"type":"class UCosmeticShoesItemDefinition*","offset":"0x0"},"Mesh":{"type":"class USkeletalMeshComponent*","offset":"0x8"},"CustomizableComponent":{"type":"class UCustomizableSkeletalComponent*","offset":"0x10"}},"functions":{}}

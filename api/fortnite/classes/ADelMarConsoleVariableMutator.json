@@ -1,0 +1,1 @@
+{"name":"ADelMarConsoleVariableMutator","parent":"ADelMarMutator","size":"0x320","members":{"pad_2e6":{"type":"uint8_t","offset":"0x2e6"},"VariableName":{"type":"class FString","offset":"0x2f0"},"Value":{"type":"class FString","offset":"0x300"},"pad_310":{"type":"uint8_t","offset":"0x310"}},"functions":{}}

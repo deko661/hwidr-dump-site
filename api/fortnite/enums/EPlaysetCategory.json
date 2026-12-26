@@ -1,0 +1,1 @@
+{"name":"EPlaysetCategory","values":{"Prefab":"0","Device":"1","EPlaysetCategory_MAX":"2","DistanceFromListener":"4"},"content":"// Enum /Script/FortniteGame.EPlaysetCategory\nenum class EPlaysetCategory : uint8_t\n{\n\tPrefab = 0,\n\tDevice = 1,\n\tEPlaysetCategory_MAX = 2,\n\tDistanceFromListener = 4,\n};"}

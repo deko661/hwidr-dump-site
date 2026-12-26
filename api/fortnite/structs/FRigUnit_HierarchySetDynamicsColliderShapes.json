@@ -1,0 +1,1 @@
+{"name":"FRigUnit_HierarchySetDynamicsColliderShapes","parent":"FRigUnit_DynamicsBaseMutable","size":"0x60","members":{"DynamicsColliderComponentKey":{"type":"struct FRigComponentKey","offset":"0x10"},"pad_1c":{"type":"uint8_t","offset":"0x1c"},"Shapes":{"type":"struct FRigDynamicsShapeCollection","offset":"0x20"}},"functions":{}}

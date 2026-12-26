@@ -1,0 +1,1 @@
+{"name":"EFortCosmeticItemBlockedTextFlags","values":{"None":"0","EFortCosmeticItemBlockedTextFlags_MAX":"1","ItemTags":"2"},"content":"// Enum /Script/FortniteGame.EFortCosmeticItemBlockedTextFlags\nenum class EFortCosmeticItemBlockedTextFlags : uint8_t\n{\n\tNone = 0,\n\tEFortCosmeticItemBlockedTextFlags_MAX = 1,\n\tItemTags = 2,\n};"}

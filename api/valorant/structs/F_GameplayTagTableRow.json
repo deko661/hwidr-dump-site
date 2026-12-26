@@ -1,0 +1,1 @@
+{"name":"F_GameplayTagTableRow","parent":"","size":"0x28","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Tag":{"type":"FName","offset":"0x8"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"DevComment":{"type":"FString","offset":"0x18"}},"functions":{}}

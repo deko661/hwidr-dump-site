@@ -1,0 +1,1 @@
+{"name":"EGameplayTagQueryExprType","values":{"Undefined":"0","AllTagsMatch":"1","AnyExprMatch":"2","NoExprMatch":"3","AllTagsExactMatch":"4"},"content":"// Enum /Script/GameplayTags.EGameplayTagQueryExprType\nenum class EGameplayTagQueryExprType : uint8_t\n{\n\tUndefined = 0,\n\tAllTagsMatch = 1,\n\tAnyExprMatch = 2,\n\tNoExprMatch = 3,\n\tAllTagsExactMatch = 4,\n};"}

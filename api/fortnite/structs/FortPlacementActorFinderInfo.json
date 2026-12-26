@@ -1,0 +1,1 @@
+{"name":"FortPlacementActorFinderInfo","parent":"","size":"0x18","members":{"DistanceRangeMin":{"type":"float","offset":"0x0"},"DistanceRangeMax":{"type":"float","offset":"0x4"},"BuildingData":{"type":"struct TArray<struct FFortPlacementActorFinderEntry>","offset":"0x8"}},"functions":{}}

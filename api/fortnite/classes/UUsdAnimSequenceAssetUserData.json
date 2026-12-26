@@ -1,0 +1,1 @@
+{"name":"UUsdAnimSequenceAssetUserData","parent":"UUsdAssetUserData","size":"0x68","members":{"StageStartOffsetSeconds":{"type":"float","offset":"0x58"},"StageScaleSeconds":{"type":"float","offset":"0x5c"},"LayerStartOffsetSeconds":{"type":"float","offset":"0x60"},"pad_64":{"type":"uint8_t","offset":"0x64"}},"functions":{}}

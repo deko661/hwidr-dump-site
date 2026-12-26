@@ -1,0 +1,1 @@
+{"name":"PinSettings","parent":"","size":"0x14","members":{"PinColor":{"type":"struct FLinearColor","offset":"0x0"},"WireThickness":{"type":"float","offset":"0x10"}},"functions":{}}

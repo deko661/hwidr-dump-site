@@ -1,0 +1,1 @@
+{"name":"ReplicatedStreamingProperties","parent":"","size":"0x20","members":{"CurrentStreamingDevice":{"type":"class AActor*","offset":"0x0"},"OverrideStreamingDevice":{"type":"class AActor*","offset":"0x8"},"StreamingDevices":{"type":"struct TArray<class AActor*>","offset":"0x10"}},"functions":{}}

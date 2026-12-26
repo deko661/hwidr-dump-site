@@ -1,0 +1,1 @@
+{"name":"EPCGSplineDataProperties","values":{"SplineTransform":"0","Length":"1","IntersectionPointsOnly":"2","EPCGSplineIntersectionOutput_MAX":"3"},"content":"// Enum /Script/PCG.EPCGSplineDataProperties\nenum class EPCGSplineDataProperties : uint8_t\n{\n\tSplineTransform = 0,\n\tLength = 1,\n\tIntersectionPointsOnly = 2,\n\tEPCGSplineIntersectionOutput_MAX = 3,\n};"}

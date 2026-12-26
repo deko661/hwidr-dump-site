@@ -1,0 +1,1 @@
+{"name":"EPartyMemberVoiceChatStatus","values":{"Disabled":"0","PartyVoice":"1","PlatformVoice":"2","Invalid":"4","GameRelated":"5"},"content":"// Enum /Script/FortniteGame.EPartyMemberVoiceChatStatus\nenum class EPartyMemberVoiceChatStatus : uint8_t\n{\n\tDisabled = 0,\n\tPartyVoice = 1,\n\tPlatformVoice = 2,\n\tInvalid = 4,\n\tGameRelated = 5,\n};"}

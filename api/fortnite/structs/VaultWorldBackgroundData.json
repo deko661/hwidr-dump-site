@@ -1,0 +1,1 @@
+{"name":"VaultWorldBackgroundData","parent":"","size":"0x58","members":{"BackgroundSubstance":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"BackgroundOffset":{"type":"struct FVector","offset":"0x20"},"PrimaryColor":{"type":"struct FLinearColor","offset":"0x38"},"SecondaryColor":{"type":"struct FLinearColor","offset":"0x48"}},"functions":{}}

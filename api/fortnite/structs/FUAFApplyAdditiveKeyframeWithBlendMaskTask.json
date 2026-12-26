@@ -1,0 +1,1 @@
+{"name":"FUAFApplyAdditiveKeyframeWithBlendMaskTask","parent":"FAnimNextApplyAdditiveKeyframeTask","size":"0x60","members":{"pad_c":{"type":"uint8_t","offset":"0xc"},"BlendMask":{"type":"class UAFSkeletonBlendMask*","offset":"0x50"},"pad_58":{"type":"uint8_t","offset":"0x58"}},"functions":{}}

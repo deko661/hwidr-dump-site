@@ -1,0 +1,1 @@
+{"name":"EEpicLeaderboardUpdateFunction","values":{"Min":"0","Sum":"1","EEpicLeaderboardUpdateFunction_MAX":"2"},"content":"// Enum /Script/EpicGameplayStatsRuntime.EEpicLeaderboardUpdateFunction\nenum class EEpicLeaderboardUpdateFunction : uint8_t\n{\n\tMin = 0,\n\tSum = 1,\n\tEEpicLeaderboardUpdateFunction_MAX = 2,\n};"}

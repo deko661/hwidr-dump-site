@@ -1,0 +1,1 @@
+{"name":"ETeleportFailureReason","values":{"Reason_NotAvailable":"0","TriggerCountry":"1"},"content":"// Enum /Script/Mover.ETeleportFailureReason\nenum class ETeleportFailureReason : uint8_t\n{\n\tReason_NotAvailable = 0,\n\tTriggerCountry = 1,\n};"}

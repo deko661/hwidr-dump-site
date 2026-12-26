@@ -1,0 +1,1 @@
+{"name":"EHairCardsSourceType","values":{"Procedural":"0","EHairCardsSourceType_MAX":"1","Source":"2"},"content":"// Enum /Script/HairStrandsCore.EHairCardsSourceType\nenum class EHairCardsSourceType : uint8_t\n{\n\tProcedural = 0,\n\tEHairCardsSourceType_MAX = 1,\n\tSource = 2,\n};"}

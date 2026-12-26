@@ -1,0 +1,1 @@
+{"name":"FRigUnit_ConvertRotationToVector","parent":"FRigUnit","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Input":{"type":"struct FRotator","offset":"0x8"},"Result":{"type":"struct FVector","offset":"0x20"}},"functions":{}}

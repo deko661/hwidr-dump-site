@@ -1,0 +1,1 @@
+{"name":"EFortPatrolSplineSnapMode","values":{"SnapOnce":"0","EFortPatrolSplineSnapMode_MAX":"1","AllGoalsInRange":"2"},"content":"// Enum /Script/FortniteAIServer.EFortPatrolSplineSnapMode\nenum class EFortPatrolSplineSnapMode : uint8_t\n{\n\tSnapOnce = 0,\n\tEFortPatrolSplineSnapMode_MAX = 1,\n\tAllGoalsInRange = 2,\n};"}

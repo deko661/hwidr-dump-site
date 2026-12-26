@@ -1,0 +1,1 @@
+{"name":"EPCGActorFilter","values":{"Self":"0","Root":"1","Original":"2","EPCGActorFilter_MAX":"3","ByTag":"4","ByClass":"5","Unknown":"6"},"content":"// Enum /Script/PCG.EPCGActorFilter\nenum class EPCGActorFilter : uint8_t\n{\n\tSelf = 0,\n\tRoot = 1,\n\tOriginal = 2,\n\tEPCGActorFilter_MAX = 3,\n\tByTag = 4,\n\tByClass = 5,\n\tUnknown = 6,\n};"}

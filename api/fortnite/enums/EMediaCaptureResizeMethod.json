@@ -1,0 +1,1 @@
+{"name":"EMediaCaptureResizeMethod","values":{"None":"4","ResizeInRenderPass":"1","EMediaCaptureResizeMethod_MAX":"2"},"content":"// Enum /Script/MediaIOCore.EMediaCaptureResizeMethod\nenum class EMediaCaptureResizeMethod : uint8_t\n{\n\tNone = 0,\n\tResizeInRenderPass = 1,\n\tEMediaCaptureResizeMethod_MAX = 2,\n\tNone = 4,\n};"}

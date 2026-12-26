@@ -1,0 +1,1 @@
+{"name":"EFoliageScaling","values":{"Uniform":"0","LockXY":"1","LockYZ":"2","None":"4","ShadeOverlap":"5"},"content":"// Enum /Script/Foliage.EFoliageScaling\nenum class EFoliageScaling : uint8_t\n{\n\tUniform = 0,\n\tLockXY = 1,\n\tLockYZ = 2,\n\tNone = 4,\n\tShadeOverlap = 5,\n};"}

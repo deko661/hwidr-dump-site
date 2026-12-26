@@ -1,0 +1,1 @@
+{"name":"F_PremierPlayerPrestige","parent":"","size":"0x5","members":{"ShowTag":{"type":"std::uint8_t","offset":"0x0"},"ShowPlating":{"type":"std::uint8_t","offset":"0x1"},"ShowAura":{"type":"std::uint8_t","offset":"0x2"},"EarnedPrestige":{"type":"std::uint8_t","offset":"0x3"},"EarnedAura":{"type":"std::uint8_t","offset":"0x4"}},"functions":{}}

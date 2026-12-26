@@ -1,0 +1,1 @@
+{"name":"BeanstalkCosmetics_PatternAtlasTextureSlotsInfo","parent":"","size":"0x28","members":{"Name_15_2545F8D141FCEFF4E1C26E95718DB478":{"type":"class FString","offset":"0x0"},"UV_Values_20_EF64094F4DFFACDF1F733FA3C3858409":{"type":"struct FVector","offset":"0x10"}},"functions":{}}

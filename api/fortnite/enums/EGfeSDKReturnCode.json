@@ -1,0 +1,1 @@
+{"name":"EGfeSDKReturnCode","values":{"Success":"0","SuccessIpcOldGfe":"1","ErrorGfeVersion":"2","ErrorModuleNotLoaded":"3"},"content":"// Enum /Script/NVIDIAGfeSDK.EGfeSDKReturnCode\nenum class EGfeSDKReturnCode : uint8_t\n{\n\tSuccess = 0,\n\tSuccessIpcOldGfe = 1,\n\tErrorGfeVersion = 2,\n\tErrorModuleNotLoaded = 3,\n};"}

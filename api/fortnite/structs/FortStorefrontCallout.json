@@ -1,0 +1,1 @@
+{"name":"FortStorefrontCallout","parent":"","size":"0x20","members":{"LocalizationKey":{"type":"class FString","offset":"0x0"},"Intensity":{"type":"class FString","offset":"0x10"}},"functions":{}}

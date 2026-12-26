@@ -1,0 +1,1 @@
+{"name":"FortItemCard_DetailAreaBorder_Configuration","parent":"","size":"0x14","members":{"MinimumHeight":{"type":"float","offset":"0x0"},"Padding":{"type":"struct FMargin","offset":"0x4"}},"functions":{}}

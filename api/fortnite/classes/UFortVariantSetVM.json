@@ -1,0 +1,1 @@
+{"name":"UFortVariantSetVM","parent":"UMVVMViewModelBase","size":"0x90","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"VariantChannels":{"type":"struct TArray<class UFortVariantChannelVM*>","offset":"0x68"},"pad_78":{"type":"uint8_t","offset":"0x78"}},"functions":{}}

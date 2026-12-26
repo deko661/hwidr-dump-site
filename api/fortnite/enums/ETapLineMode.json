@@ -1,0 +1,1 @@
+{"name":"ETapLineMode","values":{"SendToChannel":"0","Disabled":"1","None":"2","DropShadow":"3"},"content":"// Enum /Script/Synthesis.ETapLineMode\nenum class ETapLineMode : uint8_t\n{\n\tSendToChannel = 0,\n\tDisabled = 1,\n\tNone = 2,\n\tDropShadow = 3,\n};"}

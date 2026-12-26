@@ -1,0 +1,1 @@
+{"name":"EFortMobileFPSMode","values":{"Mode_20Fps":"0","Mode_45Fps":"1","Mode_90Fps":"2","Num":"3","Idle":"4","Jog":"5","Sprint":"6"},"content":"// Enum /Script/FortniteGame.EFortMobileFPSMode\nenum class EFortMobileFPSMode : uint8_t\n{\n\tMode_20Fps = 0,\n\tMode_45Fps = 1,\n\tMode_90Fps = 2,\n\tNum = 3,\n\tIdle = 4,\n\tJog = 5,\n\tSprint = 6,\n};"}

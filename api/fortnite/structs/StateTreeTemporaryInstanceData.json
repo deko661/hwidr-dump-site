@@ -1,0 +1,1 @@
+{"name":"StateTreeTemporaryInstanceData","parent":"","size":"0x20","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"DataHandle":{"type":"struct FStateTreeDataHandle","offset":"0x4"},"OwnerNodeIndex":{"type":"struct FStateTreeIndex16","offset":"0xa"},"pad_c":{"type":"uint8_t","offset":"0xc"},"Instance":{"type":"struct FInstancedStruct","offset":"0x10"}},"functions":{}}

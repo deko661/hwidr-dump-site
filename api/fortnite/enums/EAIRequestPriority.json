@@ -1,0 +1,1 @@
+{"name":"EAIRequestPriority","values":{"SoftScript":"0","HardScript":"1","Ultimate":"2"},"content":"// Enum /Script/AIModule.EAIRequestPriority\nenum class EAIRequestPriority : uint8_t\n{\n\tSoftScript = 0,\n\tHardScript = 1,\n\tUltimate = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UDataAssetDirectoryTestStructAsset","parent":"UObject","size":"0x60","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TestStruct":{"type":"struct FDataAssetDirectoryTestPODStruct","offset":"0x28"}},"functions":{}}

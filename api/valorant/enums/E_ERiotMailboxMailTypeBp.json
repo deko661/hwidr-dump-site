@@ -1,0 +1,1 @@
+{"name":"E_ERiotMailboxMailTypeBp","values":{"Standard":"0","AckRequired":"1","ERiotMailboxMailTypeBp_MAX":"2"},"content":"// Object index 12182\n    enum class E_ERiotMailboxMailTypeBp : std::uint8_t\n    {\n        Standard = 0,\n        AckRequired = 1,\n        ERiotMailboxMailTypeBp_MAX = 2,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"F_RigPoseElement","parent":"","size":"0xF0","members":{"Index":{"type":"std::uint8_t","offset":"0x0"},"GlobalTransform":{"type":"std::uint8_t","offset":"0x20"},"LocalTransform":{"type":"std::uint8_t","offset":"0x80"},"CurveValue":{"type":"float","offset":"0xE0"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

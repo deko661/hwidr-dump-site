@@ -1,0 +1,1 @@
+{"name":"EDebugCommandExecutionLocation","values":{"Client":"0","Num":"1","Basic":"2","ENotificationType_MAX":"3"},"content":"// Enum /Script/CustomDebugCommandsRuntime.EDebugCommandExecutionLocation\nenum class EDebugCommandExecutionLocation : uint8_t\n{\n\tClient = 0,\n\tNum = 1,\n\tBasic = 2,\n\tENotificationType_MAX = 3,\n};"}

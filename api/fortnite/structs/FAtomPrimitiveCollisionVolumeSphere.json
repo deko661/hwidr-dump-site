@@ -1,0 +1,1 @@
+{"name":"FAtomPrimitiveCollisionVolumeSphere","parent":"FAtomPrimitiveCollisionVolumeBase","size":"0x28","members":{"pad_1a":{"type":"uint8_t","offset":"0x1a"},"Radius":{"type":"float","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"}},"functions":{}}

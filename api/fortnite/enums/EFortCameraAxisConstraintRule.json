@@ -1,0 +1,1 @@
+{"name":"EFortCameraAxisConstraintRule","values":{"None":"0","LessThan":"1","EFortCameraAxisConstraintRule_MAX":"2","North":"4"},"content":"// Enum /Script/FortniteGame.EFortCameraAxisConstraintRule\nenum class EFortCameraAxisConstraintRule : uint8_t\n{\n\tNone = 0,\n\tLessThan = 1,\n\tEFortCameraAxisConstraintRule_MAX = 2,\n\tNorth = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UFortSubtitleWidget","parent":"USubtitleWidget","size":"0x358","members":{"Format":{"type":"struct FSubtitleFormat","offset":"0x348"},"pad_34c":{"type":"uint8_t","offset":"0x34c"},"Options":{"type":"class USubtitleDisplayOptions*","offset":"0x350"}},"functions":{}}

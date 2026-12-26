@@ -1,0 +1,1 @@
+{"name":"EFortTournamentLockStatus","values":{"NotUsed":"0","Failed":"1","Uninitialized":"2","OnMatchPoint":"3"},"content":"// Enum /Script/FortniteGame.EFortTournamentLockStatus\nenum class EFortTournamentLockStatus : uint8_t\n{\n\tNotUsed = 0,\n\tFailed = 1,\n\tUninitialized = 2,\n\tOnMatchPoint = 3,\n};"}

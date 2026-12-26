@@ -1,0 +1,1 @@
+{"name":"ARSkeletonDefinition","parent":"","size":"0x28","members":{"NumJoints":{"type":"int32_t","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"JointNames":{"type":"struct TArray<struct FName>","offset":"0x8"},"ParentIndices":{"type":"struct TArray<int32_t>","offset":"0x18"}},"functions":{}}

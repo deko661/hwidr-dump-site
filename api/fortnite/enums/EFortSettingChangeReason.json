@@ -1,0 +1,1 @@
+{"name":"EFortSettingChangeReason","values":{"Change":"0","ResetToDefault":"1","Refresh":"2","Unhandled":"4","OpenedModal":"5"},"content":"// Enum /Script/FortniteUI.EFortSettingChangeReason\nenum class EFortSettingChangeReason : uint8_t\n{\n\tChange = 0,\n\tResetToDefault = 1,\n\tRefresh = 2,\n\tUnhandled = 4,\n\tOpenedModal = 5,\n};"}

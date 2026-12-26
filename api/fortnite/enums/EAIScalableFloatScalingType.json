@@ -1,0 +1,1 @@
+{"name":"EAIScalableFloatScalingType","values":{"Disabled":"0","EAIScalableFloatScalingType_MAX":"1","Pawn":"2"},"content":"// Enum /Script/FortniteAI.EAIScalableFloatScalingType\nenum class EAIScalableFloatScalingType : uint8_t\n{\n\tDisabled = 0,\n\tEAIScalableFloatScalingType_MAX = 1,\n\tPawn = 2,\n};"}

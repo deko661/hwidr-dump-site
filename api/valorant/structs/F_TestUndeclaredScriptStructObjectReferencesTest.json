@@ -1,0 +1,1 @@
+{"name":"F_TestUndeclaredScriptStructObjectReferencesTest","parent":"","size":"0x68","members":{"StrongObjectPointer":{"type":"void*","offset":"0x0"},"SoftObjectPointer":{"type":"std::uint8_t","offset":"0x8"},"SoftObjectPath":{"type":"std::uint8_t","offset":"0x38"},"WeakObjectPointer":{"type":"std::uint8_t","offset":"0x60"}},"functions":{}}

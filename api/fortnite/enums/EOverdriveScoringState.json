@@ -1,0 +1,1 @@
+{"name":"EOverdriveScoringState","values":{"None":"0","EOverdriveScoringState_MAX":"1","BackStage":"2"},"content":"// Enum /Script/SparksCoreRuntime.EOverdriveScoringState\nenum class EOverdriveScoringState : uint8_t\n{\n\tNone = 0,\n\tEOverdriveScoringState_MAX = 1,\n\tBackStage = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ERuntimeGenerationType","values":{"Static":"0","Dynamic":"1","ERuntimeGenerationType_MAX":"2"},"content":"// Enum /Script/NavigationSystem.ERuntimeGenerationType\nenum class ERuntimeGenerationType : uint8_t\n{\n\tStatic = 0,\n\tDynamic = 1,\n\tERuntimeGenerationType_MAX = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EGameplayTagEventType","values":{"NewOrRemoved":"0","EGameplayTagEventType_MAX":"1","Position":"2"},"content":"// Enum /Script/GameplayAbilities.EGameplayTagEventType\nenum class EGameplayTagEventType : uint8_t\n{\n\tNewOrRemoved = 0,\n\tEGameplayTagEventType_MAX = 1,\n\tPosition = 2,\n};"}

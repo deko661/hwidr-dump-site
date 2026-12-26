@@ -1,0 +1,1 @@
+{"name":"UFortSettingModelTemplate","parent":"UObject","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"DependencySettingDevName":{"type":"class FString","offset":"0x28"},"SettingCollectionModel":{"type":"class UFortSettingModel_CollectionBase*","offset":"0x38"}},"functions":{}}

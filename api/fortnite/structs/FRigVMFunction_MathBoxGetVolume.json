@@ -1,0 +1,1 @@
+{"name":"FRigVMFunction_MathBoxGetVolume","parent":"FRigVMFunction_MathBoxBase","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Box":{"type":"struct FBox","offset":"0x8"},"Volume":{"type":"float","offset":"0x40"},"pad_44":{"type":"uint8_t","offset":"0x44"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FollowerCommandEntry","parent":"","size":"0x38","members":{"Label":{"type":"class FText","offset":"0x0"},"Brush":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x10"},"CommandType":{"type":"enum class PingCommandType","offset":"0x30"},"pad_31":{"type":"uint8_t","offset":"0x31"}},"functions":{}}

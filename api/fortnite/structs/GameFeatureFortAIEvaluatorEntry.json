@@ -1,0 +1,1 @@
+{"name":"GameFeatureFortAIEvaluatorEntry","parent":"","size":"0x48","members":{"TreeAsset":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"InjectionTag":{"type":"struct FGameplayTag","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"},"AIEvaluatorClass":{"type":"uint8_t","offset":"0x28"}},"functions":{}}

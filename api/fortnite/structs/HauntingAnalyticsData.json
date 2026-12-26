@@ -1,0 +1,1 @@
+{"name":"HauntingAnalyticsData","parent":"","size":"0x20","members":{"TargetId":{"type":"class FString","offset":"0x0"},"HauntStartTime":{"type":"double","offset":"0x10"},"HauntDuration":{"type":"double","offset":"0x18"}},"functions":{}}

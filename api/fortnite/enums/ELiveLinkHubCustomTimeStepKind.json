@@ -1,0 +1,1 @@
+{"name":"ELiveLinkHubCustomTimeStepKind","values":{"Reset":"0","Timecode":"1","NotDefined":"2","UseSubjectName":"3"},"content":"// Enum /Script/LiveLinkHubMessaging.ELiveLinkHubCustomTimeStepKind\nenum class ELiveLinkHubCustomTimeStepKind : uint8_t\n{\n\tReset = 0,\n\tTimecode = 1,\n\tNotDefined = 2,\n\tUseSubjectName = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EBannerUsageContext","values":{"Unknown":"0","PhysicalBanner":"1","EBannerUsageContext_MAX":"2"},"content":"// Enum /Script/FortniteGame.EBannerUsageContext\nenum class EBannerUsageContext : uint8_t\n{\n\tUnknown = 0,\n\tPhysicalBanner = 1,\n\tEBannerUsageContext_MAX = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FFortEventReaction_DungeonCompleted","parent":"FEventReactionBase","size":"0x10","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"DungeonTag":{"type":"struct FGameplayTag","offset":"0x8"},"bCaveExpired":{"type":"bool","offset":"0xc"},"bTriggerCaveReset":{"type":"bool","offset":"0xd"},"pad_e":{"type":"uint8_t","offset":"0xe"}},"functions":{}}

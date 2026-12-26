@@ -1,0 +1,1 @@
+{"name":"UTargetingSelectionCCRange","parent":"USimpleTargetingSelectionTask","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Radius":{"type":"float","offset":"0x28"},"Height":{"type":"float","offset":"0x2c"},"ForwardOffset":{"type":"float","offset":"0x30"},"VerticalOffset":{"type":"float","offset":"0x34"}},"functions":{}}

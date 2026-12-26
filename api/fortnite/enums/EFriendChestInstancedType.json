@@ -1,0 +1,1 @@
+{"name":"EFriendChestInstancedType","values":{"ItemDefinition":"0","GrantXp":"1","EFriendChestInstancedType_MAX":"2"},"content":"// Enum /Script/FortniteGame.EFriendChestInstancedType\nenum class EFriendChestInstancedType : uint8_t\n{\n\tItemDefinition = 0,\n\tGrantXp = 1,\n\tEFriendChestInstancedType_MAX = 2,\n};"}

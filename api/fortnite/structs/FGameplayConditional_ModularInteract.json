@@ -1,0 +1,1 @@
+{"name":"FGameplayConditional_ModularInteract","parent":"FFortGameplayConditional_InteractionBase","size":"0x90","members":{"EventToListenFor":{"type":"enum class EModularInteractionLifecycleEvent","offset":"0x88"},"pad_89":{"type":"uint8_t","offset":"0x89"}},"functions":{}}

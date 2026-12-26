@@ -1,0 +1,1 @@
+{"name":"FBrightCalmInfiniteLevelModifiersRow","parent":"FTableRowBase","size":"0x20","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"InfiniteLevel":{"type":"int32_t","offset":"0x8"},"MaxShieldAmount":{"type":"int32_t","offset":"0xc"},"ModifierTags":{"type":"struct TArray<struct FGameplayTag>","offset":"0x10"}},"functions":{}}

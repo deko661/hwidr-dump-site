@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_TeamPerformanceMessage","parent":"AFortAthenaMutator","size":"0x300","members":{"pad_2e6":{"type":"uint8_t","offset":"0x2e6"},"MessageDatas":{"type":"struct TArray<struct FTeamPerformanceMessageData>","offset":"0x2e8"},"MessageTriggerReplicated":{"type":"struct FTeamPerformanceMessageReplication","offset":"0x2f8"}},"functions":{}}

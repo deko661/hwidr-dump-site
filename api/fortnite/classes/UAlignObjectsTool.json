@@ -1,0 +1,1 @@
+{"name":"UAlignObjectsTool","parent":"UMultiSelectionMeshEditingTool","size":"0x170","members":{"pad_d0":{"type":"uint8_t","offset":"0xd0"},"AlignProps":{"type":"class UAlignObjectsToolProperties*","offset":"0xd8"},"pad_e0":{"type":"uint8_t","offset":"0xe0"}},"functions":{}}

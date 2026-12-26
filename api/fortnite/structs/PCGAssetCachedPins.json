@@ -1,0 +1,1 @@
+{"name":"PCGAssetCachedPins","parent":"","size":"0x28","members":{"InputPins":{"type":"struct TArray<struct FPCGPinProperties>","offset":"0x0"},"OutputPins":{"type":"struct TArray<struct FPCGPinProperties>","offset":"0x10"},"bHasCachedPins":{"type":"bool","offset":"0x20"},"pad_21":{"type":"uint8_t","offset":"0x21"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UNPCCharacterType_FromPreset","parent":"UNPCCharacterType","size":"0xb0","members":{"SelectedAI":{"type":"class FString","offset":"0x30"},"SelectedPreset":{"type":"struct FCharacterTypePreset","offset":"0x40"},"Presets":{"type":"struct TArray<struct FCharacterTypePreset>","offset":"0xa0"}},"functions":{}}

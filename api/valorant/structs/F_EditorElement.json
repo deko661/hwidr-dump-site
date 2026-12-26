@@ -1,0 +1,1 @@
+{"name":"F_EditorElement","parent":"","size":"0x18","members":{"Indices":{"type":"std::uint8_t","offset":"0x0"},"Weights":{"type":"std::uint8_t","offset":"0xC"}},"functions":{}}

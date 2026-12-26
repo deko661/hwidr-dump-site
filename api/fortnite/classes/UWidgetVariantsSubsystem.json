@@ -1,0 +1,1 @@
+{"name":"UWidgetVariantsSubsystem","parent":"ULocalPlayerSubsystem","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"RegisteredWidgetVariants":{"type":"struct TArray<class UWidgetVariantConfigurable*>","offset":"0x30"}},"functions":{}}

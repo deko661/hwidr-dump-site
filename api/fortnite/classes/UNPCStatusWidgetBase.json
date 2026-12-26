@@ -1,0 +1,1 @@
+{"name":"UNPCStatusWidgetBase","parent":"UUserWidget","size":"0x378","members":{"pad_2f0":{"type":"uint8_t","offset":"0x2f0"},"OnStatusVisibilityChanged":{"type":"struct FMulticastScriptDelegate","offset":"0x360"},"StatusPawn":{"type":"class AFortPawn*","offset":"0x370"}},"functions":{}}

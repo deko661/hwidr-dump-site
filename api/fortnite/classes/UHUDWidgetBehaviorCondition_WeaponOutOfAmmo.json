@@ -1,0 +1,1 @@
+{"name":"UHUDWidgetBehaviorCondition_WeaponOutOfAmmo","parent":"UHUDWidgetBehaviorConditionBase","size":"0x60","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"bShouldTrackMainWeapon":{"type":"bool","offset":"0x48"},"bTrackPrimaryFire":{"type":"bool","offset":"0x49"},"pad_4a":{"type":"uint8_t","offset":"0x4a"}},"functions":{}}

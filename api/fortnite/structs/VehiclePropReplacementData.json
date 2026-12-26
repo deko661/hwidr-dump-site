@@ -1,0 +1,1 @@
+{"name":"VehiclePropReplacementData","parent":"","size":"0x50","members":{"FortVehicleItemDefinition":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"TransOffset":{"type":"struct FVector","offset":"0x20"},"RotOffset":{"type":"struct FRotator","offset":"0x38"}},"functions":{}}

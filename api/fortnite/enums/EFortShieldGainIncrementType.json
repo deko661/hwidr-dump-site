@@ -1,0 +1,1 @@
+{"name":"EFortShieldGainIncrementType","values":{"Single":"0","ShieldGainedOverFull":"1","TotalShieldGained":"2","None":"4","Small":"5"},"content":"// Enum /Script/FortniteGame.EFortShieldGainIncrementType\nenum class EFortShieldGainIncrementType : uint8_t\n{\n\tSingle = 0,\n\tShieldGainedOverFull = 1,\n\tTotalShieldGained = 2,\n\tNone = 4,\n\tSmall = 5,\n};"}

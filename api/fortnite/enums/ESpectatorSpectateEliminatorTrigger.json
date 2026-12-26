@@ -1,0 +1,1 @@
+{"name":"ESpectatorSpectateEliminatorTrigger","values":{"Never":"0","TeamEliminated":"1","AlwaysOff":"2","HoldToDisplay":"3"},"content":"// Enum /Script/FortniteGame.ESpectatorSpectateEliminatorTrigger\nenum class ESpectatorSpectateEliminatorTrigger : uint8_t\n{\n\tNever = 0,\n\tTeamEliminated = 1,\n\tAlwaysOff = 2,\n\tHoldToDisplay = 3,\n};"}

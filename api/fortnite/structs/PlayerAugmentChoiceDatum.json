@@ -1,0 +1,1 @@
+{"name":"PlayerAugmentChoiceDatum","parent":"","size":"0x28","members":{"ItemDef":{"type":"class UFortPlayerAugmentItemDefinition*","offset":"0x0"},"ChoiceMetaTags":{"type":"struct FGameplayTagContainer","offset":"0x8"}},"functions":{}}

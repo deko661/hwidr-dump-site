@@ -1,0 +1,1 @@
+{"name":"FRigUnit_HierarchyAddPhysicsJoint","parent":"FRigUnit_HierarchyAddElement","size":"0xa0","members":{"pad_24":{"type":"uint8_t","offset":"0x24"},"Transform":{"type":"struct FTransform","offset":"0x30"},"Solver":{"type":"struct FRigPhysicsSolverID","offset":"0x90"}},"functions":{}}

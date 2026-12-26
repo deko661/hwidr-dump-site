@@ -1,0 +1,1 @@
+{"name":"UWaitForDiscoverablePlayspaceWithFilterAction","parent":"UBlueprintAsyncActionBase","size":"0xb0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"OnFoundPlayspace":{"type":"struct FMulticastScriptDelegate","offset":"0x30"},"Filter":{"type":"struct FPlayspaceJurisdictionFilter","offset":"0x40"},"pad_a0":{"type":"uint8_t","offset":"0xa0"}},"functions":{}}

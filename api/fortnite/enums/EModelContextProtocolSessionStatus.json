@@ -1,0 +1,1 @@
+{"name":"EModelContextProtocolSessionStatus","values":{"Initializing":"0","EModelContextProtocolSessionStatus_MAX":"1","Connected":"2"},"content":"// Enum /Script/ModelContextProtocol.EModelContextProtocolSessionStatus\nenum class EModelContextProtocolSessionStatus : uint8_t\n{\n\tInitializing = 0,\n\tEModelContextProtocolSessionStatus_MAX = 1,\n\tConnected = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"F_RiotXboxAccountSelectUserParametersBp","parent":"","size":"0x2","members":{"Options":{"type":"std::uint8_t","offset":"0x0"},"bShouldRetryOnAbort":{"type":"std::uint8_t","offset":"0x1"}},"functions":{}}

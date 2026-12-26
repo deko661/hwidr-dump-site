@@ -1,0 +1,1 @@
+{"name":"USproutControllerComponent_AccountItemsUnlock","parent":"UJunoControllerComponent_AccountItemsUnlock","size":"0x178","members":{"ReplicatedMcpOwnershipTags":{"type":"struct TArray<struct FGameplayTag>","offset":"0x168"}},"functions":{}}

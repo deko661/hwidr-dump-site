@@ -1,0 +1,1 @@
+{"name":"UBeatSyncedEmoteMetaData","parent":"UBeatSyncedAnimMetaData","size":"0x70","members":{"bOverrideGroupEmoteBeatsyncingBehavior":{"type":"bool","offset":"0x68"},"bAllowGroupEmoteLeaderToBeatSync":{"type":"bool","offset":"0x69"},"bAllowGroupEmoteFollowerToBeatSync":{"type":"bool","offset":"0x6a"},"pad_6b":{"type":"uint8_t","offset":"0x6b"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UMassStripRenderStateProcessor","parent":"UMassObserverProcessor","size":"0x1a10","members":{"pad_141":{"type":"uint8_t","offset":"0x141"}},"functions":{}}

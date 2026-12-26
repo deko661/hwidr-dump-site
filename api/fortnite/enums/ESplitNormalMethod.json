@@ -1,0 +1,1 @@
+{"name":"ESplitNormalMethod","values":{"UseExistingTopology":"0","FaceGroupID":"1","PerVertex":"2"},"content":"// Enum /Script/ModelingOperators.ESplitNormalMethod\nenum class ESplitNormalMethod : uint8_t\n{\n\tUseExistingTopology = 0,\n\tFaceGroupID = 1,\n\tPerVertex = 2,\n};"}

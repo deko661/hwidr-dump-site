@@ -1,0 +1,1 @@
+{"name":"ENiagaraDeviceProfileRedirectMode","values":{"CVar":"0","ENiagaraDeviceProfileRedirectMode_MAX":"1","Clamp":"2"},"content":"// Enum /Script/Niagara.ENiagaraDeviceProfileRedirectMode\nenum class ENiagaraDeviceProfileRedirectMode : uint8_t\n{\n\tCVar = 0,\n\tENiagaraDeviceProfileRedirectMode_MAX = 1,\n\tClamp = 2,\n};"}

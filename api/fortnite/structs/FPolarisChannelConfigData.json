@@ -1,0 +1,1 @@
+{"name":"FPolarisChannelConfigData","parent":"FPolarisChannelConfig","size":"0x60","members":{"RequestDependencies":{"type":"struct TArray<class UPolarisRequestDependency*>","offset":"0x50"}},"functions":{}}

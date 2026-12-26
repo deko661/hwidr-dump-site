@@ -1,0 +1,1 @@
+{"name":"EFabricMidiPlayerLoopType","values":{"None":"0","SequenceLength":"1","Straight":"2","Dotted":"3"},"content":"// Enum /Script/FabricRuntime.EFabricMidiPlayerLoopType\nenum class EFabricMidiPlayerLoopType : uint8_t\n{\n\tNone = 0,\n\tSequenceLength = 1,\n\tStraight = 2,\n\tDotted = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UJunoClusterUnionPersistenceFeatureData","parent":"UJunoBasePFWPersistenceFeatureData","size":"0x80","members":{"pad_52":{"type":"uint8_t","offset":"0x52"},"SaveData":{"type":"struct FJunoClusterUnionSaveData","offset":"0x58"}},"functions":{}}

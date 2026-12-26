@@ -1,0 +1,1 @@
+{"name":"FJunoRecipeDirectOutputs","parent":"FCraftingFormulaExtraData","size":"0x10","members":{"Outputs":{"type":"struct TArray<struct FSoftItemAndCount>","offset":"0x0"}},"functions":{}}

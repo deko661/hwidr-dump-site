@@ -1,0 +1,1 @@
+{"name":"UAudioSlider","parent":"UAudioSliderBase","size":"0x8c0","members":{"pad_250":{"type":"uint8_t","offset":"0x250"},"LinToOutputCurve":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x8b0"},"OutputToLinCurve":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x8b8"}},"functions":{}}

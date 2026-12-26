@@ -1,0 +1,1 @@
+{"name":"EPlayerCompanionMood","values":{"Default":"0","Worried":"1","Wander":"2","LogicCanStart":"4","LogicIsPendingReplication":"5"},"content":"// Enum /Script/CosmeticCompanionsRuntime.EPlayerCompanionMood\nenum class EPlayerCompanionMood : uint8_t\n{\n\tDefault = 0,\n\tWorried = 1,\n\tWander = 2,\n\tLogicCanStart = 4,\n\tLogicIsPendingReplication = 5,\n};"}

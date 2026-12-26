@@ -1,0 +1,1 @@
+{"name":"AFortQuickBarsAthena","parent":"AFortQuickBars","size":"0x4a8","members":{"pad_478":{"type":"uint8_t","offset":"0x478"},"ServerPrimarySlotsUpdateDelay":{"type":"float","offset":"0x490"},"pad_494":{"type":"uint8_t","offset":"0x494"}},"functions":{}}

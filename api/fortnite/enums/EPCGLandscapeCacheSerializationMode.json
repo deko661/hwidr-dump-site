@@ -1,0 +1,1 @@
+{"name":"EPCGLandscapeCacheSerializationMode","values":{"SerializeOnlyAtCook":"0","AlwaysSerialize":"1","Global":"2","LocalComponent":"3"},"content":"// Enum /Script/PCG.EPCGLandscapeCacheSerializationMode\nenum class EPCGLandscapeCacheSerializationMode : uint8_t\n{\n\tSerializeOnlyAtCook = 0,\n\tAlwaysSerialize = 1,\n\tGlobal = 2,\n\tLocalComponent = 3,\n};"}

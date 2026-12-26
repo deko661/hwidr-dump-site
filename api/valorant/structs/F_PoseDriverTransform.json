@@ -1,0 +1,1 @@
+{"name":"F_PoseDriverTransform","parent":"","size":"0x30","members":{"TargetTranslation":{"type":"std::uint8_t","offset":"0x0"},"TargetRotation":{"type":"std::uint8_t","offset":"0x18"}},"functions":{}}

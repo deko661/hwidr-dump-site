@@ -1,0 +1,1 @@
+{"name":"FortStateTreeSetInTacticalActionTaskInstanceData","parent":"","size":"0x10","members":{"Controller":{"type":"class AFortAthenaAIBotController*","offset":"0x0"},"bShouldSetInTacticalAction":{"type":"bool","offset":"0x8"},"pad_9":{"type":"uint8_t","offset":"0x9"},"TacticalActionIdentifierTag":{"type":"struct FGameplayTag","offset":"0xc"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UVkConversationNode_Color","parent":"UFortConversationTaskNode","size":"0x188","members":{"BoxUIColor":{"type":"enum class BoxUITarget","offset":"0x170"},"pad_171":{"type":"uint8_t","offset":"0x171"},"Color":{"type":"struct FLinearColor","offset":"0x174"},"pad_184":{"type":"uint8_t","offset":"0x184"}},"functions":{}}

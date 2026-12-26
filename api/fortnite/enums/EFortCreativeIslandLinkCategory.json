@@ -1,0 +1,1 @@
+{"name":"EFortCreativeIslandLinkCategory","values":{"Default":"0","Published":"1","EFortCreativeIslandLinkCategory_MAX":"2","Chest":"4"},"content":"// Enum /Script/FortniteUI.EFortCreativeIslandLinkCategory\nenum class EFortCreativeIslandLinkCategory : uint8_t\n{\n\tDefault = 0,\n\tPublished = 1,\n\tEFortCreativeIslandLinkCategory_MAX = 2,\n\tChest = 4,\n};"}

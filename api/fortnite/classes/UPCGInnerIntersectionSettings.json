@@ -1,0 +1,1 @@
+{"name":"UPCGInnerIntersectionSettings","parent":"UPCGSettings","size":"0xb0","members":{"pad_a4":{"type":"uint8_t","offset":"0xa4"},"DensityFunction":{"type":"enum class EPCGIntersectionDensityFunction","offset":"0xa8"},"bKeepZeroDensityPoints":{"type":"bool","offset":"0xa9"},"pad_aa":{"type":"uint8_t","offset":"0xaa"}},"functions":{}}

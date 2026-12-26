@@ -1,0 +1,1 @@
+{"name":"ENiagaraDefaultMode","values":{"Value":"0","Custom":"1","ENiagaraDefaultMode_MAX":"2","Disabled":"4"},"content":"// Enum /Script/Niagara.ENiagaraDefaultMode\nenum class ENiagaraDefaultMode : uint8_t\n{\n\tValue = 0,\n\tCustom = 1,\n\tENiagaraDefaultMode_MAX = 2,\n\tDisabled = 4,\n};"}

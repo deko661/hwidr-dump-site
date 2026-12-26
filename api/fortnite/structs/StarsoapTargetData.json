@@ -1,0 +1,1 @@
+{"name":"StarsoapTargetData","parent":"","size":"0x10","members":{"TargetPlayer":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x0"},"bIsEliminated":{"type":"bool","offset":"0x8"},"pad_9":{"type":"uint8_t","offset":"0x9"},"EventType":{"type":"struct FGameplayTag","offset":"0xc"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ERigVMParameterType","values":{"Input":"0","Invalid":"1","Never":"2","Always":"3"},"content":"// Enum /Script/RigVM.ERigVMParameterType\nenum class ERigVMParameterType : uint8_t\n{\n\tInput = 0,\n\tInvalid = 1,\n\tNever = 2,\n\tAlways = 3,\n};"}

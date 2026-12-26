@@ -1,0 +1,1 @@
+{"name":"UJunoISMRemoveVolumeComponent","parent":"UActorComponent","size":"0x108","members":{"TagsQuery":{"type":"struct FGameplayTagQuery","offset":"0xb8"},"pad_100":{"type":"uint8_t","offset":"0x100"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FortStopSimulatingRepData","parent":"","size":"0x20","members":{"RepIncrement":{"type":"uint8_t","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"StopLocation":{"type":"struct FVector","offset":"0x8"}},"functions":{}}

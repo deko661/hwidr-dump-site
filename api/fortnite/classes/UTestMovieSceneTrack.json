@@ -1,0 +1,1 @@
+{"name":"UTestMovieSceneTrack","parent":"UMovieSceneTrack","size":"0x118","members":{"pad_f8":{"type":"uint8_t","offset":"0xf8"},"bHighPassFilter":{"type":"bool","offset":"0x100"},"pad_101":{"type":"uint8_t","offset":"0x101"},"SectionArray":{"type":"struct TArray<class UMovieSceneSection*>","offset":"0x108"}},"functions":{}}

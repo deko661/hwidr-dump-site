@@ -1,0 +1,1 @@
+{"name":"F_Vector_NetQuantizeNormal","parent":"","size":"0x18","members":{"X":{"type":"double","offset":"0x0"},"Y":{"type":"double","offset":"0x8"},"Z":{"type":"double","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_SE_BlockNativeActions","parent":"AFortAthenaMutator_SpecialEventBase","size":"0x320","members":{"pad_2e9":{"type":"uint8_t","offset":"0x2e9"},"BlockedNativeActions":{"type":"struct FGameplayTagContainer","offset":"0x300"}},"functions":{}}

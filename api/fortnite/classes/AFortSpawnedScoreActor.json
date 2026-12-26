@@ -1,0 +1,1 @@
+{"name":"AFortSpawnedScoreActor","parent":"AFortLevelSpawnActor","size":"0x370","members":{"pad_348":{"type":"uint8_t","offset":"0x348"},"GameplayTags":{"type":"struct FGameplayTagContainer","offset":"0x350"}},"functions":{}}

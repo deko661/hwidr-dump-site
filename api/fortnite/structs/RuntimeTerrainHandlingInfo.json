@@ -1,0 +1,1 @@
+{"name":"RuntimeTerrainHandlingInfo","parent":"","size":"0x14","members":{"PushForceMultiplier":{"type":"float","offset":"0x0"},"BrakeForceMultiplier":{"type":"float","offset":"0x4"},"TopSpeedMultiplier":{"type":"float","offset":"0x8"},"FrontTireFriction":{"type":"float","offset":"0xc"},"RearTireFriction":{"type":"float","offset":"0x10"}},"functions":{}}

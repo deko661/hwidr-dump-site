@@ -1,0 +1,1 @@
+{"name":"EPCGDebugVisScaleMethod","values":{"Relative":"0","Extents":"1","Minimum":"2","Binary":"3"},"content":"// Enum /Script/PCG.EPCGDebugVisScaleMethod\nenum class EPCGDebugVisScaleMethod : uint8_t\n{\n\tRelative = 0,\n\tExtents = 1,\n\tMinimum = 2,\n\tBinary = 3,\n};"}

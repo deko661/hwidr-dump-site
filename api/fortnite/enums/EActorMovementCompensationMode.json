@@ -1,0 +1,1 @@
+{"name":"EActorMovementCompensationMode","values":{"ComponentSpace":"0","SuddenMotionOnly":"1","Disabled":"2","PlanarCollision":"3"},"content":"// Enum /Script/AnimationWarpingRuntime.EActorMovementCompensationMode\nenum class EActorMovementCompensationMode : uint8_t\n{\n\tComponentSpace = 0,\n\tSuddenMotionOnly = 1,\n\tDisabled = 2,\n\tPlanarCollision = 3,\n};"}

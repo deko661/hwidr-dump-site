@@ -1,0 +1,1 @@
+{"name":"UThemedShopMenuLocationRuntimeData","parent":"UFortMenuWidgetRuntimeData","size":"0x48","members":{"PocketLevelRuntime":{"type":"class UFortPocketLevelRuntimeData*","offset":"0x30"},"CoreTemplateVM":{"type":"class UFortCoreTemplateConfigVM*","offset":"0x38"},"PlaytimeBinding":{"type":"class UFortMenuLocationPlaytimeBinding*","offset":"0x40"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FortDelMarMusicTrack","parent":"","size":"0x20","members":{"StartLineIntro":{"type":"class USoundWave*","offset":"0x0"},"MainTrack":{"type":"class USoundWave*","offset":"0x8"},"MainTrack_LowSpec":{"type":"class USoundWave*","offset":"0x10"},"Bpm":{"type":"float","offset":"0x18"},"pad_1c":{"type":"uint8_t","offset":"0x1c"}},"functions":{}}

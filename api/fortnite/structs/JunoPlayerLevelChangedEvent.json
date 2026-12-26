@@ -1,0 +1,1 @@
+{"name":"JunoPlayerLevelChangedEvent","parent":"","size":"0x18","members":{"player":{"type":"class AFortPlayerController*","offset":"0x0"},"RoleTag":{"type":"struct FGameplayTag","offset":"0x8"},"OldLevel":{"type":"int32_t","offset":"0xc"},"NewLevel":{"type":"int32_t","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

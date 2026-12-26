@@ -1,0 +1,1 @@
+{"name":"EBuildingAnim","values":{"EBA_None":"0","EBA_Breaking":"1","EBA_Destruction":"2","EBA_DynamicLOD":"3","EBA_MAX":"4"},"content":"// Enum /Script/FortniteGame.EBuildingAnim\nenum class EBuildingAnim : uint8_t\n{\n\tEBA_None = 0,\n\tEBA_Breaking = 1,\n\tEBA_Destruction = 2,\n\tEBA_DynamicLOD = 3,\n\tEBA_MAX = 4,\n};"}

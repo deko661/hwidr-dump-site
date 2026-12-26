@@ -1,0 +1,1 @@
+{"name":"EHoleFillToolActions","values":{"NoAction":"2","ClearSelection":"1","ClearConstraints":"3"},"content":"// Enum /Script/MeshModelingTools.EHoleFillToolActions\nenum class EHoleFillToolActions : uint8_t\n{\n\tNoAction = 0,\n\tClearSelection = 1,\n\tNoAction = 2,\n\tClearConstraints = 3,\n};"}

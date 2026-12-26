@@ -1,0 +1,1 @@
+{"name":"FortSoundModulatorGroup","parent":"","size":"0x20","members":{"Group":{"type":"class USoundSelectorPresetAsset*","offset":"0x0"},"Modulators":{"type":"struct TArray<class USoundControlBus*>","offset":"0x8"},"Mutator":{"type":"class UStatefulAudioMutator*","offset":"0x18"}},"functions":{}}

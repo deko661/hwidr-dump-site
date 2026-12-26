@@ -1,0 +1,1 @@
+{"name":"ENiagaraAnimNotifyProgressType","values":{"None":"0","Reverse":"1","Highlights":"2","HighlightsRecordScreenshot":"3"},"content":"// Enum /Script/NiagaraAnimNotifies.ENiagaraAnimNotifyProgressType\nenum class ENiagaraAnimNotifyProgressType : uint8_t\n{\n\tNone = 0,\n\tReverse = 1,\n\tHighlights = 2,\n\tHighlightsRecordScreenshot = 3,\n};"}

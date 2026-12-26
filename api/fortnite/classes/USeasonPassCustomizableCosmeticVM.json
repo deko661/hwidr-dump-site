@@ -1,0 +1,1 @@
+{"name":"USeasonPassCustomizableCosmeticVM","parent":"UMVVMViewModelBase","size":"0xa8","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TabLabel":{"type":"class FText","offset":"0x68"},"ItemVM":{"type":"class UFortItemVM*","offset":"0x78"},"pad_80":{"type":"uint8_t","offset":"0x80"}},"functions":{}}

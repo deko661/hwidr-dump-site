@@ -1,0 +1,1 @@
+{"name":"FortLootNotification","parent":"","size":"0x40","members":{"LootSource":{"type":"class FString","offset":"0x0"},"LootSourceInstance":{"type":"class FString","offset":"0x10"},"LootGranted":{"type":"struct FMcpLootResult","offset":"0x20"}},"functions":{}}

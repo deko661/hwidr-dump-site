@@ -1,0 +1,1 @@
+{"name":"UFortQueryGenerator_CompositeModifier","parent":"UEnvQueryGenerator","size":"0x68","members":{"pad_4d":{"type":"uint8_t","offset":"0x4d"},"Generator":{"type":"class UEnvQueryGenerator*","offset":"0x50"},"Modifiers":{"type":"struct TArray<class UFortQueryGeneratorModifier*>","offset":"0x58"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"StateTreeCompareEnumConditionInstanceData","parent":"","size":"0x20","members":{"Left":{"type":"struct FStateTreeAnyEnum","offset":"0x0"},"Right":{"type":"struct FStateTreeAnyEnum","offset":"0x10"}},"functions":{}}

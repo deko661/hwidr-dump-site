@@ -1,0 +1,1 @@
+{"name":"FortNPCConversationParticipantComponent_CustomCollisions","parent":"","size":"0x42","members":{"Enabled":{"type":"uint8_t","offset":"0x0"},"ObjectType":{"type":"uint8_t","offset":"0x1"},"Responses":{"type":"struct FCollisionResponseContainer","offset":"0x2"}},"functions":{}}

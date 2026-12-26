@@ -1,0 +1,1 @@
+{"name":"EFortAthenaPlaylist","values":{"AthenaSolo":"0","AthenaSquad":"1","Small":"2","Count":"3"},"content":"// Enum /Script/FortniteUI.EFortAthenaPlaylist\nenum class EFortAthenaPlaylist : uint8_t\n{\n\tAthenaSolo = 0,\n\tAthenaSquad = 1,\n\tSmall = 2,\n\tCount = 3,\n};"}

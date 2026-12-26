@@ -1,0 +1,1 @@
+{"name":"PlaylistPluginOverrideData","parent":"","size":"0x18","members":{"ProductTag":{"type":"struct FGameplayTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"PluginOverrideTable":{"type":"class UDataTable*","offset":"0x8"},"bExactTagOnly":{"type":"bool","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FortDebugInfoKeyValue","parent":"","size":"0x28","members":{"Key":{"type":"class FString","offset":"0x0"},"Value":{"type":"class FString","offset":"0x10"},"Category":{"type":"enum class EFortDebugInfoCategory","offset":"0x20"},"pad_21":{"type":"uint8_t","offset":"0x21"}},"functions":{}}

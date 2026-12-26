@@ -1,0 +1,1 @@
+{"name":"UMassEntityZoneGraphSpawnPointsGenerator","parent":"UMassEntitySpawnDataGeneratorBase","size":"0x48","members":{"pad_2d":{"type":"uint8_t","offset":"0x2d"},"TagFilter":{"type":"struct FZoneGraphTagFilter","offset":"0x30"},"MinGap":{"type":"float","offset":"0x3c"},"MaxGap":{"type":"float","offset":"0x40"},"pad_44":{"type":"uint8_t","offset":"0x44"}},"functions":{}}

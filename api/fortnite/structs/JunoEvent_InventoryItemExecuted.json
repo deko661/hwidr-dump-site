@@ -1,0 +1,1 @@
+{"name":"JunoEvent_InventoryItemExecuted","parent":"","size":"0x50","members":{"ItemExecuted":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"UniquePlayerId":{"type":"struct FUniqueNetIdRepl","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortMenuRoot","parent":"UConfigurable","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"FlowSteps":{"type":"struct FFlowSteps","offset":"0x28"},"Extensions":{"type":"struct TArray<struct FConfigurablePtr>","offset":"0x38"},"bRequestPersistentUI":{"type":"bool","offset":"0x48"},"pad_49":{"type":"uint8_t","offset":"0x49"}},"functions":{}}

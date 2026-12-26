@@ -1,0 +1,1 @@
+{"name":"FortHotfixableInjectionEQSFloatParam","parent":"","size":"0x30","members":{"ParamName":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Value":{"type":"struct FScalableFloat","offset":"0x8"}},"functions":{}}

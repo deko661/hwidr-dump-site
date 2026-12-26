@@ -1,0 +1,1 @@
+{"name":"UFortGameplayAbility_ClusterLauncherBeam","parent":"UFortGameplayAbility","size":"0xb48","members":{"BeamTraceCollisionChannel":{"type":"uint8_t","offset":"0xb40"},"pad_b41":{"type":"uint8_t","offset":"0xb41"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"F_NetworkedClientShotResult","parent":"","size":"0xA8","members":{"ShotID":{"type":"std::uint8_t","offset":"0x0"},"ShotMetadata":{"type":"std::uint8_t","offset":"0x8"}},"functions":{}}

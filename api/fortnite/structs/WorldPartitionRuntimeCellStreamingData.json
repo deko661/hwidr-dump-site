@@ -1,0 +1,1 @@
+{"name":"WorldPartitionRuntimeCellStreamingData","parent":"","size":"0x28","members":{"PackageName":{"type":"class FString","offset":"0x0"},"WorldAsset":{"type":"struct FSoftObjectPath","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EGender","values":{"Male":"0","Other":"1","Precise":"2","ERigLogicFloatingPointModel_MAX":"3"},"content":"// Enum /Script/RigLogicModule.EGender\nenum class EGender : uint8_t\n{\n\tMale = 0,\n\tOther = 1,\n\tPrecise = 2,\n\tERigLogicFloatingPointModel_MAX = 3,\n};"}

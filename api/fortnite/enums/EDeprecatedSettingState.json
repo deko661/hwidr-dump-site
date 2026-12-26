@@ -1,0 +1,1 @@
+{"name":"EDeprecatedSettingState","values":{"None":"0","TextOnly":"1","EDeprecatedSettingState_MAX":"2","Unset":"4"},"content":"// Enum /Script/FortniteUI.EDeprecatedSettingState\nenum class EDeprecatedSettingState : uint8_t\n{\n\tNone = 0,\n\tTextOnly = 1,\n\tEDeprecatedSettingState_MAX = 2,\n\tUnset = 4,\n};"}

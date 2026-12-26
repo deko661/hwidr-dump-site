@@ -1,0 +1,1 @@
+{"name":"UFortBTService_Crouch","parent":"UBTService","size":"0xa0","members":{"pad_69":{"type":"uint8_t","offset":"0x69"},"EnterShouldCrouch":{"type":"struct FValueOrBBKey_Bool","offset":"0x70"},"ExitShouldCrouch":{"type":"struct FValueOrBBKey_Bool","offset":"0x88"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FGameLogBuildSample","parent":"FGameLogPlayerSampleBase","size":"0x60","members":{"TheSample":{"type":"struct FBuildEvent","offset":"0x30"}},"functions":{}}

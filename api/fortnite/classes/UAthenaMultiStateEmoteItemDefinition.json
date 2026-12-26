@@ -1,0 +1,1 @@
+{"name":"UAthenaMultiStateEmoteItemDefinition","parent":"UAthenaDanceItemDefinition","size":"0x648","members":{"EmoteStageList":{"type":"struct TArray<struct TSoftObjectPtr<class UObject>>","offset":"0x630"},"pad_640":{"type":"uint8_t","offset":"0x640"}},"functions":{}}

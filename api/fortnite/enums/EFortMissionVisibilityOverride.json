@@ -1,0 +1,1 @@
+{"name":"EFortMissionVisibilityOverride","values":{"Visible":"0","Max_None":"1","WindowClickOrHold":"2","InstantClick":"3"},"content":"// Enum /Script/FortniteGame.EFortMissionVisibilityOverride\nenum class EFortMissionVisibilityOverride : uint8_t\n{\n\tVisible = 0,\n\tMax_None = 1,\n\tWindowClickOrHold = 2,\n\tInstantClick = 3,\n};"}

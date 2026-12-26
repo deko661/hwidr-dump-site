@@ -1,0 +1,1 @@
+{"name":"ELumenRayLightingMode","values":{"SurfaceCache":"0","HitLighting":"2","SceneColor":"1","ELumenScreenTracingSource_MAX":"3"},"content":"// Enum /Script/Engine.ELumenRayLightingMode\nenum class ELumenRayLightingMode : uint8_t\n{\n\tSurfaceCache = 0,\n\tHitLighting = 2,\n\tSceneColor = 1,\n\tELumenScreenTracingSource_MAX = 3,\n};"}

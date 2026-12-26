@@ -1,0 +1,1 @@
+{"name":"FKnockbackMutatorData","parent":"FFastArraySerializerItem","size":"0x20","members":{"pad_c":{"type":"uint8_t","offset":"0xc"},"Pawn":{"type":"class APawn*","offset":"0x10"},"KnockbackMultiplier":{"type":"float","offset":"0x18"},"pad_1c":{"type":"uint8_t","offset":"0x1c"}},"functions":{}}

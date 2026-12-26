@@ -1,0 +1,1 @@
+{"name":"EPCGMaxNumUniqueValuesSource","values":{"Invalid":"0","ExplicitMaxValue":"1","EPCGMaxNumUniqueValuesSource_MAX":"2","MergeAllTags":"4"},"content":"// Enum /Script/PCG.EPCGMaxNumUniqueValuesSource\nenum class EPCGMaxNumUniqueValuesSource : uint8_t\n{\n\tInvalid = 0,\n\tExplicitMaxValue = 1,\n\tEPCGMaxNumUniqueValuesSource_MAX = 2,\n\tMergeAllTags = 4,\n};"}

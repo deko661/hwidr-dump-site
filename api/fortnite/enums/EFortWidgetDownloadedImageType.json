@@ -1,0 +1,1 @@
+{"name":"EFortWidgetDownloadedImageType","values":{"Poster":"0","EFortWidgetDownloadedImageType_MAX":"1","IOS":"2"},"content":"// Enum /Script/FortniteUI.EFortWidgetDownloadedImageType\nenum class EFortWidgetDownloadedImageType : uint8_t\n{\n\tPoster = 0,\n\tEFortWidgetDownloadedImageType_MAX = 1,\n\tIOS = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UNiagaraDataInterfaceArraySpawnBurst","parent":"UNiagaraDataInterfaceArray","size":"0x60","members":{"SpawnData":{"type":"struct TArray<struct FNiagaraArraySpawnBurstEntry>","offset":"0x50"}},"functions":{}}

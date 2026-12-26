@@ -1,0 +1,1 @@
+{"name":"UJunoBarnAssignmentListObject","parent":"UObject","size":"0x80","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Icon":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x50"},"pad_70":{"type":"uint8_t","offset":"0x70"},"AnimalActor":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x74"},"pad_7c":{"type":"uint8_t","offset":"0x7c"}},"functions":{}}

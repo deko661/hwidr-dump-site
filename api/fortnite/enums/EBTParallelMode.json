@@ -1,0 +1,1 @@
+{"name":"EBTParallelMode","values":{"AbortBackground":"0","EBTParallelMode_MAX":"1","NeverReset":"2"},"content":"// Enum /Script/AIModule.EBTParallelMode\nenum class EBTParallelMode : uint8_t\n{\n\tAbortBackground = 0,\n\tEBTParallelMode_MAX = 1,\n\tNeverReset = 2,\n};"}

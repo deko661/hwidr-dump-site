@@ -1,0 +1,1 @@
+{"name":"FGameplayStateMachineItem","parent":"FFastArraySerializerItem","size":"0x20","members":{"pad_c":{"type":"uint8_t","offset":"0xc"},"StateMachine":{"type":"class UGameplayStateMachine*","offset":"0x10"},"BeginStateDelay":{"type":"float","offset":"0x18"},"InitializationTime":{"type":"float","offset":"0x1c"}},"functions":{}}

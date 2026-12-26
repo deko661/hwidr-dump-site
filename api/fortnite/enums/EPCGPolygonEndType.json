@@ -1,0 +1,1 @@
+{"name":"EPCGPolygonEndType","values":{"Polygon":"0","Square":"1","EPCGPolygonEndType_MAX":"2","Union":"4"},"content":"// Enum /Script/PCG.EPCGPolygonEndType\nenum class EPCGPolygonEndType : uint8_t\n{\n\tPolygon = 0,\n\tSquare = 1,\n\tEPCGPolygonEndType_MAX = 2,\n\tUnion = 4,\n};"}

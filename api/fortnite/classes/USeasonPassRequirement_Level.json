@@ -1,0 +1,1 @@
+{"name":"USeasonPassRequirement_Level","parent":"USeasonPassRequirementBase","size":"0x60","members":{"RequiredLevel":{"type":"int32_t","offset":"0x48"},"pad_4c":{"type":"uint8_t","offset":"0x4c"},"LockTextOverride":{"type":"class FText","offset":"0x50"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortMobileActionButtonBehavior_SecondaryAbility","parent":"UFortMobileActionButtonBehavior","size":"0x300","members":{"PawnSpriteOverrides":{"type":"struct TArray<struct FIconPicker>","offset":"0x2e8"},"bShouldOverrideVisibility":{"type":"bool","offset":"0x2f8"},"pad_2f9":{"type":"uint8_t","offset":"0x2f9"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UInterchangeResultsContainer","parent":"UObject","size":"0x60","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Results":{"type":"struct TArray<class UInterchangeResult*>","offset":"0x50"}},"functions":{}}

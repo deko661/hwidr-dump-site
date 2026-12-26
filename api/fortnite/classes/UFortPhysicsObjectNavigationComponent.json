@@ -1,0 +1,1 @@
+{"name":"UFortPhysicsObjectNavigationComponent","parent":"UFortNavModifierComponent","size":"0x270","members":{"pad_1e0":{"type":"uint8_t","offset":"0x1e0"},"PhysicsObjectComponent":{"type":"class UFortPhysicsObjectComponent*","offset":"0x268"}},"functions":{}}

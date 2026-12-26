@@ -1,0 +1,1 @@
+{"name":"UFortContextualTutorialDefinition_Completable","parent":"UFortContextualTutorialDefinition","size":"0x110","members":{"CompletionEventsToTrack":{"type":"struct FGameplayTagContainer","offset":"0xf0"}},"functions":{}}

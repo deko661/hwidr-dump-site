@@ -1,0 +1,1 @@
+{"name":"UOptimusNodeSubGraph","parent":"UOptimusNodeGraph","size":"0x148","members":{"pad_78":{"type":"uint8_t","offset":"0x78"},"InputBindings":{"type":"struct FOptimusParameterBindingArray","offset":"0x98"},"OutputBindings":{"type":"struct FOptimusParameterBindingArray","offset":"0xa8"},"pad_b8":{"type":"uint8_t","offset":"0xb8"}},"functions":{}}

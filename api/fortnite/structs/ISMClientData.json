@@ -1,0 +1,1 @@
+{"name":"ISMClientData","parent":"","size":"0x10","members":{"Instances":{"type":"struct TArray<struct FISMClientInstance>","offset":"0x0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UPetSyncedDanceItemDefinition","parent":"UAthenaDanceItemDefinition","size":"0x650","members":{"DefaultPetAnimation":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x630"}},"functions":{}}

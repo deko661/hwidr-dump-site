@@ -1,0 +1,1 @@
+{"name":"EFortAIWaveProgressSection","values":{"SectionOne":"0","Max_None":"1","None":"2","EFortAthenaAIObjectTrackerQueryOrder_MAX":"3"},"content":"// Enum /Script/FortniteAI.EFortAIWaveProgressSection\nenum class EFortAIWaveProgressSection : uint8_t\n{\n\tSectionOne = 0,\n\tMax_None = 1,\n\tNone = 2,\n\tEFortAthenaAIObjectTrackerQueryOrder_MAX = 3,\n};"}

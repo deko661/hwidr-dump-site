@@ -1,0 +1,1 @@
+{"name":"UDelMarBTTask_VehicleBase","parent":"UBTTaskNode","size":"0xa0","members":{"pad_69":{"type":"uint8_t","offset":"0x69"},"VehicleKey":{"type":"struct FBlackboardKeySelector","offset":"0x70"},"DelMarVehicle":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x98"}},"functions":{}}

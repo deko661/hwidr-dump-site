@@ -1,0 +1,1 @@
+{"name":"UFortGameFeatureAction_AddCategoryTableToConfig","parent":"UGameFeatureAction","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ConfigToCategoryTableDatas":{"type":"uint8_t>","offset":"0x28"},"StartVersion":{"type":"struct FFortReleaseVersion","offset":"0x38"},"EndVersion":{"type":"struct FFortReleaseVersion","offset":"0x3c"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UVkConversationNode_Material","parent":"UFortConversationTaskNode","size":"0x178","members":{"MaterialIndex":{"type":"int32_t","offset":"0x170"},"PortraitSelection":{"type":"enum class ConversationDeviceMaterialSelection","offset":"0x174"}},"functions":{}}

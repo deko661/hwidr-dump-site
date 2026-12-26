@@ -1,0 +1,1 @@
+{"name":"UNetworkMetricsBaseListener","parent":"UObject","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"IntervalSeconds":{"type":"double","offset":"0x28"},"Mutators":{"type":"struct TArray<struct FInstancedStruct>","offset":"0x30"}},"functions":{}}

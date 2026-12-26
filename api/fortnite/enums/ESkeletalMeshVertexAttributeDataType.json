@@ -1,0 +1,1 @@
+{"name":"ESkeletalMeshVertexAttributeDataType","values":{"Float":"0","NUInt8":"1","Exclusive":"2","ESkinCacheDefaultBehavior_MAX":"3"},"content":"// Enum /Script/Engine.ESkeletalMeshVertexAttributeDataType\nenum class ESkeletalMeshVertexAttributeDataType : uint8_t\n{\n\tFloat = 0,\n\tNUInt8 = 1,\n\tExclusive = 2,\n\tESkinCacheDefaultBehavior_MAX = 3,\n};"}

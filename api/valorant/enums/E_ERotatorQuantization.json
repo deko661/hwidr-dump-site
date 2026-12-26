@@ -1,0 +1,1 @@
+{"name":"E_ERotatorQuantization","values":{"ByteComponents":"0","ShortComponents":"1","ERotatorQuantization_MAX":"2"},"content":"// Object index 11296\n    enum class E_ERotatorQuantization : std::uint8_t\n    {\n        ByteComponents = 0,\n        ShortComponents = 1,\n        ERotatorQuantization_MAX = 2,\n    };"}

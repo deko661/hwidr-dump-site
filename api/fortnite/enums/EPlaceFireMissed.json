@@ -1,0 +1,1 @@
+{"name":"EPlaceFireMissed","values":{"None":"0","Right":"1","Down":"2","UpRight":"3","DownRight":"4"},"content":"// Enum /Script/CustomControlsRuntime.EPlaceFireMissed\nenum class EPlaceFireMissed : uint8_t\n{\n\tNone = 0,\n\tRight = 1,\n\tDown = 2,\n\tUpRight = 3,\n\tDownRight = 4,\n};"}

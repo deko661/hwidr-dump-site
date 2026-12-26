@@ -1,0 +1,1 @@
+{"name":"EPolylineGraphEdgeSide","values":{"Start":"0","Count":"1","PositiveX":"2","CurrentTargetDirection":"3"},"content":"// Enum /Script/PolylineGraphRuntime.EPolylineGraphEdgeSide\nenum class EPolylineGraphEdgeSide : uint8_t\n{\n\tStart = 0,\n\tCount = 1,\n\tPositiveX = 2,\n\tCurrentTargetDirection = 3,\n};"}

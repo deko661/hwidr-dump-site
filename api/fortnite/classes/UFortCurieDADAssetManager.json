@@ -1,0 +1,1 @@
+{"name":"UFortCurieDADAssetManager","parent":"UGameInstanceSubsystem","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"DADAssets":{"type":"struct TArray<class UCurieManagerComponentConfig*>","offset":"0x30"}},"functions":{}}

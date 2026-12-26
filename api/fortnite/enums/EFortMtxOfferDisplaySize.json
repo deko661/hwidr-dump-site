@@ -1,0 +1,1 @@
+{"name":"EFortMtxOfferDisplaySize","values":{"Small":"0","Large":"1","Available":"2","Unavailable_ParentalControls":"3"},"content":"// Enum /Script/FortniteUI.EFortMtxOfferDisplaySize\nenum class EFortMtxOfferDisplaySize : uint8_t\n{\n\tSmall = 0,\n\tLarge = 1,\n\tAvailable = 2,\n\tUnavailable_ParentalControls = 3,\n};"}

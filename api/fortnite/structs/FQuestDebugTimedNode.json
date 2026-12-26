@@ -1,0 +1,1 @@
+{"name":"FQuestDebugTimedNode","parent":"FQuestDebugObjectiveNode","size":"0x58","members":{"TimeRemaining":{"type":"double","offset":"0x48"},"TimeLimit":{"type":"double","offset":"0x50"}},"functions":{}}

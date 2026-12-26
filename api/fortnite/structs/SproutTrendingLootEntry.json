@@ -1,0 +1,1 @@
+{"name":"SproutTrendingLootEntry","parent":"","size":"0x30","members":{"LootEntry":{"type":"struct FSproutLootEntry","offset":"0x0"},"bShouldStompIdenticalLootItemRewards":{"type":"bool","offset":"0x28"},"pad_29":{"type":"uint8_t","offset":"0x29"}},"functions":{}}

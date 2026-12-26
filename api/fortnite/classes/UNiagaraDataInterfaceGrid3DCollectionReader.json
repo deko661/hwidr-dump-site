@@ -1,0 +1,1 @@
+{"name":"UNiagaraDataInterfaceGrid3DCollectionReader","parent":"UNiagaraDataInterfaceGrid3DCollection","size":"0xc8","members":{"pad_92":{"type":"uint8_t","offset":"0x92"},"EmitterName":{"type":"class FString","offset":"0xa8"},"DIName":{"type":"class FString","offset":"0xb8"}},"functions":{}}

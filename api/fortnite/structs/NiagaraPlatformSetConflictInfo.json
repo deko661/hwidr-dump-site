@@ -1,0 +1,1 @@
+{"name":"NiagaraPlatformSetConflictInfo","parent":"","size":"0x18","members":{"SetAIndex":{"type":"int32_t","offset":"0x0"},"SetBIndex":{"type":"int32_t","offset":"0x4"},"Conflicts":{"type":"struct TArray<struct FNiagaraPlatformSetConflictEntry>","offset":"0x8"}},"functions":{}}

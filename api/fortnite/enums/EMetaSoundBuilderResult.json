@@ -1,0 +1,1 @@
+{"name":"EMetaSoundBuilderResult","values":{"Succeeded":"0","EMetaSoundBuilderResult_MAX":"1","Error":"2"},"content":"// Enum /Script/MetasoundEngine.EMetaSoundBuilderResult\nenum class EMetaSoundBuilderResult : uint8_t\n{\n\tSucceeded = 0,\n\tEMetaSoundBuilderResult_MAX = 1,\n\tError = 2,\n};"}

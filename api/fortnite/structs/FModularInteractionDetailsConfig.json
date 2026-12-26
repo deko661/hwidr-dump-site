@@ -1,0 +1,1 @@
+{"name":"FModularInteractionDetailsConfig","parent":"FModularInteractionDetails","size":"0xd0","members":{"pad_3a":{"type":"uint8_t","offset":"0x3a"},"RequestorTagQuery":{"type":"struct FGameplayTagQuery","offset":"0x40"},"InteractableTagQuery":{"type":"struct FGameplayTagQuery","offset":"0x88"}},"functions":{}}

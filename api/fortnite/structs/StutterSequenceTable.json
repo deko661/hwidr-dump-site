@@ -1,0 +1,1 @@
+{"name":"StutterSequenceTable","parent":"","size":"0x18","members":{"CaptureDuration":{"type":"enum class EMusicTimeSpanLengthUnits","offset":"0x0"},"ResetOnCompletion":{"type":"bool","offset":"0x1"},"pad_2":{"type":"uint8_t","offset":"0x2"},"Stutters":{"type":"struct TArray<struct FStutterSequenceEntry>","offset":"0x8"}},"functions":{}}

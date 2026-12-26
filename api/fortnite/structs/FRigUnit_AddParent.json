@@ -1,0 +1,1 @@
+{"name":"FRigUnit_AddParent","parent":"FRigUnit_DynamicHierarchyBaseMutable","size":"0x28","members":{"Child":{"type":"struct FRigElementKey","offset":"0x10"},"Parent":{"type":"struct FRigElementKey","offset":"0x18"},"DisplayLabel":{"type":"struct FName","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"}},"functions":{}}

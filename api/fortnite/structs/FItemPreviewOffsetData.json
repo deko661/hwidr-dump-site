@@ -1,0 +1,1 @@
+{"name":"FItemPreviewOffsetData","parent":"FContextualItemData","size":"0x38","members":{"PivotOffset":{"type":"struct FVector","offset":"0x0"},"RotationOffset":{"type":"struct FRotator","offset":"0x18"},"Scale":{"type":"float","offset":"0x30"},"pad_34":{"type":"uint8_t","offset":"0x34"}},"functions":{}}

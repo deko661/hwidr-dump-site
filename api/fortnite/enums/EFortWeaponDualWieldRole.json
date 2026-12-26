@@ -1,0 +1,1 @@
+{"name":"EFortWeaponDualWieldRole","values":{"Primary":"0","EFortWeaponDualWieldRole_MAX":"1","Consumable":"2"},"content":"// Enum /Script/DualWieldingRuntime.EFortWeaponDualWieldRole\nenum class EFortWeaponDualWieldRole : uint8_t\n{\n\tPrimary = 0,\n\tEFortWeaponDualWieldRole_MAX = 1,\n\tConsumable = 2,\n};"}

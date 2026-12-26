@@ -1,0 +1,1 @@
+{"name":"UFortLootWorldSubsystem","parent":"UWorldSubsystem","size":"0x70","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CalendarEventsLootPackageOverrides_Map":{"type":"uint8_t>","offset":"0x50"},"CalendarEventsLootTierDataOverrides_Map":{"type":"uint8_t>","offset":"0x60"}},"functions":{}}

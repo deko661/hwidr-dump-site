@@ -1,0 +1,1 @@
+{"name":"AFortCreativeEditCameraController","parent":"AFortFirstPersonCameraController","size":"0x538","members":{"pad_49c":{"type":"uint8_t","offset":"0x49c"},"WantsToImmersiveEdit":{"type":"struct FCreativeOptionVariableBase","offset":"0x508"},"pad_510":{"type":"uint8_t","offset":"0x510"}},"functions":{}}

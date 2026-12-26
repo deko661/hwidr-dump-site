@@ -1,0 +1,1 @@
+{"name":"StateTreeGetActorLocationPropertyFunctionInstanceData","parent":"","size":"0x20","members":{"Input":{"type":"class AActor*","offset":"0x0"},"Output":{"type":"struct FVector","offset":"0x8"}},"functions":{}}

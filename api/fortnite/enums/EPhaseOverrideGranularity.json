@@ -1,0 +1,1 @@
+{"name":"EPhaseOverrideGranularity","values":{"GamePhase":"0","EPhaseOverrideGranularity_MAX":"1","DeleteAllTrackedPickups":"2"},"content":"// Enum /Script/FortniteGame.EPhaseOverrideGranularity\nenum class EPhaseOverrideGranularity : uint8_t\n{\n\tGamePhase = 0,\n\tEPhaseOverrideGranularity_MAX = 1,\n\tDeleteAllTrackedPickups = 2,\n};"}

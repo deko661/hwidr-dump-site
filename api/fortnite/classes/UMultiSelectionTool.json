@@ -1,0 +1,1 @@
+{"name":"UMultiSelectionTool","parent":"UInteractiveTool","size":"0xc8","members":{"pad_78":{"type":"uint8_t","offset":"0x78"},"Targets":{"type":"struct TArray<class UToolTarget*>","offset":"0xb8"}},"functions":{}}

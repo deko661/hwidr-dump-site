@@ -1,0 +1,1 @@
+{"name":"EFortElementalDamageType","values":{"None":"0","Ice":"1","Energy":"2","SpawnPointsPercentageCurve":"4","Burst":"5"},"content":"// Enum /Script/FortniteGame.EFortElementalDamageType\nenum class EFortElementalDamageType : uint8_t\n{\n\tNone = 0,\n\tIce = 1,\n\tEnergy = 2,\n\tSpawnPointsPercentageCurve = 4,\n\tBurst = 5,\n};"}

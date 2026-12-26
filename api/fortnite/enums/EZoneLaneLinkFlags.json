@@ -1,0 +1,1 @@
+{"name":"EZoneLaneLinkFlags","values":{"None":"4","Left":"255","Splitting":"1","OppositeDirection":"2","Outgoing":"8","Adjacent":"16"},"content":"// Enum /script/ZoneGraph.EZoneLaneLinkFlags\nenum class EZoneLaneLinkFlags : uint8_t\n{\n\tNone = 0,\n\tLeft = 255,\n\tSplitting = 1,\n\tOppositeDirection = 2,\n\tNone = 4,\n\tOutgoing = 8,\n\tAdjacent = 16,\n};"}

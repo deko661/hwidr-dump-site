@@ -1,0 +1,1 @@
+{"name":"EFortEncounterUtilitiesMode","values":{"LockedOnly":"0","EFortEncounterUtilitiesMode_MAX":"1","ENCRYPTED":"2"},"content":"// Enum /Script/FortniteGame.EFortEncounterUtilitiesMode\nenum class EFortEncounterUtilitiesMode : uint8_t\n{\n\tLockedOnly = 0,\n\tEFortEncounterUtilitiesMode_MAX = 1,\n\tENCRYPTED = 2,\n};"}

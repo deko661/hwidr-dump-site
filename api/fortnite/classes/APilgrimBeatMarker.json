@@ -1,0 +1,1 @@
+{"name":"APilgrimBeatMarker","parent":"APilgrimTrackItem","size":"0x2f0","members":{"pad_2e4":{"type":"uint8_t","offset":"0x2e4"},"ParentNowBar":{"type":"class APilgrimNowBar*","offset":"0x2e8"}},"functions":{}}

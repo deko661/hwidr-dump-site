@@ -1,0 +1,1 @@
+{"name":"FortInGamePerkDisplayData","parent":"","size":"0x10","members":{"PerkDisplayType":{"type":"enum class EFortHeroPerkDisplayType","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"Index":{"type":"int32_t","offset":"0x4"},"Row":{"type":"int32_t","offset":"0x8"},"Column":{"type":"int32_t","offset":"0xc"}},"functions":{}}

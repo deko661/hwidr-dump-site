@@ -1,0 +1,1 @@
+{"name":"EGeometryScriptClusterSimplifyConstraintLevel","values":{"Fixed":"0","Free":"1","EnableAllMatching":"2","UseSource":"3"},"content":"// Enum /Script/GeometryScriptingCore.EGeometryScriptClusterSimplifyConstraintLevel\nenum class EGeometryScriptClusterSimplifyConstraintLevel : uint8_t\n{\n\tFixed = 0,\n\tFree = 1,\n\tEnableAllMatching = 2,\n\tUseSource = 3,\n};"}

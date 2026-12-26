@@ -1,0 +1,1 @@
+{"name":"PhysicsControlSetUpdate","parent":"","size":"0x18","members":{"SetName":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Names":{"type":"struct TArray<struct FName>","offset":"0x8"}},"functions":{}}

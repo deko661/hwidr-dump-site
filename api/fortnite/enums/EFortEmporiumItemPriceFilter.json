@@ -1,0 +1,1 @@
+{"name":"EFortEmporiumItemPriceFilter","values":{"Invalid":"0","Premium":"1","EFortEmporiumItemPriceFilter_MAX":"2","MCP":"256"},"content":"// Enum /Script/CreativeEmporiumUI.EFortEmporiumItemPriceFilter\nenum class EFortEmporiumItemPriceFilter : uint16_t\n{\n\tInvalid = 0,\n\tPremium = 1,\n\tEFortEmporiumItemPriceFilter_MAX = 2,\n\tMCP = 256,\n};"}

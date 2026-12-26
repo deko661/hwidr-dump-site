@@ -1,0 +1,1 @@
+{"name":"FFortSquadIconData","parent":"FTableRowBase","size":"0x430","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Brush":{"type":"struct FFortMultiSizeBrush","offset":"0x10"}},"functions":{}}

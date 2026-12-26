@@ -1,0 +1,1 @@
+{"name":"DetailedMetricInformation","parent":"","size":"0x10","members":{"MetricStates":{"type":"struct TArray<struct FMetricStateInformation>","offset":"0x0"}},"functions":{}}

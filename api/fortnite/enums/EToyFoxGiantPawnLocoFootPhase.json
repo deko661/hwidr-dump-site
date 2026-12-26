@@ -1,0 +1,1 @@
+{"name":"EToyFoxGiantPawnLocoFootPhase","values":{"LPass":"0","RPass":"1","EToyFoxGiantPawnLocoFootPhase_MAX":"2","Walking":"4"},"content":"// Enum /Script/ToyFoxGameplayRuntime.EToyFoxGiantPawnLocoFootPhase\nenum class EToyFoxGiantPawnLocoFootPhase : uint8_t\n{\n\tLPass = 0,\n\tRPass = 1,\n\tEToyFoxGiantPawnLocoFootPhase_MAX = 2,\n\tWalking = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EEnvOverlapShape","values":{"Box":"0","Capsule":"1","All":"2","Best25Pct":"3"},"content":"// Enum /Script/AIModule.EEnvOverlapShape\nenum class EEnvOverlapShape : uint8_t\n{\n\tBox = 0,\n\tCapsule = 1,\n\tAll = 2,\n\tBest25Pct = 3,\n};"}

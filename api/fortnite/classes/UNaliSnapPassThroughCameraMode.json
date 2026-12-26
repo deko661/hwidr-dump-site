@@ -1,0 +1,1 @@
+{"name":"UNaliSnapPassThroughCameraMode","parent":"UFortCameraMode","size":"0xe8","members":{"pad_91":{"type":"uint8_t","offset":"0x91"}},"functions":{}}

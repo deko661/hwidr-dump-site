@@ -1,0 +1,1 @@
+{"name":"EPropertyAccessChangeNotifyMode","values":{"Default":"0","Always":"1","Exclusive":"2","Open":"3"},"content":"// Enum /Script/CoreUObject.EPropertyAccessChangeNotifyMode\nenum class EPropertyAccessChangeNotifyMode : uint8_t\n{\n\tDefault = 0,\n\tAlways = 1,\n\tExclusive = 2,\n\tOpen = 3,\n};"}

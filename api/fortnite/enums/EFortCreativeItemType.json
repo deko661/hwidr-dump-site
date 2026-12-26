@@ -1,0 +1,1 @@
+{"name":"EFortCreativeItemType","values":{"Chest":"0","Collection":"1","NoCreativeItems":"2","Default":"4","Medium":"5"},"content":"// Enum /Script/FortniteUI.EFortCreativeItemType\nenum class EFortCreativeItemType : uint8_t\n{\n\tChest = 0,\n\tCollection = 1,\n\tNoCreativeItems = 2,\n\tDefault = 4,\n\tMedium = 5,\n};"}

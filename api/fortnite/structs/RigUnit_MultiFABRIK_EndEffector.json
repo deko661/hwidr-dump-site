@@ -1,0 +1,1 @@
+{"name":"RigUnit_MultiFABRIK_EndEffector","parent":"","size":"0x20","members":{"bone":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Location":{"type":"struct FVector","offset":"0x8"}},"functions":{}}

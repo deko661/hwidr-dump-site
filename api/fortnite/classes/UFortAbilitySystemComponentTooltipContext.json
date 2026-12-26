@@ -1,0 +1,1 @@
+{"name":"UFortAbilitySystemComponentTooltipContext","parent":"UFortTooltipContext","size":"0xc0","members":{"Attribute":{"type":"struct FGameplayAttribute","offset":"0x70"},"ActiveGEHandle":{"type":"struct FActiveGameplayEffectHandle","offset":"0xa8"},"pad_bc":{"type":"uint8_t","offset":"0xbc"}},"functions":{}}

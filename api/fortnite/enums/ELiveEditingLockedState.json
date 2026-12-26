@@ -1,0 +1,1 @@
+{"name":"ELiveEditingLockedState","values":{"Unlocked":"0","Locked":"1","All":"2","Range":"3"},"content":"// Enum /Script/LiveEditObject.ELiveEditingLockedState\nenum class ELiveEditingLockedState : uint8_t\n{\n\tUnlocked = 0,\n\tLocked = 1,\n\tAll = 2,\n\tRange = 3,\n};"}

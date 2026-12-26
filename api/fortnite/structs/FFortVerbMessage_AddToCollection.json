@@ -1,0 +1,1 @@
+{"name":"FFortVerbMessage_AddToCollection","parent":"FVerbMessage","size":"0xc0","members":{"pad_60":{"type":"uint8_t","offset":"0x60"},"ItemDiscovered":{"type":"struct FSubjectTagsPair","offset":"0x80"},"CollectionType":{"type":"struct FGameplayTag","offset":"0xb8"},"bIsNewlyFound":{"type":"bool","offset":"0xbc"},"pad_bd":{"type":"uint8_t","offset":"0xbd"}},"functions":{}}

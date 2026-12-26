@@ -1,0 +1,1 @@
+{"name":"UStatsigTestActorComponent","parent":"UActorComponent","size":"0xe0","members":{"bInitializeAsync":{"type":"bool","offset":"0xb8"},"pad_b9":{"type":"uint8_t","offset":"0xb9"},"SDKKey":{"type":"class FString","offset":"0xc0"},"UserId":{"type":"class FString","offset":"0xd0"}},"functions":{}}

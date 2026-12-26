@@ -1,0 +1,1 @@
+{"name":"UFortAITask_Move","parent":"AITask_MoveTo","size":"0x190","members":{"pad_f0":{"type":"uint8_t","offset":"0xf0"},"MoveConfig":{"type":"struct FFortMoveConfig","offset":"0x140"},"pad_178":{"type":"uint8_t","offset":"0x178"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortGameplayReceiverMessageComponent","parent":"UFortGameplayMessageComponentBase","size":"0x218","members":{"OnGameplayMessageReceived":{"type":"struct FMulticastScriptDelegate","offset":"0x1c8"},"pad_1d8":{"type":"uint8_t","offset":"0x1d8"},"EventFunction":{"type":"struct FFortGameplayReceiverEventFunction","offset":"0x1e8"}},"functions":{}}

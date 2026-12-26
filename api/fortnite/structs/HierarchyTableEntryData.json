@@ -1,0 +1,1 @@
+{"name":"HierarchyTableEntryData","parent":"","size":"0x38","members":{"OwnerTable":{"type":"class UHierarchyTable*","offset":"0x0"},"Payload":{"type":"uint8_t","offset":"0x8"},"Identifier":{"type":"struct FName","offset":"0x20"},"Parent":{"type":"int32_t","offset":"0x24"},"TablePayload":{"type":"struct FInstancedStruct","offset":"0x28"}},"functions":{}}

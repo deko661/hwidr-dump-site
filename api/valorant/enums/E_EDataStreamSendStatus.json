@@ -1,0 +1,1 @@
+{"name":"E_EDataStreamSendStatus","values":{"Send":"0","Pause":"1","EDataStreamSendStatus_MAX":"2"},"content":"// Object index 9481\n    enum class E_EDataStreamSendStatus : std::uint8_t\n    {\n        Send = 0,\n        Pause = 1,\n        EDataStreamSendStatus_MAX = 2,\n    };"}

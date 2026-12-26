@@ -1,0 +1,1 @@
+{"name":"EMeshGroupPaintBrushAreaType","values":{"Connected":"0","EMeshGroupPaintBrushAreaType_MAX":"1","Paint":"2"},"content":"// Enum /Script/MeshModelingTools.EMeshGroupPaintBrushAreaType\nenum class EMeshGroupPaintBrushAreaType : uint8_t\n{\n\tConnected = 0,\n\tEMeshGroupPaintBrushAreaType_MAX = 1,\n\tPaint = 2,\n};"}

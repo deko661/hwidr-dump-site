@@ -1,0 +1,1 @@
+{"name":"MaterialEditorPromotionSettings","parent":"","size":"0x30","members":{"DefaultMaterialAsset":{"type":"struct FFilePath","offset":"0x0"},"DefaultDiffuseTexture":{"type":"struct FFilePath","offset":"0x10"},"DefaultNormalTexture":{"type":"struct FFilePath","offset":"0x20"}},"functions":{}}

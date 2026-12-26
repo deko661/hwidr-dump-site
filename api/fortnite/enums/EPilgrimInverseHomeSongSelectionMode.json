@@ -1,0 +1,1 @@
+{"name":"EPilgrimInverseHomeSongSelectionMode","values":{"HomeScreen":"0","ClearSelection":"1","None":"2","MoveAndCut":"3"},"content":"// Enum /Script/PilgrimInverseUI.EPilgrimInverseHomeSongSelectionMode\nenum class EPilgrimInverseHomeSongSelectionMode : uint8_t\n{\n\tHomeScreen = 0,\n\tClearSelection = 1,\n\tNone = 2,\n\tMoveAndCut = 3,\n};"}

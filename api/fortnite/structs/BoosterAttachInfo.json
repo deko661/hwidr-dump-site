@@ -1,0 +1,1 @@
+{"name":"BoosterAttachInfo","parent":"","size":"0x100","members":{"BoosterSocket":{"type":"struct FBoneSocketTarget","offset":"0x0"},"BoosterPortsNum":{"type":"int32_t","offset":"0x80"},"pad_84":{"type":"uint8_t","offset":"0x84"},"BoosterAttachOverride":{"type":"struct FAttachOverrideInfo","offset":"0x90"}},"functions":{}}

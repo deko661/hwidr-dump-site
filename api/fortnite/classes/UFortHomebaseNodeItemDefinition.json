@@ -1,0 +1,1 @@
+{"name":"UFortHomebaseNodeItemDefinition","parent":"UFortAccountItemDefinition","size":"0x140","members":{"pad_110":{"type":"uint8_t","offset":"0x110"},"LevelData":{"type":"struct TArray<struct FHomebaseNodeLevel>","offset":"0x128"},"DisplayType":{"type":"enum class EHomebaseNodeType","offset":"0x138"},"pad_139":{"type":"uint8_t","offset":"0x139"}},"functions":{}}

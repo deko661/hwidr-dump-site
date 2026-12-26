@@ -1,0 +1,1 @@
+{"name":"UFortSidebarPanelSettings","parent":"UCommonActivatableWidget","size":"0x4b8","members":{"pad_49c":{"type":"uint8_t","offset":"0x49c"},"BladeMenu_MainMenu":{"type":"class UFortBladeMenu_MainMenu*","offset":"0x4b0"}},"functions":{}}

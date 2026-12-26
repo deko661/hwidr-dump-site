@@ -1,0 +1,1 @@
+{"name":"UJunoBuildMenuFilterTab","parent":"UCommonButtonBase","size":"0x15f0","members":{"pad_15d0":{"type":"uint8_t","offset":"0x15d0"},"JunoBangWidget":{"type":"class UJunoBangWidget*","offset":"0x15d8"},"CraftingCategoryFilterViewModel":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x15e0"},"pad_15e8":{"type":"uint8_t","offset":"0x15e8"}},"functions":{}}

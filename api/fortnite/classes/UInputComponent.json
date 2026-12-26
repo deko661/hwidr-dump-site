@@ -1,0 +1,1 @@
+{"name":"UInputComponent","parent":"UActorComponent","size":"0x140","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"CachedKeyToActionInfo":{"type":"struct TArray<struct FCachedKeyToActionInfo>","offset":"0x128"},"pad_138":{"type":"uint8_t","offset":"0x138"}},"functions":{}}

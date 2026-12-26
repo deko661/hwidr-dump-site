@@ -1,0 +1,1 @@
+{"name":"AQosBeaconHost","parent":"AOnlineBeaconHostObject","size":"0x2b0","members":{"pad_2a4":{"type":"uint8_t","offset":"0x2a4"}},"functions":{}}

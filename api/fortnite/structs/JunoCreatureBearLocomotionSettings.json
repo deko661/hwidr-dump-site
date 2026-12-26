@@ -1,0 +1,1 @@
+{"name":"JunoCreatureBearLocomotionSettings","parent":"","size":"0x10","members":{"SpeedGapStart":{"type":"float","offset":"0x0"},"SpeedGapEnd":{"type":"float","offset":"0x4"},"BerserkSpeedGapStart":{"type":"float","offset":"0x8"},"BerserkSpeedGapEnd":{"type":"float","offset":"0xc"}},"functions":{}}

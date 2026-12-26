@@ -1,0 +1,1 @@
+{"name":"UMovieSceneMaterialParameterInstantiatorSystem","parent":"UMovieSceneEntityInstantiatorSystem","size":"0x1d8","members":{"pad_30":{"type":"uint8_t","offset":"0x30"},"DoubleBlenderSystem":{"type":"class UMovieScenePiecewiseDoubleBlenderSystem*","offset":"0x1d0"}},"functions":{}}

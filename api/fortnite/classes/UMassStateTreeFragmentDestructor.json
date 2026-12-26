@@ -1,0 +1,1 @@
+{"name":"UMassStateTreeFragmentDestructor","parent":"UMassObserverProcessor","size":"0x790","members":{"pad_141":{"type":"uint8_t","offset":"0x141"},"SignalSubsystem":{"type":"class UMassSignalSubsystem*","offset":"0x780"},"pad_788":{"type":"uint8_t","offset":"0x788"}},"functions":{}}

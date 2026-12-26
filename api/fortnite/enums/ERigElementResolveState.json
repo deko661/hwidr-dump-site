@@ -1,0 +1,1 @@
+{"name":"ERigElementResolveState","values":{"Unknown":"0","PossibleTarget":"1","Max":"2"},"content":"// Enum /Script/ControlRig.ERigElementResolveState\nenum class ERigElementResolveState : uint8_t\n{\n\tUnknown = 0,\n\tPossibleTarget = 1,\n\tMax = 2,\n};"}

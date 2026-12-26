@@ -1,0 +1,1 @@
+{"name":"FWaveInfillPlaylistOverride","parent":"FTableRowBase","size":"0xa0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PlaylistTagQuery":{"type":"struct FGameplayTagQuery","offset":"0x8"},"PercentChance":{"type":"struct FScalableFloat","offset":"0x50"},"ForceDisableWaveInfill":{"type":"struct FScalableFloat","offset":"0x78"}},"functions":{}}

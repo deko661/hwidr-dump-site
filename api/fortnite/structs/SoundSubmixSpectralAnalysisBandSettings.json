@@ -1,0 +1,1 @@
+{"name":"SoundSubmixSpectralAnalysisBandSettings","parent":"","size":"0x10","members":{"BandFrequency":{"type":"float","offset":"0x0"},"AttackTimeMsec":{"type":"int32_t","offset":"0x4"},"ReleaseTimeMsec":{"type":"int32_t","offset":"0x8"},"QFactor":{"type":"float","offset":"0xc"}},"functions":{}}

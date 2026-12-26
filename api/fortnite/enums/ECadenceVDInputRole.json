@@ -1,0 +1,1 @@
+{"name":"ECadenceVDInputRole","values":{"ClientLocal":"0","ClientSimProxy":"1","ECadenceVDInputRole_MAX":"2","Int":"4"},"content":"// Enum /Script/Cadence.ECadenceVDInputRole\nenum class ECadenceVDInputRole : uint8_t\n{\n\tClientLocal = 0,\n\tClientSimProxy = 1,\n\tECadenceVDInputRole_MAX = 2,\n\tInt = 4,\n};"}

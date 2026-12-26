@@ -1,0 +1,1 @@
+{"name":"UFortMobileHUDWidgetCustomPropertyModel_Bool_CVar","parent":"UFortMobileHUDWidgetCustomPropertyModel_Bool","size":"0x78","members":{"pad_59":{"type":"uint8_t","offset":"0x59"},"RequiredCVar":{"type":"class FString","offset":"0x60"},"RequiredValue":{"type":"bool","offset":"0x70"},"pad_71":{"type":"uint8_t","offset":"0x71"}},"functions":{}}

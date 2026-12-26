@@ -1,0 +1,1 @@
+{"name":"EFabricInteractionToolStates","values":{"Equipped":"0","HoveredDisabled":"1","HoveredInvalid":"2","MomentarySelected":"3","None":"4"},"content":"// Enum /Script/FabricRuntime.EFabricInteractionToolStates\nenum class EFabricInteractionToolStates : uint8_t\n{\n\tEquipped = 0,\n\tHoveredDisabled = 1,\n\tHoveredInvalid = 2,\n\tMomentarySelected = 3,\n\tNone = 4,\n};"}

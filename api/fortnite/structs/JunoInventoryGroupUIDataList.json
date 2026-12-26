@@ -1,0 +1,1 @@
+{"name":"JunoInventoryGroupUIDataList","parent":"","size":"0x50","members":{"AllowedInventoryTags":{"type":"struct FGameplayTagContainer","offset":"0x0"},"ExcludedInventoryTags":{"type":"struct FGameplayTagContainer","offset":"0x20"},"GroupDataList":{"type":"struct TArray<struct FJunoInventoryGroupUIData>","offset":"0x40"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FConvertSelectionTypesToIndexArrayDataflowNode","parent":"FDataflowNode","size":"0x120","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"In":{"type":"struct FDataflowSelectionTypes","offset":"0xe8"},"Out":{"type":"struct TArray<int32_t>","offset":"0x110"}},"functions":{}}

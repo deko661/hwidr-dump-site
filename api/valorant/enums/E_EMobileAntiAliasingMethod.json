@@ -1,0 +1,1 @@
+{"name":"E_EMobileAntiAliasingMethod","values":{"None":"0","FXAA":"1","TemporalAA":"2","MSAA":"3","EMobileAntiAliasingMethod_MAX":"4"},"content":"// Object index 11351\n    enum class E_EMobileAntiAliasingMethod : std::uint8_t\n    {\n        None = 0,\n        FXAA = 1,\n        TemporalAA = 2,\n        MSAA = 3,\n        EMobileAntiAliasingMethod_MAX = 4,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"UInterchangeVolumeTranslatorSettings","parent":"UInterchangeTranslatorSettings","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"bTranslateAdjacentNumberedFiles":{"type":"bool","offset":"0x28"},"pad_29":{"type":"uint8_t","offset":"0x29"},"AnimationID":{"type":"class FString","offset":"0x30"}},"functions":{}}

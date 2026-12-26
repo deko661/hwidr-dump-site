@@ -1,0 +1,1 @@
+{"name":"UFortMediaSubtitlesPlayer","parent":"UObject","size":"0xc8","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SourceSubtitles":{"type":"class UOverlays*","offset":"0x30"},"pad_38":{"type":"uint8_t","offset":"0x38"},"CurrentSubtitleData":{"type":"struct FSubtitleAssetData","offset":"0xa0"}},"functions":{}}

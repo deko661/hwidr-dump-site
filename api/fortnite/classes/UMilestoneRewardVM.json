@@ -1,0 +1,1 @@
+{"name":"UMilestoneRewardVM","parent":"UMVVMViewModelBase","size":"0x80","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ProgressAmountRequired":{"type":"float","offset":"0x68"},"pad_6c":{"type":"uint8_t","offset":"0x6c"},"RewardId":{"type":"class FString","offset":"0x70"}},"functions":{}}

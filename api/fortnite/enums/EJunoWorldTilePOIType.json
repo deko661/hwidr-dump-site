@@ -1,0 +1,1 @@
+{"name":"EJunoWorldTilePOIType","values":{"Overworld":"0","CaveEntrance":"1","FishingSpot":"2","Max":"4","Sum":"5"},"content":"// Enum /Script/JunoProceduralWorld.EJunoWorldTilePOIType\nenum class EJunoWorldTilePOIType : uint8_t\n{\n\tOverworld = 0,\n\tCaveEntrance = 1,\n\tFishingSpot = 2,\n\tMax = 4,\n\tSum = 5,\n};"}

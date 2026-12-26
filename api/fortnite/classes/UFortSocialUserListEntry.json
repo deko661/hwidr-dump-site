@@ -1,0 +1,1 @@
+{"name":"UFortSocialUserListEntry","parent":"UFortPresenceUserListEntry","size":"0x1700","members":{"pad_16e8":{"type":"uint8_t","offset":"0x16e8"},"Image_Lock":{"type":"class UImage*","offset":"0x16f0"},"SocialTagList":{"type":"class USidebarSocialTagListBase*","offset":"0x16f8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UStyleProvider","parent":"UObject","size":"0x58","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"StyleRuleTree":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x40"},"StyleAnimationProvider":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x48"},"StyledWidgetTree":{"type":"class UStyledWidgetTree*","offset":"0x50"}},"functions":{}}

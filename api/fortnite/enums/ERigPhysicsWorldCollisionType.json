@@ -1,0 +1,1 @@
+{"name":"ERigPhysicsWorldCollisionType","values":{"None":"0","Dynamic":"1","ERigPhysicsWorldCollisionType_MAX":"2"},"content":"// Enum /Script/ControlRigPhysics.ERigPhysicsWorldCollisionType\nenum class ERigPhysicsWorldCollisionType : uint8_t\n{\n\tNone = 0,\n\tDynamic = 1,\n\tERigPhysicsWorldCollisionType_MAX = 2,\n};"}

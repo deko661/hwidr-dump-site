@@ -1,0 +1,1 @@
+{"name":"EFortCarryableExplosionTrigger","values":{"Off":"0","Anything":"1","None":"2","Uncrouch":"3"},"content":"// Enum /Script/FortniteGame.EFortCarryableExplosionTrigger\nenum class EFortCarryableExplosionTrigger : uint8_t\n{\n\tOff = 0,\n\tAnything = 1,\n\tNone = 2,\n\tUncrouch = 3,\n};"}

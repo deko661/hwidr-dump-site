@@ -1,0 +1,1 @@
+{"name":"UBoutiquePersonalizationContext","parent":"UBlueprintContextBase","size":"0x108","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Provider":{"type":"struct TScriptInterface<class UObject>","offset":"0x60"},"pad_70":{"type":"uint8_t","offset":"0x70"}},"functions":{}}

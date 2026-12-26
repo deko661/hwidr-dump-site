@@ -1,0 +1,1 @@
+{"name":"RigSocketSettings","parent":"","size":"0x1c","members":{"Name":{"type":"struct FName","offset":"0x0"},"Color":{"type":"struct FLinearColor","offset":"0x4"},"Parent":{"type":"struct FRigElementKey","offset":"0x14"}},"functions":{}}

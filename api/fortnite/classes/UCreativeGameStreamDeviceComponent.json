@@ -1,0 +1,1 @@
+{"name":"UCreativeGameStreamDeviceComponent","parent":"UActorComponent","size":"0xc8","members":{"OnTriggered":{"type":"struct FMulticastScriptDelegate","offset":"0xb8"},"pad_b9":{"type":"uint8_t","offset":"0xb9"},"MinigameLogicComponent":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0xbc"},"pad_c4":{"type":"uint8_t","offset":"0xc4"}},"functions":{}}

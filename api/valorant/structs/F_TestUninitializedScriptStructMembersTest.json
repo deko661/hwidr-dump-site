@@ -1,0 +1,1 @@
+{"name":"F_TestUninitializedScriptStructMembersTest","parent":"","size":"0x18","members":{"UninitializedObjectReference":{"type":"void*","offset":"0x0"},"InitializedObjectReference":{"type":"void*","offset":"0x8"},"UnusedValue":{"type":"float","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

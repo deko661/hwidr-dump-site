@@ -1,0 +1,1 @@
+{"name":"HiddenActors","parent":"","size":"0x18","members":{"RewardEventGraphNode":{"type":"struct FGameplayTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"HiddenActors":{"type":"struct TArray<struct TWeakObjectPtr<class UObject>>","offset":"0x8"}},"functions":{}}

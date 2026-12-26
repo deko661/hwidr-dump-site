@@ -1,0 +1,1 @@
+{"name":"FFortCollectionBookSectionData","parent":"FTableRowBase","size":"0x68","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Name":{"type":"class FText","offset":"0x8"},"SlotRowNames":{"type":"struct TArray<struct FName>","offset":"0x18"},"Rewards":{"type":"struct FFortRewardInfo","offset":"0x28"}},"functions":{}}

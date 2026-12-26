@@ -1,0 +1,1 @@
+{"name":"UFortCompeteUIHabaneroTierOverrideList","parent":"UDataAsset","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TierList":{"type":"uint8_t>","offset":"0x28"},"TopTierTopLeaderboardPositions":{"type":"uint8_t>","offset":"0x38"}},"functions":{}}

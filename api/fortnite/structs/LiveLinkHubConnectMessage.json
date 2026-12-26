@@ -1,0 +1,1 @@
+{"name":"LiveLinkHubConnectMessage","parent":"","size":"0x80","members":{"ClientInfo":{"type":"struct FLiveLinkClientInfoMessage","offset":"0x0"},"ControlEndpoint":{"type":"class FString","offset":"0x60"},"SourceGuid":{"type":"struct FGuid","offset":"0x70"}},"functions":{}}

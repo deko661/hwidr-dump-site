@@ -1,0 +1,1 @@
+{"name":"AFortPlayerControllerDeployableBase","parent":"AFortPlayerControllerPvE","size":"0x3d20","members":{"pad_3cb9":{"type":"uint8_t","offset":"0x3cb9"},"CurrentPlot":{"type":"class ADeployableBasePlot*","offset":"0x3cc0"},"PreviousPlot":{"type":"class ADeployableBasePlot*","offset":"0x3cc8"},"pad_3cd0":{"type":"uint8_t","offset":"0x3cd0"}},"functions":{}}

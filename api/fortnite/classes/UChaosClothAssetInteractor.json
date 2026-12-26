@@ -1,0 +1,1 @@
+{"name":"UChaosClothAssetInteractor","parent":"UClothingInteractor","size":"0x60","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ChildModelInteractors":{"type":"struct TArray<class UChaosClothAssetInteractor*>","offset":"0x30"},"pad_40":{"type":"uint8_t","offset":"0x40"}},"functions":{}}

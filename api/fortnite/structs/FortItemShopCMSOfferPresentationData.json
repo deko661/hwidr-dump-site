@@ -1,0 +1,1 @@
+{"name":"FortItemShopCMSOfferPresentationData","parent":"","size":"0x20","members":{"VisualId":{"type":"class FString","offset":"0x0"},"Presentations":{"type":"struct TArray<struct FFortItemShopCMSOfferPresentation>","offset":"0x10"}},"functions":{}}

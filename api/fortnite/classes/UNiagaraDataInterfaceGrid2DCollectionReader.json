@@ -1,0 +1,1 @@
+{"name":"UNiagaraDataInterfaceGrid2DCollectionReader","parent":"UNiagaraDataInterfaceGrid2DCollection","size":"0xc0","members":{"EmitterName":{"type":"class FString","offset":"0xa0"},"DIName":{"type":"class FString","offset":"0xb0"}},"functions":{}}

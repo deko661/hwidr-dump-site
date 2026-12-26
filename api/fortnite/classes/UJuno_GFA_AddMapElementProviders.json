@@ -1,0 +1,1 @@
+{"name":"UJuno_GFA_AddMapElementProviders","parent":"UFortUIGameFeatureAction","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ElementProviders":{"type":"struct TArray<uint8_t>","offset":"0x30"},"LoadedElementProviders":{"type":"struct TArray<class UJunoMapElementProviderBase*>","offset":"0x40"}},"functions":{}}

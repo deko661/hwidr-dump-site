@@ -1,0 +1,1 @@
+{"name":"UBTDecorator_Loop","parent":"UBTDecorator","size":"0xa0","members":{"pad_65":{"type":"uint8_t","offset":"0x65"},"NumLoops":{"type":"struct FValueOrBBKey_Int32","offset":"0x68"},"bInfiniteLoop":{"type":"bool","offset":"0x80"},"pad_81":{"type":"uint8_t","offset":"0x81"},"InfiniteLoopTimeoutTime":{"type":"struct FValueOrBBKey_Float","offset":"0x88"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"AuroraPurchaseInvoiceRequested","parent":"","size":"0x10","members":{"Invoice":{"type":"struct FInstancedStruct","offset":"0x0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ESkydivingDirection","values":{"Center":"0","Left":"1","Back":"2"},"content":"// Enum /Script/FortniteGame.ESkydivingDirection\nenum class ESkydivingDirection : uint8_t\n{\n\tCenter = 0,\n\tLeft = 1,\n\tBack = 2,\n};"}

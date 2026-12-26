@@ -1,0 +1,1 @@
+{"name":"EAcquireProgressType","values":{"ServerOnly":"0","McpEnabled":"1","Pending":"2","Completed":"3"},"content":"// Enum /Script/FortniteGame.EAcquireProgressType\nenum class EAcquireProgressType : uint8_t\n{\n\tServerOnly = 0,\n\tMcpEnabled = 1,\n\tPending = 2,\n\tCompleted = 3,\n};"}

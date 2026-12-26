@@ -1,0 +1,1 @@
+{"name":"UMovieSceneGroupCondition","parent":"UMovieSceneCondition","size":"0x78","members":{"pad_59":{"type":"uint8_t","offset":"0x59"},"Operator":{"type":"enum class EMovieSceneGroupConditionOperator","offset":"0x60"},"pad_61":{"type":"uint8_t","offset":"0x61"},"SubConditions":{"type":"struct TArray<struct FMovieSceneConditionContainer>","offset":"0x68"}},"functions":{}}

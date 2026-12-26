@@ -1,0 +1,1 @@
+{"name":"E_ETeamAttitude","values":{"Friendly":"0","Neutral":"1","Hostile":"2","ETeamAttitude_MAX":"3"},"content":"// Object index 11732\n    enum class E_ETeamAttitude : std::uint8_t\n    {\n        Friendly = 0,\n        Neutral = 1,\n        Hostile = 2,\n        ETeamAttitude_MAX = 3,\n    };"}

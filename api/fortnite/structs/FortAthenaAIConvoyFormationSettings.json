@@ -1,0 +1,1 @@
+{"name":"FortAthenaAIConvoyFormationSettings","parent":"","size":"0x18","members":{"Slots":{"type":"struct TArray<struct FVector>","offset":"0x0"},"bSlotRelativeToLeaderPath":{"type":"bool","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"}},"functions":{}}

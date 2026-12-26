@@ -1,0 +1,1 @@
+{"name":"EJunoPartAttachmentTypeFilter","values":{"IgnoreAttachmentType":"0","RequireDetached":"1","Default":"2","Sad":"3"},"content":"// Enum /Script/JunoGameNative.EJunoPartAttachmentTypeFilter\nenum class EJunoPartAttachmentTypeFilter : uint8_t\n{\n\tIgnoreAttachmentType = 0,\n\tRequireDetached = 1,\n\tDefault = 2,\n\tSad = 3,\n};"}

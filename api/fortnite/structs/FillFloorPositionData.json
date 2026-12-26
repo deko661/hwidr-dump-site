@@ -1,0 +1,1 @@
+{"name":"FillFloorPositionData","parent":"","size":"0x80","members":{"MoveTime":{"type":"struct FScalableFloat","offset":"0x0"},"Height":{"type":"struct FScalableFloat","offset":"0x28"},"PostMoveDelay":{"type":"struct FScalableFloat","offset":"0x50"},"pad_78":{"type":"uint8_t","offset":"0x78"}},"functions":{}}

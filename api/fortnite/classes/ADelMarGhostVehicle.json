@@ -1,0 +1,1 @@
+{"name":"ADelMarGhostVehicle","parent":"AFortAthenaVehicle","size":"0x20e0","members":{"pad_2038":{"type":"uint8_t","offset":"0x2038"},"GhostMaterial":{"type":"class UMaterial*","offset":"0x20b8"},"NumAllowedVehicleCosmeticChanges":{"type":"int32_t","offset":"0x20c0"},"pad_20c4":{"type":"uint8_t","offset":"0x20c4"}},"functions":{}}

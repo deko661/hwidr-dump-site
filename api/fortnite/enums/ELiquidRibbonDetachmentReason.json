@@ -1,0 +1,1 @@
+{"name":"ELiquidRibbonDetachmentReason","values":{"NotDetached":"0","ByAngle":"1","Never":"2","OnSave":"3"},"content":"// Enum /Script/UnstableLiquidGunRuntime.ELiquidRibbonDetachmentReason\nenum class ELiquidRibbonDetachmentReason : uint8_t\n{\n\tNotDetached = 0,\n\tByAngle = 1,\n\tNever = 2,\n\tOnSave = 3,\n};"}

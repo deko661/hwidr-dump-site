@@ -1,0 +1,1 @@
+{"name":"FGameplayConditional_QuestState","parent":"FGameplayConditionalBase","size":"0x40","members":{"Quest":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x18"},"ListenType":{"type":"enum class EQuestStateCheckType","offset":"0x38"},"pad_39":{"type":"uint8_t","offset":"0x39"},"ObjectiveBackendName":{"type":"struct FName","offset":"0x3c"}},"functions":{}}

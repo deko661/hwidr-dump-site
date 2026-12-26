@@ -1,0 +1,1 @@
+{"name":"ESubLevelStripMode","values":{"ExactClass":"0","ESubLevelStripMode_MAX":"1","Horizontal":"2"},"content":"// Enum /Script/EngineSettings.ESubLevelStripMode\nenum class ESubLevelStripMode : uint8_t\n{\n\tExactClass = 0,\n\tESubLevelStripMode_MAX = 1,\n\tHorizontal = 2,\n};"}

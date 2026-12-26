@@ -1,0 +1,1 @@
+{"name":"VerseParticleSystemRepData","parent":"","size":"0x20","members":{"StartTime":{"type":"double","offset":"0x0"},"ParticleSystemAsset":{"type":"class UVerseAssetPtr*","offset":"0x8"},"PendingIntParams":{"type":"struct TArray<struct FVerseParticleSystemIntParam>","offset":"0x10"}},"functions":{}}

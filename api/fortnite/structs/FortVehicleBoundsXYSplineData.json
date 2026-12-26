@@ -1,0 +1,1 @@
+{"name":"FortVehicleBoundsXYSplineData","parent":"","size":"0x20","members":{"SplineCenter":{"type":"struct FVector","offset":"0x0"},"InnerCircleRadiusSquared2D":{"type":"double","offset":"0x18"}},"functions":{}}

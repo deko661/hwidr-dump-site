@@ -1,0 +1,1 @@
+{"name":"FortBuildingActorArray","parent":"","size":"0x10","members":{"ActorRecords":{"type":"struct TArray<struct FFortDestroyedActorRecord>","offset":"0x0"}},"functions":{}}

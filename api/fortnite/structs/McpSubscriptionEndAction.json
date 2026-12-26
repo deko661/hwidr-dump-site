@@ -1,0 +1,1 @@
+{"name":"McpSubscriptionEndAction","parent":"","size":"0x20","members":{"UniqueSubscriptionId":{"type":"class FString","offset":"0x0"},"SeasonTemplateId":{"type":"class FString","offset":"0x10"}},"functions":{}}

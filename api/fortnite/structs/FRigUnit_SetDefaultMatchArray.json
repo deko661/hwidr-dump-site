@@ -1,0 +1,1 @@
+{"name":"FRigUnit_SetDefaultMatchArray","parent":"FRigUnitMutable","size":"0x20","members":{"Default":{"type":"struct TArray<struct FRigElementKey>","offset":"0x10"}},"functions":{}}

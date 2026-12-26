@@ -1,0 +1,1 @@
+{"name":"EBuildingSheenSize","values":{"Small":"0","Large":"1","Disabled":"2","Table":"3"},"content":"// Enum /Script/FortniteGame.EBuildingSheenSize\nenum class EBuildingSheenSize : uint8_t\n{\n\tSmall = 0,\n\tLarge = 1,\n\tDisabled = 2,\n\tTable = 3,\n};"}

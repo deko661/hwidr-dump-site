@@ -1,0 +1,1 @@
+{"name":"FDeployableBaseInstance","parent":"FFastArraySerializerItem","size":"0x18","members":{"pad_c":{"type":"uint8_t","offset":"0xc"},"DeployableBase":{"type":"class ADeployableBasePlot*","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"MiniMapDataOverrideRepData","parent":"","size":"0x40","members":{"ContextTags":{"type":"struct FGameplayTagContainer","offset":"0x0"},"LocationTags":{"type":"struct FGameplayTagContainer","offset":"0x20"}},"functions":{}}

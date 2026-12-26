@@ -1,0 +1,1 @@
+{"name":"USpecialEventStatComponent","parent":"UActorComponent","size":"0x138","members":{"OnValueChangedDelegate":{"type":"struct FMulticastScriptDelegate","offset":"0xb8"},"StatDefinitions":{"type":"struct TArray<struct FSpecialEventStatDefinition>","offset":"0xc8"},"StatFastArray":{"type":"struct FSpecialEventStatArray","offset":"0xd8"}},"functions":{}}

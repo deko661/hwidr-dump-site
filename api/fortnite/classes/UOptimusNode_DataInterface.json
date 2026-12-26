@@ -1,0 +1,1 @@
+{"name":"UOptimusNode_DataInterface","parent":"UOptimusNode","size":"0xb8","members":{"pad_71":{"type":"uint8_t","offset":"0x71"},"DataInterfaceClass":{"type":"class UObject*","offset":"0xa8"},"DataInterfaceData":{"type":"class UOptimusComputeDataInterface*","offset":"0xb0"}},"functions":{}}

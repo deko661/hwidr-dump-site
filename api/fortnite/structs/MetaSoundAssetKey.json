@@ -1,0 +1,1 @@
+{"name":"MetaSoundAssetKey","parent":"","size":"0x14","members":{"ClassName":{"type":"struct FMetasoundFrontendClassName","offset":"0x0"},"Version":{"type":"struct FMetasoundFrontendVersionNumber","offset":"0xc"}},"functions":{}}

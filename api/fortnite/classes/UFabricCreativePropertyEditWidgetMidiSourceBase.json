@@ -1,0 +1,1 @@
+{"name":"UFabricCreativePropertyEditWidgetMidiSourceBase","parent":"UCreativePropertyEditWidgetUserOptionBase","size":"0x668","members":{"MidiSourceOptionValue":{"type":"struct FMidiSource","offset":"0x650"}},"functions":{}}

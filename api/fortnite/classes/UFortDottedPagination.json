@@ -1,0 +1,1 @@
+{"name":"UFortDottedPagination","parent":"UUserWidget","size":"0x320","members":{"pad_2f0":{"type":"uint8_t","offset":"0x2f0"},"ListView_Dots":{"type":"class UListView*","offset":"0x308"},"bUseWrapping":{"type":"bool","offset":"0x310"},"pad_311":{"type":"uint8_t","offset":"0x311"}},"functions":{}}

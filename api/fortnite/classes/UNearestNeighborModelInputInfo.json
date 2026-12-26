@@ -1,0 +1,1 @@
+{"name":"UNearestNeighborModelInputInfo","parent":"UMLDeformerMorphModelInputInfo","size":"0x78","members":{"RefBoneRotations":{"type":"struct TArray<struct FQuat>","offset":"0x68"}},"functions":{}}

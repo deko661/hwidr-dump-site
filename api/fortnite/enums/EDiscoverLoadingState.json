@@ -1,0 +1,1 @@
+{"name":"EDiscoverLoadingState","values":{"Unset":"0","Loaded":"1","Max":"2","None":"4","Magazine":"5"},"content":"// Enum /Script/FortniteUI.EDiscoverLoadingState\nenum class EDiscoverLoadingState : uint8_t\n{\n\tUnset = 0,\n\tLoaded = 1,\n\tMax = 2,\n\tNone = 4,\n\tMagazine = 5,\n};"}

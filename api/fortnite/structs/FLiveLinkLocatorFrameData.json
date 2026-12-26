@@ -1,0 +1,1 @@
+{"name":"FLiveLinkLocatorFrameData","parent":"FLiveLinkBaseFrameData","size":"0x70","members":{"pad_5c":{"type":"uint8_t","offset":"0x5c"},"Locators":{"type":"struct TArray<struct FVector>","offset":"0x60"}},"functions":{}}

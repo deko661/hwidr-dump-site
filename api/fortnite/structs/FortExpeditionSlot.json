@@ -1,0 +1,1 @@
+{"name":"FortExpeditionSlot","parent":"","size":"0x20","members":{"Requirement":{"type":"class FString","offset":"0x0"},"Reward":{"type":"class FString","offset":"0x10"}},"functions":{}}

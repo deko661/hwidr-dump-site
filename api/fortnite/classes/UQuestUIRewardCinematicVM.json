@@ -1,0 +1,1 @@
+{"name":"UQuestUIRewardCinematicVM","parent":"UQuestUIRewardVM","size":"0x1a8","members":{"VUID":{"type":"class FString","offset":"0x190"},"bIsWatched":{"type":"bool","offset":"0x1a0"},"pad_1a1":{"type":"uint8_t","offset":"0x1a1"}},"functions":{}}

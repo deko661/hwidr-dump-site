@@ -1,0 +1,1 @@
+{"name":"FortGameplayCueNotify_BurstEffectOverride","parent":"","size":"0x198","members":{"bOverrideBurstEffectData":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"BurstEffectData":{"type":"struct FFortBurstEffectData","offset":"0x8"}},"functions":{}}

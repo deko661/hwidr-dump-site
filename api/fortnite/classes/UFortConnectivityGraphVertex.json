@@ -1,0 +1,1 @@
+{"name":"UFortConnectivityGraphVertex","parent":"UGraphVertex","size":"0xd8","members":{"pad_b0":{"type":"uint8_t","offset":"0xb0"},"bIsIndependentlySupported":{"type":"bool","offset":"0xc8"},"pad_c9":{"type":"uint8_t","offset":"0xc9"},"ConnectionActor":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0xcc"},"pad_d4":{"type":"uint8_t","offset":"0xd4"}},"functions":{}}

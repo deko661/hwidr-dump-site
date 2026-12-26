@@ -1,0 +1,1 @@
+{"name":"RigVMVariant","parent":"","size":"0x20","members":{"Guid":{"type":"struct FGuid","offset":"0x0"},"Tags":{"type":"struct TArray<struct FRigVMTag>","offset":"0x10"}},"functions":{}}

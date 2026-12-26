@@ -1,0 +1,1 @@
+{"name":"UPCGManagedComponentList","parent":"UPCGManagedComponentBase","size":"0x48","members":{"pad_31":{"type":"uint8_t","offset":"0x31"},"GeneratedComponents":{"type":"struct TArray<struct TSoftObjectPtr<class UObject>>","offset":"0x38"}},"functions":{}}

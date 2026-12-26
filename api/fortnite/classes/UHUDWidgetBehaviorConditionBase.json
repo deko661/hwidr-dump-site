@@ -1,0 +1,1 @@
+{"name":"UHUDWidgetBehaviorConditionBase","parent":"UObject","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"WidgetBehavior":{"type":"class UHUDWidgetBehavior*","offset":"0x28"},"pad_30":{"type":"uint8_t","offset":"0x30"},"bInverseCondition":{"type":"bool","offset":"0x40"},"pad_41":{"type":"uint8_t","offset":"0x41"}},"functions":{}}

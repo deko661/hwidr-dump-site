@@ -1,0 +1,1 @@
+{"name":"CosmeticApplicatorFallbackParams","parent":"","size":"0x30","members":{"FlowgraphKey":{"type":"struct FCosmeticFlowgraphKeyHelper","offset":"0x0"},"TimerValue":{"type":"float","offset":"0x10"},"bApplyOnAuthority":{"type":"bool","offset":"0x14"},"pad_15":{"type":"uint8_t","offset":"0x15"}},"functions":{}}

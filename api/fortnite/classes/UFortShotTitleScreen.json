@@ -1,0 +1,1 @@
+{"name":"UFortShotTitleScreen","parent":"UCommonUserWidget","size":"0x348","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"FadeOutTime":{"type":"float","offset":"0x330"},"pad_334":{"type":"uint8_t","offset":"0x334"},"TextBlock_MainText":{"type":"class UTextBlock*","offset":"0x338"},"pad_340":{"type":"uint8_t","offset":"0x340"}},"functions":{}}

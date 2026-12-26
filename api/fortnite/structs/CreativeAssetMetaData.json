@@ -1,0 +1,1 @@
+{"name":"CreativeAssetMetaData","parent":"","size":"0x30","members":{"NameObjectPtr":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"ObjectPtr":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x8"},"AssetSize":{"type":"int32_t","offset":"0x28"},"pad_2c":{"type":"uint8_t","offset":"0x2c"}},"functions":{}}

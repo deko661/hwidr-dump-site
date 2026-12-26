@@ -1,0 +1,1 @@
+{"name":"EFortMiniMapIconRotation","values":{"EFMMIR_None":"0","EFMMIR_Relative":"1","ZeroIndex":"2","EFortMinigameClassSlot_MAX":"3"},"content":"// Enum /Script/FortniteGame.EFortMiniMapIconRotation\nenum class EFortMiniMapIconRotation : uint8_t\n{\n\tEFMMIR_None = 0,\n\tEFMMIR_Relative = 1,\n\tZeroIndex = 2,\n\tEFortMinigameClassSlot_MAX = 3,\n};"}

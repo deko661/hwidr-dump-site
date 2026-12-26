@@ -1,0 +1,1 @@
+{"name":"EModifierInheritanceType","values":{"RelativeMotion":"0","RawAnimatedMotion":"1","Pawn":"2","EModularGateNearbyTrackingType_MAX":"3"},"content":"// Enum /Script/FortniteGame.EModifierInheritanceType\nenum class EModifierInheritanceType : uint8_t\n{\n\tRelativeMotion = 0,\n\tRawAnimatedMotion = 1,\n\tPawn = 2,\n\tEModularGateNearbyTrackingType_MAX = 3,\n};"}

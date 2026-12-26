@@ -1,0 +1,1 @@
+{"name":"EMarkerButtonState","values":{"Standard":"0","Remove":"1","Unconfirm":"2","EMarkerButtonState_MAX":"3","Score":"4","AddTime":"5","Laps":"6"},"content":"// Enum /Script/FortniteUI.EMarkerButtonState\nenum class EMarkerButtonState : uint8_t\n{\n\tStandard = 0,\n\tRemove = 1,\n\tUnconfirm = 2,\n\tEMarkerButtonState_MAX = 3,\n\tScore = 4,\n\tAddTime = 5,\n\tLaps = 6,\n};"}

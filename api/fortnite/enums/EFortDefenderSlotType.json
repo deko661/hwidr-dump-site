@@ -1,0 +1,1 @@
+{"name":"EFortDefenderSlotType","values":{"Invalid":"0","Weapon":"1","XP":"2","Custom":"3"},"content":"// Enum /Script/FortniteUI.EFortDefenderSlotType\nenum class EFortDefenderSlotType : uint8_t\n{\n\tInvalid = 0,\n\tWeapon = 1,\n\tXP = 2,\n\tCustom = 3,\n};"}

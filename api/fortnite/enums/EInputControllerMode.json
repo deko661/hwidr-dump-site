@@ -1,0 +1,1 @@
+{"name":"EInputControllerMode","values":{"Any":"0","EInputControllerMode_MAX":"1","Usable":"2"},"content":"// Enum /Script/PixelStreaming2Settings.EInputControllerMode\nenum class EInputControllerMode : uint8_t\n{\n\tAny = 0,\n\tEInputControllerMode_MAX = 1,\n\tUsable = 2,\n};"}

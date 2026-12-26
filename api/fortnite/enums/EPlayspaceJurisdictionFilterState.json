@@ -1,0 +1,1 @@
+{"name":"EPlayspaceJurisdictionFilterState","values":{"Initialized":"0","Resolved":"1","ShouldBeRoot":"2","EPlayspaceRootType_MAX":"3"},"content":"// Enum /Script/PlayspaceSystem.EPlayspaceJurisdictionFilterState\nenum class EPlayspaceJurisdictionFilterState : uint8_t\n{\n\tInitialized = 0,\n\tResolved = 1,\n\tShouldBeRoot = 2,\n\tEPlayspaceRootType_MAX = 3,\n};"}

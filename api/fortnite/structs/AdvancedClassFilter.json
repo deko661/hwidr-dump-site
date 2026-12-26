@@ -1,0 +1,1 @@
+{"name":"AdvancedClassFilter","parent":"","size":"0x10","members":{"AdvancedClassFilters":{"type":"struct TArray<struct FInstancedStruct>","offset":"0x0"}},"functions":{}}

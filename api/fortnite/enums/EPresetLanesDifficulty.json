@@ -1,0 +1,1 @@
+{"name":"EPresetLanesDifficulty","values":{"General":"4","EPresetLanesDifficulty_MAX":"5","None":"6"},"content":"// Enum /Script/PilgrimSettingsRuntime.EPresetLanesDifficulty\nenum class EPresetLanesDifficulty : uint8_t\n{\n\tGeneral = 4,\n\tEPresetLanesDifficulty_MAX = 5,\n\tNone = 6,\n};"}

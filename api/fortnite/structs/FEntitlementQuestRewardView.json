@@ -1,0 +1,1 @@
+{"name":"FEntitlementQuestRewardView","parent":"FQuestRewardView","size":"0x80","members":{"EntitlementId":{"type":"class FString","offset":"0x68"},"Quantity":{"type":"int64_t","offset":"0x78"}},"functions":{}}

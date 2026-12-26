@@ -1,0 +1,1 @@
+{"name":"F_ErrorValuePercents","parent":"","size":"0xC","members":{"FiringErrorPercent":{"type":"float","offset":"0x0"},"MovementErrorPercent":{"type":"float","offset":"0x4"},"TotalErrorPercent":{"type":"float","offset":"0x8"}},"functions":{}}

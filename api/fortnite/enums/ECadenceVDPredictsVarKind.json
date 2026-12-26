@@ -1,0 +1,1 @@
+{"name":"ECadenceVDPredictsVarKind","values":{"Int":"0","Logic":"1","Object":"2"},"content":"// Enum /Script/Cadence.ECadenceVDPredictsVarKind\nenum class ECadenceVDPredictsVarKind : uint8_t\n{\n\tInt = 0,\n\tLogic = 1,\n\tObject = 2,\n};"}

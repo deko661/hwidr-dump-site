@@ -1,0 +1,1 @@
+{"name":"EditModeGamepadChordKey","parent":"","size":"0x38","members":{"Key":{"type":"struct FKey","offset":"0x0"},"InputAction":{"type":"class UInputAction*","offset":"0x18"},"PressedDirectionalChords":{"type":"struct TArray<struct FEditModeGamepadChordBinding>","offset":"0x20"},"pad_30":{"type":"uint8_t","offset":"0x30"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"F_NetObjectFilterDefinition","parent":"","size":"0x24","members":{"FilterName":{"type":"FName","offset":"0x0"},"ClassName":{"type":"FName","offset":"0xC"},"ConfigClassName":{"type":"FName","offset":"0x18"}},"functions":{}}

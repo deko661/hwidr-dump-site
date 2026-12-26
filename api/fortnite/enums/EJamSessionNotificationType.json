@@ -1,0 +1,1 @@
+{"name":"EJamSessionNotificationType","values":{"EnteringSession":"0","EJamSessionNotificationType_MAX":"1","SpawnOnFrontendClientOnly":"2"},"content":"// Enum /Script/FMJamSessionRuntime.EJamSessionNotificationType\nenum class EJamSessionNotificationType : uint8_t\n{\n\tEnteringSession = 0,\n\tEJamSessionNotificationType_MAX = 1,\n\tSpawnOnFrontendClientOnly = 2,\n};"}

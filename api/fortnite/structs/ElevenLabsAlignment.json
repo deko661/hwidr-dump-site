@@ -1,0 +1,1 @@
+{"name":"ElevenLabsAlignment","parent":"","size":"0x30","members":{"Characters":{"type":"struct TArray<class FString>","offset":"0x0"},"CharacterStartTimesSeconds":{"type":"struct TArray<double>","offset":"0x10"},"CharacterEndTimesSeconds":{"type":"struct TArray<double>","offset":"0x20"}},"functions":{}}

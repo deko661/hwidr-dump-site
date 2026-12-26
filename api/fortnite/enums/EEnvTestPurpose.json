@@ -1,0 +1,1 @@
+{"name":"EEnvTestPurpose","values":{"Filter":"0","FilterAndScore":"1","NavmeshRaycast2D":"2","RegularPathFinding":"3"},"content":"// Enum /Script/AIModule.EEnvTestPurpose\nenum class EEnvTestPurpose : uint8_t\n{\n\tFilter = 0,\n\tFilterAndScore = 1,\n\tNavmeshRaycast2D = 2,\n\tRegularPathFinding = 3,\n};"}

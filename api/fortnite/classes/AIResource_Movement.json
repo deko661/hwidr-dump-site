@@ -1,0 +1,1 @@
+{"name":"AIResource_Movement","parent":"UGameplayTaskResource","size":"0x38","members":{"pad_31":{"type":"uint8_t","offset":"0x31"}},"functions":{}}

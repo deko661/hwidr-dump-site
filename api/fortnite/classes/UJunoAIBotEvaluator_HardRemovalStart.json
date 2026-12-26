@@ -1,0 +1,1 @@
+{"name":"UJunoAIBotEvaluator_HardRemovalStart","parent":"UFortAthenaAIBotEvaluator_Movement","size":"0x240","members":{"pad_1b8":{"type":"uint8_t","offset":"0x1b8"},"EQSRequest":{"type":"struct FEQSParametrizedQueryExecutionRequest","offset":"0x1d0"},"RequestHardRemovalOnSuccess":{"type":"struct FScalableFloat","offset":"0x218"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortVoteType","values":{"SurvivalVote":"0","MissionActivation":"1","TierSelection":"2","Uninitialized":"4","Active":"5"},"content":"// Enum /Script/FortniteGame.EFortVoteType\nenum class EFortVoteType : uint8_t\n{\n\tSurvivalVote = 0,\n\tMissionActivation = 1,\n\tTierSelection = 2,\n\tUninitialized = 4,\n\tActive = 5,\n};"}

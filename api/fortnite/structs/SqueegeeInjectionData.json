@@ -1,0 +1,1 @@
+{"name":"SqueegeeInjectionData","parent":"","size":"0x28","members":{"WidgetType":{"type":"enum class ESqueegeeWidgetInjection","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"WidgetClass":{"type":"uint8_t","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FRigVMFunction_MathBoxGetCenter","parent":"FRigVMFunction_MathBoxBase","size":"0x58","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Box":{"type":"struct FBox","offset":"0x8"},"Center":{"type":"struct FVector","offset":"0x40"}},"functions":{}}

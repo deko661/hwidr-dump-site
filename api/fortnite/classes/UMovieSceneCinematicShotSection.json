@@ -1,0 +1,1 @@
+{"name":"UMovieSceneCinematicShotSection","parent":"UMovieSceneSubSection","size":"0x6c8","members":{"ShotDisplayName":{"type":"class FString","offset":"0x6a8"},"DisplayName":{"type":"class FText","offset":"0x6b8"}},"functions":{}}

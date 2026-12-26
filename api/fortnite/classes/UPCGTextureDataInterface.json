@@ -1,0 +1,1 @@
+{"name":"UPCGTextureDataInterface","parent":"UPCGExportableDataInterface","size":"0x90","members":{"pad_81":{"type":"uint8_t","offset":"0x81"},"bInitializeFromDataCollection":{"type":"bool","offset":"0x88"},"bSingleData":{"type":"bool","offset":"0x89"},"pad_8a":{"type":"uint8_t","offset":"0x8a"}},"functions":{}}

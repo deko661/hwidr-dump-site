@@ -1,0 +1,1 @@
+{"name":"EMatchmakingStartLocation","values":{"Lobby":"0","CreateNew":"1","EMatchmakingStartLocation_MAX":"2","Begin":"4"},"content":"// Enum /Script/FortniteGame.EMatchmakingStartLocation\nenum class EMatchmakingStartLocation : uint8_t\n{\n\tLobby = 0,\n\tCreateNew = 1,\n\tEMatchmakingStartLocation_MAX = 2,\n\tBegin = 4,\n};"}

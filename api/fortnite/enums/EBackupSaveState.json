@@ -1,0 +1,1 @@
+{"name":"EBackupSaveState","values":{"Ready":"0","OnCooldown":"1","Easy":"2","Hard":"3"},"content":"// Enum /Script/FortniteGame.EBackupSaveState\nenum class EBackupSaveState : uint8_t\n{\n\tReady = 0,\n\tOnCooldown = 1,\n\tEasy = 2,\n\tHard = 3,\n};"}

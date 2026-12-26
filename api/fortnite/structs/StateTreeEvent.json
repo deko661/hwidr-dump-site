@@ -1,0 +1,1 @@
+{"name":"StateTreeEvent","parent":"","size":"0x20","members":{"Tag":{"type":"struct FGameplayTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Payload":{"type":"struct FInstancedStruct","offset":"0x8"},"origin":{"type":"struct FName","offset":"0x18"},"pad_1c":{"type":"uint8_t","offset":"0x1c"}},"functions":{}}

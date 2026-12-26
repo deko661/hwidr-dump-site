@@ -1,0 +1,1 @@
+{"name":"EWaxState","values":{"None":"0","ModeratelyVisible":"1","Undeniable":"2"},"content":"// Enum /Script/FortniteGame.EWaxState\nenum class EWaxState : uint8_t\n{\n\tNone = 0,\n\tModeratelyVisible = 1,\n\tUndeniable = 2,\n};"}

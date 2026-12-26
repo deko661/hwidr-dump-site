@@ -1,0 +1,1 @@
+{"name":"UDynamicCapsuleComponent","parent":"UFortPawnComponent","size":"0x168","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"DynamicCapsuleEntryStack":{"type":"struct TArray<struct FDynamicCapsuleEntry>","offset":"0xc0"},"ReplicatedCapsuleState":{"type":"struct FDynamicCapsuleState","offset":"0xd0"},"pad_e0":{"type":"uint8_t","offset":"0xe0"}},"functions":{}}

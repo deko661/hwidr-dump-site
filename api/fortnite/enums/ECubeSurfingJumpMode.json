@@ -1,0 +1,1 @@
+{"name":"ECubeSurfingJumpMode","values":{"Override":"0","AdditiveUpwards":"1","ECubeSurfingJumpMode_MAX":"2","Grounded":"4"},"content":"// Enum /Script/CubeSurfingRuntime.ECubeSurfingJumpMode\nenum class ECubeSurfingJumpMode : uint8_t\n{\n\tOverride = 0,\n\tAdditiveUpwards = 1,\n\tECubeSurfingJumpMode_MAX = 2,\n\tGrounded = 4,\n};"}

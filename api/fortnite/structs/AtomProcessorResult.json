@@ -1,0 +1,1 @@
+{"name":"AtomProcessorResult","parent":"","size":"0x28","members":{"bSuccess":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"ProcessedObjects":{"type":"struct TArray<class UObject*>","offset":"0x8"},"SharedAssets":{"type":"struct TArray<class UObject*>","offset":"0x18"}},"functions":{}}

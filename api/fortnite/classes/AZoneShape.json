@@ -1,0 +1,1 @@
+{"name":"AZoneShape","parent":"AActor","size":"0x280","members":{"ShapeComponent":{"type":"class UZoneShapeComponent*","offset":"0x278"}},"functions":{}}

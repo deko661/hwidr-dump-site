@@ -1,0 +1,1 @@
+{"name":"UFortMissionOutpostConfigData","parent":"UFortMissionConfigData","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"DifficultyData":{"type":"struct FDataTableRowHandle","offset":"0x28"}},"functions":{}}

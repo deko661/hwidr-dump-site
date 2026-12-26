@@ -1,0 +1,1 @@
+{"name":"FortExtractionSiteStatesChanged","parent":"","size":"0x10","members":{"SiteStates_46_EA2BC3224A62C20CA31372945DC4643B":{"type":"struct TArray<struct FFortExtractionSpriteTimerEvent>","offset":"0x0"}},"functions":{}}

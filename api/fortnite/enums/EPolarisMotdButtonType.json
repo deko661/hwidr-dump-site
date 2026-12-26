@@ -1,0 +1,1 @@
+{"name":"EPolarisMotdButtonType","values":{"NextTile":"0","Close":"1","Unknown":"2","SeenTeaser":"4","ButtonPressed":"5"},"content":"// Enum /Script/PolarisMotd.EPolarisMotdButtonType\nenum class EPolarisMotdButtonType : uint8_t\n{\n\tNextTile = 0,\n\tClose = 1,\n\tUnknown = 2,\n\tSeenTeaser = 4,\n\tButtonPressed = 5,\n};"}

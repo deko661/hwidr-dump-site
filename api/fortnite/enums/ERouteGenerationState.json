@@ -1,0 +1,1 @@
+{"name":"ERouteGenerationState","values":{"Inactive":"0","Dormant":"1","Both":"2","UpwardOnly":"3"},"content":"// Enum /Script/JunoProceduralWorld.ERouteGenerationState\nenum class ERouteGenerationState : uint8_t\n{\n\tInactive = 0,\n\tDormant = 1,\n\tBoth = 2,\n\tUpwardOnly = 3,\n};"}

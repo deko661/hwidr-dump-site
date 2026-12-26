@@ -1,0 +1,1 @@
+{"name":"SelectorTextureQuality","parent":"","size":"0x10","members":{"MinQuality":{"type":"uint8_t","offset":"0x0"},"MaxQuality":{"type":"uint8_t","offset":"0x8"}},"functions":{}}

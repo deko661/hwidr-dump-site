@@ -1,0 +1,1 @@
+{"name":"UFortAISafeZoneModifierBase","parent":"UFortAIBotModifierBase","size":"0x40","members":{"BRLogicComp":{"type":"class UFortGameStateComponent_BattleRoyaleGamePhaseLogic*","offset":"0x38"}},"functions":{}}

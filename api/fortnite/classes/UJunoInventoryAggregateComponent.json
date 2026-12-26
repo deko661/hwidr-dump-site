@@ -1,0 +1,1 @@
+{"name":"UJunoInventoryAggregateComponent","parent":"UGameFrameworkComponent","size":"0x110","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"InventoryArray":{"type":"struct TArray<class UJunoInventoryComponent*>","offset":"0xc0"},"IngredientMap":{"type":"uint8_t>","offset":"0xd0"},"pad_e0":{"type":"uint8_t","offset":"0xe0"}},"functions":{}}

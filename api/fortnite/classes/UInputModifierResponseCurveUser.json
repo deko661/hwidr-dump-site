@@ -1,0 +1,1 @@
+{"name":"UInputModifierResponseCurveUser","parent":"UInputModifier","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ResponseX":{"type":"class UCurveFloat*","offset":"0x28"},"ResponseY":{"type":"class UCurveFloat*","offset":"0x30"},"ResponseZ":{"type":"class UCurveFloat*","offset":"0x38"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UParticleModuleAccelerationOverLifetime","parent":"UParticleModuleAccelerationBase","size":"0x98","members":{"pad_31":{"type":"uint8_t","offset":"0x31"},"AccelOverLife":{"type":"struct FRawDistributionVector","offset":"0x38"}},"functions":{}}

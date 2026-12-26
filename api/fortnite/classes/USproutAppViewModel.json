@@ -1,0 +1,1 @@
+{"name":"USproutAppViewModel","parent":"UFortPerUserViewModel","size":"0x168","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"AppUIData":{"type":"struct FSproutAppUIDataTableRow","offset":"0x78"}},"functions":{}}

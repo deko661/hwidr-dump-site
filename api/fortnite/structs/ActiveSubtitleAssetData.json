@@ -1,0 +1,1 @@
+{"name":"ActiveSubtitleAssetData","parent":"","size":"0x40","members":{"Subtitle":{"type":"struct FSubtitleAssetData","offset":"0x0"},"Timing":{"type":"enum class ESubtitleTiming","offset":"0x28"},"pad_29":{"type":"uint8_t","offset":"0x29"}},"functions":{}}

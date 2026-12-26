@@ -1,0 +1,1 @@
+{"name":"MassNavMeshFindReachablePointTaskInstanceData","parent":"","size":"0x70","members":{"SearchRadius":{"type":"float","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"TargetLocation":{"type":"struct FMassTargetLocation","offset":"0x10"}},"functions":{}}

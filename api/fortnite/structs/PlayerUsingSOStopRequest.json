@@ -1,0 +1,1 @@
+{"name":"PlayerUsingSOStopRequest","parent":"","size":"0x20","members":{"bSoftRemoval":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"MovementDirection":{"type":"struct FVector","offset":"0x8"}},"functions":{}}

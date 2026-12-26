@@ -1,0 +1,1 @@
+{"name":"LandscapeSplineConnection","parent":"","size":"0x10","members":{"Segment":{"type":"class ULandscapeSplineSegment*","offset":"0x0"},"pad_9":{"type":"uint8_t","offset":"0x9"},"End":{"type":"bool","offset":"0x8"}},"functions":{}}

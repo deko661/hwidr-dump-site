@@ -1,0 +1,1 @@
+{"name":"UFortMobileButtonBehaviorComponent_OffhandVisuals","parent":"UFortMobileButtonBehaviorComponent_Visibility","size":"0x80","members":{"pad_51":{"type":"uint8_t","offset":"0x51"},"CachedOffhandItem":{"type":"class UFortItem*","offset":"0x78"}},"functions":{}}

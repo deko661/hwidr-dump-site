@@ -1,0 +1,1 @@
+{"name":"CosmeticModifierReactionDefinition","parent":"","size":"0x20","members":{"StartTriggerDefinition":{"type":"class UCosmeticTriggerDefinition*","offset":"0x0"},"StopTriggerDefinition":{"type":"class UCosmeticTriggerDefinition*","offset":"0x8"},"ActionDefinitions":{"type":"struct TArray<class UCosmeticActionDefinition*>","offset":"0x10"}},"functions":{}}

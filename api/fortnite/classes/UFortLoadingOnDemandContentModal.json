@@ -1,0 +1,1 @@
+{"name":"UFortLoadingOnDemandContentModal","parent":"UCommonActivatableWidget","size":"0x518","members":{"pad_49c":{"type":"uint8_t","offset":"0x49c"},"Button_Cancel":{"type":"class UCommonButtonLegacy*","offset":"0x510"}},"functions":{}}

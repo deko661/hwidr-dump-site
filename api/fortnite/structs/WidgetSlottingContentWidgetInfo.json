@@ -1,0 +1,1 @@
+{"name":"WidgetSlottingContentWidgetInfo","parent":"","size":"0x20","members":{"Widget":{"type":"class UWidget*","offset":"0x0"},"Padding":{"type":"struct FMargin","offset":"0x8"},"pad_18":{"type":"uint8_t","offset":"0x18"}},"functions":{}}

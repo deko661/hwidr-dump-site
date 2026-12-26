@@ -1,0 +1,1 @@
+{"name":"UDrawPolyPathExtrudeProperties","parent":"UInteractiveToolPropertySet","size":"0x70","members":{"pad_49":{"type":"uint8_t","offset":"0x49"},"Direction":{"type":"enum class EDrawPolyPathExtrudeDirection","offset":"0x68"},"pad_6c":{"type":"uint8_t","offset":"0x6c"}},"functions":{}}

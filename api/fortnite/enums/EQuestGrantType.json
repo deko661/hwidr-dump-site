@@ -1,0 +1,1 @@
+{"name":"EQuestGrantType","values":{"BackendQuery":"0","TransientOnly":"1","Invalid":"2","Event":"3"},"content":"// Enum /Script/FortniteGame.EQuestGrantType\nenum class EQuestGrantType : uint8_t\n{\n\tBackendQuery = 0,\n\tTransientOnly = 1,\n\tInvalid = 2,\n\tEvent = 3,\n};"}

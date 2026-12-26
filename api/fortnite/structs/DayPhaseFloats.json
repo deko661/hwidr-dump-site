@@ -1,0 +1,1 @@
+{"name":"DayPhaseFloats","parent":"","size":"0x10","members":{"Morning_2_DA7D290F4DA80AC0D79B888F8B1E63AF":{"type":"float","offset":"0x0"},"Day_6_7AC9422D4E5DA1F7855ECF8DF66BAFB1":{"type":"float","offset":"0x4"},"Evening_7_A7E95DF64346D1824EB55E8083A4525F":{"type":"float","offset":"0x8"},"Night_8_BD65E285445A3ED05CA26694CF4E873E":{"type":"float","offset":"0xc"}},"functions":{}}

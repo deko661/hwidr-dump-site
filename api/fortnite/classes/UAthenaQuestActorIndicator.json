@@ -1,0 +1,1 @@
+{"name":"UAthenaQuestActorIndicator","parent":"UFortActorIndicatorWidget","size":"0x4e8","members":{"pad_4b8":{"type":"uint8_t","offset":"0x4b8"},"Image_QuestActorBrush":{"type":"class UImage*","offset":"0x4d0"},"QuestIconComponent":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x4d8"},"pad_4e0":{"type":"uint8_t","offset":"0x4e0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EStanceMode","values":{"Invalid":"0","Prone":"1","Always":"2","EStaticFloorCheckPolicy_MAX":"3"},"content":"// Enum /Script/Mover.EStanceMode\nenum class EStanceMode : uint8_t\n{\n\tInvalid = 0,\n\tProne = 1,\n\tAlways = 2,\n\tEStaticFloorCheckPolicy_MAX = 3,\n};"}

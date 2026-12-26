@@ -1,0 +1,1 @@
+{"name":"UCustomizableUIPresetDefinition","parent":"UDataAsset","size":"0x58","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SceneOverrides":{"type":"uint8_t>","offset":"0x28"},"ClassPropertyOverrides":{"type":"uint8_t>","offset":"0x38"},"InstancePropertyOverrides":{"type":"uint8_t>","offset":"0x48"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UParticleModuleMeshRotationRateMultiplyLife","parent":"UParticleModuleRotationRateBase","size":"0x90","members":{"pad_2b":{"type":"uint8_t","offset":"0x2b"},"LifeMultiplier":{"type":"struct FRawDistributionVector","offset":"0x30"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UIKRig_PoleSolver","parent":"UIKRigSolver","size":"0x40","members":{"pad_29":{"type":"uint8_t","offset":"0x29"},"RootName":{"type":"struct FName","offset":"0x30"},"EndName":{"type":"struct FName","offset":"0x34"},"Effector":{"type":"class UIKRig_PoleSolverEffector*","offset":"0x38"}},"functions":{}}

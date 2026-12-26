@@ -1,0 +1,1 @@
+{"name":"UFortCurieInteractionComponent","parent":"UActorComponent","size":"0xe0","members":{"CollisionComponent":{"type":"class UPrimitiveComponent*","offset":"0xb8"},"ExecutionEntries":{"type":"struct TArray<struct FFortCurieExecutionEntry>","offset":"0xc0"},"pad_d0":{"type":"uint8_t","offset":"0xd0"}},"functions":{}}

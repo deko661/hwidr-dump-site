@@ -1,0 +1,1 @@
+{"name":"EConversationChoiceType","values":{"ServerOnly":"0","UserChoiceUnavailable":"1","Random":"2","RightToLeft":"3"},"content":"// Enum /Script/CommonConversationRuntime.EConversationChoiceType\nenum class EConversationChoiceType : uint8_t\n{\n\tServerOnly = 0,\n\tUserChoiceUnavailable = 1,\n\tRandom = 2,\n\tRightToLeft = 3,\n};"}

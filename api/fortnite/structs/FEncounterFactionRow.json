@@ -1,0 +1,1 @@
+{"name":"FEncounterFactionRow","parent":"FTableRowBase","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"FactionData":{"type":"class UEncounterFactionData*","offset":"0x8"},"Weight":{"type":"struct FScalableFloat","offset":"0x10"}},"functions":{}}

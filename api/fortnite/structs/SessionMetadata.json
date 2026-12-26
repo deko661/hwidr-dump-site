@@ -1,0 +1,1 @@
+{"name":"SessionMetadata","parent":"","size":"0x28","members":{"ID":{"type":"class FString","offset":"0x0"},"JoinInfo":{"type":"struct FJoinInfo","offset":"0x10"}},"functions":{}}

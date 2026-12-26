@@ -1,0 +1,1 @@
+{"name":"UMassEndOfFrameSubsystem","parent":"UMassSubsystemBase","size":"0x398","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SetupPipeline":{"type":"struct FMassRuntimePipeline","offset":"0x40"},"ApplyPipeline":{"type":"struct FMassRuntimePipeline","offset":"0x58"},"pad_70":{"type":"uint8_t","offset":"0x70"}},"functions":{}}

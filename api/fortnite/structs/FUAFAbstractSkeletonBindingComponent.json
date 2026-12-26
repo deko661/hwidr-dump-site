@@ -1,0 +1,1 @@
+{"name":"FUAFAbstractSkeletonBindingComponent","parent":"FUAFModuleInstanceComponent","size":"0x20","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"LabelBinding":{"type":"class UAbstractSkeletonLabelBinding*","offset":"0x10"},"SetBinding":{"type":"class UAbstractSkeletonSetBinding*","offset":"0x18"}},"functions":{}}

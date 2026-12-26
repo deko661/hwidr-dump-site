@@ -1,0 +1,1 @@
+{"name":"UNoWeaponZoneTrackedData","parent":"UDeviceTrackedData","size":"0x68","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"OnResetActorsDestroyedCount":{"type":"struct FMulticastScriptDelegate","offset":"0x28"},"pad_38":{"type":"uint8_t","offset":"0x38"},"Minigame":{"type":"class AFortMinigame*","offset":"0x60"}},"functions":{}}

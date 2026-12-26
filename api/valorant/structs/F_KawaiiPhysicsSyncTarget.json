@@ -1,0 +1,1 @@
+{"name":"F_KawaiiPhysicsSyncTarget","parent":"","size":"0x18","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"ScaleByLengthRateCurve":{"type":"float","offset":"0x8"},"LengthRateFromSyncTargetRoot":{"type":"float","offset":"0xC"},"ModifyBoneIndex":{"type":"std::int32_t","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

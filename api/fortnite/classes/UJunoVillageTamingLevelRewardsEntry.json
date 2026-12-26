@@ -1,0 +1,1 @@
+{"name":"UJunoVillageTamingLevelRewardsEntry","parent":"UCommonUserWidget","size":"0x608","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"VillageRewardsEntryInfo":{"type":"struct FJunoVillageTamingLevelRewardsEntryInfo","offset":"0x330"},"ParentVillageUIData":{"type":"struct FJunoVillageUIData","offset":"0x3e0"}},"functions":{}}

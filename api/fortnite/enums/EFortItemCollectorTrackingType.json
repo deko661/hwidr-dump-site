@@ -1,0 +1,1 @@
+{"name":"EFortItemCollectorTrackingType","values":{"Player":"0","EFortItemCollectorTrackingType_MAX":"1","EFCLMRA_Roll":"2"},"content":"// Enum /Script/FortniteGame.EFortItemCollectorTrackingType\nenum class EFortItemCollectorTrackingType : uint8_t\n{\n\tPlayer = 0,\n\tEFortItemCollectorTrackingType_MAX = 1,\n\tEFCLMRA_Roll = 2,\n};"}

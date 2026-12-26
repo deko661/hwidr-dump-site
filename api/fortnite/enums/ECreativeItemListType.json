@@ -1,0 +1,1 @@
+{"name":"ECreativeItemListType","values":{"ThemedCollection":"0","Device":"1","Expendable":"2","Hidden":"3","ECreativeItemListType_MAX":"4"},"content":"// Enum /Script/FortniteGame.ECreativeItemListType\nenum class ECreativeItemListType : uint8_t\n{\n\tThemedCollection = 0,\n\tDevice = 1,\n\tExpendable = 2,\n\tHidden = 3,\n\tECreativeItemListType_MAX = 4,\n};"}

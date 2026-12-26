@@ -1,0 +1,1 @@
+{"name":"USubmixEffectDynamicQuadDelayPreset","parent":"USoundEffectSubmixPreset","size":"0x150","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Settings":{"type":"struct FSubmixEffectDynamicQuadDelaySettings","offset":"0xf0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortOptionsTab_NewSystemShim","parent":"UFortOptionsTab","size":"0x4e8","members":{"pad_4d1":{"type":"uint8_t","offset":"0x4d1"},"Settings_Panel":{"type":"class UFortSettingsPanel*","offset":"0x4d8"},"SettingRegistry":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x4e0"}},"functions":{}}

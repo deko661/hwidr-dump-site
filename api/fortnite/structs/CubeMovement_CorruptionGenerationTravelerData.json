@@ -1,0 +1,1 @@
+{"name":"CubeMovement_CorruptionGenerationTravelerData","parent":"","size":"0x18","members":{"SplinePointData":{"type":"struct TArray<struct FCubeMovement_CorruptionGenerationSplinePointData>","offset":"0x0"},"PathTraveler":{"type":"class AFortScriptedObjectMovement_MovableObjectBase*","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"WeightmapData","parent":"","size":"0x30","members":{"Textures":{"type":"struct TArray<class UTexture2D*>","offset":"0x0"},"LayerAllocations":{"type":"struct TArray<struct FWeightmapLayerAllocationInfo>","offset":"0x10"},"TextureUsages":{"type":"struct TArray<class ULandscapeWeightmapUsage*>","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"PFWExample_Struct","parent":"","size":"0x18","members":{"IntValue":{"type":"int32_t","offset":"0x0"},"FloatValue":{"type":"float","offset":"0x4"},"IntValueNonPersistent":{"type":"struct TArray<int32_t>","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortAthenaAISpawnerDataComponent_AIBotChanceEncounter","parent":"UFortAthenaAISpawnerDataComponent_ChanceEncounterBase","size":"0x60","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PassiveHealerEnable":{"type":"struct FScalableFloat","offset":"0x30"},"PassiveHealerComponentClass":{"type":"class UFortPawnComponent_PassiveHealer*","offset":"0x58"}},"functions":{}}

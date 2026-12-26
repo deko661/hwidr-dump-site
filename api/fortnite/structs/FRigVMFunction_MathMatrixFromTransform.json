@@ -1,0 +1,1 @@
+{"name":"FRigVMFunction_MathMatrixFromTransform","parent":"FRigVMFunction_MathMatrixBase","size":"0xf0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Transform":{"type":"struct FTransform","offset":"0x10"},"Result":{"type":"struct FMatrix","offset":"0x70"}},"functions":{}}

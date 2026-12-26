@@ -1,0 +1,1 @@
+{"name":"EInterpToBehaviourType","values":{"OneShot":"0","Loop_Reset":"1","EInterpToBehaviourType_MAX":"2"},"content":"// Enum /Script/Engine.EInterpToBehaviourType\nenum class EInterpToBehaviourType : uint8_t\n{\n\tOneShot = 0,\n\tLoop_Reset = 1,\n\tEInterpToBehaviourType_MAX = 2,\n};"}

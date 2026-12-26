@@ -1,0 +1,1 @@
+{"name":"AnimNextInjectionSite","parent":"","size":"0x38","members":{"DesiredSite":{"type":"struct FAnimNextVariableReference","offset":"0x0"},"pad_31":{"type":"uint8_t","offset":"0x31"},"bUseModuleFallback":{"type":"bool","offset":"0x30"}},"functions":{}}

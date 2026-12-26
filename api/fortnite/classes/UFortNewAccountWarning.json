@@ -1,0 +1,1 @@
+{"name":"UFortNewAccountWarning","parent":"UCommonActivatablePanelLegacy","size":"0x590","members":{"pad_4cb":{"type":"uint8_t","offset":"0x4cb"},"Button_NewAccount":{"type":"class UCommonButtonLegacy*","offset":"0x580"},"Button_Back":{"type":"class UCommonButtonLegacy*","offset":"0x588"}},"functions":{}}

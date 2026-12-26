@@ -1,0 +1,1 @@
+{"name":"UJunoGameStateComponent_Loot","parent":"UFortGameStateComponent","size":"0xf0","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"LootTierTables":{"type":"struct TArray<class UDataTable*>","offset":"0xc8"},"LootPackageTables":{"type":"struct TArray<class UDataTable*>","offset":"0xd8"},"pad_e8":{"type":"uint8_t","offset":"0xe8"}},"functions":{}}

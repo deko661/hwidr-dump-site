@@ -1,0 +1,1 @@
+{"name":"SlateIMIcon","parent":"","size":"0x10","members":{"StyleSetName":{"type":"struct FName","offset":"0x0"},"StyleName":{"type":"struct FName","offset":"0x4"},"SmallStyleName":{"type":"struct FName","offset":"0x8"},"StatusOverlayStyleName":{"type":"struct FName","offset":"0xc"}},"functions":{}}

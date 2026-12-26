@@ -1,0 +1,1 @@
+{"name":"UPCGGetLandscapeSettings","parent":"UPCGDataFromActorSettings","size":"0x180","members":{"SamplingProperties":{"type":"struct FPCGLandscapeDataProps","offset":"0x178"},"pad_17f":{"type":"uint8_t","offset":"0x17f"}},"functions":{}}

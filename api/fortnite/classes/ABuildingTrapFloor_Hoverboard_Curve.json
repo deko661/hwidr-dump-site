@@ -1,0 +1,1 @@
+{"name":"ABuildingTrapFloor_Hoverboard_Curve","parent":"ABuildingTrapFloor","size":"0xe18","members":{"Target":{"type":"class USceneComponent*","offset":"0xdf8"},"TriggeredEffect":{"type":"class UGameplayEffect*","offset":"0xe00"},"pad_e08":{"type":"uint8_t","offset":"0xe08"}},"functions":{}}

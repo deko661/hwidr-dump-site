@@ -1,0 +1,1 @@
+{"name":"FBeanRootMotionSource_RotationDeltaForce","parent":"FRootMotionSource","size":"0xf0","members":{"DeltaRotation":{"type":"struct FQuat","offset":"0xc0"},"TimeMappingCurve":{"type":"class UCurveFloat*","offset":"0xe0"},"PreviousPreCurvedTargetRotationTimeFraction":{"type":"float","offset":"0xe8"},"pad_ec":{"type":"uint8_t","offset":"0xec"}},"functions":{}}

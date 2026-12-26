@@ -1,0 +1,1 @@
+{"name":"PilgrimTouchBrushesMappingConfig","parent":"","size":"0x10","members":{"Mappings":{"type":"struct TArray<struct FPilgrimInputActionBrushConfig>","offset":"0x0"}},"functions":{}}

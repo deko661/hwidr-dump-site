@@ -1,0 +1,1 @@
+{"name":"VkAutoLocalizationJobSourceString","parent":"","size":"0x20","members":{"Source":{"type":"class FString","offset":"0x0"},"LocalizedLanguages":{"type":"struct TArray<class FString>","offset":"0x10"}},"functions":{}}

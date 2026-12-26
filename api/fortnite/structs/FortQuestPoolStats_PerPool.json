@@ -1,0 +1,1 @@
+{"name":"FortQuestPoolStats_PerPool","parent":"","size":"0x20","members":{"PoolName":{"type":"class FString","offset":"0x0"},"NextRefresh":{"type":"struct FDateTime","offset":"0x10"},"RerollsRemaining":{"type":"int32_t","offset":"0x18"},"pad_1c":{"type":"uint8_t","offset":"0x1c"}},"functions":{}}

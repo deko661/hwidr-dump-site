@@ -1,0 +1,1 @@
+{"name":"JunoPlayerAccountLockSaveData","parent":"","size":"0x28","members":{"LastLockTime":{"type":"struct FDateTime","offset":"0x0"},"LastLockedSessionId":{"type":"class FString","offset":"0x8"},"LastLockedPlaylist":{"type":"class FString","offset":"0x18"}},"functions":{}}

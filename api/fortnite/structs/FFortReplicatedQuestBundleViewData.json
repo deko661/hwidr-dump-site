@@ -1,0 +1,1 @@
+{"name":"FFortReplicatedQuestBundleViewData","parent":"FFastArraySerializerItem","size":"0x50","members":{"pad_c":{"type":"uint8_t","offset":"0xc"},"QuestBundleView":{"type":"struct FFortQuestBundleViewData","offset":"0x10"}},"functions":{}}

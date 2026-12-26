@@ -1,0 +1,1 @@
+{"name":"ReplicatedRopeData","parent":"","size":"0x28","members":{"Projectile":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x0"},"TetheredActor":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x8"},"LocalTetherLocation":{"type":"struct FVector","offset":"0x10"}},"functions":{}}

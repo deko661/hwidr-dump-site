@@ -1,0 +1,1 @@
+{"name":"UJunoSafeZoneComponent","parent":"UActorComponent","size":"0x160","members":{"ActivationPolicy":{"type":"enum class EJunoSafeZoneActivationPolicy","offset":"0xb8"},"pad_b9":{"type":"uint8_t","offset":"0xb9"},"OverrideShape":{"type":"struct FComponentReference","offset":"0x138"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FortEnhancedInputScalableData","parent":"","size":"0x48","members":{"InputMappingContext":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"InputMappingPriority":{"type":"struct FScalableFloat","offset":"0x20"}},"functions":{}}

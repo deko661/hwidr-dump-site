@@ -1,0 +1,1 @@
+{"name":"DT_ScriptTraceVolume","fields":[{"name":"DT_ScriptTraceVolume","offset":"0x0"},{"name":"m_boxMaxs","offset":"0x954"},{"name":"m_boxMins","offset":"0x948"},{"name":"m_drawDebug","offset":"0x960"},{"name":"m_shapeType","offset":"0x940"},{"name":"m_sphereRadius","offset":"0x944"}]}

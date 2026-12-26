@@ -1,0 +1,1 @@
+{"name":"ETextureSourceCompressionFormat","values":{"TSCF_None":"0","TSCF_JPEG":"1","TSCF_UEDELTA":"2","TSM_Invalid":"4","TSM_Streamed":"5"},"content":"// Enum /Script/Engine.ETextureSourceCompressionFormat\nenum class ETextureSourceCompressionFormat : uint8_t\n{\n\tTSCF_None = 0,\n\tTSCF_JPEG = 1,\n\tTSCF_UEDELTA = 2,\n\tTSM_Invalid = 4,\n\tTSM_Streamed = 5,\n};"}

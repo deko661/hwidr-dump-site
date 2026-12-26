@@ -1,0 +1,1 @@
+{"name":"GridSampleGrassRingDensitySettings","parent":"","size":"0x10","members":{"Quality0":{"type":"float","offset":"0x0"},"Quality1":{"type":"float","offset":"0x4"},"Quality2":{"type":"float","offset":"0x8"},"Quality3":{"type":"float","offset":"0xc"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"USparksControllerComponent_JamTrackLoadout","parent":"UPawnComponent","size":"0xc8","members":{"EquippedJamSongs":{"type":"struct TArray<class USparksSongItemDefinition*>","offset":"0xb8"}},"functions":{}}

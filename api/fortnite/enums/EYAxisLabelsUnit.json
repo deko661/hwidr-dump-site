@@ -1,0 +1,1 @@
+{"name":"EYAxisLabelsUnit","values":{"Linear":"0","EYAxisLabelsUnit_MAX":"1","EqualEuclideanNorm":"2"},"content":"// Enum /Script/AudioWidgets.EYAxisLabelsUnit\nenum class EYAxisLabelsUnit : uint8_t\n{\n\tLinear = 0,\n\tEYAxisLabelsUnit_MAX = 1,\n\tEqualEuclideanNorm = 2,\n};"}

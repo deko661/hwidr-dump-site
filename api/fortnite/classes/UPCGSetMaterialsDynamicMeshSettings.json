@@ -1,0 +1,1 @@
+{"name":"UPCGSetMaterialsDynamicMeshSettings","parent":"UPCGDynamicMeshBaseSettings","size":"0xb8","members":{"pad_a4":{"type":"uint8_t","offset":"0xa4"},"Materials":{"type":"struct TArray<struct TSoftObjectPtr<class UObject>>","offset":"0xa8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFabricSongSyncSequenceState","values":{"UnInitialized":"0","AssignedSequence":"1","Immediate":"2","NextBar":"3"},"content":"// Enum /Script/FabricLevelSequencer.EFabricSongSyncSequenceState\nenum class EFabricSongSyncSequenceState : uint8_t\n{\n\tUnInitialized = 0,\n\tAssignedSequence = 1,\n\tImmediate = 2,\n\tNextBar = 3,\n};"}

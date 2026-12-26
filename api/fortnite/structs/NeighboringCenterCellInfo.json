@@ -1,0 +1,1 @@
+{"name":"NeighboringCenterCellInfo","parent":"","size":"0x14","members":{"NeighboringActor":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x0"},"NeighboringCellIdx":{"type":"struct FBuildingSupportCellIndex","offset":"0x8"}},"functions":{}}

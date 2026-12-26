@@ -1,0 +1,1 @@
+{"name":"ERocketDrillMovementState","values":{"InAir":"0","ERocketDrillMovementState_MAX":"1","Standard":"2"},"content":"// Enum /Script/RocketDrillGameplayRuntime.ERocketDrillMovementState\nenum class ERocketDrillMovementState : uint8_t\n{\n\tInAir = 0,\n\tERocketDrillMovementState_MAX = 1,\n\tStandard = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"LFNActorTemplateRecord","parent":"","size":"0x28","members":{"ActorClass":{"type":"uint8_t","offset":"0x0"},"Recipe":{"type":"struct FName","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"}},"functions":{}}

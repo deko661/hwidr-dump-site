@@ -1,0 +1,1 @@
+{"name":"FortConditionalCosmeticModification","parent":"","size":"0x620","members":{"CosmeticModification":{"type":"struct FFortCosmeticModification","offset":"0x0"},"ConditionalTags":{"type":"struct FGameplayTagContainer","offset":"0x600"}},"functions":{}}

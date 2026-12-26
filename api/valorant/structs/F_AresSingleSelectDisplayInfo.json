@@ -1,0 +1,1 @@
+{"name":"F_AresSingleSelectDisplayInfo","parent":"","size":"0x28","members":{"SelectionTitle":{"type":"std::uint8_t","offset":"0x0"},"Options":{"type":"TArray<void>","offset":"0x18"}},"functions":{}}

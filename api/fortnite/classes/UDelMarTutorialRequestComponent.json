@@ -1,0 +1,1 @@
+{"name":"UDelMarTutorialRequestComponent","parent":"UDelMarPlayerStateComponent","size":"0xc8","members":{"PlayerState":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0xb8"},"TutorialRaceManager":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0xc0"}},"functions":{}}

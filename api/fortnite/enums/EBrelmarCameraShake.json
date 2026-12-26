@@ -1,0 +1,1 @@
+{"name":"EBrelmarCameraShake","values":{"Default":"0","Off":"1","Creative":"2","EBudgetClassLimitsFor_MAX":"3"},"content":"// Enum /Script/FortniteGame.EBrelmarCameraShake\nenum class EBrelmarCameraShake : uint8_t\n{\n\tDefault = 0,\n\tOff = 1,\n\tCreative = 2,\n\tEBudgetClassLimitsFor_MAX = 3,\n};"}

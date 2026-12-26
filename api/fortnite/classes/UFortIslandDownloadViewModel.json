@@ -1,0 +1,1 @@
+{"name":"UFortIslandDownloadViewModel","parent":"UMVVMViewModelBase","size":"0xb0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"DownloadProgress":{"type":"struct FMatchmakingDownloadInfo","offset":"0x98"},"bNeedsDownload":{"type":"bool","offset":"0xa8"},"pad_a9":{"type":"uint8_t","offset":"0xa9"}},"functions":{}}

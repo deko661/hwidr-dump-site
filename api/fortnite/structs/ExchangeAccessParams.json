@@ -1,0 +1,1 @@
+{"name":"ExchangeAccessParams","parent":"","size":"0x40","members":{"EntitlementId":{"type":"class FString","offset":"0x0"},"ReceiptId":{"type":"class FString","offset":"0x10"},"VendorReceipt":{"type":"class FString","offset":"0x20"},"AppStore":{"type":"class FString","offset":"0x30"}},"functions":{}}

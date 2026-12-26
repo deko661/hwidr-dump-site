@@ -1,0 +1,1 @@
+{"name":"FortCommunityVotesState","parent":"","size":"0x30","members":{"ElectionId":{"type":"class FString","offset":"0x0"},"Candidates":{"type":"struct TArray<struct FCatalogOffer>","offset":"0x10"},"ElectionEnds":{"type":"struct FDateTime","offset":"0x20"},"NumWinners":{"type":"int32_t","offset":"0x28"},"WinnerStateHours":{"type":"int32_t","offset":"0x2c"}},"functions":{}}

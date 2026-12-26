@@ -1,0 +1,1 @@
+{"name":"CameraDirectorStateTreeEvaluationData","parent":"","size":"0x20","members":{"ActiveCameraRigs":{"type":"struct TArray<class UCameraRigAsset*>","offset":"0x0"},"ActiveCameraRigProxies":{"type":"struct TArray<class UCameraRigProxyAsset*>","offset":"0x10"}},"functions":{}}

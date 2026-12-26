@@ -1,0 +1,1 @@
+{"name":"EMusicBattleType","values":{"None":"0","MultiplayerVs":"1","TeamQuickplay":"2","MainStage":"4","Setlist1":"5"},"content":"// Enum /Script/SparksCoreRuntime.EMusicBattleType\nenum class EMusicBattleType : uint8_t\n{\n\tNone = 0,\n\tMultiplayerVs = 1,\n\tTeamQuickplay = 2,\n\tMainStage = 4,\n\tSetlist1 = 5,\n};"}

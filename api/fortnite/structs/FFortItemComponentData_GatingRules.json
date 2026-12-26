@@ -1,0 +1,1 @@
+{"name":"FFortItemComponentData_GatingRules","parent":"FFortItemComponentData","size":"0x10","members":{"GatingRules":{"type":"struct TArray<struct FCosmeticGatingRuleData>","offset":"0x0"}},"functions":{}}

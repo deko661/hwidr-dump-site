@@ -1,0 +1,1 @@
+{"name":"FAIDataProviderBoolValue","parent":"FAIDataProviderTypedValue","size":"0x38","members":{"pad_28":{"type":"uint8_t","offset":"0x28"},"DefaultValue":{"type":"bool","offset":"0x30"},"pad_31":{"type":"uint8_t","offset":"0x31"}},"functions":{}}

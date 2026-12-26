@@ -1,0 +1,1 @@
+{"name":"GeometryScriptDebugMessage","parent":"","size":"0x18","members":{"MessageType":{"type":"enum class EGeometryScriptDebugMessageType","offset":"0x0"},"ErrorType":{"type":"enum class EGeometryScriptErrorType","offset":"0x1"},"pad_2":{"type":"uint8_t","offset":"0x2"},"Message":{"type":"class FText","offset":"0x8"}},"functions":{}}

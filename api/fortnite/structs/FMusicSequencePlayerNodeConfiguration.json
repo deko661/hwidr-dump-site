@@ -1,0 +1,1 @@
+{"name":"FMusicSequencePlayerNodeConfiguration","parent":"FMetaSoundFrontendNodeConfiguration","size":"0x10","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"MaxVoices":{"type":"int32_t","offset":"0x8"},"OutputFormat":{"type":"enum class EMetaSoundOutputAudioFormat","offset":"0xc"},"pad_d":{"type":"uint8_t","offset":"0xd"}},"functions":{}}

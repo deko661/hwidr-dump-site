@@ -1,0 +1,1 @@
+{"name":"UAthenaQuickBarSlotButtonBase","parent":"UCommonButtonBase","size":"0x15e0","members":{"QuickBarIndex":{"type":"enum class EFortQuickBars","offset":"0x15d0"},"pad_15d1":{"type":"uint8_t","offset":"0x15d1"},"SlotIndex":{"type":"int32_t","offset":"0x15d4"},"ItemIcon":{"type":"class UAthenaItemIcon*","offset":"0x15d8"}},"functions":{}}

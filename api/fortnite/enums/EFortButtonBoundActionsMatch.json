@@ -1,0 +1,1 @@
+{"name":"EFortButtonBoundActionsMatch","values":{"AllInList":"0","EFortButtonBoundActionsMatch_MAX":"1","NoClamp":"2"},"content":"// Enum /Script/FortniteUI.EFortButtonBoundActionsMatch\nenum class EFortButtonBoundActionsMatch : uint8_t\n{\n\tAllInList = 0,\n\tEFortButtonBoundActionsMatch_MAX = 1,\n\tNoClamp = 2,\n};"}

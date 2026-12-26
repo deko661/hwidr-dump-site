@@ -1,0 +1,1 @@
+{"name":"ERazerChromaDeviceTypes","values":{"None":"0","Mice":"1","Mousepads":"2","ChromaLink":"4","ERazerChromaDeviceTypes_MAX":"8"},"content":"// Enum /Script/RazerChromaDevices.ERazerChromaDeviceTypes\nenum class ERazerChromaDeviceTypes : uint8_t\n{\n\tNone = 0,\n\tMice = 1,\n\tMousepads = 2,\n\tChromaLink = 4,\n\tERazerChromaDeviceTypes_MAX = 8,\n};"}

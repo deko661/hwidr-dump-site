@@ -1,0 +1,1 @@
+{"name":"EActiveBuildMode","values":{"None":"4","All":"1","COUNT":"2","ScopeADS":"5"},"content":"// Enum /Script/FortniteGame.EActiveBuildMode\nenum class EActiveBuildMode : uint8_t\n{\n\tNone = 0,\n\tAll = 1,\n\tCOUNT = 2,\n\tNone = 4,\n\tScopeADS = 5,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EStateTreeTransitionTrigger","values":{"None":"0","OnStateSucceeded":"3","OnTick":"1","OnDelegate":"2"},"content":"// Enum /Script/StateTreeModule.EStateTreeTransitionTrigger\nenum class EStateTreeTransitionTrigger : uint8_t\n{\n\tNone = 0,\n\tOnStateSucceeded = 3,\n\tOnTick = 1,\n\tOnDelegate = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EMouseBuildMode","values":{"RequireConfirm":"0","Immediate":"1","Off":"2","Standard":"3"},"content":"// Enum /Script/FortniteGame.EMouseBuildMode\nenum class EMouseBuildMode : uint8_t\n{\n\tRequireConfirm = 0,\n\tImmediate = 1,\n\tOff = 2,\n\tStandard = 3,\n};"}

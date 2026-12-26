@@ -1,0 +1,1 @@
+{"name":"EFortItemManagementMode","values":{"Details":"0","Mulch":"1","Light":"2","EFortItemShopBackgroundType_MAX":"3"},"content":"// Enum /Script/FortniteUI.EFortItemManagementMode\nenum class EFortItemManagementMode : uint8_t\n{\n\tDetails = 0,\n\tMulch = 1,\n\tLight = 2,\n\tEFortItemShopBackgroundType_MAX = 3,\n};"}

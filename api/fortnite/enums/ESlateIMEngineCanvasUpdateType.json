@@ -1,0 +1,1 @@
+{"name":"ESlateIMEngineCanvasUpdateType","values":{"EveryFrame":"0","ESlateIMEngineCanvasUpdateType_MAX":"1","Found":"2"},"content":"// Enum /Script/SlateIMEngine.ESlateIMEngineCanvasUpdateType\nenum class ESlateIMEngineCanvasUpdateType : uint8_t\n{\n\tEveryFrame = 0,\n\tESlateIMEngineCanvasUpdateType_MAX = 1,\n\tFound = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UVerseSimulationSubsystem","parent":"UWorldSubsystem","size":"0xa8","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TrackedAgents":{"type":"uint8_t>","offset":"0x68"},"TrackedAgentsByID":{"type":"uint8_t>","offset":"0x78"},"TrackedUsers":{"type":"uint8_t>","offset":"0x88"},"pad_98":{"type":"uint8_t","offset":"0x98"}},"functions":{}}

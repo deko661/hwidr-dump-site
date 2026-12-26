@@ -1,0 +1,1 @@
+{"name":"EVerbAuthorCategory","values":{"None":"2","Others":"1","RequireSelf":"3"},"content":"// Enum /Script/FortniteAI.EVerbAuthorCategory\nenum class EVerbAuthorCategory : uint8_t\n{\n\tNone = 0,\n\tOthers = 1,\n\tNone = 2,\n\tRequireSelf = 3,\n};"}

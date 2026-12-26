@@ -1,0 +1,1 @@
+{"name":"ETechAudioToolsMappingEndpoint","values":{"Source":"0","ETechAudioToolsMappingEndpoint_MAX":"1","Semitones":"2"},"content":"// Enum /Script/TechAudioTools.ETechAudioToolsMappingEndpoint\nenum class ETechAudioToolsMappingEndpoint : uint8_t\n{\n\tSource = 0,\n\tETechAudioToolsMappingEndpoint_MAX = 1,\n\tSemitones = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EUINavigation","values":{"Left":"0","Up":"1","Next":"2","Num":"3","EUINavigation_MAX":"4"},"content":"// Enum /Script/SlateCore.EUINavigation\nenum class EUINavigation : uint8_t\n{\n\tLeft = 0,\n\tUp = 1,\n\tNext = 2,\n\tNum = 3,\n\tEUINavigation_MAX = 4,\n};"}

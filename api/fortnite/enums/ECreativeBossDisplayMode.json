@@ -1,0 +1,1 @@
+{"name":"ECreativeBossDisplayMode","values":{"DontOverride":"0","No":"1","MatchEnd":"2","ECreativeCreatorAnalyticsType_MAX":"3"},"content":"// Enum /Script/FortniteGame.ECreativeBossDisplayMode\nenum class ECreativeBossDisplayMode : uint8_t\n{\n\tDontOverride = 0,\n\tNo = 1,\n\tMatchEnd = 2,\n\tECreativeCreatorAnalyticsType_MAX = 3,\n};"}

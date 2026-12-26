@@ -1,0 +1,1 @@
+{"name":"UVerseUIPlayerComponent","parent":"UIFrameworkPlayerComponent","size":"0x278","members":{"pad_240":{"type":"uint8_t","offset":"0x240"},"PlayerUI":{"type":"class UObject*","offset":"0x270"}},"functions":{}}

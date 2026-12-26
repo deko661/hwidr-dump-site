@@ -1,0 +1,1 @@
+{"name":"EditorImportWorkflowDefinition","parent":"","size":"0x20","members":{"ImportFilePath":{"type":"struct FFilePath","offset":"0x0"},"FactorySettings":{"type":"struct TArray<struct FImportFactorySettingValues>","offset":"0x10"}},"functions":{}}

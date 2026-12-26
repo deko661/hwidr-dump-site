@@ -1,0 +1,1 @@
+{"name":"ERebudgetPassResult","values":{"Completed":"0","AlreadyInProgress":"1","ClampResultToZero":"2","ESubtractCostInfoPolicy_MAX":"3"},"content":"// Enum /Script/CosmeticsFrameworkBudgeting.ERebudgetPassResult\nenum class ERebudgetPassResult : uint8_t\n{\n\tCompleted = 0,\n\tAlreadyInProgress = 1,\n\tClampResultToZero = 2,\n\tESubtractCostInfoPolicy_MAX = 3,\n};"}

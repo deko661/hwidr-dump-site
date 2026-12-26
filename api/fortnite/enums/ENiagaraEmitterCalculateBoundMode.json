@@ -1,0 +1,1 @@
+{"name":"ENiagaraEmitterCalculateBoundMode","values":{"Dynamic":"0","Programmable":"1","Default":"2","ENiagaraEmitterDefaultSummaryState_MAX":"3"},"content":"// Enum /Script/Niagara.ENiagaraEmitterCalculateBoundMode\nenum class ENiagaraEmitterCalculateBoundMode : uint8_t\n{\n\tDynamic = 0,\n\tProgrammable = 1,\n\tDefault = 2,\n\tENiagaraEmitterDefaultSummaryState_MAX = 3,\n};"}

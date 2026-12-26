@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_CreativePartyRiftEmotes","parent":"AFortAthenaMutator_PartyRiftEmotes","size":"0x328","members":{"bForceAddEmotes":{"type":"bool","offset":"0x320"},"pad_321":{"type":"uint8_t","offset":"0x321"}},"functions":{}}

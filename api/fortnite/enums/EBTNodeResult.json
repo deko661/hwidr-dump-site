@@ -1,0 +1,1 @@
+{"name":"EBTNodeResult","values":{"Succeeded":"0","Aborted":"1","EBTNodeResult_MAX":"2","SingleResult":"4"},"content":"// Enum /Script/AIModule.EBTNodeResult\nenum class EBTNodeResult : uint8_t\n{\n\tSucceeded = 0,\n\tAborted = 1,\n\tEBTNodeResult_MAX = 2,\n\tSingleResult = 4,\n};"}

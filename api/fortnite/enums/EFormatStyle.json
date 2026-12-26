@@ -1,0 +1,1 @@
+{"name":"EFormatStyle","values":{"Percentage":"0","EFormatStyle_MAX":"1","Select":"2"},"content":"// Enum /Script/FortniteUI.EFormatStyle\nenum class EFormatStyle : uint8_t\n{\n\tPercentage = 0,\n\tEFormatStyle_MAX = 1,\n\tSelect = 2,\n};"}

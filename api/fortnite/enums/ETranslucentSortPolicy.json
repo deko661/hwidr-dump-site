@@ -1,0 +1,1 @@
+{"name":"ETranslucentSortPolicy","values":{"SortByDistance":"0","SortAlongAxis":"1","TRAVEL_Absolute":"2","TRAVEL_Relative":"3"},"content":"// Enum /Script/Engine.ETranslucentSortPolicy\nenum class ETranslucentSortPolicy : uint8_t\n{\n\tSortByDistance = 0,\n\tSortAlongAxis = 1,\n\tTRAVEL_Absolute = 2,\n\tTRAVEL_Relative = 3,\n};"}

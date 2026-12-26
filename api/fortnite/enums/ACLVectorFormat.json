@@ -1,0 +1,1 @@
+{"name":"ACLVectorFormat","values":{"ACLVF_Vector3_96":"0","ACLVF_Vector3_MAX":"1","Highest":"2"},"content":"// Enum /Script/ACLPlugin.ACLVectorFormat\nenum class ACLVectorFormat : uint8_t\n{\n\tACLVF_Vector3_96 = 0,\n\tACLVF_Vector3_MAX = 1,\n\tHighest = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FFortRichFoleyContextSettingsEventData","parent":"FSoundLibraryBaseEventData","size":"0x30","members":{"Settings":{"type":"struct FFortRichFoleyContextSettings","offset":"0x20"}},"functions":{}}

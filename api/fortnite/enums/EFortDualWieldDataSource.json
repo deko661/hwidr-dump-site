@@ -1,0 +1,1 @@
+{"name":"EFortDualWieldDataSource","values":{"BaseConfiguration":"0","EFortDualWieldDataSource_MAX":"1","CheckIfOwned":"2"},"content":"// Enum /Script/FortniteGame.EFortDualWieldDataSource\nenum class EFortDualWieldDataSource : uint8_t\n{\n\tBaseConfiguration = 0,\n\tEFortDualWieldDataSource_MAX = 1,\n\tCheckIfOwned = 2,\n};"}

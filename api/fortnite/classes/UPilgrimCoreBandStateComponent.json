@@ -1,0 +1,1 @@
+{"name":"UPilgrimCoreBandStateComponent","parent":"UPlayspaceComponent","size":"0xc8","members":{"OwnedSongs":{"type":"struct TArray<struct FName>","offset":"0xb8"}},"functions":{}}

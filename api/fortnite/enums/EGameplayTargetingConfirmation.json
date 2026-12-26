@@ -1,0 +1,1 @@
+{"name":"EGameplayTargetingConfirmation","values":{"Instant":"0","Custom":"1","EGameplayTargetingConfirmation_MAX":"2","None":"4"},"content":"// Enum /Script/GameplayAbilities.EGameplayTargetingConfirmation\nenum class EGameplayTargetingConfirmation : uint8_t\n{\n\tInstant = 0,\n\tCustom = 1,\n\tEGameplayTargetingConfirmation_MAX = 2,\n\tNone = 4,\n};"}

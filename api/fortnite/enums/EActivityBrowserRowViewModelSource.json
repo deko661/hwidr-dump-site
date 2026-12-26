@@ -1,0 +1,1 @@
+{"name":"EActivityBrowserRowViewModelSource","values":{"CreateInstance":"0","EActivityBrowserRowViewModelSource_MAX":"1","Default":"2"},"content":"// Enum /Script/DiscoveryBrowserUI.EActivityBrowserRowViewModelSource\nenum class EActivityBrowserRowViewModelSource : uint8_t\n{\n\tCreateInstance = 0,\n\tEActivityBrowserRowViewModelSource_MAX = 1,\n\tDefault = 2,\n};"}

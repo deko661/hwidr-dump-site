@@ -1,0 +1,1 @@
+{"name":"EPilgrimQuickplayLeaderboardActivity","values":{"Solo":"0","EPilgrimQuickplayLeaderboardActivity_MAX":"1","Duo":"2"},"content":"// Enum /Script/PilgrimQuickplayUI.EPilgrimQuickplayLeaderboardActivity\nenum class EPilgrimQuickplayLeaderboardActivity : uint8_t\n{\n\tSolo = 0,\n\tEPilgrimQuickplayLeaderboardActivity_MAX = 1,\n\tDuo = 2,\n};"}

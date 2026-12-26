@@ -1,0 +1,1 @@
+{"name":"EFortCheatMissionGenType","values":{"NewGeneration":"0","Max_None":"1","Toasts":"2","Max":"3"},"content":"// Enum /Script/FortniteGame.EFortCheatMissionGenType\nenum class EFortCheatMissionGenType : uint8_t\n{\n\tNewGeneration = 0,\n\tMax_None = 1,\n\tToasts = 2,\n\tMax = 3,\n};"}

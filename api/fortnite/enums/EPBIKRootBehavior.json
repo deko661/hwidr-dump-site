@@ -1,0 +1,1 @@
+{"name":"EPBIKRootBehavior","values":{"PrePull":"0","Free":"1","Added":"2","Count":"3"},"content":"// Enum /Script/PBIK.EPBIKRootBehavior\nenum class EPBIKRootBehavior : uint8_t\n{\n\tPrePull = 0,\n\tFree = 1,\n\tAdded = 2,\n\tCount = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UJunoUserGeneratedTextErrorModalHandler","parent":"UCommonUserWidget","size":"0x358","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"ErrorModalScene":{"type":"class UDynamicUIScene*","offset":"0x330"},"ConfirmButtonText":{"type":"class FText","offset":"0x338"},"ConfirmAction":{"type":"struct FDataTableRowHandle","offset":"0x348"}},"functions":{}}

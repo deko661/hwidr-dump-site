@@ -1,0 +1,1 @@
+{"name":"EShaderFundamentalDimensionType","values":{"Scalar":"0","Matrix":"1","ServerOnly":"2","UserChoiceUnavailable":"3"},"content":"// Enum /Script/ComputeFramework.EShaderFundamentalDimensionType\nenum class EShaderFundamentalDimensionType : uint8_t\n{\n\tScalar = 0,\n\tMatrix = 1,\n\tServerOnly = 2,\n\tUserChoiceUnavailable = 3,\n};"}

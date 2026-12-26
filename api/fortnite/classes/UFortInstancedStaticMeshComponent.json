@@ -1,0 +1,1 @@
+{"name":"UFortInstancedStaticMeshComponent","parent":"UInstancedStaticMeshComponent","size":"0xa70","members":{"pad_9c8":{"type":"uint8_t","offset":"0x9c8"},"GameplayTags":{"type":"struct FGameplayTagContainer","offset":"0xa50"}},"functions":{}}

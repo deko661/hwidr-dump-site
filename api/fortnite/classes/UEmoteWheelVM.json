@@ -1,0 +1,1 @@
+{"name":"UEmoteWheelVM","parent":"UFortPerUserViewModel","size":"0xa0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Categories":{"type":"struct TArray<class UEmoteWheelCategoryVM*>","offset":"0x78"},"InputBindings":{"type":"struct TArray<struct FKey>","offset":"0x88"},"pad_98":{"type":"uint8_t","offset":"0x98"}},"functions":{}}

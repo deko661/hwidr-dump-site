@@ -1,0 +1,1 @@
+{"name":"AFortScriptedObjectMovement_Structure","parent":"AActor","size":"0x298","members":{"CachedObjectSlots":{"type":"struct TArray<class UFortScriptedObjectMovement_Slot*>","offset":"0x278"},"CachedSlotDefinitions":{"type":"struct TArray<class UFortScriptedObjectMovement_SlotDefinition*>","offset":"0x288"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EMeshApproximationType","values":{"MeshAndMaterials":"0","EMeshApproximationType_MAX":"1","PreferUVAtlas":"2"},"content":"// Enum /Script/Engine.EMeshApproximationType\nenum class EMeshApproximationType : uint8_t\n{\n\tMeshAndMaterials = 0,\n\tEMeshApproximationType_MAX = 1,\n\tPreferUVAtlas = 2,\n};"}

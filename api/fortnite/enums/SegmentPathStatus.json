@@ -1,0 +1,1 @@
+{"name":"SegmentPathStatus","values":{"INVALID":"0","RECALCULATING_PENDING":"1","PATH_SUCCESS":"2","PlayerHasApproached":"5"},"content":"// Enum /Script/AIPatrolPath.SegmentPathStatus\nenum class SegmentPathStatus : uint8_t\n{\n\tINVALID = 0,\n\tRECALCULATING_PENDING = 1,\n\tPATH_SUCCESS = 2,\n\tPlayerHasApproached = 5,\n};"}

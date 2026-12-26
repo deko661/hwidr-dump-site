@@ -1,0 +1,1 @@
+{"name":"EJunoJournalTaskState","values":{"Hidden":"0","Complete":"1","Player":"2","EJunoWorldConditionJournalType_MAX":"3"},"content":"// Enum /Script/JunoJournal.EJunoJournalTaskState\nenum class EJunoJournalTaskState : uint8_t\n{\n\tHidden = 0,\n\tComplete = 1,\n\tPlayer = 2,\n\tEJunoWorldConditionJournalType_MAX = 3,\n};"}

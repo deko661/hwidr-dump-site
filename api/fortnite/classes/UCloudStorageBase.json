@@ -1,0 +1,1 @@
+{"name":"UCloudStorageBase","parent":"UPlatformInterfaceBase","size":"0x50","members":{"LocalCloudFiles":{"type":"struct TArray<class FString>","offset":"0x38"},"pad_49":{"type":"uint8_t","offset":"0x49"},"bSuppressDelegateCalls":{"type":"bool","offset":"0x48"}},"functions":{}}

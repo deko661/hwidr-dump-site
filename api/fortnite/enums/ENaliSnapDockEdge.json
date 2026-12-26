@@ -1,0 +1,1 @@
+{"name":"ENaliSnapDockEdge","values":{"Left":"0","Top":"1","ENaliSnapDockEdge_MAX":"2","Edit":"4"},"content":"// Enum /Script/NaliSnap.ENaliSnapDockEdge\nenum class ENaliSnapDockEdge : uint8_t\n{\n\tLeft = 0,\n\tTop = 1,\n\tENaliSnapDockEdge_MAX = 2,\n\tEdit = 4,\n};"}

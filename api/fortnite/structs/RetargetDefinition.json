@@ -1,0 +1,1 @@
+{"name":"RetargetDefinition","parent":"","size":"0x18","members":{"RootBone":{"type":"struct FName","offset":"0x0"},"PelvisBone":{"type":"struct FName","offset":"0x4"},"BoneChains":{"type":"struct TArray<struct FBoneChain>","offset":"0x8"}},"functions":{}}

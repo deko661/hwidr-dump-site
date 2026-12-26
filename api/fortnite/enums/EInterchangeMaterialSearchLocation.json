@@ -1,0 +1,1 @@
+{"name":"EInterchangeMaterialSearchLocation","values":{"Local":"0","UnderRoot":"1","DoNotSearch":"2","Kernel1":"4","Kernel5":"5"},"content":"// Enum /Script/InterchangePipelines.EInterchangeMaterialSearchLocation\nenum class EInterchangeMaterialSearchLocation : uint8_t\n{\n\tLocal = 0,\n\tUnderRoot = 1,\n\tDoNotSearch = 2,\n\tKernel1 = 4,\n\tKernel5 = 5,\n};"}

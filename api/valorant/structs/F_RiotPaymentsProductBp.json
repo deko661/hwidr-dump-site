@@ -1,0 +1,1 @@
+{"name":"F_RiotPaymentsProductBp","parent":"","size":"0x38","members":{"ID":{"type":"FString","offset":"0x0"},"RealAmountCents":{"type":"std::int64_t","offset":"0x10"},"RealCurrencyCode":{"type":"FString","offset":"0x18"},"RiotSku":{"type":"FString","offset":"0x28"}},"functions":{}}

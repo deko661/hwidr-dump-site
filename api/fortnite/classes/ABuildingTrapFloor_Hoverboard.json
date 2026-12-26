@@ -1,0 +1,1 @@
+{"name":"ABuildingTrapFloor_Hoverboard","parent":"ABuildingTrapFloor","size":"0xe28","members":{"DirectionArrow":{"type":"class UArrowComponent*","offset":"0xdf8"},"PushAmount":{"type":"float","offset":"0xe00"},"pad_e04":{"type":"uint8_t","offset":"0xe04"}},"functions":{}}

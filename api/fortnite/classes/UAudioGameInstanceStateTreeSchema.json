@@ -1,0 +1,1 @@
+{"name":"UAudioGameInstanceStateTreeSchema","parent":"UStateTreeSchema","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ContextObjectClass":{"type":"class UGameInstanceSubsystem*","offset":"0x28"},"ContextDataDescs":{"type":"struct TArray<struct FStateTreeExternalDataDesc>","offset":"0x30"}},"functions":{}}

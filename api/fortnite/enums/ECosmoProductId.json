@@ -1,0 +1,1 @@
+{"name":"ECosmoProductId","values":{"BR":"0","Count":"1","IncludeOnly":"2","ECreativeAssetCostFilterMethod_MAX":"3"},"content":"// Enum /Script/FortniteGame.ECosmoProductId\nenum class ECosmoProductId : uint8_t\n{\n\tBR = 0,\n\tCount = 1,\n\tIncludeOnly = 2,\n\tECreativeAssetCostFilterMethod_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UMassCharacterDebugVisualizationProcessor","parent":"UMassProcessor","size":"0x770","members":{"pad_5e":{"type":"uint8_t","offset":"0x5e"},"DebugLineBatcher":{"type":"class ULineBatchComponent*","offset":"0x760"},"pad_768":{"type":"uint8_t","offset":"0x768"}},"functions":{}}

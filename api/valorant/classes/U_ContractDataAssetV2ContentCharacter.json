@@ -1,0 +1,1 @@
+{"name":"U_ContractDataAssetV2ContentCharacter","parent":"","size":"0x70","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"RelatedCharacter":{"type":"std::uint8_t","offset":"0x30"},"Chapters":{"type":"TArray<void>","offset":"0x60"}},"functions":{}}

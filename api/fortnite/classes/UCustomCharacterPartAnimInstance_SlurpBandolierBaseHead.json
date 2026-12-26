@@ -1,0 +1,1 @@
+{"name":"UCustomCharacterPartAnimInstance_SlurpBandolierBaseHead","parent":"UCustomCharacterPartAnimInstance_SlurpLegendsBase","size":"0x710","members":{"WPOMultiplier":{"type":"float","offset":"0x700"},"MorphTargetName":{"type":"struct FName","offset":"0x704"},"bUpdateMaterialAO":{"type":"bool","offset":"0x708"},"pad_709":{"type":"uint8_t","offset":"0x709"}},"functions":{}}

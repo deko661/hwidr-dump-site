@@ -1,0 +1,1 @@
+{"name":"EFortMovementUrgency","values":{"None":"0","Medium":"1","NumLevels":"2","Low":"4","High":"5"},"content":"// Enum /Script/FortniteGame.EFortMovementUrgency\nenum class EFortMovementUrgency : uint8_t\n{\n\tNone = 0,\n\tMedium = 1,\n\tNumLevels = 2,\n\tLow = 4,\n\tHigh = 5,\n};"}

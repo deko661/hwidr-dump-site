@@ -1,0 +1,1 @@
+{"name":"UFortMenuRootDynamicUIScene","parent":"UFortMenuRoot","size":"0x58","members":{"pad_49":{"type":"uint8_t","offset":"0x49"},"Scene":{"type":"class UDynamicUIScene*","offset":"0x50"}},"functions":{}}

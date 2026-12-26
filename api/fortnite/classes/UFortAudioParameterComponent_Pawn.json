@@ -1,0 +1,1 @@
+{"name":"UFortAudioParameterComponent_Pawn","parent":"UAudioParameterComponent","size":"0x108","members":{"CachedPawnOwner":{"type":"class AFortPawn*","offset":"0xf0"},"CachedLocalPC":{"type":"class AFortPlayerController*","offset":"0xf8"},"pad_100":{"type":"uint8_t","offset":"0x100"}},"functions":{}}

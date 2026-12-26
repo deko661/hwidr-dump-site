@@ -1,0 +1,1 @@
+{"name":"FCurieEntityStateDefinitionBase","parent":"FTableRowBase","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"StateBehaviorClass":{"type":"class UCurieEntityStateBehavior*","offset":"0x8"},"pad_11":{"type":"uint8_t","offset":"0x11"},"bIsEnabled":{"type":"bool","offset":"0x10"}},"functions":{}}

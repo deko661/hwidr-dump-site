@@ -1,0 +1,1 @@
+{"name":"ELandmassRoadTier","values":{"Default":"0","Rural":"1","Suburban":"2","BreadCrumbs":"3","ELandmassRoadTier_MAX":"4"},"content":"// Enum /Script/JunoProceduralWorld.ELandmassRoadTier\nenum class ELandmassRoadTier : uint8_t\n{\n\tDefault = 0,\n\tRural = 1,\n\tSuburban = 2,\n\tBreadCrumbs = 3,\n\tELandmassRoadTier_MAX = 4,\n};"}

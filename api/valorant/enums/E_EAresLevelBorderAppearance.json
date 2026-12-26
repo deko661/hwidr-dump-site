@@ -1,0 +1,1 @@
+{"name":"E_EAresLevelBorderAppearance","values":{"LevelNumber":"0","SmallPlayerCard":"1","EAresLevelBorderAppearance_MAX":"2"},"content":"// Object index 18123\n    enum class E_EAresLevelBorderAppearance : std::uint8_t\n    {\n        LevelNumber = 0,\n        SmallPlayerCard = 1,\n        EAresLevelBorderAppearance_MAX = 2,\n    };"}

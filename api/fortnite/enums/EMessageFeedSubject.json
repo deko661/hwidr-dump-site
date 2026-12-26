@@ -1,0 +1,1 @@
+{"name":"EMessageFeedSubject","values":{"ToyOwner":"0","EMessageFeedSubject_MAX":"1","Valid":"2"},"content":"// Enum /Script/FortniteGame.EMessageFeedSubject\nenum class EMessageFeedSubject : uint8_t\n{\n\tToyOwner = 0,\n\tEMessageFeedSubject_MAX = 1,\n\tValid = 2,\n};"}

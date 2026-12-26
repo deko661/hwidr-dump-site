@@ -1,0 +1,1 @@
+{"name":"PFWExample_GameObject_PersistentInfo_Version1","parent":"","size":"0x20","members":{"IntValue_1":{"type":"int32_t","offset":"0x0"},"IntValue_2":{"type":"int32_t","offset":"0x4"},"FloatValue":{"type":"float","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"},"StringValue":{"type":"class FString","offset":"0x10"}},"functions":{}}

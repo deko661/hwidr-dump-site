@@ -1,0 +1,1 @@
+{"name":"EFixTinyGeoNeighborSelectionMethod","values":{"LargestNeighbor":"0","LargestContactArea":"1","NoEffect":"2","OnlyMergeSelected":"3"},"content":"// Enum /Script/FractureEngine.EFixTinyGeoNeighborSelectionMethod\nenum class EFixTinyGeoNeighborSelectionMethod : uint8_t\n{\n\tLargestNeighbor = 0,\n\tLargestContactArea = 1,\n\tNoEffect = 2,\n\tOnlyMergeSelected = 3,\n};"}

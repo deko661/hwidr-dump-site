@@ -1,0 +1,1 @@
+{"name":"EncounterVariableDebugInfo","parent":"","size":"0x28","members":{"VariableTag":{"type":"struct FGameplayTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"VariableValue":{"type":"struct FDataRegistryOrTableRow","offset":"0x8"}},"functions":{}}

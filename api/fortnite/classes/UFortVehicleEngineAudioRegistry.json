@@ -1,0 +1,1 @@
+{"name":"UFortVehicleEngineAudioRegistry","parent":"UWorldSubsystem","size":"0xa0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"LoadedAssets":{"type":"struct TArray<struct FVehicleEngineAudioRegistryLoadedEntry>","offset":"0x68"},"pad_78":{"type":"uint8_t","offset":"0x78"}},"functions":{}}

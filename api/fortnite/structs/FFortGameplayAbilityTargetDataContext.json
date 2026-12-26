@@ -1,0 +1,1 @@
+{"name":"FFortGameplayAbilityTargetDataContext","parent":"FGameplayAbilityTargetData","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Context":{"type":"uint32_t","offset":"0x8"},"Context2":{"type":"uint32_t","offset":"0xc"},"pad_11":{"type":"uint8_t","offset":"0x11"},"bIsServerInstigated":{"type":"bool","offset":"0x10"}},"functions":{}}

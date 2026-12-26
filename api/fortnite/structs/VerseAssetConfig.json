@@ -1,0 +1,1 @@
+{"name":"VerseAssetConfig","parent":"","size":"0x28","members":{"AssetType":{"type":"class FString","offset":"0x0"},"PublicVersion":{"type":"uint32_t","offset":"0x10"},"ParameterizedVersion":{"type":"uint32_t","offset":"0x14"},"ParameterConfigs":{"type":"struct TArray<struct FVerseAssetParameterConfig>","offset":"0x18"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FNiagaraStatelessExpressionVec3Constant","parent":"FNiagaraStatelessExpressionVec3","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"A":{"type":"struct FVector3f","offset":"0x8"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

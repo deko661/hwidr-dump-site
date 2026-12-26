@@ -1,0 +1,1 @@
+{"name":"ESGSRMethod","values":{"SU":"0","TU_3Pass_CS":"1","Mobile":"2","VR":"3"},"content":"// Enum /Script/SGSRTUModule.ESGSRMethod\nenum class ESGSRMethod : uint8_t\n{\n\tSU = 0,\n\tTU_3Pass_CS = 1,\n\tMobile = 2,\n\tVR = 3,\n};"}

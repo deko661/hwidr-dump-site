@@ -1,0 +1,1 @@
+{"name":"F_CombinedDataDTO","parent":"","size":"0x170","members":{"Events":{"type":"std::uint8_t","offset":"0x0"},"Standings":{"type":"std::uint8_t","offset":"0x90"},"Teams":{"type":"std::uint8_t","offset":"0x160"}},"functions":{}}

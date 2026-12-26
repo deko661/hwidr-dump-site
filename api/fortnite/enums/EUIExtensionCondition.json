@@ -1,0 +1,1 @@
+{"name":"EUIExtensionCondition","values":{"None":"0","MAX":"1","Other":"2"},"content":"// Enum /Script/FortniteGame.EUIExtensionCondition\nenum class EUIExtensionCondition : uint8_t\n{\n\tNone = 0,\n\tMAX = 1,\n\tOther = 2,\n};"}

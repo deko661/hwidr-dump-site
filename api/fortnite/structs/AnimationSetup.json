@@ -1,0 +1,1 @@
+{"name":"AnimationSetup","parent":"","size":"0x40","members":{"AnimSequence":{"type":"class UAnimSequence*","offset":"0x0"},"AnimBlueprint":{"type":"class UAnimSharingStateInstance*","offset":"0x8"},"NumRandomizedInstances":{"type":"struct FPerPlatformInt","offset":"0x10"},"Enabled":{"type":"struct FPerPlatformBool","offset":"0x28"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EDataflowNonUnform3DGridType","values":{"CellCentered":"0","EDataflowNonUnform3DGridType_MAX":"1","XYPlane":"2"},"content":"// Enum /Script/DataflowNodes.EDataflowNonUnform3DGridType\nenum class EDataflowNonUnform3DGridType : uint8_t\n{\n\tCellCentered = 0,\n\tEDataflowNonUnform3DGridType_MAX = 1,\n\tXYPlane = 2,\n};"}

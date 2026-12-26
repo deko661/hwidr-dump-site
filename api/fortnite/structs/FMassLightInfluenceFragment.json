@@ -1,0 +1,1 @@
+{"name":"FMassLightInfluenceFragment","parent":"FMassFragment","size":"0x10","members":{"AttenuationRadius":{"type":"float","offset":"0x0"},"MaxDrawDistance":{"type":"float","offset":"0x4"},"MaxDistanceFadeRange":{"type":"float","offset":"0x8"},"ShadowMaxDrawDistance":{"type":"float","offset":"0xc"}},"functions":{}}

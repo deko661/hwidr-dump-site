@@ -1,0 +1,1 @@
+{"name":"EPCGProjectionTagMergeMode","values":{"Source":"0","Both":"1","FromInput":"2","EPCGPropertyInheritanceMode_MAX":"3"},"content":"// Enum /Script/PCG.EPCGProjectionTagMergeMode\nenum class EPCGProjectionTagMergeMode : uint8_t\n{\n\tSource = 0,\n\tBoth = 1,\n\tFromInput = 2,\n\tEPCGPropertyInheritanceMode_MAX = 3,\n};"}

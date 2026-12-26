@@ -1,0 +1,1 @@
+{"name":"UFortMobileHudWidgetContentComponent_Active_PlayerTagVisibility","parent":"UFortMobileHudWidgetContentComponent_Active_Visibility","size":"0x48","members":{"AbilitySystemComponent":{"type":"class UAbilitySystemComponent*","offset":"0x40"}},"functions":{}}

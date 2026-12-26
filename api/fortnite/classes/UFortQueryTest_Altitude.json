@@ -1,0 +1,1 @@
+{"name":"UFortQueryTest_Altitude","parent":"UEnvQueryTest","size":"0x208","members":{"pad_1f1":{"type":"uint8_t","offset":"0x1f1"},"AltitudeMode":{"type":"enum class EFortQueryTest_Altitude_Mode","offset":"0x1f8"},"pad_1f9":{"type":"uint8_t","offset":"0x1f9"},"ReferenceContext":{"type":"class UEnvQueryContext*","offset":"0x200"}},"functions":{}}

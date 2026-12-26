@@ -1,0 +1,1 @@
+{"name":"UFortReplayHidingToolComponent","parent":"UControllerComponent","size":"0xe8","members":{"IsReticleVisible":{"type":"bool","offset":"0xb8"},"bHideCharacterAttachments":{"type":"bool","offset":"0xb9"},"pad_ba":{"type":"uint8_t","offset":"0xba"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortPartyMemberInGameMode","values":{"None":"4","InCreative":"1","EFortPartyMemberInGameMode_MAX":"2"},"content":"// Enum /Script/FortniteGame.EFortPartyMemberInGameMode\nenum class EFortPartyMemberInGameMode : uint8_t\n{\n\tNone = 0,\n\tInCreative = 1,\n\tEFortPartyMemberInGameMode_MAX = 2,\n\tNone = 4,\n};"}

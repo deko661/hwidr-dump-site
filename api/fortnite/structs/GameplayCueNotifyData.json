@@ -1,0 +1,1 @@
+{"name":"GameplayCueNotifyData","parent":"","size":"0x30","members":{"GameplayCueTag":{"type":"struct FGameplayTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"GameplayCueNotifyObj":{"type":"struct FSoftObjectPath","offset":"0x8"},"LoadedGameplayCueClass":{"type":"class UObject*","offset":"0x20"},"pad_28":{"type":"uint8_t","offset":"0x28"}},"functions":{}}

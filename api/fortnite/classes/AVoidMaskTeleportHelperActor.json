@@ -1,0 +1,1 @@
+{"name":"AVoidMaskTeleportHelperActor","parent":"AActor","size":"0x280","members":{"CapsuleComponent":{"type":"class UCapsuleComponent*","offset":"0x278"}},"functions":{}}

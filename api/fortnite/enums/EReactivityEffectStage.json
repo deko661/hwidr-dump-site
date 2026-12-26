@@ -1,0 +1,1 @@
+{"name":"EReactivityEffectStage","values":{"Start":"0","EReactivityEffectStage_MAX":"1","Failed":"2"},"content":"// Enum /Script/CosmeticsFrameworkReactivity.EReactivityEffectStage\nenum class EReactivityEffectStage : uint8_t\n{\n\tStart = 0,\n\tEReactivityEffectStage_MAX = 1,\n\tFailed = 2,\n};"}

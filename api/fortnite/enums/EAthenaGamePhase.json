@@ -1,0 +1,1 @@
+{"name":"EAthenaGamePhase","values":{"None":"0","Warmup":"1","SafeZones":"2","Count":"3","NoOverride":"4","IntialSpawn":"5","AfterWarmup":"6"},"content":"// Enum /Script/FortniteGame.EAthenaGamePhase\nenum class EAthenaGamePhase : uint8_t\n{\n\tNone = 0,\n\tWarmup = 1,\n\tSafeZones = 2,\n\tCount = 3,\n\tNoOverride = 4,\n\tIntialSpawn = 5,\n\tAfterWarmup = 6,\n};"}

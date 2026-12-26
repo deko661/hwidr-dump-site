@@ -1,0 +1,1 @@
+{"name":"MonologueTopicalEvent","parent":"","size":"0x48","members":{"Event":{"type":"class FText","offset":"0x0"},"ConversationCue":{"type":"class FText","offset":"0x10"},"Significance":{"type":"float","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"},"Tags":{"type":"struct FGameplayTagContainer","offset":"0x28"}},"functions":{}}

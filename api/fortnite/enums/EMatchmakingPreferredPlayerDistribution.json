@@ -1,0 +1,1 @@
+{"name":"EMatchmakingPreferredPlayerDistribution","values":{"FullerTeams":"0","EMatchmakingPreferredPlayerDistribution_MAX":"1","None":"2"},"content":"// Enum /Script/FortniteGame.EMatchmakingPreferredPlayerDistribution\nenum class EMatchmakingPreferredPlayerDistribution : uint8_t\n{\n\tFullerTeams = 0,\n\tEMatchmakingPreferredPlayerDistribution_MAX = 1,\n\tNone = 2,\n};"}

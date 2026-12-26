@@ -1,0 +1,1 @@
+{"name":"ABuildingGameplayActorCrashpad","parent":"ABuildingGameplayActor","size":"0xa98","members":{"pad_940":{"type":"uint8_t","offset":"0x940"},"UseNativeCollisionHandling":{"type":"struct FScalableFloat","offset":"0x948"},"StaticParams":{"type":"struct FCrashpadStaticParams","offset":"0x970"}},"functions":{}}

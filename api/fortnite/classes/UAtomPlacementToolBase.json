@@ -1,0 +1,1 @@
+{"name":"UAtomPlacementToolBase","parent":"UObject","size":"0x660","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ConnectivityRegistrationWeakPtr":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x30"},"pad_38":{"type":"uint8_t","offset":"0x38"},"PlacementOperation":{"type":"uint8_t","offset":"0x40"},"pad_5e0":{"type":"uint8_t","offset":"0x5e0"}},"functions":{}}

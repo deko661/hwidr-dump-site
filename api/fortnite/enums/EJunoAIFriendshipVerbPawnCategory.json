@@ -1,0 +1,1 @@
+{"name":"EJunoAIFriendshipVerbPawnCategory","values":{"None":"2","Players":"1","RequireSelf":"3"},"content":"// Enum /Script/JunoGameNative.EJunoAIFriendshipVerbPawnCategory\nenum class EJunoAIFriendshipVerbPawnCategory : uint8_t\n{\n\tNone = 0,\n\tPlayers = 1,\n\tNone = 2,\n\tRequireSelf = 3,\n};"}

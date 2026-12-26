@@ -1,0 +1,1 @@
+{"name":"UNiagaraDataInterfaceStaticMeshIndirect","parent":"UNiagaraDataInterface","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CompiledData":{"type":"struct FNDIStaticMeshIndirectCompiledData","offset":"0x38"},"pad_3c":{"type":"uint8_t","offset":"0x3c"}},"functions":{}}

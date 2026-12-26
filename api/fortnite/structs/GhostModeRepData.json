@@ -1,0 +1,1 @@
+{"name":"GhostModeRepData","parent":"","size":"0x18","members":{"bInGhostMode":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"GhostModeItemDef":{"type":"class UFortWorldItemDefinition*","offset":"0x8"},"PreviousFocusedSlot":{"type":"int32_t","offset":"0x10"},"TimeExitedGhostMode":{"type":"float","offset":"0x14"}},"functions":{}}

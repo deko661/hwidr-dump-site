@@ -1,0 +1,1 @@
+{"name":"F_CinematicCameraScoreData","parent":"","size":"0xB0","members":{"CameraData":{"type":"std::uint8_t","offset":"0x0"},"Score":{"type":"float","offset":"0xA0"},"CameraToTargetDotProduct":{"type":"float","offset":"0xA4"},"DistanceFromCamera":{"type":"float","offset":"0xA8"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

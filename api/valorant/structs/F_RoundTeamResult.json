@@ -1,0 +1,1 @@
+{"name":"F_RoundTeamResult","parent":"","size":"0x30","members":{"TeamID":{"type":"FName","offset":"0x0"},"TeamNumber":{"type":"std::int32_t","offset":"0xC"},"TeamRole":{"type":"FString","offset":"0x10"},"TeamOutcome":{"type":"FString","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UAnimationSharingSetup","parent":"UObject","size":"0xb0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SkeletonSetups":{"type":"struct TArray<struct FPerSkeletonAnimationSharingSetup>","offset":"0x28"},"ScalabilitySettings":{"type":"struct FAnimationSharingScalability","offset":"0x38"}},"functions":{}}

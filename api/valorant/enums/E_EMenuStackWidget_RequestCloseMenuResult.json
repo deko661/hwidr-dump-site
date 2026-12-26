@@ -1,0 +1,1 @@
+{"name":"E_EMenuStackWidget_RequestCloseMenuResult","values":{"DefaultHandling":"0","Custom":"1","EMenuStackWidget_MAX":"2"},"content":"// Object index 18143\n    enum class E_EMenuStackWidget_RequestCloseMenuResult : std::uint8_t\n    {\n        DefaultHandling = 0,\n        Custom = 1,\n        EMenuStackWidget_MAX = 2,\n    };"}

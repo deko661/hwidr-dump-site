@@ -1,0 +1,1 @@
+{"name":"FortActorTemplateAssetData","parent":"","size":"0x18","members":{"AssetName":{"type":"struct FName","offset":"0x0"},"InstanceSize":{"type":"int32_t","offset":"0x4"},"AssetDependencies":{"type":"struct TArray<struct FFortAssetDependency>","offset":"0x8"}},"functions":{}}

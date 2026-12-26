@@ -1,0 +1,1 @@
+{"name":"E_EOutputTargetMeshBones","values":{"SourceBones":"0","TargetBones":"1","EOutputTargetMeshBones_MAX":"2"},"content":"// Object index 14657\n    enum class E_EOutputTargetMeshBones : std::uint8_t\n    {\n        SourceBones = 0,\n        TargetBones = 1,\n        EOutputTargetMeshBones_MAX = 2,\n    };"}

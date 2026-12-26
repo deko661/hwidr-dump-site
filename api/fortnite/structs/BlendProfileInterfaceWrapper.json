@@ -1,0 +1,1 @@
+{"name":"BlendProfileInterfaceWrapper","parent":"","size":"0x20","members":{"bIsSkeletonBlendProfile":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"BlendProfileProvider":{"type":"struct TScriptInterface<class UObject>","offset":"0x8"},"BlendProfile":{"type":"class UBlendProfile*","offset":"0x18"}},"functions":{}}

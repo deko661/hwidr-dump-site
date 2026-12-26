@@ -1,0 +1,1 @@
+{"name":"VKProjectMetadataValidateResponse","parent":"","size":"0x18","members":{"IsValid":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"InvalidProperties":{"type":"struct TArray<struct FVKProjectMetadataValidationError>","offset":"0x8"}},"functions":{}}

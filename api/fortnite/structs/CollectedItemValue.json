@@ -1,0 +1,1 @@
+{"name":"CollectedItemValue","parent":"","size":"0x18","members":{"CollectedItem":{"type":"class UFortWorldItemDefinition*","offset":"0x0"},"DepositAmount":{"type":"int32_t","offset":"0x8"},"DepositGoal":{"type":"int32_t","offset":"0xc"},"CaptureCount":{"type":"int32_t","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

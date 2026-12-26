@@ -1,0 +1,1 @@
+{"name":"FortPersistentGameplayStatContainer","parent":"","size":"0x10","members":{"GameplayStats":{"type":"struct TArray<struct FFortPersistentGameplayStatValue>","offset":"0x0"}},"functions":{}}

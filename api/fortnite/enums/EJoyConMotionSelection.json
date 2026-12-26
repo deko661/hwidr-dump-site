@@ -1,0 +1,1 @@
+{"name":"EJoyConMotionSelection","values":{"Left":"0","EJoyConMotionSelection_MAX":"1","Disabled":"2"},"content":"// Enum /Script/FortniteGame.EJoyConMotionSelection\nenum class EJoyConMotionSelection : uint8_t\n{\n\tLeft = 0,\n\tEJoyConMotionSelection_MAX = 1,\n\tDisabled = 2,\n};"}

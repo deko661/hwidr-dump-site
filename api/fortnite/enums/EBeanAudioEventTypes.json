@@ -1,0 +1,1 @@
+{"name":"EBeanAudioEventTypes","values":{"NONE":"0","Emote":"1","EBeanAudioEventTypes_MAX":"2","Undefined":"4"},"content":"// Enum /Script/BeanstalkRuntime.EBeanAudioEventTypes\nenum class EBeanAudioEventTypes : uint8_t\n{\n\tNONE = 0,\n\tEmote = 1,\n\tEBeanAudioEventTypes_MAX = 2,\n\tUndefined = 4,\n};"}

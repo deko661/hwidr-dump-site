@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_CreativeRespawnWave","parent":"AFortAthenaMutator","size":"0x310","members":{"pad_2e6":{"type":"uint8_t","offset":"0x2e6"},"RespawnWaveType":{"type":"enum class ECreativeRespawnWaveType","offset":"0x2e8"},"pad_2e9":{"type":"uint8_t","offset":"0x2e9"}},"functions":{}}

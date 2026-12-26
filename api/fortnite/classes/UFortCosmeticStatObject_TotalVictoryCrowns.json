@@ -1,0 +1,1 @@
+{"name":"UFortCosmeticStatObject_TotalVictoryCrowns","parent":"UFortCosmeticStatObject","size":"0x50","members":{"VictoryCrownAccountItemDefinition":{"type":"class UFortVictoryCrownAccountItemDefinition*","offset":"0x48"}},"functions":{}}

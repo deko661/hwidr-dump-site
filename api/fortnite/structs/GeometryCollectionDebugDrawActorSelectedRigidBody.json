@@ -1,0 +1,1 @@
+{"name":"GeometryCollectionDebugDrawActorSelectedRigidBody","parent":"","size":"0x18","members":{"ID":{"type":"int32_t","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Solver":{"type":"class AChaosSolverActor*","offset":"0x8"},"GeometryCollection":{"type":"class AGeometryCollectionActor*","offset":"0x10"}},"functions":{}}

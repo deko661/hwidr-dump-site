@@ -1,0 +1,1 @@
+{"name":"AIAssistantBridgeChatMessageContent","parent":"","size":"0x20","members":{"Kind":{"type":"uint8_t","offset":"0x0"},"NoticeCode":{"type":"uint8_t","offset":"0x1"},"pad_2":{"type":"uint8_t","offset":"0x2"},"TextOrJson":{"type":"class FString","offset":"0x8"},"bVisibleToUser":{"type":"bool","offset":"0x18"},"pad_19":{"type":"uint8_t","offset":"0x19"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EKoalaClipEventType","values":{"Manual":"0","VictoryRoyale":"1","COUNT":"2","None":"4","Uploading":"5"},"content":"// Enum /Script/KoalaUI.EKoalaClipEventType\nenum class EKoalaClipEventType : uint8_t\n{\n\tManual = 0,\n\tVictoryRoyale = 1,\n\tCOUNT = 2,\n\tNone = 4,\n\tUploading = 5,\n};"}

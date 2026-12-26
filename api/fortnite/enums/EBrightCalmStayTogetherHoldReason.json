@@ -1,0 +1,1 @@
+{"name":"EBrightCalmStayTogetherHoldReason","values":{"None":"0","Party":"1","EBrightCalmStayTogetherHoldReason_MAX":"2","WithSquad":"4"},"content":"// Enum /Script/BrightCalmRuntime.EBrightCalmStayTogetherHoldReason\nenum class EBrightCalmStayTogetherHoldReason : uint8_t\n{\n\tNone = 0,\n\tParty = 1,\n\tEBrightCalmStayTogetherHoldReason_MAX = 2,\n\tWithSquad = 4,\n};"}

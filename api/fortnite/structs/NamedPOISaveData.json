@@ -1,0 +1,1 @@
+{"name":"NamedPOISaveData","parent":"","size":"0x130","members":{"POIName":{"type":"class FText","offset":"0x0"},"Marker":{"type":"struct FJunoMarker","offset":"0x10"},"MarkerId":{"type":"struct FGuid","offset":"0x120"}},"functions":{}}

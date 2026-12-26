@@ -1,0 +1,1 @@
+{"name":"EMaterialXTextureSampleBlurFilter","values":{"Box":"0","EMaterialXTextureSampleBlurFilter_MAX":"1","Emote":"2"},"content":"// Enum /Script/InterchangeImport.EMaterialXTextureSampleBlurFilter\nenum class EMaterialXTextureSampleBlurFilter : uint8_t\n{\n\tBox = 0,\n\tEMaterialXTextureSampleBlurFilter_MAX = 1,\n\tEmote = 2,\n};"}

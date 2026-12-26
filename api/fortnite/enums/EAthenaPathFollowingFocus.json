@@ -1,0 +1,1 @@
+{"name":"EAthenaPathFollowingFocus","values":{"TowardsNextPathPoint":"0","EAthenaPathFollowingFocus_MAX":"1","NoUpdate":"2"},"content":"// Enum /Script/FortniteAI.EAthenaPathFollowingFocus\nenum class EAthenaPathFollowingFocus : uint8_t\n{\n\tTowardsNextPathPoint = 0,\n\tEAthenaPathFollowingFocus_MAX = 1,\n\tNoUpdate = 2,\n};"}

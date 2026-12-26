@@ -1,0 +1,1 @@
+{"name":"PCGSkinnedMeshPackedCustomData","parent":"","size":"0x18","members":{"SequenceIndex":{"type":"int32_t","offset":"0x0"},"NumCustomDataFloats":{"type":"int32_t","offset":"0x4"},"CustomData":{"type":"struct TArray<float>","offset":"0x8"}},"functions":{}}

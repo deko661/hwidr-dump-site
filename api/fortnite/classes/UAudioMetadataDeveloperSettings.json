@@ -1,0 +1,1 @@
+{"name":"UAudioMetadataDeveloperSettings","parent":"UDeveloperSettings","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ModulationSettings":{"type":"struct FAudioMetadataModulationSettings","offset":"0x30"},"SubmixSettings":{"type":"struct FAudioMetadataSubmixSettings","offset":"0x40"}},"functions":{}}

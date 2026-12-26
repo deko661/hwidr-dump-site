@@ -1,0 +1,1 @@
+{"name":"ECardinalPoint","values":{"E":"0","NE":"1","N":"2","NW":"3","W":"4","SW":"5","S":"6","SE":"7","None":"8"},"content":"// Enum /Script/FortniteUI.ECardinalPoint\nenum class ECardinalPoint : uint8_t\n{\n\tE = 0,\n\tNE = 1,\n\tN = 2,\n\tNW = 3,\n\tW = 4,\n\tSW = 5,\n\tS = 6,\n\tSE = 7,\n\tNone = 8,\n};"}

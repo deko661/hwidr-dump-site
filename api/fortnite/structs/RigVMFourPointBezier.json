@@ -1,0 +1,1 @@
+{"name":"RigVMFourPointBezier","parent":"","size":"0x60","members":{"A":{"type":"struct FVector","offset":"0x0"},"B":{"type":"struct FVector","offset":"0x18"},"C":{"type":"struct FVector","offset":"0x30"},"D":{"type":"struct FVector","offset":"0x48"}},"functions":{}}

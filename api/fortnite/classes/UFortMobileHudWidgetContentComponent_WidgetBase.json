@@ -1,0 +1,1 @@
+{"name":"UFortMobileHudWidgetContentComponent_WidgetBase","parent":"UFortMobileHudWidgetContentComponent","size":"0xa0","members":{"ContentWidgetSoftClass":{"type":"uint8_t","offset":"0x78"},"CurrentContentWidget":{"type":"class UUserWidget*","offset":"0x98"}},"functions":{}}

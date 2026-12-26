@@ -1,0 +1,1 @@
+{"name":"EVerbSubjectOwnerRequirement","values":{"None":"0","RequireSelf":"1","AffectsBothStartAndEndPoints":"2","AffectsOnlyEndPoints":"3"},"content":"// Enum /Script/FortniteAI.EVerbSubjectOwnerRequirement\nenum class EVerbSubjectOwnerRequirement : uint8_t\n{\n\tNone = 0,\n\tRequireSelf = 1,\n\tAffectsBothStartAndEndPoints = 2,\n\tAffectsOnlyEndPoints = 3,\n};"}

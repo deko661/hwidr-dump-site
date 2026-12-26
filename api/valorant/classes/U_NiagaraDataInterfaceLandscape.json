@@ -1,0 +1,1 @@
+{"name":"U_NiagaraDataInterfaceLandscape","parent":"","size":"0x60","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"SourceLandscape":{"type":"void*","offset":"0x40"},"SourceMode":{"type":"std::uint8_t","offset":"0x48"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"PhysicalMaterials":{"type":"TArray<void*>","offset":"0x50"}},"functions":{}}

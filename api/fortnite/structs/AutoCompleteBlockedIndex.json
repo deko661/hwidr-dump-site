@@ -1,0 +1,1 @@
+{"name":"AutoCompleteBlockedIndex","parent":"","size":"0x30","members":{"BuildingIndex":{"type":"int32_t","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Reasons":{"type":"struct FGameplayTagContainer","offset":"0x8"},"time":{"type":"float","offset":"0x28"},"pad_2c":{"type":"uint8_t","offset":"0x2c"}},"functions":{}}

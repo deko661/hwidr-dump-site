@@ -1,0 +1,1 @@
+{"name":"FEliminationFeedMessageRepl","parent":"FFastArraySerializerItem","size":"0x20","members":{"MessageIndex":{"type":"int32_t","offset":"0xc"},"EliminationFeedDevice":{"type":"class AFortCreativeDeviceProp*","offset":"0x10"},"PlayerStateMessage":{"type":"class AFortPlayerState*","offset":"0x18"}},"functions":{}}

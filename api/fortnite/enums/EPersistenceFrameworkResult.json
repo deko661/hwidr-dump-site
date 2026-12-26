@@ -1,0 +1,1 @@
+{"name":"EPersistenceFrameworkResult","values":{"Failed":"0","InProgress":"1","EPersistenceFrameworkResult_MAX":"2","NotReady":"4"},"content":"// Enum /Script/FortniteGame.EPersistenceFrameworkResult\nenum class EPersistenceFrameworkResult : uint8_t\n{\n\tFailed = 0,\n\tInProgress = 1,\n\tEPersistenceFrameworkResult_MAX = 2,\n\tNotReady = 4,\n};"}

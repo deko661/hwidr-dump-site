@@ -1,0 +1,1 @@
+{"name":"FortReplicatedWeatherEventData","parent":"","size":"0x14","members":{"Index":{"type":"int32_t","offset":"0x0"},"StartTime":{"type":"float","offset":"0x4"},"EndTime":{"type":"float","offset":"0x8"},"BlendInDuration":{"type":"float","offset":"0xc"},"BlendOutDuration":{"type":"float","offset":"0x10"}},"functions":{}}

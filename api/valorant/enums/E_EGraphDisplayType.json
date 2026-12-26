@@ -1,0 +1,1 @@
+{"name":"E_EGraphDisplayType","values":{"Line":"0","Bar":"1","EnumCount":"2","EGraphDisplayType_MAX":"3"},"content":"// Object index 18191\n    enum class E_EGraphDisplayType : std::uint8_t\n    {\n        Line = 0,\n        Bar = 1,\n        EnumCount = 2,\n        EGraphDisplayType_MAX = 3,\n    };"}

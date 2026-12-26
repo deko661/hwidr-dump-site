@@ -1,0 +1,1 @@
+{"name":"UFortGameplayTagContainer","parent":"UDataAsset","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"GameplayTags":{"type":"struct FGameplayTagContainer","offset":"0x28"}},"functions":{}}

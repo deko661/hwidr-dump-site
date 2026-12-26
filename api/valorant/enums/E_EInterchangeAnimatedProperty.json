@@ -1,0 +1,1 @@
+{"name":"E_EInterchangeAnimatedProperty","values":{"None":"0","Visibility":"1","MAX":"2"},"content":"// Object index 18770\n    enum class E_EInterchangeAnimatedProperty : std::uint8_t\n    {\n        None = 0,\n        Visibility = 1,\n        MAX = 2,\n    };"}

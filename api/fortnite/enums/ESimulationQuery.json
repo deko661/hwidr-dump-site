@@ -1,0 +1,1 @@
+{"name":"ESimulationQuery","values":{"None":"0","ShadeOverlap":"1","ESimulationQuery_MAX":"2","Red":"4"},"content":"// Enum /Script/Foliage.ESimulationQuery\nenum class ESimulationQuery : uint8_t\n{\n\tNone = 0,\n\tShadeOverlap = 1,\n\tESimulationQuery_MAX = 2,\n\tRed = 4,\n};"}

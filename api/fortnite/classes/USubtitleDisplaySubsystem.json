@@ -1,0 +1,1 @@
+{"name":"USubtitleDisplaySubsystem","parent":"UGameInstanceSubsystem","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SubtitleFormat":{"type":"struct FSubtitleFormat","offset":"0x48"},"pad_4c":{"type":"uint8_t","offset":"0x4c"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EBattleRoyaleBPAugmentLogVerbosity","values":{"Log":"0","EBattleRoyaleBPAugmentLogVerbosity_MAX":"1","Valid":"2"},"content":"// Enum /Script/PlayerAugmentsCodeRuntime.EBattleRoyaleBPAugmentLogVerbosity\nenum class EBattleRoyaleBPAugmentLogVerbosity : uint8_t\n{\n\tLog = 0,\n\tEBattleRoyaleBPAugmentLogVerbosity_MAX = 1,\n\tValid = 2,\n};"}

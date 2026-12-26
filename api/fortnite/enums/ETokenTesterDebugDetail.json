@@ -1,0 +1,1 @@
+{"name":"ETokenTesterDebugDetail","values":{"None":"0","EQSScoreDetails":"1","SpecificLoadout":"2","BotDataOverrideCosmeticMode_MAX":"3"},"content":"// Enum /Script/FortniteAIServer.ETokenTesterDebugDetail\nenum class ETokenTesterDebugDetail : uint8_t\n{\n\tNone = 0,\n\tEQSScoreDetails = 1,\n\tSpecificLoadout = 2,\n\tBotDataOverrideCosmeticMode_MAX = 3,\n};"}

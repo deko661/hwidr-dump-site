@@ -1,0 +1,1 @@
+{"name":"FFortReplicatedVehicleOverrideData","parent":"FFastArraySerializerItem","size":"0x28","members":{"pad_c":{"type":"uint8_t","offset":"0xc"},"Vehicle":{"type":"class AFortAthenaVehicle*","offset":"0x10"},"OverrideData":{"type":"struct FFortVehicleOverrideData","offset":"0x18"},"pad_24":{"type":"uint8_t","offset":"0x24"}},"functions":{}}

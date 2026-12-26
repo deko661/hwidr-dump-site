@@ -1,0 +1,1 @@
+{"name":"EFMJamSongCatalogSortMethod","values":{"Artist":"0","Year":"1","EFMJamSongCatalogSortMethod_MAX":"2","Scalar":"4"},"content":"// Enum /Script/FMJamCatalogRuntime.EFMJamSongCatalogSortMethod\nenum class EFMJamSongCatalogSortMethod : uint8_t\n{\n\tArtist = 0,\n\tYear = 1,\n\tEFMJamSongCatalogSortMethod_MAX = 2,\n\tScalar = 4,\n};"}

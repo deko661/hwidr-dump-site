@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_Chameleon","parent":"AFortAthenaMutator","size":"0x398","members":{"pad_2e6":{"type":"uint8_t","offset":"0x2e6"},"GameMsg_IntroMessage_Team_0":{"type":"struct FAthenaGameMessageData","offset":"0x2e8"},"GameMsg_IntroMessage_Team_1":{"type":"struct FAthenaGameMessageData","offset":"0x330"},"pad_378":{"type":"uint8_t","offset":"0x378"}},"functions":{}}

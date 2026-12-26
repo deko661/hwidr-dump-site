@@ -1,0 +1,1 @@
+{"name":"UFortPinButton","parent":"UCommonButtonLegacy","size":"0x1630","members":{"PinValue":{"type":"class FString","offset":"0x1620"}},"functions":{}}

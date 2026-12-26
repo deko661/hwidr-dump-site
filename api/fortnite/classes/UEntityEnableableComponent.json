@@ -1,0 +1,1 @@
+{"name":"UEntityEnableableComponent","parent":"UEntityComponent","size":"0x78","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"pad_59":{"type":"uint8_t","offset":"0x59"},"IsEnabled":{"type":"bool","offset":"0x58"},"LastIsEnabled":{"type":"bool","offset":"0x58"}},"functions":{}}

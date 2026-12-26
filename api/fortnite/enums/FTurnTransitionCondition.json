@@ -1,0 +1,1 @@
+{"name":"FTurnTransitionCondition","values":{"None":"0","Start":"1","FTurnTransitionCondition_MAX":"2","Off":"4"},"content":"// Enum /Script/FortniteGame.FTurnTransitionCondition\nenum class FTurnTransitionCondition : uint8_t\n{\n\tNone = 0,\n\tStart = 1,\n\tFTurnTransitionCondition_MAX = 2,\n\tOff = 4,\n};"}

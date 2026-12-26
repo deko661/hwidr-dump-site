@@ -1,0 +1,1 @@
+{"name":"ELandscapeLayerPaintingRestriction","values":{"None":"4","ExistingOnly":"1","ELandscapeLayerPaintingRestriction_MAX":"2"},"content":"// Enum /Script/Landscape.ELandscapeLayerPaintingRestriction\nenum class ELandscapeLayerPaintingRestriction : uint8_t\n{\n\tNone = 0,\n\tExistingOnly = 1,\n\tELandscapeLayerPaintingRestriction_MAX = 2,\n\tNone = 4,\n};"}

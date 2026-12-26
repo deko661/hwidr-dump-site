@@ -1,0 +1,1 @@
+{"name":"FIKRetargetRootMotionOp","parent":"FIKRetargetOpBase","size":"0x290","members":{"pad_11":{"type":"uint8_t","offset":"0x11"},"Settings":{"type":"struct FIKRetargetRootMotionOpSettings","offset":"0x20"},"pad_f0":{"type":"uint8_t","offset":"0xf0"}},"functions":{}}

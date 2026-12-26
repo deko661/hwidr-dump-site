@@ -1,0 +1,1 @@
+{"name":"FDataflowPrimitiveTypes","parent":"FDataflowAnyType","size":"0x40","members":{"Value":{"type":"struct FDataflowPrimitiveTypesStorage","offset":"0x0"}},"functions":{}}

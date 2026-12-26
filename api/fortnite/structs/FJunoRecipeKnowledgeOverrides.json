@@ -1,0 +1,1 @@
+{"name":"FJunoRecipeKnowledgeOverrides","parent":"FCraftingFormulaExtraData","size":"0x48","members":{"IgnoreIngredientKnowledgeQuery":{"type":"struct FGameplayTagQuery","offset":"0x0"}},"functions":{}}

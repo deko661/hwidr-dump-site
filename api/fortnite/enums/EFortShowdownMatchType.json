@@ -1,0 +1,1 @@
+{"name":"EFortShowdownMatchType","values":{"Unknown":"0","Duos":"1","EFortShowdownMatchType_MAX":"2","Enable":"4"},"content":"// Enum /Script/FortniteUI.EFortShowdownMatchType\nenum class EFortShowdownMatchType : uint8_t\n{\n\tUnknown = 0,\n\tDuos = 1,\n\tEFortShowdownMatchType_MAX = 2,\n\tEnable = 4,\n};"}

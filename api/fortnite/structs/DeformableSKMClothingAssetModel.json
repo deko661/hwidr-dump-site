@@ -1,0 +1,1 @@
+{"name":"DeformableSKMClothingAssetModel","parent":"","size":"0x10","members":{"Asset":{"type":"class UChaosDeformableAssetBase*","offset":"0x0"},"SimulationModelIndex":{"type":"int32_t","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortGenericMapElementSizeType","values":{"World":"0","EFortGenericMapElementSizeType_MAX":"1","Border":"2"},"content":"// Enum /Script/FortGenericMapUI.EFortGenericMapElementSizeType\nenum class EFortGenericMapElementSizeType : uint8_t\n{\n\tWorld = 0,\n\tEFortGenericMapElementSizeType_MAX = 1,\n\tBorder = 2,\n};"}

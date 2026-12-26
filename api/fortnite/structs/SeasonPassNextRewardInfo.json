@@ -1,0 +1,1 @@
+{"name":"SeasonPassNextRewardInfo","parent":"","size":"0x20","members":{"RewardVM":{"type":"class USeasonPassRewardVM*","offset":"0x0"},"LevelsRemaining":{"type":"int32_t","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"},"HeadlineOverride":{"type":"class FText","offset":"0x10"}},"functions":{}}

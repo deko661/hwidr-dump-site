@@ -1,0 +1,1 @@
+{"name":"AimingResetRatio","parent":"","size":"0x50","members":{"StartRatio":{"type":"struct FScalableFloat","offset":"0x0"},"Variation":{"type":"struct FScalableFloat","offset":"0x28"}},"functions":{}}

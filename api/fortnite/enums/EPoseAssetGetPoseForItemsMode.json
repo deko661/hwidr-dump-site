@@ -1,0 +1,1 @@
+{"name":"EPoseAssetGetPoseForItemsMode","values":{"Raw":"0","ApplyToInitial":"1","Imported":"2","ERigBoneType_MAX":"3"},"content":"// Enum /Script/ControlRig.EPoseAssetGetPoseForItemsMode\nenum class EPoseAssetGetPoseForItemsMode : uint8_t\n{\n\tRaw = 0,\n\tApplyToInitial = 1,\n\tImported = 2,\n\tERigBoneType_MAX = 3,\n};"}

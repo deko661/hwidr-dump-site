@@ -1,0 +1,1 @@
+{"name":"FVerbMessage_Custom","parent":"FVerbMessage","size":"0xa8","members":{"pad_60":{"type":"uint8_t","offset":"0x60"},"Verb":{"type":"struct FGameplayTag","offset":"0x80"},"Amount":{"type":"int32_t","offset":"0x84"},"Subjects":{"type":"uint8_t>","offset":"0x88"},"Values":{"type":"uint8_t>","offset":"0x98"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UDynamicUIManager","parent":"UDynamicUISubsystem","size":"0xa0","members":{"pad_40":{"type":"uint8_t","offset":"0x40"},"PlayerDataMap":{"type":"uint8_t>","offset":"0x60"},"pad_70":{"type":"uint8_t","offset":"0x70"}},"functions":{}}

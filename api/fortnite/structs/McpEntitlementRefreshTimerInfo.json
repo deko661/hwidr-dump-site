@@ -1,0 +1,1 @@
+{"name":"McpEntitlementRefreshTimerInfo","parent":"","size":"0x18","members":{"NextEntitlementRefresh":{"type":"struct FDateTime","offset":"0x0"},"MustRefreshAuthBy":{"type":"struct FDateTime","offset":"0x8"},"LastAuthRefresh":{"type":"struct FDateTime","offset":"0x10"}},"functions":{}}

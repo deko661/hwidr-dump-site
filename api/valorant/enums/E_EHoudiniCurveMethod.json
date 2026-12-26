@@ -1,0 +1,1 @@
+{"name":"E_EHoudiniCurveMethod","values":{"Invalid":"-1","CVs":"0","Breakpoints":"1","Freehand":"2","EHoudiniCurveMethod_MAX":"3"},"content":"// Object index 18541\n    enum class E_EHoudiniCurveMethod : std::int64_t\n    {\n        Invalid = -1,\n        CVs = 0,\n        Breakpoints = 1,\n        Freehand = 2,\n        EHoudiniCurveMethod_MAX = 3,\n    };"}

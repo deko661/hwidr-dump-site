@@ -1,0 +1,1 @@
+{"name":"UDynamicUISceneRequestCoordinatorComponent","parent":"UActorComponent","size":"0xe0","members":{"AddedScenes":{"type":"struct TArray<class UDynamicUIScene*>","offset":"0xb8"},"pad_c8":{"type":"uint8_t","offset":"0xc8"}},"functions":{}}

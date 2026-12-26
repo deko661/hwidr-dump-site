@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_PlayerFly","parent":"AFortAthenaMutator","size":"0x2f8","members":{"pad_2e6":{"type":"uint8_t","offset":"0x2e6"},"bFlyEnabled":{"type":"bool","offset":"0x2f0"},"bAllowFlightSprint":{"type":"bool","offset":"0x2f1"},"pad_2f2":{"type":"uint8_t","offset":"0x2f2"},"FlySpeedModifierIndex":{"type":"int32_t","offset":"0x2f4"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"JunoWorldPartitionLevelPersistentData","parent":"","size":"0x18","members":{"RuntimeHashType":{"type":"struct FJunoWorldPartitionRuntimeHashType","offset":"0x0"},"RuntimeHashMigrationType":{"type":"struct FJunoWorldPartitionRuntimeHashType","offset":"0x4"},"RuntimeHashMigrationUpgradedCellNames":{"type":"struct TSet<uint8_t>","offset":"0x8"}},"functions":{}}

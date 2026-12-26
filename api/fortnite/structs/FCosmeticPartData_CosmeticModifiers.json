@@ -1,0 +1,1 @@
+{"name":"FCosmeticPartData_CosmeticModifiers","parent":"FCosmeticPartData","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CosmeticModifiersToApply":{"type":"struct TArray<class UCosmeticModifierDefinition*>","offset":"0x8"}},"functions":{}}

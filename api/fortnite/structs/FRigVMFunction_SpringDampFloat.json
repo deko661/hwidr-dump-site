@@ -1,0 +1,1 @@
+{"name":"FRigVMFunction_SpringDampFloat","parent":"FRigVMFunction_MathMutableBase","size":"0x20","members":{"Value":{"type":"float","offset":"0x10"},"ValueVelocity":{"type":"float","offset":"0x14"},"Target":{"type":"float","offset":"0x18"},"SmoothingTime":{"type":"float","offset":"0x1c"}},"functions":{}}

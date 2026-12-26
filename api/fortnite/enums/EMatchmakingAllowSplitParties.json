@@ -1,0 +1,1 @@
+{"name":"EMatchmakingAllowSplitParties","values":{"Allow":"0","EMatchmakingAllowSplitParties_MAX":"1","FullerTeams":"2"},"content":"// Enum /Script/FortniteGame.EMatchmakingAllowSplitParties\nenum class EMatchmakingAllowSplitParties : uint8_t\n{\n\tAllow = 0,\n\tEMatchmakingAllowSplitParties_MAX = 1,\n\tFullerTeams = 2,\n};"}

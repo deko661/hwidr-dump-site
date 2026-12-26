@@ -1,0 +1,1 @@
+{"name":"ECustomizableObjectOptimizationLevel","values":{"None":"0","Maximum":"1","ECustomizableObjectOptimizationLevel_MAX":"2","Full":"4"},"content":"// Enum /Script/CustomizableObject.ECustomizableObjectOptimizationLevel\nenum class ECustomizableObjectOptimizationLevel : uint8_t\n{\n\tNone = 0,\n\tMaximum = 1,\n\tECustomizableObjectOptimizationLevel_MAX = 2,\n\tFull = 4,\n};"}

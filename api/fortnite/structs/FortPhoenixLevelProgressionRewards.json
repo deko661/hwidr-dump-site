@@ -1,0 +1,1 @@
+{"name":"FortPhoenixLevelProgressionRewards","parent":"","size":"0x20","members":{"NextRewardLevel":{"type":"int32_t","offset":"0x0"},"NextReward":{"type":"struct FFortItemQuantityPair","offset":"0x4"},"NextMajorRewardLevel":{"type":"int32_t","offset":"0x10"},"NextMajorReward":{"type":"struct FFortItemQuantityPair","offset":"0x14"}},"functions":{}}

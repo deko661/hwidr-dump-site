@@ -1,0 +1,1 @@
+{"name":"EOccludedAction","values":{"Remove":"0","EOccludedAction_MAX":"1","GeneralizedWindingNumber":"2"},"content":"// Enum /Script/MeshModelingTools.EOccludedAction\nenum class EOccludedAction : uint8_t\n{\n\tRemove = 0,\n\tEOccludedAction_MAX = 1,\n\tGeneralizedWindingNumber = 2,\n};"}

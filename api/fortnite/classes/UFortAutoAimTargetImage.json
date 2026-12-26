@@ -1,0 +1,1 @@
+{"name":"UFortAutoAimTargetImage","parent":"UImage","size":"0x2c0","members":{"pad_258":{"type":"uint8_t","offset":"0x258"},"AutoAimReticleSize":{"type":"struct FScalableFloat","offset":"0x290"},"pad_2b8":{"type":"uint8_t","offset":"0x2b8"}},"functions":{}}

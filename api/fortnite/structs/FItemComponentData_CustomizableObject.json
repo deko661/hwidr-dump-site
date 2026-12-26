@@ -1,0 +1,1 @@
+{"name":"FItemComponentData_CustomizableObject","parent":"FItemComponentData","size":"0xe0","members":{"CustomizableObject":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"Parameters":{"type":"struct FCustomizableObjectParams","offset":"0x20"}},"functions":{}}

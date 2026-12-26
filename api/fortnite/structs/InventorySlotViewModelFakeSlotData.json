@@ -1,0 +1,1 @@
+{"name":"InventorySlotViewModelFakeSlotData","parent":"","size":"0x10","members":{"ItemDefinition":{"type":"class UItemDefinitionBase*","offset":"0x0"},"Count":{"type":"int32_t","offset":"0x8"},"MaxStackSize":{"type":"int32_t","offset":"0xc"}},"functions":{}}

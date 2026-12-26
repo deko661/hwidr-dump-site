@@ -1,0 +1,1 @@
+{"name":"ARadialForceActor","parent":"ARigidBodyBase","size":"0x280","members":{"ForceComponent":{"type":"class URadialForceComponent*","offset":"0x278"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EDBNOType","values":{"On":"0","NotWhenRespawning":"1","NotYet":"2","Active":"3"},"content":"// Enum /Script/FortniteGame.EDBNOType\nenum class EDBNOType : uint8_t\n{\n\tOn = 0,\n\tNotWhenRespawning = 1,\n\tNotYet = 2,\n\tActive = 3,\n};"}

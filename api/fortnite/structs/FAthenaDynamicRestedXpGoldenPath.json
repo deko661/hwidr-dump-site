@@ -1,0 +1,1 @@
+{"name":"FAthenaDynamicRestedXpGoldenPath","parent":"FTableRowBase","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Day":{"type":"int32_t","offset":"0x8"},"GoldenPathXP":{"type":"int32_t","offset":"0xc"},"GoldenPathXPAvailable":{"type":"int32_t","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EOutageFogMatchupRole","values":{"Initiator":"0","EOutageFogMatchupRole_MAX":"1","Microphone":"2"},"content":"// Enum /Script/OutageFogRuntime.EOutageFogMatchupRole\nenum class EOutageFogMatchupRole : uint8_t\n{\n\tInitiator = 0,\n\tEOutageFogMatchupRole_MAX = 1,\n\tMicrophone = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UNiagaraDataInterfaceTexture","parent":"UNiagaraDataInterface","size":"0x58","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Texture":{"type":"class UTexture*","offset":"0x38"},"TextureUserParameter":{"type":"struct FNiagaraUserParameterBinding","offset":"0x40"}},"functions":{}}

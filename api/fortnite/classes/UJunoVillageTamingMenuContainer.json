@@ -1,0 +1,1 @@
+{"name":"UJunoVillageTamingMenuContainer","parent":"UJunoHudMenuBase","size":"0x530","members":{"pad_500":{"type":"uint8_t","offset":"0x500"},"VillagersTabName":{"type":"struct FName","offset":"0x520"},"HubTabName":{"type":"struct FName","offset":"0x524"},"RewardsTabName":{"type":"struct FName","offset":"0x528"},"pad_52c":{"type":"uint8_t","offset":"0x52c"}},"functions":{}}

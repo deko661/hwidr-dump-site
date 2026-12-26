@@ -1,0 +1,1 @@
+{"name":"StaticMeshVertexColorLODData","parent":"","size":"0x28","members":{"PaintedVertices":{"type":"struct TArray<struct FPaintedVertex>","offset":"0x0"},"VertexBufferColors":{"type":"struct TArray<struct FColor>","offset":"0x10"},"LODIndex":{"type":"uint32_t","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"}},"functions":{}}

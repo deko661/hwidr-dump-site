@@ -1,0 +1,1 @@
+{"name":"EJamSlotStartMethod","values":{"Invalid":"0","QuickJoin":"1","Environmental":"2","Backfill":"3","EJamSlotStartMethod_MAX":"4"},"content":"// Enum /Script/FMJamSessionRuntime.EJamSlotStartMethod\nenum class EJamSlotStartMethod : uint8_t\n{\n\tInvalid = 0,\n\tQuickJoin = 1,\n\tEnvironmental = 2,\n\tBackfill = 3,\n\tEJamSlotStartMethod_MAX = 4,\n};"}

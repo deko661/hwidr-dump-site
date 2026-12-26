@@ -1,0 +1,1 @@
+{"name":"E_EClothLODBiasMode","values":{"MappingsToSameLOD":"0","MappingsToMinLOD":"1","MappingsToAnyLOD":"2","EClothLODBiasMode_MAX":"3"},"content":"// Object index 11360\n    enum class E_EClothLODBiasMode : std::uint8_t\n    {\n        MappingsToSameLOD = 0,\n        MappingsToMinLOD = 1,\n        MappingsToAnyLOD = 2,\n        EClothLODBiasMode_MAX = 3,\n    };"}

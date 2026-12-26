@@ -1,0 +1,1 @@
+{"name":"UFortBuildToolOverrideData","parent":"UDataAsset","size":"0x70","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"OverrideEditToolItem":{"type":"class UFortEditToolItemDefinition*","offset":"0x28"},"OverrideBuildingToolClass":{"type":"uint8_t","offset":"0x30"},"OverrideEditToolClass":{"type":"uint8_t","offset":"0x50"}},"functions":{}}

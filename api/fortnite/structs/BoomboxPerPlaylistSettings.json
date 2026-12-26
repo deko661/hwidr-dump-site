@@ -1,0 +1,1 @@
+{"name":"BoomboxPerPlaylistSettings","parent":"","size":"0x10","members":{"MetasoundSourceOverride":{"type":"class UMetaSoundSource*","offset":"0x0"},"AttenuationOverride":{"type":"class USoundAttenuation*","offset":"0x8"}},"functions":{}}

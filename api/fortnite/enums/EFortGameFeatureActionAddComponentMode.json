@@ -1,0 +1,1 @@
+{"name":"EFortGameFeatureActionAddComponentMode","values":{"None":"0","Editor":"1","Linear":"2","EFortGamepadLookInputCurve_MAX":"3"},"content":"// Enum /Script/FortniteGame.EFortGameFeatureActionAddComponentMode\nenum class EFortGameFeatureActionAddComponentMode : uint8_t\n{\n\tNone = 0,\n\tEditor = 1,\n\tLinear = 2,\n\tEFortGamepadLookInputCurve_MAX = 3,\n};"}

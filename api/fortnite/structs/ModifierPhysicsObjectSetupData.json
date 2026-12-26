@@ -1,0 +1,1 @@
+{"name":"ModifierPhysicsObjectSetupData","parent":"","size":"0x30","members":{"BuildingClassToSetup":{"type":"uint8_t","offset":"0x0"},"PhysicsObjectSetupTags":{"type":"struct FPhysicsObjectSetupTags","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UBakeTexture2DProperties","parent":"UInteractiveToolPropertySet","size":"0x90","members":{"pad_49":{"type":"uint8_t","offset":"0x49"},"SourceTexture":{"type":"class UTexture2D*","offset":"0x68"},"UVLayer":{"type":"class FString","offset":"0x70"},"UVLayerNamesList":{"type":"struct TArray<class FString>","offset":"0x80"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"F_Sidegrade","parent":"","size":"0x30","members":{"SidegradeID":{"type":"std::uint8_t","offset":"0x0"},"Options":{"type":"TArray<void>","offset":"0x10"},"Prerequisites":{"type":"std::uint8_t","offset":"0x20"}},"functions":{}}

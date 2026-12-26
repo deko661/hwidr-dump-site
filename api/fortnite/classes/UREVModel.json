@@ -1,0 +1,1 @@
+{"name":"UREVModel","parent":"UObject","size":"0x70","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"NumChannels":{"type":"int32_t","offset":"0x58"},"SampleRate":{"type":"float","offset":"0x5c"},"pad_60":{"type":"uint8_t","offset":"0x60"}},"functions":{}}

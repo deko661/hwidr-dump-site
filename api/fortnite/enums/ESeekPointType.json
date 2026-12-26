@@ -1,0 +1,1 @@
+{"name":"ESeekPointType","values":{"BarBeat":"0","ESeekPointType_MAX":"1","Success":"2"},"content":"// Enum /Script/HarmonixMetasound.ESeekPointType\nenum class ESeekPointType : uint8_t\n{\n\tBarBeat = 0,\n\tESeekPointType_MAX = 1,\n\tSuccess = 2,\n};"}

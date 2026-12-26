@@ -1,0 +1,1 @@
+{"name":"FMovieSceneGeometryCacheSectionTemplateParameters","parent":"FMovieSceneGeometryCacheParams","size":"0x48","members":{"SectionStartTime":{"type":"struct FFrameNumber","offset":"0x40"},"SectionEndTime":{"type":"struct FFrameNumber","offset":"0x44"}},"functions":{}}

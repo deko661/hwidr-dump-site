@@ -1,0 +1,1 @@
+{"name":"EFortTheaterType","values":{"Standard":"0","PvP":"1","Tutorial":"2","HestiaBeauty":"3","EFortTheaterType_MAX":"4"},"content":"// Enum /Script/FortniteGame.EFortTheaterType\nenum class EFortTheaterType : uint8_t\n{\n\tStandard = 0,\n\tPvP = 1,\n\tTutorial = 2,\n\tHestiaBeauty = 3,\n\tEFortTheaterType_MAX = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ExtractableSpawnedEvent","parent":"","size":"0xa8","members":{"Instigator":{"type":"class AActor*","offset":"0x0"},"SpawnedActor":{"type":"class AActor*","offset":"0x8"},"ItemEntry":{"type":"struct FFortItemEntry","offset":"0x10"}},"functions":{}}

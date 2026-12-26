@@ -1,0 +1,1 @@
+{"name":"UFortUIFeedbackBank","parent":"UDataAsset","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"FeedbackEvents":{"type":"uint8_t>","offset":"0x28"},"bIsAthenaData":{"type":"bool","offset":"0x38"},"pad_39":{"type":"uint8_t","offset":"0x39"},"BankDefinedFeedbackEvents":{"type":"uint8_t>","offset":"0x40"}},"functions":{}}

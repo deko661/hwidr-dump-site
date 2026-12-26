@@ -1,0 +1,1 @@
+{"name":"F_AresActivityData","parent":"","size":"0x48","members":{"ActivityId":{"type":"FString","offset":"0x0"},"ActorKey":{"type":"FString","offset":"0x10"},"ModeKey":{"type":"FString","offset":"0x20"},"LocationKey":{"type":"FString","offset":"0x30"},"bInMatch":{"type":"std::uint8_t","offset":"0x40"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

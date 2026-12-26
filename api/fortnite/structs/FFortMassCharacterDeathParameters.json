@@ -1,0 +1,1 @@
+{"name":"FFortMassCharacterDeathParameters","parent":"FMassConstSharedFragment","size":"0x18","members":{"DeathAnimation":{"type":"struct FAnimSequenceTrackAutoPlayData","offset":"0x0"},"SlotPriority":{"type":"uint8_t","offset":"0x14"},"pad_15":{"type":"uint8_t","offset":"0x15"}},"functions":{}}

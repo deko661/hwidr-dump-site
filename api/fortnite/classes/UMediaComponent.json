@@ -1,0 +1,1 @@
+{"name":"UMediaComponent","parent":"UActorComponent","size":"0xc8","members":{"MediaTexture":{"type":"class UMediaTexture*","offset":"0xb8"},"MediaPlayer":{"type":"class UMediaPlayer*","offset":"0xc0"}},"functions":{}}

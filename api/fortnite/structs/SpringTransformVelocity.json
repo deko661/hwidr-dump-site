@@ -1,0 +1,1 @@
+{"name":"SpringTransformVelocity","parent":"","size":"0x48","members":{"LinearVelocity":{"type":"struct FVector","offset":"0x0"},"AngularVelocity":{"type":"struct FVector","offset":"0x18"},"ScalarVelocity":{"type":"struct FVector","offset":"0x30"}},"functions":{}}

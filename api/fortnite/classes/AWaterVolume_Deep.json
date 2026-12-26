@@ -1,0 +1,1 @@
+{"name":"AWaterVolume_Deep","parent":"APhysicsVolume","size":"0x2d8","members":{"pad_2bd":{"type":"uint8_t","offset":"0x2bd"},"EntrySound":{"type":"class USoundBase*","offset":"0x2c0"},"ExitSound":{"type":"class USoundBase*","offset":"0x2c8"},"DamagePerSec":{"type":"int32_t","offset":"0x2d0"},"pad_2d4":{"type":"uint8_t","offset":"0x2d4"}},"functions":{}}

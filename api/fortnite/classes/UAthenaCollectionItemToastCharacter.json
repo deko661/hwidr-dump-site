@@ -1,0 +1,1 @@
+{"name":"UAthenaCollectionItemToastCharacter","parent":"UAthenaCollectionItemToast","size":"0x410","members":{"pad_3d0":{"type":"uint8_t","offset":"0x3d0"},"NumLocationsFormat":{"type":"class FText","offset":"0x3f8"},"RichText_NumLocations":{"type":"class UCommonRichTextBlock*","offset":"0x408"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UAthenaLockerCategorySortConfig","parent":"UFortLockerCategorySortConfig","size":"0x100","members":{"SortType":{"type":"enum class EInventoryContentSortType","offset":"0xf0"},"pad_f1":{"type":"uint8_t","offset":"0xf1"},"CollectionGroupConfig":{"type":"class UAthenaLockerCollectionGroupConfig*","offset":"0xf8"}},"functions":{}}

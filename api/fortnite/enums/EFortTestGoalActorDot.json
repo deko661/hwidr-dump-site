@@ -1,0 +1,1 @@
+{"name":"EFortTestGoalActorDot","values":{"Dot3D":"0","EFortTestGoalActorDot_MAX":"1","GlideFocusOnDestination":"2"},"content":"// Enum /Script/FortniteAIServer.EFortTestGoalActorDot\nenum class EFortTestGoalActorDot : uint8_t\n{\n\tDot3D = 0,\n\tEFortTestGoalActorDot_MAX = 1,\n\tGlideFocusOnDestination = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UFortGameplayAbility_ObserveDuels","parent":"UFortGameplayAbility","size":"0xb50","members":{"pad_b40":{"type":"uint8_t","offset":"0xb40"}},"functions":{}}

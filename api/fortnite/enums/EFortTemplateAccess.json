@@ -1,0 +1,1 @@
+{"name":"EFortTemplateAccess","values":{"Normal":"0","Private":"1","Warning":"2","EFortTournamentAlertType_MAX":"3"},"content":"// Enum /Script/FortniteGame.EFortTemplateAccess\nenum class EFortTemplateAccess : uint8_t\n{\n\tNormal = 0,\n\tPrivate = 1,\n\tWarning = 2,\n\tEFortTournamentAlertType_MAX = 3,\n};"}

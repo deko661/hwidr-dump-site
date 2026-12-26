@@ -1,0 +1,1 @@
+{"name":"UJunoInvasionPersistenceFeatureData_Container","parent":"UJunoBasePFWPersistenceFeatureDataContainer","size":"0x148","members":{"pad_100":{"type":"uint8_t","offset":"0x100"}},"functions":{}}

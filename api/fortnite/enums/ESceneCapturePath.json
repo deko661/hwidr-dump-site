@@ -1,0 +1,1 @@
+{"name":"ESceneCapturePath","values":{"Unknown":"0","GameViewport":"1","ESceneCapturePath_MAX":"2","Requested":"4"},"content":"// Enum /Script/SceneCaptureToolset.ESceneCapturePath\nenum class ESceneCapturePath : uint8_t\n{\n\tUnknown = 0,\n\tGameViewport = 1,\n\tESceneCapturePath_MAX = 2,\n\tRequested = 4,\n};"}

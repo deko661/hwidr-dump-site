@@ -1,0 +1,1 @@
+{"name":"EGameplayTaskActuationResult","values":{"None":"0","Failed":"1","EGameplayTaskActuationResult_MAX":"2","StartInteraction":"4"},"content":"// Enum /script/GameplayInteractionsModule.EGameplayTaskActuationResult\nenum class EGameplayTaskActuationResult : uint8_t\n{\n\tNone = 0,\n\tFailed = 1,\n\tEGameplayTaskActuationResult_MAX = 2,\n\tStartInteraction = 4,\n};"}

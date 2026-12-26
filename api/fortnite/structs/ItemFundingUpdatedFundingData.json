@@ -1,0 +1,1 @@
+{"name":"ItemFundingUpdatedFundingData","parent":"","size":"0x10","members":{"StationIndex":{"type":"int32_t","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"NewCurrentFunds":{"type":"int64_t","offset":"0x8"}},"functions":{}}

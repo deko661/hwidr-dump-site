@@ -1,0 +1,1 @@
+{"name":"EGeometryScriptTexelDensityMode","values":{"ApplyToIslands":"0","Normalize":"1","Geometric":"2","MaterialID":"3"},"content":"// Enum /Script/GeometryScriptingCore.EGeometryScriptTexelDensityMode\nenum class EGeometryScriptTexelDensityMode : uint8_t\n{\n\tApplyToIslands = 0,\n\tNormalize = 1,\n\tGeometric = 2,\n\tMaterialID = 3,\n};"}

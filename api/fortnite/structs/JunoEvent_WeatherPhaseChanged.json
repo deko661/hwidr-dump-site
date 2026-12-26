@@ -1,0 +1,1 @@
+{"name":"JunoEvent_WeatherPhaseChanged","parent":"","size":"0xd8","members":{"Location":{"type":"struct FJunoWeatherLocation","offset":"0x0"},"NewWeatherPhase":{"type":"struct FJunoWeatherPhase","offset":"0x68"},"NextWeatherPhase":{"type":"struct FJunoWeatherPhase","offset":"0xa0"}},"functions":{}}

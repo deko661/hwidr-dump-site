@@ -1,0 +1,1 @@
+{"name":"FAmbientAudioOneShot","parent":"FAmbientAudioBase","size":"0x98","members":{"RetriggerTimeRange":{"type":"struct FVector2D","offset":"0x78"},"TriggerDistanceRange":{"type":"struct FVector2D","offset":"0x88"}},"functions":{}}

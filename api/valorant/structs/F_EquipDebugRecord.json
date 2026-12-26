@@ -1,0 +1,1 @@
+{"name":"F_EquipDebugRecord","parent":"","size":"0x10","members":{"EquippedEquippable":{"type":"void*","offset":"0x0"},"EquipSource":{"type":"std::uint8_t","offset":"0x8"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

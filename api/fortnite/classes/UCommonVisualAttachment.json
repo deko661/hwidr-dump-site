@@ -1,0 +1,1 @@
+{"name":"UCommonVisualAttachment","parent":"USizeBox","size":"0x210","members":{"pad_1e9":{"type":"uint8_t","offset":"0x1e9"},"ContentAnchor":{"type":"struct FVector2D","offset":"0x1f0"},"pad_200":{"type":"uint8_t","offset":"0x200"}},"functions":{}}

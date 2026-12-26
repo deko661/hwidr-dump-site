@@ -1,0 +1,1 @@
+{"name":"UJunoPolarisMotdChannel","parent":"UPolarisChannel","size":"0x190","members":{"pad_50":{"type":"uint8_t","offset":"0x50"},"Motds":{"type":"class UJunoMotdListViewModel*","offset":"0x160"},"pad_168":{"type":"uint8_t","offset":"0x168"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ASidewaysVolume","parent":"AGameplayVolume","size":"0x340","members":{"pad_308":{"type":"uint8_t","offset":"0x308"}},"functions":{}}

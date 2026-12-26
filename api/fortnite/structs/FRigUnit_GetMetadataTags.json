@@ -1,0 +1,1 @@
+{"name":"FRigUnit_GetMetadataTags","parent":"FRigUnit","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Item":{"type":"struct FRigElementKey","offset":"0x8"},"Tags":{"type":"struct TArray<struct FName>","offset":"0x10"},"CachedIndex":{"type":"struct FCachedRigElement","offset":"0x20"}},"functions":{}}

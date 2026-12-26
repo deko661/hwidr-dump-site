@@ -1,0 +1,1 @@
+{"name":"UPlayspaceComponent_AI","parent":"UFortPlayspaceComponent","size":"0x118","members":{"pad_109":{"type":"uint8_t","offset":"0x109"},"AIGroupEncounterID":{"type":"int32_t","offset":"0x110"},"MaxActiveAI":{"type":"int32_t","offset":"0x114"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EProximityGroundSpace","values":{"ComponentSpace":"2","EProximityGroundSpace_MAX":"1"},"content":"// Enum /Script/ProximityIKOp.EProximityGroundSpace\nenum class EProximityGroundSpace : uint8_t\n{\n\tComponentSpace = 0,\n\tEProximityGroundSpace_MAX = 1,\n\tComponentSpace = 2,\n};"}

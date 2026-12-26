@@ -1,0 +1,1 @@
+{"name":"UNiagaraDataInterfaceAudioOscilloscope","parent":"UNiagaraDataInterface","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Submix":{"type":"class USoundSubmix*","offset":"0x38"},"Resolution":{"type":"int32_t","offset":"0x40"},"ScopeInMilliseconds":{"type":"float","offset":"0x44"}},"functions":{}}

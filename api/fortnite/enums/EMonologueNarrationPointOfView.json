@@ -1,0 +1,1 @@
+{"name":"EMonologueNarrationPointOfView","values":{"FirstPerson":"0","ThirdPerson":"1","Low":"2","High":"3"},"content":"// Enum /Script/Monologue.EMonologueNarrationPointOfView\nenum class EMonologueNarrationPointOfView : uint8_t\n{\n\tFirstPerson = 0,\n\tThirdPerson = 1,\n\tLow = 2,\n\tHigh = 3,\n};"}

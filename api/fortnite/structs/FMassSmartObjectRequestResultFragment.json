@@ -1,0 +1,1 @@
+{"name":"FMassSmartObjectRequestResultFragment","parent":"FMassFragment","size":"0xa8","members":{"Candidates":{"type":"struct FMassSmartObjectCandidateSlots","offset":"0x0"},"bProcessed":{"type":"bool","offset":"0xa4"},"pad_a5":{"type":"uint8_t","offset":"0xa5"}},"functions":{}}

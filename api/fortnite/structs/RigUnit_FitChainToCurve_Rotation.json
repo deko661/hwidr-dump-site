@@ -1,0 +1,1 @@
+{"name":"RigUnit_FitChainToCurve_Rotation","parent":"","size":"0x30","members":{"Rotation":{"type":"struct FQuat","offset":"0x0"},"Ratio":{"type":"float","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"}},"functions":{}}

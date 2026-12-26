@@ -1,0 +1,1 @@
+{"name":"EMassTranslationDirection","values":{"None":"0","ActorToMass":"1","BothWays":"2"},"content":"// Enum /Script/MassSpawner.EMassTranslationDirection\nenum class EMassTranslationDirection : uint8_t\n{\n\tNone = 0,\n\tActorToMass = 1,\n\tBothWays = 2,\n};"}

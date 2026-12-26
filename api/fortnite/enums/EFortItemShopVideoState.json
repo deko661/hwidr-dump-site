@@ -1,0 +1,1 @@
+{"name":"EFortItemShopVideoState","values":{"Idle":"0","Preparing":"1","Leased":"2","Ended":"3","EFortItemShopVideoState_MAX":"4"},"content":"// Enum /Script/FortniteUI.EFortItemShopVideoState\nenum class EFortItemShopVideoState : uint8_t\n{\n\tIdle = 0,\n\tPreparing = 1,\n\tLeased = 2,\n\tEnded = 3,\n\tEFortItemShopVideoState_MAX = 4,\n};"}

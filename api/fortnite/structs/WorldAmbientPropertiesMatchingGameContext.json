@@ -1,0 +1,1 @@
+{"name":"WorldAmbientPropertiesMatchingGameContext","parent":"","size":"0xa0","members":{"QueryToMatch":{"type":"struct FGameplayTagQuery","offset":"0x0"},"TimeOfDayTheme":{"type":"struct FFortTimeOfDayTheme","offset":"0x48"},"GlobalWindInfo":{"type":"struct FFortGlobalWindInfo","offset":"0x88"}},"functions":{}}

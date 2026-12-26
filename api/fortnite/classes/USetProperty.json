@@ -1,0 +1,1 @@
+{"name":"USetProperty","parent":"UProperty","size":"0x80","members":{"pad_30":{"type":"uint8_t","offset":"0x30"},"ElementProp":{"type":"class UProperty*","offset":"0x70"},"pad_78":{"type":"uint8_t","offset":"0x78"}},"functions":{}}

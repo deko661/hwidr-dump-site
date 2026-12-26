@@ -1,0 +1,1 @@
+{"name":"FJunoBoostStatValue","parent":"FTableRowBase","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"BoostDefinition":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x8"},"StatTag":{"type":"struct FGameplayTag","offset":"0x28"},"StatValue":{"type":"float","offset":"0x2c"}},"functions":{}}

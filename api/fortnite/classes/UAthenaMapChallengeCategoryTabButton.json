@@ -1,0 +1,1 @@
+{"name":"UAthenaMapChallengeCategoryTabButton","parent":"UCommonButtonLegacy","size":"0x1640","members":{"LazyImage_Icon":{"type":"class UCommonLazyImage*","offset":"0x1620"},"ImageSize_Mobile":{"type":"struct FVector2D","offset":"0x1628"},"pad_1638":{"type":"uint8_t","offset":"0x1638"}},"functions":{}}

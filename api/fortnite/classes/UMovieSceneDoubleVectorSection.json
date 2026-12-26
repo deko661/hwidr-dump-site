@@ -1,0 +1,1 @@
+{"name":"UMovieSceneDoubleVectorSection","parent":"UMovieSceneSection","size":"0x4b0","members":{"pad_123":{"type":"uint8_t","offset":"0x123"},"Curves":{"type":"struct FMovieSceneDoubleChannel","offset":"0x148"},"pad_220":{"type":"uint8_t","offset":"0x220"},"ChannelsUsed":{"type":"int32_t","offset":"0x4a8"},"pad_4ac":{"type":"uint8_t","offset":"0x4ac"}},"functions":{}}

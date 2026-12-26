@@ -1,0 +1,1 @@
+{"name":"FortAthenaTutorial_TargetInfo","parent":"","size":"0x18","members":{"TargetMarker":{"type":"class AActor*","offset":"0x0"},"TargetActor":{"type":"class ABuildingProp*","offset":"0x8"},"pad_10":{"type":"uint8_t","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortAITask_MoveTo","parent":"AITask_MoveTo","size":"0x160","members":{"pad_f0":{"type":"uint8_t","offset":"0xf0"}},"functions":{}}

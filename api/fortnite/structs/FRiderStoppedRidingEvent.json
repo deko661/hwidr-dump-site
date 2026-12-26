@@ -1,0 +1,1 @@
+{"name":"FRiderStoppedRidingEvent","parent":"FRidingEventBase","size":"0x18","members":{"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

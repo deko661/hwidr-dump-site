@@ -1,0 +1,1 @@
+{"name":"ECurrentBackActionBehavior","values":{"CloseScreen":"0","ECurrentBackActionBehavior_MAX":"1","Upgrade":"2"},"content":"// Enum /Script/SaveTheWorldUI.ECurrentBackActionBehavior\nenum class ECurrentBackActionBehavior : uint8_t\n{\n\tCloseScreen = 0,\n\tECurrentBackActionBehavior_MAX = 1,\n\tUpgrade = 2,\n};"}

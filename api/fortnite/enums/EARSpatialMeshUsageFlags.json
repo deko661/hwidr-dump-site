@@ -1,0 +1,1 @@
+{"name":"EARSpatialMeshUsageFlags","values":{"NotApplicable":"0","Collision":"1","NotTracking":"2","OrientationAndPosition":"3"},"content":"// Enum /Script/AugmentedReality.EARSpatialMeshUsageFlags\nenum class EARSpatialMeshUsageFlags : uint8_t\n{\n\tNotApplicable = 0,\n\tCollision = 1,\n\tNotTracking = 2,\n\tOrientationAndPosition = 3,\n};"}

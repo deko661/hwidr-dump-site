@@ -1,0 +1,1 @@
+{"name":"AFortPawn_Taker","parent":"AFortAIPawn","size":"0x3aa0","members":{"pad_3a59":{"type":"uint8_t","offset":"0x3a59"},"SlowShackleScale":{"type":"float","offset":"0x3a80"},"pad_3a85":{"type":"uint8_t","offset":"0x3a85"},"BuildingCollisions":{"type":"struct TArray<struct FBuildingHitTime>","offset":"0x3a90"},"bUseClimbLinks":{"type":"bool","offset":"0x3a84"}},"functions":{}}

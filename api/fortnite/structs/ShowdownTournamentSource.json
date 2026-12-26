@@ -1,0 +1,1 @@
+{"name":"ShowdownTournamentSource","parent":"","size":"0x30","members":{"Tournament_Info":{"type":"struct FShowdownTournamentJsonObject","offset":"0x0"},"_title":{"type":"class FString","offset":"0x10"},"_locale":{"type":"class FString","offset":"0x20"}},"functions":{}}

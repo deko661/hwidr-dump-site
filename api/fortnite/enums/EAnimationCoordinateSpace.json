@@ -1,0 +1,1 @@
+{"name":"EAnimationCoordinateSpace","values":{"Ignore":"0","Component":"1","SystemConfigSanctionNotMet":"2","EAntiCheatReadyUpErrors_MAX":"3"},"content":"// Enum /Script/FortniteGame.EAnimationCoordinateSpace\nenum class EAnimationCoordinateSpace : uint8_t\n{\n\tIgnore = 0,\n\tComponent = 1,\n\tSystemConfigSanctionNotMet = 2,\n\tEAntiCheatReadyUpErrors_MAX = 3,\n};"}

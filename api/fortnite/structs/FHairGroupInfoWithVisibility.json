@@ -1,0 +1,1 @@
+{"name":"FHairGroupInfoWithVisibility","parent":"FHairGroupInfo","size":"0x40","members":{"bIsVisible":{"type":"bool","offset":"0x38"},"pad_39":{"type":"uint8_t","offset":"0x39"}},"functions":{}}

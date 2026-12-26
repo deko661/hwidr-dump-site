@@ -1,0 +1,1 @@
+{"name":"UAthenaMapNavigableIconStackOfNoLocationChallenges","parent":"UAthenaMapNavigableIconStackOfChallenges","size":"0x410","members":{"pad_400":{"type":"uint8_t","offset":"0x400"},"Text_AllChallenges":{"type":"class UCommonTextBlock*","offset":"0x408"}},"functions":{}}

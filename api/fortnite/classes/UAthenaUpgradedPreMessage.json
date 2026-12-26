@@ -1,0 +1,1 @@
+{"name":"UAthenaUpgradedPreMessage","parent":"UAthenaItemReceivedPreMessageBase","size":"0x4c8","members":{"pad_4b0":{"type":"uint8_t","offset":"0x4b0"}},"functions":{}}

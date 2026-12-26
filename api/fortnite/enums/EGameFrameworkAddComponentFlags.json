@@ -1,0 +1,1 @@
+{"name":"EGameFrameworkAddComponentFlags","values":{"None":"0","AddIfNotChild":"1","EGameFrameworkAddComponentFlags_MAX":"2","NotStarted":"5"},"content":"// Enum /Script/ModularGameplay.EGameFrameworkAddComponentFlags\nenum class EGameFrameworkAddComponentFlags : uint8_t\n{\n\tNone = 0,\n\tAddIfNotChild = 1,\n\tEGameFrameworkAddComponentFlags_MAX = 2,\n\tNotStarted = 5,\n};"}

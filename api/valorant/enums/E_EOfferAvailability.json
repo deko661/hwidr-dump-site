@@ -1,0 +1,1 @@
+{"name":"E_EOfferAvailability","values":{"UNKNOWN":"0","PURCHASABLE":"1","OWNED":"2","EOfferAvailability_MAX":"3"},"content":"// Object index 15352\n    enum class E_EOfferAvailability : std::uint8_t\n    {\n        UNKNOWN = 0,\n        PURCHASABLE = 1,\n        OWNED = 2,\n        EOfferAvailability_MAX = 3,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"ALevelEntity","parent":"AActor","size":"0x298","members":{"pad_278":{"type":"uint8_t","offset":"0x278"},"LevelEntity":{"type":"class UObject*","offset":"0x288"},"pad_290":{"type":"uint8_t","offset":"0x290"}},"functions":{}}

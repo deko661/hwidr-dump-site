@@ -1,0 +1,1 @@
+{"name":"UFortMovementMode_LeapRuntimeData","parent":"UFortMovementMode_BaseExtRuntimeData","size":"0x78","members":{"pad_4d":{"type":"uint8_t","offset":"0x4d"}},"functions":{}}

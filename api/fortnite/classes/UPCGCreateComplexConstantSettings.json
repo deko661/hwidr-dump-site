@@ -1,0 +1,1 @@
+{"name":"UPCGCreateComplexConstantSettings","parent":"UPCGSettings","size":"0xc0","members":{"pad_a4":{"type":"uint8_t","offset":"0xa4"},"Properties":{"type":"struct FInstancedPropertyBag","offset":"0xa8"},"TargetMetadataDomain":{"type":"struct FName","offset":"0xb8"},"pad_bc":{"type":"uint8_t","offset":"0xbc"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortAnyReviveType","values":{"None":"5","TeamRevive":"1","EFortAnyReviveType_MAX":"2"},"content":"// Enum /Script/FortniteGame.EFortAnyReviveType\nenum class EFortAnyReviveType : uint8_t\n{\n\tNone = 0,\n\tTeamRevive = 1,\n\tEFortAnyReviveType_MAX = 2,\n\tNone = 5,\n};"}

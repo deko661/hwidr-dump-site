@@ -1,0 +1,1 @@
+{"name":"FGameplayTagVariantDef","parent":"FBaseVariantDef","size":"0xe0","members":{"MetaTags":{"type":"struct FCosmeticMetaTagContainer","offset":"0xa0"}},"functions":{}}

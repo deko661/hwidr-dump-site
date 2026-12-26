@@ -1,0 +1,1 @@
+{"name":"ECrucibleWhitelistOverride","values":{"DoNothing":"0","ForceOff":"1","OnlySpecific":"2","ECurrencySpentFilterEventBehavior_MAX":"3"},"content":"// Enum /Script/FortniteGame.ECrucibleWhitelistOverride\nenum class ECrucibleWhitelistOverride : uint8_t\n{\n\tDoNothing = 0,\n\tForceOff = 1,\n\tOnlySpecific = 2,\n\tECurrencySpentFilterEventBehavior_MAX = 3,\n};"}

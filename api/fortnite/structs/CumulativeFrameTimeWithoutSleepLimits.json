@@ -1,0 +1,1 @@
+{"name":"CumulativeFrameTimeWithoutSleepLimits","parent":"","size":"0x18","members":{"FrameTimeWithoutSleep":{"type":"double","offset":"0x0"},"MaxCumulativeFrameTimeAboveThreshold":{"type":"double","offset":"0x8"},"MaxNumberOfFramesAboveThreshold":{"type":"double","offset":"0x10"}},"functions":{}}

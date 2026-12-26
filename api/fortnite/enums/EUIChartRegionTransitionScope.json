@@ -1,0 +1,1 @@
+{"name":"EUIChartRegionTransitionScope","values":{"ThisRegionOnly":"0","EUIChartRegionTransitionScope_MAX":"1","Initial":"2"},"content":"// Enum /Script/UIChart.EUIChartRegionTransitionScope\nenum class EUIChartRegionTransitionScope : uint8_t\n{\n\tThisRegionOnly = 0,\n\tEUIChartRegionTransitionScope_MAX = 1,\n\tInitial = 2,\n};"}

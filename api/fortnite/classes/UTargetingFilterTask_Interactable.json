@@ -1,0 +1,1 @@
+{"name":"UTargetingFilterTask_Interactable","parent":"UTargetingFilterTask_BasicFilterTemplate","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"InteractionTypesAllowed":{"type":"struct TArray<uint8_t>","offset":"0x28"},"InteractionsBeingAttemptedAllowed":{"type":"struct TArray<uint8_t>","offset":"0x38"}},"functions":{}}

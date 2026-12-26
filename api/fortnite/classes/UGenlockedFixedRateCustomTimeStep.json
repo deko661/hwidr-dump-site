@@ -1,0 +1,1 @@
+{"name":"UGenlockedFixedRateCustomTimeStep","parent":"UGenlockedCustomTimeStep","size":"0x50","members":{"pad_2a":{"type":"uint8_t","offset":"0x2a"},"FrameRate":{"type":"struct FFrameRate","offset":"0x30"},"bShouldBlock":{"type":"bool","offset":"0x38"},"bForceSingleFrameDeltaTime":{"type":"bool","offset":"0x39"},"pad_3a":{"type":"uint8_t","offset":"0x3a"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FAudioAnalysisParameterScalar","parent":"FAudioAnalysisParameterBase","size":"0xb0","members":{"pad_a2":{"type":"uint8_t","offset":"0xa2"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"TraversePointSpawnData","parent":"","size":"0x38","members":{"PointClass":{"type":"class AAthenaTraversePoint*","offset":"0x0"},"Location":{"type":"struct FVector","offset":"0x8"},"Rotation":{"type":"struct FRotator","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"DrawToRenderTargetContext","parent":"","size":"0x10","members":{"RenderTarget":{"type":"class UTextureRenderTarget2D*","offset":"0x0"},"pad_8":{"type":"uint8_t","offset":"0x8"}},"functions":{}}

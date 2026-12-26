@@ -1,0 +1,1 @@
+{"name":"EJunoGetWorldTileBoundsResult","values":{"Success":"2","EJunoGetWorldTileBoundsResult_MAX":"1"},"content":"// Enum /Script/JunoProceduralWorld.EJunoGetWorldTileBoundsResult\nenum class EJunoGetWorldTileBoundsResult : uint8_t\n{\n\tSuccess = 0,\n\tEJunoGetWorldTileBoundsResult_MAX = 1,\n\tSuccess = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UFortSortFilterSelectionVM","parent":"UFortSortFilterSelectionBaseVM","size":"0x98","members":{"PendingSortItem":{"type":"class UFortSortItemVM*","offset":"0x78"},"PendingFilterItem":{"type":"class UFortFilterItemVM*","offset":"0x80"},"PendingOptionItems":{"type":"uint8_t>","offset":"0x88"}},"functions":{}}

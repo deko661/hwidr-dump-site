@@ -1,0 +1,1 @@
+{"name":"EFortQuestRewardType","values":{"BasicRewards":"0","EFortQuestRewardType_MAX":"1","Self":"2"},"content":"// Enum /Script/FortniteGame.EFortQuestRewardType\nenum class EFortQuestRewardType : uint8_t\n{\n\tBasicRewards = 0,\n\tEFortQuestRewardType_MAX = 1,\n\tSelf = 2,\n};"}

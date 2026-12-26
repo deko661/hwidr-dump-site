@@ -1,0 +1,1 @@
+{"name":"EGyroButton","values":{"Custom":"0","TogglePickaxe":"1","ResetCamera":"2","EGyroButton_MAX":"3","NoChange":"4","Trackball":"5","Enable":"6"},"content":"// Enum /Script/FortniteGame.EGyroButton\nenum class EGyroButton : uint8_t\n{\n\tCustom = 0,\n\tTogglePickaxe = 1,\n\tResetCamera = 2,\n\tEGyroButton_MAX = 3,\n\tNoChange = 4,\n\tTrackball = 5,\n\tEnable = 6,\n};"}

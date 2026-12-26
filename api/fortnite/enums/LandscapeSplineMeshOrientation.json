@@ -1,0 +1,1 @@
+{"name":"LandscapeSplineMeshOrientation","values":{"LSMO_XUp":"0","LSMO_MAX":"1","Any":"2"},"content":"// Enum /Script/Landscape.LandscapeSplineMeshOrientation\nenum class LandscapeSplineMeshOrientation : uint8_t\n{\n\tLSMO_XUp = 0,\n\tLSMO_MAX = 1,\n\tAny = 2,\n};"}

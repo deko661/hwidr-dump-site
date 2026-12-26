@@ -1,0 +1,1 @@
+{"name":"ESmartBuildPlayerLocationInCell","values":{"Anywhere":"0","Back":"1","Enabled":"2","ESmoothProgressState_MAX":"3"},"content":"// Enum /Script/FortniteGame.ESmartBuildPlayerLocationInCell\nenum class ESmartBuildPlayerLocationInCell : uint8_t\n{\n\tAnywhere = 0,\n\tBack = 1,\n\tEnabled = 2,\n\tESmoothProgressState_MAX = 3,\n};"}

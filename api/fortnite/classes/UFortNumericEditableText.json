@@ -1,0 +1,1 @@
+{"name":"UFortNumericEditableText","parent":"UEditableTextBox","size":"0xeb0","members":{"pad_e92":{"type":"uint8_t","offset":"0xe92"},"MinValue":{"type":"int32_t","offset":"0xea0"},"MaxValue":{"type":"int32_t","offset":"0xea4"},"pad_ea8":{"type":"uint8_t","offset":"0xea8"}},"functions":{}}

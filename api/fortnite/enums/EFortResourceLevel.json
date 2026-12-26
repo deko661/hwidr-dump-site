@@ -1,0 +1,1 @@
+{"name":"EFortResourceLevel","values":{"First":"0","Third":"1","Fifth":"2","NumLevels":"3","EFortResourceLevel_MAX":"4"},"content":"// Enum /Script/FortniteGame.EFortResourceLevel\nenum class EFortResourceLevel : uint8_t\n{\n\tFirst = 0,\n\tThird = 1,\n\tFifth = 2,\n\tNumLevels = 3,\n\tEFortResourceLevel_MAX = 4,\n};"}

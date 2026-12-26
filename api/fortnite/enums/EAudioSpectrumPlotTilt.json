@@ -1,0 +1,1 @@
+{"name":"EAudioSpectrumPlotTilt","values":{"NoTilt":"0","Plus3dBPerOctave":"1","Plus6dBPerOctave":"2","Default":"4","BlockMediumAndAbove":"5"},"content":"// Enum /Script/AudioWidgets.EAudioSpectrumPlotTilt\nenum class EAudioSpectrumPlotTilt : uint8_t\n{\n\tNoTilt = 0,\n\tPlus3dBPerOctave = 1,\n\tPlus6dBPerOctave = 2,\n\tDefault = 4,\n\tBlockMediumAndAbove = 5,\n};"}

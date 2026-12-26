@@ -1,0 +1,1 @@
+{"name":"EFortAutoTestState","values":{"InitialLoad":"0","FrontendLoad":"1","FrontendPvETest":"2","ZoneLoad":"3","Finished":"4"},"content":"// Enum /Script/FortniteGame.EFortAutoTestState\nenum class EFortAutoTestState : uint8_t\n{\n\tInitialLoad = 0,\n\tFrontendLoad = 1,\n\tFrontendPvETest = 2,\n\tZoneLoad = 3,\n\tFinished = 4,\n};"}

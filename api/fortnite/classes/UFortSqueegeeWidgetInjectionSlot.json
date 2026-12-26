@@ -1,0 +1,1 @@
+{"name":"UFortSqueegeeWidgetInjectionSlot","parent":"UFortPluginWidgetInjectionSlot","size":"0x3b8","members":{"pad_348":{"type":"uint8_t","offset":"0x348"},"StyleParams":{"type":"struct FSqueegeeStyleParams","offset":"0x358"},"pad_388":{"type":"uint8_t","offset":"0x388"}},"functions":{}}

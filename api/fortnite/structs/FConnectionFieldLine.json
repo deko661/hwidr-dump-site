@@ -1,0 +1,1 @@
+{"name":"FConnectionFieldLine","parent":"FConnectionField","size":"0x50","members":{"pad_3f":{"type":"uint8_t","offset":"0x3f"},"Length":{"type":"double","offset":"0x40"},"StartCapped":{"type":"bool","offset":"0x48"},"EndCapped":{"type":"bool","offset":"0x49"},"pad_4a":{"type":"uint8_t","offset":"0x4a"}},"functions":{}}

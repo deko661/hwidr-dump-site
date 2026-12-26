@@ -1,0 +1,1 @@
+{"name":"UFortBTService_ApplyGameplayEffect","parent":"UBTService","size":"0xa8","members":{"pad_69":{"type":"uint8_t","offset":"0x69"},"GameplayEffectBehaviorValue":{"type":"struct FValueOrBBKey_Class","offset":"0x70"},"GameplayEffectLevel":{"type":"struct FValueOrBBKey_Float","offset":"0x90"}},"functions":{}}

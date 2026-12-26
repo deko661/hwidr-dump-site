@@ -1,0 +1,1 @@
+{"name":"SubsonicEventCollectionDefinition","parent":"","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CollectionReferences":{"type":"struct TArray<struct TScriptInterface<class UObject>>","offset":"0x8"},"Parameters":{"type":"struct FSubsonicParameterStore","offset":"0x18"},"Events":{"type":"uint8_t>","offset":"0x28"}},"functions":{}}

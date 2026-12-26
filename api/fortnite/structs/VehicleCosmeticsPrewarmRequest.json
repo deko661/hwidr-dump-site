@@ -1,0 +1,1 @@
+{"name":"VehicleCosmeticsPrewarmRequest","parent":"","size":"0x80","members":{"Loadout":{"type":"struct FCosmeticLoadout","offset":"0x0"},"SlotTagQuery":{"type":"struct FGameplayTagQuery","offset":"0x28"},"pad_70":{"type":"uint8_t","offset":"0x70"}},"functions":{}}

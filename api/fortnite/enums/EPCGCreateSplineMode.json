@@ -1,0 +1,1 @@
+{"name":"EPCGCreateSplineMode","values":{"CreateDataOnly":"0","EPCGCreateSplineMode_MAX":"1","Ordered":"2"},"content":"// Enum /Script/PCG.EPCGCreateSplineMode\nenum class EPCGCreateSplineMode : uint8_t\n{\n\tCreateDataOnly = 0,\n\tEPCGCreateSplineMode_MAX = 1,\n\tOrdered = 2,\n};"}

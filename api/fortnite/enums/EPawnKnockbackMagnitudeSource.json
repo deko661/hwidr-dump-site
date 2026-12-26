@@ -1,0 +1,1 @@
+{"name":"EPawnKnockbackMagnitudeSource","values":{"WeaponStats":"0","EPawnKnockbackMagnitudeSource_MAX":"1","LaunchOnly":"2"},"content":"// Enum /Script/FortniteGame.EPawnKnockbackMagnitudeSource\nenum class EPawnKnockbackMagnitudeSource : uint8_t\n{\n\tWeaponStats = 0,\n\tEPawnKnockbackMagnitudeSource_MAX = 1,\n\tLaunchOnly = 2,\n};"}

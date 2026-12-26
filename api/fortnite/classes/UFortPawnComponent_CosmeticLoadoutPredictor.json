@@ -1,0 +1,1 @@
+{"name":"UFortPawnComponent_CosmeticLoadoutPredictor","parent":"UActorComponent","size":"0x200","members":{"PredictedCosmeticLoadout":{"type":"struct FCosmeticLoadout","offset":"0xb8"},"PredictedAthenaLoadout":{"type":"struct FFortAthenaLoadout","offset":"0xe0"},"pad_1e0":{"type":"uint8_t","offset":"0x1e0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"USwimmingMode","parent":"UBaseMovementMode","size":"0x128","members":{"pad_69":{"type":"uint8_t","offset":"0x69"},"SurfaceSwimmingWaterControlSettings":{"type":"struct FSwimmingControlSettings","offset":"0x70"},"pad_118":{"type":"uint8_t","offset":"0x118"}},"functions":{}}

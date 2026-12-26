@@ -1,0 +1,1 @@
+{"name":"UFortBTTask_GameMoveDirectlyToward","parent":"UFortBTTask_GameMoveTo","size":"0x220","members":{"pad_219":{"type":"uint8_t","offset":"0x219"}},"functions":{}}

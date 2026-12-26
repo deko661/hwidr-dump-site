@@ -1,0 +1,1 @@
+{"name":"UFortCreativeUserPrefabItemDefinition","parent":"UFortWorldItemDefinition","size":"0xb0","members":{"pad_9b":{"type":"uint8_t","offset":"0x9b"},"UserSaveContentName":{"type":"struct FName","offset":"0xa8"},"pad_ac":{"type":"uint8_t","offset":"0xac"}},"functions":{}}

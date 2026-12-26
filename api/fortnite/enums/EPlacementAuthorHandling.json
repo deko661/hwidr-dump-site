@@ -1,0 +1,1 @@
+{"name":"EPlacementAuthorHandling","values":{"Any":"0","ProhibitAuthorSetPlacement":"1","PlacementCategory":"2","EPlacementConflictKind_MAX":"3"},"content":"// Enum /Script/FortniteGame.EPlacementAuthorHandling\nenum class EPlacementAuthorHandling : uint8_t\n{\n\tAny = 0,\n\tProhibitAuthorSetPlacement = 1,\n\tPlacementCategory = 2,\n\tEPlacementConflictKind_MAX = 3,\n};"}

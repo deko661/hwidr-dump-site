@@ -1,0 +1,1 @@
+{"name":"EARFrameSyncMode","values":{"SyncTickWithCameraImage":"0","EARFrameSyncMode_MAX":"1","Model":"2"},"content":"// Enum /Script/AugmentedReality.EARFrameSyncMode\nenum class EARFrameSyncMode : uint8_t\n{\n\tSyncTickWithCameraImage = 0,\n\tEARFrameSyncMode_MAX = 1,\n\tModel = 2,\n};"}

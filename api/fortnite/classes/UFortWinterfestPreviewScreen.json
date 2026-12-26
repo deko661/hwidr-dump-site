@@ -1,0 +1,1 @@
+{"name":"UFortWinterfestPreviewScreen","parent":"UFortActivatablePanel","size":"0x608","members":{"pad_571":{"type":"uint8_t","offset":"0x571"},"Button_Back":{"type":"class UCommonButtonLegacy*","offset":"0x5f0"},"Button_OfferOne":{"type":"class UCommonButtonLegacy*","offset":"0x5f8"},"Button_OfferTwo":{"type":"class UCommonButtonLegacy*","offset":"0x600"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FFortAthenaSendPayloadSmartObjectUIStateTreeTask","parent":"FStateTreeTaskCommonBase","size":"0x30","members":{"pad_23":{"type":"uint8_t","offset":"0x23"},"Trigger":{"type":"enum class EGameplayInteractionTaskTrigger","offset":"0x28"},"pad_29":{"type":"uint8_t","offset":"0x29"}},"functions":{}}

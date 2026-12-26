@@ -1,0 +1,1 @@
+{"name":"FMidiNoteEventListenerParams","parent":"FMidiEventListenerParams","size":"0x20","members":{"pad_5":{"type":"uint8_t","offset":"0x5"},"EventNotes":{"type":"struct TArray<uint8_t>","offset":"0x8"},"SecondsBeforeStartTick":{"type":"float","offset":"0x18"},"SecondsBeforeEndTick":{"type":"float","offset":"0x1c"}},"functions":{}}

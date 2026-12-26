@@ -1,0 +1,1 @@
+{"name":"EStatRecordingPeriod","values":{"Frame":"0","AthenaSafeZonePhase":"1","Map":"2","Persistent":"3","EStatRecordingPeriod_MAX":"4"},"content":"// Enum /Script/FortniteGame.EStatRecordingPeriod\nenum class EStatRecordingPeriod : uint8_t\n{\n\tFrame = 0,\n\tAthenaSafeZonePhase = 1,\n\tMap = 2,\n\tPersistent = 3,\n\tEStatRecordingPeriod_MAX = 4,\n};"}

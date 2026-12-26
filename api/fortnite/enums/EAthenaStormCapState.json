@@ -1,0 +1,1 @@
+{"name":"EAthenaStormCapState","values":{"None":"0","Warning":"1","EAthenaStormCapState_MAX":"2","Melee":"4"},"content":"// Enum /Script/FortniteGame.EAthenaStormCapState\nenum class EAthenaStormCapState : uint8_t\n{\n\tNone = 0,\n\tWarning = 1,\n\tEAthenaStormCapState_MAX = 2,\n\tMelee = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UFortSpectatorCameraFXTab","parent":"UFortReplayViewSettingsTabBase","size":"0x588","members":{"Rotator_CameraFX":{"type":"class UCommonUserWidget*","offset":"0x580"}},"functions":{}}

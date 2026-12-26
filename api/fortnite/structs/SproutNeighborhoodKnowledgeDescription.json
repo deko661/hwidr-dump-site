@@ -1,0 +1,1 @@
+{"name":"SproutNeighborhoodKnowledgeDescription","parent":"","size":"0x28","members":{"Description":{"type":"struct FSproutNeighborhoodDescription","offset":"0x0"},"DescriptionTime":{"type":"struct FDateTime","offset":"0x20"}},"functions":{}}

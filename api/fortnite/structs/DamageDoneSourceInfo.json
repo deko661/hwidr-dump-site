@@ -1,0 +1,1 @@
+{"name":"DamageDoneSourceInfo","parent":"","size":"0x28","members":{"TrackedSourceTags":{"type":"struct FGameplayTagContainer","offset":"0x0"},"DamageAmount":{"type":"float","offset":"0x20"},"NumHits":{"type":"int32_t","offset":"0x24"}},"functions":{}}

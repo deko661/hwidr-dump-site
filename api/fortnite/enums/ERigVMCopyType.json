@@ -1,0 +1,1 @@
+{"name":"ERigVMCopyType","values":{"Default":"0","DoubleToFloat":"1","Input":"2","Invalid":"3"},"content":"// Enum /Script/RigVM.ERigVMCopyType\nenum class ERigVMCopyType : uint8_t\n{\n\tDefault = 0,\n\tDoubleToFloat = 1,\n\tInput = 2,\n\tInvalid = 3,\n};"}

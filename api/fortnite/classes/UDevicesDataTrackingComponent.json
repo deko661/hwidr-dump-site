@@ -1,0 +1,1 @@
+{"name":"UDevicesDataTrackingComponent","parent":"UActorComponent","size":"0xc8","members":{"DevicesTrackedData":{"type":"struct TArray<class UDeviceTrackedData*>","offset":"0xb8"}},"functions":{}}

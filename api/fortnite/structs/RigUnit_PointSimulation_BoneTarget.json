@@ -1,0 +1,1 @@
+{"name":"RigUnit_PointSimulation_BoneTarget","parent":"","size":"0x10","members":{"bone":{"type":"struct FName","offset":"0x0"},"TranslationPoint":{"type":"int32_t","offset":"0x4"},"PrimaryAimPoint":{"type":"int32_t","offset":"0x8"},"SecondaryAimPoint":{"type":"int32_t","offset":"0xc"}},"functions":{}}

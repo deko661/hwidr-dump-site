@@ -1,0 +1,1 @@
+{"name":"UStateTreeCameraDirector","parent":"UCameraDirector","size":"0x70","members":{"StateTreeReference":{"type":"struct FStateTreeReference","offset":"0x48"}},"functions":{}}

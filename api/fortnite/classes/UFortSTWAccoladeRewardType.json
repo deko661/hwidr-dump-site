@@ -1,0 +1,1 @@
+{"name":"UFortSTWAccoladeRewardType","parent":"UFortTokenType","size":"0x190","members":{"AccoladeToGrant":{"type":"class UStWFortAccoladeItemDefinition*","offset":"0x180"},"AccoladeSource":{"type":"enum class EFortAccoladeSource","offset":"0x188"},"pad_189":{"type":"uint8_t","offset":"0x189"}},"functions":{}}

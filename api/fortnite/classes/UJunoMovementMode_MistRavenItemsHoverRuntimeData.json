@@ -1,0 +1,1 @@
+{"name":"UJunoMovementMode_MistRavenItemsHoverRuntimeData","parent":"UFortMovementMode_HoverRuntimeData","size":"0x98","members":{"pad_8c":{"type":"uint8_t","offset":"0x8c"},"pad_91":{"type":"uint8_t","offset":"0x91"},"bSprinting":{"type":"bool","offset":"0x90"},"bLocalSprinting":{"type":"bool","offset":"0x90"}},"functions":{}}

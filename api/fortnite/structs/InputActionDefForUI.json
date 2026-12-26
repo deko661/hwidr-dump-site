@@ -1,0 +1,1 @@
+{"name":"InputActionDefForUI","parent":"","size":"0x18","members":{"InputAction":{"type":"struct FName","offset":"0x0"},"GamepadInputAction":{"type":"struct FName","offset":"0x4"},"EnhancedInputAction":{"type":"class UInputAction*","offset":"0x8"},"bShowSecondaryBoundKey":{"type":"bool","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"}},"functions":{}}

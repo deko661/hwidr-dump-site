@@ -1,0 +1,1 @@
+{"name":"EPCGKernelType","values":{"PointProcessor":"0","TextureProcessor":"1","Custom":"2","AttributeSetGenerator":"3","TextureArrayProcessor":"4"},"content":"// Enum /Script/PCG.EPCGKernelType\nenum class EPCGKernelType : uint8_t\n{\n\tPointProcessor = 0,\n\tTextureProcessor = 1,\n\tCustom = 2,\n\tAttributeSetGenerator = 3,\n\tTextureArrayProcessor = 4,\n};"}

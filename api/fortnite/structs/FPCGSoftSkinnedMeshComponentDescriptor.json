@@ -1,0 +1,1 @@
+{"name":"FPCGSoftSkinnedMeshComponentDescriptor","parent":"FSoftSkinnedMeshComponentDescriptor","size":"0x2a0","members":{"ComponentTags":{"type":"struct TArray<struct FName>","offset":"0x280"},"AdditionalCommaSeparatedTags":{"type":"class FString","offset":"0x290"}},"functions":{}}

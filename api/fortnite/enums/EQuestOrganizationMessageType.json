@@ -1,0 +1,1 @@
+{"name":"EQuestOrganizationMessageType","values":{"None":"8","PartyUp":"1","NoTrackedQuests":"2","Playspace":"9"},"content":"// Enum /Script/FortniteGame.EQuestOrganizationMessageType\nenum class EQuestOrganizationMessageType : uint8_t\n{\n\tNone = 0,\n\tPartyUp = 1,\n\tNoTrackedQuests = 2,\n\tNone = 8,\n\tPlayspace = 9,\n};"}

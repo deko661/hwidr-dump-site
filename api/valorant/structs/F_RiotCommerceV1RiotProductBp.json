@@ -1,0 +1,1 @@
+{"name":"F_RiotCommerceV1RiotProductBp","parent":"","size":"0x10","members":{"VirtualAmount":{"type":"std::int64_t","offset":"0x0"},"VirtualBonusAmount":{"type":"std::int64_t","offset":"0x8"}},"functions":{}}

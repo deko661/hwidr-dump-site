@@ -1,0 +1,1 @@
+{"name":"PhysicsBodyModifier","parent":"","size":"0x14","members":{"BoneName":{"type":"struct FName","offset":"0x0"},"ModifierData":{"type":"struct FPhysicsControlModifierData","offset":"0x4"}},"functions":{}}

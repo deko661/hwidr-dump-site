@@ -1,0 +1,1 @@
+{"name":"VehicleWeaponReticle3DConfig","parent":"","size":"0x10","members":{"SeatIndex":{"type":"int32_t","offset":"0x0"},"ReticleTraceDistance":{"type":"float","offset":"0x4"},"OffsetCloserDistance":{"type":"float","offset":"0x8"},"SmoothingAlpha":{"type":"float","offset":"0xc"}},"functions":{}}

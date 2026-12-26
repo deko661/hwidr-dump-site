@@ -1,0 +1,1 @@
+{"name":"EZoneGraphLaneRoutingCountRule","values":{"Any":"0","Many":"1","MaxTags":"2","EZoneGraphTags_MAX":"3"},"content":"// Enum /script/ZoneGraph.EZoneGraphLaneRoutingCountRule\nenum class EZoneGraphLaneRoutingCountRule : uint8_t\n{\n\tAny = 0,\n\tMany = 1,\n\tMaxTags = 2,\n\tEZoneGraphTags_MAX = 3,\n};"}

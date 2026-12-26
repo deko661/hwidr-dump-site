@@ -1,0 +1,1 @@
+{"name":"EInterchangeTextureWrapMode","values":{"Wrap":"0","Mirror":"1","None":"2","EInterchangeNodeUserInterfaceContext_MAX":"3"},"content":"// Enum /Script/InterchangeNodes.EInterchangeTextureWrapMode\nenum class EInterchangeTextureWrapMode : uint8_t\n{\n\tWrap = 0,\n\tMirror = 1,\n\tNone = 2,\n\tEInterchangeNodeUserInterfaceContext_MAX = 3,\n};"}

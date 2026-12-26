@@ -1,0 +1,1 @@
+{"name":"MMRSpawningDataTableInfo","parent":"","size":"0x18","members":{"AISpawnerData":{"type":"class UFortAthenaAISpawnerData*","offset":"0x0"},"Skill":{"type":"float","offset":"0x8"},"Weight":{"type":"float","offset":"0xc"},"SpawingItemIndex":{"type":"int32_t","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

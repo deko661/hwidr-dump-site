@@ -1,0 +1,1 @@
+{"name":"UFortAthenaBTService_SetAIFocus","parent":"UBTService_DefaultFocus","size":"0xa8","members":{"pad_99":{"type":"uint8_t","offset":"0x99"},"FocusPriorityToSet":{"type":"enum class EBTServiceSetAIFocusPriority","offset":"0xa0"},"pad_a1":{"type":"uint8_t","offset":"0xa1"}},"functions":{}}

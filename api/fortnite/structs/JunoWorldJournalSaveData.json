@@ -1,0 +1,1 @@
+{"name":"JunoWorldJournalSaveData","parent":"","size":"0x10","members":{"WorldJournalRecord":{"type":"struct FJunoJournalSaveRecord","offset":"0x0"}},"functions":{}}

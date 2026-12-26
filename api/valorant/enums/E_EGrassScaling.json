@@ -1,0 +1,1 @@
+{"name":"E_EGrassScaling","values":{"Uniform":"0","Free":"1","LockXY":"2","EGrassScaling_MAX":"3"},"content":"// Object index 9516\n    enum class E_EGrassScaling : std::uint8_t\n    {\n        Uniform = 0,\n        Free = 1,\n        LockXY = 2,\n        EGrassScaling_MAX = 3,\n    };"}

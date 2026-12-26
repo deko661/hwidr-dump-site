@@ -1,0 +1,1 @@
+{"name":"ExtractableVariantsContainer","parent":"","size":"0x18","members":{"ParentDefinition":{"type":"class UExtractableItemDefinition*","offset":"0x0"},"VariantDefinitions":{"type":"struct TArray<class UExtractableItemDefinition*>","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ESmartBuildPlacementTiming","values":{"Immediate":"0","ESmartBuildPlacementTiming_MAX":"1","Anywhere":"2"},"content":"// Enum /Script/FortniteGame.ESmartBuildPlacementTiming\nenum class ESmartBuildPlacementTiming : uint8_t\n{\n\tImmediate = 0,\n\tESmartBuildPlacementTiming_MAX = 1,\n\tAnywhere = 2,\n};"}

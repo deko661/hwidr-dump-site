@@ -1,0 +1,1 @@
+{"name":"FortCharacterPartMontageInfo","parent":"","size":"0x10","members":{"CharacterPart":{"type":"uint8_t","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"AnimMontage":{"type":"class UAnimMontage*","offset":"0x8"}},"functions":{}}

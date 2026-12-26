@@ -1,0 +1,1 @@
+{"name":"EMinigameCaptureObjectiveIconState","values":{"NotCaptured":"0","EMinigameCaptureObjectiveIconState_MAX":"1","Main":"2"},"content":"// Enum /Script/FortniteUI.EMinigameCaptureObjectiveIconState\nenum class EMinigameCaptureObjectiveIconState : uint8_t\n{\n\tNotCaptured = 0,\n\tEMinigameCaptureObjectiveIconState_MAX = 1,\n\tMain = 2,\n};"}

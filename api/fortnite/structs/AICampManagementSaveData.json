@@ -1,0 +1,1 @@
+{"name":"AICampManagementSaveData","parent":"","size":"0x18","members":{"CampCreationTime":{"type":"int64_t","offset":"0x0"},"FirstRecruitedNPCTime":{"type":"int64_t","offset":"0x8"},"LastVisitorsUpdateTime":{"type":"int64_t","offset":"0x10"}},"functions":{}}

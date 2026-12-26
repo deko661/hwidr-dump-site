@@ -1,0 +1,1 @@
+{"name":"EPostGameHUDMode","values":{"None":"0","Spectating":"1","EPostGameHUDMode_MAX":"2","Win":"4"},"content":"// Enum /Script/FortniteUI.EPostGameHUDMode\nenum class EPostGameHUDMode : uint8_t\n{\n\tNone = 0,\n\tSpectating = 1,\n\tEPostGameHUDMode_MAX = 2,\n\tWin = 4,\n};"}

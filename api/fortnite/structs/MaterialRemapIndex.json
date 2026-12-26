@@ -1,0 +1,1 @@
+{"name":"MaterialRemapIndex","parent":"","size":"0x18","members":{"ImportVersionKey":{"type":"uint32_t","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"MaterialRemap":{"type":"struct TArray<int32_t>","offset":"0x8"}},"functions":{}}

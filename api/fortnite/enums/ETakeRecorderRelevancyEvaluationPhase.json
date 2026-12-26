@@ -1,0 +1,1 @@
+{"name":"ETakeRecorderRelevancyEvaluationPhase","values":{"OnAdmission":"0","ETakeRecorderRelevancyEvaluationPhase_MAX":"1","FirstChange":"2"},"content":"// Enum /Script/TakesCore.ETakeRecorderRelevancyEvaluationPhase\nenum class ETakeRecorderRelevancyEvaluationPhase : uint8_t\n{\n\tOnAdmission = 0,\n\tETakeRecorderRelevancyEvaluationPhase_MAX = 1,\n\tFirstChange = 2,\n};"}

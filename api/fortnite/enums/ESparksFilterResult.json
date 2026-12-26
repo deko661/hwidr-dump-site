@@ -1,0 +1,1 @@
+{"name":"ESparksFilterResult","values":{"Match":"0","FailedExcluded":"1","InnerCollider":"2","EJamSessionBlockerColliderTarget_MAX":"3"},"content":"// Enum /Script/SparksCameraDirectorRuntime.ESparksFilterResult\nenum class ESparksFilterResult : uint8_t\n{\n\tMatch = 0,\n\tFailedExcluded = 1,\n\tInnerCollider = 2,\n\tEJamSessionBlockerColliderTarget_MAX = 3,\n};"}

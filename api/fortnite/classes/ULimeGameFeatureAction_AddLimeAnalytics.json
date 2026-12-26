@@ -1,0 +1,1 @@
+{"name":"ULimeGameFeatureAction_AddLimeAnalytics","parent":"UGameFeatureAction","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"LimeAnalyticsClass":{"type":"uint8_t","offset":"0x28"},"LimeAnalyticsInstance":{"type":"class ULimeAnalytics*","offset":"0x48"}},"functions":{}}

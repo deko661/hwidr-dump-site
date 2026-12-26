@@ -1,0 +1,1 @@
+{"name":"UFortGameFeatureAction_RegisterDownloadContexts","parent":"UFortGameFeatureAction_InterfaceWithGameInstanceSubsystem","size":"0x70","members":{"pad_31":{"type":"uint8_t","offset":"0x31"},"ContextSettings":{"type":"uint8_t>","offset":"0x50"},"TypeSpecificDynamicPrioritizationSettings":{"type":"uint8_t>","offset":"0x60"}},"functions":{}}

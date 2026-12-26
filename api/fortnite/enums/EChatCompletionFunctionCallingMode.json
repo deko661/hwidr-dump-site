@@ -1,0 +1,1 @@
+{"name":"EChatCompletionFunctionCallingMode","values":{"None":"0","Required":"1","Default":"2","Probability":"3"},"content":"// Enum /Script/ChatCompletion.EChatCompletionFunctionCallingMode\nenum class EChatCompletionFunctionCallingMode : uint8_t\n{\n\tNone = 0,\n\tRequired = 1,\n\tDefault = 2,\n\tProbability = 3,\n};"}

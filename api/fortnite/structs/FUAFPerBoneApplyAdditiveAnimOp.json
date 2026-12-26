@@ -1,0 +1,1 @@
+{"name":"FUAFPerBoneApplyAdditiveAnimOp","parent":"FUAFAnimOp","size":"0x30","members":{"pad_a":{"type":"uint8_t","offset":"0xa"},"skeleton":{"type":"class Uskeleton*","offset":"0x10"},"BoneWeights":{"type":"struct TArray<float>","offset":"0x18"},"UniformWeight":{"type":"float","offset":"0x28"},"pad_2c":{"type":"uint8_t","offset":"0x2c"}},"functions":{}}

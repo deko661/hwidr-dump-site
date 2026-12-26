@@ -1,0 +1,1 @@
+{"name":"UMassCompositeProcessor","parent":"UMassProcessor","size":"0x168","members":{"pad_5e":{"type":"uint8_t","offset":"0x5e"},"ChildPipeline":{"type":"struct FMassRuntimePipeline","offset":"0x128"},"pad_140":{"type":"uint8_t","offset":"0x140"},"GroupName":{"type":"struct FName","offset":"0x144"},"pad_148":{"type":"uint8_t","offset":"0x148"}},"functions":{}}

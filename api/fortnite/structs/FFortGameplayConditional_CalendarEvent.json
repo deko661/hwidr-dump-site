@@ -1,0 +1,1 @@
+{"name":"FFortGameplayConditional_CalendarEvent","parent":"FGameplayConditionalBase","size":"0x28","members":{"CalendarEventName":{"type":"class FString","offset":"0x18"}},"functions":{}}

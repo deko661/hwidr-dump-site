@@ -1,0 +1,1 @@
+{"name":"UFortMobileButtonBehaviorComponent_AbilityTagColor","parent":"UFortMobileButtonBehaviorComponent_Color","size":"0x70","members":{"pad_51":{"type":"uint8_t","offset":"0x51"},"ColorOverrides":{"type":"struct TArray<struct FTagColor>","offset":"0x58"},"AbilitySystemComponent":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x68"}},"functions":{}}

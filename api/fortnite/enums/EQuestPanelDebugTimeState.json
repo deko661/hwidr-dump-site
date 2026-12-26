@@ -1,0 +1,1 @@
+{"name":"EQuestPanelDebugTimeState","values":{"NotTimeBased":"0","AnchorUnknown":"1","Known":"2","Unknown":"4","VersionMatchAndDateDrift":"5"},"content":"// Enum /Script/QuestUI.EQuestPanelDebugTimeState\nenum class EQuestPanelDebugTimeState : uint8_t\n{\n\tNotTimeBased = 0,\n\tAnchorUnknown = 1,\n\tKnown = 2,\n\tUnknown = 4,\n\tVersionMatchAndDateDrift = 5,\n};"}

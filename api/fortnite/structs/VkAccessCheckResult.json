@@ -1,0 +1,1 @@
+{"name":"VkAccessCheckResult","parent":"","size":"0x30","members":{"ProjectID":{"type":"class FString","offset":"0x0"},"ForkId":{"type":"class FString","offset":"0x10"},"Results":{"type":"struct TArray<struct FVkAccountAccessResult>","offset":"0x20"}},"functions":{}}

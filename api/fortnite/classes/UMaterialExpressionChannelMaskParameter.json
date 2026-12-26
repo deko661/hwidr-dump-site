@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionChannelMaskParameter","parent":"UMaterialExpressionVectorParameter","size":"0x158","members":{"MaskChannel":{"type":"uint8_t","offset":"0x128"},"pad_129":{"type":"uint8_t","offset":"0x129"},"Input":{"type":"struct FExpressionInput","offset":"0x130"}},"functions":{}}

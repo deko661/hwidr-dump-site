@@ -1,0 +1,1 @@
+{"name":"ENiagaraScalabilityUpdateFrequency","values":{"SpawnOnly":"0","Medium":"1","Continuous":"2","NCS_Unknown":"4","NCS_Error":"5"},"content":"// Enum /Script/Niagara.ENiagaraScalabilityUpdateFrequency\nenum class ENiagaraScalabilityUpdateFrequency : uint8_t\n{\n\tSpawnOnly = 0,\n\tMedium = 1,\n\tContinuous = 2,\n\tNCS_Unknown = 4,\n\tNCS_Error = 5,\n};"}

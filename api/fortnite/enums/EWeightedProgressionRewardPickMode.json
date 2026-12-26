@@ -1,0 +1,1 @@
+{"name":"EWeightedProgressionRewardPickMode","values":{"ByWeight":"0","All":"1","Landscape":"2","EARCandidateImageOrientation_MAX":"3"},"content":"// Enum /Script/ProgressionReward.EWeightedProgressionRewardPickMode\nenum class EWeightedProgressionRewardPickMode : uint8_t\n{\n\tByWeight = 0,\n\tAll = 1,\n\tLandscape = 2,\n\tEARCandidateImageOrientation_MAX = 3,\n};"}

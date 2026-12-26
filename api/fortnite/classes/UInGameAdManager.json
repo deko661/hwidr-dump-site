@@ -1,0 +1,1 @@
+{"name":"UInGameAdManager","parent":"UPlatformInterfaceBase","size":"0x60","members":{"pad_39":{"type":"uint8_t","offset":"0x39"},"ClickedBannerDelegates":{"type":"struct TArray<struct FScriptDelegate>","offset":"0x40"},"ClosedAdDelegates":{"type":"struct TArray<struct FScriptDelegate>","offset":"0x50"},"bShouldPauseWhileAdOpen":{"type":"bool","offset":"0x38"}},"functions":{}}

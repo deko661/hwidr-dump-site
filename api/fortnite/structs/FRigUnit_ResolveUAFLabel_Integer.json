@@ -1,0 +1,1 @@
+{"name":"FRigUnit_ResolveUAFLabel_Integer","parent":"FRigUnit_ResolveUAFLabelBase","size":"0x38","members":{"pad_9":{"type":"uint8_t","offset":"0x9"},"Label":{"type":"struct FUAFIntegerLabelBinding","offset":"0x10"},"Value":{"type":"int32_t","offset":"0x30"},"pad_34":{"type":"uint8_t","offset":"0x34"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EArraySortOrder","values":{"Ascending":"0","EArraySortOrder_MAX":"1","AspectRatio_MaintainYFOV":"2"},"content":"// Enum /Script/Engine.EArraySortOrder\nenum class EArraySortOrder : uint8_t\n{\n\tAscending = 0,\n\tEArraySortOrder_MAX = 1,\n\tAspectRatio_MaintainYFOV = 2,\n};"}

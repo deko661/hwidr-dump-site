@@ -1,0 +1,1 @@
+{"name":"ADecoyActor","parent":"ABuildingGameplayActor","size":"0x948","members":{"GoalOverrideRadius":{"type":"float","offset":"0x940"},"pad_944":{"type":"uint8_t","offset":"0x944"}},"functions":{}}

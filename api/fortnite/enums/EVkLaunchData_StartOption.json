@@ -1,0 +1,1 @@
+{"name":"EVkLaunchData_StartOption","values":{"Download":"0","Max_None":"1","Live":"2","EVkLinkPublishMode_MAX":"3"},"content":"// Enum /Script/VkEngineTypes.EVkLaunchData_StartOption\nenum class EVkLaunchData_StartOption : uint8_t\n{\n\tDownload = 0,\n\tMax_None = 1,\n\tLive = 2,\n\tEVkLinkPublishMode_MAX = 3,\n};"}

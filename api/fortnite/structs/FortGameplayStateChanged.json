@@ -1,0 +1,1 @@
+{"name":"FortGameplayStateChanged","parent":"","size":"0x10","members":{"StateMachine":{"type":"class UFortGameplayStateMachine*","offset":"0x0"},"OldStateId":{"type":"struct FGameplayTag","offset":"0x8"},"NewStateId":{"type":"struct FGameplayTag","offset":"0xc"}},"functions":{}}

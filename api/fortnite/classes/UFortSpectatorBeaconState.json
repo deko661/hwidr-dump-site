@@ -1,0 +1,1 @@
+{"name":"UFortSpectatorBeaconState","parent":"USpectatorBeaconState","size":"0xb8","members":{"pad_48":{"type":"uint8_t","offset":"0x48"},"GameSessionOwner":{"type":"struct FUniqueNetIdRepl","offset":"0x58"},"pad_88":{"type":"uint8_t","offset":"0x88"},"PartyMemberSpectatorReservations":{"type":"struct TArray<struct FUniqueNetIdRepl>","offset":"0xa8"}},"functions":{}}

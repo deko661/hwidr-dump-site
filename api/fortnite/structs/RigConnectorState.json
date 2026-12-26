@@ -1,0 +1,1 @@
+{"name":"RigConnectorState","parent":"","size":"0x38","members":{"Name":{"type":"struct FName","offset":"0x0"},"ResolvedTarget":{"type":"struct FRigElementKey","offset":"0x4"},"pad_c":{"type":"uint8_t","offset":"0xc"},"Settings":{"type":"struct FRigConnectorSettings","offset":"0x10"}},"functions":{}}

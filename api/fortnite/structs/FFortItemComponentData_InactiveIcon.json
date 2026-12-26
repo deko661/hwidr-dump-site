@@ -1,0 +1,1 @@
+{"name":"FFortItemComponentData_InactiveIcon","parent":"FFortItemComponentData_IconParent","size":"0x20","members":{"InactiveIcon":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"}},"functions":{}}

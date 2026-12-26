@@ -1,0 +1,1 @@
+{"name":"AFortCreativeDynamicUIDirector","parent":"ADynamicUIDirectorBase","size":"0x3b0","members":{"CreativeScenesMap":{"type":"uint8_t>","offset":"0x2a8"},"MinigameStateScenes":{"type":"struct TArray<struct FMinigameStateScenes>","offset":"0x2b8"},"ActiveScenesMap":{"type":"uint8_t>","offset":"0x2c8"},"pad_2d8":{"type":"uint8_t","offset":"0x2d8"}},"functions":{}}

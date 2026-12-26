@@ -1,0 +1,1 @@
+{"name":"UJunoConversationTaskNode_CompleteQuestObjective","parent":"UFortConversationTaskNode","size":"0x198","members":{"QuestToProgress":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x170"},"ObjectiveBackendName":{"type":"struct FName","offset":"0x190"},"pad_194":{"type":"uint8_t","offset":"0x194"}},"functions":{}}

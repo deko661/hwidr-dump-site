@@ -1,0 +1,1 @@
+{"name":"FUserGenericAction","parent":"FUserAction","size":"0x50","members":{"ActiveProfile":{"type":"struct FFortMobileHUDProfileBase","offset":"0x18"}},"functions":{}}

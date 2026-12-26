@@ -1,0 +1,1 @@
+{"name":"EOptimusTerminalType","values":{"Unknown":"0","Return":"1","Invalid":"2","Variable":"3"},"content":"// Enum /Script/OptimusCore.EOptimusTerminalType\nenum class EOptimusTerminalType : uint8_t\n{\n\tUnknown = 0,\n\tReturn = 1,\n\tInvalid = 2,\n\tVariable = 3,\n};"}

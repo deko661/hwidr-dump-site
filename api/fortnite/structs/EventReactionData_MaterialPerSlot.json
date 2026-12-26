@@ -1,0 +1,1 @@
+{"name":"EventReactionData_MaterialPerSlot","parent":"","size":"0x28","members":{"MeshSlot":{"type":"int32_t","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"MaterialInstance":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x8"}},"functions":{}}

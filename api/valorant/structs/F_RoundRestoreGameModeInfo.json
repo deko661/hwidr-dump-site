@@ -1,0 +1,1 @@
+{"name":"F_RoundRestoreGameModeInfo","parent":"","size":"0x30","members":{"GameModeName":{"type":"FString","offset":"0x0"},"Teams":{"type":"TArray<void>","offset":"0x10"},"RoundResultHistory":{"type":"TArray<void>","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FrameTimeSnapshot","parent":"","size":"0x18","members":{"EndTimeSeconds":{"type":"double","offset":"0x0"},"FrameTimeAverageMS":{"type":"double","offset":"0x8"},"NumFrames":{"type":"int32_t","offset":"0x10"},"PlayersLeft":{"type":"int32_t","offset":"0x14"}},"functions":{}}

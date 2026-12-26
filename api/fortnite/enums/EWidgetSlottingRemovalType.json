@@ -1,0 +1,1 @@
+{"name":"EWidgetSlottingRemovalType","values":{"Unparent":"0","EWidgetSlottingRemovalType_MAX":"1","Input":"2"},"content":"// Enum /Script/WidgetSlotting.EWidgetSlottingRemovalType\nenum class EWidgetSlottingRemovalType : uint8_t\n{\n\tUnparent = 0,\n\tEWidgetSlottingRemovalType_MAX = 1,\n\tInput = 2,\n};"}

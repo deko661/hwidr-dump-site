@@ -1,0 +1,1 @@
+{"name":"ESidebarState","values":{"TabButtons":"0","ExitPopup":"1","Athena":"2","ESocialImportPanelType_MAX":"3"},"content":"// Enum /Script/FortniteUI.ESidebarState\nenum class ESidebarState : uint8_t\n{\n\tTabButtons = 0,\n\tExitPopup = 1,\n\tAthena = 2,\n\tESocialImportPanelType_MAX = 3,\n};"}

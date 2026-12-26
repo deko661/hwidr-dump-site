@@ -1,0 +1,1 @@
+{"name":"E_EGizmoElementState","values":{"None":"0","Visible":"2","Hittable":"4","VisibleAndHittable":"6","EGizmoElementState_MAX":"7"},"content":"// Object index 14562\n    enum class E_EGizmoElementState : std::uint8_t\n    {\n        None = 0,\n        Visible = 2,\n        Hittable = 4,\n        VisibleAndHittable = 6,\n        EGizmoElementState_MAX = 7,\n    };"}

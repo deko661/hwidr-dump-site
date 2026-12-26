@@ -1,0 +1,1 @@
+{"name":"UModularSynthComponent","parent":"USynthComponent","size":"0xd20","members":{"pad_5f8":{"type":"uint8_t","offset":"0x5f8"},"VoiceCount":{"type":"int32_t","offset":"0x620"},"pad_624":{"type":"uint8_t","offset":"0x624"}},"functions":{}}

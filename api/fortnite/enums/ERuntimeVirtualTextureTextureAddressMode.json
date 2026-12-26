@@ -1,0 +1,1 @@
+{"name":"ERuntimeVirtualTextureTextureAddressMode","values":{"RVTTA_Clamp":"0","RVTTA_MAX":"1","Standard":"2"},"content":"// Enum /Script/Engine.ERuntimeVirtualTextureTextureAddressMode\nenum class ERuntimeVirtualTextureTextureAddressMode : uint8_t\n{\n\tRVTTA_Clamp = 0,\n\tRVTTA_MAX = 1,\n\tStandard = 2,\n};"}

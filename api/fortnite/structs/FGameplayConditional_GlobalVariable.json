@@ -1,0 +1,1 @@
+{"name":"FGameplayConditional_GlobalVariable","parent":"FGameplayConditionalBase","size":"0x40","members":{"Scope":{"type":"struct FInstancedStruct","offset":"0x18"},"VariableTag":{"type":"struct FGameplayTag","offset":"0x28"},"pad_2c":{"type":"uint8_t","offset":"0x2c"},"ChangeType":{"type":"struct FInstancedStruct","offset":"0x30"}},"functions":{}}

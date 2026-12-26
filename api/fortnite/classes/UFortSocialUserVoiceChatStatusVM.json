@@ -1,0 +1,1 @@
+{"name":"UFortSocialUserVoiceChatStatusVM","parent":"UFortPerUserViewModel","size":"0xb8","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"bIsActive":{"type":"bool","offset":"0x78"},"bIsListening":{"type":"bool","offset":"0x79"},"bIsTalking":{"type":"bool","offset":"0x7a"},"bIsMuted":{"type":"bool","offset":"0x7b"},"pad_7c":{"type":"uint8_t","offset":"0x7c"}},"functions":{}}

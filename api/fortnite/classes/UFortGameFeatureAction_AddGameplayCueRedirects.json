@@ -1,0 +1,1 @@
+{"name":"UFortGameFeatureAction_AddGameplayCueRedirects","parent":"UGameFeatureAction","size":"0x68","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Redirects":{"type":"struct TArray<struct FFortGameplayCueRedirectEntry>","offset":"0x28"},"ConditionTags":{"type":"struct FGameplayTagContainer","offset":"0x38"},"pad_58":{"type":"uint8_t","offset":"0x58"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"U_AbilityAsync_WaitGameplayTagQuery","parent":"","size":"0x110","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"Triggered":{"type":"std::uint8_t","offset":"0x100"}},"functions":{"WaitGameplayTagQueryOnActor":{"offset":"","flags":""}}}

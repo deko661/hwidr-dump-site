@@ -1,0 +1,1 @@
+{"name":"EChatCompletionHarmBlockMethod","values":{"Default":"0","Probability":"1","Success":"2","Failed":"3"},"content":"// Enum /Script/ChatCompletion.EChatCompletionHarmBlockMethod\nenum class EChatCompletionHarmBlockMethod : uint8_t\n{\n\tDefault = 0,\n\tProbability = 1,\n\tSuccess = 2,\n\tFailed = 3,\n};"}

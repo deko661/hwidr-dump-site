@@ -1,0 +1,1 @@
+{"name":"USpatialMetricsPackageSize","parent":"USpatialMetricsQuantityMetric","size":"0x4f0","members":{"AllowedAssetTypes":{"type":"struct TSet<uint8_t>","offset":"0x4a0"},"BlockedAssetTypes":{"type":"struct TSet<uint8_t>","offset":"0x4b0"},"pad_4c0":{"type":"uint8_t","offset":"0x4c0"}},"functions":{}}

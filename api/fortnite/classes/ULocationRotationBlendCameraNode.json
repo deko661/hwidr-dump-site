@@ -1,0 +1,1 @@
+{"name":"ULocationRotationBlendCameraNode","parent":"UBlendCameraNode","size":"0x50","members":{"pad_31":{"type":"uint8_t","offset":"0x31"},"LocationBlend":{"type":"class USimpleBlendCameraNode*","offset":"0x38"},"RotationBlend":{"type":"class USimpleBlendCameraNode*","offset":"0x40"},"OtherBlend":{"type":"class USimpleBlendCameraNode*","offset":"0x48"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EJunoGetWorldTileTransformResult","values":{"Success":"0","EJunoGetWorldTileTransformResult_MAX":"1","None":"2"},"content":"// Enum /Script/JunoProceduralWorld.EJunoGetWorldTileTransformResult\nenum class EJunoGetWorldTileTransformResult : uint8_t\n{\n\tSuccess = 0,\n\tEJunoGetWorldTileTransformResult_MAX = 1,\n\tNone = 2,\n};"}

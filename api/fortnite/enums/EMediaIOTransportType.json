@@ -1,0 +1,1 @@
+{"name":"EMediaIOTransportType","values":{"SingleLink":"0","QuadLink":"1","EMediaIOTransportType_MAX":"2","None":"4"},"content":"// Enum /Script/MediaIOCore.EMediaIOTransportType\nenum class EMediaIOTransportType : uint8_t\n{\n\tSingleLink = 0,\n\tQuadLink = 1,\n\tEMediaIOTransportType_MAX = 2,\n\tNone = 4,\n};"}

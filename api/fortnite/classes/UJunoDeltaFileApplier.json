@@ -1,0 +1,1 @@
+{"name":"UJunoDeltaFileApplier","parent":"ULevelRecordSpawner","size":"0x420","members":{"pad_388":{"type":"uint8_t","offset":"0x388"},"UpdateActionMap":{"type":"uint8_t>","offset":"0x3e8"},"DeleteActionMap":{"type":"uint8_t>","offset":"0x3f8"},"pad_408":{"type":"uint8_t","offset":"0x408"}},"functions":{}}

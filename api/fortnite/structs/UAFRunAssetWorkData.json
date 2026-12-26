@@ -1,0 +1,1 @@
+{"name":"UAFRunAssetWorkData","parent":"","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"InjectedGraphReference":{"type":"struct FAnimNextVariableReference","offset":"0x10"}},"functions":{}}

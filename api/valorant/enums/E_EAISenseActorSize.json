@@ -1,0 +1,1 @@
+{"name":"E_EAISenseActorSize","values":{"AISize_Small":"0","AISize_Medium":"1","AISize_Large":"2","AISize_MAX":"3"},"content":"// Object index 11754\n    enum class E_EAISenseActorSize : std::uint8_t\n    {\n        AISize_Small = 0,\n        AISize_Medium = 1,\n        AISize_Large = 2,\n        AISize_MAX = 3,\n    };"}

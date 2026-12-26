@@ -1,0 +1,1 @@
+{"name":"FFortObjectiveFilter_VehicleFlip","parent":"FFortObjectiveFilter_VehicleBase","size":"0x1b8","members":{"pad_1b4":{"type":"uint8_t","offset":"0x1b4"}},"functions":{}}

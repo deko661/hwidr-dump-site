@@ -1,0 +1,1 @@
+{"name":"EJunoTeleportPreparationResult","values":{"Failed":"0","EJunoTeleportPreparationResult_MAX":"1","Clockwise":"2"},"content":"// Enum /Script/JunoTeleportRuntime.EJunoTeleportPreparationResult\nenum class EJunoTeleportPreparationResult : uint8_t\n{\n\tFailed = 0,\n\tEJunoTeleportPreparationResult_MAX = 1,\n\tClockwise = 2,\n};"}

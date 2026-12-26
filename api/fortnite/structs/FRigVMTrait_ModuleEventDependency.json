@@ -1,0 +1,1 @@
+{"name":"FRigVMTrait_ModuleEventDependency","parent":"FRigVMTrait","size":"0x20","members":{"Ordering":{"type":"enum class EAnimNextModuleEventDependencyOrdering","offset":"0x18"},"pad_19":{"type":"uint8_t","offset":"0x19"},"EventName":{"type":"struct FName","offset":"0x1c"}},"functions":{}}

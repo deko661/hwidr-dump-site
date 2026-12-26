@@ -1,0 +1,1 @@
+{"name":"FUIFrameworkGameLayerSlotList","parent":"FFastArraySerializer","size":"0x60","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"Entries":{"type":"struct TArray<struct FUIFrameworkGameLayerSlot>","offset":"0x48"},"Owner":{"type":"class UIFrameworkPlayerComponent*","offset":"0x58"}},"functions":{}}

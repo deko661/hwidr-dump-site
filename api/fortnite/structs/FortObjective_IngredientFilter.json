@@ -1,0 +1,1 @@
+{"name":"FortObjective_IngredientFilter","parent":"","size":"0x60","members":{"IngredientTags":{"type":"struct FGameplayTagQuery","offset":"0x0"},"pad_49":{"type":"uint8_t","offset":"0x49"},"IngredientCount":{"type":"struct FInt32Range","offset":"0x4c"},"pad_5c":{"type":"uint8_t","offset":"0x5c"},"bUseIngredientCount":{"type":"bool","offset":"0x48"}},"functions":{}}

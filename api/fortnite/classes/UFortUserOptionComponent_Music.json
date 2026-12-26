@@ -1,0 +1,1 @@
+{"name":"UFortUserOptionComponent_Music","parent":"UFortUserOptionContainerComponent","size":"0x188","members":{"JamEnabledPropertyName":{"type":"class FString","offset":"0x170"},"bJamEnabled":{"type":"bool","offset":"0x180"},"pad_181":{"type":"uint8_t","offset":"0x181"}},"functions":{}}

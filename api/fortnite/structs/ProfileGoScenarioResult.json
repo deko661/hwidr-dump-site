@@ -1,0 +1,1 @@
+{"name":"ProfileGoScenarioResult","parent":"","size":"0xc8","members":{"Scenario":{"type":"struct FProfileGoScenario","offset":"0x0"},"pad_90":{"type":"uint8_t","offset":"0x90"}},"functions":{}}

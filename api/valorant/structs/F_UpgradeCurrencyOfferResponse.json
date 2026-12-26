@@ -1,0 +1,1 @@
+{"name":"F_UpgradeCurrencyOfferResponse","parent":"","size":"0x30","members":{"OfferId":{"type":"std::uint8_t","offset":"0x0"},"StorefrontItemId":{"type":"std::uint8_t","offset":"0x10"},"Offer":{"type":"void*","offset":"0x20"},"DiscountedPercent":{"type":"float","offset":"0x28"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

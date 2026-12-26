@@ -1,0 +1,1 @@
+{"name":"VehiclePontoonBuoyancyDataExtended","parent":"","size":"0x14","members":{"ScaleTimeFrequency":{"type":"float","offset":"0x0"},"ScaleRadiusPerTick":{"type":"float","offset":"0x4"},"MinRadiusToSink":{"type":"float","offset":"0x8"},"ScaledTime":{"type":"float","offset":"0xc"},"BaseRadiusBeforeScale":{"type":"float","offset":"0x10"}},"functions":{}}

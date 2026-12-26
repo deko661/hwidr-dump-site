@@ -1,0 +1,1 @@
+{"name":"EPCGGeodesicSphereRepresentation","values":{"Icosahedron":"0","SpecialActors":"1"},"content":"// Enum /Script/PCG.EPCGGeodesicSphereRepresentation\nenum class EPCGGeodesicSphereRepresentation : uint8_t\n{\n\tIcosahedron = 0,\n\tSpecialActors = 1,\n};"}

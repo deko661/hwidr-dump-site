@@ -1,0 +1,1 @@
+{"name":"EJunoAdditionalPOIWorldMode","values":{"AllWorlds":"0","OldWorldsOnly":"1","Success":"2","ShellsAreNotConnected":"3"},"content":"// Enum /Script/JunoProceduralWorld.EJunoAdditionalPOIWorldMode\nenum class EJunoAdditionalPOIWorldMode : uint8_t\n{\n\tAllWorlds = 0,\n\tOldWorldsOnly = 1,\n\tSuccess = 2,\n\tShellsAreNotConnected = 3,\n};"}

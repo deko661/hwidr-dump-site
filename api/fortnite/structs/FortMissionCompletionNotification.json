@@ -1,0 +1,1 @@
+{"name":"FortMissionCompletionNotification","parent":"","size":"0x38","members":{"bWasCritical":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"MissionName":{"type":"class FString","offset":"0x8"},"LootGranted":{"type":"struct FMcpLootResult","offset":"0x18"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"F_ActiveForceFeedbackEffect","parent":"","size":"0x78","members":{"ForceFeedbackEffect":{"type":"void*","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"ActiveDeviceProperties":{"type":"std::uint8_t","offset":"0x28"}},"functions":{}}

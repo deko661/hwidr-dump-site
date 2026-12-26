@@ -1,0 +1,1 @@
+{"name":"UColorInputDeviceCurveProperty","parent":"UInputDeviceProperty","size":"0x60","members":{"pad_2c":{"type":"uint8_t","offset":"0x2c"},"ColorData":{"type":"struct FDeviceColorCurveData","offset":"0x30"},"DeviceOverrideData":{"type":"uint8_t>","offset":"0x40"},"pad_50":{"type":"uint8_t","offset":"0x50"}},"functions":{}}

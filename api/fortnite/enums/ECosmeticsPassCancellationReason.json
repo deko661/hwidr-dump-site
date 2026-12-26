@@ -1,0 +1,1 @@
+{"name":"ECosmeticsPassCancellationReason","values":{"InternallyCancelled":"0","ECosmeticsPassCancellationReason_MAX":"1","Pending":"2"},"content":"// Enum /Script/CosmeticsFrameworkFlowgraph.ECosmeticsPassCancellationReason\nenum class ECosmeticsPassCancellationReason : uint8_t\n{\n\tInternallyCancelled = 0,\n\tECosmeticsPassCancellationReason_MAX = 1,\n\tPending = 2,\n};"}

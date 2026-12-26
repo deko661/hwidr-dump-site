@@ -1,0 +1,1 @@
+{"name":"E_EGamepadWeaponSwapMode","values":{"PressToCycle":"0","TapForSecondary":"1","TapForMelee":"2","EGamepadWeaponSwapMode_MAX":"3"},"content":"// Object index 18348\n    enum class E_EGamepadWeaponSwapMode : std::uint8_t\n    {\n        PressToCycle = 0,\n        TapForSecondary = 1,\n        TapForMelee = 2,\n        EGamepadWeaponSwapMode_MAX = 3,\n    };"}

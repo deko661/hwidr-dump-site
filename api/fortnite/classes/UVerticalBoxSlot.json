@@ -1,0 +1,1 @@
+{"name":"UVerticalBoxSlot","parent":"UPanelSlot","size":"0x60","members":{"Size":{"type":"struct FSlateChildSize","offset":"0x38"},"Padding":{"type":"struct FMargin","offset":"0x40"},"HorizontalAlignment":{"type":"uint8_t","offset":"0x50"},"VerticalAlignment":{"type":"uint8_t","offset":"0x51"},"pad_52":{"type":"uint8_t","offset":"0x52"}},"functions":{}}

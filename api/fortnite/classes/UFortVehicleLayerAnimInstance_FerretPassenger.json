@@ -1,0 +1,1 @@
+{"name":"UFortVehicleLayerAnimInstance_FerretPassenger","parent":"UFortBaseLayerAnimInstance","size":"0x430","members":{"pad_369":{"type":"uint8_t","offset":"0x369"},"FerretVehicleInput":{"type":"struct FFortAnimInput_FerretVehicle","offset":"0x370"},"pad_428":{"type":"uint8_t","offset":"0x428"}},"functions":{}}

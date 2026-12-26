@@ -1,0 +1,1 @@
+{"name":"FFortItemComponentData_ShellMesh","parent":"FFortItemComponentData","size":"0x20","members":{"ShellMeshAsset":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"}},"functions":{}}

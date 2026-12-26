@@ -1,0 +1,1 @@
+{"name":"F_InfluenceNodeSimpleDebugInfo","parent":"","size":"0xC","members":{"NodeIndex":{"type":"std::int32_t","offset":"0x0"},"Value":{"type":"float","offset":"0x4"},"bRecentlyCleared":{"type":"std::uint8_t","offset":"0x8"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

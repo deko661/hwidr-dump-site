@@ -1,0 +1,1 @@
+{"name":"EPCGIgnoreChangeOriginReason","values":{"None":"0","GraphDisabledLandscapeTracking":"1","GraphIgnoredClass":"2"},"content":"// Enum /Script/PCG.EPCGIgnoreChangeOriginReason\nenum class EPCGIgnoreChangeOriginReason : uint8_t\n{\n\tNone = 0,\n\tGraphDisabledLandscapeTracking = 1,\n\tGraphIgnoredClass = 2,\n};"}

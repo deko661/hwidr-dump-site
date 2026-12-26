@@ -1,0 +1,1 @@
+{"name":"FMassFastArrayItemBase","parent":"FFastArraySerializerItem","size":"0x10","members":{"Handle":{"type":"struct FMassReplicatedAgentHandle","offset":"0xc"}},"functions":{}}

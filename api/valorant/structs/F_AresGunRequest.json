@@ -1,0 +1,1 @@
+{"name":"F_AresGunRequest","parent":"","size":"0x10","members":{"RequestedGun":{"type":"void*","offset":"0x0"},"RequestState":{"type":"std::uint8_t","offset":"0x8"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ENiagaraMeshLockedAxisSpace","values":{"Simulation":"0","Local":"1","Disabled":"2","PostSimulate":"3"},"content":"// Enum /Script/Niagara.ENiagaraMeshLockedAxisSpace\nenum class ENiagaraMeshLockedAxisSpace : uint8_t\n{\n\tSimulation = 0,\n\tLocal = 1,\n\tDisabled = 2,\n\tPostSimulate = 3,\n};"}

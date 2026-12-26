@@ -1,0 +1,1 @@
+{"name":"ConversationChoiceReference","parent":"","size":"0x20","members":{"NodeReference":{"type":"struct FConversationNodeHandle","offset":"0x0"},"NodeParameters":{"type":"struct TArray<struct FConversationNodeParameterPair>","offset":"0x10"}},"functions":{}}

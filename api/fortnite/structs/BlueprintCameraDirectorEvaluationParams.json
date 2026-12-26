@@ -1,0 +1,1 @@
+{"name":"BlueprintCameraDirectorEvaluationParams","parent":"","size":"0x10","members":{"DeltaTime":{"type":"float","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"EvaluationContextOwner":{"type":"class UObject*","offset":"0x8"}},"functions":{}}

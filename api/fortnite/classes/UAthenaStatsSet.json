@@ -1,0 +1,1 @@
+{"name":"UAthenaStatsSet","parent":"UObject","size":"0xf0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CumulativeStats":{"type":"struct FAthenaMatchStats","offset":"0x28"},"BestMatches":{"type":"struct TArray<struct FAthenaMatchStats>","offset":"0xe0"}},"functions":{}}

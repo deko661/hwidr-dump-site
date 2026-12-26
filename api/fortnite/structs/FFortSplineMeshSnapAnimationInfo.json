@@ -1,0 +1,1 @@
+{"name":"FFortSplineMeshSnapAnimationInfo","parent":"FFortFXAnimationInfoBase","size":"0x24","members":{"pad_8":{"type":"uint8_t","offset":"0x8"},"TargetSpline":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x14"},"pad_1c":{"type":"uint8_t","offset":"0x1c"}},"functions":{}}

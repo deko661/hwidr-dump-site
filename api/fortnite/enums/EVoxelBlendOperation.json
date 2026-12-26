@@ -1,0 +1,1 @@
+{"name":"EVoxelBlendOperation","values":{"Union":"0","EVoxelBlendOperation_MAX":"1","Adaptive":"2"},"content":"// Enum /Script/MeshModelingToolsExp.EVoxelBlendOperation\nenum class EVoxelBlendOperation : uint8_t\n{\n\tUnion = 0,\n\tEVoxelBlendOperation_MAX = 1,\n\tAdaptive = 2,\n};"}

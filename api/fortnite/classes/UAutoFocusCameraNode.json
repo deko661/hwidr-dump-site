@@ -1,0 +1,1 @@
+{"name":"UAutoFocusCameraNode","parent":"UCameraNode","size":"0x58","members":{"pad_31":{"type":"uint8_t","offset":"0x31"},"EnableAutoFocus":{"type":"struct FBooleanCameraVariableReference","offset":"0x38"},"AutoFocusDampingFactor":{"type":"struct FFloatCameraParameter","offset":"0x48"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionEyeAdaptationInverse","parent":"UMaterialExpressionExternalCodeBase","size":"0x110","members":{"LightValueInput":{"type":"struct FExpressionInput","offset":"0xc0"},"AlphaInput":{"type":"struct FExpressionInput","offset":"0xe8"}},"functions":{}}

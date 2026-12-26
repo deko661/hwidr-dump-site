@@ -1,0 +1,1 @@
+{"name":"EFortControlType","values":{"None":"0","Picking":"1","EFortControlType_MAX":"2","Default":"4"},"content":"// Enum /Script/FortniteUI.EFortControlType\nenum class EFortControlType : uint8_t\n{\n\tNone = 0,\n\tPicking = 1,\n\tEFortControlType_MAX = 2,\n\tDefault = 4,\n};"}

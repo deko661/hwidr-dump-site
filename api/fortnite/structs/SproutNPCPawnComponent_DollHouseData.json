@@ -1,0 +1,1 @@
+{"name":"SproutNPCPawnComponent_DollHouseData","parent":"","size":"0xc0","members":{"SpawnerComponent":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x0"},"DollHouseNPCMapData":{"type":"struct FSproutPlayerDollHouseNPCMapData","offset":"0x8"},"CachedOptions":{"type":"struct FSproutDollHouseSlotConfigurationOptionsRuntime","offset":"0x40"}},"functions":{}}

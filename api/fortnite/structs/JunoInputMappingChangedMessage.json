@@ -1,0 +1,1 @@
+{"name":"JunoInputMappingChangedMessage","parent":"","size":"0x10","members":{"JunoInputMappingComponentData":{"type":"class UJunoInputMappingComponentData*","offset":"0x0"},"bContextPushed":{"type":"bool","offset":"0x8"},"pad_9":{"type":"uint8_t","offset":"0x9"}},"functions":{}}

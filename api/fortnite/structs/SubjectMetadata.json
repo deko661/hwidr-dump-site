@@ -1,0 +1,1 @@
+{"name":"SubjectMetadata","parent":"","size":"0x30","members":{"StringMetadata":{"type":"uint8_t>","offset":"0x0"},"SceneTimecode":{"type":"struct FTimecode","offset":"0x10"},"SceneFramerate":{"type":"struct FFrameRate","offset":"0x28"}},"functions":{}}

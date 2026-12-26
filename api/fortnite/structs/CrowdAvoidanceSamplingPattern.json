@@ -1,0 +1,1 @@
+{"name":"CrowdAvoidanceSamplingPattern","parent":"","size":"0x20","members":{"Angles":{"type":"struct TArray<float>","offset":"0x0"},"Radii":{"type":"struct TArray<float>","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ServerSocketTransformOverride","parent":"","size":"0x38","members":{"SocketName":{"type":"struct FName","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"PivotOffset":{"type":"struct FVector","offset":"0x8"},"OffsetFromPivot":{"type":"struct FVector","offset":"0x20"}},"functions":{}}

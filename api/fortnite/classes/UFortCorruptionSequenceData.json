@@ -1,0 +1,1 @@
+{"name":"UFortCorruptionSequenceData","parent":"UPrimaryDataAsset","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CorruptionStartEvents":{"type":"struct TArray<struct FCorruptionCalendarEventData>","offset":"0x28"},"CorruptionPauseEvents":{"type":"struct TArray<struct FCorruptionPauseEvent>","offset":"0x38"}},"functions":{}}

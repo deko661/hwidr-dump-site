@@ -1,0 +1,1 @@
+{"name":"APropertyOverrideDataReplChunkActor","parent":"AInfo","size":"0x2d8","members":{"ChunkIndex":{"type":"uint8_t","offset":"0x278"},"pad_279":{"type":"uint8_t","offset":"0x279"},"PartialReplOverrides":{"type":"struct FPropertyOverrideDataReplChunk","offset":"0x280"}},"functions":{}}

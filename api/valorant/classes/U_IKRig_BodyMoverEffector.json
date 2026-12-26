@@ -1,0 +1,1 @@
+{"name":"U_IKRig_BodyMoverEffector","parent":"","size":"0x50","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"GoalName":{"type":"FName","offset":"0x30"},"BoneName":{"type":"FName","offset":"0x3C"},"InfluenceMultiplier":{"type":"float","offset":"0x48"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

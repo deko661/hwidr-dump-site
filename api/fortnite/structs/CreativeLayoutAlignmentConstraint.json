@@ -1,0 +1,1 @@
+{"name":"CreativeLayoutAlignmentConstraint","parent":"","size":"0x18","members":{"Alignment":{"type":"enum class ECreativeLayoutAlignmentOption","offset":"0x0"},"Anchor":{"type":"enum class ECreativeLayoutAnchorOption","offset":"0x1"},"pad_2":{"type":"uint8_t","offset":"0x2"},"Offset":{"type":"struct FVector2D","offset":"0x8"}},"functions":{}}

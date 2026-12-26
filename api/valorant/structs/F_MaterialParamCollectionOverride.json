@@ -1,0 +1,1 @@
+{"name":"F_MaterialParamCollectionOverride","parent":"","size":"0x10","members":{"BaseCollection":{"type":"void*","offset":"0x0"},"OverrideCollection":{"type":"void*","offset":"0x8"}},"functions":{}}

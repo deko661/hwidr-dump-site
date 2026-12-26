@@ -1,0 +1,1 @@
+{"name":"ConstraintBaseParams","parent":"","size":"0x14","members":{"Stiffness":{"type":"float","offset":"0x0"},"Damping":{"type":"float","offset":"0x4"},"Restitution":{"type":"float","offset":"0x8"},"ContactDistance":{"type":"float","offset":"0xc"},"pad_11":{"type":"uint8_t","offset":"0x11"},"bSoftConstraint":{"type":"bool","offset":"0x10"}},"functions":{}}

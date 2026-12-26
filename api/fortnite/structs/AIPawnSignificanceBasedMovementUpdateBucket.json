@@ -1,0 +1,1 @@
+{"name":"AIPawnSignificanceBasedMovementUpdateBucket","parent":"","size":"0x98","members":{"MinDistanceFromPlayer":{"type":"struct FScalableFloat","offset":"0x0"},"MaxDistanceFromPlayer":{"type":"struct FScalableFloat","offset":"0x28"},"FramesPerUpdate":{"type":"struct FScalableFloat","offset":"0x50"},"pad_78":{"type":"uint8_t","offset":"0x78"}},"functions":{}}

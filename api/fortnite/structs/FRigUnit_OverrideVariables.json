@@ -1,0 +1,1 @@
+{"name":"FRigUnit_OverrideVariables","parent":"FRigUnit_AnimNextBase","size":"0x28","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Overrides":{"type":"struct FAnimNextVariableOverridesCollection","offset":"0x8"},"WorkData":{"type":"struct FAnimNextOverrideVariablesWorkData","offset":"0x18"}},"functions":{}}

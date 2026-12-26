@@ -1,0 +1,1 @@
+{"name":"ATidalCraneSwarmBoss","parent":"ABuildingGameplayActor","size":"0x960","members":{"pad_940":{"type":"uint8_t","offset":"0x940"},"CanBeSeenOffset":{"type":"struct FVector","offset":"0x948"}},"functions":{}}

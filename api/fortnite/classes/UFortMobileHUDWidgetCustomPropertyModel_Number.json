@@ -1,0 +1,1 @@
+{"name":"UFortMobileHUDWidgetCustomPropertyModel_Number","parent":"UFortMobileHUDWidgetCustomPropertyModel","size":"0x60","members":{"pad_54":{"type":"uint8_t","offset":"0x54"},"DefaultValue":{"type":"int32_t","offset":"0x58"},"pad_5c":{"type":"uint8_t","offset":"0x5c"}},"functions":{}}

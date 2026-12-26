@@ -1,0 +1,1 @@
+{"name":"UEpicMediaDownloadLocalizedOverlays","parent":"ULocalizedOverlays","size":"0x50","members":{"MediaPlayer":{"type":"class UMediaPlayer*","offset":"0x40"},"pad_48":{"type":"uint8_t","offset":"0x48"}},"functions":{}}

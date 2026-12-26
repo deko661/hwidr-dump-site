@@ -1,0 +1,1 @@
+{"name":"UJunoLostAndFoundInventoryFeatureData","parent":"UJunoBasePFWPersistenceFeatureData","size":"0x80","members":{"pad_52":{"type":"uint8_t","offset":"0x52"},"LostAndFoundInventory":{"type":"struct FJunoLostAndFoundInventorySaveData","offset":"0x58"},"pad_78":{"type":"uint8_t","offset":"0x78"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortWeaponHandGripType","values":{"Default":"0","TwoHand":"1","DestroyImmediately":"2","DoNotDestroy":"3"},"content":"// Enum /Script/FortniteGame.EFortWeaponHandGripType\nenum class EFortWeaponHandGripType : uint8_t\n{\n\tDefault = 0,\n\tTwoHand = 1,\n\tDestroyImmediately = 2,\n\tDoNotDestroy = 3,\n};"}

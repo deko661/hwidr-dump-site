@@ -1,0 +1,1 @@
+{"name":"FRigVMTrait_AnimNextPublicVariables","parent":"FRigVMTrait","size":"0x30","members":{"InternalAsset":{"type":"class UAFSharedVariables*","offset":"0x18"},"InternalVariableNames":{"type":"struct TArray<struct FName>","offset":"0x20"}},"functions":{}}

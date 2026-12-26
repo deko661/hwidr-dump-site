@@ -1,0 +1,1 @@
+{"name":"F_MovieSceneDoublePerlinNoiseChannel","parent":"","size":"0x68","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"PerlinNoiseParams":{"type":"std::uint8_t","offset":"0x50"}},"functions":{}}

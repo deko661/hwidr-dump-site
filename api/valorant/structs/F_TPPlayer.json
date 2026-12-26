@@ -1,0 +1,1 @@
+{"name":"F_TPPlayer","parent":"","size":"0x50","members":{"Subject":{"type":"FString","offset":"0x0"},"TPNickname":{"type":"FString","offset":"0x10"},"DisplayName":{"type":"FString","offset":"0x20"},"GameName":{"type":"FString","offset":"0x30"},"TagLine":{"type":"FString","offset":"0x40"}},"functions":{}}

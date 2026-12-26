@@ -1,0 +1,1 @@
+{"name":"VkInstallMetadata","parent":"","size":"0x30","members":{"PluginName":{"type":"class FString","offset":"0x0"},"GameFeaturePluginUri":{"type":"class FString","offset":"0x10"},"VerseDiagnostics":{"type":"struct FVkVerseDiagnostics","offset":"0x20"},"pad_2c":{"type":"uint8_t","offset":"0x2c"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FMonologuePerceivedEventSummarization","parent":"FMonologuePerceivedEventAnalysis","size":"0xa8","members":{"EventsToSummarizeFormat":{"type":"struct FMonologueEventDescriptionFormat","offset":"0x60"},"Prompt":{"type":"class UMonologuePromptDataAsset*","offset":"0x88"},"pad_90":{"type":"uint8_t","offset":"0x90"}},"functions":{}}

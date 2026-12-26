@@ -1,0 +1,1 @@
+{"name":"UJunoConversationOption","parent":"UCommonButtonBase","size":"0x1640","members":{"pad_15d0":{"type":"uint8_t","offset":"0x15d0"},"RepresentedOption":{"type":"struct FClientConversationOptionEntry","offset":"0x15d8"}},"functions":{}}

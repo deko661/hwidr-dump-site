@@ -1,0 +1,1 @@
+{"name":"SegmentedReloadWeaponSetup","parent":"","size":"0x28","members":{"ReloadCheckpoints":{"type":"uint8_t>","offset":"0x0"},"bAllowInterruptCancel":{"type":"bool","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"},"ConditionalReloadMontages":{"type":"struct TArray<struct FConditionalReloadMontage>","offset":"0x18"}},"functions":{}}

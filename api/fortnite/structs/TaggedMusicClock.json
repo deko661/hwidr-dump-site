@@ -1,0 +1,1 @@
+{"name":"TaggedMusicClock","parent":"","size":"0x18","members":{"Tag":{"type":"struct FGameplayTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Clock":{"type":"struct TScriptInterface<class UObject>","offset":"0x8"}},"functions":{}}

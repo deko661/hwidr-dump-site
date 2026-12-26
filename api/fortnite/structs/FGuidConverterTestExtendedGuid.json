@@ -1,0 +1,1 @@
+{"name":"FGuidConverterTestExtendedGuid","parent":"FGuid","size":"0x14","members":{"Extra":{"type":"int32_t","offset":"0x10"}},"functions":{}}

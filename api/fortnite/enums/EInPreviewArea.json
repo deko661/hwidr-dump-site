@@ -1,0 +1,1 @@
+{"name":"EInPreviewArea","values":{"InGatedPreviewArea":"0","EInPreviewArea_MAX":"1","GameDefault":"2"},"content":"// Enum /Script/FortniteGame.EInPreviewArea\nenum class EInPreviewArea : uint8_t\n{\n\tInGatedPreviewArea = 0,\n\tEInPreviewArea_MAX = 1,\n\tGameDefault = 2,\n};"}

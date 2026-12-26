@@ -1,0 +1,1 @@
+{"name":"UAthenaMemoryCostRegister","parent":"UPrimaryDataAsset","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ExtraCharacterParts":{"type":"struct TArray<struct TSoftObjectPtr<class UObject>>","offset":"0x28"},"TotalResKBIncPerHash":{"type":"uint8_t>","offset":"0x38"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ECharacterEncounterType","values":{"Converstation":"0","Count":"1","RootComponent":"2","ECharacterPartAttachmentTargetType_MAX":"3"},"content":"// Enum /Script/FortniteGame.ECharacterEncounterType\nenum class ECharacterEncounterType : uint8_t\n{\n\tConverstation = 0,\n\tCount = 1,\n\tRootComponent = 2,\n\tECharacterPartAttachmentTargetType_MAX = 3,\n};"}

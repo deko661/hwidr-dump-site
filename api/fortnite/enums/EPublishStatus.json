@@ -1,0 +1,1 @@
+{"name":"EPublishStatus","values":{"Banned":"0","NeedsCreatorName":"1","CanPublish":"2","Excellent":"4","Average":"5"},"content":"// Enum /Script/FortniteGame.EPublishStatus\nenum class EPublishStatus : uint8_t\n{\n\tBanned = 0,\n\tNeedsCreatorName = 1,\n\tCanPublish = 2,\n\tExcellent = 4,\n\tAverage = 5,\n};"}

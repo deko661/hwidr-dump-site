@@ -1,0 +1,1 @@
+{"name":"FItemPreviewStaticBoundsStrategy","parent":"FItemPreviewBoundsStrategy","size":"0x28","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"origin":{"type":"struct FVector","offset":"0x8"},"HalfHeight":{"type":"float","offset":"0x20"},"Radius":{"type":"float","offset":"0x24"}},"functions":{}}

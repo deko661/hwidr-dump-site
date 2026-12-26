@@ -1,0 +1,1 @@
+{"name":"EDBNOActionType","values":{"None":"0","Ragdoll":"1","Mantle":"2","Zipline":"3","Near":"4","Far":"5","ETrainDynamicTickMode_MAX":"6"},"content":"// Enum /Script/TrendConcentrateRuntime.EDBNOActionType\nenum class EDBNOActionType : uint8_t\n{\n\tNone = 0,\n\tRagdoll = 1,\n\tMantle = 2,\n\tZipline = 3,\n\tNear = 4,\n\tFar = 5,\n\tETrainDynamicTickMode_MAX = 6,\n};"}

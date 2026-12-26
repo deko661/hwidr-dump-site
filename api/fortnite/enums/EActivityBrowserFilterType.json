@@ -1,0 +1,1 @@
+{"name":"EActivityBrowserFilterType","values":{"ExcludePanelsInFilter":"0","EActivityBrowserFilterType_MAX":"1","CreateInstance":"2"},"content":"// Enum /Script/DiscoveryBrowserUI.EActivityBrowserFilterType\nenum class EActivityBrowserFilterType : uint8_t\n{\n\tExcludePanelsInFilter = 0,\n\tEActivityBrowserFilterType_MAX = 1,\n\tCreateInstance = 2,\n};"}

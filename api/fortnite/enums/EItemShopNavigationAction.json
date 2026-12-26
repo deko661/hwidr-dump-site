@@ -1,0 +1,1 @@
+{"name":"EItemShopNavigationAction","values":{"None":"0","NavigateToOffer":"1","Default":"2","ELeaderboardDisplayType_MAX":"3"},"content":"// Enum /Script/FortniteUI.EItemShopNavigationAction\nenum class EItemShopNavigationAction : uint8_t\n{\n\tNone = 0,\n\tNavigateToOffer = 1,\n\tDefault = 2,\n\tELeaderboardDisplayType_MAX = 3,\n};"}

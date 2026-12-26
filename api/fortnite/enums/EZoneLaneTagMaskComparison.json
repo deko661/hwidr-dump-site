@@ -1,0 +1,1 @@
+{"name":"EZoneLaneTagMaskComparison","values":{"Any":"0","Not":"1","Bezier":"2","EZoneShapePolygonRoutingType_MAX":"3"},"content":"// Enum /script/ZoneGraph.EZoneLaneTagMaskComparison\nenum class EZoneLaneTagMaskComparison : uint8_t\n{\n\tAny = 0,\n\tNot = 1,\n\tBezier = 2,\n\tEZoneShapePolygonRoutingType_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EFortEmporiumItemTagFilterMode","values":{"MatchAny":"0","EFortEmporiumItemTagFilterMode_MAX":"1","None":"2"},"content":"// Enum /Script/CreativeEmporiumUI.EFortEmporiumItemTagFilterMode\nenum class EFortEmporiumItemTagFilterMode : uint8_t\n{\n\tMatchAny = 0,\n\tEFortEmporiumItemTagFilterMode_MAX = 1,\n\tNone = 2,\n};"}

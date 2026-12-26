@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionConstant2Vector","parent":"UMaterialExpression","size":"0xb8","members":{"R":{"type":"float","offset":"0xb0"},"G":{"type":"float","offset":"0xb4"}},"functions":{}}

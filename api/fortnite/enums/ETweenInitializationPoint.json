@@ -1,0 +1,1 @@
+{"name":"ETweenInitializationPoint","values":{"AfterDelay":"0","ETweenInitializationPoint_MAX":"1","None":"2"},"content":"// Enum /Script/Tweening.ETweenInitializationPoint\nenum class ETweenInitializationPoint : uint8_t\n{\n\tAfterDelay = 0,\n\tETweenInitializationPoint_MAX = 1,\n\tNone = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FortProductVerseRoots","parent":"","size":"0x18","members":{"ProductTag":{"type":"struct FGameplayTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"VerseURIs":{"type":"struct TArray<class FString>","offset":"0x8"}},"functions":{}}

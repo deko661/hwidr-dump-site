@@ -1,0 +1,1 @@
+{"name":"E_EFBIKBoneLimitType","values":{"Free":"0","Limit":"1","Locked":"2","EFBIKBoneLimitType_MAX":"3"},"content":"// Object index 18720\n    enum class E_EFBIKBoneLimitType : std::uint8_t\n    {\n        Free = 0,\n        Limit = 1,\n        Locked = 2,\n        EFBIKBoneLimitType_MAX = 3,\n    };"}

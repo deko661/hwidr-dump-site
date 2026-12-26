@@ -1,0 +1,1 @@
+{"name":"EElevenLabsSoundEffectModel","values":{"TextToSoundV2":"0","None":"1"},"content":"// Enum /Script/ElevenLabs.EElevenLabsSoundEffectModel\nenum class EElevenLabsSoundEffectModel : uint8_t\n{\n\tTextToSoundV2 = 0,\n\tNone = 1,\n};"}

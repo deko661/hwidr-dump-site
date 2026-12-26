@@ -1,0 +1,1 @@
+{"name":"AJunoLevelInstance","parent":"ABuildingLevelInstance","size":"0x758","members":{"pad_6f0":{"type":"uint8_t","offset":"0x6f0"},"OnLevelLoaded":{"type":"struct FMulticastScriptDelegate","offset":"0x748"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"F_RiotPlayerAccountAliasesV2ValidityAliasResponseBp","parent":"","size":"0x18","members":{"InvalidReason":{"type":"FString","offset":"0x0"},"bIsValid":{"type":"std::uint8_t","offset":"0x10"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

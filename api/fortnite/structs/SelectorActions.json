@@ -1,0 +1,1 @@
+{"name":"SelectorActions","parent":"","size":"0x38","members":{"MoveOnDemand":{"type":"uint8_t","offset":"0x0"},"pad_2":{"type":"uint8_t","offset":"0x2"},"MoveToPak":{"type":"uint8_t","offset":"0x8"},"TagWith":{"type":"class FString","offset":"0x28"}},"functions":{}}

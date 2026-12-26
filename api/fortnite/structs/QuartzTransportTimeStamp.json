@@ -1,0 +1,1 @@
+{"name":"QuartzTransportTimeStamp","parent":"","size":"0x10","members":{"Bars":{"type":"int32_t","offset":"0x0"},"Beat":{"type":"int32_t","offset":"0x4"},"BeatFraction":{"type":"float","offset":"0x8"},"Seconds":{"type":"float","offset":"0xc"}},"functions":{}}

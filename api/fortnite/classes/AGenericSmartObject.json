@@ -1,0 +1,1 @@
+{"name":"AGenericSmartObject","parent":"AActor","size":"0x280","members":{"SOComponent":{"type":"class USmartObjectComponent*","offset":"0x278"}},"functions":{}}

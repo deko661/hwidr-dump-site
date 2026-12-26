@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_StormAlteration","parent":"AFortAthenaMutator","size":"0x340","members":{"pad_2e6":{"type":"uint8_t","offset":"0x2e6"},"DisableStormAlterations":{"type":"struct FScalableFloat","offset":"0x2e8"},"MaterialOverrides":{"type":"struct TArray<class UMaterialInterface*>","offset":"0x310"},"pad_320":{"type":"uint8_t","offset":"0x320"}},"functions":{}}

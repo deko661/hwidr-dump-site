@@ -1,0 +1,1 @@
+{"name":"UFortMusicPlaylistConfig","parent":"UFortGameFeatureActionSingletonAsset","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"VolumeSettingDevName":{"type":"struct FName","offset":"0x28"},"LicenseAudioSettingDevName":{"type":"struct FName","offset":"0x2c"},"PlaylistDetailsTypesCollection":{"type":"uint8_t>","offset":"0x30"}},"functions":{}}

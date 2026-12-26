@@ -1,0 +1,1 @@
+{"name":"UBudgetCategoryRequestFilterDebugMode","parent":"UBudgetCategoryRequestFilterApplyPolicy","size":"0x48","members":{"pad_44":{"type":"uint8_t","offset":"0x44"}},"functions":{}}

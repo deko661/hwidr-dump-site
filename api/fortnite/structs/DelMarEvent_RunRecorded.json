@@ -1,0 +1,1 @@
+{"name":"DelMarEvent_RunRecorded","parent":"","size":"0x50","members":{"PlayerState":{"type":"class AFortPlayerState*","offset":"0x0"},"CurrentRunRecord":{"type":"struct FDelMarRunRecord","offset":"0x8"},"BestRunRecord":{"type":"struct FDelMarRunRecord","offset":"0x28"},"bIsNewBestRun":{"type":"bool","offset":"0x48"},"pad_49":{"type":"uint8_t","offset":"0x49"}},"functions":{}}

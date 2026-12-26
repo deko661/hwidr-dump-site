@@ -1,0 +1,1 @@
+{"name":"FortCloudSaveRecordInfo","parent":"","size":"0x18","members":{"RecordIndex":{"type":"int32_t","offset":"0x0"},"ArchiveNumber":{"type":"int32_t","offset":"0x4"},"RecordFilename":{"type":"class FString","offset":"0x8"}},"functions":{}}

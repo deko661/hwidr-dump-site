@@ -1,0 +1,1 @@
+{"name":"WeaponModReloadAnimData","parent":"","size":"0x10","members":{"PlayerReloadAnim":{"type":"class UAnimMontage*","offset":"0x0"},"WeaponReloadAnim":{"type":"class UAnimMontage*","offset":"0x8"}},"functions":{}}

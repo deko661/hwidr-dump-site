@@ -1,0 +1,1 @@
+{"name":"EPCGActorSelection","values":{"ByTag":"0","ByClass":"1","Unknown":"2","Target":"4","Source":"5"},"content":"// Enum /Script/PCG.EPCGActorSelection\nenum class EPCGActorSelection : uint8_t\n{\n\tByTag = 0,\n\tByClass = 1,\n\tUnknown = 2,\n\tTarget = 4,\n\tSource = 5,\n};"}

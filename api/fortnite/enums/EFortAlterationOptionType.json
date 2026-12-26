@@ -1,0 +1,1 @@
+{"name":"EFortAlterationOptionType","values":{"Upgrade":"0","Max_NONE":"1","ByRating":"2","ByName":"3"},"content":"// Enum /Script/SaveTheWorldUI.EFortAlterationOptionType\nenum class EFortAlterationOptionType : uint8_t\n{\n\tUpgrade = 0,\n\tMax_NONE = 1,\n\tByRating = 2,\n\tByName = 3,\n};"}

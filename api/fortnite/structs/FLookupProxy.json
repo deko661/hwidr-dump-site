@@ -1,0 +1,1 @@
+{"name":"FLookupProxy","parent":"FObjectChooserBase","size":"0x20","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Proxy":{"type":"class UProxyAsset*","offset":"0x8"},"ProxyTable":{"type":"struct FInstancedStruct","offset":"0x10"}},"functions":{}}

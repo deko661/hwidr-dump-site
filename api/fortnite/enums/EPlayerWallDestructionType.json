@@ -1,0 +1,1 @@
+{"name":"EPlayerWallDestructionType","values":{"None":"0","EditModeWalls":"1","EPlayerWallDestructionType_MAX":"2","Enabled":"4"},"content":"// Enum /Script/FortniteGame.EPlayerWallDestructionType\nenum class EPlayerWallDestructionType : uint8_t\n{\n\tNone = 0,\n\tEditModeWalls = 1,\n\tEPlayerWallDestructionType_MAX = 2,\n\tEnabled = 4,\n};"}

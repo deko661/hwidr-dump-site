@@ -1,0 +1,1 @@
+{"name":"GameplayTagAnimations","parent":"","size":"0x10","members":{"GameplayTagAnimData":{"type":"struct TArray<struct FGameplayTagAnimationData>","offset":"0x0"}},"functions":{}}

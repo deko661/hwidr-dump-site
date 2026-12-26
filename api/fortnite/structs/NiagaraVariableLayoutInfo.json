@@ -1,0 +1,1 @@
+{"name":"NiagaraVariableLayoutInfo","parent":"","size":"0x20","members":{"FloatComponentStart":{"type":"uint16_t","offset":"0x0"},"Int32ComponentStart":{"type":"uint16_t","offset":"0x2"},"HalfComponentStart":{"type":"uint16_t","offset":"0x4"},"pad_6":{"type":"uint8_t","offset":"0x6"},"LayoutInfo":{"type":"struct FNiagaraTypeLayoutInfo","offset":"0x8"}},"functions":{}}

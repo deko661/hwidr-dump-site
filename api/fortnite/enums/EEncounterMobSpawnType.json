@@ -1,0 +1,1 @@
+{"name":"EEncounterMobSpawnType","values":{"VolumeBased":"0","EEncounterMobSpawnType_MAX":"1","Passed":"2"},"content":"// Enum /Script/EncountersRuntime.EEncounterMobSpawnType\nenum class EEncounterMobSpawnType : uint8_t\n{\n\tVolumeBased = 0,\n\tEEncounterMobSpawnType_MAX = 1,\n\tPassed = 2,\n};"}

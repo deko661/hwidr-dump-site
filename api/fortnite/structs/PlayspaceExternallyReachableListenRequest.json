@@ -1,0 +1,1 @@
+{"name":"PlayspaceExternallyReachableListenRequest","parent":"","size":"0x78","members":{"Filter":{"type":"struct FPlayspaceJurisdictionFilter","offset":"0x0"},"pad_60":{"type":"uint8_t","offset":"0x60"}},"functions":{}}

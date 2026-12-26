@@ -1,0 +1,1 @@
+{"name":"E_ESpaceCurveControlPointFalloffType","values":{"Linear":"0","Smooth":"1","ESpaceCurveControlPointFalloffType_MAX":"2"},"content":"// Object index 14623\n    enum class E_ESpaceCurveControlPointFalloffType : std::uint8_t\n    {\n        Linear = 0,\n        Smooth = 1,\n        ESpaceCurveControlPointFalloffType_MAX = 2,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"UIFrameworkWidgetOwner","parent":"","size":"0x18","members":{"PlayerController":{"type":"class APlayerController*","offset":"0x0"},"GameInstance":{"type":"class UGameInstance*","offset":"0x8"},"World":{"type":"class UWorld*","offset":"0x10"}},"functions":{}}

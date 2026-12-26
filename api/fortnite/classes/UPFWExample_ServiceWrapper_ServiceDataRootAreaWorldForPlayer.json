@@ -1,0 +1,1 @@
+{"name":"UPFWExample_ServiceWrapper_ServiceDataRootAreaWorldForPlayer","parent":"UPFWExample_ServiceWrapper_ServiceDataRootArea","size":"0xb8","members":{"pad_61":{"type":"uint8_t","offset":"0x61"}},"functions":{}}

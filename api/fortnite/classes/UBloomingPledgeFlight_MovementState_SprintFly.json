@@ -1,0 +1,1 @@
+{"name":"UBloomingPledgeFlight_MovementState_SprintFly","parent":"UBloomingPledgeFlight_MovementState","size":"0x448","members":{"pad_3dc":{"type":"uint8_t","offset":"0x3dc"},"InitialBoostSpeedCurve":{"type":"class UCurveFloat*","offset":"0x410"},"InitialBoostMaxSpeed":{"type":"struct FScalableFloat","offset":"0x418"},"pad_440":{"type":"uint8_t","offset":"0x440"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EAthenaSpectatorNameplateDistanceState","values":{"Near":"0","FurtherThanMaxDistance":"1","None":"2","FindResurrectChip":"3"},"content":"// Enum /Script/FortniteUI.EAthenaSpectatorNameplateDistanceState\nenum class EAthenaSpectatorNameplateDistanceState : uint8_t\n{\n\tNear = 0,\n\tFurtherThanMaxDistance = 1,\n\tNone = 2,\n\tFindResurrectChip = 3,\n};"}

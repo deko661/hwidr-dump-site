@@ -1,0 +1,1 @@
+{"name":"ELiveLinkPayloadSerializationMethod","values":{"Standard":"0","ELiveLinkPayloadSerializationMethod_MAX":"1","None":"2"},"content":"// Enum /Script/LiveLinkMessageBusFramework.ELiveLinkPayloadSerializationMethod\nenum class ELiveLinkPayloadSerializationMethod : uint8_t\n{\n\tStandard = 0,\n\tELiveLinkPayloadSerializationMethod_MAX = 1,\n\tNone = 2,\n};"}

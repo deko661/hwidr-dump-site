@@ -1,0 +1,1 @@
+{"name":"EFortFootstepPlayerRelation","values":{"LocalPlayer":"0","Enemy":"1","EFortFootstepPlayerRelation_MAX":"2","Parallel":"4"},"content":"// Enum /Script/FortniteGame.EFortFootstepPlayerRelation\nenum class EFortFootstepPlayerRelation : uint8_t\n{\n\tLocalPlayer = 0,\n\tEnemy = 1,\n\tEFortFootstepPlayerRelation_MAX = 2,\n\tParallel = 4,\n};"}

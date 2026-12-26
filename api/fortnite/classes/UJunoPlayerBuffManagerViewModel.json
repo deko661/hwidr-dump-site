@@ -1,0 +1,1 @@
+{"name":"UJunoPlayerBuffManagerViewModel","parent":"UFortPerUserViewModel","size":"0xb0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"OnBuffAdded":{"type":"struct FMulticastScriptDelegate","offset":"0x78"},"pad_88":{"type":"uint8_t","offset":"0x88"},"ActiveBuffViewModels":{"type":"struct TArray<class UJunoPlayerBuffViewModel*>","offset":"0xa0"}},"functions":{}}

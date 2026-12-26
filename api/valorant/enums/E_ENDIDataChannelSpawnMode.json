@@ -1,0 +1,1 @@
+{"name":"E_ENDIDataChannelSpawnMode","values":{"Override":"0","Accumulate":"1","None":"2","Max":"3","ENDIDataChannelSpawnMode_MAX":"4"},"content":"// Object index 14758\n    enum class E_ENDIDataChannelSpawnMode : std::uint8_t\n    {\n        Override = 0,\n        Accumulate = 1,\n        None = 2,\n        Max = 3,\n        ENDIDataChannelSpawnMode_MAX = 4,\n    };"}

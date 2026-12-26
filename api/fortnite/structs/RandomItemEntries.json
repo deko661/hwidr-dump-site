@@ -1,0 +1,1 @@
+{"name":"RandomItemEntries","parent":"","size":"0x10","members":{"WeightedEntries":{"type":"struct TArray<struct FPlayerLoudoutEntry>","offset":"0x0"}},"functions":{}}

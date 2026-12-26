@@ -1,0 +1,1 @@
+{"name":"FortPlayerAthenaGravityAttributeReplicationProxy","parent":"","size":"0x10","members":{"GravityZScale":{"type":"float","offset":"0x0"},"JumpZVelocity":{"type":"float","offset":"0x4"},"JumpHorizontalAcceleration":{"type":"float","offset":"0x8"},"JumpHorizontalVelocity":{"type":"float","offset":"0xc"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EDynamicRebudgetingState","values":{"Inactive":"0","SortCandidateList":"1","EDynamicRebudgetingState_MAX":"2","None":"4"},"content":"// Enum /Script/FortniteGame.EDynamicRebudgetingState\nenum class EDynamicRebudgetingState : uint8_t\n{\n\tInactive = 0,\n\tSortCandidateList = 1,\n\tEDynamicRebudgetingState_MAX = 2,\n\tNone = 4,\n};"}

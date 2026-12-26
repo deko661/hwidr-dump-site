@@ -1,0 +1,1 @@
+{"name":"UAthenaHideableAmmoEquippedItemWidget","parent":"UAthenaEquippedItemWidgetBase","size":"0x548","members":{"pad_540":{"type":"uint8_t","offset":"0x540"}},"functions":{}}

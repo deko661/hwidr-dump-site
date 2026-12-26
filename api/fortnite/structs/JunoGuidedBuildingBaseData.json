@@ -1,0 +1,1 @@
+{"name":"JunoGuidedBuildingBaseData","parent":"","size":"0x18","members":{"ComponentReferences":{"type":"struct TArray<struct FComponentReference>","offset":"0x0"},"Recipe":{"type":"struct FName","offset":"0x10"},"pad_15":{"type":"uint8_t","offset":"0x15"},"bIsFoundation":{"type":"bool","offset":"0x14"}},"functions":{}}

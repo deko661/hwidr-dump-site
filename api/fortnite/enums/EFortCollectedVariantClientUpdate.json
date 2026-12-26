@@ -1,0 +1,1 @@
+{"name":"EFortCollectedVariantClientUpdate","values":{"NewVariant":"0","Improvement":"1","EFortCollectedVariantClientUpdate_MAX":"2","Line":"4"},"content":"// Enum /Script/FortniteGame.EFortCollectedVariantClientUpdate\nenum class EFortCollectedVariantClientUpdate : uint8_t\n{\n\tNewVariant = 0,\n\tImprovement = 1,\n\tEFortCollectedVariantClientUpdate_MAX = 2,\n\tLine = 4,\n};"}

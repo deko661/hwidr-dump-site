@@ -1,0 +1,1 @@
+{"name":"CreativeAudioPlayerData","parent":"","size":"0x40","members":{"NetID":{"type":"struct FUniqueNetIdRepl","offset":"0x0"},"Pawn":{"type":"class APawn*","offset":"0x30"},"ServerAudioStartTime":{"type":"float","offset":"0x38"},"pad_3c":{"type":"uint8_t","offset":"0x3c"}},"functions":{}}

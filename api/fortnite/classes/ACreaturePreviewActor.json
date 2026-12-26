@@ -1,0 +1,1 @@
+{"name":"ACreaturePreviewActor","parent":"AActor","size":"0x318","members":{"PreviewAssets":{"type":"struct FCharacterPreviewAssets","offset":"0x278"},"pad_308":{"type":"uint8_t","offset":"0x308"}},"functions":{}}

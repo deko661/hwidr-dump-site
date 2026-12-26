@@ -1,0 +1,1 @@
+{"name":"AGridSampleGrassActor","parent":"AActor","size":"0x288","members":{"GrassComponent":{"type":"class UGridSampleGrassComponent*","offset":"0x278"},"CoverageSpline":{"type":"class USplineComponent*","offset":"0x280"}},"functions":{}}

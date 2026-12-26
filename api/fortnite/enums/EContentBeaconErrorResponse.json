@@ -1,0 +1,1 @@
+{"name":"EContentBeaconErrorResponse","values":{"None":"0","CancelRequest":"1","EContentBeaconErrorResponse_MAX":"2","Initializing":"4"},"content":"// Enum /Script/FortniteGame.EContentBeaconErrorResponse\nenum class EContentBeaconErrorResponse : uint8_t\n{\n\tNone = 0,\n\tCancelRequest = 1,\n\tEContentBeaconErrorResponse_MAX = 2,\n\tInitializing = 4,\n};"}

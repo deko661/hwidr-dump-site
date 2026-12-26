@@ -1,0 +1,1 @@
+{"name":"F_RiotPlayerAffinityPlayerAffinityServiceTokenBp","parent":"","size":"0x60","members":{"Affinity":{"type":"FString","offset":"0x0"},"Expiry":{"type":"FString","offset":"0x10"},"IssuedAt":{"type":"FString","offset":"0x20"},"Puuid":{"type":"FString","offset":"0x30"},"Service":{"type":"FString","offset":"0x40"},"Token":{"type":"FString","offset":"0x50"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EQueryGeneratorRectSpacingMethod","values":{"BySpaceBetween":"0","EQueryGeneratorRectSpacingMethod_MAX":"1","NewMontage":"2"},"content":"// Enum /Script/FortniteAIServer.EQueryGeneratorRectSpacingMethod\nenum class EQueryGeneratorRectSpacingMethod : uint8_t\n{\n\tBySpaceBetween = 0,\n\tEQueryGeneratorRectSpacingMethod_MAX = 1,\n\tNewMontage = 2,\n};"}

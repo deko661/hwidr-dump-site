@@ -1,0 +1,1 @@
+{"name":"ESpritePolygonMode","values":{"SourceBoundingBox":"0","ShrinkWrapped":"1","Diced":"2","Orthogonal":"4","IsometricStaggered":"5"},"content":"// Enum /Script/Paper2D.ESpritePolygonMode\nenum class ESpritePolygonMode : uint8_t\n{\n\tSourceBoundingBox = 0,\n\tShrinkWrapped = 1,\n\tDiced = 2,\n\tOrthogonal = 4,\n\tIsometricStaggered = 5,\n};"}

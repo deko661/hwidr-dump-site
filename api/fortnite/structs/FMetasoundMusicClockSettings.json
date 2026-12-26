@@ -1,0 +1,1 @@
+{"name":"FMetasoundMusicClockSettings","parent":"FMusicClockSettingsBase","size":"0x28","members":{"pad_15":{"type":"uint8_t","offset":"0x15"},"MetasoundOutputName":{"type":"struct FName","offset":"0x18"},"pad_1c":{"type":"uint8_t","offset":"0x1c"},"AudioComponent":{"type":"class UAudioComponent*","offset":"0x20"}},"functions":{}}

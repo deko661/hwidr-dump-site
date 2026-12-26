@@ -1,0 +1,1 @@
+{"name":"EModExecResult","values":{"Valid":"0","EModExecResult_MAX":"1","RelativeMotion":"2"},"content":"// Enum /Script/FortniteGame.EModExecResult\nenum class EModExecResult : uint8_t\n{\n\tValid = 0,\n\tEModExecResult_MAX = 1,\n\tRelativeMotion = 2,\n};"}

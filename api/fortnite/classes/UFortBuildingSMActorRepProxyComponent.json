@@ -1,0 +1,1 @@
+{"name":"UFortBuildingSMActorRepProxyComponent","parent":"UGameFrameworkComponent","size":"0x380","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"SimulatedProxyActiveGameplayCues":{"type":"struct FMinimalGameplayCueReplicationProxy","offset":"0xc0"}},"functions":{}}

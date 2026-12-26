@@ -1,0 +1,1 @@
+{"name":"ortAthenaLivingWorldNavigationInvokerSettingsOverride","parent":"","size":"0x70","members":{"OverrideTagQuery":{"type":"struct FGameplayTagQuery","offset":"0x0"},"RegistrationDistanceToPlayer":{"type":"struct FScalableFloat","offset":"0x48"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ViewerInfo","parent":"","size":"0x60","members":{"ActorViewer":{"type":"class AActor*","offset":"0x0"},"pad_8":{"type":"uint8_t","offset":"0x8"}},"functions":{}}

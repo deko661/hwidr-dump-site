@@ -1,0 +1,1 @@
+{"name":"UFortContentManagementDetails","parent":"UFortSqueegeeWidget","size":"0x388","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"ContentGateRatingWidget":{"type":"class UFortContentGateRatingWidget*","offset":"0x350"},"pad_358":{"type":"uint8_t","offset":"0x358"}},"functions":{}}

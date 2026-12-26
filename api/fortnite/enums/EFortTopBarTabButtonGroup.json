@@ -1,0 +1,1 @@
+{"name":"EFortTopBarTabButtonGroup","values":{"Discover":"0","Game":"1","EFortTopBarTabButtonGroup_MAX":"2","MovePlayer":"4"},"content":"// Enum /Script/FortniteUI.EFortTopBarTabButtonGroup\nenum class EFortTopBarTabButtonGroup : uint8_t\n{\n\tDiscover = 0,\n\tGame = 1,\n\tEFortTopBarTabButtonGroup_MAX = 2,\n\tMovePlayer = 4,\n};"}

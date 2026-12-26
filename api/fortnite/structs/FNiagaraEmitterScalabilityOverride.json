@@ -1,0 +1,1 @@
+{"name":"FNiagaraEmitterScalabilityOverride","parent":"FNiagaraEmitterScalabilitySettings","size":"0x40","members":{"pad_39":{"type":"uint8_t","offset":"0x39"},"bOverrideSpawnCountScale":{"type":"bool","offset":"0x38"}},"functions":{}}

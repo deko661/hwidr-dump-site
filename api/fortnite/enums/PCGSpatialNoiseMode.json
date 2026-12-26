@@ -1,0 +1,1 @@
+{"name":"PCGSpatialNoiseMode","values":{"Perlin2D":"0","Voronoi2D":"1","EdgeMask2D":"2","Unknown":"4","VertexPositions":"5"},"content":"// Enum /Script/PCG.PCGSpatialNoiseMode\nenum class PCGSpatialNoiseMode : uint8_t\n{\n\tPerlin2D = 0,\n\tVoronoi2D = 1,\n\tEdgeMask2D = 2,\n\tUnknown = 4,\n\tVertexPositions = 5,\n};"}

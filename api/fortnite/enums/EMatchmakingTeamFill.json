@@ -1,0 +1,1 @@
+{"name":"EMatchmakingTeamFill","values":{"NoFill":"0","EMatchmakingTeamFill_MAX":"1","Scalar":"2"},"content":"// Enum /Script/FortniteGame.EMatchmakingTeamFill\nenum class EMatchmakingTeamFill : uint8_t\n{\n\tNoFill = 0,\n\tEMatchmakingTeamFill_MAX = 1,\n\tScalar = 2,\n};"}

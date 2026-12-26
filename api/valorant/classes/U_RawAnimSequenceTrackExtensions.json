@@ -1,0 +1,1 @@
+{"name":"U_RawAnimSequenceTrackExtensions","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"GetPositionalKeys":{"offset":"","flags":""},"GetRotationalKeys":{"offset":"","flags":""},"GetScaleKeys":{"offset":"","flags":""}}}

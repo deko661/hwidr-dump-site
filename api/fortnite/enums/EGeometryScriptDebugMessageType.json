@@ -1,0 +1,1 @@
+{"name":"EGeometryScriptDebugMessageType","values":{"ErrorMessage":"0","EGeometryScriptDebugMessageType_MAX":"1","FullMeshSelection":"2"},"content":"// Enum /Script/GeometryScriptingCore.EGeometryScriptDebugMessageType\nenum class EGeometryScriptDebugMessageType : uint8_t\n{\n\tErrorMessage = 0,\n\tEGeometryScriptDebugMessageType_MAX = 1,\n\tFullMeshSelection = 2,\n};"}

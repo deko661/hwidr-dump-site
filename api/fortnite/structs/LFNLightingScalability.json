@@ -1,0 +1,1 @@
+{"name":"LFNLightingScalability","parent":"","size":"0x80","members":{"pad_1":{"type":"uint8_t","offset":"0x1"},"QualitySettings":{"type":"struct FLFNLightingQualityLevels","offset":"0x4"},"bUseScalability":{"type":"bool","offset":"0x0"}},"functions":{}}

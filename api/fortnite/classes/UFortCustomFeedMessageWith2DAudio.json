@@ -1,0 +1,1 @@
+{"name":"UFortCustomFeedMessageWith2DAudio","parent":"UFortCustomFeedMessageGeneratorBase","size":"0x48","members":{"pad_29":{"type":"uint8_t","offset":"0x29"},"FeedMessageFormat":{"type":"class FText","offset":"0x30"},"OnTriggeredAudio":{"type":"class USoundBase*","offset":"0x40"}},"functions":{}}

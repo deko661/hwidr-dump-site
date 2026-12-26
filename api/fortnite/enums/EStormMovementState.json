@@ -1,0 +1,1 @@
+{"name":"EStormMovementState","values":{"None":"4","Waiting":"1","EStormMovementState_MAX":"2"},"content":"// Enum /Script/YokeHopUnkindRuntime.EStormMovementState\nenum class EStormMovementState : uint8_t\n{\n\tNone = 0,\n\tWaiting = 1,\n\tEStormMovementState_MAX = 2,\n\tNone = 4,\n};"}

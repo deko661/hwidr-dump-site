@@ -1,0 +1,1 @@
+{"name":"CharacterDefinitionEntry","parent":"","size":"0x30","members":{"DefaultName":{"type":"class FString","offset":"0x0"},"NPCDefinition":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x10"}},"functions":{}}

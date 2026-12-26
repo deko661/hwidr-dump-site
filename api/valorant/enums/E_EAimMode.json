@@ -1,0 +1,1 @@
+{"name":"E_EAimMode","values":{"AimAtTarget":"0","OrientToTarget":"1","MAX":"2"},"content":"// Object index 18677\n    enum class E_EAimMode : std::uint8_t\n    {\n        AimAtTarget = 0,\n        OrientToTarget = 1,\n        MAX = 2,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"MeshTriCoordinate","parent":"","size":"0x10","members":{"Tri":{"type":"int32_t","offset":"0x0"},"BaryCoord":{"type":"struct FVector3f","offset":"0x4"}},"functions":{}}

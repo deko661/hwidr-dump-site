@@ -1,0 +1,1 @@
+{"name":"ESynthLFOType","values":{"Sine":"0","DownSaw":"1","Triangle":"2","RandomSampleHold":"3","ESynthLFOType_MAX":"4"},"content":"// Enum /Script/Synthesis.ESynthLFOType\nenum class ESynthLFOType : uint8_t\n{\n\tSine = 0,\n\tDownSaw = 1,\n\tTriangle = 2,\n\tRandomSampleHold = 3,\n\tESynthLFOType_MAX = 4,\n};"}

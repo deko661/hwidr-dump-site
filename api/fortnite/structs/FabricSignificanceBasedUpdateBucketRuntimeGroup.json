@@ -1,0 +1,1 @@
+{"name":"FabricSignificanceBasedUpdateBucketRuntimeGroup","parent":"","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ObjectsInGroup":{"type":"struct TArray<struct TWeakObjectPtr<class UObject>>","offset":"0x8"}},"functions":{}}

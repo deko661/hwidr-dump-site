@@ -1,0 +1,1 @@
+{"name":"E_EAresTextChatPermission","values":{"Everyone":"0","FriendsOnly":"1","None":"2","EAresTextChatPermission_MAX":"3"},"content":"// Object index 16099\n    enum class E_EAresTextChatPermission : std::uint8_t\n    {\n        Everyone = 0,\n        FriendsOnly = 1,\n        None = 2,\n        EAresTextChatPermission_MAX = 3,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"UIsCameraRigTransitionCondition","parent":"UCameraRigTransitionCondition","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PreviousCameraRig":{"type":"class UCameraRigAsset*","offset":"0x30"},"NextCameraRig":{"type":"class UCameraRigAsset*","offset":"0x38"}},"functions":{}}

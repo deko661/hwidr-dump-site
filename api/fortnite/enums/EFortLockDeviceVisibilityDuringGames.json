@@ -1,0 +1,1 @@
+{"name":"EFortLockDeviceVisibilityDuringGames","values":{"No":"0","HologramOnly":"1","None":"2","ReverseDistance":"3"},"content":"// Enum /Script/FortniteGame.EFortLockDeviceVisibilityDuringGames\nenum class EFortLockDeviceVisibilityDuringGames : uint8_t\n{\n\tNo = 0,\n\tHologramOnly = 1,\n\tNone = 2,\n\tReverseDistance = 3,\n};"}

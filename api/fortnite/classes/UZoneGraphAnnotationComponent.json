@@ -1,0 +1,1 @@
+{"name":"UZoneGraphAnnotationComponent","parent":"UDebugDrawComponent","size":"0x5f0","members":{"pad_560":{"type":"uint8_t","offset":"0x560"},"bEnableDebugDrawing":{"type":"bool","offset":"0x5e8"},"pad_5e9":{"type":"uint8_t","offset":"0x5e9"}},"functions":{}}

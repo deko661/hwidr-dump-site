@@ -1,0 +1,1 @@
+{"name":"ECopyMotion_Component","values":{"TranslationX":"0","TranslationZ":"1","ECopyMotion_MAX":"2","None":"4"},"content":"// Enum /Script/AnimationLayeringInternalRuntime.ECopyMotion_Component\nenum class ECopyMotion_Component : uint8_t\n{\n\tTranslationX = 0,\n\tTranslationZ = 1,\n\tECopyMotion_MAX = 2,\n\tNone = 4,\n};"}

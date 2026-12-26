@@ -1,0 +1,1 @@
+{"name":"UFortArmoryScreen","parent":"UCommonActivatableWidget","size":"0x4b0","members":{"pad_49c":{"type":"uint8_t","offset":"0x49c"},"bIsMainTab":{"type":"bool","offset":"0x4a8"},"pad_4a9":{"type":"uint8_t","offset":"0x4a9"}},"functions":{}}

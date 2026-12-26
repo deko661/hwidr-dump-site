@@ -1,0 +1,1 @@
+{"name":"EDelMarTrackType","values":{"Primary":"0","Cosmetic":"1","AllBones":"2","OnlyBoundAndRoot":"3"},"content":"// Enum /Script/DelMarTrackRuntime.EDelMarTrackType\nenum class EDelMarTrackType : uint8_t\n{\n\tPrimary = 0,\n\tCosmetic = 1,\n\tAllBones = 2,\n\tOnlyBoundAndRoot = 3,\n};"}

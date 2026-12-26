@@ -1,0 +1,1 @@
+{"name":"EVLAOutputFormat","values":{"Auto":"2","Images":"1","ReplaySpectate":"3"},"content":"// Enum /Script/VLACaptureRuntime.EVLAOutputFormat\nenum class EVLAOutputFormat : uint8_t\n{\n\tAuto = 0,\n\tImages = 1,\n\tAuto = 2,\n\tReplaySpectate = 3,\n};"}

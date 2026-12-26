@@ -1,0 +1,1 @@
+{"name":"UFortValetGameFeatureData","parent":"UFortGameFeatureData","size":"0x460","members":{"PropReplacements":{"type":"uint8_t>","offset":"0x428"},"VehicleSpawnerClass":{"type":"uint8_t","offset":"0x438"},"SpawnActorCollisionHandlingMethod":{"type":"enum class ESpawnActorCollisionHandlingMethod","offset":"0x458"},"pad_459":{"type":"uint8_t","offset":"0x459"}},"functions":{}}

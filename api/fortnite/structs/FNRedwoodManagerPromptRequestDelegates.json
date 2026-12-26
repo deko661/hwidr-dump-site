@@ -1,0 +1,1 @@
+{"name":"FNRedwoodManagerPromptRequestDelegates","parent":"","size":"0x40","members":{"StateChangeDelegate":{"type":"struct FScriptDelegate","offset":"0x0"},"pad_c":{"type":"uint8_t","offset":"0xc"},"UtteranceStateChangeDelegate":{"type":"struct FScriptDelegate","offset":"0x20"},"pad_2c":{"type":"uint8_t","offset":"0x2c"}},"functions":{}}

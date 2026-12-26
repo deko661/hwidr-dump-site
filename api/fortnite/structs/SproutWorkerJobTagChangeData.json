@@ -1,0 +1,1 @@
+{"name":"SproutWorkerJobTagChangeData","parent":"","size":"0x70","members":{"PlayerID":{"type":"struct FUniqueNetIdRepl","offset":"0x0"},"OldJobTags":{"type":"struct FGameplayTagContainer","offset":"0x30"},"NewJobTags":{"type":"struct FGameplayTagContainer","offset":"0x50"}},"functions":{}}

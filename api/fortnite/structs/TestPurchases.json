@@ -1,0 +1,1 @@
+{"name":"TestPurchases","parent":"","size":"0x18","members":{"Show":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"Items":{"type":"struct TArray<struct FTestGiftItemEntry>","offset":"0x8"}},"functions":{}}

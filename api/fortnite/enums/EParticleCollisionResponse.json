@@ -1,0 +1,1 @@
+{"name":"EParticleCollisionResponse","values":{"Bounce":"0","Kill":"1","EPSSM_Random":"2","EPSSM_MAX":"3"},"content":"// Enum /Script/CascadeRuntime.EParticleCollisionResponse\nenum class EParticleCollisionResponse : uint8_t\n{\n\tBounce = 0,\n\tKill = 1,\n\tEPSSM_Random = 2,\n\tEPSSM_MAX = 3,\n};"}

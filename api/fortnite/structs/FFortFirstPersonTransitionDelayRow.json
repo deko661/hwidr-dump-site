@@ -1,0 +1,1 @@
+{"name":"FFortFirstPersonTransitionDelayRow","parent":"FTableRowBase","size":"0x58","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TagQuery":{"type":"struct FGameplayTagQuery","offset":"0x8"},"DelayInto3P":{"type":"float","offset":"0x50"},"DelayBackTo1P":{"type":"float","offset":"0x54"}},"functions":{}}

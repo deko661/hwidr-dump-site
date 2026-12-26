@@ -1,0 +1,1 @@
+{"name":"ENavigationOptionFlag","values":{"Default":"0","Disable":"1","NotLagging":"2","ENetworkLagState_MAX":"3"},"content":"// Enum /Script/Engine.ENavigationOptionFlag\nenum class ENavigationOptionFlag : uint8_t\n{\n\tDefault = 0,\n\tDisable = 1,\n\tNotLagging = 2,\n\tENetworkLagState_MAX = 3,\n};"}

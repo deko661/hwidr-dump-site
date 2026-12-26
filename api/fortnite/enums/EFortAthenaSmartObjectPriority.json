@@ -1,0 +1,1 @@
+{"name":"EFortAthenaSmartObjectPriority","values":{"Lowest":"0","Low":"1","Normal":"2","High":"3","Highest":"4","MAX":"5"},"content":"// Enum /Script/FortniteAI.EFortAthenaSmartObjectPriority\nenum class EFortAthenaSmartObjectPriority : uint8_t\n{\n\tLowest = 0,\n\tLow = 1,\n\tNormal = 2,\n\tHigh = 3,\n\tHighest = 4,\n\tMAX = 5,\n};"}

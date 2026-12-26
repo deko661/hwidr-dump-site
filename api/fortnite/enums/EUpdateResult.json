@@ -1,0 +1,1 @@
+{"name":"EUpdateResult","values":{"Success":"0","Error":"1","ErrorReplaced":"2","Error16BitBoneIndex":"3","EUpdateResult_MAX":"4"},"content":"// Enum /Script/CustomizableObject.EUpdateResult\nenum class EUpdateResult : uint8_t\n{\n\tSuccess = 0,\n\tError = 1,\n\tErrorReplaced = 2,\n\tError16BitBoneIndex = 3,\n\tEUpdateResult_MAX = 4,\n};"}

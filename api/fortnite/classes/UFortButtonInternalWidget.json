@@ -1,0 +1,1 @@
+{"name":"UFortButtonInternalWidget","parent":"Ubutton","size":"0x670","members":{"pad_649":{"type":"uint8_t","offset":"0x649"},"IsClickable":{"type":"bool","offset":"0x650"},"pad_651":{"type":"uint8_t","offset":"0x651"}},"functions":{}}

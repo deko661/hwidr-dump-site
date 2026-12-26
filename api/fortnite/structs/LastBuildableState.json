@@ -1,0 +1,1 @@
+{"name":"LastBuildableState","parent":"","size":"0x10","members":{"LastBuildableMetaData":{"type":"class UBuildingEditModeMetadata*","offset":"0x0"},"LastBuildableMirrored":{"type":"bool","offset":"0x8"},"pad_9":{"type":"uint8_t","offset":"0x9"},"LastBuildableRotationIterations":{"type":"int32_t","offset":"0xc"}},"functions":{}}

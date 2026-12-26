@@ -1,0 +1,1 @@
+{"name":"FAnimNode_PoseSearchHistoryCollector","parent":"FAnimNode_PoseSearchHistoryCollector_Base","size":"0x150","members":{"pad_128":{"type":"uint8_t","offset":"0x128"},"Source":{"type":"struct FPoseLink","offset":"0x140"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"AFortPlayerStartWarmup","parent":"APlayerStart","size":"0x2b0","members":{"pad_2a4":{"type":"uint8_t","offset":"0x2a4"},"bIsFallbackStart":{"type":"bool","offset":"0x2ad"},"pad_2ae":{"type":"uint8_t","offset":"0x2ae"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UMeshBudgetProjectSettings","parent":"UDeveloperSettings","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"bEnableStaticMeshBudget":{"type":"bool","offset":"0x30"},"pad_31":{"type":"uint8_t","offset":"0x31"},"StaticMeshBudgetInfos":{"type":"struct TArray<struct FStaticMeshBudgetInfo>","offset":"0x38"}},"functions":{}}

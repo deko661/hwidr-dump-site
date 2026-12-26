@@ -1,0 +1,1 @@
+{"name":"NiagaraLwcStructConverter","parent":"","size":"0x18","members":{"LWCSize":{"type":"int32_t","offset":"0x0"},"SWCSize":{"type":"int32_t","offset":"0x4"},"ConversionSteps":{"type":"struct TArray<struct FNiagaraStructConversionStep>","offset":"0x8"}},"functions":{}}

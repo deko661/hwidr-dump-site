@@ -1,0 +1,1 @@
+{"name":"UGameplayCueNotify_OnPreviewEmoji","parent":"UGameplayCueNotify_OnShowEmoji","size":"0x2e8","members":{"pad_2b0":{"type":"uint8_t","offset":"0x2b0"},"RelativeLocationOffset":{"type":"struct FVector","offset":"0x2b8"},"InitialVelocityOffset":{"type":"struct FVector","offset":"0x2d0"}},"functions":{}}

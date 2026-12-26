@@ -1,0 +1,1 @@
+{"name":"EGeometryScriptBakeNormalSpace","values":{"Tangent":"0","EGeometryScriptBakeNormalSpace_MAX":"1","RGBA":"2"},"content":"// Enum /Script/GeometryScriptingCore.EGeometryScriptBakeNormalSpace\nenum class EGeometryScriptBakeNormalSpace : uint8_t\n{\n\tTangent = 0,\n\tEGeometryScriptBakeNormalSpace_MAX = 1,\n\tRGBA = 2,\n};"}

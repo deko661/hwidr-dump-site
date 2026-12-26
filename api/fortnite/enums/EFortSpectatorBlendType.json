@@ -1,0 +1,1 @@
+{"name":"EFortSpectatorBlendType","values":{"None":"2","Default":"1","Block":"3"},"content":"// Enum /Script/FortniteGame.EFortSpectatorBlendType\nenum class EFortSpectatorBlendType : uint8_t\n{\n\tNone = 0,\n\tDefault = 1,\n\tNone = 2,\n\tBlock = 3,\n};"}

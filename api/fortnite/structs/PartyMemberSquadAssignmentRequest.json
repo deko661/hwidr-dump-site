@@ -1,0 +1,1 @@
+{"name":"PartyMemberSquadAssignmentRequest","parent":"","size":"0x40","members":{"StartingAbsoluteIdx":{"type":"int32_t","offset":"0x0"},"TargetAbsoluteIdx":{"type":"int32_t","offset":"0x4"},"SwapTargetMemberId":{"type":"struct FUniqueNetIdRepl","offset":"0x8"},"Version":{"type":"uint8_t","offset":"0x38"},"pad_39":{"type":"uint8_t","offset":"0x39"}},"functions":{}}

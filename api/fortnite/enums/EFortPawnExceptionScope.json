@@ -1,0 +1,1 @@
+{"name":"EFortPawnExceptionScope","values":{"LocalPlayerOnly":"0","EFortPawnExceptionScope_MAX":"1","NonPhysicsOnly":"2"},"content":"// Enum /Script/FortniteGame.EFortPawnExceptionScope\nenum class EFortPawnExceptionScope : uint8_t\n{\n\tLocalPlayerOnly = 0,\n\tEFortPawnExceptionScope_MAX = 1,\n\tNonPhysicsOnly = 2,\n};"}

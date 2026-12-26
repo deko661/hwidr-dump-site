@@ -1,0 +1,1 @@
+{"name":"ESplitStormProxyPhase","values":{"None":"0","MovingToEnd":"1","Label_DS":"2","Max":"3"},"content":"// Enum /Script/StormShieldModifierRuntime.ESplitStormProxyPhase\nenum class ESplitStormProxyPhase : uint8_t\n{\n\tNone = 0,\n\tMovingToEnd = 1,\n\tLabel_DS = 2,\n\tMax = 3,\n};"}

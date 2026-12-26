@@ -1,0 +1,1 @@
+{"name":"F_AresPlayerIntention","parent":"","size":"0xC","members":{"Target":{"type":"std::uint8_t","offset":"0x0"},"IntentionType":{"type":"std::uint8_t","offset":"0x8"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"JunoTileGridPersistenceFeatureData_InGameClass_PersistentInfo_v1","parent":"","size":"0x58","members":{"Tiles":{"type":"uint8_t>","offset":"0x0"},"Events":{"type":"uint8_t>","offset":"0x10"},"TileGridSaveData":{"type":"struct FJunoTileGridSaveData_v1","offset":"0x20"}},"functions":{}}

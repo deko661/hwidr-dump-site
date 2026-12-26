@@ -1,0 +1,1 @@
+{"name":"UNiagaraDataInterfaceNeighborQuery","parent":"UNiagaraDataInterfaceGrid3D","size":"0x78","members":{"MaxCellsPerParticle":{"type":"uint32_t","offset":"0x70"},"bCountOnly":{"type":"bool","offset":"0x74"},"bUsePersistentIDs":{"type":"bool","offset":"0x75"},"pad_76":{"type":"uint8_t","offset":"0x76"}},"functions":{}}

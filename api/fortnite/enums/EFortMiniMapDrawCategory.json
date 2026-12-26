@@ -1,0 +1,1 @@
+{"name":"EFortMiniMapDrawCategory","values":{"AthenaBackground":"0","SafeZone":"1","SpecialActorIcon":"2","MapIndicator":"3","Elimination":"4"},"content":"// Enum /Script/FortniteGame.EFortMiniMapDrawCategory\nenum class EFortMiniMapDrawCategory : uint8_t\n{\n\tAthenaBackground = 0,\n\tSafeZone = 1,\n\tSpecialActorIcon = 2,\n\tMapIndicator = 3,\n\tElimination = 4,\n};"}

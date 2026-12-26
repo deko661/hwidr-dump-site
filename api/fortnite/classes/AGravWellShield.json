@@ -1,0 +1,1 @@
+{"name":"AGravWellShield","parent":"ABuildingGameplayActor","size":"0x970","members":{"ShieldMaximumSpeed":{"type":"struct FScalableFloat","offset":"0x940"},"ProjectileMovementComponentFloor":{"type":"class UFortProjectileMovementComponent_FloorSnapped*","offset":"0x968"}},"functions":{}}

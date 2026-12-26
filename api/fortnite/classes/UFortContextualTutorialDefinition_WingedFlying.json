@@ -1,0 +1,1 @@
+{"name":"UFortContextualTutorialDefinition_WingedFlying","parent":"UFortContextualTutorialDefinition_GameplayEvent","size":"0x1c0","members":{"pad_191":{"type":"uint8_t","offset":"0x191"},"MinTimeBeforeCompletion":{"type":"struct FScalableFloat","offset":"0x198"}},"functions":{}}

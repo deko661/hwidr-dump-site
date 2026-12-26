@@ -1,0 +1,1 @@
+{"name":"UTriangleSetComponent","parent":"UMeshComponent","size":"0x690","members":{"pad_5a1":{"type":"uint8_t","offset":"0x5a1"},"Bounds":{"type":"struct FBoxSphereBounds","offset":"0x5d0"},"bBoundsDirty":{"type":"bool","offset":"0x608"},"pad_609":{"type":"uint8_t","offset":"0x609"}},"functions":{}}

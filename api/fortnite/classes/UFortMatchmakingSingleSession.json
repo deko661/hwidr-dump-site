@@ -1,0 +1,1 @@
+{"name":"UFortMatchmakingSingleSession","parent":"UFortMatchmakingPolicy","size":"0x160","members":{"pad_115":{"type":"uint8_t","offset":"0x115"},"CurrentSessionParams":{"type":"struct FFortInviteSessionParams","offset":"0x128"},"SessionHelper":{"type":"class UFortSessionHelper*","offset":"0x158"}},"functions":{}}

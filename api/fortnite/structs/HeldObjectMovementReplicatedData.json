@@ -1,0 +1,1 @@
+{"name":"HeldObjectMovementReplicatedData","parent":"","size":"0x50","members":{"RepIncrement":{"type":"uint8_t","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"DetachLocation":{"type":"struct FVector","offset":"0x8"},"DetachRotation":{"type":"struct FRotator","offset":"0x20"},"MovementVelocity":{"type":"struct FVector","offset":"0x38"}},"functions":{}}

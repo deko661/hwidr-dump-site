@@ -1,0 +1,1 @@
+{"name":"UFortQueryGenerator_GridInVolume","parent":"UEnvQueryGenerator_ProjectedPoints","size":"0xd0","members":{"SpaceBetween":{"type":"struct FAIDataProviderFloatValue","offset":"0x90"},"GenerateInVolume":{"type":"class UEnvQueryContext*","offset":"0xc8"}},"functions":{}}

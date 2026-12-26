@@ -1,0 +1,1 @@
+{"name":"FNavLinkCustomInstanceData","parent":"FActorComponentInstanceData","size":"0x78","members":{"CustomLinkId":{"type":"struct FNavLinkId","offset":"0x68"},"AuxiliaryCustomLinkId":{"type":"struct FNavLinkAuxiliaryId","offset":"0x70"}},"functions":{}}

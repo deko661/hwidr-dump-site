@@ -1,0 +1,1 @@
+{"name":"ESphericalLimitType","values":{"Inner":"0","ESphericalLimitType_MAX":"1","SwapRootBone_Component":"2"},"content":"// Enum /Script/AnimGraphRuntime.ESphericalLimitType\nenum class ESphericalLimitType : uint8_t\n{\n\tInner = 0,\n\tESphericalLimitType_MAX = 1,\n\tSwapRootBone_Component = 2,\n};"}

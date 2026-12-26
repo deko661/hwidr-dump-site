@@ -1,0 +1,1 @@
+{"name":"CobaltWidgetMatchData","parent":"","size":"0x18","members":{"Teams":{"type":"struct TArray<uint8_t>","offset":"0x0"},"POITag":{"type":"struct FGameplayTag","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

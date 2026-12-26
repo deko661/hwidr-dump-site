@@ -1,0 +1,1 @@
+{"name":"AudioMeterChannelInfo","parent":"","size":"0x14","members":{"MeterValue":{"type":"float","offset":"0x0"},"PeakValue":{"type":"float","offset":"0x4"},"ClippingValue":{"type":"float","offset":"0x8"},"MeterValueBarStart":{"type":"uint8_t","offset":"0xc"}},"functions":{}}

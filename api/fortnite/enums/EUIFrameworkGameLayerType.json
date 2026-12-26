@@ -1,0 +1,1 @@
+{"name":"EUIFrameworkGameLayerType","values":{"Viewport":"0","EUIFrameworkGameLayerType_MAX":"1","UI":"2"},"content":"// Enum /Script/UIFramework.EUIFrameworkGameLayerType\nenum class EUIFrameworkGameLayerType : uint8_t\n{\n\tViewport = 0,\n\tEUIFrameworkGameLayerType_MAX = 1,\n\tUI = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UFortPlayerStateComponent_CustomFeedMessage","parent":"UFortPlayerStateComponent","size":"0xe0","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"CustomFeedMessageConfigs":{"type":"struct TArray<struct TSoftObjectPtr<class UObject>>","offset":"0xc0"},"CustomFeedMessageGeneratorsInternal":{"type":"uint8_t>","offset":"0xd0"}},"functions":{}}

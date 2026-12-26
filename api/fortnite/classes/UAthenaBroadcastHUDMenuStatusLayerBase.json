@@ -1,0 +1,1 @@
+{"name":"UAthenaBroadcastHUDMenuStatusLayerBase","parent":"UFortHUDElementWidget","size":"0x380","members":{"HUDMenuStatusWidgetClass":{"type":"class UAthenaBroadcastHUDMenuStatusBase*","offset":"0x370"},"pad_378":{"type":"uint8_t","offset":"0x378"}},"functions":{}}

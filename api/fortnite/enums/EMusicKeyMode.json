@@ -1,0 +1,1 @@
+{"name":"EMusicKeyMode","values":{"Major":"0","Num":"1","Valid":"2","ESystemGetResult_MAX":"3"},"content":"// Enum /Script/FMCoreRuntime.EMusicKeyMode\nenum class EMusicKeyMode : uint8_t\n{\n\tMajor = 0,\n\tNum = 1,\n\tValid = 2,\n\tESystemGetResult_MAX = 3,\n};"}

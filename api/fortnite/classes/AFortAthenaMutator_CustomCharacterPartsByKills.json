@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_CustomCharacterPartsByKills","parent":"AFortAthenaMutator_CustomCharacterParts","size":"0x360","members":{"PartOverrideByKillsCustomizations":{"type":"struct TArray<struct FCustomCharacterPartsByKillOverrideData>","offset":"0x340"},"pad_350":{"type":"uint8_t","offset":"0x350"}},"functions":{}}

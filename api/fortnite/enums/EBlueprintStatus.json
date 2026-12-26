@@ -1,0 +1,1 @@
+{"name":"EBlueprintStatus","values":{"BS_Unknown":"0","BS_Error":"1","BS_BeingCreated":"2","BS_MAX":"3"},"content":"// Enum /Script/Engine.EBlueprintStatus\nenum class EBlueprintStatus : uint8_t\n{\n\tBS_Unknown = 0,\n\tBS_Error = 1,\n\tBS_BeingCreated = 2,\n\tBS_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"SkyCapPositionData","parent":"","size":"0x78","members":{"MoveTime":{"type":"struct FScalableFloat","offset":"0x0"},"Height":{"type":"struct FScalableFloat","offset":"0x28"},"WaitTime":{"type":"struct FScalableFloat","offset":"0x50"}},"functions":{}}

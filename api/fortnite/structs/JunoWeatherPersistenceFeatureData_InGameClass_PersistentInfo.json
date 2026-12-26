@@ -1,0 +1,1 @@
+{"name":"JunoWeatherPersistenceFeatureData_InGameClass_PersistentInfo","parent":"","size":"0x10","members":{"WeatherSaveData":{"type":"struct FJunoWeatherSaveData","offset":"0x0"}},"functions":{}}

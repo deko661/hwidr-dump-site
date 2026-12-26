@@ -1,0 +1,1 @@
+{"name":"EFortMovementMode_SlidingActivationType","values":{"Instant":"0","DelayedTag":"1","Running":"2","Termination":"3"},"content":"// Enum /Script/SlidingRuntime.EFortMovementMode_SlidingActivationType\nenum class EFortMovementMode_SlidingActivationType : uint8_t\n{\n\tInstant = 0,\n\tDelayedTag = 1,\n\tRunning = 2,\n\tTermination = 3,\n};"}

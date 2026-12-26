@@ -1,0 +1,1 @@
+{"name":"AISenseEvent_Damage","parent":"AISenseEvent","size":"0x78","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Event":{"type":"struct FAIDamageEvent","offset":"0x28"}},"functions":{}}

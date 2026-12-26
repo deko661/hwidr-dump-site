@@ -1,0 +1,1 @@
+{"name":"PilgrimEvent_LocalPlayerStrummed","parent":"","size":"0x10","members":{"LanesPressed":{"type":"struct TArray<enum class EPilgrimTrackLane>","offset":"0x0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"VehicleEngineAudioRegistryLoadedEntry","parent":"","size":"0x20","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SoundBasePtr":{"type":"class USoundBase*","offset":"0x18"}},"functions":{}}

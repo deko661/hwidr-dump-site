@@ -1,0 +1,1 @@
+{"name":"FValueOrBBKey_Int32","parent":"FValueOrBlackboardKeyBase","size":"0x18","members":{"pad_c":{"type":"uint8_t","offset":"0xc"},"DefaultValue":{"type":"int32_t","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"WorldPartitionUpdateStreamingCurrentState","parent":"","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"LoadedCells":{"type":"struct TSet<uint8_t>","offset":"0x10"},"ActivatedCells":{"type":"struct FActivatedCells","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"USoundModulationParameterFrequency","parent":"USoundModulationParameterFrequencyBase","size":"0x40","members":{"UnitMin":{"type":"float","offset":"0x38"},"UnitMax":{"type":"float","offset":"0x3c"}},"functions":{}}

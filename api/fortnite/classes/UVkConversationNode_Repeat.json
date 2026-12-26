@@ -1,0 +1,1 @@
+{"name":"UVkConversationNode_Repeat","parent":"UFortConversationTaskNode","size":"0x178","members":{"NumberOfTimesToRepeat":{"type":"int32_t","offset":"0x170"},"bDisableWhenNumberOfTimesToRepeatIsMet":{"type":"bool","offset":"0x174"},"pad_175":{"type":"uint8_t","offset":"0x175"}},"functions":{}}

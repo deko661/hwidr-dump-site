@@ -1,0 +1,1 @@
+{"name":"ScriptDiagnosticSourceLocation","parent":"","size":"0x20","members":{"FilePath":{"type":"class FString","offset":"0x0"},"RowSpan":{"type":"struct FIntPoint","offset":"0x10"},"ColSpan":{"type":"struct FIntPoint","offset":"0x18"}},"functions":{}}

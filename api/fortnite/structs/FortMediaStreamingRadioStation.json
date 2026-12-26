@@ -1,0 +1,1 @@
+{"name":"FortMediaStreamingRadioStation","parent":"","size":"0x20","members":{"LicensedID":{"type":"class FString","offset":"0x0"},"UnlicensedID":{"type":"class FString","offset":"0x10"}},"functions":{}}

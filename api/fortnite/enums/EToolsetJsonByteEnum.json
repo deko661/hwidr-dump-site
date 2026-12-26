@@ -1,0 +1,1 @@
+{"name":"EToolsetJsonByteEnum","values":{"Alpha":"0","EToolsetJsonByteEnum_MAX":"1","None":"2"},"content":"// Enum /Script/ToolsetRegistry.EToolsetJsonByteEnum\nenum class EToolsetJsonByteEnum : uint8_t\n{\n\tAlpha = 0,\n\tEToolsetJsonByteEnum_MAX = 1,\n\tNone = 2,\n};"}

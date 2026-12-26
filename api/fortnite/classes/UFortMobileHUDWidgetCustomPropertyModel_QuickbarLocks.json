@@ -1,0 +1,1 @@
+{"name":"UFortMobileHUDWidgetCustomPropertyModel_QuickbarLocks","parent":"UFortMobileHUDWidgetCustomPropertyModel_Number","size":"0x68","members":{"pad_5c":{"type":"uint8_t","offset":"0x5c"},"MaximumDisplayedOptions":{"type":"int32_t","offset":"0x60"},"pad_64":{"type":"uint8_t","offset":"0x64"}},"functions":{}}

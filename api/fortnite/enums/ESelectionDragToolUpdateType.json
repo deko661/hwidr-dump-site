@@ -1,0 +1,1 @@
+{"name":"ESelectionDragToolUpdateType","values":{"OnDrag":"0","OnRelease":"1","Linear":"2","ESpaceCurveControlPointFalloffType_MAX":"3"},"content":"// Enum /Script/ModelingComponents.ESelectionDragToolUpdateType\nenum class ESelectionDragToolUpdateType : uint8_t\n{\n\tOnDrag = 0,\n\tOnRelease = 1,\n\tLinear = 2,\n\tESpaceCurveControlPointFalloffType_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EFortCheckpointRunReplicationChange","values":{"Added":"0","Removed":"1","Overlap":"2","External":"3"},"content":"// Enum /Script/CheckpointFrameworkRuntime.EFortCheckpointRunReplicationChange\nenum class EFortCheckpointRunReplicationChange : uint8_t\n{\n\tAdded = 0,\n\tRemoved = 1,\n\tOverlap = 2,\n\tExternal = 3,\n};"}

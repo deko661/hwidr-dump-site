@@ -1,0 +1,1 @@
+{"name":"AResonanceAudioDirectivityVisualizer","parent":"AActor","size":"0x2f8","members":{"pad_278":{"type":"uint8_t","offset":"0x278"},"Material":{"type":"class UMaterial*","offset":"0x2e8"},"Settings":{"type":"class UResonanceAudioSpatializationSourceSettings*","offset":"0x2f0"}},"functions":{}}

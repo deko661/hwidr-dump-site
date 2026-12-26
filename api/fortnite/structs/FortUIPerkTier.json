@@ -1,0 +1,1 @@
+{"name":"FortUIPerkTier","parent":"","size":"0x10","members":{"CurrentHero":{"type":"class UFortHero*","offset":"0x0"},"Tier":{"type":"enum class EFortItemTier","offset":"0x8"},"bIsUpgrade":{"type":"bool","offset":"0x9"},"bIsEvolution":{"type":"bool","offset":"0xa"},"pad_b":{"type":"uint8_t","offset":"0xb"}},"functions":{}}

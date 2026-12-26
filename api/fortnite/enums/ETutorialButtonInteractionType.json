@@ -1,0 +1,1 @@
+{"name":"ETutorialButtonInteractionType","values":{"Click":"0","ETutorialButtonInteractionType_MAX":"1","NoClientsActiveInParty":"2"},"content":"// Enum /Script/FortniteUI.ETutorialButtonInteractionType\nenum class ETutorialButtonInteractionType : uint8_t\n{\n\tClick = 0,\n\tETutorialButtonInteractionType_MAX = 1,\n\tNoClientsActiveInParty = 2,\n};"}

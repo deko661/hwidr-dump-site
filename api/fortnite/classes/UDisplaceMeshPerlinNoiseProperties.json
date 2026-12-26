@@ -1,0 +1,1 @@
+{"name":"UDisplaceMeshPerlinNoiseProperties","parent":"UInteractiveToolPropertySet","size":"0x78","members":{"pad_49":{"type":"uint8_t","offset":"0x49"},"PerlinLayerProperties":{"type":"struct TArray<struct FPerlinLayerProperties>","offset":"0x68"}},"functions":{}}

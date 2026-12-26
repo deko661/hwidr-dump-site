@@ -1,0 +1,1 @@
+{"name":"WidgetSegmentValueOverride","parent":"","size":"0x20","members":{"EnumIndexToOverride":{"type":"int32_t","offset":"0x0"},"bOverrideDisplayName":{"type":"bool","offset":"0x4"},"pad_5":{"type":"uint8_t","offset":"0x5"},"DisplayNameOverride":{"type":"class FText","offset":"0x8"},"DisplayIcon":{"type":"class UTexture2D*","offset":"0x18"}},"functions":{}}

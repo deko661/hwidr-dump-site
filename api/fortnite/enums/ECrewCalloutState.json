@@ -1,0 +1,1 @@
+{"name":"ECrewCalloutState","values":{"None":"0","NextTier":"1","Past":"2","Future":"3"},"content":"// Enum /Script/CrewUI.ECrewCalloutState\nenum class ECrewCalloutState : uint8_t\n{\n\tNone = 0,\n\tNextTier = 1,\n\tPast = 2,\n\tFuture = 3,\n};"}

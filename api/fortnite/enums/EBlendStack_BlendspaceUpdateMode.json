@@ -1,0 +1,1 @@
+{"name":"EBlendStack_BlendspaceUpdateMode","values":{"InitialOnly":"0","UpdateAll":"1","ComponentSpace":"2","SuddenMotionOnly":"3"},"content":"// Enum /Script/BlendStack.EBlendStack_BlendspaceUpdateMode\nenum class EBlendStack_BlendspaceUpdateMode : uint8_t\n{\n\tInitialOnly = 0,\n\tUpdateAll = 1,\n\tComponentSpace = 2,\n\tSuddenMotionOnly = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UJunoMarkersPersistenceFeatureData","parent":"UJunoBasePFWPersistenceFeatureData","size":"0x80","members":{"pad_52":{"type":"uint8_t","offset":"0x52"},"MarkersSaveData":{"type":"struct FJunoMarkersSaveData","offset":"0x60"}},"functions":{}}

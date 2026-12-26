@@ -1,0 +1,1 @@
+{"name":"UActorChannel","parent":"UChannel","size":"0x158","members":{"pad_30":{"type":"uint8_t","offset":"0x30"},"Actor":{"type":"class AActor*","offset":"0x68"},"pad_70":{"type":"uint8_t","offset":"0x70"},"CreateSubObjects":{"type":"struct TArray<class UObject*>","offset":"0xe0"},"pad_f0":{"type":"uint8_t","offset":"0xf0"}},"functions":{}}

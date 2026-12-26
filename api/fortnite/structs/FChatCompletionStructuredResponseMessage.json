@@ -1,0 +1,1 @@
+{"name":"FChatCompletionStructuredResponseMessage","parent":"FChatCompletionResponseMessageBase","size":"0xc8","members":{"StructuredContent":{"type":"struct FChatCompletionStructuredData","offset":"0x88"}},"functions":{}}

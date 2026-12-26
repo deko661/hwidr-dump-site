@@ -1,0 +1,1 @@
+{"name":"LeaderboardRowData","parent":"","size":"0x50","members":{"Rank":{"type":"int32_t","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"User":{"type":"class FString","offset":"0x8"},"Value":{"type":"int32_t","offset":"0x18"},"pad_1c":{"type":"uint8_t","offset":"0x1c"},"PlatformAccountId":{"type":"struct FUniqueNetIdRepl","offset":"0x20"}},"functions":{}}

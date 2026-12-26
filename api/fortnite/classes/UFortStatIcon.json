@@ -1,0 +1,1 @@
+{"name":"UFortStatIcon","parent":"UCommonUserWidget","size":"0x378","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"Attribute":{"type":"struct FGameplayAttribute","offset":"0x330"},"ImageSize":{"type":"uint8_t","offset":"0x368"},"pad_369":{"type":"uint8_t","offset":"0x369"},"Icon":{"type":"class UImage*","offset":"0x370"}},"functions":{}}

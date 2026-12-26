@@ -1,0 +1,1 @@
+{"name":"EFortStorefrontCalloutIntensity","values":{"Low":"0","High":"1","EFortStorefrontCalloutIntensity_MAX":"2","Manage":"4"},"content":"// Enum /Script/FortniteUI.EFortStorefrontCalloutIntensity\nenum class EFortStorefrontCalloutIntensity : uint8_t\n{\n\tLow = 0,\n\tHigh = 1,\n\tEFortStorefrontCalloutIntensity_MAX = 2,\n\tManage = 4,\n};"}

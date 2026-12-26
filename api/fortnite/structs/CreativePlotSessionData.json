@@ -1,0 +1,1 @@
+{"name":"CreativePlotSessionData","parent":"","size":"0x14","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TimesInventoryOpened":{"type":"int32_t","offset":"0x8"},"TimesIslandMenuOpened":{"type":"int32_t","offset":"0xc"},"TimesGameStarted":{"type":"int32_t","offset":"0x10"}},"functions":{}}

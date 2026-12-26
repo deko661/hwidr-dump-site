@@ -1,0 +1,1 @@
+{"name":"EScriptExecutionMode","values":{"EveryParticle":"0","SingleParticle":"1","Independent":"2","CellSize":"3"},"content":"// Enum /Script/Niagara.EScriptExecutionMode\nenum class EScriptExecutionMode : uint8_t\n{\n\tEveryParticle = 0,\n\tSingleParticle = 1,\n\tIndependent = 2,\n\tCellSize = 3,\n};"}

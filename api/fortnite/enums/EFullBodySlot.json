@@ -1,0 +1,1 @@
+{"name":"EFullBodySlot","values":{"FullBody":"0","Bypass":"1","EFullBodySlot_MAX":"2","None":"4"},"content":"// Enum /Script/FortniteGame.EFullBodySlot\nenum class EFullBodySlot : uint8_t\n{\n\tFullBody = 0,\n\tBypass = 1,\n\tEFullBodySlot_MAX = 2,\n\tNone = 4,\n};"}

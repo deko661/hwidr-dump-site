@@ -1,0 +1,1 @@
+{"name":"SproutHousingClonePerClassOptions","parent":"","size":"0x20","members":{"BaseClass":{"type":"class AActor*","offset":"0x0"},"bTrack":{"type":"bool","offset":"0x8"},"bIgnore":{"type":"bool","offset":"0x9"},"pad_a":{"type":"uint8_t","offset":"0xa"},"ComponentsToIgnore":{"type":"struct TArray<struct FName>","offset":"0x10"}},"functions":{}}

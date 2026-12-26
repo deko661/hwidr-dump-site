@@ -1,0 +1,1 @@
+{"name":"UFortDeployableBaseRecord","parent":"UFortGenericRecord","size":"0xf8","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Actors":{"type":"struct TArray<struct FFortActorRecord>","offset":"0xe0"},"pad_f1":{"type":"uint8_t","offset":"0xf1"},"bNeedsFullActorSave":{"type":"bool","offset":"0xf0"}},"functions":{}}

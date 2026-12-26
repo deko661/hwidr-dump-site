@@ -1,0 +1,1 @@
+{"name":"UVehicleCosmeticsActorSpawnLogic_Thruster","parent":"UVehicleCosmeticsActorSpawnLogic_AttachTo","size":"0x38","members":{"pad_34":{"type":"uint8_t","offset":"0x34"}},"functions":{}}

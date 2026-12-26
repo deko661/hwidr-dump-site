@@ -1,0 +1,1 @@
+{"name":"JunoKnowledgeRecipeStateEntry","parent":"","size":"0x28","members":{"KnowledgeState":{"type":"enum class EJunoKnowledgeState","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"ViewedPlayerIds":{"type":"struct TSet<uint8_t>","offset":"0x8"},"EverAcquiredPlayerIds":{"type":"struct TSet<uint8_t>","offset":"0x18"}},"functions":{}}

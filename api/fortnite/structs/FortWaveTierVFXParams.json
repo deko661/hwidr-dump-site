@@ -1,0 +1,1 @@
+{"name":"FortWaveTierVFXParams","parent":"","size":"0x30","members":{"FloatOverrides":{"type":"uint8_t>","offset":"0x0"},"BoolOverrides":{"type":"uint8_t>","offset":"0x10"},"VectorOverrides":{"type":"uint8_t>","offset":"0x20"}},"functions":{}}

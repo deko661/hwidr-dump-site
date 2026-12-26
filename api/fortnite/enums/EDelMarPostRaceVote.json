@@ -1,0 +1,1 @@
+{"name":"EDelMarPostRaceVote","values":{"Unset":"0","NextMap":"1","PerSplinePoint":"2","EDelMarSplineGenerationMode_MAX":"3"},"content":"// Enum /Script/DelMarCore.EDelMarPostRaceVote\nenum class EDelMarPostRaceVote : uint8_t\n{\n\tUnset = 0,\n\tNextMap = 1,\n\tPerSplinePoint = 2,\n\tEDelMarSplineGenerationMode_MAX = 3,\n};"}

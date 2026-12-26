@@ -1,0 +1,1 @@
+{"name":"FLimitedLifeDataArray","parent":"FFastArraySerializer","size":"0x58","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"Entries":{"type":"struct TArray<struct FLimitedLifeDataEntry>","offset":"0x48"}},"functions":{}}

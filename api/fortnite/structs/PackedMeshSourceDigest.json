@@ -1,0 +1,1 @@
+{"name":"PackedMeshSourceDigest","parent":"","size":"0x58","members":{"SlotNames":{"type":"struct TArray<struct FName>","offset":"0x0"},"DefaultMaterials":{"type":"struct TArray<struct FSoftObjectPath>","offset":"0x10"},"MeshBounds":{"type":"struct FBox","offset":"0x20"}},"functions":{}}

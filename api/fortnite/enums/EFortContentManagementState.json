@@ -1,0 +1,1 @@
+{"name":"EFortContentManagementState","values":{"Locked":"0","WaitingForResponse":"1","Unknown":"2","ESproutCollectionsItemStatus_MAX":"3"},"content":"// Enum /Script/SqueegeeUI.EFortContentManagementState\nenum class EFortContentManagementState : uint8_t\n{\n\tLocked = 0,\n\tWaitingForResponse = 1,\n\tUnknown = 2,\n\tESproutCollectionsItemStatus_MAX = 3,\n};"}

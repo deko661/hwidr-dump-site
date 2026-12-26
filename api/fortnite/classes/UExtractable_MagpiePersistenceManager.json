@@ -1,0 +1,1 @@
+{"name":"UExtractable_MagpiePersistenceManager","parent":"UExtractable_PersistenceManager","size":"0x260","members":{"pad_d0":{"type":"uint8_t","offset":"0xd0"},"LocalBackendDataTable":{"type":"class UDataTable*","offset":"0xd8"},"MagpieModuleProviderClass":{"type":"class UObject*","offset":"0xe0"},"pad_e8":{"type":"uint8_t","offset":"0xe8"}},"functions":{}}

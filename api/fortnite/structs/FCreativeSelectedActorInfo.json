@@ -1,0 +1,1 @@
+{"name":"FCreativeSelectedActorInfo","parent":"FCreativeSelectedObjectInfo","size":"0xb0","members":{"pad_9c":{"type":"uint8_t","offset":"0x9c"},"Actor":{"type":"class AActor*","offset":"0xa0"},"pad_a8":{"type":"uint8_t","offset":"0xa8"}},"functions":{}}

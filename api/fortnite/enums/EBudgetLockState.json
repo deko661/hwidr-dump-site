@@ -1,0 +1,1 @@
+{"name":"EBudgetLockState","values":{"None":"0","LockDenied":"1","ReplaceExistingRequests":"2","ECandidateRegistrationPolicy_MAX":"3"},"content":"// Enum /Script/CosmeticsFrameworkBudgeting.EBudgetLockState\nenum class EBudgetLockState : uint8_t\n{\n\tNone = 0,\n\tLockDenied = 1,\n\tReplaceExistingRequests = 2,\n\tECandidateRegistrationPolicy_MAX = 3,\n};"}

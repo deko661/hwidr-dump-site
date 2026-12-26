@@ -1,0 +1,1 @@
+{"name":"EFortHestiaHeroMannequinVisualState","values":{"FullyVisible":"0","Hidden":"1","None":"2","ClientOnly":"3"},"content":"// Enum /Script/STW_HestiaBeautyRuntime.EFortHestiaHeroMannequinVisualState\nenum class EFortHestiaHeroMannequinVisualState : uint8_t\n{\n\tFullyVisible = 0,\n\tHidden = 1,\n\tNone = 2,\n\tClientOnly = 3,\n};"}

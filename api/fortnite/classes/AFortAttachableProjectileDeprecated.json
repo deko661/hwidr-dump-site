@@ -1,0 +1,1 @@
+{"name":"AFortAttachableProjectileDeprecated","parent":"AFortProjectileBase","size":"0xc38","members":{"AttachedInfo":{"type":"struct FAttachedInfo","offset":"0xaf8"}},"functions":{}}

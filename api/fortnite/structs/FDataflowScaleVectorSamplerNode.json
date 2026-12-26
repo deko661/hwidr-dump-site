@@ -1,0 +1,1 @@
+{"name":"FDataflowScaleVectorSamplerNode","parent":"FDataflowNode","size":"0x118","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"VectorSampler":{"type":"struct FDataflowVectorSampler","offset":"0xe8"},"FloatSampler":{"type":"struct FDataflowFloatSampler","offset":"0x100"}},"functions":{}}

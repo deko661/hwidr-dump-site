@@ -1,0 +1,1 @@
+{"name":"EHabaneroTierType","values":{"HabaneroSauce0":"0","HabaneroSauce2":"1","HabaneroSauce4":"2","HabaneroSauce6":"3","HabaneroSauce8":"4"},"content":"// Enum /Script/FortniteGame.EHabaneroTierType\nenum class EHabaneroTierType : uint8_t\n{\n\tHabaneroSauce0 = 0,\n\tHabaneroSauce2 = 1,\n\tHabaneroSauce4 = 2,\n\tHabaneroSauce6 = 3,\n\tHabaneroSauce8 = 4,\n};"}

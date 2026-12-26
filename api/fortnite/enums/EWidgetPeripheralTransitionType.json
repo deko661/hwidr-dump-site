@@ -1,0 +1,1 @@
+{"name":"EWidgetPeripheralTransitionType","values":{"Opacity":"0","DoNothing":"1","EWidgetPeripheralTransitionType_MAX":"2"},"content":"// Enum /Script/SparksCoreUI.EWidgetPeripheralTransitionType\nenum class EWidgetPeripheralTransitionType : uint8_t\n{\n\tOpacity = 0,\n\tDoNothing = 1,\n\tEWidgetPeripheralTransitionType_MAX = 2,\n};"}

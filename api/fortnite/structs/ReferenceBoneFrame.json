@@ -1,0 +1,1 @@
+{"name":"ReferenceBoneFrame","parent":"","size":"0x30","members":{"bone":{"type":"struct FBoneReference","offset":"0x0"},"pad_c":{"type":"uint8_t","offset":"0xc"},"Axis":{"type":"struct FAxis","offset":"0x10"}},"functions":{}}

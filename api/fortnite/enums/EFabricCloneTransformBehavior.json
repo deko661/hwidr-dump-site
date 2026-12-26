@@ -1,0 +1,1 @@
+{"name":"EFabricCloneTransformBehavior","values":{"None":"0","Stepped":"1","SteppedExponential":"2","Momentary":"4","Cable":"5"},"content":"// Enum /Script/FabricRuntime.EFabricCloneTransformBehavior\nenum class EFabricCloneTransformBehavior : uint8_t\n{\n\tNone = 0,\n\tStepped = 1,\n\tSteppedExponential = 2,\n\tMomentary = 4,\n\tCable = 5,\n};"}

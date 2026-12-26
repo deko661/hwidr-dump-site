@@ -1,0 +1,1 @@
+{"name":"U_ReplicationSystem","parent":"","size":"0x60","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"ReplicationBridge":{"type":"void*","offset":"0x40"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

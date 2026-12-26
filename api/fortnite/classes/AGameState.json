@@ -1,0 +1,1 @@
+{"name":"AGameState","parent":"AGameStateBase","size":"0x2f8","members":{"pad_2b8":{"type":"uint8_t","offset":"0x2b8"},"MatchState":{"type":"struct FName","offset":"0x2d8"},"PreviousMatchState":{"type":"struct FName","offset":"0x2dc"},"ElapsedTime":{"type":"int32_t","offset":"0x2e0"},"pad_2e4":{"type":"uint8_t","offset":"0x2e4"}},"functions":{}}

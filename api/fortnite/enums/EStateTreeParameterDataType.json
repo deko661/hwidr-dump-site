@@ -1,0 +1,1 @@
+{"name":"EStateTreeParameterDataType","values":{"GlobalParameterData":"0","EStateTreeParameterDataType_MAX":"1","No":"2"},"content":"// Enum /Script/StateTreeModule.EStateTreeParameterDataType\nenum class EStateTreeParameterDataType : uint8_t\n{\n\tGlobalParameterData = 0,\n\tEStateTreeParameterDataType_MAX = 1,\n\tNo = 2,\n};"}

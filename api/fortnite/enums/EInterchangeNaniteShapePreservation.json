@@ -1,0 +1,1 @@
+{"name":"EInterchangeNaniteShapePreservation","values":{"None":"0","Voxelize":"1","CreateLevelActors":"2","CreatePackedActor":"3"},"content":"// Enum /Script/InterchangeFactoryNodes.EInterchangeNaniteShapePreservation\nenum class EInterchangeNaniteShapePreservation : uint8_t\n{\n\tNone = 0,\n\tVoxelize = 1,\n\tCreateLevelActors = 2,\n\tCreatePackedActor = 3,\n};"}

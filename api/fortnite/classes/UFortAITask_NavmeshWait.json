@@ -1,0 +1,1 @@
+{"name":"UFortAITask_NavmeshWait","parent":"AITask","size":"0x80","members":{"pad_68":{"type":"uint8_t","offset":"0x68"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortTextChatPartyConversationVM","parent":"UFortTextChatConversationVM","size":"0x220","members":{"pad_1b4":{"type":"uint8_t","offset":"0x1b4"}},"functions":{}}

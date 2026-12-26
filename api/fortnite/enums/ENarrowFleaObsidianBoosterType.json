@@ -1,0 +1,1 @@
+{"name":"ENarrowFleaObsidianBoosterType","values":{"None":"0","Spline":"1","Primary":"2","ENarrowFleaObsidianInputOption_MAX":"3"},"content":"// Enum /Script/NarrowFleaObsidianRuntime.ENarrowFleaObsidianBoosterType\nenum class ENarrowFleaObsidianBoosterType : uint8_t\n{\n\tNone = 0,\n\tSpline = 1,\n\tPrimary = 2,\n\tENarrowFleaObsidianInputOption_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EPCGElementMultiplicity","values":{"Product":"0","EPCGElementMultiplicity_MAX":"1","Binary":"2"},"content":"// Enum /Script/PCG.EPCGElementMultiplicity\nenum class EPCGElementMultiplicity : uint8_t\n{\n\tProduct = 0,\n\tEPCGElementMultiplicity_MAX = 1,\n\tBinary = 2,\n};"}

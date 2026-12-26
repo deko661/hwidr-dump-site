@@ -1,0 +1,1 @@
+{"name":"AJunoPickup","parent":"AFortPickupAthena","size":"0x7e8","members":{"pad_790":{"type":"uint8_t","offset":"0x790"},"AlwaysInteractableQuery":{"type":"struct FGameplayTagQuery","offset":"0x798"},"MaxDropTossSpeed":{"type":"float","offset":"0x7e0"},"CombineLerpTimeModValue":{"type":"float","offset":"0x7e4"}},"functions":{}}

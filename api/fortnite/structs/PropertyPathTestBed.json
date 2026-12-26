@@ -1,0 +1,1 @@
+{"name":"PropertyPathTestBed","parent":"","size":"0xd0","members":{"Object":{"type":"class UPropertyPathTestObject*","offset":"0x0"},"ModifiedObject":{"type":"class UPropertyPathTestObject*","offset":"0x8"},"ModifiedStruct":{"type":"struct FPropertyPathTestStruct","offset":"0x10"},"DefaultStruct":{"type":"struct FPropertyPathTestStruct","offset":"0x70"}},"functions":{}}

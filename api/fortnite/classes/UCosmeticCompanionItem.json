@@ -1,0 +1,1 @@
+{"name":"UCosmeticCompanionItem","parent":"UAthenaCosmeticAccountItem","size":"0x158","members":{"locked_in":{"type":"bool","offset":"0x150"},"pad_151":{"type":"uint8_t","offset":"0x151"}},"functions":{}}

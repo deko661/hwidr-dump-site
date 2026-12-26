@@ -1,0 +1,1 @@
+{"name":"FortStateTreeBotEquipItemTaskInstanceData","parent":"","size":"0x18","members":{"Controller":{"type":"class AFortAthenaAIBotController*","offset":"0x0"},"ItemToEquip":{"type":"class UFortWorldItem*","offset":"0x8"},"bValidateAbility":{"type":"bool","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"}},"functions":{}}

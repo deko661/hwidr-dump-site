@@ -1,0 +1,1 @@
+{"name":"EClaimRewardState","values":{"None":"0","HasClaimOnNextRenewal":"1","MAX":"2","DefaultToConfig":"4"},"content":"// Enum /Script/GameSubCatalog.EClaimRewardState\nenum class EClaimRewardState : uint8_t\n{\n\tNone = 0,\n\tHasClaimOnNextRenewal = 1,\n\tMAX = 2,\n\tDefaultToConfig = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UFortCrouchMechanicConfig","parent":"UFortStrafeableMechanicConfig","size":"0xd0","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"CrouchedWalkSpeed":{"type":"float","offset":"0xc0"},"CrouchedRunSpeed":{"type":"float","offset":"0xc4"},"CrouchedSprintSpeed":{"type":"float","offset":"0xc8"},"pad_cc":{"type":"uint8_t","offset":"0xcc"}},"functions":{}}

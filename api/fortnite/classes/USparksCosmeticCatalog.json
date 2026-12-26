@@ -1,0 +1,1 @@
+{"name":"USparksCosmeticCatalog","parent":"UGameStateComponent","size":"0xf0","members":{"bDefsAreInitialized":{"type":"bool","offset":"0xb8"},"pad_b9":{"type":"uint8_t","offset":"0xb9"},"ItemDefinitionMap":{"type":"uint8_t>","offset":"0xc0"},"AssetIDMap":{"type":"uint8_t>","offset":"0xd0"},"pad_e0":{"type":"uint8_t","offset":"0xe0"}},"functions":{}}

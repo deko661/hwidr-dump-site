@@ -1,0 +1,1 @@
+{"name":"FortAvailableScriptedAction","parent":"","size":"0x38","members":{"Params":{"type":"struct FFortScriptedActionParams","offset":"0x0"},"ActionDefaults":{"type":"class AFortScriptedAction*","offset":"0x30"}},"functions":{}}

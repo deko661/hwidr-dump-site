@@ -1,0 +1,1 @@
+{"name":"EPCGEditorDirtyMode","values":{"Normal":"0","LoadAsPreview":"1","FromInputData":"2","EPCGElementCountMode_MAX":"3"},"content":"// Enum /Script/PCG.EPCGEditorDirtyMode\nenum class EPCGEditorDirtyMode : uint8_t\n{\n\tNormal = 0,\n\tLoadAsPreview = 1,\n\tFromInputData = 2,\n\tEPCGElementCountMode_MAX = 3,\n};"}

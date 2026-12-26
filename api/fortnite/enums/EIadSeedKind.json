@@ -1,0 +1,1 @@
+{"name":"EIadSeedKind","values":{"Class":"0","EIadSeedKind_MAX":"1","Unset":"2"},"content":"// Enum /Script/IAX.EIadSeedKind\nenum class EIadSeedKind : uint8_t\n{\n\tClass = 0,\n\tEIadSeedKind_MAX = 1,\n\tUnset = 2,\n};"}

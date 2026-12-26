@@ -1,0 +1,1 @@
+{"name":"CurveInterpolationType","values":{"AUTOINTERP":"0","CONSTANT":"1","FromBeginning":"2","Count":"3"},"content":"// Enum /Script/Synthesis.CurveInterpolationType\nenum class CurveInterpolationType : uint8_t\n{\n\tAUTOINTERP = 0,\n\tCONSTANT = 1,\n\tFromBeginning = 2,\n\tCount = 3,\n};"}

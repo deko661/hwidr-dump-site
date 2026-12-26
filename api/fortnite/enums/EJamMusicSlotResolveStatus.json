@@ -1,0 +1,1 @@
+{"name":"EJamMusicSlotResolveStatus","values":{"Idle":"0","Failed":"1","Flagged_Suppressed":"2","Unspecified":"4","IncludeOwned":"5"},"content":"// Enum /Script/FMJamSessionRuntime.EJamMusicSlotResolveStatus\nenum class EJamMusicSlotResolveStatus : uint8_t\n{\n\tIdle = 0,\n\tFailed = 1,\n\tFlagged_Suppressed = 2,\n\tUnspecified = 4,\n\tIncludeOwned = 5,\n};"}

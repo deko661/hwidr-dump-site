@@ -1,0 +1,1 @@
+{"name":"ESidebarExitConfirmationNavBehavior","values":{"None":"0","ButtonYesSelection":"1","ButtonNoFocus":"2","ButtonNoFocusSelection":"3"},"content":"// Enum /Script/FortniteUI.ESidebarExitConfirmationNavBehavior\nenum class ESidebarExitConfirmationNavBehavior : uint8_t\n{\n\tNone = 0,\n\tButtonYesSelection = 1,\n\tButtonNoFocus = 2,\n\tButtonNoFocusSelection = 3,\n};"}

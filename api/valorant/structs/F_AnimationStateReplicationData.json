@@ -1,0 +1,1 @@
+{"name":"F_AnimationStateReplicationData","parent":"","size":"0x8","members":{"LowerBodyRunBlendspaceActiveIndex":{"type":"std::int32_t","offset":"0x0"},"LowerBodyCrouchWalkBlendspaceActiveIndex":{"type":"std::int32_t","offset":"0x4"}},"functions":{}}

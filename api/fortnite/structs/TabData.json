@@ -1,0 +1,1 @@
+{"name":"TabData","parent":"","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"TabObjectInstances":{"type":"struct TArray<class UFortPersistentTabObject*>","offset":"0x8"}},"functions":{}}

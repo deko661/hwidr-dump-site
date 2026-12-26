@@ -1,0 +1,1 @@
+{"name":"USpotLightComponent","parent":"UPointLightComponent","size":"0x430","members":{"pad_414":{"type":"uint8_t","offset":"0x414"},"InnerConeAngle":{"type":"float","offset":"0x420"},"OuterConeAngle":{"type":"float","offset":"0x424"},"pad_428":{"type":"uint8_t","offset":"0x428"}},"functions":{}}

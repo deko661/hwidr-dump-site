@@ -1,0 +1,1 @@
+{"name":"EFortDBNOCarryEvent","values":{"PickedUp":"0","Dropped":"1","EFortDBNOCarryEvent_MAX":"2","Light":"4"},"content":"// Enum /Script/FortniteGame.EFortDBNOCarryEvent\nenum class EFortDBNOCarryEvent : uint8_t\n{\n\tPickedUp = 0,\n\tDropped = 1,\n\tEFortDBNOCarryEvent_MAX = 2,\n\tLight = 4,\n};"}

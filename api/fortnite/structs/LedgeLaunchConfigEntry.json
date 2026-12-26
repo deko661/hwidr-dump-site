@@ -1,0 +1,1 @@
+{"name":"LedgeLaunchConfigEntry","parent":"","size":"0x20","members":{"LedgeTransforms":{"type":"struct TArray<struct FTransform>","offset":"0x0"},"WindowLedgeTransforms":{"type":"struct TArray<struct FTransform>","offset":"0x10"}},"functions":{}}

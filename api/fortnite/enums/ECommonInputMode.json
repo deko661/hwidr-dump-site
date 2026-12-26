@@ -1,0 +1,1 @@
+{"name":"ECommonInputMode","values":{"Menu":"0","All":"1","Axial":"2","UnscaledRadial":"3"},"content":"// Enum /Script/CommonInput.ECommonInputMode\nenum class ECommonInputMode : uint8_t\n{\n\tMenu = 0,\n\tAll = 1,\n\tAxial = 2,\n\tUnscaledRadial = 3,\n};"}

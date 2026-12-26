@@ -1,0 +1,1 @@
+{"name":"EJunoPersistenceUnrecoverableErrorResponse","values":{"CrashServer":"0","Ignore":"1","Root":"2","WorldTilePlayspace":"3"},"content":"// Enum /Script/JunoPersistence.EJunoPersistenceUnrecoverableErrorResponse\nenum class EJunoPersistenceUnrecoverableErrorResponse : uint8_t\n{\n\tCrashServer = 0,\n\tIgnore = 1,\n\tRoot = 2,\n\tWorldTilePlayspace = 3,\n};"}

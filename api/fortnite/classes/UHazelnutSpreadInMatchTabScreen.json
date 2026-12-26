@@ -1,0 +1,1 @@
+{"name":"UHazelnutSpreadInMatchTabScreen","parent":"UCommonActivatableWidget","size":"0x508","members":{"pad_49c":{"type":"uint8_t","offset":"0x49c"},"MapTabInfo":{"type":"struct FAthenaMapScreenContainerTabInfo","offset":"0x4c8"}},"functions":{}}

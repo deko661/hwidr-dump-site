@@ -1,0 +1,1 @@
+{"name":"CharacterHotfixData","parent":"","size":"0x28","members":{"CharacterData":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"bAutoCollect":{"type":"bool","offset":"0x20"},"bHideInCollection":{"type":"bool","offset":"0x21"},"pad_22":{"type":"uint8_t","offset":"0x22"}},"functions":{}}

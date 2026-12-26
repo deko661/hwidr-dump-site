@@ -1,0 +1,1 @@
+{"name":"UFabricPlaybackTimeWidget","parent":"UFabricWidget","size":"0x350","members":{"NamedSlot_Left":{"type":"class UNamedSlot*","offset":"0x340"},"NamedSlot_Right":{"type":"class UNamedSlot*","offset":"0x348"}},"functions":{}}

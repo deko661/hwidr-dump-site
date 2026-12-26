@@ -1,0 +1,1 @@
+{"name":"FDataflowModuloFloatSampler","parent":"FDataflowFloatSamplerBase","size":"0x20","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"base":{"type":"float","offset":"0x8"},"Offset":{"type":"float","offset":"0xc"},"pad_10":{"type":"uint8_t","offset":"0x10"}},"functions":{}}

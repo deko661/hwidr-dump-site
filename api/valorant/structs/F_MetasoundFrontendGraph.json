@@ -1,0 +1,1 @@
+{"name":"F_MetasoundFrontendGraph","parent":"","size":"0x30","members":{"Nodes":{"type":"TArray<void>","offset":"0x0"},"Edges":{"type":"TArray<void>","offset":"0x10"},"Variables":{"type":"TArray<void>","offset":"0x20"}},"functions":{}}

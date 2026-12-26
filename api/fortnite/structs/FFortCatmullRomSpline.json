@@ -1,0 +1,1 @@
+{"name":"FFortCatmullRomSpline","parent":"FFortSplineBase","size":"0x20","members":{"ControlPoints":{"type":"struct TArray<struct FVector>","offset":"0x10"}},"functions":{}}

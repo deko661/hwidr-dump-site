@@ -1,0 +1,1 @@
+{"name":"FSetVertexColorFromVertexIndicesDataflowNode","parent":"FDataflowNode","size":"0x138","members":{"pad_a1":{"type":"uint8_t","offset":"0xa1"},"Collection":{"type":"struct FManagedArrayCollection","offset":"0xe8"},"VertexIndicesIn":{"type":"struct TArray<int32_t>","offset":"0x118"},"SelectedColor":{"type":"struct FLinearColor","offset":"0x128"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"VehicleCosmeticsBodyPhysicsQueryInfo","parent":"","size":"0x80","members":{"VehicleTagQuery":{"type":"struct FGameplayTagQuery","offset":"0x0"},"PhysicsInfo":{"type":"struct FVehicleCosmeticsBodyPhysicsInfo","offset":"0x48"}},"functions":{}}

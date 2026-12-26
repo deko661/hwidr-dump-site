@@ -1,0 +1,1 @@
+{"name":"UFortQuestItemDefinition_TransientAnalyticsTest","parent":"UFortQuestItemDefinition_Athena","size":"0x330","members":{"pad_328":{"type":"uint8_t","offset":"0x328"}},"functions":{}}

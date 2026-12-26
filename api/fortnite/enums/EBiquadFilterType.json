@@ -1,0 +1,1 @@
+{"name":"EBiquadFilterType","values":{"LowPass":"0","BandPass":"1","LowShelf":"2","Num":"3","EBiquadFilterType_MAX":"4"},"content":"// Enum /Script/HarmonixDsp.EBiquadFilterType\nenum class EBiquadFilterType : uint8_t\n{\n\tLowPass = 0,\n\tBandPass = 1,\n\tLowShelf = 2,\n\tNum = 3,\n\tEBiquadFilterType_MAX = 4,\n};"}

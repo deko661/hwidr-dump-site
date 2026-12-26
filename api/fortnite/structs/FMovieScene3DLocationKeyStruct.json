@@ -1,0 +1,1 @@
+{"name":"FMovieScene3DLocationKeyStruct","parent":"FMovieSceneKeyStruct","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Location":{"type":"struct FVector","offset":"0x8"},"time":{"type":"struct FFrameNumber","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"}},"functions":{}}

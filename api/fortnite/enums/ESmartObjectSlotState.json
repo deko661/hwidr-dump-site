@@ -1,0 +1,1 @@
+{"name":"ESmartObjectSlotState","values":{"Invalid":"0","Claimed":"1","Disabled":"2","Box":"4","Sphere":"5"},"content":"// Enum /Script/SmartObjectsModule.ESmartObjectSlotState\nenum class ESmartObjectSlotState : uint8_t\n{\n\tInvalid = 0,\n\tClaimed = 1,\n\tDisabled = 2,\n\tBox = 4,\n\tSphere = 5,\n};"}

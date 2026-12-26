@@ -1,0 +1,1 @@
+{"name":"ESocialRequirementQueryGroupType","values":{"Solo":"0","Party":"1","AllSocialRequirements":"2","NoSocialRequirements":"3"},"content":"// Enum /Script/FortniteGame.ESocialRequirementQueryGroupType\nenum class ESocialRequirementQueryGroupType : uint8_t\n{\n\tSolo = 0,\n\tParty = 1,\n\tAllSocialRequirements = 2,\n\tNoSocialRequirements = 3,\n};"}

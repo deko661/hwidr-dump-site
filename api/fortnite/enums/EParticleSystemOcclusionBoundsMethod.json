@@ -1,0 +1,1 @@
+{"name":"EParticleSystemOcclusionBoundsMethod","values":{"EPSOBM_None":"0","EPSOBM_CustomBounds":"1","EPSUM_RealTime":"2","EPSUM_MAX":"3"},"content":"// Enum /Script/CascadeRuntime.EParticleSystemOcclusionBoundsMethod\nenum class EParticleSystemOcclusionBoundsMethod : uint8_t\n{\n\tEPSOBM_None = 0,\n\tEPSOBM_CustomBounds = 1,\n\tEPSUM_RealTime = 2,\n\tEPSUM_MAX = 3,\n};"}

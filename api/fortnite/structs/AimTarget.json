@@ -1,0 +1,1 @@
+{"name":"AimTarget","parent":"","size":"0x90","members":{"Weight":{"type":"float","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"Transform":{"type":"struct FTransform","offset":"0x10"},"AlignVector":{"type":"struct FVector","offset":"0x70"},"pad_88":{"type":"uint8_t","offset":"0x88"}},"functions":{}}

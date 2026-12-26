@@ -1,0 +1,1 @@
+{"name":"UQuestUIRowWidget","parent":"UUserWidget","size":"0x318","members":{"pad_2f0":{"type":"uint8_t","offset":"0x2f0"},"OnColumnSelected":{"type":"struct FMulticastScriptDelegate","offset":"0x308"}},"functions":{}}

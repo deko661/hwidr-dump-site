@@ -1,0 +1,1 @@
+{"name":"EStaticMeshLODStreaming","values":{"Default":"2","Disabled":"3"},"content":"// Enum /Script/Engine.EStaticMeshLODStreaming\nenum class EStaticMeshLODStreaming : uint8_t\n{\n\tDefault = 0,\n\tDisabled = 1,\n\tDefault = 2,\n\tDisabled = 3,\n};"}

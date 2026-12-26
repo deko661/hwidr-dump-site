@@ -1,0 +1,1 @@
+{"name":"CachedCampSpawnLocation","parent":"","size":"0x18","members":{"world_spawn_location":{"type":"struct FVector3d","offset":"0x0"}},"functions":{}}

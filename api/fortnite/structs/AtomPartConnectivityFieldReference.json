@@ -1,0 +1,1 @@
+{"name":"AtomPartConnectivityFieldReference","parent":"","size":"0xc0","members":{"PartInfo":{"type":"struct FAtomModelPartInstanceInfo","offset":"0x0"},"ConnectivityField":{"type":"struct FTypedConnectivityFieldReference","offset":"0xb0"},"pad_bc":{"type":"uint8_t","offset":"0xbc"}},"functions":{}}

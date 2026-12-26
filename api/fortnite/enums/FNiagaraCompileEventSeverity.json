@@ -1,0 +1,1 @@
+{"name":"FNiagaraCompileEventSeverity","values":{"Log":"0","Warning":"1","FNiagaraCompileEventSeverity_MAX":"2","Float":"4"},"content":"// Enum /Script/NiagaraShader.FNiagaraCompileEventSeverity\nenum class FNiagaraCompileEventSeverity : uint8_t\n{\n\tLog = 0,\n\tWarning = 1,\n\tFNiagaraCompileEventSeverity_MAX = 2,\n\tFloat = 4,\n};"}

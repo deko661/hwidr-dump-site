@@ -1,0 +1,1 @@
+{"name":"UCRDPlayerTrackerUIComponent","parent":"UActorComponent","size":"0xc0","members":{"SpawnedWidget":{"type":"class UCRDPlayerTrackerWidget*","offset":"0xb8"}},"functions":{}}

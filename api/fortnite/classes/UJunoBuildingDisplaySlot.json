@@ -1,0 +1,1 @@
+{"name":"UJunoBuildingDisplaySlot","parent":"UCommonUserWidget","size":"0x378","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"BuildingSlotData":{"type":"struct FJunoBuildingSlotData","offset":"0x330"}},"functions":{}}

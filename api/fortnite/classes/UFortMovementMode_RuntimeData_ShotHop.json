@@ -1,0 +1,1 @@
+{"name":"UFortMovementMode_RuntimeData_ShotHop","parent":"UFortMovementMode_GuidedMotionRuntimeData","size":"0x280","members":{"HopVelocity":{"type":"struct FVector","offset":"0x260"},"pad_278":{"type":"uint8_t","offset":"0x278"}},"functions":{}}

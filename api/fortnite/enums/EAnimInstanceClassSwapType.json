@@ -1,0 +1,1 @@
+{"name":"EAnimInstanceClassSwapType","values":{"None":"0","EAnimInstanceClassSwapType_MAX":"1","Ignore":"2"},"content":"// Enum /Script/FortniteGame.EAnimInstanceClassSwapType\nenum class EAnimInstanceClassSwapType : uint8_t\n{\n\tNone = 0,\n\tEAnimInstanceClassSwapType_MAX = 1,\n\tIgnore = 2,\n};"}

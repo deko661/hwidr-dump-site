@@ -1,0 +1,1 @@
+{"name":"EAICustomTargetRequestType","values":{"Movement":"1","RangedAttack":"2","OnDecrease":"4","EAIEnergyThresholdEventType_MAX":"5"},"content":"// Enum /Script/FortniteAI.EAICustomTargetRequestType\nenum class EAICustomTargetRequestType : uint8_t\n{\n\tMovement = 1,\n\tRangedAttack = 2,\n\tOnDecrease = 4,\n\tEAIEnergyThresholdEventType_MAX = 5,\n};"}

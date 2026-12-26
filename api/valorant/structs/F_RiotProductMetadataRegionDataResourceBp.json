@@ -1,0 +1,1 @@
+{"name":"F_RiotProductMetadataRegionDataResourceBp","parent":"","size":"0x20","members":{"AvailableRegions":{"type":"TArray<FString>","offset":"0x0"},"DefaultRegion":{"type":"FString","offset":"0x10"}},"functions":{}}

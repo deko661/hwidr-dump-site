@@ -1,0 +1,1 @@
+{"name":"EUdpMessageFormat","values":{"None":"0","TaggedProperty":"1","CborStandardEndianness":"2"},"content":"// Enum /Script/UdpMessaging.EUdpMessageFormat\nenum class EUdpMessageFormat : uint8_t\n{\n\tNone = 0,\n\tTaggedProperty = 1,\n\tCborStandardEndianness = 2,\n};"}

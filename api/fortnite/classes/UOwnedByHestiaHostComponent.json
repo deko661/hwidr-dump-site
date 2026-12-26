@@ -1,0 +1,1 @@
+{"name":"UOwnedByHestiaHostComponent","parent":"UActorComponent","size":"0xd0","members":{"FOnHestiaHostFoundDelegate":{"type":"struct FMulticastScriptDelegate","offset":"0xb8"},"HestiaHomebaseOwner":{"type":"class AFortPlayerControllerZone*","offset":"0xc8"}},"functions":{}}

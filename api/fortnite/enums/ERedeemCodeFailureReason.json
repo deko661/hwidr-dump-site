@@ -1,0 +1,1 @@
+{"name":"ERedeemCodeFailureReason","values":{"InvalidCode":"0","AlreadyHasAccess":"1","Unknown":"2"},"content":"// Enum /Script/FortniteUI.ERedeemCodeFailureReason\nenum class ERedeemCodeFailureReason : uint8_t\n{\n\tInvalidCode = 0,\n\tAlreadyHasAccess = 1,\n\tUnknown = 2,\n};"}

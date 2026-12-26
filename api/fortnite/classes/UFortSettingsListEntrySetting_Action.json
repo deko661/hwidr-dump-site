@@ -1,0 +1,1 @@
+{"name":"UFortSettingsListEntrySetting_Action","parent":"UFortSettingsListEntry_Setting","size":"0x378","members":{"ActionSetting":{"type":"class UFortSettingAction*","offset":"0x368"},"Button_Action":{"type":"class UCommonButtonLegacy*","offset":"0x370"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FRigUnit_ItemEquals","parent":"FRigUnit_ItemBase","size":"0x20","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"A":{"type":"struct FRigElementKey","offset":"0x8"},"B":{"type":"struct FRigElementKey","offset":"0x10"},"Result":{"type":"bool","offset":"0x18"},"pad_19":{"type":"uint8_t","offset":"0x19"}},"functions":{}}

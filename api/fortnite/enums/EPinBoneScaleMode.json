@@ -1,0 +1,1 @@
+{"name":"EPinBoneScaleMode","values":{"CopySourceScale":"0","EPinBoneScaleMode_MAX":"1","Disabled":"2"},"content":"// Enum /Script/RelativeIKOp.EPinBoneScaleMode\nenum class EPinBoneScaleMode : uint8_t\n{\n\tCopySourceScale = 0,\n\tEPinBoneScaleMode_MAX = 1,\n\tDisabled = 2,\n};"}

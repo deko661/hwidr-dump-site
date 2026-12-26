@@ -1,0 +1,1 @@
+{"name":"FVkContentPackageRequest","parent":"FVkResolvedContent","size":"0x48","members":{"ProjectID":{"type":"struct FVkProjectId","offset":"0x38"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortPowerupReticleExtensionWidget","parent":"UFortWeaponReticleExtensionWidgetBase","size":"0x3c8","members":{"pad_3a8":{"type":"uint8_t","offset":"0x3a8"},"LastPowerupHeatState":{"type":"enum class EPowerupHeatState","offset":"0x3c0"},"pad_3c1":{"type":"uint8_t","offset":"0x3c1"}},"functions":{}}

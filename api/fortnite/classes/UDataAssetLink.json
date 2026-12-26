@@ -1,0 +1,1 @@
+{"name":"UDataAssetLink","parent":"UNameSpacedUserData","size":"0xa8","members":{"pad_38":{"type":"uint8_t","offset":"0x38"},"DataAsset":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x80"},"DataAssetCached":{"type":"class UDataAsset*","offset":"0xa0"}},"functions":{}}

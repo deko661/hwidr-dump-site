@@ -1,0 +1,1 @@
+{"name":"ECombinedTrackType","values":{"Active":"0","ArchivedZeroBuild":"1","ECombinedTrackType_MAX":"2","None":"4"},"content":"// Enum /Script/FortniteGame.ECombinedTrackType\nenum class ECombinedTrackType : uint8_t\n{\n\tActive = 0,\n\tArchivedZeroBuild = 1,\n\tECombinedTrackType_MAX = 2,\n\tNone = 4,\n};"}

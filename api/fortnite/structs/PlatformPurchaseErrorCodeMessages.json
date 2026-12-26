@@ -1,0 +1,1 @@
+{"name":"PlatformPurchaseErrorCodeMessages","parent":"","size":"0x10","members":{"ErrorCodeMessageList":{"type":"struct TArray<struct FPlatformPurchaseErrorCodeMessage>","offset":"0x0"}},"functions":{}}

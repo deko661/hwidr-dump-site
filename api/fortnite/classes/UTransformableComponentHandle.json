@@ -1,0 +1,1 @@
+{"name":"UTransformableComponentHandle","parent":"UTransformableHandle","size":"0x70","members":{"pad_44":{"type":"uint8_t","offset":"0x44"},"Component":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x60"},"SocketName":{"type":"struct FName","offset":"0x68"},"pad_6c":{"type":"uint8_t","offset":"0x6c"}},"functions":{}}

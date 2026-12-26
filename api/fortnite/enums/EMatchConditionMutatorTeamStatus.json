@@ -1,0 +1,1 @@
+{"name":"EMatchConditionMutatorTeamStatus","values":{"None":"0","Lost":"1","EMatchConditionMutatorTeamStatus_MAX":"2","Round":"4"},"content":"// Enum /Script/FortniteGame.EMatchConditionMutatorTeamStatus\nenum class EMatchConditionMutatorTeamStatus : uint8_t\n{\n\tNone = 0,\n\tLost = 1,\n\tEMatchConditionMutatorTeamStatus_MAX = 2,\n\tRound = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"F_EquippableCharmLevelData","parent":"","size":"0x38","members":{"DataAsset":{"type":"void*","offset":"0x0"},"EquippableCharmLevelId":{"type":"std::uint8_t","offset":"0x8"},"ServiceId":{"type":"std::uint8_t","offset":"0x20"},"Level":{"type":"std::int32_t","offset":"0x30"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortGameplayAbility_LaunchBarnTowel","parent":"UFortGameplayAbility_LaunchJetpack","size":"0xde0","members":{"pad_dd9":{"type":"uint8_t","offset":"0xdd9"}},"functions":{}}

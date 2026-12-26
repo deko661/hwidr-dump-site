@@ -1,0 +1,1 @@
+{"name":"USpecialEventMeshLeaderboardInstanceVM","parent":"UFortPerUserViewModel","size":"0x90","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"EntryVMs":{"type":"struct TArray<class USpecialEventMeshLeaderboardEntryVM*>","offset":"0x78"},"LeaderboardEnabled":{"type":"bool","offset":"0x88"},"pad_89":{"type":"uint8_t","offset":"0x89"}},"functions":{}}

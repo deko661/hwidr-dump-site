@@ -1,0 +1,1 @@
+{"name":"UScrubbedSound","parent":"USoundWave","size":"0x2d8","members":{"pad_260":{"type":"uint8_t","offset":"0x260"},"SoundWaveToScrub":{"type":"class USoundWave*","offset":"0x2d0"}},"functions":{}}

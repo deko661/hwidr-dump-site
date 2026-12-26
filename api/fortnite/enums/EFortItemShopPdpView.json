@@ -1,0 +1,1 @@
+{"name":"EFortItemShopPdpView","values":{"OfferInspect":"0","EFortItemShopPdpView_MAX":"1","NoScroll":"2"},"content":"// Enum /Script/FortniteUI.EFortItemShopPdpView\nenum class EFortItemShopPdpView : uint8_t\n{\n\tOfferInspect = 0,\n\tEFortItemShopPdpView_MAX = 1,\n\tNoScroll = 2,\n};"}

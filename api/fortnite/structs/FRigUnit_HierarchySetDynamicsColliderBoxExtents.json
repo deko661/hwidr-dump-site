@@ -1,0 +1,1 @@
+{"name":"FRigUnit_HierarchySetDynamicsColliderBoxExtents","parent":"FRigUnit_DynamicsBaseMutable","size":"0x38","members":{"DynamicsColliderComponentKey":{"type":"struct FRigComponentKey","offset":"0x10"},"Name":{"type":"struct FName","offset":"0x1c"},"Extents":{"type":"struct FVector","offset":"0x20"}},"functions":{}}

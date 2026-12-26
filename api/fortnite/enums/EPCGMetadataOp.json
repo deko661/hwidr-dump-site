@@ -1,0 +1,1 @@
+{"name":"EPCGMetadataOp","values":{"Min":"0","Sub":"1","Mul":"2","SourceValue":"3","EPCGMetadataOp_MAX":"4"},"content":"// Enum /Script/PCG.EPCGMetadataOp\nenum class EPCGMetadataOp : uint8_t\n{\n\tMin = 0,\n\tSub = 1,\n\tMul = 2,\n\tSourceValue = 3,\n\tEPCGMetadataOp_MAX = 4,\n};"}

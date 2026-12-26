@@ -1,0 +1,1 @@
+{"name":"ValidItemSlotConfiguration","parent":"","size":"0x10","members":{"ValidItemsTable":{"type":"class UDataTable*","offset":"0x0"},"TagToApplyWhenMissingItem":{"type":"struct FGameplayTag","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"}},"functions":{}}

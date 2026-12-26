@@ -1,0 +1,1 @@
+{"name":"TournamentConditionalModeRequirement","parent":"","size":"0x28","members":{"Type":{"type":"class FString","offset":"0x0"},"Mode":{"type":"class FString","offset":"0x10"},"Level":{"type":"int32_t","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"}},"functions":{}}

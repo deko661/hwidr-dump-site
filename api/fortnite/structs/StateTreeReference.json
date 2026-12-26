@@ -1,0 +1,1 @@
+{"name":"StateTreeReference","parent":"","size":"0x28","members":{"StateTree":{"type":"class UStateTree*","offset":"0x0"},"Parameters":{"type":"struct FInstancedPropertyBag","offset":"0x8"},"PropertyOverrides":{"type":"struct TArray<struct FGuid>","offset":"0x18"}},"functions":{}}

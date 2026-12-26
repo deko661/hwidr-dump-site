@@ -1,0 +1,1 @@
+{"name":"ALandscape","parent":"ALandscapeProxy","size":"0x698","members":{"pad_688":{"type":"uint8_t","offset":"0x688"},"bGrassEnabled":{"type":"bool","offset":"0x690"},"pad_691":{"type":"uint8_t","offset":"0x691"}},"functions":{}}

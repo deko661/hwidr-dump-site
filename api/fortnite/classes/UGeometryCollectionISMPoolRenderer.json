@@ -1,0 +1,1 @@
+{"name":"UGeometryCollectionISMPoolRenderer","parent":"UObject","size":"0xe0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CachedISMPoolComponent":{"type":"class UISMPoolComponent*","offset":"0x30"},"LocalISMPoolComponent":{"type":"class UISMPoolComponent*","offset":"0x38"},"pad_40":{"type":"uint8_t","offset":"0x40"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortAthenaBTServiceTokenQueryAction","values":{"None":"0","ReleaseToken":"1","DoNotExecute":"2","ExecuteOnExit":"3"},"content":"// Enum /Script/FortniteAIServer.EFortAthenaBTServiceTokenQueryAction\nenum class EFortAthenaBTServiceTokenQueryAction : uint8_t\n{\n\tNone = 0,\n\tReleaseToken = 1,\n\tDoNotExecute = 2,\n\tExecuteOnExit = 3,\n};"}

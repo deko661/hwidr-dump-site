@@ -1,0 +1,1 @@
+{"name":"UPersistenceFrameworkServiceSettings_InventoryService","parent":"UPersistenceFrameworkServiceSettingsBase","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"VkProjectId":{"type":"class FString","offset":"0x38"}},"functions":{}}

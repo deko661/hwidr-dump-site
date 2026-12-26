@@ -1,0 +1,1 @@
+{"name":"EVLAEntropyCoding","values":{"CAVLC":"0","EVLAEntropyCoding_MAX":"1","JPEG":"2"},"content":"// Enum /Script/VLACaptureRuntime.EVLAEntropyCoding\nenum class EVLAEntropyCoding : uint8_t\n{\n\tCAVLC = 0,\n\tEVLAEntropyCoding_MAX = 1,\n\tJPEG = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"PunchCardGroup","parent":"","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"QuestViews":{"type":"struct TArray<struct FCachedQuestViewHandle>","offset":"0x10"},"LockedQuests":{"type":"struct TArray<struct FLockedQuestRuntimeData>","offset":"0x20"}},"functions":{}}

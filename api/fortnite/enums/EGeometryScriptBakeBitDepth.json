@@ -1,0 +1,1 @@
+{"name":"EGeometryScriptBakeBitDepth","values":{"ChannelBits8":"0","EGeometryScriptBakeBitDepth_MAX":"1","None":"2"},"content":"// Enum /Script/GeometryScriptingCore.EGeometryScriptBakeBitDepth\nenum class EGeometryScriptBakeBitDepth : uint8_t\n{\n\tChannelBits8 = 0,\n\tEGeometryScriptBakeBitDepth_MAX = 1,\n\tNone = 2,\n};"}

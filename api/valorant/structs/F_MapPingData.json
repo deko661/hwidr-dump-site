@@ -1,0 +1,1 @@
+{"name":"F_MapPingData","parent":"","size":"0x10","members":{"PingEffect":{"type":"void*","offset":"0x0"},"IconImage":{"type":"void*","offset":"0x8"}},"functions":{}}

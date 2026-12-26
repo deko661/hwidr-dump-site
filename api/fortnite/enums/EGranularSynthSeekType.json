@@ -1,0 +1,1 @@
+{"name":"EGranularSynthSeekType","values":{"FromBeginning":"0","Count":"3","FilterFrequency":"2"},"content":"// Enum /Script/Synthesis.EGranularSynthSeekType\nenum class EGranularSynthSeekType : uint8_t\n{\n\tFromBeginning = 0,\n\tCount = 1,\n\tFilterFrequency = 2,\n\tCount = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EBuildingStairsRailing","values":{"None":"0","Full":"1","Regular":"2","Special":"3"},"content":"// Enum /Script/FortniteAI.EBuildingStairsRailing\nenum class EBuildingStairsRailing : uint8_t\n{\n\tNone = 0,\n\tFull = 1,\n\tRegular = 2,\n\tSpecial = 3,\n};"}

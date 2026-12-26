@@ -1,0 +1,1 @@
+{"name":"AnimNodeData","parent":"","size":"0x28","members":{"AnimClassInterface":{"type":"struct TScriptInterface<class UObject>","offset":"0x0"},"Entries":{"type":"struct TArray<uint32_t>","offset":"0x10"},"NodeIndex":{"type":"int32_t","offset":"0x20"},"Flags":{"type":"uint32_t","offset":"0x24"}},"functions":{}}

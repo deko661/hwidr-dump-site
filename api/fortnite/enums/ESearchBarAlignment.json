@@ -1,0 +1,1 @@
+{"name":"ESearchBarAlignment","values":{"None":"0","Right":"1","IOS":"2","Generic":"3"},"content":"// Enum /Script/FortniteUI.ESearchBarAlignment\nenum class ESearchBarAlignment : uint8_t\n{\n\tNone = 0,\n\tRight = 1,\n\tIOS = 2,\n\tGeneric = 3,\n};"}

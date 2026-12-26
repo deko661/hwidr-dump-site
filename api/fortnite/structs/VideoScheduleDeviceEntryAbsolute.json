@@ -1,0 +1,1 @@
+{"name":"VideoScheduleDeviceEntryAbsolute","parent":"","size":"0x30","members":{"IsoStartTime":{"type":"class FString","offset":"0x0"},"VUID":{"type":"class FString","offset":"0x10"},"DurationSeconds":{"type":"int32_t","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"},"Sequence":{"type":"class ULevelSequence*","offset":"0x28"}},"functions":{}}

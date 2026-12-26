@@ -1,0 +1,1 @@
+{"name":"E_EExposedFieldType","values":{"Invalid":"0","Property":"1","Function":"2","EExposedFieldType_MAX":"3"},"content":"// Object index 18523\n    enum class E_EExposedFieldType : std::uint8_t\n    {\n        Invalid = 0,\n        Property = 1,\n        Function = 2,\n        EExposedFieldType_MAX = 3,\n    };"}

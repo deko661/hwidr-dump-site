@@ -1,0 +1,1 @@
+{"name":"EFortTargetSelectionShape","values":{"Sphere":"0","Box":"1","Line":"2","Custom":"3","EFortTargetSelectionShape_MAX":"4"},"content":"// Enum /Script/FortniteGame.EFortTargetSelectionShape\nenum class EFortTargetSelectionShape : uint8_t\n{\n\tSphere = 0,\n\tBox = 1,\n\tLine = 2,\n\tCustom = 3,\n\tEFortTargetSelectionShape_MAX = 4,\n};"}

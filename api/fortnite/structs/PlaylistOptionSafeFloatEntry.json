@@ -1,0 +1,1 @@
+{"name":"PlaylistOptionSafeFloatEntry","parent":"","size":"0x38","members":{"Value":{"type":"struct FSafeFloat","offset":"0x0"},"DisplayName":{"type":"class FText","offset":"0x8"},"GrantedContextTags":{"type":"struct FGameplayTagContainer","offset":"0x18"}},"functions":{}}

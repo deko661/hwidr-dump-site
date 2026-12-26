@@ -1,0 +1,1 @@
+{"name":"URadioContentSourceItemDefinition","parent":"UFortAccountItemDefinition","size":"0x140","members":{"pad_110":{"type":"uint8_t","offset":"0x110"},"ResourceID":{"type":"class FString","offset":"0x128"},"MediaSource":{"type":"class UFortStreamMediaSource*","offset":"0x138"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"JunoAwesomeUpgradeRequirements","parent":"","size":"0x20","members":{"ResourceCostList":{"type":"struct TArray<struct FJunoAwesomeUpgradeResourceCost>","offset":"0x0"},"UpgradeStageTracker":{"type":"struct FJunoAwesomeUpgradeStageTracker","offset":"0x10"}},"functions":{}}

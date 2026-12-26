@@ -1,0 +1,1 @@
+{"name":"FUint8RangeNetSerializerConfig","parent":"FNetSerializerConfig","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"LowerBound":{"type":"uint8_t","offset":"0x10"},"UpperBound":{"type":"uint8_t","offset":"0x11"},"BitCount":{"type":"uint8_t","offset":"0x12"},"pad_13":{"type":"uint8_t","offset":"0x13"}},"functions":{}}

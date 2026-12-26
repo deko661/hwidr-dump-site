@@ -1,0 +1,1 @@
+{"name":"E_ENDISkelMesh_AdjacencyTriangleIndexFormat","values":{"Full":"0","Half":"1","ENDISkelMesh_MAX":"2"},"content":"// Object index 14762\n    enum class E_ENDISkelMesh_AdjacencyTriangleIndexFormat : std::uint8_t\n    {\n        Full = 0,\n        Half = 1,\n        ENDISkelMesh_MAX = 2,\n    };"}

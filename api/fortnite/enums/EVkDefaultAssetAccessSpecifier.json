@@ -1,0 +1,1 @@
+{"name":"EVkDefaultAssetAccessSpecifier","values":{"Private":"0","Default":"1","OnEviction":"0","Other":"2"},"content":"// Enum /Script/VkEngineTypes.EVkDefaultAssetAccessSpecifier\nenum class EVkDefaultAssetAccessSpecifier : uint8_t\n{\n\tPrivate = 0,\n\tDefault = 1,\n\tOnEviction = 0,\n\tOther = 2,\n};"}

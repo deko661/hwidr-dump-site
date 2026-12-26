@@ -1,0 +1,1 @@
+{"name":"FBindableObject","parent":"FBindableValueBase","size":"0x20","members":{"ObjectClass":{"type":"class UObject*","offset":"0x10"},"ConstantValue":{"type":"class UObject*","offset":"0x18"}},"functions":{}}

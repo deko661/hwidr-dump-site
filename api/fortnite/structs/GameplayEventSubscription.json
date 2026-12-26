@@ -1,0 +1,1 @@
+{"name":"GameplayEventSubscription","parent":"","size":"0x70","members":{"Object":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"EventDescriptor":{"type":"struct FMemberReference","offset":"0x20"},"EventHandle":{"type":"struct FGameplayEventListenerHandle","offset":"0x50"},"pad_6c":{"type":"uint8_t","offset":"0x6c"}},"functions":{}}

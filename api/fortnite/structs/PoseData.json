@@ -1,0 +1,1 @@
+{"name":"PoseData","parent":"","size":"0x20","members":{"LocalSpacePose":{"type":"struct TArray<struct FTransform>","offset":"0x0"},"CurveData":{"type":"struct TArray<float>","offset":"0x10"}},"functions":{}}

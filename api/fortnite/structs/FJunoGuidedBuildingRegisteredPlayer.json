@@ -1,0 +1,1 @@
+{"name":"FJunoGuidedBuildingRegisteredPlayer","parent":"FFastArraySerializerItem","size":"0x14","members":{"PlayerState":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0xc"}},"functions":{}}

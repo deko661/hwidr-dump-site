@@ -1,0 +1,1 @@
+{"name":"AFortLevelScriptActor","parent":"ALevelScriptActor","size":"0x290","members":{"pad_279":{"type":"uint8_t","offset":"0x279"},"pad_289":{"type":"uint8_t","offset":"0x289"},"bWorldReadyCalled":{"type":"bool","offset":"0x288"}},"functions":{}}

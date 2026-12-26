@@ -1,0 +1,1 @@
+{"name":"FSproutNeighborhoodKnowledgeEntry","parent":"FFastArraySerializerItem","size":"0x70","members":{"pad_c":{"type":"uint8_t","offset":"0xc"},"KnowledgeValue":{"type":"struct FSproutNeighborhoodKnowledge","offset":"0x10"}},"functions":{}}

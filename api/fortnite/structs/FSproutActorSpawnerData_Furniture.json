@@ -1,0 +1,1 @@
+{"name":"FSproutActorSpawnerData_Furniture","parent":"FSproutActorSpawnerDataBase","size":"0xe8","members":{"Category":{"type":"class FString","offset":"0xd0"},"Price":{"type":"int32_t","offset":"0xe0"},"bOnSale":{"type":"bool","offset":"0xe4"},"pad_e5":{"type":"uint8_t","offset":"0xe5"}},"functions":{}}

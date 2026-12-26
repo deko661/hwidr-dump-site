@@ -1,0 +1,1 @@
+{"name":"EPlaneCutToolActions","values":{"NoAction":"0","FlipPlane":"1","ControlPointsOnly":"2","UniformSpacingAlongCurve":"3"},"content":"// Enum /Script/MeshModelingToolsExp.EPlaneCutToolActions\nenum class EPlaneCutToolActions : uint8_t\n{\n\tNoAction = 0,\n\tFlipPlane = 1,\n\tControlPointsOnly = 2,\n\tUniformSpacingAlongCurve = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"GameplayMessageUIGameplayTags","parent":"","size":"0x20","members":{"UIGameplayTags":{"type":"struct FGameplayTagContainer","offset":"0x0"}},"functions":{}}

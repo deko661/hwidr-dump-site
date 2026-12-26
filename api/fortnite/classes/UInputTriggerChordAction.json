@@ -1,0 +1,1 @@
+{"name":"UInputTriggerChordAction","parent":"UInputTrigger","size":"0x58","members":{"ChordAction":{"type":"class UInputAction*","offset":"0x50"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UCatalogMessaging","parent":"UPrimaryDataAsset","size":"0x60","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"StoreToast_Header":{"type":"uint8_t>","offset":"0x30"},"StoreToast_Body":{"type":"uint8_t>","offset":"0x40"},"Banners":{"type":"uint8_t>","offset":"0x50"}},"functions":{}}

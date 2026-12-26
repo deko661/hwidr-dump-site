@@ -1,0 +1,1 @@
+{"name":"StyleSheetSettings","parent":"","size":"0x30","members":{"Description":{"type":"class FString","offset":"0x0"},"StylableWidgetClasses":{"type":"struct TArray<class UWidget*>","offset":"0x10"},"StylableSlotClasses":{"type":"struct TArray<class UPanelSlot*>","offset":"0x20"}},"functions":{}}

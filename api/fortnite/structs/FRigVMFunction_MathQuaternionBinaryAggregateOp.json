@@ -1,0 +1,1 @@
+{"name":"FRigVMFunction_MathQuaternionBinaryAggregateOp","parent":"FRigVMFunction_MathQuaternionBase","size":"0x70","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"A":{"type":"struct FQuat","offset":"0x10"},"B":{"type":"struct FQuat","offset":"0x30"},"Result":{"type":"struct FQuat","offset":"0x50"}},"functions":{}}

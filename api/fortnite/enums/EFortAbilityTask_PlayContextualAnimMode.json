@@ -1,0 +1,1 @@
+{"name":"EFortAbilityTask_PlayContextualAnimMode","values":{"StartContextualAnim":"0","EFortAbilityTask_MAX":"1","XP":"2"},"content":"// Enum /Script/FortniteGame.EFortAbilityTask_PlayContextualAnimMode\nenum class EFortAbilityTask_PlayContextualAnimMode : uint8_t\n{\n\tStartContextualAnim = 0,\n\tEFortAbilityTask_MAX = 1,\n\tXP = 2,\n};"}

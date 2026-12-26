@@ -1,0 +1,1 @@
+{"name":"E_EHUDGlobalsScreenType","values":{"Count":"0","EHUDGlobalsScreenType_MAX":"1"},"content":"// Object index 18332\n    enum class E_EHUDGlobalsScreenType : std::uint8_t\n    {\n        Count = 0,\n        EHUDGlobalsScreenType_MAX = 1,\n    };"}

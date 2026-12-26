@@ -1,0 +1,1 @@
+{"name":"PickupStreamEntry","parent":"","size":"0x18","members":{"PickupWidget":{"type":"class UUserWidget*","offset":"0x0"},"pad_8":{"type":"uint8_t","offset":"0x8"}},"functions":{}}

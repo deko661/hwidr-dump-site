@@ -1,0 +1,1 @@
+{"name":"EventHandleAndCountPair","parent":"","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"WeightSortedActorEntries":{"type":"struct TArray<struct FTriggeredSpawnActorEntry>","offset":"0x28"},"pad_38":{"type":"uint8_t","offset":"0x38"}},"functions":{}}

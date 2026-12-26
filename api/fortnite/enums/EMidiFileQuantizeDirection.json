@@ -1,0 +1,1 @@
+{"name":"EMidiFileQuantizeDirection","values":{"Nearest":"0","Down":"1","Downbeat":"2","Normal":"3"},"content":"// Enum /Script/HarmonixMidi.EMidiFileQuantizeDirection\nenum class EMidiFileQuantizeDirection : uint8_t\n{\n\tNearest = 0,\n\tDown = 1,\n\tDownbeat = 2,\n\tNormal = 3,\n};"}

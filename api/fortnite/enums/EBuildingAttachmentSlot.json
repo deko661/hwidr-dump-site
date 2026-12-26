@@ -1,0 +1,1 @@
+{"name":"EBuildingAttachmentSlot","values":{"SLOT_Floor":"0","SLOT_Ceiling":"1","SLOT_MAX":"2","Default":"4"},"content":"// Enum /Script/FortniteGame.EBuildingAttachmentSlot\nenum class EBuildingAttachmentSlot : uint8_t\n{\n\tSLOT_Floor = 0,\n\tSLOT_Ceiling = 1,\n\tSLOT_MAX = 2,\n\tDefault = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"TransformMeshesTarget","parent":"","size":"0x10","members":{"TransformProxy":{"type":"class UTransformProxy*","offset":"0x0"},"TransformGizmo":{"type":"class UCombinedTransformGizmo*","offset":"0x8"}},"functions":{}}

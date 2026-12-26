@@ -1,0 +1,1 @@
+{"name":"USunRose_Zeus_Weapon_Hand_AnimInstance","parent":"UFortWeaponAnimInstance","size":"0x3b0","members":{"pad_388":{"type":"uint8_t","offset":"0x388"},"bIsThrow":{"type":"bool","offset":"0x390"},"pad_391":{"type":"uint8_t","offset":"0x391"},"LightningThrowMontageName":{"type":"class FString","offset":"0x398"},"pad_3a8":{"type":"uint8_t","offset":"0x3a8"}},"functions":{}}

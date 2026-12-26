@@ -1,0 +1,1 @@
+{"name":"FPointDamageEvent","parent":"FDamageEvent","size":"0x128","members":{"Damage":{"type":"float","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"},"ShotDirection":{"type":"struct FVector_NetQuantizeNormal","offset":"0x18"},"HitInfo":{"type":"struct FHitResult","offset":"0x30"}},"functions":{}}

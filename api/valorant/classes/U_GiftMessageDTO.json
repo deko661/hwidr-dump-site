@@ -1,0 +1,1 @@
+{"name":"U_GiftMessageDTO","parent":"","size":"0x50","members":{"UnknownData_0":{"type":"std::uint8_t","offset":""},"GiftID":{"type":"std::uint8_t","offset":"0x30"},"MessageType":{"type":"std::uint8_t","offset":"0x40"},"UnknownData_1":{"type":"std::uint8_t","offset":""},"CreatedAt":{"type":"std::uint8_t","offset":"0x48"}},"functions":{}}

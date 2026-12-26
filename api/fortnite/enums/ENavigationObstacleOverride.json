@@ -1,0 +1,1 @@
+{"name":"ENavigationObstacleOverride","values":{"UseMeshSettings":"0","ForceDisabled":"1","ENavigationObstacleOverride_MAX":"2"},"content":"// Enum /Script/FortniteAI.ENavigationObstacleOverride\nenum class ENavigationObstacleOverride : uint8_t\n{\n\tUseMeshSettings = 0,\n\tForceDisabled = 1,\n\tENavigationObstacleOverride_MAX = 2,\n};"}

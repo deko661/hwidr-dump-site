@@ -1,0 +1,1 @@
+{"name":"ESnapshotSourceMode","values":{"NamedSnapshot":"0","ESnapshotSourceMode_MAX":"1","Inner":"2"},"content":"// Enum /Script/AnimGraphRuntime.ESnapshotSourceMode\nenum class ESnapshotSourceMode : uint8_t\n{\n\tNamedSnapshot = 0,\n\tESnapshotSourceMode_MAX = 1,\n\tInner = 2,\n};"}

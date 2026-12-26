@@ -1,0 +1,1 @@
+{"name":"UFortSettingsDeadzoneExtension","parent":"UFortSettingDetailExtension","size":"0x350","members":{"DeadzoneDisplay":{"type":"class UImage*","offset":"0x310"},"CrosshairDisplay":{"type":"class UImage*","offset":"0x318"},"pad_320":{"type":"uint8_t","offset":"0x320"}},"functions":{}}

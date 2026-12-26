@@ -1,0 +1,1 @@
+{"name":"E_ENiagaraScriptContextStaticSwitch","values":{"System":"0","Emitter":"1","Particle":"2","ENiagaraScriptContextStaticSwitch_MAX":"3"},"content":"// Object index 14746\n    enum class E_ENiagaraScriptContextStaticSwitch : std::uint8_t\n    {\n        System = 0,\n        Emitter = 1,\n        Particle = 2,\n        ENiagaraScriptContextStaticSwitch_MAX = 3,\n    };"}

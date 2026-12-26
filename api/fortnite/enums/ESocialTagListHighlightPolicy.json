@@ -1,0 +1,1 @@
+{"name":"ESocialTagListHighlightPolicy","values":{"All":"0","LocalUser":"1","ESocialTagListHighlightPolicy_MAX":"2","LockedByBattlePass":"4"},"content":"// Enum /Script/FortniteUI.ESocialTagListHighlightPolicy\nenum class ESocialTagListHighlightPolicy : uint8_t\n{\n\tAll = 0,\n\tLocalUser = 1,\n\tESocialTagListHighlightPolicy_MAX = 2,\n\tLockedByBattlePass = 4,\n};"}

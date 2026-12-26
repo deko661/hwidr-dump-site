@@ -1,0 +1,1 @@
+{"name":"WarEffortFundingOptionData","parent":"","size":"0x10","members":{"OptionTag":{"type":"struct FGameplayTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"CurrentFundingAmount":{"type":"int64_t","offset":"0x8"}},"functions":{}}

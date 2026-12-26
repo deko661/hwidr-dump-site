@@ -1,0 +1,1 @@
+{"name":"EFortRewardItemType","values":{"RewardedBadges":"0","RewardedItems":"1","EFortRewardItemType_MAX":"2","BattleLabServerCreate":"4"},"content":"// Enum /Script/FortniteUI.EFortRewardItemType\nenum class EFortRewardItemType : uint8_t\n{\n\tRewardedBadges = 0,\n\tRewardedItems = 1,\n\tEFortRewardItemType_MAX = 2,\n\tBattleLabServerCreate = 4,\n};"}

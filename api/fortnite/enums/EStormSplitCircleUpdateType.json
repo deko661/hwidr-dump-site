@@ -1,0 +1,1 @@
+{"name":"EStormSplitCircleUpdateType","values":{"SplitDecided":"0","Closed":"1","EStormSplitCircleUpdateType_MAX":"2","Idle":"4"},"content":"// Enum /Script/YokeHopTrumpetRuntime.EStormSplitCircleUpdateType\nenum class EStormSplitCircleUpdateType : uint8_t\n{\n\tSplitDecided = 0,\n\tClosed = 1,\n\tEStormSplitCircleUpdateType_MAX = 2,\n\tIdle = 4,\n};"}

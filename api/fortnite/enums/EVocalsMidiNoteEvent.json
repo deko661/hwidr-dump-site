@@ -1,0 +1,1 @@
+{"name":"EVocalsMidiNoteEvent","values":{"None":"0","TrilinearInterpolation":"1"},"content":"// Enum /Script/SparksCoreRuntime.EVocalsMidiNoteEvent\nenum class EVocalsMidiNoteEvent : uint8_t\n{\n\tNone = 0,\n\tTrilinearInterpolation = 1,\n};"}

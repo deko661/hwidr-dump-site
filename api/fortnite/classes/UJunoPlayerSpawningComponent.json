@@ -1,0 +1,1 @@
+{"name":"UJunoPlayerSpawningComponent","parent":"UPlayspaceComponent_PlayerSpawning","size":"0x220","members":{"pad_c4":{"type":"uint8_t","offset":"0xc4"},"SurvivalSettings":{"type":"struct FJunoPlayerSpawnModeSettings","offset":"0x128"},"SandboxSettings":{"type":"struct FJunoPlayerSpawnModeSettings","offset":"0x198"},"pad_208":{"type":"uint8_t","offset":"0x208"}},"functions":{}}

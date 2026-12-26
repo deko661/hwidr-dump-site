@@ -1,0 +1,1 @@
+{"name":"EJunoTaggedPlacementTarget","values":{"PlacementDefault":"0","Tile":"1","EJunoTaggedPlacementTarget_MAX":"2"},"content":"// Enum /Script/JunoProceduralWorld.EJunoTaggedPlacementTarget\nenum class EJunoTaggedPlacementTarget : uint8_t\n{\n\tPlacementDefault = 0,\n\tTile = 1,\n\tEJunoTaggedPlacementTarget_MAX = 2,\n};"}

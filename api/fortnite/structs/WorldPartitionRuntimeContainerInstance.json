@@ -1,0 +1,1 @@
+{"name":"WorldPartitionRuntimeContainerInstance","parent":"","size":"0x14","members":{"ActorGuid":{"type":"struct FGuid","offset":"0x0"},"ContainerPackage":{"type":"struct FName","offset":"0x10"}},"functions":{}}

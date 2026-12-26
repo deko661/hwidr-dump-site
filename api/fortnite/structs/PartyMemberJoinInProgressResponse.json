@@ -1,0 +1,1 @@
+{"name":"PartyMemberJoinInProgressResponse","parent":"","size":"0x48","members":{"Requester":{"type":"struct FUniqueNetIdRepl","offset":"0x0"},"RequestTime":{"type":"int64_t","offset":"0x30"},"ResponseTime":{"type":"int64_t","offset":"0x38"},"DenialReason":{"type":"uint8_t","offset":"0x40"},"pad_41":{"type":"uint8_t","offset":"0x41"}},"functions":{}}

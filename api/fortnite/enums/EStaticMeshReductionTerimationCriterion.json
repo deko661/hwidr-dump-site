@@ -1,0 +1,1 @@
+{"name":"EStaticMeshReductionTerimationCriterion","values":{"Triangles":"0","Any":"1","SLT_WorldLocked":"2","SLT_FaceLocked":"3"},"content":"// Enum /Script/Engine.EStaticMeshReductionTerimationCriterion\nenum class EStaticMeshReductionTerimationCriterion : uint8_t\n{\n\tTriangles = 0,\n\tAny = 1,\n\tSLT_WorldLocked = 2,\n\tSLT_FaceLocked = 3,\n};"}

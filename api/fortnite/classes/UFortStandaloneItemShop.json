@@ -1,0 +1,1 @@
+{"name":"UFortStandaloneItemShop","parent":"UFortStandaloneFrontendTabs","size":"0x5f0","members":{"pad_5d8":{"type":"uint8_t","offset":"0x5d8"},"ActivatableContent_MtxStore":{"type":"class UFortMtxStoreRootBase*","offset":"0x5e0"},"ActivatableContent_MPItemShop":{"type":"class UFortMPItemShopScreen*","offset":"0x5e8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FAnimNode_BlendSpaceEvaluator","parent":"FAnimNode_BlendSpacePlayer","size":"0x80","members":{"NormalizedTime":{"type":"float","offset":"0x78"},"bTeleportToNormalizedTime":{"type":"bool","offset":"0x7c"},"pad_7d":{"type":"uint8_t","offset":"0x7d"}},"functions":{}}

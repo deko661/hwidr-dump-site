@@ -1,0 +1,1 @@
+{"name":"FAudioAnalysisParameterVector","parent":"FAudioAnalysisParameterBase","size":"0xd0","members":{"pad_a2":{"type":"uint8_t","offset":"0xa2"},"VectorCount":{"type":"int32_t","offset":"0xb0"},"pad_b4":{"type":"uint8_t","offset":"0xb4"},"GeneratedParamNames":{"type":"struct TArray<class FString>","offset":"0xb8"},"pad_c8":{"type":"uint8_t","offset":"0xc8"}},"functions":{}}

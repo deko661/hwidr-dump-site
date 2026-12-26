@@ -1,0 +1,1 @@
+{"name":"EGeometryScriptUVOverlapRepairMethod","values":{"Split":"0","EGeometryScriptUVOverlapRepairMethod_MAX":"1","TriangleCount":"2"},"content":"// Enum /Script/GeometryScriptingCore.EGeometryScriptUVOverlapRepairMethod\nenum class EGeometryScriptUVOverlapRepairMethod : uint8_t\n{\n\tSplit = 0,\n\tEGeometryScriptUVOverlapRepairMethod_MAX = 1,\n\tTriangleCount = 2,\n};"}

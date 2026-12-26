@@ -1,0 +1,1 @@
+{"name":"LKFSNRTChannelData","parent":"","size":"0x20","members":{"AggregateStats":{"type":"struct FLKFSNRTAggregateStats","offset":"0x0"},"LoudnessArray":{"type":"struct TArray<struct FLKFSNRTResults>","offset":"0x8"},"LoudnessInterval":{"type":"struct FFloatInterval","offset":"0x18"}},"functions":{}}

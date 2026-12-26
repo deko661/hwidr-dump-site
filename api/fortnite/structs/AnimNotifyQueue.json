@@ -1,0 +1,1 @@
+{"name":"AnimNotifyQueue","parent":"","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"AnimNotifies":{"type":"struct TArray<struct FAnimNotifyEventReference>","offset":"0x10"},"UnfilteredMontageAnimNotifies":{"type":"uint8_t>","offset":"0x20"},"World":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x30"}},"functions":{}}

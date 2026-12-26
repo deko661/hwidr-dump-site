@@ -1,0 +1,1 @@
+{"name":"FBuildingCategoryOptionData","parent":"FRadialOptionData","size":"0xf0","members":{"BuildingType":{"type":"uint8_t","offset":"0xe0"},"pad_e1":{"type":"uint8_t","offset":"0xe1"}},"functions":{}}

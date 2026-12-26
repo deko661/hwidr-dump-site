@@ -1,0 +1,1 @@
+{"name":"EJunoMinifigRotationMode","values":{"NoRotation":"0","CurveRotateToMovingTarget":"1","EJunoMinifigRotationMode_MAX":"2","Include":"4"},"content":"// Enum /Script/JunoGameNative.EJunoMinifigRotationMode\nenum class EJunoMinifigRotationMode : uint8_t\n{\n\tNoRotation = 0,\n\tCurveRotateToMovingTarget = 1,\n\tEJunoMinifigRotationMode_MAX = 2,\n\tInclude = 4,\n};"}

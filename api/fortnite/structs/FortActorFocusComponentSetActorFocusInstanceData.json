@@ -1,0 +1,1 @@
+{"name":"FortActorFocusComponentSetActorFocusInstanceData","parent":"","size":"0x10","members":{"Actor":{"type":"class AActor*","offset":"0x0"},"FocusActor":{"type":"class AActor*","offset":"0x8"}},"functions":{}}

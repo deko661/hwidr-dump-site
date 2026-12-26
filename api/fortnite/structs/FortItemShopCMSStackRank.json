@@ -1,0 +1,1 @@
+{"name":"FortItemShopCMSStackRank","parent":"","size":"0x10","members":{"StartDate":{"type":"struct FDateTime","offset":"0x0"},"StackRankValue":{"type":"int32_t","offset":"0x8"},"ProductTag":{"type":"struct FGameplayTag","offset":"0xc"}},"functions":{}}

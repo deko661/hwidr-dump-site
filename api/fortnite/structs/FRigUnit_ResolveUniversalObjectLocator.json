@@ -1,0 +1,1 @@
+{"name":"FRigUnit_ResolveUniversalObjectLocator","parent":"FRigUnit_AnimNextBase","size":"0x20","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Locator":{"type":"struct FUniversalObjectLocator","offset":"0x8"},"Object":{"type":"class UObject*","offset":"0x18"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortBangSize","values":{"XXS":"0","S":"1","L":"2","EFortBangSize_MAX":"3"},"content":"// Enum /Script/FortniteUI.EFortBangSize\nenum class EFortBangSize : uint8_t\n{\n\tXXS = 0,\n\tS = 1,\n\tL = 2,\n\tEFortBangSize_MAX = 3,\n};"}

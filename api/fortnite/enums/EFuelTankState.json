@@ -1,0 +1,1 @@
+{"name":"EFuelTankState","values":{"Empty":"0","RegularFuel":"1","EFuelTankState_MAX":"2","Default":"4"},"content":"// Enum /Script/FortniteUI.EFuelTankState\nenum class EFuelTankState : uint8_t\n{\n\tEmpty = 0,\n\tRegularFuel = 1,\n\tEFuelTankState_MAX = 2,\n\tDefault = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"LiteRichTextTags","parent":"","size":"0x20","members":{"TextTags":{"type":"uint8_t>","offset":"0x0"},"IconTags":{"type":"uint8_t>","offset":"0x10"}},"functions":{}}

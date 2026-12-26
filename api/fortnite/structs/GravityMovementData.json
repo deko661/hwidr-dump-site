@@ -1,0 +1,1 @@
+{"name":"GravityMovementData","parent":"","size":"0x14","members":{"GravityZScale":{"type":"float","offset":"0x0"},"VehicleGravityZScale":{"type":"float","offset":"0x4"},"JumpZVelocityOverride":{"type":"float","offset":"0x8"},"JumpHorizontalAccelerationOverride":{"type":"float","offset":"0xc"},"JumpHorizontalVelocityOverride":{"type":"float","offset":"0x10"}},"functions":{}}

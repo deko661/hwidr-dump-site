@@ -1,0 +1,1 @@
+{"name":"EFreeDroneFocusMode","values":{"Manual":"0","Target":"1","Daily":"2","EFriendChestTimePeriod_MAX":"3"},"content":"// Enum /Script/FortniteGame.EFreeDroneFocusMode\nenum class EFreeDroneFocusMode : uint8_t\n{\n\tManual = 0,\n\tTarget = 1,\n\tDaily = 2,\n\tEFriendChestTimePeriod_MAX = 3,\n};"}

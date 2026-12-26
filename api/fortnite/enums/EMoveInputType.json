@@ -1,0 +1,1 @@
+{"name":"EMoveInputType","values":{"Invalid":"0","Velocity":"1","EMoveInputType_MAX":"2"},"content":"// Enum /Script/Mover.EMoveInputType\nenum class EMoveInputType : uint8_t\n{\n\tInvalid = 0,\n\tVelocity = 1,\n\tEMoveInputType_MAX = 2,\n};"}

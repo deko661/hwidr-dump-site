@@ -1,0 +1,1 @@
+{"name":"EAnimNextModuleEventDependencyOrdering","values":{"Before":"0","EAnimNextModuleEventDependencyOrdering_MAX":"1","Predicted":"2"},"content":"// Enum /Script/UAF.EAnimNextModuleEventDependencyOrdering\nenum class EAnimNextModuleEventDependencyOrdering : uint8_t\n{\n\tBefore = 0,\n\tEAnimNextModuleEventDependencyOrdering_MAX = 1,\n\tPredicted = 2,\n};"}

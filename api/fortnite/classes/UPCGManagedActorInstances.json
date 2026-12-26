@@ -1,0 +1,1 @@
+{"name":"UPCGManagedActorInstances","parent":"UPCGManagedActors","size":"0x70","members":{"GeneratedInstances":{"type":"struct TSet<uint8_t>","offset":"0x60"}},"functions":{}}

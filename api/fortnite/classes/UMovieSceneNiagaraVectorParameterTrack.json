@@ -1,0 +1,1 @@
+{"name":"UMovieSceneNiagaraVectorParameterTrack","parent":"UMovieSceneNiagaraParameterTrack","size":"0x130","members":{"pad_120":{"type":"uint8_t","offset":"0x120"},"ChannelsUsed":{"type":"int32_t","offset":"0x128"},"pad_12c":{"type":"uint8_t","offset":"0x12c"}},"functions":{}}

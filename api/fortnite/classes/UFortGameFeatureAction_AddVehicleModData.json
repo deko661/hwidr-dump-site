@@ -1,0 +1,1 @@
+{"name":"UFortGameFeatureAction_AddVehicleModData","parent":"UGameFeatureAction","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"VehicleMods":{"type":"struct TArray<struct FFortGameFeatureActionParameters_AddVehicleModData>","offset":"0x28"}},"functions":{}}

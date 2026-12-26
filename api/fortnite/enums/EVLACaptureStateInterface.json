@@ -1,0 +1,1 @@
+{"name":"EVLACaptureStateInterface","values":{"Idle":"0","Stopping":"1","EVLACaptureStateInterface_MAX":"2","None":"256"},"content":"// Enum /Script/VLACaptureInterface.EVLACaptureStateInterface\nenum class EVLACaptureStateInterface : uint16_t\n{\n\tIdle = 0,\n\tStopping = 1,\n\tEVLACaptureStateInterface_MAX = 2,\n\tNone = 256,\n};"}

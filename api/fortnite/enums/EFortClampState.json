@@ -1,0 +1,1 @@
+{"name":"EFortClampState","values":{"NoClamp":"0","MaxClamp":"1","CurrentActionState":"2","EFortCosmeticPreviewActionState_MAX":"3"},"content":"// Enum /Script/FortniteUI.EFortClampState\nenum class EFortClampState : uint8_t\n{\n\tNoClamp = 0,\n\tMaxClamp = 1,\n\tCurrentActionState = 2,\n\tEFortCosmeticPreviewActionState_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"MovieSceneEvaluationMetaData","parent":"","size":"0x20","members":{"ActiveSequences":{"type":"struct TArray<struct FMovieSceneSequenceID>","offset":"0x0"},"ActiveEntities":{"type":"struct TArray<struct FMovieSceneOrderedEvaluationKey>","offset":"0x10"}},"functions":{}}

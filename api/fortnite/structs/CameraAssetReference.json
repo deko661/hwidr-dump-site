@@ -1,0 +1,1 @@
+{"name":"CameraAssetReference","parent":"","size":"0x38","members":{"CameraAsset":{"type":"class UCameraAsset*","offset":"0x0"},"Parameters":{"type":"struct FInstancedOverridablePropertyBag","offset":"0x8"},"ParameterOverrideGuids":{"type":"struct TArray<struct FGuid>","offset":"0x28"}},"functions":{}}

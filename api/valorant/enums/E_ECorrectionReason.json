@@ -1,0 +1,1 @@
+{"name":"E_ECorrectionReason","values":{"None":"0","Crouch":"1","Position":"2","Count":"3","ECorrectionReason_MAX":"4"},"content":"// Object index 10937\n    enum class E_ECorrectionReason : std::uint8_t\n    {\n        None = 0,\n        Crouch = 1,\n        Position = 2,\n        Count = 3,\n        ECorrectionReason_MAX = 4,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"ALandscapePatchManager","parent":"ALandscapeBlueprintBrushBase","size":"0x2a8","members":{"pad_291":{"type":"uint8_t","offset":"0x291"},"PatchComponents":{"type":"struct TArray<struct TSoftObjectPtr<class UObject>>","offset":"0x298"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UVerseRpcMockQuestFixture","parent":"UVerseRpcMockFixture","size":"0x78","members":{"PageSize":{"type":"int32_t","offset":"0x40"},"pad_44":{"type":"uint8_t","offset":"0x44"},"SealedQuestData":{"type":"struct TArray<uint8_t>","offset":"0x48"},"pad_58":{"type":"uint8_t","offset":"0x58"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EPCGClipPathOperation","values":{"Intersection":"0","EPCGClipPathOperation_MAX":"1","KMeans":"2"},"content":"// Enum /Script/PCG.EPCGClipPathOperation\nenum class EPCGClipPathOperation : uint8_t\n{\n\tIntersection = 0,\n\tEPCGClipPathOperation_MAX = 1,\n\tKMeans = 2,\n};"}

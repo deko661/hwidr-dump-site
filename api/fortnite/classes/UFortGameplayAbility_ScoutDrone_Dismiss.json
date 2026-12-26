@@ -1,0 +1,1 @@
+{"name":"UFortGameplayAbility_ScoutDrone_Dismiss","parent":"UFortGameplayAbility","size":"0xb58","members":{"DismissDelayData":{"type":"struct FScoutDroneDeferredDestructionData","offset":"0xb40"},"pad_b54":{"type":"uint8_t","offset":"0xb54"}},"functions":{}}

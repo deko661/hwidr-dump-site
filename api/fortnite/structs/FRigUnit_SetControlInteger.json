@@ -1,0 +1,1 @@
+{"name":"FRigUnit_SetControlInteger","parent":"FRigUnitMutable","size":"0x38","members":{"Control":{"type":"struct FName","offset":"0x10"},"Weight":{"type":"int32_t","offset":"0x14"},"IntegerValue":{"type":"int32_t","offset":"0x18"},"pad_1c":{"type":"uint8_t","offset":"0x1c"},"CachedControlIndex":{"type":"struct FCachedRigElement","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EExtractableCollecionState","values":{"Unknown":"0","Unlocked":"1","EExtractableCollecionState_MAX":"2","None":"256"},"content":"// Enum /Script/ExtractionCoreRuntime.EExtractableCollecionState\nenum class EExtractableCollecionState : uint16_t\n{\n\tUnknown = 0,\n\tUnlocked = 1,\n\tEExtractableCollecionState_MAX = 2,\n\tNone = 256,\n};"}

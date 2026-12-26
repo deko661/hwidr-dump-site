@@ -1,0 +1,1 @@
+{"name":"UFortSettingVolume","parent":"UFortSettingValueScalar","size":"0x210","members":{"pad_178":{"type":"uint8_t","offset":"0x178"},"ControlBus":{"type":"class USoundControlBus*","offset":"0x1f0"},"pad_1f8":{"type":"uint8_t","offset":"0x1f8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"StateTreeRunParallelStateTreeTaskInstanceData","parent":"","size":"0x48","members":{"StateTree":{"type":"struct FStateTreeReference","offset":"0x0"},"TreeInstanceData":{"type":"struct FStateTreeInstanceData","offset":"0x28"},"RunningStateTree":{"type":"class UStateTree*","offset":"0x38"},"pad_40":{"type":"uint8_t","offset":"0x40"}},"functions":{}}

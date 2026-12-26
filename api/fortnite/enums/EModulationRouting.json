@@ -1,0 +1,1 @@
+{"name":"EModulationRouting","values":{"Disable":"0","Override":"1","EModulationRouting_MAX":"2","Moved":"4"},"content":"// Enum /Script/Engine.EModulationRouting\nenum class EModulationRouting : uint8_t\n{\n\tDisable = 0,\n\tOverride = 1,\n\tEModulationRouting_MAX = 2,\n\tMoved = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"E_EShooterGameMode","values":{"SpikeMode5v5":"0","Skirmish":"1","Unhandled":"2","Count":"3","EShooterGameMode_MAX":"4"},"content":"// Object index 18080\n    enum class E_EShooterGameMode : std::uint8_t\n    {\n        SpikeMode5v5 = 0,\n        Skirmish = 1,\n        Unhandled = 2,\n        Count = 3,\n        EShooterGameMode_MAX = 4,\n    };"}

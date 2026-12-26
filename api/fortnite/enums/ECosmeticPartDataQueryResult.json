@@ -1,0 +1,1 @@
+{"name":"ECosmeticPartDataQueryResult","values":{"Found":"0","ECosmeticPartDataQueryResult_MAX":"1","Inline":"2"},"content":"// Enum /Script/FortniteGame.ECosmeticPartDataQueryResult\nenum class ECosmeticPartDataQueryResult : uint8_t\n{\n\tFound = 0,\n\tECosmeticPartDataQueryResult_MAX = 1,\n\tInline = 2,\n};"}

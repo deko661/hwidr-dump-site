@@ -1,0 +1,1 @@
+{"name":"RigHierarchyContainer","parent":"","size":"0x40","members":{"BoneHierarchy":{"type":"struct FRigBoneHierarchy","offset":"0x0"},"SpaceHierarchy":{"type":"struct FRigSpaceHierarchy","offset":"0x10"},"ControlHierarchy":{"type":"struct FRigControlHierarchy","offset":"0x20"},"CurveContainer":{"type":"struct FRigCurveContainer","offset":"0x30"}},"functions":{}}

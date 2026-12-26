@@ -1,0 +1,1 @@
+{"name":"ENiagaraCompileUsageStaticSwitch","values":{"Spawn":"0","Event":"1","Default":"2","Equals":"4","LessThan":"5"},"content":"// Enum /Script/Niagara.ENiagaraCompileUsageStaticSwitch\nenum class ENiagaraCompileUsageStaticSwitch : uint8_t\n{\n\tSpawn = 0,\n\tEvent = 1,\n\tDefault = 2,\n\tEquals = 4,\n\tLessThan = 5,\n};"}

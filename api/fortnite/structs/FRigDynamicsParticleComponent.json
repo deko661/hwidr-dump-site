@@ -1,0 +1,1 @@
+{"name":"FRigDynamicsParticleComponent","parent":"FRigBaseComponent","size":"0xb0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ParticleProperties":{"type":"struct FRigDynamicsParticleProperties","offset":"0x38"},"PendingForces":{"type":"struct TArray<struct FRigDynamicsParticleForce>","offset":"0xa0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortSquadSlotItemPicker","parent":"UFortItemPickerBase","size":"0x530","members":{"pad_438":{"type":"uint8_t","offset":"0x438"},"OnSortChanged":{"type":"struct FMulticastScriptDelegate","offset":"0x4a0"},"pad_4b0":{"type":"uint8_t","offset":"0x4b0"}},"functions":{}}

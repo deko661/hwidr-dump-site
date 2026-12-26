@@ -1,0 +1,1 @@
+{"name":"HazelnutSpreadLeaderboardEntry","parent":"","size":"0x28","members":{"PlayerAccountId":{"type":"class FString","offset":"0x0"},"PlayerName":{"type":"class FString","offset":"0x10"},"WonDuels":{"type":"int32_t","offset":"0x20"},"FactionId":{"type":"int32_t","offset":"0x24"}},"functions":{}}

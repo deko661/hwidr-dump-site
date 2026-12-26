@@ -1,0 +1,1 @@
+{"name":"EInterchangeNaniteGenerateFallback","values":{"PlatformDefault":"0","EInterchangeNaniteGenerateFallback_MAX":"1","None":"2"},"content":"// Enum /Script/InterchangeFactoryNodes.EInterchangeNaniteGenerateFallback\nenum class EInterchangeNaniteGenerateFallback : uint8_t\n{\n\tPlatformDefault = 0,\n\tEInterchangeNaniteGenerateFallback_MAX = 1,\n\tNone = 2,\n};"}

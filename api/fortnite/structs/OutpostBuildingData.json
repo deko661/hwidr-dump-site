@@ -1,0 +1,1 @@
+{"name":"OutpostBuildingData","parent":"","size":"0x20","members":{"ItemDefinition":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"}},"functions":{}}

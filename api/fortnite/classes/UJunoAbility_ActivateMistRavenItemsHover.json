@@ -1,0 +1,1 @@
+{"name":"UJunoAbility_ActivateMistRavenItemsHover","parent":"UFortGameplayAbility","size":"0xb68","members":{"StashedRunes":{"type":"struct TArray<class UFortAlterationItemDefinition*>","offset":"0xb40"},"EquippedRunes":{"type":"struct TArray<struct FFortAbilitySetHandle>","offset":"0xb50"},"pad_b60":{"type":"uint8_t","offset":"0xb60"}},"functions":{}}

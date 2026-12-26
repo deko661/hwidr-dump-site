@@ -1,0 +1,1 @@
+{"name":"UJunoSavedBuildListEntry","parent":"UCommonButtonBase","size":"0x15f0","members":{"pad_15d0":{"type":"uint8_t","offset":"0x15d0"},"RecipeListObject":{"type":"class UJunoRecipeListObject*","offset":"0x15d8"},"SavedBuildViewModel":{"type":"class UJunoSavedBuildViewModel*","offset":"0x15e0"},"pad_15e8":{"type":"uint8_t","offset":"0x15e8"}},"functions":{}}

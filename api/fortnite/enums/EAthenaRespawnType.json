@@ -1,0 +1,1 @@
+{"name":"EAthenaRespawnType","values":{"None":"0","InfiniteRespawnExceptStorm":"1","WorldDifficulty":"2","AthenaPlaylist":"3"},"content":"// Enum /Script/FortniteGame.EAthenaRespawnType\nenum class EAthenaRespawnType : uint8_t\n{\n\tNone = 0,\n\tInfiniteRespawnExceptStorm = 1,\n\tWorldDifficulty = 2,\n\tAthenaPlaylist = 3,\n};"}

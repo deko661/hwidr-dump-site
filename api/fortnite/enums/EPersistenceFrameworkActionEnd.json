@@ -1,0 +1,1 @@
+{"name":"EPersistenceFrameworkActionEnd","values":{"Finished":"0","EPersistenceFrameworkActionEnd_MAX":"1","RemoveAllActionsOnFinish":"2"},"content":"// Enum /Script/FortniteGame.EPersistenceFrameworkActionEnd\nenum class EPersistenceFrameworkActionEnd : uint8_t\n{\n\tFinished = 0,\n\tEPersistenceFrameworkActionEnd_MAX = 1,\n\tRemoveAllActionsOnFinish = 2,\n};"}

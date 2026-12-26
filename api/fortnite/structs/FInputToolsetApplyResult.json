@@ -1,0 +1,1 @@
+{"name":"FInputToolsetApplyResult","parent":"FInputToolsetResultBase","size":"0x20","members":{"pad_c":{"type":"uint8_t","offset":"0xc"},"Entries":{"type":"struct TArray<struct FInputToolsetEntryResult>","offset":"0x10"}},"functions":{}}

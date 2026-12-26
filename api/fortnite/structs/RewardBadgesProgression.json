@@ -1,0 +1,1 @@
+{"name":"RewardBadgesProgression","parent":"","size":"0x10","members":{"RewardBadges":{"type":"struct TArray<class UFortBadgeItemDefinition*>","offset":"0x0"}},"functions":{}}

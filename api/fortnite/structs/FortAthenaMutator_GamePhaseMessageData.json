@@ -1,0 +1,1 @@
+{"name":"FortAthenaMutator_GamePhaseMessageData","parent":"","size":"0x20","members":{"bSendIfPhaseSkipped":{"type":"bool","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"Messages":{"type":"struct TArray<struct FAthenaGameMessageData>","offset":"0x8"},"pad_18":{"type":"uint8_t","offset":"0x18"}},"functions":{}}

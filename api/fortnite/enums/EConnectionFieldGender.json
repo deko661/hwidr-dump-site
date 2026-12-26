@@ -1,0 +1,1 @@
+{"name":"EConnectionFieldGender","values":{"Receptor":"0","Any":"1","Planar":"2","Point":"3"},"content":"// Enum /Script/AtomRuntime.EConnectionFieldGender\nenum class EConnectionFieldGender : uint8_t\n{\n\tReceptor = 0,\n\tAny = 1,\n\tPlanar = 2,\n\tPoint = 3,\n};"}

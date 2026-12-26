@@ -1,0 +1,1 @@
+{"name":"MovieSceneVerseEventPayload","parent":"","size":"0x10","members":{"EventDisplayName":{"type":"struct FName","offset":"0x0"},"EventMangledName":{"type":"struct FName","offset":"0x4"},"EventOwnerClass":{"type":"class UObject*","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"RawAnimSequenceTrack","parent":"","size":"0x30","members":{"PosKeys":{"type":"struct TArray<struct FVector3f>","offset":"0x0"},"RotKeys":{"type":"struct TArray<struct FQuat4f>","offset":"0x10"},"ScaleKeys":{"type":"struct TArray<struct FVector3f>","offset":"0x20"}},"functions":{}}

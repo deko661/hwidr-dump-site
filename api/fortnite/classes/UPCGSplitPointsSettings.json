@@ -1,0 +1,1 @@
+{"name":"UPCGSplitPointsSettings","parent":"UPCGSettings","size":"0xb0","members":{"pad_a4":{"type":"uint8_t","offset":"0xa4"},"SplitPosition":{"type":"float","offset":"0xa8"},"SplitAxis":{"type":"enum class EPCGSplitAxis","offset":"0xac"}},"functions":{}}

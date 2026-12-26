@@ -1,0 +1,1 @@
+{"name":"CPredictedFirstPersonProxy","fields":[{"name":"m_SequenceTransitioner","offset":"0xb20"},{"name":"m_angNetworkAngles","offset":"0x390"},{"name":"m_localAngles","offset":"0x180"},{"name":"m_localOrigin","offset":"0x178"},{"name":"m_vecVelocity","offset":"0x384"}]}

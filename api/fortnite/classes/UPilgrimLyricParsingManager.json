@@ -1,0 +1,1 @@
+{"name":"UPilgrimLyricParsingManager","parent":"UObject","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SongData":{"type":"class UPilgrimSongData*","offset":"0x38"},"OwningPlayerState":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x40"}},"functions":{}}

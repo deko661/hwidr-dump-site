@@ -1,0 +1,1 @@
+{"name":"EFortItemCollectorBehavior","values":{"FirstToGoal":"0","EFortItemCollectorBehavior_MAX":"1","Player":"2"},"content":"// Enum /Script/FortniteGame.EFortItemCollectorBehavior\nenum class EFortItemCollectorBehavior : uint8_t\n{\n\tFirstToGoal = 0,\n\tEFortItemCollectorBehavior_MAX = 1,\n\tPlayer = 2,\n};"}

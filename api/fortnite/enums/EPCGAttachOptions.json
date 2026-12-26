@@ -1,0 +1,1 @@
+{"name":"EPCGAttachOptions","values":{"NotAttached":"0","InFolder":"1","InGeneratedFolder":"2"},"content":"// Enum /Script/PCG.EPCGAttachOptions\nenum class EPCGAttachOptions : uint8_t\n{\n\tNotAttached = 0,\n\tInFolder = 1,\n\tInGeneratedFolder = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EFortWeaponStance","values":{"Relaxed":"0","Targeting":"1","NotSet":"2","Horizontal":"3"},"content":"// Enum /Script/FortniteGame.EFortWeaponStance\nenum class EFortWeaponStance : uint8_t\n{\n\tRelaxed = 0,\n\tTargeting = 1,\n\tNotSet = 2,\n\tHorizontal = 3,\n};"}

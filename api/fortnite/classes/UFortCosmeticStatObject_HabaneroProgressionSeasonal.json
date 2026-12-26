@@ -1,0 +1,1 @@
+{"name":"UFortCosmeticStatObject_HabaneroProgressionSeasonal","parent":"UFortCosmeticStatObject_HabaneroProgression","size":"0xa8","members":{"pad_99":{"type":"uint8_t","offset":"0x99"},"SeasonDateTime":{"type":"struct FDateTime","offset":"0xa0"}},"functions":{}}

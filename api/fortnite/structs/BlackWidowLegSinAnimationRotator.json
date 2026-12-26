@@ -1,0 +1,1 @@
+{"name":"BlackWidowLegSinAnimationRotator","parent":"","size":"0x78","members":{"RollAnimation":{"type":"struct FBlackWidowLegSinAnimationScalar","offset":"0x0"},"PitchAnimation":{"type":"struct FBlackWidowLegSinAnimationScalar","offset":"0x28"},"YawAnimation":{"type":"struct FBlackWidowLegSinAnimationScalar","offset":"0x50"}},"functions":{}}

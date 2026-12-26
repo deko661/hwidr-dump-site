@@ -1,0 +1,1 @@
+{"name":"UFortGameFeatureAction_SnapSystem_ChangeLandscapeClampingHelper","parent":"UFortGameInstanceGameFeatureAction","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"LandscapeHelperClass":{"type":"class UFortLandscapeClampingHelperBase*","offset":"0x38"}},"functions":{}}

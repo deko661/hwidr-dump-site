@@ -1,0 +1,1 @@
+{"name":"EConstantQNormalizationEnum","values":{"EqualEuclideanNorm":"0","EqualAmplitude":"1","Stopped":"2","TickingWhileStopped":"3"},"content":"// Enum /Script/AudioSynesthesia.EConstantQNormalizationEnum\nenum class EConstantQNormalizationEnum : uint8_t\n{\n\tEqualEuclideanNorm = 0,\n\tEqualAmplitude = 1,\n\tStopped = 2,\n\tTickingWhileStopped = 3,\n};"}

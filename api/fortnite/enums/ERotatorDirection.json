@@ -1,0 +1,1 @@
+{"name":"ERotatorDirection","values":{"Right":"0","ERotatorDirection_MAX":"1","BlockIfActive":"2"},"content":"// Enum /Script/CommonUI.ERotatorDirection\nenum class ERotatorDirection : uint8_t\n{\n\tRight = 0,\n\tERotatorDirection_MAX = 1,\n\tBlockIfActive = 2,\n};"}

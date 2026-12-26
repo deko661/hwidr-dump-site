@@ -1,0 +1,1 @@
+{"name":"E_ERefractionMode","values":{"RM_IndexOfRefraction":"0","RM_PixelNormalOffset":"1","RM_2DOffset":"2","RM_None":"3","RM_MAX":"4"},"content":"// Object index 10971\n    enum class E_ERefractionMode : std::uint8_t\n    {\n        RM_IndexOfRefraction = 0,\n        RM_PixelNormalOffset = 1,\n        RM_2DOffset = 2,\n        RM_None = 3,\n        RM_MAX = 4,\n    };"}

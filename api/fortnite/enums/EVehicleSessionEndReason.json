@@ -1,0 +1,1 @@
+{"name":"EVehicleSessionEndReason","values":{"Invalid":"0","EVehicleSessionEndReason_MAX":"1","CentimetersPerSecond":"2"},"content":"// Enum /Script/FortniteGame.EVehicleSessionEndReason\nenum class EVehicleSessionEndReason : uint8_t\n{\n\tInvalid = 0,\n\tEVehicleSessionEndReason_MAX = 1,\n\tCentimetersPerSecond = 2,\n};"}

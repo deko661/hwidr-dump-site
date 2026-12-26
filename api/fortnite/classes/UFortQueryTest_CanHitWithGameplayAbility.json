@@ -1,0 +1,1 @@
+{"name":"UFortQueryTest_CanHitWithGameplayAbility","parent":"UEnvQueryTest","size":"0x228","members":{"pad_1f1":{"type":"uint8_t","offset":"0x1f1"},"AIsUsingAbility":{"type":"class UEnvQueryContext*","offset":"0x1f8"},"AbilityTargets":{"type":"class UEnvQueryContext*","offset":"0x200"},"GameplayAbilityTag":{"type":"struct FGameplayTagContainer","offset":"0x208"}},"functions":{}}

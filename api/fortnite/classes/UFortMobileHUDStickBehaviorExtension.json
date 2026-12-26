@@ -1,0 +1,1 @@
+{"name":"UFortMobileHUDStickBehaviorExtension","parent":"UFortMobileHUDWidgetBehaviorExtension","size":"0xb8","members":{"TouchStickDirectionalInputData":{"type":"struct FTouchStickDirectionalInputData","offset":"0x70"}},"functions":{}}

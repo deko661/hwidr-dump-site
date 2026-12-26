@@ -1,0 +1,1 @@
+{"name":"UFortScoreStylingData","parent":"UDataAsset","size":"0x19b0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ScoreStyles":{"type":"struct FFortScoreStylingInfo","offset":"0x30"},"pad_470":{"type":"uint8_t","offset":"0x470"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UJunoNewPlayerErrorUI","parent":"UReadyUpErrorUI","size":"0x118","members":{"pad_79":{"type":"uint8_t","offset":"0x79"},"NewPlayerWarningPopupWidgetClass":{"type":"uint8_t","offset":"0xe8"},"PopupWidget":{"type":"class UJuno_NewPlayerWarningPopupWidget*","offset":"0x108"},"pad_110":{"type":"uint8_t","offset":"0x110"}},"functions":{}}

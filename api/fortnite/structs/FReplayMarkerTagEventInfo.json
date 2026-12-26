@@ -1,0 +1,1 @@
+{"name":"FReplayMarkerTagEventInfo","parent":"FBaseReplayEventInfo","size":"0x20","members":{"pad_14":{"type":"uint8_t","offset":"0x14"},"TargetEventTime":{"type":"float","offset":"0x18"},"bGoodTake":{"type":"bool","offset":"0x1c"},"pad_1d":{"type":"uint8_t","offset":"0x1d"}},"functions":{}}

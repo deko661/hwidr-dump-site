@@ -1,0 +1,1 @@
+{"name":"UAthenaTeamSquadsEntryBox","parent":"UDynamicEntryBoxBase","size":"0x260","members":{"pad_210":{"type":"uint8_t","offset":"0x210"},"SquadEntryClass":{"type":"class UAthenaTeamSquadEntry*","offset":"0x250"},"bDisplayEmptySquads":{"type":"bool","offset":"0x258"},"pad_259":{"type":"uint8_t","offset":"0x259"}},"functions":{}}

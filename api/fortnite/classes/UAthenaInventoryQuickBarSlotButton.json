@@ -1,0 +1,1 @@
+{"name":"UAthenaInventoryQuickBarSlotButton","parent":"UAthenaQuickBarSlotButtonBase","size":"0x1640","members":{"pad_15e0":{"type":"uint8_t","offset":"0x15e0"}},"functions":{}}

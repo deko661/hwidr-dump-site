@@ -1,0 +1,1 @@
+{"name":"FRigVMTrait_SetDeformerRotatorVariable","parent":"FRigVMTrait_OptimusVariableBase","size":"0x30","members":{"Value":{"type":"struct FRotator","offset":"0x18"}},"functions":{}}

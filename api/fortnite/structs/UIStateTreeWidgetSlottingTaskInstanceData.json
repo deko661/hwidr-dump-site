@@ -1,0 +1,1 @@
+{"name":"UIStateTreeWidgetSlottingTaskInstanceData","parent":"","size":"0x18","members":{"Widgets":{"type":"struct TArray<struct FUIStateTreeWidgetSlottingEntryInstanceData>","offset":"0x0"},"bIsTaskActive":{"type":"bool","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EClamberingType","values":{"Invalid":"0","Window":"1","Wood":"2","Stone":"3"},"content":"// Enum /Script/ClamberingCodeRuntime.EClamberingType\nenum class EClamberingType : uint8_t\n{\n\tInvalid = 0,\n\tWindow = 1,\n\tWood = 2,\n\tStone = 3,\n};"}

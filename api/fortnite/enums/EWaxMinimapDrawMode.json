@@ -1,0 +1,1 @@
+{"name":"EWaxMinimapDrawMode","values":{"NoDrawing":"0","DrawMoveOrShoot":"1","EWaxMinimapDrawMode_MAX":"2"},"content":"// Enum /Script/FortniteGame.EWaxMinimapDrawMode\nenum class EWaxMinimapDrawMode : uint8_t\n{\n\tNoDrawing = 0,\n\tDrawMoveOrShoot = 1,\n\tEWaxMinimapDrawMode_MAX = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ELearningAgentsNormalization","values":{"Manual":"0","AutoPerDimension":"1","Null":"2","ELearningAgentsOptionalAction_MAX":"3"},"content":"// Enum /Script/LearningAgents.ELearningAgentsNormalization\nenum class ELearningAgentsNormalization : uint8_t\n{\n\tManual = 0,\n\tAutoPerDimension = 1,\n\tNull = 2,\n\tELearningAgentsOptionalAction_MAX = 3,\n};"}

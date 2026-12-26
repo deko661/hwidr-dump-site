@@ -1,0 +1,1 @@
+{"name":"EHarvestSwingPhase","values":{"Swing":"0","EHarvestSwingPhase_MAX":"1","Hit":"2"},"content":"// Enum /Script/FortniteGame.EHarvestSwingPhase\nenum class EHarvestSwingPhase : uint8_t\n{\n\tSwing = 0,\n\tEHarvestSwingPhase_MAX = 1,\n\tHit = 2,\n};"}

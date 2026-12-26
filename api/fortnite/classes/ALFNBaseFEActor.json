@@ -1,0 +1,1 @@
+{"name":"ALFNBaseFEActor","parent":"AActor","size":"0x288","members":{"LFNColor":{"type":"class ULFNColorComponent*","offset":"0x278"},"pad_281":{"type":"uint8_t","offset":"0x281"},"bAutoAssignNavProperties":{"type":"bool","offset":"0x280"}},"functions":{}}

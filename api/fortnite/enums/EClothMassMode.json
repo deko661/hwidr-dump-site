@@ -1,0 +1,1 @@
+{"name":"EClothMassMode","values":{"UniformMass":"0","Density":"1","EClothMassMode_MAX":"2"},"content":"// Enum /Script/ClothingSystemRuntimeCommon.EClothMassMode\nenum class EClothMassMode : uint8_t\n{\n\tUniformMass = 0,\n\tDensity = 1,\n\tEClothMassMode_MAX = 2,\n};"}

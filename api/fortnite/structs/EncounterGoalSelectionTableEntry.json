@@ -1,0 +1,1 @@
+{"name":"EncounterGoalSelectionTableEntry","parent":"","size":"0x40","members":{"RequiredGameplayTags":{"type":"struct FGameplayTagContainer","offset":"0x0"},"GoalSelectionCriteria":{"type":"struct FGoalSelectionCriteria","offset":"0x20"}},"functions":{}}

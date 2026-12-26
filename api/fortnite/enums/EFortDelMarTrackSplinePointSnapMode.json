@@ -1,0 +1,1 @@
+{"name":"EFortDelMarTrackSplinePointSnapMode","values":{"StartingPoint":"0","CustomPoint":"1","None":"2","ZoomOut":"3"},"content":"// Enum /Script/FortDelMarTrackRuntime.EFortDelMarTrackSplinePointSnapMode\nenum class EFortDelMarTrackSplinePointSnapMode : uint8_t\n{\n\tStartingPoint = 0,\n\tCustomPoint = 1,\n\tNone = 2,\n\tZoomOut = 3,\n};"}

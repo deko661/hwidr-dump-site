@@ -1,0 +1,1 @@
+{"name":"EFortAthenaArithmeticOperation","values":{"Add":"0","Multiply":"1","EFortAthenaArithmeticOperation_MAX":"2","StartInteraction":"4"},"content":"// Enum /Script/FortniteAIServer.EFortAthenaArithmeticOperation\nenum class EFortAthenaArithmeticOperation : uint8_t\n{\n\tAdd = 0,\n\tMultiply = 1,\n\tEFortAthenaArithmeticOperation_MAX = 2,\n\tStartInteraction = 4,\n};"}

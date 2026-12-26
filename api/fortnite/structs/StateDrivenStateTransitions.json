@@ -1,0 +1,1 @@
+{"name":"StateDrivenStateTransitions","parent":"","size":"0x18","members":{"TransitionTag":{"type":"struct FGameplayTag","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"TransitionEvents":{"type":"struct TArray<struct FInstancedStruct>","offset":"0x8"}},"functions":{}}

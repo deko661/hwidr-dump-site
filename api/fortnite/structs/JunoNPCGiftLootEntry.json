@@ -1,0 +1,1 @@
+{"name":"JunoNPCGiftLootEntry","parent":"","size":"0x20","members":{"EntryId":{"type":"struct FGameplayTag","offset":"0x0"},"Weight":{"type":"float","offset":"0x4"},"MaxRewardable":{"type":"int32_t","offset":"0x8"},"MaxPayoutWait":{"type":"int32_t","offset":"0xc"},"Rewards":{"type":"struct TArray<struct FJunoNPCGiftReward>","offset":"0x10"}},"functions":{}}

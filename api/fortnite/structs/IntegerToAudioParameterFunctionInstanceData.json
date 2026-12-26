@@ -1,0 +1,1 @@
+{"name":"IntegerToAudioParameterFunctionInstanceData","parent":"","size":"0x98","members":{"ParameterName":{"type":"struct FName","offset":"0x0"},"Value":{"type":"int32_t","offset":"0x4"},"Result":{"type":"struct FAudioParameter","offset":"0x8"}},"functions":{}}

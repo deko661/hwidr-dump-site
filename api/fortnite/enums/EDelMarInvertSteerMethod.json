@@ -1,0 +1,1 @@
+{"name":"EDelMarInvertSteerMethod","values":{"CeilingAngle":"0","CeilingReleaseInput":"1","Always":"2"},"content":"// Enum /Script/DelMarCore.EDelMarInvertSteerMethod\nenum class EDelMarInvertSteerMethod : uint8_t\n{\n\tCeilingAngle = 0,\n\tCeilingReleaseInput = 1,\n\tAlways = 2,\n};"}

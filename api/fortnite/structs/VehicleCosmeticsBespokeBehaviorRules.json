@@ -1,0 +1,1 @@
+{"name":"VehicleCosmeticsBespokeBehaviorRules","parent":"","size":"0x10","members":{"Rules":{"type":"struct TArray<struct FVehicleCosmeticsBespokeBehaviorSlotRule>","offset":"0x0"}},"functions":{}}

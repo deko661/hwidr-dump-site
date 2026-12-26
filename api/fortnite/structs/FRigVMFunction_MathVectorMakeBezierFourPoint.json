@@ -1,0 +1,1 @@
+{"name":"FRigVMFunction_MathVectorMakeBezierFourPoint","parent":"FRigVMFunction_MathVectorBase","size":"0x68","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Bezier":{"type":"struct FRigVMFourPointBezier","offset":"0x8"}},"functions":{}}

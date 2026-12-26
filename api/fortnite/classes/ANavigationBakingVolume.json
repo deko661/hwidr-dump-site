@@ -1,0 +1,1 @@
+{"name":"ANavigationBakingVolume","parent":"AVolume","size":"0x2b8","members":{"SupportedAgents":{"type":"struct FNavAgentSelector","offset":"0x2b0"},"pad_2b4":{"type":"uint8_t","offset":"0x2b4"}},"functions":{}}

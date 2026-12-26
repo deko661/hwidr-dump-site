@@ -1,0 +1,1 @@
+{"name":"EGeometryScriptAttributeDataType","values":{"Int32":"0","Bool":"1","EGeometryScriptAttributeDataType_MAX":"2","Mean":"4"},"content":"// Enum /Script/GeometryScriptingCore.EGeometryScriptAttributeDataType\nenum class EGeometryScriptAttributeDataType : uint8_t\n{\n\tInt32 = 0,\n\tBool = 1,\n\tEGeometryScriptAttributeDataType_MAX = 2,\n\tMean = 4,\n};"}

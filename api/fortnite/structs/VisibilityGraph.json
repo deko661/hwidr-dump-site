@@ -1,0 +1,1 @@
+{"name":"VisibilityGraph","parent":"","size":"0x20","members":{"Nodes":{"type":"struct TArray<struct FVisibilityGraphNode>","offset":"0x0"},"Edges":{"type":"struct TArray<struct FVisibilityGraphEdge>","offset":"0x10"}},"functions":{}}

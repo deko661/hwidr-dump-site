@@ -1,0 +1,1 @@
+{"name":"EMessageSeverity","values":{"CriticalError":"0","PerformanceWarning":"1","Info":"2","None":"4","Replace":"5"},"content":"// Enum /Script/CoreUObject.EMessageSeverity\nenum class EMessageSeverity : uint8_t\n{\n\tCriticalError = 0,\n\tPerformanceWarning = 1,\n\tInfo = 2,\n\tNone = 4,\n\tReplace = 5,\n};"}

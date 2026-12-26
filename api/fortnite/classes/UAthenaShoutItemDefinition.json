@@ -1,0 +1,1 @@
+{"name":"UAthenaShoutItemDefinition","parent":"UAthenaEmojiItemDefinition","size":"0x730","members":{"ShoutSound":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x700"},"TemporarilyHeldAudioComponents":{"type":"struct TSet<uint8_t>","offset":"0x720"}},"functions":{}}

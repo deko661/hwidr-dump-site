@@ -1,0 +1,1 @@
+{"name":"USparksSpotlightAnimDefinition","parent":"USparksAccountItemDefinition","size":"0x428","members":{"SpotlightSequence":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x400"},"InstrumentType":{"type":"enum class ESparksInstrumentType","offset":"0x420"},"pad_421":{"type":"uint8_t","offset":"0x421"}},"functions":{}}

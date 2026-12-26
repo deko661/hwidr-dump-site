@@ -1,0 +1,1 @@
+{"name":"ABuildingTrapLauncher","parent":"ABuildingTrapFloor","size":"0xe20","members":{"LaunchStrength":{"type":"struct FScalableFloat","offset":"0xdf8"}},"functions":{}}

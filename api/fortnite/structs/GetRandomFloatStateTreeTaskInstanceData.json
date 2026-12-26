@@ -1,0 +1,1 @@
+{"name":"GetRandomFloatStateTreeTaskInstanceData","parent":"","size":"0x18","members":{"MinValue":{"type":"float","offset":"0x0"},"MaxValue":{"type":"float","offset":"0x4"},"OutputValue":{"type":"float","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"},"UserActor":{"type":"class AActor*","offset":"0x10"}},"functions":{}}

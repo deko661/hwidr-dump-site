@@ -1,0 +1,1 @@
+{"name":"E_EAttractorParticleSelectionMethod","values":{"EAPSM_Random":"0","EAPSM_Sequential":"1","EAPSM_MAX":"2"},"content":"// Object index 11076\n    enum class E_EAttractorParticleSelectionMethod : std::uint8_t\n    {\n        EAPSM_Random = 0,\n        EAPSM_Sequential = 1,\n        EAPSM_MAX = 2,\n    };"}

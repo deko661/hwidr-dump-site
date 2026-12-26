@@ -1,0 +1,1 @@
+{"name":"AAthenaNavInvokerBox","parent":"AActor","size":"0x288","members":{"GenerationRange":{"type":"float","offset":"0x278"},"pad_27c":{"type":"uint8_t","offset":"0x27c"},"InvokerComp":{"type":"class UNavigationInvokerComponent*","offset":"0x280"}},"functions":{}}

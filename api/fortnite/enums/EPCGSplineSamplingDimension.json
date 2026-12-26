@@ -1,0 +1,1 @@
+{"name":"EPCGSplineSamplingDimension","values":{"OnSpline":"0","OnVertical":"1","OnInterior":"2"},"content":"// Enum /Script/PCG.EPCGSplineSamplingDimension\nenum class EPCGSplineSamplingDimension : uint8_t\n{\n\tOnSpline = 0,\n\tOnVertical = 1,\n\tOnInterior = 2,\n};"}

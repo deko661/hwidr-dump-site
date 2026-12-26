@@ -1,0 +1,1 @@
+{"name":"CameraRigProxyRedirectTable","parent":"","size":"0x10","members":{"Entries":{"type":"struct TArray<struct FCameraRigProxyRedirectTableEntry>","offset":"0x0"}},"functions":{}}

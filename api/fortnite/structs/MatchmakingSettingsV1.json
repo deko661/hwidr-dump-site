@@ -1,0 +1,1 @@
+{"name":"MatchmakingSettingsV1","parent":"","size":"0x80","members":{"World":{"type":"struct FWorldMetadata","offset":"0x0"},"ProductModes":{"type":"struct TArray<struct FProductMode>","offset":"0x58"},"Privacy":{"type":"enum class EMatchPrivacy","offset":"0x68"},"pad_69":{"type":"uint8_t","offset":"0x69"},"RegionId":{"type":"class FString","offset":"0x70"}},"functions":{}}

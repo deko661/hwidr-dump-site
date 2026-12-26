@@ -1,0 +1,1 @@
+{"name":"ADelMarTutorialRaceManager","parent":"ADelMarRaceManager","size":"0x448","members":{"InitialVehicleAbilityConfig":{"type":"struct FDelMarVehicleAbilityConfig","offset":"0x430"},"pad_441":{"type":"uint8_t","offset":"0x441"}},"functions":{}}

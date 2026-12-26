@@ -1,0 +1,1 @@
+{"name":"UPropertyInterfaceInt64Value","parent":"UPropertyInterfaceValueBase","size":"0x48","members":{"Value":{"type":"int64_t","offset":"0x40"}},"functions":{}}

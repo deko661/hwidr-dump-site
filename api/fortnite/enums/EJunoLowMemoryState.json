@@ -1,0 +1,1 @@
+{"name":"EJunoLowMemoryState","values":{"Unset":"0","Low":"1","Critical":"2","Unknown":"4","Header":"5"},"content":"// Enum /Script/JunoLowMemoryFallbackRuntime.EJunoLowMemoryState\nenum class EJunoLowMemoryState : uint8_t\n{\n\tUnset = 0,\n\tLow = 1,\n\tCritical = 2,\n\tUnknown = 4,\n\tHeader = 5,\n};"}

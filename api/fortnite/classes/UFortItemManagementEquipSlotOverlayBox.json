@@ -1,0 +1,1 @@
+{"name":"UFortItemManagementEquipSlotOverlayBox","parent":"UFortUserWidget","size":"0x320","members":{"pad_311":{"type":"uint8_t","offset":"0x311"},"Box_Fill":{"type":"class UImage*","offset":"0x318"}},"functions":{}}

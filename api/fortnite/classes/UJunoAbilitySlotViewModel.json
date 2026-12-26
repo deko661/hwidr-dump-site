@@ -1,0 +1,1 @@
+{"name":"UJunoAbilitySlotViewModel","parent":"UMVVMViewModelBase","size":"0xf0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CooldownTimeRemaining":{"type":"float","offset":"0x68"},"CooldownPercentageComplete":{"type":"float","offset":"0x6c"},"pad_70":{"type":"uint8_t","offset":"0x70"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"LFNSavedBuildRecord","parent":"","size":"0xa8","members":{"ActorSaveData":{"type":"struct FLFNActorRecord","offset":"0x0"},"BuildMetadata":{"type":"struct FJunoSerializedStructStore","offset":"0x50"},"LocalBounds":{"type":"struct FBox","offset":"0x60"},"BuildSaveId":{"type":"struct FGuid","offset":"0x98"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UParticleModuleVelocityInheritParent","parent":"UParticleModuleVelocityBase","size":"0x98","members":{"pad_31":{"type":"uint8_t","offset":"0x31"},"Scale":{"type":"struct FRawDistributionVector","offset":"0x38"}},"functions":{}}

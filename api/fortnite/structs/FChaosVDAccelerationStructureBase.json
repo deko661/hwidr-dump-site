@@ -1,0 +1,1 @@
+{"name":"FChaosVDAccelerationStructureBase","parent":"FChaosVDWrapperDataBase","size":"0x18","members":{"pad_9":{"type":"uint8_t","offset":"0x9"},"SolverID":{"type":"int32_t","offset":"0x10"},"Type":{"type":"enum class EChaosVDAccelerationStructureType","offset":"0x14"}},"functions":{}}

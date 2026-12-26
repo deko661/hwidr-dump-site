@@ -1,0 +1,1 @@
+{"name":"EFortTutorialGlowType","values":{"None":"0","Click":"1","NoEvent":"2","EFortUISpecialEvents_MAX":"3"},"content":"// Enum /Script/FortniteUI.EFortTutorialGlowType\nenum class EFortTutorialGlowType : uint8_t\n{\n\tNone = 0,\n\tClick = 1,\n\tNoEvent = 2,\n\tEFortUISpecialEvents_MAX = 3,\n};"}

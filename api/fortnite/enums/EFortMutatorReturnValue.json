@@ -1,0 +1,1 @@
+{"name":"EFortMutatorReturnValue","values":{"Ignore":"0","OverrideReturn":"1","Info":"2","Error":"3"},"content":"// Enum /Script/FortniteGame.EFortMutatorReturnValue\nenum class EFortMutatorReturnValue : uint8_t\n{\n\tIgnore = 0,\n\tOverrideReturn = 1,\n\tInfo = 2,\n\tError = 3,\n};"}

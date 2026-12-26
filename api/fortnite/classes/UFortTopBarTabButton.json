@@ -1,0 +1,1 @@
+{"name":"UFortTopBarTabButton","parent":"UCommonButtonLegacy","size":"0x1660","members":{"pad_1620":{"type":"uint8_t","offset":"0x1620"},"bUseAlternateLabelStyle":{"type":"bool","offset":"0x1629"},"bAlwaysShowTextLabel":{"type":"bool","offset":"0x162a"},"pad_162b":{"type":"uint8_t","offset":"0x162b"}},"functions":{}}

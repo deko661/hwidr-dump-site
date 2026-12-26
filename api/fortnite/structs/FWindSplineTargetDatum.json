@@ -1,0 +1,1 @@
+{"name":"FWindSplineTargetDatum","parent":"FFastArraySerializerItem","size":"0x28","members":{"Target":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0xc"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

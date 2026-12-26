@@ -1,0 +1,1 @@
+{"name":"EFortTargetSelectionTestType","values":{"Overlap":"0","Ballistic":"1","TargetingStart":"2","Max_None":"3"},"content":"// Enum /Script/FortniteGame.EFortTargetSelectionTestType\nenum class EFortTargetSelectionTestType : uint8_t\n{\n\tOverlap = 0,\n\tBallistic = 1,\n\tTargetingStart = 2,\n\tMax_None = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ENiagaraCullReaction","values":{"Deactivate":"0","DeactivateResume":"1","PauseResume":"2","Name":"4","NumberActive":"5"},"content":"// Enum /Script/Niagara.ENiagaraCullReaction\nenum class ENiagaraCullReaction : uint8_t\n{\n\tDeactivate = 0,\n\tDeactivateResume = 1,\n\tPauseResume = 2,\n\tName = 4,\n\tNumberActive = 5,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EJunoLevelSaveDataState","values":{"None":"4","Applied":"1","Deleted":"2","CheckedIn":"5"},"content":"// Enum /Script/JunoPersistence.EJunoLevelSaveDataState\nenum class EJunoLevelSaveDataState : uint8_t\n{\n\tNone = 0,\n\tApplied = 1,\n\tDeleted = 2,\n\tNone = 4,\n\tCheckedIn = 5,\n};"}

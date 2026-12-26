@@ -1,0 +1,1 @@
+{"name":"ESproutDayOfTheWeek","values":{"None":"0","Tuesday":"1","Thursday":"2","Saturday":"4","All":"8"},"content":"// Enum /Script/SproutNativeRuntime.ESproutDayOfTheWeek\nenum class ESproutDayOfTheWeek : uint8_t\n{\n\tNone = 0,\n\tTuesday = 1,\n\tThursday = 2,\n\tSaturday = 4,\n\tAll = 8,\n};"}

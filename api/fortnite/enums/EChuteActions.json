@@ -1,0 +1,1 @@
+{"name":"EChuteActions","values":{"None":"0","WantsToClose":"1","Rect":"2","EClampingMode_MAX":"3"},"content":"// Enum /Script/FortniteGame.EChuteActions\nenum class EChuteActions : uint8_t\n{\n\tNone = 0,\n\tWantsToClose = 1,\n\tRect = 2,\n\tEClampingMode_MAX = 3,\n};"}

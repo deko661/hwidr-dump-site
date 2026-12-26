@@ -1,0 +1,1 @@
+{"name":"EnvQueryOptionInstance","parent":"","size":"0x30","members":{"Generator":{"type":"class UEnvQueryGenerator*","offset":"0x0"},"Tests":{"type":"struct TArray<class UEnvQueryTest*>","offset":"0x8"},"pad_18":{"type":"uint8_t","offset":"0x18"},"ItemType":{"type":"class UEnvQueryItemType*","offset":"0x20"},"pad_28":{"type":"uint8_t","offset":"0x28"}},"functions":{}}

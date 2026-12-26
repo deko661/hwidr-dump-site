@@ -1,0 +1,1 @@
+{"name":"FortMobileHUDWidgetLayout","parent":"","size":"0x58","members":{"LayoutData":{"type":"struct FAnchorData","offset":"0x0"},"ZOrder":{"type":"int32_t","offset":"0x40"},"pad_44":{"type":"uint8_t","offset":"0x44"}},"functions":{}}

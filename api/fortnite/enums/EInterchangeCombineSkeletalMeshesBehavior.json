@@ -1,0 +1,1 @@
+{"name":"EInterchangeCombineSkeletalMeshesBehavior","values":{"BySkeleton":"0","DoNotCombine":"3","All":"2"},"content":"// Enum /Script/InterchangePipelines.EInterchangeCombineSkeletalMeshesBehavior\nenum class EInterchangeCombineSkeletalMeshesBehavior : uint8_t\n{\n\tBySkeleton = 0,\n\tDoNotCombine = 1,\n\tAll = 2,\n\tDoNotCombine = 3,\n};"}

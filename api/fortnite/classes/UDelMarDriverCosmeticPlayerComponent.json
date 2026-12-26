@@ -1,0 +1,1 @@
+{"name":"UDelMarDriverCosmeticPlayerComponent","parent":"UPlayerStateComponent","size":"0xf8","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"SequenceBindingTags":{"type":"struct TArray<struct FName>","offset":"0xd0"},"CosmeticData":{"type":"struct FDelMarDriverCosmeticData","offset":"0xe0"}},"functions":{}}

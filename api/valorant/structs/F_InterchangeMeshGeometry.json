@@ -1,0 +1,1 @@
+{"name":"F_InterchangeMeshGeometry","parent":"","size":"0x38","members":{"MeshUid":{"type":"FString","offset":"0x0"},"MeshNode":{"type":"void*","offset":"0x10"},"ReferencingMeshInstanceUids":{"type":"TArray<FString>","offset":"0x18"},"AttachedSocketUids":{"type":"TArray<FString>","offset":"0x28"}},"functions":{}}

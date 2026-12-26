@@ -1,0 +1,1 @@
+{"name":"FortItemShopBestSellersList","parent":"","size":"0x20","members":{"expiry_date":{"type":"class FString","offset":"0x0"},"offer_list":{"type":"struct TArray<class FString>","offset":"0x10"}},"functions":{}}

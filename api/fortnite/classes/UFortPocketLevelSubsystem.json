@@ -1,0 +1,1 @@
+{"name":"UFortPocketLevelSubsystem","parent":"UWorldSubsystem","size":"0x60","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"PocketInstances":{"type":"struct TArray<struct TWeakObjectPtr<class UObject>>","offset":"0x38"},"DefaultPocketSpawnPoint":{"type":"struct FVector","offset":"0x48"}},"functions":{}}

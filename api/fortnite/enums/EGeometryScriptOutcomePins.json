@@ -1,0 +1,1 @@
+{"name":"EGeometryScriptOutcomePins","values":{"Failure":"0","EGeometryScriptOutcomePins_MAX":"1","Butt":"2"},"content":"// Enum /Script/GeometryScriptingCore.EGeometryScriptOutcomePins\nenum class EGeometryScriptOutcomePins : uint8_t\n{\n\tFailure = 0,\n\tEGeometryScriptOutcomePins_MAX = 1,\n\tButt = 2,\n};"}

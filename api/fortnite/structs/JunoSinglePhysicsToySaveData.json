@@ -1,0 +1,1 @@
+{"name":"JunoSinglePhysicsToySaveData","parent":"","size":"0x80","members":{"AttachedActor":{"type":"struct FPersistenceFrameworkLevelSaveSpawnablePtr","offset":"0x0"},"RelativeOffset":{"type":"struct FTransform","offset":"0x20"}},"functions":{}}

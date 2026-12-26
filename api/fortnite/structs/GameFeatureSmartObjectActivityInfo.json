@@ -1,0 +1,1 @@
+{"name":"GameFeatureSmartObjectActivityInfo","parent":"","size":"0x60","members":{"TargetPawn":{"type":"uint8_t","offset":"0x0"},"pad_21":{"type":"uint8_t","offset":"0x21"},"SmartObjectActivitiesToAdd":{"type":"struct TArray<uint8_t>","offset":"0x28"},"Enabled":{"type":"struct FScalableFloat","offset":"0x38"},"bAllowChildOf":{"type":"bool","offset":"0x20"}},"functions":{}}

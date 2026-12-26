@@ -1,0 +1,1 @@
+{"name":"FGlobalVariableChangeType_NumericalChangeDeltaInRange","parent":"FGlobalVariableChangeTypeBase","size":"0x28","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"DeltaRange":{"type":"struct FDoubleRange","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UNiagaraSystemCollection","parent":"UDataAsset","size":"0x60","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SystemCollection":{"type":"struct FNiagaraSystemCollectionData","offset":"0x28"},"bLoadImmediately":{"type":"bool","offset":"0x58"},"pad_59":{"type":"uint8_t","offset":"0x59"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EVkModuleAccess","values":{"Private":"0","Public":"1","Unreleased":"2","PublishedStaged":"3"},"content":"// Enum /Script/VkEngineTypes.EVkModuleAccess\nenum class EVkModuleAccess : uint8_t\n{\n\tPrivate = 0,\n\tPublic = 1,\n\tUnreleased = 2,\n\tPublishedStaged = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"AFortCaptureSpectatorController","parent":"AFortLiveBroadcastController","size":"0x3c50","members":{"VisualizedCamera":{"type":"class AActor*","offset":"0x3c30"},"pad_3c38":{"type":"uint8_t","offset":"0x3c38"}},"functions":{}}

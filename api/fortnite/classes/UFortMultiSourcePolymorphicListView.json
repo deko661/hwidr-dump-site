@@ -1,0 +1,1 @@
+{"name":"UFortMultiSourcePolymorphicListView","parent":"UFortPolymorphicListView","size":"0x398","members":{"pad_348":{"type":"uint8_t","offset":"0x348"},"SourceContexts":{"type":"uint8_t>","offset":"0x358"},"ActiveWrappers":{"type":"struct TArray<class UFortPolyViewItemWrapper*>","offset":"0x368"},"pad_378":{"type":"uint8_t","offset":"0x378"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortGiftBoxUnlockItemDefinition","parent":"UFortAccountItemDefinition","size":"0x150","members":{"pad_110":{"type":"uint8_t","offset":"0x110"},"UnlockedGiftBox":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x128"},"CreationDate":{"type":"struct FDateTime","offset":"0x148"}},"functions":{}}

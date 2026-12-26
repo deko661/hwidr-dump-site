@@ -1,0 +1,1 @@
+{"name":"ETrickShotType","values":{"Invalid":"0","Slide":"1","FirstEdition":"2","EExtractableBadge_MAX":"3"},"content":"// Enum /Script/ArcadeWeaponGameplayRuntime.ETrickShotType\nenum class ETrickShotType : uint8_t\n{\n\tInvalid = 0,\n\tSlide = 1,\n\tFirstEdition = 2,\n\tEExtractableBadge_MAX = 3,\n};"}

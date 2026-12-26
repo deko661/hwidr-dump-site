@@ -1,0 +1,1 @@
+{"name":"UFortTournamentManager","parent":"UGameInstanceSubsystem","size":"0x3e8","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"NotificationsHelper":{"type":"class UFortTournamentNotificationsHelper*","offset":"0x3d8"},"pad_3e0":{"type":"uint8_t","offset":"0x3e0"}},"functions":{}}

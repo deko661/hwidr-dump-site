@@ -1,0 +1,1 @@
+{"name":"ENiagaraDefaultRendererPixelCoverageMode","values":{"Enabled":"0","ENiagaraDefaultRendererPixelCoverageMode_MAX":"1","Low":"2"},"content":"// Enum /Script/Niagara.ENiagaraDefaultRendererPixelCoverageMode\nenum class ENiagaraDefaultRendererPixelCoverageMode : uint8_t\n{\n\tEnabled = 0,\n\tENiagaraDefaultRendererPixelCoverageMode_MAX = 1,\n\tLow = 2,\n};"}

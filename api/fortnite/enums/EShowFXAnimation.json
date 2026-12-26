@@ -1,0 +1,1 @@
+{"name":"EShowFXAnimation","values":{"FireAll":"0","Linear":"1","OutsideIn":"2","Prototype":"3"},"content":"// Enum /Script/SparksStageShowRuntime.EShowFXAnimation\nenum class EShowFXAnimation : uint8_t\n{\n\tFireAll = 0,\n\tLinear = 1,\n\tOutsideIn = 2,\n\tPrototype = 3,\n};"}

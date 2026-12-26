@@ -1,0 +1,1 @@
+{"name":"EGeneratePOIResult","values":{"Success":"0","EGeneratePOIResult_MAX":"1","Random":"2"},"content":"// Enum /Script/JunoProceduralWorld.EGeneratePOIResult\nenum class EGeneratePOIResult : uint8_t\n{\n\tSuccess = 0,\n\tEGeneratePOIResult_MAX = 1,\n\tRandom = 2,\n};"}

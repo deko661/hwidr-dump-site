@@ -1,0 +1,1 @@
+{"name":"FScalarParameterNameAndCurve","parent":"FBaseParameterNameAndValue","size":"0xd8","members":{"pad_4":{"type":"uint8_t","offset":"0x4"},"ParameterCurve":{"type":"struct FMovieSceneFloatChannel","offset":"0x8"}},"functions":{}}

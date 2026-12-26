@@ -1,0 +1,1 @@
+{"name":"FCosmeticPartData_Animation","parent":"FCosmeticPartData","size":"0x68","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"AnimClass":{"type":"uint8_t","offset":"0x8"},"FrontendAnimClass":{"type":"uint8_t","offset":"0x28"},"MannequinAnimClass":{"type":"uint8_t","offset":"0x48"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ERigBoneType","values":{"Imported":"0","ERigBoneType_MAX":"1","X":"2"},"content":"// Enum /Script/ControlRig.ERigBoneType\nenum class ERigBoneType : uint8_t\n{\n\tImported = 0,\n\tERigBoneType_MAX = 1,\n\tX = 2,\n};"}

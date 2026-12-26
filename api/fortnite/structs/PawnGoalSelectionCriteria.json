@@ -1,0 +1,1 @@
+{"name":"PawnGoalSelectionCriteria","parent":"","size":"0x50","members":{"IncludeEnemiesWithTags":{"type":"struct FGameplayTagContainer","offset":"0x0"},"ExcludeEnemiesWithTags":{"type":"struct FGameplayTagContainer","offset":"0x20"},"GoalSelectionCriteria":{"type":"struct TArray<struct FGoalSelectionCriteria>","offset":"0x40"}},"functions":{}}

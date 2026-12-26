@@ -1,0 +1,1 @@
+{"name":"CameraVariableTableAllocationInfo","parent":"","size":"0x10","members":{"VariableDefinitions":{"type":"struct TArray<struct FCameraVariableDefinition>","offset":"0x0"}},"functions":{}}

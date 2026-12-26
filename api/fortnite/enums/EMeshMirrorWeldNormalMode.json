@@ -1,0 +1,1 @@
+{"name":"EMeshMirrorWeldNormalMode","values":{"MirrorNormals":"0","EMeshMirrorWeldNormalMode_MAX":"1","MirrorAndAppend":"2"},"content":"// Enum /Script/MeshModelingToolsExp.EMeshMirrorWeldNormalMode\nenum class EMeshMirrorWeldNormalMode : uint8_t\n{\n\tMirrorNormals = 0,\n\tEMeshMirrorWeldNormalMode_MAX = 1,\n\tMirrorAndAppend = 2,\n};"}

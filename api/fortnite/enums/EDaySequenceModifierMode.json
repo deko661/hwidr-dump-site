@@ -1,0 +1,1 @@
+{"name":"EDaySequenceModifierMode","values":{"Global":"0","Time":"1","ServerOnly":"2","EGameplayEventNetPolicy_MAX":"3"},"content":"// Enum /Script/DaySequence.EDaySequenceModifierMode\nenum class EDaySequenceModifierMode : uint8_t\n{\n\tGlobal = 0,\n\tTime = 1,\n\tServerOnly = 2,\n\tEGameplayEventNetPolicy_MAX = 3,\n};"}

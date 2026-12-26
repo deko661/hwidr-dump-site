@@ -1,0 +1,1 @@
+{"name":"FortMobileHUDContextLayout","parent":"","size":"0x20","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"HUDContextModel":{"type":"class UFortMobileHUDContextModel*","offset":"0x10"},"pad_18":{"type":"uint8_t","offset":"0x18"}},"functions":{}}

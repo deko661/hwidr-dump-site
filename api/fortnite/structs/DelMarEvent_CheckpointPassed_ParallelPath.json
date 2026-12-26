@@ -1,0 +1,1 @@
+{"name":"DelMarEvent_CheckpointPassed_ParallelPath","parent":"","size":"0x14","members":{"PlayerState":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x0"},"CurrentCheckpoint":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x8"},"CheckpointIndexForLap":{"type":"int32_t","offset":"0x10"}},"functions":{}}

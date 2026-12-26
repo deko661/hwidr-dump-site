@@ -1,0 +1,1 @@
+{"name":"AHazelnutSpread_DuelContractBGA","parent":"ABuildingGameplayActor","size":"0x948","members":{"MovementComponent":{"type":"class UFortProjectileMovementComponent*","offset":"0x940"}},"functions":{}}

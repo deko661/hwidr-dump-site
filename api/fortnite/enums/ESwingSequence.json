@@ -1,0 +1,1 @@
+{"name":"ESwingSequence","values":{"UpperBodySwing":"0","CrouchUpperBodySwing":"1","CrouchInPlaceAdditiveSwing":"2","SwingSequenceCount":"3"},"content":"// Enum /Script/FortniteGame.ESwingSequence\nenum class ESwingSequence : uint8_t\n{\n\tUpperBodySwing = 0,\n\tCrouchUpperBodySwing = 1,\n\tCrouchInPlaceAdditiveSwing = 2,\n\tSwingSequenceCount = 3,\n};"}

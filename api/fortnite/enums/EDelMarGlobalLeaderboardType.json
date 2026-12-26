@@ -1,0 +1,1 @@
+{"name":"EDelMarGlobalLeaderboardType","values":{"Top":"0","Friend":"1","None":"2","WithJellyHazardHit":"3"},"content":"// Enum /Script/DelMarCore.EDelMarGlobalLeaderboardType\nenum class EDelMarGlobalLeaderboardType : uint8_t\n{\n\tTop = 0,\n\tFriend = 1,\n\tNone = 2,\n\tWithJellyHazardHit = 3,\n};"}

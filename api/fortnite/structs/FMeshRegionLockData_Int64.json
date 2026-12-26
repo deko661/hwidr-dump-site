@@ -1,0 +1,1 @@
+{"name":"FMeshRegionLockData_Int64","parent":"FMeshRegionLockData_Base","size":"0x20","members":{"pad_11":{"type":"uint8_t","offset":"0x11"},"Data":{"type":"int64_t","offset":"0x18"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EAudioAnalysisParameterType","values":{"Scalar":"0","Count":"1","Any":"2","SpentBars":"3"},"content":"// Enum /Script/FortniteGame.EAudioAnalysisParameterType\nenum class EAudioAnalysisParameterType : uint8_t\n{\n\tScalar = 0,\n\tCount = 1,\n\tAny = 2,\n\tSpentBars = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EAnimAlphaInputType","values":{"Float":"0","Curve":"1","Succeeded":"2","EAnimExecutionContextConversionResult_MAX":"3"},"content":"// Enum /Script/Engine.EAnimAlphaInputType\nenum class EAnimAlphaInputType : uint8_t\n{\n\tFloat = 0,\n\tCurve = 1,\n\tSucceeded = 2,\n\tEAnimExecutionContextConversionResult_MAX = 3,\n};"}

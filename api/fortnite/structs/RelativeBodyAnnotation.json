@@ -1,0 +1,1 @@
+{"name":"RelativeBodyAnnotation","parent":"","size":"0x58","members":{"Graph":{"type":"struct FRelativeBodyGraphData","offset":"0x0"},"SampleTimes":{"type":"struct TArray<float>","offset":"0x38"},"SamplePairPoints":{"type":"struct TArray<struct FVector3f>","offset":"0x48"}},"functions":{}}

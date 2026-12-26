@@ -1,0 +1,1 @@
+{"name":"UPilgrimStandinPawnComponent","parent":"UPilgrimPawnComponent","size":"0xd0","members":{"pad_c1":{"type":"uint8_t","offset":"0xc1"},"SpawninEffect":{"type":"struct FGameplayTag","offset":"0xc8"},"pad_cc":{"type":"uint8_t","offset":"0xcc"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FLiveLinkCharacterStaticData","parent":"FLiveLinkSkeletonStaticData","size":"0x38","members":{"bIsLocationSupported":{"type":"bool","offset":"0x30"},"bIsRotationSupported":{"type":"bool","offset":"0x31"},"bIsScaleSupported":{"type":"bool","offset":"0x32"},"pad_33":{"type":"uint8_t","offset":"0x33"}},"functions":{}}

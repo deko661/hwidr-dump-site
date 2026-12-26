@@ -1,0 +1,1 @@
+{"name":"UFortMovementMode_BarnTowelFlyingRuntimeData","parent":"UFortMovementMode_JetpackFlyingRuntimeData","size":"0x138","members":{"pad_f5":{"type":"uint8_t","offset":"0xf5"}},"functions":{}}

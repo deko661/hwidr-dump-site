@@ -1,0 +1,1 @@
+{"name":"UFortVariantMaterialParameterSetsChannelVM","parent":"UFortVariantChannelVM","size":"0x1e0","members":{"pad_180":{"type":"uint8_t","offset":"0x180"},"CachedCosmeticVariant":{"type":"class UFortCosmeticMaterialParameterSetVariant*","offset":"0x1d8"}},"functions":{}}

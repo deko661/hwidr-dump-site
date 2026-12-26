@@ -1,0 +1,1 @@
+{"name":"CustomizableUISceneDefinition","parent":"","size":"0x28","members":{"CustomizableWidgets":{"type":"uint8_t>","offset":"0x0"},"SceneSets":{"type":"struct TArray<class UCustomizableUISceneSet*>","offset":"0x10"},"bIsGameFeaturePluginActive":{"type":"bool","offset":"0x20"},"pad_21":{"type":"uint8_t","offset":"0x21"}},"functions":{}}

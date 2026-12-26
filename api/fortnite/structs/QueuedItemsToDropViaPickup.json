@@ -1,0 +1,1 @@
+{"name":"QueuedItemsToDropViaPickup","parent":"","size":"0x20","members":{"DestructionPawn":{"type":"class AFortPawn*","offset":"0x0"},"TotalNumItemsToDrop":{"type":"int32_t","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"},"ItemsToDrop":{"type":"struct TArray<class UFortWorldItem*>","offset":"0x10"}},"functions":{}}

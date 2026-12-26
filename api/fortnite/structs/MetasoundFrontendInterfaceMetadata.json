@@ -1,0 +1,1 @@
+{"name":"MetasoundFrontendInterfaceMetadata","parent":"","size":"0x20","members":{"Version":{"type":"struct FMetasoundFrontendVersion","offset":"0x0"},"pad_c":{"type":"uint8_t","offset":"0xc"},"UClassOptions":{"type":"struct TArray<struct FMetasoundFrontendInterfaceUClassOptions>","offset":"0x10"}},"functions":{}}

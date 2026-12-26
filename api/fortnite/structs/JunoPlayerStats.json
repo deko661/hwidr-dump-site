@@ -1,0 +1,1 @@
+{"name":"JunoPlayerStats","parent":"","size":"0x14","members":{"Health":{"type":"float","offset":"0x0"},"Shield":{"type":"float","offset":"0x4"},"Hunger":{"type":"float","offset":"0x8"},"Lives":{"type":"int32_t","offset":"0xc"},"ServerTimePlayedInWorldSeconds":{"type":"int32_t","offset":"0x10"}},"functions":{}}

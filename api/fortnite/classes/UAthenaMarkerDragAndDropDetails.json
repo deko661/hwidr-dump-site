@@ -1,0 +1,1 @@
+{"name":"UAthenaMarkerDragAndDropDetails","parent":"UFortHUDElementWidget","size":"0x380","members":{"MarkerPointer":{"type":"class UAthenaMarkerPointer*","offset":"0x370"},"CachedPlayerVM":{"type":"class UAthenaPlayerViewModel*","offset":"0x378"}},"functions":{}}

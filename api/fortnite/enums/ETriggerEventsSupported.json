@@ -1,0 +1,1 @@
+{"name":"ETriggerEventsSupported","values":{"None":"0","Uninterruptible":"1","All":"2"},"content":"// Enum /Script/EnhancedInput.ETriggerEventsSupported\nenum class ETriggerEventsSupported : uint8_t\n{\n\tNone = 0,\n\tUninterruptible = 1,\n\tAll = 2,\n};"}

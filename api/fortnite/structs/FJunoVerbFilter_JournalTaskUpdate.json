@@ -1,0 +1,1 @@
+{"name":"FJunoVerbFilter_JournalTaskUpdate","parent":"FObjectiveFilter","size":"0xa8","members":{"SourceActorGameplayTag":{"type":"struct FGameplayTag","offset":"0xa0"},"TaskState":{"type":"enum class EJunoJournalTaskState","offset":"0xa4"},"pad_a5":{"type":"uint8_t","offset":"0xa5"}},"functions":{}}

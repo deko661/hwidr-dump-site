@@ -1,0 +1,1 @@
+{"name":"UGameFeatureAction_MergeRankedDisplayData","parent":"UGameFeatureAction","size":"0x68","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"MergeSource":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x28"},"MergeDestination":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x48"}},"functions":{}}

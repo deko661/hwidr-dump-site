@@ -1,0 +1,1 @@
+{"name":"JamDecksEventReaction_UpdateSpecificStaticMeshComponentSetting","parent":"","size":"0x18","members":{"ComponentSelection":{"type":"struct FJamDecksEventReactionComponentSelection","offset":"0x0"},"StaticMeshToApply":{"type":"class UStaticMesh*","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FortMobileHUDLayoutProfile","parent":"","size":"0x38","members":{"ProfileName":{"type":"class FText","offset":"0x0"},"ContextLayouts":{"type":"struct TArray<struct FFortMobileHUDContextLayout>","offset":"0x10"},"pad_20":{"type":"uint8_t","offset":"0x20"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UMetaSoundLiteralViewModel_StringArray","parent":"UMVVMViewModelBase","size":"0xd0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Literal":{"type":"struct FMetasoundFrontendLiteral","offset":"0x68"},"SourceValue":{"type":"struct TArray<class FString>","offset":"0xc0"}},"functions":{}}

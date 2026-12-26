@@ -1,0 +1,1 @@
+{"name":"UBudgetCategoryManager","parent":"UWorldSubsystem","size":"0xe8","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"CategoryInstances":{"type":"uint8_t>","offset":"0xc0"},"RequestFiltersByCategory":{"type":"uint8_t>","offset":"0xd0"},"pad_e0":{"type":"uint8_t","offset":"0xe0"}},"functions":{}}

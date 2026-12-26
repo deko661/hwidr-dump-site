@@ -1,0 +1,1 @@
+{"name":"ESpectatorCameraType","values":{"ThirdPerson":"0","Gameplay":"1","FollowShot":"2","DroneAttach":"3","ARDrone":"4","Sequencer":"5"},"content":"// Enum /Script/FortniteGame.ESpectatorCameraType\nenum class ESpectatorCameraType : uint8_t\n{\n\tThirdPerson = 0,\n\tGameplay = 1,\n\tFollowShot = 2,\n\tDroneAttach = 3,\n\tARDrone = 4,\n\tSequencer = 5,\n};"}

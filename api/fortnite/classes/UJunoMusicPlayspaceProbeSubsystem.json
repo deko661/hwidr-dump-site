@@ -1,0 +1,1 @@
+{"name":"UJunoMusicPlayspaceProbeSubsystem","parent":"UWorldSubsystem","size":"0x70","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"DataProbes":{"type":"struct TArray<class UJunoMusicPlayspaceProbe*>","offset":"0x60"}},"functions":{}}

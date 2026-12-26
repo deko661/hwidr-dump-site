@@ -1,0 +1,1 @@
+{"name":"TimelineEventEntry","parent":"","size":"0x10","members":{"time":{"type":"float","offset":"0x0"},"EventFunc":{"type":"struct FScriptDelegate","offset":"0x4"}},"functions":{}}

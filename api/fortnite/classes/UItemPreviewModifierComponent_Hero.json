@@ -1,0 +1,1 @@
+{"name":"UItemPreviewModifierComponent_Hero","parent":"UItemPreviewModifierComponent","size":"0xc0","members":{"bCleanupMismatchedVariantChannels":{"type":"bool","offset":"0xb8"},"bPopulateDependentVariants":{"type":"bool","offset":"0xb9"},"pad_ba":{"type":"uint8_t","offset":"0xba"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UPCGVolumeSamplerSettings","parent":"UPCGSettings","size":"0xc8","members":{"pad_a4":{"type":"uint8_t","offset":"0xa4"},"VoxelSize":{"type":"struct FVector","offset":"0xa8"},"bUnbounded":{"type":"bool","offset":"0xc0"},"pad_c1":{"type":"uint8_t","offset":"0xc1"},"PointSteepness":{"type":"float","offset":"0xc4"}},"functions":{}}

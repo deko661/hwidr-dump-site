@@ -1,0 +1,1 @@
+{"name":"ScoutDroneHUDInputAction","parent":"","size":"0x20","members":{"KeyActionName":{"type":"struct FName","offset":"0x0"},"GamepadActionName":{"type":"struct FName","offset":"0x4"},"ActionDisplayName":{"type":"class FText","offset":"0x8"},"bOnlyShowWithPawnlessPilot":{"type":"bool","offset":"0x18"},"pad_19":{"type":"uint8_t","offset":"0x19"}},"functions":{}}

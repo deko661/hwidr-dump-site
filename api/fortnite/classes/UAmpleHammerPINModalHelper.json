@@ -1,0 +1,1 @@
+{"name":"UAmpleHammerPINModalHelper","parent":"UObject","size":"0x58","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Description":{"type":"class FText","offset":"0x28"},"InfoTitle":{"type":"class FText","offset":"0x38"},"InfoDescription":{"type":"class FText","offset":"0x48"}},"functions":{}}

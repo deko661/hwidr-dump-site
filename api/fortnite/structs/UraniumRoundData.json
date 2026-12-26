@@ -1,0 +1,1 @@
+{"name":"UraniumRoundData","parent":"","size":"0x18","members":{"CurrentRoundNumber":{"type":"int8_t","offset":"0x0"},"CurrentRoundCheckPoint":{"type":"int8_t","offset":"0x1"},"pad_2":{"type":"uint8_t","offset":"0x2"},"SingleRoundInfos":{"type":"struct TArray<struct FUraniumSingleRoundInfo>","offset":"0x8"}},"functions":{}}

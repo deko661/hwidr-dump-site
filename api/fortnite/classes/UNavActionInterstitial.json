@@ -1,0 +1,1 @@
+{"name":"UNavActionInterstitial","parent":"UFortFrontendNavActionBase","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"InterstitialData":{"type":"class UPolarisInterstitialVM*","offset":"0x38"}},"functions":{}}

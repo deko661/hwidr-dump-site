@@ -1,0 +1,1 @@
+{"name":"FPCGPinPropertiesGPU","parent":"FPCGPinProperties","size":"0xf0","members":{"pad_24":{"type":"uint8_t","offset":"0x24"},"PropertiesGPU":{"type":"struct FPCGPinPropertiesGPUStruct","offset":"0x30"}},"functions":{}}

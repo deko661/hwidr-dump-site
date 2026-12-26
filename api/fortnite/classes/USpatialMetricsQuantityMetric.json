@@ -1,0 +1,1 @@
+{"name":"USpatialMetricsQuantityMetric","parent":"USpatialMetricsMetric","size":"0x4a0","members":{"pad_74":{"type":"uint8_t","offset":"0x74"},"QuantityProperties":{"type":"struct FSpatialMetricsQuantityProperties","offset":"0x490"}},"functions":{}}

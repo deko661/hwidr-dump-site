@@ -1,0 +1,1 @@
+{"name":"USettingRegistryPermissionRequirement_RequesterClass","parent":"USettingRegistryPermissionRequirement","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"AcceptedRequesterClasses":{"type":"struct TArray<class UObject*>","offset":"0x28"}},"functions":{}}

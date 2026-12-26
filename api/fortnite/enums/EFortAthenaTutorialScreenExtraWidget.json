@@ -1,0 +1,1 @@
+{"name":"EFortAthenaTutorialScreenExtraWidget","values":{"None":"0","Completed":"1","EFortAthenaTutorialScreenExtraWidget_MAX":"2"},"content":"// Enum /Script/FortniteUI.EFortAthenaTutorialScreenExtraWidget\nenum class EFortAthenaTutorialScreenExtraWidget : uint8_t\n{\n\tNone = 0,\n\tCompleted = 1,\n\tEFortAthenaTutorialScreenExtraWidget_MAX = 2,\n};"}

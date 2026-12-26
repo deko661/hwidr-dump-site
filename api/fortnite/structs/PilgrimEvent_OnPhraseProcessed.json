@@ -1,0 +1,1 @@
+{"name":"PilgrimEvent_OnPhraseProcessed","parent":"","size":"0x10","members":{"Lyrics":{"type":"struct TArray<class FString>","offset":"0x0"}},"functions":{}}

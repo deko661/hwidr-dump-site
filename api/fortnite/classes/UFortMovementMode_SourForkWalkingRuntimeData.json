@@ -1,0 +1,1 @@
+{"name":"UFortMovementMode_SourForkWalkingRuntimeData","parent":"UFortMovementMode_GiantWalkingRuntimeData","size":"0x68","members":{"pad_4d":{"type":"uint8_t","offset":"0x4d"},"MovementInput":{"type":"struct FVector2D","offset":"0x50"},"DesiredControlYaw":{"type":"float","offset":"0x60"},"StartYaw":{"type":"float","offset":"0x64"}},"functions":{}}

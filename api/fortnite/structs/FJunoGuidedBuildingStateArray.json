@@ -1,0 +1,1 @@
+{"name":"FJunoGuidedBuildingStateArray","parent":"FFastArraySerializer","size":"0x60","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"Entries":{"type":"struct TArray<struct FJunoGuidedBuildingStateEntry>","offset":"0x48"},"Parent":{"type":"class AJunoGuidedBuildingActor*","offset":"0x58"}},"functions":{}}

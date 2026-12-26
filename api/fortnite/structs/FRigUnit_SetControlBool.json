@@ -1,0 +1,1 @@
+{"name":"FRigUnit_SetControlBool","parent":"FRigUnitMutable","size":"0x30","members":{"Control":{"type":"struct FName","offset":"0x10"},"BoolValue":{"type":"bool","offset":"0x14"},"pad_15":{"type":"uint8_t","offset":"0x15"},"CachedControlIndex":{"type":"struct FCachedRigElement","offset":"0x18"}},"functions":{}}

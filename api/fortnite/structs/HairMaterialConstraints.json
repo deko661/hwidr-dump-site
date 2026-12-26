@@ -1,0 +1,1 @@
+{"name":"HairMaterialConstraints","parent":"","size":"0x118","members":{"BendConstraint":{"type":"struct FHairBendConstraint","offset":"0x0"},"StretchConstraint":{"type":"struct FHairStretchConstraint","offset":"0x58"},"CollisionConstraint":{"type":"struct FHairCollisionConstraint","offset":"0xb0"}},"functions":{}}

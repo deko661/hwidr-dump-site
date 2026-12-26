@@ -1,0 +1,1 @@
+{"name":"E_EBTBlackboardRestart","values":{"ValueChange":"0","ResultChange":"1","EBTBlackboardRestart_MAX":"2"},"content":"// Object index 11741\n    enum class E_EBTBlackboardRestart : std::uint8_t\n    {\n        ValueChange = 0,\n        ResultChange = 1,\n        EBTBlackboardRestart_MAX = 2,\n    };"}

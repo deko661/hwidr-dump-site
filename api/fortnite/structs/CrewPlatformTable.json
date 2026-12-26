@@ -1,0 +1,1 @@
+{"name":"CrewPlatformTable","parent":"","size":"0x18","members":{"SubscriptionPlatform":{"type":"enum class EAppStore","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"TableRows":{"type":"struct TArray<struct FCrewTableRow>","offset":"0x8"}},"functions":{}}

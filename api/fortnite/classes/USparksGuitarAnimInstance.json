@@ -1,0 +1,1 @@
+{"name":"USparksGuitarAnimInstance","parent":"USparksInstrumentAnimInstance","size":"0x430","members":{"pad_3f8":{"type":"uint8_t","offset":"0x3f8"},"FretNumber":{"type":"int32_t","offset":"0x420"},"pad_424":{"type":"uint8_t","offset":"0x424"}},"functions":{}}

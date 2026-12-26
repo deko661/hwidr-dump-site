@@ -1,0 +1,1 @@
+{"name":"FortCachedMatchmakingSearchParams","parent":"","size":"0xc8","members":{"MatchmakingType":{"type":"enum class EFortMatchmakingType","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"MatchmakingParams":{"type":"struct FMatchmakingParams","offset":"0x8"},"bValid":{"type":"bool","offset":"0xc0"},"pad_c1":{"type":"uint8_t","offset":"0xc1"}},"functions":{}}

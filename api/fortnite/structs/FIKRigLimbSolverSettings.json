@@ -1,0 +1,1 @@
+{"name":"FIKRigLimbSolverSettings","parent":"FLimbSolverSettings","size":"0x40","members":{"pad_2a":{"type":"uint8_t","offset":"0x2a"},"StartBone":{"type":"struct FName","offset":"0x30"},"GoalName":{"type":"struct FName","offset":"0x34"},"EndBone":{"type":"struct FName","offset":"0x38"},"pad_3c":{"type":"uint8_t","offset":"0x3c"}},"functions":{}}

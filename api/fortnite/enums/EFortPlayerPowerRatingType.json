@@ -1,0 +1,1 @@
+{"name":"EFortPlayerPowerRatingType","values":{"Auto":"0","Phoenix":"1","EFortPlayerPowerRatingType_MAX":"2","SingleChoice":"4"},"content":"// Enum /Script/FortniteUI.EFortPlayerPowerRatingType\nenum class EFortPlayerPowerRatingType : uint8_t\n{\n\tAuto = 0,\n\tPhoenix = 1,\n\tEFortPlayerPowerRatingType_MAX = 2,\n\tSingleChoice = 4,\n};"}

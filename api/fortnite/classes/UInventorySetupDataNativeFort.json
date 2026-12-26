@@ -1,0 +1,1 @@
+{"name":"UInventorySetupDataNativeFort","parent":"UInventorySetupDataNativeBasic","size":"0x58","members":{"FortInventoryList":{"type":"struct TArray<struct FFortInventoryProperties>","offset":"0x48"}},"functions":{}}

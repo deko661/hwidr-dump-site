@@ -1,0 +1,1 @@
+{"name":"ULocalDoubleClickInputBehavior","parent":"UDoubleClickInputBehavior","size":"0x190","members":{"pad_b1":{"type":"uint8_t","offset":"0xb1"}},"functions":{}}

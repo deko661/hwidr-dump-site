@@ -1,0 +1,1 @@
+{"name":"VectorConverterTest","parent":"","size":"0x48","members":{"SpatialVector":{"type":"struct FVector","offset":"0x0"},"SpatialScaleVector":{"type":"struct FVector","offset":"0x18"},"PlainVector":{"type":"struct FVector","offset":"0x30"}},"functions":{}}

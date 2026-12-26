@@ -1,0 +1,1 @@
+{"name":"ESpritePivotMode","values":{"Top_Left":"0","Top_Right":"1","Center_Center":"2","Bottom_Left":"3","Bottom_Right":"4","ESpritePivotMode_MAX":"5"},"content":"// Enum /Script/Paper2D.ESpritePivotMode\nenum class ESpritePivotMode : uint8_t\n{\n\tTop_Left = 0,\n\tTop_Right = 1,\n\tCenter_Center = 2,\n\tBottom_Left = 3,\n\tBottom_Right = 4,\n\tESpritePivotMode_MAX = 5,\n};"}

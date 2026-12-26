@@ -1,0 +1,1 @@
+{"name":"E_EAresProjectileSearchType","values":{"DontFindProjectiles":"0","FindProjectiles":"1","EAresProjectileSearchType_MAX":"2"},"content":"// Object index 18306\n    enum class E_EAresProjectileSearchType : std::uint8_t\n    {\n        DontFindProjectiles = 0,\n        FindProjectiles = 1,\n        EAresProjectileSearchType_MAX = 2,\n    };"}

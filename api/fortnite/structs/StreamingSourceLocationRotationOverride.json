@@ -1,0 +1,1 @@
+{"name":"StreamingSourceLocationRotationOverride","parent":"","size":"0x40","members":{"Actor":{"type":"class AActor*","offset":"0x0"},"Location":{"type":"struct FVector","offset":"0x8"},"Rotation":{"type":"struct FRotator","offset":"0x20"},"pad_38":{"type":"uint8_t","offset":"0x38"}},"functions":{}}

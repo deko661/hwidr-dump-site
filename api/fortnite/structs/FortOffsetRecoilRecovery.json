@@ -1,0 +1,1 @@
+{"name":"FortOffsetRecoilRecovery","parent":"","size":"0x10","members":{"time":{"type":"float","offset":"0x0"},"Delay":{"type":"float","offset":"0x4"},"StartGentleness":{"type":"float","offset":"0x8"},"FinishGentleness":{"type":"float","offset":"0xc"}},"functions":{}}

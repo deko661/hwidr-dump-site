@@ -1,0 +1,1 @@
+{"name":"UFortConversationTaskNode_FindActorByClass","parent":"UFortConversationTaskNode_Service","size":"0x1a8","members":{"pad_189":{"type":"uint8_t","offset":"0x189"},"FilterDatas":{"type":"struct TArray<struct FFindActorByClassData>","offset":"0x190"},"AnalyticsTag":{"type":"struct FGameplayTag","offset":"0x1a0"},"pad_1a4":{"type":"uint8_t","offset":"0x1a4"}},"functions":{}}

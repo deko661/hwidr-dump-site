@@ -1,0 +1,1 @@
+{"name":"UFortSpectatorDynamicCameraSettingsTab","parent":"UFortReplayViewSettingsTabBase","size":"0x588","members":{"DroneLookAtEnabled":{"type":"class UCommonUserWidget*","offset":"0x580"}},"functions":{}}

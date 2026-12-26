@@ -1,0 +1,1 @@
+{"name":"InterpolationParameter","parent":"","size":"0x10","members":{"InterpolationTime":{"type":"float","offset":"0x0"},"DampingRatio":{"type":"float","offset":"0x4"},"MaxSpeed":{"type":"float","offset":"0x8"},"InterpolationType":{"type":"uint8_t","offset":"0xc"},"pad_d":{"type":"uint8_t","offset":"0xd"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UFortAnimNotify_PlayEmoteMusic","parent":"UAnimNotify_PlaySound","size":"0x58","members":{"Sound3P":{"type":"class USoundBase*","offset":"0x50"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"OverriddenPropertyPath","parent":"","size":"0x18","members":{"Path":{"type":"struct TArray<struct FName>","offset":"0x0"},"CachedHash":{"type":"uint64_t","offset":"0x10"}},"functions":{}}

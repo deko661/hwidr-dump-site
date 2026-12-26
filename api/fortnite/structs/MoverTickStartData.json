@@ -1,0 +1,1 @@
+{"name":"MoverTickStartData","parent":"","size":"0x118","members":{"InputCmd":{"type":"struct FMoverInputCmdContext","offset":"0x0"},"SyncState":{"type":"struct FMoverSyncState","offset":"0x10"},"AuxState":{"type":"struct FMoverAuxStateContext","offset":"0x108"}},"functions":{}}

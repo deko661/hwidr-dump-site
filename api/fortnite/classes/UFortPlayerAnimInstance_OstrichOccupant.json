@@ -1,0 +1,1 @@
+{"name":"UFortPlayerAnimInstance_OstrichOccupant","parent":"UFortPlayerAnimInstanceProxy","size":"0x12a0","members":{"pad_11a2":{"type":"uint8_t","offset":"0x11a2"},"VelocityImpact":{"type":"struct FFortAnimInput_VelocityImpact","offset":"0x11b0"}},"functions":{}}

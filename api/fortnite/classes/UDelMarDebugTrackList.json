@@ -1,0 +1,1 @@
+{"name":"UDelMarDebugTrackList","parent":"UDelMarScreenBase","size":"0x530","members":{"TrackView":{"type":"class UCommonListView*","offset":"0x520"},"bOnlyReturnAllowedLevels":{"type":"bool","offset":"0x528"},"pad_529":{"type":"uint8_t","offset":"0x529"}},"functions":{}}

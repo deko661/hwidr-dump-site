@@ -1,0 +1,1 @@
+{"name":"ETwitterRequestMethod","values":{"TRM_Get":"0","TRM_Delete":"1","ETAA_Default":"2","ETAA_Looped":"3"},"content":"// Enum /Script/Engine.ETwitterRequestMethod\nenum class ETwitterRequestMethod : uint8_t\n{\n\tTRM_Get = 0,\n\tTRM_Delete = 1,\n\tETAA_Default = 2,\n\tETAA_Looped = 3,\n};"}

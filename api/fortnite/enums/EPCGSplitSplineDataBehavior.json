@@ -1,0 +1,1 @@
+{"name":"EPCGSplitSplineDataBehavior","values":{"KeepAllSplines":"0","KeepInteriorSplinesOnly":"1","Equal":"2","Matches":"3"},"content":"// Enum /Script/PCG.EPCGSplitSplineDataBehavior\nenum class EPCGSplitSplineDataBehavior : uint8_t\n{\n\tKeepAllSplines = 0,\n\tKeepInteriorSplinesOnly = 1,\n\tEqual = 2,\n\tMatches = 3,\n};"}

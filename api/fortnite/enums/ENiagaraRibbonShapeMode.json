@@ -1,0 +1,1 @@
+{"name":"ENiagaraRibbonShapeMode","values":{"Plane":"0","Tube":"1","ENiagaraRibbonShapeMode_MAX":"2","ScaledUniformly":"4"},"content":"// Enum /Script/Niagara.ENiagaraRibbonShapeMode\nenum class ENiagaraRibbonShapeMode : uint8_t\n{\n\tPlane = 0,\n\tTube = 1,\n\tENiagaraRibbonShapeMode_MAX = 2,\n\tScaledUniformly = 4,\n};"}

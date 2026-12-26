@@ -1,0 +1,1 @@
+{"name":"JunoTileFilter","parent":"","size":"0xa0","members":{"AllowedTileNames":{"type":"struct TSet<uint8_t>","offset":"0x0"},"RequiredTileTagQuery":{"type":"struct FGameplayTagQuery","offset":"0x10"},"ExcludedTileTagQuery":{"type":"struct FGameplayTagQuery","offset":"0x58"}},"functions":{}}

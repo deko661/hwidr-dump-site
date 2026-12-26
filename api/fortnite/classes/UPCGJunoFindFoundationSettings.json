@@ -1,0 +1,1 @@
+{"name":"UPCGJunoFindFoundationSettings","parent":"UPCGSettings","size":"0xb0","members":{"pad_a4":{"type":"uint8_t","offset":"0xa4"},"DistanceToSample":{"type":"float","offset":"0xa8"},"pad_ac":{"type":"uint8_t","offset":"0xac"}},"functions":{}}

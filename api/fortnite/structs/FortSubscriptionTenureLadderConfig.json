@@ -1,0 +1,1 @@
+{"name":"FortSubscriptionTenureLadderConfig","parent":"","size":"0x20","members":{"FulfillStart":{"type":"class FString","offset":"0x0"},"Tiers":{"type":"struct TArray<struct FFortSubscriptionTenureTier>","offset":"0x10"}},"functions":{}}

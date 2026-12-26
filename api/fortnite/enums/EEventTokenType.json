@@ -1,0 +1,1 @@
+{"name":"EEventTokenType","values":{"Invite":"0","EEventTokenType_MAX":"1","Baseline":"2"},"content":"// Enum /Script/FortniteGame.EEventTokenType\nenum class EEventTokenType : uint8_t\n{\n\tInvite = 0,\n\tEEventTokenType_MAX = 1,\n\tBaseline = 2,\n};"}

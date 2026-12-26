@@ -1,0 +1,1 @@
+{"name":"EJunoRuneForgeState","values":{"ItemSelection":"0","EJunoRuneForgeState_MAX":"1","Locked":"2"},"content":"// Enum /Script/JunoRuneForgeUI.EJunoRuneForgeState\nenum class EJunoRuneForgeState : uint8_t\n{\n\tItemSelection = 0,\n\tEJunoRuneForgeState_MAX = 1,\n\tLocked = 2,\n};"}

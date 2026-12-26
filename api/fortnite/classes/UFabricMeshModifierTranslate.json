@@ -1,0 +1,1 @@
+{"name":"UFabricMeshModifierTranslate","parent":"UFabricMeshModifierBase","size":"0x108","members":{"pad_e9":{"type":"uint8_t","offset":"0xe9"},"PositionOffset":{"type":"struct FVector","offset":"0xf0"}},"functions":{}}

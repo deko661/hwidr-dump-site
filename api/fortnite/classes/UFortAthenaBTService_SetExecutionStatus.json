@@ -1,0 +1,1 @@
+{"name":"UFortAthenaBTService_SetExecutionStatus","parent":"UBTService_BlackboardBase","size":"0xa0","members":{"bSetExecutionStatusOnBecomeRelevant":{"type":"bool","offset":"0x98"},"ExecutionStatus":{"type":"enum class EExecutionStatus","offset":"0x99"},"pad_9a":{"type":"uint8_t","offset":"0x9a"}},"functions":{}}

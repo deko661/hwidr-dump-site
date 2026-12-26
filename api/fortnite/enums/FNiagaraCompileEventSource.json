@@ -1,0 +1,1 @@
+{"name":"FNiagaraCompileEventSource","values":{"Unset":"0","FNiagaraCompileEventSource_MAX":"1","Particles":"2"},"content":"// Enum /Script/NiagaraShader.FNiagaraCompileEventSource\nenum class FNiagaraCompileEventSource : uint8_t\n{\n\tUnset = 0,\n\tFNiagaraCompileEventSource_MAX = 1,\n\tParticles = 2,\n};"}

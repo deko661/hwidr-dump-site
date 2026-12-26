@@ -1,0 +1,1 @@
+{"name":"UJunoClientAtomicReplacementComponent","parent":"UGameFrameworkComponent","size":"0xd8","members":{"Guid":{"type":"struct FGuid","offset":"0xb8"},"TargetPlayspace":{"type":"class AJunoPersistentPlayspace*","offset":"0xc8"},"pad_d0":{"type":"uint8_t","offset":"0xd0"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EAllowConvexMergeMethod","values":{"ByProximity":"0","EAllowConvexMergeMethod_MAX":"1","Shared":"2"},"content":"// Enum /Script/Chaos.EAllowConvexMergeMethod\nenum class EAllowConvexMergeMethod : uint8_t\n{\n\tByProximity = 0,\n\tEAllowConvexMergeMethod_MAX = 1,\n\tShared = 2,\n};"}

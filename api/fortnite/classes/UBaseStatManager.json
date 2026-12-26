@@ -1,0 +1,1 @@
+{"name":"UBaseStatManager","parent":"UObject","size":"0x60","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Stats":{"type":"struct TArray<class UStat*>","offset":"0x28"},"StatPrefix":{"type":"class FString","offset":"0x38"},"Controller":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x48"},"pad_50":{"type":"uint8_t","offset":"0x50"}},"functions":{}}

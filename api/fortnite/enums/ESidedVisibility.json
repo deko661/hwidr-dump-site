@@ -1,0 +1,1 @@
+{"name":"ESidedVisibility","values":{"LeftOnly":"0","Both":"1","Relative":"2","ESkeletalAudioBoneSpace_MAX":"3"},"content":"// Enum /Script/FortniteGame.ESidedVisibility\nenum class ESidedVisibility : uint8_t\n{\n\tLeftOnly = 0,\n\tBoth = 1,\n\tRelative = 2,\n\tESkeletalAudioBoneSpace_MAX = 3,\n};"}

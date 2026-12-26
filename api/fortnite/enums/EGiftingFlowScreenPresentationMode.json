@@ -1,0 +1,1 @@
+{"name":"EGiftingFlowScreenPresentationMode","values":{"ItemList":"0","EGiftingFlowScreenPresentationMode_MAX":"1","Default":"2"},"content":"// Enum /Script/GiftBox.EGiftingFlowScreenPresentationMode\nenum class EGiftingFlowScreenPresentationMode : uint8_t\n{\n\tItemList = 0,\n\tEGiftingFlowScreenPresentationMode_MAX = 1,\n\tDefault = 2,\n};"}

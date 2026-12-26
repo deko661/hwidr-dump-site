@@ -1,0 +1,1 @@
+{"name":"EBrushToolSizeType","values":{"Adaptive":"0","EBrushToolSizeType_MAX":"1","Flat":"2"},"content":"// Enum /Script/MeshModelingTools.EBrushToolSizeType\nenum class EBrushToolSizeType : uint8_t\n{\n\tAdaptive = 0,\n\tEBrushToolSizeType_MAX = 1,\n\tFlat = 2,\n};"}

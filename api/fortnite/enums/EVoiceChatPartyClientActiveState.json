@@ -1,0 +1,1 @@
+{"name":"EVoiceChatPartyClientActiveState","values":{"NoClientsActiveInParty":"0","OtherClientActiveInParty":"1","None":"2","Mobile":"3"},"content":"// Enum /Script/FortniteUI.EVoiceChatPartyClientActiveState\nenum class EVoiceChatPartyClientActiveState : uint8_t\n{\n\tNoClientsActiveInParty = 0,\n\tOtherClientActiveInParty = 1,\n\tNone = 2,\n\tMobile = 3,\n};"}

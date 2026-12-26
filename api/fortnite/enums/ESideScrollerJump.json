@@ -1,0 +1,1 @@
+{"name":"ESideScrollerJump","values":{"Disabled":"0","Movement":"1","ClassesOnly":"2","TeamsAndClasses":"3"},"content":"// Enum /Script/CustomControlsRuntime.ESideScrollerJump\nenum class ESideScrollerJump : uint8_t\n{\n\tDisabled = 0,\n\tMovement = 1,\n\tClassesOnly = 2,\n\tTeamsAndClasses = 3,\n};"}

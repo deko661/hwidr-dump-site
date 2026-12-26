@@ -1,0 +1,1 @@
+{"name":"ETempestMovementMode","values":{"EnvQuery":"0","ETempestMovementMode_MAX":"1","NoSpline":"2"},"content":"// Enum /Script/TempestRuntime.ETempestMovementMode\nenum class ETempestMovementMode : uint8_t\n{\n\tEnvQuery = 0,\n\tETempestMovementMode_MAX = 1,\n\tNoSpline = 2,\n};"}

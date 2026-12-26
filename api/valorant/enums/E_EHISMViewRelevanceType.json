@@ -1,0 +1,1 @@
+{"name":"E_EHISMViewRelevanceType","values":{"Grass":"0","Foliage":"1","HISM":"2","EHISMViewRelevanceType_MAX":"3"},"content":"// Object index 11015\n    enum class E_EHISMViewRelevanceType : std::uint8_t\n    {\n        Grass = 0,\n        Foliage = 1,\n        HISM = 2,\n        EHISMViewRelevanceType_MAX = 3,\n    };"}

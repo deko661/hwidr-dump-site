@@ -1,0 +1,1 @@
+{"name":"EPCGElementCountMode","values":{"FromInputData":"0","EPCGElementCountMode_MAX":"1","Product":"2"},"content":"// Enum /Script/PCG.EPCGElementCountMode\nenum class EPCGElementCountMode : uint8_t\n{\n\tFromInputData = 0,\n\tEPCGElementCountMode_MAX = 1,\n\tProduct = 2,\n};"}

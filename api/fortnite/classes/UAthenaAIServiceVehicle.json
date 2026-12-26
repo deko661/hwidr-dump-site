@@ -1,0 +1,1 @@
+{"name":"UAthenaAIServiceVehicle","parent":"UAthenaAIService","size":"0xe8","members":{"pad_80":{"type":"uint8_t","offset":"0x80"},"TimeToRefreshTree":{"type":"float","offset":"0xe0"},"pad_e4":{"type":"uint8_t","offset":"0xe4"}},"functions":{}}

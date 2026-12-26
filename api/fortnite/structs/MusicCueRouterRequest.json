@@ -1,0 +1,1 @@
+{"name":"MusicCueRouterRequest","parent":"","size":"0x20","members":{"EventCueTag":{"type":"struct FGameplayTag","offset":"0x0"},"Instigator":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x4"},"pad_c":{"type":"uint8_t","offset":"0xc"},"Context":{"type":"struct FInstancedStruct","offset":"0x10"}},"functions":{}}

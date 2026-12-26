@@ -1,0 +1,1 @@
+{"name":"FortSubscriptionInfo","parent":"","size":"0x98","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Progressables":{"type":"uint8_t>","offset":"0x10"},"pad_20":{"type":"uint8_t","offset":"0x20"},"Config":{"type":"class UFortSubscriptionConfig*","offset":"0x90"}},"functions":{}}

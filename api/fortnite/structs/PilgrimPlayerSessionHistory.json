@@ -1,0 +1,1 @@
+{"name":"PilgrimPlayerSessionHistory","parent":"","size":"0x40","members":{"SessionID":{"type":"class FString","offset":"0x0"},"EndTime":{"type":"struct FDateTime","offset":"0x10"},"TrackedStats":{"type":"struct FPilgrimLeaderboardScoreData","offset":"0x18"}},"functions":{}}

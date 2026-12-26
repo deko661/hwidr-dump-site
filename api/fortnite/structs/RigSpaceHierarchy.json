@@ -1,0 +1,1 @@
+{"name":"RigSpaceHierarchy","parent":"","size":"0x10","members":{"Spaces":{"type":"struct TArray<struct FRigSpace>","offset":"0x0"}},"functions":{}}

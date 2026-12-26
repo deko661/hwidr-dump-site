@@ -1,0 +1,1 @@
+{"name":"EJunoAnimBldgRotatorAxis","values":{"None":"4","Y":"1","EJunoAnimBldgRotatorAxis_MAX":"2"},"content":"// Enum /Script/FigureCharacterNativeRuntime.EJunoAnimBldgRotatorAxis\nenum class EJunoAnimBldgRotatorAxis : uint8_t\n{\n\tNone = 0,\n\tY = 1,\n\tEJunoAnimBldgRotatorAxis_MAX = 2,\n\tNone = 4,\n};"}

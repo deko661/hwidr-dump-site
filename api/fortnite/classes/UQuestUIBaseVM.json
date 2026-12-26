@@ -1,0 +1,1 @@
+{"name":"UQuestUIBaseVM","parent":"UFortPerUserViewModel","size":"0xa8","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Extensions":{"type":"struct TArray<class UQuestUIExtensionBase*>","offset":"0x98"}},"functions":{}}

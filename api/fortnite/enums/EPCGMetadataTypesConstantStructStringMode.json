@@ -1,0 +1,1 @@
+{"name":"EPCGMetadataTypesConstantStructStringMode","values":{"String":"0","SoftClassPath":"1","FullTitle":"2","EPCGNodeTitleType_MAX":"3"},"content":"// Enum /Script/PCG.EPCGMetadataTypesConstantStructStringMode\nenum class EPCGMetadataTypesConstantStructStringMode : uint8_t\n{\n\tString = 0,\n\tSoftClassPath = 1,\n\tFullTitle = 2,\n\tEPCGNodeTitleType_MAX = 3,\n};"}

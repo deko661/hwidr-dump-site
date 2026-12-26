@@ -1,0 +1,1 @@
+{"name":"F_RiotDeleteActivityInviteRequestsRequestV1Bp","parent":"","size":"0x50","members":{"ActivityId":{"type":"FString","offset":"0x0"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

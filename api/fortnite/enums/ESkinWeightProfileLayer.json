@@ -1,0 +1,1 @@
+{"name":"ESkinWeightProfileLayer","values":{"Primary":"0","ESkinWeightProfileLayer_MAX":"1","InlineShadersOnly":"2"},"content":"// Enum /Script/Engine.ESkinWeightProfileLayer\nenum class ESkinWeightProfileLayer : uint8_t\n{\n\tPrimary = 0,\n\tESkinWeightProfileLayer_MAX = 1,\n\tInlineShadersOnly = 2,\n};"}

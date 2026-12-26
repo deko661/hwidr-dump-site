@@ -1,0 +1,1 @@
+{"name":"FStateChangeDataArray","parent":"FFastArraySerializer","size":"0x60","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"StateChangeDataList":{"type":"struct TArray<struct FStateChangeData>","offset":"0x48"},"StateTreeManagerComponent":{"type":"class UStateTreeManagerComponent*","offset":"0x58"}},"functions":{}}

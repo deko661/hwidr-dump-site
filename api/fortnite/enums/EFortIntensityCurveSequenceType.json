@@ -1,0 +1,1 @@
+{"name":"EFortIntensityCurveSequenceType","values":{"Sequence":"0","Random":"1","EFortIntensityCurveSequenceType_MAX":"2","Linear":"4"},"content":"// Enum /Script/FortniteAI.EFortIntensityCurveSequenceType\nenum class EFortIntensityCurveSequenceType : uint8_t\n{\n\tSequence = 0,\n\tRandom = 1,\n\tEFortIntensityCurveSequenceType_MAX = 2,\n\tLinear = 4,\n};"}

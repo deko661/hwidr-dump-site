@@ -1,0 +1,1 @@
+{"name":"EPrecomputedWarpUpdateMode","values":{"World":"0","EPrecomputedWarpUpdateMode_MAX":"1","LessThan":"2"},"content":"// Enum /Script/MotionWarping.EPrecomputedWarpUpdateMode\nenum class EPrecomputedWarpUpdateMode : uint8_t\n{\n\tWorld = 0,\n\tEPrecomputedWarpUpdateMode_MAX = 1,\n\tLessThan = 2,\n};"}

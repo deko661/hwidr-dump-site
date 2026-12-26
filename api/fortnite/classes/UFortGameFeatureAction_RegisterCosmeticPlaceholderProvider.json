@@ -1,0 +1,1 @@
+{"name":"UFortGameFeatureAction_RegisterCosmeticPlaceholderProvider","parent":"UFortGameFeatureAction_InterfaceWithGameInstanceSubsystem","size":"0x60","members":{"pad_31":{"type":"uint8_t","offset":"0x31"},"PlaceholderProvider":{"type":"struct TScriptInterface<class UObject>","offset":"0x50"}},"functions":{}}

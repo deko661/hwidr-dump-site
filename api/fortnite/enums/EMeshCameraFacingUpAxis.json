@@ -1,0 +1,1 @@
+{"name":"EMeshCameraFacingUpAxis","values":{"CameraFacing_NoneUP":"0","CameraFacing_NegativeZUp":"1","CameraFacing_NegativeYUp":"2"},"content":"// Enum /Script/CascadeRuntime.EMeshCameraFacingUpAxis\nenum class EMeshCameraFacingUpAxis : uint8_t\n{\n\tCameraFacing_NoneUP = 0,\n\tCameraFacing_NegativeZUp = 1,\n\tCameraFacing_NegativeYUp = 2,\n};"}

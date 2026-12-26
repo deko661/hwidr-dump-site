@@ -1,0 +1,1 @@
+{"name":"FFortWorldMarkerContainer","parent":"FFortWorldMarkerContainerBase","size":"0x68","members":{"OwningComponent":{"type":"class UAthenaMarkerComponent*","offset":"0x58"},"pad_60":{"type":"uint8_t","offset":"0x60"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EGameplayAbilityInputBinds","values":{"Ability1":"0","Ability3":"1","Ability5":"2","Ability7":"3","Ability9":"4"},"content":"// Enum /Script/GameplayAbilities.EGameplayAbilityInputBinds\nenum class EGameplayAbilityInputBinds : uint8_t\n{\n\tAbility1 = 0,\n\tAbility3 = 1,\n\tAbility5 = 2,\n\tAbility7 = 3,\n\tAbility9 = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UAimAtActorCameraAction","parent":"UBaseAimAtCameraAction","size":"0x60","members":{"TargetActor":{"type":"class AActor*","offset":"0x50"},"TargetSocketName":{"type":"struct FName","offset":"0x58"},"TargetBoneName":{"type":"struct FName","offset":"0x5c"}},"functions":{}}

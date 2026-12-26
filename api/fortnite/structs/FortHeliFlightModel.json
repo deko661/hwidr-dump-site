@@ -1,0 +1,1 @@
+{"name":"FortHeliFlightModel","parent":"","size":"0x1e0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Configs":{"type":"class UFortHoagieVehicleConfigs*","offset":"0x1d8"}},"functions":{}}

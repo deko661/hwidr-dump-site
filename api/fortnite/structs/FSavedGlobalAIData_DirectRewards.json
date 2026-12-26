@@ -1,0 +1,1 @@
+{"name":"FSavedGlobalAIData_DirectRewards","parent":"FSavedAIData_BaseType","size":"0x10","members":{"DataPerPlayer":{"type":"struct TArray<struct FSavedGlobalAIData_DirectRewardsPerPlayer>","offset":"0x0"}},"functions":{}}

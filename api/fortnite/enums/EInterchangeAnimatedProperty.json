@@ -1,0 +1,1 @@
+{"name":"EInterchangeAnimatedProperty","values":{"None":"0","MAX":"1","Histogram":"2"},"content":"// Enum /Script/InterchangeNodes.EInterchangeAnimatedProperty\nenum class EInterchangeAnimatedProperty : uint8_t\n{\n\tNone = 0,\n\tMAX = 1,\n\tHistogram = 2,\n};"}

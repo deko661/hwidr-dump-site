@@ -1,0 +1,1 @@
+{"name":"UGameFeaturePluginStateMachine","parent":"UObject","size":"0x248","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"StateProperties":{"type":"struct FGameFeaturePluginStateMachineProperties","offset":"0x28"},"pad_110":{"type":"uint8_t","offset":"0x110"}},"functions":{}}

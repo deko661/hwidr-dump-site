@@ -1,0 +1,1 @@
+{"name":"UGameplayBehavior_BehaviorTree","parent":"UGameplayBehavior","size":"0xb0","members":{"PreviousBT":{"type":"class UBehaviorTree*","offset":"0x88"},"AIController":{"type":"class AIController*","offset":"0x90"},"bSingleRun":{"type":"bool","offset":"0x98"},"pad_99":{"type":"uint8_t","offset":"0x99"}},"functions":{}}

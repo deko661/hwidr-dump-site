@@ -1,0 +1,1 @@
+{"name":"EMobileFloatPrecisionMode","values":{"Half":"0","Full":"1","LOCAL_LIGHTS_DISABLED":"2","LOCAL_LIGHTS_BUFFER":"3"},"content":"// Enum /Script/Engine.EMobileFloatPrecisionMode\nenum class EMobileFloatPrecisionMode : uint8_t\n{\n\tHalf = 0,\n\tFull = 1,\n\tLOCAL_LIGHTS_DISABLED = 2,\n\tLOCAL_LIGHTS_BUFFER = 3,\n};"}

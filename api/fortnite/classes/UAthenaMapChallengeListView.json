@@ -1,0 +1,1 @@
+{"name":"UAthenaMapChallengeListView","parent":"UListViewBase","size":"0x4e0","members":{"pad_268":{"type":"uint8_t","offset":"0x268"},"orientation":{"type":"uint8_t","offset":"0x4b0"},"pad_4b1":{"type":"uint8_t","offset":"0x4b1"}},"functions":{}}

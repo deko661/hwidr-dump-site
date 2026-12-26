@@ -1,0 +1,1 @@
+{"name":"UFortActorComponent_LavaLeafPositionTracking","parent":"UActorComponent","size":"0xc8","members":{"TrackedPositions":{"type":"struct TArray<struct FVector>","offset":"0xb8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"MassEntityTemplateID","parent":"","size":"0x20","members":{"ConfigGuid":{"type":"struct FGuid","offset":"0x0"},"FlavorHash":{"type":"uint32_t","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"},"TotalHash":{"type":"uint64_t","offset":"0x18"}},"functions":{}}

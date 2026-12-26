@@ -1,0 +1,1 @@
+{"name":"HighlightsPayload","parent":"","size":"0x98","members":{"UCRN_Meta":{"type":"struct FHighlightsPayloadMeta","offset":"0x0"},"UCRN_HighlightReels":{"type":"struct TArray<struct FHighlightReelPayload>","offset":"0x88"}},"functions":{}}

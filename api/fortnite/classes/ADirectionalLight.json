@@ -1,0 +1,1 @@
+{"name":"ADirectionalLight","parent":"ALight","size":"0x288","members":{"pad_281":{"type":"uint8_t","offset":"0x281"}},"functions":{}}

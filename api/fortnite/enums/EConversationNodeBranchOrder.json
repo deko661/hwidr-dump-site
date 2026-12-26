@@ -1,0 +1,1 @@
+{"name":"EConversationNodeBranchOrder","values":{"Random":"0","RightToLeft":"1","Passed":"2","FailedAndHidden":"3"},"content":"// Enum /Script/CommonConversationRuntime.EConversationNodeBranchOrder\nenum class EConversationNodeBranchOrder : uint8_t\n{\n\tRandom = 0,\n\tRightToLeft = 1,\n\tPassed = 2,\n\tFailedAndHidden = 3,\n};"}

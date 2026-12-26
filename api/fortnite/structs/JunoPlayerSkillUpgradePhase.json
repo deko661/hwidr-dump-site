@@ -1,0 +1,1 @@
+{"name":"JunoPlayerSkillUpgradePhase","parent":"","size":"0x18","members":{"PhaseNumber":{"type":"int32_t","offset":"0x0"},"pad_4":{"type":"uint8_t","offset":"0x4"},"SkillUpgrades":{"type":"struct TArray<struct FJunoPlayerSkillUpgrade>","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"F_NamedVector","parent":"","size":"0x28","members":{"Value":{"type":"std::uint8_t","offset":"0x0"},"Name":{"type":"FName","offset":"0x18"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

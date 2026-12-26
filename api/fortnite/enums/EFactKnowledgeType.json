@@ -1,0 +1,1 @@
+{"name":"EFactKnowledgeType","values":{"Persona":"0","EFactKnowledgeType_MAX":"1","IgnoreUntilFinished":"2"},"content":"// Enum /Script/AIPrompt.EFactKnowledgeType\nenum class EFactKnowledgeType : uint8_t\n{\n\tPersona = 0,\n\tEFactKnowledgeType_MAX = 1,\n\tIgnoreUntilFinished = 2,\n};"}

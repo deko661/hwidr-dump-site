@@ -1,0 +1,1 @@
+{"name":"FAudioMaterialEnvelopeStyle","parent":"FAudioMaterialWidgetStyle","size":"0x48","members":{"CurveColor":{"type":"struct FLinearColor","offset":"0x18"},"BackgroundColor":{"type":"struct FLinearColor","offset":"0x28"},"OutlineColor":{"type":"struct FLinearColor","offset":"0x38"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EJunoAIHappinessOngoingState","values":{"Unset":"0","Unfulfilled":"1","None":"2","Players":"3"},"content":"// Enum /Script/JunoGameNative.EJunoAIHappinessOngoingState\nenum class EJunoAIHappinessOngoingState : uint8_t\n{\n\tUnset = 0,\n\tUnfulfilled = 1,\n\tNone = 2,\n\tPlayers = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"AgeRatingInfo","parent":"","size":"0x20","members":{"AgeRatingText":{"type":"class FText","offset":"0x0"},"RatingImageTexture":{"type":"class UTexture2DDynamic*","offset":"0x10"},"bApprovalStatus":{"type":"bool","offset":"0x18"},"pad_19":{"type":"uint8_t","offset":"0x19"}},"functions":{}}

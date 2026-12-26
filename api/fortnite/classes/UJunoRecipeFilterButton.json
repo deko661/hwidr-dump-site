@@ -1,0 +1,1 @@
+{"name":"UJunoRecipeFilterButton","parent":"UCommonButtonBase","size":"0x1610","members":{"CraftingObject":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x15d0"},"pad_15d8":{"type":"uint8_t","offset":"0x15d8"},"JunoBangWidget":{"type":"class UJunoBangWidget*","offset":"0x15e8"},"pad_15f0":{"type":"uint8_t","offset":"0x15f0"}},"functions":{}}

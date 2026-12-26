@@ -1,0 +1,1 @@
+{"name":"VariantSwapMontageActiveSwapsRequirement","parent":"","size":"0x18","members":{"VariantSelections":{"type":"struct TArray<struct FMcpVariantChannelInfo>","offset":"0x0"},"Item":{"type":"class UFortItemDefinition*","offset":"0x10"}},"functions":{}}

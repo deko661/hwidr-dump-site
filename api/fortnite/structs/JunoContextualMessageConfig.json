@@ -1,0 +1,1 @@
+{"name":"JunoContextualMessageConfig","parent":"","size":"0x10","members":{"ContextualMessages":{"type":"struct TArray<struct FJunoContextualMessageCandidate>","offset":"0x0"}},"functions":{}}

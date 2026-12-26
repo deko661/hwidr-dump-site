@@ -1,0 +1,1 @@
+{"name":"EBlendProfileStandaloneType","values":{"WeightFactor":"0","BlendMask":"1","Bone":"2","Attribute":"3"},"content":"// Enum /Script/HierarchyTableAnimationRuntime.EBlendProfileStandaloneType\nenum class EBlendProfileStandaloneType : uint8_t\n{\n\tWeightFactor = 0,\n\tBlendMask = 1,\n\tBone = 2,\n\tAttribute = 3,\n};"}

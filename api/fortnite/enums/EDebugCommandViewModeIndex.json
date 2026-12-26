@@ -1,0 +1,1 @@
+{"name":"EDebugCommandViewModeIndex","values":{"Lit":"3","Wireframe":"2","VisibilityCollision":"0","WaterComponent":"16","LiveSim":"17"},"content":"// Enum /Script/FortniteCoreDebugCommands.EDebugCommandViewModeIndex\nenum class EDebugCommandViewModeIndex : uint8_t\n{\n\tLit = 3,\n\tWireframe = 2,\n\tVisibilityCollision = 0,\n\tWaterComponent = 16,\n\tLiveSim = 17,\n};"}

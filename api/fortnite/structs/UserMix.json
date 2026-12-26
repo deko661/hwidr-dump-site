@@ -1,0 +1,1 @@
+{"name":"UserMix","parent":"","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ControlBusMix":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x8"},"DeactivationDelay":{"type":"float","offset":"0x28"},"pad_2c":{"type":"uint8_t","offset":"0x2c"}},"functions":{}}

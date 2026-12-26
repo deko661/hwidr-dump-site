@@ -1,0 +1,1 @@
+{"name":"ECollisionSafePosition","values":{"ActiveContext":"4","Pivot":"1","ECollisionSafePosition_MAX":"2"},"content":"// Enum /Script/GameplayCameras.ECollisionSafePosition\nenum class ECollisionSafePosition : uint8_t\n{\n\tActiveContext = 0,\n\tPivot = 1,\n\tECollisionSafePosition_MAX = 2,\n\tActiveContext = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EWingSuitState","values":{"Launching":"0","Landing":"1","EWingSuitState_MAX":"2"},"content":"// Enum /Script/WingSuitRuntime.EWingSuitState\nenum class EWingSuitState : uint8_t\n{\n\tLaunching = 0,\n\tLanding = 1,\n\tEWingSuitState_MAX = 2,\n};"}

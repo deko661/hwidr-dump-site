@@ -1,0 +1,1 @@
+{"name":"FFortSideEffectTrigger_ObjectiveUpdated","parent":"FFortSideEffectTrigger_Base","size":"0x20","members":{"ObjectiveCountTriggers":{"type":"struct TSet<uint8_t>","offset":"0x10"}},"functions":{}}

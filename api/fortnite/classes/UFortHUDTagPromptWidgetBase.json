@@ -1,0 +1,1 @@
+{"name":"UFortHUDTagPromptWidgetBase","parent":"UFortHUDElementWidget","size":"0x380","members":{"OnOpenedOrClosed":{"type":"struct FMulticastScriptDelegate","offset":"0x370"}},"functions":{}}

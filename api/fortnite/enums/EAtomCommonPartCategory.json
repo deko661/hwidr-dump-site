@@ -1,0 +1,1 @@
+{"name":"EAtomCommonPartCategory","values":{"None":"4","Pin":"1","EAtomCommonPartCategory_MAX":"2"},"content":"// Enum /Script/AtomRuntime.EAtomCommonPartCategory\nenum class EAtomCommonPartCategory : uint8_t\n{\n\tNone = 0,\n\tPin = 1,\n\tEAtomCommonPartCategory_MAX = 2,\n\tNone = 4,\n};"}

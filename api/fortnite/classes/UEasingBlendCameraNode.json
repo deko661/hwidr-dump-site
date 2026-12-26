@@ -1,0 +1,1 @@
+{"name":"UEasingBlendCameraNode","parent":"USimpleFixedTimeBlendCameraNode","size":"0x50","members":{"BlendType":{"type":"enum class EEasingCameraBlendType","offset":"0x48"},"pad_49":{"type":"uint8_t","offset":"0x49"},"BlendTypeDataID":{"type":"struct FCameraContextDataID","offset":"0x4c"}},"functions":{}}

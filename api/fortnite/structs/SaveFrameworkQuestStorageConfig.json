@@ -1,0 +1,1 @@
+{"name":"SaveFrameworkQuestStorageConfig","parent":"","size":"0x20","members":{"ResourceID":{"type":"class FString","offset":"0x0"},"SnapshotsLocation":{"type":"class FString","offset":"0x10"}},"functions":{}}

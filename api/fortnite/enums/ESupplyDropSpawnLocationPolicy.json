@@ -1,0 +1,1 @@
+{"name":"ESupplyDropSpawnLocationPolicy","values":{"RadiusAroundLocation":"0","ESupplyDropSpawnLocationPolicy_MAX":"1","SafeZoneDriven":"2"},"content":"// Enum /Script/FortniteGame.ESupplyDropSpawnLocationPolicy\nenum class ESupplyDropSpawnLocationPolicy : uint8_t\n{\n\tRadiusAroundLocation = 0,\n\tESupplyDropSpawnLocationPolicy_MAX = 1,\n\tSafeZoneDriven = 2,\n};"}

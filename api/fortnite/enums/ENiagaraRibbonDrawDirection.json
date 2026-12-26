@@ -1,0 +1,1 @@
+{"name":"ENiagaraRibbonDrawDirection","values":{"FrontToBack":"0","ENiagaraRibbonDrawDirection_MAX":"1","Screen":"2"},"content":"// Enum /Script/Niagara.ENiagaraRibbonDrawDirection\nenum class ENiagaraRibbonDrawDirection : uint8_t\n{\n\tFrontToBack = 0,\n\tENiagaraRibbonDrawDirection_MAX = 1,\n\tScreen = 2,\n};"}

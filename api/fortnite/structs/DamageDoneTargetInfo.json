@@ -1,0 +1,1 @@
+{"name":"DamageDoneTargetInfo","parent":"","size":"0x30","members":{"TrackedTargetTags":{"type":"struct FGameplayTagContainer","offset":"0x0"},"TrackedSourceData":{"type":"struct TArray<struct FDamageDoneSourceInfo>","offset":"0x20"}},"functions":{}}

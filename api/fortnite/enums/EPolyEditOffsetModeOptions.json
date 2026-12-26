@@ -1,0 +1,1 @@
+{"name":"EPolyEditOffsetModeOptions","values":{"VertexNormals":"2","SelectedTriangleNormalsEven":"0","Disc":"1","EProceduralDiscType_MAX":"3"},"content":"// Enum /Script/MeshModelingTools.EPolyEditOffsetModeOptions\nenum class EPolyEditOffsetModeOptions : uint8_t\n{\n\tVertexNormals = 2,\n\tSelectedTriangleNormalsEven = 0,\n\tDisc = 1,\n\tEProceduralDiscType_MAX = 3,\n};"}

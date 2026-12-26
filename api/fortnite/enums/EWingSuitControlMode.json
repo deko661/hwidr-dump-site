@@ -1,0 +1,1 @@
+{"name":"EWingSuitControlMode","values":{"Facing":"0","SideScroll":"1","EWingSuitControlMode_MAX":"2"},"content":"// Enum /Script/WingSuitRuntime.EWingSuitControlMode\nenum class EWingSuitControlMode : uint8_t\n{\n\tFacing = 0,\n\tSideScroll = 1,\n\tEWingSuitControlMode_MAX = 2,\n};"}

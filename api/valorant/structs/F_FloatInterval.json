@@ -1,0 +1,1 @@
+{"name":"F_FloatInterval","parent":"","size":"0x8","members":{"Min":{"type":"float","offset":"0x0"},"Max":{"type":"float","offset":"0x4"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UVMapSettings","parent":"","size":"0x70","members":{"Size":{"type":"struct FVector","offset":"0x0"},"UVTile":{"type":"struct FVector2D","offset":"0x18"},"Position":{"type":"struct FVector","offset":"0x28"},"Rotation":{"type":"struct FRotator","offset":"0x40"},"Scale":{"type":"struct FVector","offset":"0x58"}},"functions":{}}

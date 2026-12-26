@@ -1,0 +1,1 @@
+{"name":"USpatialActorResourceSizeMetric","parent":"USpatialMetricInterface","size":"0xf8","members":{"pad_48":{"type":"uint8_t","offset":"0x48"},"UpdateTimeThresholdInMs":{"type":"float","offset":"0xec"},"MemoryCategoryFlags":{"type":"enum class EResourceSizeMemoryCategory","offset":"0xf0"},"pad_f1":{"type":"uint8_t","offset":"0xf1"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"UJunoMutableLODs_LowMemoryFallbackStrategy","parent":"ULowMemoryFallbackStrategy","size":"0x58","members":{"NumLOD0":{"type":"int32_t","offset":"0x38"},"NumLOD1":{"type":"int32_t","offset":"0x3c"},"NumLOD2":{"type":"int32_t","offset":"0x40"},"LOD2Distance":{"type":"int32_t","offset":"0x44"},"pad_48":{"type":"uint8_t","offset":"0x48"}},"functions":{}}

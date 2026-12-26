@@ -1,0 +1,1 @@
+{"name":"FFortPostMaxAccountLevelRewardData","parent":"FTableRowBase","size":"0x18","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Rewards":{"type":"struct TArray<struct FFortRewardQuantityPair>","offset":"0x8"}},"functions":{}}

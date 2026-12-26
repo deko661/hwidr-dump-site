@@ -1,0 +1,1 @@
+{"name":"FortStateTreeHasFreeTokenConditionInstanceData","parent":"","size":"0x58","members":{"ReserverPawn":{"type":"class APawn*","offset":"0x0"},"Target":{"type":"class AActor*","offset":"0x8"},"TokenTagQuery":{"type":"struct FGameplayTagQuery","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortItemTier","values":{"No_Tier":"0","II":"1","IV":"2","VI":"3","VIII":"4","X":"5","EFortItemTier_MAX":"6"},"content":"// Enum /Script/FortniteGame.EFortItemTier\nenum class EFortItemTier : uint8_t\n{\n\tNo_Tier = 0,\n\tII = 1,\n\tIV = 2,\n\tVI = 3,\n\tVIII = 4,\n\tX = 5,\n\tEFortItemTier_MAX = 6,\n};"}

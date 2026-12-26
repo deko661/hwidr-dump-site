@@ -1,0 +1,1 @@
+{"name":"ETraceDirection","values":{"N":"0","S":"1","Up":"2","ETraceDirection_MAX":"3","Unknown":"4","PixelBuffer":"5","MetalTexture":"6"},"content":"// Enum /Script/AudioWorldization.ETraceDirection\nenum class ETraceDirection : uint8_t\n{\n\tN = 0,\n\tS = 1,\n\tUp = 2,\n\tETraceDirection_MAX = 3,\n\tUnknown = 4,\n\tPixelBuffer = 5,\n\tMetalTexture = 6,\n};"}

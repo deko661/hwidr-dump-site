@@ -1,0 +1,1 @@
+{"name":"DataflowSkinWeightData","parent":"","size":"0x20","members":{"BoneWeights":{"type":"struct TArray<float>","offset":"0x0"},"BoneIndices":{"type":"struct TArray<int32_t>","offset":"0x10"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"TimeOfDayMeshData","parent":"","size":"0x28","members":{"MeshComponentName":{"type":"class FString","offset":"0x0"},"MaterialIndices":{"type":"struct TArray<struct FTimeOfDayMaterialData>","offset":"0x10"},"MeshVisibility":{"type":"struct FTimeOfDayBools","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"}},"functions":{}}

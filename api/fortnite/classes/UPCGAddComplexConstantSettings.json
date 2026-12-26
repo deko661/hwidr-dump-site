@@ -1,0 +1,1 @@
+{"name":"UPCGAddComplexConstantSettings","parent":"UPCGCreateComplexConstantSettings","size":"0xc0","members":{"pad_bc":{"type":"uint8_t","offset":"0xbc"}},"functions":{}}

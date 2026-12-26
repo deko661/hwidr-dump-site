@@ -1,0 +1,1 @@
+{"name":"UPhysicsEntityComponent_Implementation","parent":"UObject","size":"0x1e8","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"BodyInstance":{"type":"struct FBodyInstance","offset":"0x28"},"pad_1d0":{"type":"uint8_t","offset":"0x1d0"}},"functions":{}}

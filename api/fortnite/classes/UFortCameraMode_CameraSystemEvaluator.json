@@ -1,0 +1,1 @@
+{"name":"UFortCameraMode_CameraSystemEvaluator","parent":"UFortCameraMode","size":"0xc0","members":{"pad_91":{"type":"uint8_t","offset":"0x91"},"CameraAsset":{"type":"class UCameraAsset*","offset":"0x98"},"pad_a0":{"type":"uint8_t","offset":"0xa0"}},"functions":{}}

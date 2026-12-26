@@ -1,0 +1,1 @@
+{"name":"EFrictionCombineMode","values":{"Average":"0","Multiply":"1","EFrictionCombineMode_MAX":"2"},"content":"// Enum /Script/PhysicsCore.EFrictionCombineMode\nenum class EFrictionCombineMode : uint8_t\n{\n\tAverage = 0,\n\tMultiply = 1,\n\tEFrictionCombineMode_MAX = 2,\n};"}

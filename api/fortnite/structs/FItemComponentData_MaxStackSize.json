@@ -1,0 +1,1 @@
+{"name":"FItemComponentData_MaxStackSize","parent":"FItemComponentData","size":"0x28","members":{"MaxStackSize":{"type":"struct FScalableFloat","offset":"0x0"}},"functions":{}}

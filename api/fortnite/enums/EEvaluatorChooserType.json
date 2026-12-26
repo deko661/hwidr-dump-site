@@ -1,0 +1,1 @@
+{"name":"EEvaluatorChooserType","values":{"Closest":"0","Random":"1","EEvaluatorChooserType_MAX":"2","ExecutionError":"4"},"content":"// Enum /Script/FortniteAI.EEvaluatorChooserType\nenum class EEvaluatorChooserType : uint8_t\n{\n\tClosest = 0,\n\tRandom = 1,\n\tEEvaluatorChooserType_MAX = 2,\n\tExecutionError = 4,\n};"}

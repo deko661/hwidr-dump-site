@@ -1,0 +1,1 @@
+{"name":"UFortItemReceivedScreen","parent":"UFortItemReceivedWidgetBase","size":"0x6f0","members":{"pad_6dc":{"type":"uint8_t","offset":"0x6dc"},"OnFinalGiftingComplete":{"type":"struct FMulticastScriptDelegate","offset":"0x6e0"}},"functions":{}}

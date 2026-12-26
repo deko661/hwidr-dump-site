@@ -1,0 +1,1 @@
+{"name":"UJunoPlayerStateComponent_UIViewModels","parent":"UPlayerStateComponent","size":"0xd8","members":{"ViewModels":{"type":"struct TArray<class UMVVMViewModelBase*>","offset":"0xb8"},"QuestViewModels":{"type":"struct TArray<class UQuestUIQuestVM*>","offset":"0xc8"}},"functions":{}}

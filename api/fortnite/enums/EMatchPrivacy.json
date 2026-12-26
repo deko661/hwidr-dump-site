@@ -1,0 +1,1 @@
+{"name":"EMatchPrivacy","values":{"Private":"0","Fill":"1","AllowedAtGameStart":"2","EMatchmakingAllowBackfill_MAX":"3"},"content":"// Enum /Script/FortniteGame.EMatchPrivacy\nenum class EMatchPrivacy : uint8_t\n{\n\tPrivate = 0,\n\tFill = 1,\n\tAllowedAtGameStart = 2,\n\tEMatchmakingAllowBackfill_MAX = 3,\n};"}

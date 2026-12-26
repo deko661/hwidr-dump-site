@@ -1,0 +1,1 @@
+{"name":"EHitFeedbackMode","values":{"Invalid":"0","HitOnly":"1","Num":"2"},"content":"// Enum /Script/FortniteGame.EHitFeedbackMode\nenum class EHitFeedbackMode : uint8_t\n{\n\tInvalid = 0,\n\tHitOnly = 1,\n\tNum = 2,\n};"}

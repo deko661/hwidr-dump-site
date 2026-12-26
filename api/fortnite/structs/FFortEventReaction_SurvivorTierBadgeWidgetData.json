@@ -1,0 +1,1 @@
+{"name":"FFortEventReaction_SurvivorTierBadgeWidgetData","parent":"FFortEventReaction_CustomWidgetData","size":"0x30","members":{"SurvivorTier":{"type":"int32_t","offset":"0x28"},"PrestigeLevel":{"type":"int32_t","offset":"0x2c"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"ECupTimeZoneStyle","values":{"PastWeek":"0","UpcomingWeek":"1","None":"2","Unlocked":"3"},"content":"// Enum /Script/CompeteUI.ECupTimeZoneStyle\nenum class ECupTimeZoneStyle : uint8_t\n{\n\tPastWeek = 0,\n\tUpcomingWeek = 1,\n\tNone = 2,\n\tUnlocked = 3,\n};"}

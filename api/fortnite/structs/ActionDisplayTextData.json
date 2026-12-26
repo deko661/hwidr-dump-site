@@ -1,0 +1,1 @@
+{"name":"ActionDisplayTextData","parent":"","size":"0x20","members":{"KeyAction":{"type":"struct FName","offset":"0x0"},"GamepadAction":{"type":"struct FName","offset":"0x4"},"DisplayText":{"type":"class FText","offset":"0x8"},"pad_18":{"type":"uint8_t","offset":"0x18"}},"functions":{}}

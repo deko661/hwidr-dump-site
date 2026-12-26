@@ -1,0 +1,1 @@
+{"name":"SoundLibraryActorData","parent":"","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SoundLibraries":{"type":"struct TArray<class USoundLibrary*>","offset":"0x20"},"SoundLibraryContexts":{"type":"struct TArray<class USoundLibraryContext*>","offset":"0x30"},"pad_40":{"type":"uint8_t","offset":"0x40"}},"functions":{}}

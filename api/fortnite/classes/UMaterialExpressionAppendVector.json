@@ -1,0 +1,1 @@
+{"name":"UMaterialExpressionAppendVector","parent":"UMaterialExpression","size":"0x100","members":{"A":{"type":"struct FExpressionInput","offset":"0xb0"},"B":{"type":"struct FExpressionInput","offset":"0xd8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"AFortWeaponRangedOctopusTowhook","parent":"AFortWeaponRangedForVehicle","size":"0x2f28","members":{"pad_2ec8":{"type":"uint8_t","offset":"0x2ec8"},"OnTargetUpdated":{"type":"struct FMulticastScriptDelegate","offset":"0x2ed0"},"TowhookFuelCost":{"type":"struct FScalableFloat","offset":"0x2ee0"},"pad_2f08":{"type":"uint8_t","offset":"0x2f08"}},"functions":{}}

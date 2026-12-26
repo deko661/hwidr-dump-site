@@ -1,0 +1,1 @@
+{"name":"RigInfluenceMapPerEvent","parent":"","size":"0x20","members":{"Maps":{"type":"struct TArray<struct FRigInfluenceMap>","offset":"0x0"},"EventToIndex":{"type":"uint8_t>","offset":"0x10"}},"functions":{}}

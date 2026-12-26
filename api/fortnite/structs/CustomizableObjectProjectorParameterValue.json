@@ -1,0 +1,1 @@
+{"name":"CustomizableObjectProjectorParameterValue","parent":"","size":"0x68","members":{"ParameterName":{"type":"class FString","offset":"0x0"},"Value":{"type":"struct FCustomizableObjectProjector","offset":"0x10"},"ID":{"type":"struct FGuid","offset":"0x48"},"RangeValues":{"type":"struct TArray<struct FCustomizableObjectProjector>","offset":"0x58"}},"functions":{}}

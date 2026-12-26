@@ -1,0 +1,1 @@
+{"name":"E_ERiotGamecenterAccountGameCenterAuthorizationErrorBp","values":{"Unknown":"0","ERiotGamecenterAccountGameCenterAuthorizationErrorBp_MAX":"1"},"content":"// Object index 14082\n    enum class E_ERiotGamecenterAccountGameCenterAuthorizationErrorBp : std::uint8_t\n    {\n        Unknown = 0,\n        ERiotGamecenterAccountGameCenterAuthorizationErrorBp_MAX = 1,\n    };"}

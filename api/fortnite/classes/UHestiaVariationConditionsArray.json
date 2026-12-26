@@ -1,0 +1,1 @@
+{"name":"UHestiaVariationConditionsArray","parent":"UHestiaVariationCondition","size":"0x58","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Conditions":{"type":"struct TArray<class UHestiaVariationCondition*>","offset":"0x48"}},"functions":{}}

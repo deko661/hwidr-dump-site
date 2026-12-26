@@ -1,0 +1,1 @@
+{"name":"EChatterActivation","values":{"Manual":"0","WhileHired":"1","Everyone":"2","EChatterTextMessageAudience_MAX":"3"},"content":"// Enum /Script/NPCChatter.EChatterActivation\nenum class EChatterActivation : uint8_t\n{\n\tManual = 0,\n\tWhileHired = 1,\n\tEveryone = 2,\n\tEChatterTextMessageAudience_MAX = 3,\n};"}

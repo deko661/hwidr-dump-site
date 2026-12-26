@@ -1,0 +1,1 @@
+{"name":"E_EActorCombination","values":{"Any":"0","All":"1","Count":"2","EActorCombination_MAX":"3"},"content":"// Object index 18260\n    enum class E_EActorCombination : std::uint8_t\n    {\n        Any = 0,\n        All = 1,\n        Count = 2,\n        EActorCombination_MAX = 3,\n    };"}

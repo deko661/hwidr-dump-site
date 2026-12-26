@@ -1,0 +1,1 @@
+{"name":"FortTokenContextInfo","parent":"","size":"0x30","members":{"RequiredContextTags":{"type":"struct FGameplayTagContainer","offset":"0x0"},"Text":{"type":"class FText","offset":"0x20"}},"functions":{}}

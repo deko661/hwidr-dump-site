@@ -1,0 +1,1 @@
+{"name":"ESeasonPassCategoryLinkType","values":{"None":"0","ESeasonPassCategoryLinkType_MAX":"1","PurchaseLevels":"2"},"content":"// Enum /Script/SeasonPassData.ESeasonPassCategoryLinkType\nenum class ESeasonPassCategoryLinkType : uint8_t\n{\n\tNone = 0,\n\tESeasonPassCategoryLinkType_MAX = 1,\n\tPurchaseLevels = 2,\n};"}

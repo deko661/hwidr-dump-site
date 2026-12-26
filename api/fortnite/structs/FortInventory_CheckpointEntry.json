@@ -1,0 +1,1 @@
+{"name":"FortInventory_CheckpointEntry","parent":"","size":"0x18","members":{"LevelSpawnableGuid":{"type":"struct FGuid","offset":"0x0"},"MostRecentUseTime":{"type":"struct FDateTime","offset":"0x10"}},"functions":{}}

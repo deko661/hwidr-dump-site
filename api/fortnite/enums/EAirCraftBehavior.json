@@ -1,0 +1,1 @@
+{"name":"EAirCraftBehavior","values":{"Default":"0","FlyTowardFirstCircleCenter":"1","EAirCraftBehavior_MAX":"2","StdTimerAllPlayers":"4"},"content":"// Enum /Script/FortniteGame.EAirCraftBehavior\nenum class EAirCraftBehavior : uint8_t\n{\n\tDefault = 0,\n\tFlyTowardFirstCircleCenter = 1,\n\tEAirCraftBehavior_MAX = 2,\n\tStdTimerAllPlayers = 4,\n};"}

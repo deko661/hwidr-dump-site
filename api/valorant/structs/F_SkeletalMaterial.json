@@ -1,0 +1,1 @@
+{"name":"F_SkeletalMaterial","parent":"","size":"0x28","members":{"MaterialInterface":{"type":"void*","offset":"0x0"},"MaterialSlotName":{"type":"FName","offset":"0x8"},"UVChannelData":{"type":"std::uint8_t","offset":"0x14"}},"functions":{}}

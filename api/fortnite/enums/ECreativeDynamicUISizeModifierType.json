@@ -1,0 +1,1 @@
+{"name":"ECreativeDynamicUISizeModifierType","values":{"None":"0","Scale":"1","Owner":"2","Squad":"3"},"content":"// Enum /Script/CreativeDynamicUIRuntime.ECreativeDynamicUISizeModifierType\nenum class ECreativeDynamicUISizeModifierType : uint8_t\n{\n\tNone = 0,\n\tScale = 1,\n\tOwner = 2,\n\tSquad = 3,\n};"}

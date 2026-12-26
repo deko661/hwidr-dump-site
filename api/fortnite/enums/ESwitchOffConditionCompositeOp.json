@@ -1,0 +1,1 @@
+{"name":"ESwitchOffConditionCompositeOp","values":{"Or":"0","ESwitchOffConditionCompositeOp_MAX":"1","AllAxes":"2"},"content":"// Enum /Script/MotionWarping.ESwitchOffConditionCompositeOp\nenum class ESwitchOffConditionCompositeOp : uint8_t\n{\n\tOr = 0,\n\tESwitchOffConditionCompositeOp_MAX = 1,\n\tAllAxes = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UCT_OnCosmeticStatChanged","parent":"UCosmeticTrigger","size":"0x88","members":{"PlayerPawn":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x78"},"CurrentValue":{"type":"int32_t","offset":"0x80"},"pad_84":{"type":"uint8_t","offset":"0x84"}},"functions":{}}

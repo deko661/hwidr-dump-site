@@ -1,0 +1,1 @@
+{"name":"EMurkyVoleTurretState","values":{"Deactivated":"0","Scanning":"1","Attacking":"2","WindDown":"3","EMurkyVoleTurretState_MAX":"4"},"content":"// Enum /Script/MurkyVoleRuntime.EMurkyVoleTurretState\nenum class EMurkyVoleTurretState : uint8_t\n{\n\tDeactivated = 0,\n\tScanning = 1,\n\tAttacking = 2,\n\tWindDown = 3,\n\tEMurkyVoleTurretState_MAX = 4,\n};"}

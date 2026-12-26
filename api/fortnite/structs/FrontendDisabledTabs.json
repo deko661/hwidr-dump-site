@@ -1,0 +1,1 @@
+{"name":"FrontendDisabledTabs","parent":"","size":"0x20","members":{"DisabledTabNames":{"type":"struct TArray<struct FName>","offset":"0x0"},"HiddenTabNames":{"type":"struct TArray<struct FName>","offset":"0x10"}},"functions":{}}

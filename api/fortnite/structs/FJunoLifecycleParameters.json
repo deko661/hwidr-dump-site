@@ -1,0 +1,1 @@
+{"name":"FJunoLifecycleParameters","parent":"FMassConstSharedFragment","size":"0x18","members":{"LifecyclePhases":{"type":"struct TArray<struct FJunoLifecyclePhase>","offset":"0x0"},"StartingPhaseIndex":{"type":"uint8_t","offset":"0x10"},"bRepeatLifecyclePhases":{"type":"bool","offset":"0x11"},"pad_12":{"type":"uint8_t","offset":"0x12"}},"functions":{}}

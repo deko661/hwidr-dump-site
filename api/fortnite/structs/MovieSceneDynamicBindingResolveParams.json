@@ -1,0 +1,1 @@
+{"name":"MovieSceneDynamicBindingResolveParams","parent":"","size":"0x20","members":{"Sequence":{"type":"class UMovieSceneSequence*","offset":"0x0"},"ObjectBindingID":{"type":"struct FGuid","offset":"0x8"},"RootSequence":{"type":"class UMovieSceneSequence*","offset":"0x18"}},"functions":{}}

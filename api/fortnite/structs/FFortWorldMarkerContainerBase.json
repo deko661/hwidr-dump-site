@@ -1,0 +1,1 @@
+{"name":"FFortWorldMarkerContainerBase","parent":"FFastArraySerializer","size":"0x58","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"Markers":{"type":"struct TArray<struct FFortWorldMarkerData>","offset":"0x48"}},"functions":{}}

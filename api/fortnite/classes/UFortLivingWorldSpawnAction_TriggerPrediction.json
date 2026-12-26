@@ -1,0 +1,1 @@
+{"name":"UFortLivingWorldSpawnAction_TriggerPrediction","parent":"UFortAthenaLivingWorldSpawnAction","size":"0xa0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"InitData":{"type":"struct FFortLWPredictionInitData","offset":"0x28"}},"functions":{}}

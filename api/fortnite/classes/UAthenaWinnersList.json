@@ -1,0 +1,1 @@
+{"name":"UAthenaWinnersList","parent":"UCommonUserWidget","size":"0x338","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"bCanDisplayMultiWinners":{"type":"bool","offset":"0x330"},"pad_331":{"type":"uint8_t","offset":"0x331"}},"functions":{}}

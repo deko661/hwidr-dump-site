@@ -1,0 +1,1 @@
+{"name":"ESafeZoneInfluenceType","values":{"Inside":"0","OnEdge":"1","Linear":"2","EShapeProviderAdditionalPointDistribution_MAX":"3"},"content":"// Enum /Script/YokeHopUnkindRuntime.ESafeZoneInfluenceType\nenum class ESafeZoneInfluenceType : uint8_t\n{\n\tInside = 0,\n\tOnEdge = 1,\n\tLinear = 2,\n\tEShapeProviderAdditionalPointDistribution_MAX = 3,\n};"}

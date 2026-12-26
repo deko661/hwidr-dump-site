@@ -1,0 +1,1 @@
+{"name":"FRigUnit_HierarchySetDynamicsConfinerBox","parent":"FRigUnit_DynamicsBaseMutable","size":"0xb0","members":{"DynamicsConfinerComponentKey":{"type":"struct FRigComponentKey","offset":"0x10"},"pad_1c":{"type":"uint8_t","offset":"0x1c"},"Box":{"type":"struct FRigDynamicsShapeBox","offset":"0x20"}},"functions":{}}

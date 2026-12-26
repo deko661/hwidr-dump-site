@@ -1,0 +1,1 @@
+{"name":"FortAbilityCameraOverrideSettings","parent":"","size":"0x20","members":{"AbilitySpecifiedCameraClass":{"type":"class UFortCameraMode*","offset":"0x0"},"CameraOverrideRequesterAbilitySpec":{"type":"struct FGameplayAbilitySpecHandle","offset":"0x8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EAddToSelectionResult","values":{"Added":"0","AtLimit":"1","EAddToSelectionResult_MAX":"2","Default":"4"},"content":"// Enum /Script/FortniteGame.EAddToSelectionResult\nenum class EAddToSelectionResult : uint8_t\n{\n\tAdded = 0,\n\tAtLimit = 1,\n\tEAddToSelectionResult_MAX = 2,\n\tDefault = 4,\n};"}

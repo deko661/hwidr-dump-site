@@ -1,0 +1,1 @@
+{"name":"SpawnedSparksPropDataInstance","parent":"","size":"0x68","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"NiagaraComponent":{"type":"class UNiagaraComponent*","offset":"0x8"},"PropId":{"type":"int32_t","offset":"0x10"},"InstrumentType":{"type":"enum class ESparksInstrumentType","offset":"0x14"},"pad_15":{"type":"uint8_t","offset":"0x15"}},"functions":{}}

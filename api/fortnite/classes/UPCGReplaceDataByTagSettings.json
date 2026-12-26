@@ -1,0 +1,1 @@
+{"name":"UPCGReplaceDataByTagSettings","parent":"UPCGSettings","size":"0xb8","members":{"pad_a4":{"type":"uint8_t","offset":"0xa4"},"Tags":{"type":"struct TArray<class FString>","offset":"0xa8"}},"functions":{}}

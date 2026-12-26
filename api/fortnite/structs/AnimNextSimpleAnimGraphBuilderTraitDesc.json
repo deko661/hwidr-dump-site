@@ -1,0 +1,1 @@
+{"name":"AnimNextSimpleAnimGraphBuilderTraitDesc","parent":"","size":"0x20","members":{"TraitData":{"type":"struct FInstancedStruct","offset":"0x0"},"VariableMappings":{"type":"struct TArray<struct FAnimNextSimpleAnimGraphBuilderVariableMapping>","offset":"0x10"}},"functions":{}}

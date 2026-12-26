@@ -1,0 +1,1 @@
+{"name":"UAthenaCommonPrioritizedWidget","parent":"UFortHUDElementWidget","size":"0x3b8","members":{"pad_370":{"type":"uint8_t","offset":"0x370"},"bAutoManagePriorityByVisibility":{"type":"bool","offset":"0x3b0"},"PrioritizationData":{"type":"struct FFortPrioritizedWidgetData","offset":"0x3b1"},"pad_3b3":{"type":"uint8_t","offset":"0x3b3"}},"functions":{}}

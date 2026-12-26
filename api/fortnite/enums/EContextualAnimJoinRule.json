@@ -1,0 +1,1 @@
+{"name":"EContextualAnimJoinRule","values":{"Default":"0","EContextualAnimJoinRule_MAX":"1","Async":"2"},"content":"// Enum /Script/ContextualAnimation.EContextualAnimJoinRule\nenum class EContextualAnimJoinRule : uint8_t\n{\n\tDefault = 0,\n\tEContextualAnimJoinRule_MAX = 1,\n\tAsync = 2,\n};"}

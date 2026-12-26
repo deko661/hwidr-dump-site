@@ -1,0 +1,1 @@
+{"name":"EFortExperienceCategory","values":{"None":"0","Quest":"1","FullPath":"2","NameOnly":"3"},"content":"// Enum /Script/FortniteGame.EFortExperienceCategory\nenum class EFortExperienceCategory : uint8_t\n{\n\tNone = 0,\n\tQuest = 1,\n\tFullPath = 2,\n\tNameOnly = 3,\n};"}

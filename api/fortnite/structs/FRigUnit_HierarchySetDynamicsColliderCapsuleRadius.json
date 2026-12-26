@@ -1,0 +1,1 @@
+{"name":"FRigUnit_HierarchySetDynamicsColliderCapsuleRadius","parent":"FRigUnit_DynamicsBaseMutable","size":"0x28","members":{"DynamicsColliderComponentKey":{"type":"struct FRigComponentKey","offset":"0x10"},"Name":{"type":"struct FName","offset":"0x1c"},"Radius":{"type":"float","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"}},"functions":{}}

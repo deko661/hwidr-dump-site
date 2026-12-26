@@ -1,0 +1,1 @@
+{"name":"ETargetInfoBehavior","values":{"OneTime":"0","UntilEncounterFinished":"1","Available":"2","Unavailable":"3"},"content":"// Enum /Script/EncountersRuntime.ETargetInfoBehavior\nenum class ETargetInfoBehavior : uint8_t\n{\n\tOneTime = 0,\n\tUntilEncounterFinished = 1,\n\tAvailable = 2,\n\tUnavailable = 3,\n};"}

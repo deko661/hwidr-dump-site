@@ -1,0 +1,1 @@
+{"name":"FAnimNextCopyBonesComponentSpaceTraitSharedData","parent":"FAnimNextTraitSharedData","size":"0x10","members":{"BoneMapping":{"type":"struct TArray<struct FAnimNextBoneMapping>","offset":"0x0"}},"functions":{}}

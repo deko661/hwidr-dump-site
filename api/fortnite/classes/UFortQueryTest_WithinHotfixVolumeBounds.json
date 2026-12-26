@@ -1,0 +1,1 @@
+{"name":"UFortQueryTest_WithinHotfixVolumeBounds","parent":"UEnvQueryTest","size":"0x220","members":{"pad_1f1":{"type":"uint8_t","offset":"0x1f1"},"BoundsTable":{"type":"class UDataTable*","offset":"0x1f8"},"BoundsExtentBuffer":{"type":"struct FVector","offset":"0x200"},"bXYOnly":{"type":"bool","offset":"0x218"},"pad_219":{"type":"uint8_t","offset":"0x219"}},"functions":{}}

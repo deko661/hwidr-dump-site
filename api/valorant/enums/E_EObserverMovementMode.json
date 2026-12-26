@@ -1,0 +1,1 @@
+{"name":"E_EObserverMovementMode","values":{"ObserverPawn":"0","FocusObject":"1","Invalid":"2","EObserverMovementMode_MAX":"3"},"content":"// Object index 18155\n    enum class E_EObserverMovementMode : std::uint8_t\n    {\n        ObserverPawn = 0,\n        FocusObject = 1,\n        Invalid = 2,\n        EObserverMovementMode_MAX = 3,\n    };"}

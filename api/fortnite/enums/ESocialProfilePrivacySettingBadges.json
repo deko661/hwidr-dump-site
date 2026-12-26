@@ -1,0 +1,1 @@
+{"name":"ESocialProfilePrivacySettingBadges","values":{"FriendsOnly":"0","ESocialProfilePrivacySettingBadges_MAX":"1","Public":"2"},"content":"// Enum /Script/OnlineSubsystemMcp.ESocialProfilePrivacySettingBadges\nenum class ESocialProfilePrivacySettingBadges : uint8_t\n{\n\tFriendsOnly = 0,\n\tESocialProfilePrivacySettingBadges_MAX = 1,\n\tPublic = 2,\n};"}

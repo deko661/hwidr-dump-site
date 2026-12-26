@@ -1,0 +1,1 @@
+{"name":"FRigUnit_GetTransformAnimationChannelFromItem","parent":"FRigUnit_GetAnimationChannelFromItemBase","size":"0x80","members":{"pad_11":{"type":"uint8_t","offset":"0x11"},"Value":{"type":"struct FTransform","offset":"0x20"}},"functions":{}}

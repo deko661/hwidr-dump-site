@@ -1,0 +1,1 @@
+{"name":"F_InterchangeStepCurve","parent":"","size":"0x70","members":{"KeyTimes":{"type":"TArray<float>","offset":"0x0"},"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EventTournamentIds","parent":"","size":"0x40","members":{"EventId":{"type":"class FString","offset":"0x0"},"WindowId":{"type":"class FString","offset":"0x10"},"GroupID":{"type":"class FString","offset":"0x20"},"SubGroupID":{"type":"class FString","offset":"0x30"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EStateOfGetPersistence","values":{"NotStarted":"0","WaitingToRetry":"1","InProgress":"2","Left":"4","Front":"5"},"content":"// Enum /Script/FortniteGame.EStateOfGetPersistence\nenum class EStateOfGetPersistence : uint8_t\n{\n\tNotStarted = 0,\n\tWaitingToRetry = 1,\n\tInProgress = 2,\n\tLeft = 4,\n\tFront = 5,\n};"}

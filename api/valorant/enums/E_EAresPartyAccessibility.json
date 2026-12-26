@@ -1,0 +1,1 @@
+{"name":"E_EAresPartyAccessibility","values":{"INVALID":"0","OPEN":"1","CLOSED":"2","EAresPartyAccessibility_MAX":"3"},"content":"// Object index 16381\n    enum class E_EAresPartyAccessibility : std::uint8_t\n    {\n        INVALID = 0,\n        OPEN = 1,\n        CLOSED = 2,\n        EAresPartyAccessibility_MAX = 3,\n    };"}

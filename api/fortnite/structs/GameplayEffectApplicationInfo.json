@@ -1,0 +1,1 @@
+{"name":"GameplayEffectApplicationInfo","parent":"","size":"0x28","members":{"GameplayEffect":{"type":"uint8_t","offset":"0x0"},"Level":{"type":"float","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"}},"functions":{}}

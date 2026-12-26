@@ -1,0 +1,1 @@
+{"name":"E_EMaterialFunctionUsage","values":{"Default":"0","MaterialLayer":"1","MaterialLayerBlend":"2","EMaterialFunctionUsage_MAX":"3"},"content":"// Object index 11053\n    enum class E_EMaterialFunctionUsage : std::uint8_t\n    {\n        Default = 0,\n        MaterialLayer = 1,\n        MaterialLayerBlend = 2,\n        EMaterialFunctionUsage_MAX = 3,\n    };"}

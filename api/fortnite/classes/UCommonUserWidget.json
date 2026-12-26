@@ -1,0 +1,1 @@
+{"name":"UCommonUserWidget","parent":"UUserWidget","size":"0x330","members":{"pad_2f0":{"type":"uint8_t","offset":"0x2f0"},"bDisplayInActionBar":{"type":"bool","offset":"0x308"},"bConsumePointerInput":{"type":"bool","offset":"0x309"},"pad_30a":{"type":"uint8_t","offset":"0x30a"}},"functions":{}}

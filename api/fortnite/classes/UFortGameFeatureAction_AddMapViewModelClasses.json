@@ -1,0 +1,1 @@
+{"name":"UFortGameFeatureAction_AddMapViewModelClasses","parent":"UFortUIGameFeatureAction","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SoftMapViewModelClassesByKey":{"type":"uint8_t>","offset":"0x30"},"LoadedMapViewModelClassesByKey":{"type":"uint8_t>","offset":"0x40"}},"functions":{}}

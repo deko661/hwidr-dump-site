@@ -1,0 +1,1 @@
+{"name":"FinalizedAttachmentParams","parent":"","size":"0x38","members":{"WorldLocation":{"type":"struct FVector","offset":"0x0"},"WorldRotation":{"type":"struct FRotator","offset":"0x18"},"SocketName":{"type":"struct FName","offset":"0x30"},"pad_34":{"type":"uint8_t","offset":"0x34"}},"functions":{}}

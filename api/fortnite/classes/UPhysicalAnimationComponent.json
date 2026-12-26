@@ -1,0 +1,1 @@
+{"name":"UPhysicalAnimationComponent","parent":"UActorComponent","size":"0xf8","members":{"StrengthMultiplyer":{"type":"float","offset":"0xb8"},"pad_bc":{"type":"uint8_t","offset":"0xbc"},"SkeletalMeshComponent":{"type":"class USkeletalMeshComponent*","offset":"0xc0"},"pad_c8":{"type":"uint8_t","offset":"0xc8"}},"functions":{}}

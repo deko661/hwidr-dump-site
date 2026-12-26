@@ -1,0 +1,1 @@
+{"name":"FSparksBakedAlbumArt","parent":"FTableRowBase","size":"0x30","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"SongShortName":{"type":"struct FName","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"},"AlbumArt":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x10"}},"functions":{}}

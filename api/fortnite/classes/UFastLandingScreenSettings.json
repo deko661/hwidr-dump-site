@@ -1,0 +1,1 @@
+{"name":"UFastLandingScreenSettings","parent":"UDeveloperSettings","size":"0x58","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ScreenClass":{"type":"uint8_t","offset":"0x30"},"ImpressionStateMaxWaitSeconds":{"type":"float","offset":"0x50"},"pad_54":{"type":"uint8_t","offset":"0x54"}},"functions":{}}

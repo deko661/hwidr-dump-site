@@ -1,0 +1,1 @@
+{"name":"ESquadSlotType","values":{"HeroSquadMissionDefender":"0","SurvivorSquadSurvivor":"1","ExpeditionSquadMember":"2","Cycle":"4","Random":"5"},"content":"// Enum /Script/FortniteGame.ESquadSlotType\nenum class ESquadSlotType : uint8_t\n{\n\tHeroSquadMissionDefender = 0,\n\tSurvivorSquadSurvivor = 1,\n\tExpeditionSquadMember = 2,\n\tCycle = 4,\n\tRandom = 5,\n};"}

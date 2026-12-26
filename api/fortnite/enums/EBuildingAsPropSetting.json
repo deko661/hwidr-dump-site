@@ -1,0 +1,1 @@
+{"name":"EBuildingAsPropSetting","values":{"None":"0","SnapToCenter":"1","Front":"2","Any":"3"},"content":"// Enum /Script/FortniteGame.EBuildingAsPropSetting\nenum class EBuildingAsPropSetting : uint8_t\n{\n\tNone = 0,\n\tSnapToCenter = 1,\n\tFront = 2,\n\tAny = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UActorToEntityAdapterComponent","parent":"UActorComponent","size":"0xd8","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"SerializedComponents":{"type":"struct TArray<class UEntityComponent*>","offset":"0xc0"},"pad_d1":{"type":"uint8_t","offset":"0xd1"},"bForceOwnerReplication":{"type":"bool","offset":"0xd0"}},"functions":{}}

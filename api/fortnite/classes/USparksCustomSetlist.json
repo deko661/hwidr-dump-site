@@ -1,0 +1,1 @@
+{"name":"USparksCustomSetlist","parent":"UPlayspaceComponent","size":"0xe0","members":{"pad_b8":{"type":"uint8_t","offset":"0xb8"},"OnSetlistChanged":{"type":"struct FMulticastScriptDelegate","offset":"0xc0"},"SetlistEntries":{"type":"struct TArray<struct FSparksCustomSetlistEntry>","offset":"0xd0"}},"functions":{}}

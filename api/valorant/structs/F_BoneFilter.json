@@ -1,0 +1,1 @@
+{"name":"F_BoneFilter","parent":"","size":"0x10","members":{"bExcludeSelf":{"type":"std::uint8_t","offset":"0x0"},"UnknownData_0":{"type":"std::uint8_t","offset":""},"BoneName":{"type":"FName","offset":"0x4"}},"functions":{}}

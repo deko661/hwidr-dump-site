@@ -1,0 +1,1 @@
+{"name":"EWorldItemAllowedDropStates","values":{"None":"0","AllowWhileInDBNO":"1","EWorldItemAllowedDropStates_MAX":"2","DropAsPickup":"5"},"content":"// Enum /Script/FortniteGame.EWorldItemAllowedDropStates\nenum class EWorldItemAllowedDropStates : uint8_t\n{\n\tNone = 0,\n\tAllowWhileInDBNO = 1,\n\tEWorldItemAllowedDropStates_MAX = 2,\n\tDropAsPickup = 5,\n};"}

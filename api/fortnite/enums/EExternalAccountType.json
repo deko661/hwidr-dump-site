@@ -1,0 +1,1 @@
+{"name":"EExternalAccountType","values":{"None":"0","Google":"1","Epic_XBL":"2","Epic_Facebook":"3","Epic_Portal":"4"},"content":"// Enum /Script/Account.EExternalAccountType\nenum class EExternalAccountType : uint8_t\n{\n\tNone = 0,\n\tGoogle = 1,\n\tEpic_XBL = 2,\n\tEpic_Facebook = 3,\n\tEpic_Portal = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ETagGoalScoringCategory","values":{"Ignore":"0","NumCategories":"1","TwoDimensions":"2","CollisionHalfHeightMultiplier":"3"},"content":"// Enum /Script/FortniteAI.ETagGoalScoringCategory\nenum class ETagGoalScoringCategory : uint8_t\n{\n\tIgnore = 0,\n\tNumCategories = 1,\n\tTwoDimensions = 2,\n\tCollisionHalfHeightMultiplier = 3,\n};"}

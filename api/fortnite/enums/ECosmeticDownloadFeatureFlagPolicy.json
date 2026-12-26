@@ -1,0 +1,1 @@
+{"name":"ECosmeticDownloadFeatureFlagPolicy","values":{"Enabled":"0","ECosmeticDownloadFeatureFlagPolicy_MAX":"1","Explicit":"2"},"content":"// Enum /Script/FortniteGame.ECosmeticDownloadFeatureFlagPolicy\nenum class ECosmeticDownloadFeatureFlagPolicy : uint8_t\n{\n\tEnabled = 0,\n\tECosmeticDownloadFeatureFlagPolicy_MAX = 1,\n\tExplicit = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EShowChannelDetails","values":{"FromMinigameSettings":"0","ForceHide":"1","TabButtons":"2","ExitPopup":"3"},"content":"// Enum /Script/FortniteUI.EShowChannelDetails\nenum class EShowChannelDetails : uint8_t\n{\n\tFromMinigameSettings = 0,\n\tForceHide = 1,\n\tTabButtons = 2,\n\tExitPopup = 3,\n};"}

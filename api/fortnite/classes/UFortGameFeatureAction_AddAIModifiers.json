@@ -1,0 +1,1 @@
+{"name":"UFortGameFeatureAction_AddAIModifiers","parent":"UFortGameInstanceGameFeatureAction","size":"0x48","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Modifiers":{"type":"struct TArray<struct FAddFortAIModifierData>","offset":"0x38"}},"functions":{}}

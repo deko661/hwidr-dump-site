@@ -1,0 +1,1 @@
+{"name":"UJunoClusterUnionComponent","parent":"UClusterUnionComponent","size":"0x820","members":{"pad_67a":{"type":"uint8_t","offset":"0x67a"},"NotifyOnRigidStateChanged":{"type":"struct FMulticastScriptDelegate","offset":"0x6f0"},"pad_700":{"type":"uint8_t","offset":"0x700"}},"functions":{}}

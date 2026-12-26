@@ -1,0 +1,1 @@
+{"name":"SubEntityInteropRules","parent":"","size":"0x28","members":{"ComponentName":{"type":"struct FName","offset":"0x0"},"Considered":{"type":"enum class EConsideredForActorEntityInterop","offset":"0x4"},"AllowedEntityComponents":{"type":"struct TArray<uint8_t>","offset":"0x8"},"RestrictedEntityComponents":{"type":"struct TArray<uint8_t>","offset":"0x18"}},"functions":{}}

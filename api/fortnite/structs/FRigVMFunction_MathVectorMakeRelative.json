@@ -1,0 +1,1 @@
+{"name":"FRigVMFunction_MathVectorMakeRelative","parent":"FRigVMFunction_MathVectorBase","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Global":{"type":"struct FVector","offset":"0x8"},"Parent":{"type":"struct FVector","offset":"0x20"},"Local":{"type":"struct FVector","offset":"0x38"}},"functions":{}}

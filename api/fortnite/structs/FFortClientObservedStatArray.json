@@ -1,0 +1,1 @@
+{"name":"FFortClientObservedStatArray","parent":"FFastArraySerializer","size":"0x78","members":{"pad_41":{"type":"uint8_t","offset":"0x41"},"MyStatManager":{"type":"class UStatManager*","offset":"0x48"},"ObservedStats":{"type":"struct TArray<struct FFortClientObservedStat>","offset":"0x50"},"pad_60":{"type":"uint8_t","offset":"0x60"}},"functions":{}}

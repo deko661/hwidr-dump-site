@@ -1,0 +1,1 @@
+{"name":"EJunoQuickbarSelectionDirection","values":{"Next":"0","EJunoQuickbarSelectionDirection_MAX":"1","Single":"2"},"content":"// Enum /Script/JunoGameNative.EJunoQuickbarSelectionDirection\nenum class EJunoQuickbarSelectionDirection : uint8_t\n{\n\tNext = 0,\n\tEJunoQuickbarSelectionDirection_MAX = 1,\n\tSingle = 2,\n};"}

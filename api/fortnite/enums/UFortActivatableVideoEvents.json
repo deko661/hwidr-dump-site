@@ -1,0 +1,1 @@
+{"name":"UFortActivatableVideoEvents","values":{"Finished":"2","UFortActivatableVideoEvents_MAX":"1"},"content":"// Enum /Script/FortniteUI.UFortActivatableVideoEvents\nenum class UFortActivatableVideoEvents : uint8_t\n{\n\tFinished = 0,\n\tUFortActivatableVideoEvents_MAX = 1,\n\tFinished = 2,\n};"}

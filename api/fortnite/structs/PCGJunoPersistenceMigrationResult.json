@@ -1,0 +1,1 @@
+{"name":"PCGJunoPersistenceMigrationResult","parent":"","size":"0x10","members":{"Flags":{"type":"enum class EPCGJunoPersistenceMigrationResultFlags","offset":"0x0"},"pad_1":{"type":"uint8_t","offset":"0x1"},"NewStreamingGameplayVolume":{"type":"class AJunoStreamingGameplayVolume*","offset":"0x8"}},"functions":{}}

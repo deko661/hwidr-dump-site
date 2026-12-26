@@ -1,0 +1,1 @@
+{"name":"UFortQueryTest_CurieState","parent":"UEnvQueryTest","size":"0x240","members":{"pad_1f1":{"type":"uint8_t","offset":"0x1f1"},"CurieStateQuery":{"type":"struct FGameplayTagQuery","offset":"0x1f8"}},"functions":{}}

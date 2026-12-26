@@ -1,0 +1,1 @@
+{"name":"BuildingClassData","parent":"","size":"0x10","members":{"BuildingClass":{"type":"class ABuildingActor*","offset":"0x0"},"PreviousBuildingLevel":{"type":"int32_t","offset":"0x8"},"UpgradeLevel":{"type":"uint8_t","offset":"0xc"},"pad_d":{"type":"uint8_t","offset":"0xd"}},"functions":{}}

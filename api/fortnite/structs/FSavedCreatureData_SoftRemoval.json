@@ -1,0 +1,1 @@
+{"name":"FSavedCreatureData_SoftRemoval","parent":"FSavedAIData_BaseType","size":"0x10","members":{"SoftRemovedElapsedJunoGameTime":{"type":"int64_t","offset":"0x0"},"NoInteractionsElapsedJunoGameTime":{"type":"int64_t","offset":"0x8"}},"functions":{}}

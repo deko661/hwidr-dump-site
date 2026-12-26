@@ -1,0 +1,1 @@
+{"name":"FGetBoolOverrideFromAssetDataflowNode","parent":"FDataflowOverrideNode","size":"0x110","members":{"pad_101":{"type":"uint8_t","offset":"0x101"},"bool":{"type":"bool","offset":"0x108"},"BoolDefault":{"type":"bool","offset":"0x109"},"pad_10a":{"type":"uint8_t","offset":"0x10a"}},"functions":{}}

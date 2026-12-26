@@ -1,0 +1,1 @@
+{"name":"UParticleModuleAcceleration","parent":"UParticleModuleAccelerationBase","size":"0xa0","members":{"pad_31":{"type":"uint8_t","offset":"0x31"},"Acceleration":{"type":"struct FRawDistributionVector","offset":"0x38"},"pad_99":{"type":"uint8_t","offset":"0x99"},"bApplyOwnerScale":{"type":"bool","offset":"0x98"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FortGameFeatureAction_ActorAttributesToAdd","parent":"","size":"0x30","members":{"AttributeSet":{"type":"uint8_t","offset":"0x0"},"AttributeInitKey":{"type":"struct FFortAttributeInitializationKey","offset":"0x20"},"AttributeInitializationLevel":{"type":"float","offset":"0x28"},"pad_2c":{"type":"uint8_t","offset":"0x2c"}},"functions":{}}

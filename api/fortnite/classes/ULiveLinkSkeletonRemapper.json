@@ -1,0 +1,1 @@
+{"name":"ULiveLinkSkeletonRemapper","parent":"ULiveLinkSubjectRemapper","size":"0x70","members":{"pad_38":{"type":"uint8_t","offset":"0x38"},"ReferenceSkeleton":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x40"},"pad_60":{"type":"uint8_t","offset":"0x60"}},"functions":{}}

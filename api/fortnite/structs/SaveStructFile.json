@@ -1,0 +1,1 @@
+{"name":"SaveStructFile","parent":"","size":"0x10","members":{"StructRecords":{"type":"struct TArray<struct FStructRecord>","offset":"0x0"}},"functions":{}}

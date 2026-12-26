@@ -1,0 +1,1 @@
+{"name":"ELAReplayValueType","values":{"None":"0","Int":"1","Vector":"2","Transform":"3","Enum":"4","ELAReplayValueType_MAX":"5"},"content":"// Enum /Script/LACombatRecordingRuntime.ELAReplayValueType\nenum class ELAReplayValueType : uint8_t\n{\n\tNone = 0,\n\tInt = 1,\n\tVector = 2,\n\tTransform = 3,\n\tEnum = 4,\n\tELAReplayValueType_MAX = 5,\n};"}

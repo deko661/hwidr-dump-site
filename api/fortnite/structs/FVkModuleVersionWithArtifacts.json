@@ -1,0 +1,1 @@
+{"name":"FVkModuleVersionWithArtifacts","parent":"FVKModuleVersion","size":"0x38","members":{"pad_14":{"type":"uint8_t","offset":"0x14"},"Artifacts":{"type":"struct TArray<struct FVkArtifactOption>","offset":"0x18"},"VersePath":{"type":"class FString","offset":"0x28"}},"functions":{}}

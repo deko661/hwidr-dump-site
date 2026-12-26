@@ -1,0 +1,1 @@
+{"name":"ECreativeClassType","values":{"ClassSlot":"0","All":"1","ECreativeClassType_MAX":"2","Small":"4"},"content":"// Enum /Script/FortniteGame.ECreativeClassType\nenum class ECreativeClassType : uint8_t\n{\n\tClassSlot = 0,\n\tAll = 1,\n\tECreativeClassType_MAX = 2,\n\tSmall = 4,\n};"}

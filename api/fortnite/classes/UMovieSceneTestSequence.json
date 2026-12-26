@@ -1,0 +1,1 @@
+{"name":"UMovieSceneTestSequence","parent":"UMovieSceneSequence","size":"0x90","members":{"pad_64":{"type":"uint8_t","offset":"0x64"},"MovieScene":{"type":"class UMovieScene*","offset":"0x68"},"BoundObjects":{"type":"struct TArray<class UObject*>","offset":"0x70"},"BindingGuids":{"type":"struct TArray<struct FGuid>","offset":"0x80"}},"functions":{}}

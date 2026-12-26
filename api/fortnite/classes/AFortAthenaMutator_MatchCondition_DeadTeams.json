@@ -1,0 +1,1 @@
+{"name":"AFortAthenaMutator_MatchCondition_DeadTeams","parent":"AFortAthenaMutator_MatchCondition","size":"0x370","members":{"NumTeamsToDie":{"type":"struct FScalableFloat","offset":"0x348"}},"functions":{}}

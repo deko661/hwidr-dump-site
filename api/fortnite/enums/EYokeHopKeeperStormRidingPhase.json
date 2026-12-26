@@ -1,0 +1,1 @@
+{"name":"EYokeHopKeeperStormRidingPhase","values":{"NotStarted":"0","BeforeLaunchable":"1","Completed":"2","None":"4","Waiting":"5"},"content":"// Enum /Script/YokeHopKeeperRuntime.EYokeHopKeeperStormRidingPhase\nenum class EYokeHopKeeperStormRidingPhase : uint8_t\n{\n\tNotStarted = 0,\n\tBeforeLaunchable = 1,\n\tCompleted = 2,\n\tNone = 4,\n\tWaiting = 5,\n};"}

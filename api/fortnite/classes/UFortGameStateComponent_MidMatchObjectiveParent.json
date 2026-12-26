@@ -1,0 +1,1 @@
+{"name":"UFortGameStateComponent_MidMatchObjectiveParent","parent":"UFortGameStateComponent","size":"0xc0","members":{"ObjectiveCompletedStatName":{"type":"struct FName","offset":"0xb8"},"bUseDeferredActivation":{"type":"bool","offset":"0xbc"},"pad_bd":{"type":"uint8_t","offset":"0xbd"}},"functions":{}}

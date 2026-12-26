@@ -1,0 +1,1 @@
+{"name":"CameraFramingZoneParameter","parent":"","size":"0x28","members":{"Value":{"type":"struct FCameraFramingZone","offset":"0x0"},"VariableID":{"type":"struct FCameraVariableID","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"}},"functions":{}}

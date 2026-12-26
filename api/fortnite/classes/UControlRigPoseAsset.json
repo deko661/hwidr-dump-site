@@ -1,0 +1,1 @@
+{"name":"UControlRigPoseAsset","parent":"UObject","size":"0x50","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Pose":{"type":"struct FControlRigControlPose","offset":"0x28"},"pad_48":{"type":"uint8_t","offset":"0x48"}},"functions":{}}

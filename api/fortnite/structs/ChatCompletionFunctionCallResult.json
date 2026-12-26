@@ -1,0 +1,1 @@
+{"name":"ChatCompletionFunctionCallResult","parent":"","size":"0x60","members":{"Function":{"type":"struct FSharedChatCompletionFunctionHandle","offset":"0x0"},"FunctionCallID":{"type":"class FString","offset":"0x10"},"Result":{"type":"struct FChatCompletionStructuredData","offset":"0x20"}},"functions":{}}

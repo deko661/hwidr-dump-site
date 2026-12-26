@@ -1,0 +1,1 @@
+{"name":"PolylineGraphEdgeLengthTags","parent":"","size":"0x28","members":{"MinLength":{"type":"float","offset":"0x0"},"MaxLength":{"type":"float","offset":"0x4"},"Tags":{"type":"struct FGameplayTagContainer","offset":"0x8"}},"functions":{}}

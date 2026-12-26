@@ -1,0 +1,1 @@
+{"name":"EJunoPOIRetirementCondition","values":{"None":"0","CalendarEventActive":"1","QuestCompleted":"2","EJunoPOIRetirementCondition_MAX":"3"},"content":"// Enum /Script/JunoProceduralWorld.EJunoPOIRetirementCondition\nenum class EJunoPOIRetirementCondition : uint8_t\n{\n\tNone = 0,\n\tCalendarEventActive = 1,\n\tQuestCompleted = 2,\n\tEJunoPOIRetirementCondition_MAX = 3,\n};"}

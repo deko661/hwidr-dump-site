@@ -1,0 +1,1 @@
+{"name":"EPilgrimInputCategory","values":{"Lane":"0","Strum":"1","Critical":"2","Low":"3"},"content":"// Enum /Script/PilgrimCoreRuntime.EPilgrimInputCategory\nenum class EPilgrimInputCategory : uint8_t\n{\n\tLane = 0,\n\tStrum = 1,\n\tCritical = 2,\n\tLow = 3,\n};"}

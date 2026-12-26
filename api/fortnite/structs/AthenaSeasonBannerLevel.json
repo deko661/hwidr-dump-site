@@ -1,0 +1,1 @@
+{"name":"AthenaSeasonBannerLevel","parent":"","size":"0x40","members":{"SurroundImage":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"BannerMaterial":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x20"}},"functions":{}}

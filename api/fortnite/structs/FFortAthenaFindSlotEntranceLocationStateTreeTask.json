@@ -1,0 +1,1 @@
+{"name":"FFortAthenaFindSlotEntranceLocationStateTreeTask","parent":"FStateTreeTask_FindSlotEntranceLocation","size":"0x50","members":{"pad_40":{"type":"uint8_t","offset":"0x40"},"bPreferLocationNearActorMovementInput":{"type":"bool","offset":"0x48"},"pad_49":{"type":"uint8_t","offset":"0x49"}},"functions":{}}

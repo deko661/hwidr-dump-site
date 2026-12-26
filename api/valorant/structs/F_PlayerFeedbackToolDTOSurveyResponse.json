@@ -1,0 +1,1 @@
+{"name":"F_PlayerFeedbackToolDTOSurveyResponse","parent":"","size":"0x30","members":{"CreatedAt":{"type":"FString","offset":"0x0"},"questionResponses":{"type":"TArray<void>","offset":"0x10"},"Actions":{"type":"TArray<void>","offset":"0x20"}},"functions":{}}

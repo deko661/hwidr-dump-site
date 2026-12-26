@@ -1,0 +1,1 @@
+{"name":"UFortAthenaSpawnerDataBase","parent":"UObject","size":"0x70","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"DescriptorTag":{"type":"struct FGameplayTagContainer","offset":"0x28"},"DensityValue":{"type":"struct FScalableFloat","offset":"0x48"}},"functions":{}}

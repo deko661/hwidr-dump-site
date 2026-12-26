@@ -1,0 +1,1 @@
+{"name":"UEnvQueryGenerator_ProjectedPoints","parent":"UEnvQueryGenerator","size":"0x90","members":{"pad_4d":{"type":"uint8_t","offset":"0x4d"},"ProjectionData":{"type":"struct FEnvTraceData","offset":"0x50"},"NavDataOverrideContext":{"type":"class UEnvQueryContext*","offset":"0x88"}},"functions":{}}

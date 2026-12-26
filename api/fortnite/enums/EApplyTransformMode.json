@@ -1,0 +1,1 @@
+{"name":"EApplyTransformMode","values":{"Override":"0","Max":"1","Plane":"2","Cone":"3"},"content":"// Enum /Script/ControlRig.EApplyTransformMode\nenum class EApplyTransformMode : uint8_t\n{\n\tOverride = 0,\n\tMax = 1,\n\tPlane = 2,\n\tCone = 3,\n};"}

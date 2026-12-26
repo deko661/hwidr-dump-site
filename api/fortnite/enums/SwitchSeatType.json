@@ -1,0 +1,1 @@
+{"name":"SwitchSeatType","values":{"ToDriver":"0","ToGunner":"1","SwitchSeatType_MAX":"2","HasAny":"4"},"content":"// Enum /Script/FortniteAIServer.SwitchSeatType\nenum class SwitchSeatType : uint8_t\n{\n\tToDriver = 0,\n\tToGunner = 1,\n\tSwitchSeatType_MAX = 2,\n\tHasAny = 4,\n};"}

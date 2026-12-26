@@ -1,0 +1,1 @@
+{"name":"EWorldStatUpdateType","values":{"Increment":"0","Maximum":"1","Weapon":"2","Vehicle":"3"},"content":"// Enum /Script/FortniteGame.EWorldStatUpdateType\nenum class EWorldStatUpdateType : uint8_t\n{\n\tIncrement = 0,\n\tMaximum = 1,\n\tWeapon = 2,\n\tVehicle = 3,\n};"}

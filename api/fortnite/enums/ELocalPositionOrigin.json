@@ -1,0 +1,1 @@
+{"name":"ELocalPositionOrigin","values":{"Instance":"0","Primitive":"1","SurfaceCache":"2","HitLighting":"3"},"content":"// Enum /Script/Engine.ELocalPositionOrigin\nenum class ELocalPositionOrigin : uint8_t\n{\n\tInstance = 0,\n\tPrimitive = 1,\n\tSurfaceCache = 2,\n\tHitLighting = 3,\n};"}

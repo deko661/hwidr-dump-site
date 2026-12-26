@@ -1,0 +1,1 @@
+{"name":"FInstancedActorsDelta","parent":"FFastArraySerializerItem","size":"0x10","members":{"InstanceIndex":{"type":"struct FInstancedActorsInstanceIndex","offset":"0xc"},"CurrentLifecyclePhaseIndex":{"type":"uint8_t","offset":"0xf"},"bDestroyed":{"type":"bool","offset":"0xe"}},"functions":{}}

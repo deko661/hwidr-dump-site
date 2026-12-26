@@ -1,0 +1,1 @@
+{"name":"FortStateTreeGetBotControllerTaskInstanceData","parent":"","size":"0x10","members":{"Pawn":{"type":"class APawn*","offset":"0x0"},"BotController":{"type":"class AFortAthenaAIBotController*","offset":"0x8"}},"functions":{}}

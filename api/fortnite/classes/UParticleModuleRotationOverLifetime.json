@@ -1,0 +1,1 @@
+{"name":"UParticleModuleRotationOverLifetime","parent":"UParticleModuleRotationBase","size":"0x68","members":{"pad_2b":{"type":"uint8_t","offset":"0x2b"},"RotationOverLife":{"type":"struct FRawDistributionFloat","offset":"0x30"},"pad_61":{"type":"uint8_t","offset":"0x61"},"Scale":{"type":"bool","offset":"0x60"}},"functions":{}}

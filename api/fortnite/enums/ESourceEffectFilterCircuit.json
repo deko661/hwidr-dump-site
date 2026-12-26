@@ -1,0 +1,1 @@
+{"name":"ESourceEffectFilterCircuit","values":{"OnePole":"0","Ladder":"1","ESourceEffectFilterCircuit_MAX":"2","LowPass":"4"},"content":"// Enum /Script/Synthesis.ESourceEffectFilterCircuit\nenum class ESourceEffectFilterCircuit : uint8_t\n{\n\tOnePole = 0,\n\tLadder = 1,\n\tESourceEffectFilterCircuit_MAX = 2,\n\tLowPass = 4,\n};"}

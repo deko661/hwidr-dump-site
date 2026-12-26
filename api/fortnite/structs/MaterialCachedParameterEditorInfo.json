@@ -1,0 +1,1 @@
+{"name":"MaterialCachedParameterEditorInfo","parent":"","size":"0x28","members":{"Description":{"type":"class FString","offset":"0x0"},"Group":{"type":"struct FName","offset":"0x10"},"SortPriority":{"type":"int32_t","offset":"0x14"},"ExpressionGUID":{"type":"struct FGuid","offset":"0x18"}},"functions":{}}

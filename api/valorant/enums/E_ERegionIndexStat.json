@@ -1,0 +1,1 @@
+{"name":"E_ERegionIndexStat","values":{"TempMRS":"0","TempAPS":"1","TempOWR":"2","TempAWR":"3","TempDWR":"4","ERegionIndexStat_MAX":"5"},"content":"// Object index 18234\n    enum class E_ERegionIndexStat : std::uint8_t\n    {\n        TempMRS = 0,\n        TempAPS = 1,\n        TempOWR = 2,\n        TempAWR = 3,\n        TempDWR = 4,\n        ERegionIndexStat_MAX = 5,\n    };"}

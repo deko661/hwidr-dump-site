@@ -1,0 +1,1 @@
+{"name":"NiagaraSimCacheLayout","parent":"","size":"0xc0","members":{"SystemLayout":{"type":"struct FNiagaraSimCacheDataBuffersLayout","offset":"0x0"},"EmitterLayouts":{"type":"struct TArray<struct FNiagaraSimCacheDataBuffersLayout>","offset":"0xb0"}},"functions":{}}

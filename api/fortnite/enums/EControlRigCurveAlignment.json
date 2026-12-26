@@ -1,0 +1,1 @@
+{"name":"EControlRigCurveAlignment","values":{"Front":"0","EControlRigCurveAlignment_MAX":"1","Axes":"2"},"content":"// Enum /Script/ControlRig.EControlRigCurveAlignment\nenum class EControlRigCurveAlignment : uint8_t\n{\n\tFront = 0,\n\tEControlRigCurveAlignment_MAX = 1,\n\tAxes = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FAnimNode_PoseHandler","parent":"FAnimNode_AssetPlayerBase","size":"0xa8","members":{"pad_30":{"type":"uint8_t","offset":"0x30"},"PoseAsset":{"type":"class UPoseAsset*","offset":"0x40"},"pad_48":{"type":"uint8_t","offset":"0x48"}},"functions":{}}

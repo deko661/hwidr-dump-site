@@ -1,0 +1,1 @@
+{"name":"UPCGOffsetSplineSettings","parent":"UPCGSettings","size":"0x108","members":{"pad_a4":{"type":"uint8_t","offset":"0xa4"},"DirectionAttribute":{"type":"struct FPCGAttributePropertyInputSelector","offset":"0xa8"},"MagnitudeAttribute":{"type":"struct FPCGAttributePropertyInputSelector","offset":"0xd8"}},"functions":{}}

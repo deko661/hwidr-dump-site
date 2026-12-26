@@ -1,0 +1,1 @@
+{"name":"EFortFactionAttitude","values":{"Friendly":"0","Hostile":"1","FFA_Instigator":"2","FFA_All":"3"},"content":"// Enum /Script/FortniteGame.EFortFactionAttitude\nenum class EFortFactionAttitude : uint8_t\n{\n\tFriendly = 0,\n\tHostile = 1,\n\tFFA_Instigator = 2,\n\tFFA_All = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EFortThreatDeactivationType","values":{"Off":"0","EFortThreatDeactivationType_MAX":"1","AlwaysAdd":"2"},"content":"// Enum /Script/FortniteAI.EFortThreatDeactivationType\nenum class EFortThreatDeactivationType : uint8_t\n{\n\tOff = 0,\n\tEFortThreatDeactivationType_MAX = 1,\n\tAlwaysAdd = 2,\n};"}

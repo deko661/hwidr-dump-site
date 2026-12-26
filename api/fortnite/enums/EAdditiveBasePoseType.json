@@ -1,0 +1,1 @@
+{"name":"EAdditiveBasePoseType","values":{"ABPT_None":"0","ABPT_AnimScaled":"1","ABPT_LocalAnimFrame":"2","Disabled":"4","LinearColorSpaceOnly":"5"},"content":"// Enum /Script/Engine.EAdditiveBasePoseType\nenum class EAdditiveBasePoseType : uint8_t\n{\n\tABPT_None = 0,\n\tABPT_AnimScaled = 1,\n\tABPT_LocalAnimFrame = 2,\n\tDisabled = 4,\n\tLinearColorSpaceOnly = 5,\n};"}

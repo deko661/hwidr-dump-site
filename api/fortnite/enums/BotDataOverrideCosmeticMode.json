@@ -1,0 +1,1 @@
+{"name":"BotDataOverrideCosmeticMode","values":{"SpecificLoadout":"0","BotDataOverrideCosmeticMode_MAX":"1","Movement":"2"},"content":"// Enum /Script/FortniteAI.BotDataOverrideCosmeticMode\nenum class BotDataOverrideCosmeticMode : uint8_t\n{\n\tSpecificLoadout = 0,\n\tBotDataOverrideCosmeticMode_MAX = 1,\n\tMovement = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ERealEstateOffsetType","values":{"CustomOffsetFromCorner":"0","ERealEstateOffsetType_MAX":"1","Disabled":"2"},"content":"// Enum /Script/FortniteGame.ERealEstateOffsetType\nenum class ERealEstateOffsetType : uint8_t\n{\n\tCustomOffsetFromCorner = 0,\n\tERealEstateOffsetType_MAX = 1,\n\tDisabled = 2,\n};"}

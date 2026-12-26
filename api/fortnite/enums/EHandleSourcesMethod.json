@@ -1,0 +1,1 @@
+{"name":"EHandleSourcesMethod","values":{"DeleteSources":"0","KeepSources":"1","KeepLastSource":"2"},"content":"// Enum /Script/ModelingComponents.EHandleSourcesMethod\nenum class EHandleSourcesMethod : uint8_t\n{\n\tDeleteSources = 0,\n\tKeepSources = 1,\n\tKeepLastSource = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"FRigUnit_TangentFromControlRigSpline","parent":"FRigUnit_ControlRigSplineBase","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Spline":{"type":"struct FControlRigSpline","offset":"0x8"},"U":{"type":"float","offset":"0x20"},"pad_24":{"type":"uint8_t","offset":"0x24"},"Tangent":{"type":"struct FVector","offset":"0x28"}},"functions":{}}

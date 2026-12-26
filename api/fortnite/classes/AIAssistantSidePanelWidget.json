@@ -1,0 +1,1 @@
+{"name":"AIAssistantSidePanelWidget","parent":"UNaliSnapDockPanelWidget","size":"0x560","members":{"pad_510":{"type":"uint8_t","offset":"0x510"},"ChatView":{"type":"class AIAssistantFullViewWidget*","offset":"0x558"}},"functions":{}}

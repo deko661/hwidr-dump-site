@@ -1,0 +1,1 @@
+{"name":"EMouseZoomScalingMode","values":{"Off":"0","Standard":"1","Normal":"2","EMovingPlatformPickupState_MAX":"3"},"content":"// Enum /Script/FortniteGame.EMouseZoomScalingMode\nenum class EMouseZoomScalingMode : uint8_t\n{\n\tOff = 0,\n\tStandard = 1,\n\tNormal = 2,\n\tEMovingPlatformPickupState_MAX = 3,\n};"}

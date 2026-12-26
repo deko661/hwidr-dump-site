@@ -1,0 +1,1 @@
+{"name":"E_EEvaluationMethod","values":{"Static":"0","Swept":"1","EEvaluationMethod_MAX":"2"},"content":"// Object index 9542\n    enum class E_EEvaluationMethod : std::uint8_t\n    {\n        Static = 0,\n        Swept = 1,\n        EEvaluationMethod_MAX = 2,\n    };"}

@@ -1,0 +1,1 @@
+{"name":"EHurdleType","values":{"Invalid":"0","HurdleOverShort":"1","EHurdleType_MAX":"2","None":"4"},"content":"// Enum /Script/VaultingCodeRuntime.EHurdleType\nenum class EHurdleType : uint8_t\n{\n\tInvalid = 0,\n\tHurdleOverShort = 1,\n\tEHurdleType_MAX = 2,\n\tNone = 4,\n};"}

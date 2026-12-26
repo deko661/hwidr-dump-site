@@ -1,0 +1,1 @@
+{"name":"UHUDPlayerInfoListViewmodel","parent":"UMVVMViewModelBase","size":"0x98","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"OwningPlayerInfoViewmodel":{"type":"class UHUDPlayerInfoViewmodel*","offset":"0x68"},"PlayerInfoViewmodels":{"type":"struct TArray<class UHUDPlayerInfoViewmodel*>","offset":"0x70"},"pad_80":{"type":"uint8_t","offset":"0x80"}},"functions":{}}

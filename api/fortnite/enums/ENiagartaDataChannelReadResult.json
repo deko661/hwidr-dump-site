@@ -1,0 +1,1 @@
+{"name":"ENiagartaDataChannelReadResult","values":{"Success":"0","ENiagartaDataChannelReadResult_MAX":"1","AlignedStatic":"2"},"content":"// Enum /Script/Niagara.ENiagartaDataChannelReadResult\nenum class ENiagartaDataChannelReadResult : uint8_t\n{\n\tSuccess = 0,\n\tENiagartaDataChannelReadResult_MAX = 1,\n\tAlignedStatic = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"NiagaraDataChannelUpdateContext","parent":"","size":"0x18","members":{"Reader":{"type":"class UNiagaraDataChannelReader*","offset":"0x0"},"FirstNewDataIndex":{"type":"int32_t","offset":"0x8"},"LastNewDataIndex":{"type":"int32_t","offset":"0xc"},"NewElementCount":{"type":"int32_t","offset":"0x10"},"pad_14":{"type":"uint8_t","offset":"0x14"}},"functions":{}}

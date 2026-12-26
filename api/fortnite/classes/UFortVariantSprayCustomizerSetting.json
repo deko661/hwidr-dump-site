@@ -1,0 +1,1 @@
+{"name":"UFortVariantSprayCustomizerSetting","parent":"UUserWidget","size":"0x350","members":{"pad_2f0":{"type":"uint8_t","offset":"0x2f0"},"Slider_Value":{"type":"class UAnalogSlider*","offset":"0x308"},"CommitDelay":{"type":"float","offset":"0x310"},"pad_314":{"type":"uint8_t","offset":"0x314"}},"functions":{}}

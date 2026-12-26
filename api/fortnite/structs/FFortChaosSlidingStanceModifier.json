@@ -1,0 +1,1 @@
+{"name":"FFortChaosSlidingStanceModifier","parent":"FChaosStanceModifier","size":"0x58","members":{"pad_4c":{"type":"uint8_t","offset":"0x4c"},"WalkingMode":{"type":"struct FName","offset":"0x50"},"FallingMode":{"type":"struct FName","offset":"0x54"}},"functions":{}}

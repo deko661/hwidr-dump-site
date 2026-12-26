@@ -1,0 +1,1 @@
+{"name":"FoliageTypeObject","parent":"","size":"0x20","members":{"FoliageTypeObject":{"type":"class UObject*","offset":"0x0"},"TypeInstance":{"type":"class UFoliageType*","offset":"0x8"},"bIsAsset":{"type":"bool","offset":"0x10"},"pad_11":{"type":"uint8_t","offset":"0x11"},"Type":{"type":"class UFoliageType_InstancedStaticMesh*","offset":"0x18"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortCheckpointCourseState","values":{"Idle":"0","Completed":"1","EFortCheckpointCourseState_MAX":"2","CancelPurchase":"4"},"content":"// Enum /Script/CheckpointFrameworkRuntime.EFortCheckpointCourseState\nenum class EFortCheckpointCourseState : uint8_t\n{\n\tIdle = 0,\n\tCompleted = 1,\n\tEFortCheckpointCourseState_MAX = 2,\n\tCancelPurchase = 4,\n};"}

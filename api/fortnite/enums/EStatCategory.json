@@ -1,0 +1,1 @@
+{"name":"EStatCategory","values":{"Combat":"0","Utility":"1","EStatCategory_MAX":"2"},"content":"// Enum /Script/FortniteGame.EStatCategory\nenum class EStatCategory : uint8_t\n{\n\tCombat = 0,\n\tUtility = 1,\n\tEStatCategory_MAX = 2,\n};"}

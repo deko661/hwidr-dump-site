@@ -1,0 +1,1 @@
+{"name":"NDIDynamicMeshSimCacheSection","parent":"","size":"0x18","members":{"TriangleOffset":{"type":"uint32_t","offset":"0x0"},"MaxTriangles":{"type":"uint32_t","offset":"0x4"},"AllocatedTriangles":{"type":"uint32_t","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"},"Material":{"type":"class UMaterialInterface*","offset":"0x10"}},"functions":{}}

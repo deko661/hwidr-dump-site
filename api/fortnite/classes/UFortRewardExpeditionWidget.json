@@ -1,0 +1,1 @@
+{"name":"UFortRewardExpeditionWidget","parent":"UFortRewardNotificationSubWidget","size":"0x380","members":{"OnMcpError":{"type":"struct FMulticastScriptDelegate","offset":"0x358"},"pad_368":{"type":"uint8_t","offset":"0x368"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EVisibilityResponse","values":{"Hide":"0","Custom":"1","HighPriority":"2","EVisualizeAudioPriority_MAX":"3"},"content":"// Enum /Script/FortniteGame.EVisibilityResponse\nenum class EVisibilityResponse : uint8_t\n{\n\tHide = 0,\n\tCustom = 1,\n\tHighPriority = 2,\n\tEVisualizeAudioPriority_MAX = 3,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EContentBeaconClientState","values":{"Idle":"0","Downloading":"1","Unknown":"2","Client":"3"},"content":"// Enum /Script/FortniteGame.EContentBeaconClientState\nenum class EContentBeaconClientState : uint8_t\n{\n\tIdle = 0,\n\tDownloading = 1,\n\tUnknown = 2,\n\tClient = 3,\n};"}

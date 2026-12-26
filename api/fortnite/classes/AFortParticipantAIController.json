@@ -1,0 +1,1 @@
+{"name":"AFortParticipantAIController","parent":"AIController","size":"0x3b8","members":{"pad_390":{"type":"uint8_t","offset":"0x390"},"BodyPawn":{"type":"class APawn*","offset":"0x3a8"},"pad_3b0":{"type":"uint8_t","offset":"0x3b0"}},"functions":{}}

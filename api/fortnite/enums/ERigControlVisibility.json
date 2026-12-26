@@ -1,0 +1,1 @@
+{"name":"ERigControlVisibility","values":{"UserDefined":"0","ERigControlVisibility_MAX":"1","Runtime":"2"},"content":"// Enum /Script/ControlRig.ERigControlVisibility\nenum class ERigControlVisibility : uint8_t\n{\n\tUserDefined = 0,\n\tERigControlVisibility_MAX = 1,\n\tRuntime = 2,\n};"}

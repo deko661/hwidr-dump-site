@@ -1,0 +1,1 @@
+{"name":"UWeaponModEntryViewModel","parent":"UMVVMViewModelBase","size":"0x78","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"ModItemDefinition":{"type":"class UFortWeaponModItemDefinition*","offset":"0x68"},"bIsEquippable":{"type":"bool","offset":"0x70"},"bIsEquipped":{"type":"bool","offset":"0x71"},"pad_72":{"type":"uint8_t","offset":"0x72"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"JunoRollbackBadCheckpointRange","parent":"","size":"0x28","members":{"StartCL":{"type":"int32_t","offset":"0x0"},"EndCL":{"type":"int32_t","offset":"0x4"},"StartTimestamp":{"type":"class FString","offset":"0x8"},"EndTimestamp":{"type":"class FString","offset":"0x18"}},"functions":{}}

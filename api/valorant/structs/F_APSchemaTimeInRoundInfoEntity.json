@@ -1,0 +1,1 @@
+{"name":"F_APSchemaTimeInRoundInfoEntity","parent":"","size":"0xC","members":{"ReplayTime":{"type":"float","offset":"0x0"},"RoundNumber":{"type":"std::int32_t","offset":"0x4"},"TimeInRound":{"type":"float","offset":"0x8"}},"functions":{}}

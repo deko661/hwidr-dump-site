@@ -1,0 +1,1 @@
+{"name":"EPedestalNameplateAction","values":{"None":"0","AcceptFriendRequest":"1","Next":"2","EPostGameScreenContinueBehavior_MAX":"3"},"content":"// Enum /Script/FortniteUI.EPedestalNameplateAction\nenum class EPedestalNameplateAction : uint8_t\n{\n\tNone = 0,\n\tAcceptFriendRequest = 1,\n\tNext = 2,\n\tEPostGameScreenContinueBehavior_MAX = 3,\n};"}

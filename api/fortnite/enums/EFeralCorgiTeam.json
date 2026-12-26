@@ -1,0 +1,1 @@
+{"name":"EFeralCorgiTeam","values":{"TeamOne":"0","InvalidTeam":"1","AttackingTeam":"2","InvalidTeamRole":"3"},"content":"// Enum /Script/FeralCorgiGameplayRuntime.EFeralCorgiTeam\nenum class EFeralCorgiTeam : uint8_t\n{\n\tTeamOne = 0,\n\tInvalidTeam = 1,\n\tAttackingTeam = 2,\n\tInvalidTeamRole = 3,\n};"}

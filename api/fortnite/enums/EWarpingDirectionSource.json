@@ -1,0 +1,1 @@
+{"name":"EWarpingDirectionSource","values":{"Goals":"0","RootBone":"1","Free":"2","Locked":"3"},"content":"// Enum /Script/IKRig.EWarpingDirectionSource\nenum class EWarpingDirectionSource : uint8_t\n{\n\tGoals = 0,\n\tRootBone = 1,\n\tFree = 2,\n\tLocked = 3,\n};"}

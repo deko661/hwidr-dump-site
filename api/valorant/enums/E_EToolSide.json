@@ -1,0 +1,1 @@
+{"name":"E_EToolSide","values":{"Left":"1","Mouse":"1","Right":"2","EToolSide_MAX":"3"},"content":"// Object index 14580\n    enum class E_EToolSide : std::uint8_t\n    {\n        Left = 1,\n        Mouse = 1,\n        Right = 2,\n        EToolSide_MAX = 3,\n    };"}

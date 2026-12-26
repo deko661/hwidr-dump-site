@@ -1,0 +1,1 @@
+{"name":"EFortSidebarButtonType","values":{"PartyUp":"0","VoiceChat":"1","More":"2","Tags":"3","Cilantro":"4"},"content":"// Enum /Script/FortniteUI.EFortSidebarButtonType\nenum class EFortSidebarButtonType : uint8_t\n{\n\tPartyUp = 0,\n\tVoiceChat = 1,\n\tMore = 2,\n\tTags = 3,\n\tCilantro = 4,\n};"}

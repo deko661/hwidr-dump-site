@@ -1,0 +1,1 @@
+{"name":"FortAIPawnSkeletalMeshAsyncLoadData","parent":"","size":"0x50","members":{"SkeletalMesh":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x0"},"OverrideMaterials":{"type":"struct TArray<struct FFortAIPawnSkeletalMeshAsyncMaterialLoadData>","offset":"0x20"},"AnimationBP":{"type":"uint8_t","offset":"0x30"}},"functions":{}}

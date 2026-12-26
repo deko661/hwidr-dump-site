@@ -1,0 +1,1 @@
+{"name":"E_EEnvTestDot","values":{"Dot3D":"0","Dot2D":"1","EEnvTestDot_MAX":"2"},"content":"// Object index 11748\n    enum class E_EEnvTestDot : std::uint8_t\n    {\n        Dot3D = 0,\n        Dot2D = 1,\n        EEnvTestDot_MAX = 2,\n    };"}

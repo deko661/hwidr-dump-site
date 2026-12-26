@@ -1,0 +1,1 @@
+{"name":"UDelMarEmotePickerContainer","parent":"UDelMarScreenBase","size":"0x528","members":{"CloseEmotePickerTriggerTag":{"type":"struct FGameplayTag","offset":"0x520"},"pad_524":{"type":"uint8_t","offset":"0x524"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"MRUSlot","parent":"","size":"0x18","members":{"Slot":{"type":"struct FSmartObjectSlotHandle","offset":"0x0"},"RemainingTime":{"type":"float","offset":"0x14"}},"functions":{}}

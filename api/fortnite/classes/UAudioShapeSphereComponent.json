@@ -1,0 +1,1 @@
+{"name":"UAudioShapeSphereComponent","parent":"UAudioShapePrimitiveComponent","size":"0x1f0","members":{"pad_158":{"type":"uint8_t","offset":"0x158"},"Radius":{"type":"float","offset":"0x1e0"},"pad_1e4":{"type":"uint8_t","offset":"0x1e4"}},"functions":{}}

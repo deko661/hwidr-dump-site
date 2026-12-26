@@ -1,0 +1,1 @@
+{"name":"UMonologuePromptDataAsset","parent":"UPrimaryDataAsset","size":"0xd0","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Prompt":{"type":"struct FMonologuePrompt","offset":"0x28"},"bStripFromClientBuilds":{"type":"bool","offset":"0xc8"},"pad_c9":{"type":"uint8_t","offset":"0xc9"}},"functions":{}}

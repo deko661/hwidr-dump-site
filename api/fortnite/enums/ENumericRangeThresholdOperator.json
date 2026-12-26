@@ -1,0 +1,1 @@
+{"name":"ENumericRangeThresholdOperator","values":{"InRange":"0","ENumericRangeThresholdOperator_MAX":"1","Start":"2"},"content":"// Enum /Script/CosmeticsFrameworkReactivity.ENumericRangeThresholdOperator\nenum class ENumericRangeThresholdOperator : uint8_t\n{\n\tInRange = 0,\n\tENumericRangeThresholdOperator_MAX = 1,\n\tStart = 2,\n};"}

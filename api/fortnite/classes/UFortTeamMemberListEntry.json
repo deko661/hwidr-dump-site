@@ -1,0 +1,1 @@
+{"name":"UFortTeamMemberListEntry","parent":"UFortPresenceUserListEntry","size":"0x1710","members":{"pad_16e8":{"type":"uint8_t","offset":"0x16e8"},"VoiceIcon_Status":{"type":"class UFortVoiceChatStatusIcon*","offset":"0x16f8"},"PartyIcon_Status":{"type":"class UFortPartyStatusIcon*","offset":"0x1700"},"pad_1708":{"type":"uint8_t","offset":"0x1708"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"FGameplayConditional_Quest","parent":"FGameplayConditionalBase","size":"0x38","members":{"Quest":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x18"}},"functions":{}}

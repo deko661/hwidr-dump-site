@@ -1,0 +1,1 @@
+{"name":"UFortAthenaAIBotReactToVerbDigestedSkillSet","parent":"UFortAthenaAIBotDigestedSkillSet","size":"0x40","members":{"pad_2c":{"type":"uint8_t","offset":"0x2c"},"OverriddenReactionDistance":{"type":"float","offset":"0x38"},"OverriddenHighPriorityReactionDistance":{"type":"float","offset":"0x3c"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EHeistExitCraftState","values":{"None":"0","Spawned":"1","EHeistExitCraftState_MAX":"2","Unheld":"4"},"content":"// Enum /Script/FortniteGame.EHeistExitCraftState\nenum class EHeistExitCraftState : uint8_t\n{\n\tNone = 0,\n\tSpawned = 1,\n\tEHeistExitCraftState_MAX = 2,\n\tUnheld = 4,\n};"}

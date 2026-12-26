@@ -1,0 +1,1 @@
+{"name":"NDIDataChannel_GPUScriptParameterAccessInfo","parent":"","size":"0x10","members":{"SortedParameters":{"type":"struct TArray<struct FNiagaraVariableBase>","offset":"0x0"}},"functions":{}}

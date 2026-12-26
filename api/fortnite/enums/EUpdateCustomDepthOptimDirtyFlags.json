@@ -1,0 +1,1 @@
+{"name":"EUpdateCustomDepthOptimDirtyFlags","values":{"None":"0","Weapon":"1","AssembledMesh":"2","NoChange":"8","MoveToStartOfNewSpline":"9"},"content":"// Enum /Script/FortniteGame.EUpdateCustomDepthOptimDirtyFlags\nenum class EUpdateCustomDepthOptimDirtyFlags : uint8_t\n{\n\tNone = 0,\n\tWeapon = 1,\n\tAssembledMesh = 2,\n\tNoChange = 8,\n\tMoveToStartOfNewSpline = 9,\n};"}

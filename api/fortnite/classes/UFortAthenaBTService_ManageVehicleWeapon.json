@@ -1,0 +1,1 @@
+{"name":"UFortAthenaBTService_ManageVehicleWeapon","parent":"UFortAthenaBTService_ManageWeapon","size":"0xd0","members":{"pad_c9":{"type":"uint8_t","offset":"0xc9"}},"functions":{}}

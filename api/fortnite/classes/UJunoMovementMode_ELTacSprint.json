@@ -1,0 +1,1 @@
+{"name":"UJunoMovementMode_ELTacSprint","parent":"UFortMovementMode_ELTacSprint","size":"0x688","members":{"pad_668":{"type":"uint8_t","offset":"0x668"}},"functions":{}}

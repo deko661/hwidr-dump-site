@@ -1,0 +1,1 @@
+{"name":"UInputAxisDelegateBinding","parent":"UInputDelegateBinding","size":"0x38","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"InputAxisDelegateBindings":{"type":"struct TArray<struct FBlueprintInputAxisDelegateBinding>","offset":"0x28"}},"functions":{}}

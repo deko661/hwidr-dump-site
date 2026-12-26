@@ -1,0 +1,1 @@
+{"name":"EFortDataStoreQueryResult","values":{"Found":"0","EFortDataStoreQueryResult_MAX":"1","Default":"2"},"content":"// Enum /Script/FortniteGame.EFortDataStoreQueryResult\nenum class EFortDataStoreQueryResult : uint8_t\n{\n\tFound = 0,\n\tEFortDataStoreQueryResult_MAX = 1,\n\tDefault = 2,\n};"}

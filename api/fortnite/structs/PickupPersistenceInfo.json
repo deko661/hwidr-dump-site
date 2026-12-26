@@ -1,0 +1,1 @@
+{"name":"PickupPersistenceInfo","parent":"","size":"0xc8","members":{"PrimaryItem":{"type":"struct FFortItemEntry","offset":"0x0"},"MultiItemList":{"type":"struct TArray<struct FFortItemEntry>","offset":"0x98"},"Location":{"type":"struct FVector","offset":"0xa8"},"LifeSpanEndTimestamp":{"type":"double","offset":"0xc0"}},"functions":{}}

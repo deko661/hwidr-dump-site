@@ -1,0 +1,1 @@
+{"name":"EFortMarkerActions","values":{"None":"0","Confirm":"1","Unconfirm":"2","Primary":"4","Tertiary":"5"},"content":"// Enum /Script/FortniteUI.EFortMarkerActions\nenum class EFortMarkerActions : uint8_t\n{\n\tNone = 0,\n\tConfirm = 1,\n\tUnconfirm = 2,\n\tPrimary = 4,\n\tTertiary = 5,\n};"}

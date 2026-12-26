@@ -1,0 +1,1 @@
+{"name":"ADelMarTrackVariableSplineMeshSegment","parent":"ADelMarTrackSplineMeshSegment","size":"0x2c8","members":{"pad_2b4":{"type":"uint8_t","offset":"0x2b4"},"VariableStaticMeshes":{"type":"uint8_t>","offset":"0x2b8"}},"functions":{}}

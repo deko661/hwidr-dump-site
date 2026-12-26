@@ -1,0 +1,1 @@
+{"name":"EFortEncounterSpawnLimitType","values":{"NoLimit":"0","SpawnPointLimit":"1","MAX":"2","Directional":"4"},"content":"// Enum /Script/FortniteGame.EFortEncounterSpawnLimitType\nenum class EFortEncounterSpawnLimitType : uint8_t\n{\n\tNoLimit = 0,\n\tSpawnPointLimit = 1,\n\tMAX = 2,\n\tDirectional = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"ESelectionByAttrOperation","values":{"Equal":"0","Greater":"1","Smaller":"2","Maximum":"3","ESelectionByAttrOperation_MAX":"4"},"content":"// Enum /Script/GeometryCollectionNodes.ESelectionByAttrOperation\nenum class ESelectionByAttrOperation : uint8_t\n{\n\tEqual = 0,\n\tGreater = 1,\n\tSmaller = 2,\n\tMaximum = 3,\n\tESelectionByAttrOperation_MAX = 4,\n};"}

@@ -1,0 +1,1 @@
+{"name":"EDeluluReadyUpErrors","values":{"Under13YearsOld":"0","VoiceChatNotSetToEverybody":"1","EDeluluReadyUpErrors_MAX":"2","None":"4"},"content":"// Enum /Script/DeluluReadyUpErrors.EDeluluReadyUpErrors\nenum class EDeluluReadyUpErrors : uint8_t\n{\n\tUnder13YearsOld = 0,\n\tVoiceChatNotSetToEverybody = 1,\n\tEDeluluReadyUpErrors_MAX = 2,\n\tNone = 4,\n};"}

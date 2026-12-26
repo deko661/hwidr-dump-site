@@ -1,0 +1,1 @@
+{"name":"EMetaSoundFrontendGraphCommentMoveMode","values":{"GroupMovement":"0","EMetaSoundFrontendGraphCommentMoveMode_MAX":"1","Auto":"2"},"content":"// Enum /Script/MetasoundFrontend.EMetaSoundFrontendGraphCommentMoveMode\nenum class EMetaSoundFrontendGraphCommentMoveMode : uint8_t\n{\n\tGroupMovement = 0,\n\tEMetaSoundFrontendGraphCommentMoveMode_MAX = 1,\n\tAuto = 2,\n};"}

@@ -1,0 +1,1 @@
+{"name":"UProceduralRiverGenRulesAsset","parent":"UDataAsset","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"RuleSet":{"type":"uint8_t>","offset":"0x28"},"RiverGridGridSize":{"type":"float","offset":"0x38"},"RasterizeToRiverGridExtent":{"type":"int32_t","offset":"0x3c"}},"functions":{}}

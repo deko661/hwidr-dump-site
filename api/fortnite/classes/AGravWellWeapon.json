@@ -1,0 +1,1 @@
+{"name":"AGravWellWeapon","parent":"AFortWeapon","size":"0x1c10","members":{"OwnedTagsThatIndicateFiring":{"type":"struct FGameplayTagContainer","offset":"0x1bf0"}},"functions":{}}

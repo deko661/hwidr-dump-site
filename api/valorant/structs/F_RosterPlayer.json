@@ -1,0 +1,1 @@
+{"name":"F_RosterPlayer","parent":"","size":"0x48","members":{"Puuid":{"type":"FString","offset":"0x0"},"Version":{"type":"std::int64_t","offset":"0x10"},"Rosters":{"type":"TArray<void>","offset":"0x18"},"Invites":{"type":"TArray<void>","offset":"0x28"},"UpdatedAt":{"type":"std::int64_t","offset":"0x38"},"CreatedAt":{"type":"std::int64_t","offset":"0x40"}},"functions":{}}

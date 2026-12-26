@@ -1,0 +1,1 @@
+{"name":"EDeviceCablePortFlowType","values":{"Input":"0","Any":"1","Selectable":"2","EDeviceCablePortSelectableState_MAX":"3"},"content":"// Enum /Script/FMDeviceCablesRuntime.EDeviceCablePortFlowType\nenum class EDeviceCablePortFlowType : uint8_t\n{\n\tInput = 0,\n\tAny = 1,\n\tSelectable = 2,\n\tEDeviceCablePortSelectableState_MAX = 3,\n};"}

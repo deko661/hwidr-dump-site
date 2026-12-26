@@ -1,0 +1,1 @@
+{"name":"FDurabilityCostCondition_Damage","parent":"FDurabilityCostCondition","size":"0x90","members":{"EffectTags":{"type":"struct FGameplayTagContainer","offset":"0x70"}},"functions":{}}

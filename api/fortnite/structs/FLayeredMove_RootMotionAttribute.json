@@ -1,0 +1,1 @@
+{"name":"FLayeredMove_RootMotionAttribute","parent":"FLayeredMoveBase","size":"0xc0","members":{"bConstrainWorldRotToMovementPlane":{"type":"bool","offset":"0x38"},"pad_39":{"type":"uint8_t","offset":"0x39"}},"functions":{}}

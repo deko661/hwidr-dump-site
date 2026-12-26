@@ -1,0 +1,1 @@
+{"name":"VerseSourceFile","parent":"","size":"0x20","members":{"Filename":{"type":"class FString","offset":"0x0"},"CodeChunks":{"type":"struct TArray<struct FVerseSourceCode>","offset":"0x10"}},"functions":{}}

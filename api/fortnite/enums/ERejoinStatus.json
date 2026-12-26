@@ -1,0 +1,1 @@
+{"name":"ERejoinStatus","values":{"NoMatchToRejoin":"0","UpdatingStatus":"1","NoMatchToRejoin_MatchEnded":"2","NONE":"4","Achievement":"5"},"content":"// Enum /Script/Rejoin.ERejoinStatus\nenum class ERejoinStatus : uint8_t\n{\n\tNoMatchToRejoin = 0,\n\tUpdatingStatus = 1,\n\tNoMatchToRejoin_MatchEnded = 2,\n\tNONE = 4,\n\tAchievement = 5,\n};"}

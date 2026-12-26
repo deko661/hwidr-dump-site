@@ -1,0 +1,1 @@
+{"name":"EJunoAutomaticConnectionMethod","values":{"Full":"0","Custom":"1","Biome":"2","VillageTypeTag":"3"},"content":"// Enum /Script/JunoGameNative.EJunoAutomaticConnectionMethod\nenum class EJunoAutomaticConnectionMethod : uint8_t\n{\n\tFull = 0,\n\tCustom = 1,\n\tBiome = 2,\n\tVillageTypeTag = 3,\n};"}

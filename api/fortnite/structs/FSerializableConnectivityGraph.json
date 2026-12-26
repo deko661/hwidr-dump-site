@@ -1,0 +1,1 @@
+{"name":"FSerializableConnectivityGraph","parent":"FSerializableGraphLegacy","size":"0x48","members":{"ConnectivityVertexData":{"type":"uint8_t>","offset":"0x38"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"BubbleChatSettings","parent":"","size":"0x58","members":{"MinLifetime":{"type":"struct FScalableFloat","offset":"0x0"},"MaxLifetime":{"type":"struct FScalableFloat","offset":"0x28"},"bInitialized":{"type":"bool","offset":"0x50"},"pad_51":{"type":"uint8_t","offset":"0x51"}},"functions":{}}

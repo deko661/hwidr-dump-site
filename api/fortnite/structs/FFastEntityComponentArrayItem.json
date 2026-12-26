@@ -1,0 +1,1 @@
+{"name":"FFastEntityComponentArrayItem","parent":"FFastArraySerializerItem","size":"0x10","members":{"ComponentName":{"type":"struct FName","offset":"0xc"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EPilgrimGamePhase","values":{"BackStage":"0","Unknown":"1","MatchAny":"2","ESongShortNameMatchType_MAX":"3"},"content":"// Enum /Script/SparksCoreRuntime.EPilgrimGamePhase\nenum class EPilgrimGamePhase : uint8_t\n{\n\tBackStage = 0,\n\tUnknown = 1,\n\tMatchAny = 2,\n\tESongShortNameMatchType_MAX = 3,\n};"}

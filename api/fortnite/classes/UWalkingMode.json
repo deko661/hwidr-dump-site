@@ -1,0 +1,1 @@
+{"name":"UWalkingMode","parent":"UBaseMovementMode","size":"0x88","members":{"pad_69":{"type":"uint8_t","offset":"0x69"},"FloorCheckPolicy":{"type":"enum class EStaticFloorCheckPolicy","offset":"0x70"},"pad_71":{"type":"uint8_t","offset":"0x71"},"TurnGenerator":{"type":"class UObject*","offset":"0x78"},"pad_80":{"type":"uint8_t","offset":"0x80"}},"functions":{}}

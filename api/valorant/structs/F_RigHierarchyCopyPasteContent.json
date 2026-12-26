@@ -1,0 +1,1 @@
+{"name":"F_RigHierarchyCopyPasteContent","parent":"","size":"0x50","members":{"Elements":{"type":"TArray<void>","offset":"0x0"},"Types":{"type":"TArray<void>","offset":"0x10"},"Contents":{"type":"TArray<FString>","offset":"0x20"},"LocalTransforms":{"type":"TArray<void>","offset":"0x30"},"GlobalTransforms":{"type":"TArray<void>","offset":"0x40"}},"functions":{}}

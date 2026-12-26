@@ -1,0 +1,1 @@
+{"name":"EMeshGroupPaintToolActions","values":{"NoAction":"0","FreezeCurrent":"1","GrowCurrent":"2","ClearCurrent":"3","ClearAll":"4"},"content":"// Enum /Script/MeshModelingTools.EMeshGroupPaintToolActions\nenum class EMeshGroupPaintToolActions : uint8_t\n{\n\tNoAction = 0,\n\tFreezeCurrent = 1,\n\tGrowCurrent = 2,\n\tClearCurrent = 3,\n\tClearAll = 4,\n};"}

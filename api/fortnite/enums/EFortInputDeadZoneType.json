@@ -1,0 +1,1 @@
+{"name":"EFortInputDeadZoneType","values":{"Move":"0","LeftTrigger":"1","EFortInputDeadZoneType_MAX":"2","Mouse":"4"},"content":"// Enum /Script/FortniteGame.EFortInputDeadZoneType\nenum class EFortInputDeadZoneType : uint8_t\n{\n\tMove = 0,\n\tLeftTrigger = 1,\n\tEFortInputDeadZoneType_MAX = 2,\n\tMouse = 4,\n};"}

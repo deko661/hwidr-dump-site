@@ -1,0 +1,1 @@
+{"name":"EJunoItemChangeType","values":{"Added":"0","ItemChanged":"1","Swapped":"2","StopOnDrop":"4","OnDropAll":"5"},"content":"// Enum /Script/JunoGameNative.EJunoItemChangeType\nenum class EJunoItemChangeType : uint8_t\n{\n\tAdded = 0,\n\tItemChanged = 1,\n\tSwapped = 2,\n\tStopOnDrop = 4,\n\tOnDropAll = 5,\n};"}

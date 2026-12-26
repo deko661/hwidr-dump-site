@@ -1,0 +1,1 @@
+{"name":"FJunoLootTierRewardsRow","parent":"FTableRowBase","size":"0x40","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"LootTier":{"type":"struct FName","offset":"0x8"},"pad_c":{"type":"uint8_t","offset":"0xc"},"Name":{"type":"class FText","offset":"0x10"},"Icon":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x20"}},"functions":{}}

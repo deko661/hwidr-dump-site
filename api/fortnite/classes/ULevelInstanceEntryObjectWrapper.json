@@ -1,0 +1,1 @@
+{"name":"ULevelInstanceEntryObjectWrapper","parent":"UObject","size":"0x60","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"LevelInstanceListElement":{"type":"struct FLevelInstanceListElement","offset":"0x28"}},"functions":{}}

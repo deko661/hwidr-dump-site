@@ -1,0 +1,1 @@
+{"name":"EEmoteValidationCallbackState","values":{"Rejected":"0","Pending":"1","Off":"2","All":"3"},"content":"// Enum /Script/FortniteGame.EEmoteValidationCallbackState\nenum class EEmoteValidationCallbackState : uint8_t\n{\n\tRejected = 0,\n\tPending = 1,\n\tOff = 2,\n\tAll = 3,\n};"}

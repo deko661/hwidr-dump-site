@@ -1,0 +1,1 @@
+{"name":"UToast_LowMemoryFallbackStrategy","parent":"ULowMemoryFallbackStrategy","size":"0x78","members":{"ToastTitle":{"type":"class FText","offset":"0x38"},"ToastDescription":{"type":"class FText","offset":"0x48"},"ToastIcon":{"type":"struct TSoftObjectPtr<class UObject>","offset":"0x58"}},"functions":{}}

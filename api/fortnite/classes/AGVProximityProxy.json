@@ -1,0 +1,1 @@
+{"name":"AGVProximityProxy","parent":"UAudioGameplayVolumeProxy","size":"0x68","members":{"pad_0":{"type":"uint8_t","offset":"0x0"},"Radius":{"type":"float","offset":"0x48"},"pad_4c":{"type":"uint8_t","offset":"0x4c"}},"functions":{"SetRadius":{"offset":"0x7239fac","flags":"Final | Static | Native | BlueprintCallable"}}}

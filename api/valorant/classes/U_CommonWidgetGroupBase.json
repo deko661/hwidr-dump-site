@@ -1,0 +1,1 @@
+{"name":"U_CommonWidgetGroupBase","parent":"","size":"0x30","members":{"TrailingData":{"type":"std::uint8_t","offset":""}},"functions":{"AddWidget":{"offset":"","flags":""},"RemoveAll":{"offset":"","flags":""},"RemoveWidget":{"offset":"","flags":""}}}

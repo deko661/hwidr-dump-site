@@ -1,0 +1,1 @@
+{"name":"EChaosVDQueryFastDataParallelFlags","values":{"None":"5","Parallel1":"1","EChaosVDQueryFastDataParallelFlags_MAX":"2"},"content":"// Enum /Script/ChaosVDRuntime.EChaosVDQueryFastDataParallelFlags\nenum class EChaosVDQueryFastDataParallelFlags : uint8_t\n{\n\tNone = 0,\n\tParallel1 = 1,\n\tEChaosVDQueryFastDataParallelFlags_MAX = 2,\n\tNone = 5,\n};"}

@@ -1,0 +1,1 @@
+{"name":"F_UsablePlatformSetting","parent":"","size":"0x190","members":{"PC":{"type":"std::uint8_t","offset":"0x0"},"Console":{"type":"std::uint8_t","offset":"0xC8"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"EFortAthenaAIObjectTrackerQueryOrder","values":{"None":"0","EFortAthenaAIObjectTrackerQueryOrder_MAX":"1","Yes":"2"},"content":"// Enum /Script/FortniteAI.EFortAthenaAIObjectTrackerQueryOrder\nenum class EFortAthenaAIObjectTrackerQueryOrder : uint8_t\n{\n\tNone = 0,\n\tEFortAthenaAIObjectTrackerQueryOrder_MAX = 1,\n\tYes = 2,\n};"}

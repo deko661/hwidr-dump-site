@@ -1,0 +1,1 @@
+{"name":"UFortMissionObjectiveProgressBase","parent":"UCommonUserWidget","size":"0x340","members":{"pad_30a":{"type":"uint8_t","offset":"0x30a"},"ObjectiveProgressBar":{"type":"class UProgressBar*","offset":"0x330"},"ProgressBarText":{"type":"class UCommonTextBlock*","offset":"0x338"}},"functions":{}}

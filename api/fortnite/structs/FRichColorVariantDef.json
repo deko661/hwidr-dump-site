@@ -1,0 +1,1 @@
+{"name":"FRichColorVariantDef","parent":"FBaseVariantDef","size":"0x138","members":{"MetaTags":{"type":"struct FCosmeticMetaTagContainer","offset":"0xa0"},"RichColorVar":{"type":"struct FRichColorVariant","offset":"0xe0"}},"functions":{}}

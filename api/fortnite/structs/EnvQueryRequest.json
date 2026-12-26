@@ -1,0 +1,1 @@
+{"name":"EnvQueryRequest","parent":"","size":"0x28","members":{"QueryTemplate":{"type":"class UEnvQuery*","offset":"0x0"},"Owner":{"type":"class UObject*","offset":"0x8"},"World":{"type":"class UWorld*","offset":"0x10"},"pad_18":{"type":"uint8_t","offset":"0x18"}},"functions":{}}

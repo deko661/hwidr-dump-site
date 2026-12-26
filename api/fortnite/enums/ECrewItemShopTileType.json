@@ -1,0 +1,1 @@
+{"name":"ECrewItemShopTileType","values":{"None":"0","ProgressiveCosmetic":"1","Numeric":"2","EDayOfMonthDisplayStyle_MAX":"3"},"content":"// Enum /Script/FortniteUI.ECrewItemShopTileType\nenum class ECrewItemShopTileType : uint8_t\n{\n\tNone = 0,\n\tProgressiveCosmetic = 1,\n\tNumeric = 2,\n\tEDayOfMonthDisplayStyle_MAX = 3,\n};"}

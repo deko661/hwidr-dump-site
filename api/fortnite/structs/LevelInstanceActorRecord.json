@@ -1,0 +1,1 @@
+{"name":"LevelInstanceActorRecord","parent":"","size":"0x20","members":{"LevelInstanceName":{"type":"class FString","offset":"0x0"},"ActorGuid":{"type":"struct FGuid","offset":"0x10"}},"functions":{}}

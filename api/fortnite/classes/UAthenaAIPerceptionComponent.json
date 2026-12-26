@@ -1,0 +1,1 @@
+{"name":"UAthenaAIPerceptionComponent","parent":"UFortAIPerceptionComponent","size":"0x1a0","members":{"pad_18c":{"type":"uint8_t","offset":"0x18c"},"CachedAIRuntimeParametersComponent":{"type":"struct TWeakObjectPtr<class UObject>","offset":"0x198"}},"functions":{}}

@@ -1,0 +1,1 @@
+{"name":"DynamicBackgrounds","parent":"","size":"0x10","members":{"Backgrounds":{"type":"struct TArray<struct FDynamicBackground>","offset":"0x0"}},"functions":{}}
